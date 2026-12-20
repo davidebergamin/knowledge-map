@@ -1,0 +1,104 @@
+:root {
+  --cielo-alto: #dbe7ea;
+  --cielo-basso: #eef2ec;
+  --carta: #f7f9f6;
+  --inchiostro: #1d2a2c;
+  --inchiostro-tenue: #53666a;
+  --corteccia: #a3b2b4;
+  --terra: #3b2b20;
+  --terra-chiara: #6b5040;
+  --focus: #1f5fbf;
+
+  --testo: 'Literata Variable', Georgia, serif;
+  --etichette: 'Recursive Variable', system-ui, sans-serif;
+
+  /* Scala tipografica 1.25, base 18px */
+  --t-piccolo: 0.875rem;
+  --t-base: 1.125rem;
+  --t-medio: 1.4rem;
+  --t-grande: 1.75rem;
+  --t-titolo: clamp(2.2rem, 5vw, 3.4rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--cielo-alto);
+  color: var(--inchiostro);
+  font-family: var(--testo);
+  font-size: 100%;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-size: var(--t-base);
+  line-height: 1.6;
+  font-optical-sizing: auto;
+  background: linear-gradient(var(--cielo-alto), var(--cielo-basso) 70%);
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+code {
+  font-family: var(--etichette);
+  font-variation-settings: 'MONO' 1;
+  font-size: 0.9em;
+  background: rgb(255 255 255 / 0.6);
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
+
+.contenitore {
+  width: min(100% - 2.5rem, 68rem);
+  margin-inline: auto;
+}
+
+.colonna {
+  width: min(100% - 2.5rem, 40rem);
+  margin-inline: auto;
+}
+
+.punto {
+  display: inline-block;
+  width: 0.8em;
+  height: 0.8em;
+  border-radius: 50%;
+  border: 2px solid var(--colore, var(--corteccia));
+  background: var(--sfondo, transparent);
+  vertical-align: -0.05em;
+  flex: none;
+}
+.punto[data-vista='padroneggiato'] { --sfondo: var(--colore); }
+.punto[data-vista='in-corso'] { --sfondo: linear-gradient(to top, var(--colore) 50%, transparent 50%); }
+.punto[data-vista='arrugginito'] { --sfondo: var(--colore); opacity: 0.45; border-style: dashed; }
+.punto[data-vista='disponibile'] { --sfondo: #fff; }
+.punto[data-vista='bloccato'] { --colore: var(--corteccia); }
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

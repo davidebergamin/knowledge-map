@@ -1,0 +1,11 @@
+---
+import PaginaMateria from '../../components/PaginaMateria.astro';
+import { MATERIE } from '../../lib/albero';
+
+export function getStaticPaths() {
+  return Object.keys(MATERIE).map((materia) => ({ params: { materia } }));
+}
+const { materia } = Astro.params;
+---
+
+<PaginaMateria materia={materia} />

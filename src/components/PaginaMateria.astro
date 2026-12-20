@@ -1,0 +1,231 @@
+---
+import Base from '../layouts/Base.astro';
+import Albero from './Albero.astro';
+import { caricaAlbero, MATERIE, RAMI, ramo, ETICHETTE_VISTA } from '../lib/albero';
+
+interface Props {
+  materia: string;
+}
+const { materia } = Astro.props;
+const { albero, statistiche: s } = await caricaAlbero();
+const nodiMateria = [...albero.nodi.values()].filter((n: any) => n.materia === materia);
+const totaleMateria = nodiMateria.length;
+const padroneggiatiMateria = nodiMateria.filter((n: any) => n.stato === 'padroneggiato').length;
+
+// Cosa si può fare adesso: prima i ripassi, poi i nodi in corso, poi quelli sbloccati.
+const priorita: Record<string, number> = { arrugginito: 0, 'in-corso': 1, disponibile: 2 };
+const adesso = nodiMateria
+  .filter((n: any) => n.vista in priorita)
+  .sort((a: any, b: any) => priorita[a.vista] - priorita[b.vista] || a.profondita - b.profondita);
+
+const perRamo = RAMI.map((r) => ({
+  ...r,
+  nodi: nodiMateria.filter((n: any) => n.ramo === r.id).sort((a: any, b: any) => a.profondita - b.profondita),
+})).filter((r) => r.nodi.length);
+---
+
+<Base
+  titolo={`${MATERIE[materia]}: l'albero di Universal Teacher`}
+  descrizione="L'albero di quello che sto imparando, dalle radici alla vetta. Ogni nodo si sblocca solo dopo averlo capito davvero."
+>
+  <header class="contenitore testa">
+    <p class="marchio"><a href="/">Universal Teacher</a></p>
+    <h1>L'albero dell'{MATERIE[materia].toLowerCase()}</h1>
+    <p class="sottotitolo">
+      Si parte dalle radici, il bit, e si arriva in cima a costruire un piccolo Redis da zero. Chi conosce i
+      fondamenti capisce cosa succede sotto qualsiasi framework. Un nodo si accende solo quando l'ho capito davvero.
+    </p>
+    <dl class="conteggi">
+      <div>
+        <dt>Nodi padroneggiati</dt>
+        <dd>{padroneggiatiMateria} su {totaleMateria}</dd>
+      </div>
+      <div>
+        <dt>Livello</dt>
+        <dd>
+          {s.livello}
+          <span class="barra" role="img" aria-label={`${s.xp} XP, il prossimo livello a ${s.xpProssimo}`}>
+            <span style={`width: ${Math.round(s.progressoLivello * 100)}%`}></span>
+          </span>
+          <small>{s.xp} / {s.xpProssimo} XP</small>
+        </dd>
+      </div>
+      <div>
+        <dt>Giorni di fila</dt>
+        <dd>{s.serie}</dd>
+      </div>
+    </dl>
+  </header>
+
+  <main>
+    <section class="contenitore" aria-label="L'albero">
+      <Albero albero={albero} materia={materia} />
+    </section>
+
+    <section class="colonna adesso">
+      <h2>Da dove riparto</h2>
+      <ul>
+        {
+          adesso.map((n: any) => (
+            <li>
+              <span class="punto" data-vista={n.vista} style={`--colore: ${ramo(n.ramo).colore}`} />
+              <div>
+                <a href={`/${n.chiave}/`}>{n.titolo}</a>
+                <span class="stato">{ETICHETTE_VISTA[n.vista]}</span>
+                <p>{n.gancio}</p>
+              </div>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
+    <section class="colonna rami">
+      <h2>Tutti i nodi, ramo per ramo</h2>
+      {
+        perRamo.map((r) => (
+          <div class="ramo">
+            <h3 style={`--colore: ${r.colore}`}>{r.nome}</h3>
+            <ol>
+              {r.nodi.map((n: any) => (
+                <li>
+                  <span class="punto" data-vista={n.vista} style={`--colore: ${r.colore}`} />
+                  <a href={`/${n.chiave}/`}>{n.titolo}</a>
+                  <span class="visually-hidden">: {ETICHETTE_VISTA[n.vista]}</span>
+                </li>
+              ))}
+            </ol>
+          </div>
+        ))
+      }
+    </section>
+  </main>
+</Base>
+
+<style>
+  .testa {
+    padding-block: 2.5rem 2rem;
+  }
+  .marchio {
+    margin: 0 0 1.5rem;
+    font-family: var(--etichette);
+    font-variation-settings: 'CASL' 1;
+    font-weight: 700;
+    font-size: var(--t-base);
+  }
+  .marchio a {
+    text-decoration: none;
+  }
+  h1 {
+    font-size: var(--t-titolo);
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin: 0 0 1rem;
+    max-width: 18ch;
+  }
+  .sottotitolo {
+    max-width: 38rem;
+    margin: 0 0 2rem;
+    color: var(--inchiostro-tenue);
+    font-size: var(--t-medio);
+    line-height: 1.45;
+  }
+  .conteggi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 3rem;
+    margin: 0;
+  }
+  .conteggi dt {
+    font-family: var(--etichette);
+    font-size: var(--t-piccolo);
+    color: var(--inchiostro-tenue);
+  }
+  .conteggi dd {
+    margin: 0;
+    font-size: var(--t-grande);
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+  .conteggi small {
+    font-family: var(--etichette);
+    font-size: var(--t-piccolo);
+    font-weight: 400;
+    color: var(--inchiostro-tenue);
+  }
+  .barra {
+    display: inline-block;
+    width: 6rem;
+    height: 0.5rem;
+    border-radius: 99px;
+    background: rgb(29 42 44 / 0.12);
+    overflow: hidden;
+  }
+  .barra span {
+    display: block;
+    height: 100%;
+    background: var(--inchiostro);
+  }
+  main {
+    padding-bottom: 5rem;
+  }
+  h2 {
+    font-size: var(--t-grande);
+    font-weight: 600;
+    margin: 3.5rem 0 1.25rem;
+  }
+  .adesso ul,
+  .rami ol {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .adesso li {
+    display: flex;
+    gap: 0.9rem;
+    padding-block: 0.9rem;
+    border-top: 1px solid rgb(29 42 44 / 0.12);
+  }
+  .adesso li .punto {
+    margin-top: 0.45rem;
+  }
+  .adesso a {
+    font-weight: 600;
+    font-size: var(--t-medio);
+  }
+  .adesso .stato {
+    margin-left: 0.6rem;
+    font-family: var(--etichette);
+    font-size: var(--t-piccolo);
+    color: var(--inchiostro-tenue);
+  }
+  .adesso p {
+    margin: 0.2rem 0 0;
+    font-style: italic;
+    color: var(--inchiostro-tenue);
+  }
+  .ramo h3 {
+    font-size: var(--t-base);
+    margin: 1.75rem 0 0.5rem;
+    color: var(--colore);
+    font-family: var(--etichette);
+    font-weight: 700;
+  }
+  .rami li {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    padding-block: 0.15rem;
+  }
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+</style>

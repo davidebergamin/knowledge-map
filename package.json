@@ -1,0 +1,22 @@
+{
+  "name": "universal-teacher",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "stato": "node scripts/stato.mjs",
+    "deploy": "astro build && wrangler deploy"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^8.2.0",
+    "@fontsource-variable/literata": "^5.3.1",
+    "@fontsource-variable/recursive": "^5.3.1",
+    "astro": "^7.5.2",
+    "yaml": "^2.9.1"
+  }
+}

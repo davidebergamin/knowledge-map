@@ -1,0 +1,184 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { caricaAlbero, MATERIE, ramo, ETICHETTE_VISTA, formatoData } from '../../lib/albero';
+
+export async function getStaticPaths() {
+  const { albero } = await caricaAlbero();
+  return [...albero.nodi.values()].map((n: any) => ({
+    params: { materia: n.materia, nodo: n.id },
+    props: { chiave: n.chiave },
+  }));
+}
+
+const { chiave } = Astro.props;
+const { albero, voce } = await caricaAlbero();
+const n: any = albero.nodi.get(chiave);
+const r = ramo(n.ramo);
+const { Content } = await render(voce(chiave));
+// Finché manca la mia spiegazione, la pagina lo dice invece di sembrare vuota.
+const senzaSpiegazione = !/^## Come lo spiego io/m.test(voce(chiave).body ?? '');
+
+const prerequisiti = n.prerequisiti.map((c: string) => albero.nodi.get(c));
+const sblocca = n.figli.map((c: string) => albero.nodi.get(c));
+const mancanti = prerequisiti.filter((p: any) => p.stato !== 'padroneggiato');
+
+const statoFrase: Record<string, string> = {
+  padroneggiato: `Dal ${formatoData(n.padroneggiato_il)}. Prossimo ripasso il ${formatoData(n.prossimo_ripasso)}.`,
+  arrugginito: `Il ripasso del ${formatoData(n.prossimo_ripasso)} è scaduto.`,
+  'in-corso': 'Lo sto studiando adesso.',
+  disponibile: 'Pronto da studiare: i prerequisiti li ho già.',
+  bloccato: `Prima devo padroneggiare: ${mancanti.map((p: any) => p.titolo).join(', ')}.`,
+};
+---
+
+<Base titolo={`${n.titolo}: Universal Teacher`} descrizione={n.gancio}>
+  <div class="colonna pagina" style={`--colore: ${r.colore}`}>
+    <nav aria-label="Percorso">
+      <a href={`/${n.materia}/`}>L'albero dell'{MATERIE[n.materia].toLowerCase()}</a>
+    </nav>
+
+    <header>
+      <p class="ramo">{r.nome}</p>
+      <h1>{n.titolo}</h1>
+      <p class="gancio">{n.gancio}</p>
+      <p class="stato">
+        <span class="punto" data-vista={n.vista} />
+        <strong>{ETICHETTE_VISTA[n.vista]}.</strong>
+        {statoFrase[n.vista]}
+      </p>
+    </header>
+
+    <article class="corpo">
+      {
+        senzaSpiegazione && (
+          <p class="vuoto">
+            Qui ci sarà la mia spiegazione, scritta con parole mie, dopo averlo studiato. Per ora resta una domanda.
+          </p>
+        )
+      }
+      <Content />
+    </article>
+
+    <footer class="collegamenti">
+      {
+        prerequisiti.length > 0 && (
+          <div>
+            <h2>Serve sapere prima</h2>
+            <ul>
+              {prerequisiti.map((p: any) => (
+                <li>
+                  <span class="punto" data-vista={p.vista} style={`--colore: ${ramo(p.ramo).colore}`} />
+                  <a href={`/${p.chiave}/`}>{p.titolo}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+      {
+        sblocca.length > 0 && (
+          <div>
+            <h2>Apre la strada a</h2>
+            <ul>
+              {sblocca.map((p: any) => (
+                <li>
+                  <span class="punto" data-vista={p.vista} style={`--colore: ${ramo(p.ramo).colore}`} />
+                  <a href={`/${p.chiave}/`}>{p.titolo}</a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
+    </footer>
+  </div>
+</Base>
+
+<style>
+  .pagina {
+    padding-block: 2rem 5rem;
+  }
+  nav {
+    font-family: var(--etichette);
+    font-size: var(--t-piccolo);
+    margin-bottom: 3rem;
+  }
+  .ramo {
+    margin: 0;
+    font-family: var(--etichette);
+    font-weight: 700;
+    font-size: var(--t-piccolo);
+    color: var(--colore);
+  }
+  h1 {
+    font-size: var(--t-titolo);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    font-weight: 600;
+    margin: 0.3rem 0 1.25rem;
+  }
+  .gancio {
+    font-size: var(--t-grande);
+    font-style: italic;
+    line-height: 1.3;
+    margin: 0 0 1.5rem;
+    padding-left: 1.1rem;
+    border-left: 4px solid var(--colore);
+  }
+  .stato {
+    display: flex;
+    gap: 0.6rem;
+    align-items: baseline;
+    flex-wrap: wrap;
+    color: var(--inchiostro-tenue);
+    margin: 0;
+  }
+  .stato .punto {
+    align-self: center;
+  }
+  .stato strong {
+    color: var(--inchiostro);
+  }
+  .corpo {
+    margin-top: 2.5rem;
+    line-height: 1.7;
+  }
+  .corpo :global(h2) {
+    font-size: var(--t-medio);
+    font-weight: 600;
+    margin: 2.5rem 0 0.75rem;
+  }
+  .vuoto {
+    padding: 1.1rem 1.25rem;
+    background: rgb(255 255 255 / 0.55);
+    border-radius: 12px;
+    color: var(--inchiostro-tenue);
+  }
+  .collegamenti {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+    gap: 1rem 2rem;
+    margin-top: 3.5rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgb(29 42 44 / 0.15);
+  }
+  .collegamenti h2 {
+    font-family: var(--etichette);
+    font-size: var(--t-piccolo);
+    font-weight: 700;
+    color: var(--inchiostro-tenue);
+    margin: 0 0 0.5rem;
+  }
+  .collegamenti ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .collegamenti li {
+    display: flex;
+    gap: 0.55rem;
+    align-items: baseline;
+    padding-block: 0.15rem;
+  }
+</style>

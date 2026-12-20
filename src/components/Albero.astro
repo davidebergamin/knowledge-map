@@ -1,0 +1,235 @@
+---
+import { disponi } from '../lib/albero-core.mjs';
+import { ramo, ETICHETTE_VISTA } from '../lib/albero';
+
+interface Props {
+  albero: any;
+  materia: string;
+}
+const { albero, materia } = Astro.props;
+const { larghezza, altezza, punti, archi, yTerra } = disponi(albero, materia, { larghezza: 1200, passo: 128 });
+
+// Etichette su due righe al massimo, sotto il nodo.
+const righe = (titolo: string) => {
+  const out: string[] = [];
+  for (const parola of titolo.split(' ')) {
+    const ultima = out[out.length - 1];
+    if (ultima && (ultima + ' ' + parola).length <= 16) out[out.length - 1] = ultima + ' ' + parola;
+    else out.push(parola);
+  }
+  return out;
+};
+
+const spessore = (n: any) => 1.6 + Math.sqrt(n.discendenti) * 1.1;
+const curva = (a: any, b: any) => {
+  const meta = (a.y - b.y) / 2;
+  return `M ${a.x} ${a.y} C ${a.x} ${a.y - meta}, ${b.x} ${b.y + meta}, ${b.x} ${b.y}`;
+};
+const radici = punti.filter((p: any) => p.nodo.profondita === 0);
+// Radici decorative: dal nodo più basso scendono nella terra.
+const radiciPath = radici.flatMap((p: any) =>
+  [-70, -28, 22, 64].map((dx, i) => {
+    const fondo = altezza - 14 - (i % 2) * 22;
+    return `M ${p.x} ${p.y} C ${p.x} ${p.y + 40}, ${p.x + dx * 0.4} ${fondo - 30}, ${p.x + dx} ${fondo}`;
+  }),
+);
+---
+
+<figure class="albero">
+  <div class="scorrimento" tabindex="0" aria-label={`Albero di ${materia}: scorri per vederlo tutto`}>
+    <svg viewBox={`0 0 ${larghezza} ${altezza}`} role="img" aria-labelledby="albero-titolo">
+      <title id="albero-titolo">Albero dei concetti: dalle radici in basso alla vetta in alto</title>
+      <path
+        class="terra"
+        d={`M 0 ${yTerra} Q ${larghezza * 0.25} ${yTerra - 14}, ${larghezza / 2} ${yTerra} T ${larghezza} ${yTerra} V ${altezza} H 0 Z`}
+      />
+      <g class="radici">
+        {radiciPath.map((d: string) => <path d={d} />)}
+      </g>
+      <g class="rami">
+        {
+          archi.map(({ da, a }: any) => (
+            <path
+              d={curva(da, a)}
+              stroke-width={spessore(da.nodo)}
+              stroke={da.nodo.stato === 'padroneggiato' ? ramo(da.nodo.ramo).colore : undefined}
+              class:list={{ vivo: da.nodo.stato === 'padroneggiato' }}
+            />
+          ))
+        }
+      </g>
+      <g class="nodi">
+        {
+          punti.map(({ x, y, nodo }: any) => {
+            const r = nodo.ramo === 'vetta' ? 14 : 10;
+            return (
+              <a href={`/${nodo.chiave}/`} class="nodo" data-vista={nodo.vista} style={`--colore: ${ramo(nodo.ramo).colore}`}>
+                <title>{`${nodo.titolo} (${ETICHETTE_VISTA[nodo.vista]}). ${nodo.gancio}`}</title>
+                {nodo.vista === 'disponibile' && <circle class="richiamo" cx={x} cy={y} r={r} />}
+                <circle class="bersaglio" cx={x} cy={y} r={r + 12} />
+                <circle class="cerchio" cx={x} cy={y} r={r} />
+                {nodo.vista === 'in-corso' && <path class="meta" d={`M ${x - r} ${y} A ${r} ${r} 0 0 0 ${x + r} ${y} Z`} />}
+                <text x={x} y={y + r + 19} text-anchor="middle">
+                  {righe(nodo.titolo).map((riga, i) => (
+                    <tspan x={x} dy={i === 0 ? 0 : 17}>
+                      {riga}
+                    </tspan>
+                  ))}
+                </text>
+              </a>
+            );
+          })
+        }
+      </g>
+    </svg>
+  </div>
+  <figcaption class="legenda">
+    {
+      ['padroneggiato', 'in-corso', 'disponibile', 'arrugginito', 'bloccato'].map((v) => (
+        <span>
+          <span class="punto" data-vista={v} />
+          {ETICHETTE_VISTA[v]}
+        </span>
+      ))
+    }
+  </figcaption>
+</figure>
+
+<script>
+  // Sui telefoni l'albero è più largo dello schermo: si parte dal tronco, al centro.
+  for (const el of document.querySelectorAll<HTMLElement>('.albero .scorrimento')) {
+    el.scrollLeft = (el.scrollWidth - el.clientWidth) / 2;
+  }
+</script>
+
+<style>
+  .albero {
+    margin: 0;
+  }
+  .scorrimento {
+    overflow-x: auto;
+    border-radius: 18px 18px 0 0;
+  }
+  svg {
+    display: block;
+    width: 100%;
+    min-width: 880px;
+    height: auto;
+  }
+  .terra {
+    fill: var(--terra);
+  }
+  .radici path {
+    fill: none;
+    stroke: var(--terra-chiara);
+    stroke-width: 5;
+    stroke-linecap: round;
+  }
+  .rami path {
+    fill: none;
+    stroke: var(--corteccia);
+    stroke-linecap: round;
+    opacity: 0.75;
+  }
+  .rami path.vivo {
+    opacity: 1;
+  }
+  .nodo {
+    cursor: pointer;
+    outline: none;
+  }
+  .bersaglio {
+    fill: transparent;
+  }
+  .cerchio {
+    fill: var(--cielo-basso);
+    stroke: var(--corteccia);
+    stroke-width: 2.5;
+    transition: r 160ms ease;
+  }
+  .nodo[data-vista='disponibile'] .cerchio {
+    fill: #fff;
+    stroke: var(--colore);
+    stroke-width: 3.5;
+  }
+  .nodo[data-vista='in-corso'] .cerchio {
+    fill: #fff;
+    stroke: var(--colore);
+    stroke-width: 3;
+  }
+  .meta {
+    fill: var(--colore);
+  }
+  .nodo[data-vista='padroneggiato'] .cerchio {
+    fill: var(--colore);
+    stroke: var(--colore);
+  }
+  .nodo[data-vista='arrugginito'] .cerchio {
+    fill: var(--colore);
+    fill-opacity: 0.35;
+    stroke: var(--colore);
+    stroke-dasharray: 4 3;
+  }
+  .richiamo {
+    fill: none;
+    stroke: var(--colore);
+    stroke-width: 2;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: richiamo 2.4s ease-out infinite;
+  }
+  @keyframes richiamo {
+    from {
+      transform: scale(1);
+      opacity: 0.8;
+    }
+    to {
+      transform: scale(2.4);
+      opacity: 0;
+    }
+  }
+  text {
+    font-family: var(--etichette);
+    font-size: 15px;
+    font-variation-settings: 'CASL' 0.4;
+    fill: var(--inchiostro);
+    paint-order: stroke;
+    stroke: var(--cielo-basso);
+    stroke-width: 5px;
+    stroke-linejoin: round;
+  }
+  .nodo[data-vista='bloccato'] text {
+    fill: var(--inchiostro-tenue);
+  }
+  .nodo[data-vista='disponibile'] text,
+  .nodo[data-vista='in-corso'] text {
+    font-weight: 650;
+  }
+  .nodo:hover .cerchio,
+  .nodo:focus-visible .cerchio {
+    stroke-width: 4;
+    stroke: var(--inchiostro);
+  }
+  .nodo:focus-visible text {
+    text-decoration: underline;
+  }
+  .legenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.4rem;
+    padding: 0.9rem 1.2rem;
+    background: var(--terra);
+    color: #efe6dc;
+    border-radius: 0 0 18px 18px;
+    font-family: var(--etichette);
+    font-size: var(--t-piccolo);
+  }
+  .legenda > span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+  }
+  .legenda .punto {
+    --colore: #9cc3bb;
+  }
+</style>
