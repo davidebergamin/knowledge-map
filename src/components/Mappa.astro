@@ -1,0 +1,684 @@
+---
+import { disponiMappa, fatto } from '../lib/albero-core.mjs';
+import { ramo, ETICHETTE_VISTA } from '../lib/albero';
+import { pathDaRighe } from '../lib/pixel';
+import IconaRamo from './IconaRamo.astro';
+
+interface Props {
+  albero: any;
+  materia: string;
+}
+const { albero, materia } = Astro.props;
+const { larghezza, altezza, corsie, punti, archi } = disponiMappa(albero, materia, { colonna: 124, riga: 84, margine: 28, bordoCorsia: 14 });
+
+const LATO = 34;
+const B = 3; // angolo mangiato
+const tessera = (x: number, y: number) => {
+  const a = x - LATO / 2;
+  const b = y - LATO / 2;
+  const L = LATO;
+  return `M${a + B} ${b}H${a + L - B}V${b + B}H${a + L}V${b + L - B}H${a + L - B}V${b + L}H${a + B}V${b + L - B}H${a}V${b + B}H${a + B}Z`;
+};
+
+// Etichette su due righe, al massimo 17 caratteri l'una.
+const righe = (titolo: string) => {
+  const out: string[] = [];
+  for (const parola of titolo.split(' ')) {
+    const ultima = out[out.length - 1];
+    if (ultima !== undefined && (ultima + ' ' + parola).length <= 17) out[out.length - 1] = ultima + ' ' + parola;
+    else out.push(parola);
+  }
+  if (out.length > 2) out.splice(1, out.length - 1, out.slice(1).join(' ').slice(0, 16) + '…');
+  return out;
+};
+
+const nodiMateria = punti.map((p: any) => p.nodo);
+const dati = Object.fromEntries(
+  nodiMateria.map((n: any) => [
+    n.chiave,
+    {
+      titolo: n.titolo,
+      ramo: n.ramo,
+      ramoNome: ramo(n.ramo).nome,
+      colore: ramo(n.ramo).colore,
+      vista: n.vista,
+      etichetta: ETICHETTE_VISTA[n.vista],
+      gancio: n.gancio,
+      prerequisiti: n.prerequisiti,
+      figli: n.figli,
+      id: n.id,
+      url: `/${n.chiave}/`,
+    },
+  ]),
+);
+
+// Corona per i padroneggiati, punto esclamativo per i ripassi scaduti, scintilla per i consigliati.
+const CORONA = ['#.#.#', '#####', '#####'];
+const ESCLAMATIVO = ['#', '#', '#', '.', '#'];
+const SCINTILLA = ['.#.', '###', '.#.'];
+const VISTE = ['consigliato', 'in-corso', 'completato', 'padroneggiato', 'arrugginito', 'da-studiare'];
+---
+
+<section class="mappa" aria-labelledby="mappa-titolo" data-mappa>
+  <div class="contenitore barra">
+    <h2 id="mappa-titolo" class="pixel">La mappa</h2>
+    <div class="cerca">
+      <label for="cerca-argomento" class="nascosto">Cerca un argomento</label>
+      <input id="cerca-argomento" type="search" placeholder="Cerca" autocomplete="off" data-cerca />
+      <kbd aria-hidden="true">/</kbd>
+    </div>
+  </div>
+  <div class="contenitore"><p class="guida">
+    Ogni riga è un ramo. Da sinistra a destra si va dalle basi agli argomenti che le usano. Le linee sono consigli
+    sull'ordine: qualsiasi argomento si può aprire quando si vuole. Passa sopra un argomento, o toccalo, per vedere da
+    cosa parte e dove porta.
+  </p></div>
+
+  <div class="scorri" tabindex="0" aria-label="Mappa degli argomenti, scorribile in orizzontale" data-scorri>
+    <div class="griglia" style={`--alt: ${altezza}px`}>
+      <div class="etichette">
+        {
+          corsie.map((c: any, i: number) => {
+            const nodiCorsia = nodiMateria.filter((n: any) => n.ramo === c.id);
+            return (
+              <div class:list={['corsia', { pari: i % 2 === 0 }]} style={`height: ${c.altezza}px; --c: ${c.colore}`}>
+                <IconaRamo ramo={c.id} dimensione={27} />
+                <span class="nome">{c.nome}</span>
+                <span class="conto">
+                  {nodiCorsia.filter((n: any) => fatto(n)).length}/{nodiCorsia.length}
+                </span>
+              </div>
+            );
+          })
+        }
+      </div>
+      <svg class="pixelato disegno" width={larghezza} height={altezza} viewBox={`0 0 ${larghezza} ${altezza}`} data-svg>
+        {corsie.map((c: any, i: number) => i % 2 === 0 && <rect x="0" y={c.y} width={larghezza} height={c.altezza} class="fascia" />)}
+        <g class="archi">
+          {
+            archi.map((a: any) => {
+              const da = albero.nodi.get(a.da);
+              return (
+                <path
+                  d={a.d}
+                  data-da={a.da}
+                  data-a={a.a}
+                  style={fatto(da) ? `stroke: ${ramo(da.ramo).colore}` : undefined}
+                  class:list={{ acceso: fatto(da) }}
+                />
+              );
+            })
+          }
+        </g>
+        <g class="nodi">
+          {
+            punti.map(({ x, y, nodo }: any) => (
+              <a
+                href={`/${nodo.chiave}/`}
+                class="nodo"
+                data-chiave={nodo.chiave}
+                data-vista={nodo.vista}
+                style={`--c: ${ramo(nodo.ramo).colore}`}
+                aria-label={`${nodo.titolo}, ${ETICHETTE_VISTA[nodo.vista]}`}
+              >
+                <path class="tessera" d={tessera(x, y)} />
+                {nodo.vista === 'in-corso' && <rect class="meta" x={x - LATO / 2 + B} y={y} width={LATO - 2 * B} height={LATO / 2 - B} />}
+                <path class="icona" d={pathDaRighe(ramo(nodo.ramo).icona, 2, x - 9, y - 9)} />
+                {nodo.vista === 'padroneggiato' && <path class="corona" d={pathDaRighe(CORONA, 3, x + 8, y - 26)} />}
+                {nodo.vista === 'arrugginito' && <path class="avviso" d={pathDaRighe(ESCLAMATIVO, 3, x + 14, y - 26)} />}
+                {nodo.vista === 'consigliato' && <path class="scintilla" d={pathDaRighe(SCINTILLA, 3, x + 12, y - 25)} />}
+                <text x={x} y={y + LATO / 2 + 15} text-anchor="middle">
+                  {righe(nodo.titolo).map((r, i) => (
+                    <tspan x={x} dy={i === 0 ? 0 : 13}>
+                      {r}
+                    </tspan>
+                  ))}
+                </text>
+              </a>
+            ))
+          }
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <ul class="contenitore legenda" aria-label="Legenda">
+    {
+      VISTE.map((v) => (
+        <li>
+          <svg class="pixelato" width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+            <g class="nodo mini" data-vista={v} style="--c: #2f8f86">
+              <path class="tessera" d="M4 7H20V9H22V25H20V27H4V25H2V9H4Z" />
+              {v === 'in-corso' && <rect class="meta" x="4" y="17" width="16" height="8" />}
+              {v === 'padroneggiato' && <path class="corona" d={pathDaRighe(CORONA, 2, 16, 0)} />}
+              {v === 'arrugginito' && <path class="avviso" d={pathDaRighe(ESCLAMATIVO, 2, 22, 0)} />}
+              {v === 'consigliato' && <path class="scintilla" d={pathDaRighe(SCINTILLA, 2, 18, 1)} />}
+            </g>
+          </svg>
+          {ETICHETTE_VISTA[v]}
+        </li>
+      ))
+    }
+  </ul>
+
+  <aside class="pannello pixel-box" hidden data-pannello aria-labelledby="pannello-titolo" tabindex="-1">
+    <button type="button" class="chiudi" data-chiudi aria-label="Chiudi la scheda">
+      <svg class="pixelato" width="18" height="18" viewBox="0 0 6 6" aria-hidden="true">
+        <path d={pathDaRighe(['#....#', '.#..#.', '..##..', '..##..', '.#..#.', '#....#'])} fill="currentColor" />
+      </svg>
+    </button>
+    <p class="pixel ramo-pannello" data-p-ramo></p>
+    <h3 id="pannello-titolo" class="pixel" data-p-titolo></h3>
+    <p class="stato-pannello pixel" data-p-stato></p>
+    <p class="gancio" data-p-gancio></p>
+    <div data-p-prima>
+      <h4 class="pixel">Basi consigliate</h4>
+      <ul data-p-prima-lista></ul>
+    </div>
+    <div data-p-dopo>
+      <h4 class="pixel">Porta a</h4>
+      <ul data-p-dopo-lista></ul>
+    </div>
+    <a class="bottone" data-p-apri href="#">Apri l'argomento</a>
+  </aside>
+
+  <script type="application/json" data-dati set:html={JSON.stringify(dati)} />
+</section>
+
+<style>
+  .mappa {
+    position: relative;
+    padding-block: 1rem 2rem;
+  }
+  .barra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  h2 {
+    font-size: var(--p-33);
+    line-height: 1;
+    margin: 0;
+  }
+  .cerca {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  .cerca input {
+    font-family: var(--pixel);
+    font-size: var(--p-22);
+    width: min(22rem, 80vw);
+    padding: 0.45rem 2.6rem 0.5rem 0.75rem;
+    border: 0;
+    background: #fff;
+    color: var(--inchiostro);
+    box-shadow: inset 3px 3px 0 var(--linea), 0 0 0 3px var(--inchiostro);
+  }
+  .cerca input::placeholder {
+    color: var(--inchiostro-tenue);
+  }
+  .cerca kbd {
+    position: absolute;
+    right: 0.6rem;
+    font-size: var(--p-11);
+  }
+  .guida {
+    color: var(--inchiostro-tenue);
+    font-size: 1rem;
+    max-width: 46rem;
+    margin-top: 0.75rem;
+  }
+  .scorri {
+    overflow-x: auto;
+    border-block: 3px solid var(--inchiostro);
+    background: var(--carta);
+    cursor: grab;
+  }
+  .scorri.trascina {
+    cursor: grabbing;
+    user-select: none;
+  }
+  .griglia {
+    display: grid;
+    grid-template-columns: 11.5rem max-content;
+    width: max-content;
+  }
+  .etichette {
+    position: sticky;
+    left: 0;
+    z-index: 2;
+    background: var(--carta);
+    box-shadow: 3px 0 0 var(--inchiostro);
+  }
+  .corsia {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-content: center;
+    gap: 0.15rem 0.6rem;
+    padding: 0 0.9rem;
+    font-family: var(--pixel);
+    font-size: var(--p-11);
+    line-height: 1.2;
+  }
+  .corsia.pari {
+    background: var(--carta-scura);
+  }
+  .corsia svg {
+    grid-row: span 2;
+    align-self: center;
+  }
+  .corsia .nome {
+    font-size: var(--p-11);
+    color: var(--inchiostro);
+    text-transform: none;
+  }
+  .corsia .conto {
+    color: var(--c);
+  }
+  .disegno {
+    display: block;
+  }
+  .fascia {
+    fill: var(--carta-scura);
+  }
+  .archi path {
+    fill: none;
+    stroke: #cfc1a2;
+    stroke-width: 2;
+    transition: opacity 120ms;
+  }
+  .archi path.acceso {
+    stroke-width: 3;
+  }
+  .nodo {
+    cursor: pointer;
+    outline: none;
+  }
+  .nodo .tessera {
+    fill: var(--carta);
+    stroke: none;
+  }
+  /* Il bordo della tessera è una seconda tessera più grande dietro: niente linee sfocate. */
+  .nodo .tessera {
+    paint-order: stroke;
+    stroke: var(--inchiostro);
+    stroke-width: 3;
+    stroke-linejoin: miter;
+  }
+  .nodo .icona {
+    fill: var(--c);
+  }
+  .nodo .meta {
+    fill: var(--c);
+  }
+  .nodo text {
+    font-family: var(--pixel);
+    font-size: 11px;
+    fill: var(--inchiostro);
+    paint-order: stroke;
+    stroke: var(--carta);
+    stroke-width: 4px;
+    stroke-linejoin: round;
+  }
+  .nodo[data-vista='da-studiare'] .tessera {
+    stroke: #b9ab8e;
+  }
+  .nodo[data-vista='da-studiare'] .icona {
+    opacity: 0.55;
+  }
+  .nodo[data-vista='da-studiare'] text {
+    fill: var(--inchiostro-tenue);
+  }
+  .nodo[data-vista='consigliato'] .tessera {
+    stroke: var(--c);
+    fill: #fff;
+  }
+  .nodo[data-vista='in-corso'] .tessera {
+    stroke: var(--c);
+    fill: #fff;
+  }
+  .nodo[data-vista='in-corso'] .icona {
+    fill: var(--inchiostro);
+  }
+  .nodo[data-vista='completato'] .tessera,
+  .nodo[data-vista='padroneggiato'] .tessera {
+    fill: var(--c);
+    stroke: var(--inchiostro);
+  }
+  .nodo[data-vista='completato'] .icona,
+  .nodo[data-vista='padroneggiato'] .icona {
+    fill: var(--carta);
+  }
+  .nodo[data-vista='arrugginito'] .tessera {
+    fill: color-mix(in srgb, var(--c) 40%, var(--carta));
+    stroke: var(--c);
+    stroke-dasharray: 4 3;
+  }
+  .corona {
+    fill: var(--ambra);
+    stroke: var(--inchiostro);
+    stroke-width: 0;
+  }
+  .avviso {
+    fill: var(--ambra-scura);
+  }
+  .scintilla {
+    fill: var(--ambra);
+    animation: lampeggia 1.6s steps(1) infinite;
+  }
+  .nodo:hover .tessera,
+  .nodo:focus-visible .tessera,
+  .nodo.scelto .tessera {
+    stroke: var(--focus);
+    stroke-width: 5;
+  }
+  .nodo:focus-visible text,
+  .nodo.scelto text {
+    fill: var(--focus);
+  }
+
+  /* Evidenziare un percorso: il resto si fa da parte. */
+  .disegno.evidenzia .nodo:not(.in-linea),
+  .disegno.cerca .nodo:not(.trovato) {
+    opacity: 0.22;
+  }
+  .disegno.evidenzia .archi path:not(.in-linea),
+  .disegno.cerca .archi path {
+    opacity: 0.12;
+  }
+  .disegno.evidenzia .archi path.in-linea {
+    stroke: var(--inchiostro);
+    stroke-width: 3;
+  }
+
+  .legenda {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    padding: 0;
+    margin-top: 1rem;
+    font-family: var(--pixel);
+    font-size: var(--p-11);
+  }
+  .legenda li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .legenda .tessera {
+    stroke-width: 2;
+  }
+
+  .pannello {
+    --sfondo: var(--carta);
+    position: fixed;
+    z-index: 20;
+    right: 1.25rem;
+    bottom: 1.25rem;
+    width: min(24rem, calc(100vw - 2.5rem));
+    max-height: calc(100vh - 2.5rem);
+    overflow: auto;
+    padding: 1.4rem 1.4rem 1.5rem;
+  }
+  .pannello[hidden] {
+    display: none;
+  }
+  .chiudi {
+    position: absolute;
+    top: 0.9rem;
+    right: 0.9rem;
+    background: none;
+    border: 0;
+    padding: 0.35rem;
+    color: var(--inchiostro);
+    cursor: pointer;
+  }
+  .ramo-pannello {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0;
+    font-size: var(--p-11);
+  }
+  .pannello h3 {
+    font-size: var(--p-22);
+    line-height: 1.2;
+    margin: 0.6rem 2rem 0.4rem 0;
+  }
+  .stato-pannello {
+    font-size: var(--p-11);
+    margin: 0 0 0.8rem;
+    color: var(--inchiostro-tenue);
+  }
+  .pannello .gancio {
+    font-style: italic;
+    font-size: 1.1rem;
+    line-height: 1.45;
+    margin: 0 0 1rem;
+  }
+  .pannello h4 {
+    font-size: var(--p-11);
+    color: var(--inchiostro-tenue);
+    margin: 0.75rem 0 0.35rem;
+  }
+  .pannello ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .pannello ul :global(button) {
+    font-family: var(--pixel);
+    font-size: var(--p-11);
+    padding: 0.3rem 0.5rem;
+    background: var(--carta-scura);
+    border: 0;
+    border-left: 4px solid var(--c, var(--linea));
+    color: var(--inchiostro);
+    cursor: pointer;
+  }
+  .pannello ul :global(button:hover) {
+    background: var(--linea);
+  }
+  .pannello .bottone {
+    margin-top: 1.25rem;
+  }
+
+  @media (max-width: 40rem) {
+    .griglia {
+      grid-template-columns: 7.5rem max-content;
+    }
+    .corsia {
+      padding: 0 0.5rem;
+    }
+    .pannello {
+      left: 0.75rem;
+      right: 0.75rem;
+      bottom: 0.75rem;
+      width: auto;
+      max-height: 70vh;
+    }
+  }
+</style>
+
+<script>
+  type Dato = {
+    titolo: string;
+    ramo: string;
+    ramoNome: string;
+    colore: string;
+    vista: string;
+    etichetta: string;
+    gancio: string;
+    prerequisiti: string[];
+    figli: string[];
+    id: string;
+    url: string;
+  };
+
+  for (const radice of document.querySelectorAll<HTMLElement>('[data-mappa]')) {
+    const dati: Record<string, Dato> = JSON.parse(radice.querySelector('[data-dati]')!.textContent!);
+    const svg = radice.querySelector<SVGSVGElement>('[data-svg]')!;
+    const scorri = radice.querySelector<HTMLElement>('[data-scorri]')!;
+    const pannello = radice.querySelector<HTMLElement>('[data-pannello]')!;
+    const cerca = radice.querySelector<HTMLInputElement>('[data-cerca]')!;
+    const nodi = new Map([...svg.querySelectorAll<SVGAElement>('.nodo')].map((n) => [n.dataset.chiave!, n]));
+    const archi = [...svg.querySelectorAll<SVGPathElement>('.archi path')];
+    let scelto: string | null = null;
+    let ultimoFocus: Element | null = null;
+
+    const raggiungibili = (da: string, verso: 'prerequisiti' | 'figli') => {
+      const visti = new Set<string>();
+      const pila = [da];
+      while (pila.length) {
+        const c = pila.pop()!;
+        for (const x of dati[c]?.[verso] ?? []) {
+          if (!visti.has(x)) {
+            visti.add(x);
+            pila.push(x);
+          }
+        }
+      }
+      return visti;
+    };
+
+    const evidenzia = (chiave: string | null) => {
+      for (const n of nodi.values()) n.classList.remove('in-linea');
+      for (const a of archi) a.classList.remove('in-linea');
+      if (!chiave) {
+        svg.classList.remove('evidenzia');
+        return;
+      }
+      const prima = raggiungibili(chiave, 'prerequisiti');
+      const dopo = raggiungibili(chiave, 'figli');
+      const linea = new Set([chiave, ...prima, ...dopo]);
+      for (const c of linea) nodi.get(c)?.classList.add('in-linea');
+      for (const a of archi) {
+        const { da, a: verso } = a.dataset;
+        const suPrima = (prima.has(da!) || da === chiave) && (prima.has(verso!) || verso === chiave);
+        const suDopo = (dopo.has(da!) || da === chiave) && (dopo.has(verso!) || verso === chiave);
+        if (suPrima || suDopo) a.classList.add('in-linea');
+      }
+      svg.classList.add('evidenzia');
+    };
+
+    const lista = (ul: HTMLElement, chiavi: string[]) => {
+      ul.replaceChildren(
+        ...chiavi.map((c) => {
+          const li = document.createElement('li');
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.textContent = dati[c].titolo;
+          b.style.setProperty('--c', dati[c].colore);
+          b.addEventListener('click', () => apri(c, true));
+          li.append(b);
+          return li;
+        }),
+      );
+      (ul.parentElement as HTMLElement).hidden = chiavi.length === 0;
+    };
+
+    const apri = (chiave: string, porta = false) => {
+      const d = dati[chiave];
+      if (!d) return;
+      if (pannello.hidden) ultimoFocus = document.activeElement;
+      scelto = chiave;
+      for (const n of nodi.values()) n.classList.toggle('scelto', n.dataset.chiave === chiave);
+      pannello.style.setProperty('--col', d.colore);
+      pannello.querySelector('[data-p-ramo]')!.textContent = d.ramoNome;
+      pannello.querySelector('[data-p-titolo]')!.textContent = d.titolo;
+      pannello.querySelector('[data-p-stato]')!.textContent = d.etichetta;
+      pannello.querySelector('[data-p-gancio]')!.textContent = d.gancio;
+      lista(pannello.querySelector('[data-p-prima-lista]')!, d.prerequisiti);
+      lista(pannello.querySelector('[data-p-dopo-lista]')!, d.figli);
+      pannello.querySelector<HTMLAnchorElement>('[data-p-apri]')!.href = d.url;
+      pannello.hidden = false;
+      evidenzia(chiave);
+      if (porta) nodi.get(chiave)?.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+      pannello.focus();
+    };
+
+    const chiudi = () => {
+      pannello.hidden = true;
+      scelto = null;
+      for (const n of nodi.values()) n.classList.remove('scelto');
+      evidenzia(null);
+      if (ultimoFocus instanceof HTMLElement || ultimoFocus instanceof SVGElement) (ultimoFocus as HTMLElement).focus();
+    };
+
+    for (const [chiave, n] of nodi) {
+      n.addEventListener('mouseenter', () => !scelto && evidenzia(chiave));
+      n.addEventListener('mouseleave', () => !scelto && evidenzia(null));
+      n.addEventListener('focus', () => !scelto && evidenzia(chiave));
+      n.addEventListener('blur', () => !scelto && evidenzia(null));
+      n.addEventListener('click', (e) => {
+        if (trascinato) {
+          e.preventDefault();
+          return;
+        }
+        // Con i tasti modificatori il link si apre normalmente (nuova scheda ecc.).
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        apri(chiave);
+      });
+    }
+    pannello.querySelector('[data-chiudi]')!.addEventListener('click', chiudi);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !pannello.hidden) chiudi();
+      const scrivendo = (e.target as HTMLElement).closest('input, textarea');
+      if (e.key === '/' && !scrivendo) {
+        e.preventDefault();
+        cerca.focus();
+      }
+    });
+
+    // Ricerca: smorza tutto il resto; Invio apre il primo risultato.
+    const normalizza = (s: string) => s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
+    let trovati: string[] = [];
+    cerca.addEventListener('input', () => {
+      const q = normalizza(cerca.value.trim());
+      trovati = q ? Object.keys(dati).filter((c) => normalizza(dati[c].titolo + ' ' + dati[c].gancio).includes(q)) : [];
+      for (const [c, n] of nodi) n.classList.toggle('trovato', trovati.includes(c));
+      svg.classList.toggle('cerca', q.length > 0);
+      if (trovati[0]) nodi.get(trovati[0])!.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });
+    });
+    cerca.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' && trovati[0]) {
+        e.preventDefault();
+        cerca.value = '';
+        svg.classList.remove('cerca');
+        for (const n of nodi.values()) n.classList.remove('trovato');
+        apri(trovati[0], true);
+      }
+    });
+
+    // Trascinare per scorrere la mappa con il mouse.
+    let trascinato = false;
+    let inizio: { x: number; sx: number } | null = null;
+    scorri.addEventListener('pointerdown', (e) => {
+      if (e.pointerType !== 'mouse' || e.button !== 0) return;
+      inizio = { x: e.clientX, sx: scorri.scrollLeft };
+      trascinato = false;
+    });
+    window.addEventListener('pointermove', (e) => {
+      if (!inizio) return;
+      const dx = e.clientX - inizio.x;
+      if (Math.abs(dx) > 5) {
+        trascinato = true;
+        scorri.classList.add('trascina');
+      }
+      if (trascinato) scorri.scrollLeft = inizio.sx - dx;
+    });
+    window.addEventListener('pointerup', () => {
+      inizio = null;
+      scorri.classList.remove('trascina');
+      setTimeout(() => (trascinato = false), 0);
+    });
+  }
+</script>

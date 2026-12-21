@@ -1,0 +1,102 @@
+---
+// Cielo notturno in pixel con un albero la cui chioma è fatta degli argomenti:
+// una foglia per nodo, che prende il colore del suo ramo quando il nodo è fatto.
+import { ramo } from '../lib/albero';
+import { casuale } from '../lib/pixel';
+import { fatto } from '../lib/albero-core.mjs';
+
+interface Props {
+  nodi: any[];
+}
+const { nodi } = Astro.props;
+
+const P = 6; // lato di un pixel, in px
+const L = 120; // larghezza della scena, in pixel
+const H = 46; // altezza della scena, in pixel
+const caso = casuale(7);
+
+// Stelle
+// A sinistra c'è il testo: lì solo qualche stella in alto, per non disturbare la lettura.
+const stelle = Array.from({ length: 90 }, () => ({
+  x: Math.floor(caso() * L),
+  y: Math.floor(caso() * (H - 16)),
+  grande: caso() > 0.85,
+  lampeggia: caso() > 0.8,
+})).filter((s) => s.x > 64 || s.y < 4);
+
+// Chioma: le celle più vicine al centro di un'ellisse, tante quante i nodi.
+const cx = 88;
+const cy = 17;
+const celle: { x: number; y: number; d: number }[] = [];
+for (let y = 1; y < 34; y++) {
+  for (let x = 60; x < 117; x++) {
+    const dx = (x - cx) / 1.45;
+    const dy = y - cy;
+    // un po' di rumore sul bordo, per non avere un ovale perfetto
+    celle.push({ x, y, d: Math.hypot(dx, dy) + Math.sin(x * 0.9) * 0.8 + Math.cos(y * 1.3) * 0.8 });
+  }
+}
+celle.sort((a, b) => a.d - b.d);
+const ordinati = [...nodi].sort((a, b) => a.chiave.localeCompare(b.chiave));
+// Ogni nodo occupa quattro pixel di foglia: così la chioma è abbastanza piena.
+const VERDI = ['#4f7a3a', '#5e8c44', '#6b9b4c', '#43683a'];
+const foglie = celle.slice(0, ordinati.length * 4).map((c, i) => {
+  const n = ordinati[Math.floor(i / 4)];
+  return { ...c, colore: fatto(n) ? ramo(n.ramo).colore : VERDI[Math.floor(caso() * VERDI.length)], acceso: fatto(n) };
+});
+
+// Tronco e rami a pixel.
+const tronco: [number, number][] = [];
+for (let y = 24; y < H - 4; y++) {
+  const largo = y > H - 9 ? 3 : 2;
+  for (let k = -largo; k < largo; k++) tronco.push([cx + k, y]);
+}
+for (let i = 0; i < 6; i++) {
+  tronco.push([cx - 3 - i, 26 - i]);
+  tronco.push([cx + 2 + i, 27 - i]);
+}
+// Collina
+const collina: [number, number][] = [];
+for (let x = 0; x < L; x++) {
+  const top = Math.round(H - 4 - Math.max(0, 3 - Math.abs(x - cx) / 10) + Math.sin(x / 9) * 0.8);
+  for (let y = top; y < H; y++) collina.push([x, y]);
+}
+const r = (x: number, y: number) => `M${x * P} ${y * P}h${P}v${P}h-${P}z`;
+const fatti = nodi.filter((n) => fatto(n)).length;
+---
+
+<svg
+  class="pixelato scena"
+  viewBox={`0 0 ${L * P} ${H * P}`}
+  preserveAspectRatio="xMidYMax slice"
+  role="img"
+  aria-label={`Un albero in pixel: la chioma ha una foglia per ognuno dei ${nodi.length} argomenti, ${fatti} già colorate`}
+>
+  <rect width={L * P} height={H * P} fill="var(--notte)" />
+  <path d={stelle.filter((s) => !s.lampeggia).map((s) => r(s.x, s.y)).join('')} fill="#e9e3ff" opacity="0.55" />
+  <path class="stelle-vive" d={stelle.filter((s) => s.lampeggia).map((s) => r(s.x, s.y)).join('')} fill="#fff6d8" />
+  {
+    stelle
+      .filter((s) => s.grande)
+      .map((s) => <path d={r(s.x - 1, s.y) + r(s.x + 1, s.y) + r(s.x, s.y - 1) + r(s.x, s.y + 1)} fill="#fff6d8" opacity="0.7" />)
+  }
+  <!-- Luna -->
+  <path
+    d={[...Array(7)].flatMap((_, y) => [...Array(7)].map((_, x) => [x, y])).filter(([x, y]) => Math.hypot(x - 3, y - 3) < 3.4 && Math.hypot(x - 4.6, y - 2) > 2.6).map(([x, y]) => r(64 + x, 3 + y)).join('')}
+    fill="#ffe9a8"
+  />
+  <path d={collina.map(([x, y]) => r(x, y)).join('')} fill="#1b1a38" />
+  <path d={tronco.map(([x, y]) => r(x, y)).join('')} fill="#6b4a33" />
+  {foglie.map((f) => <path d={r(f.x, f.y)} fill={f.colore} class:list={{ accesa: f.acceso }} />)}
+</svg>
+
+<style>
+  .scena {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .stelle-vive {
+    animation: lampeggia 2.8s steps(1) infinite;
+  }
+</style>

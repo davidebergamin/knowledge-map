@@ -32,14 +32,17 @@ titolo: "La CPU"
 ramo: macchina            # macchina | linguaggi | algoritmi | teoria | sistema | reti | dati | vetta
 prerequisiti: [memoria-circuiti, aritmetica-binaria]   # id della stessa materia, o "materia/id"
 gancio: "Cosa fa davvero un processore miliardi di volte al secondo?"
-stato: da-studiare        # da-studiare | in-corso | padroneggiato
+stato: da-studiare        # da-studiare | in-corso | completato | padroneggiato
 iniziato_il: 2026-12-22           # quando passa a in-corso
+completato_il: 2026-12-24         # quando lo considera chiuso (/studia o /completa)
 padroneggiato_il: 2026-12-26      # quando supera il boss
-ripassi: 0                        # ripassi riusciti dopo il boss
+ripassi: 0                        # ripassi riusciti dopo il completamento
 prossimo_ripasso: 2026-12-29
 ```
 
-Gli stati che si vedono sul sito (disponibile, bloccato, arrugginito) si calcolano da soli: non scriverli nel file.
+**Niente lucchetti.** I prerequisiti sono un consiglio sull'ordine, non un blocco: Davide può studiare, completare o affrontare il boss di qualsiasi nodo quando vuole. Gli stati che si vedono sul sito «consigliato» (tutte le basi sono fatte) e «da ripassare» (ripasso scaduto) si calcolano da soli: non scriverli nel file.
+
+XP: completato 50, padroneggiato 100, ogni ripasso riuscito 20.
 
 ### Corpo di un nodo
 
@@ -52,11 +55,14 @@ Gli stati che si vedono sul sito (disponibile, bloccato, arrugginito) si calcola
 
 ## Domande aperte
 (cose che vuole approfondire: candidate per nodi nuovi)
+
+## Fonti
+(libri, video, articoli da cui ha studiato)
 ```
 
 ## Intervalli di ripasso
 
-Dopo il boss il primo ripasso è dopo 3 giorni. Ogni ripasso riuscito sposta il successivo secondo `INTERVALLI` in `albero-core.mjs`: 3, 7, 16, 35, 90, 180 giorni (indice = numero di `ripassi` già riusciti). Un ripasso fallito non toglie il nodo: rimette `prossimo_ripasso` a 3 giorni da oggi e salva l'errore.
+Dopo il completamento (o il boss) il primo ripasso è dopo 3 giorni. Ogni ripasso riuscito sposta il successivo secondo `INTERVALLI` in `albero-core.mjs`: 3, 7, 16, 35, 90, 180 giorni (indice = numero di `ripassi` già riusciti). Un ripasso fallito non toglie il nodo: rimette `prossimo_ripasso` a 3 giorni da oggi e salva l'errore.
 
 ## Comandi di studio
 
@@ -64,6 +70,7 @@ Dopo il boss il primo ripasso è dopo 3 giorni. Ogni ripasso riuscito sposta il 
 |---|---|
 | `/studia [nodo]` | Si comincia un nodo nuovo, o si riprende uno in corso |
 | `/interrogami [nodo]` | Davide spiega, Claude cerca i buchi |
+| `/completa <nodo>` | Ha studiato un nodo per conto suo: controllo veloce, poi completato |
 | `/boss [nodo]` | Il problema finale: se lo supera, il nodo è padroneggiato |
 | `/ripasso` | 10 minuti sui nodi in scadenza e sugli errori passati |
 | `/costruisci [nodo]` | Si costruisce insieme la simulazione interattiva del nodo |

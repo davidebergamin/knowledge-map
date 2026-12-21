@@ -2,6 +2,6 @@
 titolo: "Grafi"
 ramo: algoritmi
 prerequisiti: [alberi]
-gancio: "Come trova un navigatore la strada più breve tra due città?"
+gancio: "Che cosa hanno in comune una rete sociale, una mappa e le dipendenze di npm?"
 stato: da-studiare
 ---

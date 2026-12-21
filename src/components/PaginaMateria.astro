@@ -1,7 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
-import Albero from './Albero.astro';
-import { caricaAlbero, MATERIE, RAMI, ramo, ETICHETTE_VISTA } from '../lib/albero';
+import Banner from './Banner.astro';
+import Mappa from './Mappa.astro';
+import IconaRamo from './IconaRamo.astro';
+import { caricaAlbero, MATERIE, ramo, ETICHETTE_VISTA } from '../lib/albero';
+import { fatto } from '../lib/albero-core.mjs';
 
 interface Props {
   materia: string;
@@ -9,223 +12,233 @@ interface Props {
 const { materia } = Astro.props;
 const { albero, statistiche: s } = await caricaAlbero();
 const nodiMateria = [...albero.nodi.values()].filter((n: any) => n.materia === materia);
-const totaleMateria = nodiMateria.length;
-const padroneggiatiMateria = nodiMateria.filter((n: any) => n.stato === 'padroneggiato').length;
+const fattiMateria = nodiMateria.filter((n: any) => fatto(n)).length;
 
-// Cosa si può fare adesso: prima i ripassi, poi i nodi in corso, poi quelli sbloccati.
-const priorita: Record<string, number> = { arrugginito: 0, 'in-corso': 1, disponibile: 2 };
+// Cosa si può fare adesso: prima i ripassi, poi i nodi in corso, poi i consigliati.
+const priorita: Record<string, number> = { arrugginito: 0, 'in-corso': 1, consigliato: 2 };
 const adesso = nodiMateria
   .filter((n: any) => n.vista in priorita)
-  .sort((a: any, b: any) => priorita[a.vista] - priorita[b.vista] || a.profondita - b.profondita);
+  .sort((a: any, b: any) => priorita[a.vista] - priorita[b.vista] || a.profondita - b.profondita)
+  .slice(0, 4);
 
-const perRamo = RAMI.map((r) => ({
-  ...r,
-  nodi: nodiMateria.filter((n: any) => n.ramo === r.id).sort((a: any, b: any) => a.profondita - b.profondita),
-})).filter((r) => r.nodi.length);
+const SEGMENTI = 10;
+const pieni = Math.round(s.progressoLivello * SEGMENTI);
 ---
 
 <Base
-  titolo={`${MATERIE[materia]}: l'albero di Universal Teacher`}
-  descrizione="L'albero di quello che sto imparando, dalle radici alla vetta. Ogni nodo si sblocca solo dopo averlo capito davvero."
+  titolo={`${MATERIE[materia]}: Universal Teacher`}
+  descrizione="La mappa di quello che sto imparando: dai bit fino a costruire un piccolo Redis. Un argomento alla volta, un'ora al giorno."
 >
-  <header class="contenitore testa">
-    <p class="marchio"><a href="/">Universal Teacher</a></p>
-    <h1>L'albero dell'{MATERIE[materia].toLowerCase()}</h1>
-    <p class="sottotitolo">
-      Si parte dalle radici, il bit, e si arriva in cima a costruire un piccolo Redis da zero. Chi conosce i
-      fondamenti capisce cosa succede sotto qualsiasi framework. Un nodo si accende solo quando l'ho capito davvero.
-    </p>
-    <dl class="conteggi">
-      <div>
-        <dt>Nodi padroneggiati</dt>
-        <dd>{padroneggiatiMateria} su {totaleMateria}</dd>
-      </div>
-      <div>
-        <dt>Livello</dt>
-        <dd>
-          {s.livello}
-          <span class="barra" role="img" aria-label={`${s.xp} XP, il prossimo livello a ${s.xpProssimo}`}>
-            <span style={`width: ${Math.round(s.progressoLivello * 100)}%`}></span>
-          </span>
-          <small>{s.xp} / {s.xpProssimo} XP</small>
-        </dd>
-      </div>
-      <div>
-        <dt>Giorni di fila</dt>
-        <dd>{s.serie}</dd>
-      </div>
-    </dl>
+  <header class="testa">
+    <div class="cielo">
+      <Banner nodi={nodiMateria} />
+    </div>
+    <div class="contenitore sopra">
+      <p class="marchio pixel"><a href="/">Universal Teacher</a><span class="cursore" aria-hidden="true"></span></p>
+      <h1 class="pixel">Studio {MATERIE[materia].toLowerCase()}, un argomento al giorno</h1>
+      <p class="sottotitolo">
+        Dai bit fino a costruire un piccolo Redis da zero. Chi conosce le basi capisce cosa succede sotto qualsiasi
+        framework. Ogni argomento lo spiego con parole mie; ogni foglia dell'albero qui accanto si colora quando lo
+        finisco.
+      </p>
+    </div>
   </header>
 
-  <main>
-    <section class="contenitore" aria-label="L'albero">
-      <Albero albero={albero} materia={materia} />
-    </section>
+  <section class="contenitore cruscotto" aria-label="I miei progressi">
+    <div class="dato pixel-box">
+      <span class="pixel etichetta">Livello {s.livello}</span>
+      <span class="barra" role="img" aria-label={`${s.xp} XP su ${s.xpProssimo} per il prossimo livello`}>
+        {Array.from({ length: SEGMENTI }, (_, i) => <span class:list={{ pieno: i < pieni }} />)}
+      </span>
+      <span class="pixel piccolo">{s.xp}/{s.xpProssimo} XP</span>
+    </div>
+    <div class="dato pixel-box">
+      <span class="pixel etichetta">Argomenti fatti</span>
+      <span class="pixel numero">{fattiMateria}<small>/{nodiMateria.length}</small></span>
+    </div>
+    <div class="dato pixel-box">
+      <span class="pixel etichetta">Giorni di fila</span>
+      <span class="pixel numero">{s.serie}</span>
+    </div>
+  </section>
 
-    <section class="colonna adesso">
-      <h2>Da dove riparto</h2>
+  <main>
+    <section class="contenitore adesso" aria-labelledby="adesso-titolo">
+      <h2 id="adesso-titolo" class="pixel">Da dove riparto</h2>
       <ul>
         {
           adesso.map((n: any) => (
             <li>
-              <span class="punto" data-vista={n.vista} style={`--colore: ${ramo(n.ramo).colore}`} />
-              <div>
-                <a href={`/${n.chiave}/`}>{n.titolo}</a>
-                <span class="stato">{ETICHETTE_VISTA[n.vista]}</span>
-                <p>{n.gancio}</p>
-              </div>
+              <a href={`/${n.chiave}/`} class="carta pixel-box" style={`--col: ${ramo(n.ramo).colore}`}>
+                <span class="pixel testa-carta">
+                  <IconaRamo ramo={n.ramo} dimensione={18} />
+                  {ETICHETTE_VISTA[n.vista]}
+                </span>
+                <span class="pixel titolo-carta">{n.titolo}</span>
+                <span class="gancio-carta">{n.gancio}</span>
+              </a>
             </li>
           ))
         }
       </ul>
     </section>
 
-    <section class="colonna rami">
-      <h2>Tutti i nodi, ramo per ramo</h2>
-      {
-        perRamo.map((r) => (
-          <div class="ramo">
-            <h3 style={`--colore: ${r.colore}`}>{r.nome}</h3>
-            <ol>
-              {r.nodi.map((n: any) => (
-                <li>
-                  <span class="punto" data-vista={n.vista} style={`--colore: ${r.colore}`} />
-                  <a href={`/${n.chiave}/`}>{n.titolo}</a>
-                  <span class="visually-hidden">: {ETICHETTE_VISTA[n.vista]}</span>
-                </li>
-              ))}
-            </ol>
-          </div>
-        ))
-      }
-    </section>
+    <Mappa albero={albero} materia={materia} />
   </main>
+
+  <footer class="piede">
+    <p class="contenitore pixel">
+      Le spiegazioni dentro gli argomenti le scrivo io, dopo averli studiati.
+    </p>
+  </footer>
 </Base>
 
 <style>
   .testa {
-    padding-block: 2.5rem 2rem;
+    position: relative;
+    background: var(--notte);
+    color: #f4efe2;
+    overflow: hidden;
+    border-bottom: 3px solid var(--inchiostro);
+  }
+  .cielo {
+    position: absolute;
+    inset: 0;
+  }
+  .sopra {
+    position: relative;
+    padding-block: 2.5rem 3.5rem;
   }
   .marchio {
-    margin: 0 0 1.5rem;
-    font-family: var(--etichette);
-    font-variation-settings: 'CASL' 1;
-    font-weight: 700;
-    font-size: var(--t-base);
+    margin: 0 0 2.2rem;
+    font-size: var(--p-22);
+    display: flex;
+    align-items: center;
   }
   .marchio a {
     text-decoration: none;
   }
+  .cursore {
+    display: inline-block;
+    width: 11px;
+    height: 20px;
+    margin-left: 6px;
+    background: var(--ambra);
+    animation: lampeggia 1.1s steps(1) infinite;
+  }
   h1 {
-    font-size: var(--t-titolo);
-    font-weight: 600;
-    line-height: 1.05;
-    letter-spacing: -0.02em;
-    margin: 0 0 1rem;
-    max-width: 18ch;
+    font-size: var(--p-44);
+    line-height: 1.1;
+    margin: 0 0 1.2rem;
+    max-width: 21ch;
+    text-shadow: 3px 3px 0 var(--notte);
   }
   .sottotitolo {
-    max-width: 38rem;
-    margin: 0 0 2rem;
-    color: var(--inchiostro-tenue);
+    max-width: 30rem;
+    margin: 0;
     font-size: var(--t-medio);
-    line-height: 1.45;
+    line-height: 1.5;
+    color: #ddd6f3;
+    text-shadow: 2px 2px 0 var(--notte);
   }
-  .conteggi {
+  .cruscotto {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
+    gap: 1rem;
+    margin-top: -1.75rem;
+    position: relative;
+  }
+  .dato {
     display: flex;
-    flex-wrap: wrap;
-    gap: 1rem 3rem;
-    margin: 0;
+    flex-direction: column;
+    gap: 0.35rem;
+    padding: 0.9rem 1.1rem 1rem;
   }
-  .conteggi dt {
-    font-family: var(--etichette);
-    font-size: var(--t-piccolo);
+  .etichetta {
+    font-size: var(--p-11);
     color: var(--inchiostro-tenue);
   }
-  .conteggi dd {
-    margin: 0;
-    font-size: var(--t-grande);
-    font-weight: 600;
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
+  .numero {
+    font-size: var(--p-33);
+    line-height: 1;
   }
-  .conteggi small {
-    font-family: var(--etichette);
-    font-size: var(--t-piccolo);
-    font-weight: 400;
+  .numero small {
+    font-size: var(--p-22);
     color: var(--inchiostro-tenue);
+  }
+  .piccolo {
+    font-size: var(--p-11);
   }
   .barra {
-    display: inline-block;
-    width: 6rem;
-    height: 0.5rem;
-    border-radius: 99px;
-    background: rgb(29 42 44 / 0.12);
-    overflow: hidden;
+    display: flex;
+    gap: 3px;
   }
   .barra span {
-    display: block;
-    height: 100%;
-    background: var(--inchiostro);
+    width: 14px;
+    height: 14px;
+    background: var(--carta-scura);
+    box-shadow: inset 0 0 0 2px var(--linea);
   }
-  main {
-    padding-bottom: 5rem;
+  .barra span.pieno {
+    background: var(--ambra);
+    box-shadow: inset -2px -2px 0 var(--ambra-scura);
   }
   h2 {
-    font-size: var(--t-grande);
-    font-weight: 600;
-    margin: 3.5rem 0 1.25rem;
+    font-size: var(--p-33);
+    line-height: 1;
+    margin: 3rem 0 1.25rem;
   }
-  .adesso ul,
-  .rami ol {
+  .adesso ul {
     list-style: none;
+    margin: 0 0 2.5rem;
     padding: 0;
-    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr));
+    gap: 1rem;
   }
-  .adesso li {
+  .carta {
     display: flex;
-    gap: 0.9rem;
-    padding-block: 0.9rem;
-    border-top: 1px solid rgb(29 42 44 / 0.12);
+    flex-direction: column;
+    gap: 0.5rem;
+    height: 100%;
+    padding: 1rem 1.1rem 1.15rem;
+    text-decoration: none;
+    --b: 3px;
   }
-  .adesso li .punto {
-    margin-top: 0.45rem;
+  .carta:hover {
+    --sfondo: #fff;
   }
-  .adesso a {
-    font-weight: 600;
-    font-size: var(--t-medio);
+  .testa-carta {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: var(--p-11);
+    color: var(--col);
   }
-  .adesso .stato {
-    margin-left: 0.6rem;
-    font-family: var(--etichette);
-    font-size: var(--t-piccolo);
-    color: var(--inchiostro-tenue);
+  .titolo-carta {
+    font-size: var(--p-22);
+    line-height: 1.15;
   }
-  .adesso p {
-    margin: 0.2rem 0 0;
+  .gancio-carta {
     font-style: italic;
+    font-size: 1rem;
+    line-height: 1.45;
     color: var(--inchiostro-tenue);
   }
-  .ramo h3 {
-    font-size: var(--t-base);
-    margin: 1.75rem 0 0.5rem;
-    color: var(--colore);
-    font-family: var(--etichette);
-    font-weight: 700;
+  .piede {
+    margin-top: 3rem;
+    padding-block: 1.5rem 2rem;
+    background: var(--notte);
+    color: #ddd6f3;
+    border-top: 3px solid var(--inchiostro);
   }
-  .rami li {
-    display: flex;
-    align-items: baseline;
-    gap: 0.6rem;
-    padding-block: 0.15rem;
+  .piede p {
+    margin-block: 0;
+    font-size: var(--p-11);
   }
-  .visually-hidden {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
+  @media (max-width: 40rem) {
+    h1 {
+      font-size: var(--p-33);
+    }
   }
 </style>

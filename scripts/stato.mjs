@@ -24,11 +24,11 @@ const albero = costruisciAlbero(grezzi, oggiRoma());
 const s = statistiche(albero, date);
 
 if (process.argv.includes('--json')) {
-  console.log(JSON.stringify({ oggi: albero.oggi, ...s, disponibili: s.disponibili.map((n) => n.chiave), daRipassare: s.daRipassare.map((n) => n.chiave), inCorso: [...albero.nodi.values()].filter((n) => n.stato === 'in-corso').map((n) => n.chiave) }, null, 2));
+  console.log(JSON.stringify({ oggi: albero.oggi, ...s, consigliati: s.consigliati.map((n) => n.chiave), daRipassare: s.daRipassare.map((n) => n.chiave), inCorso: s.inCorso.map((n) => n.chiave) }, null, 2));
 } else {
-  console.log(`Oggi ${albero.oggi}. Livello ${s.livello}, ${s.xp} XP. Padroneggiati ${s.padroneggiati} su ${s.totale}. Serie: ${s.serie} giorni.`);
-  const inCorso = [...albero.nodi.values()].filter((n) => n.stato === 'in-corso');
+  console.log(`Oggi ${albero.oggi}. Livello ${s.livello}, ${s.xp} XP. Fatti ${s.fatti} su ${s.totale} (${s.padroneggiati} padroneggiati con il boss). Serie: ${s.serie} giorni.`);
+  const inCorso = s.inCorso;
   if (inCorso.length) console.log('\nIn corso:\n' + inCorso.map((n) => `  ${n.chiave}  ${n.titolo}`).join('\n'));
   if (s.daRipassare.length) console.log('\nDa ripassare oggi:\n' + s.daRipassare.map((n) => `  ${n.chiave}  (scadeva il ${n.prossimo_ripasso})`).join('\n'));
-  console.log('\nDisponibili:\n' + s.disponibili.map((n) => `  ${n.chiave}  ${n.titolo}: ${n.gancio}`).join('\n'));
+  console.log('\nConsigliati (le basi ci sono già; ma si può studiare qualsiasi nodo):\n' + s.consigliati.map((n) => `  ${n.chiave}  ${n.titolo}: ${n.gancio}`).join('\n'));
 }

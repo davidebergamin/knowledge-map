@@ -29,8 +29,7 @@ const pesi = [128, 64, 32, 16, 8, 4, 2, 1];
     margin: 1.5rem 0;
     padding: 1.25rem;
     background: var(--carta);
-    border-radius: 16px;
-    border: 1px solid rgb(29 42 44 / 0.12);
+    box-shadow: inset 0 0 0 3px var(--inchiostro);
   }
   .interruttori {
     display: grid;
@@ -43,8 +42,7 @@ const pesi = [128, 64, 32, 16, 8, 4, 2, 1];
     align-items: center;
     gap: 0.2rem;
     padding: 0.7rem 0 0.5rem;
-    border: 2px solid var(--corteccia);
-    border-radius: 10px;
+    border: 3px solid var(--linea);
     background: #fff;
     color: var(--inchiostro);
     font: inherit;
@@ -52,8 +50,8 @@ const pesi = [128, 64, 32, 16, 8, 4, 2, 1];
     transition: background 120ms ease, border-color 120ms ease;
   }
   .interruttori button[aria-pressed='true'] {
-    background: var(--colore, var(--inchiostro));
-    border-color: var(--colore, var(--inchiostro));
+    background: var(--c, var(--inchiostro));
+    border-color: var(--inchiostro);
     color: #fff;
   }
   .interruttori button.riporto {
@@ -61,15 +59,13 @@ const pesi = [128, 64, 32, 16, 8, 4, 2, 1];
     border-style: dashed;
   }
   .cifra {
-    font-family: var(--etichette);
-    font-variation-settings: 'MONO' 1;
-    font-size: clamp(1.2rem, 4vw, 1.8rem);
-    font-weight: 700;
+    font-family: var(--pixel);
+    font-size: var(--p-22);
     line-height: 1;
   }
   .peso {
-    font-family: var(--etichette);
-    font-size: 0.75rem;
+    font-family: var(--pixel);
+    font-size: var(--p-11);
     opacity: 0.8;
   }
   .lettura {
@@ -82,8 +78,8 @@ const pesi = [128, 64, 32, 16, 8, 4, 2, 1];
   }
   .decimale {
     margin: 0;
-    font-size: var(--t-titolo);
-    font-weight: 600;
+    font-size: var(--p-44);
+    font-family: var(--pixel);
     line-height: 1;
     font-variant-numeric: tabular-nums;
   }
@@ -92,12 +88,10 @@ const pesi = [128, 64, 32, 16, 8, 4, 2, 1];
     gap: 0.5rem;
   }
   .azioni button {
-    font-family: var(--etichette);
-    font-size: var(--t-base);
-    font-weight: 650;
+    font-family: var(--pixel);
+    font-size: var(--p-22);
     padding: 0.5rem 1rem;
-    border-radius: 10px;
-    border: 2px solid var(--inchiostro);
+    border: 3px solid var(--inchiostro);
     background: transparent;
     color: var(--inchiostro);
     cursor: pointer;

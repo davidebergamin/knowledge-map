@@ -9,7 +9,7 @@ Leggi prima `CLAUDE.md`. Durata: 20-30 minuti.
 
 ## 1. Prepara
 
-1. `npm run stato`. Senza argomento, usa il nodo in corso (se ce n'è più d'uno, chiedi quale).
+1. `npm run stato`. Senza argomento, usa il nodo in corso (se ce n'è più d'uno, chiedi quale). Va bene anche un nodo completato o padroneggiato.
 2. Leggi il nodo e `studio/errori/<materia>/<nodo>.md`, se esiste. Non dire a Davide cosa hai letto negli errori: le domande ci torneranno sopra da sole.
 
 ## 2. Primo giro: lo studente curioso
@@ -40,6 +40,6 @@ Per ogni risposta sbagliata o molto incompleta aggiungi in fondo a `studio/error
 
 ## 5. Verdetto
 
-In una riga: pronto per `/boss` oppure no. Se no, quali punti rivedere (con `/studia <nodo>`). Il nodo resta `in-corso`. Se la sua spiegazione nel nodo non regge più dopo l'interrogazione, proponi a Davide di riscriverla.
+In una riga: pronto per `/boss` oppure no. Se no, quali punti rivedere (con `/studia <nodo>`). L'interrogazione non cambia lo stato del nodo. Se la sua spiegazione nel nodo non regge più dopo l'interrogazione, proponi a Davide di riscriverla.
 
 Diario: `- /interrogami <materia>/<nodo>: <N> domande, <M> errori, <verdetto>`. Commit: `studio(<nodo>): interrogazione`.

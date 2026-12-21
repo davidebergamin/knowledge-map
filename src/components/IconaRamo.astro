@@ -1,0 +1,16 @@
+---
+import { ramo } from '../lib/albero';
+import { pathDaRighe } from '../lib/pixel';
+
+interface Props {
+  ramo: string;
+  dimensione?: number;
+  colore?: string;
+}
+const { ramo: id, dimensione = 18, colore } = Astro.props;
+const r = ramo(id);
+---
+
+<svg class="pixelato" width={dimensione} height={dimensione} viewBox="0 0 9 9" aria-hidden="true">
+  <path d={pathDaRighe(r.icona)} fill={colore ?? r.colore} />
+</svg>

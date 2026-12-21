@@ -1,23 +1,31 @@
+/*
+  Direzione: una stanza di studio di sera. Carta calda per leggere, cielo notturno
+  in pixel per le parti "di gioco", una sola famiglia pixel (Departure Mono, nitida
+  a multipli di 11px) per interfaccia e titoli, e Literata per i testi lunghi.
+*/
 :root {
-  --cielo-alto: #dbe7ea;
-  --cielo-basso: #eef2ec;
-  --carta: #f7f9f6;
-  --inchiostro: #1d2a2c;
-  --inchiostro-tenue: #53666a;
-  --corteccia: #a3b2b4;
-  --terra: #3b2b20;
-  --terra-chiara: #6b5040;
-  --focus: #1f5fbf;
+  --notte: #24224a;
+  --notte-chiara: #34316a;
+  --carta: #fbf6ea;
+  --carta-scura: #f1e7d2;
+  --linea: #dccfb3;
+  --inchiostro: #2b2640;
+  --inchiostro-tenue: #6b6478;
+  --ambra: #f4b63f;
+  --ambra-scura: #c98a17;
+  --foglia: #5e8c44;
+  --focus: #3a76b8;
 
+  --pixel: 'Departure Mono', ui-monospace, monospace;
   --testo: 'Literata Variable', Georgia, serif;
-  --etichette: 'Recursive Variable', system-ui, sans-serif;
 
-  /* Scala tipografica 1.25, base 18px */
-  --t-piccolo: 0.875rem;
+  /* Departure Mono resta nitido a multipli di 11px. */
+  --p-11: 11px;
+  --p-22: 22px;
+  --p-33: 33px;
+  --p-44: 44px;
   --t-base: 1.125rem;
-  --t-medio: 1.4rem;
-  --t-grande: 1.75rem;
-  --t-titolo: clamp(2.2rem, 5vw, 3.4rem);
+  --t-medio: 1.3rem;
 }
 
 *,
@@ -27,72 +35,124 @@
 }
 
 html {
-  background: var(--cielo-alto);
+  background: var(--carta);
   color: var(--inchiostro);
   font-family: var(--testo);
-  font-size: 100%;
   -webkit-text-size-adjust: 100%;
 }
 
 body {
   margin: 0;
   font-size: var(--t-base);
-  line-height: 1.6;
+  line-height: 1.65;
   font-optical-sizing: auto;
-  background: linear-gradient(var(--cielo-alto), var(--cielo-basso) 70%);
-  min-height: 100vh;
 }
 
 a {
   color: inherit;
-  text-decoration-thickness: 1px;
-  text-underline-offset: 0.2em;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.22em;
+  text-decoration-color: var(--ambra);
 }
 
 a:hover {
-  text-decoration-thickness: 2px;
+  text-decoration-color: var(--inchiostro);
 }
 
 :focus-visible {
   outline: 3px solid var(--focus);
   outline-offset: 3px;
-  border-radius: 2px;
 }
 
-code {
-  font-family: var(--etichette);
-  font-variation-settings: 'MONO' 1;
-  font-size: 0.9em;
-  background: rgb(255 255 255 / 0.6);
-  padding: 0.1em 0.35em;
-  border-radius: 4px;
+::selection {
+  background: var(--ambra);
+  color: var(--inchiostro);
+}
+
+code,
+kbd {
+  font-family: var(--pixel);
+  font-size: 0.85em;
+  background: var(--carta-scura);
+  padding: 0.05em 0.35em;
+}
+
+kbd {
+  border: 2px solid var(--linea);
+  border-bottom-width: 3px;
 }
 
 .contenitore {
-  width: min(100% - 2.5rem, 68rem);
+  width: min(100% - 2.5rem, 72rem);
   margin-inline: auto;
 }
 
 .colonna {
-  width: min(100% - 2.5rem, 40rem);
+  width: min(100% - 2.5rem, 42rem);
   margin-inline: auto;
 }
 
-.punto {
-  display: inline-block;
-  width: 0.8em;
-  height: 0.8em;
-  border-radius: 50%;
-  border: 2px solid var(--colore, var(--corteccia));
-  background: var(--sfondo, transparent);
-  vertical-align: -0.05em;
-  flex: none;
+/* Scatola con gli angoli "mangiati" di un pixel: il bordo tipico dei giochi a 8 bit. */
+.pixel-box {
+  --b: 3px;
+  --col: var(--inchiostro);
+  position: relative;
+  background: var(--sfondo, var(--carta));
+  clip-path: polygon(
+    0 var(--b), var(--b) var(--b), var(--b) 0,
+    calc(100% - var(--b)) 0, calc(100% - var(--b)) var(--b), 100% var(--b),
+    100% calc(100% - var(--b)), calc(100% - var(--b)) calc(100% - var(--b)), calc(100% - var(--b)) 100%,
+    var(--b) 100%, var(--b) calc(100% - var(--b)), 0 calc(100% - var(--b))
+  );
+  box-shadow: inset 0 0 0 var(--b) var(--col);
 }
-.punto[data-vista='padroneggiato'] { --sfondo: var(--colore); }
-.punto[data-vista='in-corso'] { --sfondo: linear-gradient(to top, var(--colore) 50%, transparent 50%); }
-.punto[data-vista='arrugginito'] { --sfondo: var(--colore); opacity: 0.45; border-style: dashed; }
-.punto[data-vista='disponibile'] { --sfondo: #fff; }
-.punto[data-vista='bloccato'] { --colore: var(--corteccia); }
+
+.bottone {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--pixel);
+  font-size: var(--p-22);
+  line-height: 1;
+  padding: 0.55rem 1rem 0.6rem;
+  color: var(--inchiostro);
+  background: var(--ambra);
+  border: 0;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: inset -3px -3px 0 var(--ambra-scura), 0 0 0 3px var(--inchiostro);
+}
+.bottone:hover {
+  background: #ffc95c;
+}
+.bottone:active {
+  box-shadow: inset 3px 3px 0 var(--ambra-scura), 0 0 0 3px var(--inchiostro);
+}
+
+.pixel {
+  font-family: var(--pixel);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.nascosto {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+svg.pixelato {
+  shape-rendering: crispEdges;
+}
+
+@keyframes lampeggia {
+  50% {
+    opacity: 0;
+  }
+}
 
 @media (prefers-reduced-motion: reduce) {
   *,

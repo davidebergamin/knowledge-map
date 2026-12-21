@@ -28,10 +28,11 @@ export const ramo = (id: string) => RAMI.find((r) => r.id === id)!;
 
 export const ETICHETTE_VISTA: Record<string, string> = {
   padroneggiato: 'Padroneggiato',
+  completato: 'Completato',
   arrugginito: 'Da ripassare',
   'in-corso': 'In corso',
-  disponibile: 'Disponibile',
-  bloccato: 'Bloccato',
+  consigliato: 'Consigliato',
+  'da-studiare': 'Da studiare',
 };
 
 export function formatoData(d: string | null) {

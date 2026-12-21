@@ -11,8 +11,8 @@ Leggi prima la sezione «La regola che conta più di tutte» in `CLAUDE.md`. Dur
 
 1. `npm run stato`.
 2. Se c'è un ripasso in scadenza, proponi prima `/ripasso` (10 minuti). Se Davide dice di no, vai avanti.
-3. Con un argomento: trova il file in `albero/*/<nodo>.md(x)`. Senza argomento: se c'è un nodo in corso riprendi quello, altrimenti proponi al massimo 3 nodi disponibili, ognuno con il suo gancio, e fai scegliere.
-4. Se i prerequisiti non sono padroneggiati, dillo in una riga e suggerisci da quale partire. Se Davide insiste, si fa.
+3. Con un argomento: trova il file in `albero/*/<nodo>.md(x)`. Senza argomento: se c'è un nodo in corso riprendi quello, altrimenti proponi al massimo 3 nodi consigliati, ognuno con il suo gancio, e fai scegliere.
+4. Qualsiasi nodo si può studiare, anche se le sue basi non sono fatte. In quel caso, durante la sessione, quando serve un concetto di un prerequisito spiegalo in breve (sempre con domande) invece di fermarti.
 
 ## 2. Apri il nodo
 
@@ -34,6 +34,6 @@ Leggi prima la sezione «La regola che conta più di tutte» in `CLAUDE.md`. Dur
 2. Leggila. Se c'è un errore di contenuto, fai una domanda che lo porti a vederlo; lui corregge.
 3. Incollala parola per parola sotto `## Come lo spiego io` (sostituisci la versione precedente solo se Davide lo chiede).
 4. Le cose che vuole approfondire vanno sotto `## Domande aperte`.
-5. Il nodo resta `in-corso`. Proponi il passo successivo: `/interrogami <nodo>` alla prossima sessione, oppure un'altra sessione di `/studia` se il nodo è grosso.
+5. Chiedi a Davide se il nodo è chiuso per lui. Se sì: `stato: completato`, `completato_il: <oggi>`, `ripassi: 0`, `prossimo_ripasso: <oggi + 3 giorni>`. Se no, resta `in-corso`. In tutti e due i casi ricorda le strade possibili: `/interrogami <nodo>` per trovare i buchi, `/boss <nodo>` per padroneggiarlo.
 6. Diario di oggi: `- /studia <materia>/<nodo>: <una riga su cosa si è capito>`.
 7. Commit: `studio(<nodo>): sessione di studio`.
