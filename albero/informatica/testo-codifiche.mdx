@@ -3,6 +3,10 @@ titolo: "Testo e codifiche"
 ramo: macchina
 prerequisiti: [bit]
 gancio: "Come fa una sequenza di numeri a diventare una lettera, o un’emoji?"
+sintesi: "Per scrivere testo si dà un numero a ogni carattere (Unicode) e si decide come trasformare quel numero in byte (UTF-8)."
+perche: "Spiega le lettere accentate rotte, le emoji che «contano due» in JavaScript e i file che si aprono male."
+fonti:
+  - {"titolo": "Joel Spolsky, The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets (2003)", "url": "https://www.joelonsoftware.com/2003/10/08/the-absolute-minimum-every-software-developer-absolutely-positively-must-know-about-unicode-and-character-sets-no-excuses/", "nota": "L'articolo classico sul tema."}
 stato: da-studiare
 ---
 import Prova from '../../src/components/lezione/Prova.astro';
@@ -76,7 +80,3 @@ Prova nel terminale: `printf 'è' | xxd` mostra i due byte `c3a8`.
 - Unicode dà un numero a ogni carattere; UTF-8 decide come scrivere quel numero in byte.
 - In UTF-8 l'ASCII resta 1 byte, il resto ne usa da 2 a 4. Byte e caratteri non sono la stessa cosa.
 - Testo pieno di simboli strani vuol dire quasi sempre codifica sbagliata in lettura.
-
-## Per approfondire
-
-- Joel Spolsky, *The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets*: l'articolo classico sul tema, del 2003.

@@ -9,6 +9,11 @@ const nodi = defineCollection({
     ramo: z.string(),
     prerequisiti: z.array(z.string()).default([]),
     gancio: z.string(),
+    // La scheda: cos'è in due righe, perché conta, a cosa si collega (oltre ai prerequisiti), da dove studiarlo.
+    sintesi: z.string(),
+    perche: z.string(),
+    ponti: z.array(z.string()).default([]),
+    fonti: z.array(z.object({ titolo: z.string(), url: z.string().url().optional(), nota: z.string().optional() })).default([]),
     stato: z.enum(['da-studiare', 'in-corso', 'completato', 'padroneggiato']).default('da-studiare'),
     iniziato_il: z.coerce.date().optional(),
     completato_il: z.coerce.date().optional(),

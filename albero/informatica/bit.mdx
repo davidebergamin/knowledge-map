@@ -3,6 +3,11 @@ titolo: "Bit e numeri binari"
 ramo: macchina
 prerequisiti: []
 gancio: "Come fa una macchina che conosce solo acceso e spento a contare fino a un miliardo?"
+sintesi: "Un bit è la più piccola unità di informazione: 0 o 1. Mettendone in fila tanti si scrive qualsiasi numero, in base 2."
+perche: "Tutto quello che un computer tiene in memoria, testo, immagini, programmi, alla fine è una fila di bit."
+fonti:
+  - {"titolo": "Charles Petzold, Code", "nota": "Racconta il binario partendo da torce e codice Morse, senza dare niente per scontato."}
+  - {"titolo": "Nand2Tetris", "url": "https://www.nand2tetris.org/", "nota": "Un corso gratuito che costruisce un computer intero partendo da una porta logica."}
 stato: da-studiare
 ---
 import Prova from '../../src/components/lezione/Prova.astro';
@@ -72,8 +77,3 @@ Due stati rendono i circuiti semplici, piccoli e affidabili. Si pagano con più 
 - Con n bit hai 2ⁿ combinazioni: ogni bit in più raddoppia.
 - In binario ogni posto vale il doppio di quello alla sua destra. Contare è aggiungere 1 con il riporto.
 - Con un numero fisso di bit si può traboccare: l'overflow.
-
-## Per approfondire
-
-- Charles Petzold, *Code*: racconta il binario partendo da torce e codice Morse, senza dare niente per scontato.
-- [Nand2Tetris](https://www.nand2tetris.org/): un corso gratuito che costruisce un computer intero partendo da una porta logica.

@@ -3,6 +3,11 @@ titolo: "Porte logiche"
 ramo: macchina
 prerequisiti: [logica-booleana]
 gancio: "Come diventa elettricità un «se… allora»?"
+sintesi: "Le operazioni logiche costruite con transistor. Con la sola porta NAND si può costruire qualsiasi altra porta."
+perche: "È il punto in cui la logica diventa fisica: da qui in su, tutto il computer è porte collegate."
+ponti: [reti-neurali]
+fonti:
+  - {"titolo": "Nand2Tetris", "url": "https://www.nand2tetris.org/", "nota": "I primi capitoli costruiscono tutte le porte partendo dalla NAND, e si possono fare nel browser."}
 stato: da-studiare
 ---
 import Prova from '../../src/components/lezione/Prova.astro';
@@ -62,7 +67,3 @@ I ritardi si sommano. Finché i segnali non hanno attraversato tutta la catena, 
 - In serie fa AND, in parallelo fa OR.
 - La NAND da sola basta per costruire qualsiasi circuito.
 - Ogni porta ha un piccolo ritardo: per questo serve un clock.
-
-## Per approfondire
-
-- [Nand2Tetris](https://www.nand2tetris.org/): i primi capitoli costruiscono tutte le porte partendo dalla NAND, e si possono fare nel browser.

@@ -9,7 +9,7 @@ interface Props {
   materia: string;
 }
 const { albero, materia } = Astro.props;
-const { larghezza, altezza, corsie, punti, archi } = disponiMappa(albero, materia, { colonna: 124, riga: 84, margine: 28, bordoCorsia: 14 });
+const { larghezza, altezza, corsie, punti, archi, ponti } = disponiMappa(albero, materia, { colonna: 124, riga: 84, margine: 28, bordoCorsia: 14 });
 
 const LATO = 34;
 const B = 3; // angolo mangiato
@@ -44,8 +44,10 @@ const dati = Object.fromEntries(
       vista: n.vista,
       etichetta: ETICHETTE_VISTA[n.vista],
       gancio: n.gancio,
+      sintesi: n.sintesi,
       prerequisiti: n.prerequisiti,
       figli: n.figli,
+      collegati: n.collegati,
       id: n.id,
       url: `/${n.chiave}/`,
     },
@@ -69,9 +71,9 @@ const VISTE = ['consigliato', 'in-corso', 'completato', 'padroneggiato', 'arrugg
     </div>
   </div>
   <div class="contenitore"><p class="guida">
-    Ogni riga è un ramo. Da sinistra a destra si va dalle basi agli argomenti che le usano. Le linee sono consigli
-    sull'ordine: qualsiasi argomento si può aprire quando si vuole. Passa sopra un argomento, o toccalo, per vedere da
-    cosa parte e dove porta.
+    Ogni riga è un ramo. Da sinistra a destra si va dalle basi agli argomenti che le usano. Le linee dritte sono
+    consigli sull'ordine; le curve tratteggiate, che compaiono quando scegli un argomento, sono i collegamenti tra
+    rami lontani. Qualsiasi argomento si può aprire quando si vuole.
   </p></div>
 
   <div class="scorri" tabindex="0" aria-label="Mappa degli argomenti, scorribile in orizzontale" data-scorri>
@@ -110,6 +112,9 @@ const VISTE = ['consigliato', 'in-corso', 'completato', 'padroneggiato', 'arrugg
             })
           }
         </g>
+        <g class="ponti" aria-hidden="true">
+          {ponti.map((p: any) => <path d={p.d} data-da={p.da} data-a={p.a} />)}
+        </g>
         <g class="nodi">
           {
             punti.map(({ x, y, nodo }: any) => (
@@ -143,6 +148,12 @@ const VISTE = ['consigliato', 'in-corso', 'completato', 'padroneggiato', 'arrugg
   </div>
 
   <ul class="contenitore legenda" aria-label="Legenda">
+    <li>
+      <svg class="pixelato" width="30" height="30" viewBox="0 0 30 30" aria-hidden="true">
+        <path class="ponte-mini" d="M3 24 Q15 2 27 24" />
+      </svg>
+      Collegamento
+    </li>
     {
       VISTE.map((v) => (
         <li>
@@ -170,6 +181,7 @@ const VISTE = ['consigliato', 'in-corso', 'completato', 'padroneggiato', 'arrugg
     <p class="pixel ramo-pannello" data-p-ramo></p>
     <h3 id="pannello-titolo" class="pixel" data-p-titolo></h3>
     <p class="stato-pannello pixel" data-p-stato></p>
+    <p class="sintesi" data-p-sintesi></p>
     <p class="gancio" data-p-gancio></p>
     <div data-p-prima>
       <h4 class="pixel">Basi consigliate</h4>
@@ -179,7 +191,11 @@ const VISTE = ['consigliato', 'in-corso', 'completato', 'padroneggiato', 'arrugg
       <h4 class="pixel">Porta a</h4>
       <ul data-p-dopo-lista></ul>
     </div>
-    <a class="bottone" data-p-apri href="#">Apri l'argomento</a>
+    <div data-p-ponti>
+      <h4 class="pixel">Si collega a</h4>
+      <ul data-p-ponti-lista class="ponti-lista"></ul>
+    </div>
+    <a class="bottone" data-p-apri href="#">Apri la scheda</a>
   </aside>
 
   <script type="application/json" data-dati set:html={JSON.stringify(dati)} />
@@ -292,6 +308,23 @@ const VISTE = ['consigliato', 'in-corso', 'completato', 'padroneggiato', 'arrugg
   }
   .archi path.acceso {
     stroke-width: 3;
+  }
+  .ponti path {
+    fill: none;
+    stroke: var(--ambra-scura);
+    stroke-width: 3;
+    stroke-dasharray: 6 5;
+    opacity: 0;
+    transition: opacity 120ms;
+  }
+  .ponti path.visibile {
+    opacity: 1;
+  }
+  .ponte-mini {
+    fill: none;
+    stroke: var(--ambra-scura);
+    stroke-width: 2;
+    stroke-dasharray: 4 3;
   }
   .nodo {
     cursor: pointer;
@@ -454,11 +487,17 @@ const VISTE = ['consigliato', 'in-corso', 'completato', 'padroneggiato', 'arrugg
     margin: 0 0 0.8rem;
     color: var(--inchiostro-tenue);
   }
+  .pannello .sintesi {
+    font-size: 1.05rem;
+    line-height: 1.5;
+    margin: 0 0 0.8rem;
+  }
   .pannello .gancio {
     font-style: italic;
-    font-size: 1.1rem;
+    font-size: 1rem;
     line-height: 1.45;
     margin: 0 0 1rem;
+    color: var(--inchiostro-tenue);
   }
   .pannello h4 {
     font-size: var(--p-11);
@@ -482,6 +521,9 @@ const VISTE = ['consigliato', 'in-corso', 'completato', 'padroneggiato', 'arrugg
     border-left: 4px solid var(--c, var(--linea));
     color: var(--inchiostro);
     cursor: pointer;
+  }
+  .pannello .ponti-lista :global(button) {
+    border-left-style: dashed;
   }
   .pannello ul :global(button:hover) {
     background: var(--linea);
@@ -516,8 +558,10 @@ const VISTE = ['consigliato', 'in-corso', 'completato', 'padroneggiato', 'arrugg
     vista: string;
     etichetta: string;
     gancio: string;
+    sintesi: string;
     prerequisiti: string[];
     figli: string[];
+    collegati: string[];
     id: string;
     url: string;
   };
@@ -530,6 +574,7 @@ const VISTE = ['consigliato', 'in-corso', 'completato', 'padroneggiato', 'arrugg
     const cerca = radice.querySelector<HTMLInputElement>('[data-cerca]')!;
     const nodi = new Map([...svg.querySelectorAll<SVGAElement>('.nodo')].map((n) => [n.dataset.chiave!, n]));
     const archi = [...svg.querySelectorAll<SVGPathElement>('.archi path')];
+    const ponti = [...svg.querySelectorAll<SVGPathElement>('.ponti path')];
     let scelto: string | null = null;
     let ultimoFocus: Element | null = null;
 
@@ -551,13 +596,15 @@ const VISTE = ['consigliato', 'in-corso', 'completato', 'padroneggiato', 'arrugg
     const evidenzia = (chiave: string | null) => {
       for (const n of nodi.values()) n.classList.remove('in-linea');
       for (const a of archi) a.classList.remove('in-linea');
+      for (const p of ponti) p.classList.remove('visibile');
       if (!chiave) {
         svg.classList.remove('evidenzia');
         return;
       }
       const prima = raggiungibili(chiave, 'prerequisiti');
       const dopo = raggiungibili(chiave, 'figli');
-      const linea = new Set([chiave, ...prima, ...dopo]);
+      const linea = new Set([chiave, ...prima, ...dopo, ...dati[chiave].collegati]);
+      for (const p of ponti) if (p.dataset.da === chiave || p.dataset.a === chiave) p.classList.add('visibile');
       for (const c of linea) nodi.get(c)?.classList.add('in-linea');
       for (const a of archi) {
         const { da, a: verso } = a.dataset;
@@ -594,9 +641,11 @@ const VISTE = ['consigliato', 'in-corso', 'completato', 'padroneggiato', 'arrugg
       pannello.querySelector('[data-p-ramo]')!.textContent = d.ramoNome;
       pannello.querySelector('[data-p-titolo]')!.textContent = d.titolo;
       pannello.querySelector('[data-p-stato]')!.textContent = d.etichetta;
+      pannello.querySelector('[data-p-sintesi]')!.textContent = d.sintesi;
       pannello.querySelector('[data-p-gancio]')!.textContent = d.gancio;
       lista(pannello.querySelector('[data-p-prima-lista]')!, d.prerequisiti);
       lista(pannello.querySelector('[data-p-dopo-lista]')!, d.figli);
+      lista(pannello.querySelector('[data-p-ponti-lista]')!, d.collegati);
       pannello.querySelector<HTMLAnchorElement>('[data-p-apri]')!.href = d.url;
       pannello.hidden = false;
       evidenzia(chiave);
@@ -643,7 +692,7 @@ const VISTE = ['consigliato', 'in-corso', 'completato', 'padroneggiato', 'arrugg
     let trovati: string[] = [];
     cerca.addEventListener('input', () => {
       const q = normalizza(cerca.value.trim());
-      trovati = q ? Object.keys(dati).filter((c) => normalizza(dati[c].titolo + ' ' + dati[c].gancio).includes(q)) : [];
+      trovati = q ? Object.keys(dati).filter((c) => normalizza(dati[c].titolo + ' ' + dati[c].gancio + ' ' + dati[c].sintesi).includes(q)) : [];
       for (const [c, n] of nodi) n.classList.toggle('trovato', trovati.includes(c));
       svg.classList.toggle('cerca', q.length > 0);
       if (trovati[0]) nodi.get(trovati[0])!.scrollIntoView({ block: 'nearest', inline: 'center', behavior: 'smooth' });

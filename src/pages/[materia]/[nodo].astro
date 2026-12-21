@@ -26,6 +26,7 @@ const haSpiegazione = /^## Come lo spiego io/m.test(corpo);
 
 const prerequisiti = n.prerequisiti.map((c: string) => albero.nodi.get(c));
 const portaA = n.figli.map((c: string) => albero.nodi.get(c));
+const collegati = n.collegati.map((c: string) => albero.nodi.get(c));
 const basiMancanti = prerequisiti.filter((p: any) => !fatto(p));
 
 const statoFrase: Record<string, string> = {
@@ -39,8 +40,20 @@ const statoFrase: Record<string, string> = {
     : 'Si può aprire quando voglio.',
 };
 
-// I passi dopo la lezione: si fanno in Claude Code, che aggiorna il file e il sito.
+// La spiegazione la fa Claude, a domande. Il prompt funziona in qualsiasi chat; i comandi in Claude Code tengono i progressi.
+const basi = prerequisiti.map((p: any) => p.titolo).join(', ');
+const prompt = [
+  `Voglio studiare «${n.titolo}» (${MATERIE[n.materia].toLowerCase()}).`,
+  `In breve: ${n.sintesi}`,
+  basi ? `Basi che aiutano: ${basi}.` : '',
+  'Fammi da insegnante a domande: non spiegarmi tutto subito. Una domanda alla volta; chiedimi una previsione prima di mostrarmi un risultato; se mi blocco dammi un indizio, e la spiegazione completa solo dopo due tentativi. Esempi piccoli e concreti, da provare nel terminale quando si può. Se una cosa che dici è incerta, dimmelo.',
+  `Cominciamo da qui: ${n.gancio}`,
+]
+  .filter(Boolean)
+  .join('\n\n');
+
 const passi = [
+  { comando: `/studia ${n.id}`, cosa: 'Si comincia: Claude fa domande, io rispondo. In Claude Code, con i progressi salvati.' },
   { comando: `/interrogami ${n.id}`, cosa: 'Spiego io, Claude cerca i buchi.' },
   { comando: `/completa ${n.id}`, cosa: 'Due domande veloci, scrivo la mia spiegazione, e l’argomento è completato.' },
   { comando: `/boss ${n.id}`, cosa: 'Il problema finale: se lo supero, l’argomento è padroneggiato.' },
@@ -76,6 +89,47 @@ const passi = [
       <span>{statoFrase[n.vista]}</span>
     </p>
 
+    <section class="scheda" aria-label="La scheda">
+      <div>
+        <h2 class="pixel">In breve</h2>
+        <p set:html={n.sintesi.replace(/`([^`]+)`/g, '<code>$1</code>')} />
+      </div>
+      <div>
+        <h2 class="pixel">Perché conta</h2>
+        <p set:html={n.perche.replace(/`([^`]+)`/g, '<code>$1</code>')} />
+      </div>
+    </section>
+
+    <section class="dopo" aria-labelledby="studia-titolo">
+      <h2 id="studia-titolo" class="pixel">Studialo con Claude</h2>
+      <p>
+        La spiegazione la fa Claude, a domande e al mio ritmo. Il prompt va bene in qualsiasi chat; i comandi in Claude
+        Code salvano anche i progressi su questa mappa.
+      </p>
+      <ul class="passi">
+        <li>
+          <button type="button" class="copia" data-copia={prompt} aria-label="Copia il prompt per Claude">
+            <code>Il prompt</code>
+            <span class="pixel azione" data-etichetta>Copia</span>
+          </button>
+          <span class="cosa">Per claude.ai o un'altra chat. <details class="vedi"><summary>Leggilo</summary><pre>{prompt}</pre></details></span>
+        </li>
+        {
+          passi.map((p) => (
+            <li>
+              <button type="button" class="copia" data-copia={p.comando} aria-label={`Copia ${p.comando}`}>
+                <code>{p.comando}</code>
+                <span class="pixel azione" data-etichetta>
+                  Copia
+                </span>
+              </button>
+              <span class="cosa">{p.cosa}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+
     {
       haLezione && domande > 0 && (
         <div class="avanzamento" data-avanzamento>
@@ -93,51 +147,16 @@ const passi = [
     {
       haLezione && (
           <p class="come">
-            Prima di aprire una risposta scrivi la tua ipotesi, anche a caso: sbagliare prima è il modo in cui si impara.
-            La lezione la scrive Claude; la mia spiegazione arriva dopo, con parole mie.
+            Questo argomento ha anche una lezione scritta, con una simulazione. Prima di aprire una risposta scrivi la tua
+            ipotesi, anche a caso: sbagliare prima è il modo in cui si impara.
           </p>
       )
     }
 
     <article class="corpo">
-      {
-        !haLezione && (
-          <div class="vuoto">
-            <p class="pixel">Lezione in arrivo</p>
-            <p>
-              Questo argomento ha ancora solo la domanda. Per farlo scrivere, in Claude Code: <code>/lezione {n.id}</code>.
-            </p>
-          </div>
-        )
-      }
       <Content />
     </article>
 
-    <section class="dopo" aria-labelledby="dopo-titolo">
-      <h2 id="dopo-titolo" class="pixel">{haLezione && !haSpiegazione ? 'Finita la lezione?' : 'Come andare avanti'}</h2>
-      {
-        haLezione && !haSpiegazione && (
-          <p>
-            Ora tocca a me: lo spiego con parole mie e lo segno come fatto. Si fa in Claude Code, che aggiorna questa pagina.
-          </p>
-        )
-      }
-      <ul class="passi">
-        {
-          passi.map((p) => (
-            <li>
-              <button type="button" class="copia" data-copia={p.comando} aria-label={`Copia ${p.comando}`}>
-                <code>{p.comando}</code>
-                <span class="pixel azione" data-etichetta>
-                  Copia
-                </span>
-              </button>
-              <span class="cosa">{p.cosa}</span>
-            </li>
-          ))
-        }
-      </ul>
-    </section>
 
     <footer class="collegamenti">
       {
@@ -176,7 +195,41 @@ const passi = [
           </div>
         )
       }
+      {
+        collegati.length > 0 && (
+          <div>
+            <h2 class="pixel">Si collega a</h2>
+            <ul>
+              {collegati.map((p: any) => (
+                <li>
+                  <a href={`/${p.chiave}/`} class="ponte" style={`--c: ${ramo(p.ramo).colore}`}>
+                    <IconaRamo ramo={p.ramo} dimensione={18} />
+                    <span>{p.titolo}</span>
+                    <span class="pixel mini">{ramo(p.ramo).nome}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )
+      }
     </footer>
+
+    {
+      n.fonti.length > 0 && (
+        <section class="fonti" aria-labelledby="fonti-titolo">
+          <h2 id="fonti-titolo" class="pixel">Da dove studiarlo</h2>
+          <ul>
+            {n.fonti.map((f: any) => (
+              <li>
+                {f.url ? <a href={f.url} rel="noopener">{f.titolo}</a> : <cite>{f.titolo}</cite>}
+                {f.nota && <span class="nota-fonte">{f.nota}</span>}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
 
     <p class="torna"><a class="bottone" href={`/${n.materia}/#mappa`}>Torna alla mappa</a></p>
   </div>
@@ -360,23 +413,75 @@ const passi = [
     height: 6px;
     background: var(--c);
   }
-  .vuoto {
-    padding: 1rem 1.25rem;
-    background: var(--carta-scura);
-    box-shadow: inset 0 0 0 3px var(--linea);
+  .scheda {
+    display: grid;
+    gap: 1.25rem;
+    margin-top: 2rem;
   }
-  .vuoto p {
-    margin: 0;
-    color: var(--inchiostro-tenue);
-  }
-  .vuoto p.pixel {
+  .scheda h2,
+  .fonti h2 {
     font-size: var(--p-11);
-    color: var(--inchiostro);
-    margin-bottom: 0.35rem;
+    color: var(--inchiostro-tenue);
+    margin: 0 0 0.35rem;
+  }
+  .scheda p {
+    margin: 0;
+    font-size: 1.2rem;
+    line-height: 1.6;
+  }
+  .scheda :global(code),
+  .vedi pre {
+    font-family: var(--pixel);
+    font-size: 0.85em;
+  }
+  .scheda :global(code) {
+    padding: 0.05em 0.3em;
+    background: var(--carta-scura);
+  }
+  .vedi {
+    display: inline;
+  }
+  .vedi summary {
+    display: inline;
+    cursor: pointer;
+    color: var(--ambra);
+    text-decoration: underline;
+  }
+  .vedi pre {
+    white-space: pre-wrap;
+    margin: 0.6rem 0 0;
+    padding: 0.75rem;
+    background: #1b1838;
+    color: #e9e3ff;
+    line-height: 1.5;
+  }
+  .fonti {
+    margin-top: 2.5rem;
+  }
+  .fonti ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.6rem;
+  }
+  .fonti li {
+    display: grid;
+    gap: 0.1rem;
+  }
+  .fonti cite {
+    font-style: italic;
+  }
+  .nota-fonte {
+    color: var(--inchiostro-tenue);
+    font-size: 0.95rem;
+  }
+  .collegamenti a.ponte {
+    border-left-style: dashed;
   }
 
   .dopo {
-    margin-top: 3.5rem;
+    margin-top: 2rem;
     padding: 1.5rem 1.5rem 1.25rem;
     background: var(--notte);
     color: #e9e3ff;
@@ -424,6 +529,9 @@ const passi = [
     outline-offset: 2px;
   }
   .copia code {
+    background: none;
+    color: inherit;
+    padding: 0;
     font-family: var(--pixel);
     font-size: var(--p-11);
   }

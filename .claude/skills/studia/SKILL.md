@@ -18,7 +18,8 @@ Leggi prima la sezione «La regola che conta più di tutte» in `CLAUDE.md`. Dur
 
 - Nel frontmatter: `stato: in-corso` e `iniziato_il: <oggi>` (solo se non c'è già).
 - Se esiste `studio/errori/<materia>/<nodo>.md`, leggilo: lì ci sono i punti deboli delle volte scorse.
-- Se il nodo ha una `## Lezione` sul sito, chiedi se l'ha già letta. Se sì, non rifarla: parti da «raccontami cosa hai capito» e lavora sui buchi e sull'approfondimento. Se il nodo non ha lezione, proponi prima `/lezione <nodo>`.
+- Leggi la scheda del nodo (`sintesi`, `perche`, `ponti`, `fonti`): è il punto di partenza, e i ponti sono buoni collegamenti da far scoprire a Davide verso la fine.
+- Se il nodo ha una `## Lezione` sul sito, chiedi se l'ha già letta. Se sì, non rifarla: parti da «raccontami cosa hai capito» e lavora sui buchi e sull'approfondimento. Se non c'è lezione, va benissimo: la spiegazione la fai tu, a domande, in questa sessione.
 - Se il nodo era già in corso, leggi la sua sezione «Come lo spiego io» (se c'è) e chiedi a Davide dove si era fermato.
 
 ## 3. La sessione
@@ -26,7 +27,7 @@ Leggi prima la sezione «La regola che conta più di tutte» in `CLAUDE.md`. Dur
 1. Fai la domanda gancio e chiedi cosa ne pensa *prima* di dire qualsiasi cosa. Anche un'ipotesi sbagliata va bene: è il punto di partenza.
 2. Costruisci il concetto a piccoli passi, ognuno con una domanda: «e se invece…?», «cosa succede quando…?». Al massimo 3-4 frasi di fila senza fare una domanda.
 3. Quando si può provare, si prova: un comando nel terminale, uno script di 10 righe, un calcolo a mano. Prima del risultato chiedi la previsione.
-4. Collega il nodo a quello che Davide conosce già (i prerequisiti padroneggiati, il lavoro di tutti i giorni su app e siti). Quando c'entra, mostra dove il concetto compare sotto un framework che usa: Next.js, Node, Postgres, Redis.
+4. Collega il nodo a quello che Davide conosce già, e ai suoi ponti sulla mappa («dove hai già visto questa idea?») (i prerequisiti padroneggiati, il lavoro di tutti i giorni su app e siti). Quando c'entra, mostra dove il concetto compare sotto un framework che usa: Next.js, Node, Postgres, Redis.
 5. Verso la fine, un mini esercizio che Davide fa da solo.
 
 ## 4. Chiudi

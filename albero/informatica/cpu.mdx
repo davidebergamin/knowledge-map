@@ -3,6 +3,11 @@ titolo: "La CPU"
 ramo: macchina
 prerequisiti: [memoria-circuiti, aritmetica-binaria]
 gancio: "Cosa fa davvero un processore miliardi di volte al secondo?"
+sintesi: "La CPU ripete sempre lo stesso ciclo: prende un'istruzione dalla memoria, capisce cosa vuol dire, la esegue. Il clock ne detta il ritmo."
+perche: "Ogni programma che scrivi, da JavaScript a Python, alla fine diventa questo ciclo ripetuto miliardi di volte al secondo."
+fonti:
+  - {"titolo": "Nand2Tetris", "url": "https://www.nand2tetris.org/", "nota": "Il capitolo sull'architettura del computer: si costruisce una CPU vera, partendo dalle porte."}
+  - {"titolo": "Charles Petzold, Code", "nota": "Arriva a un processore funzionante passo per passo, partendo da relè e lampadine."}
 stato: da-studiare
 ---
 import Prova from '../../src/components/lezione/Prova.astro';
@@ -90,8 +95,3 @@ I processori di oggi vanno oltre: hanno più catene in parallelo e indovinano in
 - Il program counter dice a che punto è; le istruzioni sono numeri nella stessa memoria dei dati.
 - Con il salto condizionato nascono gli `if` e i cicli.
 - Il clock dà il ritmo: miliardi di cicli al secondo, con più istruzioni in corso insieme grazie alla pipeline.
-
-## Per approfondire
-
-- [Nand2Tetris](https://www.nand2tetris.org/), capitolo sull'architettura del computer: si costruisce una CPU vera, partendo dalle porte.
-- Charles Petzold, *Code*: arriva a un processore funzionante passo per passo, partendo da relè e lampadine.

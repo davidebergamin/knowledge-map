@@ -3,6 +3,10 @@ titolo: "Aritmetica binaria"
 ramo: macchina
 prerequisiti: [bit, porte-logiche]
 gancio: "Come fa un circuito a sommare, e come rappresenta un numero negativo?"
+sintesi: "Sommare in base 2 con le porte logiche, e rappresentare i numeri negativi in complemento a due."
+perche: "Spiega l'overflow degli interi, perché un `int` a 32 bit si ferma a 2.147.483.647 e come la CPU fa i conti."
+fonti:
+  - {"titolo": "Nand2Tetris", "url": "https://www.nand2tetris.org/", "nota": "Il capitolo sull'aritmetica: si costruiscono il sommatore e poi l'unità che fa i calcoli della CPU."}
 stato: da-studiare
 ---
 import Prova from '../../src/components/lezione/Prova.astro';
@@ -79,7 +83,3 @@ Succede anche con numeri grandi. Prova nel terminale: `node -e "console.log((214
 - Il sommatore completo aggiunge anche il riporto; in fila sommano numeri di qualsiasi lunghezza.
 - Complemento a due: il bit di sinistra vale negativo. Lo stesso sommatore va bene per positivi e negativi.
 - Con un numero fisso di bit si può uscire dall'intervallo: overflow.
-
-## Per approfondire
-
-- [Nand2Tetris](https://www.nand2tetris.org/), capitolo sull'aritmetica: si costruiscono il sommatore e poi l'unità che fa i calcoli della CPU.

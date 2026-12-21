@@ -3,6 +3,11 @@ titolo: "Come si ricorda un bit"
 ramo: macchina
 prerequisiti: [porte-logiche]
 gancio: "Un circuito non ha memoria: come fa allora a ricordarsi qualcosa?"
+sintesi: "Collegando le porte ad anello si ottiene un circuito che ricorda un bit (latch, flip-flop). Da lì nascono registri e RAM."
+perche: "Senza memoria un circuito sa solo calcolare; con la memoria può avere uno stato e andare avanti passo per passo."
+fonti:
+  - {"titolo": "Charles Petzold, Code", "nota": "Costruisce i flip-flop passo per passo con relè e lampadine."}
+  - {"titolo": "Nand2Tetris", "url": "https://www.nand2tetris.org/", "nota": "Il capitolo sulla memoria."}
 stato: da-studiare
 ---
 import Prova from '../../src/components/lezione/Prova.astro';
@@ -58,8 +63,3 @@ La memoria più veloce, i registri e la cache dentro la CPU, usa invece circuiti
 - Due NOR incrociate fanno un latch SR, che ha due stati stabili: un bit.
 - Latch D e flip-flop salvano il bit che gli dai quando glielo dici; i registri sono fatti così.
 - La RAM usa condensatori, più densi ma da rinfrescare di continuo; la cache usa circuiti come questi.
-
-## Per approfondire
-
-- Charles Petzold, *Code*: costruisce i flip-flop passo per passo con relè e lampadine.
-- [Nand2Tetris](https://www.nand2tetris.org/), capitolo sulla memoria.

@@ -1,11 +1,11 @@
 ---
 name: lezione
-description: Scrive la lezione di un nodo di Universal Teacher sul sito - una lezione a domande (prevedi, indizio, risposta), con simulazione se serve, fatti verificati. Usare quando Davide scrive /lezione, «scrivi la lezione di…», «genera le prossime lezioni», o quando un nodo che vuole studiare non ha ancora la sezione Lezione.
+description: Scrive la lezione di un nodo di Universal Teacher sul sito - una lezione a domande (prevedi, indizio, risposta), con simulazione se serve, fatti verificati. Usare quando Davide scrive /lezione, «scrivi la lezione di…», «genera le prossime lezioni». Le lezioni sono facoltative: la spiegazione di solito la fa Claude con /studia; una lezione scritta serve dove una simulazione fa vedere qualcosa che la chat non mostra.
 ---
 
 # /lezione <nodo>
 
-Una lezione per volta. Qualità prima della quantità: se Davide ne chiede tante insieme, falle una dopo l'altra e controlla ognuna prima di passare alla successiva.
+Prima di cominciare chiediti se questo argomento ha bisogno di una lezione scritta: serve quando una simulazione fa vedere qualcosa (un circuito, un algoritmo che gira, un protocollo). Altrimenti dillo a Davide e proponi `/studia`. Una lezione per volta. Qualità prima della quantità: se Davide ne chiede tante insieme, falle una dopo l'altra e controlla ognuna prima di passare alla successiva.
 
 ## 1. Prepara
 
@@ -33,11 +33,9 @@ import Prova from '../../src/components/lezione/Prova.astro';
 ### Da portare via
 
 - (3-4 punti)
-
-## Per approfondire
-
-- (solo fonti che esistono; nel dubbio, nessuna)
 ```
+
+Le fonti non vanno nel corpo: stanno in `fonti` nel frontmatter (con `nota` facoltativa), e il sito le mostra sotto «Da dove studiarlo».
 
 Regole:
 - 5-8 `<Prova>` per lezione, a passi piccoli. Ogni concetto nuovo arriva come domanda, non come spiegazione.

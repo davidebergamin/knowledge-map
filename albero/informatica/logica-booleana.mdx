@@ -3,6 +3,11 @@ titolo: "Logica booleana"
 ramo: macchina
 prerequisiti: [bit]
 gancio: "Si può costruire qualsiasi ragionamento usando solo AND, OR e NOT?"
+sintesi: "L'algebra di vero e falso: AND, OR, NOT e le loro combinazioni, con le tabelle di verità."
+perche: "È la stessa logica di un `if`, di una `WHERE` in SQL e dei circuiti dentro il processore."
+ponti: [sql-relazionale, p-np]
+fonti:
+  - {"titolo": "Charles Petzold, Code", "nota": "Ha capitoli dedicati a Boole e a come la logica diventa circuito."}
 stato: da-studiare
 ---
 import Prova from '../../src/components/lezione/Prova.astro';
@@ -74,7 +79,3 @@ Funziona per qualsiasi tabella, con qualsiasi numero di variabili. Per questo AN
 - NOT, AND e OR bastano per scrivere qualsiasi tabella di verità.
 - XOR è l'«o» che esclude: vero quando gli ingressi sono diversi.
 - De Morgan: un NOT davanti a un AND diventa un OR di NOT, e viceversa.
-
-## Per approfondire
-
-- Charles Petzold, *Code*: ha capitoli dedicati a Boole e a come la logica diventa circuito.

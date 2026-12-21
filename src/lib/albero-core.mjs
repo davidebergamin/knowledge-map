@@ -104,11 +104,13 @@ export function costruisciAlbero(nodiGrezzi, oggi = oggiRoma()) {
       ...g,
       chiave,
       prerequisiti: (g.prerequisiti ?? []).map((p) => (p.includes('/') ? p : `${g.materia}/${p}`)),
+      ponti: (g.ponti ?? []).map((p) => (p.includes('/') ? p : `${g.materia}/${p}`)),
       ripassi: g.ripassi ?? 0,
       completato_il: comeData(g.completato_il),
       padroneggiato_il: comeData(g.padroneggiato_il),
       prossimo_ripasso: comeData(g.prossimo_ripasso),
       figli: [],
+      collegati: [],
     });
   }
 
@@ -116,6 +118,20 @@ export function costruisciAlbero(nodiGrezzi, oggi = oggiRoma()) {
     for (const p of n.prerequisiti) {
       if (!nodi.has(p)) errori.push(`${n.chiave}: il prerequisito «${p}» non esiste`);
       else nodi.get(p).figli.push(n.chiave);
+    }
+  }
+  // Ponti: collegamenti tra argomenti che non sono prerequisiti. Valgono nei due sensi.
+  for (const n of nodi.values()) {
+    for (const p of n.ponti) {
+      const altro = nodi.get(p);
+      if (!altro) errori.push(`${n.chiave}: il ponte «${p}» non esiste`);
+      else if (p === n.chiave) errori.push(`${n.chiave}: un ponte verso sé stesso`);
+      else if (n.prerequisiti.includes(p) || altro.prerequisiti.includes(n.chiave))
+        errori.push(`${n.chiave}: «${p}» è già un prerequisito, non serve come ponte`);
+      else {
+        if (!n.collegati.includes(p)) n.collegati.push(p);
+        if (!altro.collegati.includes(n.chiave)) altro.collegati.push(n.chiave);
+      }
     }
   }
   if (errori.length) throw new Error('Albero non valido:\n- ' + errori.join('\n- '));
@@ -254,11 +270,28 @@ export function disponiMappa(albero, materia, { colonna = 124, riga = 92, margin
     });
   }
 
+  // Ponti: curve morbide, una sola per coppia. Si vedono solo quando un argomento è scelto.
+  const ponti = [];
+  const visti = new Set();
+  for (const { nodo } of punti.values()) {
+    for (const c of nodo.collegati) {
+      const coppia = [nodo.chiave, c].sort().join('|');
+      const da = punti.get(nodo.chiave);
+      const a = punti.get(c);
+      if (visti.has(coppia) || !a) continue;
+      visti.add(coppia);
+      const mx = (da.x + a.x) / 2;
+      const my = (da.y + a.y) / 2 - Math.min(80, Math.abs(a.x - da.x) / 4 + 20);
+      ponti.push({ da: nodo.chiave, a: c, d: `M ${da.x} ${da.y} Q ${mx} ${my} ${a.x} ${a.y}` });
+    }
+  }
+
   return {
     larghezza: margine * 2 + (maxP + 1) * colonna,
     altezza: y,
     corsie,
     punti: [...punti.values()],
     archi,
+    ponti,
   };
 }
