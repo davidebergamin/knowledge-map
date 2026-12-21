@@ -1,0 +1,139 @@
+---
+// Due ingressi, A e B, e alcune porte logiche. Per ogni porta: la lampada
+// dell'uscita e la tabella di verità, con evidenziata la riga di adesso.
+interface Props {
+  porte?: string[];
+}
+const { porte = ['AND', 'OR', 'XOR', 'NOT'] } = Astro.props;
+const RIGHE = [
+  [0, 0],
+  [0, 1],
+  [1, 0],
+  [1, 1],
+];
+const f: Record<string, (a: number, b: number) => number> = {
+  AND: (a, b) => a & b,
+  OR: (a, b) => a | b,
+  XOR: (a, b) => a ^ b,
+  NAND: (a, b) => 1 - (a & b),
+  NOR: (a, b) => 1 - (a | b),
+  NOT: (a) => 1 - a,
+};
+---
+
+<div class="macchina porte" data-porte>
+  <p class="targa">Banco delle porte logiche</p>
+  <div class="ingressi" role="group" aria-label="Ingressi">
+    <button type="button" class="tasto" aria-pressed="false" data-ingresso="a">A = <span>0</span></button>
+    <button type="button" class="tasto" aria-pressed="false" data-ingresso="b">B = <span>0</span></button>
+  </div>
+  <div class="banco">
+    {
+      porte.map((p) => {
+        const solo = p === 'NOT';
+        const righe = solo ? [[0], [1]] : RIGHE;
+        return (
+          <div class="porta" data-porta={p}>
+            <p class="nome">
+              <span class="lampada" data-uscita />
+              {solo ? 'NOT A' : `A ${p} B`}
+            </p>
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">A</th>
+                  {!solo && <th scope="col">B</th>}
+                  <th scope="col">esce</th>
+                </tr>
+              </thead>
+              <tbody>
+                {righe.map(([a, b]) => (
+                  <tr data-a={a} data-b={solo ? '' : b}>
+                    <td>{a}</td>
+                    {!solo && <td>{b}</td>}
+                    <td>{f[p](a, b ?? 0)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        );
+      })
+    }
+  </div>
+</div>
+
+<style>
+  .ingressi {
+    display: flex;
+    gap: 0.6rem;
+    margin-bottom: 1rem;
+  }
+  .banco {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
+    gap: 0.75rem;
+  }
+  .porta {
+    padding: 0.75rem;
+    background: #2c2a5c;
+    box-shadow: inset 0 0 0 2px #3d3a78;
+  }
+  .nome {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 0 0 0.6rem;
+    font-size: var(--p-11);
+  }
+  table {
+    border-collapse: collapse;
+    font-size: var(--p-11);
+    width: 100%;
+  }
+  th {
+    font-weight: 400;
+    color: #a9a2d6;
+    text-align: left;
+  }
+  td,
+  th {
+    padding: 0.15rem 0.3rem;
+  }
+  tr.ora td {
+    background: var(--ambra);
+    color: var(--inchiostro);
+  }
+</style>
+
+<script>
+  for (const radice of document.querySelectorAll<HTMLElement>('[data-porte]')) {
+    const stato = { a: 0, b: 0 };
+    const disegna = () => {
+      for (const t of radice.querySelectorAll<HTMLButtonElement>('[data-ingresso]')) {
+        const v = stato[t.dataset.ingresso as 'a' | 'b'];
+        t.setAttribute('aria-pressed', String(v === 1));
+        t.querySelector('span')!.textContent = String(v);
+      }
+      for (const porta of radice.querySelectorAll<HTMLElement>('[data-porta]')) {
+        let uscita = 0;
+        for (const tr of porta.querySelectorAll<HTMLElement>('tbody tr')) {
+          const ora = Number(tr.dataset.a) === stato.a && (tr.dataset.b === '' || Number(tr.dataset.b) === stato.b);
+          tr.classList.toggle('ora', ora);
+          if (ora) uscita = Number(tr.lastElementChild!.textContent);
+        }
+        const lampada = porta.querySelector('[data-uscita]')!;
+        lampada.classList.toggle('accesa', uscita === 1);
+        lampada.setAttribute('aria-label', `uscita ${uscita}`);
+      }
+    };
+    for (const t of radice.querySelectorAll<HTMLButtonElement>('[data-ingresso]')) {
+      t.addEventListener('click', () => {
+        const k = t.dataset.ingresso as 'a' | 'b';
+        stato[k] = 1 - stato[k];
+        disegna();
+      });
+    }
+    disegna();
+  }
+</script>

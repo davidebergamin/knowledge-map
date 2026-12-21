@@ -18,6 +18,7 @@ Leggi prima la sezione «La regola che conta più di tutte» in `CLAUDE.md`. Dur
 
 - Nel frontmatter: `stato: in-corso` e `iniziato_il: <oggi>` (solo se non c'è già).
 - Se esiste `studio/errori/<materia>/<nodo>.md`, leggilo: lì ci sono i punti deboli delle volte scorse.
+- Se il nodo ha una `## Lezione` sul sito, chiedi se l'ha già letta. Se sì, non rifarla: parti da «raccontami cosa hai capito» e lavora sui buchi e sull'approfondimento. Se il nodo non ha lezione, proponi prima `/lezione <nodo>`.
 - Se il nodo era già in corso, leggi la sua sezione «Come lo spiego io» (se c'è) e chiedi a Davide dove si era fermato.
 
 ## 3. La sessione

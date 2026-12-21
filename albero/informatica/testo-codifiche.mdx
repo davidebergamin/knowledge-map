@@ -1,0 +1,82 @@
+---
+titolo: "Testo e codifiche"
+ramo: macchina
+prerequisiti: [bit]
+gancio: "Come fa una sequenza di numeri a diventare una lettera, o un’emoji?"
+stato: da-studiare
+---
+import Prova from '../../src/components/lezione/Prova.astro';
+import Codifica from '../../src/components/simulazioni/Codifica.astro';
+
+## Lezione
+
+Un byte è un numero da 0 a 255. Eppure su questo schermo ci sono lettere, accenti, simboli. Dove stanno le lettere, se la memoria contiene solo numeri?
+
+### Una tabella condivisa
+
+<Prova domanda="Se in memoria ci sono solo numeri, come ci finisce dentro la lettera A?" indizio="Pensa ai messaggi segreti da bambini: A=1, B=2…">
+Ci si mette d'accordo su una tabella che dà un numero a ogni carattere. Il computer non sa che quella è una A: conserva un numero. Chi disegna lo schermo usa la stessa tabella per scegliere quale lettera disegnare.
+
+La tabella storica si chiama **ASCII**, nata negli anni Sessanta. Dà alla A il numero 65.
+</Prova>
+
+<Prova domanda="In ASCII la A è 65 (01000001) e la a minuscola è 97 (01100001). Guarda i bit: che differenza c'è?">
+Cambia un solo bit, quello che vale 32. Non è un caso: la tabella è stata disegnata così, e passare da maiuscola a minuscola vuol dire accendere o spegnere un bit.
+</Prova>
+
+<Prova domanda="ASCII usa 7 bit, cioè 128 caratteri. Bastano per scrivere «perché», «€» o il cinese?">
+No. Ci stanno le lettere inglesi, le cifre, la punteggiatura e qualche carattere di controllo (come «a capo»). Niente è, niente €, niente ideogrammi.
+
+Per anni ogni paese ha usato i numeri da 128 a 255 a modo suo: lo stesso byte era una lettera in Italia e un'altra in Russia. Ecco perché i testi passati da un sistema all'altro si riempivano di simboli strani.
+</Prova>
+
+### Unicode: un numero per ogni carattere
+
+La soluzione si chiama **Unicode**: un unico catalogo che dà un numero (un *code point*) a ogni carattere di ogni scrittura, emoji comprese. La è è U+00E8 (232 in decimale), l'€ è U+20AC, 😀 è U+1F600, cioè 128.512. Il U+ davanti dice solo che il numero è scritto in esadecimale.
+
+<Prova domanda="Alcuni caratteri hanno numeri oltre 100 mila: non stanno in un byte. Se usassimo sempre 4 byte per carattere, che problema avresti con un testo in inglese?">
+Lo stesso testo occuperebbe quattro volte lo spazio di prima, e tutti i file ASCII già esistenti smetterebbero di essere leggibili così come sono. Per un mondo pieno di testo inglese e di vecchi programmi era un prezzo troppo alto.
+</Prova>
+
+### UTF-8: lunghezza variabile
+
+**UTF-8** risolve così: i caratteri ASCII restano 1 byte, identici a prima. Gli altri usano 2, 3 o 4 byte. I primi bit di ogni byte dicono come leggerlo:
+
+- `0xxxxxxx`: un carattere da solo (è ASCII)
+- `110xxxxx`: inizio di un carattere da 2 byte
+- `1110xxxx`: inizio di un carattere da 3 byte
+- `11110xxx`: inizio di un carattere da 4 byte
+- `10xxxxxx`: continuazione
+
+Scrivi quello che vuoi qui sotto. I bit del prefisso sono in giallo.
+
+<Codifica />
+
+<Prova domanda="Prima di scriverla: quanti byte prevedi per «è»? Poi scrivila e guarda i bit. Riconosci i prefissi?">
+Due byte: `11000011 10101000` (C3 A8). Il primo comincia con 110, quindi «carattere da 2 byte»; il secondo con 10, «continuazione».
+
+Togli i prefissi e restano 00011 e 101000. Messi in fila fanno 11101000, cioè 232: il numero di è in Unicode.
+</Prova>
+
+<Prova domanda="In JavaScript `'😀'.length` vale 2, non 1. Perché?" indizio="JavaScript non conta i byte UTF-8 (sarebbero 4) e non conta i caratteri.">
+Le stringhe di JavaScript sono fatte di unità da 16 bit (si chiama UTF-16). 😀 ha un numero troppo grande per 16 bit e occupa due unità; `.length` conta le unità, non i caratteri. `[...'😀'].length` invece dà 1.
+
+Per questo tagliare una stringa con le emoji a metà può lasciare un simbolo rotto.
+</Prova>
+
+<Prova domanda="Un testo salvato in UTF-8 viene letto da un programma che pensa sia Latin-1 (un byte, un carattere). Cosa compare al posto di «è»?">
+Due caratteri: il byte C3 diventa «Ã» e A8 diventa «¨». Quindi leggi «Ã¨». Se l'hai mai visto in una mail o su un sito, ora sai cosa è successo: byte giusti, tabella sbagliata.
+
+Prova nel terminale: `printf 'è' | xxd` mostra i due byte `c3a8`.
+</Prova>
+
+### Da portare via
+
+- Un testo è una fila di numeri più un accordo su come leggerli: la codifica.
+- Unicode dà un numero a ogni carattere; UTF-8 decide come scrivere quel numero in byte.
+- In UTF-8 l'ASCII resta 1 byte, il resto ne usa da 2 a 4. Byte e caratteri non sono la stessa cosa.
+- Testo pieno di simboli strani vuol dire quasi sempre codifica sbagliata in lettura.
+
+## Per approfondire
+
+- Joel Spolsky, *The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets*: l'articolo classico sul tema, del 2003.

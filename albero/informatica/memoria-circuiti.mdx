@@ -1,0 +1,65 @@
+---
+titolo: "Come si ricorda un bit"
+ramo: macchina
+prerequisiti: [porte-logiche]
+gancio: "Un circuito non ha memoria: come fa allora a ricordarsi qualcosa?"
+stato: da-studiare
+---
+import Prova from '../../src/components/lezione/Prova.astro';
+import Latch from '../../src/components/simulazioni/Latch.astro';
+
+## Lezione
+
+Tutte le porte viste finora hanno un'uscita che dipende solo dagli ingressi di adesso. Cambi l'ingresso e il risultato di prima sparisce. Eppure il computer si ricorda le cose: le variabili, questa pagina, il punto in cui sei.
+
+### Guardare indietro
+
+<Prova domanda="Un circuito senza memoria calcola l'uscita solo dagli ingressi di adesso. Cosa dovrebbe cambiare nei collegamenti perché tenga conto anche del passato?" indizio="Da dove potrebbe arrivare un'informazione sul passato, se non dagli ingressi?">
+L'uscita deve tornare indietro e diventare un ingresso: un anello, che si chiama **retroazione**. Così il circuito vede anche quello che aveva prodotto un attimo prima.
+</Prova>
+
+Il caso più semplice sono due porte **NOR** (un OR seguito da un NOT: dà 1 solo se gli ingressi sono tutti 0) che si guardano a vicenda: l'uscita di ognuna entra nell'altra. Si chiama **latch SR**. L'ingresso S (set) mette il bit a 1, R (reset) lo rimette a 0. L'uscita Q è il bit ricordato; Q̄ è il suo contrario.
+
+<Prova domanda="Q = NOR(R, Q̄) e Q̄ = NOR(S, Q). Con S=0 e R=0, se Q era 1 cosa succede? E se era 0?" indizio="Quando un ingresso della NOR è 0, la NOR fa solo il NOT dell'altro.">
+Con S e R a 0, ogni porta fa solo il NOT dell'altra.
+
+Se Q = 1, allora Q̄ = NOT 1 = 0, e Q = NOT 0 = 1: resta 1. Se Q = 0, allo stesso modo resta 0.
+
+Due stati stabili, e il circuito resta in quello in cui si trova. Si ricorda un bit, finché ha corrente.
+</Prova>
+
+<Latch />
+
+<Prova domanda="Nella simulazione accendi S e poi spegnilo. Cosa fa Q? Poi accendi e spegni R.">
+Dopo S, Q resta 1 anche quando S torna a 0: questa è la memoria. R lo riporta a 0, e anche quello resta.
+
+Accendere S e R insieme è vietato: con le NOR tutte e due le uscite vanno a 0, e Q e Q̄ smettono di essere uno il contrario dell'altro. Se poi li spegni nello stesso istante, il risultato dipende da quale porta è un po' più veloce.
+</Prova>
+
+### Salvare un bit preciso
+
+<Prova domanda="Il latch SR ha due ingressi diversi per scrivere 1 o 0. A noi serve un comando solo: «salva questo bit D, adesso». Come lo costruiresti?" indizio="Usa D per decidere quale ingresso accendere, e un segnale «scrivi» che li abilita tutti e due.">
+Si mette davanti un po' di logica: S = D AND scrivi, R = (NOT D) AND scrivi. Quando «scrivi» è 1 il latch copia D; quando è 0 tiene quello che aveva. Si chiama **latch D**.
+
+Se il segnale «scrivi» è il clock del processore, e il bit viene preso solo nell'istante in cui il clock sale, il circuito si chiama **flip-flop**. I registri della CPU sono file di flip-flop.
+</Prova>
+
+<Prova domanda="Un registro da 64 bit è fatto di 64 flip-flop. La RAM del tuo computer ha decine di miliardi di bit: secondo te usa lo stesso circuito?">
+No: un circuito con retroazione usa diversi transistor per ogni bit (una cella di SRAM ne ha di solito 6), troppi per decine di miliardi di bit.
+
+La RAM principale (DRAM) salva ogni bit come una piccola carica elettrica in un condensatore, con un transistor solo. È molto più densa, ma la carica si disperde: ogni cella va riletta e riscritta di continuo, di solito entro 64 millisecondi. Si chiama *refresh*. Per questo la RAM perde tutto quando togli la corrente.
+
+La memoria più veloce, i registri e la cache dentro la CPU, usa invece circuiti con retroazione come quelli di questa lezione.
+</Prova>
+
+### Da portare via
+
+- La memoria nasce dalla retroazione: l'uscita torna indietro come ingresso.
+- Due NOR incrociate fanno un latch SR, che ha due stati stabili: un bit.
+- Latch D e flip-flop salvano il bit che gli dai quando glielo dici; i registri sono fatti così.
+- La RAM usa condensatori, più densi ma da rinfrescare di continuo; la cache usa circuiti come questi.
+
+## Per approfondire
+
+- Charles Petzold, *Code*: costruisce i flip-flop passo per passo con relè e lampadine.
+- [Nand2Tetris](https://www.nand2tetris.org/), capitolo sulla memoria.

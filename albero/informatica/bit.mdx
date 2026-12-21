@@ -5,10 +5,75 @@ prerequisiti: []
 gancio: "Come fa una macchina che conosce solo acceso e spento a contare fino a un miliardo?"
 stato: da-studiare
 ---
+import Prova from '../../src/components/lezione/Prova.astro';
 import Bit from '../../src/components/simulazioni/Bit.astro';
 
-## Da toccare
+## Lezione
 
-Accendi i bit e guarda il numero. Poi premi +1 più volte e osserva cosa succede quando un 1 deve diventare 2.
+In fondo a un computer ci sono solo interruttori: la corrente passa o non passa. I due stati si chiamano 1 e 0, e un singolo interruttore si chiama **bit**. Tutto il resto (numeri, testi, foto, questo sito) è fatto di bit messi in fila.
+
+### Quante cose si dicono con pochi interruttori
+
+<Prova domanda="Con un interruttore dici due cose: sì o no. Quante combinazioni diverse fai con 2 interruttori? E con 3?" indizio="Scrivile tutte. Per 2 interruttori parti da 00, poi 01…">
+Con 2 interruttori sono 4: 00, 01, 10, 11. Con 3 sono 8.
+
+Ogni interruttore in più raddoppia le combinazioni, perché ognuna di quelle vecchie può stare con quello nuovo spento o acceso. Con n bit le combinazioni sono 2ⁿ.
+</Prova>
+
+<Prova domanda="Quante combinazioni hanno 8 bit? E quanti bit servono per arrivare a un miliardo, la domanda di partenza?" indizio="2 alla 10 fa 1024: più o meno mille.">
+8 bit fanno 2⁸ = 256 combinazioni. Un gruppo di 8 bit si chiama **byte**.
+
+Per un miliardo: 2¹⁰ è circa mille, 2²⁰ circa un milione, 2³⁰ circa un miliardo (1.073.741.824). Bastano 30 interruttori. Con 32 bit si arriva a 4.294.967.296. Per questo un sistema a 32 bit, che dà a ogni byte di memoria un indirizzo da 32 bit, non può indirizzare direttamente più di 4 GB.
+</Prova>
+
+### Da combinazioni a numeri
+
+Una combinazione di bit non vuol dire niente finché non decidiamo come leggerla. La regola più usata è quella che conosci già dalle cifre decimali. In 352 il 3 vale trecento perché sta al posto delle centinaia: ogni posto vale 10 volte quello alla sua destra. In binario ogni posto vale **2** volte quello alla sua destra: 1, 2, 4, 8, 16, 32…
+
+<Prova domanda="Quanto vale 1011 in binario?" indizio="Da destra i posti valgono 1, 2, 4, 8. Somma quelli dove c'è un 1.">
+8 + 0 + 2 + 1 = **11**.
+</Prova>
+
+<Prova domanda="Al contrario: come scrivi 200 in binario, con 8 bit?" indizio="Parti dal posto più grande che ci sta: 128. Restano 72. Ci sta il 64?">
+200 = 128 + 64 + 8, quindi **11001000**.
+
+Puoi controllarlo nel terminale: `python3 -c "print(bin(200))"` stampa `0b11001000`. Il `0b` davanti dice solo «questo è binario».
+</Prova>
+
+### Contare
+
+Prova con gli interruttori. Toccali per accenderli, poi usa +1 e guarda cosa cambia.
 
 <Bit />
+
+<Prova domanda="Metti 0111 (cioè 7: accendi 4, 2 e 1) e premi +1. Prima di premere: quanti bit cambiano?">
+Cambiano quattro bit: 00000111 diventa 00001000, cioè 8.
+
+È il riporto, come in decimale da 999 a 1000. L'1 più a destra diventerebbe 2, che in binario non esiste: torna 0 e porta 1 al posto successivo, che a sua volta trabocca, e così via finché trova uno 0.
+</Prova>
+
+<Prova domanda="Con tutti gli 8 bit accesi (255), cosa succede premendo +1?">
+Tornano tutti a 0. Il riporto esce dal byte e non ha un nono bit dove andare: si perde. Si chiama **overflow**.
+
+Nei programmi succede davvero: un contatore da 8 bit dopo 255 riparte da 0. Più avanti vedrai quanti bug famosi vengono da qui.
+</Prova>
+
+### Perché proprio due stati
+
+<Prova domanda="Perché i computer usano 2 stati e non 10, come le nostre cifre?">
+Perché distinguere due livelli di tensione, alto e basso, è facile e robusto. Anche se la tensione oscilla un po' per il calore o i disturbi, resta chiaro da che parte sta. Con dieci livelli vicini basterebbe un piccolo disturbo per leggere un 6 al posto di un 7.
+
+Due stati rendono i circuiti semplici, piccoli e affidabili. Si pagano con più cifre (200 in decimale sono 3 cifre, in binario 8), ma i bit costano pochissimo.
+</Prova>
+
+### Da portare via
+
+- Un bit è un interruttore: 0 o 1. Otto bit fanno un byte.
+- Con n bit hai 2ⁿ combinazioni: ogni bit in più raddoppia.
+- In binario ogni posto vale il doppio di quello alla sua destra. Contare è aggiungere 1 con il riporto.
+- Con un numero fisso di bit si può traboccare: l'overflow.
+
+## Per approfondire
+
+- Charles Petzold, *Code*: racconta il binario partendo da torce e codice Morse, senza dare niente per scontato.
+- [Nand2Tetris](https://www.nand2tetris.org/): un corso gratuito che costruisce un computer intero partendo da una porta logica.

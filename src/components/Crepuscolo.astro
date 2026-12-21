@@ -1,0 +1,41 @@
+---
+// Una striscia di cielo al crepuscolo che finisce in un prato color carta:
+// l'intestazione delle pagine degli argomenti "atterra" sulla pagina.
+import { casuale, cieloAFasce } from '../lib/pixel';
+
+const P = 6;
+// Altezza in pixel × P = altezza dell'intestazione: così ogni pixel è esattamente 6×6 sullo schermo.
+const L = 400;
+const H = 30;
+const caso = casuale(11);
+const r = (x: number, y: number) => `M${x * P} ${y * P}h${P}v${P}h-${P}z`;
+
+const fasce = cieloAFasce(L, H, P, [0, 0.22, 0.4, 0.54, 0.65, 0.74, 0.82, 0.88]);
+const stelle = Array.from({ length: 70 }, () => [Math.floor(caso() * L), Math.floor(caso() * 11)]);
+
+// Il prato: una linea che ondeggia piano, sotto è tutto carta.
+const prato: string[] = [];
+const ciuffi: string[] = [];
+for (let x = 0; x < L; x++) {
+  const top = H - 3 + Math.round(Math.sin(x / 11) * 1 + Math.sin(x / 4.3) * 0.4);
+  for (let y = top; y < H; y++) prato.push(r(x, y));
+  if (caso() > 0.82) ciuffi.push(r(x, top - 1));
+}
+---
+
+<svg class="pixelato crepuscolo" viewBox={`0 0 ${L * P} ${H * P}`} preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  {fasce.map((f) => <path d={f.d} fill={f.colore} />)}
+  <path d={stelle.map(([x, y]) => r(x, y)).join('')} fill="#fff6d8" opacity="0.6" />
+  <path d={ciuffi.join('')} fill="#7aa35a" />
+  <path d={prato.join('')} fill="var(--carta)" />
+</svg>
+
+<style>
+  .crepuscolo {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+  }
+</style>

@@ -162,3 +162,81 @@ svg.pixelato {
     transition: none !important;
   }
 }
+
+/*
+  Le simulazioni sono piccole macchine: pannello scuro come un vecchio apparecchio,
+  tasti in rilievo e lampadine ambra che si accendono.
+*/
+.macchina {
+  margin: 1.75rem 0;
+  padding: 1.1rem 1.25rem 1.25rem;
+  background: var(--notte);
+  color: #e9e3ff;
+  font-family: var(--pixel);
+  clip-path: polygon(
+    0 6px, 6px 6px, 6px 0, calc(100% - 6px) 0, calc(100% - 6px) 6px, 100% 6px,
+    100% calc(100% - 6px), calc(100% - 6px) calc(100% - 6px), calc(100% - 6px) 100%,
+    6px 100%, 6px calc(100% - 6px), 0 calc(100% - 6px)
+  );
+  box-shadow: inset 0 0 0 3px #14122e, inset 0 -9px 0 #1b1838;
+}
+.macchina .targa {
+  margin: 0 0 1rem;
+  font-size: var(--p-11);
+  color: #a9a2d6;
+}
+.macchina .targa::before {
+  content: '';
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-right: 0.5rem;
+  background: #7dd47a;
+  box-shadow: 0 0 6px #7dd47a;
+  vertical-align: 1px;
+}
+.tasto {
+  font-family: var(--pixel);
+  font-size: var(--p-22);
+  line-height: 1;
+  padding: 0.5rem 0.8rem;
+  border: 0;
+  background: #3d3a78;
+  color: #fff;
+  cursor: pointer;
+  box-shadow: inset -3px -3px 0 rgb(0 0 0 / 0.35), inset 3px 3px 0 rgb(255 255 255 / 0.12);
+}
+.tasto:hover {
+  background: #4b4790;
+}
+.tasto:active {
+  box-shadow: inset 3px 3px 0 rgb(0 0 0 / 0.35);
+}
+.tasto[aria-pressed='true'] {
+  background: var(--ambra);
+  color: var(--inchiostro);
+}
+.tasto:focus-visible,
+.macchina input:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+.lampada {
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  background: #3b3870;
+  box-shadow: inset -3px -3px 0 rgb(0 0 0 / 0.3);
+  vertical-align: middle;
+}
+.lampada.accesa {
+  background: var(--ambra);
+  box-shadow: inset -3px -3px 0 var(--ambra-scura), 0 0 0 3px rgb(244 182 63 / 0.22), 0 0 16px rgb(244 182 63 / 0.55);
+}
+.macchina .nota {
+  margin: 1rem 0 0;
+  font-size: var(--p-11);
+  line-height: 1.6;
+  color: #cfc8ee;
+  min-height: 1.6em;
+}

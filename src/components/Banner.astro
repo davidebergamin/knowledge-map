@@ -2,7 +2,7 @@
 // Cielo notturno in pixel con un albero la cui chioma è fatta degli argomenti:
 // una foglia per nodo, che prende il colore del suo ramo quando il nodo è fatto.
 import { ramo } from '../lib/albero';
-import { casuale } from '../lib/pixel';
+import { casuale, cieloAFasce } from '../lib/pixel';
 import { fatto } from '../lib/albero-core.mjs';
 
 interface Props {
@@ -19,7 +19,7 @@ const caso = casuale(7);
 // A sinistra c'è il testo: lì solo qualche stella in alto, per non disturbare la lettura.
 const stelle = Array.from({ length: 90 }, () => ({
   x: Math.floor(caso() * L),
-  y: Math.floor(caso() * (H - 16)),
+  y: Math.floor(caso() * (H * 0.45)),
   grande: caso() > 0.85,
   lampeggia: caso() > 0.8,
 })).filter((s) => s.x > 64 || s.y < 4);
@@ -62,6 +62,18 @@ for (let x = 0; x < L; x++) {
   for (let y = top; y < H; y++) collina.push([x, y]);
 }
 const r = (x: number, y: number) => `M${x * P} ${y * P}h${P}v${P}h-${P}z`;
+// Il cielo è al crepuscolo: scuro in alto, dove c'è il testo, e caldo verso la collina.
+// Senza retinatura: qui un pixel è grande e i puntini disturberebbero il testo.
+const fasce = cieloAFasce(L, H, P, [0, 0.42, 0.58, 0.68, 0.76, 0.83, 0.88, 0.93], undefined, false);
+// Lucciole intorno all'albero.
+const lucciole = Array.from({ length: 9 }, (_, i) => ({
+  x: Math.round(cx - 26 + caso() * 52),
+  y: Math.round(20 + caso() * 18),
+  ritardo: (i * 0.37) % 2.4,
+}));
+// Una lanterna appesa al ramo di destra.
+const lx = cx + 7;
+const ly = 22;
 const fatti = nodi.filter((n) => fatto(n)).length;
 ---
 
@@ -72,7 +84,7 @@ const fatti = nodi.filter((n) => fatto(n)).length;
   role="img"
   aria-label={`Un albero in pixel: la chioma ha una foglia per ognuno dei ${nodi.length} argomenti, ${fatti} già colorate`}
 >
-  <rect width={L * P} height={H * P} fill="var(--notte)" />
+  {fasce.map((f) => <path d={f.d} fill={f.colore} />)}
   <path d={stelle.filter((s) => !s.lampeggia).map((s) => r(s.x, s.y)).join('')} fill="#e9e3ff" opacity="0.55" />
   <path class="stelle-vive" d={stelle.filter((s) => s.lampeggia).map((s) => r(s.x, s.y)).join('')} fill="#fff6d8" />
   {
@@ -85,9 +97,15 @@ const fatti = nodi.filter((n) => fatto(n)).length;
     d={[...Array(7)].flatMap((_, y) => [...Array(7)].map((_, x) => [x, y])).filter(([x, y]) => Math.hypot(x - 3, y - 3) < 3.4 && Math.hypot(x - 4.6, y - 2) > 2.6).map(([x, y]) => r(64 + x, 3 + y)).join('')}
     fill="#ffe9a8"
   />
-  <path d={collina.map(([x, y]) => r(x, y)).join('')} fill="#1b1a38" />
+  <path d={collina.map(([x, y]) => r(x, y)).join('')} fill="#2a1f3d" />
   <path d={tronco.map(([x, y]) => r(x, y)).join('')} fill="#6b4a33" />
   {foglie.map((f) => <path d={r(f.x, f.y)} fill={f.colore} class:list={{ accesa: f.acceso }} />)}
+  <!-- Lanterna: filo, alone e luce -->
+  <path d={r(lx, ly - 1) + r(lx, ly)} fill="#2a2140" />
+  <path d={r(lx - 1, ly + 1) + r(lx, ly + 1) + r(lx + 1, ly + 1)} fill="#3a2a40" />
+  <path d={r(lx - 1, ly + 2) + r(lx, ly + 2) + r(lx + 1, ly + 2) + r(lx - 1, ly + 3) + r(lx, ly + 3) + r(lx + 1, ly + 3)} fill="#ffc95c" class="luce" />
+  <path d={r(lx, ly + 4)} fill="#3a2a40" />
+  {lucciole.map((l) => <path class="lucciola" d={r(l.x, l.y)} fill="#fff1a8" style={`animation-delay: ${l.ritardo}s`} />)}
 </svg>
 
 <style>
@@ -95,6 +113,13 @@ const fatti = nodi.filter((n) => fatto(n)).length;
     display: block;
     width: 100%;
     height: 100%;
+  }
+  .luce {
+    filter: drop-shadow(0 0 8px #ffc95c);
+  }
+  .lucciola {
+    animation: lampeggia 2.4s steps(1) infinite;
+    filter: drop-shadow(0 0 4px #ffe27a);
   }
   .stelle-vive {
     animation: lampeggia 2.8s steps(1) infinite;

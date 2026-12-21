@@ -47,11 +47,14 @@ XP: completato 50, padroneggiato 100, ogni ripasso riuscito 20.
 ### Corpo di un nodo
 
 ```md
+## Lezione
+(scritta da Claude con /lezione: domande <Prova>, simulazioni, «Da portare via»)
+
+## Per approfondire
+(da Claude: solo fonti che esistono davvero)
+
 ## Come lo spiego io
 (testo di Davide)
-
-## Da toccare
-(simulazione, solo nei .mdx)
 
 ## Domande aperte
 (cose che vuole approfondire: candidate per nodi nuovi)
@@ -59,6 +62,10 @@ XP: completato 50, padroneggiato 100, ogni ripasso riuscito 20.
 ## Fonti
 (libri, video, articoli da cui ha studiato)
 ```
+
+### La lezione sul sito
+
+Davide studia leggendo la lezione sul sito; poi in chat spiega, viene interrogato e scrive la sua versione. La lezione segue la regola sopra anche se è scritta: **non spiega per primo**. Ogni passo apre con una domanda dentro `<Prova domanda="…" indizio="…">risposta</Prova>` (componente in `src/components/lezione/`): Davide scrive un'ipotesi, poi apre indizio e risposta. Poche frasi di testo tra una domanda e l'altra, esempi concreti, una simulazione quando aiuta a vedere (`src/components/simulazioni/`, stile `.macchina`). Ogni numero, codice o comando nella lezione va provato davvero prima di scriverlo. Qualità prima della quantità: una lezione alla volta, quando Davide la chiede.
 
 ## Intervalli di ripasso
 
@@ -74,6 +81,7 @@ Dopo il completamento (o il boss) il primo ripasso è dopo 3 giorni. Ogni ripass
 | `/boss [nodo]` | Il problema finale: se lo supera, il nodo è padroneggiato |
 | `/ripasso` | 10 minuti sui nodi in scadenza e sugli errori passati |
 | `/costruisci [nodo]` | Si costruisce insieme la simulazione interattiva del nodo |
+| `/lezione <nodo>` | Claude scrive la lezione del nodo sul sito |
 
 Ogni comando, prima di tutto: `npm run stato` per sapere data di oggi, nodi in corso, disponibili e da ripassare. Alla fine di ogni sessione: una riga nel diario di oggi (`studio/diario/AAAA-MM-GG.md`, crea il file se manca) e un commit `studio(<nodo>): <cosa è successo>`.
 

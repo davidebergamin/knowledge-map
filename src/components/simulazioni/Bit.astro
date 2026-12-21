@@ -4,11 +4,12 @@
 const pesi = [128, 64, 32, 16, 8, 4, 2, 1];
 ---
 
-<div class="bit" data-bit>
+<div class="macchina bit" data-bit>
+  <p class="targa">Contatore a 8 bit</p>
   <div class="interruttori" role="group" aria-label="Otto bit">
     {
       pesi.map((p) => (
-        <button type="button" aria-pressed="false" data-peso={p} aria-label={`Bit che vale ${p}`}>
+        <button type="button" class="tasto" aria-pressed="false" data-peso={p} aria-label={`Bit che vale ${p}`}>
           <span class="cifra">0</span>
           <span class="peso">{p}</span>
         </button>
@@ -18,55 +19,33 @@ const pesi = [128, 64, 32, 16, 8, 4, 2, 1];
   <div class="lettura">
     <p class="decimale" aria-live="polite"><span data-decimale>0</span></p>
     <div class="azioni">
-      <button type="button" data-piu>+1</button>
-      <button type="button" data-azzera>Azzera</button>
+      <button type="button" class="tasto" data-piu>+1</button>
+      <button type="button" class="tasto" data-azzera>Azzera</button>
     </div>
   </div>
+  <p class="nota" data-nota aria-live="polite"></p>
 </div>
 
 <style>
-  .bit {
-    margin: 1.5rem 0;
-    padding: 1.25rem;
-    background: var(--carta);
-    box-shadow: inset 0 0 0 3px var(--inchiostro);
-  }
   .interruttori {
     display: grid;
     grid-template-columns: repeat(8, 1fr);
     gap: 0.4rem;
   }
-  .interruttori button {
+  .interruttori .tasto {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 0.2rem;
-    padding: 0.7rem 0 0.5rem;
-    border: 3px solid var(--linea);
-    background: #fff;
-    color: var(--inchiostro);
-    font: inherit;
-    cursor: pointer;
-    transition: background 120ms ease, border-color 120ms ease;
+    gap: 0.3rem;
+    padding: 0.7rem 0 0.55rem;
   }
-  .interruttori button[aria-pressed='true'] {
-    background: var(--c, var(--inchiostro));
-    border-color: var(--inchiostro);
-    color: #fff;
-  }
-  .interruttori button.riporto {
-    border-color: var(--inchiostro);
-    border-style: dashed;
-  }
-  .cifra {
-    font-family: var(--pixel);
-    font-size: var(--p-22);
-    line-height: 1;
+  .interruttori .tasto.riporto {
+    outline: 3px dashed var(--ambra);
+    outline-offset: -6px;
   }
   .peso {
-    font-family: var(--pixel);
     font-size: var(--p-11);
-    opacity: 0.8;
+    opacity: 0.75;
   }
   .lettura {
     display: flex;
@@ -79,26 +58,13 @@ const pesi = [128, 64, 32, 16, 8, 4, 2, 1];
   .decimale {
     margin: 0;
     font-size: var(--p-44);
-    font-family: var(--pixel);
     line-height: 1;
-    font-variant-numeric: tabular-nums;
+    color: var(--ambra);
+    text-shadow: 0 0 14px rgb(244 182 63 / 0.45);
   }
   .azioni {
     display: flex;
     gap: 0.5rem;
-  }
-  .azioni button {
-    font-family: var(--pixel);
-    font-size: var(--p-22);
-    padding: 0.5rem 1rem;
-    border: 3px solid var(--inchiostro);
-    background: transparent;
-    color: var(--inchiostro);
-    cursor: pointer;
-  }
-  .azioni [data-piu] {
-    background: var(--inchiostro);
-    color: #fff;
   }
 </style>
 
@@ -106,9 +72,10 @@ const pesi = [128, 64, 32, 16, 8, 4, 2, 1];
   for (const radice of document.querySelectorAll<HTMLElement>('[data-bit]')) {
     const bottoni = [...radice.querySelectorAll<HTMLButtonElement>('[data-peso]')];
     const decimale = radice.querySelector('[data-decimale]')!;
+    const nota = radice.querySelector('[data-nota]')!;
     let valore = 0;
 
-    const disegna = (riporti: number[] = []) => {
+    const disegna = (riporti: number[] = [], messaggio = '') => {
       for (const b of bottoni) {
         const peso = Number(b.dataset.peso);
         const acceso = (valore & peso) !== 0;
@@ -117,6 +84,7 @@ const pesi = [128, 64, 32, 16, 8, 4, 2, 1];
         b.classList.toggle('riporto', riporti.includes(peso));
       }
       decimale.textContent = String(valore);
+      nota.textContent = messaggio;
     };
 
     for (const b of bottoni) {
@@ -130,7 +98,13 @@ const pesi = [128, 64, 32, 16, 8, 4, 2, 1];
       const prima = valore;
       valore = (valore + 1) % 256;
       const riporti = bottoni.map((b) => Number(b.dataset.peso)).filter((p) => (prima & p) && !(valore & p));
-      disegna(riporti);
+      const messaggio =
+        prima === 255
+          ? 'Overflow: il riporto è uscito dal byte e si è perso.'
+          : riporti.length
+            ? `Riporto: ${riporti.length} ${riporti.length === 1 ? 'bit è passato' : 'bit sono passati'} da 1 a 0.`
+            : '';
+      disegna(riporti, messaggio);
     });
     radice.querySelector('[data-azzera]')!.addEventListener('click', () => {
       valore = 0;
