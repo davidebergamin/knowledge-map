@@ -1,0 +1,97 @@
+---
+titolo: "La CPU"
+ramo: macchina
+prerequisiti: [memoria-circuiti, aritmetica-binaria]
+gancio: "Cosa fa davvero un processore miliardi di volte al secondo?"
+stato: da-studiare
+---
+import Prova from '../../src/components/lezione/Prova.astro';
+import Cpu from '../../src/components/simulazioni/Cpu.astro';
+
+## Lezione
+
+Hai tutti i pezzi: i bit per i numeri, il sommatore per fare i conti, i flip-flop per ricordare. Una calcolatrice con questi pezzi fa un conto quando premi un tasto. Un processore invece va avanti da solo, per miliardi di passi, senza che nessuno prema niente. Come?
+
+### Cosa deve sapere
+
+<Prova domanda="Un processore esegue un programma da solo, un'istruzione dopo l'altra. Cosa deve sapere, in ogni momento, per decidere cosa fare dopo?" indizio="Pensa a te che segui una ricetta: cosa ti serve per non perderti?">
+Due cose: dov'è il programma e a che punto è arrivato.
+
+Il «punto» è un numero tenuto in un registro speciale, il **program counter** (PC): l'indirizzo della prossima istruzione. È come il dito che segui sulla ricetta. Gli altri registri (qui A e B) sono pochi flip-flop dove la CPU tiene i numeri su cui sta lavorando.
+</Prova>
+
+<Prova domanda="Il programma deve stare da qualche parte in memoria. Secondo te le istruzioni sono una cosa diversa dai dati, o sono fatte della stessa materia?">
+Della stessa materia: anche le istruzioni sono numeri, nella stessa memoria dei dati. È l'idea del **programma memorizzato**, descritta nel 1945 nella bozza di rapporto sull'EDVAC firmata da John von Neumann; per questo si parla di architettura di von Neumann.
+
+La conseguenza è enorme: un programma può leggere, scrivere e creare altri programmi, perché per lui sono solo dati. Un compilatore, un browser che scarica JavaScript, npm che installa un pacchetto: fanno tutti questo.
+</Prova>
+
+### Il ciclo
+
+La CPU ripete sempre lo stesso giro, in tre fasi:
+
+- **Prendi**: legge dalla memoria l'istruzione che sta all'indirizzo del PC, e il PC passa a quella dopo.
+- **Capisci**: guarda il codice dell'istruzione e decide quali circuiti accendere.
+- **Esegui**: fa il lavoro, per esempio un'addizione, e salva il risultato in un registro.
+
+<Prova domanda="Per eseguire «SOMMA A, 3» (A diventa A + 3), quali circuiti delle lezioni precedenti servono?">
+- I **flip-flop** del registro A, che tengono il valore.
+- Il **sommatore**, che calcola A + 3. Nella CPU vera fa parte dell'ALU, l'unità che fa somme, sottrazioni e operazioni logiche.
+- Le **porte logiche** che, guardando il codice dell'istruzione, decidono che oggi tocca al sommatore e che il risultato va in A.
+
+Non c'è niente di nuovo: è un mucchio di pezzi che conosci, collegati bene.
+</Prova>
+
+Questa CPU giocattolo ha in memoria un programma che moltiplica 3 per 4 a forza di somme. Ogni cella contiene due numeri: il codice dell'istruzione e il suo argomento. Premi «Passo» per vedere una fase alla volta: in giallo c'è l'istruzione in lavorazione, tratteggiata la cella a cui punta il PC.
+
+<Cpu />
+
+<Prova domanda="Prima di premere «Fino alla fine»: quante volte passa per la cella 2 (SOMMA)? Quanto vale A alla fine? Quante istruzioni esegue in tutto?" indizio="B parte da 4 e ogni giro toglie 1. Conta anche le istruzioni prima e dopo il giro.">
+Passa 4 volte per la SOMMA, e alla fine A = 12.
+
+Le istruzioni eseguite sono 15: 2 all'inizio (carica A e B), 3 per ognuno dei 4 giri (somma, togli, salta), 1 alla fine (ferma). Il programma in memoria occupa 6 celle, ma ne esegue 15: il salto riusa le stesse istruzioni.
+</Prova>
+
+### Il salto
+
+<Prova domanda="Senza l'istruzione SALTA, la CPU andrebbe solo avanti, cella dopo cella. Cosa non potrebbe fare un programma così?">
+Non potrebbe ripetere niente né scegliere niente. Niente cicli, niente `if`: solo una lista di istruzioni eseguite una volta, in ordine.
+
+Il **salto condizionato** («salta se B non è 0») basta per tutti e due. Un `if` è un salto che scavalca un pezzo di codice; un `while` o un `for` è un salto all'indietro, finché la condizione regge. Quando scrivi `for (let i = 0; i < 10; i++)` in JavaScript, alla fine la CPU vede confronti e salti come questi.
+</Prova>
+
+### Quanto va veloce
+
+Il ritmo lo dà il **clock**, un segnale che oscilla regolarmente: ogni oscillazione è un ciclo, e i flip-flop salvano i risultati al ritmo del clock. Un processore «a 3 GHz» fa 3 miliardi di cicli al secondo.
+
+<Prova domanda="A 3 GHz quanto dura un ciclo? E quanta strada fa la luce in quel tempo?" indizio="La luce fa circa 300.000 km al secondo, cioè 3 × 10⁸ metri al secondo.">
+Un ciclo dura 1 / 3.000.000.000 di secondo: circa 0,33 nanosecondi.
+
+In quel tempo la luce fa circa 10 centimetri, e i segnali elettrici in un chip vanno più piano della luce. Per questo le distanze dentro un processore contano: un segnale che deve attraversare mezzo chip non arriva in tempo per il ciclo dopo.
+</Prova>
+
+<Prova domanda="Prevedi: quanto ci mette Node a contare da 0 a un miliardo? Poi provalo nel terminale con il comando nella risposta.">
+Prova:
+
+`node -e "function f(){let i=0;while(i<1e9)i++;return i} console.time('un miliardo');f();console.timeEnd('un miliardo')"`
+
+Sul Mac con chip M4 dove è stata scritta questa lezione ci mette circa mezzo secondo. Ogni giro del ciclo vuol dire almeno un confronto, una somma e un salto: miliardi di istruzioni al secondo, e su un solo core.
+</Prova>
+
+<Prova domanda="Un processore moderno esegue spesso più di un'istruzione per ciclo. Come può, se ogni istruzione deve passare per prendi, capisci, esegui?" indizio="Pensa a una lavanderia: mentre una lavatrice lava, l'asciugatrice può già asciugare il carico di prima.">
+Lavora a catena di montaggio, la **pipeline**: mentre esegue un'istruzione sta già capendo la successiva e prendendo quella dopo ancora. Ogni istruzione impiega lo stesso tempo, ma con tre fasi da un ciclo l'una ne finisce una a ogni ciclo invece di una ogni tre.
+
+I processori di oggi vanno oltre: hanno più catene in parallelo e indovinano in anticipo dove porterà un salto per non fermare la catena. E di solito hanno più **core**, cioè più CPU complete sullo stesso chip. Nel terminale del Mac, `sysctl -n hw.ncpu` ti dice quante ne ha il tuo.
+</Prova>
+
+### Da portare via
+
+- Una CPU ripete sempre lo stesso ciclo: prendi l'istruzione, capisci cosa vuol dire, eseguila.
+- Il program counter dice a che punto è; le istruzioni sono numeri nella stessa memoria dei dati.
+- Con il salto condizionato nascono gli `if` e i cicli.
+- Il clock dà il ritmo: miliardi di cicli al secondo, con più istruzioni in corso insieme grazie alla pipeline.
+
+## Per approfondire
+
+- [Nand2Tetris](https://www.nand2tetris.org/), capitolo sull'architettura del computer: si costruisce una CPU vera, partendo dalle porte.
+- Charles Petzold, *Code*: arriva a un processore funzionante passo per passo, partendo da relè e lampadine.

@@ -1,0 +1,285 @@
+---
+// Una CPU giocattolo: due registri (A e B), un contatore di programma (PC) e
+// sei celle di memoria con il programma, scritto come coppie di numeri.
+// Il programma moltiplica sommando: A = 0, B = volte, poi A += numero finché B arriva a 0.
+// Ogni pressione di «Passo» fa una fase del ciclo: prendi, capisci, esegui.
+interface Props {
+  numero?: number;
+  volte?: number;
+}
+const { numero = 3, volte = 4 } = Astro.props;
+---
+
+<div class="macchina cpu" data-cpu data-numero={numero} data-volte={volte}>
+  <p class="targa">CPU giocattolo</p>
+  <div class="tavolo">
+    <div class="memoria">
+      <p class="titoletto">Memoria</p>
+      <ol data-celle></ol>
+    </div>
+    <div class="dentro">
+      <p class="titoletto">Dentro la CPU</p>
+      <dl class="registri">
+        <div><dt>PC</dt><dd data-reg="pc">0</dd></div>
+        <div><dt>A</dt><dd data-reg="a">0</dd></div>
+        <div><dt>B</dt><dd data-reg="b">0</dd></div>
+      </dl>
+      <p class="istruzione">Istruzione presa: <span data-ir>—</span></p>
+      <ol class="fasi" aria-label="Fasi del ciclo">
+        <li data-fase="prendi"><span class="lampada" />Prendi</li>
+        <li data-fase="capisci"><span class="lampada" />Capisci</li>
+        <li data-fase="esegui"><span class="lampada" />Esegui</li>
+      </ol>
+      <p class="conti">Istruzioni eseguite: <span data-eseguite>0</span></p>
+    </div>
+  </div>
+  <div class="comandi">
+    <button type="button" class="tasto" data-passo>Passo</button>
+    <button type="button" class="tasto" data-istruzione>Istruzione intera</button>
+    <button type="button" class="tasto" data-tutto>Fino alla fine</button>
+    <button type="button" class="tasto" data-ricomincia>Ricomincia</button>
+  </div>
+  <p class="nota" data-nota aria-live="polite"></p>
+</div>
+
+<style>
+  .tavolo {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 1.25rem;
+  }
+  .titoletto {
+    margin: 0 0 0.5rem;
+    font-size: var(--p-11);
+    color: #a9a2d6;
+  }
+  .memoria ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 3px;
+  }
+  :global([data-celle] li) {
+    display: grid;
+    grid-template-columns: 1.6rem 3.6rem 1fr;
+    gap: 0.6rem;
+    align-items: center;
+    padding: 0.35rem 0.5rem;
+    font-size: var(--p-11);
+    background: #2c2a5c;
+  }
+  :global([data-celle] .indirizzo) {
+    color: #a9a2d6;
+  }
+  :global([data-celle] .numeri) {
+    color: #fff;
+  }
+  :global([data-celle] .significa) {
+    color: #cfc8ee;
+  }
+  :global([data-celle] li.qui) {
+    background: var(--ambra);
+    color: var(--inchiostro);
+  }
+  :global([data-celle] li.prossima) {
+    outline: 2px dashed var(--ambra);
+    outline-offset: -2px;
+  }
+  :global([data-celle] li.qui span) {
+    color: var(--inchiostro);
+  }
+  .registri {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.4rem;
+    margin: 0 0 0.8rem;
+  }
+  .registri div {
+    padding: 0.4rem 0.5rem;
+    background: #1b1838;
+    box-shadow: inset 0 0 0 2px #3d3a78;
+  }
+  .registri dt {
+    font-size: var(--p-11);
+    color: #a9a2d6;
+  }
+  .registri dd {
+    margin: 0.2rem 0 0;
+    font-size: var(--p-22);
+    color: var(--ambra);
+  }
+  .registri dd.cambiato {
+    color: #fff;
+    text-shadow: 0 0 10px var(--ambra);
+  }
+  .istruzione,
+  .conti {
+    margin: 0 0 0.6rem;
+    font-size: var(--p-11);
+  }
+  .istruzione span {
+    color: var(--ambra);
+  }
+  .fasi {
+    list-style: none;
+    margin: 0 0 0.8rem;
+    padding: 0;
+    display: flex;
+    gap: 0.9rem;
+    font-size: var(--p-11);
+  }
+  .fasi li {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  .fasi .lampada {
+    width: 11px;
+    height: 11px;
+  }
+  .comandi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+  .comandi .tasto {
+    font-size: var(--p-11);
+    padding: 0.6rem 0.75rem;
+  }
+  .tasto:disabled {
+    opacity: 0.4;
+    cursor: default;
+  }
+  @media (max-width: 40rem) {
+    .tavolo {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<script>
+  // Codici delle istruzioni: il primo numero di ogni cella dice cosa fare, il secondo con cosa.
+  const NOMI: Record<number, (x: number) => string> = {
+    1: (x) => `CARICA A, ${x}`,
+    2: (x) => `CARICA B, ${x}`,
+    3: (x) => `SOMMA A, ${x}`,
+    4: (x) => `TOGLI B, ${x}`,
+    5: (x) => `SALTA A ${x} SE B ≠ 0`,
+    0: () => 'FERMA',
+  };
+  const SPIEGA: Record<number, (x: number) => string> = {
+    1: (x) => `A prende il valore ${x}.`,
+    2: (x) => `B prende il valore ${x}.`,
+    3: (x) => `Il sommatore calcola A + ${x} e lo rimette in A.`,
+    4: (x) => `Il sommatore calcola B − ${x} e lo rimette in B.`,
+    5: (x) => `Se B non è 0, il PC diventa ${x}: il programma torna indietro.`,
+    0: () => 'La CPU si ferma.',
+  };
+
+  for (const radice of document.querySelectorAll<HTMLElement>('[data-cpu]')) {
+    const numero = Number(radice.dataset.numero);
+    const volte = Number(radice.dataset.volte);
+    const programma: [number, number][] = [
+      [1, 0],
+      [2, volte],
+      [3, numero],
+      [4, 1],
+      [5, 2],
+      [0, 0],
+    ];
+    const celle = radice.querySelector('[data-celle]')!;
+    const nota = radice.querySelector('[data-nota]')!;
+    const ir = radice.querySelector('[data-ir]')!;
+    const eseguite = radice.querySelector('[data-eseguite]')!;
+    const fasi = ['prendi', 'capisci', 'esegui'] as const;
+
+    let s = { pc: 0, a: 0, b: 0, fase: -1, presa: null as [number, number] | null, da: -1, conta: 0, fermo: false };
+
+    const disegnaCelle = () => {
+      celle.replaceChildren();
+      programma.forEach(([op, x], i) => {
+        const li = document.createElement('li');
+        li.dataset.i = String(i);
+        for (const [cls, t] of [
+          ['indirizzo', String(i)],
+          ['numeri', `${op} ${x}`],
+          ['significa', NOMI[op](x)],
+        ]) {
+          const span = document.createElement('span');
+          span.className = cls;
+          span.textContent = t;
+          li.append(span);
+        }
+        celle.append(li);
+      });
+    };
+
+    const disegna = (cambiati: string[] = []) => {
+      for (const k of ['pc', 'a', 'b'] as const) {
+        const dd = radice.querySelector(`[data-reg="${k}"]`)!;
+        dd.textContent = String(s[k]);
+        dd.classList.toggle('cambiato', cambiati.includes(k));
+      }
+      // In giallo la cella dell'istruzione in lavorazione; tratteggiata quella a cui punta il PC.
+      celle.querySelectorAll('li').forEach((li) => {
+        const i = Number(li.dataset.i);
+        li.classList.toggle('qui', i === s.da);
+        li.classList.toggle('prossima', i === s.pc && !s.fermo);
+      });
+      radice.querySelectorAll<HTMLElement>('[data-fase]').forEach((f, i) => {
+        f.querySelector('.lampada')!.classList.toggle('accesa', i === s.fase);
+      });
+      ir.textContent = s.presa ? `${s.presa[0]} ${s.presa[1]}` + (s.fase >= 1 ? ` = ${NOMI[s.presa[0]](s.presa[1])}` : '') : '—';
+      eseguite.textContent = String(s.conta);
+      for (const b of radice.querySelectorAll<HTMLButtonElement>('[data-passo],[data-istruzione],[data-tutto]')) b.disabled = s.fermo;
+    };
+
+    // Una fase del ciclo.
+    const passo = () => {
+      if (s.fermo) return;
+      s.fase = (s.fase + 1) % 3;
+      const cambiati: string[] = [];
+      if (fasi[s.fase] === 'prendi') {
+        s.presa = programma[s.pc];
+        s.da = s.pc;
+        s.pc += 1;
+        cambiati.push('pc');
+        nota.textContent = `Prendi: legge la cella ${s.pc - 1} della memoria (due numeri) e il PC passa a ${s.pc}.`;
+      } else if (fasi[s.fase] === 'capisci') {
+        nota.textContent = `Capisci: il codice ${s.presa![0]} vuol dire ${NOMI[s.presa![0]](s.presa![1])}.`;
+      } else {
+        const [op, x] = s.presa!;
+        if (op === 1) (s.a = x), cambiati.push('a');
+        if (op === 2) (s.b = x), cambiati.push('b');
+        if (op === 3) (s.a += x), cambiati.push('a');
+        if (op === 4) (s.b -= x), cambiati.push('b');
+        if (op === 5 && s.b !== 0) (s.pc = x), cambiati.push('pc');
+        if (op === 0) s.fermo = true;
+        s.conta += 1;
+        nota.textContent =
+          'Esegui: ' + SPIEGA[op](x) + (op === 5 && s.b === 0 ? ' B è 0, quindi niente salto: si va avanti.' : '') + (op === 0 ? ` Risultato: A = ${s.a}.` : '');
+      }
+      disegna(cambiati);
+    };
+
+    radice.querySelector('[data-passo]')!.addEventListener('click', passo);
+    radice.querySelector('[data-istruzione]')!.addEventListener('click', () => {
+      do passo();
+      while (s.fase !== 2 && !s.fermo);
+    });
+    radice.querySelector('[data-tutto]')!.addEventListener('click', () => {
+      let sicurezza = 1000;
+      while (!s.fermo && sicurezza--) passo();
+    });
+    radice.querySelector('[data-ricomincia]')!.addEventListener('click', () => {
+      s = { pc: 0, a: 0, b: 0, fase: -1, presa: null, da: -1, conta: 0, fermo: false };
+      nota.textContent = '';
+      disegna();
+    });
+
+    disegnaCelle();
+    disegna();
+  }
+</script>
