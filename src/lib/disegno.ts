@@ -140,7 +140,7 @@ export function pianta(t: Tela, tipo: string, x: number, y: number, caso: () => 
     case 'ingranaggio': t.ombra(x, y, 4, 1); t.r(x - 3, y - 5, 7, 5, '#7f8794'); t.r(x - 2, y - 6, 5, 7, '#a9b2bd'); t.r(x - 1, y - 4, 3, 3, '#4d5464'); t.p(x - 2, y - 6, '#dfe6ea'); return;
     case 'fiori': for (let k = 0; k < 6; k++) { const a = x - 4 + Math.floor(caso() * 9), b = y - 3 + Math.floor(caso() * 5); t.p(a, b + 1, '#3a7038'); t.p(a, b, ['#fff3b8', '#ffb3c1', '#ffffff', '#ffd45c'][k % 4]); } return;
     case 'petali': for (let k = 0; k < 7; k++) t.p(x - 5 + Math.floor(caso() * 11), y - 3 + Math.floor(caso() * 6), k % 2 ? '#ffd0dd' : '#ec9bb8'); return;
-    case 'fungo': t.ombra(x, y, 2, 1); t.r(x - 1, y - 2, 2, 3, '#efe0d0'); t.r(x - 3, y - 5, 6, 3, '#d8577a'); t.r(x - 2, y - 6, 4, 1, '#f07f98'); t.p(x - 2, y - 4, '#fff'); t.p(x + 1, y - 5, '#fff'); return;
+    case 'fungo': t.ombra(x, y, 2, 1); t.r(x - 1, y - 2, 2, 3, '#efe0d0'); t.r(x - 3, y - 5, 6, 3, '#d8577a'); t.r(x - 2, y - 6, 4, 1, '#f07f98'); t.p(x - 2, y - 4, '#ffffff'); t.p(x + 1, y - 5, '#ffffff'); return;
     case 'conchiglia': t.r(x - 1, y - 1, 3, 2, '#f7a8a0'); t.p(x, y - 2, '#fff0e8'); return;
     case 'palma': {
       const s = caso() > 0.5 ? 1 : -1;

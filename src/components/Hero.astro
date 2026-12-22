@@ -74,7 +74,7 @@ else {
       }
       if (fine < H) { t.r(x, fine, 1, 2, '#d8f3e6'); if (x % 5) t.p(x, fine + 2, '#4d9fae'); if (x % 3) t.p(x, fine + 4, '#347098'); }
       if (caso() > 0.7) { t.p(x, top - 1, ERBA[2]); if (caso() > 0.5) t.p(x, top - 2, ERBA[3]); }
-      if (caso() > 0.94) t.p(x, top - 2, ['#ffd45c', '#ffb3c1', '#fff'][x % 3]);
+      if (caso() > 0.94) t.p(x, top - 2, ['#ffd45c', '#ffb3c1', '#ffffff'][x % 3]);
     }
     // Casetta con la luce accesa.
     const hx = Math.round(largo ? L - 38 : L + 90), hy = bordo(hx) + 2;
