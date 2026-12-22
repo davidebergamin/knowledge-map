@@ -1,0 +1,67 @@
+<search class="cerca">
+  <input type="search" id="cerca" placeholder="Cerca un argomento" aria-label="Cerca un argomento nella mappa" autocomplete="off" spellcheck="false"
+    role="combobox" aria-expanded="false" aria-controls="risultati" aria-autocomplete="list" />
+  <kbd aria-hidden="true">/</kbd>
+  <ul id="risultati" role="listbox" aria-label="Risultati" hidden></ul>
+</search>
+
+<script>
+  type Voce = { nome: string; dove: string; href: string; piano: string; peso: number };
+  const campo = document.querySelector<HTMLInputElement>('#cerca')!;
+  const lista = document.querySelector<HTMLElement>('#risultati')!;
+  const piano = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  let voci: Promise<Voce[]> | undefined;
+  let scelta = 0;
+
+  const carica = () => (voci ??= fetch('/indice.json')
+    .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+    .then((dati: [string, string, string, number][]) => dati.map(([nome, dove, href, peso]) => ({ nome, dove, href, peso, piano: piano(nome) })))
+    .catch((e) => { voci = undefined; throw e; }));
+
+  function chiudi() { lista.hidden = true; campo.setAttribute('aria-expanded', 'false'); campo.removeAttribute('aria-activedescendant'); }
+  function segna(n: number) {
+    const righe = [...lista.querySelectorAll('[role=option]')];
+    if (!righe.length) return;
+    scelta = (n + righe.length) % righe.length;
+    righe.forEach((r, i) => r.setAttribute('aria-selected', String(i === scelta)));
+    campo.setAttribute('aria-activedescendant', righe[scelta].id);
+    righe[scelta].scrollIntoView({ block: 'nearest' });
+  }
+  function messaggio(testo: string) {
+    lista.replaceChildren(Object.assign(document.createElement('li'), { className: 'vuoto', textContent: testo }));
+    lista.hidden = false;
+  }
+  async function cerca() {
+    const q = piano(campo.value.trim());
+    if (!q) return chiudi();
+    let tutte: Voce[];
+    try { tutte = await carica(); } catch { return messaggio('La ricerca non si è caricata. Riprova a scrivere.'); }
+    if (piano(campo.value.trim()) !== q) return;
+    const voto = (v: Voce) => (v.piano === q ? 0 : v.piano.startsWith(q) ? 10 : v.piano.includes(` ${q}`) ? 20 : v.piano.includes(q) ? 30 : 99) + v.peso;
+    const trovate = tutte.map((v) => [voto(v), v] as const).filter(([n]) => n < 90).sort((a, b) => a[0] - b[0] || a[1].nome.length - b[1].nome.length).slice(0, 9);
+    if (!trovate.length) return messaggio(`«${campo.value.trim()}» non è ancora sulla mappa.`);
+    lista.replaceChildren(...trovate.map(([, v], i) => {
+      const li = Object.assign(document.createElement('li'), { id: `risultato-${i}`, role: 'option' });
+      const a = Object.assign(document.createElement('a'), { href: v.href, tabIndex: -1, textContent: v.nome });
+      li.append(a, Object.assign(document.createElement('small'), { textContent: v.dove }));
+      a.append(li.lastChild!);
+      return li;
+    }));
+    lista.hidden = false;
+    campo.setAttribute('aria-expanded', 'true');
+    segna(0);
+  }
+
+  campo.addEventListener('focus', () => { carica().catch(() => {}); if (campo.value) cerca(); });
+  campo.addEventListener('input', cerca);
+  campo.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); segna(scelta + (e.key === 'ArrowDown' ? 1 : -1)); }
+    if (e.key === 'Enter') lista.querySelector<HTMLElement>('[aria-selected=true] a')?.click();
+    if (e.key === 'Escape') { campo.value = ''; chiudi(); campo.blur(); }
+  });
+  lista.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) { campo.value = ''; chiudi(); campo.blur(); } });
+  document.addEventListener('pointerdown', (e) => { if (!(e.target as HTMLElement).closest('.cerca')) chiudi(); });
+  addEventListener('keydown', (e) => {
+    if (e.key === '/' && !e.metaKey && !e.ctrlKey && e.target !== campo) { e.preventDefault(); campo.focus(); }
+  });
+</script>

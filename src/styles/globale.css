@@ -1,243 +1,94 @@
-/*
-  Direzione: una stanza di studio di sera. Carta calda per leggere, cielo notturno
-  in pixel per le parti "di gioco", una sola famiglia pixel (Departure Mono, nitida
-  a multipli di 11px) per interfaccia e titoli, e Literata per i testi lunghi.
-*/
 :root {
-  --freccia: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 10' shape-rendering='crispEdges'%3E%3Cpath fill='%231b1838' d='M3 0h5v3h3v3h-1v1h-1v1h-1v1h-1v1h-3v-1h-1v-1h-1v-1h-1v-1h-1v-3h3z'/%3E%3Cpath fill='%23ffc548' d='M4 1h3v3h3v1h-1v1h-1v1h-1v1h-1v1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1h3z'/%3E%3Cpath fill='%23fff0b8' d='M4 1h1v3h-1z'/%3E%3C/svg%3E");
-  --notte: #24224a;
-  --notte-chiara: #34316a;
-  --carta: #fbf6ea;
-  --carta-scura: #f1e7d2;
-  --linea: #dccfb3;
-  --inchiostro: #2b2640;
-  --inchiostro-tenue: #6b6478;
-  --ambra: #f4b63f;
-  --ambra-scura: #c98a17;
-  --foglia: #5e8c44;
-  --focus: #3a76b8;
-
-  --pixel: 'Departure Mono', ui-monospace, monospace;
-  --testo: 'Literata Variable', Georgia, serif;
-
-  /* Departure Mono resta nitido a multipli di 11px. */
-  --p-11: 11px;
-  --p-22: 22px;
-  --p-33: 33px;
-  --p-44: 44px;
-  --t-base: 1.125rem;
-  --t-medio: 1.3rem;
-}
-
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
-html {
+  --carta: #fff;
+  --inchiostro: #14161f;
+  --grigio: #5d6273;
+  --riga: #dfe2ea;
+  color-scheme: light;
+  font-family: 'Instrument Sans Variable', system-ui, sans-serif;
+  color: var(--inchiostro);
   background: var(--carta);
-  color: var(--inchiostro);
-  font-family: var(--testo);
-  -webkit-text-size-adjust: 100%;
 }
+*, ::before, ::after { box-sizing: border-box; }
+body, h1, h2, p, ul { margin: 0; padding: 0; }
+ul { list-style: none; }
+a { color: inherit; }
+:focus-visible { outline: 2px solid var(--inchiostro); outline-offset: 3px; border-radius: 3px; }
 
-body {
-  margin: 0;
-  font-size: var(--t-base);
-  line-height: 1.65;
-  font-optical-sizing: auto;
-}
+::view-transition-group(*) { animation-duration: .45s; animation-timing-function: cubic-bezier(.3, .8, .2, 1); }
 
-a {
-  color: inherit;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 0.22em;
-  text-decoration-color: var(--ambra);
-}
+/* Testata: sta negli angoli, che l'ovale della mappa lascia liberi */
+header { position: absolute; inset: 0 0 auto; z-index: 2; display: flex; padding: 20px 24px; pointer-events: none; }
+header > * { pointer-events: auto; }
+.percorso { display: flex; flex-wrap: wrap; align-items: center; font-size: 15px; }
+.percorso a + a::before { content: '/'; display: inline-block; padding: 0 9px; color: #a3a8b8; }
+.percorso a { color: var(--grigio); text-decoration: none; padding: 2px 0; }
+.percorso a:hover { color: var(--inchiostro); text-decoration: underline; text-underline-offset: 3px; }
 
-a:hover {
-  text-decoration-color: var(--inchiostro);
-}
+.cerca { position: relative; width: 250px; margin-left: auto; }
+.cerca input { width: 100%; font: inherit; font-size: 15px; padding: 9px 34px 9px 13px; border: 1px solid #8d93a5; border-radius: 8px; background: var(--carta); color: inherit; }
+.cerca input::placeholder { color: var(--grigio); }
+.cerca input::-webkit-search-cancel-button { display: none; }
+.cerca kbd { position: absolute; right: 13px; top: 9px; font: inherit; font-size: 15px; color: var(--grigio); }
+.cerca input:focus + kbd { visibility: hidden; }
+#risultati { position: absolute; right: 0; top: calc(100% + 6px); width: min(360px, calc(100vw - 32px)); padding: 6px; background: var(--carta); border: 1px solid var(--riga); border-radius: 10px; box-shadow: 0 14px 40px rgb(20 22 31 / .16); }
+#risultati a { display: block; padding: 7px 10px; border-radius: 6px; text-decoration: none; font-size: 15px; font-weight: 550; }
+#risultati small { display: block; font-size: 13px; font-weight: 400; color: var(--grigio); }
+#risultati [aria-selected=true] a, #risultati a:hover { background: #eef0f6; }
+#risultati .vuoto { padding: 9px 10px; font-size: 14px; color: var(--grigio); }
 
-:focus-visible {
-  outline: 3px solid var(--focus);
-  outline-offset: 3px;
-}
+/* La mappa */
+.mappa { position: relative; container-type: size; --testata: 0px; margin-top: var(--testata); height: max(calc(100svh - var(--testata)), calc(var(--righe) * 15.5px)); min-height: 560px; overflow: hidden; }
+/* Dentro una disciplina i nomi sono più grandi e arrivano negli angoli: la testata ha una fascia sua */
+.mappa.interna { --testata: 66px; }
+.fili { position: absolute; inset: 0; width: 100%; height: 100%; animation: cresci .9s cubic-bezier(.2, .7, .2, 1); }
+.fili path { fill: none; stroke: oklch(.66 .17 var(--t)); stroke-width: 1.15px; vector-effect: non-scaling-stroke; transition: opacity .15s; }
+@keyframes cresci { from { clip-path: inset(0 41% 0 41%); } to { clip-path: inset(0); } }
 
-::selection {
-  background: var(--ambra);
-  color: var(--inchiostro);
-}
+.centro { position: absolute; left: 50%; top: 50%; width: 17%; translate: -50% -50%; text-align: center; }
+.centro h1 { font-size: min(2.5cqw, 44px, 33cqw / var(--parola)); font-weight: 650; font-stretch: 88%; line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+.interna .centro h1 { color: oklch(.42 .15 var(--t)); view-transition-name: fuoco; }
+.sotto { margin-top: 10px; font-size: 14px; line-height: 1.4; color: var(--grigio); }
+.anteprima { position: absolute; top: 100%; left: 0; right: 0; margin-top: -34px; font-size: 14px; line-height: 1.5; visibility: hidden; }
+.sbircia .anteprima { visibility: visible; }
+.sbircia .sotto { visibility: hidden; }
 
-code,
-kbd {
-  font-family: var(--pixel);
-  font-size: 0.85em;
-  background: var(--carta-scura);
-  padding: 0.05em 0.35em;
-}
+.lato { --corpo: clamp(12.5px, min(100cqh / var(--righe) * .8, 1.28cqw), 17px); }
+.mappa h2 { position: absolute; translate: -50% -50%; padding: 1px 7px; white-space: nowrap; background: var(--carta); border-radius: 4px; color: oklch(.46 .15 var(--t)); font-size: calc(var(--corpo) + 1.5px); font-weight: 680; font-stretch: 92%; line-height: 1.25; cursor: default; }
+.mappa li[data-foglia] { position: absolute; width: calc(50% - var(--x) * 1% - 16px); translate: 0 -50%; display: flex; align-items: center; gap: 6px; font-size: var(--corpo); line-height: 1.08; transition: opacity .15s; }
+.destro li[data-foglia] { left: calc(50% + var(--x) * 1%); }
+.sinistro li[data-foglia] { right: calc(50% + var(--x) * 1%); flex-direction: row-reverse; text-align: right; }
+.mappa li[data-foglia]::before { content: ''; flex: none; width: 5px; height: 5px; border-radius: 50%; background: oklch(.62 .18 var(--t)); }
+.mappa li a { text-decoration: none; padding: 1px 0; }
+.mappa li.acceso a { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 2px; text-decoration-color: oklch(.62 .18 var(--t)); }
+.guarda .fili path:not(.acceso) { opacity: .16; }
+.guarda .fili path.acceso { stroke-width: 2.4px; }
+.guarda li[data-foglia]:not(.acceso) { opacity: .45; }
+.mappa li:target span, .mappa h2:target { background: oklch(.9 .09 var(--t)); border-radius: 4px; box-shadow: 0 0 0 4px oklch(.9 .09 var(--t)); }
 
-kbd {
-  border: 2px solid var(--linea);
-  border-bottom-width: 3px;
-}
+.persa { min-height: 100svh; display: grid; place-content: center; gap: 14px; text-align: center; padding: 24px; }
 
-.contenitore {
-  width: min(100% - 2.5rem, 72rem);
-  margin-inline: auto;
-}
+@media (max-width: 1399px) { .mappa { --testata: 66px; } }
 
-.colonna {
-  width: min(100% - 2.5rem, 42rem);
-  margin-inline: auto;
+/* Schermi stretti: stessa struttura, in elenco */
+@media (max-width: 859px) {
+  header { position: static; flex-wrap: wrap; gap: 12px; padding: 16px; }
+  .cerca { width: 100%; }
+  .cerca input { font-size: 16px; }
+  .cerca kbd, .fili, .anteprima { display: none; }
+  .mappa { container-type: normal; height: auto; min-height: 0; margin-top: 0; padding: 8px 16px 48px; overflow: visible; }
+  .centro { position: static; translate: none; width: auto; text-align: left; }
+  .centro h1 { font-size: 34px; }
+  .lato { --corpo: 16px; }
+  .mappa section { margin-top: 28px; padding-left: 14px; border-left: 3px solid oklch(.66 .17 var(--t)); }
+  .mappa h2 { position: static; translate: none; padding: 0; font-size: 20px; white-space: normal; }
+  .mappa section ul { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 6px; }
+  .mappa li[data-foglia] { position: static; translate: none; width: auto; }
+  .mappa li[data-foglia]::before { display: none; }
+  .mappa li a { padding: 6px 0; }
+  .mappa li span { padding: 3px 0; }
 }
-
-/* Scatola con gli angoli "mangiati" di un pixel: il bordo tipico dei giochi a 8 bit. */
-.pixel-box {
-  --b: 3px;
-  --col: var(--inchiostro);
-  position: relative;
-  background: var(--sfondo, var(--carta));
-  clip-path: polygon(
-    0 var(--b), var(--b) var(--b), var(--b) 0,
-    calc(100% - var(--b)) 0, calc(100% - var(--b)) var(--b), 100% var(--b),
-    100% calc(100% - var(--b)), calc(100% - var(--b)) calc(100% - var(--b)), calc(100% - var(--b)) 100%,
-    var(--b) 100%, var(--b) calc(100% - var(--b)), 0 calc(100% - var(--b))
-  );
-  box-shadow: inset 0 0 0 var(--b) var(--col);
-}
-
-.bottone {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-family: var(--pixel);
-  font-size: var(--p-22);
-  line-height: 1;
-  padding: 0.55rem 1rem 0.6rem;
-  color: var(--inchiostro);
-  background: var(--ambra);
-  border: 0;
-  text-decoration: none;
-  cursor: pointer;
-  box-shadow: inset -3px -3px 0 var(--ambra-scura), 0 0 0 3px var(--inchiostro);
-}
-.bottone:hover {
-  background: #ffc95c;
-}
-.bottone:active {
-  box-shadow: inset 3px 3px 0 var(--ambra-scura), 0 0 0 3px var(--inchiostro);
-}
-
-.pixel {
-  font-family: var(--pixel);
-  font-weight: 400;
-  letter-spacing: 0;
-}
-
-.nascosto {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-
-svg.pixelato {
-  shape-rendering: crispEdges;
-}
-
-@keyframes lampeggia {
-  50% {
-    opacity: 0;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  *,
-  *::before,
-  *::after {
-    animation: none !important;
-    transition: none !important;
-  }
-}
-
-/*
-  Le simulazioni sono piccole macchine: pannello scuro come un vecchio apparecchio,
-  tasti in rilievo e lampadine ambra che si accendono.
-*/
-.macchina {
-  margin: 1.75rem 0;
-  padding: 1.1rem 1.25rem 1.25rem;
-  background: var(--notte);
-  color: #e9e3ff;
-  font-family: var(--pixel);
-  clip-path: polygon(
-    0 6px, 6px 6px, 6px 0, calc(100% - 6px) 0, calc(100% - 6px) 6px, 100% 6px,
-    100% calc(100% - 6px), calc(100% - 6px) calc(100% - 6px), calc(100% - 6px) 100%,
-    6px 100%, 6px calc(100% - 6px), 0 calc(100% - 6px)
-  );
-  box-shadow: inset 0 0 0 3px #14122e, inset 0 -9px 0 #1b1838;
-}
-.macchina .targa {
-  margin: 0 0 1rem;
-  font-size: var(--p-11);
-  color: #a9a2d6;
-}
-.macchina .targa::before {
-  content: '';
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  margin-right: 0.5rem;
-  background: #7dd47a;
-  box-shadow: 0 0 6px #7dd47a;
-  vertical-align: 1px;
-}
-.tasto {
-  font-family: var(--pixel);
-  font-size: var(--p-22);
-  line-height: 1;
-  padding: 0.5rem 0.8rem;
-  border: 0;
-  background: #3d3a78;
-  color: #fff;
-  cursor: pointer;
-  box-shadow: inset -3px -3px 0 rgb(0 0 0 / 0.35), inset 3px 3px 0 rgb(255 255 255 / 0.12);
-}
-.tasto:hover {
-  background: #4b4790;
-}
-.tasto:active {
-  box-shadow: inset 3px 3px 0 rgb(0 0 0 / 0.35);
-}
-.tasto[aria-pressed='true'] {
-  background: var(--ambra);
-  color: var(--inchiostro);
-}
-.tasto:focus-visible,
-.macchina input:focus-visible {
-  outline: 3px solid #fff;
-  outline-offset: 2px;
-}
-.lampada {
-  display: inline-block;
-  width: 22px;
-  height: 22px;
-  background: #3b3870;
-  box-shadow: inset -3px -3px 0 rgb(0 0 0 / 0.3);
-  vertical-align: middle;
-}
-.lampada.accesa {
-  background: var(--ambra);
-  box-shadow: inset -3px -3px 0 var(--ambra-scura), 0 0 0 3px rgb(244 182 63 / 0.22), 0 0 16px rgb(244 182 63 / 0.55);
-}
-.macchina .nota {
-  margin: 1rem 0 0;
-  font-size: var(--p-11);
-  line-height: 1.6;
-  color: #cfc8ee;
-  min-height: 1.6em;
+  .fili { animation: none; }
+  .mappa * { transition: none !important; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }

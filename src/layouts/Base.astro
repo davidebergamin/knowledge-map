@@ -1,13 +1,9 @@
 ---
-import '@fontsource-variable/literata/opsz.css';
-import '@fontsource-variable/literata/opsz-italic.css';
-import '@fontsource/departure-mono/latin-400.css';
+import '@fontsource-variable/instrument-sans/wdth.css';
 import '../styles/globale.css';
+import Cerca from '../components/Cerca.astro';
 
-interface Props {
-  titolo: string;
-  descrizione: string;
-}
+interface Props { titolo: string; descrizione: string }
 const { titolo, descrizione } = Astro.props;
 ---
 
@@ -19,8 +15,10 @@ const { titolo, descrizione } = Astro.props;
     <title>{titolo}</title>
     <meta name="description" content={descrizione} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <style is:inline>@view-transition { navigation: auto; }</style>
   </head>
   <body>
+    <header><slot name="percorso" /><Cerca /></header>
     <slot />
   </body>
 </html>

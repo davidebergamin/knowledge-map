@@ -1,662 +1,85 @@
 ---
-import { ramo, ETICHETTE_VISTA } from '../lib/albero';
-import { fatto } from '../lib/albero-core.mjs';
-import { disponiMondo, perDisegno, MONDO } from '../lib/mondo.mjs';
-import IconaRamo from './IconaRamo.astro';
-import Tessera from './Tessera.astro';
+import { disponi, type Gruppo } from '../lib/disposizione';
 
-interface Props {
-  albero: any;
-  materia: string;
-}
-const { albero, materia } = Astro.props;
-const mondo = disponiMondo(albero, materia);
-
-// Cartelli su righe di al massimo 15 caratteri.
-const righe = (titolo: string) =>
-  titolo.split(' ').reduce<string[]>((out, parola) => {
-    const ultima = out[out.length - 1];
-    if (ultima !== undefined && (ultima + ' ' + parola).length <= 15) out[out.length - 1] = ultima + ' ' + parola;
-    else out.push(parola);
-    return out;
-  }, []);
-
-const dati = Object.fromEntries(
-  mondo.punti.map(({ nodo: n }: any) => [
-    n.chiave,
-    {
-      titolo: n.titolo,
-      ramo: n.ramo,
-      ramoNome: ramo(n.ramo).nome,
-      colore: ramo(n.ramo).colore,
-      etichetta: ETICHETTE_VISTA[n.vista],
-      fatto: fatto(n),
-      gancio: n.gancio,
-      sintesi: n.sintesi,
-      tappe: mondo.tappe(n.chiave),
-      diretti: mondo.diretti(n.chiave),
-      figli: n.figli,
-      collegati: n.collegati,
-      comando: `/studia ${n.id}`,
-      url: `/${n.chiave}/`,
-    },
-  ]),
-);
-const perIsola = mondo.isole.map((s: any) => ({ ...s, punti: mondo.punti.filter((p: any) => p.ramo === s.id).sort((a: any, b: any) => a.nodo.profondita - b.nodo.profondita) }));
+interface Props { titolo: string; gruppi: Gruppo[]; tinta?: number; etichetta: string }
+const { titolo, gruppi, tinta, etichetta } = Astro.props;
+const { lati, righe } = disponi(gruppi);
+// Il titolo si stringe quanto serve alla sua parola più lunga.
+const parola = Math.max(...titolo.split(' ').map((p) => p.length));
+const tutti = lati.flatMap((l) => l.gruppi);
 ---
 
-<section id="mappa" class="mappa" aria-label="La mappa degli argomenti" data-mappa data-l={MONDO.L} data-h={MONDO.H}>
-  <div class="finestra lontano stretto" data-finestra>
-    <canvas data-tela aria-hidden="true"></canvas>
+<main class:list={['mappa', { interna: tinta !== undefined }]} style={`--righe:${righe.toFixed(1)};--parola:${parola};${tinta === undefined ? '' : `--t:${tinta}`}`}>
+  <svg class="fili" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+    {tutti.map((g) => <g style={`--t:${g.tinta}`}>{g.foglie.map((f) => <path d={f.filo} />)}</g>)}
+  </svg>
 
-    <div class="strato" data-strato>
-      {
-        perIsola.map((s: any) => (
-          <>
-            <button type="button" class="isola pixel" data-isola={s.id} style={`--x:${s.cx};--y:${s.cy + s.h / 2 + 5};--c:${s.colore}`}>
-              <IconaRamo ramo={s.id} dimensione={18} colore="currentColor" />
-              <span>{s.nome}</span>
-              <span class="conto">{s.fatti}/{s.totale}</span>
-            </button>
-            {s.punti.map(({ x, y, nodo: n }: any) => (
-              <a
-                href={`/${n.chiave}/`}
-                class="luogo"
-                data-chiave={n.chiave}
-                data-vista={n.vista}
-                style={`--x:${x};--y:${y};--c:${s.colore}`}
-                aria-label={`${n.titolo}, ${ETICHETTE_VISTA[n.vista]}`}
-              >
-                <Tessera id={n.id} ramo={n.ramo} />
-                <span class="cartello pixel">{righe(n.titolo).map((r, i) => <>{i > 0 && <br />}{r}</>)}</span>
-                <span class="numero pixel" data-numero hidden />
-              </a>
-            ))}
-          </>
-        ))
-      }
-    </div>
-
-    <div class="cerca" data-cerca-box>
-      <label for="cerca-argomento" class="nascosto">Cerca un argomento</label>
-      <input id="cerca-argomento" type="search" placeholder="Cerca un argomento" autocomplete="off" data-cerca />
-      <kbd aria-hidden="true">/</kbd>
-      <ul data-trovati hidden></ul>
-    </div>
-
-    <div class="comandi">
-      <button type="button" data-zoom="1" aria-label="Avvicina"><svg class="pixelato" viewBox="0 0 7 7" aria-hidden="true"><path d="M3 0h1v3h3v1h-3v3h-1v-3h-3v-1h3z" /></svg></button>
-      <button type="button" data-zoom="-1" aria-label="Allontana"><svg class="pixelato" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 3h7v1h-7z" /></svg></button>
-      <button type="button" class="tutto pixel" data-tutto>Tutta la mappa</button>
-    </div>
-
-    <aside class="pannello" hidden data-pannello aria-labelledby="pannello-titolo" tabindex="-1">
-      <button type="button" class="chiudi" data-chiudi aria-label="Chiudi">
-        <svg class="pixelato" width="14" height="14" viewBox="0 0 7 7" aria-hidden="true"><path d="M0 0h2v1h1v1h1v-1h1v-1h2v2h-1v1h-1v1h1v1h1v2h-2v-1h-1v-1h-1v1h-1v1h-2v-2h1v-1h1v-1h-1v-1h-1z" fill="currentColor" /></svg>
-      </button>
-      <div class="capo">
-        <span class="mostra-icona" data-p-icona></span>
-        <p class="pixel ramo-pannello"><span data-p-ramo></span>, <span data-p-stato></span></p>
-        <h3 id="pannello-titolo" class="pixel" data-p-titolo></h3>
-      </div>
-      <p class="sintesi" data-p-sintesi></p>
-      <p class="gancio" data-p-gancio></p>
-      <p class="azioni">
-        <a class="bottone" data-p-apri href="#">Apri la scheda</a>
-        <button type="button" class="copia-comando pixel" data-p-copia></button>
-      </p>
-      <div data-p-prima>
-        <h4 class="pixel" data-p-prima-titolo></h4>
-        <ol data-p-prima-lista class="tappe"></ol>
-      </div>
-      <div>
-        <h4 class="pixel">Porta a</h4>
-        <ul data-p-dopo-lista></ul>
-      </div>
-      <div>
-        <h4 class="pixel">Stessa idea, altrove</h4>
-        <ul data-p-ponti-lista></ul>
-      </div>
-    </aside>
+  <div class="centro">
+    <h1>{titolo}</h1>
+    <div class="sotto"><slot /></div>
+    <ul class="anteprima" aria-hidden="true"></ul>
   </div>
 
-  <div class="contenitore sotto">
-    <p class="guida">
-      Ogni isola è un ramo della materia. Clicca un'isola per avvicinarti e leggere i nomi; scegli un argomento e si
-      accende la strada per arrivarci, tappa per tappa. È un consiglio: puoi sbarcare dove vuoi.
-    </p>
-    <ul class="legenda pixel" aria-label="Legenda">
-      <li><span class="campione pieno"></span>Studiato</li>
-      <li><span class="campione ora"></span>In corso</li>
-      <li><span class="campione buono"></span>Buon punto di partenza</li>
-      <li><span class="tratto via"></span>Strada consigliata</li>
-      <li><span class="tratto ponte"></span>Stessa idea, altrove</li>
-    </ul>
-    <details class="elenco">
-      <summary class="pixel">Tutti gli argomenti in elenco</summary>
-      <div class="colonne">
-        {
-          perIsola.map((s: any) => (
-            <section style={`--c:${s.colore}`}>
-              <h3 class="pixel"><IconaRamo ramo={s.id} dimensione={18} /> {s.nome}</h3>
-              <ul>
-                {s.punti.map(({ nodo: n }: any) => (
-                  <li><a href={`/${n.chiave}/`}>{n.titolo}</a></li>
-                ))}
-              </ul>
-            </section>
-          ))
-        }
+  <nav aria-label={etichetta}>
+    {lati.map((l, i) => (
+      <div class={i ? 'lato destro' : 'lato sinistro'}>
+        {l.gruppi.map((g) => (
+          <section style={`--t:${g.tinta}`} data-gruppo>
+            <h2 id={g.id} style={`left:${g.x.toFixed(2)}%;top:${g.y.toFixed(2)}%`}>{g.nome}</h2>
+            <ul>
+              {g.foglie.map((f) => (
+                <li id={f.href ? undefined : f.id} style={`--x:${f.x.toFixed(2)};top:${f.y.toFixed(2)}%`} data-foglia data-rami={f.anteprima?.join('|')}>
+                  {f.href ? <a href={f.href}>{f.nome}</a> : <span>{f.nome}</span>}
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
       </div>
-    </details>
-  </div>
-
-  <script type="application/json" data-dati set:html={JSON.stringify({ dati, mondo: perDisegno(mondo) }).replace(/</g, '\\u003c')} />
-</section>
-
-<style>
-  .finestra {
-    --p: 1.5;
-    position: relative;
-    height: clamp(560px, 60vw, calc(100vh - 24px));
-    overflow: hidden;
-    background: #212b5e;
-    cursor: grab;
-    touch-action: pan-y;
-    user-select: none;
-  }
-  .finestra.su-isola { cursor: pointer; }
-  .finestra.trascina { cursor: grabbing; }
-  canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .strato { position: absolute; left: 0; top: 0; width: 0; height: 0; will-change: transform; }
-
-  .luogo {
-    position: absolute;
-    left: calc(var(--x) * var(--p) * 1px);
-    top: calc(var(--y) * var(--p) * 1px);
-    width: calc(15 * var(--p) * 1px);
-    height: calc(16 * var(--p) * 1px);
-    margin: calc(-8 * var(--p) * 1px) 0 0 calc(-7.5 * var(--p) * 1px);
-    text-decoration: none;
-    outline: none;
-    transition: opacity 160ms;
-  }
-  .luogo::before { content: ''; position: absolute; inset: -5px; }
-  .luogo :global(.tessera), .mostra-icona :global(.tessera) { display: block; width: 100%; height: 100%; }
-  .luogo :global(.bordo), .mostra-icona :global(.bordo) { fill: #2b2640; }
-  .luogo :global(.lastra) { fill: #fff8e8; }
-  .luogo :global(.lume) { fill: #fff; }
-  .luogo :global(.spessore) { fill: #cdb98f; }
-  .luogo :global(.segno) { fill: #2b2640; }
-  .luogo[data-vista='in-corso'] :global(.lastra), .luogo[data-vista='in-corso'] :global(.lume) { fill: #a9dcff; }
-  .luogo[data-vista='in-corso'] :global(.spessore) { fill: #4d8fc4; }
-  .luogo[data-vista='completato'] :global(.lastra), .luogo[data-vista='padroneggiato'] :global(.lastra) { fill: #ffd15c; }
-  .luogo[data-vista='completato'] :global(.lume), .luogo[data-vista='padroneggiato'] :global(.lume) { fill: #fff2b8; }
-  .luogo[data-vista='completato'] :global(.spessore), .luogo[data-vista='padroneggiato'] :global(.spessore) { fill: #c98a17; }
-  .luogo[data-vista='padroneggiato'] :global(.bordo) { fill: #8a3b26; }
-  .luogo[data-vista='arrugginito'] :global(.lastra) { fill: #d9a68a; }
-
-  .luogo:hover, .luogo:focus-visible, .luogo.scelto { z-index: 5; }
-  .luogo:hover :global(.tessera), .luogo:focus-visible :global(.tessera), .luogo.scelto :global(.tessera) { transform: translateY(calc(-2px * var(--p))); }
-  .luogo:hover :global(.bordo), .luogo:focus-visible :global(.bordo), .luogo.scelto :global(.bordo) { fill: #e8413c; }
-
-  /* Freccia che saluta sopra i buoni punti di partenza. */
-  .luogo[data-vista='consigliato']::after, .luogo[data-vista='arrugginito']::after {
-    content: '';
-    position: absolute;
-    left: calc(50% - 16.5px);
-    bottom: calc(100% + 3px);
-    width: 33px;
-    height: 30px;
-    background: var(--freccia);
-    animation: saluta 0.9s steps(2) infinite;
-  }
-  @keyframes saluta { 50% { transform: translateY(-6px); } }
-
-  .cartello {
-    position: absolute;
-    left: 50%;
-    top: calc(100% + 2px);
-    transform: translateX(-50%);
-    padding: 2px 5px 3px;
-    white-space: nowrap;
-    text-align: center;
-    font-size: 11px;
-    line-height: 12px;
-    color: #2b2640;
-    background: #fff8e8;
-    box-shadow: 0 2px 0 #b89f74, -2px 0 0 #fff8e8, 2px 0 0 #fff8e8;
-    pointer-events: none;
-  }
-  .lontano .cartello { display: none; }
-  .lontano .luogo:hover .cartello, .lontano .luogo:focus-visible .cartello, .lontano .luogo.scelto .cartello, .lontano .luogo[data-vista='consigliato'] .cartello { display: block; }
-  .lontano.percorso .luogo[data-vista='consigliato']:not(:hover, .scelto) .cartello { display: none; }
-  .luogo:hover .cartello, .luogo.scelto .cartello, .luogo:focus-visible .cartello { background: #2b2640; color: #fff; box-shadow: -2px 0 0 #2b2640, 2px 0 0 #2b2640; }
-  .numero {
-    position: absolute;
-    right: calc(100% - 7px);
-    bottom: calc(100% - 7px);
-    min-width: 19px;
-    padding: 3px 3px 4px;
-    font-size: 11px;
-    line-height: 11px;
-    text-align: center;
-    color: #2b2640;
-    background: var(--ambra);
-    box-shadow: 0 0 0 2px #2b2640;
-  }
-  .numero[hidden] { display: none; }
-  .percorso .luogo:not(.in-linea, .dopo, .ponte, .scelto, :hover) { opacity: 0.3; }
-  .percorso .luogo:not(.in-linea, .dopo, .ponte, .scelto, :hover) .cartello { display: none; }
-  .percorso .luogo::after { display: none; }
-  .percorso .luogo.dopo:not(:hover), .percorso .luogo.ponte:not(:hover) { opacity: 0.9; }
-
-  .isola {
-    position: absolute;
-    left: calc(var(--x) * var(--p) * 1px);
-    top: calc(var(--y) * var(--p) * 1px);
-    transform: translate(-50%, -50%);
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    white-space: nowrap;
-    padding: 6px 10px 7px;
-    border: 0;
-    font-size: 22px;
-    line-height: 22px;
-    color: #fff8e8;
-    background: #1b1838;
-    box-shadow: 0 0 0 2px #1b1838, 0 4px 0 2px var(--c);
-    cursor: pointer;
-    z-index: 2;
-    transition: opacity 160ms;
-  }
-  .stretto .isola { font-size: 11px; line-height: 11px; padding: 5px 7px; }
-  .isola :global(svg) { color: var(--ambra); }
-  .isola .conto { font-size: 11px; color: #b9b1e0; }
-  .isola:hover, .isola.acceso, .isola:focus-visible { background: var(--ambra); color: #1b1838; outline: none; }
-  .isola:is(:hover, .acceso, :focus-visible) :global(svg), .isola:is(:hover, .acceso, :focus-visible) .conto { color: #1b1838; }
-  .percorso .isola { opacity: 0.5; }
-  .percorso .comandi { right: 28rem; }
-
-  .cerca { position: absolute; left: 1.25rem; top: 1.25rem; z-index: 8; width: 19rem; cursor: auto; }
-  .cerca input {
-    width: 100%;
-    padding: 0.6rem 2.4rem 0.65rem 0.75rem;
-    border: 0;
-    font-family: var(--pixel);
-    font-size: 11px;
-    line-height: 16px;
-    color: var(--inchiostro);
-    background: #fff8e8;
-    box-shadow: 0 0 0 3px #1b1838, 0 5px 0 3px #1b1838;
-  }
-  .cerca input::placeholder { color: var(--inchiostro-tenue); opacity: 1; }
-  .cerca input:focus-visible { outline: 3px solid var(--ambra); outline-offset: 3px; }
-  .cerca kbd { position: absolute; right: 0.6rem; top: 0.55rem; font-size: 11px; }
-  .cerca ul { list-style: none; margin: 11px 0 0; padding: 0; background: #fff8e8; box-shadow: 0 0 0 3px #1b1838; }
-  .cerca :global(li button) { display: block; width: 100%; padding: 0.55rem 0.75rem; border: 0; text-align: left; font-family: var(--pixel); font-size: 11px; color: var(--inchiostro); background: none; cursor: pointer; border-left: 6px solid var(--c); }
-  .cerca :global(li button:hover), .cerca :global(li button:focus-visible) { background: var(--ambra); outline: none; }
-  .cerca :global(li.niente) { padding: 0.55rem 0.75rem; font-family: var(--pixel); font-size: 11px; }
-
-  .comandi { position: absolute; right: 1.25rem; top: 1.25rem; z-index: 8; display: flex; gap: 9px; }
-  .comandi button { display: grid; place-items: center; min-width: 38px; height: 36px; border: 0; color: #1b1838; background: #fff8e8; box-shadow: 0 0 0 3px #1b1838, inset 0 -4px 0 #cdb98f; cursor: pointer; font-size: 11px; }
-  .comandi button:hover { background: var(--ambra); box-shadow: 0 0 0 3px #1b1838, inset 0 -4px 0 var(--ambra-scura); }
-  .comandi button:active { box-shadow: 0 0 0 3px #1b1838; }
-  .comandi svg { width: 14px; height: 14px; margin-bottom: 4px; fill: currentColor; }
-  .comandi .tutto { padding: 0 0.8rem 4px; }
-
-  .pannello {
-    position: absolute;
-    z-index: 10;
-    top: 1.25rem;
-    right: 1.25rem;
-    width: 25rem;
-    max-height: calc(100% - 2.75rem);
-    overflow: auto;
-    overscroll-behavior: contain;
-    padding: 1.25rem 1.35rem 1.4rem;
-    background: #fff8e8;
-    box-shadow: 0 0 0 3px #1b1838, 0 6px 0 3px #1b1838;
-    cursor: auto;
-    user-select: text;
-    outline: none;
-  }
-  .pannello[hidden], .pannello [hidden] { display: none; }
-  .capo { display: grid; grid-template-columns: 60px 1fr; column-gap: 1rem; align-items: center; padding-right: 1.6rem; }
-  .mostra-icona { grid-row: span 2; width: 60px; height: 64px; }
-  .mostra-icona :global(.lastra), .mostra-icona :global(.lume) { fill: #fff; }
-  .mostra-icona :global(.spessore), .mostra-icona :global(.segno) { fill: var(--c); }
-  .ramo-pannello { margin: 0; font-size: 11px; line-height: 1.4; color: var(--inchiostro-tenue); align-self: end; }
-  .pannello h3 { margin: 0.2rem 0 0; font-size: 22px; line-height: 1.1; align-self: start; text-wrap: balance; }
-  .sintesi { margin: 1rem 0 0; font-size: 1.05rem; line-height: 1.5; }
-  .gancio { margin: 0.6rem 0 0; font-size: 1rem; font-style: italic; line-height: 1.45; color: var(--inchiostro-tenue); }
-  .azioni { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem; margin: 1.1rem 0 0.4rem; }
-  .copia-comando { border: 0; padding: 0.4rem 0; background: none; font-size: 11px; color: var(--inchiostro); text-decoration: underline 2px var(--ambra); text-underline-offset: 4px; cursor: pointer; }
-  .pannello h4 { margin: 1.1rem 0 0.45rem; font-size: 11px; color: var(--inchiostro-tenue); }
-  .pannello ul, .pannello ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
-  .pannello ol { counter-reset: tappa; }
-  .pannello li :global(button), .pannello :global(li button) { font-family: var(--pixel); font-size: 11px; line-height: 14px; padding: 5px 8px 6px; border: 0; border-left: 5px solid var(--c); text-align: left; color: var(--inchiostro); background: var(--carta-scura); cursor: pointer; }
-  .pannello :global(li button:hover) { background: var(--ambra); }
-  .tappe :global(li button)::before { counter-increment: tappa; content: counter(tappa) ' '; color: var(--inchiostro-tenue); }
-  .tappe :global(li.fatta button) { text-decoration: line-through; opacity: 0.6; }
-  .chiudi { position: absolute; right: 0.7rem; top: 0.7rem; padding: 0.5rem; border: 0; background: none; color: var(--inchiostro); cursor: pointer; line-height: 0; }
-
-  .sotto { padding-block: 1.75rem 0; }
-  .guida { margin: 0; max-width: 44rem; font-size: var(--t-medio); line-height: 1.5; }
-  .legenda { list-style: none; display: flex; flex-wrap: wrap; gap: 0.6rem 1.6rem; margin: 1.1rem 0 0; padding: 0; font-size: 11px; }
-  .legenda li { display: flex; align-items: center; gap: 0.55rem; }
-  .campione { width: 15px; height: 15px; background: #fff; box-shadow: 0 0 0 2px var(--inchiostro), inset 0 -4px 0 #cdb98f; }
-  .campione.pieno { background: #ffd15c; box-shadow: 0 0 0 2px var(--inchiostro), inset 0 -4px 0 #c98a17; }
-  .campione.ora { background: #a9dcff; box-shadow: 0 0 0 2px var(--inchiostro), inset 0 -4px 0 #4d8fc4; }
-  .campione.buono { background: var(--ambra); box-shadow: none; clip-path: polygon(29% 0, 71% 0, 71% 50%, 100% 50%, 100% 66%, 71% 83%, 71% 100%, 29% 100%, 29% 83%, 0 66%, 0 50%, 29% 50%); }
-  .tratto { width: 33px; height: 4px; background: repeating-linear-gradient(90deg, #e0982a 0 7px, transparent 7px 11px); }
-  .tratto.ponte { background: repeating-linear-gradient(90deg, #d0679b 0 3px, transparent 3px 8px); }
-  .elenco { margin-top: 1.75rem; }
-  .elenco summary { width: fit-content; cursor: pointer; font-size: 22px; line-height: 1.4; }
-  .colonne { columns: 4 14rem; column-gap: 2rem; margin-top: 1.25rem; }
-  .colonne section { break-inside: avoid; margin-bottom: 1.6rem; }
-  .colonne h3 { display: flex; align-items: center; gap: 0.5rem; margin: 0 0 0.4rem; font-size: 11px; }
-  .colonne ul { list-style: none; margin: 0; padding: 0; font-size: 1rem; line-height: 1.75; }
-  .colonne a { text-decoration-color: transparent; }
-  .colonne a:hover { text-decoration-color: var(--ambra); }
-
-  @media (max-width: 48rem) {
-    .finestra { height: 78vh; }
-    .pannello { left: 0.75rem; right: 0.75rem; top: auto; bottom: 0.9rem; width: auto; max-height: 58%; }
-    .cerca { left: 0.9rem; right: 0.9rem; width: auto; }
-    .comandi, .percorso .comandi { right: 0.9rem; top: 4.75rem; }
-  }
-</style>
+    ))}
+  </nav>
+</main>
 
 <script>
-  import { creaMondo, creaVita, curva, BORDO, type Mondo, type Scena } from '../lib/disegno';
+  const mappa = document.querySelector<HTMLElement>('.mappa')!;
+  const fili = [...mappa.querySelectorAll('.fili path')];
+  const foglie = [...mappa.querySelectorAll<HTMLElement>('[data-foglia]')];
+  const anteprima = mappa.querySelector<HTMLElement>('.anteprima')!;
 
-  type Dato = { titolo: string; ramo: string; ramoNome: string; colore: string; etichetta: string; fatto: boolean; gancio: string; sintesi: string; tappe: string[]; diretti: string[]; figli: string[]; collegati: string[]; comando: string; url: string };
-
-  for (const radice of document.querySelectorAll<HTMLElement>('[data-mappa]')) {
-    const uno = <T extends Element = HTMLElement>(s: string) => radice.querySelector<T>(s)!;
-    const { dati, mondo }: { dati: Record<string, Dato>; mondo: Mondo } = JSON.parse(uno('[data-dati]').textContent!);
-    const L = Number(radice.dataset.l), H = Number(radice.dataset.h);
-    const finestra = uno('[data-finestra]'), strato = uno('[data-strato]'), pannello = uno('[data-pannello]');
-    const tela = uno<HTMLCanvasElement>('[data-tela]'), c = tela.getContext('2d', { alpha: false })!;
-    const luoghi = new Map([...radice.querySelectorAll<HTMLAnchorElement>('.luogo')].map((n) => [n.dataset.chiave!, n]));
-    const per = new Map(mondo.punti.map((p) => [p.chiave, p]));
-    const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    // La camera: il punto del mondo al centro e quanti pixel di schermo vale un pixel del mondo.
-    const cam = { x: L / 2, y: H / 2, p: 1.5 };
-    let vw = 0, vh = 0, intera = 1.5;
-    let volo: { da: typeof cam; a: typeof cam; t0: number } | null = null;
-    let scelto: string | null = null, sopra: string | null = null;
-    let scena: Scena | null = null, vita: ReturnType<typeof creaVita> | null = null, mare: CanvasPattern | null = null;
-    let sporco = true, visibile = true, ultimo = 0;
-
-    const stretto = () => vw < 768;
-    const coperto = () => (pannello.hidden || stretto() ? 0 : 440);
-    const minimo = () => Math.min(intera, (vw - coperto()) / (L + 20));
-    const limita = (q: typeof cam) => {
-      // Con il pannello aperto la mappa può scorrere sotto, così niente resta nascosto.
-      const lato = coperto();
-      q.p = Math.min(5, Math.max(minimo(), q.p));
-      const mx = vw / q.p / 2, my = vh / q.p / 2, mp = lato / q.p;
-      q.x = mx * 2 - mp > L + 60 ? (L + mp) / 2 : Math.min(L + 30 + mp - mx, Math.max(mx - 30, q.x));
-      q.y = my * 2 > H + 60 ? H / 2 : Math.min(H + 30 - my, Math.max(my - 30, q.y));
-      return q;
-    };
-    const vai = (x: number, y: number, p: number) => {
-      const a = limita({ x, y, p });
-      if (calmo) { Object.assign(cam, a); sporco = true; return; }
-      volo = { da: { ...cam }, a, t0: performance.now() };
-    };
-    // Inquadra un rettangolo del mondo, lasciando libero lo spazio del pannello.
-    const inquadra = (x0: number, y0: number, x1: number, y1: number, max: number) => {
-      const lato = coperto(), basso = !pannello.hidden && stretto() ? vh * 0.58 : 0;
-      const p = Math.min(5, Math.max(minimo(), Math.min(max, (vw - lato - 40) / (x1 - x0), (vh - basso - 40) / (y1 - y0))));
-      vai((x0 + x1) / 2 + lato / 2 / p, (y0 + y1) / 2 + basso / 2 / p, p);
-    };
-
-    const misura = () => {
-      vw = finestra.clientWidth; vh = finestra.clientHeight;
-      const prima = intera;
-      intera = Math.max(stretto() ? 0.9 : 0.8, Math.min(vw / L, vh / H));
-      finestra.classList.toggle('stretto', vw < 1500);
-      if (Math.abs(cam.p - prima) < 0.01 || cam.p < minimo()) cam.p = intera;
-      limita(cam); sporco = true;
-    };
-
-    const tratto = (da: string, a: string, colore: string, t: number, ponte: boolean) => {
-      const p = per.get(da)!, q = per.get(a)!;
-      const lungo = Math.hypot(q.x - p.x, q.y - p.y), n = Math.ceil(lungo);
-      const passo = ponte ? 6 : 8, pieno = ponte ? 2 : 5, corsa = ponte ? 0 : Math.floor(t * 12);
-      for (const contorno of [true, false]) for (let k = 0; k <= n; k++) {
-        if ((((k - corsa) % passo) + passo) % passo >= pieno) continue;
-        const [x, y] = curva(p, q, k / n, p.ramo === q.ramo ? 0.09 : 0.14);
-        c.fillStyle = contorno ? '#1b1838' : colore;
-        if (contorno) c.fillRect(Math.round(x) - 2, Math.round(y) - 2, 4, 4); else c.fillRect(Math.round(x) - 1, Math.round(y) - 1, 2, 2);
-      }
-    };
-
-    const disegna = (ora: number) => {
-      const t = calmo ? 2 : ora / 1000;
-      // Si disegna a un multiplo intero e poi il browser riduce: i pixel restano tutti uguali.
-      const k = Math.max(1, Math.ceil(cam.p * devicePixelRatio - 0.01));
-      const w = Math.round((vw / cam.p) * k), h = Math.round((vh / cam.p) * k);
-      if (tela.width !== w || tela.height !== h) { tela.width = w; tela.height = h; }
-      const tx = Math.round(w / 2 - cam.x * k), ty = Math.round(h / 2 - cam.y * k);
-      c.setTransform(1, 0, 0, 1, 0, 0);
-      c.fillStyle = '#212b5e'; c.fillRect(0, 0, w, h);
-      c.imageSmoothingEnabled = false;
-      c.setTransform(k, 0, 0, k, tx, ty);
-      if (scena) {
-        const x0 = -tx / k, y0 = -ty / k;
-        // Oltre il bordo il mare continua: si ripete la striscia di sinistra.
-        c.save(); c.translate(-BORDO, -BORDO); c.fillStyle = mare!; c.fillRect(x0 + BORDO - 2, y0 + BORDO - 2, w / k + 4, h / k + 4); c.restore();
-        c.drawImage(scena.fondo, -BORDO, -BORDO);
-        vita!(c, t);
-        const chiave = scelto ?? sopra;
-        if (chiave) {
-          if (scelto) { c.fillStyle = 'rgba(20,18,52,.52)'; c.fillRect(x0 - 2, y0 - 2, w / k + 4, h / k + 4); }
-          const d = dati[chiave];
-          for (const x of d.collegati) tratto(chiave, x, '#ff9fd0', t, true);
-          if (scelto) for (const x of d.figli) tratto(chiave, x, '#cfe0ff', 0, true);
-          for (const x of [...(scelto ? d.tappe : []), chiave]) for (const p of dati[x].diretti) tratto(p, x, '#ffc548', t, false);
-        }
-      }
-      finestra.style.setProperty('--p', String(cam.p));
-      finestra.classList.toggle('lontano', cam.p < 1.85);
-      strato.style.transform = `translate(${vw / 2 - cam.x * cam.p}px, ${vh / 2 - cam.y * cam.p}px)`;
-    };
-
-    const giro = (ora: number) => {
-      if (visibile) {
-        if (volo) {
-          const q = Math.min(1, (ora - volo.t0) / 650), e = 1 - (1 - q) ** 3;
-          for (const v of ['x', 'y'] as const) cam[v] = volo.da[v] + (volo.a[v] - volo.da[v]) * e;
-          cam.p = volo.da.p * (volo.a.p / volo.da.p) ** e;
-          sporco = true;
-          if (q >= 1) volo = null;
-        }
-        // La vita dell'isola va a scatti, come nei vecchi giochi; la camera invece è fluida.
-        if (sporco || (!calmo && ora - ultimo > 80)) { disegna(ora); ultimo = ora; sporco = false; }
-      }
-      requestAnimationFrame(giro);
-    };
-
-    const segna = () => {
-      finestra.classList.toggle('percorso', !!scelto);
-      const d = scelto ? dati[scelto] : null;
-      for (const [k, n] of luoghi) {
-        n.classList.toggle('scelto', k === scelto);
-        n.classList.toggle('in-linea', !!d?.tappe.includes(k));
-        n.classList.toggle('dopo', !!d?.figli.includes(k));
-        n.classList.toggle('ponte', !!d?.collegati.includes(k));
-        const num = n.querySelector<HTMLElement>('[data-numero]')!, i = d ? d.tappe.indexOf(k) : -1;
-        num.hidden = i < 0; num.textContent = i < 0 ? '' : String(i + 1);
-      }
-      sporco = true;
-    };
-    const lista = (ul: HTMLElement, chiavi: string[]) => {
-      ul.replaceChildren(...chiavi.map((k) => {
-        const li = document.createElement('li'), b = document.createElement('button');
-        b.type = 'button'; b.textContent = dati[k].titolo;
-        b.style.setProperty('--c', dati[k].colore);
-        li.classList.toggle('fatta', dati[k].fatto);
-        b.addEventListener('click', () => apri(k));
-        li.append(b);
-        return li;
-      }));
-      ul.parentElement!.hidden = !chiavi.length;
-    };
-    const apri = (k: string) => {
-      const d = dati[k];
-      if (!d) return;
-      scelto = k;
-      pannello.style.setProperty('--c', d.colore);
-      uno('[data-p-icona]').replaceChildren(luoghi.get(k)!.querySelector('svg')!.cloneNode(true));
-      uno('[data-p-ramo]').textContent = d.ramoNome;
-      uno('[data-p-stato]').textContent = d.etichetta.toLowerCase();
-      uno('[data-p-titolo]').textContent = d.titolo;
-      uno('[data-p-sintesi]').textContent = d.sintesi.replaceAll('`', '');
-      uno('[data-p-gancio]').textContent = d.gancio;
-      uno('[data-p-copia]').textContent = `Copia ${d.comando}`;
-      uno<HTMLAnchorElement>('[data-p-apri]').href = d.url;
-      const n = d.tappe.length;
-      uno('[data-p-prima-titolo]').textContent = n === 1 ? 'La strada per arrivarci: 1 tappa' : `La strada per arrivarci: ${n} tappe`;
-      lista(uno('[data-p-prima-lista]'), d.tappe);
-      lista(uno('[data-p-dopo-lista]'), d.figli);
-      lista(uno('[data-p-ponti-lista]'), d.collegati);
-      pannello.hidden = false; pannello.scrollTop = 0;
-      segna();
-      const tutti = [k, ...d.tappe].map((q) => per.get(q)!);
-      inquadra(Math.min(...tutti.map((q) => q.x)) - 60, Math.min(...tutti.map((q) => q.y)) - 40, Math.max(...tutti.map((q) => q.x)) + 60, Math.max(...tutti.map((q) => q.y)) + 45, 2.8);
-      pannello.focus({ preventScroll: true });
-    };
-    const chiudi = () => {
-      const k = scelto;
-      pannello.hidden = true; scelto = null; segna(); vai(cam.x, cam.y, cam.p);
-      if (k) luoghi.get(k)?.focus({ preventScroll: true });
-    };
-
-    for (const a of document.querySelectorAll<HTMLAnchorElement>('[data-vai]')) a.addEventListener('click', (e) => {
-      if (e.metaKey || e.ctrlKey || !dati[a.dataset.vai!]) return;
-      e.preventDefault();
-      finestra.scrollIntoView({ behavior: calmo ? 'auto' : 'smooth' });
-      apri(a.dataset.vai!);
+  // Passando su una foglia o su un gruppo resta acceso solo il suo filo.
+  function accendi(scelte: HTMLElement[]) {
+    mappa.classList.toggle('guarda', scelte.length > 0);
+    foglie.forEach((f, i) => {
+      const si = scelte.includes(f);
+      f.classList.toggle('acceso', si);
+      fili[i].classList.toggle('acceso', si);
     });
-
-    let mosso = false;
-    for (const [k, n] of luoghi) {
-      n.draggable = false;
-      n.addEventListener('mouseenter', () => { sopra = k; sporco = true; });
-      n.addEventListener('mouseleave', () => { sopra = null; sporco = true; });
-      n.addEventListener('focus', () => {
-        const p = per.get(k)!;
-        // Con la tastiera la mappa segue il fuoco.
-        if (n.matches(':focus-visible') && !scelto && (Math.abs(p.x - cam.x) > vw / cam.p / 2.3 || Math.abs(p.y - cam.y) > vh / cam.p / 2.3)) vai(p.x, p.y, cam.p);
-      });
-      n.addEventListener('click', (e) => {
-        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
-        e.preventDefault();
-        if (!mosso) apri(k);
-      });
-    }
-    // Il fuoco su un elemento fuori vista farebbe scorrere il riquadro: la camera la muoviamo noi.
-    finestra.addEventListener('scroll', () => { finestra.scrollLeft = 0; finestra.scrollTop = 0; });
-
-    const sbarca = (id: string) => {
-      if (scelto) chiudi();
-      const s = mondo.isole.find((q) => q.id === id)!;
-      const su = Math.min(s.cy - s.h / 2, s.eroe[1] - 50);
-      inquadra(s.cx - s.w / 2, su, s.cx + s.w / 2, s.cy + s.h / 2 + 14, 4);
-    };
-    const cartelli = new Map([...radice.querySelectorAll<HTMLElement>('[data-isola]')].map((b) => [b.dataset.isola!, b]));
-    for (const [id, b] of cartelli) b.addEventListener('click', () => { if (!mosso) sbarca(id); });
-    // Da lontano tutta l'isola è un bottone: si clicca il terreno e ci si avvicina.
-    const isolaSotto = (e: MouseEvent) => {
-      if (scelto || cam.p >= 1.85 || (e.target as Element).closest('a, button, input, ul')) return null;
-      const r = finestra.getBoundingClientRect();
-      const x = cam.x + (e.clientX - r.left - vw / 2) / cam.p, y = cam.y + (e.clientY - r.top - vh / 2) / cam.p;
-      return mondo.isole.find((s) => Math.abs(x - s.cx) < s.w / 2 && Math.abs(y - s.cy) < s.h / 2)?.id ?? null;
-    };
-    finestra.addEventListener('click', (e) => { const id = isolaSotto(e); if (id && !mosso) sbarca(id); });
-    finestra.addEventListener('mousemove', (e) => {
-      const id = isolaSotto(e);
-      finestra.classList.toggle('su-isola', !!id);
-      for (const [k, b] of cartelli) b.classList.toggle('acceso', k === id);
-    });
-
-    for (const b of radice.querySelectorAll<HTMLElement>('[data-zoom]')) b.addEventListener('click', () => { const q = volo?.a ?? cam; vai(q.x, q.y, q.p * (b.dataset.zoom === '1' ? 1.4 : 1 / 1.4)); });
-    uno('[data-tutto]').addEventListener('click', () => { if (scelto) chiudi(); vai(L / 2, H / 2, intera); });
-    uno('[data-chiudi]').addEventListener('click', chiudi);
-    uno('[data-p-copia]').addEventListener('click', async (e) => {
-      const b = e.currentTarget as HTMLElement, testo = dati[scelto!].comando;
-      try { await navigator.clipboard.writeText(testo); b.textContent = 'Copiato, incollalo in Claude Code'; } catch { b.textContent = testo; }
-    });
-
-    // Trascinare, e zoom con pizzico o ctrl + rotella attorno al cursore.
-    let presa: { x: number; y: number; cx: number; cy: number } | null = null;
-    finestra.addEventListener('pointerdown', (e) => {
-      mosso = false;
-      if (e.button !== 0 || (e.target as Element).closest('.pannello, .cerca, .comandi')) return;
-      volo = null; presa = { x: e.clientX, y: e.clientY, cx: cam.x, cy: cam.y };
-    });
-    addEventListener('pointermove', (e) => {
-      if (!presa) return;
-      const dx = e.clientX - presa.x, dy = e.clientY - presa.y;
-      if (!mosso && Math.hypot(dx, dy) < 6) return;
-      mosso = true; finestra.classList.add('trascina');
-      cam.x = presa.cx - dx / cam.p; cam.y = presa.cy - dy / cam.p;
-      limita(cam); sporco = true;
-    });
-    const lascia = () => { presa = null; finestra.classList.remove('trascina'); };
-    addEventListener('pointerup', lascia); addEventListener('pointercancel', lascia);
-    finestra.addEventListener('wheel', (e) => {
-      if (!(e.ctrlKey || e.metaKey) || (e.target as Element).closest('.pannello')) return;
-      e.preventDefault(); volo = null;
-      const r = finestra.getBoundingClientRect(), mx = e.clientX - r.left - vw / 2, my = e.clientY - r.top - vh / 2;
-      const wx = cam.x + mx / cam.p, wy = cam.y + my / cam.p;
-      cam.p = Math.min(5, Math.max(minimo(), cam.p * Math.exp(-e.deltaY * 0.01)));
-      cam.x = wx - mx / cam.p; cam.y = wy - my / cam.p;
-      limita(cam); sporco = true;
-    }, { passive: false });
-
-    // Ricerca.
-    const cerca = uno<HTMLInputElement>('[data-cerca]'), trovati = uno('[data-trovati]');
-    const piatto = (s: string) => s.toLowerCase().normalize('NFD').replace(/\p{Diacritic}/gu, '');
-    const svuota = () => { cerca.value = ''; trovati.hidden = true; };
-    cerca.addEventListener('input', () => {
-      const q = piatto(cerca.value.trim());
-      const voto = (d: Dato) => (piatto(d.titolo).startsWith(q) ? 0 : piatto(d.titolo).includes(q) ? 1 : piatto(d.gancio + d.sintesi).includes(q) ? 2 : 9);
-      const k = q ? Object.keys(dati).filter((x) => voto(dati[x]) < 9).sort((a, b) => voto(dati[a]) - voto(dati[b])).slice(0, 7) : [];
-      lista(trovati, k);
-      (trovati.parentElement as HTMLElement).hidden = false;
-      if (q && !k.length) { const li = document.createElement('li'); li.className = 'niente'; li.textContent = 'Non è ancora sulla mappa.'; trovati.append(li); }
-      trovati.hidden = !q;
-      trovati.querySelectorAll('button').forEach((b) => b.addEventListener('click', svuota));
-    });
-    cerca.addEventListener('keydown', (e) => { if (e.key === 'Enter') trovati.querySelector('button')?.click(); if (e.key === 'Escape') svuota(); });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && !pannello.hidden) chiudi();
-      if (e.key === '/' && !(e.target as Element).closest('input, textarea')) { e.preventDefault(); finestra.scrollIntoView({ block: 'nearest' }); cerca.focus({ preventScroll: true }); }
-    });
-
-    new ResizeObserver(misura).observe(finestra);
-    new IntersectionObserver(([e]) => { visibile = e.isIntersecting; sporco = true; }).observe(finestra);
-    misura();
-    requestAnimationFrame(giro);
-    setTimeout(() => {
-      scena = creaMondo(mondo, L, H);
-      vita = creaVita(mondo, scena, L, H);
-      const striscia = document.createElement('canvas');
-      striscia.width = 50; striscia.height = scena.fondo.height;
-      striscia.getContext('2d')!.drawImage(scena.fondo, 0, 0);
-      mare = c.createPattern(striscia, 'repeat');
-      sporco = true;
-      // Da una scheda si torna sullo stesso argomento.
-      const id = new URLSearchParams(location.search).get('argomento');
-      const k = id && Object.keys(dati).find((q) => q.endsWith('/' + id));
-      if (k) apri(k);
-    }, 0);
+    const rami = scelte.length === 1 ? scelte[0].dataset.rami : undefined;
+    mappa.classList.toggle('sbircia', !!rami);
+    if (rami) anteprima.replaceChildren(...rami.split('|').map((r) => Object.assign(document.createElement('li'), { textContent: r })));
   }
+  const cosa = (bersaglio: EventTarget | null) => {
+    const el = bersaglio as HTMLElement;
+    const foglia = el.closest<HTMLElement>('[data-foglia]');
+    if (foglia) return [foglia];
+    const titolo = el.closest('h2');
+    return titolo ? [...titolo.closest('[data-gruppo]')!.querySelectorAll<HTMLElement>('[data-foglia]')] : [];
+  };
+  mappa.addEventListener('pointerover', (e) => e.pointerType === 'mouse' && accendi(cosa(e.target)));
+  mappa.addEventListener('pointerleave', () => accendi([]));
+  mappa.addEventListener('focusin', (e) => accendi(cosa(e.target)));
+  mappa.addEventListener('focusout', () => accendi([]));
+
+  // Il nome scelto diventa il titolo al centro della pagina nuova.
+  mappa.addEventListener('click', (e) => {
+    const link = (e.target as HTMLElement).closest('a');
+    if (link) link.style.viewTransitionName = 'fuoco';
+  });
+  addEventListener('pageshow', () => {
+    mappa.querySelectorAll<HTMLElement>('a[style]').forEach((a) => a.removeAttribute('style'));
+  });
+
+  addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && mappa.classList.contains('interna') && !(e.target instanceof HTMLInputElement)) location.href = '/';
+  });
 </script>

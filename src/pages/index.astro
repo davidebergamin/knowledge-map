@@ -1,6 +1,19 @@
 ---
-import PaginaMateria from '../components/PaginaMateria.astro';
-// Per ora c'è una sola materia: la home è il suo albero.
+import Base from '../layouts/Base.astro';
+import Mappa from '../components/Mappa.astro';
+import { AREE, DISCIPLINE, QUANTI, slug } from '../lib/mappa';
+
+const gruppi = AREE.map((a) => ({
+  nome: a.nome,
+  id: slug(a.nome),
+  tinta: a.tinta,
+  foglie: a.discipline.map((d) => ({ nome: d.nome, id: d.id, href: `/${d.id}/`, anteprima: d.rami.map((r) => r.nome) })),
+}));
+const numero = QUANTI.toLocaleString('it-IT', { useGrouping: 'always' } as Intl.NumberFormatOptions);
 ---
 
-<PaginaMateria materia="informatica" />
+<Base titolo="La mappa della conoscenza umana" descrizione={`Tutto quello che sappiamo in una sola mappa: ${DISCIPLINE.length} discipline e ${numero} argomenti.`}>
+  <Mappa titolo="La conoscenza umana" gruppi={gruppi} etichetta="Tutte le discipline">
+    <p>{DISCIPLINE.length} discipline, {numero} argomenti.<br />Aprine una.</p>
+  </Mappa>
+</Base>
