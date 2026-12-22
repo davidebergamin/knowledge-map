@@ -12,7 +12,7 @@ export interface Luogo { area: Area; disciplina: Disciplina; ramo: Ramo<Argoment
 export interface Persona extends Voce { chi: string; vita: string; nascita?: number; luoghi: Luogo[]; vicine: Persona[] }
 
 export const slug = (s: string) =>
-  s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\+/g, 'p').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 const aree = import.meta.glob<string>('../../mappa/*.md', { query: '?raw', import: 'default', eager: true });
 const dettagli = import.meta.glob<string>('../../mappa/dettagli/*.md', { query: '?raw', import: 'default', eager: true });
@@ -98,9 +98,12 @@ export const LUOGHI: Luogo[] = DISCIPLINE.flatMap(({ area, disciplina }) => disc
   ramo.voci.map((argomento) => ({ area, disciplina, ramo, argomento, tinta: sfuma(area.tinta, i, disciplina.rami.length) }))));
 
 // Le persone si scrivono solo dentro gli argomenti: le loro pagine e i legami tra loro vengono da lì.
-type Data = { anno: number; circa?: boolean } | null;
+type Data = { anno: number; circa?: boolean; secolo?: boolean } | null;
 const dati = anagrafe as Record<string, { nascita: Data; morte: Data; chi: string }>;
 const anno = (d: Data) => (d ? `${d.circa ? 'circa ' : ''}${Math.abs(d.anno)}${d.anno < 0 ? ' a.C.' : ''}` : '');
+
+const ROMANI = ' I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI'.split(' ');
+const secolo = (d: Data) => (d?.secolo ? ROMANI[Math.ceil(Math.abs(d.anno) / 100)] : '');
 
 const persone = new Map<string, Persona>();
 for (const luogo of LUOGHI) for (const scritto of luogo.argomento.persone) {
@@ -108,7 +111,8 @@ for (const luogo of LUOGHI) for (const scritto of luogo.argomento.persone) {
     const d = dati[scritto];
     if (!d) { errori.push(`${luogo.disciplina.nome}, ${luogo.argomento.nome}: «${scritto}» non è verificata, lancia node strumenti/persone.mjs`); continue; }
     const nome = scritto.replace(/\s*\(.*\)$/, '');
-    const vita = d.morte ? `${anno(d.nascita)}–${anno(d.morte)}` : d.nascita ? `nascita ${anno(d.nascita)}` : '';
+    const secoli = [...new Set([secolo(d.nascita), secolo(d.morte)])].filter(Boolean).join('–');
+    const vita = secoli ? `${secoli} secolo${(d.nascita ?? d.morte)!.anno < 0 ? ' a.C.' : ''}` : d.morte ? `${anno(d.nascita)}–${anno(d.morte)}` : d.nascita ? `nascita ${anno(d.nascita)}` : '';
     persone.set(scritto, { nome, id: slug(scritto), chi: d.chi, vita, nascita: d.nascita?.anno, luoghi: [], vicine: [] });
   }
   persone.get(scritto)!.luoghi.push(luogo);

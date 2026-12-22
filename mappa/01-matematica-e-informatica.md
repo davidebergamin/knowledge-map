@@ -29,7 +29,7 @@ Dati in pratica: Disegno degli esperimenti, Sondaggi, Pulizia dei dati, Visualiz
 Informatica teorica: Automi, Complessità computazionale, Teoria dell'informazione, Compressione dei dati, P contro NP
 Algoritmi e strutture dati: Ordinamento, Ricerca, Alberi, Tabelle hash, Grafi, Programmazione dinamica
 Hardware: Codice binario, Porte logiche, Processore, Memoria, GPU, Computer quantistici, Supporti di memoria, Periferiche
-Sistemi: Sistema operativo, File system, Concorrenza, Virtualizzazione, Sistemi distribuiti, Cloud computing
+Sistemi: Sistema operativo, File system, Software applicativo, Concorrenza, Virtualizzazione, Sistemi distribuiti, Cloud computing
 Programmazione: Linguaggi di programmazione, Compilatori, Programmazione a oggetti, Programmazione funzionale, Debugging, Controllo di versione, Ingegneria del software
 Reti e web: Internet, Protocolli di rete, DNS, World Wide Web, Reti wireless
 Dati: Database, SQL, Big data, Motori di ricerca, Formati di file

@@ -7,22 +7,22 @@ import type { Gruppo } from '../../lib/disposizione';
 export const getStaticPaths = () => PERSONE.map((p) => ({ params: { persona: p.id }, props: p }));
 const p = Astro.props;
 
-// A sinistra gli argomenti, per ramo; a destra chi compare negli stessi argomenti.
+const discipline = [...new Map(p.luoghi.map((l) => [l.disciplina.id, l.disciplina])).values()];
+// A sinistra gli argomenti, per ramo o, se sono di più discipline, per disciplina; a destra chi compare negli stessi argomenti.
 const gruppi: Gruppo[] = [];
 for (const { disciplina, ramo, argomento, tinta } of p.luoghi) {
-  const id = `${disciplina.id}-${ramo.id}`;
+  const { nome, id } = discipline.length > 1 ? disciplina : ramo;
   let g = gruppi.find((x) => x.id === id);
-  if (!g) gruppi.push(g = { nome: ramo.nome, id, tinta, foglie: [] });
+  if (!g) gruppi.push(g = { nome, id, tinta, foglie: [] });
   g.foglie.push({ nome: argomento.nome, id: argomento.id, href: `/${disciplina.id}/${argomento.id}/`, anteprima: argomento.rami.map((r) => r.nome) });
 }
 if (p.vicine.length) gruppi.push({
   nome: 'Stessi argomenti', id: 'vicine', tinta: 0, persone: true,
   foglie: p.vicine.map((q) => ({ nome: q.nome, id: q.id, href: `/persone/${q.id}/`, anteprima: q.luoghi.filter((l) => p.luoghi.includes(l)).map((l) => l.argomento.nome) })),
 });
-const discipline = [...new Map(p.luoghi.map((l) => [l.disciplina.id, l.disciplina])).values()];
 ---
 
-<Base titolo={`${p.nome}, la mappa`} descrizione={`${p.nome} (${p.vita}), ${p.chi}: i suoi argomenti sulla mappa della conoscenza umana.`}>
+<Base titolo={`${p.nome}, la mappa`} descrizione={`${[p.nome, p.vita, p.chi].filter(Boolean).join(', ')}: i suoi argomenti sulla mappa della conoscenza umana.`}>
   <nav slot="percorso" class="percorso" aria-label="Percorso">
     <a href="/">La conoscenza umana</a>{discipline.length === 1 && <><a href={`/${discipline[0].id}/`}>{discipline[0].nome}</a><a href={`/${discipline[0].id}/persone/`}>Le persone</a></>}
   </nav>
