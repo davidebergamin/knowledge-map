@@ -81,7 +81,7 @@ Secondo principio: Aumento dell'entropia, Processi irreversibili, Disuguaglianza
 Tempo: Freccia del tempo, Morte termica dell'universo, Paradosso di Loschmidt
 Paradossi: Diavoletto di Maxwell, Paradosso di Gibbs, Principio di Landauer
 Fuori equilibrio: Strutture dissipative, Produzione di entropia, Teorema di fluttuazione
-Persone: Rudolf Clausius, James Clerk Maxwell, Ludwig Boltzmann, Johann Josef Loschmidt, Josiah Willard Gibbs, Claude Shannon, Ilya Prigogine, Rolf Landauer
+Persone: Rudolf Clausius, James Clerk Maxwell, Ludwig Boltzmann, Josef Loschmidt, Josiah Willard Gibbs, Claude Shannon, Ilya Prigogine, Rolf Landauer
 
 ## Meccanica statistica
 Teoria cinetica: Teoria cinetica dei gas, Cammino libero medio, Distribuzione di Maxwell-Boltzmann, Equipartizione dell'energia, Moto browniano, Effusione, Osmosi
@@ -265,7 +265,7 @@ Soluzioni: Metrica di Schwarzschild, Metrica di Kerr, Metrica di Friedmann, Sing
 Prove: Precessione del perielio di Mercurio, Deflessione della luce, Redshift gravitazionale, Ritardo di Shapiro
 Conseguenze: Buchi neri, Lenti gravitazionali, Dilatazione gravitazionale del tempo, Trascinamento dei riferimenti, Espansione dell'universo, Teorema no-hair
 Matematica: Geometria riemanniana, Calcolo tensoriale, Geodetiche
-Persone: Bernhard Riemann, Gregorio Ricci-Curbastro, Tullio Levi-Civita, Albert Einstein, Karl Schwarzschild, Arthur Eddington, Aleksandr Aleksandrovič Fridman, Georges Lemaître, Roy Kerr, Roger Penrose, Stephen Hawking
+Persone: Bernhard Riemann, Gregorio Ricci-Curbastro, Tullio Levi-Civita, Albert Einstein, Karl Schwarzschild, Arthur Eddington, Aleksandr Fridman, Georges Lemaître, Roy Kerr, Roger Penrose, Stephen Hawking
 
 ## Spaziotempo
 Struttura: Quattro dimensioni, Evento, Linea di universo, Intervallo spaziotemporale
@@ -352,7 +352,7 @@ Modelli: Modello a goccia, Modello a guscio, Numeri magici, Isola di stabilità,
 Reazioni: Fissione nucleare, Fusione nucleare, Reazione a catena, Massa critica, Cattura neutronica, Sezione d'urto, Fusione nucleare fredda
 Nelle stelle: Nucleosintesi stellare, Catena protone-protone, Ciclo CNO, Nucleosintesi primordiale
 Applicazioni: Reattore nucleare, Bomba atomica, Medicina nucleare, Radiodatazione
-Persone: Marie Curie, Ernest Rutherford, James Chadwick, Enrico Fermi, Lise Meitner, Otto Hahn, Hans Bethe, Maria Goeppert-Mayer, Chien-Shiung Wu, J. Robert Oppenheimer, Hideki Yukawa
+Persone: Marie Curie, Ernest Rutherford, James Chadwick, Enrico Fermi, Lise Meitner, Otto Hahn, Hans Bethe, Maria Goeppert-Mayer, Chien-Shiung Wu, Robert Oppenheimer, Hideki Yukawa
 
 ## Fisica delle particelle
 Famiglie: Fermioni, Bosoni, Leptoni, Adroni, Barioni, Mesoni, Pioni, Kaoni, Iperoni, Pentaquark, Tetraquark

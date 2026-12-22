@@ -23,7 +23,7 @@ Il sito è **solo la mappa**. Niente lezioni, schede, prerequisiti, progressi, p
 | Percorso | Cosa contiene |
 |---|---|
 | `mappa/NN-area.md` | I contenuti: un file per area, l'ordine dei file è l'ordine sulla mappa |
-| `mappa/dettagli/<disciplina>.md` | Il terzo livello: cosa c'è dentro ogni argomento e le persone. Fatti: Fisica e tutta l'area Matematica e informatica |
+| `mappa/dettagli/<disciplina>.md` | Il terzo livello: cosa c'è dentro ogni argomento e le persone. Fatte due aree intere: Matematica e informatica; Fisica, chimica e scienze della Terra |
 | `dati/persone.json` | Date e descrizioni da Wikidata, scritte da `strumenti/persone.mjs`; le correzioni a mano restano |
 | `dati/voci.json` | Titolo della voce inglese per le persone senza voce italiana, con un altro nome o con omonimi |
 | `dati/essenziali.json` | 7.678 voci: le essenziali di Wikipedia (livello 4 senza biografie, città e paesi; livello 5 per Fisica), con cui si misura cosa manca |
@@ -61,7 +61,7 @@ Persone: Nome Cognome, Nome Cognome
 ### Aggiungere il dettaglio di una disciplina
 
 1. Scrivere `mappa/dettagli/<disciplina>.md` con tutti i suoi argomenti.
-2. `node strumenti/persone.mjs`: ogni persona deve esistere; guardare gli avvisi e le descrizioni, perché un omonimo passa facilmente («Hans Geiger» era un calciatore) e Wikidata a volte sbaglia le morti recenti. Le descrizioni che mancano in italiano si scrivono a mano in `dati/persone.json`.
+2. `node strumenti/persone.mjs` (circa 2 persone al secondo; se Wikidata rallenta si aspetta, mai in parallelo): ogni persona deve esistere; guardare gli avvisi e le descrizioni, perché un omonimo passa facilmente («Hans Geiger» era un calciatore) e Wikidata a volte sbaglia le date: lo script le confronta con Wikipedia e segnala anche la stessa persona scritta in due modi. Le descrizioni che mancano in italiano si scrivono a mano in `dati/persone.json`.
 3. `node strumenti/copertura.mjs <parola inglese della sezione>`: leggere cosa manca e aggiungere i buchi veri. Molte voci ci sono già con un altro nome: non si insegue il 100%.
 4. `npm run build` e misura delle sovrapposizioni.
 

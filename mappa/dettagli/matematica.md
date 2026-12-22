@@ -45,7 +45,7 @@ Trovarli: Crivello di Eratostene, Test di primalità, Test di Miller-Rabin, Test
 Distribuzione: Teorema dei numeri primi, Funzione enumerativa dei primi, Intervalli tra i primi
 Famiglie: Primi di Mersenne, Primi di Fermat, Primi gemelli, Primi di Sophie Germain
 Usi: RSA, Fattorizzazione di interi, Generazione di chiavi
-Persone: Euclide, Eratostene di Cirene, Marin Mersenne, Pierre de Fermat, Christian Goldbach, Bernhard Riemann, Jacques Hadamard, Charles-Jean de La Vallée Poussin, Paul Erdős, Zhang Yitang
+Persone: Euclide, Eratostene, Marin Mersenne, Pierre de Fermat, Christian Goldbach, Bernhard Riemann, Jacques Hadamard, Charles-Jean de La Vallée Poussin, Paul Erdős, Zhang Yitang
 
 ## Operazioni
 Quattro operazioni: Addizione, Sottrazione, Moltiplicazione, Divisione
@@ -167,7 +167,7 @@ Superfici: Curvatura gaussiana, Curvatura media, Prima forma fondamentale, Theor
 Geometria riemanniana: Metrica riemanniana, Geodetiche, Tensore di Riemann, Connessione
 Strumenti: Forme differenziali, Calcolo tensoriale, Derivata covariante, Fibrati
 Teoremi: Teorema di Gauss-Bonnet, Teorema di Nash, Teorema di Hopf-Rinow
-Persone: Gaspard Monge, Carl Friedrich Gauss, Bernhard Riemann, Gregorio Ricci Curbastro, Tullio Levi-Civita, Élie Cartan, Chern Shiing-Shen, John Nash
+Persone: Gaspard Monge, Carl Friedrich Gauss, Bernhard Riemann, Gregorio Ricci-Curbastro, Tullio Levi-Civita, Élie Cartan, Chern Shiing-Shen, John Nash
 
 ## Geometria algebrica
 Oggetti: Varietà algebriche, Curve algebriche, Superfici algebriche, Curve ellittiche

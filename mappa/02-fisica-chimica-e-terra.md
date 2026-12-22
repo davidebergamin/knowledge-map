@@ -11,7 +11,7 @@ Fisica quantistica: Meccanica quantistica, Dualismo onda-particella, Principio d
 Struttura della materia: Fisica atomica, Fisica nucleare, Fisica delle particelle, Fisica della materia condensata, Superconduttività, Plasma, Radioattività, Modello standard
 
 ## Chimica
-Struttura della materia: Atomo, Tavola periodica, Orbitali, Legame chimico, Isotopi, Forze intermolecolari, Elementi chimici
+Struttura della materia: Atomo, Tavola periodica, Orbitali, Legame chimico, Isotopi, Forze intermolecolari, Elementi chimici, Metalli di transizione, Lantanoidi e attinoidi
 Reazioni: Stechiometria, Acidi e basi, Ossidoriduzione, Cinetica chimica, Equilibrio chimico, Catalisi, Mole
 Stati e soluzioni: Gas, Liquidi, Solidi cristallini, Soluzioni, Colloidi, Miscele
 Chimica organica: Idrocarburi, Gruppi funzionali, Isomeria, Polimeri, Sintesi organica, Biomolecole
@@ -57,7 +57,8 @@ Coste e acque dolci: Coste, Estuari, Laghi, Zone umide, Ciclo dell'acqua
 Esplorazione: Sonar, Batiscafi, Boe, Mappatura dei fondali
 
 ## Geografia
-Geografia fisica: Continenti, Oceani, Montagne, Deserti, Isole, Bacini idrografici, Fiumi e laghi, Mari
+Terre: Continenti, Montagne, Pianure e altopiani, Deserti, Isole, Parchi naturali
+Acque: Oceani, Mari, Stretti e canali, Fiumi, Laghi, Bacini idrografici
 Geografia umana: Popolazione, Insediamenti, Migrazioni, Confini, Geografia culturale
 Geografia economica: Risorse naturali, Commercio, Vie di trasporto, Sviluppo, Turismo, Agricoltura nel mondo
 Paesi e regioni: Europa, Asia, Africa, Americhe, Oceania, Regioni polari, Stati del mondo, Capitali
