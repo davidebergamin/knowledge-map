@@ -6,6 +6,8 @@ Il sito è una **mappa**: mostra tutti gli argomenti, l'ordine consigliato e i c
 
 Per ora si prova con l'informatica; matematica e fisica arrivano dopo, quando la mappa di informatica funziona. È uno strumento per Davide, che magari un giorno condivide.
 
+La mappa è un arcipelago in pixel art: ogni ramo è un'isola con il suo paesaggio, ogni argomento un luogo. Scegliendo un argomento si accende la strada per arrivarci, tappa per tappa. Un argomento completato accende la sua lanterna. Tutto quello che si vede sulla mappa deve aiutare a orientarsi: la decorazione sta attorno, mai sopra i nomi e i sentieri.
+
 ## La regola che conta più di tutte
 
 **Davide impara, Claude non studia al posto suo.** Quindi:
@@ -25,7 +27,10 @@ Per ora si prova con l'informatica; matematica e fisica arrivano dopo, quando la
 | `src/components/simulazioni/` | Le simulazioni interattive dei nodi | sì |
 | `studio/errori/<materia>/<nodo>.md` | Gli errori fatti nelle interrogazioni, la base dei ripassi | no |
 | `studio/diario/AAAA-MM-GG.md` | Una riga per ogni sessione di studio (serve alla serie di giorni) | no, solo la data |
-| `src/lib/albero-core.mjs` | Stati, XP, livelli, intervalli di ripasso, disposizione dell'albero | |
+| `src/lib/albero-core.mjs` | Stati, XP, livelli, intervalli di ripasso | |
+| `src/lib/mondo.mjs` | La geografia della mappa: posizione delle isole (una per ramo) e posto di ogni argomento sulla griglia dell'isola | |
+| `src/lib/disegno.ts` | Il pittore in pixel: mare, isole, piante, monumenti, animazioni. Tutto codice, nessuna immagine | |
+| `src/lib/icone.ts` | L'icona 9×9 di ogni argomento | |
 
 ### Frontmatter di un nodo
 
@@ -97,7 +102,9 @@ Ogni comando, prima di tutto: `npm run stato` per sapere data di oggi, nodi in c
 
 ## Far crescere l'albero
 
-Un nodo nuovo nasce da una domanda aperta o da una curiosità di Davide. Si aggiunge un file con frontmatter completo (scheda compresa), prerequisiti veri (cosa serve sapere prima) e, se ci sono, ponti verso altri rami. Una materia nuova è una cartella nuova in `albero/`. Se serve un ramo nuovo, va aggiunto a `RAMI` in `albero-core.mjs` con un colore che si distingua dagli altri. Dopo ogni modifica all'albero: `npm run build`, che fallisce se un prerequisito o un ponte non esiste, se manca la scheda o se c'è un ciclo.
+Un nodo nuovo nasce da una domanda aperta o da una curiosità di Davide. Si aggiunge un file con frontmatter completo (scheda compresa), prerequisiti veri (cosa serve sapere prima) e, se ci sono, ponti verso altri rami. Poi si disegna la sua icona 9×9 in `icone.ts` (senza, si usa quella del ramo) e gli si dà un posto in `mondo.mjs` (senza, va nella prima casella libera dell'isola; se non c'è posto il build fallisce e la griglia va allargata). Scegli il posto in modo che i sentieri non si incrocino e non copra il monumento.
+
+Una materia nuova è una cartella nuova in `albero/`. Se serve un ramo nuovo, va aggiunto a `RAMI` in `albero-core.mjs` con un colore che si distingua dagli altri, più un'isola in `mondo.mjs` e un bioma con il suo monumento in `disegno.ts`. Dopo ogni modifica all'albero: `npm run build`, che fallisce se un prerequisito o un ponte non esiste, se manca la scheda o se c'è un ciclo.
 
 ## Sviluppo e pubblicazione
 

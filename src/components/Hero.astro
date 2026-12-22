@@ -1,0 +1,160 @@
+---
+// La testata: tramonto sul mare, una scogliera con l'albero e qualcuno che studia. Il mare continua nella mappa.
+---
+
+<canvas class="hero" data-hero aria-hidden="true"></canvas>
+
+<style>
+  .hero { position: absolute; left: 0; bottom: 0; height: 100%; image-rendering: pixelated; }
+</style>
+
+<script>
+  import { Tela, pianta, rumore } from '../lib/disegno';
+  import { casuale } from '../lib/pixel';
+
+  const P = 3;
+  const CIELO = ['#1b1840', '#241f52', '#332764', '#4b3176', '#6d3d84', '#96498a', '#c25f86', '#e67f78', '#f7a873', '#ffd08a'];
+  const ACQUA = ['#f0a07c', '#c97089', '#8d5490', '#5d4788', '#3f3f7c', '#2f3a72', '#26336a', '#212b5e'];
+  // Matrice di Bayer 4×4: sfuma due colori a puntini.
+  const B = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
+  const soglia = (x: number, y: number) => (B[(y & 3) * 4 + (x & 3)] + 0.5) / 16;
+
+  const tela = document.querySelector<HTMLCanvasElement>('[data-hero]')!;
+  const c = tela.getContext('2d', { alpha: false })!;
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function scena(L: number, H: number) {
+    const t = new Tela(L, H), caso = casuale(5);
+    const O = Math.round(H * 0.69); // orizzonte
+    const SX = Math.round(L * 0.6), SY = O - 5; // sole
+    for (let y = 0; y < O; y++) for (let x = 0; x < L; x++) {
+      // Attorno al sole il cielo è più caldo.
+      const vicino = Math.max(0, 1 - Math.hypot((x - SX) / 210, (y - SY) / 75)) * 0.24;
+      const v = Math.min(0.999, (y / O) ** 1.35 * (0.5 + 0.38 * Math.min(1, Math.max(0, (x / L - 0.2) / 0.32))) + vicino) * (CIELO.length - 1), i = Math.floor(v);
+      t.p(x, y, CIELO[v - i > soglia(x, y) ? i + 1 : i]);
+    }
+    const stelle: [number, number, number][] = [];
+    for (let k = 0; k < L / 4; k++) { const x = Math.floor(caso() * L), y = Math.floor(caso() ** 1.7 * O * 0.62); t.p(x, y, k % 5 ? '#a99bd6' : '#fff3d0'); if (k % 6 === 0) stelle.push([x, y, caso() * 6]); }
+    // Luna sottile.
+    const lx = Math.round(L * 0.47), ly = 24;
+    for (let y = -8; y <= 8; y++) for (let x = -8; x <= 8; x++) if (x * x + y * y <= 64 && (x + 4) ** 2 + (y + 2) ** 2 > 56) t.p(lx + x, ly + y, '#fff1cf');
+    // Sole.
+    for (let y = -19; y <= 19; y++) for (let x = -19; x <= 19; x++) if (x * x + y * y <= 19 * 19 && SY + y < O) t.p(SX + x, SY + y, y < -8 ? '#fff6cf' : y < 0 ? '#ffe7a0' : '#ffcf7a');
+    // Isole lontane.
+    for (const [q, w, h, col, lume] of [[0.08, 70, 13, '#7d4a88', '#b7658c'], [0.33, 46, 8, '#8f5490', '#cf7a8c'], [0.72, 80, 17, '#6d437f', '#b0638b']] as [number, number, number, string, string][]) {
+      const cx = L * q;
+      for (let x = -w / 2; x <= w / 2; x++) { const a = Math.round(h * Math.sqrt(Math.max(0, 1 - (x / (w / 2)) ** 2)) * (0.72 + 0.28 * Math.sin(x / 5 + q * 40)) + (Math.round(x) % 5 === 0 ? 2 : 0)); for (let k = 0; k < a; k++) t.p(cx + x, O - 1 - k, k === a - 1 ? lume : col); }
+    }
+    // Mare.
+    for (let y = O; y < H; y++) for (let x = 0; x < L; x++) {
+      const v = Math.min(0.999, ((y - O) / (H - O)) ** 0.6) * (ACQUA.length - 1), i = Math.floor(v);
+      t.p(x, y, ACQUA[v - i > soglia(x, y) ? i + 1 : i]);
+    }
+    const fondo = t.canvas();
+    t.dati = new ImageData(L, H); // da qui in poi è il primo piano, trasparente
+    // Scogliera.
+    // Sul telefono c'è posto solo per la punta della scogliera: albero e casa finirebbero sotto il testo.
+    const largo = L >= 240;
+    const X0 = Math.round(L - (largo ? Math.min(200, L * 0.4) : 42)), ERBA = ['#2f5a3a', '#3f7541', '#5c9549', '#93c25a'];
+    const bordo = (x: number) => Math.round(O - 9 - 13 * Math.min(1, Math.max(0, (x - X0) / 95)) + Math.sin(x / 9) * 1.4 + Math.sin(x / 3.7) * 0.7);
+    for (let x = X0; x < L; x++) {
+      const top = bordo(x);
+      const fine = Math.round(Math.min(H - 9, O + 12 + Math.min(1, (x - X0) / 60) * (H - O)) + Math.sin(x / 4) * 1.6 + Math.sin(x / 1.7));
+      for (let y = top; y < Math.min(H, fine); y++) {
+        const k = y - top;
+        if (k < 6 + Math.sin(x / 2.3) * 2) t.p(x, y, k < 1 ? ERBA[3] : k < 3 ? ERBA[2] : (x + y) % 3 ? ERBA[1] : ERBA[0]);
+else {
+          // Strati di roccia storti, con blocchi di larghezza diversa e la luce del sole da sinistra.
+          const q = y + Math.round(rumore(x / 26, y / 40, 3) * 14), strato = Math.floor(q / 9), blocco = Math.floor((x + strato * 17 + rumore(x / 9, strato, 8) * 9) / (11 + (strato % 3) * 5));
+          const tono = rumore(blocco * 3.7, strato * 5.3, 12) + (soglia(x, y) - 0.5) * 0.25, luce = x - X0 < 30 + rumore(1, y / 6, 4) * 16;
+          const fuga = q % 9 === 0 || rumore(x / 3, y / 9, 21) > 0.86;
+          const T = luce ? ['#6b3f68', '#93577a', '#c57a78', '#e39a80'] : ['#2e2145', '#3f2d57', '#4f3a67', '#66497a'];
+          t.p(x, y, fuga ? T[0] : q % 9 === 1 && tono > 0.4 ? T[3] : tono > 0.52 ? T[2] : T[1]);
+        }
+      }
+      if (fine < H) { t.r(x, fine, 1, 2, '#d8f3e6'); if (x % 5) t.p(x, fine + 2, '#4d9fae'); if (x % 3) t.p(x, fine + 4, '#347098'); }
+      if (caso() > 0.7) { t.p(x, top - 1, ERBA[2]); if (caso() > 0.5) t.p(x, top - 2, ERBA[3]); }
+      if (caso() > 0.94) t.p(x, top - 2, ['#ffd45c', '#ffb3c1', '#fff'][x % 3]);
+    }
+    // Casetta con la luce accesa.
+    const hx = Math.round(largo ? L - 38 : L + 90), hy = bordo(hx) + 2;
+    t.ombra(hx, hy, 25, 3);
+    for (let y = 0; y < 23; y++) for (let x = -18; x <= 18; x++) t.p(hx + x, hy - y, y % 5 === 4 ? '#5b3a44' : x < -13 ? '#c98a66' : '#96604f');
+    for (let k = 0; k < 17; k++) { const w = 24 - Math.floor(k * 1.15); for (let x = -w; x <= w; x++) t.p(hx + x, hy - 22 - k, k === 0 ? '#2a1c3c' : k % 4 === 3 ? '#54325f' : x < -w + 6 ? '#b0608a' : '#7a4478'); }
+    t.r(hx + 9, hy - 46, 6, 14, '#6a4058'); t.r(hx + 8, hy - 47, 8, 2, '#a4647a');
+    t.r(hx - 11, hy - 16, 10, 9, '#3a2338'); t.r(hx - 10, hy - 15, 8, 7, '#ffd978'); t.r(hx - 7, hy - 15, 1, 7, '#a8653f'); t.r(hx - 10, hy - 12, 8, 1, '#a8653f');
+    t.r(hx + 3, hy - 14, 9, 15, '#3a2338'); t.r(hx + 4, hy - 13, 7, 14, '#6f8f5a'); t.p(hx + 9, hy - 6, '#ffd978');
+    // Il grande albero.
+    const ax = Math.round(largo ? L - 101 : L + 200), ay = bordo(ax) + 2;
+    t.ombra(ax + 4, ay + 1, 26, 3);
+    for (let k = 0; k < 46; k++) { const w = 4 + Math.round(5 * Math.max(0, 1 - k / 9)) - Math.floor(k / 22), s = Math.round(Math.sin(k / 13) * 3); for (let x = -w; x <= w; x++) t.p(ax + s + x, ay - k, x < -w + 2 ? '#b8765c' : (x * 3 + k) % 7 === 0 ? '#3b2438' : x > w - 2 ? '#3b2438' : '#6b4048'); }
+    for (const d of [-1, 1]) for (let k = 0; k < 22; k++) t.r(ax + d * k, ay - 34 - Math.round(k * 0.7), 3, 3, d < 0 ? '#8f5a50' : '#4f3040');
+    const FO = [['#1f3f3f', '#2b5a45', '#3e7a4a', '#5f9a4e'], ['#2b5a45', '#3e7a4a', '#6aa850', '#b5d264'], ['#35694a', '#5c9549', '#93c25a', '#f3dc84']];
+    const ch: [number, number, number, number, number][] = [[24, -48, 18, 12, 0], [-26, -47, 17, 11, 0], [2, -52, 26, 15, 0], [30, -62, 16, 12, 1], [-30, -60, 16, 11, 1], [-2, -68, 25, 16, 1], [16, -80, 17, 11, 1], [-17, -79, 17, 11, 2], [-34, -64, 9, 6, 2], [-4, -90, 14, 8, 2], [-14, -62, 11, 6, 2]];
+    for (const [dx, dy, rx, ry, q] of ch) t.palla(ax + dx, ay + dy, rx, ry, FO[q], caso);
+    // Chi studia, seduto sul bordo con un libro, e il gatto.
+    const px = X0 + 27, py = bordo(px);
+    const F: Record<string, string> = { h: '#2b1b30', s: '#f2b892', r: '#e2574f', d: '#a83a4c', b: '#33406f', l: '#fff6da', k: '#c9b891', g: '#2a2038', o: '#ffd45c' };
+    const pers = ['...hhhh....', '..hhhhhh...', '..hhsss....', '..hhsss....', '...hsss....', '..rrrr..ll.', '.drrrrrlkl.', '.drrrssslk.', '.drrrr.kk..', '.dbbbbbb...', '..bbbbbbb..', '......bb...', '......bb...', '......gg...'];
+    pers.forEach((r, j) => [...r].forEach((q, i) => F[q] && t.p(px - i + 5, py - 10 + j, F[q])));
+    const gx = px + 17, gy = bordo(gx);
+    ['g.....g.g', 'g.....ggg', 'g.....gog', '.g.gggggg', '.ggggggg.', '..gggggg.', '..g.g.g.g'].forEach((r, j) => [...r].forEach((q, i) => F[q] && t.p(gx + 8 - i, gy - 6 + j, F[q])));
+    // Lanterna su un palo.
+    const qx = X0 + 66, qy = bordo(qx);
+    t.r(qx, qy - 25, 2, 26, '#3b2438'); t.r(qx - 6, qy - 25, 8, 1, '#3b2438'); t.r(qx - 8, qy - 23, 5, 6, '#3b2438'); t.r(qx - 7, qy - 22, 3, 4, '#ffe79a');
+    for (const dx of [-62, -11, 14]) pianta(t, 'cespuglio', hx + dx, bordo(hx + dx) + 2, caso);
+    return { fondo, primo: t.canvas(), stelle, O, SX, SY, casa: [hx, hy], lume: [qx - 6, qy - 20], ax, ay, X0 };
+  }
+
+  let s: ReturnType<typeof scena> | null = null, L = 0, H = 0, visibile = true;
+  const caso = casuale(77);
+  const nuvole = Array.from({ length: 9 }, (_, i) => ({ x: caso(), y: 0.24 + caso() * 0.52, w: 26 + caso() * 46, v: 0.5 + caso() * 0.9, i }));
+  const foglie = Array.from({ length: 12 }, () => ({ a: caso(), b: caso(), v: 0.05 + caso() * 0.05 }));
+
+  function disegna(t: number) {
+    if (!s) return;
+    const r = (x: number, y: number, w: number, h: number, col: string) => { c.fillStyle = col; c.fillRect(Math.round(x), Math.round(y), Math.round(w), h); };
+    c.drawImage(s.fondo, 0, 0);
+    for (const [x, y, f] of s.stelle) if (Math.sin(t * 1.5 + f) > 0.55) { r(x - 1, y, 3, 1, '#fff3d0'); r(x, y - 1, 1, 3, '#fff3d0'); }
+    // Le nuvole passano dietro alla scogliera: prima loro, poi si ridisegna il primo piano.
+    for (const n of nuvole) {
+      const x = ((n.x * (L + 120) + t * n.v) % (L + 120)) - 60, y = Math.round(n.y * s.O), basso = n.y > 0.5;
+      const [a, b, d] = basso ? ['#e98a80', '#ffc48a', '#b45a88'] : ['#6d4488', '#a4588f', '#4b3176'];
+      const w = Math.round(n.w);
+      r(x, y, w, 2, a); r(x + w * 0.12, y - 2, w * 0.62, 2, a); r(x + w * 0.25, y - 4, w * 0.3, 2, d); r(x - 5, y + 2, w + 14, 1, b); r(x + w * 0.2, y + 3, w * 0.5, 1, b);
+    }
+    // Riflesso del sole e luccichii.
+    for (let y = s.O; y < H; y += 2) {
+      const k = (y - s.O) / (H - s.O), w = 17 + k * 20, o = Math.sin(y * 1.9 + Math.floor(t * 3) * 1.3);
+      if (o > -0.35 + k * 0.9) r(s.SX - w * (0.5 + o * 0.35), y, w * (0.8 + o * 0.35), 1, k < 0.3 ? '#ffe7a0' : k < 0.6 ? '#f7a873' : '#b0638b');
+    }
+    for (let i = 0; i < L / 9; i++) { const x = (i * 97) % L, y = s.O + 4 + ((i * 53) % (H - s.O - 4)); if ((Math.floor(t * 1.4 + i * 1.7) % 5) === 0) r(x, y, 3 + (i % 3), 1, y - s.O < 14 ? '#ffc9a0' : '#6f76b5'); }
+    c.drawImage(s.primo, 0, 0);
+    // Fumo, lanterna, finestra, foglie.
+    const [hx, hy] = s.casa;
+    for (let k = 0; k < 5; k++) { const q = (t * 0.16 + k / 5) % 1; c.globalAlpha = 0.6 * (1 - q); const d = 2 + Math.floor(q * 4); r(hx + 11 - q * 14 + Math.sin(q * 7 + k) * 2, hy - 49 - q * 30, d, d, '#e9d3e6'); }
+    const alone = (x: number, y: number, R: number, f: number) => { c.globalAlpha = f; c.fillStyle = '#ffd978'; for (let j = -R; j <= R; j++) { const w = Math.floor(Math.sqrt(R * R - j * j)); c.fillRect(x - w, y + j, w * 2 + 1, 1); } };
+    const [lx, ly] = s.lume, tremo = Math.sin(t * 6) > 0.7 ? 0.03 : 0;
+    alone(lx, ly, 15, 0.13 + tremo); alone(lx, ly, 8, 0.2 + tremo); alone(hx - 6, hy - 11, 12, 0.12);
+    c.globalAlpha = 1;
+    for (const f of foglie) { const q = (f.b + t * f.v) % 1; r(s.ax - 36 + f.a * 70 - q * 44 + Math.sin(q * 16 + f.a * 9) * 4, s.ay - 56 + q * 62, 2, 1, f.a > 0.5 ? '#b5d264' : '#f3dc84'); }
+    // Una stella cadente ogni tanto.
+    const q = t % 17; if (q < 0.7) for (let k = 0; k < 9; k++) r(L * 0.36 + q * 90 - k * 2, 12 + q * 34 - k, 2, 1, k < 3 ? '#ffffff' : '#a99bd6');
+  }
+
+  function misura() {
+    const w = Math.ceil(tela.parentElement!.clientWidth / P), h = Math.ceil(tela.parentElement!.clientHeight / P);
+    if (w === L && h === H) return;
+    L = w; H = h; tela.width = L; tela.height = H; tela.style.width = `${L * P}px`; tela.style.height = `${H * P}px`;
+    s = scena(L, H);
+    disegna(calmo ? 3 : performance.now() / 1000);
+  }
+  new ResizeObserver(misura).observe(tela.parentElement!);
+  misura();
+  new IntersectionObserver(([e]) => (visibile = e.isIntersecting)).observe(tela);
+  if (!calmo) {
+    let ultimo = 0;
+    const giro = (o: number) => { if (visibile && o - ultimo > 80) { disegna(o / 1000); ultimo = o; } requestAnimationFrame(giro); };
+    requestAnimationFrame(giro);
+  }
+</script>

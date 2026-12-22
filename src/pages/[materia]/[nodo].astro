@@ -2,7 +2,8 @@
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import IconaRamo from '../../components/IconaRamo.astro';
-import Crepuscolo from '../../components/Crepuscolo.astro';
+import VistaIsola from '../../components/VistaIsola.astro';
+import Tessera from '../../components/Tessera.astro';
 import { caricaAlbero, MATERIE, ramo, ETICHETTE_VISTA, formatoData } from '../../lib/albero';
 import { fatto } from '../../lib/albero-core.mjs';
 
@@ -62,7 +63,7 @@ const passi = [
 
 <Base titolo={`${n.titolo}: Universal Teacher`} descrizione={n.gancio}>
   <header class="testa" style={`--c: ${r.colore}`}>
-    <Crepuscolo />
+    <VistaIsola albero={albero} nodo={n} />
     <div class="colonna sopra">
       <nav aria-label="Percorso" class="pixel">
         <a href={`/${n.materia}/`}>Universal Teacher</a>
@@ -77,7 +78,7 @@ const passi = [
   <div class="colonna pagina" style={`--c: ${r.colore}`}>
     <div class="intestazione">
       <span class="icona">
-        <IconaRamo ramo={n.ramo} dimensione={36} />
+        <Tessera id={n.id} ramo={n.ramo} />
       </span>
       <h1 class="pixel">{n.titolo}</h1>
     </div>
@@ -167,7 +168,7 @@ const passi = [
               {prerequisiti.map((p: any) => (
                 <li>
                   <a href={`/${p.chiave}/`} style={`--c: ${ramo(p.ramo).colore}`}>
-                    <IconaRamo ramo={p.ramo} dimensione={18} />
+                    <IconaRamo id={p.id} ramo={p.ramo} dimensione={18} />
                     <span>{p.titolo}</span>
                     <span class="pixel mini">{ETICHETTE_VISTA[p.vista]}</span>
                   </a>
@@ -185,7 +186,7 @@ const passi = [
               {portaA.map((p: any) => (
                 <li>
                   <a href={`/${p.chiave}/`} style={`--c: ${ramo(p.ramo).colore}`}>
-                    <IconaRamo ramo={p.ramo} dimensione={18} />
+                    <IconaRamo id={p.id} ramo={p.ramo} dimensione={18} />
                     <span>{p.titolo}</span>
                     <span class="pixel mini">{ETICHETTE_VISTA[p.vista]}</span>
                   </a>
@@ -203,7 +204,7 @@ const passi = [
               {collegati.map((p: any) => (
                 <li>
                   <a href={`/${p.chiave}/`} class="ponte" style={`--c: ${ramo(p.ramo).colore}`}>
-                    <IconaRamo ramo={p.ramo} dimensione={18} />
+                    <IconaRamo id={p.id} ramo={p.ramo} dimensione={18} />
                     <span>{p.titolo}</span>
                     <span class="pixel mini">{ramo(p.ramo).nome}</span>
                   </a>
@@ -231,7 +232,7 @@ const passi = [
       )
     }
 
-    <p class="torna"><a class="bottone" href={`/${n.materia}/#mappa`}>Torna alla mappa</a></p>
+    <p class="torna"><a class="bottone" href={`/${n.materia}/?argomento=${n.id}#mappa`}>Vedilo sulla mappa</a></p>
   </div>
 </Base>
 
@@ -253,7 +254,8 @@ const passi = [
 <style>
   .testa {
     position: relative;
-    height: 180px;
+    height: 300px;
+    background: #212b5e;
     overflow: hidden;
     color: #fff;
   }
@@ -264,15 +266,17 @@ const passi = [
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
-    padding-block: 1.25rem;
+    width: fit-content;
+    margin-top: 1.25rem;
+    padding: 0.55rem 0.8rem 0.6rem;
     font-size: var(--p-11);
-    text-shadow: 2px 2px 0 #211c48;
+    background: #1b1838;
   }
   nav a {
     color: #fff;
   }
   .pagina {
-    padding-block: 0.5rem 4rem;
+    padding-block: 2.25rem 4rem;
   }
   .intestazione {
     display: flex;
@@ -285,9 +289,11 @@ const passi = [
     place-items: center;
     width: 64px;
     height: 64px;
-    background: #fff;
-    box-shadow: inset 0 0 0 3px var(--c), 4px 4px 0 var(--carta-scura);
   }
+  .icona :global(.tessera) { width: 60px; height: 64px; }
+  .icona :global(.bordo) { fill: var(--inchiostro); }
+  .icona :global(.lastra), .icona :global(.lume) { fill: #fff; }
+  .icona :global(.spessore), .icona :global(.segno) { fill: var(--c); }
   h1 {
     font-size: var(--p-44);
     line-height: 1.05;

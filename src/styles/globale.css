@@ -4,6 +4,7 @@
   a multipli di 11px) per interfaccia e titoli, e Literata per i testi lunghi.
 */
 :root {
+  --freccia: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 11 10' shape-rendering='crispEdges'%3E%3Cpath fill='%231b1838' d='M3 0h5v3h3v3h-1v1h-1v1h-1v1h-1v1h-3v-1h-1v-1h-1v-1h-1v-1h-1v-3h3z'/%3E%3Cpath fill='%23ffc548' d='M4 1h3v3h3v1h-1v1h-1v1h-1v1h-1v1h-1v-1h-1v-1h-1v-1h-1v-1h-1v-1h3z'/%3E%3Cpath fill='%23fff0b8' d='M4 1h1v3h-1z'/%3E%3C/svg%3E");
   --notte: #24224a;
   --notte-chiara: #34316a;
   --carta: #fbf6ea;

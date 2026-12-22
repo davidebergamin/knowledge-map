@@ -1,16 +1,19 @@
 ---
 import { ramo } from '../lib/albero';
 import { pathDaRighe } from '../lib/pixel';
+import { icona } from '../lib/icone';
 
 interface Props {
   ramo: string;
+  /** Con l'id dell'argomento si usa la sua icona, altrimenti quella del ramo. */
+  id?: string;
   dimensione?: number;
   colore?: string;
 }
-const { ramo: id, dimensione = 18, colore } = Astro.props;
-const r = ramo(id);
+const { ramo: idRamo, id, dimensione = 18, colore } = Astro.props;
+const r = ramo(idRamo);
 ---
 
 <svg class="pixelato" width={dimensione} height={dimensione} viewBox="0 0 9 9" aria-hidden="true">
-  <path d={pathDaRighe(r.icona)} fill={colore ?? r.colore} />
+  <path d={pathDaRighe(id ? icona(id, idRamo) : r.icona)} fill={colore ?? r.colore} />
 </svg>
