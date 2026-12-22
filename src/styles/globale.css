@@ -41,6 +41,8 @@ header > * { pointer-events: auto; }
 .mappa { position: relative; container-type: size; --testata: 0px; margin-top: var(--testata); height: max(calc(100svh - var(--testata)), calc(var(--righe) * 14.6px)); min-height: 560px; overflow: hidden; }
 /* Dentro una disciplina i nomi sono più grandi e arrivano negli angoli: la testata ha una fascia sua */
 .mappa.interna { --testata: 66px; }
+.foglio { position: absolute; inset: 0; --k: 1; }
+.zoom { display: none; }
 .fili { position: absolute; inset: 0; width: 100%; height: 100%; animation: cresci .9s cubic-bezier(.2, .7, .2, 1); }
 .fili path { fill: none; stroke: oklch(.66 calc(.17 * var(--c, 1)) var(--t)); stroke-width: 1.15px; vector-effect: non-scaling-stroke; transition: opacity .15s; }
 @keyframes cresci { from { clip-path: inset(0 41% 0 41%); } to { clip-path: inset(0); } }
@@ -54,10 +56,10 @@ header > * { pointer-events: auto; }
 .sbircia .sotto { visibility: hidden; }
 
 .lato { --corpo: clamp(12.5px, min(100cqh / var(--righe) * .8, 1.28cqw), 17px); }
-.mappa h2 { position: absolute; translate: -50% -50%; padding: 1px 7px; width: max-content; max-width: 14cqw; text-align: center; text-wrap: balance; background: var(--carta); border-radius: 4px; color: oklch(.46 calc(.15 * var(--c, 1)) var(--t)); font-size: calc(var(--corpo) + 1.5px); font-weight: 680; font-stretch: 92%; line-height: 1.25; cursor: default; }
-.mappa li[data-foglia] { position: absolute; width: calc(50% - var(--x) * 1% - 16px); translate: 0 -50%; display: flex; align-items: center; gap: 6px; font-size: var(--corpo); line-height: 1.08; transition: opacity .15s; }
-.destro li[data-foglia] { left: calc(50% + var(--x) * 1%); }
-.sinistro li[data-foglia] { right: calc(50% + var(--x) * 1%); flex-direction: row-reverse; text-align: right; }
+.mappa h2 { position: absolute; left: calc(50% + var(--x) * var(--k) * 1%); translate: -50% -50%; padding: 1px 7px; width: max-content; max-width: 14cqw; text-align: center; text-wrap: balance; background: var(--carta); border-radius: 4px; color: oklch(.46 calc(.15 * var(--c, 1)) var(--t)); font-size: calc(var(--corpo) + 1.5px); font-weight: 680; font-stretch: 92%; line-height: 1.25; cursor: default; }
+.mappa li[data-foglia] { position: absolute; width: calc(50% - var(--x) * var(--k) * 1% - 16px); translate: 0 -50%; display: flex; align-items: center; gap: 6px; font-size: var(--corpo); line-height: 1.08; transition: opacity .15s; }
+.destro li[data-foglia] { left: calc(50% + var(--x) * var(--k) * 1%); }
+.sinistro li[data-foglia] { right: calc(50% + var(--x) * var(--k) * 1%); flex-direction: row-reverse; text-align: right; }
 .mappa li[data-foglia]::before { content: ''; flex: none; width: 5px; height: 5px; border-radius: 50%; background: oklch(.62 calc(.18 * var(--c, 1)) var(--t)); }
 .mappa li a { text-decoration: none; padding: 1px 0; }
 /* Dentro una disciplina si riconosce cosa si può aprire */
@@ -77,26 +79,46 @@ header > * { pointer-events: auto; }
 /* Finestre piccole: lettere più strette, così i nomi lunghi restano su una riga */
 @media (min-width: 860px) and (max-width: 1299px) { .mappa li[data-foglia] { font-stretch: 86%; } }
 
-/* Schermi stretti: stessa struttura, in elenco */
+/* Schermi stretti: la stessa mappa, tutta nello schermo, da spostare e ingrandire con le dita.
+   I fili occupano meno larghezza (--k) e lasciano spazio ai nomi, che vanno a capo perché in altezza ce n'è. */
 @media (max-width: 859px) {
-  header { position: static; flex-wrap: wrap; gap: 12px; padding: 16px; }
-  .cerca { width: 100%; }
+  body { display: flex; flex-direction: column; height: 100svh; overflow: hidden; }
+  .persona { display: contents; }
+  header { position: relative; flex: none; flex-wrap: wrap; gap: 10px; padding: 14px 16px 10px; }
+  .percorso { display: block; width: 100%; line-height: 1.45; }
+  .cerca { flex: 1; width: auto; }
   .cerca input { font-size: 16px; }
-  .cerca kbd, .fili, .anteprima { display: none; }
-  .mappa { container-type: normal; height: auto; min-height: 0; margin-top: 0; padding: 8px 16px 48px; overflow: visible; }
-  .centro { position: static; translate: none; width: auto; text-align: left; }
-  .centro h1 { font-size: 34px; }
-  .lato { --corpo: 16px; }
-  .mappa section { margin-top: 28px; padding-left: 14px; border-left: 3px solid oklch(.66 calc(.17 * var(--c, 1)) var(--t)); }
-  .mappa h2 { position: static; translate: none; padding: 0; font-size: 20px; width: auto; max-width: none; text-align: left; }
-  .mappa section ul { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 6px; }
-  .mappa li[data-foglia] { position: static; translate: none; width: auto; }
-  .mappa li[data-foglia]::before { display: none; }
-  .mappa li a { padding: 6px 0; }
-  .mappa li span { padding: 3px 0; }
+  .cerca kbd, .anteprima { display: none; }
+  .mappa { flex: 1; width: 100%; height: auto; min-height: 0; margin: 0; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+  .foglio { --k: .8; --corpo: min(100cqw / 44, 100cqh / var(--righe) / 1.8); transform-origin: 0 0; }
+  .foglio.dolce { transition: transform .3s cubic-bezier(.3, .8, .2, 1); }
+  .lato { --corpo: inherit; }
+  .fili { left: 10%; width: 80%; }
+  .fili path { stroke-width: .8px; }
+  .centro { width: 16%; }
+  .centro h1 { font-size: min(var(--corpo) * 2, 26cqw / var(--parola)); }
+  .sotto { margin-top: .6em; font-size: calc(var(--corpo) * .9); line-height: 1.25; }
+  .persona .foglio { --k: .88; }
+  .persona .fili { left: 6%; width: 88%; }
+  .mappa h2 { max-width: 17cqw; padding: 0 .3em; font-size: calc(var(--corpo) * 1.15); line-height: 1.1; }
+  .mappa li[data-foglia] { width: calc(50% - var(--x) * var(--k) * 1% - 4px); gap: .4em; }
+  .mappa li > * { overflow-wrap: anywhere; }
+  .mappa li[data-foglia]::before { width: .35em; height: .35em; }
+  body:has(.mappa) .zoom { display: flex; }
+  .mappa h2.lunga { hyphens: auto; hyphenate-limit-chars: 11 4 4; }
+  /* I gruppi accanto al titolo si scostano per lasciargli posto */
+  .mappa h2.mezzo { max-width: 13.6cqw; font-size: var(--corpo); }
+  .destro h2.mezzo { margin-left: 1.5cqw; }
+  .sinistro h2.mezzo { margin-left: -1.5cqw; }
+  .zoom { border: 1px solid #8d93a5; border-radius: 8px; background: var(--carta); overflow: hidden; }
+  .zoom button { width: 44px; height: 100%; padding: 0 14px; border: 0; background: none; color: inherit; }
+  .zoom button + button { border-left: 1px solid var(--riga); }
+  .zoom button:disabled { color: #b4b8c5; }
+  .zoom button:focus-visible { outline-offset: -4px; }
+  .zoom svg { display: block; width: 100%; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
 }
 @media (prefers-reduced-motion: reduce) {
   .fili { animation: none; }
-  .mappa * { transition: none !important; }
+  .mappa, .mappa * { transition: none !important; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }

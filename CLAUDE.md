@@ -12,6 +12,7 @@ Il sito è **solo la mappa**. Niente lezioni, schede, prerequisiti, progressi, p
 
 - **Si capisce senza cliccare.** Tutti i nomi di una vista sono visibili e orizzontali. Cliccare serve per scendere di livello, mai per capire.
 - **Un solo disegno.** Centro, gruppi, foglie: vista generale, discipline, argomenti e persone usano lo stesso componente. Niente viste speciali.
+- **Sul telefono c'è la stessa mappa**, non un elenco: sta tutta nello schermo, si sposta con un dito e si ingrandisce con due (o con + e −). Da lontano il primo tocco avvicina, il secondo apre.
 - **Aree con nomi di materie** («Biologia», non «Vita»). Vale anche per i rami: niente nomi vaghi come «Temi» o «Oggi».
 - **Le persone sono in grigio** e si scrivono solo dentro gli argomenti: pagine e legami tra persone si calcolano da soli.
 - **Design minimalista e moderno**: fondo bianco, un solo carattere (Instrument Sans), il colore dice a quale area appartiene una cosa. Niente decorazioni.
