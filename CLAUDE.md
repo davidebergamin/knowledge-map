@@ -11,7 +11,9 @@ Il sito è **solo la mappa**. Niente lezioni, schede, prerequisiti, progressi, p
 ## Regole
 
 - **Si capisce senza cliccare.** Tutti i nomi di una vista sono visibili e orizzontali. Cliccare serve per scendere di livello, mai per capire.
-- **Un solo disegno.** Centro, gruppi, foglie: la vista generale e ogni disciplina usano lo stesso componente. Niente viste speciali.
+- **Un solo disegno.** Centro, gruppi, foglie: vista generale, discipline, argomenti e persone usano lo stesso componente. Niente viste speciali.
+- **Aree con nomi di materie** («Biologia», non «Vita»). Vale anche per i rami: niente nomi vaghi come «Temi» o «Oggi».
+- **Le persone sono in grigio** e si scrivono solo dentro gli argomenti: pagine e legami tra persone si calcolano da soli.
 - **Design minimalista e moderno**: fondo bianco, un solo carattere (Instrument Sans), il colore dice a quale area appartiene una cosa. Niente decorazioni.
 - **Precisione**: nomi italiani in uso, ogni voce nel posto giusto. Nel dubbio si verifica su una fonte, non si inventa.
 - **Tutto il sapere**, non solo quello accademico: anche arti, mestieri e vita pratica. E non solo quello europeo.
@@ -21,6 +23,9 @@ Il sito è **solo la mappa**. Niente lezioni, schede, prerequisiti, progressi, p
 | Percorso | Cosa contiene |
 |---|---|
 | `mappa/NN-area.md` | I contenuti: un file per area, l'ordine dei file è l'ordine sulla mappa |
+| `mappa/dettagli/<disciplina>.md` | Il terzo livello: cosa c'è dentro ogni argomento e le persone. Per ora solo `fisica.md` |
+| `dati/persone.json` | Date e descrizioni da Wikidata, scritte da `strumenti/persone.mjs`; le correzioni a mano restano |
+| `dati/essenziali.json` | 7.678 voci: le essenziali di Wikipedia (livello 4 senza biografie, città e paesi; livello 5 per Fisica), con cui si misura cosa manca |
 | `src/lib/mappa.ts` | Legge i file e li controlla: un errore ferma il build con file e riga |
 | `src/lib/disposizione.ts` | Calcola posizioni e fili, in percentuale |
 | `src/components/Mappa.astro` | Il disegno, uguale per tutte le viste |
@@ -35,10 +40,29 @@ Il sito è **solo la mappa**. Niente lezioni, schede, prerequisiti, progressi, p
 Ramo: argomento, argomento, argomento
 ```
 
-- Una disciplina ha 5-9 rami, un ramo 3-8 argomenti. Oltre i 50 argomenti per disciplina i nomi diventano troppo piccoli: meglio dividere la disciplina.
+Dettagli, stessa forma un gradino sotto:
+
+```md
+# Disciplina
+
+## Argomento
+Ramo: concetto, concetto
+Persone: Nome Cognome, Nome Cognome
+```
+
+- Un argomento ha 3-7 rami di 3-8 concetti e 3-12 persone, in ordine di tempo.
+- Il nome di una persona è il titolo della sua voce su Wikipedia in italiano; per gli omonimi con la parentesi, «John Kerr (fisico)».
+- Una disciplina ha 5-9 rami, un ramo 3-9 argomenti. Oltre i 55 argomenti per disciplina i nomi diventano troppo piccoli: meglio dividere la disciplina.
 - Niente virgole nei nomi; nomi brevi. Lo stesso argomento può stare in discipline diverse, non due volte nella stessa.
 - Dove c'è un ordine naturale (tempo, dal semplice al complesso) gli argomenti lo seguono.
-- Le discipline sono 91: aggiungerne altre rimpicciolisce la vista generale. Prima si valuta se è un ramo di una che c'è già.
+- Le discipline sono 93: aggiungerne altre rimpicciolisce la vista generale. Prima si valuta se è un ramo di una che c'è già.
+
+### Aggiungere il dettaglio di una disciplina
+
+1. Scrivere `mappa/dettagli/<disciplina>.md` con tutti i suoi argomenti.
+2. `node strumenti/persone.mjs`: ogni persona deve esistere; guardare gli avvisi e le descrizioni, perché un omonimo passa facilmente («Hans Geiger» era un calciatore).
+3. `node strumenti/copertura.mjs <parola inglese della sezione>`: leggere cosa manca e aggiungere i buchi veri. Molte voci ci sono già con un altro nome: non si insegue il 100%.
+4. `npm run build` e misura delle sovrapposizioni.
 
 ## Sviluppo e pubblicazione
 

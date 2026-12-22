@@ -2,13 +2,15 @@
 // Tutte le misure sono percentuali del riquadro: il disegno si adatta allo schermo senza ricalcoli.
 
 export interface Foglia { nome: string; id: string; href?: string; anteprima?: string[] }
-export interface Gruppo { nome: string; id: string; tinta: number; foglie: Foglia[] }
+export interface Gruppo { nome: string; id: string; tinta: number; persone?: boolean; foglie: Foglia[] }
 
 const SPAZIO = 0.7; // aria tra un gruppo e l'altro, in righe
+const PASSO = 5.4; // distanza massima tra due righe: con poche voci il disegno resta raccolto
 const CENTRO = 9; // metà larghezza lasciata al titolo
 const n2 = (x: number) => x.toFixed(2);
 
-export function disponi(gruppi: Gruppo[]) {
+// Con `divisi` l'ultimo gruppo sta da solo a destra.
+export function disponi(gruppi: Gruppo[], divisi = false) {
   const totale = gruppi.reduce((n, g) => n + g.foglie.length, 0);
   let taglio = 1, scarto = Infinity, somma = 0;
   gruppi.slice(0, -1).forEach((g, i) => {
@@ -16,13 +18,15 @@ export function disponi(gruppi: Gruppo[]) {
     if (Math.abs(totale - 2 * somma) < scarto) { scarto = Math.abs(totale - 2 * somma); taglio = i + 1; }
   });
 
+  if (divisi) taglio = gruppi.length - 1 || 1;
+
   const lati = [gruppi.slice(0, taglio), gruppi.slice(taglio)].map((lista, lato) => {
     const segno = lato ? 1 : -1;
     const quante = lista.reduce((n, g) => n + g.foglie.length, 0);
     const righe = quante + SPAZIO * (lista.length - 1);
-    const passo = 97 / righe;
+    const passo = Math.min(97 / righe, PASSO);
     const fascio = Math.min(0.42, 17 / quante);
-    let y = 1.5 + passo / 2;
+    let y = 50 - (righe * passo) / 2 + passo / 2;
     let filo = 0;
 
     return {

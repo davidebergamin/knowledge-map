@@ -1,20 +1,20 @@
-# Vita
+# Biologia
 
-## Biologia
-Cellula: Membrana cellulare, Nucleo cellulare, Mitocondri, Ciclo cellulare, Cellule staminali, Morte cellulare
-Biochimica: Proteine, Enzimi, Carboidrati, Lipidi, Metabolismo, Respirazione cellulare
+## Biologia generale
+Cellula: Membrana cellulare, Nucleo cellulare, Mitocondri, Ciclo cellulare, Cellule staminali, Morte cellulare, Organelli, Citoscheletro
+Biochimica: Proteine, Enzimi, Carboidrati, Lipidi, Metabolismo, Respirazione cellulare, Amminoacidi, Vitamine, Pigmenti
 Biologia molecolare: DNA, RNA, Trascrizione, Sintesi proteica, Biologia strutturale
-Fisiologia: Sistema nervoso, Circolazione, Respirazione, Digestione, Ormoni, Riproduzione, Sistema immunitario
+Fisiologia: Sistema nervoso, Circolazione, Respirazione, Digestione, Ormoni, Riproduzione, Sistema immunitario, Escrezione, Termoregolazione, Muscoli
 Sviluppo: Fecondazione, Embrione, Differenziamento cellulare, Metamorfosi, Invecchiamento
 Classificazione: Tassonomia, Specie, Domini e regni, Filogenesi
 Biofisica: Potenziale d'azione, Biomeccanica, Bioenergetica, Ritmi circadiani
-Frontiere: Bioinformatica, Biologia sintetica, Biologia dei sistemi, Origine della vita
+Biologia teorica e computazionale: Bioinformatica, Biologia sintetica, Biologia dei sistemi, Origine della vita
 
 ## Genetica
 Eredità: Leggi di Mendel, Geni e alleli, Cromosomi, Dominanza, Eredità legata al sesso
 Genoma: Codice genetico, Mutazioni, Genoma umano, DNA non codificante, Sequenziamento
-Regolazione: Espressione genica, Epigenetica, Interferenza a RNA, Imprinting genomico
-Popolazioni: Equilibrio di Hardy-Weinberg, Deriva genetica, Flusso genico, Genetica delle popolazioni umane
+Regolazione genica: Espressione genica, Epigenetica, Interferenza a RNA, Imprinting genomico
+Genetica delle popolazioni: Equilibrio di Hardy-Weinberg, Deriva genetica, Flusso genico, Genetica delle popolazioni umane
 Ingegneria genetica: Clonazione, CRISPR, Organismi geneticamente modificati, Terapia genica, PCR
 Genetica medica: Malattie genetiche, Test genetici, Consulenza genetica, Farmacogenetica
 
@@ -40,16 +40,16 @@ Usi: Fermentazione, Produzione di antibiotici, Biorisanamento, Microbiologia ind
 Anatomia: Radici, Fusto, Foglie, Fiori, Semi, Frutti
 Cellule e tessuti: Cellula vegetale, Cloroplasti, Parete cellulare, Xilema e floema, Meristemi
 Funzioni: Fotosintesi, Traspirazione, Ormoni vegetali, Tropismi, Impollinazione
-Gruppi: Alghe, Muschi, Felci, Conifere, Piante a fiore
-Ambienti: Foreste, Praterie, Piante del deserto, Piante acquatiche, Flora alpina
+Gruppi: Alghe, Muschi, Felci, Conifere, Piante a fiore, Orchidee, Graminacee, Palme, Leguminose, Rosacee
+Ambienti: Foreste, Praterie, Piante del deserto, Piante acquatiche, Flora alpina, Piante carnivore
 Piante e persone: Piante medicinali, Piante alimentari, Etnobotanica, Orti botanici, Erbari
 
 ## Zoologia
 Invertebrati: Spugne, Meduse e coralli, Molluschi, Echinodermi, Anellidi, Platelminti, Nematodi
-Artropodi: Insetti, Aracnidi, Crostacei, Miriapodi
-Pesci e anfibi: Pesci cartilaginei, Pesci ossei, Rane, Salamandre
-Rettili e uccelli: Serpenti, Lucertole, Tartarughe, Coccodrilli, Uccelli
-Mammiferi: Monotremi, Marsupiali, Carnivori, Primati, Cetacei, Roditori
+Artropodi: Insetti, Aracnidi, Crostacei, Miriapodi, Api e formiche, Farfalle, Coleotteri
+Pesci e anfibi: Pesci ossei, Rane, Salamandre, Squali e razze
+Rettili e uccelli: Serpenti, Lucertole, Tartarughe, Coccodrilli, Uccelli, Rapaci, Pinguini, Pappagalli
+Mammiferi: Monotremi, Marsupiali, Carnivori, Primati, Cetacei, Roditori, Felini, Canidi, Orsi, Elefanti, Ungulati, Pipistrelli
 Comportamento: Etologia, Migrazione animale, Comunicazione animale, Società animali, Uso di strumenti negli animali
 Corpo: Anatomia comparata, Scheletro, Volo, Mimetismo, Ibernazione
 
@@ -66,7 +66,7 @@ Fossili: Fossilizzazione, Fossili guida, Ambra, Icnofossili
 Ere: Precambriano, Paleozoico, Mesozoico, Cenozoico
 Animali estinti: Trilobiti, Ammoniti, Dinosauri, Pterosauri, Mammut
 Estinzioni: Estinzione del Permiano, Estinzione dei dinosauri, Estinzioni del Quaternario
-Rami: Paleobotanica, Micropaleontologia, Paleoantropologia, Paleoecologia
+Discipline paleontologiche: Paleobotanica, Micropaleontologia, Paleoantropologia, Paleoecologia
 Metodi: Scavo paleontologico, Datazione dei fossili, Ricostruzione degli animali estinti
 
 ## Neuroscienze
@@ -74,6 +74,6 @@ Neuroni: Neurone, Sinapsi, Neurotrasmettitori, Cellule gliali
 Cervello: Corteccia cerebrale, Ippocampo, Amigdala, Cervelletto, Tronco encefalico, Talamo e ipotalamo
 Sensi: Vista, Udito, Tatto, Olfatto, Gusto, Equilibrio
 Movimento: Corteccia motoria, Midollo spinale, Riflessi, Gangli della base
-Mente e cervello: Memoria, Attenzione, Linguaggio e cervello, Emozioni, Coscienza, Sonno
-Cambiamento: Plasticità cerebrale, Sviluppo del cervello, Apprendimento, Neurodegenerazione
+Neuroscienze cognitive: Memoria, Attenzione, Linguaggio e cervello, Emozioni, Coscienza, Sonno
+Plasticità e sviluppo: Plasticità cerebrale, Sviluppo del cervello, Apprendimento, Neurodegenerazione
 Strumenti: Elettroencefalografia, Risonanza magnetica funzionale, Optogenetica, Interfacce cervello-computer

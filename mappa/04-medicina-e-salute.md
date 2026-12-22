@@ -1,12 +1,12 @@
-# Salute
+# Medicina e salute
 
 ## Medicina
-Corpo umano: Anatomia umana, Fisiologia umana, Istologia, Sistema immunitario, Apparato locomotore
+Corpo umano: Anatomia umana, Fisiologia umana, Istologia, Sistema immunitario, Apparato locomotore, Apparato digerente, Apparato respiratorio, Apparato circolatorio
 Diagnosi: Semeiotica, Esami del sangue, Diagnostica per immagini, Biopsia, Patologia, Medicina legale
-Cuore e respiro: Cardiologia, Pneumologia, Ematologia, Angiologia
+Cuore, sangue e polmoni: Cardiologia, Pneumologia, Ematologia, Angiologia, Infarto, Ictus, Ipertensione
 Organi interni: Gastroenterologia, Epatologia, Nefrologia, Endocrinologia, Medicina interna
-Nervi e sensi: Neurologia, Oculistica, Otorinolaringoiatria, Dermatologia
-Difese e tumori: Immunologia, Allergologia, Reumatologia, Malattie infettive, Oncologia
+Nervi e sensi: Neurologia, Oculistica, Otorinolaringoiatria, Dermatologia, Malattia di Alzheimer, Epilessia
+Difese e tumori: Immunologia, Allergologia, Reumatologia, Malattie infettive, Oncologia, Malattie autoimmuni, AIDS
 Età della vita: Pediatria, Geriatria, Ginecologia, Ostetricia, Andrologia
 Cura: Medicina generale, Medicina d'urgenza, Terapia intensiva, Cure palliative, Medicine complementari
 
@@ -20,7 +20,7 @@ Percorso: Preparazione all'intervento, Complicanze, Convalescenza, Chirurgia d'u
 
 ## Farmacologia
 Come agiscono i farmaci: Farmacocinetica, Farmacodinamica, Recettori, Dose e risposta, Effetto placebo
-Classi di farmaci: Antibiotici, Antidolorifici, Antinfiammatori, Antidepressivi, Vaccini, Anticoagulanti
+Classi di farmaci: Antibiotici, Antidolorifici, Antinfiammatori, Antidepressivi, Vaccini, Anticoagulanti, Stimolanti, Oppioidi
 Sviluppo: Scoperta dei farmaci, Studi clinici, Approvazione dei farmaci, Farmaci biologici
 Forme: Compresse, Iniezioni, Rilascio controllato, Galenica
 Rischi: Effetti collaterali, Interazioni tra farmaci, Dipendenza, Farmacovigilanza

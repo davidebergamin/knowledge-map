@@ -1,16 +1,16 @@
-# Tecnica
+# Ingegneria e tecnologia
 
 ## Ingegneria civile
 Strutture: Scienza delle costruzioni, Travi e pilastri, Cemento armato, Acciaio strutturale, Ingegneria sismica
 Terreno: Geotecnica, Fondazioni, Gallerie, Dighe
 Acqua: Idraulica, Acquedotti, Fognature, Depurazione, Opere marittime
 Infrastrutture: Strade, Ponti, Ferrovie, Aeroporti, Porti
-Cantiere: Topografia, Progettazione, Sicurezza in cantiere, Direzione dei lavori
-Edifici: Isolamento termico, Impianti, Efficienza energetica, Manutenzione degli edifici
+Cantiere: Topografia, Progettazione, Sicurezza in cantiere, Direzione dei lavori, Materiali da costruzione, Gru e macchine
+Edifici: Isolamento termico, Impianti, Efficienza energetica, Manutenzione degli edifici, Tetti e pareti, Ascensori
 
 ## Ingegneria meccanica
 Meccanica applicata: Statica, Dinamica delle macchine, Meccanica dei solidi, Fluidodinamica, Lubrificazione
-Macchine: Macchine semplici, Ingranaggi, Cuscinetti, Trasmissioni, Robotica industriale
+Macchine: Macchine semplici, Ingranaggi, Cuscinetti, Trasmissioni, Robotica industriale, Utensili, Molle e valvole
 Motori: Motore a combustione interna, Turbina, Motore a vapore, Pompe, Compressori
 Calore: Trasmissione del calore, Refrigerazione, Pompe di calore, Climatizzazione
 Progetto: Disegno tecnico, CAD, Tolleranze, Vibrazioni meccaniche, Metodo degli elementi finiti
@@ -37,22 +37,22 @@ Fonti fossili: Carbone, Petrolio, Gas naturale, Raffinazione
 Fonti rinnovabili: Energia solare, Energia eolica, Energia idroelettrica, Energia geotermica, Biomasse
 Nucleare: Fissione nucleare, Reattori nucleari, Fusione nucleare, Scorie radioattive
 Accumulo: Batterie, Idrogeno, Pompaggio idroelettrico, Accumulo termico
-Produzione e distribuzione: Centrali elettriche, Reti intelligenti, Alta tensione, Mercato dell'energia
+Produzione e distribuzione: Centrali elettriche, Reti intelligenti, Alta tensione, Mercato dell'energia, Illuminazione
 Transizione: Efficienza energetica, Decarbonizzazione, Cattura della CO2, Elettrificazione
 
 ## Aeronautica e spazio
 Volo: Aerodinamica, Portanza, Stabilità del volo, Elicotteri, Alianti
 Aerei: Strutture aeronautiche, Motori a reazione, Avionica, Droni
 Razzi: Propulsione a razzo, Propellenti, Lanciatori, Rientro atmosferico
-Orbite: Meccanica orbitale, Satelliti artificiali, Stazioni spaziali, Detriti spaziali
-Esplorazione: Missioni lunari, Sonde interplanetarie, Rover, Esplorazione di Marte, Medicina spaziale
+Orbite: Meccanica orbitale, Satelliti artificiali, Stazioni spaziali, Detriti spaziali, Telescopi spaziali
+Esplorazione: Missioni lunari, Sonde interplanetarie, Rover, Esplorazione di Marte, Medicina spaziale, Programma Apollo, Agenzie spaziali
 Traffico aereo: Controllo del traffico aereo, Navigazione aerea, Sicurezza del volo
 
 ## Trasporti
-Strada: Automobile, Auto elettriche, Biciclette, Guida autonoma, Sicurezza stradale
+Strada: Automobile, Auto elettriche, Biciclette, Guida autonoma, Sicurezza stradale, Motociclette, Autobus e camion
 Ferrovia: Treni, Alta velocità, Metropolitane, Segnalamento ferroviario
-Mare: Architettura navale, Navigazione, Container, Canali navigabili
-Aria: Aviazione civile, Aeroporti, Compagnie aeree, Trasporto aereo merci
+Mare: Architettura navale, Navigazione, Container, Canali navigabili, Navi, Barche a vela, Sottomarini
+Aria: Aviazione civile, Aeroporti, Compagnie aeree, Trasporto aereo merci, Aeroplani, Mongolfiere e dirigibili
 Logistica: Catena di approvvigionamento, Magazzini, Ultimo miglio, Trasporto intermodale
 Mobilità: Trasporto pubblico, Ingegneria del traffico, Mobilità sostenibile, Micromobilità
 
@@ -81,9 +81,9 @@ Affidabilità: Sicurezza industriale, Analisi dei guasti, Ridondanza, Collaudo
 Invenzione: Prototipazione, Brevetti, Storia della tecnologia, Biomimetica
 
 ## Agricoltura
-Coltivazioni: Cereali, Ortaggi, Frutticoltura, Viticoltura, Olivicoltura
+Coltivazioni: Cereali, Ortaggi, Frutticoltura, Viticoltura, Olivicoltura, Attrezzi agricoli, Macchine agricole
 Terreno: Fertilità del suolo, Concimazione, Irrigazione, Rotazione delle colture, Compostaggio
 Difesa: Malattie delle piante, Insetti nocivi, Erbe infestanti, Lotta integrata
-Allevamento: Zootecnia, Pascolo, Apicoltura, Acquacoltura, Pesca
+Allevamento: Zootecnia, Pascolo, Apicoltura, Acquacoltura, Pesca, Pastorizia
 Bosco: Selvicoltura, Gestione forestale, Incendi boschivi, Agroforestazione
 Modelli: Agricoltura biologica, Agricoltura di precisione, Idroponica, Permacultura, Politica agricola

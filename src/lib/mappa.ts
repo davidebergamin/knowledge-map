@@ -1,64 +1,129 @@
 // Legge la mappa dai file di testo in `mappa/` e controlla che sia scritta bene.
-// Ogni file è un'area: `# Area`, `## Disciplina`, poi una riga per ramo: `Ramo: argomento, argomento`.
+// `mappa/*.md`: un file per area, `# Area`, `## Disciplina`, `Ramo: argomento, argomento`.
+// `mappa/dettagli/<disciplina>.md`: `# Disciplina`, `## Argomento`, `Ramo: concetto, concetto`, `Persone: nome, nome`.
+import anagrafe from '../../dati/persone.json';
 
-export interface Ramo { nome: string; id: string; argomenti: { nome: string; id: string }[] }
-export interface Disciplina { nome: string; id: string; rami: Ramo[] }
+export interface Voce { nome: string; id: string }
+export interface Ramo<V = Voce> { nome: string; id: string; voci: V[] }
+export interface Argomento extends Voce { rami: Ramo[]; persone: string[] }
+export interface Disciplina extends Voce { rami: Ramo<Argomento>[] }
 export interface Area { nome: string; tinta: number; discipline: Disciplina[] }
+export interface Luogo { area: Area; disciplina: Disciplina; ramo: Ramo<Argomento>; argomento: Argomento; tinta: number }
+export interface Persona extends Voce { chi: string; vita: string; nascita?: number; luoghi: Luogo[]; vicine: Persona[] }
 
 export const slug = (s: string) =>
   s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
-const file = import.meta.glob<string>('../../mappa/*.md', { query: '?raw', import: 'default', eager: true });
+const aree = import.meta.glob<string>('../../mappa/*.md', { query: '?raw', import: 'default', eager: true });
+const dettagli = import.meta.glob<string>('../../mappa/dettagli/*.md', { query: '?raw', import: 'default', eager: true });
+const errori: string[] = [];
 
-function leggi(): Area[] {
-  const errori: string[] = [];
-  const percorsi = Object.keys(file).sort();
-  const pagine = new Set<string>();
+interface Blocco { nome: string; dove: string; rami: Ramo[]; persone: string[] }
 
-  const aree = percorsi.map((percorso, i): Area => {
-    // Le tinte fanno il giro completo dei colori: aree vicine, colori vicini.
-    const area: Area = { nome: '', tinta: (255 + (360 / percorsi.length) * i) % 360, discipline: [] };
-    let id = new Set<string>();
-    file[percorso].split('\n').forEach((riga, n) => {
-      const dove = `${percorso.split('/').pop()}:${n + 1}`;
-      const prendi = (nome: string) => {
-        const s = slug(nome);
-        if (!s) errori.push(`${dove}: nome vuoto`);
-        if (id.has(s)) errori.push(`${dove}: «${nome}» compare due volte nella stessa disciplina`);
-        id.add(s);
-        return { nome, id: s };
-      };
-      riga = riga.trim();
-      if (!riga) return;
-      if (riga.startsWith('## ')) {
-        const nome = riga.slice(3);
-        if (pagine.has(slug(nome))) errori.push(`${dove}: la disciplina «${nome}» esiste già`);
-        pagine.add(slug(nome));
-        id = new Set();
-        area.discipline.push({ nome, id: slug(nome), rami: [] });
-      } else if (riga.startsWith('# ')) {
-        area.nome = riga.slice(2);
-      } else {
-        const taglio = riga.indexOf(':');
-        const disciplina = area.discipline.at(-1);
-        if (taglio < 1 || !disciplina) return void errori.push(`${dove}: riga non capita «${riga}»`);
-        const nome = riga.slice(0, taglio);
-        disciplina.rami.push({
-          nome,
-          id: `ramo-${slug(nome)}`,
-          argomenti: riga.slice(taglio + 1).split(',').map((a) => prendi(a.trim())),
-        });
+// I due tipi di file hanno la stessa forma: un titolo, dei blocchi `##` e una riga per ramo.
+function leggi(percorso: string, testo: string) {
+  const blocchi: Blocco[] = [];
+  let titolo = '';
+  let id = new Set<string>();
+  testo.split('\n').forEach((riga, n) => {
+    const dove = `${percorso.split('mappa/')[1]}:${n + 1}`;
+    riga = riga.trim();
+    if (!riga) return;
+    if (riga.startsWith('## ')) {
+      id = new Set();
+      blocchi.push({ nome: riga.slice(3), dove, rami: [], persone: [] });
+    } else if (riga.startsWith('# ')) {
+      titolo = riga.slice(2);
+    } else {
+      const taglio = riga.indexOf(':');
+      const blocco = blocchi.at(-1);
+      if (taglio < 1 || !blocco) return void errori.push(`${dove}: riga non capita «${riga}»`);
+      const nome = riga.slice(0, taglio);
+      const nomi = riga.slice(taglio + 1).split(',').map((v) => v.trim());
+      const voci = nomi.map((v) => ({ nome: v, id: slug(v) }));
+      const visti = nome === 'Persone' ? new Set<string>() : id;
+      for (const v of voci) {
+        if (!v.id) errori.push(`${dove}: nome vuoto`);
+        if (visti.has(v.id)) errori.push(`${dove}: «${v.nome}» compare due volte in «${blocco.nome}»`);
+        visti.add(v.id);
       }
-    });
-    if (!area.nome) errori.push(`${percorso}: manca il nome dell'area`);
-    for (const d of area.discipline) if (d.rami.length < 3) errori.push(`${percorso}: «${d.nome}» ha meno di 3 rami`);
-    return area;
+      if (nome === 'Persone') blocco.persone = nomi;
+      else blocco.rami.push({ nome, id: `ramo-${slug(nome)}`, voci });
+    }
   });
-
-  if (errori.length) throw new Error(`La mappa ha ${errori.length} errori:\n${errori.join('\n')}`);
-  return aree;
+  if (!titolo) errori.push(`${percorso}: manca il titolo`);
+  for (const b of blocchi) if (b.rami.length < 3) errori.push(`${b.dove}: «${b.nome}» ha meno di 3 rami`);
+  return { titolo, blocchi };
 }
 
-export const AREE = leggi();
+const percorsi = Object.keys(aree).sort();
+export const AREE: Area[] = percorsi.map((percorso, i) => {
+  const { titolo, blocchi } = leggi(percorso, aree[percorso]);
+  return {
+    nome: titolo,
+    // Le tinte fanno il giro completo dei colori: aree vicine, colori vicini.
+    tinta: (255 + (360 / percorsi.length) * i) % 360,
+    discipline: blocchi.map((b) => ({
+      nome: b.nome,
+      id: slug(b.nome),
+      rami: b.rami.map((r) => ({ ...r, voci: r.voci.map((v) => ({ ...v, rami: [], persone: [] })) })),
+    })),
+  };
+});
 export const DISCIPLINE = AREE.flatMap((area) => area.discipline.map((disciplina) => ({ area, disciplina })));
-export const QUANTI = DISCIPLINE.reduce((n, { disciplina }) => n + disciplina.rami.reduce((m, r) => m + r.argomenti.length, 0), 0);
+
+const pagine = new Set(['persone']);
+for (const { disciplina: d } of DISCIPLINE) {
+  if (pagine.has(d.id)) errori.push(`La disciplina «${d.nome}» esiste già`);
+  pagine.add(d.id);
+}
+
+for (const [percorso, testo] of Object.entries(dettagli)) {
+  const { titolo, blocchi } = leggi(percorso, testo);
+  const disciplina = DISCIPLINE.find((d) => d.disciplina.nome === titolo)?.disciplina;
+  if (!disciplina) { errori.push(`${percorso}: la disciplina «${titolo}» non è sulla mappa`); continue; }
+  const argomenti = new Map(disciplina.rami.flatMap((r) => r.voci).map((a) => [a.nome, a]));
+  for (const b of blocchi) {
+    const argomento = argomenti.get(b.nome);
+    if (!argomento) errori.push(`${b.dove}: «${b.nome}» non è tra gli argomenti di ${titolo}`);
+    else if (argomento.rami.length) errori.push(`${b.dove}: «${b.nome}» compare due volte`);
+    else Object.assign(argomento, { rami: b.rami, persone: b.persone });
+  }
+}
+
+/** Ogni ramo di una disciplina ha una sfumatura del colore dell'area. */
+export const sfuma = (tinta: number, i: number, quanti: number) => tinta + (i - (quanti - 1) / 2) * 11;
+
+export const LUOGHI: Luogo[] = DISCIPLINE.flatMap(({ area, disciplina }) => disciplina.rami.flatMap((ramo, i) =>
+  ramo.voci.map((argomento) => ({ area, disciplina, ramo, argomento, tinta: sfuma(area.tinta, i, disciplina.rami.length) }))));
+
+// Le persone si scrivono solo dentro gli argomenti: le loro pagine e i legami tra loro vengono da lì.
+type Data = { anno: number; circa?: boolean } | null;
+const dati = anagrafe as Record<string, { nascita: Data; morte: Data; chi: string }>;
+const anno = (d: Data) => (d ? `${d.circa ? 'circa ' : ''}${Math.abs(d.anno)}${d.anno < 0 ? ' a.C.' : ''}` : '');
+
+const persone = new Map<string, Persona>();
+for (const luogo of LUOGHI) for (const scritto of luogo.argomento.persone) {
+  if (!persone.has(scritto)) {
+    const d = dati[scritto];
+    if (!d) { errori.push(`${luogo.disciplina.nome}, ${luogo.argomento.nome}: «${scritto}» non è verificata, lancia node strumenti/persone.mjs`); continue; }
+    const nome = scritto.replace(/\s*\(.*\)$/, '');
+    const vita = d.morte ? `${anno(d.nascita)}–${anno(d.morte)}` : d.nascita ? `nascita ${anno(d.nascita)}` : '';
+    persone.set(scritto, { nome, id: slug(scritto), chi: d.chi, vita, nascita: d.nascita?.anno, luoghi: [], vicine: [] });
+  }
+  persone.get(scritto)!.luoghi.push(luogo);
+}
+export const PERSONE = [...persone.values()];
+for (const p of PERSONE) {
+  const insieme = new Map<Persona, number>();
+  for (const l of p.luoghi) for (const n of l.argomento.persone) {
+    const altra = persone.get(n);
+    if (altra && altra !== p) insieme.set(altra, (insieme.get(altra) ?? 0) + 1);
+  }
+  p.vicine = [...insieme].sort((a, b) => b[1] - a[1]).slice(0, 12).map(([q]) => q);
+}
+export const persona = (scritto: string) => persone.get(scritto)!;
+
+if (errori.length) throw new Error(`La mappa ha ${errori.length} errori:\n${errori.join('\n')}`);
+
+export const VOCI = LUOGHI.length + LUOGHI.reduce((n, l) => n + l.argomento.rami.reduce((m, r) => m + r.voci.length, 0), 0);

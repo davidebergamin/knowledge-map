@@ -1,7 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Mappa from '../components/Mappa.astro';
-import { AREE, DISCIPLINE, QUANTI, slug } from '../lib/mappa';
+import { AREE, DISCIPLINE, PERSONE, VOCI, slug } from '../lib/mappa';
 
 const gruppi = AREE.map((a) => ({
   nome: a.nome,
@@ -9,11 +9,11 @@ const gruppi = AREE.map((a) => ({
   tinta: a.tinta,
   foglie: a.discipline.map((d) => ({ nome: d.nome, id: d.id, href: `/${d.id}/`, anteprima: d.rami.map((r) => r.nome) })),
 }));
-const numero = QUANTI.toLocaleString('it-IT', { useGrouping: 'always' } as Intl.NumberFormatOptions);
+const conta = (n: number) => n.toLocaleString('it-IT', { useGrouping: 'always' } as Intl.NumberFormatOptions);
 ---
 
-<Base titolo="La mappa della conoscenza umana" descrizione={`Tutto quello che sappiamo in una sola mappa: ${DISCIPLINE.length} discipline e ${numero} argomenti.`}>
+<Base titolo="La mappa della conoscenza umana" descrizione={`Tutto quello che sappiamo in una sola mappa: ${DISCIPLINE.length} discipline e ${conta(VOCI)} voci.`}>
   <Mappa titolo="La conoscenza umana" gruppi={gruppi} etichetta="Tutte le discipline">
-    <p>{DISCIPLINE.length} discipline, {numero} argomenti.<br />Aprine una.</p>
+    <p>{DISCIPLINE.length} discipline, {conta(VOCI)} voci, {PERSONE.length} persone.<br />Apri una disciplina.</p>
   </Mappa>
 </Base>

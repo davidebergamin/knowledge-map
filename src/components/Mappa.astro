@@ -1,17 +1,17 @@
 ---
 import { disponi, type Gruppo } from '../lib/disposizione';
 
-interface Props { titolo: string; gruppi: Gruppo[]; tinta?: number; etichetta: string }
-const { titolo, gruppi, tinta, etichetta } = Astro.props;
-const { lati, righe } = disponi(gruppi);
+interface Props { titolo: string; gruppi: Gruppo[]; tinta?: number; etichetta: string; su?: string; divisi?: boolean }
+const { titolo, gruppi, tinta, etichetta, su, divisi } = Astro.props;
+const { lati, righe } = disponi(gruppi, divisi);
 // Il titolo si stringe quanto serve alla sua parola più lunga.
 const parola = Math.max(...titolo.split(' ').map((p) => p.length));
 const tutti = lati.flatMap((l) => l.gruppi);
 ---
 
-<main class:list={['mappa', { interna: tinta !== undefined }]} style={`--righe:${righe.toFixed(1)};--parola:${parola};${tinta === undefined ? '' : `--t:${tinta}`}`}>
+<main class:list={['mappa', { interna: tinta !== undefined }]} style={`--righe:${righe.toFixed(1)};--parola:${parola};${tinta === undefined ? '' : `--t:${tinta}`}`} data-su={su}>
   <svg class="fili" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-    {tutti.map((g) => <g style={`--t:${g.tinta}`}>{g.foglie.map((f) => <path d={f.filo} />)}</g>)}
+    {tutti.map((g) => <g class:list={{ persone: g.persone }} style={`--t:${g.tinta}`}>{g.foglie.map((f) => <path d={f.filo} />)}</g>)}
   </svg>
 
   <div class="centro">
@@ -24,7 +24,7 @@ const tutti = lati.flatMap((l) => l.gruppi);
     {lati.map((l, i) => (
       <div class={i ? 'lato destro' : 'lato sinistro'}>
         {l.gruppi.map((g) => (
-          <section style={`--t:${g.tinta}`} data-gruppo>
+          <section class:list={{ persone: g.persone }} style={`--t:${g.tinta}`} data-gruppo>
             <h2 id={g.id} style={`left:${g.x.toFixed(2)}%;top:${g.y.toFixed(2)}%`}>{g.nome}</h2>
             <ul>
               {g.foglie.map((f) => (
@@ -80,6 +80,6 @@ const tutti = lati.flatMap((l) => l.gruppi);
   });
 
   addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && mappa.classList.contains('interna') && !(e.target instanceof HTMLInputElement)) location.href = '/';
+    if (e.key === 'Escape' && mappa.dataset.su && !(e.target instanceof HTMLInputElement)) location.href = mappa.dataset.su;
   });
 </script>

@@ -36,38 +36,46 @@ header > * { pointer-events: auto; }
 #risultati [aria-selected=true] a, #risultati a:hover { background: #eef0f6; }
 #risultati .vuoto { padding: 9px 10px; font-size: 14px; color: var(--grigio); }
 
-/* La mappa */
-.mappa { position: relative; container-type: size; --testata: 0px; margin-top: var(--testata); height: max(calc(100svh - var(--testata)), calc(var(--righe) * 15.5px)); min-height: 560px; overflow: hidden; }
+/* La mappa. Le persone sono in grigio: il colore è delle materie */
+.persone, .persona .centro { --c: 0; }
+.mappa { position: relative; container-type: size; --testata: 0px; margin-top: var(--testata); height: max(calc(100svh - var(--testata)), calc(var(--righe) * 14.6px)); min-height: 560px; overflow: hidden; }
 /* Dentro una disciplina i nomi sono più grandi e arrivano negli angoli: la testata ha una fascia sua */
 .mappa.interna { --testata: 66px; }
 .fili { position: absolute; inset: 0; width: 100%; height: 100%; animation: cresci .9s cubic-bezier(.2, .7, .2, 1); }
-.fili path { fill: none; stroke: oklch(.66 .17 var(--t)); stroke-width: 1.15px; vector-effect: non-scaling-stroke; transition: opacity .15s; }
+.fili path { fill: none; stroke: oklch(.66 calc(.17 * var(--c, 1)) var(--t)); stroke-width: 1.15px; vector-effect: non-scaling-stroke; transition: opacity .15s; }
 @keyframes cresci { from { clip-path: inset(0 41% 0 41%); } to { clip-path: inset(0); } }
 
 .centro { position: absolute; left: 50%; top: 50%; width: 17%; translate: -50% -50%; text-align: center; }
 .centro h1 { font-size: min(2.5cqw, 44px, 33cqw / var(--parola)); font-weight: 650; font-stretch: 88%; line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
-.interna .centro h1 { color: oklch(.42 .15 var(--t)); view-transition-name: fuoco; }
+.interna .centro h1 { color: oklch(.42 calc(.15 * var(--c, 1)) var(--t)); view-transition-name: fuoco; }
 .sotto { margin-top: 10px; font-size: 14px; line-height: 1.4; color: var(--grigio); }
 .anteprima { position: absolute; top: 100%; left: 0; right: 0; margin-top: -34px; font-size: 14px; line-height: 1.5; visibility: hidden; }
 .sbircia .anteprima { visibility: visible; }
 .sbircia .sotto { visibility: hidden; }
 
 .lato { --corpo: clamp(12.5px, min(100cqh / var(--righe) * .8, 1.28cqw), 17px); }
-.mappa h2 { position: absolute; translate: -50% -50%; padding: 1px 7px; white-space: nowrap; background: var(--carta); border-radius: 4px; color: oklch(.46 .15 var(--t)); font-size: calc(var(--corpo) + 1.5px); font-weight: 680; font-stretch: 92%; line-height: 1.25; cursor: default; }
+.mappa h2 { position: absolute; translate: -50% -50%; padding: 1px 7px; width: max-content; max-width: 14cqw; text-align: center; text-wrap: balance; background: var(--carta); border-radius: 4px; color: oklch(.46 calc(.15 * var(--c, 1)) var(--t)); font-size: calc(var(--corpo) + 1.5px); font-weight: 680; font-stretch: 92%; line-height: 1.25; cursor: default; }
 .mappa li[data-foglia] { position: absolute; width: calc(50% - var(--x) * 1% - 16px); translate: 0 -50%; display: flex; align-items: center; gap: 6px; font-size: var(--corpo); line-height: 1.08; transition: opacity .15s; }
 .destro li[data-foglia] { left: calc(50% + var(--x) * 1%); }
 .sinistro li[data-foglia] { right: calc(50% + var(--x) * 1%); flex-direction: row-reverse; text-align: right; }
-.mappa li[data-foglia]::before { content: ''; flex: none; width: 5px; height: 5px; border-radius: 50%; background: oklch(.62 .18 var(--t)); }
+.mappa li[data-foglia]::before { content: ''; flex: none; width: 5px; height: 5px; border-radius: 50%; background: oklch(.62 calc(.18 * var(--c, 1)) var(--t)); }
 .mappa li a { text-decoration: none; padding: 1px 0; }
-.mappa li.acceso a { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 2px; text-decoration-color: oklch(.62 .18 var(--t)); }
+/* Dentro una disciplina si riconosce cosa si può aprire */
+.interna li a { font-weight: 560; }
+.sotto a { text-underline-offset: 3px; }
+.sotto a:hover { color: var(--inchiostro); }
+.mappa li.acceso a { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 2px; text-decoration-color: oklch(.62 calc(.18 * var(--c, 1)) var(--t)); }
 .guarda .fili path:not(.acceso) { opacity: .16; }
 .guarda .fili path.acceso { stroke-width: 2.4px; }
 .guarda li[data-foglia]:not(.acceso) { opacity: .45; }
-.mappa li:target span, .mappa h2:target { background: oklch(.9 .09 var(--t)); border-radius: 4px; box-shadow: 0 0 0 4px oklch(.9 .09 var(--t)); }
+.mappa li:target span, .mappa h2:target { background: oklch(.9 calc(.09 * var(--c, 1)) var(--t)); border-radius: 4px; box-shadow: 0 0 0 4px oklch(.9 calc(.09 * var(--c, 1)) var(--t)); }
 
 .persa { min-height: 100svh; display: grid; place-content: center; gap: 14px; text-align: center; padding: 24px; }
 
 @media (max-width: 1399px) { .mappa { --testata: 66px; } }
+
+/* Finestre piccole: lettere più strette, così i nomi lunghi restano su una riga */
+@media (min-width: 860px) and (max-width: 1299px) { .mappa li[data-foglia] { font-stretch: 86%; } }
 
 /* Schermi stretti: stessa struttura, in elenco */
 @media (max-width: 859px) {
@@ -79,8 +87,8 @@ header > * { pointer-events: auto; }
   .centro { position: static; translate: none; width: auto; text-align: left; }
   .centro h1 { font-size: 34px; }
   .lato { --corpo: 16px; }
-  .mappa section { margin-top: 28px; padding-left: 14px; border-left: 3px solid oklch(.66 .17 var(--t)); }
-  .mappa h2 { position: static; translate: none; padding: 0; font-size: 20px; white-space: normal; }
+  .mappa section { margin-top: 28px; padding-left: 14px; border-left: 3px solid oklch(.66 calc(.17 * var(--c, 1)) var(--t)); }
+  .mappa h2 { position: static; translate: none; padding: 0; font-size: 20px; width: auto; max-width: none; text-align: left; }
   .mappa section ul { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 6px; }
   .mappa li[data-foglia] { position: static; translate: none; width: auto; }
   .mappa li[data-foglia]::before { display: none; }
