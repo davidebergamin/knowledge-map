@@ -6,6 +6,7 @@ Modelli di ricavo: Abbonamento, Freemium, Rasoio e lamette, Licenze, Commissione
 Forme di attività: Franchising, Mercato digitale, Vendita diretta al consumatore, Da impresa a impresa, Economia collaborativa, Fai da te
 Economia del modello: Effetto di rete, Mercato a due versanti, Coda lunga, Economie di scala, Economie di scopo, Margine di profitto
 Strumenti: Business Model Canvas, Business plan, Catena del valore, Costi unitari
+Casi classici: McDonald's, Walmart, Southwest Airlines, Costco, Uber, IKEA, Zara, Netflix
 
 ## Vantaggio competitivo
 Strategie di base: Leadership di costo, Differenziazione, Focalizzazione, Strategia oceano blu
@@ -66,7 +67,7 @@ Teorie sulla motivazione: Teoria X e teoria Y, Teoria Z, Teoria dei bisogni di M
 Stili: Leadership autoritaria, Leadership democratica, Leadership permissiva, Leadership trasformazionale, Leadership transazionale, Leadership di servizio, Leadership carismatica
 Teorie: Teoria del grande uomo, Teoria dei tratti, Leadership situazionale, Modello di Fiedler, Griglia manageriale, Scambio tra capo e membri
 Capacità: Intelligenza emotiva, Processo decisionale, Risoluzione dei conflitti, Ascolto attivo, Motivazione, Gestione del tempo
-Guidare il gruppo: Dinamiche di gruppo, Lavoro di squadra, Fasi di Tuckman, Coesione di gruppo, Coaching, Ruoli di Belbin
+Guidare il gruppo: Dinamiche di gruppo, Lavoro di squadra, Fasi di Tuckman, Coesione di gruppo, Coaching, Ruoli di Belbin, Squadra
 Potere: Basi del potere, Autorità carismatica, Autorità tradizionale, Autorità legale-razionale, Influenza sociale
 
 ## Selezione del personale
@@ -97,6 +98,8 @@ Contrattazione: Contrattazione collettiva, Contratto collettivo nazionale, Contr
 Conflitto: Sciopero, Sciopero generale, Serrata, Picchetto, Sciopero bianco, Sciopero a gatto selvaggio, Occupazione della fabbrica
 Diritti e regole: Libertà sindacale, Diritto di sciopero, Statuto dei lavoratori, Orario di lavoro, Giornata di otto ore, Precettazione
 Crisi e composizione: Mediazione, Arbitrato, Cassa integrazione, Licenziamento collettivo, Contratto di solidarietà
+Sindacati nel mondo: AFL-CIO, RENGO, Screen Actors Guild, Trades Union Congress, CGIL, Solidarność, IG Metall, COSATU
+Forme di sindacalismo: Sindacalismo industriale, Sindacalismo di mestiere, Sindacato generale, Sindacato giallo, Closed shop
 
 ## Gestione dei progetti
 Vincoli e ruoli: Triangolo dei vincoli, Responsabile di progetto, Ambito del progetto, Portatore di interesse, Committente
@@ -188,3 +191,78 @@ Princìpi: Princìpi di Rochdale, Una testa un voto, Mutualità, Porta aperta, R
 Gestione: Socio lavoratore, Ristorno, Democrazia economica, Democrazia sul lavoro, Prestito sociale
 Storia ed esempi: Probi pionieri di Rochdale, Cassa rurale, Mondragón, Amul, Fabbrica recuperata, Alleanza Cooperativa Internazionale
 Idee: Movimento cooperativo, Socialismo utopistico, Beni comuni, Cooperativa di piattaforma, Impresa a proprietà dei lavoratori
+
+## Tipi di società
+Forme giuridiche: Società, Public limited company, Ditta individuale, Società in nome collettivo, Società in accomandita semplice, Società a responsabilità limitata, Società per azioni, Società europea
+Proprietà: Società ad azionariato diffuso, Società a capitale privato, Impresa statale, Società cooperativa
+Gruppi e veicoli: Società madre, Società figlia, Holding, Conglomerato, Società veicolo, Società di comodo
+Forme nel mondo: Kabushiki gaisha, Keiretsu, Chaebol, GmbH, Mittelstand, Imprese di villaggio cinesi
+
+## Teorie del management
+Concetti: Management, Alta dirigenza, Quadri intermedi, Controllo direzionale, Processo decisionale
+Scuole: Organizzazione scientifica del lavoro, Fayolismo, Fordismo, Toyotismo, Scuola delle relazioni umane, Sistema sociotecnico, Scienza della gestione
+Studi sulla motivazione: Effetto Hawthorne, Teoria dei due fattori, Teoria dell'aspettativa
+Formazione e consulenza: Scuola di business, Master in business administration, Metodo dei casi, Consulenza direzionale, Moda manageriale
+
+## Lavoro d'ufficio
+Riunioni: Riunione, Ordine del giorno, Verbale, Videoconferenza, Stand-up meeting
+Spazi: Ufficio, Ufficio a pianta aperta, Cubicolo, Scrivania condivisa, Spazio di lavoro condiviso
+Documenti e strumenti: Promemoria, Lettera commerciale, Software di produttività, Biglietto da visita, Fotocopiatrice
+
+## Forme di lavoro
+Categorie: Colletto blu, Colletto bianco, Colletto rosa, Lavoro manuale, Lavoratore della conoscenza
+Contratti: Lavoro atipico, Lavoro a tempo pieno, Lavoro a tempo parziale, Contratto a tempo determinato, Lavoro temporaneo, Contratto a zero ore
+Orari e luoghi: Lavoro a distanza, Lavoro a turni, Orario flessibile, Settimana di quattro giorni, Condivisione del posto di lavoro, Pendolarismo
+Lavorare all'estero: Espatriato, Lavoratore migrante, Gastarbeiter, Trasferta di lavoro
+Critiche: Schiavitù del salario, Precariato, Sweatshop, Karoshi, Orario 996, Bullshit Jobs, Quiet quitting, Presenzialismo
+
+## Professioni
+Professioni intellettuali: Ingegnere, Architetto, Avvocato, Notaio, Medico, Insegnante, Giornalista, Scienziato
+Lavori d'ufficio: Impiegato, Cassiere di banca, Segretario, Addetto alla reception, Programmatore, Bibliotecario
+Commercio: Mercante, Uomo d'affari, Cassiere, Commesso, Agente immobiliare
+Mestieri manuali: Operaio, Operaio edile, Idraulico, Elettricista, Falegname, Fabbro, Meccanico, Saldatore
+Servizi alla persona: Cuoco, Governante, Cameriere, Barbiere, Parrucchiere, Badante, Bambinaia, Autista
+Sicurezza e istituzioni: Agente di polizia, Soccorritore, Guardia giurata, Politico, Vigile del fuoco, Militare, Diplomatico, Postino
+Regole: Ordine professionale, Abilitazione professionale, Classificazione ISCO, Deontologia professionale
+
+## Gestione della produzione
+Sistemi: Produzione di massa, Produzione a lotti, Produzione su commessa, Produzione a flusso continuo, Catena di montaggio, Produzione a celle
+Materiali e risultati: Sottoprodotto, Materia prima, Semilavorato, Prodotto finito, Distinta base, Utilizzo della capacità produttiva
+Metodo Toyota: Toyota Production System, Jidoka, Heijunka, SMED, Muda, Gemba
+Impianti: Manutenzione, Manutenzione produttiva totale, Facility management
+
+## Sistemi informativi aziendali
+Applicazioni: Sistema ERP, Business intelligence, Data warehouse, Software collaborativo, Sistema di gestione del personale, Sistema di supporto alle decisioni
+Governo dell'informatica: ITIL, COBIT, Architettura aziendale, Direttore informatico, Accordo sul livello di servizio
+Trasformazione: Trasformazione digitale, Cloud computing, Intelligenza artificiale generativa, Sistema legacy, Shadow IT
+
+## Gestione del rischio
+Processo: Valutazione del rischio, Matrice dei rischi, Propensione al rischio, Registro dei rischi
+Tipi di rischio: Rischio operativo, Rischio strategico, Rischio finanziario, Rischio legale, Rischio paese
+Crisi e continuità: Gestione della crisi, Continuità operativa, Ripristino dopo un disastro
+Norme e modelli: ISO 31000, Gestione integrata dei rischi, Modello COSO
+
+## Imprenditorialità
+Forme: Imprenditoria femminile, Imprenditoria sociale, Intraimprenditorialità, Imprenditoria giovanile
+Teorie: Distruzione creatrice, Incertezza knightiana, Effectuation, Ecosistema imprenditoriale
+Reti e strumenti: Networking professionale, Piano d'impresa, Discorso dell'ascensore, Hackathon
+
+## Piccole e medie imprese
+Dimensioni: Microimpresa, Piccola impresa, Impresa a domicilio
+Strategie: Nicchia di mercato, Campioni nascosti, Subfornitura, Distretto industriale
+Sostegno: Camera di commercio, Incubatore d'impresa, Microcredito, Small Business Administration
+
+## Impresa artigiana
+Bottega: Artigiano, Laboratorio artigiano, Maestro artigiano, Produzione su misura
+Tradizioni: Corporazioni delle arti e mestieri, Compagnonnage, Wanderjahre, Apprendistato, Lavoro a domicilio
+Tutela e marchi: Indicazione geografica, Marchio collettivo, Made in Italy, Tesoro nazionale vivente
+
+## Impresa familiare
+Passaggio tra generazioni: Piano di successione, Primogenitura, Nepotismo, Family office
+Forme: Negozio a conduzione familiare, Azienda agricola familiare, Zaibatsu
+Imprese secolari: Kongō Gumi, Hōshi Ryokan, Beretta, Les Hénokiens
+
+## Lavoro autonomo
+Figure: Libero professionista, Consulente, Appaltatore indipendente, Nomade digitale, Venditore ambulante
+Farsi pagare: Fattura, Ore fatturabili, Anticipo sul compenso
+Questioni aperte: Falso lavoro autonomo, Gig economy, Equilibrio tra vita e lavoro

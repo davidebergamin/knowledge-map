@@ -13,6 +13,7 @@ Giudici: Legge
 Proprietà: Legge
 Obbligazioni: Legge
 Reato: Legge
+Concetti giuridici: Legge
 
 ## Intermedio
 Diritto costituzionale: Stato di diritto
@@ -35,6 +36,9 @@ Processo civile: Prova, Obbligazioni
 Processo penale: Prova, Reato
 Common law: Giudici
 Diritto internazionale: Consuetudine
+Violenza sulle persone: Reato
+Violenza sessuale: Reato
+Reati contro la collettività: Reato
 
 ## Avanzato
 Diritto tributario: Diritto amministrativo
@@ -54,3 +58,5 @@ Protezione dei dati personali: Diritto dell'Unione europea
 Diritto comparato: Codici, Common law
 Diritto islamico: Religioni/Corano
 Diritto canonico: Diritto romano, Religioni/Cattolicesimo
+Diritti nazionali: Codici, Common law
+Diritto digitale: Protezione dei dati personali

@@ -6,9 +6,10 @@ Offerta: Curva di offerta, Legge dell'offerta, Costo marginale, Prodotti congiun
 Equilibrio di mercato: Prezzo di equilibrio, Eccesso di domanda, Eccesso di offerta, Equilibrio parziale, Equilibrio economico generale, Modello a ragnatela
 Elasticità: Elasticità della domanda al prezzo, Elasticità dell'offerta al prezzo, Elasticità incrociata, Elasticità della domanda al reddito
 Benessere: Surplus del consumatore, Surplus del produttore, Perdita secca, Efficienza paretiana
+Concetti di partenza: Scarsità, Risorse economiche, Beni economici, Modello economico, Sistema economico, Economia politica, Ceteris paribus
 
 ## Prezzi
-Teorie del valore: Valore d'uso, Valore di scambio, Valore-lavoro, Utilità marginale, Paradosso dell'acqua e del diamante, Giusto prezzo
+Teorie del valore: Valore d'uso, Valore di scambio, Valore-lavoro, Utilità marginale, Paradosso dell'acqua e del diamante, Giusto prezzo, Valore economico
 Formazione del prezzo: Meccanismo dei prezzi, Mano invisibile, Asta, Contrattazione, Prezzo di riserva
 Prezzi relativi e reali: Prezzo relativo, Valore reale e nominale, Costo opportunità, Ragioni di scambio, Legge del prezzo unico
 Strategie di prezzo: Discriminazione di prezzo, Prezzo dinamico, Prezzo psicologico, Ricarico, Prezzo predatorio, Dumping
@@ -45,8 +46,8 @@ Gestione dei beni comuni: Principi di Ostrom, Usi civici, Iriai, Acequia
 
 ## Imprese
 Teorie dell'impresa: Costi di transazione, Massimizzazione del profitto, Problema principale-agente, Diritti residuali di controllo, Razionalità limitata
-Produzione: Funzione di produzione, Fattori di produzione, Rendimenti di scala, Rendimenti decrescenti, Divisione del lavoro, Isoquanto, Funzione Cobb-Douglas
-Costi e ricavi: Costi fissi, Costi variabili, Costo medio, Profitto, Costi irrecuperabili, Economie di scopo
+Produzione: Funzione di produzione, Fattori di produzione, Rendimenti di scala, Rendimenti decrescenti, Divisione del lavoro, Isoquanto, Funzione Cobb-Douglas, Capitale
+Costi e ricavi: Costi fissi, Costi variabili, Costo medio, Profitto, Costi irrecuperabili, Economie di scopo, Curve di costo
 Dimensioni: Microimpresa, Piccole e medie imprese, Multinazionali, Conglomerati, Distretti industriali
 Forme: Ditta individuale, Società di persone, Società per azioni, Società a responsabilità limitata, Cooperativa, Impresa pubblica
 Gruppi nel mondo: Keiretsu, Zaibatsu, Chaebol, Mittelstand
@@ -54,7 +55,7 @@ Gruppi nel mondo: Keiretsu, Zaibatsu, Chaebol, Mittelstand
 ## PIL
 Come si calcola: Consumi, Investimenti, Esportazioni nette, Valore aggiunto, Contabilità nazionale, Flusso circolare del reddito
 Varianti: PIL reale, PIL pro capite, PIL potenziale, Deflatore del PIL, Parità di potere d'acquisto
-Aggregati vicini: Reddito nazionale lordo, Prodotto nazionale lordo, Prodotto interno netto, Reddito disponibile
+Aggregati vicini: Reddito nazionale lordo, Prodotto nazionale lordo, Prodotto interno netto, Reddito disponibile, Output
 Limiti: Economia sommersa, Lavoro domestico non pagato, Paradosso della finestra rotta, Paradosso di Easterlin
 Indicatori alternativi: Indice di sviluppo umano, Felicità interna lorda, Genuine progress indicator, PIL verde, World Happiness Report
 
@@ -111,7 +112,7 @@ Interesse e morale: Usura, Riba, Finanza islamica, Monte di pietà, Anatocismo
 
 ## Storia della moneta
 Prime forme: Baratto, Moneta merce, Conchiglie di ciprea, Pietre rai, Barre di sale, Coltelli e vanghe cinesi
-Monete coniate: Statere di Lidia, Dracma, Denario, Solido bizantino, Dinaro d'oro, Fiorino, Real da ocho
+Monete coniate: Statere di Lidia, Dracma, Denario, Solido bizantino, Dinaro d'oro, Fiorino, Real da ocho, Monete d'argento
 Moneta di carta: Jiaozi, Chao, Lettera di cambio, Banconote di Stoccolma, Assegnati, Greenback
 Sistemi monetari: Bimetallismo, Sistema aureo, Accordi di Bretton Woods, Nixon shock, Legge di Gresham
 Unioni monetarie: Unione monetaria latina, Sistema monetario europeo, Euro, Franco CFA
@@ -119,17 +120,18 @@ Riforme e studi: Monetazione carolingia, Svalutazione metallica, Numismatica, Ze
 
 ## Denaro
 Funzioni: Mezzo di scambio, Unità di conto, Riserva di valore, Mezzo di pagamento differito, Doppia coincidenza dei bisogni
-Forme: Moneta legale, Moneta fiduciaria, Moneta metallica, Banconota, Moneta bancaria, Moneta elettronica, Moneta complementare
+Forme: Moneta legale, Moneta fiduciaria, Moneta metallica, Banconota, Moneta bancaria, Moneta elettronica, Moneta complementare, Cartamoneta
 Quantità di moneta: Aggregati monetari, Base monetaria, Creazione di moneta, Moltiplicatore monetario, Domanda di moneta, Velocità della moneta
 Teorie: Teoria quantitativa della moneta, Cartalismo, Metallismo, Teoria monetaria moderna, Teoria del credito della moneta
 Contante e sicurezza: Falsificazione del denaro, Filigrana, Riciclaggio di denaro, Società senza contante
 
 ## Valute
-Principali: Dollaro statunitense, Euro, Yen giapponese, Sterlina britannica, Renminbi cinese, Franco svizzero
+Principali: Dollaro statunitense, Euro, Yen giapponese, Sterlina britannica, Renminbi cinese, Franco svizzero, Dollaro australiano, Dollaro canadese
 Altre valute: Rupia indiana, Real brasiliano, Rublo russo, Rand sudafricano, Naira nigeriana, Lira turca, Won sudcoreano, Peso messicano
-Valute storiche: Lira italiana, Marco tedesco, Franco francese, Peseta, Tallero, Rublo sovietico
-Ruolo internazionale: Valuta di riserva, Diritti speciali di prelievo, Dollarizzazione, Petrodollaro, Convertibilità
+Valute storiche: Lira italiana, Marco tedesco, Franco francese, Peseta, Tallero, Rublo sovietico, Fiorino olandese, Dracma greca
+Ruolo internazionale: Valuta di riserva, Diritti speciali di prelievo, Dollarizzazione, Petrodollaro, Convertibilità, Valuta forte
 Codici e politica: ISO 4217, Simbolo di valuta, Unione monetaria, Area valutaria ottimale, Ridenominazione
+Monete e unità: Centesimo, Penny, Monete commemorative, Decimalizzazione, Moneta bimetallica, Moneta da investimento
 
 ## Tasse
 Tipi: Imposte dirette, Imposte indirette, Imposta sul reddito, Imposta sul valore aggiunto, Imposta patrimoniale, Imposta di successione, Accise, Contributi sociali
@@ -137,7 +139,7 @@ Struttura: Base imponibile, Aliquota, Imposta progressiva, Imposta proporzionale
 Principi: Capacità contributiva, Principio del beneficio, Equità fiscale, Neutralità fiscale
 Effetti: Incidenza fiscale, Curva di Laffer, Eccesso di pressione, Cuneo fiscale, Pressione fiscale, Tassazione ottimale
 Evasione ed elusione: Evasione fiscale, Elusione fiscale, Paradiso fiscale, Concorrenza fiscale, Imposta minima globale
-Storia: Decima, Testatico, Imposta sulle finestre, Jizya, Tassa sul macinato, Boston Tea Party
+Storia: Decima, Testatico, Imposta sulle finestre, Jizya, Tassa sul macinato, Boston Tea Party, Esattore delle tasse
 
 ## Debito pubblico
 Titoli di Stato: Buoni del Tesoro, Titoli di Stato italiani, Treasury statunitensi, Bund tedeschi, Asta dei titoli di Stato
@@ -159,7 +161,7 @@ Modelli: Modello nordico, Modello di Bismarck, Modello di Beveridge, Economia so
 Programmi: Previdenza sociale, Assistenza sociale, Sistema sanitario nazionale, Assegni familiari, Edilizia popolare, Istruzione pubblica
 Sostegno al reddito: Reddito minimo garantito, Reddito di base, Imposta negativa sul reddito, Sussidio di disoccupazione, Trasferimenti condizionati di denaro
 Storia: Leggi sui poveri inglesi, Leggi sociali di Bismarck, Rapporto Beveridge, New Deal, Bolsa Família, Zakat
-Dibattiti: Trappola della povertà, Universalismo e selettività, Invecchiamento della popolazione, Workfare
+Dibattiti: Trappola della povertà, Universalismo e selettività, Invecchiamento della popolazione, Workfare, Sicurezza economica
 
 ## Commercio internazionale
 Politiche commerciali: Libero scambio, Protezionismo, Dazi doganali, Quote d'importazione, Barriere non tariffarie, Embargo, Guerra commerciale
@@ -185,23 +187,23 @@ Crisi valutarie: Mercoledì nero, Crisi finanziaria asiatica, Crisi del peso mes
 
 ## Economia dello sviluppo
 Teorie: Modello di Lewis, Stadi della crescita di Rostow, Grande spinta, Teoria della dipendenza, Approccio delle capacità
-Misure: Indice di sviluppo umano, Soglia di povertà, Indice di povertà multidimensionale, Paesi meno sviluppati, Paesi emergenti
+Misure: Indice di sviluppo umano, Soglia di povertà, Indice di povertà multidimensionale, Paesi meno sviluppati, Paesi emergenti, Paesi sviluppati
 Strategie: Sostituzione delle importazioni, Crescita trainata dalle esportazioni, Riforma agraria, Microcredito, Rivoluzione verde
 Aiuti e istituzioni: Aiuti allo sviluppo, Banca Mondiale, Obiettivi di sviluppo sostenibile, Aggiustamento strutturale, Washington consensus, Commercio equo e solidale
 Ostacoli: Trappola della povertà, Maledizione delle risorse, Malattia olandese, Economia informale, Fuga dei cervelli
 Prove sul campo: Studi randomizzati controllati, Trasferimenti di denaro, Poverty Action Lab
 
 ## Economia comportamentale
-Teorie: Teoria del prospetto, Razionalità limitata, Avversione alla perdita, Sconto iperbolico, Contabilità mentale, Preferenze sociali
-Distorsioni nelle scelte: Effetto dotazione, Effetto inquadramento, Ancoraggio, Bias dello status quo, Fallacia dei costi irrecuperabili, Eccesso di fiducia
+Teorie: Teoria del prospetto, Razionalità limitata, Avversione alla perdita, Sconto iperbolico, Contabilità mentale, Preferenze sociali, Economia dell'identità, Razionalità ecologica
+Distorsioni nelle scelte: Effetto dotazione, Effetto inquadramento, Ancoraggio, Bias dello status quo, Fallacia dei costi irrecuperabili, Eccesso di fiducia, Effetto certezza, Illusione monetaria
 Paradossi: Paradosso di Allais, Paradosso di Ellsberg, Paradosso della scelta
 Spinte e politiche: Teoria dei nudge, Architettura delle scelte, Opzione predefinita, Paternalismo libertario
-Esperimenti: Economia sperimentale, Gioco dell'ultimatum, Gioco del dittatore, Gioco della fiducia, Neuroeconomia
+Esperimenti: Economia sperimentale, Gioco dell'ultimatum, Gioco del dittatore, Gioco della fiducia, Neuroeconomia, Gioco dei beni pubblici, Esperimento sul campo
 Finanza comportamentale: Effetto disposizione, Comportamento gregario, Spiriti animali, Esuberanza irrazionale
 
 ## Teoria dell'utilità
 Concetti di base: Utilità marginale, Utilità marginale decrescente, Utilità cardinale, Utilità ordinale, Funzione di utilità
-Scelta del consumatore: Curve di indifferenza, Vincolo di bilancio, Saggio marginale di sostituzione, Effetto reddito e sostituzione, Equazione di Slutsky, Preferenze rivelate
+Scelta del consumatore: Curve di indifferenza, Vincolo di bilancio, Saggio marginale di sostituzione, Effetto reddito e sostituzione, Equazione di Slutsky, Preferenze rivelate, Consumatore
 Scelte incerte: Utilità attesa, Avversione al rischio, Paradosso di San Pietroburgo, Teorema di von Neumann-Morgenstern, Utilità attesa soggettiva
 Benessere collettivo: Utilitarismo, Funzione del benessere sociale, Teorema dell'impossibilità di Arrow, Ottimo paretiano, Economia del benessere
 Origini: Leggi di Gossen, Rivoluzione marginalista, Calcolo felicifico, Homo oeconomicus
@@ -223,7 +225,7 @@ Usi in economia: Aste, Oligopolio, Contrattazione di Nash, Valore di Shapley, Ma
 Elementi: Proprietà privata, Accumulazione di capitale, Lavoro salariato, Profitto, Libera impresa, Mezzi di produzione
 Fasi storiche: Capitalismo mercantile, Capitalismo industriale, Capitalismo finanziario, Capitalismo monopolistico, Neoliberismo, Capitalismo della sorveglianza
 Varianti: Laissez-faire, Capitalismo renano, Capitalismo di Stato, Capitalismo clientelare, Capitalismo degli stakeholder, Modello dell'Asia orientale
-Origini e interpretazioni: Etica protestante, Accumulazione originaria, Recinzioni, Sistema-mondo, La grande trasformazione
+Origini e interpretazioni: Etica protestante, Accumulazione originaria, Recinzioni, Sistema-mondo, La grande trasformazione, Capitalismo socialismo e democrazia
 Critiche: Anticapitalismo, Sfruttamento del lavoro, Alienazione, Mercificazione, Consumismo
 
 ## Socialismo
@@ -286,7 +288,7 @@ Legami e critiche: Scuola di Chicago, Monetarismo di mercato, Legge di Goodhart,
 ## Economia del lavoro
 Mercato del lavoro: Domanda di lavoro, Offerta di lavoro, Curva dell'offerta ripiegata, Monopsonio, Teoria della ricerca
 Salari: Salario minimo, Salario reale, Salari di efficienza, Differenziali compensativi, Divario retributivo di genere
-Capitale umano: Rendimento dell'istruzione, Equazione di Mincer, Formazione sul lavoro, Fuga dei cervelli
+Capitale umano: Rendimento dell'istruzione, Equazione di Mincer, Formazione sul lavoro, Fuga dei cervelli, Economia dell'istruzione
 Contratti e tutele: Contrattazione collettiva, Sindacati, Orario di lavoro, Flessicurezza, Lavoro precario, Protezione dell'impiego
 Trasformazioni: Automazione, Polarizzazione del lavoro, Gig economy, Lavoro a distanza, Delocalizzazione, Partecipazione femminile al lavoro
 Esclusione: Discriminazione nel lavoro, Lavoro minorile, Lavoro nero, Teoria insider-outsider
@@ -304,7 +306,7 @@ Di reddito e ricchezza: Distribuzione del reddito, Distribuzione della ricchezza
 Povertà: Povertà assoluta, Povertà relativa, Povertà lavorativa, Povertà infantile, Ciclo della povertà
 Spiegazioni: Curva di Kuznets, Rendimento del capitale e crescita, Progresso tecnico per i qualificati, Eredità, Effetto San Matteo, Curva del Grande Gatsby
 Fra paesi: Disuguaglianza globale, Curva dell'elefante, Divario Nord-Sud, Questione meridionale
-Rimedi: Redistribuzione, Imposta progressiva, Imposta patrimoniale, Reddito di base, Mobilità sociale
+Rimedi: Redistribuzione, Imposta progressiva, Imposta patrimoniale, Reddito di base, Mobilità sociale, Progresso e povertà
 
 ## Economia della conoscenza
 Concetti: Società dell'informazione, Società della conoscenza, Società postindustriale, Lavoratore della conoscenza, Capitale intellettuale, Beni immateriali
@@ -319,3 +321,74 @@ Problemi dei dati: Endogeneità, Eteroschedasticità, Autocorrelazione, Multicol
 Identificazione causale: Variabili strumentali, Differenza nelle differenze, Regressione discontinua, Esperimenti naturali, Propensity score matching, Controllo sintetico
 Serie storiche: Modello autoregressivo, Radice unitaria, Cointegrazione, Causalità di Granger, Modelli ARCH, Vettori autoregressivi
 Dati e metodi: Dati panel, Metodo generalizzato dei momenti, Massima verosimiglianza, Equazioni simultanee, Modello a effetti fissi, Bootstrap
+Previsioni e modelli: Previsione economica, Equilibrio generale computabile, Matrice di contabilità sociale, Econometria spaziale, Nowcasting
+
+## Consumo e risparmio
+Consumo: Funzione del consumo, Spesa delle famiglie, Livellamento dei consumi, Effetto ricchezza, Legge di Engel
+Risparmio: Propensione marginale al risparmio, Risparmio precauzionale, Paradosso della parsimonia, Eccesso mondiale di risparmio
+Teorie del consumo: Ipotesi del ciclo vitale, Ipotesi del reddito permanente, Ipotesi del reddito relativo, Scelta intertemporale, Generazioni sovrapposte
+Investimento: Investimento, Investimenti fissi lordi, Consumo di capitale fisso, Principio dell'acceleratore, Efficienza marginale del capitale, Q di Tobin
+Ricchezza: Ricchezza nazionale, Patrimonio netto, Debito delle famiglie, Economia della famiglia
+
+## Economie del mondo
+Quadro mondiale: Economia mondiale, G7, G20, BRICS, OCSE, Economia ad alto reddito
+Europa: economia dell'Unione europea, Economia della Francia, Economia della Germania, Economia dell'Italia, Economia della Spagna, Economia del Regno Unito, Economia della Svizzera, Economia della Russia
+Nord America e Oceania: Economia degli Stati Uniti, Economia del Canada, Economia dell'Australia, Economia della Nuova Zelanda
+America Latina: Economia dell'America Latina, Economia dell'Argentina, Economia del Brasile, Economia del Messico, Economia del Cile, Economia della Colombia
+Asia orientale e sud-orientale: Economia della Cina, Economia del Giappone, Economia della Corea del Sud, Economia di Taiwan, Economia dell'Indonesia, Economia delle Filippine, Economia della Thailandia, Economia del Vietnam
+Asia meridionale: Economia dell'India, Economia del Bangladesh, Economia del Pakistan, Economia dello Sri Lanka
+Medio Oriente e Africa: Economia del Medio Oriente, Economia dell'Arabia Saudita, Economia dell'Iran, Economia della Turchia, Economia dell'Africa, Economia dell'Egitto, Economia della Nigeria, Economia del Sudafrica
+
+## Globalizzazione
+Integrazione: Globalizzazione economica, Integrazione economica, Finanziarizzazione, Imprese multinazionali, Mobilità del lavoro, Rimesse
+Regole e istituzioni: Fondo monetario internazionale, Organizzazione mondiale del commercio, Forum economico mondiale, Nuovo ordine economico internazionale, Tobin tax
+Conflitti economici: Sanzioni economiche, Guerra economica, Guerra commerciale Cina-Stati Uniti, Friendshoring, Autonomia strategica
+Critiche: Movimento no-global, Altermondialismo, Corsa al ribasso, Neocolonialismo, Nazionalismo economico, Autarchia, Deglobalizzazione
+
+## Pensiero economico antico
+Mondo antico: Economico di Senofonte, Crematistica, Arthashastra, Guanzi, Disputa sul sale e sul ferro
+Medioevo cristiano e islamico: Giusto prezzo, Divieto di usura, Muqaddima, Economia islamica, Hisba, Scuola di Salamanca
+Prima età moderna: Bullionismo, Mercantilismo, Colbertismo, Cameralismo, Fisiocrazia
+
+## Scuola austriaca
+Idee centrali: Teoria soggettiva del valore, Individualismo metodologico, Prasseologia, Ordine spontaneo, Conoscenza dispersa
+Moneta e cicli: Teoria austriaca del ciclo, Preferenza temporale, Libera attività bancaria, Riserva integrale
+Dispute: Disputa sul metodo, Dibattito sul calcolo economico, L'uso della conoscenza nella società
+Opere: Principi di economia di Menger, L'azione umana, La via della schiavitù
+
+## Economia eterodossa
+Istituzionalismo: Economia istituzionale, Nuova economia istituzionale, La teoria della classe agiata, Consumo vistoso, Dipendenza dal percorso
+Correnti critiche: Economia femminista, Economia postkeynesiana, Scuola neoricardiana, Economia evolutiva, Economia ecologica, Economia della complessità, Economia buddista, Economia gandhiana
+Concetti: Lavoro di cura, Moneta endogena, Produzione di merci a mezzo di merci, Modelli ad agenti, Economia del dono
+Progetti di riforma: Georgismo, Distributismo, Credito sociale, Economia partecipativa, Freiwirtschaft, Economia del bene comune
+
+## Settori economici
+Grandi settori: Settore primario, Settore secondario, Settore terziario, Economia dei servizi, Settore pubblico, Settore privato, Ramo economico
+Industria manifatturiera: Industria farmaceutica, Industria dell'abbigliamento, Industria alimentare, Industria tessile, Industria aerospaziale, Industria automobilistica, Industria chimica, Industria elettronica
+Energia e risorse naturali: Industria energetica, Industria petrolifera, Industria della pesca, Industria mineraria, Industria elettrica, Industria del legno
+Attività mineraria: Miniera di superficie, Miniere in acque profonde, Lavaggio dell'oro con la batea, Estrazione del salgemma, Estrazione dell'argento, Estrazione dello stagno, Miniera di Chuquicamata, Incidente minerario
+Servizi: Industria dell'ospitalità, Industria dell'intrattenimento, Industria musicale, Industria sanitaria, Industria turistica, Industria del software, Economia della cultura, Economia dello sport
+Società e produzione: Società agricola, Società preindustriale, Società industriale, Industrializzazione, Deindustrializzazione, Società postindustriale
+Classificazioni e politiche: Politica industriale, Classificazione ISIC, Classificazione NAICS, Cluster industriale
+
+## Economia agraria
+Mercati agricoli: Agroindustria, Commercio dei cereali, Ciclo del maiale, Agricoltura a contratto, Cooperativa agricola
+Politiche: Politica agricola, Politica agricola comune, Sussidi agricoli, Sostegno dei prezzi, Quote latte, Sicurezza alimentare
+Terra e lavoro: Riforma agraria, Latifondo, Mezzadria, Agricoltura familiare, Agricoltura di sussistenza, Economia di piantagione, Accaparramento delle terre
+
+## Economia urbana e regionale
+Localizzazione: Teoria della localizzazione, Economie di agglomerazione, Teoria delle località centrali, Regola rango-dimensione
+Suolo e città: Rendita di posizione urbana, Zonizzazione, Gentrificazione, Dispersione urbana, Rinnovamento urbano
+Mercato della casa: Economia immobiliare, Alloggi a prezzi accessibili, Controllo degli affitti, Edilizia residenziale pubblica
+Sviluppo regionale: Scienza regionale, Politica di coesione europea, Sviluppo rurale, Analisi shift-share
+Trasporti: Economia dei trasporti, Domanda indotta, Tariffa di congestione, Valore del tempo
+
+## Economia sanitaria
+Mercato della salute: Domanda indotta dall'offerta, Assicurazione sanitaria, Rischio morale, Selezione avversa, Farmaco generico
+Valutazione: Analisi costo-efficacia, Analisi costo-utilità, Anno di vita ponderato per qualità, Anno di vita corretto per disabilità, Valore statistico della vita, Valutazione delle tecnologie sanitarie, Farmacoeconomia
+Finanziamento: Copertura sanitaria universale, Sistema a pagatore unico, Pagamento per prestazione, Raggruppamenti diagnostici, Compartecipazione alla spesa
+
+## Scelta pubblica
+Voto e decisioni collettive: Teoria della scelta sociale, Paradosso di Condorcet, Teorema dell'impossibilità di Arrow, Teorema dell'elettore mediano, Paradosso del voto, Ignoranza razionale
+Interessi e politica: Ricerca della rendita, Cattura del regolatore, Scambio di voti, Burocrazia che massimizza il bilancio
+Regole e istituzioni: Economia costituzionale, Analisi economica del diritto, Modello di Tiebout

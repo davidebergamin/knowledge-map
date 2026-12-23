@@ -39,7 +39,7 @@ Indici: Rapporto di indebitamento, Indice di liquidità corrente, Indice di liqu
 
 ## Conto economico
 Ricavi e costi: Fatturato, Costo del venduto, Costi del personale, Ammortamento, Oneri finanziari, Imposte dell'esercizio
-Risultati intermedi: Margine lordo, Valore della produzione, Valore aggiunto, EBITDA, EBIT, Utile netto
+Risultati intermedi: Margine lordo, Valore della produzione, Valore aggiunto, EBITDA, EBIT, Utile netto, Utile contabile
 Schemi: Conto economico scalare, Conto economico a costo del venduto, Conto economico riclassificato, Conto economico complessivo
 Principi di rilevazione: Competenza economica, Correlazione tra costi e ricavi, Riconoscimento dei ricavi, Poste straordinarie
 Redditività: ROE, ROI, ROS, Margine operativo, Utile per azione, Margine di profitto
@@ -96,7 +96,7 @@ Sistemi di misura: Scheda di valutazione bilanciata, Cruscotto aziendale, Tablea
 Funzionamento: IVA a debito, IVA a credito, Detrazione dell'IVA, Liquidazione periodica, Rimborso dell'IVA, Valore aggiunto
 Aliquote: Aliquota ordinaria, Aliquota ridotta, Aliquota zero, Operazioni esenti
 Commercio con l'estero: IVA nell'Unione europea, Inversione contabile, Sportello unico IVA, Partita IVA, Importazioni ed esportazioni
-Imposte simili: Goods and Services Tax, Imposta sulle vendite, Imposta generale sull'entrata, GST indiana, Accise
+Imposte simili: Goods and Services Tax, Imposta sulle vendite, Imposta generale sull'entrata, GST indiana, Accise, Imposta sui consumi
 Frodi e controlli: Frode carosello, Divario IVA, Fattura elettronica, Fatture false
 
 ## Imposte sul reddito
@@ -118,7 +118,7 @@ Per le piccole attività: Regime forfettario, Contabilità semplificata, Contabi
 Per le imprese: Trasparenza fiscale, Consolidato fiscale, Patent box, Imposta minima globale, Credito d'imposta per la ricerca
 Agevolazioni: Esenzione fiscale, Zona franca, Zone economiche speciali, Cedolare secca, Esenzione temporanea, Regime degli enti non profit
 Sistemi di imposizione: Imposizione territoriale, Imposizione mondiale, Flat tax, Tassazione separata, Regime degli impatriati
-Paradisi e concorrenza: Paradiso fiscale, Concorrenza fiscale, Società di comodo, Double Irish, Scambio automatico di informazioni
+Paradisi e concorrenza: Paradiso fiscale, Concorrenza fiscale, Società di comodo, Double Irish, Scambio automatico di informazioni, Centro finanziario offshore
 
 ## Revisione contabile
 Fasi: Pianificazione della revisione, Valutazione del rischio, Raccolta delle prove, Campionamento di revisione, Giudizio di revisione, Carte di lavoro
@@ -140,3 +140,51 @@ Componenti: Ambiente di controllo, Valutazione dei rischi, Attività di controll
 Tecniche: Separazione dei compiti, Doppia firma, Riconciliazione, Traccia di controllo, Limiti di autorizzazione, Controllo degli accessi
 Funzioni aziendali: Revisione interna, Conformità alle norme, Gestione del rischio, Comitato di controllo, Organismo di vigilanza
 Verifiche: Controlli preventivi, Controlli successivi, Test di conformità, Test di sostanza, Controllo continuo, Fondo cassa
+
+## Bilancio consolidato
+Gruppo: Società controllante, Società controllata, Società collegata, Holding, Joint venture
+Metodi: Consolidamento integrale, Metodo del patrimonio netto, Allocazione del prezzo di acquisto
+Voci tipiche: Interessi di minoranza, Avviamento, Prezzi di trasferimento
+
+## Analisi di bilancio
+Metodi: Analisi per indici, Analisi DuPont, Analisi fondamentale
+Indici di redditività: ROE, ROA, ROI, ROCE, Margine lordo
+Indici di solidità: Indice di liquidità corrente, Indice di liquidità immediata, Rapporto di indebitamento, Copertura degli interessi
+Qualità dei dati: Qualità degli utili, Manipolazione degli utili, Operazioni fuori bilancio
+
+## Imposte sul patrimonio
+Sugli immobili: Imposta sugli immobili, Imposta sul valore della terra, Council tax
+Sui trasferimenti: Imposta di successione, Imposta sulle donazioni, Imposta di bollo, Tassa sulle transazioni finanziarie
+Sulla ricchezza: Imposta patrimoniale, Prelievo sul capitale, Imposta di solidarietà francese, Exit tax
+
+## Dogane e accise
+Dazi: Dazio doganale, Dazio compensativo, Imposta ad valorem, Sistema di preferenze generalizzate
+Accise: Accisa, Accisa sui carburanti, Imposta sulle bevande zuccherate, Sin tax, Carbon tax
+Procedure: Dichiarazione doganale, Sistema armonizzato, Spedizioniere doganale, Deposito doganale, Carnet ATA, Convenzione TIR, Porto franco
+Controlli: Guardia di Finanza, Contrabbando, Organizzazione mondiale delle dogane
+
+## Contabilità finanziaria
+Prospetti: Bilancio d'esercizio, Variazioni del patrimonio netto, Relazione annuale, Modulo 10-K
+Destinatari: Azionisti, Creditori, Portatori di interesse, Autorità fiscali
+Questioni tecniche: Riconoscimento dei ricavi, Valutazione al prezzo di mercato, Imposte differite, Hedge accounting
+
+## Contabilità pubblica
+Regole e bilanci: Bilancio dello Stato, Contabilità per fondi, Principi IPSAS
+Organi di controllo: Istituzione superiore di controllo, Corte dei conti europea, Government Accountability Office, INTOSAI
+Conti nazionali: Contabilità nazionale, Sistema dei conti nazionali, Sistema europeo dei conti, Eurostat
+
+## Rendicontazione di sostenibilità
+Norme: Global Reporting Initiative, Direttiva CSRD, ISSB, SASB, Bilancio integrato
+Emissioni e impronte: Contabilità del carbonio, Protocollo GHG, Impronta di carbonio, Impronta idrica, Carbon Disclosure Project
+Approcci: Contabilità ambientale, Contabilità sociale, Triple bottom line
+
+## Professione contabile
+Figure: Commercialista, Contabile, Revisore dei conti, Direttore finanziario, Controller, Consulente fiscale, Certified Public Accountant
+Grandi società: Deloitte, Ernst & Young, KPMG, PwC, BDO, Arthur Andersen
+Organizzazioni: IFAC, ACCA, AICPA, ICAEW
+Strumenti: Software di contabilità, Foglio elettronico, XBRL
+
+## Storia della contabilità
+Primi conti: Bulla, Protocuneiforme, Bastoni di conteggio, Quipu, Numeri di Suzhou
+Medioevo e Rinascimento: Domesday Book, Rotoli dello Scacchiere, Summa di Luca Pacioli
+Macchine e industria: Contabilità dei costi, Registratore di cassa, Macchina tabulatrice, VisiCalc

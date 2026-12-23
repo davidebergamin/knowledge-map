@@ -11,12 +11,14 @@ Stili di investimento: Investimento nel valore, Investimento nella crescita, Ana
 Emittenti: Titoli di Stato, Obbligazioni societarie, Obbligazioni municipali, Obbligazioni bancarie garantite, Eurobond
 Tipi: Obbligazione zero-coupon, Obbligazione a tasso variabile, Obbligazione convertibile, Obbligazione indicizzata, Obbligazione perpetua, Obbligazione subordinata, Sukuk, Obbligazioni verdi
 Caratteristiche: Valore nominale, Cedola, Scadenza, Prezzo di emissione, Rateo di interessi
-Rendimento e prezzo: Rendimento a scadenza, Curva dei rendimenti, Durata finanziaria, Convessità, Differenziale creditizio
+Rendimento e prezzo: Rendimento a scadenza, Curva dei rendimenti, Durata finanziaria, Convessità, Differenziale creditizio, Reddito fisso
 Rischi: Rischio di credito, Rischio di tasso, Rating, Obbligazioni spazzatura, Insolvenza, Agenzie di rating
+Garanzie e rimborso: Obbligazione non garantita, Obbligazione richiamabile, Obbligazione con opzione put, Fondo di ammortamento
 
 ## Borsa valori
-Principali borse: New York Stock Exchange, Nasdaq, Borsa di Londra, Borsa Italiana, Borsa di Tokyo, Borsa di Shanghai, Borsa di Bombay, Euronext
-Indici: Dow Jones, S&P 500, FTSE MIB, Nikkei 225, DAX, MSCI World, Hang Seng
+Borse europee e americane: New York Stock Exchange, Nasdaq, Borsa di Londra, Borsa Italiana, Euronext, Borsa di Francoforte, Borsa di Toronto
+Borse asiatiche e africane: Borsa di Tokyo, Borsa di Shanghai, Borsa di Bombay, Borsa di Hong Kong, Borsa di Shenzhen, Borsa di Johannesburg
+Indici: Dow Jones, S&P 500, FTSE MIB, Nikkei 225, DAX, MSCI World, Hang Seng, Indice azionario
 Scambi: Libro degli ordini, Ordine a mercato, Ordine limite, Differenziale denaro-lettera, Market maker, Trading ad alta frequenza, Compensazione e garanzia
 Andamento: Mercato rialzista, Mercato ribassista, Volatilità, Indice VIX, Sospensione delle contrattazioni
 Teorie: Ipotesi dei mercati efficienti, Passeggiata aleatoria, Teoria di Dow, Anomalie di mercato
@@ -58,7 +60,7 @@ Investire con criteri etici: Investimenti socialmente responsabili, Criteri ESG,
 Società di gestione: BlackRock, The Vanguard Group, Fidelity Investments, Amundi, Fondo sovrano norvegese
 
 ## Interesse composto
-Formule: Interesse semplice, Capitalizzazione degli interessi, Capitalizzazione continua, Montante, Regola del 72, Numero di Nepero
+Formule: Interesse semplice, Capitalizzazione degli interessi, Capitalizzazione continua, Montante, Regola del 72, Numero di Nepero, Interesse
 Valore del denaro nel tempo: Valore attuale, Attualizzazione, Tasso di sconto, Valore futuro, Rendita finanziaria, Rendita perpetua
 Tassi: Tasso annuo effettivo, Tasso nominale, Tasso di crescita annuo composto, Tasso interno di rendimento
 Usi: Piano di ammortamento, Risparmio a lungo termine, Reinvestimento dei dividendi, Crescita del debito
@@ -145,7 +147,7 @@ Indicatori: Indice di liquidità corrente, Indice di liquidità immediata, Coper
 Impieghi: Spese in conto capitale, Dividendi, Riacquisto di azioni, Rimborso del debito, Costi del dissesto
 
 ## Polizze
-Danni alle cose e a terzi: Assicurazione auto, Responsabilità civile, Assicurazione sulla casa, Assicurazione contro l'incendio, Assicurazione agricola, Assicurazione marittima
+Danni alle cose e a terzi: Assicurazione auto, Responsabilità civile, Assicurazione sulla casa, Assicurazione contro l'incendio, Assicurazione agricola, Assicurazione marittima, Assicurazione informatica, Assicurazione parametrica
 Polizze sulla persona: Assicurazione sulla vita, Assicurazione sanitaria, Assicurazione contro gli infortuni, Assicurazione di viaggio, Assicurazione di non autosufficienza
 Elementi del contratto: Premio assicurativo, Franchigia, Massimale, Beneficiario, Sinistro, Esclusioni
 Principi: Mutualità, Interesse assicurabile, Buona fede, Rischio morale, Selezione avversa, Frode assicurativa
@@ -187,9 +189,9 @@ Risposte: Prestatore di ultima istanza, Salvataggio pubblico, Allentamento quant
 Fallimenti celebri: Lehman Brothers, Long-Term Capital Management, Barings Bank, Northern Rock, Credit Suisse
 
 ## Criptovalute
-Tecnologia: Blockchain, Funzione hash crittografica, Crittografia asimmetrica, Proof of work, Proof of stake, Mining
-Monete: Bitcoin, Ethereum, Stablecoin, Tether, Monero, Dogecoin, Solana
-Applicazioni: Contratti intelligenti, Finanza decentralizzata, NFT, DAO, Token
+Tecnologia: Blockchain, Funzione hash crittografica, Crittografia asimmetrica, Proof of work, Proof of stake, Mining, Fork della blockchain, Lightning Network
+Monete: Bitcoin, Ethereum, Stablecoin, Tether, Monero, Dogecoin, Solana, Litecoin
+Applicazioni: Contratti intelligenti, Finanza decentralizzata, NFT, DAO, Token, Exchange decentralizzato, Oracolo blockchain
 Uso e scambio: Portafoglio digitale, Piattaforme di scambio, Offerta iniziale di moneta, ETF su Bitcoin, Bitcoin in El Salvador
 Regole e problemi: Regolamento MiCA, Consumo energetico del Bitcoin, Riciclaggio di denaro, Crollo di FTX, Mt. Gox, Moneta digitale di banca centrale
 Precursori: eCash, Hashcash, Cypherpunk, b-money, Bit gold
@@ -200,3 +202,67 @@ Istituzioni: Grameen Bank, BRAC, Kiva, BancoSol, SEWA Bank, Bank Rakyat Indonesi
 Servizi: Microfinanza, Microassicurazione, Microrisparmio, Denaro mobile, Inclusione finanziaria
 Precursori: Monte frumentario, Monte di pietà, Casse rurali di Raiffeisen, Tontine africane, Fondi irlandesi di prestito
 Risultati e critiche: Empowerment femminile, Impatto del microcredito, Sovraindebitamento, Crisi dell'Andhra Pradesh, Tassi di interesse elevati
+
+## Mercati finanziari
+Mercati per strumento: Mercato obbligazionario, Mercato azionario, Mercato dei derivati, Mercato monetario, Mercato delle materie prime, Mercato dei capitali, Mercato valutario
+Strumenti: Valori mobiliari, Titoli ibridi, Strumento finanziario, Attività finanziaria, Commercial paper, American depositary receipt
+Sedi di negoziazione: Borsa, Borsa dei futures, Mercato primario, Mercato secondario, Mercato over the counter, Sistema multilaterale di negoziazione, Dark pool
+Partecipanti: Investitore, Broker, Servizi finanziari, Investitore istituzionale, Operatore di borsa, Analista finanziario, Consulente finanziario, Depositario centrale di titoli
+Piazze finanziarie: Wall Street, City di Londra, Lujiazui, Dalal Street, Centro finanziario di Dubai
+
+## Finanza quantitativa
+Calcolo stocastico: Moto browniano geometrico, Lemma di Itô, Equazione differenziale stocastica, Misura neutrale al rischio, Martingala
+Modelli: Modello di Heston, Modello di Vasicek, Modello di Hull-White, Modello di Cox-Ingersoll-Ross, Modello di Heath-Jarrow-Morton, Volatilità locale
+Metodi numerici: Simulazione Monte Carlo, Albero trinomiale, Differenze finite per le opzioni, Test retrospettivo
+Trading sistematico: Trading algoritmico, Arbitraggio statistico, Trading di coppie, Trend following, Criterio di Kelly
+
+## Finanza personale
+Basi: Educazione finanziaria, Bilancio personale, Patrimonio netto personale, Pianificazione finanziaria
+Risparmiare: Risparmio, Salvadanaio, Frugalità, Indipendenza finanziaria, Movimento FIRE
+Gestire i debiti: Consolidamento dei debiti, Metodo a palla di neve, Consulenza sul debito, Sovraindebitamento
+Pensare al futuro: Pianificazione della pensione, Pianificazione successoria, Testamento, Assicurazione sulla vita
+
+## Investimento immobiliare
+Tipi di immobili: Beni immobili, Immobili commerciali, Condominio, Multiproprietà
+Attività: Sviluppo immobiliare, Gestione immobiliare, Agente immobiliare, Stima immobiliare, Locazione, Home staging, Compravendita speculativa
+Strumenti: REIT, Vendita con retrolocazione, Tasso di capitalizzazione, Titoli garantiti da ipoteche
+Mercato: Bolla immobiliare, Indice Case-Shiller, Catasto, Affitto per vacanze
+
+## Finanza sostenibile
+Criteri: Criteri ESG, Investimento socialmente responsabile, Investimento a impatto, Principi di investimento responsabile, Disinvestimento dalle fonti fossili
+Strumenti: Obbligazioni verdi, Obbligazioni a impatto sociale, Crediti di carbonio, Scambio debito-natura, Mercato delle emissioni
+Regole: Tassonomia europea, Regolamento SFDR, Raccomandazioni TCFD, Principi dell'Equatore
+Banche e fondi: Banca etica, Banca verde, Finanza climatica, Fondo verde per il clima
+Rischi e critiche: Rischio climatico, Attività incagliate, Bolla del carbonio, Ecologismo di facciata
+
+## Finanza comportamentale
+Errori degli investitori: Effetto disposizione, Eccesso di fiducia, Preferenza per i titoli nazionali, Avversione alla perdita, Contabilità mentale, Comportamento gregario
+Anomalie di mercato: Effetto gennaio, Momentum, Enigma del premio azionario, Deriva dopo gli utili
+Umore del mercato: Sentiment di mercato, Spiriti animali, Esuberanza irrazionale, Noise trader
+
+## Tipi di banche
+Attività: Banca al dettaglio, Banca d'investimento, Banca commerciale, Banca universale, Banca d'affari, Private banking, Gestione patrimoniale
+Proprietà: Banca cooperativa, Banca pubblica, Cassa di risparmio, Banca postale
+Banche digitali: Banca diretta, Neobanca, Banca come servizio
+Banche di sviluppo: Banca Mondiale, Banca europea per gli investimenti, Banca asiatica di sviluppo, Banca africana di sviluppo, Banca interamericana di sviluppo, Nuova banca di sviluppo
+
+## Storia della banca
+Banche italiane: Banchieri lombardi, Banco dei Medici, Banco di San Giorgio, Monte dei Paschi di Siena, Banco di Napoli
+Europa moderna: Banco di Amsterdam, Banco di Stoccolma, Banca d'Inghilterra, Crédit Mobilier, Famiglia Rothschild
+Asia e mondo islamico: Fei-ch'ien, Rishengchang, Hawala, Hundi, Suftaja
+
+## Insolvenza d'impresa
+Procedure: Fallimento, Liquidazione, Chapter 11, Amministrazione giudiziaria
+Ristrutturare: Ristrutturazione aziendale, Ristrutturazione del debito, Conversione del debito in azioni, Risanamento aziendale
+Segnali: Altman Z-score, Impresa zombie, Crisi di liquidità, Dissesto finanziario
+Creditori: Creditore, Creditore garantito, Ordine di rimborso, Curatore fallimentare, Fondo avvoltoio
+
+## Finanza islamica
+Principi: Divieto di riba, Gharar, Maysir, Zakat
+Contratti: Murabaha, Mudaraba, Musharaka, Ijara, Tawarruq, Qard hasan, Condivisione di profitti e perdite
+Strumenti e istituzioni: Sukuk, Takaful, Banca islamica di sviluppo, Bank Islam Malaysia, Tabung Haji
+
+## Fintech
+Servizi: Pagamento mobile, Prestito tra privati, Compra ora paga dopo, Robo-advisor, Insurtech, Superapp
+Raccolta e investimento: Crowdfunding, Equity crowdfunding, Piattaforma di trading, Social trading
+Infrastruttura: Open banking, Embedded finance, Registro distribuito, Identità digitale, Regtech

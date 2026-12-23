@@ -13,6 +13,7 @@
 	Disoccupazione	Unemployment	Disoccupazione	Unemployment	ok
 	Crescita economica	Economic growth	Crescita economica	Economic growth	ok
 	Cicli economici	Business cycles	Ciclo economico	Business cycle	ok
+	Consumo e risparmio	Consumption and saving	Consumo	Consumption (economics)	ok
 	Economia monetaria:	Monetary economics			ok
 	Banche centrali	Central banks	Banca centrale	Central bank	ok
 	Politica monetaria	Monetary policy	Politica monetaria	Monetary policy	ok
@@ -30,28 +31,38 @@
 	Vantaggio comparato	Comparative advantage	Teoria dei vantaggi comparati	Comparative advantage	ok
 	Tassi di cambio	Exchange rates	Tasso di cambio	Exchange rate	ok
 	Economia dello sviluppo	Development economics	Economia dello sviluppo	Development economics	ok
+	Economie del mondo	Economies of the world	Economia mondiale	World economy	ok
+	Globalizzazione	Globalization	Globalizzazione	Globalization	ok
 	Teoria delle scelte:	Choice theory			ok
 	Economia comportamentale	Behavioral economics	Economia comportamentale	Behavioral economics	ok
 	Teoria dell'utilità	Utility theory	Utilità (economia)	Utility	ok
 	Asimmetria informativa	Information asymmetry	Asimmetria informativa	Information asymmetry	ok
 	Teoria dei giochi	Game theory	Teoria dei giochi	Game theory	ok
+	Scelta pubblica	Public choice	Teoria della scelta pubblica	Public choice	ok
 	Sistemi economici:	Economic systems			ok
 	Capitalismo	Capitalism	Capitalismo	Capitalism	ok
 	Socialismo	Socialism	Socialismo	Socialism	ok
 	Economia di mercato	Market economy	Economia di mercato	Market economy	ok
 	Economia pianificata	Planned economy	Economia pianificata	Planned economy	ok
 	Scuole di pensiero:	Schools of thought			ok
+	Pensiero economico antico	Early economic thought		Ancient economic thought	ok
 	Economia classica	Classical economics	Economisti classici	Classical economics	ok
 	Marxismo	Marxism	Marxismo	Marxism	ok
 	Economia neoclassica	Neoclassical economics	Economia neoclassica	Neoclassical economics	ok
+	Scuola austriaca	Austrian school	Scuola austriaca	Austrian school of economics	ok
 	Keynesismo	Keynesianism	Economia keynesiana	Keynesian economics	ok
 	Monetarismo	Monetarism	Monetarismo	Monetarism	ok
+	Economia eterodossa	Heterodox economics	Eterodossia (economia)	Heterodox economics	ok
 	Economia applicata:	Applied economics			ok
 	Economia del lavoro	Labour economics	Economia del lavoro	Labour economics	ok
 	Economia ambientale	Environmental economics	Economia dell'ambiente	Environmental economics	ok
 	Disuguaglianza economica	Economic inequality	Disuguaglianza economica	Economic inequality	ok
 	Economia della conoscenza	Knowledge economy	Economia della conoscenza	Knowledge economy	ok
 	Econometria	Econometrics	Econometria	Econometrics	ok
+	Settori economici	Economic sectors	Settore economico	Economic sector	ok
+	Economia agraria	Agricultural economics	Economia e politica agraria	Agricultural economics	ok
+	Economia urbana e regionale	Urban and regional economics		Urban economics	ok
+	Economia sanitaria	Health economics		Health economics	ok
 Domanda e offerta	Domanda:	Demand			ok
 Domanda e offerta	Curva di domanda	Demand curve	Curva di domanda	Demand curve	ok
 Domanda e offerta	Legge della domanda	Law of demand		Law of demand	ok
@@ -82,6 +93,14 @@ Domanda e offerta	Surplus del consumatore	Consumer surplus	Surplus del consumato
 Domanda e offerta	Surplus del produttore	Producer surplus	Surplus del consumatore	Economic surplus	ok
 Domanda e offerta	Perdita secca	Deadweight loss	Perdita secca	Deadweight loss	ok
 Domanda e offerta	Efficienza paretiana	Pareto efficiency	Ottimo paretiano	Pareto efficiency	ok
+Domanda e offerta	Concetti di partenza:	Starting concepts			ok
+Domanda e offerta	Scarsità	Scarcity		Scarcity	ok
+Domanda e offerta	Risorse economiche	Resources		Resource	ok
+Domanda e offerta	Beni economici	Goods	Bene (economia)	Goods	ok
+Domanda e offerta	Modello economico	Economic model		Economic model	ok
+Domanda e offerta	Sistema economico	Economic system		Economic system	ok
+Domanda e offerta	Economia politica	Political economy	Economia politica	Political economy	ok
+Domanda e offerta	Ceteris paribus	Ceteris paribus	Ceteris paribus	Ceteris paribus	ok
 Prezzi	Teorie del valore:	Theories of value			ok
 Prezzi	Valore d'uso	Use value		Use value	ok
 Prezzi	Valore di scambio	Exchange value		Exchange value	ok
@@ -89,6 +108,7 @@ Prezzi	Valore-lavoro	Labour theory of value	Teoria del lavoro socialmente necess
 Prezzi	Utilità marginale	Marginal utility	Utilità marginale	Marginal utility	ok
 Prezzi	Paradosso dell'acqua e del diamante	Diamond–water paradox	Paradosso del valore	Paradox of value	ok
 Prezzi	Giusto prezzo	Just price		Just price	ok
+Prezzi	Valore economico	Economic value	Valore (economia)	Value (economics)	ok
 Prezzi	Formazione del prezzo:	Price formation			ok
 Prezzi	Meccanismo dei prezzi	Price mechanism		Price mechanism	ok
 Prezzi	Mano invisibile	Invisible hand	Mano invisibile	Invisible hand	ok
@@ -251,6 +271,7 @@ Imprese	Rendimenti decrescenti	Diminishing returns	Legge dei rendimenti decresce
 Imprese	Divisione del lavoro	Division of labour	Divisione del lavoro	Division of labour	ok
 Imprese	Isoquanto	Isoquant	Isoquanto	Isoquant	ok
 Imprese	Funzione Cobb-Douglas	Cobb–Douglas function	Funzione di produzione Cobb-Douglas	Cobb–Douglas production function	ok
+Imprese	Capitale	Capital	Capitale (economia)	Capital (economics)	ok
 Imprese	Costi e ricavi:	Costs and revenues			ok
 Imprese	Costi fissi	Fixed costs	Costo fisso	Fixed cost	ok
 Imprese	Costi variabili	Variable costs	Costo variabile	Variable cost	ok
@@ -258,6 +279,7 @@ Imprese	Costo medio	Average cost	Costo medio	Average cost	ok
 Imprese	Profitto	Profit	Profitto	Profit (economics)	ok
 Imprese	Costi irrecuperabili	Sunk costs	Costo irrecuperabile	Sunk cost	ok
 Imprese	Economie di scopo	Economies of scope	Economie di scopo	Economies of scope	ok
+Imprese	Curve di costo	Cost curves		Cost curve	ok
 Imprese	Dimensioni:	Sizes			ok
 Imprese	Microimpresa	Micro-enterprises	Microimpresa	Micro-enterprise	ok
 Imprese	Piccole e medie imprese	Small and medium-sized enterprises	Piccole e medie imprese	Small and medium enterprises	ok
@@ -294,6 +316,7 @@ PIL	Reddito nazionale lordo	Gross national income	Reddito nazionale lordo	Gross 
 PIL	Prodotto nazionale lordo	Gross national product	Reddito nazionale lordo	Gross national income	ok
 PIL	Prodotto interno netto	Net domestic product	Prodotto interno netto	Net domestic product	ok
 PIL	Reddito disponibile	Disposable income		Household income	ok
+PIL	Output	Output	Output (economia)	Output (economics)	ok
 PIL	Limiti:	Limitations			ok
 PIL	Economia sommersa	Shadow economy	Economia informale	Informal economy	ok
 PIL	Lavoro domestico non pagato	Unpaid household work		Unpaid work	ok
@@ -554,6 +577,7 @@ Storia della moneta	Solido bizantino	Solidus	Solido (moneta)	Solidus	ok
 Storia della moneta	Dinaro d'oro	Gold dinar	Dinar	Gold dinar	ok
 Storia della moneta	Fiorino	Florin	Fiorino d'oro	Florin	ok
 Storia della moneta	Real da ocho	Spanish dollar	Real da 8	Spanish dollar	ok
+Storia della moneta	Monete d'argento	Silver coins		Silver coin	ok
 Storia della moneta	Moneta di carta:	Paper money			ok
 Storia della moneta	Jiaozi	Jiaozi		Jiaozi (currency)	ok
 Storia della moneta	Chao	Chao		Jiaochao	ok
@@ -591,6 +615,7 @@ Denaro	Banconota	Banknote	Banconota	Banknote	ok
 Denaro	Moneta bancaria	Bank money	Moneta scritturale	Demand deposit	ok
 Denaro	Moneta elettronica	Electronic money		Digital currency	ok
 Denaro	Moneta complementare	Complementary currency	Valuta complementare	Complementary currency	ok
+Denaro	Cartamoneta	Paper money		Paper money	ok
 Denaro	Quantità di moneta:	Money supply			ok
 Denaro	Aggregati monetari	Monetary aggregates	Massa monetaria	Money supply	ok
 Denaro	Base monetaria	Monetary base	Base monetaria	Monetary base	ok
@@ -616,6 +641,8 @@ Valute	Yen giapponese	Japanese yen	Yen	Japanese yen	ok
 Valute	Sterlina britannica	Pound sterling	Sterlina britannica	Pound sterling	ok
 Valute	Renminbi cinese	Chinese renminbi	Renminbi cinese	Renminbi	ok
 Valute	Franco svizzero	Swiss franc	Franco svizzero	Swiss franc	ok
+Valute	Dollaro australiano	Australian dollar	Dollaro australiano	Australian dollar	ok
+Valute	Dollaro canadese	Canadian dollar	Dollaro canadese	Canadian dollar	ok
 Valute	Altre valute:	Other currencies			ok
 Valute	Rupia indiana	Indian rupee	Rupia indiana	Indian rupee	ok
 Valute	Real brasiliano	Brazilian real	Real brasiliano	Brazilian real	ok
@@ -632,18 +659,28 @@ Valute	Franco francese	French franc	Franco francese	French franc	ok
 Valute	Peseta	Spanish peseta	Peseta spagnola	Spanish peseta	ok
 Valute	Tallero	Thaler	Tallero	Thaler	ok
 Valute	Rublo sovietico	Soviet ruble	Rublo sovietico	Soviet ruble	ok
+Valute	Fiorino olandese	Dutch guilder	Fiorino olandese	Dutch guilder	ok
+Valute	Dracma greca	Greek drachma	Dracma greca	Modern drachma	ok
 Valute	Ruolo internazionale:	International role			ok
 Valute	Valuta di riserva	Reserve currency	Valuta di riserva	Reserve currency	ok
 Valute	Diritti speciali di prelievo	Special drawing rights	Diritti speciali di prelievo	Special drawing rights	ok
 Valute	Dollarizzazione	Dollarization		Currency substitution	ok
 Valute	Petrodollaro	Petrodollar		Petrocurrency	ok
 Valute	Convertibilità	Convertibility		Convertibility	ok
+Valute	Valuta forte	Hard currency	Valuta forte	Hard currency	ok
 Valute	Codici e politica:	Codes and policy			ok
 Valute	ISO 4217	ISO 4217	ISO 4217	ISO 4217	ok
 Valute	Simbolo di valuta	Currency symbol	Simboli di valuta	Currency symbol	ok
 Valute	Unione monetaria	Currency union	Unione monetaria	Currency union	ok
 Valute	Area valutaria ottimale	Optimum currency area	Area valutaria ottimale	Optimum currency area	ok
 Valute	Ridenominazione	Redenomination	Ridenominazione	Redenomination	ok
+Valute	Monete e unità:	Coins and units			ok
+Valute	Centesimo	Cent	Cent (moneta)	Cent (currency)	ok
+Valute	Penny	Penny	Penny	Penny	ok
+Valute	Monete commemorative	Commemorative coins		Commemorative coin	ok
+Valute	Decimalizzazione	Decimalisation	Decimalizzazione	Decimalisation	ok
+Valute	Moneta bimetallica	Bi-metallic coin	Moneta bimetallica	Bi-metallic coin	ok
+Valute	Moneta da investimento	Bullion coin		Bullion coin	ok
 Tasse	Tipi:	Types			ok
 Tasse	Imposte dirette	Direct taxes		Direct tax	ok
 Tasse	Imposte indirette	Indirect taxes	Imposta indiretta	Indirect tax	ok
@@ -685,6 +722,7 @@ Tasse	Imposta sulle finestre	Window tax	Tassa sulle finestre	Window tax	ok
 Tasse	Jizya	Jizya	Jizya	Jizya	ok
 Tasse	Tassa sul macinato	Grist tax	Accisa	Excise	ok
 Tasse	Boston Tea Party	Boston Tea Party	Boston Tea Party	Boston Tea Party	ok
+Tasse	Esattore delle tasse	Tax collector	Esattore delle tasse	Tax collector	ok
 Debito pubblico	Titoli di Stato:	Government securities			ok
 Debito pubblico	Buoni del Tesoro	Treasury bills	Titolo di Stato	Government bond	ok
 Debito pubblico	Titoli di Stato italiani	Italian government bonds	Debito pubblico dell'Italia	Italian government debt	ok
@@ -784,6 +822,7 @@ Stato sociale	Trappola della povertà	Welfare trap		Welfare trap	ok
 Stato sociale	Universalismo e selettività	Universalism and means testing		Means test	ok
 Stato sociale	Invecchiamento della popolazione	Population ageing	Invecchiamento della popolazione	Population ageing	ok
 Stato sociale	Workfare	Workfare	Workfare	Workfare	ok
+Stato sociale	Sicurezza economica	Economic security	Sicurezza economica	Economic security	ok
 Commercio internazionale	Politiche commerciali:	Trade policy			ok
 Commercio internazionale	Libero scambio	Free trade	Libero scambio	Free trade	ok
 Commercio internazionale	Protezionismo	Protectionism	Protezionismo	Protectionism	ok
@@ -892,6 +931,7 @@ Economia dello sviluppo	Soglia di povertà	Poverty threshold	Soglia di povertà	
 Economia dello sviluppo	Indice di povertà multidimensionale	Multidimensional Poverty Index	Indice multidimensionale di povertà	Multidimensional Poverty Index	ok
 Economia dello sviluppo	Paesi meno sviluppati	Least developed countries	Paesi meno sviluppati	Least developed countries	ok
 Economia dello sviluppo	Paesi emergenti	Emerging markets		Emerging market	ok
+Economia dello sviluppo	Paesi sviluppati	Developed countries	Paesi sviluppati	Developed country	ok
 Economia dello sviluppo	Strategie:	Strategies			ok
 Economia dello sviluppo	Sostituzione delle importazioni	Import substitution industrialization	Industrializzazione per sostituzione delle importazioni	Import substitution industrialization	ok
 Economia dello sviluppo	Crescita trainata dalle esportazioni	Export-led growth		Export-oriented industrialization	ok
@@ -922,6 +962,8 @@ Economia comportamentale	Avversione alla perdita	Loss aversion		Loss aversion	ok
 Economia comportamentale	Sconto iperbolico	Hyperbolic discounting		Hyperbolic discounting	ok
 Economia comportamentale	Contabilità mentale	Mental accounting	Mental accounting	Mental accounting	ok
 Economia comportamentale	Preferenze sociali	Social preferences		Social preferences	ok
+Economia comportamentale	Economia dell'identità	Identity economics		Identity economics	ok
+Economia comportamentale	Razionalità ecologica	Ecological rationality	Razionalità ecologica	Ecological rationality	ok
 Economia comportamentale	Distorsioni nelle scelte:	Choice biases			ok
 Economia comportamentale	Effetto dotazione	Endowment effect		Endowment effect	ok
 Economia comportamentale	Effetto inquadramento	Framing effect		Framing effect (psychology)	ok
@@ -929,6 +971,8 @@ Economia comportamentale	Ancoraggio	Anchoring		Anchoring effect	ok
 Economia comportamentale	Bias dello status quo	Status quo bias	Pregiudizio dello status quo	Status quo bias	ok
 Economia comportamentale	Fallacia dei costi irrecuperabili	Sunk cost fallacy	Costo irrecuperabile	Sunk cost	ok
 Economia comportamentale	Eccesso di fiducia	Overconfidence		Overconfidence effect	ok
+Economia comportamentale	Effetto certezza	Certainty effect		Certainty effect	ok
+Economia comportamentale	Illusione monetaria	Money illusion	Illusione monetaria	Money illusion	ok
 Economia comportamentale	Paradossi:	Paradoxes			ok
 Economia comportamentale	Paradosso di Allais	Allais paradox	Paradosso di Allais	Allais paradox	ok
 Economia comportamentale	Paradosso di Ellsberg	Ellsberg paradox	Paradosso di Ellsberg	Ellsberg paradox	ok
@@ -944,6 +988,8 @@ Economia comportamentale	Gioco dell'ultimatum	Ultimatum game	Gioco dell'ultimatu
 Economia comportamentale	Gioco del dittatore	Dictator game		Dictator game	ok
 Economia comportamentale	Gioco della fiducia	Trust game	Fiducia	Trust (sentiment)	ok
 Economia comportamentale	Neuroeconomia	Neuroeconomics	Neuroeconomia	Neuroeconomics	ok
+Economia comportamentale	Gioco dei beni pubblici	Public goods game		Public goods game	ok
+Economia comportamentale	Esperimento sul campo	Field experiment		Field experiment	ok
 Economia comportamentale	Finanza comportamentale:	Behavioral finance			ok
 Economia comportamentale	Effetto disposizione	Disposition effect	Effetto di disposizione	Disposition effect	ok
 Economia comportamentale	Comportamento gregario	Herd behavior	Comportamento del gregge	Herd behavior	ok
@@ -962,6 +1008,7 @@ Teoria dell'utilità	Saggio marginale di sostituzione	Marginal rate of substitut
 Teoria dell'utilità	Effetto reddito e sostituzione	Income and substitution effects		Substitution effect	ok
 Teoria dell'utilità	Equazione di Slutsky	Slutsky equation	Equazione di Slutsky	Slutsky equation	ok
 Teoria dell'utilità	Preferenze rivelate	Revealed preference	Teoria della preferenza rivelata	Revealed preference	ok
+Teoria dell'utilità	Consumatore	Consumer	Consumatore	Consumer	ok
 Teoria dell'utilità	Scelte incerte:	Choice under uncertainty			ok
 Teoria dell'utilità	Utilità attesa	Expected utility	Teoria dell'utilità attesa	Expected utility hypothesis	ok
 Teoria dell'utilità	Avversione al rischio	Risk aversion	Avversione al rischio	Risk aversion	ok
@@ -1065,6 +1112,7 @@ Capitalismo	Accumulazione originaria	Primitive accumulation		Primitive accumulat
 Capitalismo	Recinzioni	Enclosures	Campi recintati	Enclosure	ok
 Capitalismo	Sistema-mondo	World-systems theory	Sistema-mondo	World-systems theory	ok
 Capitalismo	La grande trasformazione	The Great Transformation	La grande trasformazione	The Great Transformation (book)	ok
+Capitalismo	Capitalismo socialismo e democrazia	Capitalism, Socialism and Democracy	Capitalismo, socialismo e democrazia	Capitalism, Socialism and Democracy	ok
 Capitalismo	Critiche:	Critiques			ok
 Capitalismo	Anticapitalismo	Anti-capitalism	Anticapitalismo	Anti-capitalism	ok
 Capitalismo	Sfruttamento del lavoro	Exploitation of labour		Exploitation of labour	ok
@@ -1340,6 +1388,7 @@ Economia del lavoro	Rendimento dell'istruzione	Returns to education		Mincer earn
 Economia del lavoro	Equazione di Mincer	Mincer equation		Mincer earnings function	ok
 Economia del lavoro	Formazione sul lavoro	On-the-job training		On-the-job training	ok
 Economia del lavoro	Fuga dei cervelli	Brain drain	Fuga di cervelli	Human capital flight	ok
+Economia del lavoro	Economia dell'istruzione	Education economics		Education economics	ok
 Economia del lavoro	Contratti e tutele:	Contracts and protections			ok
 Economia del lavoro	Contrattazione collettiva	Collective bargaining	Contrattazione collettiva	Collective bargaining	ok
 Economia del lavoro	Sindacati	Trade unions	Sindacato	Trade union	ok
@@ -1429,6 +1478,7 @@ Disuguaglianza economica	Imposta progressiva	Progressive tax	Imposta progressiva
 Disuguaglianza economica	Imposta patrimoniale	Wealth tax	Imposta patrimoniale	Wealth tax	ok
 Disuguaglianza economica	Reddito di base	Basic income	Reddito di base	Universal basic income	ok
 Disuguaglianza economica	Mobilità sociale	Social mobility	Mobilità sociale	Social mobility	ok
+Disuguaglianza economica	Progresso e povertà	Progress and Poverty	Progresso e povertà	Progress and Poverty	ok
 Economia della conoscenza	Concetti:	Concepts			ok
 Economia della conoscenza	Società dell'informazione	Information society	Società dell'informazione	Information society	ok
 Economia della conoscenza	Società della conoscenza	Knowledge society	Società della conoscenza	Knowledge society	ok
@@ -1498,3 +1548,319 @@ Econometria	Massima verosimiglianza	Maximum likelihood	Metodo della massima vero
 Econometria	Equazioni simultanee	Simultaneous equations		Simultaneous equations model	ok
 Econometria	Modello a effetti fissi	Fixed effects model		Fixed effects model	ok
 Econometria	Bootstrap	Bootstrapping	Bootstrap (statistica)	Bootstrapping (statistics)	ok
+Econometria	Previsioni e modelli:	Forecasts and models			ok
+Econometria	Previsione economica	Economic forecasting		Economic forecasting	ok
+Econometria	Equilibrio generale computabile	Computable general equilibrium		Computable general equilibrium	ok
+Econometria	Matrice di contabilità sociale	Social accounting matrix		Social accounting matrix	ok
+Econometria	Econometria spaziale	Spatial econometrics		Spatial econometrics	ok
+Econometria	Nowcasting	Nowcasting		Nowcasting (economics)	ok
+Consumo e risparmio	Consumo:	Consumption			ok
+Consumo e risparmio	Funzione del consumo	Consumption function		Consumption function	ok
+Consumo e risparmio	Spesa delle famiglie	Consumer spending		Consumer spending	ok
+Consumo e risparmio	Livellamento dei consumi	Consumption smoothing		Consumption smoothing	ok
+Consumo e risparmio	Effetto ricchezza	Wealth effect		Wealth effect	ok
+Consumo e risparmio	Legge di Engel	Engel's law	Legge di Engel	Engel's law	ok
+Consumo e risparmio	Risparmio:	Saving			ok
+Consumo e risparmio	Propensione marginale al risparmio	Marginal propensity to save	Propensione marginale al risparmio	Marginal propensity to save	ok
+Consumo e risparmio	Risparmio precauzionale	Precautionary savings		Precautionary savings	ok
+Consumo e risparmio	Paradosso della parsimonia	Paradox of thrift	Paradosso della parsimonia	Paradox of thrift	ok
+Consumo e risparmio	Eccesso mondiale di risparmio	Global saving glut		Global saving glut	ok
+Consumo e risparmio	Teorie del consumo:	Theories of consumption			ok
+Consumo e risparmio	Ipotesi del ciclo vitale	Life-cycle hypothesis		Life-cycle hypothesis	ok
+Consumo e risparmio	Ipotesi del reddito permanente	Permanent income hypothesis		Permanent income hypothesis	ok
+Consumo e risparmio	Ipotesi del reddito relativo	Relative income hypothesis		Relative income hypothesis	ok
+Consumo e risparmio	Scelta intertemporale	Intertemporal choice	Scelta intertemporale	Intertemporal choice	ok
+Consumo e risparmio	Generazioni sovrapposte	Overlapping generations model		Overlapping generations model	ok
+Consumo e risparmio	Investimento:	Investment			ok
+Consumo e risparmio	Investimento	Investment	Investimento	Investment	ok
+Consumo e risparmio	Investimenti fissi lordi	Gross fixed capital formation		Gross fixed capital formation	ok
+Consumo e risparmio	Consumo di capitale fisso	Consumption of fixed capital		Consumption of fixed capital	ok
+Consumo e risparmio	Principio dell'acceleratore	Accelerator effect	Modello dell'acceleratore	Accelerator effect	ok
+Consumo e risparmio	Efficienza marginale del capitale	Marginal efficiency of capital		Marginal efficiency of capital	ok
+Consumo e risparmio	Q di Tobin	Tobin's q	Q di Tobin	Tobin's q	ok
+Consumo e risparmio	Ricchezza:	Wealth			ok
+Consumo e risparmio	Ricchezza nazionale	National wealth	Ricchezza nazionale	National wealth	ok
+Consumo e risparmio	Patrimonio netto	Net worth	Patrimonio netto	Net worth	ok
+Consumo e risparmio	Debito delle famiglie	Household debt		Household debt	ok
+Consumo e risparmio	Economia della famiglia	Family economics		Family economics	ok
+Economie del mondo	Quadro mondiale:	Global picture			ok
+Economie del mondo	Economia mondiale	World economy	Economia mondiale	World economy	ok
+Economie del mondo	G7	G7	G7	G7	ok
+Economie del mondo	G20	G20	G20 (paesi industrializzati)	G20	ok
+Economie del mondo	BRICS	BRICS	BRICS	BRICS	ok
+Economie del mondo	OCSE	OECD	Organizzazione per la cooperazione e lo sviluppo economico	OECD	ok
+Economie del mondo	Economia ad alto reddito	High-income economy		High-income economy	ok
+Economie del mondo	Europa:	Europe			ok
+Economie del mondo	economia dell'Unione europea	Economy of the European Union		Economy of the European Union	ok
+Economie del mondo	Economia della Francia	Economy of France	Economia della Francia	Economy of France	ok
+Economie del mondo	Economia della Germania	Economy of Germany	Economia della Germania	Economy of Germany	ok
+Economie del mondo	Economia dell'Italia	Economy of Italy	Economia d'Italia	Economy of Italy	ok
+Economie del mondo	Economia della Spagna	Economy of Spain	Economia della Spagna	Economy of Spain	ok
+Economie del mondo	Economia del Regno Unito	Economy of the United Kingdom	Economia del Regno Unito	Economy of the United Kingdom	ok
+Economie del mondo	Economia della Svizzera	Economy of Switzerland	Economia della Svizzera	Economy of Switzerland	ok
+Economie del mondo	Economia della Russia	Economy of Russia	Economia della Russia	Economy of Russia	ok
+Economie del mondo	Nord America e Oceania:	North America and Oceania			ok
+Economie del mondo	Economia degli Stati Uniti	Economy of the United States	Economia degli Stati Uniti d'America	Economy of the United States	ok
+Economie del mondo	Economia del Canada	Economy of Canada	Economia del Canada	Economy of Canada	ok
+Economie del mondo	Economia dell'Australia	Economy of Australia	Economia dell'Australia	Economy of Australia	ok
+Economie del mondo	Economia della Nuova Zelanda	Economy of New Zealand	Economia della Nuova Zelanda	Economy of New Zealand	ok
+Economie del mondo	America Latina:	Latin America			ok
+Economie del mondo	Economia dell'America Latina	Latin American economy		Latin American economy	ok
+Economie del mondo	Economia dell'Argentina	Economy of Argentina		Economy of Argentina	ok
+Economie del mondo	Economia del Brasile	Economy of Brazil	Economia del Brasile	Economy of Brazil	ok
+Economie del mondo	Economia del Messico	Economy of Mexico		Economy of Mexico	ok
+Economie del mondo	Economia del Cile	Economy of Chile		Economy of Chile	ok
+Economie del mondo	Economia della Colombia	Economy of Colombia	Economia della Colombia	Economy of Colombia	ok
+Economie del mondo	Asia orientale e sud-orientale:	East and Southeast Asia			ok
+Economie del mondo	Economia della Cina	Economy of China	Economia della Repubblica Popolare Cinese	Economy of China	ok
+Economie del mondo	Economia del Giappone	Economy of Japan	Economia del Giappone	Economy of Japan	ok
+Economie del mondo	Economia della Corea del Sud	Economy of South Korea		Economy of South Korea	ok
+Economie del mondo	Economia di Taiwan	Economy of Taiwan	Economia della Repubblica di Cina	Economy of Taiwan	ok
+Economie del mondo	Economia dell'Indonesia	Economy of Indonesia		Economy of Indonesia	ok
+Economie del mondo	Economia delle Filippine	Economy of the Philippines		Economy of the Philippines	ok
+Economie del mondo	Economia della Thailandia	Economy of Thailand	Economia della Thailandia	Economy of Thailand	ok
+Economie del mondo	Economia del Vietnam	Economy of Vietnam		Economy of Vietnam	ok
+Economie del mondo	Asia meridionale:	South Asia			ok
+Economie del mondo	Economia dell'India	Economy of India	Economia dell'India	Economy of India	ok
+Economie del mondo	Economia del Bangladesh	Economy of Bangladesh	Economia del Bangladesh	Economy of Bangladesh	ok
+Economie del mondo	Economia del Pakistan	Economy of Pakistan		Economy of Pakistan	ok
+Economie del mondo	Economia dello Sri Lanka	Economy of Sri Lanka	Economia dello Sri Lanka	Economy of Sri Lanka	ok
+Economie del mondo	Medio Oriente e Africa:	Middle East and Africa			ok
+Economie del mondo	Economia del Medio Oriente	Economy of the Middle East		Economy of the Middle East	ok
+Economie del mondo	Economia dell'Arabia Saudita	Economy of Saudi Arabia		Economy of Saudi Arabia	ok
+Economie del mondo	Economia dell'Iran	Economy of Iran		Economy of Iran	ok
+Economie del mondo	Economia della Turchia	Economy of Turkey		Economy of Turkey	ok
+Economie del mondo	Economia dell'Africa	Economy of Africa	Economia dell'Africa	Economy of Africa	ok
+Economie del mondo	Economia dell'Egitto	Economy of Egypt		Economy of Egypt	ok
+Economie del mondo	Economia della Nigeria	Economy of Nigeria	Economia della Nigeria	Economy of Nigeria	ok
+Economie del mondo	Economia del Sudafrica	Economy of South Africa	Economia del Sudafrica	Economy of South Africa	ok
+Globalizzazione	Integrazione:	Integration			ok
+Globalizzazione	Globalizzazione economica	Economic globalization	Globalizzazione economica	Economic globalization	ok
+Globalizzazione	Integrazione economica	Economic integration	Integrazione economica	Economic integration	ok
+Globalizzazione	Finanziarizzazione	Financialization		Financialization	ok
+Globalizzazione	Imprese multinazionali	Multinational corporations	Multinazionale	Multinational corporation	ok
+Globalizzazione	Mobilità del lavoro	Labor mobility		Labor mobility	ok
+Globalizzazione	Rimesse	Remittances	Rimessa	Remittance	ok
+Globalizzazione	Regole e istituzioni:	Rules and institutions			ok
+Globalizzazione	Fondo monetario internazionale	International Monetary Fund	Fondo Monetario Internazionale	International Monetary Fund	ok
+Globalizzazione	Organizzazione mondiale del commercio	World Trade Organization	Organizzazione mondiale del commercio	World Trade Organization	ok
+Globalizzazione	Forum economico mondiale	World Economic Forum	Forum economico mondiale	World Economic Forum	ok
+Globalizzazione	Nuovo ordine economico internazionale	New International Economic Order	Nuovo ordine economico internazionale	New International Economic Order	ok
+Globalizzazione	Tobin tax	Tobin tax	Tobin tax	Tobin tax	ok
+Globalizzazione	Conflitti economici:	Economic conflicts			ok
+Globalizzazione	Sanzioni economiche	Economic sanctions	Sanzioni economiche	Economic sanctions	ok
+Globalizzazione	Guerra economica	Economic warfare	Guerra economica	Economic warfare	ok
+Globalizzazione	Guerra commerciale Cina-Stati Uniti	China–United States trade war	Guerra commerciale tra Repubblica Popolare Cinese e Stati Uniti d'America	China–United States trade war	ok
+Globalizzazione	Friendshoring	Friendshoring	Friendshoring	Friendshoring	ok
+Globalizzazione	Autonomia strategica	Strategic autonomy		Strategic autonomy	ok
+Globalizzazione	Critiche:	Criticism			ok
+Globalizzazione	Movimento no-global	Anti-globalization movement	Movimento no-global	Anti-globalization movement	ok
+Globalizzazione	Altermondialismo	Alter-globalization	Alter-globalizzazione	Alter-globalization	ok
+Globalizzazione	Corsa al ribasso	Race to the bottom		Race to the bottom	ok
+Globalizzazione	Neocolonialismo	Neocolonialism	Neocolonialismo	Neocolonialism	ok
+Globalizzazione	Nazionalismo economico	Economic nationalism		Economic nationalism	ok
+Globalizzazione	Autarchia	Autarky	Autarchia (economia)	Autarky	ok
+Globalizzazione	Deglobalizzazione	Deglobalization		Deglobalization	ok
+Pensiero economico antico	Mondo antico:	Ancient world			ok
+Pensiero economico antico	Economico di Senofonte	Oeconomicus	Economico (Senofonte)	Oeconomicus	ok
+Pensiero economico antico	Crematistica	Chrematistics	Crematistica	Chrematistics	ok
+Pensiero economico antico	Arthashastra	Arthashastra	Arthaśāstra	Arthashastra	ok
+Pensiero economico antico	Guanzi	Guanzi		Guanzi (text)	ok
+Pensiero economico antico	Disputa sul sale e sul ferro	Discourses on Salt and Iron	Discorsi sul sale e sul ferro	Discourses on Salt and Iron	ok
+Pensiero economico antico	Medioevo cristiano e islamico:	Christian and Islamic Middle Ages			ok
+Pensiero economico antico	Giusto prezzo	Just price		Just price	ok
+Pensiero economico antico	Divieto di usura	Prohibition of usury	Usura	Usury	ok
+Pensiero economico antico	Muqaddima	Muqaddimah	Muqaddima	Muqaddimah	ok
+Pensiero economico antico	Economia islamica	Islamic economics	Finanza islamica	Islamic economics	ok
+Pensiero economico antico	Hisba	Hisbah	Ḥisbah	Hisbah	ok
+Pensiero economico antico	Scuola di Salamanca	School of Salamanca	Scuola di Salamanca	School of Salamanca	ok
+Pensiero economico antico	Prima età moderna:	Early modern period			ok
+Pensiero economico antico	Bullionismo	Bullionism	Bullionismo	Bullionism	ok
+Pensiero economico antico	Mercantilismo	Mercantilism	Mercantilismo	Mercantilism	ok
+Pensiero economico antico	Colbertismo	Colbertism		Colbertism	ok
+Pensiero economico antico	Cameralismo	Cameralism	Cameralismo	Cameralism	ok
+Pensiero economico antico	Fisiocrazia	Physiocracy	Fisiocrazia	Physiocracy	ok
+Scuola austriaca	Idee centrali:	Core ideas			ok
+Scuola austriaca	Teoria soggettiva del valore	Subjective theory of value		Subjective theory of value	ok
+Scuola austriaca	Individualismo metodologico	Methodological individualism	Individualismo metodologico	Methodological individualism	ok
+Scuola austriaca	Prasseologia	Praxeology	Prasseologia	Praxeology	ok
+Scuola austriaca	Ordine spontaneo	Spontaneous order	Ordine spontaneo	Spontaneous order	ok
+Scuola austriaca	Conoscenza dispersa	Dispersed knowledge		Dispersed knowledge	ok
+Scuola austriaca	Moneta e cicli:	Money and cycles			ok
+Scuola austriaca	Teoria austriaca del ciclo	Austrian business cycle theory	Teoria austriaca del ciclo economico	Austrian business cycle theory	ok
+Scuola austriaca	Preferenza temporale	Time preference		Time preference	ok
+Scuola austriaca	Libera attività bancaria	Free banking	Free banking	Free banking	ok
+Scuola austriaca	Riserva integrale	Full-reserve banking		Full-reserve banking	ok
+Scuola austriaca	Dispute:	Disputes			ok
+Scuola austriaca	Disputa sul metodo	Methodenstreit	Methodenstreit	Methodenstreit	ok
+Scuola austriaca	Dibattito sul calcolo economico	Socialist calculation debate		Socialist calculation debate	ok
+Scuola austriaca	L'uso della conoscenza nella società	The Use of Knowledge in Society		The Use of Knowledge in Society	ok
+Scuola austriaca	Opere:	Works			ok
+Scuola austriaca	Principi di economia di Menger	Menger's Principles of Economics		Principles of Economics (Menger book)	ok
+Scuola austriaca	L'azione umana	Human Action	L'azione umana	Human Action	ok
+Scuola austriaca	La via della schiavitù	The Road to Serfdom	La via della schiavitù	The Road to Serfdom	ok
+Economia eterodossa	Istituzionalismo:	Institutionalism			ok
+Economia eterodossa	Economia istituzionale	Institutional economics	Istituzionalismo (economia)	Institutional economics	ok
+Economia eterodossa	Nuova economia istituzionale	New institutional economics		New institutional economics	ok
+Economia eterodossa	La teoria della classe agiata	The Theory of the Leisure Class		The Theory of the Leisure Class	ok
+Economia eterodossa	Consumo vistoso	Conspicuous consumption	Consumo ostentativo	Conspicuous consumption	ok
+Economia eterodossa	Dipendenza dal percorso	Path dependence		Path dependence	ok
+Economia eterodossa	Correnti critiche:	Critical currents			ok
+Economia eterodossa	Economia femminista	Feminist economics		Feminist economics	ok
+Economia eterodossa	Economia postkeynesiana	Post-Keynesian economics	Economia post-keynesiana	Post-Keynesian economics	ok
+Economia eterodossa	Scuola neoricardiana	Neo-Ricardianism	Scuola neoricardiana	Neo-Ricardianism	ok
+Economia eterodossa	Economia evolutiva	Evolutionary economics		Evolutionary economics	ok
+Economia eterodossa	Economia ecologica	Ecological economics	Economia ecologica	Ecological economics	ok
+Economia eterodossa	Economia della complessità	Complexity economics		Complexity economics	ok
+Economia eterodossa	Economia buddista	Buddhist economics	Economia buddista	Buddhist economics	ok
+Economia eterodossa	Economia gandhiana	Gandhian economics	Economia gandhiana	Gandhian economics	ok
+Economia eterodossa	Concetti:	Concepts			ok
+Economia eterodossa	Lavoro di cura	Care work	Lavoro di cura	Care work	ok
+Economia eterodossa	Moneta endogena	Endogenous money	Endogeneità della moneta	Endogenous money	ok
+Economia eterodossa	Produzione di merci a mezzo di merci	Production of Commodities by Means of Commodities	Piero Sraffa	Piero Sraffa	ok
+Economia eterodossa	Modelli ad agenti	Agent-based computational economics		Agent-based computational economics	ok
+Economia eterodossa	Economia del dono	Gift economy	Economia del dono	Gift economy	ok
+Economia eterodossa	Progetti di riforma:	Reform proposals			ok
+Economia eterodossa	Georgismo	Georgism	Georgismo	Georgism	ok
+Economia eterodossa	Distributismo	Distributism	Distributismo	Distributism	ok
+Economia eterodossa	Credito sociale	Social credit		Social credit	ok
+Economia eterodossa	Economia partecipativa	Participatory economics	Economia partecipativa	Participatory economics	ok
+Economia eterodossa	Freiwirtschaft	Freiwirtschaft		Freiwirtschaft	ok
+Economia eterodossa	Economia del bene comune	Economy for the Common Good		Economy for the Common Good	ok
+Settori economici	Grandi settori:	Main sectors			ok
+Settori economici	Settore primario	Primary sector	Settore primario	Primary sector	ok
+Settori economici	Settore secondario	Secondary sector	Settore secondario	Secondary sector	ok
+Settori economici	Settore terziario	Tertiary sector	Settore terziario	Tertiary sector	ok
+Settori economici	Economia dei servizi	Service economy	Servitizzazione	Service economy	ok
+Settori economici	Settore pubblico	Public sector	Settore pubblico	Public sector	ok
+Settori economici	Settore privato	Private sector		Private sector	ok
+Settori economici	Ramo economico	Industry		Industry (economics)	ok
+Settori economici	Industria manifatturiera:	Manufacturing			ok
+Settori economici	Industria farmaceutica	Pharmaceutical industry	Industria farmaceutica	Pharmaceutical industry	ok
+Settori economici	Industria dell'abbigliamento	Clothing industry		Clothing industry	ok
+Settori economici	Industria alimentare	Food industry	Industria alimentare	Food industry	ok
+Settori economici	Industria tessile	Textile manufacturing	Ingegneria tessile	Textile manufacturing	ok
+Settori economici	Industria aerospaziale	Aerospace industry		Aerospace manufacturer	ok
+Settori economici	Industria automobilistica	Automotive industry	Industria automobilistica	Automotive industry	ok
+Settori economici	Industria chimica	Chemical industry	Industria chimica	Chemical industry	ok
+Settori economici	Industria elettronica	Electronics industry	Industria elettronica	Electronics industry	ok
+Settori economici	Energia e risorse naturali:	Energy and natural resources			ok
+Settori economici	Industria energetica	Energy industry		Energy industry	ok
+Settori economici	Industria petrolifera	Petroleum industry	Industria petrolifera	Petroleum industry	ok
+Settori economici	Industria della pesca	Fishing industry		Fishing industry	ok
+Settori economici	Industria mineraria	Mining	Estrazione mineraria	Mining	ok
+Settori economici	Industria elettrica	Electric power industry		Electric power industry	ok
+Settori economici	Industria del legno	Wood industry		Wood industry	ok
+Settori economici	Attività mineraria:	Mining activities			ok
+Settori economici	Miniera di superficie	Surface mining		Surface mining	ok
+Settori economici	Miniere in acque profonde	Deep sea mining	Attività mineraria in acque profonde	Deep sea mining	ok
+Settori economici	Lavaggio dell'oro con la batea	Gold panning	Bateia	Gold panning	ok
+Settori economici	Estrazione del salgemma	Salt mining		Salt mining	ok
+Settori economici	Estrazione dell'argento	Silver mining		Silver mining	ok
+Settori economici	Estrazione dello stagno	Tin mining		Tin mining	ok
+Settori economici	Miniera di Chuquicamata	Chuquicamata mine	Chuquicamata	Chuquicamata	ok
+Settori economici	Incidente minerario	Mining accident		Mining accident	ok
+Settori economici	Servizi:	Services			ok
+Settori economici	Industria dell'ospitalità	Hospitality industry	Industria dell'ospitalità	Hospitality industry	ok
+Settori economici	Industria dell'intrattenimento	Entertainment industry		Entertainment industry	ok
+Settori economici	Industria musicale	Music industry	Industria musicale	Music industry	ok
+Settori economici	Industria sanitaria	Healthcare industry		Healthcare industry	ok
+Settori economici	Industria turistica	Tourism	Turismo	Tourism	ok
+Settori economici	Industria del software	Software industry	Industria del software	Software industry	ok
+Settori economici	Economia della cultura	Cultural economics		Cultural economics	ok
+Settori economici	Economia dello sport	Sports economics		Sports economics	ok
+Settori economici	Società e produzione:	Society and production			ok
+Settori economici	Società agricola	Agrarian society		Agrarian society	ok
+Settori economici	Società preindustriale	Pre-industrial society	Società preindustriale	Pre-industrial society	ok
+Settori economici	Società industriale	Industrial society	Società industriale	Industrial society	ok
+Settori economici	Industrializzazione	Industrialisation	Industrializzazione	Industrialisation	ok
+Settori economici	Deindustrializzazione	Deindustrialization	Deindustrializzazione	Deindustrialization	ok
+Settori economici	Società postindustriale	Post-industrial society	Società post-industriale	Post-industrial society	ok
+Settori economici	Classificazioni e politiche:	Classifications and policies			ok
+Settori economici	Politica industriale	Industrial policy	Politica industriale	Industrial policy	ok
+Settori economici	Classificazione ISIC	ISIC	ISIC	International Standard Industrial Classification	ok
+Settori economici	Classificazione NAICS	NAICS		North American Industry Classification System	ok
+Settori economici	Cluster industriale	Business cluster	Cluster aziendale	Business cluster	ok
+Economia agraria	Mercati agricoli:	Agricultural markets			ok
+Economia agraria	Agroindustria	Agribusiness		Agribusiness	ok
+Economia agraria	Commercio dei cereali	Grain trade		Grain trade	ok
+Economia agraria	Ciclo del maiale	Pork cycle	Ciclo del maiale	Pork cycle	ok
+Economia agraria	Agricoltura a contratto	Contract farming		Contract farming	ok
+Economia agraria	Cooperativa agricola	Agricultural cooperative		Agricultural cooperative	ok
+Economia agraria	Politiche:	Policies			ok
+Economia agraria	Politica agricola	Agricultural policy	Politica agraria	Agricultural policy	ok
+Economia agraria	Politica agricola comune	Common Agricultural Policy	Politica agricola comune	Common Agricultural Policy	ok
+Economia agraria	Sussidi agricoli	Agricultural subsidies		Agricultural subsidy	ok
+Economia agraria	Sostegno dei prezzi	Price support		Price support	ok
+Economia agraria	Quote latte	Milk quota	Quota latte	Milk quotas in the United Kingdom	ok
+Economia agraria	Sicurezza alimentare	Food security	Sicurezza alimentare	Food security	ok
+Economia agraria	Terra e lavoro:	Land and labour			ok
+Economia agraria	Riforma agraria	Land reform	Riforma fondiaria	Land reform	ok
+Economia agraria	Latifondo	Latifundium	Latifondo	Latifundium	ok
+Economia agraria	Mezzadria	Sharecropping		Sharecropping	ok
+Economia agraria	Agricoltura familiare	Family farm		Family farm	ok
+Economia agraria	Agricoltura di sussistenza	Subsistence agriculture	Agricoltura di sussistenza	Subsistence agriculture	ok
+Economia agraria	Economia di piantagione	Plantation economy	Economia di piantagione	Plantation economy	ok
+Economia agraria	Accaparramento delle terre	Land grabbing	Accaparramento di terra	Land grabbing	ok
+Economia urbana e regionale	Localizzazione:	Location			ok
+Economia urbana e regionale	Teoria della localizzazione	Location theory		Location theory	ok
+Economia urbana e regionale	Economie di agglomerazione	Economies of agglomeration	Economie di agglomerazione	Economies of agglomeration	ok
+Economia urbana e regionale	Teoria delle località centrali	Central place theory	Teoria delle località centrali	Central place theory	ok
+Economia urbana e regionale	Regola rango-dimensione	Rank–size distribution		Rank–size distribution	ok
+Economia urbana e regionale	Suolo e città:	Land and cities			ok
+Economia urbana e regionale	Rendita di posizione urbana	Bid rent theory		Bid rent theory	ok
+Economia urbana e regionale	Zonizzazione	Zoning	Zonizzazione	Zoning	ok
+Economia urbana e regionale	Gentrificazione	Gentrification	Gentrificazione	Gentrification	ok
+Economia urbana e regionale	Dispersione urbana	Urban sprawl	Città diffusa	Urban sprawl	ok
+Economia urbana e regionale	Rinnovamento urbano	Urban renewal	Rigenerazione urbana	Urban renewal	ok
+Economia urbana e regionale	Mercato della casa:	Housing market			ok
+Economia urbana e regionale	Economia immobiliare	Real estate economics		Real estate economics	ok
+Economia urbana e regionale	Alloggi a prezzi accessibili	Affordable housing	Affordable housing	Affordable housing	ok
+Economia urbana e regionale	Controllo degli affitti	Rent regulation	Equo canone	Rent control	ok
+Economia urbana e regionale	Edilizia residenziale pubblica	Public housing	Edilizia residenziale pubblica	Public housing	ok
+Economia urbana e regionale	Sviluppo regionale:	Regional development			ok
+Economia urbana e regionale	Scienza regionale	Regional science		Regional science	ok
+Economia urbana e regionale	Politica di coesione europea	EU regional policy	Politica regionale dell'Unione europea	Regional policy of the European Union	ok
+Economia urbana e regionale	Sviluppo rurale	Rural development		Rural development	ok
+Economia urbana e regionale	Analisi shift-share	Shift-share analysis	Analisi shift-share	Shift-share analysis	ok
+Economia urbana e regionale	Trasporti:	Transport			ok
+Economia urbana e regionale	Economia dei trasporti	Transport economics	Economia dei trasporti	Transport economics	ok
+Economia urbana e regionale	Domanda indotta	Induced demand	Traffico indotto	Induced demand	ok
+Economia urbana e regionale	Tariffa di congestione	Congestion pricing		Congestion pricing	ok
+Economia urbana e regionale	Valore del tempo	Value of time		Value of time	ok
+Economia sanitaria	Mercato della salute:	Health care market			ok
+Economia sanitaria	Domanda indotta dall'offerta	Supplier-induced demand		Supplier-induced demand	ok
+Economia sanitaria	Assicurazione sanitaria	Health insurance		Health insurance	ok
+Economia sanitaria	Rischio morale	Moral hazard	Rischio morale	Moral hazard	ok
+Economia sanitaria	Selezione avversa	Adverse selection	Selezione avversa	Adverse selection	ok
+Economia sanitaria	Farmaco generico	Generic drug	Medicinale equivalente	Generic drug	ok
+Economia sanitaria	Valutazione:	Evaluation			ok
+Economia sanitaria	Analisi costo-efficacia	Cost-effectiveness analysis	Analisi costi efficacia	Cost-effectiveness analysis	ok
+Economia sanitaria	Analisi costo-utilità	Cost–utility analysis	Analisi costi utilità	Cost–utility analysis	ok
+Economia sanitaria	Anno di vita ponderato per qualità	Quality-adjusted life year	QALY	Quality-adjusted life year	ok
+Economia sanitaria	Anno di vita corretto per disabilità	Disability-adjusted life year	Disability-adjusted life year	Disability-adjusted life year	ok
+Economia sanitaria	Valore statistico della vita	Value of life		Value of a statistical life	ok
+Economia sanitaria	Valutazione delle tecnologie sanitarie	Health technology assessment		Health technology assessment	ok
+Economia sanitaria	Farmacoeconomia	Pharmacoeconomics	Farmacoeconomia	Pharmacoeconomics	ok
+Economia sanitaria	Finanziamento:	Funding			ok
+Economia sanitaria	Copertura sanitaria universale	Universal health care	Assistenza sanitaria universale	Universal health care	ok
+Economia sanitaria	Sistema a pagatore unico	Single-payer healthcare	Sistema sanitario a pagatore unico	Single-payer healthcare	ok
+Economia sanitaria	Pagamento per prestazione	Fee-for-service		Fee-for-service	ok
+Economia sanitaria	Raggruppamenti diagnostici	Diagnosis-related groups	Raggruppamento omogeneo di diagnosi	Diagnosis-related group	ok
+Economia sanitaria	Compartecipazione alla spesa	Copayment		Copayment	ok
+Scelta pubblica	Voto e decisioni collettive:	Voting and collective decisions			ok
+Scelta pubblica	Teoria della scelta sociale	Social choice theory	Teoria della scelta sociale	Social choice theory	ok
+Scelta pubblica	Paradosso di Condorcet	Condorcet paradox	Paradosso di Condorcet	Condorcet paradox	ok
+Scelta pubblica	Teorema dell'impossibilità di Arrow	Arrow's impossibility theorem	Teorema dell'impossibilità di Arrow	Arrow's impossibility theorem	ok
+Scelta pubblica	Teorema dell'elettore mediano	Median voter theorem	Teorema dell'elettore mediano	Median voter theorem	ok
+Scelta pubblica	Paradosso del voto	Paradox of voting	Partecipazione al voto	Voter turnout	ok
+Scelta pubblica	Ignoranza razionale	Rational ignorance	Ignoranza razionale	Rational ignorance	ok
+Scelta pubblica	Interessi e politica:	Interests and politics			ok
+Scelta pubblica	Ricerca della rendita	Rent-seeking	Rent seeking	Rent-seeking	ok
+Scelta pubblica	Cattura del regolatore	Regulatory capture	Regulatory capture	Regulatory capture	ok
+Scelta pubblica	Scambio di voti	Logrolling	Logrolling	Logrolling	ok
+Scelta pubblica	Burocrazia che massimizza il bilancio	Budget-maximizing model		Budget-maximizing model	ok
+Scelta pubblica	Regole e istituzioni:	Rules and institutions			ok
+Scelta pubblica	Economia costituzionale	Constitutional economics		Constitutional economics	ok
+Scelta pubblica	Analisi economica del diritto	Law and economics	Analisi economica del diritto	Law and economics	ok
+Scelta pubblica	Modello di Tiebout	Tiebout model		Tiebout model	ok

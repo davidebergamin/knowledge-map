@@ -1,15 +1,21 @@
 	Finanza	Finance	Finanza	Finance	ok
 	Mercati:	Markets			ok
+	Mercati finanziari	Financial markets	Mercato finanziario	Financial market	ok
 	Azioni	Stocks	Titolo (finanza)	Stock	ok
 	Obbligazioni	Bonds	Obbligazione (finanza)	Bond (finance)	ok
 	Borsa valori	Stock exchange	Borsa valori	Stock exchange	ok
 	Derivati	Derivatives	Strumento derivato	Derivative (finance)	ok
 	Materie prime	Commodities	Commodity	Commodity	ok
+	Finanza quantitativa	Quantitative finance	Matematica finanziaria	Mathematical finance	ok
 	Investire:	Investing			ok
 	Rischio e rendimento	Risk and return		Risk–return spectrum	ok
 	Diversificazione	Diversification	Diversificazione (finanza)	Diversification (finance)	ok
 	Fondi comuni	Mutual funds		Mutual fund	ok
 	Interesse composto	Compound interest	Interesse (matematica finanziaria)	Compound interest	ok
+	Finanza personale	Personal finance		Personal finance	ok
+	Investimento immobiliare	Real estate investing		Real estate investing	ok
+	Finanza sostenibile	Sustainable finance		Sustainable finance	ok
+	Finanza comportamentale	Behavioral finance	Economia comportamentale	Behavioral economics	ok
 	Banche:	Banks			ok
 	Credito	Credit	Credito	Credit	ok
 	Mutui	Mortgages		Mortgage	ok
@@ -18,11 +24,14 @@
 	Regolamentazione bancaria	Banking regulation	Diritto bancario	Bank regulation and supervision	ok
 	Carte di pagamento	Payment cards	Carta di pagamento	Payment card	ok
 	Prestiti	Loans	Prestito (finanza)	Loan	ok
+	Tipi di banche	Types of banks	Banca	Bank	ok
+	Storia della banca	History of banking	Storia del settore bancario	History of banking	ok
 	Finanza aziendale:	Corporate finance			ok
 	Costo del capitale	Cost of capital	Costo del capitale	Cost of capital	ok
 	Valutazione d'azienda	Business valuation	Valutazione (azienda)	Business valuation	ok
 	Venture capital	Venture capital	Venture capital	Venture capital	ok
 	Flusso di cassa	Cash flow	Flusso di cassa	Cash flow	ok
+	Insolvenza d'impresa	Corporate insolvency	Insolvenza	Insolvency	ok
 	Assicurazioni:	Insurance			ok
 	Polizze	Insurance policies	Polizza	Insurance policy	ok
 	Scienze attuariali	Actuarial science		Actuarial science	ok
@@ -33,6 +42,8 @@
 	Crisi finanziarie	Financial crises	Crisi finanziaria	Financial crisis	ok
 	Criptovalute	Cryptocurrencies	Criptovaluta	Cryptocurrency	ok
 	Microcredito	Microcredit	Microcredito	Microcredit	ok
+	Finanza islamica	Islamic finance		Islamic banking and finance	ok
+	Fintech	Fintech	Tecnofinanza	Financial technology	ok
 Azioni	Tipi:	Types			ok
 Azioni	Azioni ordinarie	Common stock		Common stock	ok
 Azioni	Azioni privilegiate	Preferred stock	Azione privilegiata	Preferred stock	ok
@@ -93,6 +104,7 @@ Obbligazioni	Curva dei rendimenti	Yield curve	Curva dei rendimenti	Yield curve	o
 Obbligazioni	Durata finanziaria	Duration	Duration	Duration (finance)	ok
 Obbligazioni	Convessità	Convexity	Convexity	Bond convexity	ok
 Obbligazioni	Differenziale creditizio	Credit spread		Yield spread	ok
+Obbligazioni	Reddito fisso	Fixed income		Fixed income	ok
 Obbligazioni	Rischi:	Risks			ok
 Obbligazioni	Rischio di credito	Credit risk	Rischio di credito	Credit risk	ok
 Obbligazioni	Rischio di tasso	Interest rate risk		Interest rate risk	ok
@@ -100,15 +112,26 @@ Obbligazioni	Rating	Credit ratings	Rating	Credit rating	ok
 Obbligazioni	Obbligazioni spazzatura	Junk bonds	Titolo spazzatura	High-yield debt	ok
 Obbligazioni	Insolvenza	Default	Default (finanza)	Default (finance)	ok
 Obbligazioni	Agenzie di rating	Credit rating agencies	Agenzia di rating	Credit rating agency	ok
-Borsa valori	Principali borse:	Major exchanges			ok
+Obbligazioni	Garanzie e rimborso:	Security and redemption			ok
+Obbligazioni	Obbligazione non garantita	Debenture		Debenture	ok
+Obbligazioni	Obbligazione richiamabile	Callable bond	Obbligazione callable	Callable bond	ok
+Obbligazioni	Obbligazione con opzione put	Puttable bond		Puttable bond	ok
+Obbligazioni	Fondo di ammortamento	Sinking fund		Sinking fund	ok
+Borsa valori	Borse europee e americane:	European and American exchanges			ok
 Borsa valori	New York Stock Exchange	New York Stock Exchange	Borsa di New York	New York Stock Exchange	ok
 Borsa valori	Nasdaq	Nasdaq	NASDAQ	Nasdaq	ok
 Borsa valori	Borsa di Londra	London Stock Exchange	London Stock Exchange	London Stock Exchange	ok
 Borsa valori	Borsa Italiana	Borsa Italiana	Borsa Italiana	Borsa Italiana	ok
+Borsa valori	Euronext	Euronext	Euronext	Euronext	ok
+Borsa valori	Borsa di Francoforte	Frankfurt Stock Exchange	Borsa di Francoforte	Frankfurt Stock Exchange	ok
+Borsa valori	Borsa di Toronto	Toronto Stock Exchange	Borsa di Toronto	Toronto Stock Exchange	ok
+Borsa valori	Borse asiatiche e africane:	Asian and African exchanges			ok
 Borsa valori	Borsa di Tokyo	Tokyo Stock Exchange	Borsa di Tokyo	Tokyo Stock Exchange	ok
 Borsa valori	Borsa di Shanghai	Shanghai Stock Exchange	Borsa di Shanghai	Shanghai Stock Exchange	ok
 Borsa valori	Borsa di Bombay	Bombay Stock Exchange	Borsa di Bombay	Bombay Stock Exchange	ok
-Borsa valori	Euronext	Euronext	Euronext	Euronext	ok
+Borsa valori	Borsa di Hong Kong	Hong Kong Stock Exchange	Borsa di Hong Kong	Hong Kong Stock Exchange	ok
+Borsa valori	Borsa di Shenzhen	Shenzhen Stock Exchange	Borsa di Shenzhen	Shenzhen Stock Exchange	ok
+Borsa valori	Borsa di Johannesburg	Johannesburg Stock Exchange	Borsa di Johannesburg	JSE Limited	ok
 Borsa valori	Indici:	Indices			ok
 Borsa valori	Dow Jones	Dow Jones	Dow Jones	Dow Jones Industrial Average	ok
 Borsa valori	S&P 500	S&P 500	S&P 500	S&P 500	ok
@@ -117,6 +140,7 @@ Borsa valori	Nikkei 225	Nikkei 225	Nikkei 225	Nikkei 225	ok
 Borsa valori	DAX	DAX	DAX	DAX	ok
 Borsa valori	MSCI World	MSCI World	MSCI World	MSCI World	ok
 Borsa valori	Hang Seng	Hang Seng Index	Hang Seng Index	Hang Seng Index	ok
+Borsa valori	Indice azionario	Stock market index	Indice azionario	Stock market index	ok
 Borsa valori	Scambi:	Trading			ok
 Borsa valori	Libro degli ordini	Order book		Order book	ok
 Borsa valori	Ordine a mercato	Market order	Ordine di borsa	Order (exchange)	ok
@@ -311,6 +335,7 @@ Interesse composto	Capitalizzazione continua	Continuous compounding	Interesse (m
 Interesse composto	Montante	Future value	Valore futuro	Future value	ok
 Interesse composto	Regola del 72	Rule of 72	Regola del 72	Rule of 72	ok
 Interesse composto	Numero di Nepero	Euler's number	E (costante matematica)	E (mathematical constant)	ok
+Interesse composto	Interesse	Interest	Interesse finanziario	Interest (economics)	ok
 Interesse composto	Valore del denaro nel tempo:	Time value of money			ok
 Interesse composto	Valore attuale	Present value	Valore attuale	Present value	ok
 Interesse composto	Attualizzazione	Discounting	Sconto bancario	Discounting	ok
@@ -700,6 +725,8 @@ Polizze	Assicurazione sulla casa	Home insurance		Home insurance	ok
 Polizze	Assicurazione contro l'incendio	Fire insurance		Property insurance	ok
 Polizze	Assicurazione agricola	Crop insurance		Crop insurance	ok
 Polizze	Assicurazione marittima	Marine insurance		Marine insurance	ok
+Polizze	Assicurazione informatica	Cyber insurance		Cyber insurance	ok
+Polizze	Assicurazione parametrica	Parametric insurance		Parametric insurance	ok
 Polizze	Polizze sulla persona:	Personal insurance			ok
 Polizze	Assicurazione sulla vita	Life insurance		Life insurance	ok
 Polizze	Assicurazione sanitaria	Health insurance		Health insurance	ok
@@ -890,6 +917,8 @@ Criptovalute	Crittografia asimmetrica	Public-key cryptography	Crittografia asimm
 Criptovalute	Proof of work	Proof of work	Proof-of-work	Proof of work	ok
 Criptovalute	Proof of stake	Proof of stake	Proof-of-stake	Proof of stake	ok
 Criptovalute	Mining	Mining		Bitcoin protocol	ok
+Criptovalute	Fork della blockchain	Blockchain fork		Fork (blockchain)	ok
+Criptovalute	Lightning Network	Lightning Network		Lightning Network	ok
 Criptovalute	Monete:	Coins			ok
 Criptovalute	Bitcoin	Bitcoin	Bitcoin	Bitcoin	ok
 Criptovalute	Ethereum	Ethereum	Ethereum	Ethereum	ok
@@ -898,12 +927,15 @@ Criptovalute	Tether	Tether	Tether (criptovaluta)	Tether (cryptocurrency)	ok
 Criptovalute	Monero	Monero	Monero	Monero	ok
 Criptovalute	Dogecoin	Dogecoin	Dogecoin	Dogecoin	ok
 Criptovalute	Solana	Solana	Solana (piattaforma blockchain)	Solana (blockchain platform)	ok
+Criptovalute	Litecoin	Litecoin	Litecoin	Litecoin	ok
 Criptovalute	Applicazioni:	Applications			ok
 Criptovalute	Contratti intelligenti	Smart contracts	Smart contract	Smart contract	ok
 Criptovalute	Finanza decentralizzata	Decentralized finance	Finanza decentralizzata	Decentralized finance	ok
 Criptovalute	NFT	NFTs	Non-fungible token	Non-fungible token	ok
 Criptovalute	DAO	Decentralized autonomous organization	Decentralized autonomous organization	Decentralized autonomous organization	ok
 Criptovalute	Token	Tokens	Criptovaluta	Cryptocurrency	ok
+Criptovalute	Exchange decentralizzato	Decentralized exchange	Finanza decentralizzata	Decentralized finance	ok
+Criptovalute	Oracolo blockchain	Blockchain oracle		Blockchain oracle	ok
 Criptovalute	Uso e scambio:	Use and exchange			ok
 Criptovalute	Portafoglio digitale	Cryptocurrency wallet		Cryptocurrency wallet	ok
 Criptovalute	Piattaforme di scambio	Cryptocurrency exchanges		Cryptocurrency exchange	ok
@@ -954,3 +986,253 @@ Microcredito	Impatto del microcredito	Impact of microcredit		Impact of microcred
 Microcredito	Sovraindebitamento	Over-indebtedness	Debito al consumo	Consumer debt	ok
 Microcredito	Crisi dell'Andhra Pradesh	Andhra Pradesh crisis	Microfinanza	Microfinance	ok
 Microcredito	Tassi di interesse elevati	High interest rates	Tasso d'interesse	Interest rate	ok
+Mercati finanziari	Mercati per strumento:	Markets by instrument			ok
+Mercati finanziari	Mercato obbligazionario	Bond market	Mercato obbligazionario	Bond market	ok
+Mercati finanziari	Mercato azionario	Stock market	Mercato azionario	Stock market	ok
+Mercati finanziari	Mercato dei derivati	Derivatives market	Mercato derivato	Derivatives market	ok
+Mercati finanziari	Mercato monetario	Money market	Mercato monetario	Money market	ok
+Mercati finanziari	Mercato delle materie prime	Commodity market		Commodity market	ok
+Mercati finanziari	Mercato dei capitali	Capital market	Mercato dei capitali	Capital market	ok
+Mercati finanziari	Mercato valutario	Foreign exchange market	Mercato valutario	Foreign exchange market	ok
+Mercati finanziari	Strumenti:	Instruments			ok
+Mercati finanziari	Valori mobiliari	Security	Valori mobiliari	Security (finance)	ok
+Mercati finanziari	Titoli ibridi	Hybrid securities		Hybrid security	ok
+Mercati finanziari	Strumento finanziario	Financial instrument	Strumento finanziario	Financial instrument	ok
+Mercati finanziari	Attività finanziaria	Financial asset		Financial asset	ok
+Mercati finanziari	Commercial paper	Commercial paper	Cambiale finanziaria	Commercial paper	ok
+Mercati finanziari	American depositary receipt	American depositary receipt	American depositary receipt	American depositary receipt	ok
+Mercati finanziari	Sedi di negoziazione:	Trading venues			ok
+Mercati finanziari	Borsa	Exchange		Exchange (organized market)	ok
+Mercati finanziari	Borsa dei futures	Futures exchange		Futures exchange	ok
+Mercati finanziari	Mercato primario	Primary market	Mercato finanziario primario	Primary market	ok
+Mercati finanziari	Mercato secondario	Secondary market	Mercato finanziario secondario	Secondary market	ok
+Mercati finanziari	Mercato over the counter	Over-the-counter market	Mercato over the counter	Over-the-counter (finance)	ok
+Mercati finanziari	Sistema multilaterale di negoziazione	Multilateral trading facility		Multilateral trading facility	ok
+Mercati finanziari	Dark pool	Dark pool	Dark pool	Dark pool	ok
+Mercati finanziari	Partecipanti:	Participants			ok
+Mercati finanziari	Investitore	Investor		Investor	ok
+Mercati finanziari	Broker	Broker	Intermediario	Broker	ok
+Mercati finanziari	Servizi finanziari	Financial services	Servizi finanziari	Financial services	ok
+Mercati finanziari	Investitore istituzionale	Institutional investor	Investitore istituzionale	Institutional investor	ok
+Mercati finanziari	Operatore di borsa	Trader	Trader	Trader (finance)	ok
+Mercati finanziari	Analista finanziario	Financial analyst	Analista finanziario	Financial analyst	ok
+Mercati finanziari	Consulente finanziario	Financial adviser	Consulente finanziario	Financial adviser	ok
+Mercati finanziari	Depositario centrale di titoli	Central securities depository	Deposito Centrale Titoli	Central securities depository	ok
+Mercati finanziari	Piazze finanziarie:	Financial centres			ok
+Mercati finanziari	Wall Street	Wall Street	Wall Street	Wall Street	ok
+Mercati finanziari	City di Londra	City of London	Città di Londra	City of London	ok
+Mercati finanziari	Lujiazui	Lujiazui		Lujiazui	ok
+Mercati finanziari	Dalal Street	Dalal Street		Dalal Street	ok
+Mercati finanziari	Centro finanziario di Dubai	Dubai International Financial Centre	Dubai International Financial Centre	Dubai International Financial Centre	ok
+Finanza quantitativa	Calcolo stocastico:	Stochastic calculus			ok
+Finanza quantitativa	Moto browniano geometrico	Geometric Brownian motion	Moto browniano geometrico	Geometric Brownian motion	ok
+Finanza quantitativa	Lemma di Itô	Itô's lemma	Lemma di Itō	Itô's lemma	ok
+Finanza quantitativa	Equazione differenziale stocastica	Stochastic differential equation	Equazione differenziale stocastica	Stochastic differential equation	ok
+Finanza quantitativa	Misura neutrale al rischio	Risk-neutral measure	Misura di probabilità neutrale al rischio	Risk-neutral measure	ok
+Finanza quantitativa	Martingala	Martingale	Martingala (matematica)	Martingale (probability theory)	ok
+Finanza quantitativa	Modelli:	Models			ok
+Finanza quantitativa	Modello di Heston	Heston model		Heston model	ok
+Finanza quantitativa	Modello di Vasicek	Vasicek model		Vasicek model	ok
+Finanza quantitativa	Modello di Hull-White	Hull–White model		Hull–White model	ok
+Finanza quantitativa	Modello di Cox-Ingersoll-Ross	Cox–Ingersoll–Ross model	Modello Cox-Ingersoll-Ross	Cox–Ingersoll–Ross model	ok
+Finanza quantitativa	Modello di Heath-Jarrow-Morton	Heath–Jarrow–Morton framework		Heath–Jarrow–Morton framework	ok
+Finanza quantitativa	Volatilità locale	Local volatility		Local volatility	ok
+Finanza quantitativa	Metodi numerici:	Numerical methods			ok
+Finanza quantitativa	Simulazione Monte Carlo	Monte Carlo methods in finance		Monte Carlo methods in finance	ok
+Finanza quantitativa	Albero trinomiale	Trinomial tree		Trinomial tree	ok
+Finanza quantitativa	Differenze finite per le opzioni	Finite difference methods for option pricing		Finite difference methods for option pricing	ok
+Finanza quantitativa	Test retrospettivo	Backtesting		Backtesting	ok
+Finanza quantitativa	Trading sistematico:	Systematic trading			ok
+Finanza quantitativa	Trading algoritmico	Algorithmic trading		Algorithmic trading	ok
+Finanza quantitativa	Arbitraggio statistico	Statistical arbitrage		Statistical arbitrage	ok
+Finanza quantitativa	Trading di coppie	Pairs trade		Pairs trade	ok
+Finanza quantitativa	Trend following	Trend following		Trend following	ok
+Finanza quantitativa	Criterio di Kelly	Kelly criterion	Criterio di Kelly	Kelly criterion	ok
+Finanza personale	Basi:	Basics			ok
+Finanza personale	Educazione finanziaria	Financial literacy	Educazione finanziaria	Financial literacy	ok
+Finanza personale	Bilancio personale	Personal budget		Personal budget	ok
+Finanza personale	Patrimonio netto personale	Personal net worth	Patrimonio netto	Net worth	ok
+Finanza personale	Pianificazione finanziaria	Financial plan		Financial plan	ok
+Finanza personale	Risparmiare:	Saving money			ok
+Finanza personale	Risparmio	Saving	Risparmio	Saving	ok
+Finanza personale	Salvadanaio	Piggy bank	Salvadanaio	Piggy bank	ok
+Finanza personale	Frugalità	Frugality	Frugalità	Frugality	ok
+Finanza personale	Indipendenza finanziaria	Financial independence	Indipendenza finanziaria	Financial independence	ok
+Finanza personale	Movimento FIRE	FIRE movement	Movimento FIRE	FIRE movement	ok
+Finanza personale	Gestire i debiti:	Managing debt			ok
+Finanza personale	Consolidamento dei debiti	Debt consolidation	Consolidamento debiti	Debt consolidation	ok
+Finanza personale	Metodo a palla di neve	Debt snowball method		Debt snowball method	ok
+Finanza personale	Consulenza sul debito	Credit counseling		Credit counseling	ok
+Finanza personale	Sovraindebitamento	Over-indebtedness	Debito al consumo	Consumer debt	ok
+Finanza personale	Pensare al futuro:	Planning ahead			ok
+Finanza personale	Pianificazione della pensione	Retirement planning		Retirement planning	ok
+Finanza personale	Pianificazione successoria	Estate planning		Estate planning	ok
+Finanza personale	Testamento	Will and testament	Testamento	Will and testament	ok
+Finanza personale	Assicurazione sulla vita	Life insurance		Life insurance	ok
+Investimento immobiliare	Tipi di immobili:	Types of property			ok
+Investimento immobiliare	Beni immobili	Real estate	Bene immobile	Real estate	ok
+Investimento immobiliare	Immobili commerciali	Commercial property		Commercial property	ok
+Investimento immobiliare	Condominio	Condominium	Condominio	Condominium	ok
+Investimento immobiliare	Multiproprietà	Timeshare	Multiproprietà	Timeshare	ok
+Investimento immobiliare	Attività:	Activities			ok
+Investimento immobiliare	Sviluppo immobiliare	Real estate development		Real estate development	ok
+Investimento immobiliare	Gestione immobiliare	Property management		Property management	ok
+Investimento immobiliare	Agente immobiliare	Real estate agent	Agente immobiliare	Real estate agent	ok
+Investimento immobiliare	Stima immobiliare	Real estate appraisal	Valore di stima immobiliare	Real estate appraisal	ok
+Investimento immobiliare	Locazione	Lease	Leasing	Lease	ok
+Investimento immobiliare	Home staging	Home staging	Home staging	Home staging	ok
+Investimento immobiliare	Compravendita speculativa	Flipping		Flipping	ok
+Investimento immobiliare	Strumenti:	Instruments			ok
+Investimento immobiliare	REIT	REIT		Real estate investment trust	ok
+Investimento immobiliare	Vendita con retrolocazione	Leaseback	Sale and lease-back	Leaseback	ok
+Investimento immobiliare	Tasso di capitalizzazione	Capitalization rate		Capitalization rate	ok
+Investimento immobiliare	Titoli garantiti da ipoteche	Mortgage-backed securities	Obbligazione ipotecaria	Mortgage-backed security	ok
+Investimento immobiliare	Mercato:	Market			ok
+Investimento immobiliare	Bolla immobiliare	Real estate bubble	Bolla immobiliare	Real-estate bubble	ok
+Investimento immobiliare	Indice Case-Shiller	Case–Shiller index		Case-Shiller index	ok
+Investimento immobiliare	Catasto	Cadastre	Catasto	Cadastre	ok
+Investimento immobiliare	Affitto per vacanze	Vacation rental	Casa per vacanza	Vacation rental	ok
+Finanza sostenibile	Criteri:	Criteria			ok
+Finanza sostenibile	Criteri ESG	ESG criteria	Environmental, social, and corporate governance	Environmental, social, and governance	ok
+Finanza sostenibile	Investimento socialmente responsabile	Socially responsible investing	Finanza sostenibile	Socially responsible investing	ok
+Finanza sostenibile	Investimento a impatto	Impact investing		Impact investing	ok
+Finanza sostenibile	Principi di investimento responsabile	Principles for Responsible Investment		Principles for Responsible Investment	ok
+Finanza sostenibile	Disinvestimento dalle fonti fossili	Fossil fuel divestment		Fossil fuel divestment	ok
+Finanza sostenibile	Strumenti:	Instruments			ok
+Finanza sostenibile	Obbligazioni verdi	Green bonds		Green bond	ok
+Finanza sostenibile	Obbligazioni a impatto sociale	Social impact bonds	Social impact bond	Social impact bond	ok
+Finanza sostenibile	Crediti di carbonio	Carbon credits		Carbon offsets and credits	ok
+Finanza sostenibile	Scambio debito-natura	Debt-for-nature swap		Debt-for-nature swap	ok
+Finanza sostenibile	Mercato delle emissioni	Emissions trading	Mercato delle emissioni	Emissions trading	ok
+Finanza sostenibile	Regole:	Rules			ok
+Finanza sostenibile	Tassonomia europea	EU taxonomy		EU taxonomy for sustainable activities	ok
+Finanza sostenibile	Regolamento SFDR	SFDR		List of European Union regulations	ok
+Finanza sostenibile	Raccomandazioni TCFD	TCFD		Task Force on Climate-related Financial Disclosures	ok
+Finanza sostenibile	Principi dell'Equatore	Equator Principles		Equator Principles	ok
+Finanza sostenibile	Banche e fondi:	Banks and funds			ok
+Finanza sostenibile	Banca etica	Ethical banking	Banca etica	Ethical banking	ok
+Finanza sostenibile	Banca verde	Green bank		Green bank	ok
+Finanza sostenibile	Finanza climatica	Climate finance		Climate finance	ok
+Finanza sostenibile	Fondo verde per il clima	Green Climate Fund	Fondo verde per il clima	Green Climate Fund	ok
+Finanza sostenibile	Rischi e critiche:	Risks and criticism			ok
+Finanza sostenibile	Rischio climatico	Climate risk		Climate risk	ok
+Finanza sostenibile	Attività incagliate	Stranded assets	Bene incagliato	Stranded asset	ok
+Finanza sostenibile	Bolla del carbonio	Carbon bubble		Carbon bubble	ok
+Finanza sostenibile	Ecologismo di facciata	Greenwashing	Greenwashing	Greenwashing	ok
+Finanza comportamentale	Errori degli investitori:	Investor biases			ok
+Finanza comportamentale	Effetto disposizione	Disposition effect	Effetto di disposizione	Disposition effect	ok
+Finanza comportamentale	Eccesso di fiducia	Overconfidence effect		Overconfidence effect	ok
+Finanza comportamentale	Preferenza per i titoli nazionali	Equity home bias		Home bias in trade puzzle	ok
+Finanza comportamentale	Avversione alla perdita	Loss aversion		Loss aversion	ok
+Finanza comportamentale	Contabilità mentale	Mental accounting	Mental accounting	Mental accounting	ok
+Finanza comportamentale	Comportamento gregario	Herd behavior	Comportamento del gregge	Herd behavior	ok
+Finanza comportamentale	Anomalie di mercato:	Market anomalies			ok
+Finanza comportamentale	Effetto gennaio	January effect		January effect	ok
+Finanza comportamentale	Momentum	Momentum		Momentum (finance)	ok
+Finanza comportamentale	Enigma del premio azionario	Equity premium puzzle	Equity premium puzzle	Equity premium puzzle	ok
+Finanza comportamentale	Deriva dopo gli utili	Post-earnings-announcement drift		Post–earnings-announcement drift	ok
+Finanza comportamentale	Umore del mercato:	Market mood			ok
+Finanza comportamentale	Sentiment di mercato	Market sentiment	Feel Bullish	Market sentiment	ok
+Finanza comportamentale	Spiriti animali	Animal spirits	Spiriti animali	Animal spirits (Keynes)	ok
+Finanza comportamentale	Esuberanza irrazionale	Irrational exuberance		Irrational exuberance	ok
+Finanza comportamentale	Noise trader	Noise trader		Noise trader	ok
+Tipi di banche	Attività:	Business lines			ok
+Tipi di banche	Banca al dettaglio	Retail banking		Retail banking	ok
+Tipi di banche	Banca d'investimento	Investment banking	Banca d'investimento	Investment banking	ok
+Tipi di banche	Banca commerciale	Commercial bank		Commercial bank	ok
+Tipi di banche	Banca universale	Universal bank	Banca universale	Universal bank	ok
+Tipi di banche	Banca d'affari	Merchant bank	Banca d'affari	Merchant bank	ok
+Tipi di banche	Private banking	Private banking	Private banking	Private banking	ok
+Tipi di banche	Gestione patrimoniale	Wealth management		Wealth management	ok
+Tipi di banche	Proprietà:	Ownership			ok
+Tipi di banche	Banca cooperativa	Cooperative banking	Banca popolare	Cooperative banking	ok
+Tipi di banche	Banca pubblica	Public bank		Public bank	ok
+Tipi di banche	Cassa di risparmio	Savings bank	Cassa di risparmio	Savings bank	ok
+Tipi di banche	Banca postale	Postal savings system		Postal savings system	ok
+Tipi di banche	Banche digitali:	Digital banks			ok
+Tipi di banche	Banca diretta	Direct bank	Banca virtuale	Direct bank	ok
+Tipi di banche	Neobanca	Neobank		Neobank	ok
+Tipi di banche	Banca come servizio	Banking as a service		Banking as a service	ok
+Tipi di banche	Banche di sviluppo:	Development banks			ok
+Tipi di banche	Banca Mondiale	World Bank	Banca Mondiale	World Bank	ok
+Tipi di banche	Banca europea per gli investimenti	European Investment Bank	Banca europea per gli investimenti	European Investment Bank	ok
+Tipi di banche	Banca asiatica di sviluppo	Asian Development Bank	Asian Development Bank	Asian Development Bank	ok
+Tipi di banche	Banca africana di sviluppo	African Development Bank	Banca africana di sviluppo	African Development Bank	ok
+Tipi di banche	Banca interamericana di sviluppo	Inter-American Development Bank	Banca Interamericana di Sviluppo	Inter-American Development Bank	ok
+Tipi di banche	Nuova banca di sviluppo	New Development Bank	Nuova banca di sviluppo	New Development Bank	ok
+Storia della banca	Banche italiane:	Italian banks			ok
+Storia della banca	Banchieri lombardi	Lombard banking		Lombard banking	ok
+Storia della banca	Banco dei Medici	Medici Bank	Banco dei Medici	Medici Bank	ok
+Storia della banca	Banco di San Giorgio	Bank of Saint George	Banco di San Giorgio	Bank of Saint George	ok
+Storia della banca	Monte dei Paschi di Siena	Monte dei Paschi di Siena	Banca Monte dei Paschi di Siena	Banca Monte dei Paschi di Siena	ok
+Storia della banca	Banco di Napoli	Banco di Napoli	Banco di Napoli	Banco di Napoli	ok
+Storia della banca	Europa moderna:	Modern Europe			ok
+Storia della banca	Banco di Amsterdam	Bank of Amsterdam	Amsterdamsche Wisselbank	Bank of Amsterdam	ok
+Storia della banca	Banco di Stoccolma	Stockholms Banco	Stockholm Banco	Stockholms Banco	ok
+Storia della banca	Banca d'Inghilterra	Bank of England	Banca d'Inghilterra	Bank of England	ok
+Storia della banca	Crédit Mobilier	Crédit Mobilier	Crédit mobilier	Crédit Mobilier	ok
+Storia della banca	Famiglia Rothschild	Rothschild family	Rothschild	Rothschild family	ok
+Storia della banca	Asia e mondo islamico:	Asia and the Islamic world			ok
+Storia della banca	Fei-ch'ien	Flying cash		Flying cash	ok
+Storia della banca	Rishengchang	Rishengchang		Rishengchang	ok
+Storia della banca	Hawala	Hawala	Hawala	Hawala	ok
+Storia della banca	Hundi	Hundi		Hundi	ok
+Storia della banca	Suftaja	Suftaja	Hawala	Hawala	ok
+Insolvenza d'impresa	Procedure:	Procedures			ok
+Insolvenza d'impresa	Fallimento	Bankruptcy	Bancarotta	Bankruptcy	ok
+Insolvenza d'impresa	Liquidazione	Liquidation	Liquidazione	Liquidation	ok
+Insolvenza d'impresa	Chapter 11	Chapter 11	Chapter 11	Chapter 11, Title 11, United States Code	ok
+Insolvenza d'impresa	Amministrazione giudiziaria	Receivership	Liquidazione coatta amministrativa	Receivership	ok
+Insolvenza d'impresa	Ristrutturare:	Restructuring			ok
+Insolvenza d'impresa	Ristrutturazione aziendale	Corporate restructuring	Ristrutturazione aziendale	Restructuring	ok
+Insolvenza d'impresa	Ristrutturazione del debito	Debt restructuring	Ristrutturazione del debito	Debt restructuring	ok
+Insolvenza d'impresa	Conversione del debito in azioni	Debt-for-equity swap	Ristrutturazione del debito	Debt restructuring	ok
+Insolvenza d'impresa	Risanamento aziendale	Turnaround management	Turnaround management	Turnaround management	ok
+Insolvenza d'impresa	Segnali:	Warning signs			ok
+Insolvenza d'impresa	Altman Z-score	Altman Z-score	Z-score (economia)	Altman Z-score	ok
+Insolvenza d'impresa	Impresa zombie	Zombie company	Impresa zombie	Zombie company	ok
+Insolvenza d'impresa	Crisi di liquidità	Liquidity crisis		Liquidity crisis	ok
+Insolvenza d'impresa	Dissesto finanziario	Financial distress		Financial distress	ok
+Insolvenza d'impresa	Creditori:	Creditors			ok
+Insolvenza d'impresa	Creditore	Creditor		Creditor	ok
+Insolvenza d'impresa	Creditore garantito	Secured creditor		Secured creditor	ok
+Insolvenza d'impresa	Ordine di rimborso	Seniority		Seniority (financial)	ok
+Insolvenza d'impresa	Curatore fallimentare	Trustee in bankruptcy		Trustee in bankruptcy	ok
+Insolvenza d'impresa	Fondo avvoltoio	Vulture fund		Vulture fund	ok
+Finanza islamica	Principi:	Principles			ok
+Finanza islamica	Divieto di riba	Riba	Ribā	Riba	ok
+Finanza islamica	Gharar	Gharar		Gharar	ok
+Finanza islamica	Maysir	Maisir	Maisir	Maisir	ok
+Finanza islamica	Zakat	Zakat	Zakāt	Zakat	ok
+Finanza islamica	Contratti:	Contracts			ok
+Finanza islamica	Murabaha	Murabaha		Murābaḥa	ok
+Finanza islamica	Mudaraba	Mudarabah		Profit and loss sharing	ok
+Finanza islamica	Musharaka	Musharakah		Profit and loss sharing	ok
+Finanza islamica	Ijara	Ijarah		Ijarah	ok
+Finanza islamica	Tawarruq	Tawarruq		Murābaḥa	ok
+Finanza islamica	Qard hasan	Qard al-Hasan	Qard al-Hasan	Qard al-Hasan	ok
+Finanza islamica	Condivisione di profitti e perdite	Profit and loss sharing		Profit and loss sharing	ok
+Finanza islamica	Strumenti e istituzioni:	Instruments and institutions			ok
+Finanza islamica	Sukuk	Sukuk	Ṣakk	Sukuk	ok
+Finanza islamica	Takaful	Takaful	Takaful	Takaful	ok
+Finanza islamica	Banca islamica di sviluppo	Islamic Development Bank	Banca islamica per lo sviluppo	Islamic Development Bank	ok
+Finanza islamica	Bank Islam Malaysia	Bank Islam Malaysia		Bank Islam Malaysia	ok
+Finanza islamica	Tabung Haji	Tabung Haji		Tabung Haji	ok
+Fintech	Servizi:	Services			ok
+Fintech	Pagamento mobile	Mobile payment	Mobile payment	Mobile payment	ok
+Fintech	Prestito tra privati	Peer-to-peer lending	Social lending	Peer-to-peer lending	ok
+Fintech	Compra ora paga dopo	Buy now pay later		Buy now, pay later	ok
+Fintech	Robo-advisor	Robo-advisor	Robo advisor	Robo-advisor	ok
+Fintech	Insurtech	Insurtech		Insurtech	ok
+Fintech	Superapp	Super-app	Super-app	Super app	ok
+Fintech	Raccolta e investimento:	Funding and investing			ok
+Fintech	Crowdfunding	Crowdfunding	Crowdfunding	Crowdfunding	ok
+Fintech	Equity crowdfunding	Equity crowdfunding	Equity crowdfunding	Equity crowdfunding	ok
+Fintech	Piattaforma di trading	Electronic trading platform	Piattaforma di trading elettronico	Electronic trading platform	ok
+Fintech	Social trading	Social trading	Social trading	Social trading	ok
+Fintech	Infrastruttura:	Infrastructure			ok
+Fintech	Open banking	Open banking	Open banking	Open banking	ok
+Fintech	Embedded finance	Embedded finance	Tecnofinanza	Financial technology	ok
+Fintech	Registro distribuito	Distributed ledger	Registro distribuito	Distributed ledger	ok
+Fintech	Identità digitale	Digital identity	Identità digitale	Digital identity	ok
+Fintech	Regtech	Regtech		Regulatory technology	ok
