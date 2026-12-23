@@ -1,20 +1,34 @@
 ---
-import '@fontsource-variable/instrument-sans/wdth.css';
+import '@fontsource-variable/gabarito/index.css';
 import '../styles/globale.css';
 import Cerca from '../components/Cerca.astro';
-import { TESTI, type Lingua } from '../lib/lingua';
+import { TESTI, via, type Lingua } from '../lib/lingua';
+import icone from '../../dati/icone.json';
 
-interface Props { titolo: string; descrizione: string; lingua?: Lingua; sola?: boolean }
-// `sola`: la pagina non esiste nell'altra lingua.
-const { titolo, descrizione, lingua = 'it', sola } = Astro.props;
+interface Props {
+  titolo: string; descrizione: string; lingua?: Lingua;
+  /** La pagina non esiste nell'altra lingua. */
+  sola?: boolean;
+  colore?: string;
+  /** Una pagina con il disegno: che dati usa e cosa dice il piede. */
+  mappa?: { tipo: 'inizio' | 'disciplina' | 'elenco'; dati?: string };
+  viste?: { id: string; attiva: 'albero' | 'strada' | 'tempo'; strada: boolean };
+}
+const { titolo, descrizione, lingua = 'it', sola, colore, mappa, viste } = Astro.props;
 const t = TESTI[lingua];
 const qui = Astro.url.pathname;
 const inItaliano = lingua === 'it' ? qui : qui.replace(/^\/en/, ''), inInglese = lingua === 'it' ? `/en${qui}` : qui;
 const SITO = 'https://universal-teacher.davidebergamin.workers.dev';
+const disegno = icone.disegni as Record<string, string>;
+const schede = viste && [
+  { v: 'albero', nome: t.contieneVista, icona: 'tree-structure', href: via(lingua, `/${viste.id}/`) },
+  ...(viste.strada ? [{ v: 'strada', nome: t.stradaVista, icona: 'path', href: via(lingua, `/${viste.id}/percorso/`) }] : []),
+  { v: 'tempo', nome: t.tempoVista, icona: 'clock-counter-clockwise', href: via(lingua, `/${viste.id}/tempo/`) },
+];
 ---
 
 <!doctype html>
-<html lang={lingua}>
+<html lang={lingua} style={colore && `--k:${colore}`}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -22,23 +36,33 @@ const SITO = 'https://universal-teacher.davidebergamin.workers.dev';
     <meta name="description" content={descrizione} />
     {!sola && <><link rel="alternate" hreflang="it" href={SITO + inItaliano} /><link rel="alternate" hreflang="en" href={SITO + inInglese} /></>}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {mappa?.dati && <link rel="preload" href={mappa.dati} as="fetch" crossorigin="anonymous" />}
     <style is:inline>@view-transition { navigation: auto; }</style>
+    {mappa && <script is:inline>document.documentElement.classList.add('js');</script>}
   </head>
-  <body>
+  <body class:list={{ conmappa: mappa }} data-vista={viste?.attiva}>
     <header>
-      <slot name="percorso" />
-      <slot name="viste" />
+      <a class="logo" href={via(lingua, '/')} aria-label={t.inizio}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno['tree-structure']} /><span>{t.mappa}</span></a>
+      {schede && <nav class="viste" aria-label={t.viste}>{schede.map((s) => <a href={s.href} data-v={s.v} aria-current={s.v === viste!.attiva ? 'page' : undefined}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno[s.icona]} />{s.nome}</a>)}</nav>}
       <Cerca lingua={lingua} />
       {!sola && <a class="lingua" href={lingua === 'it' ? inInglese : inItaliano} hreflang={lingua === 'it' ? 'en' : 'it'} aria-label={t.altraLingua}>{lingua === 'it' ? 'EN' : 'IT'}</a>}
-      <div class="zoom" role="group" aria-label={t.ingrandimento}>
-        <button type="button" data-zoom="2" aria-label={t.ingrandisci}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12" /></svg></button>
-        <button type="button" data-zoom="0.5" aria-label={t.rimpicciolisci} disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12" /></svg></button>
-      </div>
     </header>
-    <slot />
-    <script>
-      // Cambiando lingua si resta nello stesso punto della pagina.
-      document.querySelector('.lingua')?.addEventListener('click', (e) => { (e.currentTarget as HTMLAnchorElement).hash = location.hash; });
-    </script>
+    {mappa ? (
+      <>
+        <main>
+          <div id="scena" data-tipo={mappa.tipo} data-dati={mappa.dati} />
+          <div class="testo"><slot /></div>
+        </main>
+        <footer>
+          <div id="piede"><slot name="piede" /></div>
+          <canvas class="mini" aria-hidden="true"></canvas>
+          <div class="zoom" role="group" aria-label={t.ingrandimento}>
+            <button type="button" data-zoom="1.8" aria-label={t.ingrandisci}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12" /></svg></button>
+            <button type="button" data-zoom="0.5" aria-label={t.rimpicciolisci}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12" /></svg></button>
+          </div>
+        </footer>
+        <script>import '../app/main';</script>
+      </>
+    ) : <slot />}
   </body>
 </html>

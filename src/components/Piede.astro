@@ -1,0 +1,17 @@
+---
+// Il piede com'è appena si apre la pagina; poi lo tiene aggiornato src/app/main.ts.
+import { TESTI, type Lingua } from '../lib/lingua';
+interface Props { lingua: Lingua; briciole?: [string, string][]; titolo: string; testo?: string; azioni?: [string, string, string?][]; su?: string }
+const { lingua, briciole = [], titolo, testo, azioni = [], su } = Astro.props;
+const t = TESTI[lingua];
+---
+
+<Fragment>
+  {su && <a class="su" href={su} aria-label={t.indietro}><svg viewBox="0 0 256 256" aria-hidden="true"><path d="M224 128a8 8 0 0 1-8 8H59l59 58a8 8 0 0 1-12 12l-72-72a8 8 0 0 1 0-12l72-72a8 8 0 0 1 12 12l-59 58h157a8 8 0 0 1 8 8Z" stroke="currentColor" stroke-width="12" /></svg></a>}
+  <div class="parole">
+    {briciole.length > 0 && <nav class="briciole" aria-label={t.dove}>{briciole.map(([n, h]) => <a href={h}>{n}</a>)}</nav>}
+    <h1>{titolo}</h1>
+    <p>{testo}</p>
+  </div>
+  {azioni.length > 0 && <div class="azioni">{azioni.map(([n, h, l]) => (l ? <a href={h} target="_blank" rel="noopener" hreflang={l}>{n}</a> : <a href={h}>{n}</a>))}</div>}
+</Fragment>

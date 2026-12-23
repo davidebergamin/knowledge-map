@@ -1,37 +1,27 @@
 ---
-import Base from '../../../layouts/Base.astro';
-import Mappa from '../../../components/Mappa.astro';
+import Elenco from '../../../components/Elenco.astro';
+import type { DatoElenco } from '../../../app/nodi';
 import { TESTI, inOgniLingua, nome, via, wiki } from '../../../lib/lingua';
 import { PERSONE } from '../../../lib/mappa';
-import type { Gruppo } from '../../../lib/disposizione';
 
 export const getStaticPaths = () => inOgniLingua(PERSONE.map((p) => ({ params: { persona: p.id }, props: { p } })));
 const { p, lingua } = Astro.props;
 const t = TESTI[lingua];
 const [vita, chi] = lingua === 'it' ? [p.vita, p.chi] : [p.vitaEn, p.chiEn];
-
 const discipline = [...new Map(p.luoghi.map((l) => [l.disciplina.id, l.disciplina])).values()];
-// A sinistra gli argomenti, per ramo o, se sono di più discipline, per disciplina; a destra chi compare negli stessi argomenti.
-const gruppi: Gruppo[] = [];
-for (const { disciplina, ramo, argomento, tinta } of p.luoghi) {
+
+// Prima gli argomenti, per ramo o, se sono di più discipline, per disciplina; poi chi compare negli stessi argomenti.
+const g = new Map<string, DatoElenco['g'][number]>();
+for (const { area, disciplina, ramo, argomento } of p.luoghi) {
   const casa = discipline.length > 1 ? disciplina : ramo;
-  let g = gruppi.find((x) => x.id === casa.id);
-  if (!g) gruppi.push(g = { nome: nome(casa, lingua), id: casa.id, tinta, foglie: [] });
-  g.foglie.push({ nome: nome(argomento, lingua), id: argomento.id, href: via(lingua, `/${disciplina.id}/${argomento.id}/`), anteprima: argomento.rami.map((r) => nome(r, lingua)) });
+  if (!g.has(casa.id)) g.set(casa.id, { n: nome(casa, lingua), k: area.colore, href: via(lingua, discipline.length > 1 ? `/${disciplina.id}/` : `/${disciplina.id}/#${ramo.id}`), f: [] });
+  g.get(casa.id)!.f.push([nome(argomento, lingua), via(lingua, `/${disciplina.id}/${argomento.id}/`)]);
 }
-if (p.vicine.length) gruppi.push({
-  nome: t.stessi, id: 'vicine', tinta: 0, persone: true,
-  foglie: p.vicine.map((q) => ({ nome: nome(q, lingua), id: q.id, href: via(lingua, `/persone/${q.id}/`), anteprima: q.luoghi.filter((l) => p.luoghi.includes(l)).map((l) => nome(l.argomento, lingua)) })),
-});
+const gruppi = [...g.values()];
+if (p.vicine.length) gruppi.push({ n: t.stessi, grigio: true, f: p.vicine.map((q) => [nome(q, lingua), via(lingua, `/persone/${q.id}/`)]) });
+const w = wiki(p, lingua), sola = discipline.length === 1 ? discipline[0] : undefined;
 ---
 
-<Base lingua={lingua} titolo={t.titolo(nome(p, lingua))} descrizione={t.descrizionePersona([nome(p, lingua), vita, chi].filter(Boolean).join(', '))}>
-  <nav slot="percorso" class="percorso" aria-label={t.dove}>
-    <a href={via(lingua, '/')}>{t.inizio}</a>{discipline.length === 1 && <><a href={via(lingua, `/${discipline[0].id}/`)}>{nome(discipline[0], lingua)}</a><a href={via(lingua, `/${discipline[0].id}/persone/`)}>{t.lePersone}</a></>}
-  </nav>
-  <div class="persona">
-    <Mappa titolo={nome(p, lingua)} gruppi={gruppi} tinta={0} etichetta={t.collegate(nome(p, lingua))} su={via(lingua, `/${discipline[0].id}/`)} wiki={wiki(p, lingua)} divisi>
-      {vita && <p>{vita}</p>}{chi && <p>{chi}</p>}
-    </Mappa>
-  </div>
-</Base>
+<Elenco lingua={lingua} titolo={t.titolo(nome(p, lingua))} descrizione={t.descrizionePersona([nome(p, lingua), vita, chi].filter(Boolean).join(', '))} elenco={{ n: nome(p, lingua), k: '#3b4152', g: gruppi }}
+  piede={{ briciole: [[t.inizio, via(lingua, '/')], ...(sola ? [[nome(sola, lingua), via(lingua, `/${sola.id}/`)], [t.lePersone, via(lingua, `/${sola.id}/persone/`)]] as [string, string][] : [])], titolo: nome(p, lingua),
+    testo: [vita, chi].filter(Boolean).join(', '), azioni: w ? [[t.wikipedia, w.href, w.lingua]] : [], su: via(lingua, `/${discipline[0].id}/`) }} />

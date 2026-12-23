@@ -1,6 +1,5 @@
 ---
-import Base from '../../../layouts/Base.astro';
-import Mappa from '../../../components/Mappa.astro';
+import Elenco from '../../../components/Elenco.astro';
 import { TESTI, inOgniLingua, nome, via } from '../../../lib/lingua';
 import { DISCIPLINE, PERSONE, slug } from '../../../lib/mappa';
 
@@ -16,18 +15,13 @@ const scelte = tutte.length > 60 ? tutte.filter((p) => quante(p) > 1) : tutte;
 // L'epoca è quella dei quarant'anni di ognuno.
 const EPOCHE = [476, 1492, 1700, 1800, 1850, 1900, 1950, Infinity];
 const nato = (p: (typeof PERSONE)[number]) => p.nascita ?? 1950; // senza data su Wikidata: sono tutte persone di oggi
-const gruppi = EPOCHE.map((fine, i) => ({
-  nome: t.epoche[i], id: slug(TESTI.it.epoche[i]), tinta: area.tinta, persone: true,
-  foglie: scelte.filter((p) => nato(p) + 40 < fine && nato(p) + 40 >= (EPOCHE[i - 1] ?? -Infinity)).sort((a, b) => nato(a) - nato(b))
-    .map((p) => ({ nome: nome(p, lingua), id: p.id, href: via(lingua, `/persone/${p.id}/`), anteprima: p.luoghi.filter((l) => l.disciplina === disciplina).map((l) => nome(l.argomento, lingua)) })),
-})).filter((g) => g.foglie.length);
+const g = EPOCHE.map((fine, i) => ({
+  n: t.epoche[i],
+  f: scelte.filter((p) => nato(p) + 40 < fine && nato(p) + 40 >= (EPOCHE[i - 1] ?? -Infinity)).sort((a, b) => nato(a) - nato(b)).map((p): [string, string] => [nome(p, lingua), via(lingua, `/persone/${p.id}/`)]),
+})).filter((x) => x.f.length);
+const base = via(lingua, `/${disciplina.id}/`), titolo = t.titoloPersone(nome(disciplina, lingua));
 ---
 
-<Base lingua={lingua} titolo={t.titoloPersone(nome(disciplina, lingua))} descrizione={t.descrizionePersone(nome(disciplina, lingua))}>
-  <nav slot="percorso" class="percorso" aria-label={t.dove}>
-    <a href={via(lingua, '/')}>{t.inizio}</a><a href={via(lingua, `/#${slug(area.nome)}`)}>{nome(area, lingua)}</a><a href={via(lingua, `/${disciplina.id}/`)}>{nome(disciplina, lingua)}</a>
-  </nav>
-  <Mappa titolo={t.titoloPersone(nome(disciplina, lingua))} gruppi={gruppi} tinta={area.tinta} etichetta={t.titoloPersone(nome(disciplina, lingua))} su={via(lingua, `/${disciplina.id}/`)}>
-    {scelte.length < tutte.length && <p>{t.scelte(scelte.length, tutte.length - scelte.length)}</p>}
-  </Mappa>
-</Base>
+<Elenco lingua={lingua} titolo={titolo} descrizione={t.descrizionePersone(nome(disciplina, lingua))} elenco={{ n: titolo, k: area.colore, g }}
+  piede={{ briciole: [[t.inizio, via(lingua, '/')], [nome(area, lingua), via(lingua, `/#${slug(area.nome)}`)], [nome(disciplina, lingua), base]], titolo, su: base,
+    testo: scelte.length < tutte.length ? t.scelte(scelte.length, tutte.length - scelte.length) : t.descrizionePersone(nome(disciplina, lingua)) }} />

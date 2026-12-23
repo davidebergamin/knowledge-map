@@ -1,0 +1,16 @@
+---
+// Un titolo e i suoi gruppi di collegamenti, disegnati come un albero piccolo: le persone di una materia, o una persona e i suoi argomenti.
+import Base from '../layouts/Base.astro';
+import Piede from './Piede.astro';
+import type { DatoElenco } from '../app/nodi';
+import type { Lingua } from '../lib/lingua';
+
+interface Props { lingua: Lingua; titolo: string; descrizione: string; elenco: DatoElenco; piede: { briciole: [string, string][]; titolo: string; testo?: string; azioni?: [string, string, string?][]; su: string } }
+const { lingua, titolo, descrizione, elenco, piede } = Astro.props;
+---
+
+<Base lingua={lingua} titolo={titolo} descrizione={descrizione} colore={elenco.k} mappa={{ tipo: 'elenco' }}>
+  {elenco.g.map((g) => <section><h2>{g.n}</h2><ul>{g.f.map(([n, h]) => <li><a href={h}>{n}</a></li>)}</ul></section>)}
+  <script is:inline type="application/json" id="dati" set:html={JSON.stringify(elenco).replace(/</g, '\\u003c')} />
+  <Piede slot="piede" lingua={lingua} {...piede} />
+</Base>

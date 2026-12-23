@@ -1,33 +1,10 @@
 ---
-import Base from '../../../layouts/Base.astro';
-import Mappa from '../../../components/Mappa.astro';
-import type { Gruppo } from '../../../lib/disposizione';
-import { TESTI, inOgniLingua, nome, via, wiki } from '../../../lib/lingua';
-import { LUOGHI, persona, sfuma, slug } from '../../../lib/mappa';
+import Pagina from '../../../components/Disciplina.astro';
+import { inOgniLingua } from '../../../lib/lingua';
+import { LUOGHI } from '../../../lib/mappa';
 
 export const getStaticPaths = () => inOgniLingua(LUOGHI.filter((l) => l.argomento.rami.length)
-  .map((l) => ({ params: { disciplina: l.disciplina.id, argomento: l.argomento.id }, props: l })));
-const { area, disciplina, ramo, argomento, tinta, lingua } = Astro.props;
-const t = TESTI[lingua];
-const { rami } = argomento;
-
-// Un concetto che è anche un argomento della stessa disciplina porta alla sua pagina.
-const pagine = new Set(LUOGHI.filter((l) => l.disciplina === disciplina && l.argomento !== argomento && l.argomento.rami.length).map((l) => l.argomento.id));
-const gruppi: Gruppo[] = rami.map((r, i) => ({
-  nome: nome(r, lingua),
-  id: r.id,
-  tinta: sfuma(tinta, i, rami.length),
-  foglie: r.voci.map((v) => ({ nome: nome(v, lingua), id: v.id, href: pagine.has(v.id) ? via(lingua, `/${disciplina.id}/${v.id}/`) : undefined, fuori: wiki(v, lingua) })),
-}));
-if (argomento.persone.length) gruppi.push({
-  nome: t.persone, id: 'ramo-persone', tinta, persone: true,
-  foglie: argomento.persone.map(persona).map((p) => ({ nome: nome(p, lingua), id: p.id, href: via(lingua, `/persone/${p.id}/`), anteprima: (lingua === 'it' ? [p.vita, p.chi] : [p.vitaEn, p.chiEn]).filter(Boolean) })),
-});
+  .map(({ area, disciplina, argomento }) => ({ params: { disciplina: disciplina.id, argomento: argomento.id }, props: { area, disciplina, argomento } })));
 ---
 
-<Base lingua={lingua} titolo={t.titolo(nome(argomento, lingua))} descrizione={t.descrizioneArgomento(nome(argomento, lingua), nome(disciplina, lingua), rami.map((r) => nome(r, lingua)).join(', '))}>
-  <nav slot="percorso" class="percorso" aria-label={t.dove}>
-    <a href={via(lingua, '/')}>{t.inizio}</a><a href={via(lingua, `/#${slug(area.nome)}`)}>{nome(area, lingua)}</a><a href={via(lingua, `/${disciplina.id}/`)}>{nome(disciplina, lingua)}</a><a href={via(lingua, `/${disciplina.id}/#${ramo.id}`)}>{nome(ramo, lingua)}</a>
-  </nav>
-  <Mappa titolo={nome(argomento, lingua)} gruppi={gruppi} tinta={tinta} etichetta={t.concetti(nome(argomento, lingua))} su={via(lingua, `/${disciplina.id}/`)} wiki={wiki(argomento, lingua)} />
-</Base>
+<Pagina {...Astro.props} vista="albero" />

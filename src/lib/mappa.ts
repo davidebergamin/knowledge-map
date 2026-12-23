@@ -4,18 +4,18 @@
 // `mappa/dettagli/<disciplina>.md`: `# Disciplina`, `## Argomento`, `Ramo: concetto, concetto`, `Persone: nome, nome`.
 import anagrafe from '../../dati/persone.json';
 import inglesi from '../../dati/persone-inglese.json';
+import { slug } from './slug';
 
 /** `en` è il nome inglese, `wit` e `wen` i titoli su Wikipedia in italiano e in inglese (vuoti se non ci sono). */
 export interface Voce { nome: string; id: string; en: string; wit: string; wen: string }
 export interface Ramo<V = Voce> { nome: string; en: string; id: string; voci: V[] }
 export interface Argomento extends Voce { rami: Ramo[]; persone: string[] }
 export interface Disciplina extends Voce { rami: Ramo<Argomento>[] }
-export interface Area { nome: string; en: string; tinta: number; discipline: Disciplina[] }
-export interface Luogo { area: Area; disciplina: Disciplina; ramo: Ramo<Argomento>; argomento: Argomento; tinta: number }
-export interface Persona extends Voce { chi: string; vita: string; chiEn: string; vitaEn: string; nascita?: number; luoghi: Luogo[]; vicine: Persona[] }
+export interface Area { nome: string; en: string; colore: string; discipline: Disciplina[] }
+export interface Luogo { area: Area; disciplina: Disciplina; ramo: Ramo<Argomento>; argomento: Argomento }
+export interface Persona extends Voce { chi: string; vita: string; chiEn: string; vitaEn: string; nascita?: number; morte?: number; luoghi: Luogo[]; vicine: Persona[] }
 
-export const slug = (s: string) =>
-  s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\+/g, 'p').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export { slug };
 
 const aree = import.meta.glob<string>('../../mappa/*.md', { query: '?raw', import: 'default', eager: true });
 const dettagli = import.meta.glob<string>('../../mappa/dettagli/*.md', { query: '?raw', import: 'default', eager: true });
@@ -33,6 +33,9 @@ const estero = (disciplina: string, sezione: string, nome: string) => {
   return v;
 };
 const AREE_EN = ['Mathematics and computing', 'Physics, chemistry and Earth science', 'Biology', 'Medicine and health', 'Engineering and technology', 'Psychology and social sciences', 'Economics and law', 'History and archaeology', 'Philosophy and religion', 'Languages and literature', 'Art, music and entertainment', 'Crafts and everyday life'];
+
+// Un colore per area, abbastanza scuro da reggere il testo bianco.
+const COLORI = ['#2463d6', '#0b8290', '#378a2c', '#d5385c', '#566783', '#8649cc', '#a86d00', '#ad4a2c', '#4f4bc6', '#bd3192', '#c94a10', '#0a855a'];
 
 interface Blocco { nome: string; dove: string; rami: Ramo[]; persone: string[] }
 
@@ -81,8 +84,7 @@ export const AREE: Area[] = percorsi.map((percorso, i) => {
   return {
     nome: titolo,
     en: AREE_EN[i],
-    // Le tinte fanno il giro completo dei colori: aree vicine, colori vicini.
-    tinta: (255 + (360 / percorsi.length) * i) % 360,
+    colore: COLORI[i],
     discipline: blocchi.map((b) => ({
       nome: b.nome,
       id: slug(b.nome),
@@ -112,11 +114,7 @@ for (const [percorso, testo] of Object.entries(dettagli)) {
   }
 }
 
-/** Ogni ramo di una disciplina ha una sfumatura del colore dell'area. */
-export const sfuma = (tinta: number, i: number, quanti: number) => tinta + (i - (quanti - 1) / 2) * 11;
-
-export const LUOGHI: Luogo[] = DISCIPLINE.flatMap(({ area, disciplina }) => disciplina.rami.flatMap((ramo, i) =>
-  ramo.voci.map((argomento) => ({ area, disciplina, ramo, argomento, tinta: sfuma(area.tinta, i, disciplina.rami.length) }))));
+export const LUOGHI: Luogo[] = DISCIPLINE.flatMap(({ area, disciplina }) => disciplina.rami.flatMap((ramo) => ramo.voci.map((argomento) => ({ area, disciplina, ramo, argomento }))));
 
 // Le persone si scrivono solo dentro gli argomenti: le loro pagine e i legami tra loro vengono da lì.
 type Data = { anno: number; circa?: boolean; secolo?: boolean } | null;
@@ -143,7 +141,7 @@ for (const luogo of LUOGHI) for (const scritto of luogo.argomento.persone) {
     if (!e) errori.push(`${luogo.disciplina.nome}, ${luogo.argomento.nome}: «${scritto}» non ha il nome inglese, lancia node strumenti/persone-inglese.mjs`);
     const secoliEn = [...new Set([secoloEn(d.nascita), secoloEn(d.morte)])].filter(Boolean).join('–');
     const vitaEn = secoliEn ? `${secoliEn} century${(d.nascita ?? d.morte)!.anno < 0 ? ' BC' : ''}` : d.morte ? `${annoEn(d.nascita)}–${annoEn(d.morte)}` : d.nascita ? `born ${annoEn(d.nascita)}` : '';
-    persone.set(scritto, { nome, en: e?.en ?? nome, wit: e?.it ?? '', wen: e?.wen ?? '', chiEn: e?.chi ?? '', vitaEn, id: slug(scritto), chi: d.chi, vita, nascita: d.nascita?.anno, luoghi: [], vicine: [] });
+    persone.set(scritto, { nome, en: e?.en ?? nome, wit: e?.it ?? '', wen: e?.wen ?? '', chiEn: e?.chi ?? '', vitaEn, id: slug(scritto), chi: d.chi, vita, nascita: d.nascita?.anno, morte: d.morte?.anno, luoghi: [], vicine: [] });
   }
   persone.get(scritto)!.luoghi.push(luogo);
 }

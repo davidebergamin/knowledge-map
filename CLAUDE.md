@@ -6,18 +6,20 @@
 
 **Fare la mappa più completa, precisa e chiara di tutto quello che gli esseri umani sanno.** Chi apre il sito capisce in pochi secondi com'è fatto il sapere, quali discipline esistono e cosa c'è dentro ognuna. Oggi una cosa così manca.
 
-Il sito è **solo la mappa**. Mostra com'è fatta una materia (vista Struttura, sul sito «Argomenti») e da dove si comincia, con i prerequisiti (vista Percorso, sul sito «Da dove iniziare»). Niente lezioni, schede, progressi, punti, lucchetti, account: per imparare ci sono i libri, internet e le AI. Prima di aggiungere qualsiasi cosa: rende la mappa più completa, più precisa o più chiara? Se no, non si aggiunge.
+Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»), da dove si comincia, con i prerequisiti («Da dove inizio»), e quando sono nate le cose («Nel tempo»). Niente lezioni, schede, progressi, punti, lucchetti, account: per imparare ci sono i libri, internet e le AI. Prima di aggiungere qualsiasi cosa: rende la mappa più completa, più precisa o più chiara? Se no, non si aggiunge.
 
 ## Regole
 
-- **Si capisce senza cliccare.** Tutti i nomi di una vista sono visibili e orizzontali. Cliccare serve per scendere di livello, mai per capire.
-- **Due disegni, non di più.** Struttura (centro, gruppi, foglie) per vista generale, discipline, argomenti e persone; Percorso (le basi a sinistra, o in alto sugli schermi stretti) per i prerequisiti di una disciplina.
-- **Sul telefono c'è la stessa mappa**, non un elenco: sta tutta nello schermo, si sposta con un dito e si ingrandisce con due (o con + e −). Toccare un nome lo apre subito, sempre: mai due tocchi per entrare.
+- **Si capisce senza cliccare.** L'albero è già tutto aperto, fino all'ultimo rametto: si vede subito quanto è grande e profondo. I nomi compaiono avvicinandosi; quelli del livello in cui si è si leggono tutti, in orizzontale. Schemi, mai elenchi di testo.
+- **Non si viene mai buttati fuori da una vista.** In «Da dove inizio» e «Nel tempo» cliccare un argomento apre la sua scheda di fianco, con tutto il suo ramo. Cambiando vista si resta sullo stesso argomento.
+- **Si sa sempre su che ramo si è**: briciole e mappina nel piede, rami attraversati accesi.
+- **Tre disegni, non di più.** L'albero (vista generale, materie, persone); la strada, tre fasce di scuola dall'alto in basso, con la materia tutta insieme; la linea del tempo, una barra per argomento.
+- **Sul telefono c'è la stessa mappa**, non un elenco: un lato solo, si scorre con un dito e ci si avvicina con due (o con + e −). Toccare un nome lo apre subito, sempre: mai due tocchi per entrare.
 - **Aree con nomi di materie** («Biologia», non «Vita»). Vale anche per i rami: niente nomi vaghi come «Temi» o «Oggi».
 - **Italiano e inglese, gli stessi indirizzi**: l'inglese sta sotto `/en/`. I contenuti si scrivono in italiano; nomi inglesi e voci di Wikipedia stanno in `dati/voci/`.
 - **Ogni punto ha la sua voce di Wikipedia**: i concetti la aprono direttamente, argomenti e persone hanno il link sotto il titolo. Se manca nella lingua della pagina si apre l'altra.
 - **Le persone sono in grigio** e si scrivono solo dentro gli argomenti: pagine e legami tra persone si calcolano da soli.
-- **Design minimalista e moderno**: fondo bianco, un solo carattere (Instrument Sans), il colore dice a quale area appartiene una cosa. Niente decorazioni.
+- **Design minimalista e moderno**: fondo bianco, un solo carattere (Gabarito), il colore dice a quale area appartiene una cosa. Niente decorazioni.
 - **Precisione**: nomi italiani in uso, ogni voce nel posto giusto. Nel dubbio si verifica su una fonte, non si inventa.
 - **Tutto il sapere**, non solo quello accademico: anche arti, mestieri e vita pratica. E non solo quello europeo.
 
@@ -35,11 +37,14 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia (vista Struttura, 
 | `dati/essenziali.json` | 7.678 voci: le essenziali di Wikipedia (livello 4 senza biografie, città e paesi; livello 5 per Fisica), con cui si misura cosa manca |
 | `src/lib/mappa.ts` | Legge i file e li controlla: un errore ferma il build con file e riga |
 | `src/lib/lingua.ts` | Le due lingue: testi del sito, indirizzi, link a Wikipedia |
-| `src/lib/disposizione.ts` | Calcola posizioni e fili, in percentuale |
-| `src/components/Mappa.astro` | Il disegno, uguale per tutte le viste |
-| `src/lib/percorso.ts` | Legge i percorsi, li controlla e calcola il disegno a strati |
-| `src/components/Percorso.astro` | Il disegno del Percorso, orizzontale e verticale |
-| `src/lib/muovi.ts` | Spostare e ingrandire con le dita, per entrambi i disegni |
+| `dati/date.json` | Inizio e fine degli argomenti di storia e arte, verificati su Wikipedia (9999 = ancora in corso). Per le altre materie le date si stimano dagli anni di lavoro delle persone |
+| `dati/icone.json` | Icone (Phosphor) di aree, materie e pulsanti |
+| `src/lib/dati.ts` | I dati che il browser scarica: `/albero.json` e `/<disciplina>/albero.json` |
+| `src/lib/percorso.ts` | Legge i percorsi e li controlla |
+| `src/app/main.ts` | Indirizzi, piede, passaggio da una vista all'altra, tastiera |
+| `src/app/albero.ts` | L'albero: rami su canvas, nomi in HTML, zoom e colonne |
+| `src/app/strada.ts`, `src/app/tempo.ts`, `src/app/scheda.ts`, `src/app/foglio.ts` | «Da dove inizio», «Nel tempo», la scheda di fianco e quello che hanno in comune |
+| `src/components/Disciplina.astro`, `src/components/Elenco.astro` | Le pagine: gli stessi contenuti in parole, per i motori di ricerca e per chi non ha JavaScript |
 | `src/worker.js`, `src/pacchetti.js`, `strumenti/pacchetti.mjs` | Le pagine delle persone (27.000) superano i 20.000 file del piano gratuito di Cloudflare: dopo il build si raggruppano in pacchetti e il Worker le apre agli stessi indirizzi |
 | `src/components/Cerca.astro` | La ricerca (tasto `/`), sull'indice `indice.json` |
 
@@ -89,7 +94,8 @@ Argomento: prerequisito, prerequisito, Altra disciplina/Argomento
    Prima ancora: `node strumenti/controlla.mjs mappa/dettagli/<disciplina>.md` trova argomenti mancanti, doppioni e rami fuori misura.
 3. `node strumenti/copertura.mjs <parola inglese della sezione>`: leggere cosa manca e aggiungere i buchi veri. Molte voci ci sono già con un altro nome: non si insegue il 100%.
 4. `node strumenti/persone-inglese.mjs` e `node strumenti/voci.mjs` per nomi inglesi e voci di Wikipedia. Vanno rivisti tutti, non solo i «?»: un titolo uguale può essere un'altra cosa («Campo»). Le correzioni si applicano con `node strumenti/voci.mjs correzioni.tsv`, che controlla che le voci esistano.
-5. `npm run build` e misura delle sovrapposizioni.
+5. Per storia e arte, le date in `dati/date.json`. Un'icona in `dati/icone.json` se la disciplina è nuova.
+6. `npm run build` e misura delle sovrapposizioni.
 
 ## Sviluppo e pubblicazione
 

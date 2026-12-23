@@ -1,12 +1,15 @@
 ---
 import { TESTI, via, type Lingua } from '../lib/lingua';
+import icone from "../../dati/icone.json";
 
 interface Props { lingua: Lingua }
 const { lingua } = Astro.props;
 const t = TESTI[lingua];
+const lente = icone.disegni["magnifying-glass"];
 ---
 
 <search class="cerca">
+  <svg viewBox="0 0 256 256" aria-hidden="true" set:html={lente} />
   <input type="search" id="cerca" placeholder={t.cerca} aria-label={t.cerca} data-indice={via(lingua, '/indice.json')} autocomplete="off" spellcheck="false"
     role="combobox" aria-expanded="false" aria-controls="risultati" aria-autocomplete="list" />
   <ul id="risultati" role="listbox" aria-label={t.risultati} hidden></ul>
