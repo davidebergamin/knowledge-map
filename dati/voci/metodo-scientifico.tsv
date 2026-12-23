@@ -5,22 +5,32 @@
 	Falsificabilità	Falsifiability	Principio di falsificabilità	Falsifiability	ok
 	Riproducibilità	Reproducibility	Riproducibilità	Reproducibility	ok
 	Rasoio di Occam	Occam's razor	Rasoio di Occam	Occam's razor	ok
+	Osservazione	Observation	Osservazione	Observation	ok
+	Leggi e teorie	Laws and theories	Teoria scientifica	Scientific theory	ok
 	Filosofia della scienza:	Philosophy of science			ok
 	Paradigmi	Paradigms	Paradigma	Paradigm	ok
 	Demarcazione	Demarcation	Problema della demarcazione	Demarcation problem	ok
 	Realismo scientifico	Scientific realism	Realismo scientifico	Scientific realism	ok
 	Riduzionismo	Reductionism	Riduzionismo (filosofia)	Reductionism	ok
+	Spiegazione scientifica	Scientific explanation			ok
+	Conferma	Confirmation		Bayesian epistemology	ok
+	Valori nella scienza	Values in science			ok
 	Tipi di studio:	Types of study			ok
 	Studi osservazionali	Observational studies		Observational study	ok
 	Studi randomizzati controllati	Randomised controlled trials	Studio controllato randomizzato	Randomized controlled trial	ok
 	Gruppo di controllo	Control group		Treatment and control groups	ok
 	Doppio cieco	Double-blind	Esperimento in cieco	Blinded experiment	ok
 	Modelli scientifici	Scientific models		Scientific modelling	ok
+	Ricerca qualitativa	Qualitative research	Metodo qualitativo	Qualitative research	ok
 	Ricerca:	Research			ok
 	Pubblicazione scientifica	Scientific publication	Pubblicazione scientifica	Scientific publication	ok
 	Revisione paritaria	Peer review	Revisione paritaria	Peer review	ok
 	Metanalisi	Meta-analysis	Meta-analisi	Meta-analysis	ok
 	Finanziamento della ricerca	Research funding		Funding of science	ok
+	Scienza aperta	Open science	Open science	Open science	ok
+	Metascienza	Metascience		Metascience	ok
+	Comunità scientifica	Scientific community	Comunità scientifica	Scientific community	ok
+	Sicurezza in laboratorio	Laboratory safety		Laboratory safety	ok
 	Errori:	Errors			ok
 	Bias di conferma	Confirmation bias	Bias di conferma	Confirmation bias	ok
 	Pseudoscienza	Pseudoscience	Pseudoscienza	Pseudoscience	ok
@@ -31,12 +41,19 @@
 	Incertezza di misura	Measurement uncertainty	Incertezza di misura	Measurement uncertainty	ok
 	Strumenti scientifici	Scientific instruments		Scientific instrument	ok
 	Taratura	Calibration	Taratura	Calibration	ok
+	Teoria della misurazione	Measurement theory	Misurazione	Measurement	ok
+	Storia e discipline:	History and disciplines			ok
+	Storia del metodo	History of scientific method		History of scientific method	ok
+	Classificazione delle scienze	Classification of the sciences		Branches of science	ok
+	Saperi tradizionali	Traditional knowledge	Sapere indigeno	Traditional knowledge	ok
 Ipotesi	Da dove nasce:	Where it comes from			ok
 Ipotesi	Osservazione	Observation	Osservazione	Observation	ok
 Ipotesi	Domanda di ricerca	Research question		Research question	ok
 Ipotesi	Analogia	Analogy	Analogia (semantica)	Analogy	ok
 Ipotesi	Abduzione	Abduction	Abduzione	Abductive reasoning	ok
 Ipotesi	Serendipità	Serendipity	Serendipità	Serendipity	ok
+Ipotesi	Intuizione	Intuition	Intuizione	Intuition	ok
+Ipotesi	Curiosità	Curiosity	Curiosità	Curiosity	ok
 Ipotesi	Tipi:	Kinds			ok
 Ipotesi	Ipotesi di lavoro	Working hypothesis		Working hypothesis	ok
 Ipotesi	Ipotesi nulla	Null hypothesis	Ipotesi nulla	Null hypothesis	ok
@@ -68,6 +85,7 @@ Esperimento	Quasi-esperimento	Quasi-experiment	Quasi-esperimento	Quasi-experimen
 Esperimento	Esperimento mentale	Thought experiment	Esperimento mentale	Thought experiment	ok
 Esperimento	Esperimento cruciale	Crucial experiment	Experimentum crucis	Experimentum crucis	ok
 Esperimento	Studio pilota	Pilot study		Pilot experiment	ok
+Esperimento	Esperimento in silico	In silico experiment	In silico	In silico	ok
 Esperimento	Progettare:	Designing			ok
 Esperimento	Disegno sperimentale	Design of experiments		Design of experiments	ok
 Esperimento	Disegno fattoriale	Factorial design		Factorial experiment	ok
@@ -80,12 +98,24 @@ Esperimento	Validità interna	Internal validity		Internal validity	ok
 Esperimento	Validità esterna	External validity		External validity	ok
 Esperimento	Validità di costrutto	Construct validity		Construct validity	ok
 Esperimento	Artefatti	Artifacts	Artefatto (disturbo)	Artifact (error)	ok
+Esperimento	Validità ecologica	Ecological validity		Ecological validity	ok
+Esperimento	Effetto Hawthorne	Hawthorne effect	Effetto Hawthorne	Hawthorne effect	ok
+Esperimento	Validità statistica	Statistical conclusion validity		Statistical conclusion validity	ok
 Esperimento	Esperimenti celebri:	Famous experiments			ok
 Esperimento	Piano inclinato di Galileo	Galileo's inclined plane	Piano inclinato	Inclined plane	ok
 Esperimento	Esperimento di Michelson-Morley	Michelson–Morley experiment	Esperimento di Michelson-Morley	Michelson–Morley experiment	ok
 Esperimento	Esperimenti di Redi	Redi's experiments	Francesco Redi	Francesco Redi	ok
 Esperimento	Esperimento della doppia fenditura	Double-slit experiment	Esperimento della doppia fenditura	Double-slit experiment	ok
 Esperimento	Esperimento di Meselson-Stahl	Meselson–Stahl experiment	Esperimento di Meselson-Stahl	Meselson–Stahl experiment	ok
+Esperimento	Goccia d'olio di Millikan	Millikan's oil drop	Esperimento di Millikan	Oil drop experiment	ok
+Esperimento	Esperimento di Cavendish	Cavendish experiment	Esperimento di Cavendish	Cavendish experiment	ok
+Esperimento	Esperimento di Miller-Urey	Miller–Urey experiment	Esperimento di Miller-Urey	Miller–Urey experiment	ok
+Esperimento	Dove si fa:	Where it takes place			ok
+Esperimento	In vivo	In vivo	In vivo	In vivo	ok
+Esperimento	In vitro	In vitro	In vitro	In vitro	ok
+Esperimento	Ex vivo	Ex vivo	Ex vivo	Ex vivo	ok
+Esperimento	In situ	In situ	Wikipedia:Proposte di trasferimento/Wikizionario/In situ	In situ	ok
+Esperimento	Microgravità	Microgravity		Micro-g environment	ok
 Falsificabilità	Popper:	Popper			ok
 Falsificabilità	Falsificazionismo	Falsificationism	Principio di falsificabilità	Falsifiability	ok
 Falsificabilità	Razionalismo critico	Critical rationalism	Razionalismo critico	Critical rationalism	ok
@@ -107,6 +137,9 @@ Falsificabilità	Eclissi del 1919	1919 eclipse		Eddington experiment	ok
 Falsificabilità	Teiera di Russell	Russell's teapot	Teiera di Russell	Russell's teapot	ok
 Falsificabilità	Conigli nel Precambriano	Precambrian rabbit		Precambrian rabbit	ok
 Falsificabilità	Drago nel garage	Dragon in the garage	Il mondo infestato dai demoni	The Demon-Haunted World	ok
+Falsificabilità	Orbita di Mercurio	Orbit of Mercury	Prove della relatività generale	Tests of general relativity	ok
+Falsificabilità	Scoperta di Nettuno	Discovery of Neptune	Scoperta di Nettuno	Discovery of Neptune	ok
+Falsificabilità	Vulcano	Vulcan	Vulcano (astronomia)	Vulcan (hypothetical planet)	ok
 Riproducibilità	Concetti:	Concepts			ok
 Riproducibilità	Ripetibilità	Repeatability	Ripetibilità	Repeatability	ok
 Riproducibilità	Replicazione	Replication	Riproducibilità	Reproducibility	ok
@@ -125,6 +158,7 @@ Riproducibilità	Codice aperto	Open source	Open source	Open source	ok
 Riproducibilità	Quaderno di laboratorio	Lab notebook		Lab notebook	ok
 Riproducibilità	Principi FAIR	FAIR principles	Dati FAIR	FAIR data	ok
 Riproducibilità	Protocollo	Protocol		Scientific protocol	ok
+Riproducibilità	Contenitori software	Software containers		Containerization (computing)	ok
 Riproducibilità	Rimedi:	Remedies			ok
 Riproducibilità	Preregistrazione	Preregistration		Preregistration (science)	ok
 Riproducibilità	Registered report	Registered reports		Preregistration (science)	ok
@@ -152,6 +186,9 @@ Rasoio di Occam	Rasoio di Hanlon	Hanlon's razor	Rasoio di Hanlon	Hanlon's razor	
 Rasoio di Occam	Rasoio di Hitchens	Hitchens's razor	Rasoio di Hitchens	Hitchens's razor	ok
 Rasoio di Occam	Rasoio di Alder	Alder's razor		Mike Alder	ok
 Rasoio di Occam	Regola della zebra	Zebra rule		Zebra (medicine)	ok
+Rasoio di Occam	Rasoio di Hume	Hume's razor	Rasoio (filosofia)	Philosophical razor	ok
+Rasoio di Occam	Ghigliottina di Hume	Hume's guillotine	Legge di Hume	Is–ought problem	ok
+Rasoio di Occam	Standard di Sagan	Sagan standard		Extraordinary claims require extraordinary evidence	ok
 Rasoio di Occam	Limiti:	Limits			ok
 Rasoio di Occam	Principio di pienezza	Principle of plenitude		Principle of plenitude	ok
 Rasoio di Occam	Dettame di Hickam	Hickam's dictum	Detto di Hickam	Hickam's dictum	ok
@@ -163,6 +200,7 @@ Paradigmi	Crisi	Crisis	Cambiamento di paradigma	Paradigm shift	ok
 Paradigmi	Cambio di paradigma	Paradigm shift	Cambiamento di paradigma	Paradigm shift	ok
 Paradigmi	Incommensurabilità	Incommensurability		Commensurability (philosophy of science)	ok
 Paradigmi	Rivoluzioni scientifiche	Scientific revolutions	La struttura delle rivoluzioni scientifiche	The Structure of Scientific Revolutions	ok
+Paradigmi	Rompicapi	Puzzle-solving	Scienza normale	Normal science	ok
 Paradigmi	Rivoluzioni:	Revolutions			ok
 Paradigmi	Rivoluzione copernicana	Copernican Revolution	Rivoluzione copernicana	Copernican Revolution	ok
 Paradigmi	Rivoluzione chimica	Chemical revolution		Chemical revolution	ok
@@ -184,6 +222,8 @@ Paradigmi	Calorico	Caloric		Caloric theory	ok
 Paradigmi	Etere luminifero	Luminiferous aether	Etere luminifero	Luminiferous aether	ok
 Paradigmi	Generazione spontanea	Spontaneous generation	Generazione spontanea	Spontaneous generation	ok
 Paradigmi	Miasma	Miasma	Dottrina miasmatico-umorale	Miasma theory	ok
+Paradigmi	Vitalismo	Vitalism	Vitalismo	Vitalism	ok
+Paradigmi	Lamarckismo	Lamarckism	Lamarckismo	Lamarckism	ok
 Demarcazione	Criteri:	Criteria			ok
 Demarcazione	Verificabilità	Verifiability	Verificazionismo	Verificationism	ok
 Demarcazione	Falsificabilità	Falsifiability	Principio di falsificabilità	Falsifiability	ok
@@ -225,6 +265,7 @@ Realismo scientifico	Strumentalismo	Instrumentalism		Instrumentalism	ok
 Realismo scientifico	Empirismo costruttivo	Constructive empiricism	Empirismo costruttivo	Constructive empiricism	ok
 Realismo scientifico	Convenzionalismo	Conventionalism	Convenzionalismo	Conventionalism	ok
 Realismo scientifico	Costruttivismo sociale	Social constructionism	Costruzionismo (sociologia)	Social constructionism	ok
+Realismo scientifico	Antirealismo	Anti-realism	Antirealismo	Anti-realism	ok
 Realismo scientifico	Che cosa è reale:	What is real			ok
 Realismo scientifico	Inosservabili	Unobservables	Inosservabile	Unobservable	ok
 Realismo scientifico	Atomi	Atoms		History of atomic theory	ok
@@ -268,6 +309,8 @@ Studi osservazionali	Studio trasversale	Cross-sectional study	Cross section (sta
 Studi osservazionali	Studio longitudinale	Longitudinal study		Longitudinal study	ok
 Studi osservazionali	Studio ecologico	Ecological study		Ecological study	ok
 Studi osservazionali	Caso clinico	Case report	Case Report	Case report	ok
+Studi osservazionali	Coorte retrospettiva	Retrospective cohort study		Retrospective cohort study	ok
+Studi osservazionali	Caso-controllo annidato	Nested case–control study		Nested case–control study	ok
 Studi osservazionali	Raccogliere dati:	Collecting data			ok
 Studi osservazionali	Indagine statistica	Survey	Sondaggio (statistica)	Survey methodology	ok
 Studi osservazionali	Osservazione naturalistica	Naturalistic observation		Naturalistic observation	ok
@@ -306,6 +349,8 @@ Studi randomizzati controllati	Studio a cluster	Cluster trial		Cluster-randomise
 Studi randomizzati controllati	Studio adattivo	Adaptive trial		Adaptive design (medicine)	ok
 Studi randomizzati controllati	Test A/B	A/B testing	Test A/B	A/B testing	ok
 Studi randomizzati controllati	Studio di non inferiorità	Non-inferiority trial		Equivalence test	ok
+Studi randomizzati controllati	Studio a piattaforma	Platform trial		Platform trial	ok
+Studi randomizzati controllati	Studio a cuneo graduale	Stepped-wedge trial		Stepped-wedge trial	ok
 Studi randomizzati controllati	Fasi cliniche:	Clinical phases			ok
 Studi randomizzati controllati	Studio clinico	Clinical trial	Studio clinico	Clinical trial	ok
 Studi randomizzati controllati	Fase I	Phase I	Fasi della sperimentazione clinica	Phases of clinical research	ok
@@ -387,6 +432,9 @@ Modelli scientifici	Idealizzazione	Idealization	Idealizzazione	Idealization (phi
 Modelli scientifici	Approssimazione	Approximation	Approssimazione	Approximation	ok
 Modelli scientifici	Parametri	Parameters	Parametro (matematica)	Parameter	ok
 Modelli scientifici	Condizioni iniziali	Initial conditions	Condizioni iniziali	Initial condition	ok
+Modelli scientifici	Modelli giocattolo	Toy models	Toy model	Toy model	ok
+Modelli scientifici	Modello in scala	Scale model	Modello in scala	Scale model	ok
+Modelli scientifici	Analogia	Analogy	Analogia (semantica)	Analogy	ok
 Modelli scientifici	Controllare:	Checking			ok
 Modelli scientifici	Calibrazione	Calibration	Calibrazione (statistica)	Calibration (statistics)	ok
 Modelli scientifici	Validazione	Validation		Verification and validation of computer simulation models	ok
@@ -460,6 +508,7 @@ Revisione paritaria	Revisori	Referees		Scholarly peer review	ok
 Revisione paritaria	Comitato editoriale	Editorial board		Editorial board	ok
 Revisione paritaria	Tasso di accettazione	Acceptance rate		Scholarly peer review	ok
 Revisione paritaria	Lettera di risposta	Response letter		Scholarly peer review	ok
+Revisione paritaria	Rifiuto editoriale	Desk rejection		Scholarly peer review	ok
 Revisione paritaria	Difetti:	Flaws			ok
 Revisione paritaria	Conflitto di interessi	Conflict of interest	Conflitto di interessi	Conflict of interest	ok
 Revisione paritaria	Bias di pubblicazione	Publication bias	Bias di pubblicazione	Publication bias	ok
@@ -480,6 +529,7 @@ Metanalisi	Umbrella review	Umbrella reviews		Umbrella review	ok
 Metanalisi	Cochrane	Cochrane	Cochrane (organizzazione)	Cochrane (organisation)	ok
 Metanalisi	Linee guida PRISMA	PRISMA guidelines		Preferred Reporting Items for Systematic Reviews and Meta-Analyses	ok
 Metanalisi	PICO	PICO	Modello PICO	PICO process	ok
+Metanalisi	Scoping review	Scoping review	Revisione sistematica	Systematic review	ok
 Metanalisi	Combinare i dati:	Combining data			ok
 Metanalisi	Dimensione dell'effetto	Effect size	Dimensione dell'effetto	Effect size	ok
 Metanalisi	Modello a effetti fissi	Fixed effects model		Fixed effects model	ok
@@ -493,6 +543,7 @@ Metanalisi	Funnel plot	Funnel plot		Funnel plot	ok
 Metanalisi	Eterogeneità	Heterogeneity		Study heterogeneity	ok
 Metanalisi	Intervallo di confidenza	Confidence interval	Intervallo di confidenza	Confidence interval	ok
 Metanalisi	Analisi di sensitività	Sensitivity analysis		Sensitivity analysis	ok
+Metanalisi	Statistica I quadrato	I-squared statistic		Study heterogeneity	ok
 Metanalisi	Problemi:	Problems			ok
 Metanalisi	Effetto cassetto	File drawer problem	Bias di pubblicazione	Publication bias	ok
 Metanalisi	Mele e arance	Apples and oranges		Apples and oranges	ok
@@ -625,6 +676,8 @@ Frodi scientifiche	P-hacking	P-hacking		Data dredging	ok
 Frodi scientifiche	Autori onorari	Honorary authors		Academic authorship	ok
 Frodi scientifiche	Cartelli di citazioni	Citation cartels		Citation cartel	ok
 Frodi scientifiche	Duplicazione di pubblicazioni	Duplicate publication		Duplicate publication	ok
+Frodi scientifiche	Affettare i risultati	Salami slicing		Least publishable unit	ok
+Frodi scientifiche	Citazioni forzate	Coercive citation		Coercive citation	ok
 Frodi scientifiche	Controlli:	Checks			ok
 Frodi scientifiche	Ritrattazione	Retraction		Retraction (publishing)	ok
 Frodi scientifiche	Retraction Watch	Retraction Watch	Retraction Watch	Retraction Watch	ok
@@ -715,12 +768,15 @@ Incertezza di misura	Errore casuale	Random error	Errore di misurazione	Observati
 Incertezza di misura	Errore sistematico	Systematic error	Errore di misurazione	Observational error	ok
 Incertezza di misura	Errore di parallasse	Parallax error	Parallasse	Parallax	ok
 Incertezza di misura	Valore anomalo	Outlier	Outlier	Outlier	ok
+Incertezza di misura	Errore	Error	Errore (filosofia)	Error	ok
+Incertezza di misura	Errore di quantizzazione	Quantization error	Quantizzazione (elettronica)	Quantization (signal processing)	ok
 Incertezza di misura	Qualità della misura:	Quality of measurement			ok
 Incertezza di misura	Accuratezza	Accuracy		Accuracy and precision	ok
 Incertezza di misura	Precisione	Precision		Accuracy and precision	ok
 Incertezza di misura	Risoluzione	Resolution	Risoluzione dello schermo	Display resolution	ok
 Incertezza di misura	Sensibilità	Sensitivity	Sensibilità di un sistema di misura	Sensitivity (electronics)	ok
 Incertezza di misura	Tolleranza	Tolerance	Tolleranza (ingegneria)	Engineering tolerance	ok
+Incertezza di misura	Ripetibilità	Repeatability	Ripetibilità	Repeatability	ok
 Incertezza di misura	Calcolo:	Calculation			ok
 Incertezza di misura	Media	Mean	Media (statistica)	Mean	ok
 Incertezza di misura	Scarto tipo	Standard deviation	Scarto quadratico medio	Standard deviation	ok
@@ -735,6 +791,8 @@ Incertezza di misura	Intervallo di confidenza	Confidence interval	Intervallo di 
 Incertezza di misura	Barre di errore	Error bars		Error bar	ok
 Incertezza di misura	Arrotondamento	Rounding	Arrotondamento	Rounding	ok
 Incertezza di misura	Errore relativo	Relative error	Errore relativo	Approximation error	ok
+Incertezza di misura	Fattore di copertura	Coverage factor		Measurement uncertainty	ok
+Incertezza di misura	Guida GUM	GUM		Measurement uncertainty	ok
 Strumenti scientifici	Vedere:	Seeing			ok
 Strumenti scientifici	Microscopio ottico	Optical microscope	Microscopio ottico	Optical microscope	ok
 Strumenti scientifici	Microscopio elettronico	Electron microscope	Microscopio elettronico	Electron microscope	ok
@@ -809,3 +867,323 @@ Taratura	Taratura dei termometri	Calibrating thermometers	Termometro	Thermometer
 Taratura	Orologi atomici	Atomic clocks	Orologio atomico	Atomic clock	ok
 Taratura	Calibrazione del radiocarbonio	Radiocarbon calibration		Radiocarbon calibration	ok
 Taratura	Candele standard	Standard candles	Scala delle distanze cosmiche	Cosmic distance ladder	ok
+Taratura	Taratura delle pipette	Pipette calibration	Pipetta	Pipette	ok
+Osservazione	Tipi:	Types			ok
+Osservazione	Osservazione a occhio nudo	Naked-eye observation	Occhio nudo	Naked eye	ok
+Osservazione	Osservazione strumentale	Instrumental observation		Scientific instrument	ok
+Osservazione	Osservazione sul campo	Field observation	Ricerca sul campo	Field research	ok
+Osservazione	Telerilevamento	Remote sensing	Telerilevamento	Remote sensing	ok
+Osservazione	Registrare:	Recording			ok
+Osservazione	Taccuino da campo	Field notebook		Fieldnotes	ok
+Osservazione	Disegno scientifico	Scientific illustration		Scientific illustration	ok
+Osservazione	Campioni e collezioni	Specimens and collections		Biological specimen	ok
+Osservazione	Data logger	Data logger	Registratore di dati	Data logger	ok
+Osservazione	Problemi:	Problems			ok
+Osservazione	Osservazione carica di teoria	Theory-ladenness		Theory-ladenness	ok
+Osservazione	Effetto dell'osservatore	Observer effect		Observer effect (physics)	ok
+Osservazione	Equazione personale	Personal equation	Equazione personale	Personal equation	ok
+Osservazione	Pareidolia	Pareidolia	Pareidolia	Pareidolia	ok
+Osservazione	Bias dell'osservatore	Observer bias		Observer bias	ok
+Osservazione	Concetti:	Concepts			ok
+Osservazione	Fenomeno	Phenomenon	Fenomeno	Phenomenon	ok
+Osservazione	Fatto	Fact	Fatto	Fact	ok
+Osservazione	Dato	Datum	Dato	Data	ok
+Osservazione	Evidenza empirica	Empirical evidence	Evidenza empirica	Empirical evidence	ok
+Osservazione	Empirismo	Empiricism	Empirismo	Empiricism	ok
+Leggi e teorie	Leggi:	Laws			ok
+Leggi e teorie	Legge empirica	Empirical law		Empirical statistical laws	ok
+Leggi e teorie	Principi di conservazione	Conservation laws	Legge di conservazione	Conservation law	ok
+Leggi e teorie	Leggi statistiche	Statistical laws	Meccanica statistica	Statistical mechanics	ok
+Leggi e teorie	Costanti fisiche	Physical constants	Costante fisica	Physical constant	ok
+Leggi e teorie	Che cosa rende buona una teoria:	What makes a good theory			ok
+Leggi e teorie	Coerenza interna	Internal consistency	Coerenza (logica matematica)	Consistency	ok
+Leggi e teorie	Potere predittivo	Predictive power		Predictive power	ok
+Leggi e teorie	Consilienza	Consilience	Consilienza	Consilience	ok
+Leggi e teorie	Bellezza matematica	Mathematical beauty	Bellezza matematica	Mathematical beauty	ok
+Leggi e teorie	Struttura delle teorie:	Structure of theories			ok
+Leggi e teorie	Visione sintattica	Syntactic view		Received view of theories	ok
+Leggi e teorie	Visione semantica	Semantic view		Semantic view of theories	ok
+Leggi e teorie	Enunciati di Ramsey	Ramsey sentences		Ramsey sentence	ok
+Leggi e teorie	Principio di corrispondenza	Correspondence principle	Principio di corrispondenza	Correspondence principle	ok
+Leggi e teorie	Teoria efficace	Effective theory		Effective theory	ok
+Leggi e teorie	Definizione operativa	Operational definition		Operational definition	ok
+Leggi e teorie	Grandi teorie:	Great theories			ok
+Leggi e teorie	Gravitazione universale	Universal gravitation	Legge di gravitazione universale	Newton's law of universal gravitation	ok
+Leggi e teorie	Evoluzione	Evolution	Evoluzione	Evolution	ok
+Leggi e teorie	Teoria cellulare	Cell theory	Teoria cellulare	Cell theory	ok
+Leggi e teorie	Teoria dei germi	Germ theory		Germ theory of disease	ok
+Leggi e teorie	Teoria atomica	Atomic theory		History of atomic theory	ok
+Leggi e teorie	Big Bang	Big Bang	Big Bang	Big Bang	ok
+Spiegazione scientifica	Modelli di spiegazione:	Models of explanation			ok
+Spiegazione scientifica	Modello nomologico-deduttivo	Deductive-nomological model	Modello nomologico-deduttivo	Deductive-nomological model	ok
+Spiegazione scientifica	Spiegazione meccanicistica	Mechanistic explanation		Mechanism (philosophy)	ok
+Spiegazione scientifica	Spiegazione per unificazione	Unificationist explanation		Unity of science	ok
+Spiegazione scientifica	Spiegazione teleologica	Teleological explanation	Teleologia	Teleology	ok
+Spiegazione scientifica	Cause:	Causes			ok
+Spiegazione scientifica	Causa prossima e causa ultima	Proximate and ultimate causation		Proximate and ultimate causation	ok
+Spiegazione scientifica	Quattro cause	Four causes	Quattro cause	Four causes	ok
+Spiegazione scientifica	Teoria interventista	Interventionist theory	Modello causale	Causal model	ok
+Spiegazione scientifica	Quattro domande di Tinbergen	Tinbergen's four questions		Tinbergen's four questions	ok
+Spiegazione scientifica	Capire:	Understanding			ok
+Spiegazione scientifica	Verstehen	Verstehen		Verstehen	ok
+Spiegazione scientifica	Asimmetria della spiegazione	Explanatory asymmetry	Modello nomologico-deduttivo	Deductive-nomological model	ok
+Spiegazione scientifica	Lacuna esplicativa	Explanatory gap	Lacune esplicative	Explanatory gap	ok
+Spiegazione scientifica	Divario tra spiegare e prevedere	Explanation and prediction	Predizione	Prediction	ok
+Conferma	Teorie:	Theories			ok
+Conferma	Bayesianesimo	Bayesianism		Bayesian epistemology	ok
+Conferma	Ipotetico-deduttivismo	Hypothetico-deductivism		Hypothetico-deductive model	ok
+Conferma	Bootstrap di Glymour	Glymour's bootstrapping		Clark Glymour	ok
+Conferma	Logica induttiva	Inductive logic	Induzione	Inductive reasoning	ok
+Conferma	Problemi:	Problems			ok
+Conferma	Paradosso dei corvi	Raven paradox	Paradosso dei corvi	Raven paradox	ok
+Conferma	Nuovo enigma dell'induzione	New riddle of induction		New riddle of induction	ok
+Conferma	Alternative non concepite	Unconceived alternatives	Sottodeterminazione	Underdetermination	ok
+Conferma	Regresso dello sperimentatore	Experimenter's regress		Experimenter's regress	ok
+Conferma	Prove:	Evidence			ok
+Conferma	Triangolazione	Triangulation		Triangulation (social science)	ok
+Conferma	Cinque sigma	Five sigma	Regola 68-95-99,7	68–95–99.7 rule	ok
+Conferma	Previsione di fatti nuovi	Novel predictions		Predictive power	ok
+Conferma	Assenza di prove	Absence of evidence		Evidence of absence	ok
+Valori nella scienza	Oggettività:	Objectivity			ok
+Valori nella scienza	Oggettività	Objectivity		Objectivity (science)	ok
+Valori nella scienza	Avalutatività	Value-freedom	Giudizio di valore	Value judgment	ok
+Valori nella scienza	Conoscenza situata	Situated knowledge	Epistemologia femminista	Feminist epistemology	ok
+Valori nella scienza	Distinzione tra fatti e valori	Fact–value distinction		Fact–value distinction	ok
+Valori nella scienza	Critiche:	Critiques			ok
+Valori nella scienza	Epistemologia femminista	Feminist epistemology	Epistemologia femminista	Feminist epistemology	ok
+Valori nella scienza	Epistemologia sociale	Social epistemology		Social epistemology	ok
+Valori nella scienza	Programma forte	Strong programme	Programma forte	Strong programme	ok
+Valori nella scienza	Costruttivismo	Constructionism	Costruzionismo (sociologia)	Social constructionism	ok
+Valori nella scienza	Teoria dell'attore-rete	Actor–network theory	Teoria actor-network	Actor–network theory	ok
+Valori nella scienza	Responsabilità:	Responsibility			ok
+Valori nella scienza	Doppio uso	Dual use	Prodotto a duplice uso	Dual-use technology	ok
+Valori nella scienza	Etica della ricerca	Research ethics	Etica della scienza	Research ethics	ok
+Valori nella scienza	Sperimentazione animale	Animal testing	Sperimentazione animale	Animal testing	ok
+Valori nella scienza	Principio delle tre R	Three Rs		Three Rs (animal research)	ok
+Valori nella scienza	Pugwash	Pugwash	Pugwash Conferences on Science and World Affairs	Pugwash Conferences on Science and World Affairs	ok
+Valori nella scienza	Principio di precauzione	Precautionary principle	Principio di precauzione	Precautionary principle	ok
+Valori nella scienza	Conferenza di Asilomar	Asilomar Conference		Asilomar Conference on Recombinant DNA	ok
+Ricerca qualitativa	Metodi:	Methods			ok
+Ricerca qualitativa	Etnografia	Ethnography	Etnografia	Ethnography	ok
+Ricerca qualitativa	Intervista in profondità	In-depth interview		Research interview	ok
+Ricerca qualitativa	Gruppo di discussione	Focus group	Focus group	Focus group	ok
+Ricerca qualitativa	Studio di caso	Case study	Caso di studio	Case study	ok
+Ricerca qualitativa	Ricerca-azione	Action research	Ricerca - azione	Action research	ok
+Ricerca qualitativa	Autoetnografia	Autoethnography		Autoethnography	ok
+Ricerca qualitativa	Ricerca partecipativa	Participatory research		Participatory action research	ok
+Ricerca qualitativa	Analisi:	Analysis			ok
+Ricerca qualitativa	Teoria fondata sui dati	Grounded theory	Grounded theory	Grounded theory	ok
+Ricerca qualitativa	Analisi del contenuto	Content analysis	Analisi del contenuto	Content analysis	ok
+Ricerca qualitativa	Analisi tematica	Thematic analysis		Thematic analysis	ok
+Ricerca qualitativa	Codifica dei dati	Coding	Coding	Coding (social sciences)	ok
+Ricerca qualitativa	Analisi del discorso	Discourse analysis		Discourse analysis	ok
+Ricerca qualitativa	Analisi narrativa	Narrative analysis		Narrative inquiry	ok
+Ricerca qualitativa	Qualità:	Quality			ok
+Ricerca qualitativa	Riflessività	Reflexivity		Reflexivity (social theory)	ok
+Ricerca qualitativa	Descrizione densa	Thick description	Descrizione densa	Thick description	ok
+Ricerca qualitativa	Accordo tra valutatori	Inter-rater reliability		Inter-rater reliability	ok
+Ricerca qualitativa	Metodi misti	Mixed methods		Multimethodology	ok
+Ricerca qualitativa	Emico ed etico	Emic and etic	Emico ed etico	Emic and etic	ok
+Scienza aperta	Pubblicare aperto:	Open publishing			ok
+Scienza aperta	Via verde	Green route	Autoarchiviazione	Self-archiving	ok
+Scienza aperta	Via d'oro	Gold route	Open access	Open access	ok
+Scienza aperta	Accesso aperto diamante	Diamond open access	Accesso aperto di tipo diamante	Diamond open access	ok
+Scienza aperta	Spese di pubblicazione	Article processing charges	Article processing charge	Article processing charge	ok
+Scienza aperta	Dichiarazione di Budapest	Budapest Open Access Initiative	Iniziativa di Budapest per l'accesso aperto	Budapest Open Access Initiative	ok
+Scienza aperta	Plan S	Plan S	Plan S	Plan S	ok
+Scienza aperta	Dati e codice:	Data and code			ok
+Scienza aperta	Condivisione dei dati	Data sharing		Data sharing	ok
+Scienza aperta	Archivi di dati	Data repositories		Research data archiving	ok
+Scienza aperta	Zenodo	Zenodo	Zenodo	Zenodo	ok
+Scienza aperta	Principi CARE	CARE principles		CARE Principles for Indigenous Data Governance	ok
+Scienza aperta	Hardware aperto	Open hardware	Hardware libero	Open-source hardware	ok
+Scienza aperta	Partecipare:	Participation			ok
+Scienza aperta	Citizen science	Citizen science	Citizen science	Citizen science	ok
+Scienza aperta	Galaxy Zoo	Galaxy Zoo	Galaxy Zoo	Galaxy Zoo	ok
+Scienza aperta	Calcolo distribuito volontario	Volunteer computing	Volunteer computing	Volunteer computing	ok
+Scienza aperta	Biologia fai da te	Do-it-yourself biology		Do-it-yourself biology	ok
+Scienza aperta	Divulgazione scientifica	Popular science		Popular science	ok
+Scienza aperta	Infrastrutture:	Infrastructure			ok
+Scienza aperta	BioRxiv	bioRxiv	BioRxiv	BioRxiv	ok
+Scienza aperta	Open Science Framework	Open Science Framework		Center for Open Science	ok
+Scienza aperta	Crossref	Crossref		Crossref	ok
+Scienza aperta	OpenAlex	OpenAlex		OpenAlex	ok
+Metascienza	Affidabilità dei risultati:	Reliability of results			ok
+Metascienza	Crisi della replicazione	Replication crisis	Crisi della replicazione	Replication crisis	ok
+Metascienza	Perché molti risultati sono falsi	Why Most Published Research Findings Are False		Why Most Published Research Findings Are False	ok
+Metascienza	Reproducibility Project	Reproducibility Project		Reproducibility Project	ok
+Metascienza	Analisi a molti gruppi	Many-analysts studies		Multiverse analysis	ok
+Metascienza	Effetto declino	Decline effect		Decline effect	ok
+Metascienza	Tasso di false scoperte	False discovery rate		False discovery rate	ok
+Metascienza	Strumenti:	Tools			ok
+Metascienza	Curva p	P-curve	Valore p	P-value	ok
+Metascienza	Analisi multiverso	Multiverse analysis		Multiverse analysis	ok
+Metascienza	Preregistrazione	Preregistration		Preregistration (science)	ok
+Metascienza	Test GRIM	GRIM test		GRIM test	ok
+Metascienza	Registro degli studi clinici	Clinical trial registry		Preregistration (science)	ok
+Metascienza	Misurare la scienza:	Measuring science			ok
+Metascienza	Scientometria	Scientometrics	Scientometria	Scientometrics	ok
+Metascienza	Analisi delle citazioni	Citation analysis		Citation analysis	ok
+Metascienza	Web of Science	Web of Science	Web of Science	Web of Science	ok
+Metascienza	Scopus	Scopus	Scopus (base di dati)	Scopus	ok
+Metascienza	Google Scholar	Google Scholar	Google Scholar	Google Scholar	ok
+Metascienza	Legge di Lotka	Lotka's law	Legge di Lotka	Lotka's law	ok
+Metascienza	Legge di Bradford	Bradford's law		Bradford's law	ok
+Metascienza	Incentivi:	Incentives			ok
+Metascienza	Legge di Goodhart	Goodhart's law	Legge di Goodhart	Goodhart's law	ok
+Metascienza	Manifesto di Leida	Leiden Manifesto		Leiden Manifesto for Research Metrics	ok
+Metascienza	Bias di finanziamento	Funding bias		Funding bias	ok
+Metascienza	Corsa alla priorità	Priority race	Priorità scientifica	Scientific priority	ok
+Comunità scientifica	Persone:	People			ok
+Comunità scientifica	Scienziato	Scientist	Scienziato	Scientist	ok
+Comunità scientifica	Uomo universale	Polymath	Uomo universale	Polymath	ok
+Comunità scientifica	Ricercatore indipendente	Independent scholar		Independent scientist	ok
+Comunità scientifica	Dottorando	Doctoral student	Dottorato di ricerca	Doctor of Philosophy	ok
+Comunità scientifica	Ricercatore postdoc	Postdoctoral researcher	Assegnista di ricerca	Postdoctoral researcher	ok
+Comunità scientifica	Professore universitario	Professor	Professore	Professor	ok
+Comunità scientifica	Tecnico di laboratorio	Laboratory technician		Laboratory technician	ok
+Comunità scientifica	Donne nella scienza	Women in science	Donne nella scienza	Women in science	ok
+Comunità scientifica	Luoghi:	Places			ok
+Comunità scientifica	Università	University	Università	University	ok
+Comunità scientifica	Istituto di ricerca	Research institute	Istituto di ricerca	Research institute	ok
+Comunità scientifica	Laboratorio	Laboratory	Laboratorio	Laboratory	ok
+Comunità scientifica	Stazione di ricerca	Research station	Stazione di ricerca	Research station	ok
+Comunità scientifica	Osservatorio	Observatory		Observatory	ok
+Comunità scientifica	Museo della scienza	Science museum		Science museum	ok
+Comunità scientifica	Accademie:	Academies			ok
+Comunità scientifica	Accademia dei Lincei	Accademia dei Lincei	Accademia dei Lincei	Accademia dei Lincei	ok
+Comunità scientifica	Accademia del Cimento	Accademia del Cimento	Accademia del cimento	Accademia del Cimento	ok
+Comunità scientifica	Royal Society	Royal Society	Royal Society	Royal Society	ok
+Comunità scientifica	Accademia francese delle scienze	French Academy of Sciences	Accademia francese delle scienze	French Academy of Sciences	ok
+Comunità scientifica	Casa della sapienza	House of Wisdom	Bayt al-Ḥikma	House of Wisdom	ok
+Comunità scientifica	Consiglio internazionale delle scienze	International Science Council		International Science Council	ok
+Comunità scientifica	Riconoscimenti:	Recognition			ok
+Comunità scientifica	Premio Nobel	Nobel Prize	Premio Nobel	Nobel Prize	ok
+Comunità scientifica	Medaglia Fields	Fields Medal	Medaglia Fields	Fields Medal	ok
+Comunità scientifica	Premio Abel	Abel Prize	Premio Abel	Abel Prize	ok
+Comunità scientifica	Eponimia	Eponymy	Eponimo	Eponym	ok
+Comunità scientifica	Legge di Stigler	Stigler's law	Legge dell'eponimia di Stigler	Stigler's law of eponymy	ok
+Comunità scientifica	Scoperte multiple	Multiple discoveries	Scoperta indipendente	Multiple discovery	ok
+Comunità scientifica	Collaborare:	Collaborating			ok
+Comunità scientifica	Collegio invisibile	Invisible college	Invisible College	Invisible College	ok
+Comunità scientifica	Interdisciplinarità	Interdisciplinarity	Interdisciplinarità	Interdisciplinarity	ok
+Comunità scientifica	Diplomazia scientifica	Science diplomacy		Science diplomacy	ok
+Comunità scientifica	Convegno scientifico	Academic conference	Congresso scientifico	Academic conference	ok
+Comunità scientifica	Consenso scientifico	Scientific consensus	Consenso scientifico	Scientific consensus	ok
+Sicurezza in laboratorio	Protezioni:	Protection			ok
+Sicurezza in laboratorio	Camice	Lab coat	Camice bianco	White coat	ok
+Sicurezza in laboratorio	Occhiali protettivi	Safety goggles		Goggles	ok
+Sicurezza in laboratorio	Guanti	Gloves	Guanto monouso per uso sanitario	Medical glove	ok
+Sicurezza in laboratorio	Doccia di emergenza	Emergency shower		Emergency eyewash and safety shower station	ok
+Sicurezza in laboratorio	Cabina di sicurezza biologica	Biosafety cabinet		Biosafety cabinet	ok
+Sicurezza in laboratorio	Scatola a guanti	Glovebox	Scatola a guanti	Glovebox	ok
+Sicurezza in laboratorio	Rischi:	Hazards			ok
+Sicurezza in laboratorio	Rischio chimico	Chemical hazard		Chemical hazard	ok
+Sicurezza in laboratorio	Rischio biologico	Biological hazard	Biorischio	Biological hazard	ok
+Sicurezza in laboratorio	Radiazioni	Radiation	Radioprotezione	Radiation protection	ok
+Sicurezza in laboratorio	Rischio laser	Laser hazard		Laser safety	ok
+Sicurezza in laboratorio	Liquidi criogenici	Cryogenic liquids	Criogenia	Cryogenics	ok
+Sicurezza in laboratorio	Regole:	Rules			ok
+Sicurezza in laboratorio	Livelli di biosicurezza	Biosafety levels	Livello di biosicurezza	Biosafety level	ok
+Sicurezza in laboratorio	Scheda di sicurezza	Safety data sheet	Scheda di sicurezza	Safety data sheet	ok
+Sicurezza in laboratorio	Pittogrammi di pericolo	Hazard pictograms		GHS hazard pictograms	ok
+Sicurezza in laboratorio	Buona pratica di laboratorio	Good laboratory practice	Buona pratica di laboratorio	Good laboratory practice	ok
+Sicurezza in laboratorio	Tecnica asettica	Aseptic technique	Asepsi	Asepsis	ok
+Teoria della misurazione	Scale:	Scales			ok
+Teoria della misurazione	Scala nominale	Nominal scale		Level of measurement	ok
+Teoria della misurazione	Scala ordinale	Ordinal scale		Ordinal data	ok
+Teoria della misurazione	Scala a intervalli	Interval scale		Level of measurement	ok
+Teoria della misurazione	Scala logaritmica	Logarithmic scale	Scala logaritmica	Logarithmic scale	ok
+Teoria della misurazione	Concetti:	Concepts			ok
+Teoria della misurazione	Grandezza fisica	Physical quantity	Grandezza fisica	Physical quantity	ok
+Teoria della misurazione	Unità di misura	Unit of measurement	Unità di misura	Unit of measurement	ok
+Teoria della misurazione	Quantità	Quantity	Quantità (filosofia)	Quantity	ok
+Teoria della misurazione	Ordine di grandezza	Order of magnitude	Ordine di grandezza	Order of magnitude	ok
+Teoria della misurazione	Grandezza adimensionale	Dimensionless quantity		Dimensionless quantity	ok
+Teoria della misurazione	Teorema di Buckingham	Buckingham theorem	Teorema di Buckingham	Buckingham pi theorem	ok
+Teoria della misurazione	Misurare l'invisibile:	Measuring the unobservable			ok
+Teoria della misurazione	Operazionalizzazione	Operationalization		Operationalization	ok
+Teoria della misurazione	Costrutto	Construct		Construct (philosophy)	ok
+Teoria della misurazione	Validità del test	Test validity		Test validity	ok
+Teoria della misurazione	Misura indiretta	Proxy measure	Proxy (statistica)	Proxy (statistics)	ok
+Teoria della misurazione	Attendibilità	Reliability	Attendibilità	Reliability (statistics)	ok
+Teoria della misurazione	Limiti:	Limits			ok
+Teoria della misurazione	Principio di indeterminazione	Uncertainty principle	Principio di indeterminazione di Heisenberg	Uncertainty principle	ok
+Teoria della misurazione	Problema della misura	Measurement problem	Problema della misura	Measurement problem	ok
+Teoria della misurazione	Limite quantistico standard	Standard quantum limit		Quantum limit	ok
+Teoria della misurazione	Limite di rilevabilità	Detection limit	Limite di rivelabilità	Detection limit	ok
+Teoria della misurazione	Rapporto segnale-rumore	Signal-to-noise ratio	Rapporto segnale/rumore	Signal-to-noise ratio	ok
+Storia del metodo	Antichità:	Antiquity			ok
+Storia del metodo	Astronomia babilonese	Babylonian astronomy	Astronomia babilonese	Babylonian astronomy	ok
+Storia del metodo	Papiro Edwin Smith	Edwin Smith Papyrus	Papiro Edwin Smith	Edwin Smith Papyrus	ok
+Storia del metodo	Filosofia naturale	Natural philosophy	Filosofia della natura	Natural philosophy	ok
+Storia del metodo	Medicina ippocratica	Hippocratic medicine	Corpus Hippocraticum	Hippocratic Corpus	ok
+Storia del metodo	Mondo islamico e Asia:	Islamic world and Asia			ok
+Storia del metodo	Scienza islamica	Islamic science	Scienza e tecnica nell'epoca d'oro islamica	Science in the medieval Islamic world	ok
+Storia del metodo	Libro dell'ottica	Book of Optics	Libro dell'Ottica	Book of Optics	ok
+Storia del metodo	Ricerca delle prove	Evidential scholarship		Kaozheng	ok
+Storia del metodo	Indagine delle cose	Investigation of things	Neoconfucianesimo	Neo-Confucianism	ok
+Storia del metodo	Scienza cinese	Chinese science		History of science and technology in China	ok
+Storia del metodo	Medioevo e Rinascimento:	Middle Ages and Renaissance			ok
+Storia del metodo	Scientia experimentalis	Scientia experimentalis	Opus Majus	Opus Majus	ok
+Storia del metodo	Calcolatori di Oxford	Oxford Calculators	Calculatores di Oxford	Oxford Calculators	ok
+Storia del metodo	Magia naturale	Natural magic	Magia naturale	Natural magic	ok
+Storia del metodo	Autopsia pubblica	Public dissection	Teatro anatomico	Anatomical theatre	ok
+Storia del metodo	Rivoluzione scientifica:	Scientific revolution			ok
+Storia del metodo	Nuovo Organo	Novum Organum	Novum Organum	Novum Organum	ok
+Storia del metodo	Metodo baconiano	Baconian method	Metodo baconiano	Baconian method	ok
+Storia del metodo	Il Saggiatore	The Assayer	Il Saggiatore (trattato)	The Assayer	ok
+Storia del metodo	Discorso sul metodo	Discourse on the Method	Discorso sul metodo	Discourse on the Method	ok
+Storia del metodo	Hypotheses non fingo	Hypotheses non fingo	Hypotheses non fingo	Hypotheses non fingo	ok
+Storia del metodo	Ottocento e Novecento:	Nineteenth and twentieth centuries			ok
+Storia del metodo	Analisi	Analysis		Analysis	ok
+Storia del metodo	Positivismo	Positivism	Positivismo	Positivism	ok
+Storia del metodo	Positivismo logico	Logical positivism	Positivismo logico	Logical positivism	ok
+Storia del metodo	Pragmatismo	Pragmatism	Pragmatismo	Pragmatism	ok
+Storia del metodo	Epistemologia storica	Historical epistemology		Historical epistemology	ok
+Storia del metodo	Epistemologia naturalizzata	Naturalized epistemology		Naturalized epistemology	ok
+Classificazione delle scienze	Grandi gruppi:	Main groups			ok
+Classificazione delle scienze	Scienze formali	Formal science	Scienze formali	Formal science	ok
+Classificazione delle scienze	Scienze naturali	Natural science	Scienze naturali	Natural science	ok
+Classificazione delle scienze	Scienze sociali	Social sciences	Scienze sociali	Social science	ok
+Classificazione delle scienze	Scienze umane	Humanities	Discipline umanistiche	Humanities	ok
+Classificazione delle scienze	Scienze applicate	Applied sciences	Scienza applicata	Applied science	ok
+Classificazione delle scienze	Scienze della vita	Life sciences		List of life sciences	ok
+Classificazione delle scienze	Scienze della Terra	Earth sciences	Scienze della Terra	Earth science	ok
+Classificazione delle scienze	Scienze dure e molli	Hard and soft sciences		Hard and soft science	ok
+Classificazione delle scienze	Discipline:	Disciplines			ok
+Classificazione delle scienze	Disciplina accademica	Academic discipline		Academic discipline	ok
+Classificazione delle scienze	Transdisciplinarità	Transdisciplinarity	Transdisciplinarità	Transdisciplinarity	ok
+Classificazione delle scienze	Specializzazione	Specialization		Academic specialization	ok
+Classificazione delle scienze	STEM	STEM	STEM	Science, technology, engineering, and mathematics	ok
+Classificazione delle scienze	Le due culture	The Two Cultures		The Two Cultures	ok
+Classificazione delle scienze	Classificazioni celebri:	Famous classifications			ok
+Classificazione delle scienze	Arti liberali	Liberal arts	Arti liberali	Liberal arts education	ok
+Classificazione delle scienze	Albero di Diderot e D'Alembert	Figurative system of human knowledge		Figurative system of human knowledge	ok
+Classificazione delle scienze	Gerarchia di Comte	Comte's hierarchy		Hierarchy of the sciences	ok
+Classificazione delle scienze	Scienze della natura e dello spirito	Natural and human sciences	Geisteswissenschaft	Geisteswissenschaft	ok
+Classificazione delle scienze	Classificazione decimale Dewey	Dewey Decimal Classification	Classificazione decimale Dewey	Dewey Decimal Classification	ok
+Classificazione delle scienze	Approcci:	Approaches			ok
+Classificazione delle scienze	Nomotetico e idiografico	Nomothetic and idiographic		Nomothetic and idiographic	ok
+Classificazione delle scienze	Scienza storica	Historical science	Criticismo storico	Historical method	ok
+Classificazione delle scienze	Scienza sperimentale	Experimental science	Esperimento	Experiment	ok
+Saperi tradizionali	Saperi:	Knowledge systems			ok
+Saperi tradizionali	Conoscenza ecologica tradizionale	Traditional ecological knowledge		Traditional ecological knowledge	ok
+Saperi tradizionali	Conoscenza indigena	Indigenous knowledge		Indigenous science	ok
+Saperi tradizionali	Etnoscienza	Ethnoscience	Etnoscienza	Ethnoscience	ok
+Saperi tradizionali	Etnobotanica	Ethnobotany	Etnobotanica	Ethnobotany	ok
+Saperi tradizionali	Etnomatematica	Ethnomathematics	Etnomatematica	Ethnomathematics	ok
+Saperi tradizionali	Etnoastronomia	Ethnoastronomy	Archeoastronomia	Archaeoastronomy	ok
+Saperi tradizionali	Esempi:	Examples			ok
+Saperi tradizionali	Navigazione polinesiana	Polynesian navigation		Polynesian navigation	ok
+Saperi tradizionali	Incendi controllati aborigeni	Fire-stick farming		Fire-stick farming	ok
+Saperi tradizionali	Milpa	Milpa	Milpa	Milpa	ok
+Saperi tradizionali	Calendari agricoli	Agricultural calendars		Solar term	ok
+Saperi tradizionali	Qanat	Qanats	Qanat	Qanat	ok
+Saperi tradizionali	Quipu	Quipu	Quipu	Quipu	ok
+Saperi tradizionali	Rapporto con la scienza:	Relationship with science			ok
+Saperi tradizionali	Biopirateria	Biopiracy	Commercializzazione delle medicine tradizionali	Biopiracy	ok
+Saperi tradizionali	Protocollo di Nagoya	Nagoya Protocol	Protocollo di Nagoya	Nagoya Protocol	ok
+Saperi tradizionali	Biblioteca digitale dei saperi	Traditional Knowledge Digital Library	Traditional Knowledge Digital Library	Traditional Knowledge Digital Library	ok
+Saperi tradizionali	Mātauranga Māori	Mātauranga Māori		Mātauranga Māori	ok
+Saperi tradizionali	Conoscenza tacita	Tacit knowledge	Conoscenza tacita	Tacit knowledge	ok
