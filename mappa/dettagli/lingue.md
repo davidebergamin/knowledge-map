@@ -6,19 +6,20 @@ Suoni e scrittura: Fonologia dell'italiano, Alfabeto italiano, Consonanti doppie
 Grammatica: Verbi italiani, Congiuntivo, Passato remoto, Articoli partitivi, Particelle pronominali, Alterazione
 Varietà: Italiano regionale, Lingue d'Italia, Dialetto toscano, Italiano svizzero, Italo-australiano, Lingua dei segni italiana
 Nel mondo: Lingue romanze, Italofonia, Cocoliche, Italiano in Istria, Lingua della musica
+Lingue vicine: Lingua romancia, Lingua ladina, Lingua friulana, Lingua sarda, Lingua corsa, Lingua napoletana, Lingua siciliana, Lingua veneta
 
 ## Inglese
-Storia: Inglese antico, Inglese medio, Primo inglese moderno, Grande spostamento vocalico, Conquista normanna, Lingue anglofrisoni, Bibbia di re Giacomo
+Storia: Inglese antico, Inglese medio, Primo inglese moderno, Grande spostamento vocalico, Conquista normanna, Lingue anglofrisoni, Bibbia di re Giacomo, Storia della lingua inglese
 Suoni e scrittura: Fonologia dell'inglese, Ortografia inglese, Received Pronunciation, General American, Rotacità, Riforma ortografica inglese
 Grammatica: Verbi irregolari, Verbi frasali, Verbi modali, Genitivo sassone, Do ausiliare, Nomi attributivi
-Varietà: Inglese britannico, Inglese americano, Inglese australiano, Inglese indiano, Inglese afroamericano, Inglese scozzese, Inglese irlandese
+Varietà: Inglese britannico, Inglese americano, Inglese australiano, Inglese indiano, Inglese afroamericano, Inglese scozzese, Inglese irlandese, Inglese moderno
 Nel mondo: Mondo anglofono, Inglese lingua franca, World Englishes, Basic English, Inglese semplificato, Anglicismi, Certificazione IELTS
 
 ## Spagnolo
 Storia: Spagnolo antico, Glosse emilianensi, Influsso arabo, Gramática de la lengua castellana, Real Academia Española
 Suoni e scrittura: Fonologia dello spagnolo, Ortografia spagnola, Lettera ñ, Seseo, Yeísmo, Punti interrogativi rovesciati
 Grammatica: Grammatica spagnola, Ser ed estar, Voseo, Verbi spagnoli, Pronomi spagnoli, Congiuntivo spagnolo
-Varietà: Spagnolo castigliano, Andaluso, Spagnolo messicano, Spagnolo rioplatense, Spagnolo caraibico, Spagnolo delle Canarie
+Varietà: Spagnolo castigliano, Andaluso, Spagnolo messicano, Spagnolo rioplatense, Spagnolo caraibico, Spagnolo delle Canarie, Spagnolo americano, Spagnolo europeo
 Lingue vicine: Lingua catalana, Lingua galiziana, Lingua asturiana, Lingua aragonese, Giudeo-spagnolo, Spanglish, Lunfardo
 Nel mondo: Ispanofonia, Spagnolo negli Stati Uniti, Istituto Cervantes, Spagnolo equatoguineano
 
@@ -26,15 +27,15 @@ Nel mondo: Ispanofonia, Spagnolo negli Stati Uniti, Istituto Cervantes, Spagnolo
 Storia: Antico francese, Medio francese, Giuramenti di Strasburgo, Ordinanza di Villers-Cotterêts, Académie française, Francese antico normanno, Anglo-normanno
 Suoni e scrittura: Fonologia del francese, Liaison, Elisione francese, Vocali nasali, Ortografia francese, Accento circonflesso, Cediglia
 Grammatica: Grammatica francese, Verbi francesi, Negazione francese, Passé composé, Passé simple, Articolo partitivo
-Varietà: Francese quebecchese, Francese belga, Francese svizzero, Francese africano, Francese acadiano, Francese cajun, Verlan
-Lingue di Francia: Lingue d'oïl, Lingua occitana, Lingua francoprovenzale, Lingua bretone, Lingua corsa, Lingua alsaziana, Lingua piccarda
+Varietà: Francese quebecchese, Francese belga, Francese svizzero, Francese africano, Francese acadiano, Francese cajun, Verlan, Francese di Francia
+Lingue di Francia: Lingue d'oïl, Lingua occitana, Lingua francoprovenzale, Lingua bretone, Lingua corsa, Lingua alsaziana, Lingua piccarda, Lingua vallona
 Nel mondo: Francofonia, Alliance française, Legge Toubon, Carta della lingua francese, Francese lingua diplomatica
 
 ## Tedesco
 Storia: Antico alto tedesco, Medio alto tedesco, Primo nuovo alto tedesco, Seconda rotazione consonantica, Bibbia di Lutero, Dizionario dei fratelli Grimm
 Suoni e scrittura: Fonologia del tedesco, Umlaut, Eszett, Fraktur, Riforma ortografica tedesca, Duden
 Grammatica: Grammatica tedesca, Casi tedeschi, Generi del nome, Verbo in seconda posizione, Verbi separabili, Parole composte, Verbi tedeschi
-Varietà: Tedesco standard, Tedesco austriaco, Svizzero tedesco, Bavarese, Basso tedesco, Tedesco medio, Lingua lussemburghese
+Varietà: Tedesco standard, Tedesco austriaco, Svizzero tedesco, Bavarese, Basso tedesco, Tedesco medio, Lingua lussemburghese, Lingue alto-tedesche
 Nel mondo: Dialetti sudtirolesi, Lingua cimbra, Tedesco della Pennsylvania, Lingua yiddish, Goethe-Institut, Area germanofona
 
 ## Russo
@@ -111,12 +112,13 @@ Scrittura: Alfabeto persiano, Nastaliq, Alfabeto tagico, Cuneiforme antico persi
 Grammatica: Grammatica persiana, Ezafe, Verbi persiani, Marca dell'oggetto, Assenza di genere, Taarof
 Varietà: Persiano iraniano, Dari, Lingua tagica, Dialetto hazaragi, Lingua giudeo-persiana, Dialetto di Teheran
 Lingue iraniche: Lingua curda, Lingua pashtu, Lingua beluci, Lingua osseta, Lingua avestica, Lingua mazandarani, Lingua luri
+Lingua curda: Kurmanji, Soranî, Curdo meridionale, Lingua zazaki, Lingua gorani, Alfabeti curdi
 
 ## Tamil
 Storia: Tamil antico, Tamil medio, Tolkāppiyam, Letteratura Sangam, Movimento del tamil puro, Iscrizioni in tamil-brahmi
 Suoni e scrittura: Alfabeto tamil, Vatteluttu, Alfabeto grantha, Fonologia del tamil, Consonanti retroflesse, Numeri tamil
 Grammatica: Grammatica tamil, Agglutinazione, Noi inclusivo ed esclusivo, Classi nominali, Diglossia
-Varietà e lingue vicine: Tamil dello Sri Lanka, Dialetti tamil, Lingue dravidiche, Lingua malayalam, Lingua kannada, Tanglish
+Varietà e lingue vicine: Tamil dello Sri Lanka, Dialetti tamil, Lingue dravidiche, Lingua malayalam, Lingua kannada, Tanglish, Lingua tulu, Lingua brahui
 Nel mondo: Diaspora tamil, Agitazioni contro l'hindi, Tirukkural, Lingue classiche dell'India, Tamil in Malaysia
 
 ## Telugu
@@ -133,6 +135,7 @@ Scrittura: Caratteri cinesi, Caratteri semplificati, Caratteri tradizionali, Pin
 Grammatica: Grammatica cinese, Classificatori cinesi, Particelle modali, Lingua isolante, Tema e commento, Chengyu
 Varietà: Mandarino, Cantonese, Wu, Min, Hakka, Xiang, Gan, Hokkien
 Nel mondo: Cinese standard, Esame HSK, Istituto Confucio, Sinosfera, Lingue sinotibetane, Cinese di Singapore
+Dialetti: Yue, Min nan, Dialetto di Shanghai, Dialetto sichuanese, Dialetto di Fuzhou, Cinese huizhou, Cinese jin, Dialetto di Pechino
 
 ## Giapponese
 Storia: Giapponese antico, Giapponese classico, Man'yōshū, Kanbun, Genbun itchi, Giapponese medio tardo, Lingue nipponiche
@@ -155,14 +158,14 @@ Storia: Lingue vietiche, Lingue austroasiatiche, Vocabolario sinovietnamita, Vie
 Scrittura: Alfabeto vietnamita, Chữ Nôm, Chữ Hán, Segni diacritici, Telex, VNI
 Suoni: Fonologia del vietnamita, Sei toni, Consonanti implosive, Dittonghi
 Grammatica: Grammatica vietnamita, Lingua isolante, Classificatori, Pronomi vietnamiti, Reduplicazione, Nomi vietnamiti
-Varietà e lingue vicine: Vietnamita del Nord, Vietnamita del Centro, Vietnamita del Sud, Lingua muong, Lingua khmer, Tây Bồi
+Varietà e lingue vicine: Vietnamita del Nord, Vietnamita del Centro, Vietnamita del Sud, Lingua muong, Lingua khmer, Tây Bồi, Lingua hmong, Lingua mon
 
 ## Thailandese
 Storia: Iscrizione di Ramkhamhaeng, Regno di Sukhothai, Lingue tai, Lingue kra-dai, Prestiti dal khmer, Ramakien
 Scrittura: Alfabeto thailandese, Classi di consonanti, Numeri thailandesi, Trascrizione reale thailandese, Scrittura senza spazi, Braille thailandese
 Suoni: Cinque toni, Lunghezza vocalica, Consonanti aspirate, Consonanti finali
 Grammatica: Lingua isolante, Classificatori, Particelle di cortesia, Pronomi thailandesi, Verbi seriali, Rachasap
-Varietà e lingue vicine: Lingua isan, Thailandese settentrionale, Thailandese meridionale, Lingua lao, Lingua shan
+Varietà e lingue vicine: Lingua isan, Thailandese settentrionale, Thailandese meridionale, Lingua lao, Lingua shan, Lingue zhuang, Lingua ahom, Lingua khmer
 
 ## Malese
 Storia: Malese antico, Malese classico, Iscrizione di Kedukan Bukit, Sultanato di Malacca, Malese dei bazar, Giuramento della gioventù
@@ -178,6 +181,7 @@ Suoni: Fonologia dell'arabo, Consonanti enfatiche, Lettere solari e lunari, Cons
 Grammatica: Grammatica araba, Radice triconsonantica, Forme verbali, Plurale fratto, Duale, I'rab, Stato costrutto
 Varietà: Arabo moderno standard, Arabo egiziano, Arabo levantino, Arabo magrebino, Arabo del Golfo, Arabo iracheno, Lingua maltese, Arabo siculo
 Nel mondo: Mondo arabo, Arabizzazione, Diglossia, Arabismi in italiano, Prestiti arabi in spagnolo, Accademia della lingua araba
+Dialetti arabi: Arabo marocchino, Arabo tunisino, Arabo algerino, Arabo libico, Hassaniyya, Arabo sudanese, Arabo della penisola arabica, Arabo yemenita
 
 ## Ebraico
 Storia: Ebraico biblico, Ebraico mishnaico, Ebraico medievale, Rinascita dell'ebraico, Calendario di Gezer, Rotoli del Mar Morto, Lingue cananee
@@ -310,7 +314,7 @@ Cinema e televisione: Lingua klingon, Lingua na'vi, Lingua dothraki, Lingua valy
 Letteratura: Neolingua, Nadsat, Láadan, Lingua lapine, Lingua utopiana, Lingua dei Kesh
 Giochi e musica: Lingua simlish, Lingua dei draghi, Lingua kobaiana, Hopelandic, Hymmnos
 Lingue antiche e mistiche: Lingua ignota, Lingua enochiana, Balaibalan, Glossolalia, Grammelot
-Inventarle: Language Creation Society, Lingua a posteriori, Lingua a priori, Alfabeti inventati, Costruzione di mondi, Lingua talossana
+Inventarle: Language Creation Society, Lingua a posteriori, Lingua a priori, Alfabeti inventati, Costruzione di mondi, Lingua talossana, Lingue immaginarie
 
 ## Lingue artificiali
 Ausiliarie: Lingua ausiliaria internazionale, Volapük, Esperanto, Ido, Interlingua, Occidental, Latino sine flexione, Novial
@@ -349,3 +353,69 @@ Fare un dizionario: Lessicografia pratica, Metalessicografia, Linguistica dei co
 Prime raccolte: Liste lessicali cuneiformi, Erya, Shuowen Jiezi, Amarakośa, Kitab al-'Ayn, Lisan al-'Arab, Glosse, Suda
 Grandi dizionari: Vocabolario della Crusca, Oxford English Dictionary, Dizionario Johnson, Dizionario Webster, Le Petit Robert, Duden, Grande dizionario Battaglia
 In digitale: Dizionari elettronici, Wikizionario, WordNet, Urban Dictionary, Dizionari per traduzione automatica
+
+## Rumeno
+Storia: Protorumeno, Storia della lingua rumena, Lettera di Neacșu, Scuola transilvana, Rilatinizzazione del rumeno, Accademia romena
+Suoni e scrittura: Alfabeto rumeno, Alfabeto cirillico rumeno, Alfabeto cirillico moldavo, Fonologia del rumeno, Lettera ă, Lettera ș
+Grammatica: Grammatica rumena, Nomi rumeni, Verbi rumeni, Numeri rumeni
+Varietà e lingue vicine: Dialetti rumeni, Lingua moldava, Lingua arumena, Lingua meglenorumena, Lingua istrorumena
+Nel mondo: Diaspora rumena, Letteratura rumena, Lega linguistica balcanica, Lessico rumeno
+
+## Lingue slave meridionali
+Occidentali: Lingua serbo-croata, Lingua serba, Lingua croata, Lingua bosniaca, Lingua montenegrina, Lingua slovena
+Orientali: Lingua bulgara, Lingua macedone, Antico slavo ecclesiastico, Bulgaro del Banato
+Dialetti: Štokavo, Ciacavo, Caicavo, Torlak, Croato del Burgenland, Slavo molisano, Dialetto resiano, Dialetto dell'Oltremura
+Storia: Monumenti di Frisinga, Stele di Bescanuova, Movimento illirico, Accordo di Vienna, Accordo di Novi Sad, Dichiarazione sulla lingua comune, Scuola letteraria di Preslav
+Scrittura: Alfabeto latino di Gaj, Alfabeto cirillico serbo, Alfabeto bulgaro, Alfabeto macedone, Alfabeto sloveno, Alfabeto montenegrino, Cirillico bosniaco, Arebica
+Suoni e grammatica: Grammatica serbo-croata, Grammatica bulgara, Verbi bulgari, Grammatica macedone, Grammatica slovena, Duale, Jat'
+
+## Lingue baltiche
+Orientali: Lingua lettone, Lingua lituana, Lingua letgalla, Lingua samogitica, Lingua curlandese, Lingua selonica, Lingua semigalla
+Occidentali: Prussiano antico, Lingua sudova, Lingua galindica, Lingue baltiche occidentali
+Storia: Protobaltoslavo, Lingue balto-slave, Catechismo di Mažvydas, Divieto di stampa in lituano, Contrabbandieri di libri
+Suoni e scrittura: Ortografia lituana, Ortografia lettone, Fonologia del lituano, Fonologia del lettone, Accento lituano
+Grammatica: Grammatica lituana, Grammatica lettone, Declinazione lituana, Declinazione lettone
+
+## Lingue celtiche
+Gaeliche: Lingue goideliche, Lingua irlandese, Gaelico scozzese, Lingua mannese, Irlandese primitivo, Irlandese antico, Irlandese medio, Shelta
+Britanniche: Lingue britanniche, Lingua gallese, Lingua bretone, Lingua cornica, Lingua cumbrica, Britannico comune, Lingua pitta
+Continentali: Lingue celtiche continentali, Lingua gallica, Lingua celtiberica, Lingua leponzia, Lingua galata, Lingua norica
+Scrittura: Ogham, Ortografia irlandese, Ortografia gallese, Caratteri gaelici, Scrittura insulare
+Grammatica: Mutazione consonantica, Mutazioni iniziali irlandesi, Preposizioni coniugate, Ordine verbo-soggetto-oggetto, Grammatica irlandese, Morfologia del gallese, Numerazione vigesimale
+Storia e rinascita: Protoceltico, Studi celtici, Gaeltacht, Rinascita gaelica, Scuole diwan, Eisteddfod, Istruzione in gallese
+
+## Lingue indoarie
+Nord-ovest: Lingua punjabi, Lingua sindhi, Lingua kashmiri, Lingua saraiki, Lingua dogri, Hindko, Lingua khowar, Lingua shina
+Est: Lingua oriya, Lingue bihari, Lingua assamese, Lingua magahi, Lingua maithili, Lingua rohingya, Lingua chakma
+Ovest e centro: Lingua marathi, Lingua gujarati, Lingua konkani, Lingua rajasthani, Lingua marwari, Lingua bhili, Lingua chhattisgarhi
+Himalaya e isole: Lingua nepalese, Lingua garhwali, Lingua kumaoni, Lingua singalese, Lingua maldiviana, Lingua vedda
+Diaspora: Lingua romaní, Lingua domari, Lomavren, Hindi delle Figi, Hindustani caraibico, Angloromaní
+Scritture: Gurmukhi, Shahmukhi, Alfabeto gujarati, Alfabeto oriya, Alfabeto singalese, Thaana, Khudabadi, Scrittura modi
+Storia: Protoindoario, Lingue indoarie medie, Pracriti, Apabhraṃśa, Migrazioni indoarie, Linguistic Survey of India
+
+## Lingue tibeto-birmane
+Birmano: Lingua birmana, Antico birmano, Lingua arakanese, Numeri birmani, Trascrizione MLC
+Tibetiche: Lingua tibetana, Lingue tibetiche, Tibetano classico, Lingua dzongkha, Tibetano dell'Amdo, Tibetano del Kham, Lingua ladakhi, Lingua sherpa
+Lolo: Lingue lolo, Lingua nuosu, Lingua lisu, Lingua lahu, Lingua akha, Lingua hani, Lingua naxi
+Himalaya e India nordorientale: Lingua newari, Lingua meitei, Lingua bodo, Lingua garo, Lingua mizo, Lingua tamang, Lingua lepcha
+Birmania e Cina sudoccidentale: Lingue karen, Lingua s'gaw karen, Lingua jingpho, Lingue kuki-chin, Lingue qiang, Lingua tangut, Lingua bai
+Scritture: Alfabeto tibetano, Alfabeto birmano, Scrittura yi, Scrittura meitei, Scrittura tangut, Scrittura dongba, Traslitterazione Wylie
+Origine: Lingue sinotibetane, Prototibetobirmano, Protosinotibetano, Iscrizione di Myazedi
+
+## Lingue bantu
+Grandi Laghi: Lingua luganda, Lingue rwanda-rundi, Lingua kinyarwanda, Lingua kirundi, Lingua nkore, Lingua haya, Lingua soga, Lingua shi
+Africa orientale: Lingua gikuyu, Lingua sukuma, Lingua kamba, Lingua meru, Lingue chaga, Lingua makonde, Lingua makua, Lingua gogo
+Bacino del Congo: Lingua kongo, Lingua lingala, Lingua kiluba, Lingua tshiluba, Kituba, Lingua mongo, Lingua tetela
+Camerun e Gabon: Lingua duala, Lingua ewondo, Lingua fang, Lingua basaa, Lingua bubi, Lingua bulu
+Africa centro-meridionale: Lingua chewa, Lingua bemba, Lingua tonga dello Zambia, Lingua shona, Lingua umbundu, Lingua kimbundu, Lingua herero, Lingue oshiwambo
+Africa meridionale: Lingua sotho del sud, Lingua sotho del nord, Lingua tswana, Lingua tsonga, Lingua venda, Lingua ndebele del nord, Lingua xhosa, Lingua swati
+Origine e tratti comuni: Protobantu, Espansione bantu, Classificazione di Guthrie, Classi nominali, Legge di Dahl, Agglutinazione
+
+## Lingue dell'Africa occidentale
+Kwa e gbe: Lingue kwa, Lingua akan, Lingua ewe, Lingue gbe, Lingua fon, Lingua ga, Lingua baulé, Lingua anyin
+Mande: Lingue mande, Lingua bambara, Lingue manding, Lingua diula, Lingua mandinka, Lingua soninke, Lingua susu, Lingua mende
+Nigeria meridionale: Lingua igbo, Lingua edo, Lingue ijo, Lingua nupe, Lingua tiv, Lingua efik, Lingua ibibio, Lingua urhobo
+Savana del Volta: Lingue gur, Lingua mossi, Lingua dagbani, Lingue senufo, Lingue dogon, Lingua kabiye, Lingua frafra
+Atlantiche e kru: Lingue atlantiche, Lingua fula, Lingua serer, Lingua temne, Lingue diola, Lingue kru, Lingua balanta
+Lingue di scambio: Pidgin dell'Africa occidentale, Lingua hausa, Krio, Creolo capoverdiano, Francese africano
+Scritture: N'Ko, Scrittura vai, Adlam, Nsibidi, Ajami, Simboli adinkra, Alfabeto pannigeriano

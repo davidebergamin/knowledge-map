@@ -1,7 +1,7 @@
 // Controlla un file di dettaglio senza fare il build: argomenti che mancano o avanzano, doppioni, misure dei rami.
 // Uso: node strumenti/controlla.mjs mappa/dettagli/genetica.md
 import { readFileSync, readdirSync } from 'node:fs';
-const slug = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const slug = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\+/g, 'p').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const attesi = new Map();
 for (const f of readdirSync('mappa').filter((f) => f.endsWith('.md'))) {
   let d;

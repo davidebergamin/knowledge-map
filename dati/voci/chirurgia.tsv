@@ -4,6 +4,7 @@
 	Asepsi	Asepsis	Asepsi	Asepsis	ok
 	Suture	Sutures	Sutura (chirurgia)	Surgical suture	ok
 	Strumenti chirurgici	Surgical instruments	Ferri chirurgici	Surgical instrument	ok
+	Storia della chirurgia	History of surgery	Storia della chirurgia	History of surgery	ok
 	Anestesia:	Anaesthesia			ok
 	Anestesia generale	General anaesthesia	Anestesia generale	General anaesthesia	ok
 	Anestesia locale	Local anesthesia	Anestesia locale	Local anesthesia	ok
@@ -16,6 +17,9 @@
 	Ortopedia	Orthopedic surgery	Ortopedia	Orthopedic surgery	ok
 	Urologia	Urology	Urologia	Urology	ok
 	Chirurgia plastica	Plastic surgery	Chirurgia plastica	Plastic surgery	ok
+	Chirurgia vascolare	Vascular surgery	Chirurgia vascolare	Vascular surgery	ok
+	Chirurgia toracica	Thoracic surgery	Chirurgia toracica	Cardiothoracic surgery	ok
+	Chirurgia maxillo-facciale	Oral and maxillofacial surgery	Chirurgia maxillo-facciale	Oral and maxillofacial surgery	ok
 	Tecniche:	Techniques			ok
 	Laparoscopia	Laparoscopy		Laparoscopy	ok
 	Chirurgia robotica	Robotic surgery	Chirurgia robotica	Robotic surgery	ok
@@ -84,6 +88,8 @@ Asepsi	Clorexidina	Chlorhexidine	Clorexidina	Chlorhexidine	ok
 Asepsi	Tricotomia	Hair removal	Depilazione	Hair removal	ok
 Asepsi	Teli chirurgici	Surgical drapes	Asepsi	Asepsis	ok
 Asepsi	Profilassi antibiotica	Antibiotic prophylaxis		Antibiotic prophylaxis	ok
+Asepsi	Tintura di iodio	Tincture of iodine	Tintura di iodio	Tincture of iodine	ok
+Asepsi	Merbromina	Merbromin	Merbromina	Merbromin	ok
 Asepsi	Sterilizzare:	Sterilising			ok
 Asepsi	Autoclave	Autoclave	Autoclave	Autoclave	ok
 Asepsi	Ossido di etilene	Ethylene oxide	Ossido di etilene	Ethylene oxide	ok
@@ -170,6 +176,7 @@ Strumenti chirurgici	Lampada scialitica	Surgical light	Lampada scialitica	Surgic
 Strumenti chirurgici	Microscopio operatorio	Operating microscope		Operating microscope	ok
 Strumenti chirurgici	Conta delle garze	Sponge count		Retained surgical items	ok
 Strumenti chirurgici	Strumentista	Scrub nurse		Surgical nursing	ok
+Strumenti chirurgici	Chirurgo	Surgeon		Surgeon	ok
 Strumenti chirurgici	Osso:	Bone			ok
 Strumenti chirurgici	Trapano chirurgico	Surgical drill	Ferri chirurgici	Surgical instrument	ok
 Strumenti chirurgici	Osteotomo	Osteotome	Osteotomo	Osteotome	ok
@@ -332,12 +339,15 @@ Chirurgia generale	Colectomia	Colectomy	Colectomia	Colectomy	ok
 Chirurgia generale	Splenectomia	Splenectomy	Splenectomia	Splenectomy	ok
 Chirurgia generale	Epatectomia	Liver resection	Epatectomia	Hepatectomy	ok
 Chirurgia generale	Duodenocefalopancreasectomia	Whipple procedure	Duodenocefalopancreasectomia	Pancreaticoduodenectomy	ok
+Chirurgia generale	Pancreatectomia	Pancreatectomy	Pancreatectomia	Pancreatectomy	ok
 Chirurgia generale	Parete addominale:	Abdominal wall			ok
 Chirurgia generale	Ernia inguinale	Inguinal hernia		Inguinal hernia	ok
 Chirurgia generale	Ernia ombelicale	Umbilical hernia		Umbilical hernia	ok
 Chirurgia generale	Laparocele	Incisional hernia	Laparocele	Incisional hernia	ok
 Chirurgia generale	Intervento di Lichtenstein	Lichtenstein repair		Inguinal hernia surgery	ok
 Chirurgia generale	Rete chirurgica	Surgical mesh		Surgical mesh	ok
+Chirurgia generale	Ernia	Hernia	Ernia	Hernia	ok
+Chirurgia generale	Ernia femorale	Femoral hernia		Femoral hernia	ok
 Chirurgia generale	Intestino basso:	Lower bowel			ok
 Chirurgia generale	Emorroidectomia	Hemorrhoidectomy	Emorroidi	Hemorrhoid	ok
 Chirurgia generale	Fistola anale	Anal fistula	Fistola ano-rettale	Anal fistula	ok
@@ -345,6 +355,7 @@ Chirurgia generale	Ragade anale	Anal fissure	Ragade anale	Anal fissure	ok
 Chirurgia generale	Colostomia	Colostomy	Colostomia	Colostomy	ok
 Chirurgia generale	Ileostomia	Ileostomy	Ano preternaturale	Ileostomy	ok
 Chirurgia generale	Intervento di Hartmann	Hartmann's operation	Procedura di Hartmann	Hartmann's operation	ok
+Chirurgia generale	Proctocolectomia	Proctocolectomy		Proctocolectomy	ok
 Chirurgia generale	Ghiandole e mammella:	Glands and breast			ok
 Chirurgia generale	Tiroidectomia	Thyroidectomy	Chirurgia della tiroide	Thyroidectomy	ok
 Chirurgia generale	Paratiroidectomia	Parathyroidectomy		Parathyroidectomy	ok
@@ -363,6 +374,14 @@ Chirurgia generale	Asportazione di lipoma	Lipoma removal	Lipoma	Lipoma	ok
 Chirurgia generale	Cisti pilonidale	Pilonidal disease	Cisti pilonidale	Pilonidal disease	ok
 Chirurgia generale	Unghia incarnita	Ingrown nail	Onicocriptosi	Ingrown nail	ok
 Chirurgia generale	Debridement	Debridement	Sbrigliamento	Debridement	ok
+Chirurgia generale	Nei bambini:	In children			ok
+Chirurgia generale	Chirurgia pediatrica	Pediatric surgery	Chirurgia pediatrica	Pediatric surgery	ok
+Chirurgia generale	Stenosi pilorica	Pyloric stenosis	Stenosi ipertrofica del piloro	Pyloric stenosis	ok
+Chirurgia generale	Ernia diaframmatica congenita	Congenital diaphragmatic hernia		Congenital diaphragmatic hernia	ok
+Chirurgia generale	Atresia esofagea	Esophageal atresia	Atresia esofagea	Esophageal atresia	ok
+Chirurgia generale	Malattia di Hirschsprung	Hirschsprung's disease	Malattia di Hirschsprung	Hirschsprung's disease	ok
+Chirurgia generale	Gastroschisi	Gastroschisis	Gastroschisi	Gastroschisis	ok
+Chirurgia generale	Chirurgia fetale	Fetal surgery		Fetal surgery	ok
 Neurochirurgia	Aprire il cranio:	Opening the skull			ok
 Neurochirurgia	Craniotomia	Craniotomy	Craniotomia	Craniotomy	ok
 Neurochirurgia	Trapanazione del cranio	Trepanation	Trapanazione del cranio	Trepanning	ok
@@ -375,6 +394,8 @@ Neurochirurgia	Meningioma	Meningioma	Meningioma	Meningioma	ok
 Neurochirurgia	Adenoma ipofisario	Pituitary adenoma	Adenoma pituitario	Pituitary adenoma	ok
 Neurochirurgia	Neurinoma acustico	Acoustic neuroma	Schwannoma vestibolare	Vestibular schwannoma	ok
 Neurochirurgia	Metastasi cerebrali	Brain metastasis		Brain metastasis	ok
+Neurochirurgia	Craniofaringioma	Craniopharyngioma	Craniofaringioma	Craniopharyngioma	ok
+Neurochirurgia	Ependimoma	Ependymoma	Ependimoma	Ependymoma	ok
 Neurochirurgia	Vasi e traumi:	Vessels and trauma			ok
 Neurochirurgia	Aneurisma cerebrale	Cerebral aneurysm	Aneurisma cerebrale	Intracranial aneurysm	ok
 Neurochirurgia	Clippaggio	Aneurysm clipping		Clipping (medicine)	ok
@@ -389,6 +410,8 @@ Neurochirurgia	Artrodesi vertebrale	Spinal fusion		Spinal fusion	ok
 Neurochirurgia	Stenosi spinale	Spinal stenosis	Stenosi spinale	Spinal stenosis	ok
 Neurochirurgia	Lesione del midollo spinale	Spinal cord injury	Lesione spinale	Spinal cord injury	ok
 Neurochirurgia	Spina bifida	Spina bifida	Spina bifida	Spina bifida	ok
+Neurochirurgia	Sindrome della cauda equina	Cauda equina syndrome	Sindrome della cauda equina	Cauda equina syndrome	ok
+Neurochirurgia	Vertebroplastica	Vertebroplasty	Vertebroplastica percutanea	Vertebral augmentation	ok
 Neurochirurgia	Chirurgia funzionale:	Functional neurosurgery			ok
 Neurochirurgia	Stimolazione cerebrale profonda	Deep brain stimulation	Stimolazione cerebrale profonda	Deep brain stimulation	ok
 Neurochirurgia	Chirurgia dell'epilessia	Epilepsy surgery		Epilepsy surgery	ok
@@ -401,6 +424,9 @@ Neurochirurgia	Gamma Knife	Gamma Knife	Radiochirurgia	Radiosurgery	ok
 Neurochirurgia	Neuronavigazione	Neuronavigation		Neuronavigation	ok
 Neurochirurgia	Derivazione ventricolo-peritoneale	Ventriculoperitoneal shunt	Shunt cerebrale	Cerebral shunt	ok
 Neurochirurgia	Microscopio operatorio	Operating microscope		Operating microscope	ok
+Neurochirurgia	Rizotomia	Rhizotomy		Selective dorsal rhizotomy	ok
+Neurochirurgia	Ventricolostomia	Ventriculostomy		Ventriculostomy	ok
+Neurochirurgia	Monitoraggio della pressione cranica	Intracranial pressure monitoring		Intracranial pressure monitoring	ok
 Cardiochirurgia	Preparazione:	Setting up			ok
 Cardiochirurgia	Sternotomia mediana	Median sternotomy		Median sternotomy	ok
 Cardiochirurgia	Circolazione extracorporea	Cardiopulmonary bypass	Circolazione extracorporea	Cardiopulmonary bypass	ok
@@ -425,6 +451,8 @@ Cardiochirurgia	Intervento di Fontan	Fontan procedure		Fontan procedure	ok
 Cardiochirurgia	Intervento di Norwood	Norwood procedure		Norwood procedure	ok
 Cardiochirurgia	Chiusura del difetto interatriale	Atrial septal defect repair	Difetto interatriale	Atrial septal defect	ok
 Cardiochirurgia	Coartazione aortica	Coarctation of the aorta	Coartazione dell'aorta	Coarctation of the aorta	ok
+Cardiochirurgia	Trasposizione delle grandi arterie	Transposition of the great vessels	Trasposizione dei grossi vasi	Transposition of the great vessels	ok
+Cardiochirurgia	Intervento di Ross	Ross procedure		Ross procedure	ok
 Cardiochirurgia	Grandi vasi:	Great vessels			ok
 Cardiochirurgia	Aneurisma dell'aorta toracica	Thoracic aortic aneurysm	Aneurisma dell'aorta toracica	Thoracic aortic aneurysm	ok
 Cardiochirurgia	Dissezione aortica	Aortic dissection	Dissecazione aortica	Aortic dissection	ok
@@ -436,6 +464,7 @@ Cardiochirurgia	Cuore artificiale	Artificial heart	Cuore artificiale	Artificial 
 Cardiochirurgia	Dispositivo di assistenza ventricolare	Ventricular assist device	Dispositivo di assistenza ventricolare	Ventricular assist device	ok
 Cardiochirurgia	Contropulsatore aortico	Intra-aortic balloon pump	Contropulsatore aortico	Intra-aortic balloon pump	ok
 Cardiochirurgia	Tamponamento cardiaco	Cardiac tamponade	Tamponamento cardiaco	Cardiac tamponade	ok
+Cardiochirurgia	Pericardiocentesi	Pericardiocentesis	Pericardiocentesi	Pericardiocentesis	ok
 Ortopedia	Fratture:	Fractures			ok
 Ortopedia	Frattura esposta	Open fracture		Open fracture	ok
 Ortopedia	Riduzione	Reduction		Reduction (orthopedic procedure)	ok
@@ -450,6 +479,9 @@ Ortopedia	Protesi di ginocchio	Knee replacement		Knee replacement	ok
 Ortopedia	Legamento crociato anteriore	Anterior cruciate ligament injury		Anterior cruciate ligament injury	ok
 Ortopedia	Lesione del menisco	Meniscus tear		Meniscus tear	ok
 Ortopedia	Displasia dell'anca	Hip dysplasia	Displasia dell'anca	Hip dysplasia	ok
+Ortopedia	Artroprotesi	Arthroplasty	Artroprotesi	Arthroplasty	ok
+Ortopedia	Conflitto femoro-acetabolare	Femoroacetabular impingement	Conflitto femoro-acetabolare	Femoroacetabular impingement	ok
+Ortopedia	Necrosi avascolare	Avascular necrosis	Osteonecrosi	Avascular necrosis	ok
 Ortopedia	Spalla e mano:	Shoulder and hand			ok
 Ortopedia	Lussazione della spalla	Dislocated shoulder		Dislocated shoulder	ok
 Ortopedia	Cuffia dei rotatori	Rotator cuff tear	Tendinite della cuffia dei rotatori	Rotator cuff tear	ok
@@ -457,12 +489,15 @@ Ortopedia	Tunnel carpale	Carpal tunnel syndrome	Sindrome del tunnel carpale	Carp
 Ortopedia	Dito a scatto	Trigger finger		Trigger finger	ok
 Ortopedia	Malattia di Dupuytren	Dupuytren's contracture	Malattia di Dupuytren	Dupuytren's contracture	ok
 Ortopedia	Frattura di Colles	Colles' fracture	Frattura di Pouteau-Colles	Colles' fracture	ok
+Ortopedia	Sindrome da conflitto della spalla	Shoulder impingement syndrome	Sindrome da conflitto della cuffia dei rotatori	Shoulder impingement syndrome	ok
 Ortopedia	Piede e gamba:	Foot and leg			ok
 Ortopedia	Alluce valgo	Bunion	Alluce valgo	Bunion	ok
 Ortopedia	Piede torto	Clubfoot	Piede equino-varo-supinato	Clubfoot	ok
 Ortopedia	Piede piatto	Flat feet	Piede piatto	Flat feet	ok
 Ortopedia	Tendine d'Achille	Achilles tendon rupture		Achilles tendon rupture	ok
 Ortopedia	Distorsione della caviglia	Sprained ankle		Sprained ankle	ok
+Ortopedia	Neuroma di Morton	Morton's neuroma	Neuroma di Morton	Morton's neuroma	ok
+Ortopedia	Dito a martello	Hammer toe		Hammer toe	ok
 Ortopedia	Colonna:	Spine			ok
 Ortopedia	Scoliosi	Scoliosis	Scoliosi	Scoliosis	ok
 Ortopedia	Ernia del disco	Spinal disc herniation	Ernia del disco	Disc herniation	ok
@@ -476,6 +511,8 @@ Ortopedia	Innesto osseo	Bone grafting		Bone grafting	ok
 Ortopedia	Metodo di Ilizarov	Ilizarov technique	Apparato di Ilizarov	Ilizarov apparatus	ok
 Ortopedia	Amputazione	Amputation	Amputazione	Amputation	ok
 Ortopedia	Trazione	Traction		Traction (orthopedics)	ok
+Ortopedia	Allungamento degli arti	Limb lengthening	Distrazione osteogenetica	Distraction osteogenesis	ok
+Ortopedia	Artrodesi	Arthrodesis	Artrodesi	Arthrodesis	ok
 Urologia	Vie urinarie:	Urinary tract			ok
 Urologia	Reni	Kidneys		Kidney	ok
 Urologia	Ureteri	Ureters	Uretere	Ureter	ok
@@ -503,17 +540,22 @@ Urologia	Neovescica	Neobladder		Neobladder	ok
 Urologia	Incontinenza urinaria	Urinary incontinence	Incontinenza urinaria	Urinary incontinence	ok
 Urologia	Ritenzione urinaria	Urinary retention	Ritenzione urinaria	Urinary retention	ok
 Urologia	Stenosi uretrale	Urethral stricture	Stenosi uretrale	Urethral stricture	ok
+Urologia	Vescica iperattiva	Overactive bladder		Overactive bladder	ok
+Urologia	Uretroplastica	Urethroplasty		Urethroplasty	ok
 Urologia	Rene:	Kidney operations			ok
 Urologia	Nefrectomia	Nephrectomy		Nephrectomy	ok
 Urologia	Carcinoma renale	Renal cell carcinoma	Carcinoma a cellule renali	Renal cell carcinoma	ok
 Urologia	Idronefrosi	Hydronephrosis	Idronefrosi	Hydronephrosis	ok
 Urologia	Pieloplastica	Pyeloplasty		Pyeloplasty	ok
+Urologia	Tumore di Wilms	Wilms' tumor	Tumore di Wilms	Wilms' tumor	ok
+Urologia	Reflusso vescico-ureterale	Vesicoureteral reflux	Reflusso vescico-ureterale	Vesicoureteral reflux	ok
 Urologia	Esami e strumenti:	Tests and instruments			ok
 Urologia	Cistoscopia	Cystoscopy	Cistoscopia	Cystoscopy	ok
 Urologia	Urografia	Urography		Pyelogram	ok
 Urologia	Esame urodinamico	Urodynamic testing	Urodinamica	Urodynamic testing	ok
 Urologia	Catetere vescicale	Urinary catheter	Cateterismo urinario	Urinary catheterization	ok
 Urologia	Stent ureterale	Ureteral stent	Stent ureterale	Ureteral stent	ok
+Urologia	Uroflussometria	Uroflowmetry	Uroflussometria	Urine flow rate	ok
 Chirurgia plastica	Innesti e lembi:	Grafts and flaps			ok
 Chirurgia plastica	Innesto cutaneo	Skin grafting		Skin grafting	ok
 Chirurgia plastica	Lembo	Flap		Flap (surgery)	ok
@@ -546,11 +588,13 @@ Chirurgia plastica	Mastoplastica riduttiva	Breast reduction		Breast reduction	ok
 Chirurgia plastica	Liposuzione	Liposuction	Liposuzione	Liposuction	ok
 Chirurgia plastica	Addominoplastica	Abdominoplasty	Addominoplastica	Abdominoplasty	ok
 Chirurgia plastica	Trapianto di capelli	Hair transplantation	Autotrapianto di capelli	Hair transplantation	ok
+Chirurgia plastica	Gluteoplastica	Buttock augmentation		Buttock augmentation	ok
 Chirurgia plastica	Affermazione di genere:	Gender affirmation			ok
 Chirurgia plastica	Vaginoplastica	Vaginoplasty	Vaginoplastica	Vaginoplasty	ok
 Chirurgia plastica	Falloplastica	Phalloplasty	Falloplastica	Phalloplasty	ok
 Chirurgia plastica	Mastectomia mascolinizzante	Top surgery		Masculinizing surgery	ok
 Chirurgia plastica	Femminilizzazione del viso	Facial feminization surgery		Facial feminization surgery	ok
+Chirurgia plastica	Metoidioplastica	Metoidioplasty	Metoidioplastica	Metoidioplasty	ok
 Laparoscopia	Strumenti:	Instruments			ok
 Laparoscopia	Laparoscopio	Laparoscope		Laparoscopy	ok
 Laparoscopia	Trocar	Trocar	Trocar	Trocar	ok
@@ -634,6 +678,17 @@ Microchirurgia	Chirurgia dell'orecchio	Ear surgery		Otology	ok
 Microchirurgia	Chirurgia oculare	Eye surgery		Eye surgery	ok
 Microchirurgia	Vaso-vasostomia	Vasectomy reversal		Vasovasostomy	ok
 Microchirurgia	Anastomosi linfovenosa	Lymphovenous anastomosis	Linfedema	Lymphedema	ok
+Microchirurgia	Occhio:	Eye			ok
+Microchirurgia	Facoemulsificazione	Phacoemulsification	Facoemulsificazione	Phacoemulsification	ok
+Microchirurgia	Vitrectomia	Vitrectomy	Vitrectomia	Vitrectomy	ok
+Microchirurgia	Trabeculectomia	Trabeculectomy		Trabeculectomy	ok
+Microchirurgia	Trapianto di cornea	Corneal transplantation	Cheratoplastica	Corneal transplantation	ok
+Microchirurgia	Cerchiaggio sclerale	Scleral buckle		Scleral buckle	ok
+Microchirurgia	Orecchio:	Ear			ok
+Microchirurgia	Stapedectomia	Stapedectomy		Stapedectomy	ok
+Microchirurgia	Timpanoplastica	Tympanoplasty	Timpanoplastica	Tympanoplasty	ok
+Microchirurgia	Mastoidectomia	Mastoidectomy		Mastoidectomy	ok
+Microchirurgia	Impianto cocleare	Cochlear implant	Impianto cocleare	Cochlear implant	ok
 Chirurgia laser	Tipi di laser:	Laser types			ok
 Chirurgia laser	Laser ad anidride carbonica	Carbon dioxide laser	Laser ad anidride carbonica	Carbon-dioxide laser	ok
 Chirurgia laser	Laser Nd-YAG	Nd:YAG laser	Laser Nd:YAG	Nd:YAG laser	ok
@@ -948,3 +1003,97 @@ Chirurgia d'urgenza	Ospedale MASH	MASH unit		Mobile Army Surgical Hospital	ok
 Chirurgia d'urgenza	Ferita da arma da fuoco	Gunshot wound	Trauma balistico	Gunshot wound	ok
 Chirurgia d'urgenza	Ferita da esplosione	Blast injury		Blast injury	ok
 Chirurgia d'urgenza	Amputazione	Amputation	Amputazione	Amputation	ok
+Chirurgia vascolare	Aorta:	Aorta			ok
+Chirurgia vascolare	Aneurisma dell'aorta addominale	Abdominal aortic aneurysm	Aneurisma dell'aorta addominale	Abdominal aortic aneurysm	ok
+Chirurgia vascolare	Riparazione endovascolare	Endovascular aneurysm repair		Endovascular aneurysm repair	ok
+Chirurgia vascolare	Dissezione aortica	Aortic dissection	Dissecazione aortica	Aortic dissection	ok
+Chirurgia vascolare	Rottura traumatica dell'aorta	Traumatic aortic rupture		Traumatic aortic rupture	ok
+Chirurgia vascolare	Arterie:	Arteries			ok
+Chirurgia vascolare	Endoarteriectomia carotidea	Carotid endarterectomy	Endoarteriectomia carotidea	Carotid endarterectomy	ok
+Chirurgia vascolare	Bypass vascolare	Vascular bypass		Vascular bypass	ok
+Chirurgia vascolare	Embolectomia	Embolectomy		Embolectomy	ok
+Chirurgia vascolare	Arteriopatia periferica	Peripheral artery disease	Arteriopatia obliterante periferica	Peripheral artery disease	ok
+Chirurgia vascolare	Ischemia acuta degli arti	Acute limb ischaemia	Ischemia acuta di un arto	Acute limb ischaemia	ok
+Chirurgia vascolare	Vene:	Veins			ok
+Chirurgia vascolare	Stripping venoso	Vein stripping		Phlebectomy	ok
+Chirurgia vascolare	Flebectomia ambulatoriale	Ambulatory phlebectomy		Ambulatory phlebectomy	ok
+Chirurgia vascolare	Scleroterapia	Sclerotherapy	Scleroterapia	Sclerotherapy	ok
+Chirurgia vascolare	Ablazione laser endovenosa	Endovenous laser treatment		Endovenous laser treatment	ok
+Chirurgia vascolare	Filtro cavale	Inferior vena cava filter	Filtro cavale	Inferior vena cava filter	ok
+Chirurgia vascolare	Via endovascolare:	Endovascular route			ok
+Chirurgia vascolare	Tecnica di Seldinger	Seldinger technique	Tecnica di Seldinger	Seldinger technique	ok
+Chirurgia vascolare	Angioplastica	Angioplasty	Angioplastica	Angioplasty	ok
+Chirurgia vascolare	Stent	Stent	Stent	Stent	ok
+Chirurgia vascolare	Trombectomia	Thrombectomy		Thrombectomy	ok
+Chirurgia vascolare	Embolizzazione	Embolization	Embolizzazione	Embolization	ok
+Chirurgia vascolare	Accessi e materiali:	Access and materials			ok
+Chirurgia vascolare	Fistola per dialisi	Cimino fistula	Fistola artero-venosa per dialisi	Cimino fistula	ok
+Chirurgia vascolare	Catetere venoso centrale	Central venous catheter	Catetere venoso centrale	Central venous catheter	ok
+Chirurgia vascolare	Port-a-cath	Port-a-cath	Port-a-cath	Port (medicine)	ok
+Chirurgia vascolare	Protesi vascolare	Vascular graft		Vascular bypass	ok
+Chirurgia toracica	Vie d'accesso:	Approaches			ok
+Chirurgia toracica	Toracotomia	Thoracotomy	Toracotomia	Thoracotomy	ok
+Chirurgia toracica	Sternotomia mediana	Median sternotomy		Median sternotomy	ok
+Chirurgia toracica	Videotoracoscopia	Video-assisted thoracoscopic surgery	Videotoracoscopia	Video-assisted thoracoscopic surgery	ok
+Chirurgia toracica	Polmone:	Lung			ok
+Chirurgia toracica	Lobectomia polmonare	Lung lobectomy	Lobectomia	Lobectomy	ok
+Chirurgia toracica	Pneumonectomia	Pneumonectomy	Pneumectomia	Pneumonectomy	ok
+Chirurgia toracica	Resezione a cuneo	Wedge resection		Wedge resection	ok
+Chirurgia toracica	Riduzione del volume polmonare	Lung volume reduction surgery		Lung volume reduction surgery	ok
+Chirurgia toracica	Trapianto di polmone	Lung transplantation	Trapianto di polmone	Lung transplantation	ok
+Chirurgia toracica	Pleura:	Pleura			ok
+Chirurgia toracica	Drenaggio toracico	Chest tube	Drenaggio toracico	Chest tube	ok
+Chirurgia toracica	Toracentesi	Thoracentesis	Toracocentesi	Thoracentesis	ok
+Chirurgia toracica	Pleurodesi	Pleurodesis	Pleurodesi	Pleurodesis	ok
+Chirurgia toracica	Empiema pleurico	Pleural empyema	Empiema pleurico	Pleural empyema	ok
+Chirurgia toracica	Mediastino ed esofago:	Mediastinum and oesophagus			ok
+Chirurgia toracica	Mediastinoscopia	Mediastinoscopy		Mediastinoscopy	ok
+Chirurgia toracica	Timectomia	Thymectomy		Thymectomy	ok
+Chirurgia toracica	Esofagectomia	Esophagectomy	Esofagectomia	Esophagectomy	ok
+Chirurgia toracica	Miotomia di Heller	Heller myotomy	Cardiomiotomia secondo Heller	Heller myotomy	ok
+Chirurgia toracica	Simpaticectomia toracica	Endoscopic thoracic sympathectomy	Simpatectomia toracica endoscopica	Endoscopic thoracic sympathectomy	ok
+Chirurgia toracica	Parete del torace:	Chest wall			ok
+Chirurgia toracica	Petto escavato	Pectus excavatum	Petto escavato	Pectus excavatum	ok
+Chirurgia toracica	Petto carenato	Pectus carinatum	Petto carenato	Pectus carinatum	ok
+Chirurgia toracica	Intervento di Nuss	Nuss procedure		Nuss procedure	ok
+Chirurgia toracica	Lembo costale mobile	Flail chest	Volet costale	Flail chest	ok
+Chirurgia toracica	Sindrome dello stretto toracico	Thoracic outlet syndrome	Sindrome dello stretto toracico superiore	Thoracic outlet syndrome	ok
+Chirurgia maxillo-facciale	Fratture del viso:	Facial fractures			ok
+Chirurgia maxillo-facciale	Trauma facciale	Facial trauma		Facial trauma	ok
+Chirurgia maxillo-facciale	Fratture di Le Fort	Le Fort fractures	Fratture di Le Fort del cranio	Le Fort fracture of skull	ok
+Chirurgia maxillo-facciale	Frattura della mandibola	Mandibular fracture	Frattura della mandibola	Mandibular fracture	ok
+Chirurgia maxillo-facciale	Frattura dell'orbita	Orbital blowout fracture		Orbital blowout fracture	ok
+Chirurgia maxillo-facciale	Frattura del naso	Nasal fracture		Nasal fracture	ok
+Chirurgia maxillo-facciale	Mascelle:	Jaws			ok
+Chirurgia maxillo-facciale	Chirurgia ortognatica	Orthognathic surgery	Chirurgia ortognatica	Orthognathic surgery	ok
+Chirurgia maxillo-facciale	Distrazione osteogenetica	Distraction osteogenesis	Distrazione osteogenetica	Distraction osteogenesis	ok
+Chirurgia maxillo-facciale	Mentoplastica	Genioplasty		Chin augmentation	ok
+Chirurgia maxillo-facciale	Disturbi temporo-mandibolari	Temporomandibular joint dysfunction	Disordini craniomandibolari	Temporomandibular joint dysfunction	ok
+Chirurgia maxillo-facciale	Osteonecrosi della mandibola	Osteonecrosis of the jaw	Osteonecrosi della mascella	Osteonecrosis of the jaw	ok
+Chirurgia maxillo-facciale	Malformazioni:	Malformations			ok
+Chirurgia maxillo-facciale	Labiopalatoschisi	Cleft lip and cleft palate	Cheiloschisi	Cleft lip and cleft palate	ok
+Chirurgia maxillo-facciale	Craniosinostosi	Craniosynostosis	Craniostenosi	Craniosynostosis	ok
+Chirurgia maxillo-facciale	Micrognazia	Micrognathism	Micrognazia	Micrognathism	ok
+Chirurgia maxillo-facciale	Sequenza di Pierre Robin	Pierre Robin sequence	Sindrome di Pierre Robin	Pierre Robin sequence	ok
+Chirurgia maxillo-facciale	Bocca e ghiandole salivari:	Mouth and salivary glands			ok
+Chirurgia maxillo-facciale	Tumore della bocca	Oral cancer	Carcinoma della bocca	Oral cancer	ok
+Chirurgia maxillo-facciale	Glossectomia	Glossectomy		Glossectomy	ok
+Chirurgia maxillo-facciale	Parotidectomia	Parotidectomy		Parotidectomy	ok
+Chirurgia maxillo-facciale	Ameloblastoma	Ameloblastoma	Ameloblastoma	Ameloblastoma	ok
+Chirurgia maxillo-facciale	Calcoli salivari	Sialolithiasis	Calcolosi salivare	Sialolithiasis	ok
+Storia della chirurgia	Antichità:	Antiquity			ok
+Storia della chirurgia	Trapanazione del cranio	Trepanning	Trapanazione del cranio	Trepanning	ok
+Storia della chirurgia	Papiro Edwin Smith	Edwin Smith Papyrus	Papiro Edwin Smith	Edwin Smith Papyrus	ok
+Storia della chirurgia	Sushruta Samhita	Sushruta Samhita	Suśruta-Saṃhitā	Sushruta Samhita	ok
+Storia della chirurgia	Cataplasma	Poultice	Cataplasma	Poultice	ok
+Storia della chirurgia	Medioevo ed età moderna:	Middle Ages and early modern period			ok
+Storia della chirurgia	Al-Tasrif	Al-Tasrif		Al-Tasrif	ok
+Storia della chirurgia	Barbiere chirurgo	Barber surgeon	Cerusico	Barber surgeon	ok
+Storia della chirurgia	Cauterizzazione	Cauterization	Cauterizzazione	Cauterization	ok
+Storia della chirurgia	Salasso	Bloodletting	Salasso	Bloodletting	ok
+Storia della chirurgia	Litotomia	Lithotomy	Litotomia	Lithotomy	ok
+Storia della chirurgia	Svolte moderne:	Modern turning points			ok
+Storia della chirurgia	Anestesia con etere	Ether anaesthesia		Ether Dome	ok
+Storia della chirurgia	Antisepsi	Antiseptic	Antisettico	Antiseptic	ok
+Storia della chirurgia	Trasfusione di sangue	Blood transfusion	Trasfusione	Blood transfusion	ok
+Storia della chirurgia	Teatro operatorio	Operating theatre	Sala operatoria	Operating theater	ok

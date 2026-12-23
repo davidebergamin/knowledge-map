@@ -8,11 +8,19 @@
 	Dipendenze	Addictions	Dipendenza	Addiction	ok
 	Disturbo ossessivo-compulsivo	Obsessive–compulsive disorder	Disturbo ossessivo-compulsivo	Obsessive–compulsive disorder	ok
 	Disturbi di personalità	Personality disorders	Disturbo di personalità	Personality disorder	ok
+	Disturbi del controllo degli impulsi	Impulse control disorders	Disturbo del controllo degli impulsi	Impulse-control disorder	ok
+	Corpo e mente:	Body and mind			ok
+	Disturbi del sonno	Sleep disorders		Sleep disorder	ok
+	Disturbi sessuali	Sexual disorders	Disfunzione sessuale	Sexual dysfunction	ok
+	Disturbi somatici	Somatic disorders	Disturbo somatoforme	Somatic symptom disorder	ok
+	Disturbi neurocognitivi	Neurocognitive disorders		Neurocognitive disorder	ok
 	Neurodivergenza:	Neurodivergence			ok
 	Autismo	Autism	Autismo	Autism	ok
 	ADHD	ADHD	Disturbo da deficit di attenzione/iperattività	Attention deficit hyperactivity disorder	ok
 	Dislessia	Dyslexia	Dislessia	Dyslexia	ok
 	Disabilità intellettiva	Intellectual disability	Disabilità intellettiva	Intellectual disability	ok
+	Disturbi motori	Motor disorders		Motor disorder	ok
+	Disturbi della comunicazione	Communication disorders		Communication disorder	ok
 	Diagnosi:	Diagnosis			ok
 	Colloquio clinico	Clinical interview	Colloquio clinico	Psychiatric interview	ok
 	Manuali diagnostici	Diagnostic manuals	Manuale diagnostico e statistico dei disturbi mentali	Diagnostic and Statistical Manual of Mental Disorders	ok
@@ -29,6 +37,7 @@
 	Lutto	Mourning	Lutto	Mourning	ok
 	Resilienza	Resilience	Resilienza (psicologia)	Psychological resilience	ok
 	Stress	Stress	Stress	Stress (biology)	ok
+	Disturbi dissociativi	Dissociative disorders	Disturbo dissociativo	Dissociative disorder	ok
 	Società:	Society			ok
 	Stigma	Stigma	Stigmatizzazione (scienze sociali)	Social stigma	ok
 	Legge Basaglia	Basaglia Law	Legge Basaglia	Basaglia Law	ok
@@ -49,6 +58,7 @@ Depressione	Depressione post partum	Postpartum depression	Depressione post-partu
 Depressione	Disturbo affettivo stagionale	Seasonal affective disorder	Disturbo affettivo stagionale	Seasonal affective disorder	ok
 Depressione	Depressione resistente	Treatment-resistant depression		Treatment-resistant depression	ok
 Depressione	Disturbo disforico premestruale	Premenstrual dysphoric disorder	Disturbo disforico premestruale	Premenstrual dysphoric disorder	ok
+Depressione	Disturbo depressivo misto ansioso	Mixed anxiety–depressive disorder		Mixed anxiety–depressive disorder	ok
 Depressione	Spiegazioni:	Explanations			ok
 Depressione	Ipotesi monoaminergica	Monoamine hypothesis		Biology of depression	ok
 Depressione	Triade cognitiva	Cognitive triad		Beck's cognitive triad	ok
@@ -82,6 +92,7 @@ Disturbi d'ansia	Aracnofobia	Arachnophobia	Aracnofobia	Arachnophobia	ok
 Disturbi d'ansia	Emofobia	Fear of blood	Emofobia	Blood phobia	ok
 Disturbi d'ansia	Aviofobia	Fear of flying	Aerofobia	Fear of flying	ok
 Disturbi d'ansia	Fobia scolare	School refusal	Fobia scolare	School refusal	ok
+Disturbi d'ansia	Fobia	Phobia	Fobia	Phobia	ok
 Disturbi d'ansia	Segni:	Signs			ok
 Disturbi d'ansia	Attacco di panico	Panic attack	Attacco di panico	Panic attack	ok
 Disturbi d'ansia	Preoccupazione	Worry	Preoccupazione	Worry	ok
@@ -114,6 +125,7 @@ Disturbo bipolare	Bipolare di tipo II	Bipolar II	Disturbo bipolare di II tipo	Bi
 Disturbo bipolare	Ciclotimia	Cyclothymia	Ciclotimia	Cyclothymia	ok
 Disturbo bipolare	Cicli rapidi	Rapid cycling	Disturbo bipolare	Bipolar disorder	ok
 Disturbo bipolare	Spettro bipolare	Bipolar spectrum	Disturbo bipolare	Bipolar disorder	ok
+Disturbo bipolare	Disturbi dell'umore	Mood disorder	Disturbi dell'umore	Mood disorder	ok
 Disturbo bipolare	Sintomi maniacali:	Manic symptoms			ok
 Disturbo bipolare	Grandiosità	Grandiosity		Grandiosity	ok
 Disturbo bipolare	Fuga delle idee	Flight of ideas		Glossary of psychiatry	ok
@@ -140,6 +152,8 @@ Schizofrenia	Deliri	Delusions	Delirio	Delusion	ok
 Schizofrenia	Pensiero disorganizzato	Disorganized thinking		Thought disorder	ok
 Schizofrenia	Catatonia	Catatonia	Catatonia	Catatonia	ok
 Schizofrenia	Sintomi di primo rango	First-rank symptoms	Kurt Schneider	Kurt Schneider	ok
+Schizofrenia	Sindrome di Capgras	Capgras delusion	Sindrome di Capgras	Capgras delusion	ok
+Schizofrenia	Sindrome di Cotard	Cotard's syndrome	Sindrome di Cotard	Cotard's syndrome	ok
 Schizofrenia	Sintomi negativi:	Negative symptoms			ok
 Schizofrenia	Appiattimento affettivo	Blunted affect		Reduced affect display	ok
 Schizofrenia	Alogia	Alogia	Alogia	Alogia	ok
@@ -153,6 +167,8 @@ Schizofrenia	Disturbo schizofreniforme	Schizophreniform disorder	Disturbo schizo
 Schizofrenia	Disturbo delirante	Delusional disorder	Disturbo delirante	Delusional disorder	ok
 Schizofrenia	Disturbo psicotico breve	Brief psychotic disorder	Disturbo psicotico breve	Brief psychotic disorder	ok
 Schizofrenia	Paranoia	Paranoia	Paranoia	Paranoia	ok
+Schizofrenia	Psicosi post partum	Postpartum psychosis		Postpartum psychosis	ok
+Schizofrenia	Psicosi da sostanze	Substance-induced psychosis		Substance-induced psychosis	ok
 Schizofrenia	Spiegazioni:	Explanations			ok
 Schizofrenia	Ipotesi dopaminergica	Dopamine hypothesis		Dopamine hypothesis of schizophrenia	ok
 Schizofrenia	Ipotesi glutammatergica	Glutamate hypothesis		Glutamate hypothesis of schizophrenia	ok
@@ -179,6 +195,7 @@ Disturbi alimentari	ARFID	ARFID	Disturbo evitante/restrittivo dell'assunzione di
 Disturbi alimentari	Pica	Pica	Picacismo	Pica (disorder)	ok
 Disturbi alimentari	Ruminazione alimentare	Rumination syndrome	Sindrome di ruminazione	Rumination syndrome	ok
 Disturbi alimentari	Ortoressia	Orthorexia	Ortoressia	Orthorexia nervosa	ok
+Disturbi alimentari	Sindrome da alimentazione notturna	Night eating syndrome	Sindrome da alimentazione notturna	Night eating syndrome	ok
 Disturbi alimentari	Comportamenti:	Behaviors			ok
 Disturbi alimentari	Restrizione alimentare	Food restriction		Dieting	ok
 Disturbi alimentari	Abbuffata	Binge eating		Binge eating	ok
@@ -192,6 +209,7 @@ Disturbi alimentari	Amenorrea	Amenorrhea	Amenorrea	Amenorrhea	ok
 Disturbi alimentari	Osteoporosi	Osteoporosis	Osteoporosi	Osteoporosis	ok
 Disturbi alimentari	Ipokaliemia	Hypokalemia	Ipokaliemia	Hypokalemia	ok
 Disturbi alimentari	Sindrome da rialimentazione	Refeeding syndrome	Sindrome da rialimentazione	Refeeding syndrome	ok
+Disturbi alimentari	Disturbo dell'immagine corporea	Body image disturbance	Disturbo dell'immagine corporea	Body image disturbance	ok
 Disturbi alimentari	Fattori:	Factors			ok
 Disturbi alimentari	Perfezionismo	Perfectionism	Perfezionismo	Perfectionism (psychology)	ok
 Disturbi alimentari	Ideale di magrezza	Thin ideal		Thin ideal	ok
@@ -212,6 +230,7 @@ Dipendenze	Dipendenza da cocaina	Cocaine dependence	Dipendenza da cocaina	Cocain
 Dipendenze	Dipendenza da cannabis	Cannabis dependence	Dipendenza da cannabis	Cannabis use disorder	ok
 Dipendenze	Dipendenza da farmaci	Prescription drug addiction		Prescription drug addiction	ok
 Dipendenze	Disturbo da uso di sostanze	Substance use disorder	Disturbo da uso di sostanze	Substance use disorder	ok
+Dipendenze	Disturbo da uso di stimolanti	Stimulant use disorder		Stimulant use disorder	ok
 Dipendenze	Comportamentali:	Behavioral			ok
 Dipendenze	Gioco d'azzardo patologico	Problem gambling	Disturbo da gioco d'azzardo	Problem gambling	ok
 Dipendenze	Dipendenza da internet	Internet addiction	Dipendenza da Internet	Internet addiction disorder	ok
@@ -308,6 +327,11 @@ Disturbi di personalità	Terapia dialettico-comportamentale	Dialectical behavior
 Disturbi di personalità	Terapia basata sulla mentalizzazione	Mentalization-based treatment	Trattamento basato sulla mentalizzazione	Mentalization-based treatment	ok
 Disturbi di personalità	Schema therapy	Schema therapy	Schema therapy	Schema therapy	ok
 Disturbi di personalità	Terapia focalizzata sul transfert	Transference-focused psychotherapy	Psicoterapia focalizzata sul transfert	Transference-focused psychotherapy	ok
+Disturbi di personalità	Diagnosi discusse:	Disputed diagnoses			ok
+Disturbi di personalità	Disturbo depressivo di personalità	Depressive personality disorder	Disturbo depressivo di personalità	Depressive personality disorder	ok
+Disturbi di personalità	Passivo-aggressivo di personalità	Passive–aggressive personality disorder	Disturbo di personalità passivo-aggressivo	Passive–aggressive personality disorder	ok
+Disturbi di personalità	Sadico di personalità	Sadistic personality disorder	Disturbo sadico di personalità	Sadistic personality disorder	ok
+Disturbi di personalità	Narcisismo maligno	Malignant narcissism	Narcisismo maligno	Malignant narcissism	ok
 Autismo	Caratteristiche:	Characteristics			ok
 Autismo	Comunicazione sociale	Social communication	Competenza sociale	Social skills	ok
 Autismo	Interessi ristretti	Restricted interests		Special interest (autism)	ok
@@ -512,6 +536,16 @@ Manuali diagnostici	Medicalizzazione	Medicalization		Medicalization	ok
 Manuali diagnostici	Omosessualità e DSM	Homosexuality and the DSM		Homosexuality in the DSM	ok
 Manuali diagnostici	Sindromi culturali	Culture-bound syndromes	Sindrome culturale	Culture-bound syndrome	ok
 Manuali diagnostici	Modello categoriale e dimensionale	Categorical and dimensional models		Classification of mental disorders	ok
+Manuali diagnostici	Disforia di genere	Gender dysphoria	Disforia di genere	Gender dysphoria	ok
+Manuali diagnostici	Sindromi legate alla cultura:	Culture-bound syndromes			ok
+Manuali diagnostici	Koro	Koro	Sindrome di Koro	Koro (disease)	ok
+Manuali diagnostici	Dhat	Dhat syndrome		Dhat syndrome	ok
+Manuali diagnostici	Hwabyeong	Hwabyeong		Hwabyeong	ok
+Manuali diagnostici	Susto	Susto		Susto	ok
+Manuali diagnostici	Taijin kyofusho	Taijin kyofusho		Taijin kyofusho	ok
+Manuali diagnostici	Ataque de nervios	Ataque de nervios		Ataque de nervios	ok
+Manuali diagnostici	Amok	Running amok	Amok (psicologia)	Amok syndrome	ok
+Manuali diagnostici	Latah	Latah	Latah	Latah	ok
 Test psicologici	Personalità:	Personality			ok
 Test psicologici	MMPI	MMPI	Minnesota Multiphasic Personality Inventory	Minnesota Multiphasic Personality Inventory	ok
 Test psicologici	Inventario di Millon	Millon inventory		Millon Clinical Multiaxial Inventory	ok
@@ -555,12 +589,15 @@ Psichiatria	Psichiatria sociale	Social psychiatry		Social psychiatry	ok
 Psichiatria	Psichiatria fenomenologica	Phenomenological psychiatry		Phenomenology (psychology)	ok
 Psichiatria	Antipsichiatria	Anti-psychiatry	Antipsichiatria	Anti-psychiatry	ok
 Psichiatria	Modello biopsicosociale	Biopsychosocial model	Modello biopsicosociale	Biopsychosocial model	ok
+Psichiatria	Psichiatria computazionale	Computational psychiatry	Neuroscienze computazionali	Computational neuroscience	ok
 Psichiatria	Specialità:	Specialties			ok
 Psichiatria	Neuropsichiatria infantile	Child psychiatry	Neuropsichiatria infantile	Child and adolescent psychiatry	ok
 Psichiatria	Psicogeriatria	Geriatric psychiatry		Geriatric psychiatry	ok
 Psichiatria	Psichiatria forense	Forensic psychiatry	Psichiatria forense	Forensic psychiatry	ok
 Psichiatria	Psichiatria di consultazione	Consultation-liaison psychiatry		Liaison psychiatry	ok
 Psichiatria	Etnopsichiatria	Ethnopsychiatry		Cross-cultural psychiatry	ok
+Psichiatria	Psichiatria perinatale	Perinatal psychiatry		Postpartum depression	ok
+Psichiatria	Psico-oncologia	Psycho-oncology	Psiconcologia	Psycho-oncology	ok
 Psichiatria	Servizi:	Services			ok
 Psichiatria	Reparto psichiatrico	Psychiatric ward	Ospedale psichiatrico	Psychiatric hospital	ok
 Psichiatria	Centro di salute mentale	Community mental health center		Community mental health service	ok
@@ -602,6 +639,9 @@ Psicoterapia	Musicoterapia	Music therapy	Musicoterapia	Music therapy	ok
 Psicoterapia	Danzaterapia	Dance therapy	Danzaterapia	Dance therapy	ok
 Psicoterapia	Drammaterapia	Drama therapy	Drammaterapia	Drama therapy	ok
 Psicoterapia	Terapia del gioco	Play therapy	Play therapy	Play therapy	ok
+Psicoterapia	Biblioterapia	Bibliotherapy	Biblioterapia	Bibliotherapy	ok
+Psicoterapia	Terapia assistita con animali	Animal-assisted therapy	Pet therapy	Animal-assisted therapy	ok
+Psicoterapia	Terapia nella natura	Wilderness therapy		Wilderness therapy	ok
 Psicoterapia	Corpo e suggestione:	Body and suggestion			ok
 Psicoterapia	Ipnoterapia	Hypnotherapy	Ipnositerapia	Hypnotherapy	ok
 Psicoterapia	Training autogeno	Autogenic training	Training autogeno	Autogenic training	ok
@@ -650,6 +690,7 @@ Terapia cognitivo-comportamentale	CBT per l'insonnia	CBT for insomnia		Cognitive
 Terapia cognitivo-comportamentale	CBT centrata sul trauma	Trauma-focused CBT		Trauma focused cognitive behavioral therapy	ok
 Terapia cognitivo-comportamentale	CBT via internet	Internet CBT	Psicoterapia cognitivo-comportamentale	Cognitive behavioral therapy	ok
 Terapia cognitivo-comportamentale	CBT per la psicosi	CBT for psychosis	Psicoterapia cognitivo-comportamentale	Cognitive behavioral therapy	ok
+Terapia cognitivo-comportamentale	Terapia razionale emotiva	Rational emotive behavior therapy	Psicoterapia RET - REBT	Rational emotive behavior therapy	ok
 Psicoanalisi	Struttura della psiche:	Structure of the psyche			ok
 Psicoanalisi	Inconscio	Unconscious	Inconscio	Unconscious mind	ok
 Psicoanalisi	Preconscio	Preconscious	Preconscio	Preconscious	ok
@@ -718,6 +759,7 @@ Psicofarmaci	Litio	Lithium	Sali di litio	Lithium (medication)	ok
 Psicofarmaci	Acido valproico	Valproate	Acido valproico	Valproate	ok
 Psicofarmaci	Carbamazepina	Carbamazepine	Carbamazepina	Carbamazepine	ok
 Psicofarmaci	Metilfenidato	Methylphenidate	Metilfenidato	Methylphenidate	ok
+Psicofarmaci	Lamotrigina	Lamotrigine	Lamotrigina	Lamotrigine	ok
 Psicofarmaci	Rischi:	Risks			ok
 Psicofarmaci	Sindrome da sospensione	Discontinuation syndrome	Sindrome da astinenza da antidepressivi	Antidepressant discontinuation syndrome	ok
 Psicofarmaci	Sindrome serotoninergica	Serotonin syndrome	Sindrome serotoninergica	Serotonin syndrome	ok
@@ -954,6 +996,7 @@ Prevenzione	Limitazione dei mezzi	Means restriction		Suicide prevention	ok
 Prevenzione	Effetto Werther	Werther effect	Effetto Werther	Copycat suicide	ok
 Prevenzione	Effetto Papageno	Papageno effect	Effetto Papageno	Papageno effect	ok
 Prevenzione	Crisi suicidaria	Suicidal crisis		Suicide crisis	ok
+Prevenzione	Intervento sul rischio di suicidio	Suicide intervention		Suicide intervention	ok
 Prevenzione	Infanzia e adolescenza:	Childhood and adolescence			ok
 Prevenzione	Bullismo	Bullying	Bullismo	Bullying	ok
 Prevenzione	Cyberbullismo	Cyberbullying	Cyberbullismo	Cyberbullying	ok
@@ -992,6 +1035,7 @@ Salute mentale sul lavoro	Assenteismo	Absenteeism	Assenteismo	Absenteeism	ok
 Salute mentale sul lavoro	Stacanovismo	Workaholism		Workaholic	ok
 Salute mentale sul lavoro	Lavoro emotivo	Emotional labor		Emotional labor	ok
 Salute mentale sul lavoro	Tecnostress	Technostress	Tecnostress	Technostress	ok
+Salute mentale sul lavoro	Dimissioni silenziose	Quiet quitting	Quiet quitting	Quiet quitting	ok
 Salute mentale sul lavoro	Tutele:	Protections			ok
 Salute mentale sul lavoro	Valutazione dello stress da lavoro	Work-related stress assessment		Psychosocial hazard	ok
 Salute mentale sul lavoro	Diritto alla disconnessione	Right to disconnect		Right to disconnect	ok
@@ -1003,3 +1047,170 @@ Salute mentale sul lavoro	Equilibrio vita-lavoro	Work-life balance	Work-life bal
 Salute mentale sul lavoro	Soddisfazione lavorativa	Job satisfaction		Job satisfaction	ok
 Salute mentale sul lavoro	Sportello psicologico aziendale	Employee assistance program		Employee assistance program	ok
 Salute mentale sul lavoro	Inserimento lavorativo assistito	Supported employment		Supported employment	ok
+Disturbi del sonno	Insonnia e sonnolenza:	Insomnia and sleepiness			ok
+Disturbi del sonno	Insonnia	Insomnia	Insonnia	Insomnia	ok
+Disturbi del sonno	Ipersonnia	Hypersomnia	Ipersonnia	Hypersomnia	ok
+Disturbi del sonno	Narcolessia	Narcolepsy	Narcolessia	Narcolepsy	ok
+Disturbi del sonno	Cataplessia	Cataplexy	Cataplessia	Cataplexy	ok
+Disturbi del sonno	Sindrome di Kleine-Levin	Kleine–Levin syndrome	Sindrome di Kleine-Levin	Kleine–Levin syndrome	ok
+Disturbi del sonno	Privazione del sonno	Sleep deprivation	Privazione del sonno	Sleep deprivation	ok
+Disturbi del sonno	Parasonnie:	Parasomnias			ok
+Disturbi del sonno	Sonnambulismo	Sleepwalking	Sonnambulismo	Sleepwalking	ok
+Disturbi del sonno	Terrore notturno	Night terror	Terrore notturno	Night terror	ok
+Disturbi del sonno	Incubo	Nightmare	Incubo	Nightmare	ok
+Disturbi del sonno	Paralisi nel sonno	Sleep paralysis	Paralisi nel sonno	Sleep paralysis	ok
+Disturbi del sonno	Sonniloquio	Sleep-talking	Sonniloquio	Sleep-talking	ok
+Disturbi del sonno	Enuresi notturna	Bedwetting	Enuresi	Nocturnal enuresis	ok
+Disturbi del sonno	Disturbo del sonno REM	REM sleep behavior disorder	Disturbo comportamentale del sonno REM	Rapid eye movement sleep behavior disorder	ok
+Disturbi del sonno	Respiro e movimento:	Breathing and movement			ok
+Disturbi del sonno	Apnee ostruttive del sonno	Obstructive sleep apnea	Sindrome delle apnee ostruttive nel sonno	Obstructive sleep apnea	ok
+Disturbi del sonno	Apnea centrale del sonno	Central sleep apnea	Apnea centrale nel sonno	Central sleep apnea	ok
+Disturbi del sonno	Russamento	Snoring	Roncopatia	Snoring	ok
+Disturbi del sonno	Sindrome delle gambe senza riposo	Restless legs syndrome	Sindrome delle gambe senza riposo	Restless legs syndrome	ok
+Disturbi del sonno	Movimenti periodici degli arti	Periodic limb movement disorder		Periodic limb movement disorder	ok
+Disturbi del sonno	Bruxismo	Bruxism	Bruxismo	Bruxism	ok
+Disturbi del sonno	Ritmo sonno-veglia:	Sleep–wake rhythm			ok
+Disturbi del sonno	Jet lag	Jet lag	Jet lag	Jet lag	ok
+Disturbi del sonno	Fase del sonno ritardata	Delayed sleep phase disorder	Sindrome da sonno posticipato	Delayed sleep phase disorder	ok
+Disturbi del sonno	Fase del sonno anticipata	Advanced sleep phase disorder	Sindrome da sonno anticipato	Advanced sleep phase disorder	ok
+Disturbi del sonno	Disturbo da lavoro a turni	Shift work sleep disorder	Disturbo del sonno da lavoro a turni	Shift work sleep disorder	ok
+Disturbi del sonno	Sonno-veglia non di 24 ore	Non-24-hour sleep–wake disorder	Sindrome da ciclo sonno-veglia alterato	Non-24-hour sleep-wake rhythm disorder	ok
+Disturbi del sonno	Esami e cure:	Tests and treatments			ok
+Disturbi del sonno	Polisonnografia	Polysomnography	Polisonnografia	Polysomnography	ok
+Disturbi del sonno	Actigrafia	Actigraphy		Actigraphy	ok
+Disturbi del sonno	Scala di Epworth	Epworth Sleepiness Scale		Epworth Sleepiness Scale	ok
+Disturbi del sonno	CBT per l'insonnia	CBT for insomnia		Cognitive behavioral therapy for insomnia	ok
+Disturbi del sonno	Igiene del sonno	Sleep hygiene	Igiene del sonno	Sleep hygiene	ok
+Disturbi del sonno	Melatonina	Melatonin	Melatonina	Melatonin	ok
+Disturbi sessuali	Desiderio ed eccitazione:	Desire and arousal			ok
+Disturbi sessuali	Desiderio sessuale ipoattivo	Hypoactive sexual desire disorder	Disturbo ipoattivo del desiderio sessuale	Hypoactive sexual desire disorder	ok
+Disturbi sessuali	Disturbo dell'eccitazione sessuale	Sexual arousal disorder		Sexual arousal disorder	ok
+Disturbi sessuali	Disfunzione erettile	Erectile dysfunction	Disfunzione erettile	Erectile dysfunction	ok
+Disturbi sessuali	Avversione sessuale	Sexual aversion disorder	Disturbo ipoattivo del desiderio sessuale	Hypoactive sexual desire disorder	ok
+Disturbi sessuali	Ipersessualità	Hypersexuality	Ipersessualità	Hypersexuality	ok
+Disturbi sessuali	Orgasmo e dolore:	Orgasm and pain			ok
+Disturbi sessuali	Anorgasmia	Anorgasmia	Anorgasmia	Anorgasmia	ok
+Disturbi sessuali	Eiaculazione precoce	Premature ejaculation	Eiaculazione precoce	Premature ejaculation	ok
+Disturbi sessuali	Eiaculazione ritardata	Delayed ejaculation	Eiaculazione ritardata	Delayed ejaculation	ok
+Disturbi sessuali	Vaginismo	Vaginismus	Vaginismo	Vaginismus	ok
+Disturbi sessuali	Dispareunia	Dyspareunia	Dispareunia	Dyspareunia	ok
+Disturbi sessuali	Parafilie:	Paraphilias			ok
+Disturbi sessuali	Parafilia	Paraphilia	Parafilia	Paraphilia	ok
+Disturbi sessuali	Pedofilia	Pedophilia	Pedofilia	Pedophilia	ok
+Disturbi sessuali	Esibizionismo	Exhibitionism	Esibizionismo	Exhibitionism	ok
+Disturbi sessuali	Voyeurismo	Voyeurism	Voyeurismo	Voyeurism	ok
+Disturbi sessuali	Frotteurismo	Frotteurism	Frotteurismo	Frotteurism	ok
+Disturbi sessuali	Feticismo sessuale	Sexual fetishism	Feticismo (sessualità)	Sexual fetishism	ok
+Disturbi sessuali	Sadismo sessuale	Sexual sadism disorder		Sexual sadism disorder	ok
+Disturbi sessuali	Cure:	Treatments			ok
+Disturbi sessuali	Sessuologia	Sexology	Sessuologia	Sexology	ok
+Disturbi sessuali	Terapia sessuale	Sex therapy		Sex therapy	ok
+Disturbi sessuali	Focalizzazione sensoriale	Sensate focus		Sensate focus	ok
+Disturbi somatici	Sintomi nel corpo:	Symptoms in the body			ok
+Disturbi somatici	Somatizzazione	Somatization	Somatizzazione	Somatization	ok
+Disturbi somatici	Disturbo di conversione	Conversion disorder		Functional neurological symptom disorder	ok
+Disturbi somatici	Ipocondria	Hypochondria	Ipocondria	Hypochondria	ok
+Disturbi somatici	Crisi psicogene non epilettiche	Psychogenic non-epileptic seizures	Convulsioni psicogene non epilettiche	Psychogenic non-epileptic seizure	ok
+Disturbi somatici	Gravidanza isterica	False pregnancy	Pseudociesi	False pregnancy	ok
+Disturbi somatici	Sintomi senza spiegazione medica	Medically unexplained symptoms		Medically unexplained physical symptoms	ok
+Disturbi somatici	Malattie simulate:	Feigned illness			ok
+Disturbi somatici	Disturbo fittizio	Factitious disorder		Factitious disorder	ok
+Disturbi somatici	Sindrome di Münchhausen	Munchausen syndrome	Sindrome di Münchhausen	Factitious disorder imposed on self	ok
+Disturbi somatici	Sindrome di Münchhausen per procura	Munchausen by proxy	Sindrome di Münchhausen per procura	Factitious disorder imposed on another	ok
+Disturbi somatici	Simulazione di malattia	Malingering	Patomimia	Malingering	ok
+Disturbi somatici	Mente e malattia:	Mind and illness			ok
+Disturbi somatici	Disturbi psicosomatici	Psychosomatic disorders	Psicosomatica	Psychosomatic medicine	ok
+Disturbi somatici	Effetto nocebo	Nocebo	Nocebo	Nocebo	ok
+Disturbi somatici	Malattia psicogena di massa	Mass psychogenic illness		Mass psychogenic illness	ok
+Disturbi somatici	Cybercondria	Cyberchondria	Cybercondria	Cyberchondria	ok
+Disturbi somatici	Diagnosi storiche:	Historical diagnoses			ok
+Disturbi somatici	Isteria	Hysteria	Isteria	Hysteria	ok
+Disturbi somatici	Nevrastenia	Neurasthenia	Esaurimento nervoso	Neurasthenia	ok
+Disturbi somatici	Nevrosi	Neurosis	Nevrosi	Neurosis	ok
+Disturbi neurocognitivi	Demenze:	Dementias			ok
+Disturbi neurocognitivi	Demenza	Dementia	Demenza	Dementia	ok
+Disturbi neurocognitivi	Malattia di Alzheimer	Alzheimer's disease	Malattia di Alzheimer	Alzheimer's disease	ok
+Disturbi neurocognitivi	Demenza vascolare	Vascular dementia	Demenza vascolare	Vascular dementia	ok
+Disturbi neurocognitivi	Demenza a corpi di Lewy	Lewy body dementia	Demenza a corpi di Lewy	Dementia with Lewy bodies	ok
+Disturbi neurocognitivi	Demenza frontotemporale	Frontotemporal dementia	Demenza frontotemporale	Frontotemporal dementia	ok
+Disturbi neurocognitivi	Demenza da alcol	Alcohol-related dementia		Alcohol-related brain damage	ok
+Disturbi neurocognitivi	Memoria e confusione:	Memory and confusion			ok
+Disturbi neurocognitivi	Delirium	Delirium	Delirium	Delirium	ok
+Disturbi neurocognitivi	Amnesia	Amnesia	Amnesia	Amnesia	ok
+Disturbi neurocognitivi	Sindrome di Korsakoff	Korsakoff syndrome	Sindrome di Korsakoff	Korsakoff syndrome	ok
+Disturbi neurocognitivi	Decadimento cognitivo lieve	Mild cognitive impairment	Mild Cognitive Impairment	Mild cognitive impairment	ok
+Disturbi neurocognitivi	Sindrome post-commotiva	Post-concussion syndrome	Sindrome postcommozionale	Post-concussion syndrome	ok
+Disturbi neurocognitivi	Sintomi del comportamento:	Behavioural symptoms			ok
+Disturbi neurocognitivi	Agitazione psicomotoria	Psychomotor agitation		Psychomotor agitation	ok
+Disturbi neurocognitivi	Vagabondaggio	Wandering		Wandering (dementia)	ok
+Disturbi neurocognitivi	Sindrome del tramonto	Sundowning		Sundowning	ok
+Disturbi neurocognitivi	Confabulazione	Confabulation	Confabulazione	Confabulation	ok
+Disturbi neurocognitivi	Assistenza:	Care			ok
+Disturbi neurocognitivi	Terapia della reminiscenza	Reminiscence therapy		Reminiscence therapy	ok
+Disturbi neurocognitivi	Terapia di validazione	Validation therapy		Validation therapy	ok
+Disturbi neurocognitivi	Villaggio per persone con demenza	Hogeweyk		Hogeweyk	ok
+Disturbi neurocognitivi	Caregiver	Caregiver	Assistente familiare	Caregiver	ok
+Disturbi del controllo degli impulsi	Forme:	Types			ok
+Disturbi del controllo degli impulsi	Cleptomania	Kleptomania	Cleptomania	Kleptomania	ok
+Disturbi del controllo degli impulsi	Piromania	Pyromania	Piromania	Pyromania	ok
+Disturbi del controllo degli impulsi	Disturbo esplosivo intermittente	Intermittent explosive disorder	Disturbo esplosivo intermittente	Intermittent explosive disorder	ok
+Disturbi del controllo degli impulsi	Tricotillomania	Trichotillomania	Tricotillomania	Trichotillomania	ok
+Disturbi del controllo degli impulsi	Shopping compulsivo	Compulsive buying	Sindrome da acquisto compulsivo	Compulsive buying disorder	ok
+Disturbi del controllo degli impulsi	Bambini e ragazzi:	Children and teenagers			ok
+Disturbi del controllo degli impulsi	Disturbo della condotta	Conduct disorder	Disturbo della condotta	Conduct disorder	ok
+Disturbi del controllo degli impulsi	Disturbo oppositivo provocatorio	Oppositional defiant disorder	Disturbo oppositivo provocatorio	Oppositional defiant disorder	ok
+Disturbi del controllo degli impulsi	Disregolazione dell'umore dirompente	DMDD		Disruptive mood dysregulation disorder	ok
+Disturbi del controllo degli impulsi	Meccanismi:	Mechanisms			ok
+Disturbi del controllo degli impulsi	Impulsività	Impulsivity	Impulsività	Impulsivity	ok
+Disturbi del controllo degli impulsi	Autocontrollo	Self-control		Self-control	ok
+Disturbi del controllo degli impulsi	Controllo inibitorio	Inhibitory control		Inhibitory control	ok
+Disturbi del controllo degli impulsi	Disinibizione	Disinhibition	Disinibizione	Disinhibition	ok
+Disturbi del controllo degli impulsi	Cure:	Treatments			ok
+Disturbi del controllo degli impulsi	Terapia multisistemica	Multisystemic therapy		Multisystemic therapy	ok
+Disturbi del controllo degli impulsi	Parent training	Parent management training	Parent training	Parent management training	ok
+Disturbi del controllo degli impulsi	Gestione della rabbia	Anger management		Anger management	ok
+Disturbi motori	Tic:	Tics			ok
+Disturbi motori	Tic	Tic	Tic (medicina)	Tic	ok
+Disturbi motori	Sindrome di Tourette	Tourette syndrome	Sindrome di Tourette	Tourette syndrome	ok
+Disturbi motori	Coprolalia	Coprolalia	Coprolalia	Coprolalia	ok
+Disturbi motori	Palilalia	Palilalia		Palilalia	ok
+Disturbi motori	Ecoprassia	Echopraxia	Ecoprassia	Echopraxia	ok
+Disturbi motori	Movimento e coordinazione:	Movement and coordination			ok
+Disturbi motori	Disprassia	Dyspraxia	Disprassia	Developmental coordination disorder	ok
+Disturbi motori	Disgrafia	Dysgraphia	Disgrafia	Dysgraphia	ok
+Disturbi motori	Disturbo da movimenti stereotipati	Stereotypic movement disorder		Stereotypic movement disorder	ok
+Disturbi motori	Cure:	Treatments			ok
+Disturbi motori	Inversione dell'abitudine	Habit reversal training		Habit reversal training	ok
+Disturbi motori	Aripiprazolo	Aripiprazole	Aripiprazolo	Aripiprazole	ok
+Disturbi motori	Psicomotricità	Psychomotricity	Psicomotricità		ok
+Disturbi della comunicazione	Forme:	Types			ok
+Disturbi della comunicazione	Disturbo del linguaggio	Developmental language disorder		Developmental language disorder	ok
+Disturbi della comunicazione	Disturbo fonologico	Speech sound disorder		Speech sound disorder	ok
+Disturbi della comunicazione	Balbuzie	Stuttering	Balbuzie	Stuttering	ok
+Disturbi della comunicazione	Tumultus sermonis	Cluttering		Cluttering	ok
+Disturbi della comunicazione	Disturbo della comunicazione sociale	Social communication disorder		Social (pragmatic) communication disorder	ok
+Disturbi della comunicazione	Mutismo selettivo	Selective mutism	Mutismo selettivo	Selective mutism	ok
+Disturbi della comunicazione	Segni:	Signs			ok
+Disturbi della comunicazione	Ritardo della parola	Speech delay		Speech delay	ok
+Disturbi della comunicazione	Ritardo del linguaggio	Language delay		Language delay	ok
+Disturbi della comunicazione	Ecolalia	Echolalia	Ecolalia	Echolalia	ok
+Disturbi della comunicazione	Sostegni:	Support			ok
+Disturbi della comunicazione	Logopedia	Speech therapy	Logopedia	Speech–language pathology	ok
+Disturbi della comunicazione	Comunicazione aumentativa	Augmentative communication	Comunicazione aumentativa e alternativa	Augmentative and alternative communication	ok
+Disturbi della comunicazione	PECS	PECS	Sistema di comunicazione per scambio di immagini	Picture Exchange Communication System	ok
+Disturbi della comunicazione	Makaton	Makaton	Makaton	Makaton	ok
+Disturbi dissociativi	Forme:	Types			ok
+Disturbi dissociativi	Disturbo dissociativo dell'identità	Dissociative identity disorder	Disturbo dissociativo dell'identità	Dissociative identity disorder	ok
+Disturbi dissociativi	Amnesia dissociativa	Dissociative amnesia		Dissociative amnesia	ok
+Disturbi dissociativi	Fuga dissociativa	Dissociative fugue	Fuga psicogena	Dissociative fugue	ok
+Disturbi dissociativi	Disturbo di depersonalizzazione	Depersonalization disorder		Depersonalization-derealization disorder	ok
+Disturbi dissociativi	Trance	Trance	Trance	Trance	ok
+Disturbi dissociativi	Sintomi:	Symptoms			ok
+Disturbi dissociativi	Dissociazione	Dissociation	Dissociazione (psicologia)	Dissociation (psychology)	ok
+Disturbi dissociativi	Depersonalizzazione	Depersonalization	Depersonalizzazione	Depersonalization	ok
+Disturbi dissociativi	Derealizzazione	Derealization	Derealizzazione	Derealization	ok
+Disturbi dissociativi	Assorbimento mentale	Absorption		Absorption (psychology)	ok
+Disturbi dissociativi	Discussioni:	Debates			ok
+Disturbi dissociativi	Ricordi rimossi	Repressed memory		Repressed memory	ok
+Disturbi dissociativi	Falsi ricordi	False memory	Falso ricordo	False memory	ok
+Disturbi dissociativi	Panico satanico	Satanic panic	Abuso rituale satanico	Satanic panic	ok

@@ -1,8 +1,8 @@
 # Psicologia
 
 ## Psicoanalisi
-Struttura della psiche: Es, Io, Super-io, Inconscio, Preconscio, Libido
-Sviluppo psicosessuale: Fase orale, Fase anale, Fase fallica, Fase di latenza, Fase genitale, Complesso di Edipo
+Struttura della psiche: Es, Io, Super-io, Inconscio, Preconscio, Libido, Teoria psicoanalitica
+Sviluppo psicosessuale: Fase orale, Fase anale, Fase fallica, Fase di latenza, Fase genitale, Complesso di Edipo, Tre saggi sulla teoria sessuale
 Meccanismi di difesa: Rimozione, Proiezione, Negazione, Sublimazione, Formazione reattiva, Spostamento
 Tecnica: Associazione libera, Interpretazione dei sogni, Transfert, Controtransfert, Lapsus freudiano, Catarsi
 Correnti: Psicologia analitica, Psicologia individuale, Psicologia dell'Io, Relazioni oggettuali, Psicologia del Sé, Psicoanalisi lacaniana
@@ -35,7 +35,7 @@ Idee: Autorealizzazione, Potenziale umano, Libero arbitrio, Olismo, Esperienza s
 Teorie: Gerarchia dei bisogni, Teoria della personalità di Rogers, Esperienze di picco, Concetto di sé, Metabisogni
 Terapie: Terapia centrata sul cliente, Logoterapia, Terapia della Gestalt, Psicoterapia esistenziale, Psicodramma, Gruppi di incontro
 Atteggiamenti del terapeuta: Empatia, Accettazione incondizionata, Congruenza, Ascolto attivo
-Radici ed eredità: Esistenzialismo, Fenomenologia, Psicologia transpersonale, Psicologia positiva, Counseling
+Radici ed eredità: Esistenzialismo, Fenomenologia, Psicologia transpersonale, Psicologia positiva, Counseling, Uno psicologo nei lager
 
 ## Percezione
 Sensi: Percezione visiva, Percezione uditiva, Percezione tattile, Percezione olfattiva, Propriocezione, Percezione del dolore, Interocezione
@@ -65,7 +65,7 @@ Migliorarla: Mnemotecniche, Tecnica dei loci, Raggruppamento, Effetto spaziatura
 Unità: Concetti, Categorie, Prototipi, Immagini mentali, Modelli mentali, Schemi
 Ragionamento: Ragionamento deduttivo, Ragionamento induttivo, Ragionamento analogico, Ragionamento controfattuale, Ragionamento morale, Compito di selezione di Wason
 Risoluzione di problemi: Insight, Spazio del problema, Analisi mezzi-fini, Prova ed errore, Fissità funzionale, Torre di Hanoi
-Decisione: Processo decisionale, Razionalità limitata, Teoria del prospetto, Intuizione, Paradosso della scelta
+Decisione: Processo decisionale, Razionalità limitata, Teoria del prospetto, Intuizione, Paradosso della scelta, Irrazionalità
 Stili: Pensiero critico, Pensiero laterale, Pensiero divergente, Pensiero convergente, Pensiero astratto, Pensiero magico
 Pensare sui propri pensieri: Metacognizione, Introspezione, Ruminazione, Monologo interiore, Teoria della mente
 
@@ -107,6 +107,7 @@ Altri stati affettivi: Nostalgia, Noia, Malinconia, Speranza, Meraviglia, Solitu
 Teorie: Teoria di James-Lange, Teoria di Cannon-Bard, Teoria dei due fattori, Teoria della valutazione, Teoria dell'emozione costruita, Ruota delle emozioni
 Espressione: Espressioni facciali, Microespressioni, Pianto, Riso, Sorriso di Duchenne, Facial Action Coding System
 Regolazione: Regolazione emotiva, Intelligenza emotiva, Rivalutazione cognitiva, Soppressione espressiva, Alessitimia, Contagio emotivo
+Sentimenti: Sentimento, Fastidio, Desiderio, Delusione, Dubbio, Dispiacere, Pietà, Rimpianto
 
 ## Motivazione
 Tipi: Motivazione intrinseca, Motivazione estrinseca, Pulsioni, Istinto, Curiosità, Incentivi
@@ -153,7 +154,7 @@ Rabbia che fa male: Disturbo esplosivo intermittente, Aggressività passiva, Ven
 Sguardi sulla rabbia: Teoria frustrazione-aggressività, Teoria della catarsi, De ira, Ira nei vizi capitali, Rabbia sociale
 
 ## Amore
-Forme: Amore romantico, Infatuazione, Amore platonico, Amore materno, Amore non corrisposto, Limerenza, Amore di sé
+Forme: Amore romantico, Infatuazione, Amore platonico, Amore materno, Amore non corrisposto, Limerenza, Amore di sé, Amore incondizionato
 Teorie: Teoria triangolare dell'amore, Colori dell'amore, Stili di attaccamento, Amore passionale e di compagnia, Basi biologiche dell'amore
 Componenti: Intimità, Passione, Impegno, Attrazione interpersonale, Desiderio sessuale, Affetto
 Chimica: Ossitocina, Dopamina, Vasopressina, Feromoni, Endorfine
@@ -225,7 +226,7 @@ Sé: Concetto di sé, Autoconsapevolezza, Schema di sé, Sé ideale, Sé dialogi
 Formazione: Formazione dell'identità, Crisi d'identità, Fase dello specchio, Identificazione, Socializzazione
 Identità sociali: Identità sociale, Identità di genere, Identità etnica, Identità nazionale, Identità online, Identità biculturale
 Narrazione: Identità narrativa, Memoria autobiografica, Continuità personale, Nome proprio, Presentazione di sé
-Identità in crisi: Disturbo dissociativo dell'identità, Depersonalizzazione, Deindividuazione, Diffusione dell'identità, Sindrome dell'impostore
+Identità in crisi: Disturbo dissociativo dell'identità, Depersonalizzazione, Deindividuazione, Diffusione dell'identità, Sindrome dell'impostore, Crisi esistenziale
 Culture: Individualismo, Collettivismo, Sé interdipendente, Anattā
 
 ## Autostima
@@ -240,7 +241,7 @@ Inconscio psicoanalitico: Rimosso, Pulsione, Pulsione di morte, Censura onirica,
 Inconscio cognitivo: Processi automatici, Memoria implicita, Apprendimento implicito, Priming, Elaborazione preattentiva, Percezione subliminale
 Segni: Lapsus freudiano, Sogno, Atti mancati, Sintomo nevrotico, Motto di spirito
 Vie di accesso: Ipnosi, Associazione libera, Test proiettivi, Test di associazione implicita, Scrittura automatica
-Storia dell'idea: Piccole percezioni, Filosofia dell'inconscio, Mesmerismo, Dissociazione, Ideomotricità
+Storia dell'idea: Piccole percezioni, Filosofia dell'inconscio, Mesmerismo, Dissociazione, Ideomotricità, Subconscio
 
 ## Conformismo
 Influenza sociale: Influenza normativa, Influenza informativa, Acquiescenza, Interiorizzazione, Pressione dei pari, Influenza delle minoranze
@@ -255,14 +256,14 @@ Tecniche: Piede nella porta, Porta in faccia, Colpo basso, Ma non è tutto, Paur
 Teorie: Modello ELM di Petty e Cacioppo, Modello euristico-sistematico, Dissonanza cognitiva, Teoria del giudizio sociale, Teoria dell'inoculazione, Teoria del comportamento pianificato
 Atteggiamenti: Atteggiamento, Cambiamento di atteggiamento, Credenza, Credibilità della fonte, Effetto dormiente
 Retorica: Ethos, Pathos, Logos, Argomentazione
-Usi e abusi: Pubblicità, Propaganda, Manipolazione psicologica, Lavaggio del cervello, Spinta gentile, Gaslighting
+Usi e abusi: Pubblicità, Propaganda, Manipolazione psicologica, Lavaggio del cervello, Spinta gentile, Gaslighting, Come trattare gli altri, Indottrinamento
 
 ## Pregiudizio
 Componenti: Stereotipo, Categorizzazione sociale, Discriminazione, Ingroup e outgroup, Bias implicito, Etnocentrismo
 Forme: Razzismo, Sessismo, Antisemitismo, Xenofobia, Omofobia, Abilismo, Ageismo, Classismo
 Spiegazioni: Teoria dell'identità sociale, Conflitto realistico, Capro espiatorio, Personalità autoritaria, Correlazione illusoria, Orientamento alla dominanza sociale
 Studi: Esperimento della Robbers Cave, Paradigma dei gruppi minimi, Test delle bambole, Occhi azzurri e occhi marroni, Test di associazione implicita
-Effetti: Minaccia dello stereotipo, Profezia che si autoavvera, Stigma sociale, Microaggressioni, Colpevolizzazione della vittima
+Effetti: Minaccia dello stereotipo, Profezia che si autoavvera, Stigma sociale, Microaggressioni, Colpevolizzazione della vittima, Tokenismo
 Ridurlo: Ipotesi del contatto, Classe a puzzle, Scopi sovraordinati, Educazione interculturale
 
 ## Dinamiche di gruppo
@@ -270,7 +271,7 @@ Struttura: Ruoli nel gruppo, Norme di gruppo, Coesione, Status, Leadership, Soci
 Sviluppo del gruppo: Formazione, Conflitto, Normazione, Prestazione, Scioglimento
 Prestazioni: Facilitazione sociale, Inerzia sociale, Effetto Ringelmann, Cooperazione, Competizione
 Decisioni: Pensiero di gruppo, Polarizzazione di gruppo, Consenso, Paradosso di Abilene, Saggezza della folla
-Folla: Psicologia delle folle, Deindividuazione, Panico collettivo, Comportamento collettivo
+Folla: Psicologia delle folle, Deindividuazione, Panico collettivo, Comportamento collettivo, Suggestionabilità
 Gruppi e lavoro terapeutico: Terapia di gruppo, T-group, Assunti di base di Bion, Gruppi di auto-aiuto, Psicodramma
 
 ## Relazioni affettive
@@ -328,18 +329,18 @@ Risolvere problemi: Prova ed errore, Lavorare a ritroso, Analogia, Scomposizione
 
 ## Psicologia clinica
 Valutazione: Colloquio clinico, Diagnosi psicologica, Test psicologici, DSM, Classificazione ICD, Formulazione del caso
-Psicoterapie: Terapia cognitivo-comportamentale, Terapia psicodinamica, Terapia sistemica, Terapia dialettico-comportamentale, EMDR, Terapia di accettazione e impegno, Terapia di gruppo
+Psicoterapie: Terapia cognitivo-comportamentale, Terapia psicodinamica, Terapia sistemica, Terapia dialettico-comportamentale, EMDR, Terapia di accettazione e impegno, Terapia di gruppo, Terapia cognitiva con mindfulness
 Disturbi trattati: Disturbi d'ansia, Depressione, Disturbo ossessivo-compulsivo, Disturbi alimentari, Disturbi di personalità, Dipendenze, Schizofrenia
 Relazione di cura: Alleanza terapeutica, Segreto professionale, Supervisione clinica, Consenso informato, Fattori comuni
 Prove di efficacia: Pratica basata sulle prove, Verdetto di Dodo, Effetto placebo, Studio di caso, Studio controllato randomizzato
 Campi vicini: Psicopatologia, Psichiatria, Psicologia della salute, Psicologia di comunità, Psicologia giuridica
 
 ## Psicologia del lavoro
-Persone al lavoro: Selezione del personale, Colloquio di lavoro, Analisi del lavoro, Valutazione delle prestazioni, Formazione, Orientamento professionale
+Persone al lavoro: Selezione del personale, Colloquio di lavoro, Analisi del lavoro, Valutazione delle prestazioni, Formazione, Orientamento professionale, Assessment center
 Motivazione e soddisfazione: Soddisfazione lavorativa, Teoria dei due fattori, Coinvolgimento lavorativo, Arricchimento del lavoro, Contratto psicologico
 Organizzazione: Leadership, Cultura organizzativa, Lavoro di squadra, Teoria X e Y, Sicurezza psicologica, Sviluppo organizzativo
 Salute e rischi: Burnout, Mobbing, Stress lavorativo, Equilibrio vita-lavoro, Errore umano, Ergonomia
-Studi storici: Taylorismo, Esperimenti di Hawthorne, Relazioni umane, Test Army Alpha, Psicotecnica
+Studi storici: Taylorismo, Esperimenti di Hawthorne, Relazioni umane, Test Army Alpha, Psicotecnica, Principio di Peter
 
 ## Psicologia dello sport
 Abilità mentali: Concentrazione, Visualizzazione, Dialogo interno, Definizione degli obiettivi, Rituale preparatorio, Tecniche di rilassamento
@@ -349,7 +350,7 @@ Motivazione: Autoefficacia, Orientamento all'obiettivo, Resistenza mentale, Abba
 Salute dell'atleta: Sovrallenamento, Burnout dell'atleta, Recupero dagli infortuni, Dipendenza da esercizio, Fine della carriera sportiva, Benefici mentali dell'esercizio
 
 ## Neuropsicologia
-Disturbi del linguaggio: Afasia di Broca, Afasia di Wernicke, Afasia di conduzione, Alessia, Agrafia
+Disturbi del linguaggio: Afasia di Broca, Afasia di Wernicke, Afasia di conduzione, Alessia, Agrafia, Afasia globale, Anomia
 Percezione e movimento: Agnosia, Prosopagnosia, Negligenza spaziale unilaterale, Aprassia, Arto fantasma, Anosognosia
 Memoria e controllo: Amnesia anterograda, Amnesia retrograda, Sindrome disesecutiva, Sindrome di Korsakoff, Demenza, Acalculia
 Casi famosi: Phineas Gage, Paziente H.M., Paziente Tan, Pazienti split-brain, Clive Wearing
@@ -375,7 +376,7 @@ Nascita: Psicofisica, Laboratorio di Lipsia, Strutturalismo, Introspezione, Cron
 Qualità di un test: Affidabilità, Validità, Validità di costrutto, Standardizzazione, Alfa di Cronbach, Errore standard di misura
 Teorie: Teoria classica dei test, Teoria della risposta all'item, Modello di Rasch, Teoria della generalizzabilità, Analisi fattoriale, Variabile latente
 Scale: Scala Likert, Scala di Thurstone, Scala di Guttman, Differenziale semantico, Livelli di misura, Scala visuoanalogica
-Tipi di test: Test d'intelligenza, Test di personalità, Test attitudinali, Test proiettivi, Test di profitto, Test adattivi
+Tipi di test: Test d'intelligenza, Test di personalità, Test attitudinali, Test proiettivi, Test di profitto, Test adattivi, Test di Rorschach
 Punteggi: Punteggio standard, Percentile, Distribuzione normale, Campione normativo, Scala stanine
 Problemi: Desiderabilità sociale, Bias di acquiescenza, Effetto pavimento, Effetto soffitto, Funzionamento differenziale degli item
 
@@ -392,3 +393,25 @@ Cause: P-hacking, Bias di pubblicazione, HARKing, Campioni piccoli, Pubblicare o
 Studi discussi: Esaurimento dell'io, Priming sociale, Posa di potere, Feedback facciale, Preveggenza di Bem
 Grandi verifiche: Reproducibility Project, Many Labs Project, Metanalisi, Studio di replicazione, Perché i risultati sono spesso falsi
 Rimedi: Preregistrazione, Registered report, Dati aperti, Scienza aperta, Center for Open Science, Statistica bayesiana
+
+## Campi della psicologia
+Psicologia di base: Psicologia cognitiva, Psicologia dello sviluppo, Psicologia sociale, Psicologia della personalità, Psicobiologia, Genetica del comportamento, Psicologia evoluzionista, Psicologia matematica
+Psicologia applicata: Psicologia applicata, Psicologia dell'educazione, Psicologia scolastica, Psicologia della salute, Psicologia forense, Psicologia del traffico, Psicologia militare, Comportamento del consumatore
+Società e cultura: Psicologia politica, Psicologia morale, Psicologia culturale, Psicologia transculturale, Psicologia della religione, Psicologia di comunità, Psicologia della musica, Psicologia dell'arte
+Tradizioni non occidentali: Psicologia indigena, Psicologia indiana, Psicologia buddhista, Psicologia della liberazione, Black psychology
+Radici storiche: Funzionalismo, Strutturalismo, Associazionismo, Frenologia, Fisiognomica, Psicologia dei popoli, Psicologia del profondo
+Oggetti di studio: Comportamento umano, Stato mentale, Mente, Psiche, Cognizione, Differenze di genere
+Professione e ricerca: Psicologo, Ricerca psicologica, Associazione americana di psicologia, Codice etico degli psicologi, Consulenza psicologica
+
+## Carattere
+Tipi e temperamenti: Tipi di personalità, Temperamento, Personalità di tipo A e B, Quattro temperamenti, Enneagramma
+Qualità: Gentilezza, Pazienza, Umiltà, Onestà, Coraggio, Prudenza, Perseveranza, Integrità
+Difetti: Avidità, Pigrizia, Golosità, Lussuria, Egoismo, Vanità, Arroganza, Crudeltà
+Atteggiamenti: Ottimismo, Pessimismo, Cinismo, Umorismo, Timidezza, Alta sensibilità
+
+## Fiducia e tradimento
+Fiducia: Fiducia negli altri, Sfiducia, Lealtà, Promessa, Segretezza
+Inganno: Tradimento, Barare, Bugia, Ipocrisia, Riconoscere le bugie
+Offese: Insulto, Violenza psicologica, Umiliazione, Derisione, Pettegolezzo
+Esclusione: Rifiuto sociale, Ostracismo, Trattamento del silenzio, Isolamento sociale
+Colpa e riparazione: Biasimo, Rimorso, Scuse, Perdono

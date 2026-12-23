@@ -23,12 +23,24 @@
 	Muschi	Mosses	Bryophyta	Moss	ok
 	Felci	Ferns		Fern	ok
 	Conifere	Conifers	Pinophyta	Conifer	ok
+	Specie di conifere	Conifer species	Pinophyta	Conifer	ok
 	Piante a fiore	Flowering plants	Angiosperme	Flowering plant	ok
+	Magnoliidi e ranuncolali	Magnoliids and Ranunculales	Magnoliidi	Magnoliids	ok
+	Monocotiledoni:	Monocots			ok
+	Famiglie di monocotiledoni	Monocot families	Monocotiledoni	Monocotyledon	ok
 	Orchidee	Orchids	Orchidaceae	Orchid	ok
 	Graminacee	Grasses	Poaceae	Poaceae	ok
 	Palme	Palms	Arecaceae	Arecaceae	ok
+	Eudicotiledoni:	Eudicots			ok
+	Cariofillali	Caryophyllales	Caryophyllales	Caryophyllales	ok
 	Leguminose	Legumes	Fabaceae	Fabaceae	ok
 	Rosacee	Rose family	Rosaceae	Rosaceae	ok
+	Rosali	Rosales	Rosales	Rosales	ok
+	Malpighiali e mirtali	Malpighiales and Myrtales	Malpighiales	Malpighiales	ok
+	Sapindali	Sapindales	Sapindales	Sapindales	ok
+	Brassicali e malvali	Brassicales and Malvales	Brassicales	Brassicales	ok
+	Lamiali e solanali	Lamiales and Solanales	Lamiales	Lamiales	ok
+	Asterali ed ericali	Asterales and Ericales	Asterales	Asterales	ok
 	Ambienti:	Habitats			ok
 	Foreste	Forests	Foresta	Forest	ok
 	Praterie	Grasslands	Prateria	Grassland	ok
@@ -38,6 +50,7 @@
 	Piante carnivore	Carnivorous plants	Pianta carnivora	Carnivorous plant	ok
 	Piante comuni:	Common plants			ok
 	Alberi	Trees	Albero	Tree	ok
+	Querce e betulle	Oaks and birches	Fagales	Fagales	ok
 	Piante da frutto	Fruit plants	Albero da frutto	Fruit tree	ok
 	Ortaggi	Vegetables	Verdura	Vegetable	ok
 	Erbe aromatiche e spezie	Herbs and spices	Spezie	Spice	ok
@@ -97,6 +110,7 @@ Fusto	Gemma apicale	Apical bud	Gemma (botanica)	Bud	ok
 Fusto	Gemme ascellari	Axillary buds		Axillary bud	ok
 Fusto	Ramo	Branch	Ramo	Branch	ok
 Fusto	Lenticelle	Lenticel	Lenticelle	Lenticel	ok
+Fusto	Ramoscello	Twig		Twig	ok
 Fusto	Struttura interna:	Internal structure			ok
 Fusto	Epidermide	Epidermis	Epidermide (botanica)	Epidermis (botany)	ok
 Fusto	Corteccia	Bark	Corteccia (botanica)	Bark (botany)	ok
@@ -139,6 +153,7 @@ Foglie	Guaina fogliare	Leaf sheath	Foglia	Leaf	ok
 Foglie	Stipole	Stipules	Stipola	Stipule	ok
 Foglie	Nervature	Venation	Foglia	Leaf	ok
 Foglie	Margine fogliare	Leaf margin		Glossary of leaf morphology	ok
+Foglie	Nervatura principale	Primary vein		Primary vein	ok
 Foglie	Struttura interna:	Internal structure			ok
 Foglie	Cuticola	Cuticle	Cuticola (botanica)	Plant cuticle	ok
 Foglie	Mesofillo	Mesophyll	Foglia	Leaf	ok
@@ -225,6 +240,7 @@ Semi	Tegumento seminale	Seed coat	Seme	Seed	ok
 Semi	Radichetta	Radicle		Radicle	ok
 Semi	Plumula	Plumule	Plantula	Seedling	ok
 Semi	Ilo	Hilum		Hilum (biology)	ok
+Semi	Ipocotile	Hypocotyl		Hypocotyl	ok
 Semi	Come nascono:	How they form			ok
 Semi	Ovulo	Ovule	Ovulo (botanica)	Ovule	ok
 Semi	Doppia fecondazione	Double fertilization	Doppia fecondazione	Double fertilization	ok
@@ -245,6 +261,7 @@ Semi	Mirmecocoria	Myrmecochory	Mirmecoria	Myrmecochory	ok
 Semi	Idrocoria	Hydrochory	Disseminazione	Seed dispersal	ok
 Semi	Autocoria	Autochory	Disseminazione	Seed dispersal	ok
 Semi	Barocoria	Barochory	Disseminazione	Seed dispersal	ok
+Semi	Rotolacampo	Tumbleweed	Rotolacampo	Tumbleweed	ok
 Semi	Riserve:	Reserves			ok
 Semi	Amido	Starch	Amido	Starch	ok
 Semi	Oli	Oils	Olio vegetale	Vegetable oil	ok
@@ -790,19 +807,22 @@ Felci	Felci ornamentali	Ornamental ferns		Fern	ok
 Felci	Azolla nelle risaie	Azolla in rice paddies	Azolla	Azolla	ok
 Felci	Germogli commestibili	Edible fiddleheads	Testa di violino	Fiddlehead	ok
 Felci	Polvere di licopodio	Lycopodium powder		Lycopodium powder	ok
-Felci	Famiglie:	Families			ok
+Felci	Famiglie e generi:	Families and genera			ok
 Felci	Licopodiacee	Lycopodiaceae	Lycopodiaceae	Lycopodiaceae	ok
 Felci	Aspleniacee	Aspleniaceae	Aspleniaceae	Aspleniaceae	ok
 Felci	Driopteridacee	Dryopteridaceae	Dryopteridaceae	Dryopteridaceae	ok
 Felci	Marattiacee	Marattiaceae	Marattiaceae	Marattiaceae	ok
 Felci	Salviniali	Salviniales	Salviniales	Salviniales	ok
 Felci	Ciateali	Cyatheales	Cyatheales	Cyatheales	ok
-Conifere	Famiglie:	Families			ok
+Felci	Lygodium	Lygodium	Lygodium	Lygodium	ok
+Felci	Tempskya	Tempskya	Tempskya	Tempskya	ok
+Conifere	Famiglie e generi:	Families and genera			ok
 Conifere	Pinacee	Pinaceae	Pinaceae	Pinaceae	ok
 Conifere	Cupressacee	Cupressaceae	Cupressaceae	Cupressaceae	ok
 Conifere	Taxacee	Taxaceae	Taxaceae	Taxaceae	ok
 Conifere	Araucariacee	Araucariaceae	Araucariaceae	Araucariaceae	ok
 Conifere	Podocarpacee	Podocarpaceae	Podocarpaceae	Podocarpaceae	ok
+Conifere	Sciadopitys	Sciadopitys verticillata	Sciadopitys verticillata	Sciadopitys verticillata	ok
 Conifere	Alberi noti:	Notable trees			ok
 Conifere	Pino	Pine	Pinus	Pine	ok
 Conifere	Abete	Fir	Abies	Fir	ok
@@ -897,6 +917,8 @@ Piante a fiore	Sistema di Linneo	Linnaean system	Tassonomia linneana	Linnaean ta
 Piante a fiore	Sistema di Cronquist	Cronquist system	Sistema Cronquist	Cronquist system	ok
 Piante a fiore	Classificazione APG	APG classification	Angiosperm Phylogeny Group	Angiosperm Phylogeny Group	ok
 Piante a fiore	Nomenclatura botanica	Botanical nomenclature		Botanical nomenclature	ok
+Piante a fiore	Embriofite	Embryophytes	Embryophyta	Embryophyte	ok
+Piante a fiore	Spermatofite	Seed plants	Spermatophyta	Seed plant	ok
 Orchidee	Sottofamiglie:	Subfamilies			ok
 Orchidee	Apostasioideae	Apostasioideae	Apostasioideae	Apostasioideae	ok
 Orchidee	Vanilloideae	Vanilloideae	Vanilloideae	Vanilloideae	ok
@@ -966,6 +988,7 @@ Graminacee	Guaina fogliare	Leaf sheath	Foglia	Leaf	ok
 Graminacee	Ligula	Ligule	Ligula (botanica)	Ligule	ok
 Graminacee	Radice fascicolata	Fibrous root system	Radice fascicolata	Fibrous root system	ok
 Graminacee	Accestimento	Tillering		Tiller (botany)	ok
+Graminacee	Silice nelle foglie	Silica in leaves	Fitoliti	Phytolith	ok
 Graminacee	Fiore e frutto:	Flower and fruit			ok
 Graminacee	Spighetta	Spikelet	Spighetta	Spikelet	ok
 Graminacee	Glume	Glumes	Gluma	Glume	ok
@@ -973,12 +996,10 @@ Graminacee	Glumette	Lemmas and paleas		Lemma (botany)	ok
 Graminacee	Arista	Awn		Awn (botany)	ok
 Graminacee	Cariosside	Caryopsis	Cariosside	Caryopsis	ok
 Graminacee	Impollinazione anemofila	Wind pollination		Anemophily	ok
-Graminacee	Adattamenti:	Adaptations			ok
+Graminacee	Adattamenti e ambienti:	Adaptations and habitats			ok
 Graminacee	Fotosintesi C4	C4 photosynthesis		C4 carbon fixation	ok
 Graminacee	Ricrescita dopo il pascolo	Regrowth after grazing		Compensatory growth (organism)	ok
-Graminacee	Silice nelle foglie	Silica in leaves	Fitoliti	Phytolith	ok
 Graminacee	Resistenza al fuoco	Fire resistance		Fire ecology	ok
-Graminacee	Ambienti:	Environments			ok
 Graminacee	Praterie	Grasslands	Prateria	Grassland	ok
 Graminacee	Savane	Savannas	Savana	Savanna	ok
 Graminacee	Steppe	Steppes	Steppa	Steppe	ok
@@ -990,15 +1011,38 @@ Graminacee	Teosinte	Teosinte	Zea	Zea (plant)	ok
 Graminacee	Perdita della disarticolazione	Loss of shattering		Shattering (agriculture)	ok
 Graminacee	Grano tenero	Bread wheat	Triticum aestivum	Common wheat	ok
 Graminacee	Rivoluzione verde	Green Revolution	Rivoluzione verde	Green Revolution	ok
-Palme	Specie note:	Notable species			ok
+Graminacee	Generi di graminacee:	Grass genera			ok
+Graminacee	Oryza	Oryza	Oryza	Oryza	ok
+Graminacee	Aristida	Aristida		Aristida	ok
+Graminacee	Cymbopogon	Cymbopogon	Cymbopogon	Cymbopogon	ok
+Graminacee	Miscanthus	Miscanthus	Miscanthus	Miscanthus	ok
+Graminacee	Poa	Poa	Poa (botanica)	Poa	ok
+Graminacee	Setaria	Setaria	Setaria		ok
+Graminacee	Stipa	Stipa	Stipa (botanica)	Stipa	ok
+Palme	Palme americane:	American palms			ok
+Palme	Washingtonia	Washingtonia	Washingtonia	Washingtonia	ok
+Palme	Palma reale	Cuban royal palm	Roystonea regia	Roystonea regia	ok
+Palme	Palma da cera del Quindío	Quindío wax palm	Ceroxylon quindiuense	Ceroxylon quindiuense	ok
+Palme	Roystonea oleracea	Cabbage palm		Roystonea oleracea	ok
+Palme	Palma regina	Queen palm	Syagrus romanzoffiana	Syagrus romanzoffiana	ok
+Palme	Sabal	Palmettos	Sabal	Sabal	ok
+Palme	Serenoa	Saw palmetto		Serenoa	ok
+Palme	Washingtonia filifera	California fan palm	Washingtonia filifera	Washingtonia filifera	ok
+Palme	Palme d'Asia e d'Oceania:	Palms of Asia and Oceania			ok
 Palme	Palma da cocco	Coconut palm		Coconut	ok
+Palme	Areca	Areca	Areca	Areca	ok
+Palme	Palma da zucchero	Sugar palm	Arenga pinnata	Arenga pinnata	ok
+Palme	Palma di Palmira	Palmyra palm	Borassus flabellifer	Borassus flabellifer	ok
+Palme	Palma talipot	Talipot palm	Corypha umbraculifera	Corypha umbraculifera	ok
+Palme	Palma da sago	Sago palm	Metroxylon sagu	Metroxylon sagu	ok
+Palme	Palma nipa	Nipa palm	Nypa fruticans	Nypa fruticans	ok
+Palme	Salak	Salak	Salacca zalacca	Salak	ok
+Palme	Palme d'Africa e del Mediterraneo:	Palms of Africa and the Mediterranean			ok
 Palme	Palma da dattero	Date palm	Phoenix dactylifera	Date palm	ok
 Palme	Palma da olio	Oil palm	Elaeis guineensis	Elaeis guineensis	ok
 Palme	Palma nana	European fan palm	Chamaerops	Chamaerops	ok
-Palme	Washingtonia	Washingtonia	Washingtonia	Washingtonia	ok
-Palme	Areca	Areca	Areca	Areca	ok
-Palme	Palma da zucchero	Sugar palm	Arenga pinnata	Arenga pinnata	ok
-Palme	Palma reale	Cuban royal palm	Roystonea regia	Roystonea regia	ok
+Palme	Palma dum	Doum palm	Hyphaene thebaica	Hyphaene thebaica	ok
+Palme	Palma delle Canarie	Canary Island date palm	Phoenix canariensis	Phoenix canariensis	ok
 Palme	Struttura:	Structure			ok
 Palme	Stipite	Stipe		Stipe (botany)	ok
 Palme	Corona di foglie	Leaf crown	Corona (botanica)	Crown (botany)	ok
@@ -1013,12 +1057,6 @@ Palme	Dattero	Date	Dattero	Date (fruit)	ok
 Palme	Noce di areca	Areca nut	Noce di areca	Areca nut	ok
 Palme	Açaí	Açaí	Euterpe oleracea	Açaí palm	ok
 Palme	Coco de mer	Coco de mer		Lodoicea	ok
-Palme	Ambienti:	Environments			ok
-Palme	Foreste tropicali	Tropical forests		Tropical forest	ok
-Palme	Oasi	Oasis	Oasi	Oasis	ok
-Palme	Coste tropicali	Tropical coasts	Zona torrida	Tropics	ok
-Palme	Mangrovie	Mangroves	Mangrovia	Mangrove	ok
-Palme	Macchia mediterranea	Maquis	Macchia mediterranea	Maquis shrubland	ok
 Palme	Usi:	Uses			ok
 Palme	Olio di palma	Palm oil	Olio di palma	Palm oil	ok
 Palme	Rafia	Raffia	Raphia (botanica)	Raffia palm	ok
@@ -1028,7 +1066,12 @@ Palme	Sago	Sago	Sago (amido)	Sago	ok
 Palme	Copra	Copra	Copra	Copra	ok
 Palme	Vino di palma	Palm wine	Vino di palma	Palm wine	ok
 Palme	Avorio vegetale	Vegetable ivory	Phytelephas	Phytelephas	ok
-Palme	Problemi:	Problems			ok
+Palme	Ambienti e problemi:	Habitats and problems			ok
+Palme	Foreste tropicali	Tropical forests		Tropical forest	ok
+Palme	Oasi	Oasis	Oasi	Oasis	ok
+Palme	Coste tropicali	Tropical coasts	Zona torrida	Tropics	ok
+Palme	Mangrovie	Mangroves	Mangrovia	Mangrove	ok
+Palme	Macchia mediterranea	Maquis	Macchia mediterranea	Maquis shrubland	ok
 Palme	Punteruolo rosso	Red palm weevil	Rhynchophorus ferrugineus	Rhynchophorus ferrugineus	ok
 Palme	Deforestazione	Deforestation	Diboscamento	Deforestation	ok
 Palme	Ingiallimento letale	Lethal yellowing	Ingiallimento letale	Lethal yellowing	ok
@@ -1056,29 +1099,40 @@ Leguminose	Glicine	Wisteria	Wisteria	Wisteria	ok
 Leguminose	Ginestra	Broom	Genista	Genista	ok
 Leguminose	Tamarindo	Tamarind	Tamarindus indica	Tamarind	ok
 Leguminose	Albero di Giuda	Judas tree	Cercis siliquastrum	Cercis siliquastrum	ok
-Leguminose	Struttura:	Structure			ok
+Leguminose	Classificazione e struttura:	Classification and structure			ok
 Leguminose	Baccello	Pod	Legumi	Legume	ok
 Leguminose	Fiore papilionaceo	Papilionaceous flower	Faboideae	Faboideae	ok
 Leguminose	Foglie composte	Compound leaves	Foglia	Leaf	ok
 Leguminose	Viticci	Tendrils	Viticcio	Tendril	ok
 Leguminose	Cotiledoni di riserva	Storage cotyledons	Cotiledone	Cotyledon	ok
+Leguminose	Fabali	Fabales	Fabales	Fabales	ok
+Leguminose	Papilionoidee	Faboideae	Faboideae	Faboideae	ok
+Leguminose	Cesalpinioidee	Caesalpinioideae	Caesalpinioideae	Caesalpinioideae	ok
 Leguminose	Azoto:	Nitrogen			ok
 Leguminose	Rizobi	Rhizobia		Rhizobia	ok
 Leguminose	Noduli radicali	Root nodules		Root nodule	ok
 Leguminose	Fissazione dell'azoto	Nitrogen fixation	Azotofissazione	Nitrogen fixation	ok
 Leguminose	Leghemoglobina	Leghemoglobin	Leghemoglobina	Leghemoglobin	ok
 Leguminose	Nitrogenasi	Nitrogenase	Nitrogenasi	Nitrogenase	ok
-Leguminose	Usi:	Uses			ok
-Leguminose	Proteine vegetali	Plant proteins	Fabbisogno proteico	Protein (nutrient)	ok
 Leguminose	Rotazione delle colture	Crop rotation	Rotazione delle colture	Crop rotation	ok
 Leguminose	Sovescio	Green manure	Sovescio	Green manure	ok
+Leguminose	Usi e rischi:	Uses and risks			ok
+Leguminose	Proteine vegetali	Plant proteins	Fabbisogno proteico	Protein (nutrient)	ok
 Leguminose	Gomma arabica	Gum arabic	Gomma arabica	Gum arabic	ok
 Leguminose	Indaco	Indigo	Indaco	Indigo dye	ok
 Leguminose	Liquirizia	Liquorice	Glycyrrhiza glabra	Liquorice	ok
-Leguminose	Rischi:	Risks			ok
 Leguminose	Favismo	Favism	Carenza di glucosio-6-fosfato deidrogenasi	Glucose-6-phosphate dehydrogenase deficiency	ok
 Leguminose	Lectine	Lectins	Lectina	Lectin	ok
 Leguminose	Allergia alle arachidi	Peanut allergy		Peanut allergy	ok
+Leguminose	Indigofera	Indigofera		Indigofera	ok
+Leguminose	Acacie:	Acacias and wattles			ok
+Leguminose	Acacia decurrens	Black wattle		Acacia decurrens	ok
+Leguminose	Acacia melanoxylon	Australian blackwood	Acacia melanoxylon	Acacia melanoxylon	ok
+Leguminose	Acacia pycnantha	Golden wattle	Acacia pycnantha	Acacia pycnantha	ok
+Leguminose	Semi di acacia australiana	Wattleseed		Wattleseed	ok
+Leguminose	Vachellia	Vachellia	Vachellia	Vachellia	ok
+Leguminose	Acacia ombrello	Umbrella thorn acacia	Vachellia tortilis	Vachellia tortilis	ok
+Leguminose	Senegalia senegal	Gum acacia	Senegalia senegal	Senegalia senegal	ok
 Rosacee	Alberi da frutto:	Fruit trees			ok
 Rosacee	Melo	Apple tree	Mela	Apple	ok
 Rosacee	Pero	Pear tree	Pyrus	Pear	ok
@@ -1094,6 +1148,7 @@ Rosacee	Lampone	Raspberry	Lampone	Raspberry	ok
 Rosacee	Mora di rovo	Blackberry	Mora (rovo)	Blackberry	ok
 Rosacee	Camemoro	Cloudberry	Rubus chamaemorus	Rubus chamaemorus	ok
 Rosacee	Rosa canina	Rosa canina	Rosa canina	Rosa canina	ok
+Rosacee	Dewberry	Dewberries		Dewberry	ok
 Rosacee	Ornamentali:	Ornamentals			ok
 Rosacee	Rosa	Rose	Rosa (botanica)	Rose	ok
 Rosacee	Biancospino	Hawthorn	Crataegus	Crataegus	ok
@@ -1366,6 +1421,7 @@ Piante carnivore	Enzimi digestivi	Digestive enzymes		Digestive enzyme	ok
 Piante carnivore	Assorbimento dell'azoto	Nitrogen uptake		Nitrogen assimilation	ok
 Piante carnivore	Batteri simbionti	Symbiotic bacteria		Symbiotic bacteria	ok
 Piante carnivore	Larve ospiti	Resident larvae	Inquilinismo	Inquiline	ok
+Piante carnivore	Piante protocarnivore	Protocarnivorous plants	Pianta protocarnivora	Protocarnivorous plant	ok
 Piante carnivore	Ambienti:	Habitats			ok
 Piante carnivore	Torbiere	Bogs	Torbiera	Bog	ok
 Piante carnivore	Suoli poveri di azoto	Nitrogen-poor soils	Fertilità (agricoltura)	Soil fertility	ok
@@ -1418,6 +1474,7 @@ Alberi	Araucaria	Araucaria	Araucaria	Araucaria	ok
 Alberi	Faggi australi	Southern beeches	Nothofagus	Nothofagus	ok
 Alberi	Banksia	Banksia	Banksia	Banksia	ok
 Alberi	Casuarina	Casuarina	Casuarina	Casuarina	ok
+Alberi	Afrocarpus	Afrocarpus	Afrocarpus	Afrocarpus	ok
 Alberi	Parti:	Parts			ok
 Alberi	Tronco	Trunk		Trunk (botany)	ok
 Alberi	Corteccia	Bark	Corteccia (botanica)	Bark (botany)	ok
@@ -1904,6 +1961,15 @@ Orti botanici	Giardino alpino	Alpine garden		Alpine garden	ok
 Orti botanici	Giardino roccioso	Rock garden		Rock garden	ok
 Orti botanici	Giardino tropicale	Tropical garden		Tropical garden	ok
 Orti botanici	Giardino dei sensi	Sensory garden		Sensory garden	ok
+Orti botanici	Studi botanici:	Botanical studies			ok
+Orti botanici	Anatomia vegetale	Plant anatomy		Plant anatomy	ok
+Orti botanici	Morfologia vegetale	Plant morphology		Plant morphology	ok
+Orti botanici	Fisiologia vegetale	Plant physiology	Fisiologia vegetale	Plant physiology	ok
+Orti botanici	Fitogeografia	Phytogeography	Fitogeografia	Phytogeography	ok
+Orti botanici	Palinologia	Palynology	Palinologia	Palynology	ok
+Orti botanici	Dendrologia	Dendrology	Dendrologia	Dendrology	ok
+Orti botanici	Paleobotanica	Paleobotany	Paleobotanica	Paleobotany	ok
+Orti botanici	Geobotanica	Plant ecology		Plant ecology	ok
 Erbari	Fare un erbario:	Making a herbarium			ok
 Erbari	Raccolta	Collecting		Plant collecting	ok
 Erbari	Pressatura	Pressing		Plant press	ok
@@ -1947,3 +2013,510 @@ Erbari	Erbari digitali	Digital herbaria		Virtual herbarium	ok
 Erbari	Index Herbariorum	Index Herbariorum		Index Herbariorum	ok
 Erbari	Conservazione dagli insetti	Protection from insects	Lotta integrata	Integrated pest management	ok
 Erbari	Citizen science	Citizen science	Citizen science	Citizen science	ok
+Specie di conifere	Pini americani:	American pines			ok
+Specie di conifere	Pino strobo	Eastern white pine	Pinus strobus	Pinus strobus	ok
+Specie di conifere	Pino ponderosa	Ponderosa pine	Pinus ponderosa	Pinus ponderosa	ok
+Specie di conifere	Pinus lambertiana	Sugar pine	Pinus lambertiana	Pinus lambertiana	ok
+Specie di conifere	Pinus taeda	Loblolly pine	Pinus taeda	Pinus taeda	ok
+Specie di conifere	Pinus palustris	Longleaf pine	Pinus palustris	Longleaf pine	ok
+Specie di conifere	Pinus elliottii	Slash pine	Pinus elliottii	Pinus elliottii	ok
+Specie di conifere	Pinus longaeva	Pinus longaeva	Pinus longaeva	Pinus longaeva	ok
+Specie di conifere	Pinus contorta	Pinus contorta	Pinus contorta	Pinus contorta	ok
+Specie di conifere	Pini eurasiatici:	Eurasian pines			ok
+Specie di conifere	Pino d'Aleppo	Aleppo pine	Pinus halepensis	Pinus halepensis	ok
+Specie di conifere	Pino marittimo	Maritime pine	Pinus pinaster	Pinus pinaster	ok
+Specie di conifere	Pino domestico	Stone pine	Pinus pinea	Pinus pinea	ok
+Specie di conifere	Pino silvestre	Scots pine	Pinus sylvestris	Pinus sylvestris	ok
+Specie di conifere	Pino nero	European black pine	Pinus nigra	Pinus nigra	ok
+Specie di conifere	Pino cembro	Swiss stone pine	Pinus cembra	Pinus cembra	ok
+Specie di conifere	Pino mugo	Mountain pine	Pinus mugo	Pinus mugo	ok
+Specie di conifere	Pino loricato	Bosnian pine	Pinus heldreichii	Pinus heldreichii	ok
+Specie di conifere	Abeti:	Firs			ok
+Specie di conifere	Abete bianco	European silver fir	Abies alba	Abies alba	ok
+Specie di conifere	Abete del Caucaso	Nordmann fir	Abies nordmanniana	Abies nordmanniana	ok
+Specie di conifere	Abete balsamico	Balsam fir	Abies balsamea	Abies balsamea	ok
+Specie di conifere	Abete di Fraser	Fraser fir	Abies fraseri	Fraser fir	ok
+Specie di conifere	Abies grandis	Grand fir	Abies grandis	Abies grandis	ok
+Specie di conifere	Abies concolor	White fir	Abies concolor	Abies concolor	ok
+Specie di conifere	Abete di Spagna	Spanish fir	Abies pinsapo	Abies pinsapo	ok
+Specie di conifere	Abete dei Nebrodi	Sicilian fir	Abies nebrodensis	Abies nebrodensis	ok
+Specie di conifere	Pecci:	Spruces			ok
+Specie di conifere	Abete rosso	Norway spruce	Picea abies	Picea abies	ok
+Specie di conifere	Peccio di Serbia	Serbian spruce	Picea omorika	Picea omorika	ok
+Specie di conifere	Abete di Sitka	Sitka spruce	Picea sitchensis	Picea sitchensis	ok
+Specie di conifere	Picea engelmannii	Engelmann spruce	Picea engelmannii	Picea engelmannii	ok
+Specie di conifere	Picea glauca	White spruce	Picea laxa	Picea glauca	ok
+Specie di conifere	Picea mariana	Black spruce	Picea mariana	Picea mariana	ok
+Specie di conifere	Picea rubens	Red spruce	Picea rubens	Picea rubens	ok
+Specie di conifere	Picea pungens	Blue spruce	Picea pungens	Blue spruce	ok
+Specie di conifere	Cedri larici e tsughe:	Cedars, larches and hemlocks			ok
+Specie di conifere	Cedro del Libano	Cedar of Lebanon	Cedrus libani	Cedrus libani	ok
+Specie di conifere	Cedro dell'Atlante	Atlas cedar	Cedrus atlantica	Cedrus atlantica	ok
+Specie di conifere	Cedro dell'Himalaya	Deodar cedar	Cedrus deodara	Cedrus deodara	ok
+Specie di conifere	Larice europeo	European larch	Larix decidua	Larix decidua	ok
+Specie di conifere	Larice siberiano	Siberian larch	Larix sibirica	Larix sibirica	ok
+Specie di conifere	Abete di Douglas	Douglas fir	Pseudotsuga menziesii	Douglas fir	ok
+Specie di conifere	Tsuga	Hemlocks	Tsuga	Tsuga	ok
+Specie di conifere	Ginepri:	Junipers			ok
+Specie di conifere	Ginepro comune	Common juniper	Juniperus communis	Juniperus communis	ok
+Specie di conifere	Ginepro rosso	Prickly juniper	Juniperus oxycedrus	Juniperus oxycedrus	ok
+Specie di conifere	Ginepro fenicio	Phoenician juniper	Juniperus phoenicea	Juniperus phoenicea	ok
+Specie di conifere	Ginepro della Virginia	Eastern red cedar	Juniperus virginiana	Juniperus virginiana	ok
+Specie di conifere	Juniperus scopulorum	Rocky Mountain juniper		Juniperus scopulorum	ok
+Specie di conifere	Ginepro sabina	Savin juniper	Juniperus sabina	Juniperus sabina	ok
+Specie di conifere	Cipressi e sequoie:	Cypresses and redwoods			ok
+Specie di conifere	Cipresso mediterraneo	Mediterranean cypress	Cupressus sempervirens	Cupressus sempervirens	ok
+Specie di conifere	Cipresso di Monterey	Monterey cypress	Cupressus macrocarpa	Hesperocyparis macrocarpa	ok
+Specie di conifere	Cipresso di Nootka	Nootka cypress	Callitropsis nootkatensis	Callitropsis nootkatensis	ok
+Specie di conifere	Libocedro	Incense cedar	Calocedrus decurrens	Calocedrus decurrens	ok
+Specie di conifere	Criptomeria	Cryptomeria		Cryptomeria	ok
+Specie di conifere	Tuia gigante	Western red cedar	Thuja plicata	Thuja plicata	ok
+Specie di conifere	Metasequoia	Metasequoia		Metasequoia	ok
+Specie di conifere	Sequoioidee	Redwoods		Sequoioideae	ok
+Magnoliidi e ranuncolali	Ninfeali:	Water lilies			ok
+Magnoliidi e ranuncolali	Nymphaea	Nymphaea	Nymphaea	Nymphaea	ok
+Magnoliidi e ranuncolali	Loto bianco d'Egitto	White Egyptian lotus		Nymphaea lotus	ok
+Magnoliidi e ranuncolali	Loto blu d'Egitto	Blue lotus		Nymphaea nouchali var. caerulea	ok
+Magnoliidi e ranuncolali	Nymphaea thermarum	Nymphaea thermarum		Nymphaea thermarum	ok
+Magnoliidi e ranuncolali	Victoria	Victoria	Victoria (botanica)	Victoria (plant)	ok
+Magnoliidi e ranuncolali	Nannufaro	Yellow water-lily	Nuphar lutea	Nuphar lutea	ok
+Magnoliidi e ranuncolali	Laurali:	Laurales			ok
+Magnoliidi e ranuncolali	Lauracee	Lauraceae	Lauraceae	Lauraceae	ok
+Magnoliidi e ranuncolali	Lauro	Bay laurel	Laurus nobilis	Laurus nobilis	ok
+Magnoliidi e ranuncolali	Foglia di alloro	Bay leaf		Bay leaf	ok
+Magnoliidi e ranuncolali	Sassofrasso	Sassafras	Sassafras (botanica)	Sassafras	ok
+Magnoliidi e ranuncolali	Albero della canfora	Camphor tree	Cinnamomum camphora	Camphora officinarum	ok
+Magnoliidi e ranuncolali	Cannella di Ceylon	Ceylon cinnamon	Cinnamomum verum	Cinnamomum verum	ok
+Magnoliidi e ranuncolali	Avocado Hass	Hass avocado		Hass avocado	ok
+Magnoliidi e ranuncolali	Magnoliali:	Magnoliales			ok
+Magnoliidi e ranuncolali	Magnoliacee	Magnoliaceae	Magnoliaceae	Magnoliaceae	ok
+Magnoliidi e ranuncolali	Magnolia	Magnolia	Magnolia	Magnolia	ok
+Magnoliidi e ranuncolali	Liriodendro	Tulip trees	Liriodendron	Liriodendron	ok
+Magnoliidi e ranuncolali	Annonacee	Annonaceae	Annonaceae	Annonaceae	ok
+Magnoliidi e ranuncolali	Graviola	Soursop	Annona muricata	Soursop	ok
+Magnoliidi e ranuncolali	Annona squamosa	Sugar apple	Annona squamosa	Annona squamosa	ok
+Magnoliidi e ranuncolali	Ylang-ylang	Ylang-ylang	Cananga odorata	Cananga odorata	ok
+Magnoliidi e ranuncolali	Albero della noce moscata	Nutmeg tree	Myristica fragrans	Myristica fragrans	ok
+Magnoliidi e ranuncolali	Piperali:	Piperales			ok
+Magnoliidi e ranuncolali	Piper	Piper	Piper (botanica)	Piper (plant)	ok
+Magnoliidi e ranuncolali	Pepe lungo	Long pepper	Piper longum	Long pepper	ok
+Magnoliidi e ranuncolali	Peperomia	Peperomia	Peperomia	Peperomia	ok
+Magnoliidi e ranuncolali	Aristolochia	Aristolochia	Aristolochia	Aristolochia	ok
+Magnoliidi e ranuncolali	Ranuncolacee:	Ranunculaceae			ok
+Magnoliidi e ranuncolali	Cumino nero	Black cumin	Nigella sativa	Nigella sativa	ok
+Magnoliidi e ranuncolali	Aconito	Aconitum	Aconitum	Aconitum	ok
+Magnoliidi e ranuncolali	Aquilegia	Aquilegia	Aquilegia	Aquilegia	ok
+Magnoliidi e ranuncolali	Elleboro	Hellebore	Helleborus	Hellebore	ok
+Magnoliidi e ranuncolali	Delphinium	Delphinium	Delphinium	Delphinium	ok
+Magnoliidi e ranuncolali	Clematide	Clematis	Clematis	Clematis	ok
+Magnoliidi e ranuncolali	Papaveracee e berberidacee:	Poppies and barberries			ok
+Magnoliidi e ranuncolali	Papaveracee	Papaveraceae	Papaveraceae	Papaveraceae	ok
+Magnoliidi e ranuncolali	Papavero da oppio	Opium poppy	Papaver somniferum	Papaver somniferum	ok
+Magnoliidi e ranuncolali	Celidonia	Greater celandine	Chelidonium majus	Chelidonium majus	ok
+Magnoliidi e ranuncolali	Berberidacee	Berberidaceae	Berberidaceae	Berberidaceae	ok
+Magnoliidi e ranuncolali	Crespino	Common barberry	Berberis vulgaris	Berberis vulgaris	ok
+Magnoliidi e ranuncolali	Proteali:	Proteales			ok
+Magnoliidi e ranuncolali	Proteacee	Proteaceae	Proteaceae	Proteaceae	ok
+Magnoliidi e ranuncolali	Protea	Protea	Protea (botanica)	Protea	ok
+Magnoliidi e ranuncolali	Grevillea	Grevillea	Grevillea	Grevillea	ok
+Magnoliidi e ranuncolali	Banksia	Banksia	Banksia	Banksia	ok
+Magnoliidi e ranuncolali	Nelumbo	Nelumbo	Nelumbo	Nelumbo	ok
+Magnoliidi e ranuncolali	Platano	Plane trees	Platanus	Platanus	ok
+Famiglie di monocotiledoni	Asparagali:	Asparagales			ok
+Famiglie di monocotiledoni	Asparagacee	Asparagaceae	Asparagaceae	Asparagaceae	ok
+Famiglie di monocotiledoni	Iridacee	Iridaceae	Iridaceae	Iridaceae	ok
+Famiglie di monocotiledoni	Asfodelacee	Asphodelaceae	Asphodelaceae	Asphodelaceae	ok
+Famiglie di monocotiledoni	Allium	Allium	Allium	Allium	ok
+Famiglie di monocotiledoni	Galanthus	Snowdrops	Galanthus	Galanthus	ok
+Famiglie di monocotiledoni	Narciso dei poeti	Poet's daffodil	Narcissus poeticus	Narcissus poeticus	ok
+Famiglie di monocotiledoni	Phalaenopsis amabilis	Moth orchid	Phalaenopsis amabilis	Phalaenopsis amabilis	ok
+Famiglie di monocotiledoni	Liliali e ordini vicini:	Liliales and related orders			ok
+Famiglie di monocotiledoni	Liliacee	Liliaceae	Liliaceae	Liliaceae	ok
+Famiglie di monocotiledoni	Colchico	Colchicum	Colchicum	Colchicum	ok
+Famiglie di monocotiledoni	Melantiacee	Melanthiaceae	Melanthiaceae	Melanthiaceae	ok
+Famiglie di monocotiledoni	Smilax	Smilax	Smilax	Smilax	ok
+Famiglie di monocotiledoni	Dioscoreacee	Dioscoreaceae	Dioscoreaceae	Dioscoreaceae	ok
+Famiglie di monocotiledoni	Pandanacee	Pandanaceae	Pandanaceae	Pandanaceae	ok
+Famiglie di monocotiledoni	Alismatali e acorali:	Alismatales and Acorales			ok
+Famiglie di monocotiledoni	Acorus	Acorus	Acorus	Acorus	ok
+Famiglie di monocotiledoni	Aracee	Araceae	Araceae	Araceae	ok
+Famiglie di monocotiledoni	Aro titano	Titan arum	Amorphophallus titanum	Amorphophallus titanum	ok
+Famiglie di monocotiledoni	Gigaro	Italian arum	Arum italicum	Arum italicum	ok
+Famiglie di monocotiledoni	Zantedeschia	Zantedeschia	Zantedeschia	Zantedeschia	ok
+Famiglie di monocotiledoni	Alismatacee	Alismataceae	Alismataceae	Alismataceae	ok
+Famiglie di monocotiledoni	Poali:	Poales			ok
+Famiglie di monocotiledoni	Poali	Poales	Poales	Poales	ok
+Famiglie di monocotiledoni	Ciperacee	Cyperaceae	Cyperaceae	Cyperaceae	ok
+Famiglie di monocotiledoni	Giuncacee	Juncaceae	Juncaceae	Juncaceae	ok
+Famiglie di monocotiledoni	Bromeliacee	Bromeliaceae	Bromeliaceae	Bromeliaceae	ok
+Famiglie di monocotiledoni	Puya	Puya	Puya (botanica)	Puya (plant)	ok
+Famiglie di monocotiledoni	Tillandsia usneoides	Spanish moss	Tillandsia usneoides	Spanish moss	ok
+Famiglie di monocotiledoni	Lisca maggiore	Broadleaf cattail	Typha latifolia	Typha latifolia	ok
+Famiglie di monocotiledoni	Commelinali:	Commelinales			ok
+Famiglie di monocotiledoni	Commelinali	Commelinales	Commelinales	Commelinales	ok
+Famiglie di monocotiledoni	Commelinacee	Commelinaceae	Commelinaceae	Commelinaceae	ok
+Famiglie di monocotiledoni	Commelina	Commelina		Commelina	ok
+Famiglie di monocotiledoni	Tradescantia	Tradescantia	Tradescantia	Tradescantia	ok
+Famiglie di monocotiledoni	Pontederiacee	Pontederiaceae	Pontederiaceae	Pontederiaceae	ok
+Famiglie di monocotiledoni	Zingiberali:	Zingiberales			ok
+Famiglie di monocotiledoni	Zingiberacee	Zingiberaceae	Zingiberaceae	Zingiberaceae	ok
+Famiglie di monocotiledoni	Musacee	Musaceae	Musaceae	Musaceae	ok
+Famiglie di monocotiledoni	Marantacee	Marantaceae	Marantaceae	Marantaceae	ok
+Famiglie di monocotiledoni	Eliconia	Heliconia	Heliconia (botanica)	Heliconia	ok
+Famiglie di monocotiledoni	Cardamomo verde	Green cardamom	Elettaria cardamomum	Elettaria cardamomum	ok
+Famiglie di monocotiledoni	Grani del paradiso	Grains of paradise	Aframomum melegueta	Grains of paradise	ok
+Famiglie di monocotiledoni	Alligator pepper	Alligator pepper		Alligator pepper	ok
+Famiglie di monocotiledoni	Banane:	Bananas			ok
+Famiglie di monocotiledoni	Musa acuminata	Musa acuminata	Musa acuminata	Musa acuminata	ok
+Famiglie di monocotiledoni	Musa balbisiana	Musa balbisiana	Musa balbisiana	Musa balbisiana	ok
+Famiglie di monocotiledoni	Banana fe'i	Fe'i banana	Musa troglodytarum	Fe'i banana	ok
+Famiglie di monocotiledoni	Banana Cavendish	Cavendish banana	Cavendish (banana)	Cavendish banana	ok
+Famiglie di monocotiledoni	Gros Michel	Gros Michel	Gros Michel	Gros Michel	ok
+Famiglie di monocotiledoni	Banana rossa	Red banana	Red (banana)	Red banana	ok
+Famiglie di monocotiledoni	Banana saba	Saba banana		Saba banana	ok
+Famiglie di monocotiledoni	Banana Blue Java	Blue Java banana	Banana Blue Java	Blue Java banana	ok
+Cariofillali	Amarantacee:	Amaranth family			ok
+Cariofillali	Amarantacee	Amaranthaceae	Amaranthaceae	Amaranthaceae	ok
+Cariofillali	Quinoa	Quinoa	Chenopodium quinoa	Quinoa	ok
+Cariofillali	Beta vulgaris	Beta vulgaris	Beta vulgaris	Beta vulgaris	ok
+Cariofillali	Salicornia	Salicornia	Salicornia	Salicornia	ok
+Cariofillali	Celosia	Celosia	Celosia	Celosia	ok
+Cariofillali	Poligonacee:	Buckwheat family			ok
+Cariofillali	Poligonacee	Polygonaceae	Polygonaceae	Polygonaceae	ok
+Cariofillali	Acetosa	Sorrel	Rumex acetosa	Sorrel	ok
+Cariofillali	Romice	Docks	Rumex	Rumex	ok
+Cariofillali	Grano saraceno	Buckwheat	Fagopyrum esculentum	Buckwheat	ok
+Cariofillali	Rabarbaro	Rhubarb	Rheum rhabarbarum	Rhubarb	ok
+Cariofillali	Cariofillacee:	Carnation family			ok
+Cariofillali	Cariofillacee	Caryophyllaceae	Caryophyllaceae	Caryophyllaceae	ok
+Cariofillali	Dianthus	Dianthus	Dianthus	Dianthus	ok
+Cariofillali	Saponaria	Soapwort	Saponaria officinalis	Saponaria officinalis	ok
+Cariofillali	Silene	Silene	Silene (botanica)	Silene	ok
+Cariofillali	Gypsophila	Gypsophila	Gypsophila	Gypsophila	ok
+Cariofillali	Cactacee e aizoacee:	Cacti and ice plants			ok
+Cariofillali	Cactacee	Cacti	Cactaceae	Cactus	ok
+Cariofillali	Aizoacee	Aizoaceae	Aizoaceae	Aizoaceae	ok
+Cariofillali	Portulaca	Purslane	Portulaca oleracea	Portulaca oleracea	ok
+Cariofillali	Fico degli Ottentotti	Hottentot fig	Carpobrotus edulis	Carpobrotus edulis	ok
+Cariofillali	Droseracee e nepenti:	Sundews and pitcher plants			ok
+Cariofillali	Droseracee	Droseraceae	Droseraceae	Droseraceae	ok
+Cariofillali	Drosera	Drosera	Drosera	Drosera	ok
+Cariofillali	Nepenthes	Nepenthes	Nepenthes	Nepenthes	ok
+Cariofillali	Fitolaccacee e nictaginacee:	Pokeweeds and four o'clocks			ok
+Cariofillali	Fitolacca	Pokeweeds	Phytolacca	Phytolacca	ok
+Cariofillali	Nictaginacee	Nyctaginaceae	Nyctaginaceae	Nyctaginaceae	ok
+Cariofillali	Bella di notte	Four o'clock flower	Mirabilis jalapa	Mirabilis jalapa	ok
+Cariofillali	Bougainvillea	Bougainvillea	Bougainvillea	Bougainvillea	ok
+Rosali	Rosacee selvatiche e coltivate:	Rose family genera			ok
+Rosali	Prunus	Prunus	Prunus	Prunus	ok
+Rosali	Malus	Malus	Malus	Malus	ok
+Rosali	Pyrus	Pyrus	Pyrus	Pear	ok
+Rosali	Sorbus	Sorbus	Sorbus	Sorbus	ok
+Rosali	Crataegus	Crataegus	Crataegus	Crataegus	ok
+Rosali	Rubus	Rubus	Rubus	Rubus	ok
+Rosali	Polylepis	Polylepis	Polylepis	Polylepis	ok
+Rosali	Moracee:	Mulberry family			ok
+Rosali	Moracee	Moraceae	Moraceae	Moraceae	ok
+Rosali	Ficus	Ficus	Ficus	Ficus	ok
+Rosali	Ficus benghalensis	Banyan fig	Ficus benghalensis	Ficus benghalensis	ok
+Rosali	Ficus religiosa	Sacred fig	Ficus religiosa	Ficus religiosa	ok
+Rosali	Gelso bianco	White mulberry	Morus alba	Morus alba	ok
+Rosali	Artocarpus	Artocarpus	Artocarpus	Artocarpus	ok
+Rosali	Noce maya	Breadnut	Brosimum alicastrum	Brosimum alicastrum	ok
+Rosali	Arancio degli Osagi	Osage orange	Maclura pomifera	Maclura pomifera	ok
+Rosali	Olmi:	Elms			ok
+Rosali	Olmacee	Ulmaceae	Ulmaceae	Ulmaceae	ok
+Rosali	Olmo campestre	Field elm	Ulmus minor	Ulmus minor	ok
+Rosali	Olmo montano	Wych elm	Ulmus glabra	Ulmus glabra	ok
+Rosali	Olmo bianco	European white elm	Ulmus laevis	Ulmus laevis	ok
+Rosali	Olmo americano	American elm	Ulmus americana	Ulmus americana	ok
+Rosali	Olmo siberiano	Siberian elm	Ulmus pumila	Ulmus pumila	ok
+Rosali	Zelkova	Zelkova	Zelkova	Zelkova	ok
+Rosali	Cannabacee:	Hemp family			ok
+Rosali	Cannabacee	Cannabaceae	Cannabaceae	Cannabaceae	ok
+Rosali	Cannabis sativa	Cannabis sativa	Cannabis sativa	Cannabis sativa	ok
+Rosali	Cannabis indica	Cannabis indica	Cannabis indica	Cannabis indica	ok
+Rosali	Cannabis ruderalis	Cannabis ruderalis	Cannabis ruderalis	Cannabis ruderalis	ok
+Rosali	Luppolo comune	Common hop	Humulus lupulus	Humulus lupulus	ok
+Rosali	Bagolaro	Mediterranean hackberry	Celtis australis	Celtis australis	ok
+Rosali	Urticacee:	Nettle family			ok
+Rosali	Urticacee	Urticaceae	Urticaceae	Urticaceae	ok
+Rosali	Ortica comune	Stinging nettle	Urtica dioica	Urtica dioica	ok
+Rosali	Parietaria	Parietaria	Parietaria	Parietaria	ok
+Rosali	Ramiè	Ramie	Ramia	Ramie	ok
+Rosali	Cecropia	Cecropia	Cecropia (botanica)	Cecropia	ok
+Rosali	Ramnacee ed eleagnacee:	Buckthorns and oleasters			ok
+Rosali	Ramnacee	Rhamnaceae	Rhamnaceae	Rhamnaceae	ok
+Rosali	Giuggiolo	Jujube	Ziziphus jujuba	Jujube	ok
+Rosali	Ceanothus	Ceanothus		Ceanothus	ok
+Rosali	Eleagnacee	Elaeagnaceae	Elaeagnaceae	Elaeagnaceae	ok
+Rosali	Olivello spinoso	Sea buckthorn	Hippophae rhamnoides	Sea buckthorn	ok
+Malpighiali e mirtali	Salicacee:	Willow family			ok
+Malpighiali e mirtali	Salicacee	Salicaceae	Salicaceae	Salicaceae	ok
+Malpighiali e mirtali	Pioppo nero	Black poplar	Populus nigra	Populus nigra	ok
+Malpighiali e mirtali	Pioppo bianco	White poplar	Populus alba	Populus alba	ok
+Malpighiali e mirtali	Pioppo tremulo americano	Quaking aspen	Populus tremuloides	Populus tremuloides	ok
+Malpighiali e mirtali	Populus trichocarpa	Black cottonwood		Populus trichocarpa	ok
+Malpighiali e mirtali	Salice piangente	Weeping willow	Salix babylonica	Salix babylonica	ok
+Malpighiali e mirtali	Salice nero americano	Black willow		Salix nigra	ok
+Malpighiali e mirtali	Euforbiacee:	Spurge family			ok
+Malpighiali e mirtali	Euforbiacee	Euphorbiaceae	Euphorbiaceae	Euphorbiaceae	ok
+Malpighiali e mirtali	Euphorbia	Euphorbia	Euphorbia	Euphorbia	ok
+Malpighiali e mirtali	Ricino	Castor bean plant	Ricinus communis	Ricinus	ok
+Malpighiali e mirtali	Hevea brasiliensis	Rubber tree	Hevea brasiliensis	Hevea brasiliensis	ok
+Malpighiali e mirtali	Jatropha	Jatropha	Jatropha	Jatropha	ok
+Malpighiali e mirtali	Mancinella	Manchineel	Hippomane mancinella	Manchineel	ok
+Malpighiali e mirtali	Passiflore iperici e violacee:	Passionflowers, St John's worts and violets			ok
+Malpighiali e mirtali	Malpighiali	Malpighiales	Malpighiales	Malpighiales	ok
+Malpighiali e mirtali	Hypericum	Hypericum	Hypericum	Hypericum	ok
+Malpighiali e mirtali	Passiflora	Passiflora	Passiflora	Passiflora	ok
+Malpighiali e mirtali	Violacee	Violaceae	Violaceae	Violaceae	ok
+Malpighiali e mirtali	Linacee	Linaceae	Linaceae	Linaceae	ok
+Malpighiali e mirtali	Rizoforacee	Rhizophoraceae	Rhizophoraceae	Rhizophoraceae	ok
+Malpighiali e mirtali	Pianta della coca	Coca plant	Erythroxylum coca	Erythroxylum coca	ok
+Malpighiali e mirtali	Rafflesia arnoldii	Rafflesia arnoldii	Rafflesia arnoldii	Rafflesia arnoldii	ok
+Malpighiali e mirtali	Mirtacee:	Myrtle family			ok
+Malpighiali e mirtali	Mirtacee	Myrtaceae	Myrtaceae	Myrtaceae	ok
+Malpighiali e mirtali	Mirto	Common myrtle	Myrtus communis	Myrtus communis	ok
+Malpighiali e mirtali	Eucalyptus	Eucalyptus	Eucalyptus	Eucalyptus	ok
+Malpighiali e mirtali	Melaleuca	Melaleuca	Melaleuca	Melaleuca	ok
+Malpighiali e mirtali	Metrosideros	Metrosideros	Metrosideros	Metrosideros	ok
+Malpighiali e mirtali	Feijoa	Feijoa sellowiana	Feijoa sellowiana	Feijoa sellowiana	ok
+Malpighiali e mirtali	Jabuticaba	Jabuticaba	Plinia cauliflora	Plinia cauliflora	ok
+Malpighiali e mirtali	Onagracee e melastomatacee:	Evening primroses and melastomes			ok
+Malpighiali e mirtali	Melastomatacee	Melastomataceae	Melastomataceae	Melastomataceae	ok
+Malpighiali e mirtali	Onagracee	Onagraceae	Onagraceae	Onagraceae	ok
+Malpighiali e mirtali	Fuchsia	Fuchsia	Fuchsia	Fuchsia	ok
+Malpighiali e mirtali	Enotera	Evening primroses	Oenothera	Oenothera	ok
+Malpighiali e mirtali	Litracee	Lythraceae	Lythraceae	Lythraceae	ok
+Malpighiali e mirtali	Combretacee	Combretaceae	Combretaceae	Combretaceae	ok
+Sapindali	Sapindacee:	Soapberry family			ok
+Sapindali	Sapindacee	Sapindaceae	Sapindaceae	Sapindaceae	ok
+Sapindali	Ippocastano	Horse chestnut	Aesculus hippocastanum	Aesculus hippocastanum	ok
+Sapindali	Rambutan	Rambutan	Nephelium lappaceum	Rambutan	ok
+Sapindali	Longan	Longan	Dimocarpus longan	Longan	ok
+Sapindali	Ackee	Ackee	Blighia sapida	Ackee	ok
+Sapindali	Guaranà	Guarana	Paullinia cupana	Guarana	ok
+Sapindali	Sapindus	Sapindus	Sapindus	Sapindus	ok
+Sapindali	Aceri:	Maples			ok
+Sapindali	Acero di monte	Sycamore maple	Acer pseudoplatanus	Acer pseudoplatanus	ok
+Sapindali	Acero riccio	Norway maple	Acer platanoides	Acer platanoides	ok
+Sapindali	Acero campestre	Field maple	Acer campestre	Acer campestre	ok
+Sapindali	Acero rosso	Red maple	Acer rubrum	Acer rubrum	ok
+Sapindali	Acero saccarino	Silver maple	Acer saccharinum	Acer saccharinum	ok
+Sapindali	Acero da zucchero	Sugar maple	Acer saccharum	Acer saccharum	ok
+Sapindali	Acero palmato	Japanese maple	Acer palmatum	Acer palmatum	ok
+Sapindali	Acero negundo	Box elder	Acer negundo	Acer negundo	ok
+Sapindali	Rutacee:	Citrus family			ok
+Sapindali	Rutacee	Rutaceae	Rutaceae	Rutaceae	ok
+Sapindali	Citrus	Citrus	Citrus	Citrus	ok
+Sapindali	Ruta	Common rue	Ruta graveolens	Ruta graveolens	ok
+Sapindali	Frassinella	Burning bush	Dictamnus	Dictamnus	ok
+Sapindali	Zanthoxylum	Zanthoxylum	Zanthoxylum	Zanthoxylum	ok
+Sapindali	Sansho	Japanese pepper		Zanthoxylum piperitum	ok
+Sapindali	Anacardiacee:	Cashew family			ok
+Sapindali	Anacardiacee	Anacardiaceae	Anacardiaceae	Anacardiaceae	ok
+Sapindali	Pistacia	Pistacia	Pistacia	Pistacia	ok
+Sapindali	Lentisco	Mastic tree	Pistacia lentiscus	Pistacia lentiscus	ok
+Sapindali	Terebinto	Terebinth	Pistacia terebinthus	Pistacia terebinthus	ok
+Sapindali	Sommacco	Sumac	Rhus	Sumac	ok
+Sapindali	Schinus	Pepper trees	Schinus	Schinus	ok
+Sapindali	Toxicodendron	Toxicodendron	Toxicodendron	Toxicodendron	ok
+Sapindali	Marula	Sclerocarya birrea	Sclerocarya birrea	Sclerocarya birrea	ok
+Sapindali	Meliacee e simarubacee:	Mahogany and quassia families			ok
+Sapindali	Meliacee	Meliaceae	Meliaceae	Meliaceae	ok
+Sapindali	Swietenia	Swietenia	Swietenia	Swietenia	ok
+Sapindali	Neem	Azadirachta indica	Azadirachta indica	Azadirachta indica	ok
+Sapindali	Albero dei rosari	Chinaberry tree	Melia azedarach	Melia azedarach	ok
+Sapindali	Simarubacee	Simaroubaceae	Simaroubaceae	Simaroubaceae	ok
+Sapindali	Ailanto	Tree of heaven	Ailanthus altissima	Ailanthus altissima	ok
+Sapindali	Burseracee:	Torchwood family			ok
+Sapindali	Burseracee	Burseraceae	Burseraceae	Burseraceae	ok
+Sapindali	Boswellia	Boswellia	Boswellia	Boswellia	ok
+Sapindali	Commiphora	Commiphora	Commiphora	Commiphora	ok
+Sapindali	Palo santo	Bursera graveolens	Bursera graveolens	Bursera graveolens	ok
+Brassicali e malvali	Brassicacee:	Mustard family			ok
+Brassicali e malvali	Brassica oleracea	Brassica oleracea	Brassica oleracea	Brassica oleracea	ok
+Brassicali e malvali	Brassica rapa	Brassica rapa	Brassica rapa	Brassica rapa	ok
+Brassicali e malvali	Choy sum	Choy sum	Choy sum	Choy sum	ok
+Brassicali e malvali	Bomdong	Bomdong		Bomdong	ok
+Brassicali e malvali	Piante di senape	Mustard plants	Senape (piante)	Mustard plant	ok
+Brassicali e malvali	Crescione inglese	Garden cress	Lepidium sativum	Garden cress	ok
+Brassicali e malvali	Crescione d'acqua	Watercress	Nasturtium officinale	Watercress	ok
+Brassicali e malvali	Arabetta comune	Arabidopsis thaliana	Arabidopsis thaliana	Arabidopsis thaliana	ok
+Brassicali e malvali	Capperi papaie e nasturzi:	Capers, papayas and nasturtiums			ok
+Brassicali e malvali	Capparacee	Capparaceae	Capparaceae	Capparaceae	ok
+Brassicali e malvali	Caricacee	Caricaceae	Caricaceae	Caricaceae	ok
+Brassicali e malvali	Moringa	Moringa oleifera	Moringa oleifera	Moringa oleifera	ok
+Brassicali e malvali	Tropaeolum	Tropaeolum	Tropaeolum	Tropaeolum	ok
+Brassicali e malvali	Reseda	Reseda	Reseda	Reseda (plant)	ok
+Brassicali e malvali	Malvacee:	Mallow family			ok
+Brassicali e malvali	Malvacee	Malvaceae	Malvaceae	Malvaceae	ok
+Brassicali e malvali	Hibiscus	Hibiscus	Hibiscus	Hibiscus	ok
+Brassicali e malvali	Tiglio	Lindens	Tilia	Tilia	ok
+Brassicali e malvali	Baobab africano	African baobab	Adansonia digitata	Adansonia digitata	ok
+Brassicali e malvali	Kapok	Ceiba pentandra	Ceiba pentandra	Ceiba pentandra	ok
+Brassicali e malvali	Albero del cacao	Cacao tree	Theobroma cacao	Theobroma cacao	ok
+Brassicali e malvali	Noce di cola	Kola nut	Noce di cola	Kola nut	ok
+Brassicali e malvali	Cotoni:	Cottons			ok
+Brassicali e malvali	Gossypium	Gossypium	Gossypium	Gossypium	ok
+Brassicali e malvali	Gossypium arboreum	Tree cotton		Gossypium arboreum	ok
+Brassicali e malvali	Gossypium hirsutum	Upland cotton	Gossypium hirsutum	Gossypium hirsutum	ok
+Brassicali e malvali	Gossypium barbadense	Extra-long staple cotton	Gossypium barbadense	Gossypium barbadense	ok
+Brassicali e malvali	Gossypium herbaceum	Levant cotton	Gossypium herbaceum	Gossypium herbaceum	ok
+Brassicali e malvali	Dipterocarpacee e cistacee:	Dipterocarps and rockroses			ok
+Brassicali e malvali	Dipterocarpacee	Dipterocarpaceae	Dipterocarpaceae	Dipterocarpaceae	ok
+Brassicali e malvali	Sal	Shorea robusta	Shorea robusta	Shorea robusta	ok
+Brassicali e malvali	Cistacee	Cistaceae	Cistaceae	Cistaceae	ok
+Brassicali e malvali	Cisto	Rockroses	Cistus	Cistus	ok
+Brassicali e malvali	Timeleacee	Thymelaeaceae	Thymelaeaceae	Thymelaeaceae	ok
+Lamiali e solanali	Lamiacee:	Mint family			ok
+Lamiali e solanali	Lamiali	Lamiales	Lamiales	Lamiales	ok
+Lamiali e solanali	Menta piperita	Peppermint	Mentha × piperita	Peppermint	ok
+Lamiali e solanali	Menta verde	Spearmint	Mentha spicata	Spearmint	ok
+Lamiali e solanali	Maggiorana	Marjoram	Origanum majorana	Marjoram	ok
+Lamiali e solanali	Issopo	Hyssop	Dracocephalum officinale	Hyssopus officinalis	ok
+Lamiali e solanali	Chia	Chia	Salvia hispanica	Salvia hispanica	ok
+Lamiali e solanali	Melissa	Lemon balm	Melissa officinalis	Lemon balm	ok
+Lamiali e solanali	Patchouli	Patchouli	Pogostemon cablin	Patchouli	ok
+Lamiali e solanali	Oleacee:	Olive family			ok
+Lamiali e solanali	Oleacee	Oleaceae	Oleaceae	Oleaceae	ok
+Lamiali e solanali	Fraxinus	Ash trees	Fraxinus	Fraxinus	ok
+Lamiali e solanali	Ligustro	Privet	Ligustrum	Privet	ok
+Lamiali e solanali	Forsythia	Forsythia	Forsythia	Forsythia	ok
+Lamiali e solanali	Gelsomino comune	Common jasmine	Jasminum officinale	Jasminum officinale	ok
+Lamiali e solanali	Gelsomino d'Arabia	Arabian jasmine	Jasminum sambac	Jasminum sambac	ok
+Lamiali e solanali	Osmanto odoroso	Sweet osmanthus	Osmanthus fragrans	Osmanthus fragrans	ok
+Lamiali e solanali	Scrofulariacee e affini:	Figworts and relatives			ok
+Lamiali e solanali	Plantaginacee	Plantaginaceae	Plantaginaceae	Plantaginaceae	ok
+Lamiali e solanali	Scrofulariacee	Scrophulariaceae	Scrophulariaceae	Scrophulariaceae	ok
+Lamiali e solanali	Orobancacee	Orobanchaceae	Orobanchaceae	Orobanchaceae	ok
+Lamiali e solanali	Verbenacee	Verbenaceae	Verbenaceae	Verbenaceae	ok
+Lamiali e solanali	Bignoniacee	Bignoniaceae	Bignoniaceae	Bignoniaceae	ok
+Lamiali e solanali	Acantacee	Acanthaceae	Acanthaceae	Acanthaceae	ok
+Lamiali e solanali	Gesneriacee	Gesneriaceae	Gesneriaceae	Gesneriaceae	ok
+Lamiali e solanali	Pedaliacee	Pedaliaceae	Pedaliaceae	Pedaliaceae	ok
+Lamiali e solanali	Boraginacee:	Borage family			ok
+Lamiali e solanali	Boraginacee	Boraginaceae	Boraginaceae	Boraginaceae	ok
+Lamiali e solanali	Consolida maggiore	Comfrey	Symphytum officinale	Symphytum officinale	ok
+Lamiali e solanali	Eliotropio	Heliotropium	Heliotropium	Heliotropium	ok
+Lamiali e solanali	Echium	Echium	Echium	Echium	ok
+Lamiali e solanali	Genzianali:	Gentianales			ok
+Lamiali e solanali	Genzianacee	Gentianaceae	Gentianaceae	Gentianaceae	ok
+Lamiali e solanali	Rubiacee	Rubiaceae	Rubiaceae	Rubiaceae	ok
+Lamiali e solanali	Coffea	Coffea	Coffea	Coffea	ok
+Lamiali e solanali	Cinchona	Cinchona	Cinchona	Cinchona	ok
+Lamiali e solanali	Ixora	Ixora	Ixora	Ixora	ok
+Lamiali e solanali	Apocinacee	Apocynaceae	Apocynaceae	Apocynaceae	ok
+Lamiali e solanali	Loganiacee	Loganiaceae	Loganiaceae	Loganiaceae	ok
+Lamiali e solanali	Solanacee:	Nightshade family			ok
+Lamiali e solanali	Solanacee	Solanaceae	Solanaceae	Solanaceae	ok
+Lamiali e solanali	Solanum	Solanum	Solanum	Solanum	ok
+Lamiali e solanali	Nicotiana	Nicotiana	Nicotiana	Nicotiana	ok
+Lamiali e solanali	Mandragora	Mandrake		Mandrake	ok
+Lamiali e solanali	Stramonio	Jimsonweed	Datura stramonium	Datura stramonium	ok
+Lamiali e solanali	Capsicum	Capsicum	Capsicum	Capsicum	ok
+Lamiali e solanali	Petunia	Petunia	Petunia	Petunia	ok
+Lamiali e solanali	Goji	Goji	Bacche di goji	Goji	ok
+Lamiali e solanali	Convolvulacee:	Morning glory family			ok
+Lamiali e solanali	Convolvulacee	Convolvulaceae	Convolvulaceae	Convolvulaceae	ok
+Lamiali e solanali	Ipomoea	Morning glories	Ipomoea	Ipomoea	ok
+Lamiali e solanali	Vilucchio	Field bindweed	Convolvulus arvensis	Convolvulus arvensis	ok
+Lamiali e solanali	Cuscuta	Dodders	Cuscuta	Cuscuta	ok
+Asterali ed ericali	Asteracee:	Daisy family			ok
+Asterali ed ericali	Asterali	Asterales	Asterales	Asterales	ok
+Asterali ed ericali	Helianthus	Sunflowers	Helianthus	Helianthus	ok
+Asterali ed ericali	Calendula	Calendula	Calendula	Calendula	ok
+Asterali ed ericali	Zinnia	Zinnia	Zinnia	Zinnia	ok
+Asterali ed ericali	Artemisia	Artemisia	Artemisia	Artemisia (plant)	ok
+Asterali ed ericali	Centaurea	Centaurea	Centaurea	Centaurea	ok
+Asterali ed ericali	Cynara	Cynara	Cynara	Cynara	ok
+Asterali ed ericali	Cosmos	Cosmos	Cosmos (botanica)	Cosmos (plant)	ok
+Asterali ed ericali	Campanulacee e affini:	Bellflowers and relatives			ok
+Asterali ed ericali	Campanulacee	Campanulaceae	Campanulaceae	Campanulaceae	ok
+Asterali ed ericali	Lobelia	Lobelia	Lobelia	Lobelia	ok
+Asterali ed ericali	Goodeniacee	Goodeniaceae	Goodeniaceae	Goodeniaceae	ok
+Asterali ed ericali	Trifoglio fibrino	Bogbean	Menyanthes trifoliata	Menyanthes	ok
+Asterali ed ericali	Ericacee:	Heath family			ok
+Asterali ed ericali	Ericali	Ericales	Ericales	Ericales	ok
+Asterali ed ericali	Erica	Erica	Erica (botanica)	Erica (plant)	ok
+Asterali ed ericali	Brugo	Heather	Calluna	Calluna	ok
+Asterali ed ericali	Rhododendron	Rhododendron	Rhododendron	Rhododendron	ok
+Asterali ed ericali	Corbezzolo	Strawberry tree	Arbutus unedo	Arbutus unedo	ok
+Asterali ed ericali	Vaccinium	Vaccinium	Vaccinium	Vaccinium	ok
+Asterali ed ericali	Huckleberry	Huckleberry		Huckleberry	ok
+Asterali ed ericali	Uva ursina	Bearberry	Arctostaphylos uva-ursi	Arctostaphylos uva-ursi	ok
+Asterali ed ericali	Sapotacee:	Sapodilla family			ok
+Asterali ed ericali	Sapotacee	Sapotaceae	Sapotaceae	Sapotaceae	ok
+Asterali ed ericali	Canistel	Canistel	Pouteria campechiana	Pouteria campechiana	ok
+Asterali ed ericali	Mamey sapote	Mamey sapote	Pouteria sapota	Pouteria sapota	ok
+Asterali ed ericali	Argania	Argan	Sideroxylon spinosum	Sideroxylon spinosum	ok
+Asterali ed ericali	Caimito	Star apple	Chrysophyllum cainito	Chrysophyllum cainito	ok
+Asterali ed ericali	Karité	Shea tree	Vitellaria paradoxa	Vitellaria	ok
+Asterali ed ericali	Primulacee teacee e affini:	Primroses, tea and relatives			ok
+Asterali ed ericali	Primulacee	Primulaceae	Primulaceae	Primulaceae	ok
+Asterali ed ericali	Teacee	Theaceae	Theaceae	Theaceae	ok
+Asterali ed ericali	Camellia sinensis	Tea plant	Camellia sinensis	Camellia sinensis	ok
+Asterali ed ericali	Diospyros	Diospyros	Diospyros	Diospyros	ok
+Asterali ed ericali	Balsaminacee	Balsaminaceae	Balsaminaceae	Balsaminaceae	ok
+Asterali ed ericali	Lecitidacee	Lecythidaceae	Lecythidaceae	Lecythidaceae	ok
+Asterali ed ericali	Actinidiacee	Actinidiaceae	Actinidiaceae	Actinidiaceae	ok
+Asterali ed ericali	Agrifogli e dipsacali:	Hollies and Dipsacales			ok
+Asterali ed ericali	Ilex	Hollies	Ilex	Holly	ok
+Asterali ed ericali	Yerba mate	Yerba mate	Ilex paraguariensis	Yerba mate	ok
+Asterali ed ericali	Caprifoliacee	Caprifoliaceae	Caprifoliaceae	Caprifoliaceae	ok
+Asterali ed ericali	Viburno	Viburnum	Viburnum	Viburnum	ok
+Asterali ed ericali	Valeriana	Valerian	Valeriana officinalis	Valerian (herb)	ok
+Asterali ed ericali	Apiali:	Apiales			ok
+Asterali ed ericali	Apiacee	Apiaceae	Apiaceae	Apiaceae	ok
+Asterali ed ericali	Araliacee	Araliaceae	Araliaceae	Araliaceae	ok
+Asterali ed ericali	Ajowan	Ajwain		Ajwain	ok
+Asterali ed ericali	Cerfoglio	Chervil	Anthriscus cerefolium	Chervil	ok
+Asterali ed ericali	Levistico	Lovage	Levisticum officinale	Lovage	ok
+Asterali ed ericali	Asafetida	Asafoetida		Asafoetida	ok
+Asterali ed ericali	Cicuta maggiore	Poison hemlock	Conium maculatum	Conium maculatum	ok
+Querce e betulle	Querce d'Europa e d'Asia:	Oaks of Europe and Asia			ok
+Querce e betulle	Farnia	English oak	Quercus robur	Quercus robur	ok
+Querce e betulle	Rovere	Sessile oak	Quercus petraea	Quercus petraea	ok
+Querce e betulle	Roverella	Downy oak	Quercus pubescens	Quercus pubescens	ok
+Querce e betulle	Cerro	Turkey oak	Quercus cerris	Quercus cerris	ok
+Querce e betulle	Leccio	Holm oak	Quercus ilex	Quercus ilex	ok
+Querce e betulle	Sughera	Cork oak	Quercus suber	Quercus suber	ok
+Querce e betulle	Quercus acutissima	Sawtooth oak	Quercus acutissima	Quercus acutissima	ok
+Querce e betulle	Querce americane:	American oaks			ok
+Querce e betulle	Quercia bianca americana	White oak	Quercus alba	Quercus alba	ok
+Querce e betulle	Quercia rossa	Northern red oak	Quercus rubra	Quercus rubra	ok
+Querce e betulle	Quercus velutina	Eastern black oak	Quercus velutina	Quercus velutina	ok
+Querce e betulle	Quercus macrocarpa	Bur oak	Quercus macrocarpa	Quercus macrocarpa	ok
+Querce e betulle	Quercia della Virginia	Southern live oak	Quercus virginiana	Quercus virginiana	ok
+Querce e betulle	Faggi e castagni:	Beeches and chestnuts			ok
+Querce e betulle	Fagali	Fagales	Fagales	Fagales	ok
+Querce e betulle	Faggio europeo	European beech	Fagus sylvatica	Fagus sylvatica	ok
+Querce e betulle	Faggio americano	American beech		Fagus grandifolia	ok
+Querce e betulle	Castagno europeo	Sweet chestnut	Castanea sativa	Sweet chestnut	ok
+Querce e betulle	Castagno americano	American chestnut	Castanea dentata	American chestnut	ok
+Querce e betulle	Lithocarpus	Stone oaks	Lithocarpus	Lithocarpus	ok
+Querce e betulle	Faggi australi:	Southern beeches			ok
+Querce e betulle	Nothofagus	Nothofagus	Nothofagus	Nothofagus	ok
+Querce e betulle	Nothofagus fusca	Red beech		Nothofagus fusca	ok
+Querce e betulle	Nothofagus menziesii	Silver beech		Nothofagus menziesii	ok
+Querce e betulle	Lenga	Nothofagus pumilio	Nothofagus pumilio	Nothofagus pumilio	ok
+Querce e betulle	Betulle e ontani:	Birches and alders			ok
+Querce e betulle	Betulla bianca	Silver birch	Betula pendula	Betula pendula	ok
+Querce e betulle	Betulla da carta	Paper birch		Betula papyrifera	ok
+Querce e betulle	Betulla nera	River birch		Betula nigra	ok
+Querce e betulle	Betulla pubescente	Downy birch	Betula pubescens	Betula pubescens	ok
+Querce e betulle	Ontano nero	Common alder	Alnus glutinosa	Alnus glutinosa	ok
+Querce e betulle	Ontano rosso	Red alder	Alnus rubra	Alnus rubra	ok
+Querce e betulle	Ontano bianco	Grey alder	Alnus incana	Alnus incana	ok
+Querce e betulle	Carpini e noccioli:	Hornbeams and hazels			ok
+Querce e betulle	Carpinus	Hornbeams	Carpinus	Hornbeam	ok
+Querce e betulle	Carpino nero	European hop-hornbeam	Ostrya carpinifolia	Ostrya carpinifolia	ok
+Querce e betulle	Nocciolo comune	Common hazel	Corylus avellana	Corylus avellana	ok
+Querce e betulle	Corylus maxima	Filbert		Corylus maxima	ok
+Querce e betulle	Noci e hickory:	Walnuts and hickories			ok
+Querce e betulle	Juglandacee	Juglandaceae	Juglandaceae	Juglandaceae	ok
+Querce e betulle	Noce comune	Common walnut	Juglans regia	Juglans regia	ok
+Querce e betulle	Noce nero	Eastern black walnut	Juglans nigra	Juglans nigra	ok
+Querce e betulle	Carya ovata	Shagbark hickory		Carya ovata	ok
+Querce e betulle	Carya tomentosa	Mockernut hickory		Carya tomentosa	ok

@@ -24,7 +24,7 @@ Processo di acquisto: Riconoscimento del bisogno, Ricerca di informazioni, Valut
 Influenze sociali: Gruppo di riferimento, Opinion leader, Passaparola, Riprova sociale, Consumo vistoso, Effetto carrozzone
 Psicologia: Percezione, Motivazione, Atteggiamento, Dissonanza cognitiva, Coinvolgimento, Condizionamento classico
 Scorciatoie mentali: Euristica, Ancoraggio, Effetto esca, Avversione alla perdita, Paradosso della scelta, Spinta gentile
-Modi di consumare: Acquisto d'impulso, Acquisto compulsivo, Consumismo, Consumo critico, Società dei consumi, Oniomania
+Modi di consumare: Acquisto d'impulso, Acquisto compulsivo, Consumismo, Consumo critico, Società dei consumi, Oniomania, Shopping
 
 ## Prodotto
 Tipi di beni: Beni di largo consumo, Beni durevoli, Beni di lusso, Beni industriali, Servizio, Bene complementare, Merce indifferenziata
@@ -124,7 +124,7 @@ Negozio: Negozio in rete, Carrello della spesa, Catalogo prodotti, Carrello abba
 Pagamenti: Moneta elettronica, Portafoglio digitale, Portale di pagamento, Contrassegno, Compra ora paga dopo, Pagamento da mobile
 Consegna: Evasione dell'ordine, Spedizione dal fornitore, Armadietto per pacchi, Reso, Magazzino automatico
 Sicurezza e regole: Diritto di recesso, Protocollo HTTPS, Frode con carta, Firma digitale, Condizioni d'uso
-Piattaforme: Amazon, eBay, Alibaba, Shopify, Mercado Libre, Jumia
+Piattaforme: Amazon, eBay, Alibaba, Shopify, Mercado Libre, Jumia, Taobao
 
 ## Email marketing
 Tipi di messaggi: Notiziario, Email transazionale, Email a freddo, Sequenza automatica, Posta diretta
@@ -172,7 +172,61 @@ Vendite speciali: Saldi, Black Friday, Festa dei single, Negozio temporaneo, Ven
 
 ## Gestione dei clienti
 Sistemi: CRM, Banca dati dei clienti, Piattaforma dei dati dei clienti, Automazione delle vendite, Scheda cliente
-Relazione: Marketing relazionale, Marketing uno a uno, Fidelizzazione, Successo del cliente, Inserimento del cliente, Coinvolgimento del cliente
+Relazione: Marketing relazionale, Marketing uno a uno, Fidelizzazione, Successo del cliente, Inserimento del cliente, Coinvolgimento del cliente, Cliente
 Analisi: Valore nel tempo del cliente, Analisi RFM, Tasso di abbandono, Redditività del cliente, Principio di Pareto, Vista unica del cliente
 Riconquista e ascolto: Riconquista dei clienti, Voce del cliente, Net Promoter Score, Gestione dei reclami
 Dati personali: Consenso, Protezione dei dati, Profilazione, Qualità dei dati
+
+## Strategia di marketing
+Crescita: Penetrazione del mercato, Sviluppo del mercato, Sviluppo del prodotto, Diversificazione
+Orientamenti: Orientamento al mercato, Marketing relazionale, Marketing verde, Demarketing
+Piano: Piano di marketing, Marketing mix, Strategia di ingresso sul mercato
+Mosse competitive: Guerra di marketing, Vantaggio della prima mossa, Nicchia di mercato
+
+## Settori del marketing
+Per mercato: Marketing internazionale, Marketing B2B, Marketing multiculturale
+Per settore: Marketing dei servizi, Marketing farmaceutico, Marketing sportivo, Marketing alimentare
+Senza scopo di lucro: Marketing sociale, Marketing territoriale, Raccolta fondi
+
+## Tutela del consumatore
+Diritti: Periodo di ripensamento, Garanzia implicita, Responsabilità del produttore, Diritto alla riparazione, Richiamo di prodotto
+Abusi: Pubblicità ingannevole, Dark pattern, Shrinkflation, Ecologismo di facciata, Obsolescenza programmata
+Chi tutela: Associazione dei consumatori, Altroconsumo, Consumer Reports, Stiftung Warentest, Federal Trade Commission, Azione collettiva
+
+## Linguaggio pubblicitario
+Suono e voce: Musica nella pubblicità, Jingle, Voce fuori campo
+Formati: Infomercial, Spot televisivo, Annuncio di pubblica utilità, Campagna teaser
+Richiami: Appello alla paura, Sesso nella pubblicità, Celebrità come testimonial, Pubblicità comparativa
+Ricerca: Ricerca pubblicitaria, Copy testing, Monitoraggio della pubblicità
+Critiche: Critica della pubblicità, Pubblicità rivolta ai bambini, Stereotipi di genere negli annunci, Culture jamming
+
+## Storia della pubblicità
+Prime forme: Insegna, Banditore, Manifesto, Uomo sandwich, Medicine brevettate
+Il Novecento: Madison Avenue, Soap opera sponsorizzate, Carosello, I persuasori occulti
+Campagne celebri: Marlboro Man, Think Small, Just Do It, Spot 1984 di Apple, Got Milk?
+
+## Social media marketing
+Canali: Facebook, Instagram, TikTok, YouTube, LinkedIn, Pinterest, WeChat
+Attività: Marketing degli influencer, Contenuti generati dagli utenti, Gestione della comunità, Live shopping, Hashtag
+Misure: Tasso di coinvolgimento, Fenomeno virale, Analisi del sentiment, Click farm
+
+## Marketing dei contenuti
+Formati: Blog, Podcast, Infografica, Libro bianco, Webinar, Newsletter
+Strategia: Inbound marketing, Strategia dei contenuti, Contenuti di marca, Calendario editoriale
+Produzione e diffusione: Sistema di gestione dei contenuti, Cura dei contenuti, Generazione di contatti, Web syndication
+
+## Commercio
+Forme: Commercio all'ingrosso, Commercio al dettaglio, Baratto, Commercio equo e solidale, Commercio di transito
+Luoghi: Fiera commerciale, Caravanserraglio, Fondaco, Emporio, Stazione commerciale
+Contratti e documenti: Compravendita, Conto deposito, Incoterms, Polizza di carico, Lettera di vettura
+
+## Negozi
+Alimentari: Panetteria, Macelleria, Pescheria, Fruttivendolo, Negozio di alimentari, Gastronomia, Pasticceria
+Salute e abbigliamento: Farmacia, Negozio di abbigliamento, Negozio di scarpe, Boutique, Gioielleria, Ottico
+Casa e tempo libero: Ferramenta, Libreria, Edicola, Fioraio, Negozio di giocattoli, Negozio di animali, Negozio di dischi
+Catene e grandi superfici: Warehouse store, Catena di negozi, Category killer, Duty free
+
+## Promozioni
+Offerte: Buono sconto, Prendi due paghi uno, Carta regalo, Rimborso in denaro, Vendita lampo
+Coinvolgere: Campione gratuito, Concorso a premi, Raccolta di bollini, Gadget promozionale
+Nel punto vendita: Espositore, Testata di gondola, Prezzo civetta, Volantino

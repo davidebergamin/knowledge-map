@@ -5,34 +5,50 @@
 	Rame	Copper	Rame	Copper	ok
 	Leghe	Alloys	Lega (metallurgia)	Alloy	ok
 	Metallurgia	Metallurgy	Metallurgia	Metallurgy	ok
+	Metalli preziosi	Precious metals	Metallo prezioso	Precious metal	ok
+	Titanio e metalli leggeri	Titanium and light metals	Titanio	Titanium	ok
+	Altri metalli non ferrosi	Other non-ferrous metals		Non-ferrous metal	ok
+	Lavorazione dei metalli	Metalworking	Lavorazione dei metalli	Metalworking	ok
 	Ceramiche e vetro:	Ceramics and glass			ok
 	Ceramica	Ceramic	Ceramica	Ceramic	ok
 	Vetro	Glass	Vetro	Glass	ok
 	Cemento	Cement	Cemento	Cement	ok
 	Refrattari	Refractories	Materiale refrattario	Refractory	ok
+	Ceramiche tecniche	Technical ceramics	Tecnica ceramica	Ceramic engineering	ok
 	Polimeri:	Polymers			ok
 	Termoplastici	Thermoplastics	Polimeri termoplastici	Thermoplastic	ok
 	Gomma	Rubber	Gomma	Rubber	ok
 	Bioplastiche	Bioplastics	Bioplastica	Bioplastic	ok
 	Riciclo della plastica	Plastic recycling	Riciclo della plastica	Plastic recycling	ok
 	Termoindurenti	Thermosetting plastics	Polimeri termoindurenti	Thermosetting polymer	ok
+	Scienza dei polimeri	Polymer science		Polymer science	ok
+	Adesivi	Adhesives		Adhesive	ok
 	Compositi e naturali:	Composites and natural materials			ok
 	Fibra di carbonio	Carbon fibre	Fibra di carbonio	Carbon fibers	ok
 	Legno	Wood	Legno	Wood	ok
 	Carta	Paper	Carta	Paper	ok
 	Fibre tessili	Textile fibres		Fiber	ok
+	Materiali compositi	Composite materials	Materiale composito	Composite material	ok
+	Pietra	Stone		Dimension stone	ok
+	Materiali naturali	Natural materials		Natural material	ok
 	Avanzati:	Advanced			ok
 	Nanomateriali	Nanomaterials	Nanomateriali	Nanomaterials	ok
 	Grafene	Graphene	Grafene	Graphene	ok
 	Biomateriali	Biomaterials	Biomateriale	Biomaterial	ok
 	Materiali a memoria di forma	Shape-memory materials	Lega a memoria di forma	Shape-memory alloy	ok
 	Semiconduttori	Semiconductors	Semiconduttore	Semiconductor	ok
+	Materiali bidimensionali	Two-dimensional materials		Single-layer materials	ok
+	Materiali porosi	Porous materials	Materiale poroso	Porous medium	ok
+	Perovskiti	Perovskites	Perovskiti	Perovskite (structure)	ok
+	Materiali per batterie	Battery materials	Accumulatore agli ioni di litio	Lithium-ion battery	ok
 	Comportamento:	Behaviour			ok
 	Resistenza dei materiali	Strength of materials	Resistenza meccanica	Strength of materials	ok
 	Corrosione	Corrosion	Corrosione	Corrosion	ok
 	Fatica	Fatigue	Fatica (scienza dei materiali)	Fatigue (material)	ok
 	Frattura	Fracture	Frattura (meccanica)	Fracture	ok
 	Attrito	Friction	Attrito	Friction	ok
+	Proprietà fisiche	Physical properties	Caratteristiche dei materiali	List of materials properties	ok
+	Caratterizzazione dei materiali	Materials characterisation		Characterization (materials science)	ok
 Ferro e acciaio	Minerali e riduzione:	Ores and reduction			ok
 Ferro e acciaio	Ematite	Hematite	Ematite	Hematite	ok
 Ferro e acciaio	Magnetite	Magnetite	Magnetite	Magnetite	ok
@@ -71,6 +87,8 @@ Ferro e acciaio	Acciaio al carbonio	Carbon steel	AHSS	Carbon steel	ok
 Ferro e acciaio	Acciaio inossidabile	Stainless steel	Acciaio inossidabile	Stainless steel	ok
 Ferro e acciaio	Acciaio per utensili	Tool steel		Tool steel	ok
 Ferro e acciaio	Acciaio al silicio	Electrical steel		Electrical steel	ok
+Ferro e acciaio	Acciai legati	Alloy steel	Acciai legati	Alloy steel	ok
+Ferro e acciaio	Acciaio Corten	Weathering steel	Acciaio Corten	Weathering steel	ok
 Ferro e acciaio	Tradizioni:	Traditions			ok
 Ferro e acciaio	Acciaio wootz	Wootz steel		Wootz steel	ok
 Ferro e acciaio	Acciaio di Damasco	Damascus steel	Acciaio Damasco	Damascus steel	ok
@@ -136,6 +154,7 @@ Rame	Alpacca	Nickel silver	Alpacca	Nickel silver	ok
 Rame	Bronzo all'alluminio	Aluminium bronze	Cuprallumini	Aluminium bronze	ok
 Rame	Rame al berillio	Beryllium copper		Beryllium copper	ok
 Rame	Tumbaga	Tumbaga	Tumbaga	Tumbaga	ok
+Rame	Costantana	Constantan	Costantana	Constantan	ok
 Rame	Proprietà:	Properties			ok
 Rame	Conducibilità elettrica	Electrical conductivity		Electrical resistivity and conductivity	ok
 Rame	Conducibilità termica	Thermal conductivity	Conducibilità termica	Thermal conductivity and resistivity	ok
@@ -181,6 +200,7 @@ Leghe	Leghe di titanio	Titanium alloys	Leghe di titanio	Titanium alloys	ok
 Leghe	Leghe di magnesio	Magnesium alloys		Magnesium alloy	ok
 Leghe	Amalgama	Amalgam	Amalgama	Amalgam (chemistry)	ok
 Leghe	Peltro	Pewter	Peltro	Pewter	ok
+Leghe	Lega saldante	Solder	Lega saldante	Solder	ok
 Leghe	Speciali:	Special alloys			ok
 Leghe	Superleghe	Superalloys	Superlega (metallurgia)	Superalloy	ok
 Leghe	Leghe ad alta entropia	High-entropy alloys		High-entropy alloy	ok
@@ -188,6 +208,8 @@ Leghe	Vetri metallici	Metallic glasses	Vetro metallico	Amorphous metal	ok
 Leghe	Stellite	Stellite	Stellite	Stellite	ok
 Leghe	Metallo di Wood	Wood's metal		Wood's metal	ok
 Leghe	Leghe magnetiche	Magnetic alloys	Alnico	Alnico	ok
+Leghe	Galinstano	Galinstan	Galinstano	Galinstan	ok
+Leghe	Mischmetal	Mischmetal	Mischmetal	Mischmetal	ok
 Leghe	Preziose:	Precious alloys			ok
 Leghe	Elettro	Electrum	Elettro	Electrum	ok
 Leghe	Oro bianco	White gold		Colored gold	ok
@@ -264,6 +286,7 @@ Ceramica	Porcellana	Porcelain	Porcellana	Porcelain	ok
 Ceramica	Terraglia	Creamware		Creamware	ok
 Ceramica	Raku	Raku ware	Raku	Raku ware	ok
 Ceramica	Laterizi	Bricks	Mattone	Brick	ok
+Ceramica	Ironstone	Ironstone china		Ironstone china	ok
 Ceramica	Formatura:	Forming			ok
 Ceramica	Tornio da vasaio	Potter's wheel	Tornio da vasaio	Potter's wheel	ok
 Ceramica	Colombino	Coiling		Coiling (pottery)	ok
@@ -319,6 +342,7 @@ Vetro	Vetro a bassa emissività	Low-emissivity glass		Low emissivity	ok
 Vetro	Vetro fotocromatico	Photochromic glass	Lente fotocromatica	Photochromic lens	ok
 Vetro	Gorilla Glass	Gorilla Glass	Gorilla Glass	Gorilla Glass	ok
 Vetro	Fibra di vetro	Glass fibre	Fibra di vetro	Glass fiber	ok
+Vetro	Vetro di sicurezza	Safety glass		Safety glass	ok
 Vetro	Impieghi:	Uses			ok
 Vetro	Finestra	Window	Finestra	Window	ok
 Vetro	Bottiglia di vetro	Glass bottle		Glass bottle	ok
@@ -478,6 +502,7 @@ Gomma	O-ring	O-ring	O-ring	O-ring	ok
 Gomma	Guanti in lattice	Latex gloves	Guanto monouso per uso sanitario	Medical glove	ok
 Gomma	Nastro trasportatore	Conveyor belt	Nastro trasportatore	Conveyor belt	ok
 Gomma	Suola	Shoe sole	Scarpa	Shoe	ok
+Gomma	Elastico	Rubber band	Elastico	Rubber band	ok
 Gomma	Storia:	History			ok
 Gomma	Palla mesoamericana	Mesoamerican rubber balls		Mesoamerican rubber balls	ok
 Gomma	Febbre del caucciù	Rubber boom		Amazon rubber cycle	ok
@@ -665,6 +690,13 @@ Legno	Tarli	Woodworm		Woodworm	ok
 Legno	Termiti	Termites	Isoptera	Termite	ok
 Legno	Teredini	Shipworms	Teredinidae	Shipworm	ok
 Legno	Shou sugi ban	Yakisugi		Yakisugi	ok
+Legno	Impieghi:	Uses			ok
+Legno	Listelli	Laths		Lath	ok
+Legno	Rivestimento a doghe	Clapboard		Clapboard	ok
+Legno	Travi	Beams	Trave	Beam (structure)	ok
+Legno	Parquet	Parquet	Parquet	Parquet	ok
+Legno	Mobili	Furniture	Mobile (arredamento)	Furniture	ok
+Legno	Carbone di legna	Charcoal	Carbone vegetale	Charcoal	ok
 Carta	Materie prime:	Raw materials			ok
 Carta	Cellulosa	Cellulose	Cellulosa	Cellulose	ok
 Carta	Pasta di legno	Wood pulp	Polpa (carta)	Pulp (paper)	ok
@@ -758,6 +790,7 @@ Fibre tessili	Filatoio idraulico	Water frame	Telaio idraulico	Water frame	ok
 Fibre tessili	Mule-jenny	Spinning mule		Spinning mule	ok
 Fibre tessili	Filatoio ad anelli	Ring spinning		Ring spinning	ok
 Fibre tessili	Navetta	Shuttle	Navetta (tessitura)	Shuttle (weaving)	ok
+Fibre tessili	Filiera	Spinneret	Filiera (tessile)	Spinneret (polymers)	ok
 Nanomateriali	Forme:	Forms			ok
 Nanomateriali	Nanoparticelle	Nanoparticles	Nanoparticella	Nanoparticle	ok
 Nanomateriali	Nanotubi di carbonio	Carbon nanotubes	Nanotubo di carbonio	Carbon nanotube	ok
@@ -779,6 +812,7 @@ Nanomateriali	Autoassemblaggio	Self-assembly	Auto-assemblaggio	Self-assembly	ok
 Nanomateriali	Sintesi colloidale	Colloidal synthesis	Colloide	Colloid	ok
 Nanomateriali	Litografia a fascio di elettroni	Electron-beam lithography		Electron-beam lithography	ok
 Nanomateriali	Macinazione a sfere	Ball milling	Mulino a biglie	Ball mill	ok
+Nanomateriali	Ingegneria molecolare	Molecular engineering		Molecular engineering	ok
 Nanomateriali	Osservazione:	Characterisation			ok
 Nanomateriali	Microscopio elettronico a trasmissione	Transmission electron microscope		Transmission electron microscopy	ok
 Nanomateriali	Microscopio a effetto tunnel	Scanning tunnelling microscope	Microscopio a effetto tunnel	Scanning tunneling microscope	ok
@@ -875,6 +909,7 @@ Biomateriali	Scaffold	Scaffold	Ingegneria tissutale	Tissue engineering	ok
 Biomateriali	Matrice extracellulare	Extracellular matrix	Matrice extracellulare	Extracellular matrix	ok
 Biomateriali	Medicina rigenerativa	Regenerative medicine	Medicina rigenerativa	Regenerative medicine	ok
 Biomateriali	Biostampa	Bioprinting	Biostampa tridimensionale	3D bioprinting	ok
+Biomateriali	Organi su chip	Organ-on-a-chip	Organ-on-chip	Organ-on-a-chip	ok
 Materiali a memoria di forma	Leghe:	Alloys			ok
 Materiali a memoria di forma	Nitinol	Nitinol	Nitinol	Nickel titanium	ok
 Materiali a memoria di forma	Leghe rame-alluminio-nichel	Copper–aluminium–nickel alloys	Lega a memoria di forma	Shape-memory alloy	ok
@@ -915,6 +950,7 @@ Semiconduttori	Nitruro di gallio	Gallium nitride	Nitruro di gallio	Gallium nitri
 Semiconduttori	Carburo di silicio	Silicon carbide	Carburo di silicio	Silicon carbide	ok
 Semiconduttori	Semiconduttori organici	Organic semiconductors		Organic semiconductor	ok
 Semiconduttori	Perovskiti	Perovskites	Perovskiti	Perovskite (structure)	ok
+Semiconduttori	Ossido di gallio	Gallium oxide		Gallium(III) oxide	ok
 Semiconduttori	Bande:	Energy bands			ok
 Semiconduttori	Banda di valenza	Valence band		Valence and conduction bands	ok
 Semiconduttori	Banda di conduzione	Conduction band		Valence and conduction bands	ok
@@ -1143,3 +1179,517 @@ Attrito	Tribologia	Tribology	Tribologia	Tribology	ok
 Attrito	Tribometro	Tribometer		Tribometer	ok
 Attrito	Nanotribologia	Nanotribology	Nanotribologia	Nanotribology	ok
 Attrito	Microscopio a forza atomica	Atomic force microscope	Microscopia a forza atomica	Atomic force microscopy	ok
+Metalli preziosi	Metalli:	Metals			ok
+Metalli preziosi	Oro	Gold	Oro	Gold	ok
+Metalli preziosi	Argento	Silver	Argento	Silver	ok
+Metalli preziosi	Platino	Platinum	Platino	Platinum	ok
+Metalli preziosi	Palladio	Palladium	Palladio (elemento chimico)	Palladium	ok
+Metalli preziosi	Rodio	Rhodium	Rodio	Rhodium	ok
+Metalli preziosi	Iridio	Iridium	Iridio	Iridium	ok
+Metalli preziosi	Rutenio	Ruthenium	Rutenio	Ruthenium	ok
+Metalli preziosi	Osmio	Osmium	Osmio	Osmium	ok
+Metalli preziosi	Estrazione e raffinazione:	Extraction and refining			ok
+Metalli preziosi	Lavaggio dell'oro	Gold panning	Bateia	Gold panning	ok
+Metalli preziosi	Cianurazione dell'oro	Gold cyanidation	Cianurazione dell'oro	Gold cyanidation	ok
+Metalli preziosi	Coppellazione	Cupellation	Coppellazione	Cupellation	ok
+Metalli preziosi	Processo Miller	Miller process		Miller process	ok
+Metalli preziosi	Processo Wohlwill	Wohlwill process		Wohlwill process	ok
+Metalli preziosi	Processo patio	Patio process		Patio process	ok
+Metalli preziosi	Forme e titolo:	Forms and fineness			ok
+Metalli preziosi	Lingotto d'oro	Gold bar		Gold bar	ok
+Metalli preziosi	Foglia d'oro	Gold leaf	Foglia oro	Gold leaf	ok
+Metalli preziosi	Moneta d'oro	Gold coin	Monete auree	Gold coin	ok
+Metalli preziosi	Titolo	Fineness	Titolo (numismatica)	Fineness	ok
+Metalli preziosi	Punzone	Hallmark	Marchio orafo	Hallmark	ok
+Metalli preziosi	Impieghi:	Uses			ok
+Metalli preziosi	Gioielli	Jewellery	Gioielleria	Jewellery	ok
+Metalli preziosi	Doratura	Gilding	Doratura	Gilding	ok
+Metalli preziosi	Contatti elettrici	Electrical contacts		Electrical contact	ok
+Metalli preziosi	Marmitta catalitica	Catalytic converter	Convertitore catalitico	Catalytic converter	ok
+Metalli preziosi	Riserva aurea	Gold reserve	Riserva monetaria	Gold reserve	ok
+Titanio e metalli leggeri	Minerali:	Ores			ok
+Titanio e metalli leggeri	Rutilo	Rutile	Rutilo	Rutile	ok
+Titanio e metalli leggeri	Ilmenite	Ilmenite	Ilmenite	Ilmenite	ok
+Titanio e metalli leggeri	Magnesite	Magnesite	Magnesite (minerale)	Magnesite	ok
+Titanio e metalli leggeri	Carnallite	Carnallite	Carnallite	Carnallite	ok
+Titanio e metalli leggeri	Berillo	Beryl	Berillo	Beryl	ok
+Titanio e metalli leggeri	Produzione:	Production			ok
+Titanio e metalli leggeri	Processo Kroll	Kroll process	Processo Kroll	Kroll process	ok
+Titanio e metalli leggeri	Processo Hunter	Hunter process		Hunter process	ok
+Titanio e metalli leggeri	Processo FFC Cambridge	FFC Cambridge process		FFC Cambridge process	ok
+Titanio e metalli leggeri	Processo Pidgeon	Pidgeon process		Pidgeon process	ok
+Titanio e metalli leggeri	Leghe:	Alloys			ok
+Titanio e metalli leggeri	Leghe di titanio	Titanium alloys	Leghe di titanio	Titanium alloys	ok
+Titanio e metalli leggeri	Ti-6Al-4V	Ti-6Al-4V		Ti-6Al-4V	ok
+Titanio e metalli leggeri	Alluminuro di titanio	Titanium aluminide	Alluminuro di titanio	Titanium aluminide	ok
+Titanio e metalli leggeri	Leghe di magnesio	Magnesium alloys		Magnesium alloy	ok
+Titanio e metalli leggeri	Elektron	Elektron	Elektron (lega)	Elektron (alloy)	ok
+Titanio e metalli leggeri	Proprietà:	Properties			ok
+Titanio e metalli leggeri	Resistenza specifica	Specific strength		Specific strength	ok
+Titanio e metalli leggeri	Passivazione	Passivation	Passivazione	Passivation (chemistry)	ok
+Titanio e metalli leggeri	Biocompatibilità	Biocompatibility	Biocompatibilità	Biocompatibility	ok
+Titanio e metalli leggeri	Infiammabilità	Flammability	Infiammabilità	Combustibility and flammability	ok
+Titanio e metalli leggeri	Impieghi:	Uses			ok
+Titanio e metalli leggeri	Aeroplani	Airplanes	Aeroplano	Airplane	ok
+Titanio e metalli leggeri	Protesi	Prostheses	Protesi	Prosthesis	ok
+Titanio e metalli leggeri	Impianto dentale	Dental implant	Impianto dentale	Dental implant	ok
+Titanio e metalli leggeri	Scambiatori di calore	Heat exchangers	Scambiatore di calore	Heat exchanger	ok
+Titanio e metalli leggeri	Biossido di titanio	Titanium dioxide	Biossido di titanio	Titanium dioxide	ok
+Altri metalli non ferrosi	Zinco:	Zinc			ok
+Altri metalli non ferrosi	Blenda	Sphalerite	Sfalerite	Sphalerite	ok
+Altri metalli non ferrosi	Smithsonite	Smithsonite	Smithsonite	Smithsonite	ok
+Altri metalli non ferrosi	Zincatura	Galvanising	Zincatura	Galvanization	ok
+Altri metalli non ferrosi	Zama	Zamak	Zamak	Zamak	ok
+Altri metalli non ferrosi	Stagno:	Tin			ok
+Altri metalli non ferrosi	Cassiterite	Cassiterite	Cassiterite	Cassiterite	ok
+Altri metalli non ferrosi	Latta	Tinplate	Latta	Tinplate	ok
+Altri metalli non ferrosi	Peltro	Pewter	Peltro	Pewter	ok
+Altri metalli non ferrosi	Peste dello stagno	Tin pest		Tin pest	ok
+Altri metalli non ferrosi	Whisker di stagno	Tin whiskers	Whisker	Whisker (metallurgy)	ok
+Altri metalli non ferrosi	Piombo:	Lead			ok
+Altri metalli non ferrosi	Galena	Galena	Galena	Galena	ok
+Altri metalli non ferrosi	Cerussite	Cerussite	Cerussite	Cerussite	ok
+Altri metalli non ferrosi	Batteria al piombo	Lead–acid battery	Batteria piombo-acido	Lead–acid battery	ok
+Altri metalli non ferrosi	Saturnismo	Lead poisoning	Saturnismo	Lead poisoning	ok
+Altri metalli non ferrosi	Piombo tetraetile	Tetraethyllead	Piombo tetraetile	Tetraethyllead	ok
+Altri metalli non ferrosi	Nichel e cobalto:	Nickel and cobalt			ok
+Altri metalli non ferrosi	Pentlandite	Pentlandite	Pentlandite	Pentlandite	ok
+Altri metalli non ferrosi	Cobaltite	Cobaltite	Cobaltite	Cobaltite	ok
+Altri metalli non ferrosi	Processo Mond	Mond process	Processo Mond	Mond process	ok
+Altri metalli non ferrosi	Monel	Monel	Monel	Monel	ok
+Altri metalli non ferrosi	Inconel	Inconel	Inconel	Inconel	ok
+Altri metalli non ferrosi	Metalli refrattari:	Refractory metals			ok
+Altri metalli non ferrosi	Tungsteno	Tungsten	Tungsteno	Tungsten	ok
+Altri metalli non ferrosi	Molibdeno	Molybdenum	Molibdeno	Molybdenum	ok
+Altri metalli non ferrosi	Tantalio	Tantalum	Tantalio	Tantalum	ok
+Altri metalli non ferrosi	Niobio	Niobium	Niobio	Niobium	ok
+Altri metalli non ferrosi	Renio	Rhenium	Renio	Rhenium	ok
+Altri metalli non ferrosi	Famiglie:	Families			ok
+Altri metalli non ferrosi	Metalli vili	Base metals	Metallo vile	Base metal	ok
+Altri metalli non ferrosi	Metalli pesanti	Heavy metals	Metallo pesante	Heavy metals	ok
+Altri metalli non ferrosi	Metalli post-transizione	Post-transition metals	Metalli di post-transizione	Post-transition metal	ok
+Altri metalli non ferrosi	Storia:	History			ok
+Altri metalli non ferrosi	Commercio antico dello stagno	Tin sources and trade during antiquity		Tin sources and trade during antiquity	ok
+Altri metalli non ferrosi	Miniere del Laurio	Mines of Laurion	Miniere del Laurio	Mines of Laurion	ok
+Altri metalli non ferrosi	Miniere della Cornovaglia	Mining in Cornwall and Devon		Mining in Cornwall and Devon	ok
+Lavorazione dei metalli	Deformazione:	Forming			ok
+Lavorazione dei metalli	Forgiatura	Forging	Forgiatura	Forging	ok
+Lavorazione dei metalli	Laminazione	Rolling	Laminazione	Rolling (metalworking)	ok
+Lavorazione dei metalli	Trafilatura	Drawing		Drawing (manufacturing)	ok
+Lavorazione dei metalli	Estrusione	Extrusion	Estrusione	Extrusion	ok
+Lavorazione dei metalli	Imbutitura	Deep drawing	Imbutitura	Deep drawing	ok
+Lavorazione dei metalli	Piegatura	Bending	Piegatura	Bending (metalworking)	ok
+Lavorazione dei metalli	Idroformatura	Hydroforming	Idroformatura	Hydroforming	ok
+Lavorazione dei metalli	Coniatura	Coining		Coining (metalworking)	ok
+Lavorazione dei metalli	Asportazione di truciolo:	Machining			ok
+Lavorazione dei metalli	Tornitura	Turning	Tornitura	Turning	ok
+Lavorazione dei metalli	Fresatura	Milling	Fresatura	Milling (machining)	ok
+Lavorazione dei metalli	Foratura	Drilling	Perforazione (ingegneria)	Drilling	ok
+Lavorazione dei metalli	Rettifica	Grinding	Rettifica (lavorazione meccanica)	Grinding (abrasive cutting)	ok
+Lavorazione dei metalli	Mola	Grindstone		Grindstone	ok
+Lavorazione dei metalli	Elettroerosione	Electrical discharge machining	Elettroerosione	Electrical discharge machining	ok
+Lavorazione dei metalli	Taglio:	Cutting			ok
+Lavorazione dei metalli	Tranciatura	Shearing		Shearing (manufacturing)	ok
+Lavorazione dei metalli	Ossitaglio	Oxy-fuel cutting	Saldatura ossiacetilenica	Oxy–fuel welding and cutting	ok
+Lavorazione dei metalli	Taglio al plasma	Plasma cutting	Taglio al plasma	Plasma cutting	ok
+Lavorazione dei metalli	Taglio laser	Laser cutting		Laser cutting	ok
+Lavorazione dei metalli	Taglio a getto d'acqua	Water jet cutting	Taglio ad acqua	Water jet cutter	ok
+Lavorazione dei metalli	Unione:	Joining			ok
+Lavorazione dei metalli	Saldatura	Welding	Saldatura	Welding	ok
+Lavorazione dei metalli	Brasatura	Brazing		Brazing	ok
+Lavorazione dei metalli	Rivettatura	Riveting	Rivetto	Rivet	ok
+Lavorazione dei metalli	Carpenteria metallica	Metal fabrication		Metal fabrication	ok
+Lavorazione dei metalli	Finitura:	Finishing			ok
+Lavorazione dei metalli	Lucidatura	Polishing	Lucidatura	Polishing	ok
+Lavorazione dei metalli	Sabbiatura	Abrasive blasting	Sabbiatura (tecnologia)	Sandblasting	ok
+Lavorazione dei metalli	Sbavatura	Deburring		Burr (edge)	ok
+Lavorazione dei metalli	Elettrolucidatura	Electropolishing		Electropolishing	ok
+Lavorazione dei metalli	Brunitura	Bluing	Brunitura (colorazione su metallo)	Bluing (steel)	ok
+Lavorazione dei metalli	Attrezzi:	Tools			ok
+Lavorazione dei metalli	Incudine	Anvil	Incudine	Anvil	ok
+Lavorazione dei metalli	Maglio a vapore	Steam hammer		Steam hammer	ok
+Lavorazione dei metalli	Pressa meccanica	Machine press	Pressa	Machine press	ok
+Lavorazione dei metalli	Tornio	Metal lathe		Metal lathe	ok
+Lavorazione dei metalli	Cesoie	Shears	Cesoia (utensile)	Snips	ok
+Lavorazione dei metalli	Lima	File	Lima (strumento)	File (tool)	ok
+Ceramiche tecniche	Ossidi:	Oxides			ok
+Ceramiche tecniche	Allumina	Alumina	Ossido di alluminio	Aluminium oxide	ok
+Ceramiche tecniche	Zirconia	Zirconia	Ossido di zirconio	Zirconium dioxide	ok
+Ceramiche tecniche	Ossido di berillio	Beryllium oxide	Ossido di berillio	Beryllium oxide	ok
+Ceramiche tecniche	Zirconia stabilizzata con ittria	Yttria-stabilized zirconia		Yttria-stabilized zirconia	ok
+Ceramiche tecniche	Carburi e nitruri:	Carbides and nitrides			ok
+Ceramiche tecniche	Carburo di silicio	Silicon carbide	Carburo di silicio	Silicon carbide	ok
+Ceramiche tecniche	Carburo di tungsteno	Tungsten carbide	Carburo di tungsteno	Tungsten carbide	ok
+Ceramiche tecniche	Carburo di boro	Boron carbide	Carburo di boro	Boron carbide	ok
+Ceramiche tecniche	Nitruro di silicio	Silicon nitride	Nitruro di silicio	Silicon nitride	ok
+Ceramiche tecniche	Nitruro di boro	Boron nitride	Nitruro di boro	Boron nitride	ok
+Ceramiche tecniche	Nitruro di alluminio	Aluminium nitride	Nitruro di alluminio	Aluminium nitride	ok
+Ceramiche tecniche	Nitruro di titanio	Titanium nitride	Nitruro di titanio	Titanium nitride	ok
+Ceramiche tecniche	Elettriche e magnetiche:	Electrical and magnetic			ok
+Ceramiche tecniche	YBCO	YBCO	Ossido di ittrio bario e rame	Yttrium barium copper oxide	ok
+Ceramiche tecniche	BSCCO	BSCCO	Ossido di rame calcio stronzio bismuto	Bismuth strontium calcium copper oxide	ok
+Ceramiche tecniche	Titanato zirconato di piombo	Lead zirconate titanate	Piombo-zirconato di titanio	Lead zirconate titanate	ok
+Ceramiche tecniche	Titanato di bario	Barium titanate	Titanato di bario	Barium titanate	ok
+Ceramiche tecniche	Ferriti	Ferrites		Ferrite (magnet)	ok
+Ceramiche tecniche	Ossido di indio e stagno	Indium tin oxide	Ossido di indio-stagno	Indium tin oxide	ok
+Ceramiche tecniche	Produzione:	Production			ok
+Ceramiche tecniche	Tecnica ceramica	Ceramic engineering	Tecnica ceramica	Ceramic engineering	ok
+Ceramiche tecniche	Sinterizzazione	Sintering	Sinterizzazione	Sintering	ok
+Ceramiche tecniche	Pressatura isostatica a caldo	Hot isostatic pressing	Pressatura isostatica a caldo	Hot isostatic pressing	ok
+Ceramiche tecniche	Sinterizzazione al plasma	Spark plasma sintering		Spark plasma sintering	ok
+Ceramiche tecniche	Sol-gel	Sol–gel	Processo sol-gel	Sol–gel process	ok
+Ceramiche tecniche	Impieghi:	Uses			ok
+Ceramiche tecniche	Cermet	Cermet	Cermet	Cermet	ok
+Ceramiche tecniche	Compositi a matrice ceramica	Ceramic matrix composites		Ceramic matrix composite	ok
+Ceramiche tecniche	Barriere termiche	Thermal barrier coatings		Thermal barrier coating	ok
+Ceramiche tecniche	Ceramiche per altissime temperature	Ultra-high temperature ceramics	Ceramiche ultra refrattarie	Ultra-high temperature ceramic	ok
+Ceramiche tecniche	Giubbotto antiproiettile	Bulletproof vest	Giubbotto antiproiettile	Bulletproof vest	ok
+Scienza dei polimeri	Campi di studio:	Fields of study			ok
+Scienza dei polimeri	Chimica dei polimeri	Polymer chemistry	Chimica dei polimeri e delle macromolecole	Polymer chemistry	ok
+Scienza dei polimeri	Fisica dei polimeri	Polymer physics		Polymer physics	ok
+Scienza dei polimeri	Ingegneria dei polimeri	Polymer engineering		Polymer engineering	ok
+Scienza dei polimeri	Struttura delle catene:	Chain structure			ok
+Scienza dei polimeri	Ramificazione	Branching	Catena ramificata	Branching (polymer chemistry)	ok
+Scienza dei polimeri	Copolimeri	Copolymers	Copolimero	Copolymer	ok
+Scienza dei polimeri	Tatticità	Tacticity	Tatticità	Tacticity	ok
+Scienza dei polimeri	Distribuzione delle masse molari	Molar mass distribution		Molar mass distribution	ok
+Scienza dei polimeri	Dendrimeri	Dendrimers	Dendrimero	Dendrimer	ok
+Scienza dei polimeri	Fisica delle catene:	Chain physics			ok
+Scienza dei polimeri	Teoria di Flory-Huggins	Flory–Huggins solution theory	Teoria della soluzione di Flory-Huggins	Flory–Huggins solution theory	ok
+Scienza dei polimeri	Catena ideale	Ideal chain		Ideal chain	ok
+Scienza dei polimeri	Reptazione	Reptation	Nodo fisico	Reptation	ok
+Scienza dei polimeri	Volume escluso	Excluded volume		Excluded volume	ok
+Scienza dei polimeri	Lunghezza di persistenza	Persistence length		Persistence length	ok
+Scienza dei polimeri	Stato solido e fuso:	Solid and melt			ok
+Scienza dei polimeri	Transizione vetrosa	Glass transition		Glass transition	ok
+Scienza dei polimeri	Cristallizzazione dei polimeri	Crystallization of polymers		Crystallization of polymers	ok
+Scienza dei polimeri	Sferuliti	Spherulites	Sferulite	Spherulite (polymer physics)	ok
+Scienza dei polimeri	Viscoelasticità	Viscoelasticity	Viscoelasticità	Viscoelasticity	ok
+Scienza dei polimeri	Reologia	Rheology	Reologia	Rheology	ok
+Scienza dei polimeri	Polimeri funzionali:	Functional polymers			ok
+Scienza dei polimeri	Polimeri conduttivi	Conductive polymers	Polimeri conduttori	Conductive polymer	ok
+Scienza dei polimeri	Polielettroliti	Polyelectrolytes	Polielettrolita	Polyelectrolyte	ok
+Scienza dei polimeri	Idrogel	Hydrogels	Idrogel	Hydrogel	ok
+Scienza dei polimeri	Polimeri a cristalli liquidi	Liquid-crystal polymers		Liquid-crystal polymer	ok
+Scienza dei polimeri	Polimeri ferroelettrici	Ferroelectric polymers		Ferroelectric polymer	ok
+Adesivi	Colle sintetiche:	Synthetic glues			ok
+Adesivi	Cianoacrilato	Cyanoacrylate	Cianoacrilati	Cyanoacrylate	ok
+Adesivi	Colla vinilica	PVA glue	Polivinilacetato	Polyvinyl acetate	ok
+Adesivi	Colla a caldo	Hot-melt adhesive	Colla a caldo	Hot-melt adhesive	ok
+Adesivi	Resina epossidica	Epoxy	Resina epossidica	Epoxy	ok
+Adesivi	Adesivi sensibili alla pressione	Pressure-sensitive adhesives		Pressure-sensitive adhesive	ok
+Adesivi	Colle naturali:	Natural glues			ok
+Adesivi	Colla animale	Animal glue	Colla animale	Animal glue	ok
+Adesivi	Colla d'amido	Wheatpaste	Colla di farina	Wheatpaste	ok
+Adesivi	Colla di pesce	Isinglass	Colla di pesce	Isinglass	ok
+Adesivi	Gomma arabica	Gum arabic	Gomma arabica	Gum arabic	ok
+Adesivi	Catrame di betulla	Birch tar		Birch bark tar	ok
+Adesivi	Come incollano:	How they bond			ok
+Adesivi	Adesione	Adhesion	Adesione	Adhesion	ok
+Adesivi	Coesione	Cohesion	Coesione	Cohesion (chemistry)	ok
+Adesivi	Bagnabilità	Wetting	Bagnatura	Wetting	ok
+Adesivi	Polimerizzazione UV	UV curing		UV curing	ok
+Adesivi	Prodotti:	Products			ok
+Adesivi	Etichetta adesiva	Sticker	Adesivo (oggetto)	Sticker	ok
+Adesivi	Nastro adesivo	Adhesive tape	Nastro adesivo	Adhesive tape	ok
+Adesivi	Post-it	Post-it note	Post-it	Post-it note	ok
+Adesivi	Sigillanti	Sealants		Sealant	ok
+Adesivi	Frenafiletti	Thread-locking fluid		Thread-locking compound	ok
+Adesivi	Cerotto	Adhesive bandage	Cerotto	Adhesive bandage	ok
+Adesivi	In natura e medicina:	In nature and medicine			ok
+Adesivi	Zampe del geco	Gecko feet		Gecko feet	ok
+Adesivi	Bisso	Byssus	Bisso	Byssus	ok
+Adesivi	Colla di fibrina	Fibrin glue	Colla di fibrina	Fibrin glue	ok
+Materiali compositi	Matrici:	Matrices			ok
+Materiali compositi	Plastica rinforzata con fibre	Fibre-reinforced plastic	Materiali rinforzati con fibre a matrice polimerica	Fibre-reinforced plastic	ok
+Materiali compositi	Compositi a matrice metallica	Metal matrix composites		Metal matrix composite	ok
+Materiali compositi	Compositi a matrice ceramica	Ceramic matrix composites		Ceramic matrix composite	ok
+Materiali compositi	Rinforzi:	Reinforcements			ok
+Materiali compositi	Fibra di vetro	Glass fiber	Fibra di vetro	Glass fiber	ok
+Materiali compositi	Fibra di carbonio	Carbon fibre	Fibra di carbonio	Carbon fibers	ok
+Materiali compositi	Fibre aramidiche	Aramid fibres		Aramid	ok
+Materiali compositi	Fibre naturali	Natural fibres	Fibra naturale	Natural fiber	ok
+Materiali compositi	Monocristalli filiformi	Whiskers		Monocrystalline whisker	ok
+Materiali compositi	Famiglie:	Families			ok
+Materiali compositi	Vetroresina	Fiberglass	Vetroresina	Fiberglass	ok
+Materiali compositi	Calcestruzzo armato	Reinforced concrete	Calcestruzzo armato	Reinforced concrete	ok
+Materiali compositi	Compositi legno-plastica	Wood–plastic composites	Plastic-Wood	Wood–plastic composite	ok
+Materiali compositi	Biocompositi	Biocomposites		Biocomposite	ok
+Materiali compositi	Nanocompositi	Nanocomposites	Nanocomposito	Nanocomposite	ok
+Materiali compositi	GLARE	GLARE		GLARE	ok
+Materiali compositi	Schiume sintattiche	Syntactic foams		Syntactic foam	ok
+Materiali compositi	Strutture:	Structures			ok
+Materiali compositi	Laminato	Laminate		Composite laminate	ok
+Materiali compositi	Struttura a sandwich	Sandwich-structured composite	Pannello a sandwich	Sandwich-structured composite	ok
+Materiali compositi	Nido d'ape	Honeycomb structure		Honeycomb structure	ok
+Materiali compositi	Comportamento:	Behaviour			ok
+Materiali compositi	Regola delle miscele	Rule of mixtures		Rule of mixtures	ok
+Materiali compositi	Anisotropia	Anisotropy	Anisotropia	Anisotropy	ok
+Materiali compositi	Delaminazione	Delamination	Delaminazione	Delamination	ok
+Materiali compositi	Micromeccanica	Micromechanics		Micromechanics	ok
+Materiali compositi	Compositi antichi:	Ancient composites			ok
+Materiali compositi	Adobe	Adobe	Adobe (mattone)	Adobe	ok
+Materiali compositi	Arco composito	Composite bow	Arco composito	Composite bow	ok
+Materiali compositi	Cartapesta	Papier-mâché	Cartapesta	Papier-mâché	ok
+Materiali compositi	Linothorax	Linothorax	Linothorax	Linothorax	ok
+Pietra	Rocce da costruzione:	Building stones			ok
+Pietra	Marmo	Marble	Marmo	Marble	ok
+Pietra	Granito	Granite	Granito	Granite	ok
+Pietra	Travertino	Travertine	Travertino	Travertine	ok
+Pietra	Ardesia	Slate	Ardesia	Slate	ok
+Pietra	Arenaria	Sandstone	Arenaria	Sandstone	ok
+Pietra	Calcare	Limestone	Calcare	Limestone	ok
+Pietra	Tufo	Tuff	Tufo	Tuff	ok
+Pietra	Basalto	Basalt	Basalto	Basalt	ok
+Pietra	Estrazione:	Quarrying			ok
+Pietra	Cava	Quarry	Cava	Quarry	ok
+Pietra	Taglio della pietra	Stonemasonry	Taglio della pietra	Stonemasonry	ok
+Pietra	Filo diamantato	Wire saw		Wire saw	ok
+Pietra	Forme:	Forms			ok
+Pietra	Lastra di pietra	Stone slab	Lastra di pietra	Stone slab	ok
+Pietra	Conci	Ashlar	Concio (architettura)	Ashlar	ok
+Pietra	Ciottoli	Cobbles	Ciottolato	Cobblestone	ok
+Pietra	Ghiaia	Gravel	Ghiaia	Gravel	ok
+Pietra	Pietrisco	Crushed stone		Crushed stone	ok
+Pietra	Lavorazione e degrado:	Finishing and decay			ok
+Pietra	Lucidatura	Polishing	Lucidatura	Polishing	ok
+Pietra	Bocciardatura	Bush hammering	Bocciardatura	Bush hammer	ok
+Pietra	Porosità	Porosity	Porosità	Porosity	ok
+Pietra	Degradazione meteorica	Weathering	Degradazione meteorica	Weathering	ok
+Pietra	Pietre artificiali:	Artificial stones			ok
+Pietra	Agglomerato di quarzo	Engineered stone		Engineered stone	ok
+Pietra	Terrazzo veneziano	Terrazzo	Terrazzo alla veneziana	Terrazzo	ok
+Pietra	Scagliola	Scagliola	Scagliola (gesso)	Scagliola	ok
+Pietra	Pietra di Coade	Coade stone	Pietra di Coade	Coade stone	ok
+Pietra	Pietra ricostruita	Cast stone		Cast stone	ok
+Materiali naturali	Da animali:	From animals			ok
+Materiali naturali	Cuoio	Leather	Cuoio	Leather	ok
+Materiali naturali	Pergamena	Parchment	Pergamena	Parchment	ok
+Materiali naturali	Avorio	Ivory	Avorio	Ivory	ok
+Materiali naturali	Corno	Horn		Horn (anatomy)	ok
+Materiali naturali	Osso	Bone	Osso	Bone	ok
+Materiali naturali	Madreperla	Nacre	Madreperla	Nacre	ok
+Materiali naturali	Tartaruga	Tortoiseshell		Tortoiseshell	ok
+Materiali naturali	Piume	Feathers		Feather	ok
+Materiali naturali	Da piante:	From plants			ok
+Materiali naturali	Sughero	Cork	Sughero	Cork (material)	ok
+Materiali naturali	Bambù	Bamboo	Bambusoideae	Bamboo	ok
+Materiali naturali	Rattan	Rattan	Rattan	Rattan	ok
+Materiali naturali	Paglia	Straw	Paglia	Straw	ok
+Materiali naturali	Vimini	Wicker	Vimine	Wicker	ok
+Materiali naturali	Kapok	Kapok fibre		Kapok fibre	ok
+Materiali naturali	Resine e gomme:	Resins and gums			ok
+Materiali naturali	Ambra	Amber	Ambra (resina)	Amber	ok
+Materiali naturali	Colofonia	Rosin	Colofonia	Rosin	ok
+Materiali naturali	Gommalacca	Shellac	Gommalacca	Shellac	ok
+Materiali naturali	Coppale	Copal	Copale	Copal	ok
+Materiali naturali	Mastice	Mastic	Mastice di Chio	Mastic (plant resin)	ok
+Materiali naturali	Urushi	Lacquer		Lacquer	ok
+Materiali naturali	Cere e grassi:	Waxes and fats			ok
+Materiali naturali	Cera d'api	Beeswax	Cera d'api	Beeswax	ok
+Materiali naturali	Cera di carnauba	Carnauba wax	Cera di carnauba	Carnauba wax	ok
+Materiali naturali	Lanolina	Lanolin	Lanolina	Lanolin	ok
+Materiali naturali	Sego	Tallow	Sego	Tallow	ok
+Materiali naturali	Concia:	Tanning			ok
+Materiali naturali	Concia delle pelli	Leather tanning	Concia	Tanning (leather)	ok
+Materiali naturali	Tannini	Tannins	Tannino	Tannin	ok
+Materiali naturali	Allume	Alum	Allume	Alum	ok
+Materiali naturali	Solfato di cromo	Chromium sulfate	Solfato di cromo (III)	Chromium(III) sulfate	ok
+Materiali naturali	Ispirati alla natura:	Inspired by nature			ok
+Materiali naturali	Biomimetica	Biomimetics	Biomimesi	Biomimetics	ok
+Materiali naturali	Seta di ragno	Spider silk	Seta di ragno	Spider silk	ok
+Materiali naturali	Effetto loto	Lotus effect	Effetto loto	Lotus effect	ok
+Materiali naturali	Colorazione strutturale	Structural coloration	Colorazione strutturale	Structural coloration	ok
+Materiali bidimensionali	Di un solo elemento:	Single-element			ok
+Materiali bidimensionali	Grafene	Graphene	Grafene	Graphene	ok
+Materiali bidimensionali	Silicene	Silicene	Silicene	Silicene	ok
+Materiali bidimensionali	Germanene	Germanene	Germanene	Germanene	ok
+Materiali bidimensionali	Stanene	Stanene	Stanene	Stanene	ok
+Materiali bidimensionali	Fosforene	Phosphorene		Phosphorene	ok
+Materiali bidimensionali	Borofene	Borophene		Borophene	ok
+Materiali bidimensionali	Goldene	Goldene		Goldene	ok
+Materiali bidimensionali	Composti:	Compounds			ok
+Materiali bidimensionali	Dicalcogenuri dei metalli	Metal dichalcogenides	Monostrato di dicalcogenuri dei metalli di transizione	Transition metal dichalcogenide monolayers	ok
+Materiali bidimensionali	Disolfuro di molibdeno	Molybdenum disulfide	Solfuro di molibdeno	Molybdenum disulfide	ok
+Materiali bidimensionali	Diseleniuro di tungsteno	Tungsten diselenide		Tungsten diselenide	ok
+Materiali bidimensionali	Disolfuro di tungsteno	Tungsten disulfide		Tungsten disulfide	ok
+Materiali bidimensionali	Nitruro di boro esagonale	Hexagonal boron nitride	Nitruro di boro	Boron nitride	ok
+Materiali bidimensionali	MXeni	MXenes	MXeni	MXenes	ok
+Materiali bidimensionali	Strati sovrapposti:	Stacked layers			ok
+Materiali bidimensionali	Eterostrutture di van der Waals	Van der Waals heterostructures		Two-dimensional semiconductor	ok
+Materiali bidimensionali	Twistronica	Twistronics	Twistronica	Twistronics	ok
+Materiali bidimensionali	Figura di moiré	Moiré pattern	Effetto moiré	Moiré pattern	ok
+Materiali bidimensionali	Grafene bistrato	Bilayer graphene		Bilayer graphene	ok
+Materiali bidimensionali	Produzione:	Production			ok
+Materiali bidimensionali	Esfoliazione	Exfoliation		Exfoliation (chemistry)	ok
+Materiali bidimensionali	Deposizione chimica da vapore	Chemical vapor deposition	Deposizione chimica da vapore	Chemical vapor deposition	ok
+Materiali bidimensionali	Epitassia a fasci molecolari	Molecular-beam epitaxy	Epitassia da fasci molecolari	Molecular-beam epitaxy	ok
+Materiali bidimensionali	Intercalazione	Intercalation	Intercalazione (chimica)	Intercalation (chemistry)	ok
+Materiali bidimensionali	Elettronica:	Electronics			ok
+Materiali bidimensionali	Valleytronica	Valleytronics		Valleytronics	ok
+Materiali bidimensionali	Gas bidimensionale di elettroni	Two-dimensional electron gas		Two-dimensional electron gas	ok
+Materiali bidimensionali	Spintronica	Spintronics	Spintronica	Spintronics	ok
+Materiali bidimensionali	Transistor a effetto di campo	Field-effect transistor	Transistor a effetto di campo	Field-effect transistor	ok
+Materiali porosi	Reticoli porosi:	Porous frameworks			ok
+Materiali porosi	MOF	Metal–organic frameworks	Reticolo metallorganico	Metal–organic framework	ok
+Materiali porosi	COF	Covalent organic frameworks		Covalent organic framework	ok
+Materiali porosi	ZIF	Zeolitic imidazolate frameworks		Zeolitic imidazolate framework	ok
+Materiali porosi	MOF-5	MOF-5		MOF-5	ok
+Materiali porosi	HKUST-1	HKUST-1		HKUST-1	ok
+Materiali porosi	UiO-66	UiO-66	Reticolo metallorganico	Metal–organic framework	ok
+Materiali porosi	Zeoliti:	Zeolites			ok
+Materiali porosi	Setacci molecolari	Molecular sieves	Setacci molecolari	Molecular sieve	ok
+Materiali porosi	ZSM-5	ZSM-5		ZSM-5	ok
+Materiali porosi	Faujasite	Faujasite		Faujasite	ok
+Materiali porosi	Mordenite	Mordenite	Mordenite	Mordenite	ok
+Materiali porosi	Clinoptilolite	Clinoptilolite	Clinoptilolite	Clinoptilolite	ok
+Materiali porosi	Solidi leggeri e carboni:	Light solids and carbons			ok
+Materiali porosi	Aerogel	Aerogel	Aerogel	Aerogel	ok
+Materiali porosi	Silice mesoporosa	Mesoporous silica		Mesoporous silica	ok
+Materiali porosi	Silicio poroso	Porous silicon		Porous silicon	ok
+Materiali porosi	Carbone attivo	Activated carbon	Carbone attivo	Activated carbon	ok
+Materiali porosi	Schiume metalliche	Metal foams	Schiuma metallica	Metal foam	ok
+Materiali porosi	Gel di silice	Silica gel	Gel di silice	Silica gel	ok
+Materiali porosi	Misure:	Measurements			ok
+Materiali porosi	Porosità	Porosity	Porosità	Porosity	ok
+Materiali porosi	Area superficiale specifica	Specific surface area		Specific surface area	ok
+Materiali porosi	Teoria BET	BET theory		BET theory	ok
+Materiali porosi	Porosimetria	Porosimetry	Porosimetria	Porosimetry	ok
+Materiali porosi	Permeabilità	Permeability	Permeabilità	Permeability (porous media)	ok
+Materiali porosi	Impieghi:	Uses			ok
+Materiali porosi	Stoccaggio dell'idrogeno	Hydrogen storage	Immagazzinamento dell'idrogeno	Hydrogen storage	ok
+Materiali porosi	Cattura del carbonio	Carbon capture	Cattura e sequestro del carbonio	Carbon capture and storage	ok
+Materiali porosi	Acqua dall'aria	Water from air	Evaporatore atmosferico	Atmospheric water generator	ok
+Materiali porosi	Separazione dei gas	Gas separation		Gas separation	ok
+Materiali porosi	Scambio ionico	Ion exchange	Scambio ionico	Ion exchange	ok
+Perovskiti	Struttura:	Structure			ok
+Perovskiti	Perovskite naturale	Natural perovskite	Perovskite	Perovskite	ok
+Perovskiti	Fattore di tolleranza	Tolerance factor		Goldschmidt tolerance factor	ok
+Perovskiti	Geometria ottaedrica	Octahedral geometry		Octahedral molecular geometry	ok
+Perovskiti	Ossidi:	Oxides			ok
+Perovskiti	Titanato di stronzio	Strontium titanate	Titanato di stronzio	Strontium titanate	ok
+Perovskiti	Titanato di bario	Barium titanate	Titanato di bario	Barium titanate	ok
+Perovskiti	Titanato di piombo	Lead titanate	Titanato di piombo	Lead titanate	ok
+Perovskiti	Titanato zirconato di piombo	Lead zirconate titanate	Piombo-zirconato di titanio	Lead zirconate titanate	ok
+Perovskiti	Ferrite di bismuto	Bismuth ferrite		Bismuth ferrite	ok
+Perovskiti	Manganite di lantanio e stronzio	Lanthanum strontium manganite		Lanthanum strontium manganite	ok
+Perovskiti	Proprietà:	Properties			ok
+Perovskiti	Ferroelettricità	Ferroelectricity	Ferroelettricità	Ferroelectricity	ok
+Perovskiti	Piezoelettricità	Piezoelectricity	Piezoelettricità	Piezoelectricity	ok
+Perovskiti	Magnetoresistenza colossale	Colossal magnetoresistance	Magnetoresistenza colossale	Colossal magnetoresistance	ok
+Perovskiti	Multiferroici	Multiferroics		Multiferroics	ok
+Perovskiti	Superconduttività	Superconductivity	Superconduttività	Superconductivity	ok
+Perovskiti	Impieghi:	Uses			ok
+Perovskiti	Alogenuri di metilammonio e piombo	Methylammonium lead halides		Methylammonium lead halide	ok
+Perovskiti	Nanocristalli di perovskite	Perovskite nanocrystals		Perovskite nanocrystal	ok
+Perovskiti	Cella solare a perovskite	Perovskite solar cell	Cella fotovoltaica perovskitica	Perovskite solar cell	ok
+Perovskiti	Cella solare tandem	Tandem solar cell	Celle fotovoltaiche multigiunzione	Multi-junction solar cell	ok
+Perovskiti	Cella a ossido solido	Solid oxide fuel cell	Pila ad ossido solido	Solid oxide fuel cell	ok
+Perovskiti	Scintillatori	Scintillators	Scintillatore	Scintillator	ok
+Materiali per batterie	Catodi:	Cathodes			ok
+Materiali per batterie	Ossido di litio e cobalto	Lithium cobalt oxide		Lithium cobalt oxide	ok
+Materiali per batterie	Litio ferro fosfato	Lithium iron phosphate	Litio ferro fosfato	Lithium iron phosphate	ok
+Materiali per batterie	NMC	NMC	Ossido di litio nichel manganese cobalto	Lithium nickel manganese cobalt oxides	ok
+Materiali per batterie	NCA	NCA		Lithium nickel cobalt aluminium oxides	ok
+Materiali per batterie	Ossido di litio e manganese	Lithium manganese oxide		Lithium ion manganese oxide battery	ok
+Materiali per batterie	Anodi:	Anodes			ok
+Materiali per batterie	Grafite	Graphite	Grafite	Graphite	ok
+Materiali per batterie	Silicio	Silicon		Lithium–silicon battery	ok
+Materiali per batterie	Titanato di litio	Lithium titanate	Titanato di litio	Lithium titanate	ok
+Materiali per batterie	Litio metallico	Lithium metal		Lithium metal battery	ok
+Materiali per batterie	Elettroliti e separatori:	Electrolytes and separators			ok
+Materiali per batterie	Carbonato di propilene	Propylene carbonate		Propylene carbonate	ok
+Materiali per batterie	Carbonato di etilene	Ethylene carbonate		Ethylene carbonate	ok
+Materiali per batterie	Esafluorofosfato di litio	Lithium hexafluorophosphate	Esafluorofosfato di litio	Lithium hexafluorophosphate	ok
+Materiali per batterie	Elettrolita solido	Solid-state electrolyte	Elettrolita allo stato solido	Solid-state electrolyte	ok
+Materiali per batterie	Separatore	Separator		Separator (electricity)	ok
+Materiali per batterie	Elettrolita polimerico	Polymer electrolyte		Polymer electrolytes	ok
+Materiali per batterie	Fenomeni:	Phenomena			ok
+Materiali per batterie	Intercalazione	Intercalation	Intercalazione (chimica)	Intercalation (chemistry)	ok
+Materiali per batterie	Fuga termica	Thermal runaway	Runaway (chimica)	Thermal runaway	ok
+Materiali per batterie	Densità di energia	Energy density	Densità energetica	Energy density	ok
+Materiali per batterie	Ciclo di carica	Charge cycle		Charge cycle	ok
+Materiali per batterie	Altre chimiche:	Other chemistries			ok
+Materiali per batterie	Ioni di sodio	Sodium-ion		Sodium-ion battery	ok
+Materiali per batterie	Litio-zolfo	Lithium–sulfur	Batteria al litio-zolfo	Lithium–sulfur battery	ok
+Materiali per batterie	Litio-aria	Lithium–air		Lithium–air battery	ok
+Materiali per batterie	Stato solido	Solid-state	Accumulatore allo stato solido	Solid-state battery	ok
+Materiali per batterie	Zinco-aria	Zinc–air	Pila zinco-aria	Zinc–air battery	ok
+Materiali per batterie	Flusso al vanadio	Vanadium flow	Batterie redox al vanadio	Vanadium redox battery	ok
+Materiali per batterie	Materie prime:	Raw materials			ok
+Materiali per batterie	Litio	Lithium	Litio	Lithium	ok
+Materiali per batterie	Cobalto	Cobalt	Cobalto	Cobalt	ok
+Materiali per batterie	Nichel	Nickel	Nichel	Nickel	ok
+Materiali per batterie	Spodumene	Spodumene	Spodumene	Spodumene	ok
+Materiali per batterie	Triangolo del litio	Lithium Triangle		Lithium Triangle	ok
+Materiali per batterie	Riciclo delle batterie	Battery recycling		Battery recycling	ok
+Proprietà fisiche	Elettriche:	Electrical			ok
+Proprietà fisiche	Conducibilità elettrica	Electrical conductivity		Electrical resistivity and conductivity	ok
+Proprietà fisiche	Conduttori	Conductors	Conduttore elettrico	Electrical conductor	ok
+Proprietà fisiche	Isolanti	Insulators	Isolante elettrico	Insulator (electricity)	ok
+Proprietà fisiche	Dielettrici	Dielectrics	Dielettrico	Dielectric	ok
+Proprietà fisiche	Piezoelettricità	Piezoelectricity	Piezoelettricità	Piezoelectricity	ok
+Proprietà fisiche	Ferroelettricità	Ferroelectricity	Ferroelettricità	Ferroelectricity	ok
+Proprietà fisiche	Termiche:	Thermal			ok
+Proprietà fisiche	Conducibilità termica	Thermal conductivity	Conducibilità termica	Thermal conductivity and resistivity	ok
+Proprietà fisiche	Dilatazione termica	Thermal expansion	Dilatazione termica	Thermal expansion	ok
+Proprietà fisiche	Calore specifico	Specific heat capacity	Calore specifico	Specific heat capacity	ok
+Proprietà fisiche	Materiali termoelettrici	Thermoelectric materials		Thermoelectric materials	ok
+Proprietà fisiche	Materiali a cambiamento di fase	Phase-change materials	Materiale a cambiamento di fase	Phase-change material	ok
+Proprietà fisiche	Punto di fusione	Melting point	Punto di fusione	Melting point	ok
+Proprietà fisiche	Magnetiche:	Magnetic			ok
+Proprietà fisiche	Ferromagnetismo	Ferromagnetism	Ferromagnetismo	Ferromagnetism	ok
+Proprietà fisiche	Isteresi magnetica	Magnetic hysteresis		Magnetic hysteresis	ok
+Proprietà fisiche	Magneti al neodimio	Neodymium magnets	Magnete al neodimio	Neodymium magnet	ok
+Proprietà fisiche	Magneti samario-cobalto	Samarium–cobalt magnets	Magneti samario-cobalto	Samarium–cobalt magnet	ok
+Proprietà fisiche	Alnico	Alnico	Alnico	Alnico	ok
+Proprietà fisiche	Permalloy	Permalloy	Permalloy	Permalloy	ok
+Proprietà fisiche	Acciaio elettrico	Electrical steel		Electrical steel	ok
+Proprietà fisiche	Ottiche:	Optical			ok
+Proprietà fisiche	Indice di rifrazione	Refractive index	Indice di rifrazione	Refractive index	ok
+Proprietà fisiche	Trasparenza	Transparency	Trasparenza e traslucenza	Transparency and translucency	ok
+Proprietà fisiche	Lucentezza	Gloss	Brillantezza	Gloss (optics)	ok
+Proprietà fisiche	Fotoluminescenza	Photoluminescence	Fotoluminescenza	Photoluminescence	ok
+Proprietà fisiche	Metamateriali	Metamaterials	Metamateriale	Metamaterial	ok
+Proprietà fisiche	Acustiche e di massa:	Acoustic and bulk			ok
+Proprietà fisiche	Densità	Density	Densità	Density	ok
+Proprietà fisiche	Porosità	Porosity	Porosità	Porosity	ok
+Proprietà fisiche	Velocità del suono	Speed of sound	Velocità del suono	Speed of sound	ok
+Proprietà fisiche	Materiali auxetici	Auxetics	Materiali auxetici	Auxetics	ok
+Caratterizzazione dei materiali	Microscopia:	Microscopy			ok
+Caratterizzazione dei materiali	Microscopio ottico	Optical microscope	Microscopio ottico	Optical microscope	ok
+Caratterizzazione dei materiali	Microscopio elettronico a scansione	Scanning electron microscope	Microscopio elettronico a scansione	Scanning electron microscope	ok
+Caratterizzazione dei materiali	Microscopio elettronico a trasmissione	Transmission electron microscope		Transmission electron microscopy	ok
+Caratterizzazione dei materiali	Microscopio a forza atomica	Atomic force microscope	Microscopia a forza atomica	Atomic force microscopy	ok
+Caratterizzazione dei materiali	Microscopio a effetto tunnel	Scanning tunneling microscope	Microscopio a effetto tunnel	Scanning tunneling microscope	ok
+Caratterizzazione dei materiali	Tomografia a sonda atomica	Atom probe		Atom probe	ok
+Caratterizzazione dei materiali	Diffrazione:	Diffraction			ok
+Caratterizzazione dei materiali	Diffrazione dei raggi X	X-ray diffraction		X-ray diffraction	ok
+Caratterizzazione dei materiali	Diffrazione delle polveri	Powder diffraction		Powder diffraction	ok
+Caratterizzazione dei materiali	Diffrazione dei neutroni	Neutron diffraction	Diffrazione neutronica	Neutron diffraction	ok
+Caratterizzazione dei materiali	Diffrazione degli elettroni	Electron diffraction		Electron diffraction	ok
+Caratterizzazione dei materiali	EBSD	EBSD	Diffrazione da retrodiffusione elettronica	Electron backscatter diffraction	ok
+Caratterizzazione dei materiali	Composizione:	Composition			ok
+Caratterizzazione dei materiali	EDS	EDS	Spettroscopia EDX	Energy-dispersive X-ray spectroscopy	ok
+Caratterizzazione dei materiali	Microsonda elettronica	Electron microprobe	Microsonda elettronica	Electron probe microanalysis	ok
+Caratterizzazione dei materiali	XPS	XPS	Spettroscopia fotoelettronica a raggi X	X-ray photoelectron spectroscopy	ok
+Caratterizzazione dei materiali	SIMS	SIMS	Spettrometria di massa di ioni secondari	Secondary-ion mass spectrometry	ok
+Caratterizzazione dei materiali	Fluorescenza a raggi X	X-ray fluorescence	Fluorescenza X	X-ray fluorescence	ok
+Caratterizzazione dei materiali	Analisi termica:	Thermal analysis			ok
+Caratterizzazione dei materiali	Termogravimetria	Thermogravimetric analysis	Termogravimetria	Thermogravimetric analysis	ok
+Caratterizzazione dei materiali	Calorimetria a scansione	Differential scanning calorimetry	Calorimetria differenziale a scansione	Differential scanning calorimetry	ok
+Caratterizzazione dei materiali	Dilatometria	Dilatometry	Dilatometro	Dilatometer	ok
+Caratterizzazione dei materiali	Analisi dinamico-meccanica	Dynamic mechanical analysis	Analisi meccanica dinamica	Dynamic mechanical analysis	ok
+Caratterizzazione dei materiali	Prove non distruttive:	Non-destructive testing			ok
+Caratterizzazione dei materiali	Controllo a ultrasuoni	Ultrasonic testing	Controllo ultrasonico	Ultrasonic testing	ok
+Caratterizzazione dei materiali	Liquidi penetranti	Dye penetrant inspection	Liquidi penetranti	Dye penetrant inspection	ok
+Caratterizzazione dei materiali	Radiografia industriale	Industrial radiography	Radiografia industriale	Industrial radiography	ok
+Caratterizzazione dei materiali	Correnti parassite	Eddy-current testing		Eddy-current testing	ok
+Caratterizzazione dei materiali	Emissione acustica	Acoustic emission		Acoustic emission	ok
+Caratterizzazione dei materiali	Particelle magnetiche	Magnetic particle inspection	Magnetoscopia	Magnetic particle inspection	ok
+Caratterizzazione dei materiali	Progettare al computer:	Computational design			ok
+Caratterizzazione dei materiali	Informatica dei materiali	Materials informatics		Materials informatics	ok
+Caratterizzazione dei materiali	Materials Project	Materials Project		Materials Project	ok
+Caratterizzazione dei materiali	CALPHAD	CALPHAD		CALPHAD	ok
+Caratterizzazione dei materiali	Dinamica molecolare	Molecular dynamics	Dinamica molecolare	Molecular dynamics	ok
+Caratterizzazione dei materiali	Metodo degli elementi finiti	Finite element method	Metodo degli elementi finiti	Finite element method	ok

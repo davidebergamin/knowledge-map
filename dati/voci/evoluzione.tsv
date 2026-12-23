@@ -5,6 +5,8 @@
 	Deriva genetica	Genetic drift	Deriva genetica	Genetic drift	ok
 	Selezione sessuale	Sexual selection	Selezione sessuale	Sexual selection	ok
 	Adattamento	Adaptation	Adattamento	Adaptation	ok
+	Evoluzione molecolare	Molecular evolution	Evoluzione molecolare	Molecular evolution	ok
+	Evoluzione sperimentale	Experimental evolution		Experimental evolution	ok
 	Nascita delle specie:	Origin of species			ok
 	Speciazione	Speciation	Speciazione (evoluzione)	Speciation	ok
 	Isolamento riproduttivo	Reproductive isolation		Reproductive isolation	ok
@@ -15,10 +17,13 @@
 	Anatomia comparata	Comparative anatomy	Anatomia comparata	Comparative anatomy	ok
 	Omologia	Homology	Omologia (biologia)	Homology (biology)	ok
 	Orologio molecolare	Molecular clock	Orologio molecolare	Molecular clock	ok
+	Biogeografia	Biogeography	Biogeografia	Biogeography	ok
 	Storia della vita:	History of life			ok
 	Prime cellule	First cells		Abiogenesis	ok
+	Pluricellularità	Multicellularity	Organismo pluricellulare	Multicellular organism	ok
 	Esplosione cambriana	Cambrian explosion	Esplosione cambriana	Cambrian explosion	ok
 	Conquista delle terre emerse	Colonisation of land	Evoluzione della vita	History of life	ok
+	Evoluzione delle piante	Plant evolution		Plant evolution	ok
 	Estinzioni di massa	Mass extinctions	Estinzione di massa	Extinction event	ok
 	Evoluzione umana:	Human evolution			ok
 	Primati	Primates	Primates	Primate	ok
@@ -26,11 +31,14 @@
 	Genere Homo	Genus Homo	Homo	Homo	ok
 	Neanderthal	Neanderthals	Homo neanderthalensis	Neanderthal	ok
 	Uscita dall'Africa	Out of Africa	Origine africana dell'Homo sapiens	Recent African origin of modern humans	ok
+	Evoluzione culturale	Cultural evolution		Cultural evolution	ok
 	Teoria:	Theory			ok
 	Darwinismo	Darwinism	Darwinismo	Darwinism	ok
 	Sintesi moderna	Modern synthesis	Sintesi moderna dell'evoluzione	Modern synthesis (20th century)	ok
 	Biologia evolutiva dello sviluppo	Evolutionary developmental biology	Biologia evolutiva dello sviluppo	Evolutionary developmental biology	ok
 	Selezione di parentela	Kin selection	Selezione parentale	Kin selection	ok
+	Pensiero evoluzionistico	Evolutionary thought	Storia del pensiero evoluzionista	History of evolutionary thought	ok
+	Medicina evoluzionistica	Evolutionary medicine	Medicina evoluzionistica	Evolutionary medicine	ok
 Selezione naturale	Condizioni:	Conditions			ok
 Selezione naturale	Variabilità genetica	Genetic variation		Genetic variation	ok
 Selezione naturale	Ereditarietà	Heredity	Ereditarietà genetica	Heredity	ok
@@ -530,6 +538,7 @@ Esplosione cambriana	Hallucigenia	Hallucigenia	Hallucigenia	Hallucigenia	ok
 Esplosione cambriana	Marrella	Marrella		Marrella	ok
 Esplosione cambriana	Pikaia	Pikaia	Pikaia	Pikaia	ok
 Esplosione cambriana	Wiwaxia	Wiwaxia	Wiwaxia corrugata	Wiwaxia	ok
+Esplosione cambriana	Ottoia	Ottoia		Ottoia	ok
 Esplosione cambriana	Novità:	Novelties			ok
 Esplosione cambriana	Simmetria bilaterale	Bilateral symmetry		Symmetry in biology	ok
 Esplosione cambriana	Esoscheletro	Exoskeleton	Esoscheletro (zoologia)	Exoskeleton	ok
@@ -588,6 +597,7 @@ Conquista delle terre emerse	Plesiosauri	Plesiosaurs	Plesiosauria	Plesiosaur	ok
 Conquista delle terre emerse	Tartarughe marine	Sea turtles	Chelonioidea	Sea turtle	ok
 Conquista delle terre emerse	Sirenii	Sirenians	Sirenia	Sirenia	ok
 Conquista delle terre emerse	Pinnipedi	Pinnipeds	Pinnipedia	Pinniped	ok
+Conquista delle terre emerse	Talattosauri	Thalattosaurs	Thalattosauria	Thalattosauria	ok
 Estinzioni di massa	Le cinque grandi:	The big five			ok
 Estinzioni di massa	Estinzione dell'Ordoviciano-Siluriano	Ordovician–Silurian extinction	Estinzione di massa del tardo Ordoviciano	Late Ordovician mass extinction	ok
 Estinzioni di massa	Estinzione del Devoniano superiore	Late Devonian extinction		Late Devonian mass extinction	ok
@@ -637,6 +647,9 @@ Primati	Lori	Lorises	Lorisinae	Loris	ok
 Primati	Galagoni	Galagos	Galagidae	Galago	ok
 Primati	Aye-aye	Aye-aye	Daubentonia madagascariensis	Aye-aye	ok
 Primati	Lori lenti	Slow lorises	Nycticebus	Slow loris	ok
+Primati	Indri	Indri	Indri indri	Indri	ok
+Primati	Vari	Ruffed lemurs	Varecia	Ruffed lemur	ok
+Primati	Sifaka	Sifakas	Propithecus	Sifaka	ok
 Primati	Aplorrini:	Haplorhines			ok
 Primati	Tarsi	Tarsiers	Tarsiidae	Tarsier	ok
 Primati	Scimmie del Nuovo Mondo	New World monkeys	Platyrrhini	New World monkey	ok
@@ -644,6 +657,7 @@ Primati	Scimmie del Vecchio Mondo	Old World monkeys	Cercopithecidae	Old World mo
 Primati	Gibboni	Gibbons	Hylobatidae	Gibbon	ok
 Primati	Scimmie ragno	Spider monkeys	Ateles	Spider monkey	ok
 Primati	Macachi	Macaques	Macaca	Macaque	ok
+Primati	Siamango	Siamang	Symphalangus syndactylus	Siamang	ok
 Primati	Ominidi:	Hominids			ok
 Primati	Orango	Orangutan	Pongo (zoologia)	Orangutan	ok
 Primati	Gorilla	Gorilla	Gorilla	Gorilla	ok
@@ -658,12 +672,15 @@ Primati	Proconsul	Proconsul	Proconsul	Proconsul (mammal)	ok
 Primati	Sivapithecus	Sivapithecus	Sivapithecus	Sivapithecus	ok
 Primati	Gigantopithecus	Gigantopithecus	Gigantopithecus	Gigantopithecus	ok
 Primati	Oreopithecus	Oreopithecus		Oreopithecus	ok
+Primati	Dryopithecus	Dryopithecus	Dryopithecus	Dryopithecus	ok
 Primati	Verso gli ominini:	Towards hominins			ok
 Primati	Antenato comune con lo scimpanzé	Last common ancestor with chimps	Ultimo antenato comune tra uomo e scimpanzé	Chimpanzee–human last common ancestor	ok
 Primati	Sahelanthropus	Sahelanthropus		Sahelanthropus	ok
 Primati	Orrorin	Orrorin	Orrorin	Orrorin	ok
 Primati	Ardipithecus	Ardipithecus	Ardipithecus	Ardipithecus	ok
 Primati	Origine del bipedismo	Origin of bipedalism		Human skeletal changes due to bipedalism	ok
+Primati	Homininae	Homininae	Homininae	Homininae	ok
+Primati	Hominini	Hominini	Hominini	Hominini	ok
 Australopitechi	Specie:	Species			ok
 Australopitechi	Australopithecus anamensis	Australopithecus anamensis	Australopithecus anamensis	Australopithecus anamensis	ok
 Australopitechi	Australopithecus afarensis	Australopithecus afarensis	Australopithecus afarensis	Australopithecus afarensis	ok
@@ -716,6 +733,7 @@ Genere Homo	Homo floresiensis	Homo floresiensis	Homo floresiensis	Homo floresien
 Genere Homo	Homo luzonensis	Homo luzonensis	Homo luzonensis	Homo luzonensis	ok
 Genere Homo	Denisova	Denisovans	Homo di Denisova	Denisovan	ok
 Genere Homo	Homo sapiens	Homo sapiens	Homo sapiens	Homo sapiens	ok
+Genere Homo	Homo rhodesiensis	Homo rhodesiensis	Homo rhodesiensis	Homo rhodesiensis	ok
 Genere Homo	Reperti celebri:	Famous finds			ok
 Genere Homo	Uomo di Giava	Java Man	Uomo di Giava	Java Man	ok
 Genere Homo	Uomo di Pechino	Peking Man	Homo erectus pekinensis	Peking Man	ok
@@ -923,6 +941,7 @@ Selezione di parentela	Regola di Hamilton	Hamilton's rule	Selezione parentale	Ki
 Selezione di parentela	Coefficiente di parentela	Coefficient of relationship		Coefficient of relationship	ok
 Selezione di parentela	Punto di vista del gene	Gene's-eye view		Gene-centered view of evolution	ok
 Selezione di parentela	Equazione di Price	Price equation	Equazione di Price	Price equation	ok
+Selezione di parentela	Il gene egoista	The Selfish Gene	Il gene egoista	The Selfish Gene	ok
 Selezione di parentela	Altruismo:	Altruism			ok
 Selezione di parentela	Altruismo biologico	Biological altruism	Altruismo (biologia)	Altruism (biology)	ok
 Selezione di parentela	Altruismo reciproco	Reciprocal altruism	Altruismo reciproco	Reciprocal altruism	ok
@@ -950,3 +969,143 @@ Selezione di parentela	Teoria dei giochi evolutiva	Evolutionary game theory	Teor
 Selezione di parentela	Strategia evolutivamente stabile	Evolutionarily stable strategy		Evolutionarily stable strategy	ok
 Selezione di parentela	Dilemma del prigioniero	Prisoner's dilemma	Dilemma del prigioniero	Prisoner's dilemma	ok
 Selezione di parentela	Falchi e colombe	Hawks and doves	Gioco del pollo	Chicken (game)	ok
+Evoluzione molecolare	Evoluzione dei geni:	Gene evolution			ok
+Evoluzione molecolare	Subfunzionalizzazione	Subfunctionalization		Subfunctionalization	ok
+Evoluzione molecolare	Rimescolamento degli esoni	Exon shuffling		Exon shuffling	ok
+Evoluzione molecolare	Fusione genica	Gene fusion		Fusion gene	ok
+Evoluzione molecolare	Ridondanza genica	Genetic redundancy		Genetic redundancy	ok
+Evoluzione molecolare	Evoluzione concertata	Concerted evolution		Concerted evolution	ok
+Evoluzione molecolare	Evoluzione dei genomi:	Genome evolution			ok
+Evoluzione molecolare	Duplicazione dell'intero genoma	Whole genome duplication		Paleopolyploidy	ok
+Evoluzione molecolare	Ipotesi 2R	2R hypothesis		2R hypothesis	ok
+Evoluzione molecolare	Riduzione del genoma	Genome reduction		Streamlining theory	ok
+Evoluzione molecolare	Elementi genetici egoisti	Selfish genetic elements		Selfish genetic element	ok
+Evoluzione molecolare	Deriva meiotica	Meiotic drive		Meiotic drive	ok
+Evoluzione molecolare	Test sulle sequenze:	Sequence tests			ok
+Evoluzione molecolare	Test di McDonald-Kreitman	McDonald–Kreitman test		McDonald–Kreitman test	ok
+Evoluzione molecolare	Test HKA	HKA test		HKA test	ok
+Evoluzione molecolare	Rapporto Ka/Ks	Ka/Ks ratio		Ka/Ks ratio	ok
+Evoluzione molecolare	Selezione di fondo	Background selection		Background selection	ok
+Evoluzione molecolare	Evoluzione delle proteine:	Protein evolution			ok
+Evoluzione molecolare	Ricostruzione di sequenze ancestrali	Ancestral sequence reconstruction		Ancestral sequence reconstruction	ok
+Evoluzione molecolare	Superfamiglia di proteine	Protein superfamily		Protein superfamily	ok
+Evoluzione molecolare	Sequenze conservate	Conserved sequences		Conserved sequence	ok
+Evoluzione molecolare	Statistical coupling analysis	Statistical coupling analysis		Statistical coupling analysis	ok
+Evoluzione sperimentale	Esperimenti in laboratorio:	Laboratory experiments			ok
+Evoluzione sperimentale	Esperimento di Lenski	E. coli long-term evolution experiment		E. coli long-term evolution experiment	ok
+Evoluzione sperimentale	Volpi domestiche di Novosibirsk	Domesticated silver fox	Volpe rossa domestica	Domesticated silver fox	ok
+Evoluzione sperimentale	Evoluzione diretta	Directed evolution		Directed evolution	ok
+Evoluzione sperimentale	Esperimenti in natura:	Experiments in the wild			ok
+Evoluzione sperimentale	Guppy di Trinidad	Trinidad guppies	Poecilia reticulata	Guppy	ok
+Evoluzione sperimentale	Lucertole di Pod Mrčaru	Italian wall lizard	Podarcis siculus	Italian wall lizard	ok
+Evoluzione sperimentale	Fringuelli di Daphne Major	Daphne Major finches	Daphne Mayor	Daphne Major	ok
+Evoluzione sperimentale	Evoluzione urbana	Urban evolution		Urban evolution	ok
+Evoluzione sperimentale	Evoluzione al computer:	Evolution in silico			ok
+Evoluzione sperimentale	Vita artificiale	Artificial life	Vita artificiale	Artificial life	ok
+Evoluzione sperimentale	Avida	Avida		Avida (software)	ok
+Evoluzione sperimentale	Tierra	Tierra	Tierra (simulazione)	Tierra (computer simulation)	ok
+Evoluzione sperimentale	Algoritmo genetico	Genetic algorithm	Algoritmo genetico	Genetic algorithm	ok
+Evoluzione sperimentale	Weasel program	Weasel program		Weasel program	ok
+Biogeografia	Regioni:	Regions			ok
+Biogeografia	Ecozone	Biogeographic realms	Ecozona	Biogeographic realm	ok
+Biogeografia	Linea di Wallace	Wallace Line	Linea di Wallace	Wallace Line	ok
+Biogeografia	Wallacea	Wallacea	Wallacea	Wallacea	ok
+Biogeografia	Paleartico	Palearctic realm	Ecozona paleartica	Palearctic realm	ok
+Biogeografia	Neotropici	Neotropical realm	Ecozona neotropicale	Neotropical realm	ok
+Biogeografia	Regno capense	Cape Floristic Region	Regione floristica del Capo	Cape Floristic Region	ok
+Biogeografia	Processi:	Processes			ok
+Biogeografia	Dispersione biologica	Biological dispersal	Dispersione (biologia)	Biological dispersal	ok
+Biogeografia	Vicarianza	Vicariance		Allopatric speciation	ok
+Biogeografia	Deriva dei continenti	Continental drift	Deriva dei continenti	Continental drift	ok
+Biogeografia	Ponti continentali	Land bridges	Ponte continentale	Land bridge	ok
+Biogeografia	Dispersione oceanica	Oceanic dispersal	Dispersione trans-oceanica	Oceanic dispersal	ok
+Biogeografia	Rifugi glaciali	Glacial refugia	Refugium glaciale	Glacial refugium	ok
+Biogeografia	Isole:	Islands			ok
+Biogeografia	Biogeografia insulare	Insular biogeography	Biogeografia insulare	Insular biogeography	ok
+Biogeografia	Sindrome insulare	Island syndrome		Island syndrome	ok
+Biogeografia	Relazione specie-area	Species–area relationship		Species–area relationship	ok
+Biogeografia	Isole Galápagos	Galápagos Islands	Galápagos	Galápagos Islands	ok
+Biogeografia	Casi studiati:	Case studies			ok
+Biogeografia	Grande scambio americano	Great American Interchange	Grande scambio americano	Great American Interchange	ok
+Biogeografia	Flora antartica	Antarctic flora		Antarctic flora	ok
+Biogeografia	Fauna del Madagascar	Wildlife of Madagascar	Biodiversità in Madagascar	Wildlife of Madagascar	ok
+Biogeografia	Fauna australiana	Fauna of Australia	Fauna australiana	Fauna of Australia	ok
+Pluricellularità	Origine:	Origin			ok
+Pluricellularità	Biota francevilliano	Francevillian biota		Francevillian biota	ok
+Pluricellularità	Bangiomorpha	Bangiomorpha		Bangiomorpha	ok
+Pluricellularità	Grypania	Grypania		Grypania	ok
+Pluricellularità	Passi necessari:	Required steps			ok
+Pluricellularità	Adesione cellulare	Cell adhesion		Cell adhesion	ok
+Pluricellularità	Differenziamento cellulare	Cellular differentiation	Differenziazione cellulare	Cellular differentiation	ok
+Pluricellularità	Linea germinale	Germline	Linea germinale	Germline	ok
+Pluricellularità	Morte cellulare programmata	Programmed cell death		Programmed cell death	ok
+Pluricellularità	Grandi transizioni:	Major transitions			ok
+Pluricellularità	Grandi transizioni evolutive	The Major Transitions in Evolution		The Major Transitions in Evolution	ok
+Pluricellularità	Simbiogenesi	Symbiogenesis	Teoria endosimbiontica	Symbiogenesis	ok
+Pluricellularità	Origine del sesso	Evolution of sexual reproduction		Evolution of sexual reproduction	ok
+Pluricellularità	Evoluzione della complessità	Evolution of biological complexity		Evolution of biological complexity	ok
+Pluricellularità	Superorganismo	Superorganism	Superorganismo	Superorganism	ok
+Evoluzione delle piante	Tappe:	Milestones			ok
+Evoluzione delle piante	Origine delle embriofite	Embryophytes	Embryophyta	Embryophyte	ok
+Evoluzione delle piante	Evoluzione delle radici	Evolution of roots	Radice (botanica)	Root	ok
+Evoluzione delle piante	Fotosintesi C4	C4 carbon fixation		C4 carbon fixation	ok
+Evoluzione delle piante	Fotosintesi CAM	Crassulacean acid metabolism	Fotosintesi CAM	Crassulacean acid metabolism	ok
+Evoluzione delle piante	Meccanismi:	Mechanisms			ok
+Evoluzione delle piante	Alternanza di generazioni	Alternation of generations	Ciclo vitale aplodiplonte	Alternation of generations	ok
+Evoluzione delle piante	Poliploidia nelle piante	Plant polyploidy	Poliploidia	Polyploidy	ok
+Evoluzione delle piante	Modello ABC del fiore	ABC model of flower development	Modello ABC di sviluppo fiorale	ABC model of flower development	ok
+Evoluzione delle piante	Sindromi di impollinazione	Pollination syndromes	Sindrome fiorale	Pollination syndrome	ok
+Evoluzione delle piante	Piante coltivate:	Cultivated plants			ok
+Evoluzione delle piante	Domesticazione delle piante	Plant domestication	Domesticazione	Domestication	ok
+Evoluzione delle piante	Sindrome da domesticazione	Domestication syndrome		Domestication syndrome	ok
+Evoluzione delle piante	Teosinte	Teosinte	Zea	Zea (plant)	ok
+Evoluzione delle piante	Farro	Emmer	Triticum turgidum dicoccum	Emmer	ok
+Evoluzione delle piante	Mimetismo vaviloviano	Vavilovian mimicry	Mimetismo vaviloviano	Vavilovian mimicry	ok
+Evoluzione culturale	Teorie:	Theories			ok
+Evoluzione culturale	Teoria della doppia eredità	Dual inheritance theory	Teoria dell'eredità duale	Dual inheritance theory	ok
+Evoluzione culturale	Memetica	Memetics	Memetica	Memetics	ok
+Evoluzione culturale	Meme	Meme	Meme	Meme	ok
+Evoluzione culturale	Psicologia evoluzionistica	Evolutionary psychology	Psicologia evoluzionista	Evolutionary psychology	ok
+Evoluzione culturale	Sociobiologia	Sociobiology	Sociobiologia	Sociobiology	ok
+Evoluzione culturale	Trasmettere la cultura:	Passing on culture			ok
+Evoluzione culturale	Apprendimento sociale	Social learning		Social learning in animals	ok
+Evoluzione culturale	Apprendimento culturale	Cultural learning		Cultural learning	ok
+Evoluzione culturale	Origine del linguaggio	Origin of language	Origine del linguaggio umano	Origin of language	ok
+Evoluzione culturale	Geni e abitudini:	Genes and habits			ok
+Evoluzione culturale	Evoluzione umana recente	Recent human evolution		Recent human evolution	ok
+Evoluzione culturale	Autodomesticazione	Self-domestication		Self-domestication	ok
+Evoluzione culturale	Evoluzione dell'intelligenza umana	Evolution of human intelligence		Evolution of human intelligence	ok
+Evoluzione culturale	Numero di Dunbar	Dunbar's number	Numero di Dunbar	Dunbar's number	ok
+Evoluzione culturale	Ipotesi della nonna	Grandmother hypothesis	Ipotesi della nonna	Grandmother hypothesis	ok
+Pensiero evoluzionistico	Prima di Darwin:	Before Darwin			ok
+Pensiero evoluzionistico	Fissismo	Fixity of species	Fissismo		ok
+Pensiero evoluzionistico	Trasmutazione delle specie	Transmutation of species	Trasmutazione delle specie	Transmutation of species	ok
+Pensiero evoluzionistico	Grande catena dell'essere	Great chain of being	Scala naturae	Great chain of being	ok
+Pensiero evoluzionistico	Evoluzione nel pensiero islamico	Evolution in Islamic thought		Islamic views on evolution	ok
+Pensiero evoluzionistico	Teorie alternative:	Alternative theories			ok
+Pensiero evoluzionistico	Alternative al darwinismo	Alternatives to Darwinism		Alternatives to Darwinian evolution	ok
+Pensiero evoluzionistico	Ortogenesi	Orthogenesis	Ortogenesi	Orthogenesis	ok
+Pensiero evoluzionistico	Saltazionismo	Saltationism	Saltazionismo	Saltation (biology)	ok
+Pensiero evoluzionistico	Vitalismo	Vitalism	Vitalismo	Vitalism	ok
+Pensiero evoluzionistico	Neolamarckismo	Neo-Lamarckism		Neo-Lamarckism	ok
+Pensiero evoluzionistico	Evoluzionismo teista	Theistic evolution	Evoluzionismo teista	Theistic evolution	ok
+Pensiero evoluzionistico	Dibattiti:	Debates			ok
+Pensiero evoluzionistico	Unità di selezione	Unit of selection		Unit of selection	ok
+Pensiero evoluzionistico	Adattazionismo	Adaptationism		Adaptationism	ok
+Pensiero evoluzionistico	Ipotesi Gaia	Gaia hypothesis	Ipotesi Gaia	Gaia hypothesis	ok
+Pensiero evoluzionistico	Evoluzione come fatto e teoria	Evolution as fact and theory		Evolution as fact and theory	ok
+Medicina evoluzionistica	Perché ci ammaliamo:	Why we get sick			ok
+Medicina evoluzionistica	Discordanza evolutiva	Evolutionary mismatch		Evolutionary mismatch	ok
+Medicina evoluzionistica	Ipotesi dell'igiene	Hygiene hypothesis		Hygiene hypothesis	ok
+Medicina evoluzionistica	Gene risparmiatore	Thrifty gene	Geni risparmiatori	Thrifty gene hypothesis	ok
+Medicina evoluzionistica	Vantaggio dell'eterozigote	Heterozygote advantage		Heterozygote advantage	ok
+Medicina evoluzionistica	Patogeni che cambiano:	Changing pathogens			ok
+Medicina evoluzionistica	Resistenza agli antimicrobici	Antimicrobial resistance	Resistenza agli antibiotici	Antimicrobial resistance	ok
+Medicina evoluzionistica	Virulenza ottimale	Optimal virulence		Optimal virulence	ok
+Medicina evoluzionistica	Evoluzione dei virus	Viral evolution		Viral evolution	ok
+Medicina evoluzionistica	Fuga antigenica	Antigenic escape		Antigenic escape	ok
+Medicina evoluzionistica	Filodinamica virale	Viral phylodynamics		Viral phylodynamics	ok
+Medicina evoluzionistica	Tumori e invecchiamento:	Cancer and ageing			ok
+Medicina evoluzionistica	Evoluzione dell'invecchiamento	Evolution of ageing		Evolution of ageing	ok
+Medicina evoluzionistica	Paradosso di Peto	Peto's paradox	Paradosso di Peto	Peto's paradox	ok
+Medicina evoluzionistica	Evoluzione somatica nei tumori	Somatic evolution in cancer		Somatic evolution in cancer	ok

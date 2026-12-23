@@ -11,6 +11,7 @@
 	Cervelletto	Cerebellum	Cervelletto	Cerebellum	ok
 	Tronco encefalico	Brainstem	Tronco encefalico	Brainstem	ok
 	Talamo e ipotalamo	Thalamus and hypothalamus	Diencefalo	Diencephalon	ok
+	Meningi e circolazione	Meninges and circulation	Meningi	Meninges	ok
 	Sensi:	Senses			ok
 	Vista	Visual perception	Vista	Visual perception	ok
 	Udito	Hearing	Udito	Hearing	ok
@@ -18,11 +19,14 @@
 	Olfatto	Sense of smell	Olfatto	Sense of smell	ok
 	Gusto	Taste	Gusto	Taste	ok
 	Equilibrio	Balance		Sense of balance	ok
+	Dolore	Pain	Dolore	Pain	ok
 	Movimento:	Movement			ok
 	Corteccia motoria	Motor cortex	Corteccia motoria	Motor cortex	ok
 	Midollo spinale	Spinal cord	Midollo spinale	Spinal cord	ok
 	Riflessi	Reflexes	Riflesso	Reflex	ok
 	Gangli della base	Basal ganglia	Gangli della base	Basal ganglia	ok
+	Sistema nervoso autonomo	Autonomic nervous system	Sistema nervoso autonomo	Autonomic nervous system	ok
+	Nervi periferici	Peripheral nerves	Sistema nervoso periferico	Peripheral nervous system	ok
 	Neuroscienze cognitive:	Cognitive neuroscience			ok
 	Memoria	Memory	Memoria	Memory	ok
 	Attenzione	Attention	Attenzione	Attention	ok
@@ -30,6 +34,8 @@
 	Emozioni	Emotions	Emozione	Emotion	ok
 	Coscienza	Consciousness	Coscienza	Consciousness	ok
 	Sonno	Sleep	Sonno	Sleep	ok
+	Decisioni e ricompensa	Decisions and reward	Neuroeconomia	Neuroeconomics	ok
+	Cervello sociale	Social brain	Neuroscienze sociali	Social neuroscience	ok
 	Plasticità e sviluppo:	Plasticity and development			ok
 	Plasticità cerebrale	Neuroplasticity	Plasticità cerebrale	Neuroplasticity	ok
 	Sviluppo del cervello	Brain development	Neurosviluppo	Development of the nervous system	ok
@@ -40,6 +46,8 @@
 	Risonanza magnetica funzionale	Functional MRI	Risonanza magnetica funzionale	Functional magnetic resonance imaging	ok
 	Optogenetica	Optogenetics	Optogenetica	Optogenetics	ok
 	Interfacce cervello-computer	Brain–computer interfaces	Interfaccia neurale	Brain–computer interface	ok
+	Elettrofisiologia	Electrophysiology	Elettrofisiologia	Electrophysiology	ok
+	Neuroscienze computazionali	Computational neuroscience	Neuroscienze computazionali	Computational neuroscience	ok
 Neurone	Parti:	Parts			ok
 Neurone	Soma	Soma	Soma (biologia)	Soma (biology)	ok
 Neurone	Dendriti	Dendrites	Dendrite (biologia)	Dendrite	ok
@@ -77,6 +85,7 @@ Neurone	Colorazione di Nissl	Nissl stain	Sostanza tigroide	Nissl body	ok
 Neurone	Brainbow	Brainbow		Brainbow	ok
 Neurone	Patch clamp	Patch clamp	Patch clamp	Patch clamp	ok
 Neurone	Connettoma	Connectome	Connettoma	Connectome	ok
+Neurone	Dottrina del neurone	Neuron doctrine		Neuron doctrine	ok
 Neurone	Modelli:	Models			ok
 Neurone	Modello di Hodgkin-Huxley	Hodgkin–Huxley model	Modello di Hodgkin-Huxley	Hodgkin–Huxley model	ok
 Neurone	Neurone di McCulloch-Pitts	McCulloch–Pitts neuron		Artificial neuron	ok
@@ -107,6 +116,7 @@ Sinapsi	Recettori NMDA	NMDA receptors	Recettore NMDA	NMDA receptor	ok
 Sinapsi	Recettori AMPA	AMPA receptors	Recettore AMPA	AMPA receptor	ok
 Sinapsi	Recettori nicotinici	Nicotinic receptors	Recettore nicotinico	Nicotinic acetylcholine receptor	ok
 Sinapsi	Recettori muscarinici	Muscarinic receptors	Recettore muscarinico	Muscarinic acetylcholine receptor	ok
+Sinapsi	Recettori GABA	GABA receptors	Recettore del GABA	GABA receptor	ok
 Sinapsi	Integrazione:	Integration			ok
 Sinapsi	Potenziale postsinaptico eccitatorio	Excitatory postsynaptic potential		Excitatory postsynaptic potential	ok
 Sinapsi	Potenziale postsinaptico inibitorio	Inhibitory postsynaptic potential		Inhibitory postsynaptic potential	ok
@@ -221,6 +231,7 @@ Corteccia cerebrale	Allocorteccia	Allocortex		Allocortex	ok
 Corteccia cerebrale	Sei strati corticali	Six cortical layers	Neocorteccia	Neocortex	ok
 Corteccia cerebrale	Colonne corticali	Cortical columns	Colonna corticale	Cortical column	ok
 Corteccia cerebrale	Cellule piramidali	Pyramidal cells	Cellula piramidale	Pyramidal cell	ok
+Corteccia cerebrale	Claustro	Claustrum	Claustro	Claustrum	ok
 Corteccia cerebrale	Aree:	Areas			ok
 Corteccia cerebrale	Aree di Brodmann	Brodmann area	Aree di Brodmann	Brodmann area	ok
 Corteccia cerebrale	Corteccia prefrontale	Prefrontal cortex	Corteccia prefrontale	Prefrontal cortex	ok
@@ -228,6 +239,7 @@ Corteccia cerebrale	Corteccia visiva primaria	Primary visual cortex	Corteccia vi
 Corteccia cerebrale	Corteccia uditiva	Auditory cortex		Auditory cortex	ok
 Corteccia cerebrale	Corteccia somatosensoriale	Somatosensory cortex	Vie somatosensoriali	Somatosensory system	ok
 Corteccia cerebrale	Aree associative	Association areas		Association cortex	ok
+Corteccia cerebrale	Corteccia cingolata	Cingulate cortex		Cingulate cortex	ok
 Corteccia cerebrale	Organizzazione:	Organisation			ok
 Corteccia cerebrale	Lateralizzazione	Lateralisation	Lateralizzazione cerebrale	Lateralization of brain function	ok
 Corteccia cerebrale	Homunculus corticale	Cortical homunculus	Homunculus corticale	Cortical homunculus	ok
@@ -366,6 +378,8 @@ Tronco encefalico	Nervo facciale	Facial nerve	Nervo facciale	Facial nerve	ok
 Tronco encefalico	Nervo vestibolococleare	Vestibulocochlear nerve	Nervo vestibolococleare	Vestibulocochlear nerve	ok
 Tronco encefalico	Nervo glossofaringeo	Glossopharyngeal nerve	Nervo glossofaringeo	Glossopharyngeal nerve	ok
 Tronco encefalico	Nervo vago	Vagus nerve	Nervo vago	Vagus nerve	ok
+Tronco encefalico	Nervi cranici	Cranial nerves	Nervi cranici	Cranial nerves	ok
+Tronco encefalico	Nervo ipoglosso	Hypoglossal nerve	Nervo ipoglosso	Hypoglossal nerve	ok
 Tronco encefalico	Funzioni vitali:	Vital functions			ok
 Tronco encefalico	Respirazione	Breathing	Respirazione (fisiologia umana)	Breathing	ok
 Tronco encefalico	Battito cardiaco	Heartbeat	Ciclo cardiaco	Cardiac cycle	ok
@@ -1009,6 +1023,7 @@ Coscienza	Scala del coma di Glasgow	Glasgow Coma Scale	Glasgow Coma Scale	Glasgo
 Coscienza	Esperienze extracorporee	Out-of-body experiences	Esperienza extracorporea	Out-of-body experience	ok
 Coscienza	Psichedelici	Psychedelics	Psichedelico	Psychedelic drug	ok
 Coscienza	Meditazione	Meditation	Meditazione	Meditation	ok
+Coscienza	Ipnosi	Hypnosis	Ipnosi	Hypnosis	ok
 Sonno	Fasi:	Stages			ok
 Sonno	Sonno N1	N1 sleep		Non-rapid eye movement sleep	ok
 Sonno	Sonno N2	N2 sleep		Non-rapid eye movement sleep	ok
@@ -1105,6 +1120,7 @@ Sviluppo del cervello	Guida assonale	Axon guidance		Axon guidance	ok
 Sviluppo del cervello	Netrine	Netrins		Netrin	ok
 Sviluppo del cervello	Sinaptogenesi	Synaptogenesis	Sinaptogenesi	Synaptogenesis	ok
 Sviluppo del cervello	Ipotesi della chemioaffinità	Chemoaffinity hypothesis		Chemoaffinity hypothesis	ok
+Sviluppo del cervello	Efrine	Ephrins		Ephrin	ok
 Sviluppo del cervello	Rifinitura:	Refinement			ok
 Sviluppo del cervello	Potatura sinaptica	Synaptic pruning		Synaptic pruning	ok
 Sviluppo del cervello	Morte neuronale programmata	Programmed neuronal death		Programmed cell death	ok
@@ -1338,6 +1354,7 @@ Interfacce cervello-computer	Protesi retinica	Retinal prosthesis		Retinal implan
 Interfacce cervello-computer	Stimolazione cerebrale profonda	Deep brain stimulation	Stimolazione cerebrale profonda	Deep brain stimulation	ok
 Interfacce cervello-computer	Microstimolazione corticale	Cortical microstimulation		Microstimulation	ok
 Interfacce cervello-computer	Ritorno tattile artificiale	Artificial touch feedback	Interfaccia aptica	Haptic technology	ok
+Interfacce cervello-computer	Stimolazione transcranica a corrente	Transcranial direct-current stimulation		Transcranial direct-current stimulation	ok
 Interfacce cervello-computer	Usi:	Uses			ok
 Interfacce cervello-computer	Protesi robotiche	Robotic prostheses		Robotic prosthesis control	ok
 Interfacce cervello-computer	Comunicazione per persone paralizzate	Communication for the paralysed	Interfaccia neurale	Brain–computer interface	ok
@@ -1349,9 +1366,187 @@ Interfacce cervello-computer	BrainGate	BrainGate		BrainGate	ok
 Interfacce cervello-computer	Neuralink	Neuralink	Neuralink	Neuralink	ok
 Interfacce cervello-computer	Synchron	Synchron	Beckman Coulter	Beckman Coulter	ok
 Interfacce cervello-computer	Blackrock Neurotech	Blackrock Neurotech		Blackrock Neurotech	ok
+Interfacce cervello-computer	Iniziativa BRAIN	BRAIN Initiative		BRAIN Initiative	ok
 Interfacce cervello-computer	Problemi:	Problems			ok
 Interfacce cervello-computer	Biocompatibilità	Biocompatibility	Biocompatibilità	Biocompatibility	ok
 Interfacce cervello-computer	Durata degli impianti	Implant longevity		Brain implant	ok
 Interfacce cervello-computer	Rischio chirurgico	Surgical risk	Chirurgia	Surgery	ok
 Interfacce cervello-computer	Privacy mentale	Mental privacy		Cognitive liberty	ok
 Interfacce cervello-computer	Neurodiritti	Neurorights	Neuroetica	Neuroethics	ok
+Meningi e circolazione	Meningi:	Meninges			ok
+Meningi e circolazione	Dura madre	Dura mater	Dura madre	Dura mater	ok
+Meningi e circolazione	Aracnoide	Arachnoid mater	Aracnoide (anatomia)	Arachnoid mater	ok
+Meningi e circolazione	Pia madre	Pia mater	Pia madre	Pia mater	ok
+Meningi e circolazione	Spazio subaracnoideo	Subarachnoid space	Meningi	Meninges	ok
+Meningi e circolazione	Falce cerebrale	Falx cerebri	Grande falce	Falx cerebri	ok
+Meningi e circolazione	Liquido e ventricoli:	Fluid and ventricles			ok
+Meningi e circolazione	Liquido cerebrospinale	Cerebrospinal fluid	Liquido cefalorachidiano	Cerebrospinal fluid	ok
+Meningi e circolazione	Ventricoli cerebrali	Ventricles	Ventricoli cerebrali	Ventricular system	ok
+Meningi e circolazione	Plesso corioideo	Choroid plexus	Plesso coroideo	Choroid plexus	ok
+Meningi e circolazione	Idrocefalo	Hydrocephalus	Idrocefalo	Hydrocephalus	ok
+Meningi e circolazione	Pressione intracranica	Intracranial pressure	Pressione intracranica	Intracranial pressure	ok
+Meningi e circolazione	Vasi del cervello:	Brain vessels			ok
+Meningi e circolazione	Circolazione cerebrale	Cerebral circulation		Cerebral circulation	ok
+Meningi e circolazione	Poligono di Willis	Circle of Willis	Poligono di Willis	Circle of Willis	ok
+Meningi e circolazione	Arteria carotide interna	Internal carotid artery	Arteria carotide interna	Internal carotid artery	ok
+Meningi e circolazione	Arteria cerebrale media	Middle cerebral artery	Arteria cerebrale media	Middle cerebral artery	ok
+Meningi e circolazione	Arteria basilare	Basilar artery	Arteria basilare	Basilar artery	ok
+Meningi e circolazione	Seni venosi della dura madre	Dural venous sinuses	Seni della dura madre	Dural venous sinuses	ok
+Meningi e circolazione	Barriera ematoencefalica	Blood–brain barrier	Barriera emato-encefalica	Blood–brain barrier	ok
+Sistema nervoso autonomo	Divisioni:	Divisions			ok
+Sistema nervoso autonomo	Sistema simpatico	Sympathetic nervous system	Sistema nervoso simpatico	Sympathetic nervous system	ok
+Sistema nervoso autonomo	Sistema parasimpatico	Parasympathetic nervous system	Sistema nervoso parasimpatico	Parasympathetic nervous system	ok
+Sistema nervoso autonomo	Sistema nervoso enterico	Enteric nervous system	Sistema nervoso enterico	Enteric nervous system	ok
+Sistema nervoso autonomo	Struttura:	Structure			ok
+Sistema nervoso autonomo	Gangli autonomi	Autonomic ganglia		Autonomic ganglion	ok
+Sistema nervoso autonomo	Tronco simpatico	Sympathetic trunk		Sympathetic trunk	ok
+Sistema nervoso autonomo	Nervo vago	Vagus nerve	Nervo vago	Vagus nerve	ok
+Sistema nervoso autonomo	Nervi splancnici	Splanchnic nerves	Nervi splancnici	Splanchnic nerves	ok
+Sistema nervoso autonomo	Fibre pregangliari	Preganglionic fibers		Preganglionic nerve fibers	ok
+Sistema nervoso autonomo	Plesso celiaco	Celiac plexus	Plesso celiaco	Celiac plexus	ok
+Sistema nervoso autonomo	Recettori:	Receptors			ok
+Sistema nervoso autonomo	Recettori adrenergici	Adrenergic receptors	Recettore adrenergico	Adrenergic receptor	ok
+Sistema nervoso autonomo	Recettori muscarinici	Muscarinic receptors	Recettore muscarinico	Muscarinic acetylcholine receptor	ok
+Sistema nervoso autonomo	Recettori nicotinici	Nicotinic receptors	Recettore nicotinico	Nicotinic acetylcholine receptor	ok
+Sistema nervoso autonomo	Riflessi e risposte:	Reflexes and responses			ok
+Sistema nervoso autonomo	Reazione di attacco o fuga	Fight-or-flight response	Reazione di attacco o fuga	Fight-or-flight response	ok
+Sistema nervoso autonomo	Barocettori	Baroreceptors	Barocettore	Baroreceptor	ok
+Sistema nervoso autonomo	Variabilità cardiaca	Heart rate variability		Heart rate variability	ok
+Sistema nervoso autonomo	Asse intestino-cervello	Gut–brain axis	Psicobiotica	Gut–brain axis	ok
+Sistema nervoso autonomo	Disturbi:	Disorders			ok
+Sistema nervoso autonomo	Disautonomia	Dysautonomia	Disautonomia	Dysautonomia	ok
+Sistema nervoso autonomo	Tachicardia posturale ortostatica	POTS	Sindrome da tachicardia posturale ortostatica	Postural orthostatic tachycardia syndrome	ok
+Sistema nervoso autonomo	Sincope vasovagale	Vasovagal syncope		Reflex syncope	ok
+Sistema nervoso autonomo	Sindrome di Horner	Horner's syndrome	Sindrome di Bernard-Horner	Horner's syndrome	ok
+Nervi periferici	Struttura:	Structure			ok
+Nervi periferici	Nervo	Nerve	Nervo	Nerve	ok
+Nervi periferici	Endonevrio	Endoneurium	Endonevrio	Endoneurium	ok
+Nervi periferici	Perinevrio	Perineurium	Perinevrio	Perineurium	ok
+Nervi periferici	Epinevrio	Epineurium	Epinevrio	Epineurium	ok
+Nervi periferici	Cellule di Schwann	Schwann cells	Cellula di Schwann	Schwann cell	ok
+Nervi periferici	Nervi degli arti:	Limb nerves			ok
+Nervi periferici	Nervo radiale	Radial nerve	Nervo radiale	Radial nerve	ok
+Nervi periferici	Nervo ulnare	Ulnar nerve	Nervo ulnare	Ulnar nerve	ok
+Nervi periferici	Nervo mediano	Median nerve	Nervo mediano	Median nerve	ok
+Nervi periferici	Nervo femorale	Femoral nerve	Nervo femorale	Femoral nerve	ok
+Nervi periferici	Nervo ischiatico	Sciatic nerve	Nervo ischiatico	Sciatic nerve	ok
+Nervi periferici	Nervo tibiale	Tibial nerve	Nervo tibiale	Tibial nerve	ok
+Nervi periferici	Plessi:	Plexuses			ok
+Nervi periferici	Plesso cervicale	Cervical plexus	Plesso cervicale	Cervical plexus	ok
+Nervi periferici	Plesso brachiale	Brachial plexus	Plesso brachiale	Brachial plexus	ok
+Nervi periferici	Plesso lombare	Lumbar plexus	Plesso lombare	Lumbar plexus	ok
+Nervi periferici	Plesso sacrale	Sacral plexus	Plesso sacrale	Sacral plexus	ok
+Nervi periferici	Lesioni e recupero:	Injury and recovery			ok
+Nervi periferici	Lesione nervosa	Nerve injury		Nerve injury	ok
+Nervi periferici	Degenerazione walleriana	Wallerian degeneration	Degenerazione walleriana	Wallerian degeneration	ok
+Nervi periferici	Rigenerazione dei nervi	Neuroregeneration		Neuroregeneration	ok
+Nervi periferici	Neuropatia periferica	Peripheral neuropathy	Neuropatia periferica	Peripheral neuropathy	ok
+Nervi periferici	Malattia di Charcot-Marie-Tooth	Charcot–Marie–Tooth disease	Malattia di Charcot-Marie-Tooth	Charcot–Marie–Tooth disease	ok
+Nervi periferici	Misure:	Measurements			ok
+Nervi periferici	Elettromiografia	Electromyography	Elettromiografia ed elettroneurografia	Electromyography	ok
+Nervi periferici	Studio della conduzione nervosa	Nerve conduction study		Nerve conduction study	ok
+Nervi periferici	Velocità di conduzione	Conduction velocity	Velocità di conduzione dell'impulso nervoso	Nerve conduction velocity	ok
+Dolore	Segnale:	Signal			ok
+Dolore	Nocicettori	Nociceptors	Nocicettore	Nociceptor	ok
+Dolore	Nocicezione	Nociception	Nocicezione	Nociception	ok
+Dolore	Sostanza P	Substance P	Sostanza P	Substance P	ok
+Dolore	Canale TRPV1	TRPV1		TRPV1	ok
+Dolore	Canale Nav1.7	Nav1.7		SCN9A	ok
+Dolore	Vie e controllo:	Pathways and control			ok
+Dolore	Tratto spinotalamico	Spinothalamic tract	Tratto spinotalamico	Spinothalamic tract	ok
+Dolore	Teoria del cancello	Gate control theory	Teoria del cancello	Gate control theory	ok
+Dolore	Grigio periacqueduttale	Periaqueductal gray	Sostanza grigia periacqueduttale	Periaqueductal gray	ok
+Dolore	Recettori oppioidi	Opioid receptors	Recettori oppioidi	Opioid receptor	ok
+Dolore	Tipi:	Types			ok
+Dolore	Dolore neuropatico	Neuropathic pain	Dolore neuropatico	Neuropathic pain	ok
+Dolore	Dolore cronico	Chronic pain	Dolore cronico	Chronic pain	ok
+Dolore	Dolore riferito	Referred pain		Referred pain	ok
+Dolore	Arto fantasma	Phantom limb	Sindrome dell'arto fantasma	Phantom limb	ok
+Dolore	Allodinia	Allodynia	Allodinia	Allodynia	ok
+Dolore	Iperalgesia	Hyperalgesia	Iperalgesia	Hyperalgesia	ok
+Dolore	Fenomeni particolari:	Special phenomena			ok
+Dolore	Insensibilità congenita al dolore	Congenital insensitivity to pain		Congenital insensitivity to pain	ok
+Dolore	Asimbolia per il dolore	Pain asymbolia		Pain asymbolia	ok
+Dolore	Analgesia da placebo	Placebo analgesia	Placebo	Placebo	ok
+Dolore	Dolore negli animali	Pain in animals		Pain in animals	ok
+Elettrofisiologia	Registrare un neurone:	Recording one neuron			ok
+Elettrofisiologia	Patch clamp	Patch clamp	Patch clamp	Patch clamp	ok
+Elettrofisiologia	Voltage clamp	Voltage clamp	Voltage clamp	Voltage clamp	ok
+Elettrofisiologia	Registrazione di singola unità	Single-unit recording		Single-unit recording	ok
+Elettrofisiologia	Microelettrodi	Microelectrodes	Microelettrodo	Microelectrode	ok
+Elettrofisiologia	Registrare molti neuroni:	Recording many neurons			ok
+Elettrofisiologia	Potenziale di campo locale	Local field potential	Local field potential	Local field potential	ok
+Elettrofisiologia	Matrice di microelettrodi	Microelectrode array		Microelectrode array	ok
+Elettrofisiologia	Spike sorting	Spike sorting	Spike sorting	Spike sorting	ok
+Elettrofisiologia	Tetrodo	Tetrode		Tetrode (biology)	ok
+Elettrofisiologia	Preparati:	Preparations			ok
+Elettrofisiologia	Assone gigante del calamaro	Squid giant axon	Assone gigante di calamaro	Squid giant axon	ok
+Elettrofisiologia	Fettine di cervello	Brain slices		Slice preparation	ok
+Elettrofisiologia	Colture di neuroni	Neuronal cultures		Cultured neuronal network	ok
+Elettrofisiologia	Organoidi cerebrali	Cerebral organoids		Cerebral organoid	ok
+Elettrofisiologia	Tracciare le connessioni:	Tracing connections			ok
+Elettrofisiologia	Traccianti neuronali	Neuronal tracers		Neuronal tracing	ok
+Elettrofisiologia	Tracciamento anterogrado	Anterograde tracing		Anterograde tracing	ok
+Elettrofisiologia	Tracciamento retrogrado	Retrograde tracing		Retrograde tracing	ok
+Elettrofisiologia	Connettomica	Connectomics	Connettomica	Connectomics	ok
+Neuroscienze computazionali	Modelli di neurone:	Neuron models			ok
+Neuroscienze computazionali	Modello di Hodgkin-Huxley	Hodgkin–Huxley model	Modello di Hodgkin-Huxley	Hodgkin–Huxley model	ok
+Neuroscienze computazionali	Modello di FitzHugh-Nagumo	FitzHugh–Nagumo model	Modello di FitzHugh-Nagumo	FitzHugh–Nagumo model	ok
+Neuroscienze computazionali	Modello integra e spara	Integrate-and-fire model		Biological neuron model	ok
+Neuroscienze computazionali	Modelli a compartimenti	Compartmental models		Compartmental neuron models	ok
+Neuroscienze computazionali	Codice neurale:	Neural coding			ok
+Neuroscienze computazionali	Codifica neurale	Neural coding		Neural coding	ok
+Neuroscienze computazionali	Decodifica neurale	Neural decoding		Neural decoding	ok
+Neuroscienze computazionali	Codifica predittiva	Predictive coding		Predictive coding	ok
+Neuroscienze computazionali	Cervello bayesiano	Bayesian brain		Bayesian approaches to brain function	ok
+Neuroscienze computazionali	Reti:	Networks			ok
+Neuroscienze computazionali	Rete di Hopfield	Hopfield network	Rete di Hopfield	Hopfield network	ok
+Neuroscienze computazionali	Reti a impulsi	Spiking neural networks	Rete neurale spiking	Spiking neural network	ok
+Neuroscienze computazionali	Reti ad attrattore	Attractor networks		Attractor network	ok
+Neuroscienze computazionali	Oscillazioni neurali	Neural oscillations	Onde cerebrali	Neural oscillation	ok
+Neuroscienze computazionali	Grandi simulazioni:	Large simulations			ok
+Neuroscienze computazionali	Blue Brain Project	Blue Brain Project	Blue Brain	Blue Brain Project	ok
+Neuroscienze computazionali	Human Brain Project	Human Brain Project	Human Brain Project	Human Brain Project	ok
+Neuroscienze computazionali	Emulazione del cervello	Whole brain emulation	Mind uploading	Mind uploading	ok
+Neuroscienze computazionali	Calcolo neuromorfico	Neuromorphic computing		Neuromorphic computing	ok
+Decisioni e ricompensa	Circuiti:	Circuits			ok
+Decisioni e ricompensa	Sistema di ricompensa	Reward system	Sistema di ricompensa	Reward system	ok
+Decisioni e ricompensa	Area tegmentale ventrale	Ventral tegmental area	Area tegmentale ventrale	Ventral tegmental area	ok
+Decisioni e ricompensa	Nucleo accumbens	Nucleus accumbens	Nucleus accumbens	Nucleus accumbens	ok
+Decisioni e ricompensa	Corteccia orbitofrontale	Orbitofrontal cortex	Corteccia orbitofrontale	Orbitofrontal cortex	ok
+Decisioni e ricompensa	Corteccia cingolata anteriore	Anterior cingulate cortex	Corteccia cingolata anteriore	Anterior cingulate cortex	ok
+Decisioni e ricompensa	Processi:	Processes			ok
+Decisioni e ricompensa	Processo decisionale	Decision-making	Processo decisionale	Decision-making	ok
+Decisioni e ricompensa	Funzioni esecutive	Executive functions	Funzioni esecutive	Executive functions	ok
+Decisioni e ricompensa	Sconto temporale	Temporal discounting		Time preference	ok
+Decisioni e ricompensa	Salienza motivazionale	Motivational salience		Motivational salience	ok
+Decisioni e ricompensa	Applicazioni:	Applications			ok
+Decisioni e ricompensa	Neuroeconomia	Neuroeconomics	Neuroeconomia	Neuroeconomics	ok
+Decisioni e ricompensa	Neuromarketing	Neuromarketing	Neuromarketing	Neuromarketing	ok
+Decisioni e ricompensa	Neuroetica	Neuroethics	Neuroetica	Neuroethics	ok
+Decisioni e ricompensa	Neurodiritto	Neurolaw		Neurolaw	ok
+Decisioni e ricompensa	Prove:	Tasks			ok
+Decisioni e ricompensa	Iowa Gambling Task	Iowa gambling task	Iowa gambling task	Iowa gambling task	ok
+Decisioni e ricompensa	Autostimolazione cerebrale	Brain stimulation reward	Autostimolazione intracranica	Brain stimulation reward	ok
+Decisioni e ricompensa	Compito go no-go	Go/no-go		Go/no-go	ok
+Cervello sociale	Capire gli altri:	Understanding others			ok
+Cervello sociale	Neuroni specchio	Mirror neurons	Neuroni specchio	Mirror neuron	ok
+Cervello sociale	Teoria della mente	Theory of mind	Teoria della mente	Theory of mind	ok
+Cervello sociale	Riconoscimento dei volti	Face perception	Percezione dei volti	Face perception	ok
+Cervello sociale	Giunzione temporo-parietale	Temporoparietal junction	Giunzione temporoparietale	Temporoparietal junction	ok
+Cervello sociale	Solco temporale superiore	Superior temporal sulcus	Solco temporale superiore	Superior temporal sulcus	ok
+Cervello sociale	Legami:	Bonds			ok
+Cervello sociale	Ossitocina	Oxytocin	Ossitocina	Oxytocin	ok
+Cervello sociale	Vasopressina	Vasopressin	Vasopressina	Vasopressin	ok
+Cervello sociale	Legame di coppia	Pair bond		Pair bond	ok
+Cervello sociale	Comportamento materno	Maternal behavior		Maternal bond	ok
+Cervello sociale	Evoluzione:	Evolution			ok
+Cervello sociale	Ipotesi del cervello sociale	Social brain hypothesis	Numero di Dunbar	Dunbar's number	ok
+Cervello sociale	Encefalizzazione	Encephalization	Quoziente di encefalizzazione	Encephalization quotient	ok
+Cervello sociale	Evoluzione del cervello	Evolution of the brain		Evolution of the brain	ok
+Cervello sociale	Neuroetologia	Neuroethology	Neuroetologia	Neuroethology	ok
+Cervello sociale	Arte e cultura:	Art and culture			ok
+Cervello sociale	Neuroestetica	Neuroesthetics	Neuroestetica	Neuroesthetics	ok
+Cervello sociale	Neuroscienze della musica	Neuroscience of music		Neuroscience of music	ok
+Cervello sociale	Neuroscienze culturali	Cultural neuroscience		Cultural neuroscience	ok
+Cervello sociale	Neuroscienze della religione	Neurotheology	Neuroteologia	Neuroscience of religion	ok

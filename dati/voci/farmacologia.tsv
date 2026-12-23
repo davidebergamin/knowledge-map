@@ -1,20 +1,43 @@
 	Farmacologia	Pharmacology	Farmacologia	Pharmacology	ok
 	Come agiscono i farmaci:	How drugs act			ok
+	Fondamenti della farmacologia	Foundations of pharmacology	Farmacologia	Pharmacology	ok
 	Farmacocinetica	Pharmacokinetics	Farmacocinetica	Pharmacokinetics	ok
 	Farmacodinamica	Pharmacodynamics	Farmacodinamica	Pharmacodynamics	ok
 	Recettori	Receptors	Recettore (biochimica)	Receptor (biochemistry)	ok
 	Dose e risposta	Dose and response		Dose–response relationship	ok
 	Effetto placebo	Placebo effect	Effetto placebo	Placebo effect	ok
-	Classi di farmaci:	Drug classes			ok
+	Farmaci contro le infezioni:	Anti-infective drugs			ok
 	Antibiotici	Antibiotics	Antibiotico	Antibiotic	ok
-	Antidolorifici	Painkillers	Farmaco antalgico	Analgesic	ok
-	Antinfiammatori	Anti-inflammatory drugs	Antinfiammatorio	Anti-inflammatory	ok
-	Antidepressivi	Antidepressants	Antidepressivo	Antidepressant	ok
+	Antivirali	Antivirals	Antivirale	Antiviral drug	ok
+	Antifungini	Antifungals	Antimicotico	Antifungal	ok
+	Antiparassitari	Antiparasitics	Antiparassitario	Antiparasitic	ok
+	Antisettici	Antiseptics	Antisettico	Antiseptic	ok
 	Vaccini	Vaccines	Vaccino	Vaccine	ok
-	Anticoagulanti	Anticoagulants	Anticoagulante	Anticoagulant	ok
-	Stimolanti	Stimulants	Stimolante	Stimulant	ok
+	Farmaci del sistema nervoso:	Nervous system drugs			ok
+	Antidolorifici	Painkillers	Farmaco antalgico	Analgesic	ok
 	Oppioidi	Opioids	Oppioide	Opioid	ok
+	Anestetici	Anesthetics	Anestetico	Anesthetic	ok
+	Antidepressivi	Antidepressants	Antidepressivo	Antidepressant	ok
+	Ansiolitici e ipnotici	Anxiolytics and hypnotics	Ansiolitico	Anxiolytic	ok
+	Antipsicotici	Antipsychotics	Neurolettico	Antipsychotic	ok
+	Farmaci neurologici	Neurological drugs			ok
+	Stimolanti	Stimulants	Stimolante	Stimulant	ok
+	Allucinogeni	Hallucinogens	Allucinogeno	Hallucinogen	ok
+	Farmaci di organi e apparati:	Drugs for organs and systems			ok
+	Farmaci cardiovascolari	Cardiovascular drugs	Farmaci antipertensivi	Antihypertensive	ok
+	Anticoagulanti	Anticoagulants	Anticoagulante	Anticoagulant	ok
+	Farmaci respiratori	Respiratory drugs			ok
+	Farmaci gastrointestinali	Gastrointestinal drugs			ok
+	Farmaci dermatologici	Dermatological drugs			ok
+	Farmaci urogenitali	Urogenital drugs			ok
+	Farmaci di ormoni, difese e tumori:	Drugs for hormones, immunity and tumours			ok
+	Farmaci ormonali	Hormonal drugs			ok
+	Antidiabetici	Antidiabetic drugs	Anti-diabetici	Diabetes medication	ok
+	Antinfiammatori	Anti-inflammatory drugs	Antinfiammatorio	Anti-inflammatory	ok
+	Immunosoppressori	Immunosuppressants	Immunosoppressore	Immunosuppressive drug	ok
+	Antitumorali	Anticancer drugs	Chemioterapia	Chemotherapy	ok
 	Sviluppo:	Development			ok
+	Farmacognosia	Pharmacognosy	Farmacognosia	Pharmacognosy	ok
 	Scoperta dei farmaci	Drug discovery		Drug discovery	ok
 	Studi clinici	Clinical trials	Studio clinico	Clinical trial	ok
 	Approvazione dei farmaci	Drug approval		Approved drug	ok
@@ -227,6 +250,7 @@ Antibiotici	Ciprofloxacina	Ciprofloxacin	Ciprofloxacina	Ciprofloxacin	ok
 Antibiotici	Vancomicina	Vancomycin	Vancomicina	Vancomycin	ok
 Antibiotici	Rifampicina	Rifampicin	Rifampicina	Rifampicin	ok
 Antibiotici	Colistina	Colistin	Colistina	Colistin	ok
+Antibiotici	Linezolid	Linezolid	Linezolid	Linezolid	ok
 Antibiotici	Resistenza:	Resistance			ok
 Antibiotici	Beta-lattamasi	Beta-lactamases	Beta-lattamasi	Beta-lactamase	ok
 Antibiotici	MRSA	MRSA	Staphylococcus aureus resistente alla meticillina	Methicillin-resistant Staphylococcus aureus	ok
@@ -248,12 +272,16 @@ Antibiotici	Eritromicina	Erythromycin	Eritromicina	Erythromycin	ok
 Antibiotici	Ampicillina	Ampicillin	Ampicillina	Ampicillin	ok
 Antibiotici	Doxiciclina	Doxycycline	Doxiciclina	Doxycycline	ok
 Antibiotici	Neomicina	Neomycin	Neomicina	Neomycin	ok
+Antibiotici	Tetraciclina	Tetracycline		Tetracycline	ok
+Antibiotici	Meropenem	Meropenem	Meropenem	Meropenem	ok
 Antidolorifici	Non oppioidi:	Non-opioids			ok
 Antidolorifici	Paracetamolo	Paracetamol	Paracetamolo	Paracetamol	ok
 Antidolorifici	Acido acetilsalicilico	Aspirin	Acido acetilsalicilico	Aspirin	ok
 Antidolorifici	Ibuprofene	Ibuprofen	Ibuprofene	Ibuprofen	ok
 Antidolorifici	Metamizolo	Metamizole	Metamizolo	Metamizole	ok
 Antidolorifici	Ketorolac	Ketorolac	Ketorolac	Ketorolac	ok
+Antidolorifici	Suzetrigina	Suzetrigine	Suzetrigina	Suzetrigine	ok
+Antidolorifici	Nimesulide	Nimesulide	Nimesulide	Nimesulide	ok
 Antidolorifici	Oppioidi:	Opioids			ok
 Antidolorifici	Codeina	Codeine	Codeina	Codeine	ok
 Antidolorifici	Tramadolo	Tramadol	Tramadolo	Tramadol	ok
@@ -371,48 +399,55 @@ Vaccini	Vaccino coniugato	Conjugate vaccine		Conjugate vaccine	ok
 Vaccini	Vaccino a mRNA	mRNA vaccine	Vaccino a RNA	MRNA vaccine	ok
 Vaccini	Vaccino a vettore virale	Viral vector vaccine		Viral vector vaccine	ok
 Vaccini	Anatossina	Toxoid	Anatossina	Toxoid	ok
-Vaccini	Vaccini noti:	Notable vaccines			ok
-Vaccini	Vaccino contro il vaiolo	Smallpox vaccine	Vaccino anti-vaiolo	Smallpox vaccine	ok
-Vaccini	Vaccino antirabbico	Rabies vaccine	Vaccino antirabbico	Rabies vaccine	ok
+Vaccini	Contro i virus:	Against viruses			ok
 Vaccini	Vaccino antipolio	Polio vaccine	Vaccino anti-poliomielite	Polio vaccine	ok
 Vaccini	Vaccino trivalente MPR	MMR vaccine	Vaccino MPR	MMR vaccine	ok
-Vaccini	Vaccino BCG	BCG vaccine	Bacillo di Calmette-Guérin	BCG vaccine	ok
 Vaccini	Vaccino antinfluenzale	Influenza vaccine	Vaccino anti-influenzale	Influenza vaccine	ok
+Vaccini	Vaccino anti-epatite B	Hepatitis B vaccine	Vaccino anti-epatite B	Hepatitis B vaccine	ok
+Vaccini	Vaccino anti-rotavirus	Rotavirus vaccine		Rotavirus vaccine	ok
+Vaccini	Vaccino anti-varicella	Varicella vaccine	Vaccino anti-varicella	Varicella vaccine	ok
 Vaccini	Vaccino anti-HPV	HPV vaccine	Vaccino contro l'HPV	HPV vaccine	ok
 Vaccini	Vaccino anti-COVID-19	COVID-19 vaccine	Vaccino anti-COVID-19	COVID-19 vaccine	ok
-Vaccini	Componenti:	Components			ok
+Vaccini	Contro i batteri:	Against bacteria			ok
+Vaccini	Vaccino BCG	BCG vaccine	Bacillo di Calmette-Guérin	BCG vaccine	ok
+Vaccini	Vaccino DTP	DPT vaccine	Vaccino anti-difterite, tetano, pertosse	DPT vaccine	ok
+Vaccini	Vaccino anti-Hib	Hib vaccine	Vaccino anti-Haemophilus influenzae	Hib vaccine	ok
+Vaccini	Vaccino meningococcico	Meningococcal vaccine	Vaccino meningococcico	Meningococcal vaccine	ok
+Vaccini	Vaccino pneumococcico	Pneumococcal vaccine	Vaccino anti-pneumococcico	Pneumococcal vaccine	ok
+Vaccini	Vaccino contro il tifo	Typhoid vaccine	Vaccino anti-febbre tifoide	Typhoid vaccine	ok
+Vaccini	Vaccino contro il colera	Cholera vaccine	Vaccino anti-colera	Cholera vaccine	ok
+Vaccini	Per viaggi ed epidemie:	For travel and epidemics			ok
+Vaccini	Vaccino contro il vaiolo	Smallpox vaccine	Vaccino anti-vaiolo	Smallpox vaccine	ok
+Vaccini	Vaccino antirabbico	Rabies vaccine	Vaccino antirabbico	Rabies vaccine	ok
+Vaccini	Vaccino contro la febbre gialla	Yellow fever vaccine	Vaccino anti febbre gialla	Yellow fever vaccine	ok
+Vaccini	Vaccino antimalarico	Malaria vaccine	Vaccino anti-malaria	Malaria vaccine	ok
+Vaccini	Vaccino contro la dengue	Dengue vaccine	Vaccino anti dengue	Dengue vaccine	ok
+Vaccini	Vaccino contro l'Ebola	Ebola vaccine		Ebola vaccine	ok
+Vaccini	Vaccino anti-encefalite giapponese	Japanese encephalitis vaccine	Vaccino anti-encefalite giapponese	Japanese encephalitis vaccine	ok
+Vaccini	Vaccino anti-epatite A	Hepatitis A vaccine	Vaccino anti-epatite A	Hepatitis A vaccine	ok
+Vaccini	Componenti e produzione:	Components and production			ok
 Vaccini	Antigene	Antigen	Antigene	Antigen	ok
 Vaccini	Adiuvanti	Adjuvants	Adiuvante (immunologia)	Immunologic adjuvant	ok
 Vaccini	Sali di alluminio	Aluminium salts	Allume	Alum	ok
 Vaccini	Nanoparticelle lipidiche	Lipid nanoparticles		Lipid-based nanoparticle	ok
 Vaccini	Conservanti	Preservatives	Thimerosal	Thiomersal	ok
+Vaccini	Uova embrionate	Embryonated eggs	Vaccino anti-influenzale	Influenza vaccine	ok
+Vaccini	Colture cellulari	Cell cultures	Coltura cellulare	Cell culture	ok
 Vaccini	Effetto:	Effect			ok
 Vaccini	Memoria immunitaria	Immunological memory		Immunological memory	ok
 Vaccini	Anticorpi neutralizzanti	Neutralising antibodies	Anticorpo neutralizzante	Neutralizing antibody	ok
 Vaccini	Immunità di gregge	Herd immunity	Immunità di gregge	Herd immunity	ok
 Vaccini	Dose di richiamo	Booster dose	Richiamo vaccinale	Booster dose	ok
 Vaccini	Efficacia vaccinale	Vaccine efficacy		Vaccine efficacy	ok
-Vaccini	Produzione e uso:	Production and use			ok
-Vaccini	Uova embrionate	Embryonated eggs	Vaccino anti-influenzale	Influenza vaccine	ok
-Vaccini	Colture cellulari	Cell cultures	Coltura cellulare	Cell culture	ok
-Vaccini	Catena del freddo	Cold chain	Catena del freddo	Cold chain	ok
-Vaccini	Calendario vaccinale	Vaccination schedule		Vaccination schedule	ok
-Vaccini	Eradicazione del vaiolo	Smallpox eradication	Vaiolo	Smallpox	ok
-Vaccini	Storia e sicurezza:	History and safety			ok
+Vaccini	Storia e uso:	History and use			ok
 Vaccini	Variolizzazione	Variolation	Variolizzazione	Variolation	ok
 Vaccini	Vaiolo bovino	Cowpox	Vaiolo bovino	Cowpox	ok
+Vaccini	Eradicazione del vaiolo	Smallpox eradication	Vaiolo	Smallpox	ok
+Vaccini	Catena del freddo	Cold chain	Catena del freddo	Cold chain	ok
+Vaccini	Calendario vaccinale	Vaccination schedule		Vaccination schedule	ok
 Vaccini	Eventi avversi al vaccino	Vaccine adverse events		Vaccine adverse event	ok
 Vaccini	Esitazione vaccinale	Vaccine hesitancy	Antivaccinismo	Vaccine hesitancy	ok
 Vaccini	Truffa di Wakefield	Wakefield fraud	Caso Wakefield	Wakefield MMR-autism fraud	ok
-Vaccini	Altri vaccini:	Other vaccines			ok
-Vaccini	Vaccino DTP	DPT vaccine	Vaccino anti-difterite, tetano, pertosse	DPT vaccine	ok
-Vaccini	Vaccino anti-epatite B	Hepatitis B vaccine	Vaccino anti-epatite B	Hepatitis B vaccine	ok
-Vaccini	Vaccino anti-Hib	Hib vaccine	Vaccino anti-Haemophilus influenzae	Hib vaccine	ok
-Vaccini	Vaccino meningococcico	Meningococcal vaccine	Vaccino meningococcico	Meningococcal vaccine	ok
-Vaccini	Vaccino pneumococcico	Pneumococcal vaccine	Vaccino anti-pneumococcico	Pneumococcal vaccine	ok
-Vaccini	Vaccino anti-rotavirus	Rotavirus vaccine		Rotavirus vaccine	ok
-Vaccini	Vaccino anti-varicella	Varicella vaccine	Vaccino anti-varicella	Varicella vaccine	ok
-Vaccini	Vaccino contro la febbre gialla	Yellow fever vaccine	Vaccino anti febbre gialla	Yellow fever vaccine	ok
 Anticoagulanti	Iniettabili:	Injectable			ok
 Anticoagulanti	Eparina	Heparin	Eparina	Heparin	ok
 Anticoagulanti	Eparina a basso peso molecolare	Low-molecular-weight heparin	Eparina a basso peso molecolare	Low-molecular-weight heparin	ok
@@ -463,6 +498,7 @@ Stimolanti	Noce di betel	Betel nut	Noce di areca	Areca nut	ok
 Stimolanti	Noce di cola	Kola nut	Noce di cola	Kola nut	ok
 Stimolanti	Yerba mate	Yerba mate	Ilex paraguariensis	Yerba mate	ok
 Stimolanti	Efedra	Ephedra		Ephedra (medicine)	ok
+Stimolanti	Masticazione del betel	Betel nut chewing	Paan	Betel nut chewing	ok
 Stimolanti	Medicinali:	Medicinal			ok
 Stimolanti	Metilfenidato	Methylphenidate	Metilfenidato	Methylphenidate	ok
 Stimolanti	Amfetamina	Amphetamine	Amfetamina	Amphetamine	ok
@@ -550,6 +586,8 @@ Scoperta dei farmaci	Farmacoforo	Pharmacophore	Farmacoforo	Pharmacophore	ok
 Scoperta dei farmaci	Relazione struttura-attività	Structure–activity relationship	Relazione struttura-attività	Structure–activity relationship	ok
 Scoperta dei farmaci	Docking molecolare	Molecular docking	Docking (chimica)	Docking (molecular)	ok
 Scoperta dei farmaci	Bioisostero	Bioisosteres		Bioisostere	ok
+Scoperta dei farmaci	PROTAC	PROTAC		Proteolysis targeting chimera	ok
+Scoperta dei farmaci	Peptidomimetici	Peptidomimetics		Peptidomimetic	ok
 Scoperta dei farmaci	Migliorarla:	Optimising it			ok
 Scoperta dei farmaci	Composto guida	Lead compound		Lead compound	ok
 Scoperta dei farmaci	Ottimizzazione del composto guida	Lead optimization		Hit to lead	ok
@@ -650,6 +688,7 @@ Farmaci biologici	Emoderivati	Blood products	Emocomponente	Blood product	ok
 Farmaci biologici	Proteine di fusione	Fusion proteins	Proteina di fusione	Fusion protein	ok
 Farmaci biologici	Terapie cellulari	Cell therapies		Cell therapy	ok
 Farmaci biologici	Terapia genica	Gene therapy	Terapia genica	Gene therapy	ok
+Farmaci biologici	Cellule CAR-T	CAR T cells	CAR-T	CAR T cell	ok
 Farmaci biologici	Farmaci:	Drugs			ok
 Farmaci biologici	Insulina ricombinante	Recombinant insulin	Terapia insulinica	Insulin (medication)	ok
 Farmaci biologici	Eritropoietina	Erythropoietin	Eritropoietina	Erythropoietin	ok
@@ -676,6 +715,8 @@ Farmaci biologici	Oligonucleotidi antisenso	Antisense oligonucleotides		Antisens
 Farmaci biologici	RNA interferente	Small interfering RNA	Short interfering RNA	Small interfering RNA	ok
 Farmaci biologici	Farmaci a mRNA	mRNA therapeutics	RNA messaggero	Messenger RNA	ok
 Farmaci biologici	Aptameri	Aptamers	Aptamero	Aptamer	ok
+Farmaci biologici	Terapia CRISPR	CRISPR therapy	Tecnica CRISPR	CRISPR gene editing	ok
+Farmaci biologici	Exagamglogene autotemcel	Exagamglogene autotemcel		Exagamglogene autotemcel	ok
 Farmaci biologici	Uso:	Use			ok
 Farmaci biologici	Farmaco biosimilare	Biosimilar	Farmaco biosimilare	Biosimilar	ok
 Farmaci biologici	Immunogenicità	Immunogenicity		Immunogenicity	ok
@@ -824,6 +865,7 @@ Galenica	Farmacopea	Pharmacopoeia	Farmacopea	Pharmacopoeia	ok
 Galenica	Eccipiente	Excipient	Eccipiente	Excipient	ok
 Galenica	Farmacista	Pharmacist	Farmacista	Pharmacist	ok
 Galenica	Stabilità dei farmaci	Drug stability		Shelf life	ok
+Galenica	Forma farmaceutica	Dosage form	Forma farmaceutica	Dosage form	ok
 Galenica	Storia:	History			ok
 Galenica	Teriaca	Theriac	Teriaca	Theriac	ok
 Galenica	Speziale	Apothecary	Speziale	Apothecary	ok
@@ -837,6 +879,7 @@ Effetti collaterali	Reazioni idiosincratiche	Idiosyncratic reactions	Farmacoidio
 Effetti collaterali	Allergia ai farmaci	Drug allergy		Drug allergy	ok
 Effetti collaterali	Effetto nocebo	Nocebo effect	Nocebo	Nocebo	ok
 Effetti collaterali	Effetto rimbalzo	Rebound effect	Effetto rebound (medicina)	Rebound effect	ok
+Effetti collaterali	Effetto avverso	Adverse effect		Adverse effect	ok
 Effetti collaterali	Disturbi frequenti:	Common complaints			ok
 Effetti collaterali	Nausea	Nausea	Nausea	Nausea	ok
 Effetti collaterali	Sonnolenza	Drowsiness	Sonnolenza	Somnolence	ok
@@ -953,6 +996,7 @@ Dipendenza	Sigaro	Cigar	Sigaro	Cigar	ok
 Dipendenza	Pipa	Pipe	Pipa	Tobacco pipe	ok
 Dipendenza	Narghilè	Hookah	Narghilè	Hookah	ok
 Dipendenza	Sigaretta elettronica	Electronic cigarette	Sigaretta elettronica	Electronic cigarette	ok
+Dipendenza	Fumo	Smoking		Smoking	ok
 Farmacovigilanza	Segnalare:	Reporting			ok
 Farmacovigilanza	Segnalazione spontanea	Spontaneous reporting	Farmacovigilanza	Pharmacovigilance	ok
 Farmacovigilanza	Yellow Card	Yellow Card		Yellow Card Scheme	ok
@@ -1147,3 +1191,761 @@ Dose letale	Tossicità dell'acqua	Water toxicity	Intossicazione acuta da acqua	W
 Dose letale	Tossicità della caffeina	Caffeine toxicity	Caffeina	Caffeine	ok
 Dose letale	Tossicità del sale	Salt toxicity		Salt poisoning	ok
 Dose letale	La dose fa il veleno	The dose makes the poison		The dose makes the poison	ok
+Fondamenti della farmacologia	Nozioni di base:	Basic notions			ok
+Fondamenti della farmacologia	Farmaco	Medication	Farmaco	Medication	ok
+Fondamenti della farmacologia	Droga	Drug	Droga	Drug	ok
+Fondamenti della farmacologia	Farmacoterapia	Pharmacotherapy		Pharmacotherapy	ok
+Fondamenti della farmacologia	Classe di farmaci	Drug class		Drug class	ok
+Fondamenti della farmacologia	Principio attivo	Active ingredient	Principio attivo	Active ingredient	ok
+Fondamenti della farmacologia	Meccanismo d'azione	Mechanism of action		Mechanism of action	ok
+Fondamenti della farmacologia	Indicazione terapeutica	Indication	Indicazione (medicina)	Indication (medicine)	ok
+Fondamenti della farmacologia	Discipline:	Branches			ok
+Fondamenti della farmacologia	Farmacologia clinica	Clinical pharmacology		Clinical pharmacology	ok
+Fondamenti della farmacologia	Tossicologia	Toxicology	Tossicologia	Toxicology	ok
+Fondamenti della farmacologia	Neurofarmacologia	Neuropharmacology		Neuropharmacology	ok
+Fondamenti della farmacologia	Psicofarmacologia	Psychopharmacology	Psicofarmacologia	Psychopharmacology	ok
+Fondamenti della farmacologia	Farmacogenomica	Pharmacogenomics	Farmacogenomica	Pharmacogenomics	ok
+Fondamenti della farmacologia	Farmacoeconomia	Pharmacoeconomics	Farmacoeconomia	Pharmacoeconomics	ok
+Fondamenti della farmacologia	Nomi e classificazione:	Names and classification			ok
+Fondamenti della farmacologia	Denominazione comune internazionale	International nonproprietary name	Denominazione comune internazionale	International nonproprietary name	ok
+Fondamenti della farmacologia	Nomenclatura dei farmaci	Drug nomenclature		Drug nomenclature	ok
+Fondamenti della farmacologia	Classificazione ATC	ATC classification	Sistema di classificazione anatomico, terapeutico e chimico	Anatomical Therapeutic Chemical Classification System	ok
+Fondamenti della farmacologia	Farmaco con ricetta	Prescription drug		Prescription drug	ok
+Fondamenti della farmacologia	Farmaco da banco	Over-the-counter drug	Farmaco da banco	Over-the-counter drug	ok
+Fondamenti della farmacologia	Uso dei farmaci:	Use of drugs			ok
+Fondamenti della farmacologia	Automedicazione	Self-medication		Self-medication	ok
+Fondamenti della farmacologia	Terapia sintomatica	Symptomatic treatment		Symptomatic treatment	ok
+Fondamenti della farmacologia	Aderenza alla terapia	Adherence	Compliance (terapia medica)	Patient adherence	ok
+Fondamenti della farmacologia	Politerapia	Polypharmacy		Polypharmacy	ok
+Fondamenti della farmacologia	Farmaci essenziali	Essential medicines		Essential medicines	ok
+Antivirali	Contro gli herpesvirus:	Against herpesviruses			ok
+Antivirali	Aciclovir	Aciclovir	Aciclovir	Aciclovir	ok
+Antivirali	Valaciclovir	Valaciclovir	Valaciclovir	Valaciclovir	ok
+Antivirali	Famciclovir	Famciclovir	Famciclovir	Famciclovir	ok
+Antivirali	Ganciclovir	Ganciclovir	Ganciclovir	Ganciclovir	ok
+Antivirali	Foscarnet	Foscarnet	Foscarnet	Foscarnet	ok
+Antivirali	Letermovir	Letermovir	Letermovir	Letermovir	ok
+Antivirali	Contro influenza e COVID-19:	Against influenza and COVID-19			ok
+Antivirali	Oseltamivir	Oseltamivir	Oseltamivir	Oseltamivir	ok
+Antivirali	Zanamivir	Zanamivir	Zanamivir	Zanamivir	ok
+Antivirali	Baloxavir	Baloxavir	Baloxavir marboxil	Baloxavir marboxil	ok
+Antivirali	Amantadina	Amantadine	Amantadina	Amantadine	ok
+Antivirali	Remdesivir	Remdesivir	Remdesivir	Remdesivir	ok
+Antivirali	Nirmatrelvir	Nirmatrelvir	Nirmatrelvir	Nirmatrelvir	ok
+Antivirali	Molnupiravir	Molnupiravir	Molnupiravir	Molnupiravir	ok
+Antivirali	Contro l'HIV:	Against HIV			ok
+Antivirali	Zidovudina	Zidovudine	Azidotimidina	Zidovudine	ok
+Antivirali	Tenofovir	Tenofovir	Tenofovir	Tenofovir disoproxil	ok
+Antivirali	Emtricitabina	Emtricitabine	Emtricitabina	Emtricitabine	ok
+Antivirali	Efavirenz	Efavirenz		Efavirenz	ok
+Antivirali	Darunavir	Darunavir	Darunavir	Darunavir	ok
+Antivirali	Maraviroc	Maraviroc	Maraviroc	Maraviroc	ok
+Antivirali	Dolutegravir	Dolutegravir		Dolutegravir	ok
+Antivirali	Lenacapavir	Lenacapavir	Lenacapavir	Lenacapavir	ok
+Antivirali	Contro le epatiti:	Against hepatitis			ok
+Antivirali	Lamivudina	Lamivudine	Lamivudina	Lamivudine	ok
+Antivirali	Entecavir	Entecavir	Entecavir	Entecavir	ok
+Antivirali	Ribavirina	Ribavirin	Ribavirina	Ribavirin	ok
+Antivirali	Sofosbuvir	Sofosbuvir	Sofosbuvir	Sofosbuvir	ok
+Antivirali	Daclatasvir	Daclatasvir		Daclatasvir	ok
+Antivirali	Bersagli:	Targets			ok
+Antivirali	Neuraminidasi	Neuraminidase		Viral neuraminidase	ok
+Antivirali	Trascrittasi inversa	Reverse transcriptase	DNA polimerasi (RNA-dipendente)	Reverse transcriptase	ok
+Antivirali	Proteasi dell'HIV	HIV protease		HIV-1 protease	ok
+Antivirali	Integrasi	Integrase	Integrasi	Integrase	ok
+Antivirali	DNA polimerasi	DNA polymerase	DNA polimerasi (DNA-dipendente)	DNA polymerase	ok
+Antivirali	Strategie:	Strategies			ok
+Antivirali	Terapia antiretrovirale	Antiretroviral therapy		Management of HIV/AIDS	ok
+Antivirali	Profilassi pre-esposizione	Pre-exposure prophylaxis	Profilassi pre-esposizione	Pre-exposure prophylaxis	ok
+Antivirali	Profilassi post-esposizione	Post-exposure prophylaxis	Profilassi post-esposizione	Post-exposure prophylaxis	ok
+Antivirali	Analoghi nucleosidici	Nucleoside analogues		Nucleoside analogue	ok
+Antivirali	Inibitori della proteasi	Protease inhibitors	Inibitori della proteasi	Protease inhibitor (pharmacology)	ok
+Antivirali	Interferoni	Interferons	Interferoni	Interferon	ok
+Antifungini	Azoli:	Azoles			ok
+Antifungini	Fluconazolo	Fluconazole	Fluconazolo	Fluconazole	ok
+Antifungini	Itraconazolo	Itraconazole	Itraconazolo	Itraconazole	ok
+Antifungini	Voriconazolo	Voriconazole	Voriconazolo	Voriconazole	ok
+Antifungini	Posaconazolo	Posaconazole		Posaconazole	ok
+Antifungini	Chetoconazolo	Ketoconazole	Ketoconazolo	Ketoconazole	ok
+Antifungini	Clotrimazolo	Clotrimazole	Clotrimazolo	Clotrimazole	ok
+Antifungini	Miconazolo	Miconazole	Miconazolo	Miconazole	ok
+Antifungini	Polieni:	Polyenes			ok
+Antifungini	Amfotericina B	Amphotericin B	Amfotericina B	Amphotericin B	ok
+Antifungini	Nistatina	Nystatin	Nistatina	Nystatin	ok
+Antifungini	Natamicina	Natamycin	Natamicina	Natamycin	ok
+Antifungini	Per le micosi profonde:	For deep mycoses			ok
+Antifungini	Caspofungina	Caspofungin	Caspofungina	Caspofungin	ok
+Antifungini	Micafungina	Micafungin		Micafungin	ok
+Antifungini	Anidulafungina	Anidulafungin		Anidulafungin	ok
+Antifungini	Flucitosina	Flucytosine	Flucitosina	Flucytosine	ok
+Antifungini	Per pelle e unghie:	For skin and nails			ok
+Antifungini	Terbinafina	Terbinafine	Terbinafina	Terbinafine	ok
+Antifungini	Griseofulvina	Griseofulvin	Griseofulvina	Griseofulvin	ok
+Antifungini	Ciclopirox	Ciclopirox	Ciclopiroxolamina	Ciclopirox	ok
+Antifungini	Tolnaftato	Tolnaftate		Tolnaftate	ok
+Antifungini	Amorolfina	Amorolfine	Amorolfina	Amorolfine	ok
+Antifungini	Bersagli:	Targets			ok
+Antifungini	Ergosterolo	Ergosterol	Ergosterolo	Ergosterol	ok
+Antifungini	Beta-glucano	Beta-glucan	Β-glucani	Beta-glucan	ok
+Antifungini	Chitina	Chitin	Chitina	Chitin	ok
+Antifungini	Micosi trattate:	Mycoses treated			ok
+Antifungini	Candidosi	Candidiasis	Candidosi	Candidiasis	ok
+Antifungini	Aspergillosi	Aspergillosis	Aspergillosi	Aspergillosis	ok
+Antifungini	Criptococcosi	Cryptococcosis	Criptococcosi	Cryptococcosis	ok
+Antifungini	Mucormicosi	Mucormycosis	Mucormicosi	Mucormycosis	ok
+Antifungini	Piede d'atleta	Athlete's foot	Piede d'atleta	Athlete's foot	ok
+Antifungini	Onicomicosi	Onychomycosis	Onicomicosi	Onychomycosis	ok
+Antifungini	Candida auris	Candida auris	Candida auris	Candida auris	ok
+Antiparassitari	Antimalarici:	Antimalarials			ok
+Antiparassitari	Chinino	Quinine	Chinino	Quinine	ok
+Antiparassitari	Clorochina	Chloroquine	Clorochina	Chloroquine	ok
+Antiparassitari	Primachina	Primaquine	Primachina	Primaquine	ok
+Antiparassitari	Meflochina	Mefloquine	Meflochina	Mefloquine	ok
+Antiparassitari	Artemisinina	Artemisinin	Artemisinina	Artemisinin	ok
+Antiparassitari	Artemetere	Artemether		Artemether	ok
+Antiparassitari	Atovaquone	Atovaquone	Atovaquone	Atovaquone	ok
+Antiparassitari	Tafenochina	Tafenoquine		Tafenoquine	ok
+Antiparassitari	Contro i protozoi:	Against protozoa			ok
+Antiparassitari	Nitazoxanide	Nitazoxanide	Nitazoxanide	Nitazoxanide	ok
+Antiparassitari	Metronidazolo	Metronidazole	Metronidazolo	Metronidazole	ok
+Antiparassitari	Tinidazolo	Tinidazole	Tinidazolo	Tinidazole	ok
+Antiparassitari	Pentamidina	Pentamidine		Pentamidine	ok
+Antiparassitari	Suramina	Suramin	Suramina	Suramin	ok
+Antiparassitari	Benznidazolo	Benznidazole		Benznidazole	ok
+Antiparassitari	Miltefosina	Miltefosine		Miltefosine	ok
+Antiparassitari	Fexinidazolo	Fexinidazole		Fexinidazole	ok
+Antiparassitari	Antielmintici:	Anthelmintics			ok
+Antiparassitari	Mebendazolo	Mebendazole	Mebendazolo	Mebendazole	ok
+Antiparassitari	Albendazolo	Albendazole	Albendazolo	Albendazole	ok
+Antiparassitari	Pirantel	Pyrantel	Pirantel	Pyrantel	ok
+Antiparassitari	Praziquantel	Praziquantel	Praziquantel	Praziquantel	ok
+Antiparassitari	Niclosamide	Niclosamide	Niclosamide	Niclosamide	ok
+Antiparassitari	Dietilcarbamazina	Diethylcarbamazine		Diethylcarbamazine	ok
+Antiparassitari	Ivermectina	Ivermectin	Ivermectina	Ivermectin	ok
+Antiparassitari	Contro pidocchi e scabbia:	Against lice and scabies			ok
+Antiparassitari	Permetrina	Permethrin	Permetrina	Permethrin	ok
+Antiparassitari	Benzoato di benzile	Benzyl benzoate	Benzoato di benzile	Benzyl benzoate	ok
+Antiparassitari	Malatione	Malathion	Malatione	Malathion	ok
+Antiparassitari	Spinosad	Spinosad	Spinosad	Spinosad	ok
+Antiparassitari	Impiego:	Use			ok
+Antiparassitari	Profilassi antimalarica	Malaria prophylaxis		Malaria prophylaxis	ok
+Antiparassitari	Somministrazione di massa	Mass drug administration		Mass drug administration	ok
+Antiparassitari	Sverminazione	Deworming		Deworming	ok
+Antisettici	Tipi di prodotto:	Types of product			ok
+Antisettici	Antimicrobico	Antimicrobial	Antimicrobico	Antimicrobial	ok
+Antisettici	Disinfettante	Disinfectant		Disinfectant	ok
+Antisettici	Disinfettante per mani	Hand sanitizer	Igienizzante per mani	Hand sanitizer	ok
+Antisettici	Biocida	Biocide	Biocida	Biocide	ok
+Antisettici	Virucida	Virucide	Virucida	Virucide	ok
+Antisettici	Alcoli e ossidanti:	Alcohols and oxidisers			ok
+Antisettici	Alcol per uso medico	Medical alcohol		Alcohol (medicine)	ok
+Antisettici	Alcol isopropilico	Isopropyl alcohol	2-propanolo	Isopropyl alcohol	ok
+Antisettici	Acqua ossigenata	Hydrogen peroxide	Perossido di idrogeno	Hydrogen peroxide	ok
+Antisettici	Ipoclorito di sodio	Sodium hypochlorite	Ipoclorito di sodio	Sodium hypochlorite	ok
+Antisettici	Permanganato di potassio	Potassium permanganate	Permanganato di potassio	Potassium permanganate	ok
+Antisettici	Iodio e sali:	Iodine and salts			ok
+Antisettici	Iodopovidone	Povidone-iodine	Iodopovidone	Povidone-iodine	ok
+Antisettici	Tintura di iodio	Tincture of iodine	Tintura di iodio	Tincture of iodine	ok
+Antisettici	Nitrato d'argento	Silver nitrate	Nitrato d'argento	Silver nitrate	ok
+Antisettici	Merbromina	Merbromin	Merbromina	Merbromin	ok
+Antisettici	Acido borico	Boric acid	Acido borico	Boric acid	ok
+Antisettici	Antisettici organici:	Organic antiseptics			ok
+Antisettici	Fenolo	Phenol	Fenolo	Phenol	ok
+Antisettici	Clorexidina	Chlorhexidine	Clorexidina	Chlorhexidine	ok
+Antisettici	Benzalconio cloruro	Benzalkonium chloride	Cloruro di benzalconio	Benzalkonium chloride	ok
+Antisettici	Esetidina	Hexetidine	Esetidina	Hexetidine	ok
+Antisettici	Timolo	Thymol	Timolo	Thymol	ok
+Antisettici	Triclosan	Triclosan	Triclosano	Triclosan	ok
+Antisettici	Impieghi:	Uses			ok
+Antisettici	Asepsi	Asepsis	Asepsi	Asepsis	ok
+Antisettici	Collutorio	Mouthwash	Collutorio	Mouthwash	ok
+Antisettici	Infezione del sito chirurgico	Surgical site infection		Surgical site infection	ok
+Anestetici	Categorie:	Categories			ok
+Anestetici	Anestetici generali	General anesthetics	Anestetico generale	General anaesthetic	ok
+Anestetici	Anestetici locali	Local anesthetics	Anestetico locale	Local anesthetic	ok
+Anestetici	Miorilassanti	Muscle relaxants	Miorilassante	Muscle relaxant	ok
+Anestetici	Sedativi	Sedatives		Sedative	ok
+Anestetici	Inalatori:	Inhalational			ok
+Anestetici	Protossido di azoto	Nitrous oxide		Nitrous oxide (medication)	ok
+Anestetici	Etere etilico	Diethyl ether	Etere dietilico	Diethyl ether	ok
+Anestetici	Cloroformio	Chloroform	Cloroformio	Chloroform	ok
+Anestetici	Alotano	Halothane	Alotano	Halothane	ok
+Anestetici	Isoflurano	Isoflurane	Isoflurano	Isoflurane	ok
+Anestetici	Sevoflurano	Sevoflurane	Sevoflurano	Sevoflurane	ok
+Anestetici	Desflurano	Desflurane	Desflurano	Desflurane	ok
+Anestetici	Xeno	Xenon	Xenon	Xenon	ok
+Anestetici	Endovenosi:	Intravenous			ok
+Anestetici	Tiopental	Thiopental	Tiopentale	Sodium thiopental	ok
+Anestetici	Propofol	Propofol	Propofol	Propofol	ok
+Anestetici	Ketamina	Ketamine	Ketamina	Ketamine	ok
+Anestetici	Etomidato	Etomidate	Etomidato	Etomidate	ok
+Anestetici	Midazolam	Midazolam	Midazolam	Midazolam	ok
+Anestetici	Dexmedetomidina	Dexmedetomidine		Dexmedetomidine	ok
+Anestetici	Remimazolam	Remimazolam	Remimazolam	Remimazolam	ok
+Anestetici	Locali:	Local			ok
+Anestetici	Cocaina	Cocaine	Cocaina	Cocaine	ok
+Anestetici	Procaina	Procaine	Procaina	Procaine	ok
+Anestetici	Benzocaina	Benzocaine	Benzocaina	Benzocaine	ok
+Anestetici	Lidocaina	Lidocaine	Lidocaina	Lidocaine	ok
+Anestetici	Mepivacaina	Mepivacaine	Mepivacaina	Mepivacaine	ok
+Anestetici	Bupivacaina	Bupivacaine	Bupivacaina	Bupivacaine	ok
+Anestetici	Ropivacaina	Ropivacaine	Ropivacaina	Ropivacaine	ok
+Anestetici	Articaina	Articaine	Articaina	Articaine	ok
+Anestetici	Rilassanti muscolari:	Muscle relaxants			ok
+Anestetici	Succinilcolina	Succinylcholine	Succinilcolina	Suxamethonium chloride	ok
+Anestetici	Rocuronio	Rocuronium	Rocuronio	Rocuronium bromide	ok
+Anestetici	Vecuronio	Vecuronium	Vecuronio	Vecuronium bromide	ok
+Anestetici	Atracurio	Atracurium	Atracurium	Atracurium besilate	ok
+Anestetici	Neostigmina	Neostigmine	Neostigmina	Neostigmine	ok
+Anestetici	Sugammadex	Sugammadex	Sugammadex	Sugammadex	ok
+Anestetici	Meccanismi e rischi:	Mechanisms and risks			ok
+Anestetici	Teorie dell'anestesia generale	Theories of general anaesthesia		Theories of general anaesthetic action	ok
+Anestetici	Canali del sodio	Sodium channels	Canale del sodio	Sodium channel	ok
+Anestetici	Recettore NMDA	NMDA receptor	Recettore NMDA	NMDA receptor	ok
+Anestetici	Ipertermia maligna	Malignant hyperthermia	Ipertermia maligna	Malignant hyperthermia	ok
+Ansiolitici e ipnotici	Benzodiazepine:	Benzodiazepines			ok
+Ansiolitici e ipnotici	Clordiazepossido	Chlordiazepoxide	Clordiazepossido	Chlordiazepoxide	ok
+Ansiolitici e ipnotici	Diazepam	Diazepam	Diazepam	Diazepam	ok
+Ansiolitici e ipnotici	Lorazepam	Lorazepam	Lorazepam	Lorazepam	ok
+Ansiolitici e ipnotici	Alprazolam	Alprazolam	Alprazolam	Alprazolam	ok
+Ansiolitici e ipnotici	Clonazepam	Clonazepam	Clonazepam	Clonazepam	ok
+Ansiolitici e ipnotici	Triazolam	Triazolam	Triazolam	Triazolam	ok
+Ansiolitici e ipnotici	Ipnotici:	Hypnotics			ok
+Ansiolitici e ipnotici	Zolpidem	Zolpidem	Zolpidem	Zolpidem	ok
+Ansiolitici e ipnotici	Zopiclone	Zopiclone	Zopiclone	Zopiclone	ok
+Ansiolitici e ipnotici	Suvorexant	Suvorexant	Suvorexant	Suvorexant	ok
+Ansiolitici e ipnotici	Daridorexant	Daridorexant	Daridorexant	Daridorexant	ok
+Ansiolitici e ipnotici	Ramelteon	Ramelteon	Ramelteon	Ramelteon	ok
+Ansiolitici e ipnotici	Melatonina	Melatonin	Melatonina	Melatonin	ok
+Ansiolitici e ipnotici	Doxilamina	Doxylamine	Doxilamina	Doxylamine	ok
+Ansiolitici e ipnotici	Barbiturici:	Barbiturates			ok
+Ansiolitici e ipnotici	Barbital	Barbital	Barbital	Barbital	ok
+Ansiolitici e ipnotici	Fenobarbital	Phenobarbital	Fenobarbital	Phenobarbital	ok
+Ansiolitici e ipnotici	Pentobarbital	Pentobarbital	Pentobarbital	Pentobarbital	ok
+Ansiolitici e ipnotici	Secobarbital	Secobarbital	Secobarbital	Secobarbital	ok
+Ansiolitici e ipnotici	Amobarbital	Amobarbital	Amobarbital	Amobarbital	ok
+Ansiolitici e ipnotici	Ansiolitici di altre classi:	Other anxiolytic classes			ok
+Ansiolitici e ipnotici	Buspirone	Buspirone	Buspirone	Buspirone	ok
+Ansiolitici e ipnotici	Idrossizina	Hydroxyzine	Idroxizina	Hydroxyzine	ok
+Ansiolitici e ipnotici	Meprobamato	Meprobamate	Meprobamato	Meprobamate	ok
+Ansiolitici e ipnotici	Pregabalin	Pregabalin	Pregabalin	Pregabalin	ok
+Ansiolitici e ipnotici	Propranololo	Propranolol	Propranololo	Propranolol	ok
+Ansiolitici e ipnotici	Meccanismi e rischi:	Mechanisms and risks			ok
+Ansiolitici e ipnotici	Recettore GABA-A	GABA-A receptor	Recettore GABA A	GABAA receptor	ok
+Ansiolitici e ipnotici	Orexina	Orexin	Oressina	Orexin	ok
+Ansiolitici e ipnotici	Dipendenza da benzodiazepine	Benzodiazepine dependence	Dipendenza da benzodiazepine	Benzodiazepine dependence	ok
+Ansiolitici e ipnotici	Astinenza da benzodiazepine	Benzodiazepine withdrawal		Benzodiazepine withdrawal syndrome	ok
+Ansiolitici e ipnotici	Flumazenil	Flumazenil	Flumazenil	Flumazenil	ok
+Antipsicotici	Tipici:	Typical			ok
+Antipsicotici	Clorpromazina	Chlorpromazine	Clorpromazina	Chlorpromazine	ok
+Antipsicotici	Aloperidolo	Haloperidol	Aloperidolo	Haloperidol	ok
+Antipsicotici	Flufenazina	Fluphenazine	Flufenazina	Fluphenazine	ok
+Antipsicotici	Perfenazina	Perphenazine	Perfenazina	Perphenazine	ok
+Antipsicotici	Pimozide	Pimozide	Pimozide	Pimozide	ok
+Antipsicotici	Sulpiride	Sulpiride	Sulpiride	Sulpiride	ok
+Antipsicotici	Atipici:	Atypical			ok
+Antipsicotici	Clozapina	Clozapine	Clozapina	Clozapine	ok
+Antipsicotici	Risperidone	Risperidone	Risperidone	Risperidone	ok
+Antipsicotici	Olanzapina	Olanzapine	Olanzapina	Olanzapine	ok
+Antipsicotici	Quetiapina	Quetiapine	Quetiapina	Quetiapine	ok
+Antipsicotici	Ziprasidone	Ziprasidone	Ziprasidone	Ziprasidone	ok
+Antipsicotici	Aripiprazolo	Aripiprazole	Aripiprazolo	Aripiprazole	ok
+Antipsicotici	Paliperidone	Paliperidone	Paliperidone	Paliperidone	ok
+Antipsicotici	Lurasidone	Lurasidone	Lurasidone	Lurasidone	ok
+Antipsicotici	Stabilizzatori dell'umore:	Mood stabilisers			ok
+Antipsicotici	Litio	Lithium	Sali di litio	Lithium (medication)	ok
+Antipsicotici	Acido valproico	Valproic acid	Acido valproico	Valproate	ok
+Antipsicotici	Carbamazepina	Carbamazepine	Carbamazepina	Carbamazepine	ok
+Antipsicotici	Lamotrigina	Lamotrigine	Lamotrigina	Lamotrigine	ok
+Antipsicotici	Meccanismi:	Mechanisms			ok
+Antipsicotici	Ipotesi dopaminergica	Dopamine hypothesis		Dopamine hypothesis of schizophrenia	ok
+Antipsicotici	Recettore D2	D2 receptor	Recettore della dopamina D2	Dopamine receptor D2	ok
+Antipsicotici	Recettore 5-HT2A	5-HT2A receptor		5-HT2A receptor	ok
+Antipsicotici	Xanomelina	Xanomeline		Xanomeline	ok
+Antipsicotici	Effetti indesiderati:	Adverse effects			ok
+Antipsicotici	Sintomi extrapiramidali	Extrapyramidal symptoms		Extrapyramidal symptoms	ok
+Antipsicotici	Discinesia tardiva	Tardive dyskinesia	Discinesia tardiva	Tardive dyskinesia	ok
+Antipsicotici	Acatisia	Akathisia	Acatisia	Akathisia	ok
+Antipsicotici	Sindrome neurolettica maligna	Neuroleptic malignant syndrome	Sindrome neurolettica maligna	Neuroleptic malignant syndrome	ok
+Antipsicotici	Iperprolattinemia	Hyperprolactinemia	Iperprolattinemia	Hyperprolactinaemia	ok
+Farmaci neurologici	Antiepilettici classici:	Classic antiepileptics			ok
+Farmaci neurologici	Bromuro di potassio	Potassium bromide	Bromuro di potassio	Potassium bromide	ok
+Farmaci neurologici	Fenobarbital	Phenobarbital	Fenobarbital	Phenobarbital	ok
+Farmaci neurologici	Fenitoina	Phenytoin	Fenitoina	Phenytoin	ok
+Farmaci neurologici	Primidone	Primidone	Primidone	Primidone	ok
+Farmaci neurologici	Etosuccimide	Ethosuximide	Etosuccimide	Ethosuximide	ok
+Farmaci neurologici	Carbamazepina	Carbamazepine	Carbamazepina	Carbamazepine	ok
+Farmaci neurologici	Acido valproico	Valproic acid	Acido valproico	Valproate	ok
+Farmaci neurologici	Antiepilettici recenti:	Newer antiepileptics			ok
+Farmaci neurologici	Lamotrigina	Lamotrigine	Lamotrigina	Lamotrigine	ok
+Farmaci neurologici	Levetiracetam	Levetiracetam	Levetiracetam	Levetiracetam	ok
+Farmaci neurologici	Topiramato	Topiramate	Topiramato	Topiramate	ok
+Farmaci neurologici	Lacosamide	Lacosamide	Lacosamide	Lacosamide	ok
+Farmaci neurologici	Perampanel	Perampanel		Perampanel	ok
+Farmaci neurologici	Cenobamato	Cenobamate		Cenobamate	ok
+Farmaci neurologici	Cannabidiolo	Cannabidiol	Cannabidiolo	Cannabidiol	ok
+Farmaci neurologici	Fenfluramina	Fenfluramine	Fenfluramina	Fenfluramine	ok
+Farmaci neurologici	Contro il Parkinson:	Against Parkinson's disease			ok
+Farmaci neurologici	Levodopa	Levodopa	L-DOPA	L-DOPA	ok
+Farmaci neurologici	Carbidopa	Carbidopa	Carbidopa	Carbidopa	ok
+Farmaci neurologici	Entacapone	Entacapone	Entacapone	Entacapone	ok
+Farmaci neurologici	Pramipexolo	Pramipexole	Pramipexolo	Pramipexole	ok
+Farmaci neurologici	Ropinirolo	Ropinirole	Ropinirolo	Ropinirole	ok
+Farmaci neurologici	Rasagilina	Rasagiline	Rasagilina	Rasagiline	ok
+Farmaci neurologici	Apomorfina	Apomorphine	Apomorfina	Apomorphine	ok
+Farmaci neurologici	Triesifenidile	Trihexyphenidyl		Trihexyphenidyl	ok
+Farmaci neurologici	Contro le demenze:	Against dementia			ok
+Farmaci neurologici	Donepezil	Donepezil	Donepezil	Donepezil	ok
+Farmaci neurologici	Rivastigmina	Rivastigmine	Rivastigmina	Rivastigmine	ok
+Farmaci neurologici	Galantamina	Galantamine	Galantamina	Galantamine	ok
+Farmaci neurologici	Memantina	Memantine	Memantina	Memantine	ok
+Farmaci neurologici	Lecanemab	Lecanemab	Lecanemab	Lecanemab	ok
+Farmaci neurologici	Donanemab	Donanemab	Donanemab	Donanemab	ok
+Farmaci neurologici	Contro la sclerosi multipla:	Against multiple sclerosis			ok
+Farmaci neurologici	Interferone beta	Interferon beta	Interferone beta-1a	Interferon beta-1a	ok
+Farmaci neurologici	Glatiramer	Glatiramer	Glatiramer acetato	Glatiramer acetate	ok
+Farmaci neurologici	Natalizumab	Natalizumab	Natalizumab	Natalizumab	ok
+Farmaci neurologici	Fingolimod	Fingolimod	Fingolimod	Fingolimod	ok
+Farmaci neurologici	Ocrelizumab	Ocrelizumab	Ocrelizumab	Ocrelizumab	ok
+Farmaci neurologici	Dimetilfumarato	Dimethyl fumarate	Dimetilfumarato	Dimethyl fumarate	ok
+Farmaci neurologici	Contro SMA e SLA:	Against SMA and ALS			ok
+Farmaci neurologici	Riluzolo	Riluzole	Riluzolo	Riluzole	ok
+Farmaci neurologici	Nusinersen	Nusinersen		Nusinersen	ok
+Farmaci neurologici	Onasemnogene abeparvovec	Onasemnogene abeparvovec	Onasemnogene abeparvovec	Onasemnogene abeparvovec	ok
+Farmaci neurologici	Tofersen	Tofersen		Tofersen	ok
+Allucinogeni	Psichedelici:	Psychedelics			ok
+Allucinogeni	LSD	LSD	LSD	LSD	ok
+Allucinogeni	Psilocibina	Psilocybin	Psilocibina	Psilocybin	ok
+Allucinogeni	Mescalina	Mescaline	Mescalina	Mescaline	ok
+Allucinogeni	DMT	DMT	Dimetiltriptammina	Dimethyltryptamine	ok
+Allucinogeni	5-MeO-DMT	5-MeO-DMT	5-MeO-DMT	5-MeO-DMT	ok
+Allucinogeni	2C-B	2C-B	2C-B	2C-B	ok
+Allucinogeni	Dissociativi:	Dissociatives			ok
+Allucinogeni	Fenciclidina	Phencyclidine	Fenciclidina	Phencyclidine	ok
+Allucinogeni	Ketamina	Ketamine	Ketamina	Ketamine	ok
+Allucinogeni	Destrometorfano	Dextromethorphan	Destrometorfano	Dextromethorphan	ok
+Allucinogeni	Salvinorina A	Salvinorin A	Salvinorina A	Salvinorin A	ok
+Allucinogeni	Deliranti:	Deliriants			ok
+Allucinogeni	Scopolamina	Scopolamine	Scopolamina	Scopolamine	ok
+Allucinogeni	Atropina	Atropine	Atropina	Atropine	ok
+Allucinogeni	Datura	Datura	Datura	Datura	ok
+Allucinogeni	Amanita muscaria	Fly agaric	Amanita muscaria	Amanita muscaria	ok
+Allucinogeni	Cannabinoidi:	Cannabinoids			ok
+Allucinogeni	THC	THC	Delta-9-tetraidrocannabinolo	Tetrahydrocannabinol	ok
+Allucinogeni	Cannabidiolo	Cannabidiol	Cannabidiolo	Cannabidiol	ok
+Allucinogeni	Marijuana	Marijuana	Marijuana	Cannabis (drug)	ok
+Allucinogeni	Hashish	Hashish	Hashish	Hashish	ok
+Allucinogeni	Cannabis terapeutica	Medical cannabis	Uso medico della cannabis	Medical cannabis	ok
+Allucinogeni	Cannabinoidi sintetici	Synthetic cannabinoids	Cannabinoidi sintetici	Synthetic cannabinoids	ok
+Allucinogeni	Usi tradizionali:	Traditional uses			ok
+Allucinogeni	Peyote	Peyote	Lophophora williamsii	Peyote	ok
+Allucinogeni	Ayahuasca	Ayahuasca	Ayahuasca	Ayahuasca	ok
+Allucinogeni	Funghi allucinogeni	Magic mushrooms	Fungo allucinogeno	Psilocybin mushroom	ok
+Allucinogeni	Iboga	Iboga	Tabernanthe iboga	Tabernanthe iboga	ok
+Allucinogeni	Kava	Kava	Piper methysticum	Kava	ok
+Allucinogeni	Enteogeni	Entheogens	Enteogeno	Entheogen	ok
+Allucinogeni	Effetti e terapia:	Effects and therapy			ok
+Allucinogeni	Allucinazioni	Hallucinations	Allucinazione	Hallucination	ok
+Allucinogeni	Stato alterato di coscienza	Altered state of consciousness	Stato alterato di coscienza	Altered state of consciousness	ok
+Allucinogeni	Terapia psichedelica	Psychedelic therapy	Terapia psichedelica	Psychedelic therapy	ok
+Allucinogeni	Microdosaggio	Microdosing		Microdosing	ok
+Allucinogeni	Disturbo percettivo persistente	HPPD	Disturbo persistente della percezione da allucinogeno	Hallucinogen persisting perception disorder	ok
+Farmaci cardiovascolari	Classi di antipertensivi:	Classes of antihypertensives			ok
+Farmaci cardiovascolari	ACE-inibitori	ACE inhibitors	ACE-inibitore	ACE inhibitor	ok
+Farmaci cardiovascolari	Sartani	Sartans	Antagonista del recettore per l'angiotensina II	Angiotensin II receptor blocker	ok
+Farmaci cardiovascolari	Calcio-antagonisti	Calcium channel blockers	Calcio-antagonisti	Calcium channel blocker	ok
+Farmaci cardiovascolari	Betabloccanti	Beta blockers	Betabloccanti	Beta blocker	ok
+Farmaci cardiovascolari	Alfa-bloccanti	Alpha blockers	Alfabloccanti	Alpha blocker	ok
+Farmaci cardiovascolari	Idralazina	Hydralazine	Idralazina	Hydralazine	ok
+Farmaci cardiovascolari	Clonidina	Clonidine	Clonidina	Clonidine	ok
+Farmaci cardiovascolari	Antipertensivi diffusi:	Common antihypertensives			ok
+Farmaci cardiovascolari	Captopril	Captopril	Captopril	Captopril	ok
+Farmaci cardiovascolari	Enalapril	Enalapril	Enalapril	Enalapril	ok
+Farmaci cardiovascolari	Ramipril	Ramipril	Ramipril	Ramipril	ok
+Farmaci cardiovascolari	Losartan	Losartan	Losartan	Losartan	ok
+Farmaci cardiovascolari	Valsartan	Valsartan	Valsartan	Valsartan	ok
+Farmaci cardiovascolari	Amlodipina	Amlodipine	Amlodipina	Amlodipine	ok
+Farmaci cardiovascolari	Metoprololo	Metoprolol	Metoprololo	Metoprolol	ok
+Farmaci cardiovascolari	Bisoprololo	Bisoprolol	Bisoprololo	Bisoprolol	ok
+Farmaci cardiovascolari	Diuretici:	Diuretics			ok
+Farmaci cardiovascolari	Furosemide	Furosemide	Furosemide	Furosemide	ok
+Farmaci cardiovascolari	Idroclorotiazide	Hydrochlorothiazide	Idroclorotiazide	Hydrochlorothiazide	ok
+Farmaci cardiovascolari	Spironolattone	Spironolactone	Spironolattone	Spironolactone	ok
+Farmaci cardiovascolari	Amiloride	Amiloride	Amiloride	Amiloride	ok
+Farmaci cardiovascolari	Acetazolamide	Acetazolamide	Acetazolamide	Acetazolamide	ok
+Farmaci cardiovascolari	Mannitolo	Mannitol	Mannitolo	Mannitol	ok
+Farmaci cardiovascolari	Contro il colesterolo:	Against cholesterol			ok
+Farmaci cardiovascolari	Statine	Statins	Statine	Statin	ok
+Farmaci cardiovascolari	Atorvastatina	Atorvastatin	Atorvastatina	Atorvastatin	ok
+Farmaci cardiovascolari	Simvastatina	Simvastatin	Simvastatina	Simvastatin	ok
+Farmaci cardiovascolari	Ezetimibe	Ezetimibe	Ezetimibe	Ezetimibe	ok
+Farmaci cardiovascolari	Fibrati	Fibrates	Fibrati	Fibrate	ok
+Farmaci cardiovascolari	Evolocumab	Evolocumab	Evolocumab	Evolocumab	ok
+Farmaci cardiovascolari	Inclisiran	Inclisiran	Inclisiran	Inclisiran	ok
+Farmaci cardiovascolari	Acido bempedoico	Bempedoic acid	Acido bempedoico	Bempedoic acid	ok
+Farmaci cardiovascolari	Antiaritmici:	Antiarrhythmics			ok
+Farmaci cardiovascolari	Amiodarone	Amiodarone	Amiodarone	Amiodarone	ok
+Farmaci cardiovascolari	Flecainide	Flecainide	Flecainide	Flecainide	ok
+Farmaci cardiovascolari	Verapamil	Verapamil	Verapamil	Verapamil	ok
+Farmaci cardiovascolari	Adenosina	Adenosine	Adenosina	Adenosine	ok
+Farmaci cardiovascolari	Sotalolo	Sotalol	Sotalolo	Sotalol	ok
+Farmaci cardiovascolari	Angina e scompenso:	Angina and heart failure			ok
+Farmaci cardiovascolari	Nitroglicerina	Nitroglycerin		Nitroglycerin (medication)	ok
+Farmaci cardiovascolari	Isosorbide dinitrato	Isosorbide dinitrate	Isosorbide dinitrato	Isosorbide dinitrate	ok
+Farmaci cardiovascolari	Ivabradina	Ivabradine	Ivabradina	Ivabradine	ok
+Farmaci cardiovascolari	Digossina	Digoxin	Digossina	Digoxin	ok
+Farmaci cardiovascolari	Dobutamina	Dobutamine	Dobutamina	Dobutamine	ok
+Farmaci cardiovascolari	Sacubitril e valsartan	Sacubitril/valsartan		Sacubitril/valsartan	ok
+Farmaci respiratori	Broncodilatatori:	Bronchodilators			ok
+Farmaci respiratori	Salbutamolo	Salbutamol	Salbutamolo	Salbutamol	ok
+Farmaci respiratori	Salmeterolo	Salmeterol	Salmeterolo	Salmeterol	ok
+Farmaci respiratori	Formoterolo	Formoterol	Formoterolo fumarato	Formoterol	ok
+Farmaci respiratori	Ipratropio	Ipratropium	Ipratropio	Ipratropium bromide	ok
+Farmaci respiratori	Tiotropio	Tiotropium	Tiotropio	Tiotropium bromide	ok
+Farmaci respiratori	Teofillina	Theophylline	Teofillina	Theophylline	ok
+Farmaci respiratori	Antinfiammatori per l'asma:	Anti-inflammatories for asthma			ok
+Farmaci respiratori	Beclometasone	Beclometasone	Beclometasone	Beclometasone	ok
+Farmaci respiratori	Fluticasone	Fluticasone	Fluticasone	Fluticasone	ok
+Farmaci respiratori	Budesonide	Budesonide	Budesonide	Budesonide	ok
+Farmaci respiratori	Acido cromoglicico	Cromoglicic acid	Sodio cromoglicato	Cromoglicic acid	ok
+Farmaci respiratori	Montelukast	Montelukast	Montelukast	Montelukast	ok
+Farmaci respiratori	Omalizumab	Omalizumab	Omalizumab	Omalizumab	ok
+Farmaci respiratori	Mepolizumab	Mepolizumab	Mepolizumab	Mepolizumab	ok
+Farmaci respiratori	Antistaminici:	Antihistamines			ok
+Farmaci respiratori	Difenidramina	Diphenhydramine	Difenidramina	Diphenhydramine	ok
+Farmaci respiratori	Clorfenamina	Chlorpheniramine	Clorfenamina	Chlorphenamine	ok
+Farmaci respiratori	Loratadina	Loratadine	Loratadina	Loratadine	ok
+Farmaci respiratori	Cetirizina	Cetirizine	Cetirizina	Cetirizine	ok
+Farmaci respiratori	Fexofenadina	Fexofenadine	Fexofenadina	Fexofenadine	ok
+Farmaci respiratori	Tosse e catarro:	Cough and phlegm			ok
+Farmaci respiratori	Codeina	Codeine	Codeina	Codeine	ok
+Farmaci respiratori	Destrometorfano	Dextromethorphan	Destrometorfano	Dextromethorphan	ok
+Farmaci respiratori	Guaifenesina	Guaifenesin	Guaifenesina	Guaifenesin	ok
+Farmaci respiratori	Ambroxolo	Ambroxol	Ambroxolo	Ambroxol	ok
+Farmaci respiratori	Bromexina	Bromhexine	Bromexina	Bromhexine	ok
+Farmaci respiratori	Acetilcisteina	Acetylcysteine	Acetilcisteina	Acetylcysteine	ok
+Farmaci respiratori	Carbocisteina	Carbocisteine	Carbocisteina	Carbocisteine	ok
+Farmaci respiratori	Decongestionanti:	Decongestants			ok
+Farmaci respiratori	Pseudoefedrina	Pseudoephedrine	Pseudoefedrina	Pseudoephedrine	ok
+Farmaci respiratori	Fenilefrina	Phenylephrine	Fenilefrina	Phenylephrine	ok
+Farmaci respiratori	Ossimetazolina	Oxymetazoline	Ossimetazolina	Oxymetazoline	ok
+Farmaci respiratori	Xilometazolina	Xylometazoline	Xilometazolina	Xylometazoline	ok
+Farmaci respiratori	Per la fibrosi cistica:	For cystic fibrosis			ok
+Farmaci respiratori	Dornase alfa	Dornase alfa	Dornase alfa	Dornase alfa	ok
+Farmaci respiratori	Ivacaftor	Ivacaftor		Ivacaftor	ok
+Farmaci respiratori	Elexacaftor	Elexacaftor		Elexacaftor	ok
+Farmaci respiratori	Dispositivi:	Devices			ok
+Farmaci respiratori	Inalatore predosato	Metered-dose inhaler	Inalatore aerosol dosato	Metered-dose inhaler	ok
+Farmaci respiratori	Inalatore a polvere	Dry-powder inhaler		Dry-powder inhaler	ok
+Farmaci respiratori	Nebulizzatore	Nebulizer	Nebulizzatore	Nebulizer	ok
+Farmaci respiratori	Distanziatore	Spacer	Distanziatore	Inhaler spacer	ok
+Farmaci gastrointestinali	Contro l'acidità:	Against acidity			ok
+Farmaci gastrointestinali	Antiacidi	Antacids	Antiacido	Antacid	ok
+Farmaci gastrointestinali	Cimetidina	Cimetidine	Cimetidina	Cimetidine	ok
+Farmaci gastrointestinali	Ranitidina	Ranitidine	Ranitidina	Ranitidine	ok
+Farmaci gastrointestinali	Famotidina	Famotidine	Famotidina	Famotidine	ok
+Farmaci gastrointestinali	Inibitori della pompa protonica	Proton-pump inhibitors	Inibitore della pompa protonica	Proton-pump inhibitor	ok
+Farmaci gastrointestinali	Omeprazolo	Omeprazole	Omeprazolo	Omeprazole	ok
+Farmaci gastrointestinali	Pantoprazolo	Pantoprazole	Pantoprazolo	Pantoprazole	ok
+Farmaci gastrointestinali	Sucralfato	Sucralfate	Sucralfato	Sucralfate	ok
+Farmaci gastrointestinali	Contro nausea e vomito:	Against nausea and vomiting			ok
+Farmaci gastrointestinali	Dimenidrinato	Dimenhydrinate	Dimenidrinato	Dimenhydrinate	ok
+Farmaci gastrointestinali	Metoclopramide	Metoclopramide	Metoclopramide	Metoclopramide	ok
+Farmaci gastrointestinali	Domperidone	Domperidone	Domperidone	Domperidone	ok
+Farmaci gastrointestinali	Ondansetron	Ondansetron	Ondansetron	Ondansetron	ok
+Farmaci gastrointestinali	Aprepitant	Aprepitant	Aprepitant	Aprepitant	ok
+Farmaci gastrointestinali	Scopolamina	Scopolamine	Scopolamina	Scopolamine	ok
+Farmaci gastrointestinali	Lassativi:	Laxatives			ok
+Farmaci gastrointestinali	Senna	Senna	Senna (principio attivo)	Senna glycoside	ok
+Farmaci gastrointestinali	Olio di ricino	Castor oil	Olio di ricino	Castor oil	ok
+Farmaci gastrointestinali	Lattulosio	Lactulose	Lattulosio	Lactulose	ok
+Farmaci gastrointestinali	Macrogol	Macrogol	Macrogol	Macrogol	ok
+Farmaci gastrointestinali	Bisacodile	Bisacodyl	Bisacodile	Bisacodyl	ok
+Farmaci gastrointestinali	Psillio	Psyllium	Psillio	Psyllium	ok
+Farmaci gastrointestinali	Contro la diarrea:	Against diarrhoea			ok
+Farmaci gastrointestinali	Loperamide	Loperamide	Loperamide	Loperamide	ok
+Farmaci gastrointestinali	Racecadotril	Racecadotril	Racecadotril	Racecadotril	ok
+Farmaci gastrointestinali	Subsalicilato di bismuto	Bismuth subsalicylate	Subsalicilato di bismuto	Bismuth subsalicylate	ok
+Farmaci gastrointestinali	Reidratazione orale	Oral rehydration therapy	Terapia di reidratazione orale	Oral rehydration therapy	ok
+Farmaci gastrointestinali	Per le malattie croniche intestinali:	For inflammatory bowel disease			ok
+Farmaci gastrointestinali	Mesalazina	Mesalazine	Mesalazina	Mesalazine	ok
+Farmaci gastrointestinali	Sulfasalazina	Sulfasalazine	Salazosulfapiridina	Sulfasalazine	ok
+Farmaci gastrointestinali	Infliximab	Infliximab	Infliximab	Infliximab	ok
+Farmaci gastrointestinali	Vedolizumab	Vedolizumab	Vedolizumab	Vedolizumab	ok
+Farmaci gastrointestinali	Spasmi e fegato:	Spasms and liver			ok
+Farmaci gastrointestinali	Butilscopolamina	Butylscopolamine	Butilscopolamina	Hyoscine butylbromide	ok
+Farmaci gastrointestinali	Simeticone	Simethicone		Simeticone	ok
+Farmaci gastrointestinali	Acido ursodesossicolico	Ursodeoxycholic acid	Acido ursodesossicolico	Ursodeoxycholic acid	ok
+Farmaci gastrointestinali	Enzimi pancreatici	Pancreatic enzymes		Pancreatic enzymes (medication)	ok
+Farmaci dermatologici	Contro l'acne:	Against acne			ok
+Farmaci dermatologici	Tretinoina	Tretinoin	Tretinoina	Tretinoin	ok
+Farmaci dermatologici	Isotretinoina	Isotretinoin	Isotretinoina	Isotretinoin	ok
+Farmaci dermatologici	Adapalene	Adapalene	Adapalene	Adapalene	ok
+Farmaci dermatologici	Perossido di benzoile	Benzoyl peroxide	Perossido di benzoile	Benzoyl peroxide	ok
+Farmaci dermatologici	Acido azelaico	Azelaic acid	Acido azelaico	Azelaic acid	ok
+Farmaci dermatologici	Contro le infezioni cutanee:	Against skin infections			ok
+Farmaci dermatologici	Neomicina polimixina e bacitracina	Triple antibiotic ointment		Neomycin/polymyxin B/bacitracin	ok
+Farmaci dermatologici	Mupirocina	Mupirocin	Mupirocina	Mupirocin	ok
+Farmaci dermatologici	Acido fusidico	Fusidic acid	Acido fusidico	Fusidic acid	ok
+Farmaci dermatologici	Sulfadiazina argentica	Silver sulfadiazine		Silver sulfadiazine	ok
+Farmaci dermatologici	Lenitivi ed emollienti:	Soothing agents and emollients			ok
+Farmaci dermatologici	Calamina	Calamine		Calamine	ok
+Farmaci dermatologici	Ossido di zinco	Zinc oxide	Ossido di zinco	Zinc oxide	ok
+Farmaci dermatologici	Vaselina	Petroleum jelly	Petrolato	Petroleum jelly	ok
+Farmaci dermatologici	Lanolina	Lanolin	Lanolina	Lanolin	ok
+Farmaci dermatologici	Pantenolo	Panthenol		Panthenol	ok
+Farmaci dermatologici	Allantoina	Allantoin	Allantoina	Allantoin	ok
+Farmaci dermatologici	Contro psoriasi e dermatiti:	Against psoriasis and dermatitis			ok
+Farmaci dermatologici	Corticosteroidi topici	Topical steroids		Topical steroid	ok
+Farmaci dermatologici	Calcipotriolo	Calcipotriol	Calcipotriolo	Calcipotriol	ok
+Farmaci dermatologici	Catrame di carbone	Coal tar	Catrame di carbone	Coal tar	ok
+Farmaci dermatologici	Terapia PUVA	PUVA therapy	Puva	PUVA therapy	ok
+Farmaci dermatologici	Secukinumab	Secukinumab	Secukinumab	Secukinumab	ok
+Farmaci dermatologici	Dupilumab	Dupilumab	Dupilumab	Dupilumab	ok
+Farmaci dermatologici	Per verruche e cheratosi:	For warts and keratoses			ok
+Farmaci dermatologici	Acido salicilico	Salicylic acid	Acido salicilico	Salicylic acid	ok
+Farmaci dermatologici	Podofillotossina	Podophyllotoxin	Podofillotossina	Podophyllotoxin	ok
+Farmaci dermatologici	Imiquimod	Imiquimod	Imiquimod	Imiquimod	ok
+Farmaci dermatologici	Cantaridina	Cantharidin	Cantaridina	Cantharidin	ok
+Farmaci urogenitali	Vescica e prostata:	Bladder and prostate			ok
+Farmaci urogenitali	Tamsulosina	Tamsulosin	Tamsulosin	Tamsulosin	ok
+Farmaci urogenitali	Finasteride	Finasteride	Finasteride	Finasteride	ok
+Farmaci urogenitali	Dutasteride	Dutasteride	Dutasteride	Dutasteride	ok
+Farmaci urogenitali	Oxibutinina	Oxybutynin	Ossibutinina	Oxybutynin	ok
+Farmaci urogenitali	Solifenacina	Solifenacin	Solifenacina	Solifenacin	ok
+Farmaci urogenitali	Mirabegron	Mirabegron	Mirabegron	Mirabegron	ok
+Farmaci urogenitali	Funzione sessuale:	Sexual function			ok
+Farmaci urogenitali	Afrodisiaco	Aphrodisiac	Afrodisiaco	Aphrodisiac	ok
+Farmaci urogenitali	Alprostadil	Alprostadil	Prostaglandina E1	Prostaglandin E1	ok
+Farmaci urogenitali	Sildenafil	Sildenafil	Sildenafil	Sildenafil	ok
+Farmaci urogenitali	Tadalafil	Tadalafil	Tadalafil	Tadalafil	ok
+Farmaci urogenitali	Flibanserina	Flibanserin	Flibanserin	Flibanserin	ok
+Farmaci urogenitali	Contraccettivi:	Contraceptives			ok
+Farmaci urogenitali	Pillola combinata	Combined pill	Pillola anticoncezionale	Combined oral contraceptive pill	ok
+Farmaci urogenitali	Minipillola	Mini-pill	Pillola progestinica	Progestogen-only pill	ok
+Farmaci urogenitali	Etinilestradiolo	Ethinylestradiol	Etinilestradiolo	Ethinylestradiol	ok
+Farmaci urogenitali	Levonorgestrel	Levonorgestrel	Levonorgestrel	Levonorgestrel	ok
+Farmaci urogenitali	Ulipristal	Ulipristal	Ulipristal acetato	Ulipristal acetate	ok
+Farmaci urogenitali	Spermicida	Spermicide	Spermicida	Spermicide	ok
+Farmaci urogenitali	Utero e parto:	Uterus and childbirth			ok
+Farmaci urogenitali	Ossitocina	Oxytocin		Oxytocin (medication)	ok
+Farmaci urogenitali	Carbetocina	Carbetocin		Carbetocin	ok
+Farmaci urogenitali	Misoprostolo	Misoprostol	Misoprostolo	Misoprostol	ok
+Farmaci urogenitali	Mifepristone	Mifepristone	Mifepristone	Mifepristone	ok
+Farmaci urogenitali	Atosiban	Atosiban		Atosiban	ok
+Farmaci urogenitali	Metilergometrina	Methylergometrine	Metilergometrina	Methylergometrine	ok
+Farmaci urogenitali	Fertilità:	Fertility			ok
+Farmaci urogenitali	Clomifene	Clomifene	Clomifene	Clomifene	ok
+Farmaci urogenitali	Letrozolo	Letrozole	Letrozolo	Letrozole	ok
+Farmaci urogenitali	Ormone follicolo-stimolante	Follicle-stimulating hormone	Ormone follicolo-stimolante	Follicle-stimulating hormone	ok
+Farmaci urogenitali	Gonadotropina corionica umana	Human chorionic gonadotropin	Gonadotropina corionica	Human chorionic gonadotropin	ok
+Farmaci ormonali	Tiroide:	Thyroid			ok
+Farmaci ormonali	Levotiroxina	Levothyroxine	Levotiroxina	Levothyroxine	ok
+Farmaci ormonali	Liotironina	Liothyronine	Liotironina	Liothyronine	ok
+Farmaci ormonali	Tiamazolo	Thiamazole	Metimazolo	Thiamazole	ok
+Farmaci ormonali	Propiltiouracile	Propylthiouracil	Propiltiouracile	Propylthiouracil	ok
+Farmaci ormonali	Iodio-131	Iodine-131	Iodio-131	Iodine-131	ok
+Farmaci ormonali	Ormoni sessuali:	Sex hormones			ok
+Farmaci ormonali	Estradiolo	Estradiol		Estradiol (medication)	ok
+Farmaci ormonali	Progesterone	Progesterone		Progesterone (medication)	ok
+Farmaci ormonali	Testosterone	Testosterone	Testosterone (farmaco)	Testosterone (medication)	ok
+Farmaci ormonali	Medrossiprogesterone	Medroxyprogesterone	Medrossiprogesterone acetato	Medroxyprogesterone acetate	ok
+Farmaci ormonali	Raloxifene	Raloxifene	Raloxifene	Raloxifene	ok
+Farmaci ormonali	Steroidi anabolizzanti	Anabolic steroids	Steroide anabolizzante	Anabolic steroid	ok
+Farmaci ormonali	Terapia ormonale sostitutiva	Hormone replacement therapy	Terapia ormonale sostitutiva	Hormone replacement therapy	ok
+Farmaci ormonali	Ipofisi e ipotalamo:	Pituitary and hypothalamus			ok
+Farmaci ormonali	Ormone della crescita	Growth hormone		Growth hormone therapy	ok
+Farmaci ormonali	Desmopressina	Desmopressin	Desmopressina	Desmopressin	ok
+Farmaci ormonali	Octreotide	Octreotide	Octreotide	Octreotide	ok
+Farmaci ormonali	Cabergolina	Cabergoline	Cabergolina	Cabergoline	ok
+Farmaci ormonali	Bromocriptina	Bromocriptine	Bromocriptina	Bromocriptine	ok
+Farmaci ormonali	Leuprorelina	Leuprorelin	Leuprorelina	Leuprorelin	ok
+Farmaci ormonali	Surrene:	Adrenal gland			ok
+Farmaci ormonali	Idrocortisone	Hydrocortisone	Idrocortisone	Hydrocortisone	ok
+Farmaci ormonali	Fludrocortisone	Fludrocortisone	Fludrocortisone	Fludrocortisone	ok
+Farmaci ormonali	Prednisolone	Prednisolone	Prednisolone	Prednisolone	ok
+Farmaci ormonali	Ossa e calcio:	Bones and calcium			ok
+Farmaci ormonali	Bisfosfonati	Bisphosphonates	Bifosfonati	Bisphosphonate	ok
+Farmaci ormonali	Acido alendronico	Alendronic acid	Acido alendronico	Alendronic acid	ok
+Farmaci ormonali	Calcitonina	Calcitonin	Calcitonina	Calcitonin	ok
+Farmaci ormonali	Teriparatide	Teriparatide	Teriparatide	Teriparatide	ok
+Farmaci ormonali	Denosumab	Denosumab	Denosumab	Denosumab	ok
+Farmaci ormonali	Romosozumab	Romosozumab	Romosozumab	Romosozumab	ok
+Farmaci ormonali	Cinacalcet	Cinacalcet	Cinacalcet	Cinacalcet	ok
+Antidiabetici	Insuline:	Insulins			ok
+Antidiabetici	Insulina	Insulin	Terapia insulinica	Insulin (medication)	ok
+Antidiabetici	Insulina NPH	NPH insulin		NPH insulin	ok
+Antidiabetici	Insulina lispro	Insulin lispro		Insulin lispro	ok
+Antidiabetici	Insulina glargine	Insulin glargine	Insulina glargine	Insulin glargine	ok
+Antidiabetici	Insulina degludec	Insulin degludec		Insulin degludec	ok
+Antidiabetici	Per bocca:	By mouth			ok
+Antidiabetici	Metformina	Metformin	Metformina	Metformin	ok
+Antidiabetici	Sulfaniluree	Sulfonylureas	Sulfaniluree	Sulfonylurea	ok
+Antidiabetici	Gliclazide	Gliclazide	Gliclazide	Gliclazide	ok
+Antidiabetici	Repaglinide	Repaglinide	Repaglinide	Repaglinide	ok
+Antidiabetici	Pioglitazone	Pioglitazone	Pioglitazone	Pioglitazone	ok
+Antidiabetici	Acarbosio	Acarbose	Acarbosio	Acarbose	ok
+Antidiabetici	Sitagliptin	Sitagliptin	Sitagliptin	Sitagliptin	ok
+Antidiabetici	Incretine:	Incretins			ok
+Antidiabetici	Agonisti del GLP-1	GLP-1 receptor agonists		GLP-1 receptor agonist	ok
+Antidiabetici	Exenatide	Exenatide	Exenatide	Exenatide	ok
+Antidiabetici	Liraglutide	Liraglutide	Liraglutide	Liraglutide	ok
+Antidiabetici	Dulaglutide	Dulaglutide	Dulaglutide	Dulaglutide	ok
+Antidiabetici	Semaglutide	Semaglutide	Semaglutide	Semaglutide	ok
+Antidiabetici	Tirzepatide	Tirzepatide	Tirzepatide	Tirzepatide	ok
+Antidiabetici	Retatrutide	Retatrutide	Retatrutide	Retatrutide	ok
+Antidiabetici	Orforglipron	Orforglipron		Orforglipron	ok
+Antidiabetici	Gliflozine:	Gliflozins			ok
+Antidiabetici	Dapagliflozin	Dapagliflozin	Dapagliflozin	Dapagliflozin	ok
+Antidiabetici	Empagliflozin	Empagliflozin	Empagliflozin	Empagliflozin	ok
+Antidiabetici	Canagliflozin	Canagliflozin	Canagliflozin	Canagliflozin	ok
+Antidiabetici	Contro l'obesità:	Against obesity			ok
+Antidiabetici	Orlistat	Orlistat	Orlistat	Orlistat	ok
+Antidiabetici	Fentermina	Phentermine	Fentermina	Phentermine	ok
+Antidiabetici	Naltrexone e bupropione	Naltrexone/bupropion		Naltrexone/bupropion	ok
+Antidiabetici	Setmelanotide	Setmelanotide		Setmelanotide	ok
+Antidiabetici	Cagrilintide	Cagrilintide		Cagrilintide	ok
+Antidiabetici	Rischi e rimedi:	Risks and remedies			ok
+Antidiabetici	Ipoglicemia	Hypoglycemia	Ipoglicemia	Hypoglycemia	ok
+Antidiabetici	Acidosi lattica	Lactic acidosis	Acidosi lattica	Lactic acidosis	ok
+Antidiabetici	Glucagone	Glucagon		Glucagon (medication)	ok
+Immunosoppressori	Inibitori della calcineurina:	Calcineurin inhibitors			ok
+Immunosoppressori	Ciclosporina	Ciclosporin	Ciclosporina	Ciclosporin	ok
+Immunosoppressori	Tacrolimus	Tacrolimus	Tacrolimus	Tacrolimus	ok
+Immunosoppressori	Pimecrolimus	Pimecrolimus		Pimecrolimus	ok
+Immunosoppressori	Voclosporina	Voclosporin		Voclosporin	ok
+Immunosoppressori	Antiproliferativi:	Antiproliferatives			ok
+Immunosoppressori	Azatioprina	Azathioprine	Azatioprina	Azathioprine	ok
+Immunosoppressori	Acido micofenolico	Mycophenolic acid	Acido micofenolico	Mycophenolic acid	ok
+Immunosoppressori	Ciclofosfamide	Cyclophosphamide	Ciclofosfamide	Cyclophosphamide	ok
+Immunosoppressori	Metotressato	Methotrexate	Metotrexato	Methotrexate	ok
+Immunosoppressori	Sirolimus	Sirolimus	Sirolimus	Sirolimus	ok
+Immunosoppressori	Everolimus	Everolimus	Everolimus	Everolimus	ok
+Immunosoppressori	Biologici:	Biologics			ok
+Immunosoppressori	Globulina antitimocitaria	Anti-thymocyte globulin		Anti-thymocyte globulin	ok
+Immunosoppressori	Basiliximab	Basiliximab	Basiliximab	Basiliximab	ok
+Immunosoppressori	Infliximab	Infliximab	Infliximab	Infliximab	ok
+Immunosoppressori	Rituximab	Rituximab	Rituximab	Rituximab	ok
+Immunosoppressori	Belatacept	Belatacept	Belatacept	Belatacept	ok
+Immunosoppressori	Ustekinumab	Ustekinumab	Ustekinumab	Ustekinumab	ok
+Immunosoppressori	Inibitori delle JAK:	JAK inhibitors			ok
+Immunosoppressori	Tofacitinib	Tofacitinib	Tofacitinib	Tofacitinib	ok
+Immunosoppressori	Baricitinib	Baricitinib	Baricitinib	Baricitinib	ok
+Immunosoppressori	Upadacitinib	Upadacitinib	Upadacitinib	Upadacitinib	ok
+Immunosoppressori	Immunostimolanti:	Immunostimulants			ok
+Immunosoppressori	Filgrastim	Filgrastim	Filgrastim	Filgrastim	ok
+Immunosoppressori	Interferone alfa	Interferon alfa	Interferoni di tipo I	Interferon type I	ok
+Immunosoppressori	Interleuchina 2	Interleukin-2	Interleuchina 2	Interleukin 2	ok
+Immunosoppressori	Immunoglobuline umane	Immunoglobulin therapy	Immunoglobuline per uso endovenoso	Immunoglobulin therapy	ok
+Immunosoppressori	Usi e rischi:	Uses and risks			ok
+Immunosoppressori	Rigetto del trapianto	Transplant rejection	Rigetto di trapianto	Transplant rejection	ok
+Immunosoppressori	Malattie autoimmuni	Autoimmune diseases	Malattia autoimmune	Autoimmune disease	ok
+Immunosoppressori	Malattia del trapianto contro l'ospite	Graft-versus-host disease	Graft-versus-host disease	Graft-versus-host disease	ok
+Immunosoppressori	Infezioni opportunistiche	Opportunistic infections	Infezione opportunistica	Opportunistic infection	ok
+Antitumorali	Alchilanti e platino:	Alkylating agents and platinum			ok
+Antitumorali	Melfalan	Melphalan	Melfalan	Melphalan	ok
+Antitumorali	Clorambucile	Chlorambucil	Clorambucile	Chlorambucil	ok
+Antitumorali	Busulfano	Busulfan	Busulfan	Busulfan	ok
+Antitumorali	Ciclofosfamide	Cyclophosphamide	Ciclofosfamide	Cyclophosphamide	ok
+Antitumorali	Cisplatino	Cisplatin	Cisplatino	Cisplatin	ok
+Antitumorali	Carboplatino	Carboplatin	Carboplatino	Carboplatin	ok
+Antitumorali	Oxaliplatino	Oxaliplatin	Oxaliplatino	Oxaliplatin	ok
+Antitumorali	Temozolomide	Temozolomide	Temozolomide	Temozolomide	ok
+Antitumorali	Antimetaboliti:	Antimetabolites			ok
+Antitumorali	Metotressato	Methotrexate	Metotrexato	Methotrexate	ok
+Antitumorali	Mercaptopurina	Mercaptopurine	Mercaptopurina	Mercaptopurine	ok
+Antitumorali	Fluorouracile	Fluorouracil	Fluorouracile	Fluorouracil	ok
+Antitumorali	Citarabina	Cytarabine	Citarabina	Cytarabine	ok
+Antitumorali	Gemcitabina	Gemcitabine	Gemcitabina	Gemcitabine	ok
+Antitumorali	Capecitabina	Capecitabine	Capecitabina	Capecitabine	ok
+Antitumorali	Da piante e microbi:	From plants and microbes			ok
+Antitumorali	Vincristina	Vincristine	Vincristina	Vincristine	ok
+Antitumorali	Vinblastina	Vinblastine	Vinblastina	Vinblastine	ok
+Antitumorali	Paclitaxel	Paclitaxel	Taxolo	Paclitaxel	ok
+Antitumorali	Docetaxel	Docetaxel	Docetaxel	Docetaxel	ok
+Antitumorali	Doxorubicina	Doxorubicin	Doxorubicina	Doxorubicin	ok
+Antitumorali	Etoposide	Etoposide	Etoposide	Etoposide	ok
+Antitumorali	Irinotecan	Irinotecan	Irinotecano	Irinotecan	ok
+Antitumorali	Bleomicina	Bleomycin	Bleomicina	Bleomycin	ok
+Antitumorali	Terapie mirate:	Targeted therapies			ok
+Antitumorali	Imatinib	Imatinib	Imatinib	Imatinib	ok
+Antitumorali	Erlotinib	Erlotinib	Erlotinib	Erlotinib	ok
+Antitumorali	Osimertinib	Osimertinib		Osimertinib	ok
+Antitumorali	Ibrutinib	Ibrutinib	Ibrutinib	Ibrutinib	ok
+Antitumorali	Olaparib	Olaparib		Olaparib	ok
+Antitumorali	Palbociclib	Palbociclib	Palbociclib	Palbociclib	ok
+Antitumorali	Bortezomib	Bortezomib	Bortezomib	Bortezomib	ok
+Antitumorali	Sotorasib	Sotorasib		Sotorasib	ok
+Antitumorali	Immunoterapia:	Immunotherapy			ok
+Antitumorali	Ipilimumab	Ipilimumab	Ipilimumab	Ipilimumab	ok
+Antitumorali	Nivolumab	Nivolumab	Nivolumab	Nivolumab	ok
+Antitumorali	Pembrolizumab	Pembrolizumab	Pembrolizumab	Pembrolizumab	ok
+Antitumorali	Cellule CAR-T	CAR T cells	CAR-T	CAR T cell	ok
+Antitumorali	Blinatumomab	Blinatumomab	Blinatumomab	Blinatumomab	ok
+Antitumorali	Trastuzumab deruxtecan	Trastuzumab deruxtecan	Trastuzumab deruxtecan	Trastuzumab deruxtecan	ok
+Antitumorali	Vaccini antitumorali	Cancer vaccines		Cancer vaccine	ok
+Antitumorali	Terapia ormonale:	Hormone therapy			ok
+Antitumorali	Tamoxifene	Tamoxifen	Tamoxifene	Tamoxifen	ok
+Antitumorali	Anastrozolo	Anastrozole	Anastrozolo	Anastrozole	ok
+Antitumorali	Fulvestrant	Fulvestrant		Fulvestrant	ok
+Antitumorali	Bicalutamide	Bicalutamide	Bicalutamide	Bicalutamide	ok
+Antitumorali	Enzalutamide	Enzalutamide	Enzalutamide	Enzalutamide	ok
+Antitumorali	Effetti indesiderati:	Adverse effects			ok
+Antitumorali	Mielosoppressione	Myelosuppression	Soppressione del midollo osseo	Bone marrow suppression	ok
+Antitumorali	Neutropenia febbrile	Febrile neutropenia		Febrile neutropenia	ok
+Antitumorali	Mucosite	Mucositis	Mucosite	Mucositis	ok
+Antitumorali	Nausea da chemioterapia	Chemotherapy-induced nausea		Chemotherapy-induced nausea and vomiting	ok
+Antitumorali	Alopecia da chemioterapia	Chemotherapy-induced hair loss		Hair loss	ok
+Farmacognosia	Sostanze vegetali:	Plant substances			ok
+Farmacognosia	Alcaloidi	Alkaloids	Alcaloidi	Alkaloid	ok
+Farmacognosia	Glicosidi	Glycosides	Glicosidi	Glycoside	ok
+Farmacognosia	Tannini	Tannins	Tannino	Tannin	ok
+Farmacognosia	Saponine	Saponins	Saponine	Saponin	ok
+Farmacognosia	Terpeni	Terpenes	Terpeni	Terpene	ok
+Farmacognosia	Flavonoidi	Flavonoids	Flavonoidi	Flavonoid	ok
+Farmacognosia	Oli essenziali	Essential oils	Olio essenziale	Essential oil	ok
+Farmacognosia	Piante all'origine di farmaci:	Plants behind modern drugs			ok
+Farmacognosia	Papavero da oppio	Opium poppy	Papaver somniferum	Papaver somniferum	ok
+Farmacognosia	China	Cinchona	Cinchona	Cinchona	ok
+Farmacognosia	Digitale	Foxglove	Digitalis	Digitalis	ok
+Farmacognosia	Salice bianco	White willow	Salix alba	Salix alba	ok
+Farmacognosia	Artemisia annuale	Sweet wormwood	Artemisia annua	Artemisia annua	ok
+Farmacognosia	Pervinca del Madagascar	Madagascar periwinkle	Catharanthus roseus	Catharanthus roseus	ok
+Farmacognosia	Tasso del Pacifico	Pacific yew		Taxus brevifolia	ok
+Farmacognosia	Rauwolfia serpentina	Indian snakeroot	Rauvolfia serpentina	Rauvolfia serpentina	ok
+Farmacognosia	Farmacopea cinese:	Chinese materia medica			ok
+Farmacognosia	Shennong Bencao Jing	Shennong Bencaojing	Shénnóng Běncǎo Jīng	Shennong Bencaojing	ok
+Farmacognosia	Bencao Gangmu	Bencao Gangmu	Běncǎo Gāngmù	Bencao Gangmu	ok
+Farmacognosia	Ginseng	Ginseng		Ginseng	ok
+Farmacognosia	Efedra cinese	Ma huang	Ephedra sinica	Ephedra sinica	ok
+Farmacognosia	Astragalo cinese	Huang qi	Astragalus mongholicus	Astragalus mongholicus	ok
+Farmacognosia	Angelica cinese	Dong quai	Angelica sinensis	Angelica sinensis	ok
+Farmacognosia	Reishi	Lingzhi		Lingzhi (mushroom)	ok
+Farmacognosia	Goji	Goji berry	Bacche di goji	Goji	ok
+Farmacognosia	Farmacopea indiana e islamica:	Indian and Islamic materia medica			ok
+Farmacognosia	Charaka Samhita	Charaka Samhita	Caraka-Saṃhitā	Charaka Samhita	ok
+Farmacognosia	Canone della medicina	The Canon of Medicine	Il canone della medicina	The Canon of Medicine	ok
+Farmacognosia	Neem	Neem	Azadirachta indica	Azadirachta indica	ok
+Farmacognosia	Ashwagandha	Ashwagandha	Withania somnifera	Withania somnifera	ok
+Farmacognosia	Tulsi	Holy basil	Ocimum tenuiflorum	Ocimum tenuiflorum	ok
+Farmacognosia	Curcuma	Turmeric	Curcuma longa	Turmeric	ok
+Farmacognosia	Triphala	Triphala		Triphala	ok
+Farmacognosia	Nigella	Black cumin	Nigella sativa	Nigella sativa	ok
+Farmacognosia	Farmacopea africana e americana:	African and American materia medica			ok
+Farmacognosia	Artiglio del diavolo	Devil's claw	Harpagophytum	Harpagophytum	ok
+Farmacognosia	Prunus africana	African cherry	Prunus africana	Prunus africana	ok
+Farmacognosia	Pelargonium sidoides	Pelargonium sidoides	Pelargonium sidoides	Pelargonium sidoides	ok
+Farmacognosia	Iboga	Iboga	Tabernanthe iboga	Tabernanthe iboga	ok
+Farmacognosia	Curaro	Curare	Curaro	Curare	ok
+Farmacognosia	Ipecacuana	Ipecac	Carapichea ipecacuanha	Carapichea ipecacuanha	ok
+Farmacognosia	Guaiaco	Guaiacum	Guaiacum	Guaiacum	ok
+Farmacognosia	Echinacea	Echinacea	Echinacea (botanica)	Echinacea	ok
+Farmacognosia	Rimedi erboristici:	Herbal remedies			ok
+Farmacognosia	Camomilla	Chamomile		Chamomile	ok
+Farmacognosia	Valeriana	Valerian	Valeriana officinalis	Valerian (herb)	ok
+Farmacognosia	Arnica	Arnica	Arnica montana	Arnica montana	ok
+Farmacognosia	Aloe vera	Aloe vera	Aloe vera	Aloe vera	ok
+Farmacognosia	Cardo mariano	Milk thistle	Silybum marianum	Silybum marianum	ok
+Farmacognosia	Passiflora	Passionflower	Passiflora incarnata	Passiflora incarnata	ok
+Farmacognosia	Zenzero	Ginger	Zingiber officinale	Ginger	ok
+Farmacognosia	Eucalipto	Eucalyptus	Eucalyptus	Eucalyptus	ok

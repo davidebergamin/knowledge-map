@@ -4,16 +4,21 @@
 	Turismo culturale	Cultural tourism	Turismo culturale	Cultural tourism	ok
 	Turismo naturalistico	Nature tourism	Ecoturismo	Ecotourism	ok
 	Turismo sostenibile	Sustainable tourism	Turismo responsabile	Sustainable tourism	ok
+	Storia del turismo	History of tourism	Turismo	Tourism	ok
+	Crociere	Cruises	Nave da crociera	Cruise ship	ok
+	Letteratura di viaggio	Travel literature	Letteratura di viaggio	Travel literature	ok
 	Accoglienza:	Hospitality			ok
 	Gestione alberghiera	Hotel management	Direttore d'albergo	Hotel manager	ok
 	Ristorazione	Food service	Ristorazione	Food service	ok
 	Servizio di sala	Table service	Ristorazione	Food service	ok
 	Prenotazioni	Bookings	Global Distribution System	Computer reservation system	ok
+	Bar e locali notturni	Bars and nightlife	Vita notturna	Nightlife	ok
 	Territorio:	Territory			ok
 	Destinazioni	Destinations	Destinazione turistica	Tourist destination	ok
 	Guide turistiche	Tour guides	Guida turistica (professione)	Tour guide	ok
 	Musei e siti	Museums and sites	Attrazione turistica	Tourist attraction	ok
 	Impatto del turismo	Impact of tourism		Impacts of tourism	ok
+	Mete nel mondo	Destinations of the world	Attrazione turistica	Tourist attraction	ok
 	Eventi:	Events			ok
 	Organizzazione di eventi	Event planning	Organizzazione di eventi	Event planning	ok
 	Fiere	Trade fairs	Fiera	Trade show	ok
@@ -61,6 +66,13 @@ Itinerari	Agenzia di viaggi	Travel agency	Agenzia turistica	Travel agency	ok
 Itinerari	Operatore turistico	Tour operator	Operatore turistico	Tour operator	ok
 Itinerari	Accompagnatore turistico	Tour leader	Guida turistica (professione)	Tour guide	ok
 Itinerari	Compagnia aerea a basso costo	Low-cost airline	Compagnia aerea a basso costo	Low-cost carrier	ok
+Itinerari	Nuovi modi di viaggiare:	New ways to travel			ok
+Itinerari	Nomadi digitali	Digital nomads	Nomadismo digitale	Digital nomad	ok
+Itinerari	Vacanza vicino a casa	Staycation		Staycation	ok
+Itinerari	Lavoro in vacanza	Workation	Vacanza	Vacation	ok
+Itinerari	Turismo LGBT	LGBTQ tourism	Turismo LGBT	LGBTQ tourism	ok
+Itinerari	Turismo halal	Halal tourism		Halal tourism	ok
+Itinerari	Anno sabbatico	Gap year		Gap year	ok
 Turismo culturale	Città e arte:	Cities and art			ok
 Turismo culturale	Città d'arte	Art city	Turismo culturale	Cultural tourism	ok
 Turismo culturale	Turismo urbano	Urban tourism		Urban tourism	ok
@@ -206,6 +218,7 @@ Ristorazione	Bistrot	Bistro	Bistrot	Bistro	ok
 Ristorazione	Caffè	Coffeehouse	Caffè (pubblico esercizio)	Coffeehouse	ok
 Ristorazione	Pub	Pub	Pub	Pub	ok
 Ristorazione	Izakaya	Izakaya	Izakaya	Izakaya	ok
+Ristorazione	Taverna	Tavern	Taverna (pubblico esercizio)	Tavern	ok
 Ristorazione	Formule:	Formats			ok
 Ristorazione	Cibo veloce	Fast food	Fast food	Fast food	ok
 Ristorazione	Cibo di strada	Street food	Cibo di strada	Street food	ok
@@ -214,6 +227,7 @@ Ristorazione	Mensa	Cafeteria	Mensa (pubblico esercizio)	Cafeteria	ok
 Ristorazione	Catering	Catering	Catering	Catering	ok
 Ristorazione	Furgone gastronomico	Food truck	Food truck	Food truck	ok
 Ristorazione	Cucina fantasma	Ghost kitchen		Virtual restaurant	ok
+Ristorazione	Area ristoro	Food court		Food court	ok
 Ristorazione	Cucina professionale:	Professional kitchen			ok
 Ristorazione	Brigata di cucina	Kitchen brigade	Brigata di cucina	Kitchen brigade	ok
 Ristorazione	Capocuoco	Chef	Chef	Chef	ok
@@ -601,3 +615,122 @@ Festival	Giuria	Jury	Festival cinematografico	Film festival	ok
 Festival	Volontariato	Volunteering	Volontariato	Volunteering	ok
 Festival	Campeggio	Camping	Campeggio	Camping	ok
 Festival	Finanziamento pubblico	Public funding		Arts council	ok
+Storia del turismo	Origini:	Origins			ok
+Storia del turismo	Villa romana	Roman villa	Villa (storia romana)	Roman villa	ok
+Storia del turismo	Grand Tour	Grand Tour	Grand Tour	Grand Tour	ok
+Storia del turismo	Città termali	Spa towns		Spa town	ok
+Storia del turismo	Villeggiatura	Villeggiatura	Villeggiatura		ok
+Storia del turismo	Stazioni balneari	Seaside resorts	Stabilimento balneare	Seaside resort	ok
+Storia del turismo	Ottocento:	Nineteenth century			ok
+Storia del turismo	Thomas Cook & Son	Thomas Cook & Son		Thomas Cook & Son	ok
+Storia del turismo	Età d'oro dell'alpinismo	Golden age of alpinism		Golden age of alpinism	ok
+Storia del turismo	Treni di lusso	Luxury trains		Luxury train	ok
+Storia del turismo	Novecento:	Twentieth century			ok
+Storia del turismo	Ferie pagate	Paid holidays	Ferie	Annual leave	ok
+Storia del turismo	Dopolavoro	Opera Nazionale Dopolavoro	Opera nazionale del dopolavoro	Opera Nazionale Dopolavoro	ok
+Storia del turismo	Forza attraverso la gioia	Strength Through Joy	Kraft durch Freude	Strength Through Joy	ok
+Storia del turismo	Club Méditerranée	Club Med	Club Méditerranée	Club Med	ok
+Storia del turismo	Volo charter	Charter flight	Volo charter	Air charter	ok
+Crociere	Tipi:	Types			ok
+Crociere	Nave da crociera	Cruise ship	Nave da crociera	Cruise ship	ok
+Crociere	Crociera fluviale	River cruise		River cruise	ok
+Crociere	Crociera di esplorazione	Expedition cruise	Nave da crociera	Cruise ship	ok
+Crociere	Transatlantico	Ocean liner	Transatlantico	Ocean liner	ok
+Crociere	Noleggio di yacht	Yacht charter		Yacht charter	ok
+Crociere	Traghetto	Ferry	Traghetto	Ferry	ok
+Crociere	Rotte:	Routes			ok
+Crociere	Hurtigruten	Hurtigruten	Hurtigruten	Hurtigruten	ok
+Crociere	Backwaters del Kerala	Kerala backwaters	Backwaters	Kerala backwaters	ok
+Crociere	Crociere in Antartide	Antarctic cruises	Turismo in Antartide	Tourism in Antarctica	ok
+Crociere	Canale di Panama	Panama Canal	Canale di Panama	Panama Canal	ok
+Crociere	Industria e problemi:	Industry and problems			ok
+Crociere	Compagnia di crociera	Cruise line		Cruise industry	ok
+Crociere	Naufragio della Costa Concordia	Costa Concordia disaster	Naufragio della Costa Concordia	Costa Concordia disaster	ok
+Crociere	Bandiera di comodo	Flag of convenience	Bandiera di comodo	Flag of convenience	ok
+Crociere	Inquinamento delle navi da crociera	Cruise ship pollution	Impatto ambientale della navigazione	Environmental impact of shipping	ok
+Letteratura di viaggio	Viaggiatori antichi e medievali:	Ancient and medieval travellers			ok
+Letteratura di viaggio	Periegesi di Pausania	Pausanias' Description of Greece	Periegesi della Grecia	Description of Greece	ok
+Letteratura di viaggio	Viaggio in Occidente di Xuanzang	Great Tang Records		Records of the Western Regions	ok
+Letteratura di viaggio	Il Milione	The Travels of Marco Polo	Il Milione	The Travels of Marco Polo	ok
+Letteratura di viaggio	Rihla di Ibn Battuta	Ibn Battuta's Rihla	I viaggi	The Travels of Ibn Battuta	ok
+Letteratura di viaggio	Diario di Tosa	Tosa Nikki		Tosa Nikki	ok
+Letteratura di viaggio	Opere moderne:	Modern works			ok
+Letteratura di viaggio	Lo stretto sentiero verso il Nord	The Narrow Road to the North	Lo stretto sentiero verso il profondo Nord	Oku no Hosomichi	ok
+Letteratura di viaggio	Viaggio in Italia di Goethe	Goethe's Italian Journey	Viaggio in Italia (saggio)	Italian Journey	ok
+Letteratura di viaggio	Viaggio del Beagle di Darwin	The Voyage of the Beagle	Viaggio di un naturalista intorno al mondo	The Voyage of the Beagle	ok
+Letteratura di viaggio	Sulla strada	On the Road	Sulla strada	On the Road	ok
+Letteratura di viaggio	In Patagonia	In Patagonia	In Patagonia	In Patagonia	ok
+Letteratura di viaggio	Seyahatname	Seyahatname	Seyahatnâme	Seyahatnâme	ok
+Letteratura di viaggio	Forme:	Forms			ok
+Letteratura di viaggio	Diario di viaggio	Travel journal	Letteratura di viaggio	Travel literature	ok
+Letteratura di viaggio	Guida di viaggio	Guide book	Guida turistica (editoria)	Guidebook	ok
+Letteratura di viaggio	Itinerario	Itinerarium	Itinerarium	Itinerarium	ok
+Letteratura di viaggio	Blog di viaggio	Travel blog	Letteratura di viaggio	Travel literature	ok
+Letteratura di viaggio	Documentario di viaggio	Travel documentary		Travel documentary	ok
+Letteratura di viaggio	Portolano	Portolan chart	Portolano	Portolan chart	ok
+Bar e locali notturni	Bar:	Bars			ok
+Bar e locali notturni	Bar	Bar	Bar (pubblico esercizio)	Bar (establishment)	ok
+Bar e locali notturni	Wine bar	Wine bar		Wine bar	ok
+Bar e locali notturni	Speakeasy	Speakeasy	Speakeasy (proibizionismo)	Speakeasy	ok
+Bar e locali notturni	Birreria all'aperto	Beer garden	Biergarten	Beer garden	ok
+Bar e locali notturni	Taproom	Taproom	Bar (pubblico esercizio)	Bar (establishment)	ok
+Bar e locali notturni	Shebeen	Shebeen	Shebeen	Shebeen	ok
+Bar e locali notturni	Caffè e tè:	Coffee and tea			ok
+Bar e locali notturni	Caffetteria	Coffeehouse	Caffè (pubblico esercizio)	Coffeehouse	ok
+Bar e locali notturni	Caffè viennese	Viennese coffee house	Caffetteria viennese	Viennese coffee house culture	ok
+Bar e locali notturni	Casa da tè	Teahouse	Sala da tè	Teahouse	ok
+Bar e locali notturni	Kopi tiam	Kopitiam		Kopitiam	ok
+Bar e locali notturni	Cat café	Cat café	Neko café	Cat café	ok
+Bar e locali notturni	Narghilè bar	Hookah lounge		Hookah lounge	ok
+Bar e locali notturni	Musica e ballo:	Music and dancing			ok
+Bar e locali notturni	Discoteca	Nightclub	Night club	Nightclub	ok
+Bar e locali notturni	Karaoke	Karaoke	Karaoke	Karaoke	ok
+Bar e locali notturni	Jazz club	Jazz club	Jazz club	Jazz club	ok
+Bar e locali notturni	Cabaret	Cabaret	Cabaret	Cabaret	ok
+Bar e locali notturni	Rave	Rave	Rave party	Rave	ok
+Bar e locali notturni	Gestione e regole:	Management and rules			ok
+Bar e locali notturni	Barman	Bartender	Barista	Bartender	ok
+Bar e locali notturni	Licenza per gli alcolici	Liquor licence		Liquor license	ok
+Bar e locali notturni	Happy hour	Happy hour	Happy hour	Happy hour	ok
+Bar e locali notturni	Buttafuori	Bouncer	Buttafuori	Bouncer	ok
+Bar e locali notturni	Vita notturna	Nightlife	Vita notturna	Nightlife	ok
+Mete nel mondo	Città:	Cities			ok
+Mete nel mondo	Parigi	Paris	Parigi	Paris	ok
+Mete nel mondo	Roma	Rome	Roma	Rome	ok
+Mete nel mondo	Istanbul	Istanbul	Istanbul	Istanbul	ok
+Mete nel mondo	Bangkok	Bangkok	Bangkok	Bangkok	ok
+Mete nel mondo	Kyoto	Kyoto	Kyoto	Kyoto	ok
+Mete nel mondo	Dubai	Dubai	Dubai	Dubai	ok
+Mete nel mondo	New York	New York City	New York	New York City	ok
+Mete nel mondo	Marrakech	Marrakesh	Marrakech	Marrakesh	ok
+Mete nel mondo	Coste e isole:	Coasts and islands			ok
+Mete nel mondo	Costa Azzurra	French Riviera	Costa Azzurra	French Riviera	ok
+Mete nel mondo	Baleari	Balearic Islands	Isole Baleari	Balearic Islands	ok
+Mete nel mondo	Santorini	Santorini	Santorini	Santorini	ok
+Mete nel mondo	Bali	Bali		Bali	ok
+Mete nel mondo	Maldive	Maldives	Maldive	Maldives	ok
+Mete nel mondo	Hawaii	Hawaii	Hawaii	Hawaii	ok
+Mete nel mondo	Cancún	Cancún	Cancún	Cancún	ok
+Mete nel mondo	Zanzibar	Zanzibar	Zanzibar	Zanzibar	ok
+Mete nel mondo	Montagne e neve:	Mountains and snow			ok
+Mete nel mondo	Alpi	Alps	Alpi	Alps	ok
+Mete nel mondo	Dolomiti	Dolomites	Dolomiti	Dolomites	ok
+Mete nel mondo	Zermatt	Zermatt	Zermatt	Zermatt	ok
+Mete nel mondo	Aspen	Aspen	Aspen	Aspen, Colorado	ok
+Mete nel mondo	Himalaya	Himalayas	Himalaya	Himalayas	ok
+Mete nel mondo	Kilimangiaro	Mount Kilimanjaro	Kilimangiaro	Mount Kilimanjaro	ok
+Mete nel mondo	Natura:	Nature			ok
+Mete nel mondo	Cascate del Niagara	Niagara Falls	Cascate del Niagara	Niagara Falls	ok
+Mete nel mondo	Grand Canyon	Grand Canyon	Grand Canyon	Grand Canyon	ok
+Mete nel mondo	Geirangerfjord	Geirangerfjord	Geirangerfjord	Geirangerfjord	ok
+Mete nel mondo	Masai Mara	Maasai Mara	Masai Mara	Maasai Mara	ok
+Mete nel mondo	Salar de Uyuni	Salar de Uyuni	Salar de Uyuni	Salar de Uyuni	ok
+Mete nel mondo	Cappadocia	Cappadocia	Cappadocia	Cappadocia	ok
+Mete nel mondo	Patagonia	Patagonia	Patagonia	Patagonia	ok
+Mete nel mondo	Luoghi sacri:	Sacred places			ok
+Mete nel mondo	Lourdes	Lourdes	Lourdes	Lourdes	ok
+Mete nel mondo	Varanasi	Varanasi	Varanasi	Varanasi	ok
+Mete nel mondo	La Mecca	Mecca	La Mecca	Mecca	ok
+Mete nel mondo	Lhasa	Lhasa	Distretto di Chengguan (Lhasa)	Lhasa	ok
+Mete nel mondo	Città del Vaticano	Vatican City	Città del Vaticano	Vatican City	ok
+Mete nel mondo	Santuario di Guadalupe	Basilica of Guadalupe	Basilica di Nostra Signora di Guadalupe	Basilica of Our Lady of Guadalupe	ok

@@ -7,6 +7,7 @@ Pellegrinaggi: Cammino di Santiago, Pellegrinaggio alla Mecca, Kumbh Mela, Pelle
 Preparare il viaggio: Guida turistica, Carta stradale, Bagaglio, Assicurazione di viaggio, Stagionalità, Bilancio di viaggio
 Documenti e salute: Passaporto, Visto, Dogana, Vaccinazioni di viaggio, Disritmia da fuso orario, Diarrea del viaggiatore
 Intermediari: Agenzia di viaggi, Operatore turistico, Accompagnatore turistico, Compagnia aerea a basso costo
+Nuovi modi di viaggiare: Nomadi digitali, Vacanza vicino a casa, Lavoro in vacanza, Turismo LGBT, Turismo halal, Anno sabbatico
 
 ## Turismo culturale
 Città e arte: Città d'arte, Turismo urbano, Turismo museale, Turismo architettonico, Visita guidata
@@ -37,8 +38,8 @@ Ricavi: Gestione dei ricavi, Tasso di occupazione, Ricavo per camera disponibile
 Organizzazione: Catena alberghiera, Direttore d'albergo, Classificazione alberghiera, Sistema gestionale alberghiero, Ora di arrivo e partenza, Scuola alberghiera
 
 ## Ristorazione
-Locali: Ristorante, Trattoria, Pizzeria, Bistrot, Caffè, Pub, Izakaya
-Formule: Cibo veloce, Cibo di strada, Autoristorante, Mensa, Catering, Furgone gastronomico, Cucina fantasma
+Locali: Ristorante, Trattoria, Pizzeria, Bistrot, Caffè, Pub, Izakaya, Taverna
+Formule: Cibo veloce, Cibo di strada, Autoristorante, Mensa, Catering, Furgone gastronomico, Cucina fantasma, Area ristoro
 Cucina professionale: Brigata di cucina, Capocuoco, Vice capocuoco, Pasticciere, Preparazione della linea, Lavapiatti
 Menu: Carta, Menu fisso, Menu degustazione, Ingegneria del menu, Costo degli ingredienti, Piatto del giorno
 Igiene: Metodo HACCP, Sicurezza alimentare, Allergeni, Catena del freddo, Spreco alimentare
@@ -115,3 +116,31 @@ Musica: Festival di Woodstock, Festival di Glastonbury, Montreux Jazz Festival, 
 Cinema e scena: Festival di Cannes, Mostra del cinema di Venezia, Festival di Berlino, Festival di Avignone, Festival di Edimburgo, FESPACO
 Feste popolari: Carnevale di Rio, Carnevale di Venezia, Oktoberfest, Diwali, Holi, Capodanno cinese, Día de Muertos
 Organizzare un festival: Direttore artistico, Cartellone, Giuria, Volontariato, Campeggio, Finanziamento pubblico
+
+## Storia del turismo
+Origini: Villa romana, Grand Tour, Città termali, Villeggiatura, Stazioni balneari
+Ottocento: Thomas Cook & Son, Età d'oro dell'alpinismo, Treni di lusso
+Novecento: Ferie pagate, Dopolavoro, Forza attraverso la gioia, Club Méditerranée, Volo charter
+
+## Crociere
+Tipi: Nave da crociera, Crociera fluviale, Crociera di esplorazione, Transatlantico, Noleggio di yacht, Traghetto
+Rotte: Hurtigruten, Backwaters del Kerala, Crociere in Antartide, Canale di Panama
+Industria e problemi: Compagnia di crociera, Naufragio della Costa Concordia, Bandiera di comodo, Inquinamento delle navi da crociera
+
+## Letteratura di viaggio
+Viaggiatori antichi e medievali: Periegesi di Pausania, Viaggio in Occidente di Xuanzang, Il Milione, Rihla di Ibn Battuta, Diario di Tosa
+Opere moderne: Lo stretto sentiero verso il Nord, Viaggio in Italia di Goethe, Viaggio del Beagle di Darwin, Sulla strada, In Patagonia, Seyahatname
+Forme: Diario di viaggio, Guida di viaggio, Itinerario, Blog di viaggio, Documentario di viaggio, Portolano
+
+## Bar e locali notturni
+Bar: Bar, Wine bar, Speakeasy, Birreria all'aperto, Taproom, Shebeen
+Caffè e tè: Caffetteria, Caffè viennese, Casa da tè, Kopi tiam, Cat café, Narghilè bar
+Musica e ballo: Discoteca, Karaoke, Jazz club, Cabaret, Rave
+Gestione e regole: Barman, Licenza per gli alcolici, Happy hour, Buttafuori, Vita notturna
+
+## Mete nel mondo
+Città: Parigi, Roma, Istanbul, Bangkok, Kyoto, Dubai, New York, Marrakech
+Coste e isole: Costa Azzurra, Baleari, Santorini, Bali, Maldive, Hawaii, Cancún, Zanzibar
+Montagne e neve: Alpi, Dolomiti, Zermatt, Aspen, Himalaya, Kilimangiaro
+Natura: Cascate del Niagara, Grand Canyon, Geirangerfjord, Masai Mara, Salar de Uyuni, Cappadocia, Patagonia
+Luoghi sacri: Lourdes, Varanasi, La Mecca, Lhasa, Città del Vaticano, Santuario di Guadalupe

@@ -41,13 +41,13 @@ Etica: Dichiarazione di Helsinki, Consenso informato, Inganno del paziente, Equi
 Classi: Penicilline, Cefalosporine, Macrolidi, Tetracicline, Aminoglicosidi, Chinoloni, Sulfamidici, Glicopeptidi
 Bersagli: Parete batterica, Ribosoma batterico, DNA girasi, Sintesi dei folati, Membrana batterica
 Azione: Battericidi, Batteriostatici, Ampio spettro, Spettro ristretto, Concentrazione minima inibente
-Farmaci: Amoxicillina, Streptomicina, Azitromicina, Ciprofloxacina, Vancomicina, Rifampicina, Colistina
+Farmaci: Amoxicillina, Streptomicina, Azitromicina, Ciprofloxacina, Vancomicina, Rifampicina, Colistina, Linezolid
 Resistenza: Beta-lattamasi, MRSA, Pompe di efflusso, Trasferimento genico orizzontale, Acido clavulanico, Uso prudente degli antibiotici
 Uso e rischi: Antibiogramma, Terapia empirica, Profilassi antibiotica, Clostridioides difficile, Allergia alla penicillina, Antibiotici negli allevamenti
-Altri farmaci: Cefalexina, Cefazolina, Eritromicina, Ampicillina, Doxiciclina, Neomicina
+Altri farmaci: Cefalexina, Cefazolina, Eritromicina, Ampicillina, Doxiciclina, Neomicina, Tetraciclina, Meropenem
 
 ## Antidolorifici
-Non oppioidi: Paracetamolo, Acido acetilsalicilico, Ibuprofene, Metamizolo, Ketorolac
+Non oppioidi: Paracetamolo, Acido acetilsalicilico, Ibuprofene, Metamizolo, Ketorolac, Suzetrigina, Nimesulide
 Oppioidi: Codeina, Tramadolo, Morfina, Ossicodone, Fentanyl
 Adiuvanti: Gabapentin, Pregabalin, Amitriptilina, Cannabinoidi, Capsaicina, Ziconotide
 Contro l'emicrania: Triptani, Ergotamina, Anticorpi anti-CGRP, Caffeina
@@ -72,12 +72,12 @@ Altre strade: Esketamina, Litio, Iperico, Psilocibina, Brexanolone
 
 ## Vaccini
 Tipi: Vaccino attenuato, Vaccino inattivato, Vaccino a subunità, Vaccino coniugato, Vaccino a mRNA, Vaccino a vettore virale, Anatossina
-Vaccini noti: Vaccino contro il vaiolo, Vaccino antirabbico, Vaccino antipolio, Vaccino trivalente MPR, Vaccino BCG, Vaccino antinfluenzale, Vaccino anti-HPV, Vaccino anti-COVID-19
-Componenti: Antigene, Adiuvanti, Sali di alluminio, Nanoparticelle lipidiche, Conservanti
+Contro i virus: Vaccino antipolio, Vaccino trivalente MPR, Vaccino antinfluenzale, Vaccino anti-epatite B, Vaccino anti-rotavirus, Vaccino anti-varicella, Vaccino anti-HPV, Vaccino anti-COVID-19
+Contro i batteri: Vaccino BCG, Vaccino DTP, Vaccino anti-Hib, Vaccino meningococcico, Vaccino pneumococcico, Vaccino contro il tifo, Vaccino contro il colera
+Per viaggi ed epidemie: Vaccino contro il vaiolo, Vaccino antirabbico, Vaccino contro la febbre gialla, Vaccino antimalarico, Vaccino contro la dengue, Vaccino contro l'Ebola, Vaccino anti-encefalite giapponese, Vaccino anti-epatite A
+Componenti e produzione: Antigene, Adiuvanti, Sali di alluminio, Nanoparticelle lipidiche, Conservanti, Uova embrionate, Colture cellulari
 Effetto: Memoria immunitaria, Anticorpi neutralizzanti, Immunità di gregge, Dose di richiamo, Efficacia vaccinale
-Produzione e uso: Uova embrionate, Colture cellulari, Catena del freddo, Calendario vaccinale, Eradicazione del vaiolo
-Storia e sicurezza: Variolizzazione, Vaiolo bovino, Eventi avversi al vaccino, Esitazione vaccinale, Truffa di Wakefield
-Altri vaccini: Vaccino DTP, Vaccino anti-epatite B, Vaccino anti-Hib, Vaccino meningococcico, Vaccino pneumococcico, Vaccino anti-rotavirus, Vaccino anti-varicella, Vaccino contro la febbre gialla
+Storia e uso: Variolizzazione, Vaiolo bovino, Eradicazione del vaiolo, Catena del freddo, Calendario vaccinale, Eventi avversi al vaccino, Esitazione vaccinale, Truffa di Wakefield
 
 ## Anticoagulanti
 Iniettabili: Eparina, Eparina a basso peso molecolare, Fondaparinux, Bivalirudina, Argatroban
@@ -89,7 +89,7 @@ Controllo e rischi: INR, Tempo di tromboplastina parziale, Emorragia, Solfato di
 
 ## Stimolanti
 Quotidiani: Caffeina, Nicotina, Teofillina, Teobromina
-Tradizionali: Foglie di coca, Khat, Noce di betel, Noce di cola, Yerba mate, Efedra
+Tradizionali: Foglie di coca, Khat, Noce di betel, Noce di cola, Yerba mate, Efedra, Masticazione del betel
 Medicinali: Metilfenidato, Amfetamina, Lisdexamfetamina, Modafinil, Efedrina, Pseudoefedrina
 Illegali: Cocaina, Crack, Metanfetamina, MDMA, Mefedrone
 Meccanismi: Dopamina, Noradrenalina, Trasportatore della dopamina, Recettori dell'adenosina, Adrenalina
@@ -106,7 +106,7 @@ Dipendenza e risposta: Disturbo da uso di oppioidi, Sindrome da astinenza, Nalox
 ## Scoperta dei farmaci
 Punti di partenza: Bersaglio biologico, Prodotti naturali, Etnofarmacologia, Serendipità, Riposizionamento dei farmaci
 Cercare la molecola: Screening ad alta processività, Chimica combinatoria, Librerie di composti, Scoperta basata su frammenti, Screening virtuale, Screening fenotipico
-Progettarla: Progettazione razionale dei farmaci, Chimica farmaceutica, Farmacoforo, Relazione struttura-attività, Docking molecolare, Bioisostero
+Progettarla: Progettazione razionale dei farmaci, Chimica farmaceutica, Farmacoforo, Relazione struttura-attività, Docking molecolare, Bioisostero, PROTAC, Peptidomimetici
 Migliorarla: Composto guida, Ottimizzazione del composto guida, ADME, Solubilità, Profarmaco
 Studi preclinici: Sviluppo preclinico, Prove in vitro, Sperimentazione animale, Organo su chip, Test di Ames
 Esempi: Penicillina, Artemisinina, Imatinib, Captopril, Salvarsan, Paclitaxel
@@ -128,11 +128,11 @@ Documenti: Foglietto illustrativo, Farmacopea, Denominazione comune internaziona
 Storia: Disastro dell'elisir sulfanilamide, Scandalo del talidomide, Emendamento Kefauver-Harris, Direttiva 65/65/CEE
 
 ## Farmaci biologici
-Tipi: Anticorpi monoclonali, Proteine ricombinanti, Emoderivati, Proteine di fusione, Terapie cellulari, Terapia genica
+Tipi: Anticorpi monoclonali, Proteine ricombinanti, Emoderivati, Proteine di fusione, Terapie cellulari, Terapia genica, Cellule CAR-T
 Farmaci: Insulina ricombinante, Eritropoietina, Adalimumab, Trastuzumab, Rituximab, Pembrolizumab, Interferone beta
 Produzione: Ibridoma, DNA ricombinante, Cellule CHO, Bioreattore, Purificazione delle proteine, Phage display
 Ingegneria degli anticorpi: Anticorpi umanizzati, Anticorpi chimerici, Anticorpi coniugati a farmaci, Anticorpi bispecifici, Nanocorpi
-RNA e DNA: Oligonucleotidi antisenso, RNA interferente, Farmaci a mRNA, Aptameri
+RNA e DNA: Oligonucleotidi antisenso, RNA interferente, Farmaci a mRNA, Aptameri, Terapia CRISPR, Exagamglogene autotemcel
 Uso: Farmaco biosimilare, Immunogenicità, Catena del freddo, Reazione all'infusione
 
 ## Compresse
@@ -164,11 +164,11 @@ Preparazioni liquide: Sciroppo, Tintura, Sospensione, Emulsione, Collirio, Infus
 Per la pelle: Unguento, Crema, Gel, Pasta, Lozione, Cataplasma
 Altre forme: Supposta, Capsula, Aerosol, Spray nasale, Ovulo vaginale
 Tecniche: Mortaio e pestello, Bilancia farmaceutica, Distillazione, Estrazione, Liofilizzazione, Micronizzazione
-Farmacia: Preparazione magistrale, Preparazione officinale, Farmacopea, Eccipiente, Farmacista, Stabilità dei farmaci
+Farmacia: Preparazione magistrale, Preparazione officinale, Farmacopea, Eccipiente, Farmacista, Stabilità dei farmaci, Forma farmaceutica
 Storia: Teriaca, Speziale, De materia medica, Medicina islamica, Ricettario Fiorentino
 
 ## Effetti collaterali
-Tipi: Reazione avversa al farmaco, Effetti legati alla dose, Reazioni idiosincratiche, Allergia ai farmaci, Effetto nocebo, Effetto rimbalzo
+Tipi: Reazione avversa al farmaco, Effetti legati alla dose, Reazioni idiosincratiche, Allergia ai farmaci, Effetto nocebo, Effetto rimbalzo, Effetto avverso
 Disturbi frequenti: Nausea, Sonnolenza, Secchezza delle fauci, Stipsi, Cefalea, Eruzione da farmaci
 Danni agli organi: Epatotossicità, Nefrotossicità, Cardiotossicità, Ototossicità, Mielosoppressione, Prolungamento del QT
 Reazioni gravi: Anafilassi, Sindrome di Stevens-Johnson, Sindrome neurolettica maligna, Rabdomiolisi, Agranulocitosi
@@ -190,7 +190,7 @@ Cervello: Sistema di ricompensa, Dopamina, Nucleo accumbens, Area tegmentale ven
 Farmaci per curarla: Metadone, Buprenorfina, Naltrexone, Disulfiram, Vareniclina, Terapia sostitutiva della nicotina
 Percorsi di cura: Disintossicazione, Riduzione del danno, Comunità terapeutica, Alcolisti Anonimi, Colloquio motivazionale
 Potenziale d'abuso: Abuso di farmaci da prescrizione, Autosomministrazione, Rat Park, Sostanze controllate, Convenzione unica sugli stupefacenti, Sostanze psicoattive, Farmaci deprimenti, Uso ricreativo di droghe
-Modi di fumare: Sigaretta, Sigaro, Pipa, Narghilè, Sigaretta elettronica
+Modi di fumare: Sigaretta, Sigaro, Pipa, Narghilè, Sigaretta elettronica, Fumo
 
 ## Farmacovigilanza
 Segnalare: Segnalazione spontanea, Yellow Card, MedWatch, EudraVigilance, VAERS
@@ -231,3 +231,156 @@ Prove: Sperimentazione animale, Test di Draize, Metodo a dose fissa, Principio d
 Limiti di sicurezza: Dose giornaliera accettabile, Dose di riferimento, Fattore di sicurezza, Valore limite di soglia, Limite massimo di residuo
 Etichette: GHS, Simboli di pericolo, Classi di tossicità, Scheda di sicurezza
 Sostanze di confronto: Tossicità dell'acqua, Tossicità della caffeina, Tossicità del sale, La dose fa il veleno
+
+## Fondamenti della farmacologia
+Nozioni di base: Farmaco, Droga, Farmacoterapia, Classe di farmaci, Principio attivo, Meccanismo d'azione, Indicazione terapeutica
+Discipline: Farmacologia clinica, Tossicologia, Neurofarmacologia, Psicofarmacologia, Farmacogenomica, Farmacoeconomia
+Nomi e classificazione: Denominazione comune internazionale, Nomenclatura dei farmaci, Classificazione ATC, Farmaco con ricetta, Farmaco da banco
+Uso dei farmaci: Automedicazione, Terapia sintomatica, Aderenza alla terapia, Politerapia, Farmaci essenziali
+
+## Antivirali
+Contro gli herpesvirus: Aciclovir, Valaciclovir, Famciclovir, Ganciclovir, Foscarnet, Letermovir
+Contro influenza e COVID-19: Oseltamivir, Zanamivir, Baloxavir, Amantadina, Remdesivir, Nirmatrelvir, Molnupiravir
+Contro l'HIV: Zidovudina, Tenofovir, Emtricitabina, Efavirenz, Darunavir, Maraviroc, Dolutegravir, Lenacapavir
+Contro le epatiti: Lamivudina, Entecavir, Ribavirina, Sofosbuvir, Daclatasvir
+Bersagli: Neuraminidasi, Trascrittasi inversa, Proteasi dell'HIV, Integrasi, DNA polimerasi
+Strategie: Terapia antiretrovirale, Profilassi pre-esposizione, Profilassi post-esposizione, Analoghi nucleosidici, Inibitori della proteasi, Interferoni
+
+## Antifungini
+Azoli: Fluconazolo, Itraconazolo, Voriconazolo, Posaconazolo, Chetoconazolo, Clotrimazolo, Miconazolo
+Polieni: Amfotericina B, Nistatina, Natamicina
+Per le micosi profonde: Caspofungina, Micafungina, Anidulafungina, Flucitosina
+Per pelle e unghie: Terbinafina, Griseofulvina, Ciclopirox, Tolnaftato, Amorolfina
+Bersagli: Ergosterolo, Beta-glucano, Chitina
+Micosi trattate: Candidosi, Aspergillosi, Criptococcosi, Mucormicosi, Piede d'atleta, Onicomicosi, Candida auris
+
+## Antiparassitari
+Antimalarici: Chinino, Clorochina, Primachina, Meflochina, Artemisinina, Artemetere, Atovaquone, Tafenochina
+Contro i protozoi: Nitazoxanide, Metronidazolo, Tinidazolo, Pentamidina, Suramina, Benznidazolo, Miltefosina, Fexinidazolo
+Antielmintici: Mebendazolo, Albendazolo, Pirantel, Praziquantel, Niclosamide, Dietilcarbamazina, Ivermectina
+Contro pidocchi e scabbia: Permetrina, Benzoato di benzile, Malatione, Spinosad
+Impiego: Profilassi antimalarica, Somministrazione di massa, Sverminazione
+
+## Antisettici
+Tipi di prodotto: Antimicrobico, Disinfettante, Disinfettante per mani, Biocida, Virucida
+Alcoli e ossidanti: Alcol per uso medico, Alcol isopropilico, Acqua ossigenata, Ipoclorito di sodio, Permanganato di potassio
+Iodio e sali: Iodopovidone, Tintura di iodio, Nitrato d'argento, Merbromina, Acido borico
+Antisettici organici: Fenolo, Clorexidina, Benzalconio cloruro, Esetidina, Timolo, Triclosan
+Impieghi: Asepsi, Collutorio, Infezione del sito chirurgico
+
+## Anestetici
+Categorie: Anestetici generali, Anestetici locali, Miorilassanti, Sedativi
+Inalatori: Protossido di azoto, Etere etilico, Cloroformio, Alotano, Isoflurano, Sevoflurano, Desflurano, Xeno
+Endovenosi: Tiopental, Propofol, Ketamina, Etomidato, Midazolam, Dexmedetomidina, Remimazolam
+Locali: Cocaina, Procaina, Benzocaina, Lidocaina, Mepivacaina, Bupivacaina, Ropivacaina, Articaina
+Rilassanti muscolari: Succinilcolina, Rocuronio, Vecuronio, Atracurio, Neostigmina, Sugammadex
+Meccanismi e rischi: Teorie dell'anestesia generale, Canali del sodio, Recettore NMDA, Ipertermia maligna
+
+## Ansiolitici e ipnotici
+Benzodiazepine: Clordiazepossido, Diazepam, Lorazepam, Alprazolam, Clonazepam, Triazolam
+Ipnotici: Zolpidem, Zopiclone, Suvorexant, Daridorexant, Ramelteon, Melatonina, Doxilamina
+Barbiturici: Barbital, Fenobarbital, Pentobarbital, Secobarbital, Amobarbital
+Ansiolitici di altre classi: Buspirone, Idrossizina, Meprobamato, Pregabalin, Propranololo
+Meccanismi e rischi: Recettore GABA-A, Orexina, Dipendenza da benzodiazepine, Astinenza da benzodiazepine, Flumazenil
+
+## Antipsicotici
+Tipici: Clorpromazina, Aloperidolo, Flufenazina, Perfenazina, Pimozide, Sulpiride
+Atipici: Clozapina, Risperidone, Olanzapina, Quetiapina, Ziprasidone, Aripiprazolo, Paliperidone, Lurasidone
+Stabilizzatori dell'umore: Litio, Acido valproico, Carbamazepina, Lamotrigina
+Meccanismi: Ipotesi dopaminergica, Recettore D2, Recettore 5-HT2A, Xanomelina
+Effetti indesiderati: Sintomi extrapiramidali, Discinesia tardiva, Acatisia, Sindrome neurolettica maligna, Iperprolattinemia
+
+## Farmaci neurologici
+Antiepilettici classici: Bromuro di potassio, Fenobarbital, Fenitoina, Primidone, Etosuccimide, Carbamazepina, Acido valproico
+Antiepilettici recenti: Lamotrigina, Levetiracetam, Topiramato, Lacosamide, Perampanel, Cenobamato, Cannabidiolo, Fenfluramina
+Contro il Parkinson: Levodopa, Carbidopa, Entacapone, Pramipexolo, Ropinirolo, Rasagilina, Apomorfina, Triesifenidile
+Contro le demenze: Donepezil, Rivastigmina, Galantamina, Memantina, Lecanemab, Donanemab
+Contro la sclerosi multipla: Interferone beta, Glatiramer, Natalizumab, Fingolimod, Ocrelizumab, Dimetilfumarato
+Contro SMA e SLA: Riluzolo, Nusinersen, Onasemnogene abeparvovec, Tofersen
+
+## Allucinogeni
+Psichedelici: LSD, Psilocibina, Mescalina, DMT, 5-MeO-DMT, 2C-B
+Dissociativi: Fenciclidina, Ketamina, Destrometorfano, Salvinorina A
+Deliranti: Scopolamina, Atropina, Datura, Amanita muscaria
+Cannabinoidi: THC, Cannabidiolo, Marijuana, Hashish, Cannabis terapeutica, Cannabinoidi sintetici
+Usi tradizionali: Peyote, Ayahuasca, Funghi allucinogeni, Iboga, Kava, Enteogeni
+Effetti e terapia: Allucinazioni, Stato alterato di coscienza, Terapia psichedelica, Microdosaggio, Disturbo percettivo persistente
+
+## Farmaci cardiovascolari
+Classi di antipertensivi: ACE-inibitori, Sartani, Calcio-antagonisti, Betabloccanti, Alfa-bloccanti, Idralazina, Clonidina
+Antipertensivi diffusi: Captopril, Enalapril, Ramipril, Losartan, Valsartan, Amlodipina, Metoprololo, Bisoprololo
+Diuretici: Furosemide, Idroclorotiazide, Spironolattone, Amiloride, Acetazolamide, Mannitolo
+Contro il colesterolo: Statine, Atorvastatina, Simvastatina, Ezetimibe, Fibrati, Evolocumab, Inclisiran, Acido bempedoico
+Antiaritmici: Amiodarone, Flecainide, Verapamil, Adenosina, Sotalolo
+Angina e scompenso: Nitroglicerina, Isosorbide dinitrato, Ivabradina, Digossina, Dobutamina, Sacubitril e valsartan
+
+## Farmaci respiratori
+Broncodilatatori: Salbutamolo, Salmeterolo, Formoterolo, Ipratropio, Tiotropio, Teofillina
+Antinfiammatori per l'asma: Beclometasone, Fluticasone, Budesonide, Acido cromoglicico, Montelukast, Omalizumab, Mepolizumab
+Antistaminici: Difenidramina, Clorfenamina, Loratadina, Cetirizina, Fexofenadina
+Tosse e catarro: Codeina, Destrometorfano, Guaifenesina, Ambroxolo, Bromexina, Acetilcisteina, Carbocisteina
+Decongestionanti: Pseudoefedrina, Fenilefrina, Ossimetazolina, Xilometazolina
+Per la fibrosi cistica: Dornase alfa, Ivacaftor, Elexacaftor
+Dispositivi: Inalatore predosato, Inalatore a polvere, Nebulizzatore, Distanziatore
+
+## Farmaci gastrointestinali
+Contro l'acidità: Antiacidi, Cimetidina, Ranitidina, Famotidina, Inibitori della pompa protonica, Omeprazolo, Pantoprazolo, Sucralfato
+Contro nausea e vomito: Dimenidrinato, Metoclopramide, Domperidone, Ondansetron, Aprepitant, Scopolamina
+Lassativi: Senna, Olio di ricino, Lattulosio, Macrogol, Bisacodile, Psillio
+Contro la diarrea: Loperamide, Racecadotril, Subsalicilato di bismuto, Reidratazione orale
+Per le malattie croniche intestinali: Mesalazina, Sulfasalazina, Infliximab, Vedolizumab
+Spasmi e fegato: Butilscopolamina, Simeticone, Acido ursodesossicolico, Enzimi pancreatici
+
+## Farmaci dermatologici
+Contro l'acne: Tretinoina, Isotretinoina, Adapalene, Perossido di benzoile, Acido azelaico
+Contro le infezioni cutanee: Neomicina polimixina e bacitracina, Mupirocina, Acido fusidico, Sulfadiazina argentica
+Lenitivi ed emollienti: Calamina, Ossido di zinco, Vaselina, Lanolina, Pantenolo, Allantoina
+Contro psoriasi e dermatiti: Corticosteroidi topici, Calcipotriolo, Catrame di carbone, Terapia PUVA, Secukinumab, Dupilumab
+Per verruche e cheratosi: Acido salicilico, Podofillotossina, Imiquimod, Cantaridina
+
+## Farmaci urogenitali
+Vescica e prostata: Tamsulosina, Finasteride, Dutasteride, Oxibutinina, Solifenacina, Mirabegron
+Funzione sessuale: Afrodisiaco, Alprostadil, Sildenafil, Tadalafil, Flibanserina
+Contraccettivi: Pillola combinata, Minipillola, Etinilestradiolo, Levonorgestrel, Ulipristal, Spermicida
+Utero e parto: Ossitocina, Carbetocina, Misoprostolo, Mifepristone, Atosiban, Metilergometrina
+Fertilità: Clomifene, Letrozolo, Ormone follicolo-stimolante, Gonadotropina corionica umana
+
+## Farmaci ormonali
+Tiroide: Levotiroxina, Liotironina, Tiamazolo, Propiltiouracile, Iodio-131
+Ormoni sessuali: Estradiolo, Progesterone, Testosterone, Medrossiprogesterone, Raloxifene, Steroidi anabolizzanti, Terapia ormonale sostitutiva
+Ipofisi e ipotalamo: Ormone della crescita, Desmopressina, Octreotide, Cabergolina, Bromocriptina, Leuprorelina
+Surrene: Idrocortisone, Fludrocortisone, Prednisolone
+Ossa e calcio: Bisfosfonati, Acido alendronico, Calcitonina, Teriparatide, Denosumab, Romosozumab, Cinacalcet
+
+## Antidiabetici
+Insuline: Insulina, Insulina NPH, Insulina lispro, Insulina glargine, Insulina degludec
+Per bocca: Metformina, Sulfaniluree, Gliclazide, Repaglinide, Pioglitazone, Acarbosio, Sitagliptin
+Incretine: Agonisti del GLP-1, Exenatide, Liraglutide, Dulaglutide, Semaglutide, Tirzepatide, Retatrutide, Orforglipron
+Gliflozine: Dapagliflozin, Empagliflozin, Canagliflozin
+Contro l'obesità: Orlistat, Fentermina, Naltrexone e bupropione, Setmelanotide, Cagrilintide
+Rischi e rimedi: Ipoglicemia, Acidosi lattica, Glucagone
+
+## Immunosoppressori
+Inibitori della calcineurina: Ciclosporina, Tacrolimus, Pimecrolimus, Voclosporina
+Antiproliferativi: Azatioprina, Acido micofenolico, Ciclofosfamide, Metotressato, Sirolimus, Everolimus
+Biologici: Globulina antitimocitaria, Basiliximab, Infliximab, Rituximab, Belatacept, Ustekinumab
+Inibitori delle JAK: Tofacitinib, Baricitinib, Upadacitinib
+Immunostimolanti: Filgrastim, Interferone alfa, Interleuchina 2, Immunoglobuline umane
+Usi e rischi: Rigetto del trapianto, Malattie autoimmuni, Malattia del trapianto contro l'ospite, Infezioni opportunistiche
+
+## Antitumorali
+Alchilanti e platino: Melfalan, Clorambucile, Busulfano, Ciclofosfamide, Cisplatino, Carboplatino, Oxaliplatino, Temozolomide
+Antimetaboliti: Metotressato, Mercaptopurina, Fluorouracile, Citarabina, Gemcitabina, Capecitabina
+Da piante e microbi: Vincristina, Vinblastina, Paclitaxel, Docetaxel, Doxorubicina, Etoposide, Irinotecan, Bleomicina
+Terapie mirate: Imatinib, Erlotinib, Osimertinib, Ibrutinib, Olaparib, Palbociclib, Bortezomib, Sotorasib
+Immunoterapia: Ipilimumab, Nivolumab, Pembrolizumab, Cellule CAR-T, Blinatumomab, Trastuzumab deruxtecan, Vaccini antitumorali
+Terapia ormonale: Tamoxifene, Anastrozolo, Fulvestrant, Bicalutamide, Enzalutamide
+Effetti indesiderati: Mielosoppressione, Neutropenia febbrile, Mucosite, Nausea da chemioterapia, Alopecia da chemioterapia
+
+## Farmacognosia
+Sostanze vegetali: Alcaloidi, Glicosidi, Tannini, Saponine, Terpeni, Flavonoidi, Oli essenziali
+Piante all'origine di farmaci: Papavero da oppio, China, Digitale, Salice bianco, Artemisia annuale, Pervinca del Madagascar, Tasso del Pacifico, Rauwolfia serpentina
+Farmacopea cinese: Shennong Bencao Jing, Bencao Gangmu, Ginseng, Efedra cinese, Astragalo cinese, Angelica cinese, Reishi, Goji
+Farmacopea indiana e islamica: Charaka Samhita, Canone della medicina, Neem, Ashwagandha, Tulsi, Curcuma, Triphala, Nigella
+Farmacopea africana e americana: Artiglio del diavolo, Prunus africana, Pelargonium sidoides, Iboga, Curaro, Ipecacuana, Guaiaco, Echinacea
+Rimedi erboristici: Camomilla, Valeriana, Arnica, Aloe vera, Cardo mariano, Passiflora, Zenzero, Eucalipto

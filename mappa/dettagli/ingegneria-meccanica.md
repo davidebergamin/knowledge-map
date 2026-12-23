@@ -43,7 +43,7 @@ Sistemi: Lubrificazione a sbattimento, Lubrificazione forzata, Carter secco, Fil
 Leva: Leva di primo genere, Leva di secondo genere, Leva di terzo genere, Fulcro, Legge della leva, Bilancia
 Ruota e carrucola: Ruota, Asse nella ruota, Carrucola, Paranco, Argano
 Piano inclinato: Piano inclinato, Cuneo, Vite, Vite di Archimede
-Principi: Vantaggio meccanico, Lavoro, Conservazione dell'energia, Regola aurea della meccanica, Rendimento meccanico
+Principi: Vantaggio meccanico, Lavoro, Conservazione dell'energia, Regola aurea della meccanica, Rendimento meccanico, Macchina
 Applicazioni: Shaduf, Torchio, Forbici, Carriola, Catapulta, Cric, Pressa
 
 ## Ingranaggi
@@ -81,8 +81,8 @@ A mano: Martello, Cacciavite, Chiave inglese, Chiave a brugola, Pinza, Lima, Mor
 Elettrici: Trapano, Smerigliatrice angolare, Avvitatore, Sega circolare, Levigatrice, Chiave a impulsi, Sparachiodi, Rivettatrice
 Da taglio: Punta da trapano, Maschio e filiera, Alesatore, Fresa, Inserti, Brocca
 Materiali da taglio: Acciaio rapido, Carburo di tungsteno, Ceramica da taglio, Nitruro di boro cubico, Diamante sintetico, Mola, Abrasivo
-Di misura: Calibro a corsoio, Micrometro, Comparatore, Blocchetti di riscontro, Chiave dinamometrica
-Viti e bulloni: Vite, Bullone, Dado, Rondella, Filettatura metrica, Rivetto, Impronta a croce
+Di misura: Calibro a corsoio, Micrometro, Comparatore, Blocchetti di riscontro, Chiave dinamometrica, Metro pieghevole
+Per tracciare e fare leva: Piede di porco, Levachiodi, Tracciatore a filo, Punta a tracciare, Punzone, Gancio da carico
 
 ## Molle e valvole
 Molle: Molla elicoidale, Molla a balestra, Barra di torsione, Molla a tazza, Molla a spirale, Molla a gas
@@ -94,7 +94,7 @@ Comando: Elettrovalvola, Valvola di controllo, Distributore, Valvole a fungo, Di
 ## Motore a combustione interna
 Cicli: Ciclo Otto, Ciclo Diesel, Ciclo Atkinson, Ciclo Miller, Motore a quattro tempi, Motore a due tempi
 Parti: Cilindro, Pistone, Biella, Albero motore, Albero a camme, Testata, Fasce elastiche
-Alimentazione: Carburatore, Iniezione elettronica, Common rail, Turbocompressore, Compressore volumetrico, Collettore di aspirazione
+Alimentazione: Carburatore, Iniezione elettronica, Common rail, Turbocompressore, Compressore volumetrico, Collettore di aspirazione, Iniezione diretta
 Accensione e combustione: Candela, Bobina d'accensione, Rapporto di compressione, Battito in testa, Numero di ottano, Numero di cetano
 Architetture: Motore in linea, Motore a V, Motore boxer, Motore Wankel, Motore stellare, Motore alternativo, Motore a pistone rotante
 Prestazioni e scarico: Cilindrata, Coppia motrice, Marmitta catalitica, Filtro antiparticolato, Ricircolo dei gas di scarico, Raffreddamento del motore
@@ -140,7 +140,7 @@ Scambiatori: Scambiatore a fascio tubiero, Scambiatore a piastre, Controcorrente
 ## Refrigerazione
 Cicli: Ciclo frigorifero, Ciclo a compressione di vapore, Ciclo ad assorbimento, Ciclo di Carnot inverso, Coefficiente di prestazione
 Parti: Compressore, Condensatore, Valvola di espansione, Evaporatore
-Refrigeranti: Ammoniaca, Clorofluorocarburi, Idrofluorocarburi, Anidride carbonica, Protocollo di Montréal
+Refrigeranti: Ammoniaca, Clorofluorocarburi, Idrofluorocarburi, Anidride carbonica, Protocollo di Montréal, Isobutano, Idrofluoroolefine
 Altri metodi: Effetto Peltier, Refrigerazione magnetica, Raffreddamento evaporativo, Effetto Joule-Thomson, Miscela frigorifera
 Criogenia: Liquefazione dei gas, Ciclo Linde, Azoto liquido, Elio liquido, Refrigeratore a diluizione, Criorefrigeratore
 Usi e storia: Frigorifero, Catena del freddo, Surgelazione, Nave frigorifera, Ghiacciaia, Yakhchāl, Commercio del ghiaccio
@@ -154,7 +154,7 @@ Impiego: Riscaldamento a bassa temperatura, Acqua calda sanitaria, Teleriscaldam
 ## Climatizzazione
 Aria umida: Psicrometria, Diagramma di Mollier, Umidità relativa, Punto di rugiada, Temperatura di bulbo umido, Entalpia
 Comfort: Comfort termico, Temperatura operante, Qualità dell'aria interna, Sindrome dell'edificio malato, Ricambio d'aria
-Trattamento dell'aria: Deumidificazione, Umidificazione, Filtro HEPA, Unità di trattamento aria, Recuperatore di calore
+Trattamento dell'aria: Deumidificazione, Umidificazione, Filtro HEPA, Unità di trattamento aria, Recuperatore di calore, Ruota essiccante
 Sistemi: Condizionatore split, Refrigeratore d'acqua, Ventilconvettore, Sistema a portata variabile, Trave fredda, Climatizzazione dell'auto, Ventilatore a soffitto
 Sistemi tradizionali: Torre del vento, Punkah, Ipocausto, Mashrabiya, Ondol
 Progetto: Carico termico, Camera bianca, Ventilazione naturale, Legionella, Isola di calore
@@ -228,13 +228,59 @@ Difetti: Porosità, Cavità di ritiro, Inclusioni, Giunto freddo
 Leghe e opere: Ghisa, Bronzo, Zama, Campane, Bronzi rituali cinesi, Bronzi del Benin, Caratteri mobili
 
 ## Stampa 3D
-Tecnologie: Modellazione a deposizione fusa, Stereolitografia, Sinterizzazione laser selettiva, Fusione laser selettiva, Fusione a fascio di elettroni, Binder jetting, Digital light processing
-Materiali: PLA, ABS, Resine fotopolimeriche, Nylon, Polveri metalliche, Filamento
+Tecnologie: Modellazione a deposizione fusa, Stereolitografia, Sinterizzazione laser selettiva, Fusione laser selettiva, Fusione a fascio di elettroni, Binder jetting, Digital light processing, Deposizione a energia diretta
+Materiali: PLA, ABS, Resine fotopolimeriche, Nylon, Polveri metalliche, Filamento, Poliuretano termoplastico, PETG
 Stampante: Estrusore, Ugello, Piatto riscaldato, Stampante delta, RepRap
 Preparazione: Modello STL, Slicing, Riempimento, Supporti, Orientamento del pezzo, Post-lavorazione
 Applicazioni: Prototipazione rapida, Biostampa, Stampa 3D in edilizia, Protesi stampate, Stampa 3D di alimenti, Stampa 4D
 
 ## Serrature
 Meccanismi: Serratura a pistoncini, Serratura a dischi, Serratura a leve, Serratura a mappa, Serratura a combinazione
-Chiusure: Lucchetto, Catenaccio, Scrocco, Serratura elettronica, Serratura a tempo
+Chiusure: Lucchetto, Catenaccio, Scrocco, Serratura elettronica, Serratura a tempo, Lucchetto a combinazione
 Chiavi e sicurezza: Chiave, Passe-partout, Grimaldello, Chiave a percussione, Cassaforte, Caveau
+
+## Apparecchi di sollevamento
+Macchine: Gru a ponte, Paranco, Argano, Martinetto, Autogru, Piattaforma aerea, Carrello elevatore
+Accessori: Gancio di sollevamento, Grillo, Golfare, Moschettone, Tenditore, Bozzello, Elettromagnete di sollevamento
+Catene e funi: Catena, Spago, Corda, Fune metallica, Nodo, Cinghia a cricchetto
+
+## Collegamenti meccanici
+Viti e bulloni: Vite, Bullone, Dado, Rondella, Filettatura metrica, Rivetto, Impronta a croce, Dado autobloccante
+Elementi di fissaggio: Organo di collegamento, Punto metallico, Chiodo, Tassello, Coppiglia, Spina, Fascetta stringicavo, Anello elastico
+Cerniere e snodi: Cerniera, Giunto sferico, Giunto cardanico, Cerniera a pianoforte
+Unioni permanenti: Saldatura, Brasatura, Incollaggio, Accoppiamento forzato, Crimpatura
+Unioni rapide: Innesto a baionetta, Incastro a scatto, Velcro, Bottone a pressione
+
+## Oleodinamica e pneumatica
+Oleodinamica: Fluido idraulico, Cilindro idraulico, Motore idraulico, Pressa idraulica, Accumulatore idraulico, Servovalvola
+Pneumatica: Aria compressa, Cilindro pneumatico, Motore pneumatico, Martello pneumatico, Posta pneumatica, Fluidica
+Circuiti: Principio di Pascal, Tubo flessibile, Valvola direzionale, O-ring, Innesto rapido
+
+## Caldaie
+Tipi: Caldaia a tubi di fumo, Caldaia a tubi d'acqua, Caldaia a condensazione, Combustione a letto fluido, Caldaia a recupero, Caldaia supercritica
+Parti: Surriscaldatore, Economizzatore, Corpo cilindrico, Bruciatore, Preriscaldatore d'aria, Scaricatore di condensa
+Combustione: Rapporto aria-combustibile, Tiraggio, Fumi, Incrostazioni, Camera di combustione
+Sicurezza: Recipiente a pressione, Esplosione della caldaia, Valvola di sicurezza, Codice ASME, Acqua di alimento
+
+## Deformazione plastica
+Massiva: Forgiatura, Laminazione, Estrusione, Trafilatura, Coniatura, Estrusione a impatto
+Lamiera: Lamiera, Piegatura, Imbutitura, Punzonatura, Tranciatura, Idroformatura, Tornitura in lastra, Profilatura a rulli
+Macchine: Pressa, Pressa piegatrice, Maglio, Punzonatrice, Stampo
+Comportamento del metallo: Incrudimento, Lavorazione a caldo, Lavorazione a freddo, Superplasticità, Snervamento
+
+## Stampaggio delle plastiche
+Processi: Stampaggio a iniezione, Estrusione di plastica, Soffiaggio, Rotostampaggio, Termoformatura, Stampaggio a compressione, Stampaggio a trasferimento, Stampaggio a iniezione reattiva
+Stampo: Canale di colata, Estrattore, Angolo di sformo, Linea di giunzione, Bava, Canali caldi
+Compositi: Pultrusione, Avvolgimento di filamenti, Autoclave, Infusione sottovuoto, Preimpregnato
+Unione delle plastiche: Saldatura delle plastiche, Saldatura a ultrasuoni, Sovrastampaggio
+
+## Rettifica e finitura
+Rettifica: Rettifica in piano, Rettifica cilindrica, Rettifica senza centri, Mola abrasiva, Levigatura, Lappatura, Superfinitura
+Finitura: Sabbiatura, Pallinatura, Burattatura, Lucidatura, Sbavatura, Elettrolucidatura
+Rivestimenti: Cromatura, Anodizzazione, Nichelatura chimica, Spruzzatura termica, Deposizione fisica da vapore, Fosfatazione, Brunitura
+Trattamenti termici: Tempra, Rinvenimento, Ricottura, Cementazione, Nitrurazione, Tempra a induzione
+
+## Micromeccanica
+Dispositivi: Micromacchina, MEMS, Micropompa, Microspecchi, Risonatore MEMS, Nanorobotica
+Processi: Microlavorazione di massa, Microlavorazione superficiale, LIGA, Incisione ionica profonda, Fotoincisione dei metalli, Ablazione laser
+Precisione: Meccanica di precisione, Tornitura a diamante, Micromanipolatore, Giunto a flessione, Dilatazione termica

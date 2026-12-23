@@ -66,13 +66,14 @@
 Ontologia	Che cosa esiste:	What exists			ok
 Ontologia	Sostanza	Substance	Sostanza (filosofia)	Substance theory	ok
 Ontologia	Universali	Universals	Universale	Universal (metaphysics)	ok
-Ontologia	Particolari	Particulars	Particolare	Particular	ok
 Ontologia	Oggetti astratti	Abstract objects		Abstract and concrete	ok
 Ontologia	Proprietà	Properties		Property (philosophy)	ok
 Ontologia	Relazioni	Relations	Relazione (filosofia)	Relation (philosophy)	ok
 Ontologia	Eventi	Events		Event (philosophy)	ok
 Ontologia	Mondi possibili	Possible worlds	Mondo possibile	Possible world	ok
+Ontologia	Realtà	Reality	Realtà	Reality	ok
 Ontologia	Il problema degli universali:	The problem of universals			ok
+Ontologia	Particolari	Particulars	Particolare	Particular	ok
 Ontologia	Realismo degli universali	Realism about universals	Realismo (filosofia)	Philosophical realism	ok
 Ontologia	Nominalismo	Nominalism	Nominalismo	Nominalism	ok
 Ontologia	Concettualismo	Conceptualism	Concettualismo	Conceptualism	ok
@@ -85,23 +86,31 @@ Ontologia	Pluralismo	Pluralism	Pluralismo (filosofia)	Philosophical pluralism	ok
 Ontologia	Materialismo	Materialism	Materialismo	Materialism	ok
 Ontologia	Idealismo	Idealism	Idealismo	Idealism	ok
 Ontologia	Fisicalismo	Physicalism	Fisicalismo	Physicalism	ok
+Ontologia	Non-dualismo	Nondualism	Non-dualismo	Nondualism	ok
+Ontologia	Naturalismo metafisico	Metaphysical naturalism	Naturalismo metafisico	Metaphysical naturalism	ok
 Ontologia	Parti e dipendenza:	Parts and dependence			ok
 Ontologia	Mereologia	Mereology	Mereologia	Mereology	ok
 Ontologia	Fondazione metafisica	Grounding		Grounding (metaphysics)	ok
 Ontologia	Sopravvenienza	Supervenience	Supervenienza	Supervenience	ok
 Ontologia	Emergenza	Emergence	Comportamento emergente	Emergence	ok
 Ontologia	Ontologia sociale	Social ontology		Social ontology	ok
+Ontologia	Tipo e occorrenza	Type–token distinction		Type–token distinction	ok
 Ontologia	Impegno ontologico:	Ontological commitment			ok
 Ontologia	Quantificazione ed esistenza	Quantification and existence	Impegno ontologico	Ontological commitment	ok
 Ontologia	Oggetti inesistenti	Nonexistent objects		Meinong's jungle	ok
 Ontologia	Categorie dell'essere	Categories of being	Categoria (filosofia)	Theory of categories	ok
 Ontologia	Metaontologia	Meta-ontology		Meta-ontology	ok
+Ontologia	Giungla di Meinong	Meinong's jungle		Meinong's jungle	ok
+Ontologia	Filosofia del processo	Process philosophy	Filosofia del processo	Process philosophy	ok
+Ontologia	Realismo speculativo	Speculative realism	Realismo speculativo	Speculative realism	ok
+Ontologia	Ontologia orientata agli oggetti	Object-oriented ontology		Object-oriented ontology	ok
 Essere	Distinzioni:	Distinctions			ok
 Essere	Essenza	Essence	Essenza (filosofia)	Essence	ok
 Essere	Esistenza	Existence	Esistenza	Existence	ok
 Essere	Potenza e atto	Potentiality and actuality	Atto e potenza	Potentiality and actuality	ok
 Essere	Necessità e contingenza	Necessity and contingency	Contingenza	Contingency (philosophy)	ok
 Essere	Accidente	Accident	Accidente (filosofia)	Accident (philosophy)	ok
+Essere	Qualità	Quality	Qualità (filosofia)	Quality (philosophy)	ok
 Essere	Essere e nulla:	Being and nothing			ok
 Essere	Nulla	Nothing	Nulla	Nothing	ok
 Essere	Perché c'è qualcosa	Why there is something		Why is there anything at all?	ok
@@ -114,6 +123,8 @@ Essere	Univocità dell'essere	Univocity of being	Univocità dell'essere	Univocit
 Essere	Argomento ontologico	Ontological argument	Prova ontologica	Ontological argument	ok
 Essere	Trascendentali	Transcendentals		Transcendentals	ok
 Essere	Grande catena dell'essere	Great chain of being	Scala naturae	Great chain of being	ok
+Essere	Filosofia della religione	Philosophy of religion	Filosofia della religione	Philosophy of religion	ok
+Essere	Esistenza di Dio	Existence of God	Esistenza di Dio	Existence of God	ok
 Essere	Heidegger:	Heidegger			ok
 Essere	Dasein	Dasein	Dasein	Dasein	ok
 Essere	Essere e tempo	Being and Time	Essere e tempo	Being and Time	ok
@@ -125,6 +136,8 @@ Essere	Brahman	Brahman	Brahman	Brahman	ok
 Essere	Vacuità	Emptiness	Śūnyatā	Śūnyatā	ok
 Essere	Wujud	Wujud	Wujud	Wujud	ok
 Essere	Mu	Mu	Mu (buddismo Zen)	Mu (negative)	ok
+Essere	Teotl	Teotl	Teotl	Teotl	ok
+Essere	Scuola di Kyoto	Kyoto School	Scuola di Kyoto	Kyoto School	ok
 Tempo	Che cosa esiste nel tempo:	What exists in time			ok
 Tempo	Presentismo	Presentism	Presentismo	Philosophical presentism	ok
 Tempo	Eternalismo	Eternalism		Eternalism (philosophy of time)	ok
@@ -136,6 +149,7 @@ Tempo	Freccia del tempo	Arrow of time	Freccia del tempo	Arrow of time	ok
 Tempo	Irrealtà del tempo	Unreality of time		The Unreality of Time	ok
 Tempo	Tempo ciclico	Cyclic time		Wheel of time	ok
 Tempo	Eternità	Eternity	Eternità	Eternity	ok
+Tempo	Filosofia dello spazio e del tempo	Philosophy of space and time	Concezione del tempo	Philosophy of space and time	ok
 Tempo	Tempo vissuto:	Lived time			ok
 Tempo	Durata	Duration		Duration (philosophy)	ok
 Tempo	Presente apparente	Specious present		Specious present	ok
@@ -235,12 +249,17 @@ Identità personale	Persona morale	Moral person		Personhood	ok
 Identità personale	Autocoscienza	Self-awareness	Autoconsapevolezza	Self-awareness	ok
 Identità personale	Atman	Ātman	Ātman	Ātman (Hinduism)	ok
 Identità personale	Morte	Death	Morte	Death	ok
+Identità personale	Individuo	Individual	Individuo	Individual	ok
+Identità personale	Sé	Self	Sé (coscienza)	Self	ok
 Giustificazione	Conoscenza:	Knowledge			ok
 Giustificazione	Credenza	Belief	Credenza	Belief	ok
 Giustificazione	Credenza vera giustificata	Justified true belief		Definitions of knowledge	ok
 Giustificazione	Problema di Gettier	Gettier problem	Problema di Gettier	Gettier problem	ok
 Giustificazione	Certezza	Certainty	Certezza	Certainty	ok
 Giustificazione	Conoscenza per contatto	Knowledge by acquaintance		Knowledge by acquaintance	ok
+Giustificazione	Opinione	Opinion	Opinione	Opinion	ok
+Giustificazione	Soggetto e oggetto	Subject and object		Subject and object (philosophy)	ok
+Giustificazione	Paradosso della lotteria	Lottery paradox		Lottery paradox	ok
 Giustificazione	Struttura delle ragioni:	The structure of reasons			ok
 Giustificazione	Fondazionalismo	Foundationalism	Fondazionalismo	Foundationalism	ok
 Giustificazione	Coerentismo	Coherentism	Coerentismo	Coherentism	ok
@@ -258,12 +277,16 @@ Giustificazione	Ragione	Reason	Ragione	Reason	ok
 Giustificazione	Introspezione	Introspection	Introspezione	Introspection	ok
 Giustificazione	Intuizione	Intuition	Intuizione	Intuition	ok
 Giustificazione	Pramana	Pramana	Pramana	Pramana	ok
+Giustificazione	Razionalità	Rationality	Razionalità	Rationality	ok
 Giustificazione	Correnti recenti:	Recent movements			ok
 Giustificazione	Epistemologia naturalizzata	Naturalized epistemology		Naturalized epistemology	ok
 Giustificazione	Epistemologia sociale	Social epistemology		Social epistemology	ok
 Giustificazione	Epistemologia femminista	Feminist epistemology	Epistemologia femminista	Feminist epistemology	ok
 Giustificazione	Ingiustizia epistemica	Epistemic injustice	Ingiustizia epistemica	Epistemic injustice	ok
 Giustificazione	Epistemologia bayesiana	Bayesian epistemology		Bayesian epistemology	ok
+Giustificazione	Epistemologia formale	Formal epistemology	Epistemologia formale	Formal epistemology	ok
+Giustificazione	Epistemologia genetica	Genetic epistemology	Epistemologia genetica	Genetic epistemology	ok
+Giustificazione	Agnotologia	Agnotology		Agnotology	ok
 Verità	Teorie:	Theories			ok
 Verità	Corrispondenza	Correspondence theory	Corrispondentismo	Correspondence theory of truth	ok
 Verità	Coerenza	Coherence theory		Coherence theory of truth	ok
@@ -294,6 +317,9 @@ Verità	Schema T	T-schema		T-schema	ok
 Verità	Dialeteismo	Dialetheism		Dialetheism	ok
 Verità	Menzogna	Lie	Bugia	Lie	ok
 Verità	Bullshit	Bullshit	Stronzate. Un saggio filosofico	On Bullshit	ok
+Verità	Paradosso di Epimenide	Epimenides paradox		Epimenides paradox	ok
+Verità	Paradosso di Moore	Moore's paradox	Paradosso di Moore	Moore's paradox	ok
+Verità	Paradosso di Fitch	Fitch's paradox of knowability	Paradosso della conoscibilità di Fitch	Fitch's paradox of knowability	ok
 Scetticismo	Scuole antiche:	Ancient schools			ok
 Scetticismo	Pirronismo	Pyrrhonism	Pirronismo	Pyrrhonism	ok
 Scetticismo	Accademia scettica	Academic skepticism		Academic skepticism	ok
@@ -329,6 +355,7 @@ Razionalismo	Conoscenza a priori	A priori knowledge	A priori e a posteriori	A pr
 Razionalismo	Deduzione	Deduction	Deduzione	Deductive reasoning	ok
 Razionalismo	Intuizione intellettuale	Intellectual intuition	Intuizione	Intuition	ok
 Razionalismo	Principio di ragion sufficiente	Principle of sufficient reason	Principio di ragion sufficiente	Principle of sufficient reason	ok
+Razionalismo	Principi primi	First principle	Concetto primitivo	First principle	ok
 Razionalismo	Cartesiani:	Cartesians			ok
 Razionalismo	Cartesianesimo	Cartesianism	Cartesianesimo	Cartesianism	ok
 Razionalismo	Occasionalismo	Occasionalism	Occasionalismo	Occasionalism	ok
@@ -368,6 +395,7 @@ Empirismo	Abitudine	Habit	Abito (filosofia)	Habit	ok
 Empirismo	Forca di Hume	Hume's fork	Forchetta di Hume	Hume's fork	ok
 Empirismo	Problema dell'induzione	Problem of induction		Problem of induction	ok
 Empirismo	Associazione di idee	Association of ideas	Associazione di idee	Association of ideas	ok
+Empirismo	Ricerca sull'intelletto umano	An Enquiry Concerning Human Understanding	Ricerca sull'intelletto umano	An Enquiry Concerning Human Understanding	ok
 Empirismo	Forme successive:	Later forms			ok
 Empirismo	Positivismo logico	Logical positivism	Positivismo logico	Logical positivism	ok
 Empirismo	Fenomenismo	Phenomenalism	Fenomenismo	Phenomenalism	ok
@@ -384,6 +412,8 @@ Logica	Induzione	Induction	Induzione	Inductive reasoning	ok
 Logica	Abduzione	Abduction	Abduzione	Abductive reasoning	ok
 Logica	Analogia	Analogy	Analogia (semantica)	Analogy	ok
 Logica	Fallacie	Fallacies	Fallacia	Fallacy	ok
+Logica	Fallacie informali	Informal fallacy		Informal fallacy	ok
+Logica	Appello alla natura	Appeal to nature		Appeal to nature	ok
 Logica	Principi:	Principles			ok
 Logica	Principio di identità	Law of identity	Principio d'identità	Law of identity	ok
 Logica	Principio di non contraddizione	Law of noncontradiction	Principio di non contraddizione	Law of noncontradiction	ok
@@ -403,6 +433,8 @@ Logica	Psicologismo	Psychologism	Psicologismo	Psychologism	ok
 Logica	Pluralismo logico	Logical pluralism		Logical pluralism	ok
 Logica	Implicazione materiale	Material conditional	Implicazione logica	Material conditional	ok
 Logica	Condizionali controfattuali	Counterfactual conditionals		Counterfactual conditional	ok
+Logica	Logica filosofica	Philosophical logic	Logica filosofica	Philosophical logic	ok
+Logica	Logica informale	Informal logic	Logica informale	Informal logic	ok
 Logica	Tradizioni:	Traditions			ok
 Logica	Organon	Organon	Organon	Organon	ok
 Logica	Logica stoica	Stoic logic		Stoic logic	ok
@@ -423,6 +455,8 @@ Filosofia della scienza	Programmi di ricerca	Research programmes		Research progr
 Filosofia della scienza	Incommensurabilità	Incommensurability		Commensurability (philosophy of science)	ok
 Filosofia della scienza	Anarchismo epistemologico	Epistemological anarchism		Epistemological anarchism	ok
 Filosofia della scienza	Rottura epistemologica	Epistemological break	Rottura epistemologica	Epistemological rupture	ok
+Filosofia della scienza	Problema della demarcazione	Demarcation problem	Problema della demarcazione	Demarcation problem	ok
+Filosofia della scienza	Paradigma	Paradigm	Paradigma	Paradigm	ok
 Filosofia della scienza	Spiegazione:	Explanation			ok
 Filosofia della scienza	Modello nomologico-deduttivo	Deductive-nomological model	Modello nomologico-deduttivo	Deductive-nomological model	ok
 Filosofia della scienza	Leggi di natura	Laws of nature		Scientific law	ok
@@ -440,6 +474,9 @@ Filosofia della scienza	Filosofia della biologia	Philosophy of biology	Filosofia
 Filosofia della scienza	Filosofia della matematica	Philosophy of mathematics	Filosofia della matematica	Philosophy of mathematics	ok
 Filosofia della scienza	Filosofia delle scienze sociali	Philosophy of social science		Philosophy of social science	ok
 Filosofia della scienza	Filosofia della medicina	Philosophy of medicine	Filosofia della medicina	Philosophy of medicine	ok
+Filosofia della scienza	Filosofia della tecnologia	Philosophy of technology		Philosophy of technology	ok
+Filosofia della scienza	Filosofia dell'informazione	Philosophy of information	Filosofia dell'informazione	Philosophy of information	ok
+Filosofia della scienza	Filosofia della chimica	Philosophy of chemistry	Filosofia della chimica	Philosophy of chemistry	ok
 Virtù	Virtù cardinali:	Cardinal virtues			ok
 Virtù	Prudenza	Prudence	Prudenza	Prudence	ok
 Virtù	Giustizia	Justice		Justice (virtue)	ok
@@ -468,6 +505,7 @@ Virtù	Ren	Ren		Ren (philosophy)	ok
 Virtù	Paramita	Pāramitā	Pāramitā	Pāramitā	ok
 Virtù	Bushido	Bushido	Bushido	Bushido	ok
 Virtù	Ubuntu	Ubuntu	Ubuntu (filosofia)	Ubuntu philosophy	ok
+Virtù	Adab	Adab	Adab (islam)	Adab (Islam)	ok
 Virtù	Virtù quotidiane:	Everyday virtues			ok
 Virtù	Onestà	Honesty	Onestà	Honesty	ok
 Virtù	Generosità	Generosity		Generosity	ok
@@ -481,6 +519,8 @@ Dovere	Obbligo morale	Moral obligation	Deontologia	Deontology	ok
 Dovere	Imperativo	Imperative	Imperativo categorico	Categorical imperative	ok
 Dovere	Buona volontà	Good will	Fondazione della metafisica dei costumi	Groundwork of the Metaphysics of Morals	ok
 Dovere	Rispetto	Respect	Rispetto	Respect	ok
+Dovere	Coscienza morale	Conscience	Coscienza morale	Conscience	ok
+Dovere	Etica normativa	Normative ethics		Normative ethics	ok
 Dovere	Imperativo kantiano:	Kantian imperative			ok
 Dovere	Imperativo categorico	Categorical imperative	Imperativo categorico	Categorical imperative	ok
 Dovere	Imperativo ipotetico	Hypothetical imperative	Imperativo ipotetico	Hypothetical imperative	ok
@@ -493,6 +533,7 @@ Dovere	Doveri perfetti e imperfetti	Perfect and imperfect duties		Kantian ethics
 Dovere	Doveri verso sé stessi	Duties to oneself	La metafisica dei costumi	Metaphysics of Morals	ok
 Dovere	Supererogazione	Supererogation		Supererogation	ok
 Dovere	Dovere di soccorso	Duty to rescue	Omissione di soccorso	Duty to rescue	ok
+Dovere	Principio responsabilità	Imperative of responsibility	Hans Jonas	Hans Jonas	ok
 Dovere	Conflitti:	Conflicts			ok
 Dovere	Dilemmi etici	Ethical dilemmas	Dilemma morale	Ethical dilemma	ok
 Dovere	Problema del carrello	Trolley problem	Problema del carrello ferroviario	Trolley problem	ok
@@ -506,6 +547,8 @@ Dovere	Comando divino	Divine command		Divine command theory	ok
 Dovere	Contrattualismo morale	Contractualism		Contractualism	ok
 Dovere	Regola d'oro	Golden Rule	Etica della reciprocità	Golden Rule	ok
 Dovere	Giri	Giri		Giri (Japanese)	ok
+Dovere	Etica secolare	Secular ethics	Etica secolare	Secular ethics	ok
+Dovere	Etica del discorso	Discourse ethics		Discourse ethics	ok
 Utilitarismo	Principi:	Principles			ok
 Utilitarismo	Consequenzialismo	Consequentialism	Consequenzialismo	Consequentialism	ok
 Utilitarismo	Principio di utilità	Principle of utility	Utilità (economia)	Utility	ok
@@ -567,6 +610,7 @@ Metaetica	Internismo motivazionale	Motivational internalism		Internalism and ext
 Metaetica	Egoismo etico	Ethical egoism		Ethical egoism	ok
 Metaetica	Egoismo psicologico	Psychological egoism		Psychological egoism	ok
 Metaetica	Amoralismo	Amoralism	Amoralità	Amorality	ok
+Metaetica	Egoismo	Egoism	Egoismo	Egoism	ok
 Etica applicata	Vita e medicina:	Life and medicine			ok
 Etica applicata	Bioetica	Bioethics	Bioetica	Bioethics	ok
 Etica applicata	Aborto	Abortion		Philosophical aspects of the abortion debate	ok
@@ -574,6 +618,7 @@ Etica applicata	Eutanasia	Euthanasia	Eutanasia	Euthanasia	ok
 Etica applicata	Consenso informato	Informed consent	Consenso informato	Informed consent	ok
 Etica applicata	Allocazione delle risorse sanitarie	Health care rationing		Health care rationing	ok
 Etica applicata	Ingegneria genetica umana	Human genetic engineering		Human genetic enhancement	ok
+Etica applicata	Etica della clonazione	Ethics of cloning		Ethics of cloning	ok
 Etica applicata	Ambiente e animali:	Environment and animals			ok
 Etica applicata	Etica ambientale	Environmental ethics	Etica ambientale	Environmental ethics	ok
 Etica applicata	Diritti degli animali	Animal rights	Diritti degli animali	Animal rights	ok
@@ -581,12 +626,16 @@ Etica applicata	Specismo	Speciesism	Specismo	Speciesism	ok
 Etica applicata	Ecologia profonda	Deep ecology	Ecologia profonda	Deep ecology	ok
 Etica applicata	Vegetarianismo etico	Ethical vegetarianism		Ethics of eating meat	ok
 Etica applicata	Generazioni future	Future generations		Intergenerational equity	ok
+Etica applicata	Biocentrismo	Biocentrism	Biocentrismo	Biocentrism (ethics)	ok
+Etica applicata	Filosofia ambientale	Environmental philosophy		Environmental philosophy	ok
 Etica applicata	Tecnologia:	Technology			ok
 Etica applicata	Etica dell'intelligenza artificiale	Ethics of artificial intelligence	Etica dell'intelligenza artificiale	Ethics of artificial intelligence	ok
 Etica applicata	Etica dell'informatica	Computer ethics	Etica del computer	Computer ethics	ok
 Etica applicata	Riservatezza	Privacy	Privacy	Privacy	ok
 Etica applicata	Armi autonome	Autonomous weapons		Lethal autonomous weapon	ok
 Etica applicata	Neuroetica	Neuroethics	Neuroetica	Neuroethics	ok
+Etica applicata	Etica della tecnologia	Ethics of technology		Ethics of technology	ok
+Etica applicata	Etica dei robot	Robot ethics	Roboetica	Robot ethics	ok
 Etica applicata	Società:	Society			ok
 Etica applicata	Etica degli affari	Business ethics		Business ethics	ok
 Etica applicata	Pena di morte	Capital punishment	Pena di morte	Capital punishment	ok
@@ -600,6 +649,7 @@ Etica applicata	Etica della ricerca	Research ethics	Etica della scienza	Research
 Etica applicata	Etica giornalistica	Journalistic ethics		Journalism ethics and standards	ok
 Etica applicata	Etica legale	Legal ethics		Legal ethics	ok
 Etica applicata	Whistleblowing	Whistleblowing		Whistleblowing	ok
+Etica applicata	Macroetica e microetica	Macroethics and microethics		Macroethics and microethics	ok
 Male	Tipi di male:	Kinds of evil			ok
 Male	Male morale	Moral evil		Moral evil	ok
 Male	Male naturale	Natural evil		Natural evil	ok
@@ -607,6 +657,7 @@ Male	Peccato	Sin	Peccato	Sin	ok
 Male	Crudeltà	Cruelty	Crudeltà	Cruelty	ok
 Male	Sofferenza	Suffering	Sofferenza	Suffering	ok
 Male	Malvagità	Wickedness		Wickedness	ok
+Male	Bene e male	Good and evil		Good and evil	ok
 Male	Male e Dio:	Evil and God			ok
 Male	Problema del male	Problem of evil	Problema del male	Problem of evil	ok
 Male	Teodicea	Theodicy	Teodicea	Theodicy	ok
@@ -643,6 +694,7 @@ Valori	Oggettivismo morale	Moral objectivism		Moral universalism	ok
 Valori	Pluralismo dei valori	Value pluralism		Value pluralism	ok
 Valori	Monismo dei valori	Value monism	Monismo (religione)	Monism	ok
 Valori	Distinzione fatto-valore	Fact–value distinction		Fact–value distinction	ok
+Valori	Visione del mondo	Worldview	Weltanschauung	Worldview	ok
 Valori	Beni:	Goods			ok
 Valori	Sommo bene	Highest good	Summum bonum	Summum bonum	ok
 Valori	Felicità	Happiness	Felicità	Happiness	ok
@@ -650,12 +702,15 @@ Valori	Piacere	Pleasure	Piacere	Pleasure	ok
 Valori	Libertà	Freedom	Libertà	Liberty	ok
 Valori	Vita buona	Good life	Eudaimonia	Eudaimonia	ok
 Valori	Senso della vita	Meaning of life	Senso della vita	Meaning of life	ok
+Valori	Bene	Good	Bene (filosofia)	Good	ok
+Valori	Filosofia dell'amore	Philosophy of love		Philosophy of love	ok
 Valori	Conflitti:	Conflicts			ok
 Valori	Gerarchia dei valori	Hierarchy of values	Max Scheler	Max Scheler	ok
 Valori	Incommensurabilità dei valori	Incommensurability of values		Commensurability (ethics)	ok
 Valori	Trasvalutazione dei valori	Transvaluation of values	Trasvalutazione dei valori	Transvaluation of values	ok
 Valori	Nichilismo	Nihilism	Nichilismo	Nihilism	ok
 Valori	Politeismo dei valori	Polytheism of values		Value pluralism	ok
+Valori	Preferenza	Preference	Preferenza	Preference	ok
 Filosofia della mente	Mente e corpo:	Mind and body			ok
 Filosofia della mente	Problema mente-corpo	Mind–body problem	Corpo (filosofia)	Mind–body problem	ok
 Filosofia della mente	Dualismo mente-corpo	Mind–body dualism	Dualismo (filosofia della mente)	Mind–body dualism	ok
@@ -663,6 +718,8 @@ Filosofia della mente	Teoria dell'identità	Identity theory	Teoria dell'identit�
 Filosofia della mente	Epifenomenismo	Epiphenomenalism	Epifenomenismo	Epiphenomenalism	ok
 Filosofia della mente	Monismo neutrale	Neutral monism		Neutral monism	ok
 Filosofia della mente	Monismo anomalo	Anomalous monism	Monismo anomalo	Anomalous monism	ok
+Filosofia della mente	Interazionismo	Interactionism	Interazionismo	Interactionism (philosophy of mind)	ok
+Filosofia della mente	Parallelismo psicofisico	Psychophysical parallelism	Unità psicofisica	Psychophysical parallelism	ok
 Filosofia della mente	Teorie della mente:	Theories of mind			ok
 Filosofia della mente	Comportamentismo logico	Logical behaviorism		Logical behaviorism	ok
 Filosofia della mente	Funzionalismo	Functionalism	Funzionalismo (filosofia della mente)	Functionalism (philosophy of mind)	ok
@@ -689,6 +746,8 @@ Filosofia della mente	Enattivismo	Enactivism		Enactivism	ok
 Filosofia della mente	Azione	Action		Action theory (philosophy)	ok
 Filosofia della mente	Percezione	Perception	Percezione	Perception	ok
 Filosofia della mente	Spettro nella macchina	Ghost in the machine		Ghost in the machine	ok
+Filosofia della mente	Cognizione situata	Situated cognition		Situated cognition	ok
+Filosofia della mente	Filosofia della percezione	Philosophy of perception	Percezione (filosofia)	Philosophy of perception	ok
 Coscienza	Aspetti:	Aspects			ok
 Coscienza	Qualia	Qualia	Qualia	Qualia	ok
 Coscienza	Autocoscienza	Self-awareness	Autoconsapevolezza	Self-awareness	ok
@@ -748,6 +807,7 @@ Filosofia del linguaggio	Svolta linguistica	Linguistic turn	Svolta linguistica	L
 Filosofia del linguaggio	Indeterminatezza della traduzione	Indeterminacy of translation		Indeterminacy of translation	ok
 Filosofia del linguaggio	Interpretazione radicale	Radical interpretation		Radical interpretation	ok
 Filosofia del linguaggio	Decostruzione	Deconstruction	Decostruzionismo	Deconstruction	ok
+Filosofia del linguaggio	Ineffabilità	Ineffability		Ineffability	ok
 Filosofia del linguaggio	Antichi e orientali:	Ancient and Asian thought			ok
 Filosofia del linguaggio	Cratilo	Cratylus	Cratilo (dialogo)	Cratylus (dialogue)	ok
 Filosofia del linguaggio	Rettificazione dei nomi	Rectification of names		Rectification of names	ok
@@ -785,6 +845,7 @@ Significato	Ambiguità	Ambiguity	Ambiguità	Ambiguity	ok
 Significato	Metafora	Metaphor	Metafora	Metaphor	ok
 Significato	Nonsenso	Nonsense	Nonsenso	Nonsense	ok
 Significato	Errore categoriale	Category mistake		Category mistake	ok
+Significato	Concetti essenzialmente contestati	Essentially contested concept		Essentially contested concept	ok
 Filosofia politica	Concetti:	Concepts			ok
 Filosofia politica	Potere	Power	Potere	Power (political science)	ok
 Filosofia politica	Autorità	Authority	Autorità	Authority	ok
@@ -824,6 +885,7 @@ Filosofia politica	Arthashastra	Arthashastra	Arthaśāstra	Arthashastra	ok
 Filosofia politica	Muqaddima	Muqaddimah	Muqaddima	Muqaddimah	ok
 Filosofia politica	Sulla libertà	On Liberty	Saggio sulla libertà	On Liberty	ok
 Filosofia politica	Vita activa	The Human Condition	Vita activa	The Human Condition (Arendt book)	ok
+Filosofia politica	Il concetto di politico	The Concept of the Political		The Concept of the Political	ok
 Filosofia politica	Potere e dominio:	Power and domination			ok
 Filosofia politica	Biopolitica	Biopolitics	Biopolitica	Biopolitics	ok
 Filosofia politica	Egemonia culturale	Cultural hegemony	Egemonia culturale	Cultural hegemony	ok
@@ -831,6 +893,16 @@ Filosofia politica	Postcolonialismo	Postcolonialism	Postcolonialismo	Postcolonia
 Filosofia politica	Teoria critica	Critical theory	Teoria critica	Critical theory	ok
 Filosofia politica	Teoria critica della razza	Critical race theory		Critical race theory	ok
 Filosofia politica	Sfera pubblica	Public sphere		Public sphere	ok
+Filosofia politica	Filosofia sociale	Social philosophy	Filosofia sociale	Social philosophy	ok
+Filosofia politica	Filosofia femminista	Feminist philosophy	Filosofie femministe	Feminist philosophy	ok
+Filosofia politica	Pensiero delle Americhe:	Thought from the Americas			ok
+Filosofia politica	Filosofia latinoamericana	Latin American philosophy		Culture of Latin America	ok
+Filosofia politica	Filosofia della liberazione	Philosophy of liberation	Enrique Dussel	Enrique Dussel	ok
+Filosofia politica	Filosofia dei nativi americani	Indigenous American philosophy		Indigenous American philosophy	ok
+Filosofia politica	Filosofia azteca	Aztec philosophy		Aztec philosophy	ok
+Filosofia politica	Sumak kawsay	Sumak kawsay		Sumak kawsay	ok
+Filosofia politica	Colonialità del potere	Coloniality of power		Coloniality of power	ok
+Filosofia politica	Pedagogia degli oppressi	Pedagogy of the Oppressed	La pedagogia degli oppressi	Pedagogy of the Oppressed	ok
 Contratto sociale	Stato di natura:	State of nature			ok
 Contratto sociale	Condizione naturale	State of nature	Stato di natura	State of nature	ok
 Contratto sociale	Guerra di tutti contro tutti	War of all against all	Bellum omnium contra omnes	Bellum omnium contra omnes	ok
@@ -881,6 +953,7 @@ Filosofia del diritto	Norma	Norm	Norma (filosofia)	Norm (philosophy)	ok
 Filosofia del diritto	Responsabilità giuridica	Legal liability	Responsabilità giuridica	Legal liability	ok
 Filosofia del diritto	Stato di diritto	Rule of law	Rule of law	Rule of law	ok
 Filosofia del diritto	Persona giuridica	Legal person	Soggetto di diritto	Legal person	ok
+Filosofia del diritto	Danno	Damage		Damage	ok
 Filosofia del diritto	Pena:	Punishment			ok
 Filosofia del diritto	Retributivismo	Retributive justice		Retributive justice	ok
 Filosofia del diritto	Deterrenza	Deterrence		Deterrence (penology)	ok
@@ -893,6 +966,7 @@ Filosofia del diritto	Argomentazione giuridica	Legal reasoning	Argomentazione	Ar
 Filosofia del diritto	Studi giuridici critici	Critical legal studies	Studi critici del diritto	Critical legal studies	ok
 Filosofia del diritto	Teoria femminista del diritto	Feminist legal theory	Femminismo giuridico	Feminist legal theory	ok
 Filosofia del diritto	Legismo cinese	Legalism	Legismo	Legalism (Chinese philosophy)	ok
+Filosofia del diritto	Analisi economica del diritto	Law and economics	Analisi economica del diritto	Law and economics	ok
 Giustizia	Tipi:	Kinds			ok
 Giustizia	Giustizia distributiva	Distributive justice		Distributive justice	ok
 Giustizia	Giustizia retributiva	Retributive justice		Retributive justice	ok
@@ -932,6 +1006,7 @@ Bello	Armonia	Harmony	Armonia	Harmony	ok
 Bello	Simmetria	Symmetry	Simmetria	Symmetry	ok
 Bello	Kalokagathia	Kalokagathia	Kalokagathia	Kalos kagathos	ok
 Bello	Splendore della forma	Splendour of form	Bellezza	Beauty	ok
+Bello	Perfezione	Perfection	Perfezione	Perfection	ok
 Bello	Platonismo e bellezza:	Platonism and beauty			ok
 Bello	Simposio	Symposium	Simposio (Platone)	Symposium (Plato)	ok
 Bello	Eros	Eros	Eros (filosofia)	Eros (concept)	ok
@@ -1041,6 +1116,7 @@ Filosofia dell'arte	Industria culturale	Culture industry	Industria culturale	Cul
 Filosofia dell'arte	Avanguardia	Avant-garde	Avanguardia (arte)	Avant-garde	ok
 Filosofia dell'arte	Estetica africana	African aesthetic		African aesthetic	ok
 Filosofia dell'arte	Estetica giapponese	Japanese aesthetics	Estetica giapponese	Japanese aesthetics	ok
+Filosofia dell'arte	Estetica marxista	Marxist aesthetics		Marxist aesthetics	ok
 Presocratici	Scuola di Mileto:	Milesian school			ok
 Presocratici	Archè	Arche	Archè	Arche	ok
 Presocratici	Apeiron	Apeiron	Ápeiron	Apeiron	ok
@@ -1069,6 +1145,12 @@ Presocratici	Uomo misura	Man the measure	Protagora	Protagoras	ok
 Presocratici	Physis e nomos	Physis and nomos	Physis	Physis	ok
 Presocratici	Relativismo	Relativism	Relativismo	Relativism	ok
 Presocratici	Encomio di Elena	Encomium of Helen	Gorgia	Gorgias	ok
+Presocratici	Contesto:	Context			ok
+Presocratici	Filosofia antica	Ancient philosophy	Filosofia antica	Ancient philosophy	ok
+Presocratici	Filosofia greca	Ancient Greek philosophy	Filosofia greca	Ancient Greek philosophy	ok
+Presocratici	Filosofia della natura	Natural philosophy	Filosofia della natura	Natural philosophy	ok
+Presocratici	Sette savi	Seven Sages of Greece	Sette savi	Seven Sages of Greece	ok
+Presocratici	Dossografia	Doxography	Dossografia	Doxography	ok
 Socrate	Metodo:	Method			ok
 Socrate	Metodo socratico	Socratic method	Metodo socratico	Socratic method	ok
 Socrate	Maieutica	Maieutics		Maieutics	ok
@@ -1093,10 +1175,13 @@ Socrate	Questione socratica	Socratic problem	Questione socratica	Socratic proble
 Socrate	Dialoghi socratici	Socratic dialogues		Socratic dialogue	ok
 Socrate	Memorabili	Memorabilia	Memorabili	Memorabilia (Xenophon)	ok
 Socrate	Le nuvole	The Clouds	Le nuvole (Aristofane)	The Clouds	ok
+Socrate	Eutifrone	Euthyphro	Eutifrone	Euthyphro	ok
+Socrate	Protagora	Protagoras	Protagora (dialogo)	Protagoras (dialogue)	ok
 Socrate	Scuole socratiche:	Socratic schools			ok
 Socrate	Scuola cinica	Cynicism	Cinismo	Cynicism (philosophy)	ok
 Socrate	Scuola cirenaica	Cyrenaics	Scuola cirenaica	Cyrenaics	ok
 Socrate	Scuola megarica	Megarian school	Scuola megarica	Megarian school	ok
+Socrate	Scuola eretriaca	Eretrian school		Eretrian school	ok
 Platone	Teoria delle idee:	Theory of forms			ok
 Platone	Idee	Forms	Eidos	Theory of forms	ok
 Platone	Idea del Bene	Form of the Good	Forma del Bene	Form of the Good	ok
@@ -1129,12 +1214,22 @@ Platone	Timeo	Timaeus	Timeo (dialogo)	Timaeus (dialogue)	ok
 Platone	Teeteto	Theaetetus	Teeteto	Theaetetus (dialogue)	ok
 Platone	Parmenide	Parmenides	Parmenide (dialogo)	Parmenides (dialogue)	ok
 Platone	Leggi	Laws	Leggi (dialogo)	Laws (dialogue)	ok
+Platone	Gorgia	Gorgias	Gorgia (dialogo)	Gorgias (dialogue)	ok
 Platone	Eredità:	Legacy			ok
 Platone	Accademia di Atene	Platonic Academy	Accademia di Atene	Platonic Academy	ok
 Platone	Medioplatonismo	Middle Platonism	Medioplatonismo	Middle Platonism	ok
 Platone	Neoplatonismo	Neoplatonism	Neoplatonismo	Neoplatonism	ok
 Platone	Dottrine non scritte	Unwritten doctrines	Dottrine non scritte di Platone	Plato's unwritten doctrines	ok
 Platone	Platonismo matematico	Mathematical Platonism	Filosofia della matematica	Philosophy of mathematics	ok
+Platone	Platonismo	Platonism	Platonismo	Platonism	ok
+Platone	Platonici di Cambridge	Cambridge Platonists	Platonici di Cambridge	Cambridge Platonists	ok
+Platone	Accademia neoplatonica	Platonic Academy	Accademia neoplatonica	Platonic Academy (Florence)	ok
+Platone	Da Plotino in poi:	From Plotinus onwards			ok
+Platone	Enneadi	Enneads	Enneadi	Enneads	ok
+Platone	Emanazione	Emanationism	Emanatismo	Emanationism	ok
+Platone	Henosis	Henosis	Henosis	Henosis	ok
+Platone	Ipostasi	Hypostasis	Ipostasi	Hypostasis (philosophy and religion)	ok
+Platone	Anima del mondo	Anima mundi	Anima del mondo	Anima mundi	ok
 Aristotele	Metafisica:	Metaphysics			ok
 Aristotele	Ousia	Ousia		Ousia	ok
 Aristotele	Ilomorfismo	Hylomorphism	Ilemorfismo	Hylomorphism	ok
@@ -1167,6 +1262,7 @@ Aristotele	Poetica	Poetics	Poetica (Aristotele)	Poetics (Aristotle)	ok
 Aristotele	Retorica	Rhetoric	Retorica (Aristotele)	Rhetoric (Aristotle)	ok
 Aristotele	De anima	On the Soul	Sull'anima (Aristotele)	On the Soul	ok
 Aristotele	Politica	Politics	Politica (Aristotele)	Politics (Aristotle)	ok
+Aristotele	Fisica di Aristotele	Aristotle's Physics	Fisica (Aristotele)	Physics (Aristotle)	ok
 Aristotele	Eredità:	Legacy			ok
 Aristotele	Liceo di Atene	Lyceum	Liceo di Aristotele	Lyceum (classical)	ok
 Aristotele	Scuola peripatetica	Peripatetic school	Scuola peripatetica	Peripatetic school	ok
@@ -1204,6 +1300,7 @@ Stoicismo	Manuale di Epitteto	Enchiridion	Manuale di Epitteto	Enchiridion of Epi
 Stoicismo	Lettere a Lucilio	Letters to Lucilius	Epistulae morales ad Lucilium	Epistulae Morales ad Lucilium	ok
 Stoicismo	Pensieri di Marco Aurelio	Meditations	Colloqui con sé stesso	Meditations	ok
 Stoicismo	Neostoicismo	Neostoicism	Neostoicismo	Neostoicism	ok
+Stoicismo	De officiis	De Officiis	De officiis	De Officiis	ok
 Epicureismo	Fisica:	Physics			ok
 Epicureismo	Atomismo	Atomism	Atomismo	Atomism	ok
 Epicureismo	Clinamen	Clinamen	Clinamen	Clinamen	ok
@@ -1266,6 +1363,12 @@ Scolastica	Proslogion	Proslogion	Proslogion	Proslogion	ok
 Scolastica	Sentenze	Sentences	Libri Quattuor Sententiarum	Sentences	ok
 Scolastica	Somma teologica	Summa Theologica	Summa Theologiae	Summa Theologica	ok
 Scolastica	Guida dei perplessi	Guide for the Perplexed	La guida dei perplessi	The Guide for the Perplexed	ok
+Scolastica	Filosofie medievali:	Medieval philosophies			ok
+Scolastica	Filosofia medievale	Medieval philosophy	Filosofia medievale	Medieval philosophy	ok
+Scolastica	Filosofia cristiana	Christian philosophy	Filosofia cristiana	Christian philosophy	ok
+Scolastica	Filosofia religiosa	Religious philosophy		Religious philosophy	ok
+Scolastica	Filosofia ebraica	Jewish philosophy	Filosofia ebraica	Jewish philosophy	ok
+Scolastica	Filosofia bizantina	Byzantine philosophy		Byzantine philosophy	ok
 Cartesio	Metodo e dubbio:	Method and doubt			ok
 Cartesio	Quattro regole del metodo	Four rules of method	Discorso sul metodo	Discourse on the Method	ok
 Cartesio	Dubbio metodico	Methodic doubt		Cartesian doubt	ok
@@ -1296,6 +1399,12 @@ Cartesio	Meditazioni metafisiche	Meditations	Meditazioni metafisiche	Meditations
 Cartesio	Principi della filosofia	Principles of Philosophy		Principles of Philosophy	ok
 Cartesio	Regole per la guida dell'ingegno	Rules for the Direction of the Mind	Regole per la guida dell'intelligenza	Rules for the Direction of the Mind	ok
 Cartesio	Il mondo	The World		The World (book)	ok
+Cartesio	L'epoca:	The age			ok
+Cartesio	Filosofia moderna	Modern philosophy	Filosofia moderna	Modern philosophy	ok
+Cartesio	Filosofia rinascimentale	Renaissance philosophy	Filosofia rinascimentale	Renaissance philosophy	ok
+Cartesio	Filosofia francese	French philosophy		French philosophy	ok
+Cartesio	Umanesimo rinascimentale	Renaissance humanism	Umanesimo	Renaissance humanism	ok
+Cartesio	Querelle degli antichi e dei moderni	Quarrel of the Ancients and the Moderns	Querelle des Anciens et des Modernes	Quarrel of the Ancients and the Moderns	ok
 Kant	Conoscenza:	Knowledge			ok
 Kant	Criticismo	Critical philosophy	Criticismo	Critical philosophy	ok
 Kant	Idealismo trascendentale	Transcendental idealism	Idealismo trascendentale	Transcendental idealism	ok
@@ -1331,6 +1440,11 @@ Kant	Critica della ragion pratica	Critique of Practical Reason	Critica della rag
 Kant	Critica del giudizio	Critique of Judgment	Critica del giudizio	Critique of Judgment	ok
 Kant	Prolegomeni	Prolegomena	Prolegomeni ad ogni metafisica futura che vorrà presentarsi come scienza	Prolegomena to Any Future Metaphysics	ok
 Kant	Metafisica dei costumi	Metaphysics of Morals	La metafisica dei costumi	Metaphysics of Morals	ok
+Kant	Eredità:	Legacy			ok
+Kant	Kantismo	Kantianism	Pensiero di Kant	Kantianism	ok
+Kant	Neokantismo	Neo-Kantianism	Neokantismo	Neo-Kantianism	ok
+Kant	Scuola di Marburgo	Marburg school	Neokantismo	Neo-Kantianism	ok
+Kant	Critica della filosofia kantiana	Critique of the Kantian philosophy		Critique of the Kantian Philosophy	ok
 Hegel	Dialettica:	Dialectic			ok
 Hegel	Metodo dialettico	Dialectical method	Dialettica	Dialectic	ok
 Hegel	Tesi antitesi sintesi	Thesis antithesis synthesis	Dialettica	Dialectic	ok
@@ -1354,6 +1468,7 @@ Hegel	Società civile	Civil society	Società civile	Civil society	ok
 Hegel	Stato etico	Ethical state	Lineamenti di filosofia del diritto	Elements of the Philosophy of Right	ok
 Hegel	Astuzia della ragione	Cunning of reason		Cunning of reason	ok
 Hegel	Fine della storia	End of history		End of history	ok
+Hegel	Filosofia della storia	Philosophy of history	Filosofia della storia	Philosophy of history	ok
 Hegel	Opere:	Works			ok
 Hegel	Fenomenologia dello spirito	The Phenomenology of Spirit	Fenomenologia dello spirito	The Phenomenology of Spirit	ok
 Hegel	Scienza della logica	Science of Logic	Scienza della logica	Science of Logic	ok
@@ -1365,6 +1480,9 @@ Hegel	Idealismo assoluto	Absolute idealism	Idealismo assoluto	Absolute idealism	
 Hegel	Destra e sinistra hegeliana	Right and Left Hegelians	Sinistra hegeliana	Young Hegelians	ok
 Hegel	Neoidealismo italiano	Italian idealism	Attualismo (filosofia)	Actual idealism	ok
 Hegel	Idealismo britannico	British idealism	Idealismo britannico	British idealism	ok
+Hegel	Il mondo come volontà	The World as Will and Representation	Il mondo come volontà e rappresentazione	The World as Will and Representation	ok
+Hegel	Filosofia tedesca	German philosophy		German philosophy	ok
+Hegel	Romanticismo tedesco	German Romanticism	Romanticismo tedesco	German Romanticism	ok
 Marx	Storia:	History			ok
 Marx	Materialismo storico	Historical materialism	Materialismo storico	Historical materialism	ok
 Marx	Struttura e sovrastruttura	Base and superstructure		Base and superstructure	ok
@@ -1398,6 +1516,7 @@ Marx	L'ideologia tedesca	The German Ideology	L'ideologia tedesca	The German Ideo
 Marx	Manifesto del Partito Comunista	The Communist Manifesto	Manifesto del Partito Comunista	The Communist Manifesto	ok
 Marx	Il Capitale	Das Kapital	Il Capitale	Das Kapital	ok
 Marx	Grundrisse	Grundrisse	Lineamenti fondamentali della critica dell'economia politica	Grundrisse	ok
+Marx	Il 18 brumaio di Luigi Bonaparte	The Eighteenth Brumaire of Louis Bonaparte	Il 18 brumaio di Luigi Bonaparte	The Eighteenth Brumaire of Louis Bonaparte	ok
 Marx	Marxismi:	Marxisms			ok
 Marx	Materialismo dialettico	Dialectical materialism	Materialismo dialettico	Dialectical materialism	ok
 Marx	Leninismo	Leninism	Leninismo	Leninism	ok
@@ -1405,6 +1524,8 @@ Marx	Maoismo	Maoism	Maoismo	Maoism	ok
 Marx	Marxismo occidentale	Western Marxism	Marxismo occidentale	Western Marxism	ok
 Marx	Scuola di Francoforte	Frankfurt School	Scuola di Francoforte	Frankfurt School	ok
 Marx	Femminismo marxista	Marxist feminism	Femminismo marxista	Marxist feminism	ok
+Marx	Postmarxismo	Post-Marxism	Post-marxismo	Post-Marxism	ok
+Marx	Operaismo	Workerism	Operaismo	Operaismo	ok
 Nietzsche	Critica della morale:	Critique of morality			ok
 Nietzsche	Morale dei signori e degli schiavi	Master–slave morality	Moralità signore-servo	Master–slave morality	ok
 Nietzsche	Risentimento	Ressentiment	Ressentiment	Ressentiment	ok
@@ -1433,6 +1554,13 @@ Nietzsche	Così parlò Zarathustra	Thus Spoke Zarathustra	Così parlò Zarathust
 Nietzsche	Al di là del bene e del male	Beyond Good and Evil	Al di là del bene e del male	Beyond Good and Evil	ok
 Nietzsche	Genealogia della morale	On the Genealogy of Morality	Genealogia della morale	On the Genealogy of Morality	ok
 Nietzsche	Ecce homo	Ecce homo	Ecce homo. Come si diventa ciò che si è	Ecce Homo (book)	ok
+Nietzsche	Volontà e vita:	Will and life			ok
+Nietzsche	Pessimismo filosofico	Philosophical pessimism		Philosophical pessimism	ok
+Nietzsche	Il mondo come volontà	The World as Will and Representation	Il mondo come volontà e rappresentazione	The World as Will and Representation	ok
+Nietzsche	Volontà di vivere	Will to live		Will to life	ok
+Nietzsche	Filosofia della vita	Lebensphilosophie	Filosofia della vita	Lebensphilosophie	ok
+Nietzsche	Vitalismo	Vitalism	Vitalismo	Vitalism	ok
+Nietzsche	Slancio vitale	Élan vital	Slancio vitale	Élan vital	ok
 Fenomenologia	Metodo:	Method			ok
 Fenomenologia	Epoché fenomenologica	Phenomenological epoché	Sospensione del giudizio	Epoché	ok
 Fenomenologia	Riduzione fenomenologica	Phenomenological reduction		Bracketing (phenomenology)	ok
@@ -1446,6 +1574,7 @@ Fenomenologia	Noesi	Noesis	Noema	Noema	ok
 Fenomenologia	Mondo della vita	Lifeworld	Lebenswelt	Lifeworld	ok
 Fenomenologia	Intersoggettività	Intersubjectivity	Intersoggettività	Intersubjectivity	ok
 Fenomenologia	Orizzonte	Horizon		Fusion of horizons	ok
+Fenomenologia	Fusione di orizzonti	Fusion of horizons		Fusion of horizons	ok
 Fenomenologia	Corpo e altri:	Body and others			ok
 Fenomenologia	Corpo vissuto	Lived body	Fenomenologia	Phenomenology (philosophy)	ok
 Fenomenologia	Empatia	Empathy	Empatia	Empathy	ok
@@ -1464,6 +1593,7 @@ Fenomenologia	Ricerche logiche	Logical Investigations		Logical Investigations (H
 Fenomenologia	Idee per una fenomenologia pura	Ideas	Edmund Husserl	Edmund Husserl	ok
 Fenomenologia	La crisi delle scienze europee	The Crisis of European Sciences	La crisi delle scienze europee e la fenomenologia trascendentale	The Crisis of European Sciences and Transcendental Phenomenology	ok
 Fenomenologia	Totalità e infinito	Totality and Infinity	Totalità e infinito: saggio sull'esteriorità	Totality and Infinity	ok
+Fenomenologia	Verità e metodo	Truth and Method	Verità e metodo	Truth and Method	ok
 Esistenzialismo	Condizione umana:	The human condition			ok
 Esistenzialismo	Esistenza precede essenza	Existence precedes essence		Existence precedes essence	ok
 Esistenzialismo	Angoscia	Angst		Angst	ok
@@ -1484,11 +1614,14 @@ Esistenzialismo	Esistenzialismo ateo	Atheistic existentialism	Esistenzialismo at
 Esistenzialismo	Esistenzialismo positivo	Positive existentialism	Nicola Abbagnano	Nicola Abbagnano	ok
 Esistenzialismo	Femminismo esistenzialista	Existentialist feminism		Feminist existentialism	ok
 Esistenzialismo	Psicologia esistenziale	Existential psychology	Psicologia esistenziale	Existential therapy	ok
+Esistenzialismo	Personalismo	Personalism	Personalismo	Personalism	ok
 Esistenzialismo	Radici:	Roots			ok
 Esistenzialismo	Salto della fede	Leap of faith		Leap of faith	ok
 Esistenzialismo	Stadi dell'esistenza	Stages of existence		Philosophy of Søren Kierkegaard	ok
 Esistenzialismo	Aut-Aut	Either/Or	Aut-Aut (Kierkegaard)	Either/Or (Kierkegaard book)	ok
 Esistenzialismo	Memorie dal sottosuolo	Notes from Underground	Memorie dal sottosuolo	Notes from Underground	ok
+Esistenzialismo	Pensieri di Pascal	Pascal's Pensées	Pensieri (Pascal)	Pensées	ok
+Esistenzialismo	Timore e tremore	Fear and Trembling	Timore e tremore	Fear and Trembling	ok
 Esistenzialismo	Opere:	Works			ok
 Esistenzialismo	L'essere e il nulla	Being and Nothingness	L'essere e il nulla	Being and Nothingness	ok
 Esistenzialismo	La nausea	Nausea	La nausea	Nausea (novel)	ok
@@ -1496,6 +1629,11 @@ Esistenzialismo	Il mito di Sisifo	The Myth of Sisyphus	Il mito di Sisifo	The Myt
 Esistenzialismo	Il secondo sesso	The Second Sex	Il secondo sesso	The Second Sex	ok
 Esistenzialismo	Lo straniero	The Stranger	Lo straniero (Camus)	The Stranger (Camus novel)	ok
 Esistenzialismo	L'esistenzialismo è un umanismo	Existentialism Is a Humanism	L'esistenzialismo è un umanismo	Existentialism Is a Humanism	ok
+Esistenzialismo	Dibattito sull'umanesimo:	The debate on humanism			ok
+Esistenzialismo	Umanesimo	Humanism	Umanesimo (filosofia)	Humanism	ok
+Esistenzialismo	Postumanesimo	Posthumanism	Postumanesimo	Posthumanism	ok
+Esistenzialismo	Antiumanesimo	Antihumanism		Antihumanism	ok
+Esistenzialismo	Transumanesimo	Transhumanism	Transumanesimo	Transhumanism	ok
 Filosofia analitica	Origini:	Origins			ok
 Filosofia analitica	Concettografia	Begriffsschrift		Begriffsschrift	ok
 Filosofia analitica	Teoria delle descrizioni	Theory of descriptions		Theory of descriptions	ok
@@ -1509,6 +1647,8 @@ Filosofia analitica	Filosofia del linguaggio ordinario	Ordinary language philoso
 Filosofia analitica	Scuola di Leopoli-Varsavia	Lwów–Warsaw school	Scuola di Leopoli-Varsavia	Lwów–Warsaw school	ok
 Filosofia analitica	Naturalismo filosofico	Philosophical naturalism	Naturalismo (filosofia)	Naturalism (philosophy)	ok
 Filosofia analitica	Metafisica analitica	Analytic metaphysics	Metafisica	Metaphysics	ok
+Filosofia analitica	Marxismo analitico	Analytical Marxism		Analytical Marxism	ok
+Filosofia analitica	Tomismo analitico	Analytical Thomism		Analytical Thomism	ok
 Filosofia analitica	Metodi:	Methods			ok
 Filosofia analitica	Analisi concettuale	Conceptual analysis		Philosophical analysis	ok
 Filosofia analitica	Chiarezza logica	Logical clarity		Philosophical analysis	ok
@@ -1528,6 +1668,14 @@ Filosofia analitica	Linguaggio verità e logica	Language Truth and Logic		Langua
 Filosofia analitica	Parola e oggetto	Word and Object	Parola e oggetto	Word and Object	ok
 Filosofia analitica	Nome e necessità	Naming and Necessity		Naming and Necessity	ok
 Filosofia analitica	Il concetto di mente	The Concept of Mind		The Concept of Mind	ok
+Filosofia analitica	Che cos'è la filosofia:	What philosophy is			ok
+Filosofia analitica	Metafilosofia	Metaphilosophy	Metafilosofia	Metaphilosophy	ok
+Filosofia analitica	Filosofia teoretica	Theoretical philosophy	Filosofia teoretica	Theoretical philosophy	ok
+Filosofia analitica	Filosofia pratica	Practical philosophy	Filosofia pratica	Practical philosophy	ok
+Filosofia analitica	Filosofia occidentale	Western philosophy	Filosofia occidentale	Western philosophy	ok
+Filosofia analitica	Filosofia continentale	Continental philosophy	Filosofia continentale	Continental philosophy	ok
+Filosofia analitica	Filosofia contemporanea	Contemporary philosophy	Filosofia contemporanea	Contemporary philosophy	ok
+Filosofia analitica	Filosofia americana	American philosophy		American philosophy	ok
 Positivismo	Comte:	Comte			ok
 Positivismo	Legge dei tre stadi	Law of three stages		Law of three stages	ok
 Positivismo	Classificazione delle scienze	Classification of the sciences		Hierarchy of the sciences	ok
@@ -1577,6 +1725,7 @@ Pragmatismo	Indagine	Inquiry	Inchiesta	Inquiry	ok
 Pragmatismo	Imparare facendo	Learning by doing	Learning by doing	Learning-by-doing	ok
 Pragmatismo	Democrazia creativa	Creative democracy	John Dewey	John Dewey	ok
 Pragmatismo	Hull House	Hull House		Hull House	ok
+Pragmatismo	Filosofia dell'educazione	Philosophy of education		Philosophy of education	ok
 Pragmatismo	Neopragmatismo:	Neopragmatism			ok
 Pragmatismo	Antifondazionalismo	Anti-foundationalism		Anti-foundationalism	ok
 Pragmatismo	Lo specchio della natura	Philosophy and the Mirror of Nature		Philosophy and the Mirror of Nature	ok
@@ -1615,6 +1764,8 @@ Strutturalismo	Rizoma	Rhizome	Rizoma (filosofia)	Rhizome (philosophy)	ok
 Strutturalismo	Dispositivo	Dispositif	Dispositivo (filosofia)	Dispositif	ok
 Strutturalismo	Performatività di genere	Gender performativity		Gender performativity	ok
 Strutturalismo	Postmodernismo	Postmodernism	Postmodernismo	Postmodernism	ok
+Strutturalismo	L'anti-Edipo	Anti-Oedipus	L'Anti-Edipo	Anti-Oedipus	ok
+Strutturalismo	Corpo senza organi	Body without organs	Corpo senza organi	Body without organs	ok
 Confucianesimo	Virtù:	Virtues			ok
 Confucianesimo	Ren	Ren		Ren (philosophy)	ok
 Confucianesimo	Li	Li		Li (Confucianism)	ok
@@ -1651,6 +1802,15 @@ Confucianesimo	Esami imperiali	Imperial examinations	Esami imperiali	Imperial ex
 Confucianesimo	Confucianesimo coreano	Korean Confucianism	Confucianesimo coreano	Korean Confucianism	ok
 Confucianesimo	Confucianesimo in Giappone	Confucianism in Japan		Edo neo-Confucianism	ok
 Confucianesimo	Confucianesimo in Vietnam	Confucianism in Vietnam		Vietnamese Confucianism	ok
+Confucianesimo	Silhak	Silhak		Silhak	ok
+Confucianesimo	Pensiero dell'Asia orientale:	East Asian thought			ok
+Confucianesimo	Filosofie orientali	Eastern philosophy	Filosofie orientali	Eastern philosophy	ok
+Confucianesimo	Filosofia cinese	Chinese philosophy	Filosofia cinese	Chinese philosophy	ok
+Confucianesimo	Cento scuole di pensiero	Hundred Schools of Thought	Cento scuole di pensiero	Hundred Schools of Thought	ok
+Confucianesimo	Moismo	Mohism		Mohism	ok
+Confucianesimo	Legismo	Legalism	Legismo	Legalism (Chinese philosophy)	ok
+Confucianesimo	Filosofia giapponese	Japanese philosophy	Filosofia giapponese	Japanese philosophy	ok
+Confucianesimo	Filosofia coreana	Korean philosophy		Korean philosophy	ok
 Taoismo	Concetti:	Concepts			ok
 Taoismo	Tao	Tao	Tao	Tao	ok
 Taoismo	Wu wei	Wu wei	Wu wei	Wu wei	ok
@@ -1681,6 +1841,12 @@ Taoismo	Alchimia cinese	Chinese alchemy		Chinese alchemy	ok
 Taoismo	Tre tesori	Three Treasures		Three Treasures (Taoism)	ok
 Taoismo	Immortali	Immortals	Xian	Xian (Taoism)	ok
 Taoismo	Taijiquan	Tai chi	Taijiquan	Tai chi	ok
+Taoismo	Cosmologia:	Cosmology			ok
+Taoismo	Wu xing	Wuxing	Wu Xing	Wuxing (Chinese philosophy)	ok
+Taoismo	Bagua	Bagua	Bagua	Bagua	ok
+Taoismo	Taiji	Taiji	Taiji (filosofia)	Taiji (philosophy)	ok
+Taoismo	Wuji	Wuji		Wuji (philosophy)	ok
+Taoismo	Tian	Tian		Tian	ok
 Filosofia indiana	Darshana ortodossi:	Orthodox darshanas			ok
 Filosofia indiana	Samkhya	Samkhya	Sāṃkhya	Samkhya	ok
 Filosofia indiana	Yoga	Yoga		Yoga (philosophy)	ok
@@ -1688,6 +1854,8 @@ Filosofia indiana	Nyaya	Nyaya	Nyāya	Nyaya	ok
 Filosofia indiana	Vaisheshika	Vaisheshika	Vaiśeṣika	Vaisheshika	ok
 Filosofia indiana	Mimamsa	Mīmāṃsā	Mīmāṃsā	Mīmāṃsā	ok
 Filosofia indiana	Vedanta	Vedanta	Vedānta	Vedanta	ok
+Filosofia indiana	Filosofia induista	Hindu philosophy		Hindu philosophy	ok
+Filosofia indiana	Navya-Nyaya	Navya-Nyāya		Navya-Nyāya	ok
 Filosofia indiana	Scuole eterodosse:	Heterodox schools			ok
 Filosofia indiana	Charvaka	Charvaka	Cārvāka	Charvaka	ok
 Filosofia indiana	Filosofia giainista	Jain philosophy		Jain philosophy	ok
@@ -1701,6 +1869,7 @@ Filosofia indiana	Dvaita Vedanta	Dvaita Vedanta	Dvaita	Dvaita Vedanta	ok
 Filosofia indiana	Brahman	Brahman	Brahman	Brahman	ok
 Filosofia indiana	Atman	Ātman	Ātman	Ātman (Hinduism)	ok
 Filosofia indiana	Maya	Maya	Māyā (dottrina)	Maya (religion)	ok
+Filosofia indiana	Bhedabheda	Bhedabheda		Bhedabheda	ok
 Filosofia indiana	Pensiero buddhista:	Buddhist thought			ok
 Filosofia indiana	Madhyamaka	Madhyamaka	Madhyamaka	Madhyamaka	ok
 Filosofia indiana	Yogacara	Yogachara	Vijnanavada	Yogachara	ok
@@ -1716,6 +1885,7 @@ Filosofia indiana	Moksha	Moksha	Mokṣa	Moksha	ok
 Filosofia indiana	Pramana	Pramana	Pramana	Pramana	ok
 Filosofia indiana	Anekantavada	Anekāntavāda		Anekantavada	ok
 Filosofia indiana	Purushartha	Purushartha	Puruṣārtha	Puruṣārtha	ok
+Filosofia indiana	Ahimsa	Ahimsa	Ahiṃsā	Ahimsa	ok
 Filosofia indiana	Testi e modernità:	Texts and modern thought			ok
 Filosofia indiana	Upanishad	Upanishads	Upaniṣad	Upanishads	ok
 Filosofia indiana	Bhagavad Gita	Bhagavad Gita	Bhagavadgītā	Bhagavad Gita	ok
@@ -1723,6 +1893,7 @@ Filosofia indiana	Yoga Sutra	Yoga Sutras	Yoga Sūtra	Yoga Sutras of Patanjali	ok
 Filosofia indiana	Brahma Sutra	Brahma Sutras	Brahmasūtra	Brahma Sutras	ok
 Filosofia indiana	Neovedanta	Neo-Vedanta		Neo-Vedanta	ok
 Filosofia indiana	Satyagraha	Satyagraha	Satyāgraha	Satyagraha	ok
+Filosofia indiana	Nyaya Sutra	Nyāya Sūtras		Nyāya Sūtras	ok
 Filosofia islamica	Kalam:	Kalam			ok
 Filosofia islamica	Mu'tazilismo	Mu'tazilism	Mutazilismo	Mu'tazilism	ok
 Filosofia islamica	Ash'arismo	Ash'arism	Ashariti	Ash'arism	ok
@@ -1736,6 +1907,7 @@ Filosofia islamica	Emanazione	Emanation	Emanatismo	Emanationism	ok
 Filosofia islamica	Essenza ed esistenza	Essence and existence	Filosofia islamica	Islamic philosophy	ok
 Filosofia islamica	Uomo volante	Floating man		Floating man	ok
 Filosofia islamica	Intelletto attivo	Active intellect	Intelletto agente	Active intellect	ok
+Filosofia islamica	Il libro della guarigione	The Book of Healing	Il libro della guarigione	The Book of Healing	ok
 Filosofia islamica	Fede e ragione:	Faith and reason			ok
 Filosofia islamica	L'incoerenza dei filosofi	The Incoherence of the Philosophers		The Incoherence of the Philosophers	ok
 Filosofia islamica	L'incoerenza dell'incoerenza	The Incoherence of the Incoherence	L'incoerenza dell'incoerenza	The Incoherence of the Incoherence	ok
@@ -1755,6 +1927,12 @@ Filosofia islamica	Asabiyya	Asabiyyah	'Asabiyya	Asabiyyah	ok
 Filosofia islamica	Muqaddima	Muqaddimah	Muqaddima	Muqaddimah	ok
 Filosofia islamica	Hayy ibn Yaqzan	Hayy ibn Yaqzan		Hayy ibn Yaqdhan	ok
 Filosofia islamica	Fratelli della purità	Brethren of Purity	Ikhwān al-Ṣafāʾ	Brethren of Purity	ok
+Filosofia islamica	Scuole e pensiero recente:	Schools and recent thought			ok
+Filosofia islamica	Avicennismo	Avicennism	Avicennismo	Avicennism	ok
+Filosofia islamica	Filosofia iraniana	Iranian philosophy	Filosofia iraniana	Iranian philosophy	ok
+Filosofia islamica	Etica islamica	Islamic ethics		Islamic ethics	ok
+Filosofia islamica	Modernismo islamico	Islamic modernism	Riformismo islamico	Islamic modernism	ok
+Filosofia islamica	Filosofia islamica contemporanea	Contemporary Islamic philosophy		Contemporary Islamic philosophy	ok
 Filosofia africana	Pensiero antico e scritto:	Ancient and written thought			ok
 Filosofia africana	Filosofia egizia antica	Ancient Egyptian philosophy	Filosofia nell'antico Egitto	Ancient Egyptian philosophy	ok
 Filosofia africana	Maat	Maat	Maat	Maat	ok
@@ -1770,6 +1948,7 @@ Filosofia africana	Ori	Ori		Ori (Yoruba)	ok
 Filosofia africana	Ifá	Ifá	Ifá	Ifá	ok
 Filosofia africana	Sankofa	Sankofa	Sankofa	Sankofa	ok
 Filosofia africana	Persona e comunità	Person and community		Personhood	ok
+Filosofia africana	Omoluabi	Omoluabi		Omoluwabi	ok
 Filosofia africana	Correnti:	Movements			ok
 Filosofia africana	Etnofilosofia	Ethnophilosophy		Ethnophilosophy	ok
 Filosofia africana	Sagacità filosofica	Sage philosophy		Sage (philosophy)	ok
@@ -1791,3 +1970,4 @@ Filosofia africana	Pelle nera maschere bianche	Black Skin White Masks	Pelle nera
 Filosofia africana	Esistenzialismo nero	Black existentialism		Black existentialism	ok
 Filosofia africana	Creolizzazione	Creolization		Creolization	ok
 Filosofia africana	Afropolitanismo	Afropolitanism		Afropolitan	ok
+Filosofia africana	Afrofuturismo	Afrofuturism	Afrofuturismo	Afrofuturism	ok

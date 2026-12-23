@@ -1,15 +1,17 @@
 	Antropologia	Anthropology	Antropologia	Anthropology	ok
 	Cultura:	Culture			ok
+	Antropologia culturale	Cultural anthropology	Antropologia culturale	Cultural anthropology	ok
 	Simboli	Symbols	Simbolo	Symbol	ok
 	Tradizioni	Traditions	Tradizione	Tradition	ok
 	Tabù	Taboo	Tabù	Taboo	ok
 	Dono	Gift	Dono	Gift	ok
-	Relativismo culturale	Cultural relativism		Cultural relativism	ok
 	Saluti e galateo	Greetings and etiquette	Galateo (costume)	Etiquette	ok
 	Modificazioni del corpo	Body modification	Modificazione corporea	Body modification	ok
 	Abbigliamento	Clothing	Abbigliamento	Clothing	ok
+	Culture del mondo	Cultures of the world	Cultura	Culture	ok
 	Parentela:	Kinship			ok
 	Famiglia e parentela	Family and kinship	Parentela	Kinship	ok
+	Parenti	Relatives	Famiglia	Family	ok
 	Matrimonio	Marriage	Matrimonio	Marriage	ok
 	Clan	Clan	Clan	Clan	ok
 	Discendenza	Descent		Lineage (anthropology)	ok
@@ -20,6 +22,9 @@
 	Magia	Magic	Magia	Magic (supernatural)	ok
 	Sciamanesimo	Shamanism	Sciamanesimo	Shamanism	ok
 	Feste	Festivals	Festival	Festival	ok
+	Feste delle religioni abramitiche	Festivals of the Abrahamic religions		Religious festival	ok
+	Feste asiatiche	Asian festivals			ok
+	Feste civili e stagionali	Civic and seasonal holidays	Giorno festivo	Holiday	ok
 	Funerali	Funerals	Rito funebre	Funeral	ok
 	Antropologia fisica e medica:	Physical and medical anthropology			ok
 	Antropologia fisica	Biological anthropology	Antropologia fisica	Biological anthropology	ok
@@ -28,14 +33,27 @@
 	Antropologia forense	Forensic anthropology	Antropologia forense	Forensic anthropology	ok
 	Forme di società:	Types of society			ok
 	Cacciatori-raccoglitori	Hunter-gatherer	Cacciatori-raccoglitori	Hunter-gatherer	ok
-	Popoli indigeni	Indigenous peoples	Popoli indigeni	Indigenous peoples	ok
 	Nomadi	Nomads	Nomadismo	Nomad	ok
 	Società tribali	Tribal societies	Tribù	Tribe	ok
-	Aborigeni australiani	Aboriginal Australians	Aborigeni australiani	Aboriginal Australians	ok
-	Inuit	Inuit	Inuit	Inuit	ok
+	Contadini e pescatori	Farmers and fishers		Peasant	ok
+	Popoli indigeni:	Indigenous peoples			ok
+	Popoli indigeni	Indigenous peoples	Popoli indigeni	Indigenous peoples	ok
 	Nativi americani	Indigenous peoples of the Americas	Nativi americani	Indigenous peoples of the Americas	ok
+	Popoli dell'America Latina	Indigenous peoples of Latin America	Nativi americani	Indigenous peoples of the Americas	ok
+	Inuit	Inuit	Inuit	Inuit	ok
+	Aborigeni australiani	Aboriginal Australians	Aborigeni australiani	Aboriginal Australians	ok
+	Popoli dell'Oceania	Peoples of Oceania		Indigenous peoples of Oceania	ok
+	Popoli del mondo:	Peoples of the world			ok
+	Popoli dell'Africa	Peoples of Africa		List of contemporary ethnic groups of Africa	ok
+	Popoli dell'Asia occidentale	Peoples of West and Central Asia		Ethnic groups in the Middle East	ok
+	Popoli dell'Asia meridionale	Peoples of South Asia		Ethnic groups in South Asia	ok
+	Popoli dell'Asia orientale	Peoples of East Asia		Ethnic groups in East Asia	ok
+	Popoli del Sud-est asiatico	Peoples of Southeast Asia		Ethnic groups in Southeast Asia	ok
+	Popoli d'Europa	Peoples of Europe	Gruppi etnici dell'Europa	Ethnic groups in Europe	ok
 	Popoli romanì	Romani people	Popoli romanì	Romani people	ok
+	Afrodiscendenti e creoli	Afro-descendants and Creoles	Diaspora africana	African diaspora	ok
 	Contatto tra culture:	Culture contact			ok
+	Relativismo culturale	Cultural relativism		Cultural relativism	ok
 	Colonialismo	Colonialism	Colonialismo	Colonialism	ok
 	Diaspora	Diaspora	Diaspora	Diaspora	ok
 	Identità etnica	Ethnic identity	Etnia	Ethnic group	ok
@@ -140,6 +158,7 @@ Tabù	Mana	Mana	Mana	Mana (Oceanic cultures)	ok
 Tabù	Sacro e profano	Sacred and profane	Profano	Profane (religion)	ok
 Tabù	Contaminazione rituale	Ritual pollution	Purità rituale	Ritual purification	ok
 Tabù	Noa	Noa	Tapu	Tapu (Polynesian culture)	ok
+Tabù	Astinenza	Abstinence	Astinenza	Abstinence	ok
 Tabù	Spiegazioni:	Explanations			ok
 Tabù	Purezza e pericolo	Purity and Danger	Purezza e pericolo	Purity and Danger	ok
 Tabù	Totem e tabù	Totem and Taboo	Totem e tabù	Totem and Taboo	ok
@@ -180,6 +199,7 @@ Dono	Omiyage	Omiyage		Omiyage	ok
 Dono	Busta rossa	Red envelope		Red envelope	ok
 Dono	Elemosina	Alms	Elemosina	Alms	ok
 Dono	Offerta votiva	Votive offering	Offerta votiva	Votive offering	ok
+Dono	Biglietto di auguri	Greeting card	Biglietto di auguri	Greeting card	ok
 Relativismo culturale	Idee:	Ideas			ok
 Relativismo culturale	Etnocentrismo	Ethnocentrism	Etnocentrismo	Ethnocentrism	ok
 Relativismo culturale	Particolarismo storico	Historical particularism		Historical particularism	ok
@@ -241,6 +261,7 @@ Saluti e galateo	Faccia	Face		Face (sociological concept)	ok
 Saluti e galateo	Puntualità	Punctuality		Punctuality	ok
 Saluti e galateo	Biglietto da visita	Business card		Business card	ok
 Saluti e galateo	Cavalleria	Chivalry	Cavalleria medievale	Chivalry	ok
+Saluti e galateo	Saluto	Greeting	Saluto	Greeting	ok
 Saluti e galateo	Codici e libri:	Codes and books			ok
 Saluti e galateo	Galateo di Della Casa	Della Casa's Galateo	Galateo overo de' costumi	Il Galateo	ok
 Saluti e galateo	Netiquette	Netiquette	Netiquette	Etiquette in technology	ok
@@ -288,6 +309,7 @@ Modificazioni del corpo	Mutilazioni genitali femminili	Female genital mutilation
 Modificazioni del corpo	Avulsione dentaria rituale	Ritual tooth ablation		Tooth ablation	ok
 Modificazioni del corpo	Subincisione	Subincision	Subincisione del pene	Penile subincision	ok
 Modificazioni del corpo	Flagellazione rituale	Ritual flagellation	Flagellazione	Flagellation	ok
+Modificazioni del corpo	Modificazioni dei genitali	Genital modification and mutilation		Genital modification and mutilation	ok
 Modificazioni del corpo	Pratiche contemporanee:	Contemporary practices			ok
 Modificazioni del corpo	Primitivi moderni	Modern primitives		Modern primitive	ok
 Modificazioni del corpo	Body art	Body art	Body art	Body art	ok
@@ -394,6 +416,7 @@ Matrimonio	Cugini incrociati e paralleli	Cross and parallel cousins		Parallel an
 Matrimonio	Levirato	Levirate	Levirato	Levirate marriage	ok
 Matrimonio	Sororato	Sororate		Sororate marriage	ok
 Matrimonio	Ipergamia	Hypergamy	Ipergamia	Hypergamy	ok
+Matrimonio	Matrimonio interreligioso	Interfaith marriage		Interfaith marriage	ok
 Matrimonio	Scambi:	Exchanges			ok
 Matrimonio	Dote	Dowry	Dote (società)	Dowry	ok
 Matrimonio	Ricchezza della sposa	Bride price	Prezzo della sposa	Bride price	ok
@@ -408,6 +431,7 @@ Matrimonio	Ratto della sposa	Bride kidnapping	Rapimento della sposa	Bride kidnap
 Matrimonio	Matrimonio precoce	Child marriage	Matrimonio precoce	Child marriage	ok
 Matrimonio	Fidanzamento	Engagement	Fidanzamento	Engagement	ok
 Matrimonio	Sensale di matrimoni	Matchmaker	Matchmaking	Matchmaking	ok
+Matrimonio	Matrimonio di convenienza	Marriage of convenience		Marriage of convenience	ok
 Matrimonio	Riti nuziali:	Wedding rites			ok
 Matrimonio	Nozze	Wedding	Nozze	Wedding	ok
 Matrimonio	Anello nuziale	Wedding ring	Fede nuziale	Wedding ring	ok
@@ -421,6 +445,15 @@ Matrimonio	Ripudio	Repudiation		Repudiation (marriage)	ok
 Matrimonio	Vedovanza	Widowhood		Widow	ok
 Matrimonio	Annullamento	Annulment	Annullamento del matrimonio	Annulment	ok
 Matrimonio	Sati	Sati	Satī (rito)	Sati (practice)	ok
+Matrimonio	Altre unioni:	Other unions			ok
+Matrimonio	Concubinato	Concubinage	Concubinato	Concubinage	ok
+Matrimonio	Bigamia	Bigamy	Bigamia	Bigamy	ok
+Matrimonio	Matrimonio common law	Common-law marriage	Matrimonio common law	Common-law marriage	ok
+Matrimonio	Poliamore	Polyamory	Poliamore	Polyamory	ok
+Matrimonio	Convivenza	Cohabitation		Cohabitation	ok
+Matrimonio	Poligamia	Polygamy	Poligamia	Polygamy	ok
+Matrimonio	Matrimonio morganatico	Morganatic marriage	Matrimonio morganatico	Morganatic marriage	ok
+Matrimonio	Matrimonio temporaneo	Temporary marriage	Mut'a	Nikah mut'ah	ok
 Clan	Unità:	Units			ok
 Clan	Lignaggio	Lineage		Lineage (anthropology)	ok
 Clan	Fratria	Phratry	Fratria	Phratry	ok
@@ -677,6 +710,7 @@ Feste	Carnevale	Carnival	Carnevale	Carnival	ok
 Feste	Festa patronale	Patronal feast	Festa del santo patrono	Patronal festival	ok
 Feste	Festa nazionale	National day	Festa nazionale	National day	ok
 Feste	Compleanno	Birthday	Compleanno	Birthday	ok
+Feste	Giorno festivo	Holiday	Giorno festivo	Holiday	ok
 Feste	Feste del mondo:	Festivals of the world			ok
 Feste	Diwali	Diwali	Dīpāvalī	Diwali	ok
 Feste	Capodanno cinese	Chinese New Year	Capodanno cinese	Chinese New Year	ok
@@ -737,6 +771,7 @@ Funerali	Catacombe	Catacombs	Catacombe	Catacombs	ok
 Funerali	Ossario	Ossuary		Ossuary	ok
 Funerali	Torre del silenzio	Tower of Silence	Torri del silenzio	Tower of Silence	ok
 Funerali	Tumulo	Tumulus	Tumulo	Tumulus	ok
+Funerali	Colombario	Columbarium	Colombario	Columbarium	ok
 Funerali	Tradizioni:	Traditions			ok
 Funerali	Funerali toraja	Toraja funerals		Torajan people	ok
 Funerali	Antyesti	Antyesti		Antyesti	ok
@@ -752,6 +787,14 @@ Funerali	Culto degli antenati	Ancestor veneration		Veneration of the dead	ok
 Funerali	Morte sociale	Social death		Social death	ok
 Funerali	Tanatologia	Thanatology	Tanatologia	Thanatology	ok
 Funerali	Tabù della morte	Death taboo		Taboo on the dead	ok
+Funerali	Servizi e oggetti:	Services and objects			ok
+Funerali	Impresa funebre	Funeral home		Funeral home	ok
+Funerali	Bara	Coffin	Bara	Coffin	ok
+Funerali	Urna cineraria	Urn		Urn	ok
+Funerali	Carro funebre	Hearse	Carro funebre	Hearse	ok
+Funerali	Lapide	Headstone	Lapide	Gravestone	ok
+Funerali	Epitaffio	Epitaph	Epitaffio	Epitaph	ok
+Funerali	Necrologio	Obituary	Necrologio	Obituary	ok
 Antropologia fisica	Campi:	Fields			ok
 Antropologia fisica	Paleoantropologia	Paleoanthropology	Paleoantropologia	Paleoanthropology	ok
 Antropologia fisica	Primatologia	Primatology	Primatologia	Primatology	ok
@@ -800,6 +843,7 @@ Variabilità umana	Colore dei capelli	Hair color		Human hair color	ok
 Variabilità umana	Statura	Stature	Statura	Human height	ok
 Variabilità umana	Plica epicantica	Epicanthic fold	Epicanto	Epicanthic fold	ok
 Variabilità umana	Forma del corpo	Body shape	Forma del corpo umano	Body shape	ok
+Variabilità umana	Differenze tra i sessi	Sex differences in humans		Sex differences in humans	ok
 Variabilità umana	Adattamenti:	Adaptations			ok
 Variabilità umana	Adattamento all'alta quota	High-altitude adaptation		High-altitude adaptation in humans	ok
 Variabilità umana	Tolleranza al lattosio	Lactase persistence	Persistenza di lattasi	Lactase persistence	ok
@@ -1151,38 +1195,45 @@ Inuit	Nome eschimese	The name Eskimo	Eschimese	Eskimo	ok
 Inuit	Autogoverno della Groenlandia	Greenlandic self-rule	Groenlandia	Greenland	ok
 Inuit	Consiglio circumpolare inuit	Inuit Circumpolar Council		Inuit Circumpolar Council	ok
 Inuit	Scioglimento dei ghiacci	Melting ice		Climate change in the Arctic	ok
-Nativi americani	Popoli del Nord America:	Peoples of North America			ok
+Nativi americani	Popoli dell'Est:	Eastern peoples			ok
 Nativi americani	Irochesi	Haudenosaunee	Irochesi	Haudenosaunee	ok
 Nativi americani	Cherokee	Cherokee	Cherokee	Cherokee	ok
+Nativi americani	Uroni	Wyandot people	Uroni	Wyandot people	ok
+Nativi americani	Chickasaw	Chickasaw	Chickasaw	Chickasaw	ok
+Nativi americani	Choctaw	Choctaw	Choctaw	Choctaw	ok
+Nativi americani	Creek	Muscogee	Creek (popolo)	Muscogee	ok
+Nativi americani	Seminole	Seminole	Seminole	Seminole	ok
+Nativi americani	Shawnee	Shawnee	Shawnee	Shawnee	ok
+Nativi americani	Popoli delle Pianure e del Nord:	Plains and northern peoples			ok
 Nativi americani	Lakota	Lakota	Lakota	Lakota people	ok
+Nativi americani	Cree	Cree	Cree	Cree	ok
+Nativi americani	Comanche	Comanche	Comanche	Comanche	ok
+Nativi americani	Sioux	Sioux	Sioux	Sioux	ok
+Nativi americani	Ojibway	Ojibwe	Ojibway	Ojibwe	ok
+Nativi americani	Cheyenne	Cheyenne	Cheyenne	Cheyenne	ok
+Nativi americani	Piedi Neri	Blackfoot	Confederazione dei Piedi Neri	Blackfoot Confederacy	ok
+Nativi americani	Tlingit	Tlingit	Tlingit	Tlingit	ok
+Nativi americani	Popoli dell'Ovest:	Western peoples			ok
 Nativi americani	Navajo	Navajo	Navajo	Navajo	ok
 Nativi americani	Apache	Apache	Apache	Apache	ok
 Nativi americani	Hopi	Hopi	Hopi	Hopi	ok
-Nativi americani	Cree	Cree	Cree	Cree	ok
-Nativi americani	Comanche	Comanche	Comanche	Comanche	ok
-Nativi americani	Popoli del Centro e Sud America:	Peoples of Central and South America			ok
-Nativi americani	Maya	Maya		Maya peoples	ok
-Nativi americani	Nahua	Nahua	Nahua	Nahuas	ok
-Nativi americani	Zapotechi	Zapotecs	Zapotechi	Zapotec peoples	ok
-Nativi americani	Quechua	Quechua	Quechua (popolo)	Quechua people	ok
-Nativi americani	Aymara	Aymara	Aymara	Aymara people	ok
-Nativi americani	Mapuche	Mapuche	Mapuche	Mapuche	ok
-Nativi americani	Tupi	Tupi	Tupi (gruppo etnico)	Tupi people	ok
-Nativi americani	Taino	Taíno	Taino (popolo)	Taíno	ok
+Nativi americani	Pueblo	Pueblo peoples	Pueblo (popolo)	Pueblo peoples	ok
+Nativi americani	Chumash	Chumash people	Chumash	Chumash people	ok
+Nativi americani	Scioscioni	Shoshone	Scioscioni	Shoshone	ok
+Nativi americani	Ute	Ute people	Ute (popolo)	Ute people	ok
 Nativi americani	Aree culturali:	Cultural areas			ok
 Nativi americani	Grandi Pianure	Great Plains		Plains Indians	ok
 Nativi americani	Foreste orientali	Eastern Woodlands		Indigenous peoples of the Eastern Woodlands	ok
 Nativi americani	Costa nord-occidentale	Pacific Northwest Coast		Indigenous peoples of the Pacific Northwest Coast	ok
 Nativi americani	Sud-ovest	Southwest		Indigenous peoples of the North American Southwest	ok
-Nativi americani	Mesoamerica	Mesoamerica	Mesoamerica	Mesoamerica	ok
-Nativi americani	Ande	Andes	Civiltà andine	Andean civilizations	ok
-Nativi americani	Amazzonia	Amazonia	Popoli indigeni del Brasile	Indigenous peoples in Brazil	ok
+Nativi americani	California	California		Indigenous peoples of California	ok
+Nativi americani	Gran Bacino	Great Basin		Indigenous peoples of the Great Basin	ok
+Nativi americani	Subartico	Subarctic		Indigenous peoples of the Subarctic	ok
 Nativi americani	Vita e cultura:	Life and culture			ok
 Nativi americani	Tipi	Tipi	Tipì	Tipi	ok
 Nativi americani	Wampum	Wampum	Wampum	Wampum	ok
 Nativi americani	Tre sorelle	Three Sisters	Tre sorelle (agricoltura)	Three Sisters (agriculture)	ok
 Nativi americani	Pow wow	Powwow	Powwow	Powwow	ok
-Nativi americani	Pueblo	Pueblo	Pueblo (architettura)	Pueblo	ok
 Nativi americani	Danza del sole	Sun Dance	Danza del sole	Sun Dance	ok
 Nativi americani	Calumet	Ceremonial pipe	Calumet	Ceremonial pipe	ok
 Nativi americani	Kachina	Kachina		Kachina	ok
@@ -1201,6 +1252,7 @@ Nativi americani	American Indian Movement	American Indian Movement	American Indi
 Nativi americani	Collegi indiani	Indian boarding schools	Collegi per nativi americani	American Indian boarding schools	ok
 Nativi americani	Proteste di Standing Rock	Standing Rock protests		Dakota Access Pipeline protests	ok
 Nativi americani	Sovranità tribale	Tribal sovereignty		Tribal sovereignty in the United States	ok
+Nativi americani	Popoli indigeni del Canada	Indigenous peoples in Canada	Popoli indigeni del Canada	Indigenous peoples in Canada	ok
 Popoli romanì	Gruppi:	Groups			ok
 Popoli romanì	Rom	Roma	Popoli romanì	Romani people	ok
 Popoli romanì	Sinti	Sinti	Sinti	Sinti	ok
@@ -1359,6 +1411,15 @@ Identità etnica	Assimilazione culturale	Cultural assimilation	Assimilazione cul
 Identità etnica	Identità col trattino	Hyphenated identity		Hyphenated ethnicity	ok
 Identità etnica	Matrimonio misto	Interethnic marriage	Mescolanza etnica	Miscegenation	ok
 Identità etnica	Passing	Passing		Passing (racial identity)	ok
+Identità etnica	Categorie razziali:	Racial categories			ok
+Identità etnica	Neri	Black people	Nero (antropologia)	Black people	ok
+Identità etnica	Bianchi	White people	Bianco (antropologia)	White people	ok
+Identità etnica	Asiatici	Asian people		Asian people	ok
+Identità etnica	Persone multirazziali	Multiracial people		Multiracial people	ok
+Identità etnica	Latinoamericani	Latin Americans		Latin Americans	ok
+Identità etnica	Regola dell'unica goccia	One-drop rule	Regola della goccia di sangue	One-drop rule	ok
+Identità etnica	Quanto di sangue	Blood quantum		Blood quantum laws	ok
+Identità etnica	Identità ispanica	Hispanic and Latino		Hispanic and Latino (ethnic categories)	ok
 Studi postcoloniali	Concetti:	Concepts			ok
 Studi postcoloniali	Orientalismo	Orientalism	Orientalismo	Orientalism	ok
 Studi postcoloniali	Subalterno	Subaltern	Subalterno (postcolonialismo)	Subaltern (postcolonialism)	ok
@@ -1552,3 +1613,692 @@ Cultura materiale	Carretto siciliano	Sicilian cart	Carretto siciliano	Sicilian c
 Cultura materiale	Presepe	Nativity scene	Presepe	Nativity scene	ok
 Cultura materiale	Santini	Holy cards	Santino	Holy card	ok
 Cultura materiale	Maschere rituali	Ritual masks	Maschera	Mask	ok
+Antropologia culturale	Campi:	Fields			ok
+Antropologia culturale	Etnologia	Ethnology	Etnologia	Ethnology	ok
+Antropologia culturale	Antropologia sociale	Social anthropology	Antropologia sociale	Social anthropology	ok
+Antropologia culturale	Antropologia linguistica	Linguistic anthropology		Linguistic anthropology	ok
+Antropologia culturale	Antropologia economica	Economic anthropology	Antropologia economica	Economic anthropology	ok
+Antropologia culturale	Antropologia politica	Political anthropology	Antropologia politica	Political anthropology	ok
+Antropologia culturale	Antropologia delle religioni	Anthropology of religion	Antropologia della religione	Anthropology of religion	ok
+Antropologia culturale	Antropologia urbana	Urban anthropology		Urban anthropology	ok
+Antropologia culturale	Antropologia digitale	Digital anthropology	Antropologia del cyberspazio	Digital anthropology	ok
+Antropologia culturale	Campi applicati:	Applied fields			ok
+Antropologia culturale	Antropologia applicata	Applied anthropology		Applied anthropology	ok
+Antropologia culturale	Antropologia visiva	Visual anthropology	Antropologia visuale	Visual anthropology	ok
+Antropologia culturale	Antropologia dello sviluppo	Anthropology of development		Anthropology of development	ok
+Antropologia culturale	Etnobiologia	Ethnobiology		Ethnobiology	ok
+Antropologia culturale	Antropologia ecologica	Ecological anthropology		Ecological anthropology	ok
+Antropologia culturale	Antropologia femminista	Feminist anthropology		Feminist anthropology	ok
+Antropologia culturale	Antropologia del cibo	Anthropology of food		Nutritional anthropology	ok
+Antropologia culturale	Scuole:	Schools			ok
+Antropologia culturale	Evoluzionismo culturale	Cultural evolutionism	Evoluzione sociale	Sociocultural evolution	ok
+Antropologia culturale	Antropologia boasiana	Boasian anthropology		Boasian anthropology	ok
+Antropologia culturale	Cultura e personalità	Culture and personality	Etnopsichiatria	Psychological anthropology	ok
+Antropologia culturale	Funzionalismo	Functionalism		Structural functionalism	ok
+Antropologia culturale	Strutturalismo	Structuralism	Strutturalismo (sociologia)	Structuralism	ok
+Antropologia culturale	Scuola di Manchester	Manchester school	Scuola di Manchester (antropologia)	Department of Social Anthropology, University of Manchester	ok
+Antropologia culturale	Materialismo culturale	Cultural materialism	Materialismo culturale	Cultural materialism (anthropology)	ok
+Antropologia culturale	Antropologia interpretativa	Interpretive anthropology		Symbolic anthropology	ok
+Antropologia culturale	Svolte recenti:	Recent turns			ok
+Antropologia culturale	Svolta ontologica	Ontological turn		Ontological turn	ok
+Antropologia culturale	Teoria dell'attore-rete	Actor-network theory	Teoria actor-network	Actor–network theory	ok
+Antropologia culturale	Antropologia cyborg	Cyborg anthropology		Cyborg anthropology	ok
+Antropologia culturale	Etnografia multispecie	Multispecies ethnography	Etnografia	Ethnography	ok
+Antropologia culturale	Teoria della pratica	Practice theory		Practice theory	ok
+Antropologia culturale	Metodi:	Methods			ok
+Antropologia culturale	Lavoro sul campo	Fieldwork	Ricerca sul campo	Field research	ok
+Antropologia culturale	Osservazione partecipante	Participant observation	Osservazione partecipante	Participant observation	ok
+Antropologia culturale	Confronto interculturale	Cross-cultural comparison		Cross-cultural studies	ok
+Antropologia culturale	Human Relations Area Files	Human Relations Area Files		Human Relations Area Files	ok
+Antropologia culturale	Film etnografico	Ethnographic film	Cinema etnografico	Ethnographic film	ok
+Antropologia culturale	Etnologia di salvataggio	Salvage ethnography		Salvage ethnography	ok
+Antropologia culturale	Opere:	Works			ok
+Antropologia culturale	Cultura primitiva	Primitive Culture		Primitive Culture (book)	ok
+Antropologia culturale	Modelli di cultura	Patterns of Culture	Ruth Benedict	Ruth Benedict	ok
+Antropologia culturale	L'adolescenza in Samoa	Coming of Age in Samoa	L'adolescente in una società primitiva	Coming of Age in Samoa	ok
+Antropologia culturale	Tristi tropici	Tristes Tropiques	Tristi tropici	Tristes Tropiques	ok
+Antropologia culturale	Il crisantemo e la spada	The Chrysanthemum and the Sword		The Chrysanthemum and the Sword	ok
+Antropologia culturale	I Nuer	The Nuer		The Nuer	ok
+Antropologia culturale	Interpretazione di culture	The Interpretation of Cultures		The Interpretation of Cultures	ok
+Culture del mondo	Europa:	Europe			ok
+Culture del mondo	Cultura europea	Culture of Europe	Cultura dell'Europa	Culture of Europe	ok
+Culture del mondo	Cultura italiana	Culture of Italy	Cultura italiana	Culture of Italy	ok
+Culture del mondo	Cultura francese	Culture of France		Culture of France	ok
+Culture del mondo	Cultura tedesca	Culture of Germany	Cultura della Germania	Culture of Germany	ok
+Culture del mondo	Cultura britannica	Culture of the United Kingdom		Culture of the United Kingdom	ok
+Culture del mondo	Cultura spagnola	Culture of Spain		Culture of Spain	ok
+Culture del mondo	Cultura greca	Culture of Greece		Culture of Greece	ok
+Culture del mondo	Cultura olandese	Culture of the Netherlands		Culture of the Netherlands	ok
+Culture del mondo	Europa orientale e Occidente:	Eastern Europe and the West			ok
+Culture del mondo	Cultura occidentale	Western culture		Western culture	ok
+Culture del mondo	Cultura russa	Culture of Russia	Cultura russa	Culture of Russia	ok
+Culture del mondo	Cultura polacca	Culture of Poland	Cultura polacca	Culture of Poland	ok
+Culture del mondo	Cultura ucraina	Culture of Ukraine	Cultura dell'Ucraina	Culture of Ukraine	ok
+Culture del mondo	Cultura ungherese	Culture of Hungary		Culture of Hungary	ok
+Culture del mondo	Cultura scandinava	Scandinavian culture		Culture of Scandinavia	ok
+Culture del mondo	Mondo islamico e Vicino Oriente:	Islamic world and Near East			ok
+Culture del mondo	Cultura islamica	Islamic culture		Islamic culture	ok
+Culture del mondo	Cultura araba	Arab culture	Cultura araba	Arab culture	ok
+Culture del mondo	Cultura iraniana	Culture of Iran	Cultura dell'Iran	Culture of Iran	ok
+Culture del mondo	Cultura irachena	Culture of Iraq	Cultura dell'Iraq	Culture of Iraq	ok
+Culture del mondo	Cultura turca	Culture of Turkey	Cultura della Turchia	Culture of Turkey	ok
+Culture del mondo	Cultura egiziana	Culture of Egypt		Culture of Egypt	ok
+Culture del mondo	Cultura ebraica	Jewish culture	Cultura ebraica	Jewish culture	ok
+Culture del mondo	Cultura marocchina	Culture of Morocco		Culture of Morocco	ok
+Culture del mondo	Asia orientale:	East Asia			ok
+Culture del mondo	Culture dell'Asia	Culture of Asia		Culture of Asia	ok
+Culture del mondo	Cultura cinese	Chinese culture	Cultura cinese	Chinese culture	ok
+Culture del mondo	Cultura giapponese	Culture of Japan	Cultura giapponese	Culture of Japan	ok
+Culture del mondo	Cultura popolare giapponese	Japanese popular culture		Japanese popular culture	ok
+Culture del mondo	Kawaii	Kawaii	Kawaii	Kawaii	ok
+Culture del mondo	Cultura coreana	Culture of Korea	Cultura della Corea	Culture of Korea	ok
+Culture del mondo	Onda coreana	Korean Wave	Hallyu	Korean Wave	ok
+Culture del mondo	Cultura mongola	Culture of Mongolia		Culture of Mongolia	ok
+Culture del mondo	Asia meridionale e sudorientale:	South and Southeast Asia			ok
+Culture del mondo	Cultura indiana	Culture of India	Cultura dell'India	Culture of India	ok
+Culture del mondo	Cultura buddhista	Culture of Buddhism		Culture of Buddhism	ok
+Culture del mondo	Cultura indonesiana	Culture of Indonesia		Culture of Indonesia	ok
+Culture del mondo	Cultura thailandese	Culture of Thailand		Culture of Thailand	ok
+Culture del mondo	Cultura vietnamita	Culture of Vietnam		Culture of Vietnam	ok
+Culture del mondo	Cultura filippina	Culture of the Philippines		Culture of the Philippines	ok
+Culture del mondo	Cultura bengalese	Culture of Bengal		Culture of Bengal	ok
+Culture del mondo	Cultura tibetana	Tibetan culture		Tibetan culture	ok
+Culture del mondo	Africa e Oceania:	Africa and Oceania			ok
+Culture del mondo	Culture africane	Culture of Africa		Culture of Africa	ok
+Culture del mondo	Cultura nigeriana	Culture of Nigeria		Culture of Nigeria	ok
+Culture del mondo	Cultura sudafricana	Culture of South Africa		Culture of South Africa	ok
+Culture del mondo	Cultura etiope	Culture of Ethiopia		Culture of Ethiopia	ok
+Culture del mondo	Cultura ghanese	Culture of Ghana		Culture of Ghana	ok
+Culture del mondo	Culture dell'Oceania	Culture of Oceania		Culture of Oceania	ok
+Culture del mondo	Cultura australiana	Culture of Australia	Cultura dell'Australia	Culture of Australia	ok
+Culture del mondo	Cultura polinesiana	Culture of Polynesia		Culture of Polynesia	ok
+Culture del mondo	Americhe:	Americas			ok
+Culture del mondo	Cultura latinoamericana	Culture of Latin America		Culture of Latin America	ok
+Culture del mondo	Cultura messicana	Culture of Mexico		Culture of Mexico	ok
+Culture del mondo	Culture del Sud America	Culture of South America		Culture of South America	ok
+Culture del mondo	Cultura argentina	Culture of Argentina		Culture of Argentina	ok
+Culture del mondo	Cultura brasiliana	Culture of Brazil		Culture of Brazil	ok
+Culture del mondo	Cultura statunitense	Culture of the United States	Cultura degli Stati Uniti d'America	Culture of the United States	ok
+Culture del mondo	Cultura peruviana	Culture of Peru		Culture of Peru	ok
+Culture del mondo	Cultura caraibica	Culture of the Caribbean		Culture of the Caribbean	ok
+Parenti	Genitori:	Parents			ok
+Parenti	Padre	Father	Padre	Father	ok
+Parenti	Madre	Mother	Madre	Mother	ok
+Parenti	Genitore	Parent	Genitore	Parent	ok
+Parenti	Padrino e madrina	Godparent	Padrino e madrina	Godparent	ok
+Parenti	Figli:	Children			ok
+Parenti	Figlio	Son	Figlio	Son	ok
+Parenti	Figlia	Daughter	Figlia	Daughter	ok
+Parenti	Primogenito	Firstborn	Primogenito	Firstborn	ok
+Parenti	Figlio unico	Only child		Only child	ok
+Parenti	Gemelli	Twins	Gemelli (biologia)	Twin	ok
+Parenti	Figlio illegittimo	Illegitimate child	Filiazione legittima	Legitimacy (family law)	ok
+Parenti	Fratelli:	Siblings			ok
+Parenti	Fratello	Brother	Fratello	Brother	ok
+Parenti	Sorella	Sister		Sister	ok
+Parenti	Fratellastro e sorellastra	Stepsibling		Stepsibling	ok
+Parenti	Fratello di latte	Milk sibling		Milk kinship	ok
+Parenti	Coniugi:	Spouses			ok
+Parenti	Coniuge	Spouse		Spouse	ok
+Parenti	Marito	Husband	Marito	Husband	ok
+Parenti	Moglie	Wife	Moglie	Wife	ok
+Parenti	Vedovo e vedova	Widow		Widow	ok
+Parenti	Nonni zii e cugini:	Grandparents uncles and cousins			ok
+Parenti	Nonni	Grandparents	Nonno	Grandparent	ok
+Parenti	Zio	Uncle	Zio	Uncle	ok
+Parenti	Zia	Aunt	Zia (parentela)	Aunt	ok
+Parenti	Nipoti	Niece and nephew		Niece and nephew	ok
+Parenti	Cugino	Cousin	Cugino	Cousin	ok
+Parenti	Parenti acquisiti:	In-laws and step-relatives			ok
+Parenti	Suoceri	Parent-in-law		Parent-in-law	ok
+Parenti	Cognati	Sibling-in-law		Sibling-in-law	ok
+Parenti	Patrigno	Stepfather		Stepfather	ok
+Parenti	Matrigna	Stepmother		Stepmother	ok
+Parenti	Figliastro	Stepchild		Stepchild	ok
+Parenti	Famiglia ricostituita	Stepfamily	Famiglia patchwork	Stepfamily	ok
+Parenti	Nomi e rapporti:	Names and relations			ok
+Parenti	Terminologia di parentela	Kinship terminology	Singenionimo	Kinship terminology	ok
+Parenti	Teknonimia	Teknonymy		Teknonymy	ok
+Parenti	Grado di parentela	Degree of kinship		Coefficient of relationship	ok
+Parenti	Rapporto avuncolare	Avunculate relationship	Avunculato	Avunculate	ok
+Parenti	Rivalità tra fratelli	Sibling rivalry		Sibling rivalry	ok
+Feste delle religioni abramitiche	Natale:	Christmas			ok
+Feste delle religioni abramitiche	Albero di Natale	Christmas tree	Albero di Natale	Christmas tree	ok
+Feste delle religioni abramitiche	Vigilia di Natale	Christmas Eve	Vigilia di Natale	Christmas Eve	ok
+Feste delle religioni abramitiche	Tradizioni natalizie	Christmas traditions	Tradizioni natalizie	Christmas traditions	ok
+Feste delle religioni abramitiche	Boxing Day	Boxing Day	Boxing Day	Boxing Day	ok
+Feste delle religioni abramitiche	Babbo Natale	Santa Claus	Babbo Natale	Santa Claus	ok
+Feste delle religioni abramitiche	Calendario dell'Avvento	Advent calendar	Calendario dell'avvento	Advent calendar	ok
+Feste delle religioni abramitiche	Canto natalizio	Christmas carol	Carola natalizia	Christmas carol	ok
+Feste delle religioni abramitiche	Befana	Befana	Befana	Befana	ok
+Feste delle religioni abramitiche	Quaresima e Pasqua:	Lent and Easter			ok
+Feste delle religioni abramitiche	Mercoledì delle ceneri	Ash Wednesday	Mercoledì delle ceneri	Ash Wednesday	ok
+Feste delle religioni abramitiche	Domenica delle palme	Palm Sunday	Domenica delle palme	Palm Sunday	ok
+Feste delle religioni abramitiche	Venerdì santo	Good Friday	Venerdì santo	Good Friday	ok
+Feste delle religioni abramitiche	Martedì grasso	Shrove Tuesday	Martedì grasso	Shrove Tuesday	ok
+Feste delle religioni abramitiche	Domenica di Pasqua	Easter Sunday	Pasqua	Easter	ok
+Feste delle religioni abramitiche	Lunedì dell'Angelo	Easter Monday	Lunedì dell'Angelo	Easter Monday	ok
+Feste delle religioni abramitiche	Uovo di Pasqua	Easter egg	Uovo di Pasqua	Easter egg	ok
+Feste delle religioni abramitiche	Coniglio pasquale	Easter Bunny	Coniglietto pasquale	Easter Bunny	ok
+Feste delle religioni abramitiche	Carnevale:	Carnival			ok
+Feste delle religioni abramitiche	Carnevale brasiliano	Brazilian Carnival		Brazilian Carnival	ok
+Feste delle religioni abramitiche	Carnevale di Viareggio	Viareggio Carnival	Carnevale di Viareggio	Carnival of Viareggio	ok
+Feste delle religioni abramitiche	Carnevale di Ivrea	Carnival of Ivrea	Carnevale di Ivrea	Carnival of Ivrea	ok
+Feste delle religioni abramitiche	Carnevale di Colonia	Cologne Carnival	Carnevale di Colonia	Cologne Carnival	ok
+Feste delle religioni abramitiche	Mardi Gras a New Orleans	Mardi Gras in New Orleans	Carnevale di New Orleans	Mardi Gras in New Orleans	ok
+Feste delle religioni abramitiche	Carnevale di Trinidad e Tobago	Trinidad and Tobago Carnival	Carnevale di Trinidad e Tobago	Trinidad and Tobago Carnival	ok
+Feste delle religioni abramitiche	Carnevale di Oruro	Carnival of Oruro		Carnaval de Oruro	ok
+Feste delle religioni abramitiche	Santi e Maria:	Saints and Mary			ok
+Feste delle religioni abramitiche	Festa di san Patrizio	Saint Patrick's Day	Festa di san Patrizio	Saint Patrick's Day	ok
+Feste delle religioni abramitiche	San Nicola	Saint Nicholas Day		Saint Nicholas Day	ok
+Feste delle religioni abramitiche	Santa Lucia	Saint Lucy's Day	Festa di santa Lucia	Saint Lucy's Day	ok
+Feste delle religioni abramitiche	San Giovanni	Saint John's Eve	Festa di san Giovanni Battista	Saint John's Eve	ok
+Feste delle religioni abramitiche	San Martino	Saint Martin's Day	Festa di san Martino	St. Martin's Day	ok
+Feste delle religioni abramitiche	Corpus Domini	Corpus Christi	Corpus Domini	Feast of Corpus Christi	ok
+Feste delle religioni abramitiche	Assunzione di Maria	Assumption of Mary	Assunzione di Maria	Assumption of Mary	ok
+Feste delle religioni abramitiche	Feste ebraiche:	Jewish holidays			ok
+Feste delle religioni abramitiche	Sabato di riposo	Sabbath		Sabbath	ok
+Feste delle religioni abramitiche	Shemini Atzeret	Shemini Atzeret		Shemini Atzeret	ok
+Feste delle religioni abramitiche	Simchat Torah	Simchat Torah	Simchat Torah	Simchat Torah	ok
+Feste delle religioni abramitiche	Tisha b'Av	Tisha B'Av	Tisha b'Av	Tisha B'Av	ok
+Feste delle religioni abramitiche	Lag BaOmer	Lag BaOmer	Lag Ba'omer	Lag BaOmer	ok
+Feste delle religioni abramitiche	Tu BiShvat	Tu BiShvat	Tu BiShvat	Tu BiShvat	ok
+Feste delle religioni abramitiche	Mimouna	Mimouna	Mimouna	Mimouna	ok
+Feste delle religioni abramitiche	Feste islamiche:	Islamic holidays			ok
+Feste delle religioni abramitiche	Capodanno islamico	Islamic New Year		Islamic New Year	ok
+Feste delle religioni abramitiche	Bishwa Ijtema	Bishwa Ijtema		Bishwa Ijtema	ok
+Feste delle religioni abramitiche	Laylat al-Qadr	Laylat al-Qadr	Laylat al-Qadr	Night of Power	ok
+Feste delle religioni abramitiche	Iftar	Iftar	Ifṭār	Iftar	ok
+Feste delle religioni abramitiche	Arba'in	Arba'in		Arba'in	ok
+Feste delle religioni abramitiche	Isra e Mi'raj	Isra and Mi'raj	Isrāʾ e Miʿrāj	Isra' and Mi'raj	ok
+Feste asiatiche	Capodanni:	New Year festivals			ok
+Feste asiatiche	Capodanno lunare	Lunar New Year	Capodanno lunare	Lunar New Year	ok
+Feste asiatiche	Capodanno giapponese	Japanese New Year	Capodanno giapponese	Japanese New Year	ok
+Feste asiatiche	Capodanno coreano	Korean New Year	Capodanno coreano	Korean New Year	ok
+Feste asiatiche	Tết	Tết	Tết Nguyên Ðán	Tết	ok
+Feste asiatiche	Pahela Baishakh	Pohela Boishakh	Pahela Baishakh	Pohela Boishakh	ok
+Feste asiatiche	Losar	Losar	Losar	Losar	ok
+Feste asiatiche	Songkran	Songkran	Songkran	Songkran (Thailand)	ok
+Feste asiatiche	Nyepi	Nyepi	Nyepi	Nyepi	ok
+Feste asiatiche	Cina:	China			ok
+Feste asiatiche	Festa dei cibi freddi	Cold Food Festival		Cold Food Festival	ok
+Feste asiatiche	Dongzhi	Dongzhi		Dongzhi	ok
+Feste asiatiche	Festa del doppio tre	Double Third Festival		Double Third Festival	ok
+Feste asiatiche	Festa del doppio nove	Double Ninth Festival	Festa del doppio nove	Double Ninth Festival	ok
+Feste asiatiche	Festa di Qixi	Qixi Festival	Festa di Qixi	Qixi Festival	ok
+Feste asiatiche	Festa delle lanterne	Lantern Festival	Festa delle lanterne	Lantern Festival	ok
+Feste asiatiche	Festa delle barche drago	Dragon Boat Festival	Festa delle barche drago	Dragon Boat Festival	ok
+Feste asiatiche	Festa di Qingming	Qingming Festival	Festa di Qingming	Qingming Festival	ok
+Feste asiatiche	Giappone e Corea:	Japan and Korea			ok
+Feste asiatiche	Tanabata	Tanabata	Tanabata	Tanabata	ok
+Feste asiatiche	Setsubun	Setsubun	Setsubun	Setsubun	ok
+Feste asiatiche	Matsuri	Japanese festivals		Japanese festivals	ok
+Feste asiatiche	Hanami	Hanami	Hanami	Hanami	ok
+Feste asiatiche	Hinamatsuri	Hinamatsuri	Hinamatsuri	Hinamatsuri	ok
+Feste asiatiche	Gion Matsuri	Gion Matsuri	Gion Matsuri	Gion Matsuri	ok
+Feste asiatiche	Chuseok	Chuseok	Chuseok	Chuseok	ok
+Feste asiatiche	Dano	Dano	Dano (festività)	Dano (festival)	ok
+Feste asiatiche	Asia meridionale:	South Asia			ok
+Feste asiatiche	Maha Shivaratri	Maha Shivaratri	Mahāśivarātri	Maha Shivaratri	ok
+Feste asiatiche	Raksha Bandhan	Raksha Bandhan		Raksha Bandhan	ok
+Feste asiatiche	Durga Puja	Durga Puja	Durgā Pūjā	Durga Puja	ok
+Feste asiatiche	Onam	Onam		Onam	ok
+Feste asiatiche	Lohri	Lohri		Lohri	ok
+Feste asiatiche	Janmashtami	Krishna Janmashtami	Janmāṣṭami	Krishna Janmashtami	ok
+Feste asiatiche	Vasant Panchami	Vasant Panchami		Vasant Panchami	ok
+Feste asiatiche	Feste buddhiste:	Buddhist festivals			ok
+Feste asiatiche	Compleanno di Buddha	Buddha's Birthday	Compleanno di Buddha	Buddha's Birthday	ok
+Feste asiatiche	Giorno del Risveglio	Bodhi Day	Giorno del Risveglio	Bodhi Day	ok
+Feste asiatiche	Uposatha	Uposatha	Uposatha	Uposatha	ok
+Feste asiatiche	Māgha Pūjā	Māgha Pūjā	Magha Puja	Māgha Pūjā	ok
+Feste asiatiche	Kathina	Kathina		Kaṭhina	ok
+Feste asiatiche	Esala Perahera	Kandy Esala Perahera		Kandy Esala Perahera	ok
+Feste asiatiche	Sud-est asiatico e Asia centrale:	Southeast and Central Asia			ok
+Feste asiatiche	Loy Krathong	Loi Krathong	Loi Krathong	Loy Krathong	ok
+Feste asiatiche	Galungan	Galungan	Galungan	Galungan	ok
+Feste asiatiche	Thaipusam	Thaipusam		Thaipusam	ok
+Feste asiatiche	Naadam	Naadam	Naadam	Naadam	ok
+Feste asiatiche	Ati-Atihan	Ati-Atihan	Festa di Ati-Atihan	Ati-Atihan	ok
+Feste civili e stagionali	Capodanno:	New Year			ok
+Feste civili e stagionali	Primo dell'anno	New Year's Day		New Year's Day	ok
+Feste civili e stagionali	Notte di San Silvestro	New Year's Eve	Notte di San Silvestro	New Year's Eve	ok
+Feste civili e stagionali	Hogmanay	Hogmanay	Hogmanay	Hogmanay	ok
+Feste civili e stagionali	Rosh haShanah	Rosh Hashanah	Rosh haShana	Rosh Hashanah	ok
+Feste civili e stagionali	Yennayer	Yennayer	Capodanno berbero	Yennayer	ok
+Feste civili e stagionali	Stagioni:	Seasons			ok
+Feste civili e stagionali	Yule	Yule	Yule	Yule	ok
+Feste civili e stagionali	Giorno della marmotta	Groundhog Day	Giorno della marmotta	Groundhog Day	ok
+Feste civili e stagionali	Solstizio d'inverno	Winter solstice		Winter solstice	ok
+Feste civili e stagionali	Mezza estate	Midsummer	Mezza estate	Midsummer	ok
+Feste civili e stagionali	Notte di Valpurga	Walpurgis Night	Notte di Valpurga	Walpurgis Night	ok
+Feste civili e stagionali	Calendimaggio	May Day	Calendimaggio	May Day	ok
+Feste civili e stagionali	Beltane	Beltane	Beltane	Beltane	ok
+Feste civili e stagionali	Oktoberfest	Oktoberfest	Oktoberfest	Oktoberfest	ok
+Feste civili e stagionali	Scherzi e travestimenti:	Pranks and costumes			ok
+Feste civili e stagionali	Pesce d'aprile	April Fools' Day	Pesce d'aprile	April Fools' Day	ok
+Feste civili e stagionali	Dolcetto o scherzetto	Trick-or-treating	Dolcetto o scherzetto	Trick-or-treating	ok
+Feste civili e stagionali	Halloween	Halloween	Halloween	Halloween	ok
+Feste civili e stagionali	Notte di Guy Fawkes	Guy Fawkes Night	Guy Fawkes Night	Guy Fawkes Night	ok
+Feste civili e stagionali	Krampus	Krampus	Krampus	Krampus	ok
+Feste civili e stagionali	Affetti e famiglia:	Affection and family			ok
+Feste civili e stagionali	Festa del papà	Father's Day	Festa del papà	Father's Day	ok
+Feste civili e stagionali	Festa della mamma	Mother's Day	Festa della mamma	Mother's Day	ok
+Feste civili e stagionali	San Valentino	Valentine's Day	San Valentino (festa)	Valentine's Day	ok
+Feste civili e stagionali	Festa dei nonni	Grandparents' Day	Festa dei nonni	Grandparents' Day	ok
+Feste civili e stagionali	Festa dei bambini	Children's Day	Giornata mondiale dell'infanzia	Children's Day	ok
+Feste civili e stagionali	Onomastico	Name day	Onomastico	Name day	ok
+Feste civili e stagionali	Nazioni e lavoro:	Nations and work			ok
+Feste civili e stagionali	Festività pubblica	Public holiday		Public holiday	ok
+Feste civili e stagionali	Festa dei lavoratori	Labour Day		Labour Day	ok
+Feste civili e stagionali	Kwanzaa	Kwanzaa	Kwanzaa	Kwanzaa	ok
+Feste civili e stagionali	Giorno del Ringraziamento	Thanksgiving	Giorno del ringraziamento	Thanksgiving	ok
+Feste civili e stagionali	Giorno dell'indipendenza	Independence Day	Giorno dell'Indipendenza (Stati Uniti d'America)	Independence Day (United States)	ok
+Feste civili e stagionali	Presa della Bastiglia	Bastille Day	Festa nazionale francese	Bastille Day	ok
+Feste civili e stagionali	Festa della Repubblica Italiana	Festa della Repubblica	Festa della Repubblica Italiana	Festa della Repubblica	ok
+Feste civili e stagionali	Juneteenth	Juneteenth	Juneteenth	Juneteenth	ok
+Feste civili e stagionali	Memoria:	Remembrance			ok
+Feste civili e stagionali	Giorno dell'Armistizio	Armistice Day		Armistice Day	ok
+Feste civili e stagionali	Remembrance Day	Remembrance Day	Remembrance Day	Remembrance Day	ok
+Feste civili e stagionali	Giornata della vittoria	Victory Day	Giornata della vittoria (Paesi dell'Europa orientale)	Victory Day (9 May)	ok
+Feste civili e stagionali	Giorno della Memoria	Holocaust Remembrance Day	Giorno della Memoria	International Holocaust Remembrance Day	ok
+Feste civili e stagionali	Festa della Liberazione	Liberation Day	Anniversario della liberazione d'Italia	Liberation Day (Italy)	ok
+Feste civili e stagionali	Anzac Day	Anzac Day	ANZAC Day	Anzac Day	ok
+Feste civili e stagionali	Giorno dei caduti	Memorial Day	Memorial Day	Memorial Day	ok
+Feste civili e stagionali	Raduni:	Gatherings			ok
+Feste civili e stagionali	Burning Man	Burning Man	Burning Man	Burning Man	ok
+Feste civili e stagionali	Coachella	Coachella	Coachella Valley Music and Arts Festival	Coachella	ok
+Feste civili e stagionali	Spring break	Spring break	Spring break	Spring break	ok
+Feste civili e stagionali	Woodstock	Woodstock	Festival di Woodstock	Woodstock	ok
+Feste civili e stagionali	La Tomatina	La Tomatina	Tomatina (evento)	La Tomatina	ok
+Feste civili e stagionali	San Fermín	San Fermín	Festa di san Firmino	Festival of San Fermín	ok
+Feste civili e stagionali	Esposizione universale	World's fair	Esposizione universale	World's fair	ok
+Contadini e pescatori	Chi sono:	Who they are			ok
+Contadini e pescatori	Agricoltore	Farmer	Agricoltore	Farmer	ok
+Contadini e pescatori	Pescatore	Fisherman	Pescatore	Fisherman	ok
+Contadini e pescatori	Contadino	Peasant		Peasant	ok
+Contadini e pescatori	Mezzadro	Sharecropper		Sharecropping	ok
+Contadini e pescatori	Bracciante	Farmworker	Bracciante	Farmworker	ok
+Contadini e pescatori	Allevatore	Rancher	Allevamento	Animal husbandry	ok
+Contadini e pescatori	Modi di coltivare:	Ways of farming			ok
+Contadini e pescatori	Agricoltura di sussistenza	Subsistence agriculture	Agricoltura di sussistenza	Subsistence agriculture	ok
+Contadini e pescatori	Taglia e brucia	Slash-and-burn	Debbio	Slash-and-burn agriculture	ok
+Contadini e pescatori	Orticoltura	Horticulture	Orticoltura	Horticulture	ok
+Contadini e pescatori	Terrazzamenti	Terraces	Terrazzamento	Terrace (earthworks)	ok
+Contadini e pescatori	Risaia	Paddy field	Risaia	Paddy field	ok
+Contadini e pescatori	Milpa	Milpa	Milpa	Milpa	ok
+Contadini e pescatori	Chinampa	Chinampa	Chinampa	Chinampa	ok
+Contadini e pescatori	Pescare:	Fishing			ok
+Contadini e pescatori	Pesca artigianale	Artisanal fishing		Subsistence fishing	ok
+Contadini e pescatori	Pesca con il cormorano	Cormorant fishing	Pesca con il cormorano	Cormorant fishing	ok
+Contadini e pescatori	Trabucco	Trabucco	Trabucco (pesca)	Trabucco	ok
+Contadini e pescatori	Ama	Ama	Ama (pescatrici subacquee)	Ama (diving)	ok
+Contadini e pescatori	Haenyeo	Haenyeo	Haenyeo	Haenyeo	ok
+Contadini e pescatori	Vita di villaggio:	Village life			ok
+Contadini e pescatori	Villaggio	Village	Villaggio	Village	ok
+Contadini e pescatori	Famiglia contadina	Farm household		Family farm	ok
+Contadini e pescatori	Terre comuni	Common land	Common land	Common land	ok
+Contadini e pescatori	Mercato settimanale	Market day		Marketplace	ok
+Contadini e pescatori	Lavoro collettivo	Communal work		Communal work	ok
+Contadini e pescatori	Mir	Obshchina	Obščina	Obshchina	ok
+Contadini e pescatori	Teorie e conflitti:	Theories and conflicts			ok
+Contadini e pescatori	Economia morale	Moral economy		Moral economy	ok
+Contadini e pescatori	Immagine del bene limitato	Limited good		Limited good	ok
+Contadini e pescatori	Rivolta contadina	Peasant revolt		List of peasant revolts	ok
+Contadini e pescatori	Riforma agraria	Land reform	Riforma fondiaria	Land reform	ok
+Contadini e pescatori	Via Campesina	Via Campesina	Via Campesina	Via Campesina	ok
+Popoli dell'America Latina	Messico e Mesoamerica:	Mexico and Mesoamerica			ok
+Popoli dell'America Latina	Popoli indigeni del Messico	Indigenous peoples of Mexico		Indigenous peoples of Mexico	ok
+Popoli dell'America Latina	Maya	Maya		Maya peoples	ok
+Popoli dell'America Latina	Nahua	Nahua	Nahua	Nahuas	ok
+Popoli dell'America Latina	Zapotechi	Zapotecs	Zapotechi	Zapotec peoples	ok
+Popoli dell'America Latina	Mixtechi	Mixtecs	Mixtechi	Mixtec	ok
+Popoli dell'America Latina	Huichol	Huichol	Huicholes	Wixárika people	ok
+Popoli dell'America Latina	Otomí	Otomi	Otomi	Otomi	ok
+Popoli dell'America Latina	Rarámuri	Rarámuri	Tarahumara	Rarámuri	ok
+Popoli dell'America Latina	Caraibi:	Caribbean			ok
+Popoli dell'America Latina	Aruachi	Arawak	Aruachi	Arawak	ok
+Popoli dell'America Latina	Caribi	Kalinago	Caribe	Kalinago	ok
+Popoli dell'America Latina	Taino	Taíno	Taino (popolo)	Taíno	ok
+Popoli dell'America Latina	Garifuna	Garifuna		Garifuna	ok
+Popoli dell'America Latina	Miskito	Miskito	Miskito	Miskito people	ok
+Popoli dell'America Latina	Ande e Sud:	Andes and the South			ok
+Popoli dell'America Latina	Popoli indigeni del Sud America	Indigenous peoples of South America		Indigenous peoples of South America	ok
+Popoli dell'America Latina	Quechua	Quechua people	Quechua (popolo)	Quechua people	ok
+Popoli dell'America Latina	Aymara	Aymara	Aymara	Aymara people	ok
+Popoli dell'America Latina	Mapuche	Mapuche	Mapuche	Mapuche	ok
+Popoli dell'America Latina	Muisca	Muisca	Muisca	Muisca	ok
+Popoli dell'America Latina	Tehuelche	Tehuelche	Tehuelche	Tehuelche people	ok
+Popoli dell'America Latina	Selknam	Selkʼnam	Selknam	Selkʼnam people	ok
+Popoli dell'America Latina	Amazzonia e Brasile:	Amazonia and Brazil			ok
+Popoli dell'America Latina	Tupi	Tupi	Tupi (gruppo etnico)	Tupi people	ok
+Popoli dell'America Latina	Guaraní	Guaraní	Guaraní	Guaraní people	ok
+Popoli dell'America Latina	Yanomami	Yanomami	Yanomami	Yanomami	ok
+Popoli dell'America Latina	Shuar	Shuar	Shuar	Shuar	ok
+Popoli dell'America Latina	Ticuna	Ticuna	Ticuna	Ticuna	ok
+Popoli dell'America Latina	Bororo	Bororo	Bororo	Bororo	ok
+Popoli dell'America Latina	Nambikwara	Nambikwara	Nambikwara	Nambikwara	ok
+Popoli dell'America Latina	Pirahã	Pirahã	Pirahã	Pirahã people	ok
+Popoli dell'America Latina	Aree culturali:	Cultural areas			ok
+Popoli dell'America Latina	Mesoamerica	Mesoamerica	Mesoamerica	Mesoamerica	ok
+Popoli dell'America Latina	Ande	Andes	Ande	Andes	ok
+Popoli dell'America Latina	Amazzonia	Amazon		Amazon rainforest	ok
+Popoli dell'America Latina	Vita e idee:	Life and ideas			ok
+Popoli dell'America Latina	Ayllu	Ayllu	Ayllu	Ayllu	ok
+Popoli dell'America Latina	Quipu	Quipu	Quipu	Quipu	ok
+Popoli dell'America Latina	Maloca	Maloca		Maloca	ok
+Popoli dell'America Latina	Buen vivir	Sumak kawsay		Sumak kawsay	ok
+Popoli dell'America Latina	Foglia di coca	Coca leaf		Coca	ok
+Popoli dell'America Latina	Tessuti andini	Andean textiles		Andean textiles	ok
+Popoli dell'America Latina	Storia e diritti:	History and rights			ok
+Popoli dell'America Latina	Encomienda	Encomienda	Encomienda	Encomienda	ok
+Popoli dell'America Latina	Riduzioni gesuite	Jesuit reductions		Jesuit missions among the Guaraní	ok
+Popoli dell'America Latina	Rivolta di Túpac Amaru	Rebellion of Túpac Amaru II	Ribellione di Túpac Amaru II	Rebellion of Túpac Amaru II	ok
+Popoli dell'America Latina	Rivolta zapatista	Zapatista uprising		Zapatista uprising	ok
+Popoli dell'America Latina	FUNAI	FUNAI	Fundação Nacional dos Povos Indígenas	Fundação Nacional dos Povos Indígenas	ok
+Popoli dell'America Latina	Indigenismo	Indigenismo	Indigenismo	Indigenismo	ok
+Popoli dell'Oceania	Grandi gruppi:	Major groups			ok
+Popoli dell'Oceania	Melanesiani	Melanesians		Melanesians	ok
+Popoli dell'Oceania	Micronesiani	Micronesians		Micronesians	ok
+Popoli dell'Oceania	Polinesiani	Polynesians	Popoli della Polinesia	Polynesians	ok
+Popoli dell'Oceania	Papuani	Papuans	Papuani	Indigenous people of New Guinea	ok
+Popoli dell'Oceania	Polinesia:	Polynesia			ok
+Popoli dell'Oceania	Hawaiani	Native Hawaiians	Nativi hawaiani	Native Hawaiians	ok
+Popoli dell'Oceania	Maori	Māori	Maori	Māori people	ok
+Popoli dell'Oceania	Samoani	Samoans		Samoans	ok
+Popoli dell'Oceania	Tongani	Tongans		Tongans	ok
+Popoli dell'Oceania	Tahitiani	Tahitians		Tahitians	ok
+Popoli dell'Oceania	Rapa Nui	Rapa Nui		Rapa Nui people	ok
+Popoli dell'Oceania	Melanesia e Micronesia:	Melanesia and Micronesia			ok
+Popoli dell'Oceania	Kanak	Kanak people	Canachi	Kanak people	ok
+Popoli dell'Oceania	Trobriandesi	Trobrianders		Trobriand people	ok
+Popoli dell'Oceania	Asmat	Asmat	Asmat	Asmat people	ok
+Popoli dell'Oceania	Huli	Huli	Huli	Huli people	ok
+Popoli dell'Oceania	Figiani	Fijians		Fijians	ok
+Popoli dell'Oceania	Chamorro	Chamorro people	Chamorro (popolo)	Chamorro people	ok
+Popoli dell'Oceania	Saperi e cultura:	Knowledge and culture			ok
+Popoli dell'Oceania	Navigazione polinesiana	Polynesian navigation		Polynesian navigation	ok
+Popoli dell'Oceania	Canoa a bilanciere	Outrigger canoe	Canoa polinesiana	Outrigger boat	ok
+Popoli dell'Oceania	Haka	Haka	Haka	Haka	ok
+Popoli dell'Oceania	Hula	Hula	Hula (danza)	Hula	ok
+Popoli dell'Oceania	Kava	Kava	Piper methysticum	Kava	ok
+Popoli dell'Oceania	Kapa haka	Kapa haka		Kapa haka	ok
+Popoli dell'Oceania	Marae	Marae	Marae	Marae	ok
+Popoli dell'Oceania	Mappe di bastoncini	Marshall Islands stick chart		Marshall Islands stick chart	ok
+Popoli dell'Oceania	Storia e diritti:	History and rights			ok
+Popoli dell'Oceania	Trattato di Waitangi	Treaty of Waitangi	Trattato di Waitangi	Treaty of Waitangi	ok
+Popoli dell'Oceania	Blackbirding	Blackbirding	Blackbirding	Blackbirding	ok
+Popoli dell'Oceania	Rinascimento hawaiano	Hawaiian Renaissance		Hawaiian Renaissance	ok
+Popoli dell'Oceania	Movimento per la sovranità hawaiana	Hawaiian sovereignty movement		Hawaiian sovereignty movement	ok
+Popoli dell'Oceania	Indipendenza della Nuova Caledonia	Independence of New Caledonia		Politics of New Caledonia	ok
+Popoli dell'Africa	Africa occidentale:	West Africa			ok
+Popoli dell'Africa	Dogon	Dogon people	Dogon	Dogon people	ok
+Popoli dell'Africa	Ewe	Ewe people	Ewe (popolo)	Ewe people	ok
+Popoli dell'Africa	Hausa	Hausa people	Hausa (popolo)	Hausa people	ok
+Popoli dell'Africa	Igbo	Igbo people	Igbo	Igbo people	ok
+Popoli dell'Africa	Yoruba	Yoruba	Yoruba (popolo)	Yoruba people	ok
+Popoli dell'Africa	Ashanti	Ashanti	Ashanti (popolo)	Asante people	ok
+Popoli dell'Africa	Wolof	Wolof	Wolof	Wolof people	ok
+Popoli dell'Africa	Mandingo	Mandinka	Mandingo	Mandinka people	ok
+Popoli dell'Africa	Corno d'Africa:	Horn of Africa			ok
+Popoli dell'Africa	Habesha	Habesha peoples	Habesha	Habesha peoples	ok
+Popoli dell'Africa	Amhara	Amhara people	Amhara (popolo)	Amhara people	ok
+Popoli dell'Africa	Oromo	Oromo people	Oromo	Oromo people	ok
+Popoli dell'Africa	Tigrini	Tigrayans	Tigrini	Tigrayans	ok
+Popoli dell'Africa	Somali	Somalis	Somali (gruppo etnico)	Somalis	ok
+Popoli dell'Africa	Afar	Afar	Afar (popolo)	Afar people	ok
+Popoli dell'Africa	Africa centrale e orientale:	Central and East Africa			ok
+Popoli dell'Africa	Bantu	Bantu peoples	Bantu (popolo)	Bantu peoples	ok
+Popoli dell'Africa	Kongo	Kongo people	Kongo (popolo)	Kongo people	ok
+Popoli dell'Africa	Kikuyu	Kikuyu	Kikuyu (popolo)	Kikuyu people	ok
+Popoli dell'Africa	Luba	Luba	Luba (popolo)	Luba people	ok
+Popoli dell'Africa	Hutu	Hutu	Hutu	Hutu	ok
+Popoli dell'Africa	Tutsi	Tutsi	Tutsi	Tutsi	ok
+Popoli dell'Africa	Dinka	Dinka	Dinka	Dinka people	ok
+Popoli dell'Africa	Swahili	Swahili		Swahili people	ok
+Popoli dell'Africa	Africa meridionale:	Southern Africa			ok
+Popoli dell'Africa	Khoikhoi	Khoekhoe	Khoi	Khoekhoe	ok
+Popoli dell'Africa	Zulu	Zulu	Zulu	Zulu people	ok
+Popoli dell'Africa	Xhosa	Xhosa	Xhosa	Xhosa people	ok
+Popoli dell'Africa	Shona	Shona	Shona (popolo)	Shona people	ok
+Popoli dell'Africa	Ndebele	Ndebele		Southern Ndebele people	ok
+Popoli dell'Africa	Afrikaner	Afrikaners	Afrikaner	Afrikaners	ok
+Popoli dell'Africa	Malgasci	Malagasy	Popoli del Madagascar	Malagasy peoples	ok
+Popoli dell'Africa	Nord Africa e Sahara:	North Africa and Sahara			ok
+Popoli dell'Africa	Berberi	Berbers	Berberi	Berbers	ok
+Popoli dell'Africa	Cabili	Kabyle people		Kabyle people	ok
+Popoli dell'Africa	Tuareg	Tuareg	Tuareg	Tuareg people	ok
+Popoli dell'Africa	Copti	Copts	Copti	Copts	ok
+Popoli dell'Africa	Nubiani	Nubians	Nubiani	Nubians	ok
+Popoli dell'Africa	Sahrawi	Sahrawi	Sahrawi	Sahrawis	ok
+Popoli dell'Africa	Idee e pratiche:	Ideas and practices			ok
+Popoli dell'Africa	Ubuntu	Ubuntu	Ubuntu (filosofia)	Ubuntu philosophy	ok
+Popoli dell'Africa	Migrazioni bantu	Bantu expansion		Bantu expansion	ok
+Popoli dell'Africa	Ifá	Ifá	Ifá	Ifá	ok
+Popoli dell'Africa	Ujamaa	Ujamaa	Ujamaa	Ujamaa	ok
+Popoli dell'Africa	Griot	Griot	Griot	Griot	ok
+Popoli dell'Africa	Lobolo	Lobolo		Lobolo	ok
+Popoli dell'Asia occidentale	Popoli semitici:	Semitic peoples			ok
+Popoli dell'Asia occidentale	Arabi	Arabs	Arabi	Arabs	ok
+Popoli dell'Asia occidentale	Ebrei	Jews	Ebrei	Jews	ok
+Popoli dell'Asia occidentale	Assiri	Assyrians	Assiri (gruppo etnico)	Assyrians	ok
+Popoli dell'Asia occidentale	Beduini	Bedouin	Beduini	Bedouin	ok
+Popoli dell'Asia occidentale	Palestinesi	Palestinians	Palestinesi	Palestinians	ok
+Popoli dell'Asia occidentale	Drusi	Druze	Drusi	Druze	ok
+Popoli dell'Asia occidentale	Popoli iranici:	Iranian peoples			ok
+Popoli dell'Asia occidentale	Curdi	Kurds	Curdi	Kurds	ok
+Popoli dell'Asia occidentale	Pashtun	Pashtuns	Pashtun	Pashtuns	ok
+Popoli dell'Asia occidentale	Beluci	Baloch people	Beluci	Baloch people	ok
+Popoli dell'Asia occidentale	Persiani	Persians	Persiani	Persians	ok
+Popoli dell'Asia occidentale	Tagiki	Tajiks	Tagiki	Tajiks	ok
+Popoli dell'Asia occidentale	Hazara	Hazaras	Hazara	Hazaras	ok
+Popoli dell'Asia occidentale	Luri	Lurs	Lur (gruppo etnico)	Lurs	ok
+Popoli dell'Asia occidentale	Popoli turchi:	Turkic peoples			ok
+Popoli dell'Asia occidentale	Popoli turchi	Turkic peoples	Popolazioni turche	Turkic peoples	ok
+Popoli dell'Asia occidentale	Turchi	Turks	Turchi	Turkish people	ok
+Popoli dell'Asia occidentale	Azeri	Azerbaijanis	Azeri	Azerbaijanis	ok
+Popoli dell'Asia occidentale	Uzbeki	Uzbeks	Uzbeki	Uzbeks	ok
+Popoli dell'Asia occidentale	Kazaki	Kazakhs	Kazaki	Kazakhs	ok
+Popoli dell'Asia occidentale	Kirghisi	Kyrgyz	Kirghisi	Kyrgyz people	ok
+Popoli dell'Asia occidentale	Turkmeni	Turkmens	Turkmeni	Turkmens	ok
+Popoli dell'Asia occidentale	Caucaso e Anatolia:	Caucasus and Anatolia			ok
+Popoli dell'Asia occidentale	Cumucchi	Kumyks	Cumucchi	Kumyks	ok
+Popoli dell'Asia occidentale	Armeni	Armenians	Armeni	Armenians	ok
+Popoli dell'Asia occidentale	Georgiani	Georgians	Georgiani	Georgians	ok
+Popoli dell'Asia occidentale	Circassi	Circassians	Circassi	Circassians	ok
+Popoli dell'Asia occidentale	Ceceni	Chechens	Ceceni	Chechens	ok
+Popoli dell'Asia occidentale	Osseti	Ossetians	Osseti	Ossetians	ok
+Popoli dell'Asia occidentale	Gruppi etnico-religiosi:	Ethnoreligious groups			ok
+Popoli dell'Asia occidentale	Yazidi	Yezidis		Yezidis	ok
+Popoli dell'Asia occidentale	Mandei	Mandaeans	Mandei	Mandaeans	ok
+Popoli dell'Asia occidentale	Samaritani	Samaritans	Samaritani	Samaritans	ok
+Popoli dell'Asia occidentale	Aleviti	Alevis	Alevismo	Alevism	ok
+Popoli dell'Asia occidentale	Parsi	Parsis	Parsi	Parsis	ok
+Popoli dell'Asia meridionale	Grandi famiglie:	Major families			ok
+Popoli dell'Asia meridionale	Indoari	Indo-Aryan peoples	Indoari	Indo-Aryan peoples	ok
+Popoli dell'Asia meridionale	Dravida	Dravidian peoples	Dravida	Dravidian peoples	ok
+Popoli dell'Asia meridionale	Popoli munda	Munda peoples	Munda (popolazione)	Munda peoples	ok
+Popoli dell'Asia meridionale	Adivasi	Adivasi	Adivasi	Adivasi	ok
+Popoli dell'Asia meridionale	India del Nord e Pakistan:	Northern India and Pakistan			ok
+Popoli dell'Asia meridionale	Punjabi	Punjabis	Punjabi (popolo)	Punjabis	ok
+Popoli dell'Asia meridionale	Sindhi	Sindhis	Sindhi	Sindhis	ok
+Popoli dell'Asia meridionale	Rajput	Rajputs	Rajput	Rajput	ok
+Popoli dell'Asia meridionale	Kashmiri	Kashmiris		Kashmiris	ok
+Popoli dell'Asia meridionale	Gujarati	Gujaratis		Gujarati people	ok
+Popoli dell'Asia meridionale	Kalash	Kalash	Kalash	Kalash people	ok
+Popoli dell'Asia meridionale	India del Sud e Sri Lanka:	Southern India and Sri Lanka			ok
+Popoli dell'Asia meridionale	Tamil	Tamils	Tamil (popolo)	Tamils	ok
+Popoli dell'Asia meridionale	Telugu	Telugu	Telugu (popolo)	Telugu people	ok
+Popoli dell'Asia meridionale	Malayali	Malayalis		Malayalis	ok
+Popoli dell'Asia meridionale	Singalesi	Sinhalese	Singalesi	Sinhalese people	ok
+Popoli dell'Asia meridionale	Vedda	Vedda	Vedda	Veddas	ok
+Popoli dell'Asia meridionale	Toda	Toda	Toda (popolo)	Toda people	ok
+Popoli dell'Asia meridionale	Bengala e Nord-est:	Bengal and the North-East			ok
+Popoli dell'Asia meridionale	Bengalesi	Bengalis	Bengalesi (popolo)	Bengalis	ok
+Popoli dell'Asia meridionale	Rohingya	Rohingya people	Rohingya	Rohingya people	ok
+Popoli dell'Asia meridionale	Assamesi	Assamese	Assamese (popolo)	Assamese people	ok
+Popoli dell'Asia meridionale	Naga	Naga	Naga (etnia)	Naga people	ok
+Popoli dell'Asia meridionale	Garo	Garo		Garo people	ok
+Popoli dell'Asia meridionale	Santal	Santal	Santal	Santal people	ok
+Popoli dell'Asia meridionale	Himalaya:	Himalayas			ok
+Popoli dell'Asia meridionale	Gurkha	Gurkha	Gurkha	Gurkha	ok
+Popoli dell'Asia meridionale	Sherpa	Sherpa	Sherpa	Sherpa people	ok
+Popoli dell'Asia meridionale	Newar	Newar	Newa	Newar people	ok
+Popoli dell'Asia meridionale	Ladakhi	Ladakhis		Ladakhis	ok
+Popoli dell'Asia meridionale	Lepcha	Lepcha		Lepcha people	ok
+Popoli dell'Asia orientale	Cina:	China			ok
+Popoli dell'Asia orientale	Minoranze etniche in Cina	Ethnic minorities in China		Ethnic minorities in China	ok
+Popoli dell'Asia orientale	Han	Han Chinese	Han	Han Chinese	ok
+Popoli dell'Asia orientale	Cantonesi	Cantonese people	Cantonesi	Cantonese people	ok
+Popoli dell'Asia orientale	Hakka	Hakka people	Hakka (popolo)	Hakka people	ok
+Popoli dell'Asia orientale	Hui	Hui	Hui (popolo)	Hui people	ok
+Popoli dell'Asia orientale	Hoklo	Hoklo people	Hoklo	Hoklo people	ok
+Popoli dell'Asia orientale	Cina meridionale:	Southern China			ok
+Popoli dell'Asia orientale	Yi	Yi people	Yi (popolo)	Yi people	ok
+Popoli dell'Asia orientale	Zhuang	Zhuang people	Zhuang	Zhuang people	ok
+Popoli dell'Asia orientale	Miao	Miao		Miao people	ok
+Popoli dell'Asia orientale	Dai	Dai	Dai (popoli)	Dai people	ok
+Popoli dell'Asia orientale	Bai	Bai	Bai (popolo)	Bai people	ok
+Popoli dell'Asia orientale	Naxi	Nakhi	Naxi	Nakhi people	ok
+Popoli dell'Asia orientale	Tibet e Asia interna:	Tibet and Inner Asia			ok
+Popoli dell'Asia orientale	Tibetani	Tibetans	Tibetani	Tibetans	ok
+Popoli dell'Asia orientale	Uiguri	Uyghurs	Uiguri	Uyghurs	ok
+Popoli dell'Asia orientale	Tungusi	Tungusic peoples	Tungusi	Tungusic peoples	ok
+Popoli dell'Asia orientale	Mongoli	Mongols	Mongoli	Mongols	ok
+Popoli dell'Asia orientale	Manciù	Manchus	Manciù	Manchu people	ok
+Popoli dell'Asia orientale	Buriati	Buryats	Buriati	Buryats	ok
+Popoli dell'Asia orientale	Jakuti	Yakuts	Jakuti	Yakuts	ok
+Popoli dell'Asia orientale	Giappone e Corea:	Japan and Korea			ok
+Popoli dell'Asia orientale	Yamato	Yamato people	Yamato (popolo)	Yamato people	ok
+Popoli dell'Asia orientale	Ryukyuani	Ryukyuans	Ryukyuani	Ryukyuans	ok
+Popoli dell'Asia orientale	Coreani	Koreans	Coreani	Koreans	ok
+Popoli dell'Asia orientale	Giapponesi	Japanese people	Giapponesi	Japanese people	ok
+Popoli dell'Asia orientale	Ainu	Ainu	Ainu	Ainu people	ok
+Popoli dell'Asia orientale	Idee e politiche:	Ideas and policies			ok
+Popoli dell'Asia orientale	Zhonghua minzu	Zhonghua minzu	Zhonghua minzu	Zhonghua minzu	ok
+Popoli dell'Asia orientale	Sinizzazione	Sinicization		Sinicization	ok
+Popoli dell'Asia orientale	Faccia	Face		Face (sociological concept)	ok
+Popoli dell'Asia orientale	Pietà filiale	Filial piety		Filial piety	ok
+Popoli dell'Asia orientale	Nihonjinron	Nihonjinron	Nihonjinron	Nihonjinron	ok
+Popoli del Sud-est asiatico	Continente:	Mainland			ok
+Popoli del Sud-est asiatico	Birmani	Bamar people	Birmani (etnia)	Bamar people	ok
+Popoli del Sud-est asiatico	Thai	Thai people	Thai	Thai people	ok
+Popoli del Sud-est asiatico	Viet	Viet people	Việt	Viet people	ok
+Popoli del Sud-est asiatico	Khmer	Khmer	Khmer (popolo)	Khmer people	ok
+Popoli del Sud-est asiatico	Lao	Lao	Lao (etnia)	Lao people	ok
+Popoli del Sud-est asiatico	Mon	Mon	Mon (gruppo etnico)	Mon people	ok
+Popoli del Sud-est asiatico	Shan	Shan	Shan	Shan people	ok
+Popoli del Sud-est asiatico	Popoli delle montagne:	Hill peoples			ok
+Popoli del Sud-est asiatico	Hmong	Hmong people	Hmong	Hmong people	ok
+Popoli del Sud-est asiatico	Karen	Karen	Karen (etnia)	Karen peoples	ok
+Popoli del Sud-est asiatico	Akha	Akha	Akha	Akha people	ok
+Popoli del Sud-est asiatico	Kachin	Kachin		Kachin people	ok
+Popoli del Sud-est asiatico	Montagnard	Montagnards	Degar	Montagnard (Vietnam)	ok
+Popoli del Sud-est asiatico	Indonesia e Malesia:	Indonesia and Malaysia			ok
+Popoli del Sud-est asiatico	Giavanesi	Javanese people	Giavanesi	Javanese people	ok
+Popoli del Sud-est asiatico	Malesi	Malays	Malesi	Malays (ethnic group)	ok
+Popoli del Sud-est asiatico	Sundanesi	Sundanese	Sundanesi	Sundanese people	ok
+Popoli del Sud-est asiatico	Balinesi	Balinese		Balinese people	ok
+Popoli del Sud-est asiatico	Batak	Batak	Batak (popolo)	Batak	ok
+Popoli del Sud-est asiatico	Bugis	Bugis	Bugis	Bugis	ok
+Popoli del Sud-est asiatico	Toraja	Toraja		Torajan people	ok
+Popoli del Sud-est asiatico	Minangkabau	Minangkabau	Minangkabau	Minangkabau people	ok
+Popoli del Sud-est asiatico	Filippine e isole:	Philippines and islands			ok
+Popoli del Sud-est asiatico	Moro	Moro people	Moro (Filippine)	Moro people	ok
+Popoli del Sud-est asiatico	Sentinelesi	Sentinelese	Sentinellesi	Sentinelese	ok
+Popoli del Sud-est asiatico	Tagalog	Tagalog	Tagalog	Tagalog people	ok
+Popoli del Sud-est asiatico	Visaya	Visayans	Bisaya	Visayans	ok
+Popoli del Sud-est asiatico	Ilocano	Ilocano	Ilocani	Ilocano people	ok
+Popoli del Sud-est asiatico	Bajau	Sama-Bajau	Sama-Bajau	Sama-Bajau	ok
+Popoli del Sud-est asiatico	Negritos	Negritos	Negritos	Negrito	ok
+Popoli del Sud-est asiatico	Studi e concetti:	Studies and concepts			ok
+Popoli del Sud-est asiatico	Popoli austronesiani	Austronesian peoples	Austronesiani	Austronesian peoples	ok
+Popoli del Sud-est asiatico	Zomia	Zomia		Southeast Asian Massif	ok
+Popoli del Sud-est asiatico	Modello mandala	Mandala	Mandala (politica)	Mandala (political model)	ok
+Popoli del Sud-est asiatico	Gotong royong	Gotong royong		Communal work	ok
+Popoli d'Europa	Mediterraneo:	Mediterranean			ok
+Popoli d'Europa	Italiani	Italians	Italiani	Italians	ok
+Popoli d'Europa	Spagnoli	Spaniards	Spagnoli	Spaniards	ok
+Popoli d'Europa	Portoghesi	Portuguese people	Portoghesi	Portuguese people	ok
+Popoli d'Europa	Baschi	Basques	Baschi	Basques	ok
+Popoli d'Europa	Greci	Greeks	Greci	Greeks	ok
+Popoli d'Europa	Catalani	Catalans	Catalani	Catalans	ok
+Popoli d'Europa	Sardi	Sardinians	Sardi	Sardinians	ok
+Popoli d'Europa	Maltesi	Maltese	Maltesi	Maltese people	ok
+Popoli d'Europa	Europa occidentale:	Western Europe			ok
+Popoli d'Europa	Francesi	French people	Francesi	French people	ok
+Popoli d'Europa	Olandesi	Dutch people	Olandesi	Dutch people	ok
+Popoli d'Europa	Tedeschi	Germans	Tedeschi	Germans	ok
+Popoli d'Europa	Fiamminghi	Flemings	Fiamminghi	Flemish people	ok
+Popoli d'Europa	Bretoni	Bretons	Bretoni	Bretons	ok
+Popoli d'Europa	Frisoni	Frisians	Frisoni	Frisians	ok
+Popoli d'Europa	Isole britanniche:	British Isles			ok
+Popoli d'Europa	Inglesi	English people	Inglesi	English people	ok
+Popoli d'Europa	Irlandesi	Irish people	Irlandesi	Irish people	ok
+Popoli d'Europa	Scozzesi	Scottish people	Scozzesi	Scottish people	ok
+Popoli d'Europa	Gallesi	Welsh people	Gallesi	Welsh people	ok
+Popoli d'Europa	Popolo cornico	Cornish people	Cornici (popolo)	Cornish people	ok
+Popoli d'Europa	Slavi:	Slavs			ok
+Popoli d'Europa	Popoli slavi	Slavs	Slavi	Slavs	ok
+Popoli d'Europa	Slavi occidentali	West Slavs	Slavi occidentali	West Slavs	ok
+Popoli d'Europa	Polacchi	Polish people	Polacchi	Polish people	ok
+Popoli d'Europa	Russi	Russians	Russi	Russians	ok
+Popoli d'Europa	Ucraini	Ukrainians	Ucraini	Ukrainians	ok
+Popoli d'Europa	Cechi	Czechs	Cechi	Czechs	ok
+Popoli d'Europa	Serbi	Serbs	Serbi	Serbs	ok
+Popoli d'Europa	Croati	Croats	Croati	Croats	ok
+Popoli d'Europa	Nord e Baltico:	North and Baltic			ok
+Popoli d'Europa	Svedesi	Swedes	Svedesi	Swedes	ok
+Popoli d'Europa	Norvegesi	Norwegians	Norvegesi	Norwegians	ok
+Popoli d'Europa	Danesi	Danes	Danesi	Danes	ok
+Popoli d'Europa	Islandesi	Icelanders	Islandesi	Icelanders	ok
+Popoli d'Europa	Finlandesi	Finns	Finlandesi	Finns	ok
+Popoli d'Europa	Lituani	Lithuanians	Lituani	Lithuanians	ok
+Popoli d'Europa	Lettoni	Latvians	Lettoni	Latvians	ok
+Popoli d'Europa	Balcani Danubio e steppe:	Balkans Danube and steppes			ok
+Popoli d'Europa	Gagauzi	Gagauz people	Gagauzi	Gagauz people	ok
+Popoli d'Europa	Ungheresi	Hungarians	Magiari	Hungarians	ok
+Popoli d'Europa	Romeni	Romanians	Rumeni	Romanians	ok
+Popoli d'Europa	Albanesi	Albanians	Albanesi	Albanians	ok
+Popoli d'Europa	Tatari	Tatars	Tatari	Tatars	ok
+Popoli d'Europa	Calmucchi	Kalmyks	Calmucchi	Kalmyks	ok
+Popoli d'Europa	Minoranze in Italia:	Minorities in Italy			ok
+Popoli d'Europa	Ladini	Ladin people	Ladini	Ladins	ok
+Popoli d'Europa	Arbëreshë	Arbëreshë people	Arbëreshë	Arbëreshë people	ok
+Popoli d'Europa	Walser	Walser	Walser	Walser people	ok
+Popoli d'Europa	Griko	Griko	Minoranza linguistica greca d'Italia	Griko people	ok
+Popoli d'Europa	Cimbri	Cimbrians	Lingua cimbra	Cimbrian language	ok
+Popoli d'Europa	Occitani	Occitans		Occitans	ok
+Afrodiscendenti e creoli	Afrodiscendenti:	Afro-descendants			ok
+Afrodiscendenti e creoli	Afroamericani	African Americans	Afroamericani	African Americans	ok
+Afrodiscendenti e creoli	Afrobrasiliani	Afro-Brazilians		Afro-Brazilians	ok
+Afrodiscendenti e creoli	Afrocubani	Afro-Cubans		Afro-Cubans	ok
+Afrodiscendenti e creoli	Afrocolombiani	Afro-Colombians	Afro-colombiani	Afro-Colombians	ok
+Afrodiscendenti e creoli	Siddi	Siddi	Siddi (gruppo etnico)	Siddi	ok
+Afrodiscendenti e creoli	Afroeuropei	Black Europeans	Afroeuropeo	Black African diaspora in Europe	ok
+Afrodiscendenti e creoli	Creoli e meticci:	Creoles and mixed peoples			ok
+Afrodiscendenti e creoli	Creoli	Creole peoples	Creolo	Creole peoples	ok
+Afrodiscendenti e creoli	Zambo	Zambo	Zambo	Zambo	ok
+Afrodiscendenti e creoli	Mestizo	Mestizo	Meticcio	Mestizo	ok
+Afrodiscendenti e creoli	Mulatti	Mulatto	Mulatto	Mulatto	ok
+Afrodiscendenti e creoli	Métis	Métis	Métis	Métis	ok
+Afrodiscendenti e creoli	Cajun	Cajuns	Cajun (etnia)	Cajuns	ok
+Afrodiscendenti e creoli	Coloured	Coloureds		Coloureds	ok
+Afrodiscendenti e creoli	Cimarroni:	Maroons			ok
+Afrodiscendenti e creoli	Cimarroni	Maroons	Cimarroni	Maroons	ok
+Afrodiscendenti e creoli	Saramaka	Saramaka	Saramaccani	Saramaka	ok
+Afrodiscendenti e creoli	Quilombola	Quilombola		Quilombola	ok
+Afrodiscendenti e creoli	Seminole neri	Black Seminoles	Seminole Neri	Black Seminoles	ok
+Afrodiscendenti e creoli	Gullah	Gullah	Gullah	Gullah	ok
+Afrodiscendenti e creoli	Cultura:	Culture			ok
+Afrodiscendenti e creoli	Cultura afroamericana	African-American culture		African-American culture	ok
+Afrodiscendenti e creoli	Soul food	Soul food	Soul food	Soul food	ok
+Afrodiscendenti e creoli	Capoeira	Capoeira	Capoeira	Capoeira	ok
+Afrodiscendenti e creoli	Vudù haitiano	Haitian Vodou		Haitian Vodou	ok
+Afrodiscendenti e creoli	Spiritual	Spirituals	Spiritual	Spirituals	ok
+Afrodiscendenti e creoli	Cucina creola della Louisiana	Louisiana Creole cuisine	Cucina creola della Louisiana	Louisiana Creole cuisine	ok
+Afrodiscendenti e creoli	Idee:	Ideas			ok
+Afrodiscendenti e creoli	Créolité	Créolité		Créolité	ok
+Afrodiscendenti e creoli	Afrocentrismo	Afrocentrism	Afrocentrismo	Afrocentrism	ok
+Afrodiscendenti e creoli	Afrofuturismo	Afrofuturism	Afrofuturismo	Afrofuturism	ok
+Afrodiscendenti e creoli	Ritorno in Africa	Back-to-Africa movement		Back-to-Africa movement	ok
+Afrodiscendenti e creoli	Democrazia razziale	Racial democracy		Racial democracy	ok

@@ -3,29 +3,41 @@
 	Tavola e vignetta	Page and panel	Vignetta	Panel (comics)	ok
 	Fumetto italiano	Italian comics	Storia del fumetto italiano	Italian comics	ok
 	Fumetto franco-belga	Franco-Belgian comics	Bande dessinée	Bande dessinée	ok
+	Fumetto europeo	European comics		European comics	ok
 	Fumetto americano	American comics	Fumetto statunitense	American comic book	ok
+	Supereroi	Superheroes	Supereroe	Superhero	ok
+	Fumetto latinoamericano	Latin American comics		Argentine comics	ok
 	Manga	Manga	Manga	Manga	ok
+	Fumetto asiatico	Asian comics			ok
 	Fare fumetti:	Making comics			ok
 	Soggetto	Story outline		Comics creator	ok
 	Disegno a matita	Pencilling	Disegnatore (fumetto)	Penciller	ok
 	Inchiostrazione	Inking		Inker	ok
 	Lettering	Lettering	Lettering	Lettering	ok
+	Editoria a fumetti	Comics publishing			ok
 	Videogiochi:	Video games			ok
 	Giochi di ruolo digitali	Role-playing video games	Videogioco di ruolo	Role-playing video game	ok
 	Platform	Platformers	Videogioco a piattaforme	Platformer	ok
 	Sparatutto	Shooter games	Sparatutto	Shooter game	ok
+	Picchiaduro	Fighting and action games	Picchiaduro	Fighting game	ok
 	Strategici	Strategy games		Strategy video game	ok
 	Rompicapo	Puzzle games	Videogioco rompicapo	Puzzle video game	ok
 	Simulazione	Simulation games	Videogioco di simulazione	Simulation video game	ok
+	Videogiochi sportivi e di corsa	Sports and racing games	Videogioco sportivo	Sports video game	ok
 	Avventure	Adventure games	Videogioco d'avventura	Adventure game	ok
 	Fare videogiochi:	Making video games			ok
 	Progettazione di giochi	Game design		Game design	ok
+	Sviluppo di videogiochi	Video game development		Video game development	ok
 	Progettazione dei livelli	Level design	Livello (videogiochi)	Level (video games)	ok
 	Motori di gioco	Game engines	Motore grafico	Game engine	ok
 	Arte per videogiochi	Game art		Video game graphics	ok
 	Sonoro interattivo	Interactive audio	Musica per videogiochi	Video game music	ok
 	Cultura:	Culture			ok
 	Storia dei videogiochi	History of video games	Storia dei videogiochi	History of video games	ok
+	Console	Consoles	Console (videogiochi)	Video game console	ok
+	Console portatili e mobile	Handheld and mobile gaming	Console portatile	Handheld game console	ok
+	Giochi in rete	Online gaming	Gioco in rete	Online game	ok
+	Personaggi famosi	Famous characters	Personaggio immaginario	Character (arts)	ok
 	Esport	Esports	Sport elettronici	Esports	ok
 	Retrogaming	Retro gaming	Retrogaming	Retro gaming	ok
 	Cosplay	Cosplay	Cosplay	Cosplay	ok
@@ -59,6 +71,7 @@ Tavola e vignetta	Codici mixtechi	Mixtec codices		Codex Zouche-Nuttall	ok
 Tavola e vignetta	Emakimono	Emaki	Emakimono	Emakimono	ok
 Tavola e vignetta	Storie in immagini di Töpffer	Töpffer's picture stories		Histoire de Mr. Vieux Bois	ok
 Tavola e vignetta	Max und Moritz	Max and Moritz	Max e Moritz	Max and Moritz	ok
+Tavola e vignetta	Bibì e Bibò	The Katzenjammer Kids	Bibì e Bibò	The Katzenjammer Kids	ok
 Tavola e vignetta	Studi:	Studies			ok
 Tavola e vignetta	Studi sul fumetto	Comics studies		Comics studies	ok
 Tavola e vignetta	Capire il fumetto	Understanding Comics	Capire il fumetto	Understanding Comics	ok
@@ -168,6 +181,7 @@ Fumetto americano	Bronze Age	Bronze Age	Bronze Age (fumetto)	Bronze Age of Comic
 Fumetto americano	Modern Age	Modern Age	Modern Age (fumetto)	Modern Age of Comic Books	ok
 Fumetto americano	Comics Code Authority	Comics Code Authority	Comics Code Authority	Comics Code Authority	ok
 Fumetto americano	Seduzione dell'innocente	Seduction of the Innocent	Seduction of the Innocent	Seduction of the Innocent	ok
+Fumetto americano	Narrativa di supereroi	Superhero fiction	Fiction supereroistica	Superhero fiction	ok
 Fumetto americano	Supereroi DC:	DC superheroes			ok
 Fumetto americano	DC Comics	DC Comics	DC Comics	DC Comics	ok
 Fumetto americano	Superman	Superman	Superman	Superman	ok
@@ -199,6 +213,8 @@ Fumetto americano	Archie Comics	Archie Comics	Archie Comics	Archie Comics	ok
 Fumetto americano	Sandman	The Sandman	Sandman	The Sandman (comic book)	ok
 Fumetto americano	The Walking Dead	The Walking Dead	The Walking Dead (fumetto)	The Walking Dead (comic book)	ok
 Fumetto americano	Image Comics	Image Comics	Image Comics	Image Comics	ok
+Fumetto americano	Tartarughe Ninja	Teenage Mutant Ninja Turtles	Tartarughe Ninja	Teenage Mutant Ninja Turtles	ok
+Fumetto americano	V for Vendetta	V for Vendetta	V for Vendetta	V for Vendetta	ok
 Fumetto americano	Resto delle Americhe:	Rest of the Americas			ok
 Fumetto americano	Mafalda	Mafalda	Mafalda	Mafalda	ok
 Fumetto americano	Turma da Mônica	Monica's Gang	La banda di Monica	Monica and Friends	ok
@@ -408,6 +424,7 @@ Giochi di ruolo digitali	Chrono Trigger	Chrono Trigger	Chrono Trigger	Chrono Tri
 Giochi di ruolo digitali	Persona	Persona	Persona (serie)	Persona (franchise)	ok
 Giochi di ruolo digitali	Dark Souls	Dark Souls		Dark Souls	ok
 Giochi di ruolo digitali	Elden Ring	Elden Ring	Elden Ring	Elden Ring	ok
+Giochi di ruolo digitali	EarthBound	Mother	EarthBound (serie)	Mother (video game series)	ok
 Giochi di ruolo digitali	Serie occidentali:	Western series			ok
 Giochi di ruolo digitali	Baldur's Gate	Baldur's Gate	Baldur's Gate (serie)	Baldur's Gate	ok
 Giochi di ruolo digitali	The Elder Scrolls	The Elder Scrolls	The Elder Scrolls	The Elder Scrolls	ok
@@ -416,6 +433,7 @@ Giochi di ruolo digitali	The Witcher	The Witcher	The Witcher (serie di videogioc
 Giochi di ruolo digitali	Mass Effect	Mass Effect	Mass Effect (serie)	Mass Effect	ok
 Giochi di ruolo digitali	Diablo	Diablo	Diablo (serie)	Diablo (series)	ok
 Giochi di ruolo digitali	Planescape Torment	Planescape Torment	Planescape: Torment	Planescape: Torment	ok
+Giochi di ruolo digitali	Deus Ex	Deus Ex	Deus Ex	Deus Ex (video game)	ok
 Giochi di ruolo digitali	Online:	Online games			ok
 Giochi di ruolo digitali	World of Warcraft	World of Warcraft	World of Warcraft	World of Warcraft	ok
 Giochi di ruolo digitali	Ultima Online	Ultima Online	Ultima Online	Ultima Online	ok
@@ -446,6 +464,7 @@ Platform	Mega Man	Mega Man	Mega Man (serie)	Mega Man	ok
 Platform	Pitfall!	Pitfall!	Pitfall!	Pitfall!	ok
 Platform	Prince of Persia	Prince of Persia	Prince of Persia	Prince of Persia (1989 video game)	ok
 Platform	Castlevania	Castlevania	Castlevania (serie)	Castlevania	ok
+Platform	Serie di Mario	Mario	Mario (franchise)	Mario (franchise)	ok
 Platform	Tre dimensioni:	Three dimensions			ok
 Platform	Super Mario 64	Super Mario 64	Super Mario 64	Super Mario 64	ok
 Platform	Crash Bandicoot	Crash Bandicoot	Crash Bandicoot (serie)	Crash Bandicoot	ok
@@ -461,6 +480,13 @@ Platform	Celeste	Celeste	Celeste (videogioco)	Celeste (video game)	ok
 Platform	Hollow Knight	Hollow Knight	Hollow Knight	Hollow Knight	ok
 Platform	Super Meat Boy	Super Meat Boy	Super Meat Boy	Super Meat Boy	ok
 Platform	Cuphead	Cuphead	Cuphead	Cuphead	ok
+Platform	Esplorazione e metroidvania:	Exploration and metroidvania			ok
+Platform	Metroid	Metroid	Metroid (serie)	Metroid	ok
+Platform	Super Metroid	Super Metroid	Super Metroid	Super Metroid	ok
+Platform	Castlevania Symphony of the Night	Castlevania: Symphony of the Night	Castlevania: Symphony of the Night	Castlevania: Symphony of the Night	ok
+Platform	Cave Story	Cave Story	Cave Story	Cave Story	ok
+Platform	Axiom Verge	Axiom Verge		Axiom Verge	ok
+Platform	Ori and the Blind Forest	Ori and the Blind Forest	Ori and the Blind Forest	Ori and the Blind Forest	ok
 Sparatutto	Sottogeneri:	Subgenres			ok
 Sparatutto	Sparatutto in prima persona	First-person shooter	Sparatutto in prima persona	First-person shooter	ok
 Sparatutto	Sparatutto in terza persona	Third-person shooter	Sparatutto in terza persona	Third-person shooter	ok
@@ -538,6 +564,8 @@ Strategici	Dota 2	Dota 2	Dota 2	Dota 2	ok
 Strategici	Clash of Clans	Clash of Clans	Clash of Clans	Clash of Clans	ok
 Strategici	Clash Royale	Clash Royale	Clash Royale	Clash Royale	ok
 Strategici	Hearthstone	Hearthstone	Hearthstone	Hearthstone	ok
+Strategici	Gioco di carte collezionabili digitale	Digital collectible card game		Digital collectible card game	ok
+Strategici	Honor of Kings	Honor of Kings		Honor of Kings	ok
 Strategici	Antenati:	Ancestors			ok
 Strategici	Scacchi	Chess	Scacchi	Chess	ok
 Strategici	Wargame	Wargame	Wargame	Wargame	ok
@@ -589,6 +617,7 @@ Simulazione	Simulatore di vita	Life simulation game	Simulatore di vita	Life simu
 Simulazione	Simulatore agricolo	Farming simulator		Farm life sim	ok
 Simulazione	Gestionale sportivo	Sports management game	Videogioco sportivo	Sports video game	ok
 Simulazione	Simulatore di appuntamenti	Dating sim		Dating sim	ok
+Simulazione	Videogioco incrementale	Incremental game	Videogioco incrementale	Incremental game	ok
 Simulazione	Mondi aperti:	Open worlds			ok
 Simulazione	Sandbox	Sandbox		Sandbox game	ok
 Simulazione	Survival	Survival	Videogioco di sopravvivenza	Survival game	ok
@@ -635,12 +664,15 @@ Avventure	Finali multipli	Multiple endings	Gameplay non lineare	Nonlinear gamepl
 Avventure	Mondo aperto	Open world	Open world	Open world	ok
 Avventure	Quick time event	Quick time event	Quick time event	Quick time event	ok
 Avventure	Filmato	Cutscene	Intermezzo (videogiochi)	Cutscene	ok
-Avventure	Testo e parser:	Text and parsers			ok
+Avventure	Testo e motori narrativi:	Text and narrative engines			ok
 Avventure	Colossal Cave Adventure	Colossal Cave Adventure	Colossal Cave Adventure	Colossal Cave Adventure	ok
 Avventure	Zork	Zork	Zork	Zork	ok
 Avventure	Infocom	Infocom	Infocom	Infocom	ok
 Avventure	Inform	Inform	Inform	Inform	ok
 Avventure	Twine	Twine	Twine	Twine (software)	ok
+Avventure	SCUMM	SCUMM	SCUMM	SCUMM	ok
+Avventure	Gioco testuale	Text-based game		Text-based game	ok
+Avventure	Fate/stay night	Fate/Stay Night	Fate/stay night	Fate/Stay Night	ok
 Avventure	Avventure grafiche:	Graphic adventures			ok
 Avventure	Mystery House	Mystery House	Mystery House	Mystery House	ok
 Avventure	King's Quest	King's Quest	King's Quest	King's Quest	ok
@@ -649,7 +681,7 @@ Avventure	Myst	Myst	Myst	Myst	ok
 Avventure	Grim Fandango	Grim Fandango	Grim Fandango	Grim Fandango	ok
 Avventure	Broken Sword	Broken Sword	Broken Sword	Broken Sword	ok
 Avventure	Syberia	Syberia	Syberia	Syberia (video game)	ok
-Avventure	SCUMM	SCUMM	SCUMM	SCUMM	ok
+Avventure	Avventure della LucasArts	LucasArts adventure games		LucasArts adventure games	ok
 Avventure	Azione e avventura:	Action-adventure			ok
 Avventure	The Legend of Zelda	The Legend of Zelda	The Legend of Zelda (serie)	The Legend of Zelda	ok
 Avventure	Grand Theft Auto	Grand Theft Auto	Grand Theft Auto (serie)	Grand Theft Auto	ok
@@ -667,6 +699,15 @@ Avventure	What Remains of Edith Finch	What Remains of Edith Finch	What Remains o
 Avventure	Disco Elysium	Disco Elysium	Disco Elysium	Disco Elysium	ok
 Avventure	Papers Please	Papers Please	Papers, Please	Papers, Please	ok
 Avventure	Never Alone	Never Alone		Never Alone (video game)	ok
+Avventure	Orrore e furtività:	Horror and stealth			ok
+Avventure	Videogioco horror	Horror game		Horror game	ok
+Avventure	Alone in the Dark	Alone in the Dark	Alone in the Dark (videogioco 1992)	Alone in the Dark (1992 video game)	ok
+Avventure	Silent Hill	Silent Hill	Silent Hill (serie)	Silent Hill	ok
+Avventure	Resident Evil 4	Resident Evil 4	Resident Evil 4	Resident Evil 4	ok
+Avventure	Amnesia The Dark Descent	Amnesia: The Dark Descent	Amnesia: The Dark Descent	Amnesia: The Dark Descent	ok
+Avventure	Metal Gear Solid	Metal Gear Solid	Metal Gear Solid	Metal Gear Solid (video game)	ok
+Avventure	Thief	Thief	Thief (serie)	Thief (series)	ok
+Avventure	Dishonored	Dishonored	Dishonored	Dishonored	ok
 Progettazione di giochi	Fondamenti:	Foundations			ok
 Progettazione di giochi	Meccaniche di gioco	Game mechanics		Game mechanics	ok
 Progettazione di giochi	Gameplay	Gameplay	Gameplay	Gameplay	ok
@@ -764,6 +805,7 @@ Motori di gioco	Rilevamento delle collisioni	Collision detection		Collision dete
 Motori di gioco	Ciclo principale	Game loop		Video game programming	ok
 Motori di gioco	Grafo di scena	Scene graph		Scene graph	ok
 Motori di gioco	Scripting	Scripting language	Linguaggio di scripting	Scripting language	ok
+Motori di gioco	Telecamera virtuale	Virtual camera system		Virtual camera system	ok
 Motori di gioco	Grafica in tempo reale:	Real-time graphics			ok
 Motori di gioco	Shader	Shader	Shader	Shader	ok
 Motori di gioco	Ray casting	Ray casting		Ray casting	ok
@@ -871,6 +913,7 @@ Storia dei videogiochi	Computer Space	Computer Space	Computer Space	Computer Spa
 Storia dei videogiochi	Pong	Pong	Pong	Pong	ok
 Storia dei videogiochi	Magnavox Odyssey	Magnavox Odyssey	Magnavox Odyssey	Magnavox Odyssey	ok
 Storia dei videogiochi	Nimrod	Nimrod	Nimrod (computer)	Nimrod (computer)	ok
+Storia dei videogiochi	Adventure	Adventure	Adventure (videogioco)	Adventure (1980 video game)	ok
 Storia dei videogiochi	Sale giochi:	Arcades			ok
 Storia dei videogiochi	Sala giochi	Amusement arcade	Sala giochi	Amusement arcade	ok
 Storia dei videogiochi	Videogioco arcade	Arcade video game	Videogioco arcade	Arcade video game	ok
@@ -935,6 +978,7 @@ Esport	Intel Extreme Masters	Intel Extreme Masters		Intel Extreme Masters	ok
 Esport	World Cyber Games	World Cyber Games	World Cyber Games	World Cyber Games	ok
 Esport	Esports World Cup	Esports World Cup		Esports World Cup	ok
 Esport	LAN party	LAN party	LAN party	LAN party	ok
+Esport	Major League Gaming	Major League Gaming		Major League Gaming	ok
 Esport	Professione:	Profession			ok
 Esport	Giocatore professionista	Professional gamer		Professional gamer	ok
 Esport	Squadra di esport	Esports team		List of esports players	ok
@@ -1020,3 +1064,355 @@ Cosplay	Harajuku	Harajuku	Harajuku	Harajuku	ok
 Cosplay	Cosplay is not consent	Cosplay is not consent	Cosplay	Cosplay	ok
 Cosplay	Diritto d'autore sui personaggi	Character copyright		Copyright protection for fictional characters	ok
 Cosplay	Cosplay restaurant	Cosplay restaurant		Cosplay restaurant	ok
+Fumetto europeo	Gran Bretagna:	Great Britain			ok
+Fumetto europeo	Fumetto britannico	British comics		British comics	ok
+Fumetto europeo	The Beano	The Beano	The Beano	The Beano	ok
+Fumetto europeo	Dan Dare	Dan Dare	Dan Dare	Dan Dare	ok
+Fumetto europeo	2000 AD	2000 AD	2000 AD	2000 AD (comics)	ok
+Fumetto europeo	Giudice Dredd	Judge Dredd	Giudice Dredd	Judge Dredd	ok
+Fumetto europeo	V per Vendetta	V for Vendetta	V for Vendetta	V for Vendetta	ok
+Fumetto europeo	Tank Girl	Tank Girl	Tank Girl	Tank Girl	ok
+Fumetto europeo	From Hell	From Hell	From Hell	From Hell	ok
+Fumetto europeo	Spagna:	Spain			ok
+Fumetto europeo	Fumetto spagnolo	Spanish comics		Spanish comics	ok
+Fumetto europeo	Mortadelo y Filemón	Mort & Phil	Mortadello e Polpetta	Mort & Phil	ok
+Fumetto europeo	Zipi y Zape	Zipi y Zape	Zipi y Zape	Zipi y Zape	ok
+Fumetto europeo	Torpedo 1936	Torpedo	Torpedo (fumetto)	Torpedo (comics)	ok
+Fumetto europeo	Blacksad	Blacksad	Blacksad	Blacksad	ok
+Fumetto europeo	Paesi nordici:	Nordic countries			ok
+Fumetto europeo	I Mumin	Moomins	Mumin	Moomins	ok
+Fumetto europeo	Bamse	Bamse	Bamse	Bamse	ok
+Fumetto europeo	Valhalla	Valhalla		Valhalla (comics)	ok
+Fumetto europeo	Fumetto svedese	Swedish comics		European comics	ok
+Fumetto europeo	Area tedesca e nederlandese:	German- and Dutch-speaking areas			ok
+Fumetto europeo	Fumetto tedesco	German comics		German comics	ok
+Fumetto europeo	Mosaik	Mosaik		Mosaik	ok
+Fumetto europeo	Nick Knatterton	Nick Knatterton		Nick Knatterton	ok
+Fumetto europeo	Fumetto olandese	Dutch comics		Dutch comics	ok
+Fumetto europeo	Tom Puss	Tom Puss		Tom Puss	ok
+Fumetto europeo	Suske en Wiske	Spike and Suzy		Suske en Wiske	ok
+Fumetto europeo	Europa centrale e orientale:	Central and Eastern Europe			ok
+Fumetto europeo	Fumetto polacco	Polish comics		Polish comics	ok
+Fumetto europeo	Kajko e Kokosz	Kajko and Kokosz	Kajko i Kokosz	Kajko and Kokosz	ok
+Fumetto europeo	Fumetto ceco	Czech comics		Czech comics	ok
+Fumetto europeo	Fumetto ungherese	Hungarian comics		Hungarian comics	ok
+Supereroi	Elementi:	Elements			ok
+Supereroi	Superpotere	Superpower	Superpotere	Superpower (ability)	ok
+Supereroi	Identità segreta	Secret identity	Identità segreta	Secret identity	ok
+Supereroi	Spalla	Sidekick		Sidekick	ok
+Supereroi	Supercattivo	Supervillain	Supercriminale	Supervillain	ok
+Supereroi	Universo Marvel	Marvel Universe	Universo Marvel	Marvel Universe	ok
+Supereroi	Universo DC	DC Universe	Universo DC	DC Universe	ok
+Supereroi	Eroi DC:	DC heroes			ok
+Supereroi	Robin	Robin	Robin	Robin (character)	ok
+Supereroi	Supergirl	Supergirl	Supergirl	Supergirl	ok
+Supereroi	Batgirl	Batgirl	Batgirl	Batgirl	ok
+Supereroi	Lanterna Verde	Green Lantern	Lanterna Verde	Green Lantern	ok
+Supereroi	Aquaman	Aquaman	Aquaman	Aquaman	ok
+Supereroi	Freccia Verde	Green Arrow	Freccia Verde	Green Arrow	ok
+Supereroi	Teen Titans	Teen Titans	Giovani Titani	Teen Titans	ok
+Supereroi	Eroi Marvel:	Marvel heroes			ok
+Supereroi	Iron Man	Iron Man	Iron Man	Iron Man	ok
+Supereroi	Thor	Thor	Thor (Marvel Comics)	Thor (Marvel Comics)	ok
+Supereroi	Vendicatori	Avengers	Vendicatori	Avengers (comics)	ok
+Supereroi	Devil	Daredevil	Devil (Marvel Comics)	Daredevil (Marvel Comics character)	ok
+Supereroi	Wolverine	Wolverine	Wolverine	Wolverine (character)	ok
+Supereroi	Vedova Nera	Black Widow	Natasha Romanoff	Black Widow (Natasha Romanova)	ok
+Supereroi	Dottor Strange	Doctor Strange	Dottor Strange	Doctor Strange	ok
+Supereroi	Deadpool	Deadpool	Deadpool	Deadpool	ok
+Supereroi	Cattivi:	Villains			ok
+Supereroi	Lex Luthor	Lex Luthor	Lex Luthor	Lex Luthor	ok
+Supereroi	Catwoman	Catwoman	Catwoman	Catwoman	ok
+Supereroi	Joker	Joker	Joker	Joker (character)	ok
+Supereroi	Dottor Destino	Doctor Doom	Dottor Destino	Doctor Doom	ok
+Supereroi	Magneto	Magneto	Magneto	Magneto (Marvel Comics)	ok
+Supereroi	Goblin	Green Goblin	Goblin (Marvel Comics)	Green Goblin	ok
+Supereroi	Galactus	Galactus	Galactus	Galactus	ok
+Supereroi	Thanos	Thanos	Thanos	Thanos	ok
+Supereroi	Fuori da DC e Marvel:	Beyond DC and Marvel			ok
+Supereroi	Capitan Marvel di Fawcett	Fawcett's Captain Marvel	Capitan Marvel (DC Comics)	Shazam (DC Comics)	ok
+Supereroi	L'Uomo Mascherato	The Phantom		The Phantom	ok
+Supereroi	Hellboy	Hellboy	Hellboy	Hellboy	ok
+Supereroi	Spawn	Spawn	Spawn (personaggio)	Spawn (character)	ok
+Supereroi	Tartarughe Ninja	Teenage Mutant Ninja Turtles	Tartarughe Ninja	Teenage Mutant Ninja Turtles	ok
+Supereroi	Invincible	Invincible	Invincible (fumetto)	Invincible (comics)	ok
+Supereroi	The Boys	The Boys	The Boys (fumetto)	The Boys (comics)	ok
+Fumetto latinoamericano	Argentina:	Argentina			ok
+Fumetto latinoamericano	Fumetto argentino	Argentine comics		Argentine comics	ok
+Fumetto latinoamericano	Patoruzú	Patoruzú		Patoruzú	ok
+Fumetto latinoamericano	Mafalda	Mafalda	Mafalda	Mafalda	ok
+Fumetto latinoamericano	L'Eternauta	El Eternauta	L'Eternauta	The Eternaut	ok
+Fumetto latinoamericano	Mort Cinder	Mort Cinder	Mort Cinder	Mort Cinder	ok
+Fumetto latinoamericano	Alack Sinner	Alack Sinner	José Muñoz	José Antonio Muñoz	ok
+Fumetto latinoamericano	Brasile:	Brazil			ok
+Fumetto latinoamericano	Fumetto brasiliano	Brazilian comics		Brazilian comics	ok
+Fumetto latinoamericano	O Tico-Tico	O Tico-Tico		O Tico-Tico	ok
+Fumetto latinoamericano	Turma da Mônica	Monica and Friends	La banda di Monica	Monica and Friends	ok
+Fumetto latinoamericano	Daytripper	Daytripper		List of Marvel Comics characters: S	ok
+Fumetto latinoamericano	Messico e Cile:	Mexico and Chile			ok
+Fumetto latinoamericano	Fumetto messicano	Mexican comics		Comics in Mexico	ok
+Fumetto latinoamericano	La familia Burrón	La Familia Burrón		La Familia Burrón	ok
+Fumetto latinoamericano	Memín Pinguín	Memín Pinguín		Memín Pinguín	ok
+Fumetto latinoamericano	Kalimán	Kalimán		Kalimán	ok
+Fumetto latinoamericano	Condorito	Condorito		Condorito	ok
+Fumetto asiatico	Cina e Hong Kong:	China and Hong Kong			ok
+Fumetto asiatico	Manhua	Manhua	Manhua	Manhua	ok
+Fumetto asiatico	Lianhuanhua	Lianhuanhua		Lianhuanhua	ok
+Fumetto asiatico	San Mao	Sanmao	San Mao	Sanmao (comics)	ok
+Fumetto asiatico	Old Master Q	Old Master Q		Old Master Q	ok
+Fumetto asiatico	McMug	McMug		McMug	ok
+Fumetto asiatico	Corea:	Korea			ok
+Fumetto asiatico	Manhwa	Manhwa	Manhwa	Manhwa	ok
+Fumetto asiatico	Webtoon coreano	Korean webtoon		Webtoon	ok
+Fumetto asiatico	Tower of God	Tower of God	Tower of God	Tower of God	ok
+Fumetto asiatico	Solo Leveling	Solo Leveling	Solo Leveling	Solo Leveling	ok
+Fumetto asiatico	The God of High School	The God of High School	The God of High School	The God of High School	ok
+Fumetto asiatico	India:	India			ok
+Fumetto asiatico	Fumetto indiano	Indian comics		Indian comics	ok
+Fumetto asiatico	Amar Chitra Katha	Amar Chitra Katha		Amar Chitra Katha	ok
+Fumetto asiatico	Chacha Chaudhary	Chacha Chaudhary		Chacha Chaudhary	ok
+Fumetto asiatico	Tinkle	Tinkle		Tinkle	ok
+Fumetto asiatico	Raj Comics	Raj Comics		Raj Comics	ok
+Fumetto asiatico	Sud-est asiatico:	Southeast Asia			ok
+Fumetto asiatico	Fumetto filippino	Philippine comics		Philippine comics	ok
+Fumetto asiatico	Darna	Darna		Darna	ok
+Fumetto asiatico	Trese	Trese		Trese	ok
+Fumetto asiatico	Fumetto thailandese	Thai comics		Thai comics	ok
+Fumetto asiatico	The Kampung Boy	The Kampung Boy		The Kampung Boy	ok
+Editoria a fumetti	Mestieri:	Jobs			ok
+Editoria a fumetti	Vignettista	Cartoonist	Cartonista	Cartoonist	ok
+Editoria a fumetti	Disegnatore	Penciller	Disegnatore (fumetto)	Penciller	ok
+Editoria a fumetti	Inchiostratore	Inker		Inker	ok
+Editoria a fumetti	Colorista	Colorist	Colorista	Colorist	ok
+Editoria a fumetti	Letterista	Letterer	Letterista	Letterer	ok
+Editoria a fumetti	Copertinista	Cover artist	Artwork	Cover art	ok
+Editoria a fumetti	Formati e vendita:	Formats and sales			ok
+Editoria a fumetti	Albo a fumetti	Comic book	Comic book	Comic book	ok
+Editoria a fumetti	Miniserie a fumetti	Limited series	Miniserie (fumetto)	Limited series (comics)	ok
+Editoria a fumetti	One-shot	One-shot	One-shot (fumetto)	One-shot (comics)	ok
+Editoria a fumetti	Volume	Trade paperback		Trade paperback (comics)	ok
+Editoria a fumetti	Fumetto digitale	Digital comic		Digital comic	ok
+Editoria a fumetti	Direct market	Direct market		Direct market	ok
+Editoria a fumetti	Fanzine	Fanzine	Fanzine	Fanzine	ok
+Editoria a fumetti	Collezionismo di fumetti	Comic book collecting	Collezionismo di fumetti	Comic book collecting	ok
+Editoria a fumetti	Premi:	Awards			ok
+Editoria a fumetti	Premio Eisner	Eisner Award	Eisner Award	Eisner Awards	ok
+Editoria a fumetti	Harvey Award	Harvey Awards	Harvey Awards	Harvey Awards	ok
+Editoria a fumetti	Premio Tezuka Osamu	Tezuka Osamu Cultural Prize	Premio culturale Osamu Tezuka	Tezuka Osamu Cultural Prize	ok
+Editoria a fumetti	Premio Kōdansha per i manga	Kodansha Manga Award	Premio Kōdansha per i manga	Kodansha Manga Award	ok
+Editoria a fumetti	Grand Prix di Angoulême	Grand Prix de la ville d'Angoulême	Grand Prix de la ville d'Angoulême	Grand Prix de la ville d'Angoulême	ok
+Picchiaduro	Sottogeneri:	Subgenres			ok
+Picchiaduro	Videogioco d'azione	Action game	Videogioco d'azione	Action game	ok
+Picchiaduro	Picchiaduro a incontri	Fighting game	Picchiaduro	Fighting game	ok
+Picchiaduro	Picchiaduro a scorrimento	Beat 'em up		Beat 'em up	ok
+Picchiaduro	Hack and slash	Hack and slash	Hack and slash	Hack and slash	ok
+Picchiaduro	Platform fighter	Platform fighter		Platform fighter	ok
+Picchiaduro	Soulslike	Soulslike	Soulslike	Soulslike	ok
+Picchiaduro	Meccaniche:	Mechanics			ok
+Picchiaduro	Combo	Combo	Combo (videogiochi)	Combo (video games)	ok
+Picchiaduro	Mossa speciale	Special move	Picchiaduro	Fighting game	ok
+Picchiaduro	Fatality	Fatality		Fatality (Mortal Kombat)	ok
+Picchiaduro	Punti ferita	Health	Punti ferita	Health (game terminology)	ok
+Picchiaduro	Boss	Boss	Boss (videogiochi)	Boss (video games)	ok
+Picchiaduro	Serie a incontri:	Fighting series			ok
+Picchiaduro	Street Fighter	Street Fighter	Street Fighter (serie)	Street Fighter	ok
+Picchiaduro	Mortal Kombat	Mortal Kombat	Mortal Kombat	Mortal Kombat	ok
+Picchiaduro	Virtua Fighter	Virtua Fighter	Virtua Fighter (serie)	Virtua Fighter	ok
+Picchiaduro	Tekken	Tekken	Tekken (serie)	Tekken	ok
+Picchiaduro	The King of Fighters	The King of Fighters	The King of Fighters	The King of Fighters	ok
+Picchiaduro	SoulCalibur	Soulcalibur	Soulcalibur (serie)	Soulcalibur	ok
+Picchiaduro	Super Smash Bros.	Super Smash Bros.	Super Smash Bros. (serie)	Super Smash Bros.	ok
+Picchiaduro	Guilty Gear	Guilty Gear	Guilty Gear (serie)	Guilty Gear	ok
+Picchiaduro	Serie d'azione:	Action series			ok
+Picchiaduro	Double Dragon	Double Dragon	Double Dragon (serie)	Double Dragon	ok
+Picchiaduro	Final Fight	Final Fight	Final Fight (serie)	Final Fight	ok
+Picchiaduro	Golden Axe	Golden Axe	Golden Axe (serie)	Golden Axe	ok
+Picchiaduro	Streets of Rage	Streets of Rage		Streets of Rage	ok
+Picchiaduro	Ninja Gaiden	Ninja Gaiden	Ninja Gaiden	Ninja Gaiden	ok
+Picchiaduro	Devil May Cry	Devil May Cry	Devil May Cry (franchise)	Devil May Cry	ok
+Picchiaduro	God of War	God of War	God of War	God of War (franchise)	ok
+Picchiaduro	Bayonetta	Bayonetta		Bayonetta	ok
+Videogiochi sportivi e di corsa	Corse:	Racing			ok
+Videogiochi sportivi e di corsa	Gioco di corse	Racing game	Simulatore di guida	Racing video game	ok
+Videogiochi sportivi e di corsa	Out Run	Out Run	Out Run	Out Run	ok
+Videogiochi sportivi e di corsa	Mario Kart	Mario Kart	Mario Kart	Mario Kart	ok
+Videogiochi sportivi e di corsa	F-Zero	F-Zero	F-Zero (serie)	F-Zero	ok
+Videogiochi sportivi e di corsa	Need for Speed	Need for Speed	Need for Speed	Need for Speed	ok
+Videogiochi sportivi e di corsa	Wipeout	Wipeout	Wipeout (serie)	Wipeout (video game series)	ok
+Videogiochi sportivi e di corsa	Forza	Forza	Forza (serie)	Forza	ok
+Videogiochi sportivi e di corsa	Burnout	Burnout	Burnout (serie)	Burnout (series)	ok
+Videogiochi sportivi e di corsa	Sport:	Sports			ok
+Videogiochi sportivi e di corsa	Videogioco sportivo	Sports video game	Videogioco sportivo	Sports video game	ok
+Videogiochi sportivi e di corsa	FIFA	FIFA	EA Sports FC	FIFA (video game series)	ok
+Videogiochi sportivi e di corsa	Pro Evolution Soccer	Pro Evolution Soccer	EFootball	EFootball	ok
+Videogiochi sportivi e di corsa	NBA 2K	NBA 2K	NBA 2K (serie)	NBA 2K	ok
+Videogiochi sportivi e di corsa	Madden NFL	Madden NFL	Madden NFL	Madden NFL	ok
+Videogiochi sportivi e di corsa	Tony Hawk's Pro Skater	Tony Hawk's Pro Skater	Tony Hawk's Skateboarding	Tony Hawk's Pro Skater	ok
+Videogiochi sportivi e di corsa	Sensible Soccer	Sensible Soccer		Sensible Soccer	ok
+Videogiochi sportivi e di corsa	Movimento e feste:	Motion and party games			ok
+Videogiochi sportivi e di corsa	Wii Sports	Wii Sports	Wii Sports	Wii Sports	ok
+Videogiochi sportivi e di corsa	Wii Fit	Wii Fit	Wii Fit	Wii Fit	ok
+Videogiochi sportivi e di corsa	Kinect	Kinect	Microsoft Kinect	Kinect	ok
+Videogiochi sportivi e di corsa	Just Dance	Just Dance	Just Dance (serie)	Just Dance (video game series)	ok
+Videogiochi sportivi e di corsa	Mario Party	Mario Party	Mario Party (serie)	Mario Party	ok
+Videogiochi sportivi e di corsa	Ring Fit Adventure	Ring Fit Adventure	Ring Fit Adventure	Ring Fit Adventure	ok
+Sviluppo di videogiochi	Mestieri:	Jobs			ok
+Sviluppo di videogiochi	Sviluppatore di videogiochi	Video game developer	Sviluppatore di videogiochi	Video game developer	ok
+Sviluppo di videogiochi	Game designer	Game designer		Video game designer	ok
+Sviluppo di videogiochi	Programmatore di videogiochi	Game programmer		Video game programmer	ok
+Sviluppo di videogiochi	Produttore di videogiochi	Video game producer		Video game producer	ok
+Sviluppo di videogiochi	Sceneggiatore di videogiochi	Video game writer		Video game writing	ok
+Sviluppo di videogiochi	Collaudatore	Game tester		Game testing	ok
+Sviluppo di videogiochi	Ciclo di vita:	Life cycle			ok
+Sviluppo di videogiochi	Versioni alfa e beta	Alpha and beta releases	Ciclo di vita del software	Software release life cycle	ok
+Sviluppo di videogiochi	Localizzazione di videogiochi	Video game localization		Video game localization	ok
+Sviluppo di videogiochi	Patch	Patch	Patch	Patch (computing)	ok
+Sviluppo di videogiochi	Gioco come servizio	Games as a service	Live service	Live service game	ok
+Sviluppo di videogiochi	Vaporware	Vaporware	Vaporware	Vaporware	ok
+Sviluppo di videogiochi	Kit di sviluppo	Game development kit		Game development kit	ok
+Sviluppo di videogiochi	Studi:	Studios			ok
+Sviluppo di videogiochi	Nintendo EPD	Nintendo EPD	Nintendo Entertainment Planning & Development	Nintendo Entertainment Planning & Development	ok
+Sviluppo di videogiochi	Rockstar Games	Rockstar Games	Rockstar Games	Rockstar Games	ok
+Sviluppo di videogiochi	Valve	Valve	Valve	Valve Corporation	ok
+Sviluppo di videogiochi	FromSoftware	FromSoftware	FromSoftware	FromSoftware	ok
+Sviluppo di videogiochi	Ubisoft	Ubisoft	Ubisoft	Ubisoft	ok
+Sviluppo di videogiochi	Square Enix	Square Enix	Square Enix	Square Enix	ok
+Sviluppo di videogiochi	CD Projekt	CD Projekt	CD Projekt	CD Projekt Red	ok
+Sviluppo di videogiochi	Tencent Games	Tencent Games		Tencent Games	ok
+Sviluppo di videogiochi	Fiere e premi:	Shows and awards			ok
+Sviluppo di videogiochi	Game Developers Conference	Game Developers Conference	Game Developers Conference	Game Developers Conference	ok
+Sviluppo di videogiochi	E3	E3	Electronic Entertainment Expo	E3	ok
+Sviluppo di videogiochi	Gamescom	Gamescom	Gamescom	Gamescom	ok
+Sviluppo di videogiochi	Tokyo Game Show	Tokyo Game Show	Tokyo Game Show	Tokyo Game Show	ok
+Sviluppo di videogiochi	The Game Awards	The Game Awards	The Game Awards	The Game Awards	ok
+Sviluppo di videogiochi	Independent Games Festival	Independent Games Festival	Independent Games Festival	Independent Games Festival	ok
+Console	Elementi:	Elements			ok
+Console	Console domestica	Home video game console	Lista di console	List of home video game consoles	ok
+Console	Gamepad	Gamepad	Gamepad	Gamepad	ok
+Console	Cartuccia di gioco	ROM cartridge	Cartuccia (informatica)	ROM cartridge	ok
+Console	Scheda di memoria	Memory card	Scheda di memoria	Memory card	ok
+Console	Retrocompatibilità	Backward compatibility	Retrocompatibilità	Backward compatibility	ok
+Console	Nintendo:	Nintendo			ok
+Console	Nintendo Entertainment System	Nintendo Entertainment System	Nintendo Entertainment System	Nintendo Entertainment System	ok
+Console	Super Nintendo	Super Nintendo	Super Nintendo Entertainment System	Super Nintendo Entertainment System	ok
+Console	Nintendo 64	Nintendo 64	Nintendo 64	Nintendo 64	ok
+Console	GameCube	GameCube	GameCube	GameCube	ok
+Console	Wii	Wii	Wii	Wii	ok
+Console	Wii U	Wii U	Wii U	Wii U	ok
+Console	Nintendo Switch	Nintendo Switch	Nintendo Switch	Nintendo Switch	ok
+Console	Nintendo Switch 2	Nintendo Switch 2	Nintendo Switch 2	Nintendo Switch 2	ok
+Console	Sega:	Sega			ok
+Console	Sega Master System	Master System	Sega Master System	Master System	ok
+Console	Mega Drive	Mega Drive	Sega Mega Drive	Sega Genesis	ok
+Console	Sega Saturn	Sega Saturn	Sega Saturn	Sega Saturn	ok
+Console	Dreamcast	Dreamcast	Dreamcast	Dreamcast	ok
+Console	Sony:	Sony			ok
+Console	PlayStation	PlayStation	PlayStation	PlayStation (console)	ok
+Console	PlayStation 2	PlayStation 2	PlayStation 2	PlayStation 2	ok
+Console	PlayStation 3	PlayStation 3	PlayStation 3	PlayStation 3	ok
+Console	PlayStation 4	PlayStation 4	PlayStation 4	PlayStation 4	ok
+Console	PlayStation 5	PlayStation 5	PlayStation 5	PlayStation 5	ok
+Console	Microsoft:	Microsoft			ok
+Console	Xbox	Xbox	Xbox	Xbox (console)	ok
+Console	Xbox 360	Xbox 360	Xbox 360	Xbox 360	ok
+Console	Xbox One	Xbox One	Xbox One	Xbox One	ok
+Console	Xbox Series X e Series S	Xbox Series X and Series S	Xbox Series X e Series S	Xbox Series X and Series S	ok
+Console	Atari e altre:	Atari and others			ok
+Console	Fairchild Channel F	Fairchild Channel F	Fairchild Channel F	Fairchild Channel F	ok
+Console	Atari 2600	Atari 2600	Atari 2600	Atari 2600	ok
+Console	Intellivision	Intellivision	Intellivision	Intellivision	ok
+Console	ColecoVision	ColecoVision	ColecoVision	ColecoVision	ok
+Console	PC Engine	TurboGrafx-16	PC Engine	TurboGrafx-16	ok
+Console	3DO	3DO	3DO Interactive Multiplayer	3DO	ok
+Console	Atari Jaguar	Atari Jaguar	Atari Jaguar	Atari Jaguar	ok
+Console portatili e mobile	Portatili Nintendo:	Nintendo handhelds			ok
+Console portatili e mobile	Game & Watch	Game & Watch	Game & Watch	Game & Watch	ok
+Console portatili e mobile	Game Boy	Game Boy	Game Boy	Game Boy	ok
+Console portatili e mobile	Game Boy Color	Game Boy Color	Game Boy Color	Game Boy Color	ok
+Console portatili e mobile	Game Boy Advance	Game Boy Advance	Game Boy Advance	Game Boy Advance	ok
+Console portatili e mobile	Nintendo DS	Nintendo DS	Nintendo DS	Nintendo DS	ok
+Console portatili e mobile	Nintendo 3DS	Nintendo 3DS	Nintendo 3DS	Nintendo 3DS	ok
+Console portatili e mobile	Altri portatili:	Other handhelds			ok
+Console portatili e mobile	Atari Lynx	Atari Lynx	Atari Lynx	Atari Lynx	ok
+Console portatili e mobile	Game Gear	Game Gear	Game Gear	Game Gear	ok
+Console portatili e mobile	WonderSwan	WonderSwan	WonderSwan	WonderSwan	ok
+Console portatili e mobile	N-Gage	N-Gage	N-Gage	N-Gage	ok
+Console portatili e mobile	PlayStation Vita	PlayStation Vita	PlayStation Vita	PlayStation Vita	ok
+Console portatili e mobile	Steam Deck	Steam Deck		Steam Deck	ok
+Console portatili e mobile	Giochi per telefono:	Mobile games			ok
+Console portatili e mobile	Videogioco per cellulare	Mobile game	Videogioco per dispositivi mobili	Mobile game	ok
+Console portatili e mobile	App store	App store	App store (informatica)	App store	ok
+Console portatili e mobile	Gacha	Gacha game	Gacha game	Gacha game	ok
+Console portatili e mobile	Pokémon Go	Pokémon Go	Pokémon Go	Pokémon Go	ok
+Console portatili e mobile	Flappy Bird	Flappy Bird	Flappy Bird	Flappy Bird	ok
+Console portatili e mobile	Clash of Clans	Clash of Clans	Clash of Clans	Clash of Clans	ok
+Console portatili e mobile	Realtà virtuale:	Virtual reality			ok
+Console portatili e mobile	Gioco in realtà virtuale	Virtual reality game		Virtual reality game	ok
+Console portatili e mobile	Visore per realtà virtuale	Virtual reality headset		Virtual reality headset	ok
+Console portatili e mobile	Virtual Boy	Virtual Boy	Virtual Boy	Virtual Boy	ok
+Console portatili e mobile	Oculus Rift	Oculus Rift	Oculus Rift	Oculus Rift	ok
+Console portatili e mobile	PlayStation VR	PlayStation VR	PlayStation VR	PlayStation VR	ok
+Console portatili e mobile	Half-Life Alyx	Half-Life: Alyx	Half-Life: Alyx	Half-Life: Alyx	ok
+Giochi in rete	Modi di giocare:	Ways to play			ok
+Giochi in rete	Giocatore singolo	Single-player video game	Giocatore singolo	Single-player video game	ok
+Giochi in rete	Multigiocatore	Multiplayer video game	Multigiocatore	Multiplayer video game	ok
+Giochi in rete	Cooperativa	Cooperative play	Videogioco cooperativo	Cooperative video game	ok
+Giochi in rete	Giocatore contro giocatore	Player versus player	Player versus player	Player versus player	ok
+Giochi in rete	Schermo condiviso	Split screen	Schermo diviso	Split screen (video games)	ok
+Giochi in rete	Gioco online di massa	Massively multiplayer online game	Massively multiplayer online game	Massively multiplayer online game	ok
+Giochi in rete	Gioco per browser	Browser game	Videogioco per browser	Browser game	ok
+Giochi in rete	Cross-play	Cross-platform play	Cross-play (videogiochi)	Cross-platform play	ok
+Giochi in rete	Servizi e piattaforme:	Services and platforms			ok
+Giochi in rete	Videogioco per PC	PC game		PC game	ok
+Giochi in rete	Distribuzione digitale	Digital distribution	Distribuzione digitale	Digital distribution	ok
+Giochi in rete	Steam	Steam	Steam (informatica)	Steam (service)	ok
+Giochi in rete	Rete Xbox	Xbox network	Xbox network	Xbox network	ok
+Giochi in rete	PlayStation Network	PlayStation Network	PlayStation Network	PlayStation Network	ok
+Giochi in rete	Epic Games Store	Epic Games Store	Epic Games Store	Epic Games Store	ok
+Giochi in rete	Discord	Discord	Discord	Discord	ok
+Giochi in rete	Mondi e titoli:	Worlds and titles			ok
+Giochi in rete	RuneScape	RuneScape	RuneScape	RuneScape	ok
+Giochi in rete	MapleStory	MapleStory	MapleStory	MapleStory	ok
+Giochi in rete	Second Life	Second Life	Second Life	Second Life	ok
+Giochi in rete	Dungeon Fighter Online	Dungeon Fighter Online		Dungeon Fighter Online	ok
+Giochi in rete	EVE Online	Eve Online	EVE Online	Eve Online	ok
+Giochi in rete	PlayerUnknown's Battlegrounds	PUBG: Battlegrounds	PlayerUnknown's Battlegrounds	PUBG: Battlegrounds	ok
+Giochi in rete	Fortnite	Fortnite	Fortnite	Fortnite	ok
+Giochi in rete	Among Us	Among Us	Among Us	Among Us	ok
+Giochi in rete	Comunità e problemi:	Community and issues			ok
+Giochi in rete	Cultura videoludica	Video game culture		Video game culture	ok
+Giochi in rete	Videogiocatore	Gamer		Gamer	ok
+Giochi in rete	Griefer	Griefer		Griefer	ok
+Giochi in rete	Gold farming	Gold farming	Farming	Gold farming	ok
+Giochi in rete	Dipendenza da videogiochi	Video game addiction	Dipendenza da videogiochi	Video game addiction	ok
+Giochi in rete	Gamergate	Gamergate	Gamergate	Gamergate	ok
+Giochi in rete	Donne e videogiochi	Women and video games		Women and video games	ok
+Personaggi famosi	Videogiochi:	Video games			ok
+Personaggi famosi	Mario	Mario	Mario (personaggio)	Mario	ok
+Personaggi famosi	Bowser	Bowser	Bowser	Bowser	ok
+Personaggi famosi	Principessa Peach	Princess Peach	Principessa Peach	Princess Peach	ok
+Personaggi famosi	Link	Link	Link (The Legend of Zelda)	Link (The Legend of Zelda)	ok
+Personaggi famosi	Sonic	Sonic the Hedgehog	Sonic the Hedgehog	Sonic the Hedgehog (character)	ok
+Personaggi famosi	Lara Croft	Lara Croft	Lara Croft	Lara Croft	ok
+Personaggi famosi	Pikachu	Pikachu	Pikachu	Pikachu	ok
+Personaggi famosi	Kirby	Kirby	Kirby (personaggio)	Kirby (character)	ok
+Personaggi famosi	Strisce e vignette:	Strips and cartoons			ok
+Personaggi famosi	Braccio di Ferro	Popeye	Braccio di Ferro (personaggio)	Popeye	ok
+Personaggi famosi	Charlie Brown	Charlie Brown	Charlie Brown	Charlie Brown	ok
+Personaggi famosi	Snoopy	Snoopy	Snoopy	Snoopy	ok
+Personaggi famosi	La famiglia Addams	The Addams Family	La famiglia Addams	The Addams Family	ok
+Personaggi famosi	Garfield	Garfield		Garfield (character)	ok
+Personaggi famosi	Betty e Veronica	Betty and Veronica		Betty and Veronica	ok
+Personaggi famosi	Fumetti Disney:	Disney comics			ok
+Personaggi famosi	Paperino	Donald Duck	Paperino	Donald Duck	ok
+Personaggi famosi	Pippo	Goofy	Pippo	Goofy	ok
+Personaggi famosi	Zio Paperone	Scrooge McDuck		Scrooge McDuck	ok
+Personaggi famosi	Qui Quo Qua	Huey, Dewey, and Louie	Qui, Quo e Qua	Huey, Dewey, and Louie	ok
+Personaggi famosi	Mascotte e idoli virtuali:	Mascots and virtual idols			ok
+Personaggi famosi	Hello Kitty	Hello Kitty	Hello Kitty	Hello Kitty	ok
+Personaggi famosi	Hatsune Miku	Hatsune Miku	Hatsune Miku	Hatsune Miku	ok
+Personaggi famosi	Vocaloid	Vocaloid	Vocaloid	Vocaloid	ok
+Personaggi famosi	Kawaii	Kawaii	Kawaii	Kawaii	ok
+Personaggi famosi	Yuru-chara	Yuru-chara	Yuru-chara	Yuru-kyara	ok
+Personaggi famosi	Kumamon	Kumamon	Kumamon	Kumamon	ok
+Personaggi famosi	Labubu	Labubu	Labubu	Labubu	ok

@@ -1,21 +1,28 @@
 	Design	Design	Design	Design	ok
 	Grafica:	Graphics			ok
+	Comunicazione visiva	Visual communication	Comunicazione visiva	Visual communication	ok
 	Tipografia	Typography	Tipografia	Typography	ok
 	Griglia	Grid		Grid (graphic design)	ok
 	Logo	Logo	Logo	Logo	ok
 	Impaginazione	Page layout	Impaginazione	Page layout	ok
 	Infografica	Infographic	Infografica	Infographic	ok
+	Manifesto	Poster	Manifesto (stampato)	Poster	ok
+	Sistemi di colore	Colour systems	Modello di colore	Color model	ok
 	Prodotto:	Product			ok
 	Design industriale	Industrial design	Disegno industriale	Industrial design	ok
 	Mobili	Furniture	Mobile (arredamento)	Furniture	ok
+	Design d'interni	Interior design	Design d'interni	Interior design	ok
 	Imballaggi	Packaging	Imballaggio	Packaging	ok
 	Ergonomia del prodotto	Product ergonomics	Ergonomia	Ergonomics	ok
+	Design automobilistico	Automotive design	Progettazione di automobili	Automotive design	ok
 	Digitale:	Digital			ok
 	Interfacce	Interfaces	Interfaccia utente	User interface	ok
 	Esperienza utente	User experience	User experience	User experience	ok
 	Usabilità	Usability	Usabilità	Usability	ok
 	Accessibilità	Accessibility	Accessibilità (design)	Accessibility	ok
 	Prototipi	Prototypes	Prototipo	Prototype	ok
+	Web design	Web design	Web design	Web design	ok
+	Motion design	Motion design		Motion graphics	ok
 	Moda:	Fashion			ok
 	Sartoria	Tailoring	Sarto	Tailor	ok
 	Tessuti	Textiles	Tessuto (materiale)	Textile	ok
@@ -30,11 +37,49 @@
 	Schizzi	Sketches	Schizzo (architettura)	Sketch (drawing)	ok
 	Prove con gli utenti	User testing		Usability testing	ok
 	Sistemi di design	Design systems		Design system	ok
+	Design dei servizi	Service design	Service design	Service design	ok
+	Design sostenibile	Sustainable design	Design sostenibile	Sustainable design	ok
+	Design sociale	Social design		Social design	ok
+	Progettazione parametrica	Parametric design		Parametric design	ok
 	Storia:	History			ok
 	Arts and Crafts	Arts and Crafts movement	Arts and Crafts	Arts and Crafts movement	ok
+	Grafica modernista	Modernist graphic design		Swiss Style (design)	ok
 	Scuola di Ulm	Ulm School of Design	Scuola di Ulm	Ulm School of Design	ok
 	Design italiano	Italian design	Design italiano	Italian design	ok
 	Design scandinavo	Scandinavian design		Scandinavian design	ok
+	Design americano	American design		Mid-century modern	ok
+	Design giapponese	Japanese design			ok
+	Design postmoderno	Postmodern design		Memphis Group	ok
+Comunicazione visiva	Campi:	Fields			ok
+Comunicazione visiva	Grafica	Graphics		Graphics	ok
+Comunicazione visiva	Progettazione grafica	Graphic design	Grafica	Graphic design	ok
+Comunicazione visiva	Grafica ambientale	Environmental graphic design		Environmental graphic design	ok
+Comunicazione visiva	Orientamento nello spazio	Wayfinding		Wayfinding	ok
+Comunicazione visiva	Grafica editoriale	Editorial design	Impaginazione	Page layout	ok
+Comunicazione visiva	Motion graphics	Motion graphics		Motion graphics	ok
+Comunicazione visiva	Grafica pubblicitaria	Advertising design	Arte commerciale	Commercial art	ok
+Comunicazione visiva	Linguaggio:	Language			ok
+Comunicazione visiva	Semiotica visiva	Visual semiotics	Semiotica del visibile	Visual semiotics	ok
+Comunicazione visiva	Alfabetismo visivo	Visual literacy		Visual literacy	ok
+Comunicazione visiva	Retorica visiva	Visual rhetoric		Visual rhetoric	ok
+Comunicazione visiva	Pittogramma	Pictogram		Pictogram	ok
+Comunicazione visiva	Ideogramma	Ideogram		Ideogram	ok
+Comunicazione visiva	Emoji	Emoji	Emoji	Emoji	ok
+Comunicazione visiva	Emoticon	Emoticon	Emoticon	Emoticon	ok
+Comunicazione visiva	Stampati:	Printed matter			ok
+Comunicazione visiva	Biglietto da visita	Business card		Business card	ok
+Comunicazione visiva	Brochure	Brochure	Opuscolo	Brochure	ok
+Comunicazione visiva	Francobollo	Postage stamp	Francobollo	Postage stamp	ok
+Comunicazione visiva	Banconota	Banknote	Banconota	Banknote	ok
+Comunicazione visiva	Cartolina	Postcard	Cartolina postale	Postcard	ok
+Comunicazione visiva	Adesivo	Sticker	Adesivo (oggetto)	Sticker	ok
+Comunicazione visiva	Strumenti:	Tools			ok
+Comunicazione visiva	Adobe Illustrator	Adobe Illustrator	Adobe Illustrator	Adobe Illustrator	ok
+Comunicazione visiva	Inkscape	Inkscape	Inkscape	Inkscape	ok
+Comunicazione visiva	CorelDRAW	CorelDRAW	CorelDRAW	CorelDRAW	ok
+Comunicazione visiva	Canva	Canva	Canva	Canva	ok
+Comunicazione visiva	Letraset	Letraset		Letraset	ok
+Comunicazione visiva	Aerografo	Airbrush	Aerografo	Airbrush	ok
 Tipografia	Parti del carattere:	Parts of a letter			ok
 Tipografia	Grazie	Serifs	Grazie (tipografia)	Serif	ok
 Tipografia	Linea di base	Baseline	Linea di base	Baseline (typography)	ok
@@ -211,6 +256,55 @@ Infografica	Diagramma della rosa	Polar area diagram	Diagramma a torta	Pie chart	
 Infografica	Mappa del colera di Snow	Snow's cholera map	Epidemia di colera a Broad Street del 1854	1854 Broad Street cholera outbreak	ok
 Infografica	Mappa della metropolitana di Londra	Tube map	Mappa della metropolitana di Londra	Tube map	ok
 Infografica	Placca dei Pioneer	Pioneer plaque	Placca dei Pioneer	Pioneer plaque	ok
+Manifesto	Tipi:	Types			ok
+Manifesto	Manifesto politico	Political poster	Manifesto (stampato)	Poster	ok
+Manifesto	Manifesto cinematografico	Film poster	Locandina	Film poster	ok
+Manifesto	Manifesto di viaggio	Travel poster	Manifesto (stampato)	Poster	ok
+Manifesto	Cartellone pubblicitario	Billboard	Poster	Billboard	ok
+Manifesto	Manifesto di guerra	War poster		Propaganda poster	ok
+Manifesto	Manifesto da concerto	Concert poster	Manifesto (stampato)	Poster	ok
+Manifesto	Manifesti celebri:	Famous posters			ok
+Manifesto	Lord Kitchener Wants You	Lord Kitchener Wants You		Lord Kitchener Wants You	ok
+Manifesto	Spezza i bianchi col cuneo rosso	Beat the Whites with the Red Wedge		Beat the Whites with the Red Wedge	ok
+Manifesto	Zio Sam	Uncle Sam	Zio Sam	Uncle Sam	ok
+Manifesto	We Can Do It!	We Can Do It!	We Can Do It!	We Can Do It!	ok
+Manifesto	Keep Calm and Carry On	Keep Calm and Carry On	Keep Calm and Carry On	Keep Calm and Carry On	ok
+Manifesto	Hope	Hope		Barack Obama "Hope" poster	ok
+Manifesto	Chat Noir	Le Chat Noir	Le Chat noir	Le Chat Noir	ok
+Manifesto	Scuole e stili:	Schools and styles			ok
+Manifesto	Scuola polacca del manifesto	Polish School of Posters	Scuola polacca del manifesto	Polish School of Posters	ok
+Manifesto	Plakatstil	Plakatstil		Plakatstil	ok
+Manifesto	Manifesto psichedelico	Psychedelic poster	Arte psichedelica	Psychedelic art	ok
+Manifesto	Atelier Populaire	Atelier Populaire	Maggio francese	May 68	ok
+Manifesto	OSPAAAL	OSPAAAL		Organization of Solidarity with the People of Asia, Africa and Latin America	ok
+Manifesto	Manifesto svizzero	Swiss poster		Swiss Style (design)	ok
+Manifesto	Art Nouveau	Art Nouveau	Art Nouveau	Art Nouveau	ok
+Sistemi di colore	Modelli:	Models			ok
+Sistemi di colore	RGB	RGB	RGB	RGB color model	ok
+Sistemi di colore	CMYK	CMYK	CMYK	CMYK color model	ok
+Sistemi di colore	HSL e HSV	HSL and HSV	Hue Saturation Brightness	HSL and HSV	ok
+Sistemi di colore	CIELAB	CIELAB	Spazio colore Lab	CIELAB color space	ok
+Sistemi di colore	Oklab	Oklab		Oklab color space	ok
+Sistemi di colore	sRGB	sRGB	Spazio colore sRGB	SRGB	ok
+Sistemi di colore	Cataloghi:	Catalogues			ok
+Sistemi di colore	Pantone	Pantone	Pantone	Pantone	ok
+Sistemi di colore	Sistema Munsell	Munsell color system	Sistema Munsell dei colori	Munsell color system	ok
+Sistemi di colore	Natural Color System	Natural Color System	Natural Color System	Natural Color System	ok
+Sistemi di colore	RAL	RAL	RAL (scala di colori)	RAL colour standard	ok
+Sistemi di colore	Uso:	Use			ok
+Sistemi di colore	Schema cromatico	Color scheme		Color scheme	ok
+Sistemi di colore	Colori web	Web colors	Colori Web	Web colors	ok
+Sistemi di colore	Contrasto	Contrast	Contrasto	Contrast (vision)	ok
+Sistemi di colore	Gestione del colore	Color management	Gestione digitale del colore	Color management	ok
+Sistemi di colore	Gamut	Gamut	Gamut	Gamut	ok
+Sistemi di colore	Daltonismo	Color blindness	Discromatopsia	Color blindness	ok
+Sistemi di colore	Sovrastampa	Overprinting		Overprinting	ok
+Sistemi di colore	Significati:	Meanings			ok
+Sistemi di colore	Psicologia del colore	Color psychology		Color psychology	ok
+Sistemi di colore	Simbolismo dei colori	Color symbolism		Color symbolism	ok
+Sistemi di colore	Colore aziendale	Corporate colour	Identità societaria	Corporate identity	ok
+Sistemi di colore	Colori liturgici	Liturgical colours	Colori liturgici	Liturgical colours	ok
+Sistemi di colore	Colori nazionali	National colours		National colours	ok
 Design industriale	Prodotti:	Products			ok
 Design industriale	Elettrodomestici	Home appliances	Elettrodomestico	Home appliance	ok
 Design industriale	Radio	Radio	Radio (apparecchio)	Radio receiver	ok
@@ -300,6 +394,28 @@ Mobili	Sedia rosso-blu	Red and Blue Chair	Sedia rossa e blu	Red and Blue Chair	o
 Mobili	Superleggera	Superleggera	Gio Ponti	Gio Ponti	ok
 Mobili	Panton Chair	Panton Chair	Sedia Panton	Panton Chair	ok
 Mobili	Monobloc	Monobloc	Sedia monoblocco	Monobloc (chair)	ok
+Design d'interni	Lavoro del progettista:	The designer's work			ok
+Design d'interni	Architettura d'interni	Interior architecture	Architettura d'interni	Interior architecture	ok
+Design d'interni	Illuminotecnica	Lighting design		Architectural lighting design	ok
+Design d'interni	Allestimento	Exhibit design		Exhibit design	ok
+Design d'interni	Home staging	Home staging	Home staging	Home staging	ok
+Design d'interni	Feng shui	Feng shui	Feng shui	Feng shui	ok
+Design d'interni	Elementi:	Elements			ok
+Design d'interni	Carta da parati	Wallpaper	Carta da parati	Wallpaper	ok
+Design d'interni	Tappeto	Carpet	Tappeto	Carpet	ok
+Design d'interni	Tenda	Curtain	Tenda (arredamento)	Curtain	ok
+Design d'interni	Pavimento	Flooring		Flooring	ok
+Design d'interni	Lampadario	Chandelier	Lampadario	Chandelier	ok
+Design d'interni	Boiserie	Panelling		Panelling	ok
+Design d'interni	Specchio	Mirror	Specchio	Mirror	ok
+Design d'interni	Stili:	Styles			ok
+Design d'interni	Shabby chic	Shabby chic	Shabby chic	Shabby chic	ok
+Design d'interni	Stile Bohème	Boho-chic	Boho-chic	Boho-chic	ok
+Design d'interni	Stile industriale	Industrial style		Industrial style	ok
+Design d'interni	Minimalismo	Minimalism	Minimalismo	Minimalism	ok
+Design d'interni	Japandi	Japandi		Japandi	ok
+Design d'interni	Stile vittoriano	Victorian decorative arts		Victorian decorative arts	ok
+Design d'interni	Hygge	Hygge	Hygge	Hygge	ok
 Imballaggi	Materiali:	Materials			ok
 Imballaggi	Cartone ondulato	Corrugated fiberboard	Cartone ondulato	Corrugated fiberboard	ok
 Imballaggi	Vetro	Glass	Vetro	Glass	ok
@@ -373,6 +489,28 @@ Ergonomia del prodotto	Tecnologie assistive	Assistive technology	Tecnologie assi
 Ergonomia del prodotto	Mancini	Left-handedness	Preferenza manuale	Handedness	ok
 Ergonomia del prodotto	Age simulation suit	Age simulation suit	Ergonomia	Ergonomics	ok
 Ergonomia del prodotto	Sicurezza del prodotto	Product safety		Safety standards	ok
+Design automobilistico	Processo:	Process			ok
+Design automobilistico	Concept car	Concept car	Concept car	Concept car	ok
+Design automobilistico	Modello in clay	Clay model		Industrial plasticine	ok
+Design automobilistico	Galleria del vento	Wind tunnel	Galleria del vento	Wind tunnel	ok
+Design automobilistico	Disegno al computer	Computer-aided design	Computer-aided design	Computer-aided design	ok
+Design automobilistico	Facelift	Facelift	Restyling (auto)	Facelift (automotive)	ok
+Design automobilistico	Forme:	Forms			ok
+Design automobilistico	Carrozzeria	Car body style		Car body style	ok
+Design automobilistico	Pinna posteriore	Car tailfin	Pinne (automobili)	Car tailfin	ok
+Design automobilistico	Aerodinamica dell'automobile	Automotive aerodynamics		Automotive aerodynamics	ok
+Design automobilistico	Calandra	Grille	Calandra (veicoli)	Grille (car)	ok
+Design automobilistico	Cruscotto	Dashboard	Cruscotto	Dashboard	ok
+Design automobilistico	Faro	Headlamp	Fanale (veicoli stradali)	Headlamp	ok
+Design automobilistico	Icone:	Icons			ok
+Design automobilistico	Citroën DS	Citroën DS	Citroën DS	Citroën DS	ok
+Design automobilistico	Maggiolino	Volkswagen Beetle	Volkswagen Maggiolino	Volkswagen Beetle	ok
+Design automobilistico	Mini	Mini	Mini (1959)	Mini	ok
+Design automobilistico	Jaguar E-Type	Jaguar E-Type	Jaguar E-Type	Jaguar E-Type	ok
+Design automobilistico	Fiat 500	Fiat 500	Fiat Nuova 500	Fiat 500	ok
+Design automobilistico	Ford Mustang	Ford Mustang	Ford Mustang	Ford Mustang	ok
+Design automobilistico	Lamborghini Miura	Lamborghini Miura	Lamborghini Miura	Lamborghini Miura	ok
+Design automobilistico	Porsche 911	Porsche 911	Porsche 911	Porsche 911	ok
 Interfacce	Tipi:	Types			ok
 Interfacce	Interfaccia a riga di comando	Command-line interface	Interfaccia a riga di comando	Command-line interface	ok
 Interfacce	Interfaccia grafica	Graphical user interface	Interfaccia grafica	Graphical user interface	ok
@@ -381,6 +519,7 @@ Interfacce	Interfaccia vocale	Voice user interface		Voice user interface	ok
 Interfacce	Interfaccia tangibile	Tangible user interface	Interfaccia utente tangibile	Tangible user interface	ok
 Interfacce	Realtà aumentata	Augmented reality	Realtà aumentata	Augmented reality	ok
 Interfacce	Interfaccia neurale	Brain–computer interface	Interfaccia neurale	Brain–computer interface	ok
+Interfacce	Interfaccia conversazionale	Conversational user interface		Conversational user interface	ok
 Interfacce	Componenti:	Components			ok
 Interfacce	Finestra	Window	Finestra (informatica)	Window (computing)	ok
 Interfacce	Icona	Icon	Icona (informatica)	Icon (computing)	ok
@@ -419,6 +558,14 @@ Interfacce	Xerox Star	Xerox Star	Xerox Star	Xerox Star	ok
 Interfacce	Macintosh 128K	Macintosh 128K	Macintosh 128K	Macintosh 128K	ok
 Interfacce	Windows 95	Windows 95	Windows 95	Windows 95	ok
 Interfacce	iPhone	iPhone	IPhone (prima generazione)	IPhone (1st generation)	ok
+Interfacce	IA e calcolo nello spazio:	AI and spatial computing			ok
+Interfacce	Chatbot	Chatbot	Chat bot	Chatbot	ok
+Interfacce	Assistente virtuale	Virtual assistant	Assistente virtuale	Virtual assistant	ok
+Interfacce	Prompt	Prompt	Prompt engineering	Prompt engineering	ok
+Interfacce	Spatial computing	Spatial computing	Spatial computing	Spatial computing	ok
+Interfacce	Riconoscimento dei gesti	Gesture recognition	Riconoscimento dei gesti	Gesture recognition	ok
+Interfacce	Dispositivo indossabile	Wearable computer		Wearable computer	ok
+Interfacce	Realtà virtuale	Virtual reality	Realtà virtuale	Virtual reality	ok
 Esperienza utente	Discipline:	Disciplines			ok
 Esperienza utente	Interazione uomo-computer	Human–computer interaction		Human–computer interaction	ok
 Esperienza utente	Architettura dell'informazione	Information architecture	Architettura dell'informazione	Information architecture	ok
@@ -560,6 +707,46 @@ Prototipi	Design sprint	Design sprint	Design sprint	Design sprint	ok
 Prototipi	Software prototyping	Software prototyping	Modello evolutivo	Software prototyping	ok
 Prototipi	Sviluppo agile	Agile development	Metodologia agile	Agile software development	ok
 Prototipi	Test A/B	A/B testing	Test A/B	A/B testing	ok
+Web design	Approcci:	Approaches			ok
+Web design	Responsive web design	Responsive web design	Design responsivo	Responsive web design	ok
+Web design	Mobile first	Mobile-first design	Design responsivo	Responsive web design	ok
+Web design	Miglioramento progressivo	Progressive enhancement		Progressive enhancement	ok
+Web design	Accessibilità web	Web accessibility	Accessibilità (web)	Web accessibility	ok
+Web design	Applicazione a pagina singola	Single-page application	Single-page application	Single-page application	ok
+Web design	Elementi:	Elements			ok
+Web design	Home page	Home page	Home page	Home page	ok
+Web design	Barra di navigazione	Navigation bar		Navigation bar	ok
+Web design	Collegamento ipertestuale	Hyperlink	Collegamento ipertestuale	Hyperlink	ok
+Web design	Favicon	Favicon	Favicon	Favicon	ok
+Web design	Errore 404	HTTP 404	Errore 404	HTTP 404	ok
+Web design	Modulo web	Web form	Form	HTML form	ok
+Web design	Storia e stili:	History and styles			ok
+Web design	GeoCities	GeoCities	Yahoo! GeoCities	GeoCities	ok
+Web design	Adobe Flash	Adobe Flash	Adobe Flash	Adobe Flash	ok
+Web design	CSS Zen Garden	CSS Zen Garden	CSS Zen Garden	CSS Zen Garden	ok
+Web design	Web 2.0	Web 2.0	Web 2.0	Web 2.0	ok
+Web design	Web brutalism	Web brutalism	Web design	Web design	ok
+Web design	Wix	Wix	Wix.com	Wix.com	ok
+Web design	WordPress	WordPress	WordPress	WordPress	ok
+Motion design	Principi:	Principles			ok
+Motion design	Dodici principi dell'animazione	Twelve principles of animation		Twelve basic principles of animation	ok
+Motion design	Fotogramma chiave	Key frame	Key frame	Key frame	ok
+Motion design	Intercalazione	Inbetweening	Intercalazione (animazione)	Inbetweening	ok
+Motion design	Storyboard	Storyboard	Storyboard	Storyboard	ok
+Motion design	Prodotti:	Products			ok
+Motion design	Titoli di testa	Title sequence		Title sequence	ok
+Motion design	Tipografia cinetica	Kinetic typography		Kinetic typography	ok
+Motion design	Logo animato	Animated logo		Production logo	ok
+Motion design	GIF animata	Animated GIF	Graphics Interchange Format	GIF	ok
+Motion design	Sottopancia	Lower third		Lower third	ok
+Motion design	Bumper	Bumper	Bumper pubblicitario	Bumper (broadcasting)	ok
+Motion design	Strumenti:	Tools			ok
+Motion design	Adobe After Effects	Adobe After Effects	Adobe After Effects	Adobe After Effects	ok
+Motion design	Cinema 4D	Cinema 4D	Maxon Cinema 4D	Cinema 4D	ok
+Motion design	Blender	Blender	Blender (programma)	Blender (software)	ok
+Motion design	Lottie	Lottie		Lottie (file format)	ok
+Motion design	Animazione SVG	SVG animation		SVG animation	ok
+Motion design	Rotoscopio	Rotoscoping	Rotoscopio	Rotoscoping	ok
 Sartoria	Misure e modelli:	Measurements and patterns			ok
 Sartoria	Cartamodello	Pattern	Cartamodello	Pattern (sewing)	ok
 Sartoria	Misure del corpo	Body measurements		Bust/waist/hip measurements	ok
@@ -706,6 +893,12 @@ Storia della moda	Indice degli orli	Hemline index		Hemline index	ok
 Storia della moda	Moda unisex	Unisex clothing		Unisex clothing	ok
 Storia della moda	Appropriazione culturale	Cultural appropriation	Appropriazione culturale	Cultural appropriation	ok
 Storia della moda	Uniforme	Uniform	Uniforme	Uniform	ok
+Storia della moda	Fuori dall'Europa:	Beyond Europe			ok
+Storia della moda	Moda giovanile giapponese	Japanese street fashion		Japanese street fashion	ok
+Storia della moda	Wax africano	African wax prints	Wax (abbigliamento)	African wax prints	ok
+Storia della moda	Moda indiana	Fashion in India		Fashion in India	ok
+Storia della moda	Movimento hanfu	Hanfu movement		Hanfu Movement	ok
+Storia della moda	Moda modesta	Modest fashion	Modest fashion	Modest fashion	ok
 Alta moda	Istituzioni:	Institutions			ok
 Alta moda	Chambre syndicale de la haute couture	Chambre syndicale de la haute couture		Fédération de la Haute Couture et de la Mode	ok
 Alta moda	Settimana della moda di Parigi	Paris Fashion Week	Settimana della moda di Parigi	Paris Fashion Week	ok
@@ -1063,6 +1256,83 @@ Sistemi di design	Storybook	Storybook		Design system	ok
 Sistemi di design	Controllo versione	Version control	Controllo versione	Version control	ok
 Sistemi di design	Fogli di stile	Style sheets	CSS	CSS	ok
 Sistemi di design	Componenti web	Web Components		Web Components	ok
+Design dei servizi	Strumenti:	Tools			ok
+Design dei servizi	Service blueprint	Service blueprint		Service blueprint	ok
+Design dei servizi	Mappa degli stakeholder	Stakeholder map		Stakeholder analysis	ok
+Design dei servizi	Punto di contatto	Touchpoint		Touchpoint	ok
+Design dei servizi	Personas	Persona	Persona (esperienza utente)	Persona (user experience)	ok
+Design dei servizi	Mappa del percorso utente	User journey map		User journey	ok
+Design dei servizi	Idee:	Ideas			ok
+Design dei servizi	Esperienza del cliente	Customer experience	Customer journey	Customer experience	ok
+Design dei servizi	Economia dell'esperienza	The Experience Economy		Experience economy	ok
+Design dei servizi	Sistema prodotto-servizio	Product-service system		Product-service system	ok
+Design dei servizi	Coproduzione	Co-production		Co-production (approach)	ok
+Design dei servizi	Logica dominante del servizio	Service-dominant logic		Service-dominant logic	ok
+Design dei servizi	Erogazione:	Delivery			ok
+Design dei servizi	Qualità del servizio	Service quality		Service quality	ok
+Design dei servizi	Autoservizio	Self-service	Self-service	Self-service	ok
+Design dei servizi	Livello di servizio	Service level		Service level	ok
+Design dei servizi	Servizi pubblici digitali	Digital public services		Government Digital Service	ok
+Design dei servizi	Gestione delle code	Queue management		Queue management system	ok
+Design sostenibile	Principi:	Principles			ok
+Design sostenibile	Ecodesign	Ecological design		Ecological design	ok
+Design sostenibile	Cradle to cradle	Cradle-to-cradle design	Cradle to Cradle	Cradle-to-cradle design	ok
+Design sostenibile	Economia circolare	Circular economy	Economia circolare	Circular economy	ok
+Design sostenibile	Biomimetica	Biomimetics	Biomimesi	Biomimetics	ok
+Design sostenibile	Valutazione del ciclo di vita	Life-cycle assessment	Analisi del ciclo di vita	Life-cycle assessment	ok
+Design sostenibile	Progettazione rigenerativa	Regenerative design		Regenerative design	ok
+Design sostenibile	Pratiche:	Practices			ok
+Design sostenibile	Upcycling	Upcycling	Upcycling	Upcycling	ok
+Design sostenibile	Slow design	Slow design		Slow design	ok
+Design sostenibile	Diritto alla riparazione	Right to repair		Right to repair	ok
+Design sostenibile	Progettare il disassemblaggio	Design for disassembly	Disassembler	Disassembler	ok
+Design sostenibile	Open design	Open-design movement	Open design	Open-design movement	ok
+Design sostenibile	Rigenerazione dei prodotti	Remanufacturing		Remanufacturing	ok
+Design sostenibile	Marchi e regole:	Labels and rules			ok
+Design sostenibile	Etichetta ecologica	Ecolabel	Marchio ecologico	Ecolabel	ok
+Design sostenibile	Ecolabel europeo	EU Ecolabel	Ecolabel europeo	EU Ecolabel	ok
+Design sostenibile	Energy Star	Energy Star	Energy Star	Energy Star	ok
+Design sostenibile	Forest Stewardship Council	Forest Stewardship Council	Forest Stewardship Council	Forest Stewardship Council	ok
+Design sostenibile	Direttiva ecodesign	Ecodesign directive	Direttiva Ecodesign	Ecodesign Directive	ok
+Design sociale	Idee:	Ideas			ok
+Design sociale	Design for the Real World	Design for the Real World		Victor Papanek	ok
+Design sociale	Tecnologia appropriata	Appropriate technology	Tecnologia appropriata	Appropriate technology	ok
+Design sociale	Innovazione frugale	Frugal innovation		Frugal innovation	ok
+Design sociale	Jugaad	Jugaad	Jugāṛ	Jugaad	ok
+Design sociale	Gambiarra	Gambiarra	Jugāṛ	Jugaad	ok
+Design sociale	First Things First	First Things First		First Things First 1964 manifesto	ok
+Design sociale	Oggetti:	Objects			ok
+Design sociale	Q Drum	Q Drum	Hippo Roller	Hippo water roller	ok
+Design sociale	LifeStraw	LifeStraw	LifeStraw	LifeStraw	ok
+Design sociale	OLPC XO	OLPC XO	XO-1	OLPC XO	ok
+Design sociale	Jaipur Foot	Jaipur foot		Jaipur foot	ok
+Design sociale	Zeer	Zeer	Frigorifero di terracotta	Pot-in-pot refrigerator	ok
+Design sociale	Stufa migliorata	Improved cook stove	Stufa a razzo	Rocket stove	ok
+Design sociale	Istituzioni:	Institutions			ok
+Design sociale	National Institute of Design	National Institute of Design		National Institute of Design, Ahmedabad	ok
+Design sociale	Design Council	Design Council		Design Council	ok
+Design sociale	Rural Studio	Rural Studio	Rural Studio	Rural Studio	ok
+Design sociale	Engineers Without Borders	Engineers Without Borders	Ingegneria senza frontiere	Engineers Without Borders	ok
+Progettazione parametrica	Programmi:	Software			ok
+Progettazione parametrica	AutoCAD	AutoCAD	AutoCAD	AutoCAD	ok
+Progettazione parametrica	Rhinoceros	Rhinoceros 3D	Rhinoceros (software)	Rhinoceros 3D	ok
+Progettazione parametrica	Grasshopper	Grasshopper		Grasshopper 3D	ok
+Progettazione parametrica	SolidWorks	SolidWorks	SolidWorks	SolidWorks	ok
+Progettazione parametrica	Fusion 360	Fusion 360	Fusion 360	Autodesk Fusion	ok
+Progettazione parametrica	OpenSCAD	OpenSCAD	OpenSCAD	OpenSCAD	ok
+Progettazione parametrica	Metodi:	Methods			ok
+Progettazione parametrica	Progettazione assistita dal computer	Computer-aided design	Computer-aided design	Computer-aided design	ok
+Progettazione parametrica	Design generativo	Generative design		Generative design	ok
+Progettazione parametrica	Ottimizzazione topologica	Topology optimization		Topology optimization	ok
+Progettazione parametrica	Diagramma di Voronoi	Voronoi diagram	Diagramma di Voronoi	Voronoi diagram	ok
+Progettazione parametrica	Modellazione solida	Solid modeling		Solid modeling	ok
+Progettazione parametrica	Design computazionale	Computational design	Design computazionale	Design computing	ok
+Progettazione parametrica	Dal file all'oggetto:	From file to object			ok
+Progettazione parametrica	Fabbricazione digitale	Digital fabrication	Fabbricazione digitale	Digital modeling and fabrication	ok
+Progettazione parametrica	Controllo numerico	Numerical control	Controllo numerico computerizzato	Computer numerical control	ok
+Progettazione parametrica	Stampa 3D	3D printing	Stampa 3D	3D printing	ok
+Progettazione parametrica	Taglio laser	Laser cutting		Laser cutting	ok
+Progettazione parametrica	Formato STL	STL	STL (formato di file)	STL (file format)	ok
 Arts and Crafts	Idee:	Ideas			ok
 Arts and Crafts	Critica della produzione industriale	Critique of industrial production	Arts and Crafts	Arts and Crafts movement	ok
 Arts and Crafts	Unità di arte e lavoro	Unity of art and labour	Notizie da nessun luogo	News from Nowhere	ok
@@ -1099,6 +1369,24 @@ Arts and Crafts	Mingei	Mingei	Mingei	Mingei	ok
 Arts and Crafts	Wiener Werkstätte	Wiener Werkstätte	Wiener Werkstätte	Wiener Werkstätte	ok
 Arts and Crafts	Santiniketan	Santiniketan	Santiniketan	Santiniketan	ok
 Arts and Crafts	Art Nouveau	Art Nouveau	Art Nouveau	Art Nouveau	ok
+Grafica modernista	Correnti:	Currents			ok
+Grafica modernista	Stile tipografico internazionale	International Typographic Style	Stile tipografico internazionale	International Typographic Style	ok
+Grafica modernista	La nuova tipografia	The New Typography	Jan Tschichold	Jan Tschichold	ok
+Grafica modernista	Bauhaus	Bauhaus	Bauhaus	Bauhaus	ok
+Grafica modernista	De Stijl	De Stijl	De Stijl	De Stijl	ok
+Grafica modernista	Costruttivismo	Constructivism	Costruttivismo (arte)	Constructivism (art)	ok
+Grafica modernista	Caratteri:	Typefaces			ok
+Grafica modernista	Akzidenz-Grotesk	Akzidenz-Grotesk	Akzidenz Grotesk	Akzidenz-Grotesk	ok
+Grafica modernista	Helvetica	Helvetica	Helvetica	Helvetica	ok
+Grafica modernista	Univers	Univers	Univers	Univers	ok
+Grafica modernista	Futura	Futura	Futura (carattere)	Futura (typeface)	ok
+Grafica modernista	Riviste e luoghi:	Journals and places			ok
+Grafica modernista	Neue Grafik	Neue Grafik		Neue Grafik	ok
+Grafica modernista	Merz	Merz	Kurt Schwitters	Kurt Schwitters	ok
+Grafica modernista	Typographische Mitteilungen	Typographische Mitteilungen	Jan Tschichold	Jan Tschichold	ok
+Grafica modernista	Schule für Gestaltung di Basilea	Basel School of Design		Schule für Gestaltung Basel	ok
+Grafica modernista	Studio Boggeri	Studio Boggeri	Antonio Boggeri		ok
+Grafica modernista	Container Corporation of America	Container Corporation of America		Container Corporation of America	ok
 Scuola di Ulm	Insegnamento:	Teaching			ok
 Scuola di Ulm	Corso di base	Basic course	Scuola di Ulm	Ulm School of Design	ok
 Scuola di Ulm	Metodologia del progetto	Design methodology		Design methods	ok
@@ -1214,3 +1502,64 @@ Design scandinavo	Esposizione di Stoccolma del 1930	Stockholm Exhibition	Esposiz
 Design scandinavo	Premio Lunning	Lunning Prize	Premio Lunning	Lunning Prize	ok
 Design scandinavo	Design in Scandinavia	Design in Scandinavia		Scandinavian design	ok
 Design scandinavo	Designmuseum Danmark	Designmuseum Danmark		Designmuseum Denmark	ok
+Design americano	Correnti:	Currents			ok
+Design americano	Streamline Moderne	Streamline Moderne	Streamline Moderno	Streamline Moderne	ok
+Design americano	Mid-century modern	Mid-century modern		Mid-century modern	ok
+Design americano	Googie	Googie architecture	Googie	Googie architecture	ok
+Design americano	American Craftsman	American Craftsman		American Craftsman	ok
+Design americano	Aziende e studi:	Companies and studios			ok
+Design americano	Herman Miller	Herman Miller	Herman Miller (azienda)	Herman Miller	ok
+Design americano	Knoll	Knoll	Knoll	Knoll, Inc.	ok
+Design americano	Apple	Apple	Apple	Apple Inc.	ok
+Design americano	IDEO	IDEO		IDEO	ok
+Design americano	Tupperware	Tupperware	Tupperware	Tupperware	ok
+Design americano	Oggetti:	Objects			ok
+Design americano	Eames Lounge Chair	Eames Lounge Chair	Eames Lounge Chair	Eames Lounge Chair	ok
+Design americano	Sedia Tulip	Tulip chair	Sedia Tulip	Tulip chair	ok
+Design americano	Tavolino Noguchi	Noguchi table		Noguchi table	ok
+Design americano	Telefono modello 500	Model 500 telephone		Model 500 telephone	ok
+Design americano	Zippo	Zippo	Zippo	Zippo	ok
+Design americano	Barattolo Mason	Mason jar	Arbanella	Mason jar	ok
+Design americano	Airstream	Airstream	Airstream	Airstream	ok
+Design americano	Chemex	Chemex	Chemex	Chemex Coffeemaker	ok
+Design giapponese	Idee:	Ideas			ok
+Design giapponese	Wabi-sabi	Wabi-sabi	Wabi-sabi	Wabi-sabi	ok
+Design giapponese	Ma	Ma	Ma (cultura giapponese)	Ma (negative space)	ok
+Design giapponese	Shibui	Shibui	Shibusa	Shibui	ok
+Design giapponese	Mingei	Mingei	Mingei	Mingei	ok
+Design giapponese	Kawaii	Kawaii	Kawaii	Kawaii	ok
+Design giapponese	Aziende:	Companies			ok
+Design giapponese	Muji	Muji	Muji	Muji	ok
+Design giapponese	Sony	Sony	Sony	Sony	ok
+Design giapponese	Nintendo	Nintendo	Nintendo	Nintendo	ok
+Design giapponese	Sanrio	Sanrio	Sanrio	Sanrio	ok
+Design giapponese	Uniqlo	Uniqlo	Uniqlo	Uniqlo	ok
+Design giapponese	Oggetti:	Objects			ok
+Design giapponese	Walkman	Walkman	Walkman	Walkman	ok
+Design giapponese	Sgabello Butterfly	Butterfly Stool		Sori Yanagi	ok
+Design giapponese	Lampade Akari	Akari lamps	Isamu Noguchi	Isamu Noguchi	ok
+Design giapponese	Bento	Bento	Bentō	Bento	ok
+Design giapponese	Shinkansen	Shinkansen	Shinkansen	Shinkansen	ok
+Design giapponese	Codice QR	QR code	Codice QR	QR code	ok
+Design postmoderno	Correnti:	Currents			ok
+Design postmoderno	Gruppo Memphis	Memphis Group	Memphis (design)	Memphis Group	ok
+Design postmoderno	Design radicale	Radical design	Superstudio	Superstudio	ok
+Design postmoderno	New Wave	New Wave		New Wave (design)	ok
+Design postmoderno	Decostruttivismo	Deconstructivism	Decostruttivismo	Deconstructivism	ok
+Design postmoderno	Tipografia grunge	Grunge typography	Grunge	Grunge	ok
+Design postmoderno	High-tech	High-tech	Architettura high-tech	High-tech architecture	ok
+Design postmoderno	Oggetti:	Objects			ok
+Design postmoderno	Libreria Carlton	Carlton bookcase	Memphis (design)	Memphis Group	ok
+Design postmoderno	Juicy Salif	Juicy Salif	Juicy Salif	Juicy Salif	ok
+Design postmoderno	Swatch	Swatch	Swatch	Swatch	ok
+Design postmoderno	Poltrona di Proust	Proust armchair	Alessandro Mendini	Alessandro Mendini	ok
+Design postmoderno	Bollitore Alessi 9093	Alessi 9093 kettle	Alessi	Alessi (Italian company)	ok
+Design postmoderno	Nostalgia e futuro:	Nostalgia and future			ok
+Design postmoderno	Stile rétro	Retro style	Stile rétro	Retro style	ok
+Design postmoderno	Kitsch	Kitsch	Kitsch	Kitsch	ok
+Design postmoderno	Retrofuturismo	Retrofuturism	Retrofuturismo	Retrofuturism	ok
+Design postmoderno	Steampunk	Steampunk	Steampunk	Steampunk	ok
+Design postmoderno	Vaporwave	Vaporwave	Vaporwave	Vaporwave	ok
+Design postmoderno	Estetica Y2K	Y2K aesthetic	Estetica Y2K	Y2K aesthetic	ok
+Design postmoderno	Frutiger Aero	Frutiger Aero	Frutiger Aero	Frutiger Aero	ok
+Design postmoderno	Vintage	Vintage	Vintage	Vintage design	ok

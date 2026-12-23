@@ -8,6 +8,7 @@ Ricerca nello spazio degli stati: Agenti intelligenti, Informatica/Grafi
 Rappresentazione della conoscenza: Logica/Logica proposizionale
 Apprendimento supervisionato: Probabilità e statistica/Regressione lineare
 Apprendimento non supervisionato: Probabilità e statistica/Varianza
+Storia dell'intelligenza artificiale
 
 ## Intermedio
 Sistemi esperti: Rappresentazione della conoscenza
@@ -20,6 +21,10 @@ Visione artificiale: Matematica/Matrici
 Percettrone: Apprendimento supervisionato, Matematica/Vettori
 Retropropagazione: Percettrone, Matematica/Derivate
 Apprendimento per rinforzo: Agenti intelligenti, Probabilità e statistica/Catene di Markov
+Calcolo evolutivo: Ricerca nello spazio degli stati
+Modelli probabilistici: Apprendimento supervisionato, Probabilità e statistica/Teorema di Bayes
+Sistemi di raccomandazione: Apprendimento supervisionato
+Regolamentazione dell'IA: Etica dell'intelligenza artificiale
 
 ## Avanzato
 Reti convoluzionali: Retropropagazione
@@ -33,3 +38,10 @@ Traduzione automatica: Elaborazione del linguaggio naturale
 Riconoscimento vocale: Elaborazione del linguaggio naturale, Matematica/Analisi di Fourier
 Transformer: Retropropagazione, Elaborazione del linguaggio naturale
 Modelli linguistici di grandi dimensioni: Transformer
+Apprendimento profondo: Retropropagazione
+Generazione aumentata dal recupero: Modelli linguistici di grandi dimensioni
+Agenti IA: Modelli linguistici di grandi dimensioni, Agenti intelligenti
+Inferenza dei modelli linguistici: Modelli linguistici di grandi dimensioni
+Valutazione dei modelli linguistici: Modelli linguistici di grandi dimensioni
+Modelli multimodali: Transformer, Riconoscimento di immagini
+Attacchi ai modelli: Retropropagazione

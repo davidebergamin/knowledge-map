@@ -9,17 +9,27 @@
 	Dendrocronologia	Dendrochronology	Dendrocronologia	Dendrochronology	ok
 	Tipologia	Typology		Typology (archaeology)	ok
 	Termoluminescenza	Thermoluminescence	Termoluminescenza	Thermoluminescence	ok
+	Datazioni geologiche e chimiche	Geological and chemical dating			ok
 	Reperti:	Finds			ok
 	Ceramica antica	Ancient pottery	Lavorazione della ceramica	Pottery	ok
 	Utensili	Tools	Attrezzo	Tool	ok
 	Resti umani	Human remains	Bioarcheologia	Bioarchaeology	ok
 	Resti di piante e animali	Plant and animal remains	Archeologia ambientale	Environmental archaeology	ok
+	Tesori e corredi	Hoards and grave goods			ok
+	Archeometria	Archaeometry	Archeometria	Archaeological science	ok
 	Discipline archeologiche:	Branches of archaeology			ok
 	Archeologia classica	Classical archaeology	Archeologia classica	Classical archaeology	ok
 	Egittologia	Egyptology	Egittologia	Egyptology	ok
+	Archeologia del Vicino Oriente	Near Eastern archaeology	Archeologia orientale	Near Eastern archaeology	ok
+	Archeologia medievale	Medieval archaeology	Archeologia medievale	Medieval archaeology	ok
 	Archeologia subacquea	Underwater archaeology	Archeologia subacquea	Underwater archaeology	ok
 	Archeologia industriale	Industrial archaeology	Archeologia industriale	Industrial archaeology	ok
 	Archeologia sperimentale	Experimental archaeology	Archeologia sperimentale	Experimental archaeology	ok
+	Archeogenetica	Archaeogenetics	Archeogenetica	Archaeogenetics	ok
+	Teoria e tutela:	Theory and protection			ok
+	Storia dell'archeologia	History of archaeology		History of archaeology	ok
+	Teoria archeologica	Archaeological theory	Archeologia teorica	Archaeological theory	ok
+	Saccheggio e tutela	Looting and protection			ok
 	Siti:	Sites			ok
 	Pompei	Pompeii	Pompei (città antica)	Pompeii	ok
 	Troia	Troy	Troia	Troy	ok
@@ -27,6 +37,14 @@
 	Stonehenge	Stonehenge	Stonehenge	Stonehenge	ok
 	Göbekli Tepe	Göbekli Tepe	Göbekli Tepe	Göbekli Tepe	ok
 	Angkor	Angkor	Angkor	Angkor	ok
+	Petra	Petra	Petra (Giordania)	Petra	ok
+	Isola di Pasqua	Easter Island	Isola di Pasqua	Easter Island	ok
+	Siti nel mondo:	Sites around the world			ok
+	Siti europei	Sites in Europe			ok
+	Siti africani	Sites in Africa			ok
+	Siti asiatici	Sites in Asia			ok
+	Siti americani	Sites in the Americas			ok
+	Siti dell'Oceania	Sites in Oceania			ok
 Ricognizione	Sul terreno:	On the ground			ok
 Ricognizione	Ricognizione di superficie	Field walking	Ricognizione archeologica	Survey (archaeology)	ok
 Ricognizione	Transetto	Transect		Transect	ok
@@ -404,6 +422,8 @@ Resti umani	Età alla morte	Age at death	Antropologia forense	Forensic anthropol
 Resti umani	Statura	Stature	Statura	Human height	ok
 Resti umani	Numero minimo di individui	Minimum number of individuals		Minimum number of individuals	ok
 Resti umani	Usura dei denti	Tooth wear		Tooth wear	ok
+Resti umani	Osteologia	Osteology	Osteologia	Osteology	ok
+Resti umani	Paleodemografia	Paleodemography		Prehistoric demography	ok
 Resti umani	Salute:	Health			ok
 Resti umani	Paleopatologia	Paleopathology	Paleopatologia	Paleopathology	ok
 Resti umani	Tubercolosi	Tuberculosis	Storia della tubercolosi	History of tuberculosis	ok
@@ -508,6 +528,7 @@ Archeologia classica	Ercolano	Herculaneum	Scavi archeologici di Ercolano	Hercula
 Archeologia classica	Paestum	Paestum	Paestum	Paestum	ok
 Archeologia classica	Efeso	Ephesus	Efeso	Ephesus	ok
 Archeologia classica	Leptis Magna	Leptis Magna	Leptis Magna	Leptis Magna	ok
+Archeologia classica	Filippi	Philippi	Filippi	Philippi	ok
 Archeologia classica	Storia della disciplina:	History of the discipline			ok
 Archeologia classica	Antiquaria	Antiquarianism	Antiquario	Antiquarian	ok
 Archeologia classica	Grand Tour	Grand Tour	Grand Tour	Grand Tour	ok
@@ -520,12 +541,18 @@ Archeologia classica	Numismatica	Numismatics	Numismatica	Numismatics	ok
 Archeologia classica	Periegesi di Pausania	Pausanias' Description of Greece	Periegesi della Grecia	Description of Greece	ok
 Archeologia classica	Vasi attici	Attic vases	Ceramica greca	Pottery of ancient Greece	ok
 Archeologia classica	Papiri di Ossirinco	Oxyrhynchus Papyri	Papiri di Ossirinco	Oxyrhynchus Papyri	ok
+Archeologia classica	Campo di studio:	Field of study			ok
+Archeologia classica	Antichità classica	Classical antiquity	Antichità classica	Classical antiquity	ok
+Archeologia classica	Antica Grecia	Ancient Greece	Antica Grecia	Ancient Greece	ok
+Archeologia classica	Antica Roma	Ancient Rome	Antica Roma	Ancient Rome	ok
+Archeologia classica	Magna Grecia	Magna Graecia	Magna Grecia	Magna Graecia	ok
 Egittologia	Campo e lingua:	Field and language			ok
 Egittologia	Geroglifici	Hieroglyphs	Geroglifici egizi	Egyptian hieroglyphs	ok
 Egittologia	Stele di Rosetta	Rosetta Stone	Stele di Rosetta	Rosetta Stone	ok
 Egittologia	Cronologia egizia	Egyptian chronology	Cronologia dell'antico Egitto	Egyptian chronology	ok
 Egittologia	Papirologia	Papyrology	Papirologia	Papyrology	ok
 Egittologia	Lingua copta	Coptic language	Lingua copta	Coptic language	ok
+Egittologia	Storia dell'antico Egitto	History of ancient Egypt	Storia dell'antico Egitto	History of ancient Egypt	ok
 Egittologia	Siti:	Sites			ok
 Egittologia	Valle dei Re	Valley of the Kings	Valle dei Re	Valley of the Kings	ok
 Egittologia	Saqqara	Saqqara	Saqqara	Saqqara	ok
@@ -572,6 +599,8 @@ Archeologia subacquea	Magnetometro	Magnetometer	Magnetometro	Magnetometer	ok
 Archeologia subacquea	ROV	ROV	Sottomarino a comando remoto	Remotely operated underwater vehicle	ok
 Archeologia subacquea	Ecoscandaglio multifascio	Multibeam echosounder		Multibeam echosounder	ok
 Archeologia subacquea	Archeologia d'alto mare	Deep-sea archaeology	Archeologia marittima	Maritime archaeology	ok
+Archeologia subacquea	Archeologia marittima	Maritime archaeology	Archeologia marittima	Maritime archaeology	ok
+Archeologia subacquea	Veicolo subacqueo autonomo	Autonomous underwater vehicle	Sottomarino autonomo	Autonomous underwater vehicle	ok
 Archeologia subacquea	Relitti antichi:	Ancient wrecks			ok
 Archeologia subacquea	Relitto di Uluburun	Uluburun shipwreck	Relitto di Uluburun	Uluburun shipwreck	ok
 Archeologia subacquea	Relitto di Capo Gelidonya	Cape Gelidonya shipwreck	Capo Gelidonya	Cape Gelidonya	ok
@@ -579,6 +608,8 @@ Archeologia subacquea	Relitto di Anticitera	Antikythera wreck	Relitto di Anticit
 Archeologia subacquea	Navi di Nemi	Nemi ships	Navi di Nemi	Nemi ships	ok
 Archeologia subacquea	Relitto di Mahdia	Mahdia shipwreck	Relitto di Mahdia	Mahdia shipwreck	ok
 Archeologia subacquea	Relitto di Kyrenia	Kyrenia ship	Nave di Kyrenia	The Kyrenia Ship	ok
+Archeologia subacquea	Relitto di Dokos	Dokos shipwreck		Dokos shipwreck	ok
+Archeologia subacquea	Nave punica di Marsala	Marsala Ship	Nave punica di Marsala	Marsala Punic shipwreck	ok
 Archeologia subacquea	Relitti successivi:	Later wrecks			ok
 Archeologia subacquea	Vasa	Vasa	Vasa (galeone)	Vasa (ship)	ok
 Archeologia subacquea	Mary Rose	Mary Rose	Mary Rose	Mary Rose	ok
@@ -587,6 +618,7 @@ Archeologia subacquea	Nanhai One	Nanhai One		Nanhai One	ok
 Archeologia subacquea	Batavia	Batavia	Batavia (nave)	Batavia (1628 ship)	ok
 Archeologia subacquea	Titanic	Titanic	Relitto del Titanic	Wreck of the Titanic	ok
 Archeologia subacquea	Endurance	Endurance	Endurance (nave)	Endurance (1912 ship)	ok
+Archeologia subacquea	Clotilda	Clotilda		Clotilda (slave ship)	ok
 Archeologia subacquea	Siti sommersi:	Submerged sites			ok
 Archeologia subacquea	Baia	Baiae	Baia (Bacoli)	Baiae	ok
 Archeologia subacquea	Thonis-Heracleion	Thonis-Heracleion	Heracleion	Heracleion	ok
@@ -595,6 +627,7 @@ Archeologia subacquea	Port Royal	Port Royal	Port Royal (Giamaica)	Port Royal	ok
 Archeologia subacquea	Atlit Yam	Atlit Yam	Atlit Yam	Atlit Yam	ok
 Archeologia subacquea	Cenote sacro	Sacred Cenote	Cenote sacro	Sacred Cenote	ok
 Archeologia subacquea	Hoyo Negro	Hoyo Negro		Sistema Sac Actun	ok
+Archeologia subacquea	Doggerland	Doggerland	Doggerland	Doggerland	ok
 Archeologia subacquea	Conservazione e tutela:	Conservation and protection			ok
 Archeologia subacquea	Glicole polietilenico	Polyethylene glycol	Glicole polietilenico	Polyethylene glycol	ok
 Archeologia subacquea	Legno bagnato	Waterlogged wood		Conservation and restoration of waterlogged wood	ok
@@ -912,3 +945,474 @@ Angkor	Anastilosi	Anastylosis	Anastilosi	Anastylosis	ok
 Angkor	Autorità APSARA	APSARA Authority		APSARA	ok
 Angkor	Saccheggio dei templi	Temple looting		Archaeological looting	ok
 Angkor	Radici degli alberi	Tree roots		Tetrameles	ok
+Datazioni geologiche e chimiche	Radiometriche:	Radiometric			ok
+Datazioni geologiche e chimiche	Potassio-argo	K–Ar dating	Datazione al potassio-argon	K–Ar dating	ok
+Datazioni geologiche e chimiche	Argo-argo	Argon–argon dating	Datazione argon-argon	Argon–argon dating	ok
+Datazioni geologiche e chimiche	Uranio-torio	Uranium–thorium dating	Datazione uranio-torio	Uranium–thorium dating	ok
+Datazioni geologiche e chimiche	Tracce di fissione	Fission track dating		Fission track dating	ok
+Datazioni geologiche e chimiche	Nuclidi cosmogenici	Cosmogenic nuclide		Cosmogenic nuclide	ok
+Datazioni geologiche e chimiche	Chimiche:	Chemical			ok
+Datazioni geologiche e chimiche	Racemizzazione degli amminoacidi	Amino acid dating	Racemizzazione degli amminoacidi	Amino acid dating	ok
+Datazioni geologiche e chimiche	Idratazione dell'ossidiana	Obsidian hydration dating	Idratazione dell'ossidiana	Obsidian hydration dating	ok
+Datazioni geologiche e chimiche	Reidrossilazione	Rehydroxylation dating		Rehydroxylation dating	ok
+Datazioni geologiche e chimiche	Assorbimento del fluoro	Fluorine absorption dating	Datazione per assorbimento del fluoro	Fluorine absorption dating	ok
+Datazioni geologiche e chimiche	Magnetiche:	Magnetic			ok
+Datazioni geologiche e chimiche	Archeomagnetismo	Archaeomagnetic dating	Archeomagnetismo	Archaeomagnetic dating	ok
+Datazioni geologiche e chimiche	Paleomagnetismo	Paleomagnetism	Paleomagnetismo	Paleomagnetism	ok
+Datazioni geologiche e chimiche	Inversione geomagnetica	Geomagnetic reversal		Geomagnetic reversal	ok
+Datazioni geologiche e chimiche	Escursione di Laschamp	Laschamp event	Escursione di Laschamp	Laschamp event	ok
+Datazioni geologiche e chimiche	Strati e crescita:	Layers and growth			ok
+Datazioni geologiche e chimiche	Varve	Varve	Varva	Varve	ok
+Datazioni geologiche e chimiche	Carote di ghiaccio	Ice core	Carota di ghiaccio	Ice core	ok
+Datazioni geologiche e chimiche	Speleotemi	Speleothem	Speleotema	Speleothem	ok
+Datazioni geologiche e chimiche	Tefrocronologia	Tephrochronology	Tefrocronologia	Tephrochronology	ok
+Datazioni geologiche e chimiche	Lichenometria	Lichenometry	Lichenometria	Lichenometry	ok
+Datazioni geologiche e chimiche	Cronologie:	Chronologies			ok
+Datazioni geologiche e chimiche	Datazione assoluta	Absolute dating	Datazione assoluta	Absolute dating	ok
+Datazioni geologiche e chimiche	Datazione relativa	Relative dating	Cronologia relativa	Relative dating	ok
+Datazioni geologiche e chimiche	Cronologia del Vicino Oriente antico	Chronology of the ancient Near East		Chronology of the ancient Near East	ok
+Datazioni geologiche e chimiche	Cronologia egizia	Egyptian chronology	Cronologia dell'antico Egitto	Egyptian chronology	ok
+Datazioni geologiche e chimiche	Stadi isotopici marini	Marine isotope stages	Stadio isotopico marino	Marine isotope stages	ok
+Archeometria	Composizione:	Composition			ok
+Archeometria	Fluorescenza a raggi X	X-ray fluorescence	Fluorescenza X	X-ray fluorescence	ok
+Archeometria	Attivazione neutronica	Neutron activation analysis	Analisi per attivazione neutronica	Neutron activation analysis	ok
+Archeometria	Spettroscopia Raman	Raman spectroscopy	Spettroscopia Raman	Raman spectroscopy	ok
+Archeometria	PIXE	Particle-induced X-ray emission	PIXE	Particle-induced X-ray emission	ok
+Archeometria	Diffrazione a raggi X	X-ray diffraction		X-ray diffraction	ok
+Archeometria	Spettrometria di massa	Mass spectrometry	Spettrometria di massa	Mass spectrometry	ok
+Archeometria	Struttura:	Structure			ok
+Archeometria	Petrografia	Petrography	Petrografia	Petrography	ok
+Archeometria	Metallografia	Metallography	Metallografia	Metallography	ok
+Archeometria	Microscopio elettronico a scansione	Scanning electron microscope	Microscopio elettronico a scansione	Scanning electron microscope	ok
+Archeometria	Radiografia	Radiography	Radiografia	Radiography	ok
+Archeometria	Microtomografia a raggi X	X-ray microtomography		X-ray microtomography	ok
+Archeometria	Isotopi e biomolecole:	Isotopes and biomolecules			ok
+Archeometria	Analisi isotopica	Isotope analysis		Isotope analysis	ok
+Archeometria	Isotopi del piombo	Isotopes of lead		Isotopes of lead	ok
+Archeometria	Gascromatografia	Gas chromatography	Gascromatografia	Gas chromatography	ok
+Archeometria	Paleoproteomica	Paleoproteomics		Paleoproteomics	ok
+Archeometria	Metodi digitali:	Digital methods			ok
+Archeometria	Archeologia computazionale	Computational archaeology	Archeologia computazionale	Computational archaeology	ok
+Archeometria	Fotogrammetria	Photogrammetry	Fotogrammetria	Photogrammetry	ok
+Archeometria	Modelli basati su agenti	Agent-based model	Modello basato sull'agente	Agent-based model	ok
+Archeometria	Vesuvius Challenge	Vesuvius Challenge	Papiri di Ercolano	Herculaneum papyri	ok
+Archeometria	Falsi smascherati:	Exposed forgeries			ok
+Archeometria	Falso archeologico	Archaeological forgery		Archaeological forgery	ok
+Archeometria	Uomo di Piltdown	Piltdown Man	Uomo di Piltdown	Piltdown Man	ok
+Archeometria	Tiara di Saitaferne	Tiara of Saitaferne		Tiara of Saitaferne	ok
+Archeometria	Pietra runica di Kensington	Kensington Runestone	Pietra runica di Kensington	Kensington Runestone	ok
+Archeometria	Guerrieri etruschi di terracotta	Etruscan terracotta warriors		Etruscan terracotta warriors	ok
+Tesori e corredi	Tesori:	Hoards			ok
+Tesori e corredi	Ripostiglio	Hoard	Ripostiglio	Hoard	ok
+Tesori e corredi	Tesoro dell'Oxus	Oxus Treasure	Tesoro dell'Oxus	Oxus Treasure	ok
+Tesori e corredi	Tesoro di Hildesheim	Hildesheim Treasure	Tesoro di Hildesheim	Hildesheim Treasure	ok
+Tesori e corredi	Tesoro di Boscoreale	Boscoreale Treasure	Tesoro di Boscoreale	Boscoreale Treasure	ok
+Tesori e corredi	Tesoro di Mildenhall	Mildenhall Treasure	Tesoro di Mildenhall	Mildenhall Treasure	ok
+Tesori e corredi	Tesoro di Hoxne	Hoxne Hoard	Tesoro di Hoxne	Hoxne Hoard	ok
+Tesori e corredi	Tesoro dello Staffordshire	Staffordshire Hoard		Staffordshire Hoard	ok
+Tesori e corredi	Tesoro di Preslav	Preslav Treasure		Preslav Treasure	ok
+Tesori e corredi	Tombe reali:	Royal tombs			ok
+Tesori e corredi	Cimitero reale di Ur	Royal Cemetery at Ur	Cimitero reale di Ur	Royal Cemetery at Ur	ok
+Tesori e corredi	Tomba di Tutankhamon	Tomb of Tutankhamun	Tomba di Tutankhamon	Tomb of Tutankhamun	ok
+Tesori e corredi	Mausoleo di Qin Shi Huang	Mausoleum of the First Qin Emperor	Mausoleo di Qin Shi Huang	Mausoleum of Qin Shi Huang	ok
+Tesori e corredi	Signore di Sipán	Lord of Sipán	Signore di Sipán	Lord of Sipán	ok
+Tesori e corredi	Sutton Hoo	Sutton Hoo	Sutton Hoo	Sutton Hoo	ok
+Tesori e corredi	Oggetti funerari:	Funerary objects			ok
+Tesori e corredi	Corredo funerario	Grave goods		Grave goods	ok
+Tesori e corredi	Maschera funeraria	Death mask	Maschera mortuaria	Death mask	ok
+Tesori e corredi	Ushabti	Ushabti	Ushabti	Ushabti	ok
+Tesori e corredi	Vasi canopi	Canopic jar	Vasi canopi	Canopic jar	ok
+Tesori e corredi	Unguentario	Unguentarium	Balsamario	Unguentarium	ok
+Tesori e corredi	Obolo di Caronte	Charon's obol	Obolo di Caronte	Charon's obol	ok
+Tesori e corredi	Manoscritti ritrovati:	Recovered manuscripts			ok
+Tesori e corredi	Rotoli del Mar Morto	Dead Sea Scrolls	Manoscritti del Mar Morto	Dead Sea Scrolls	ok
+Tesori e corredi	Biblioteca di Nag Hammadi	Nag Hammadi library	Codici di Nag Hammadi	Nag Hammadi library	ok
+Tesori e corredi	Papiri di Ossirinco	Oxyrhynchus Papyri	Papiri di Ossirinco	Oxyrhynchus Papyri	ok
+Tesori e corredi	Papiri di Ercolano	Herculaneum papyri	Papiri di Ercolano	Herculaneum papyri	ok
+Tesori e corredi	Tavolette di Vindolanda	Vindolanda tablets	Tavolette di Vindolanda	Vindolanda tablets	ok
+Tesori e corredi	Geniza del Cairo	Cairo Geniza	Geniza del Cairo	Cairo Geniza	ok
+Tesori e corredi	Listelli di Guodian	Guodian Chu Slips		Bamboo Texts of Guodian	ok
+Tesori e corredi	Sculture:	Sculptures			ok
+Tesori e corredi	Bronzi di Sanxingdui	Sanxingdui	Sanxingdui	Sanxingdui	ok
+Tesori e corredi	Auriga di Delfi	Charioteer of Delphi	Auriga di Delfi	Charioteer of Delphi	ok
+Tesori e corredi	Giovane di Mozia	Motya Charioteer	Giovane di Mozia	Motya Charioteer	ok
+Tesori e corredi	Bronzi di Riace	Riace bronzes	Bronzi di Riace	Riace bronzes	ok
+Tesori e corredi	Pugile in riposo	Boxer at Rest	Pugile in riposo	Boxer at Rest	ok
+Tesori e corredi	Testa in bronzo di Ife	Bronze Head from Ife	Testa di bronzo di Ife	Bronze Head from Ife	ok
+Tesori e corredi	Bronzi del Benin	Benin Bronzes	Bronzi del Benin	Benin Bronzes	ok
+Archeologia del Vicino Oriente	Regioni:	Regions			ok
+Archeologia del Vicino Oriente	Vicino Oriente antico	Ancient Near East	Vicino Oriente antico	Ancient Near East	ok
+Archeologia del Vicino Oriente	Mezzaluna fertile	Fertile Crescent	Mezzaluna Fertile	Fertile Crescent	ok
+Archeologia del Vicino Oriente	Mesopotamia	Mesopotamia	Mesopotamia	Mesopotamia	ok
+Archeologia del Vicino Oriente	Levante antico	History of the ancient Levant		History of the ancient Levant	ok
+Archeologia del Vicino Oriente	Anatolia	Anatolia	Anatolia	Anatolia	ok
+Archeologia del Vicino Oriente	Elam	Elam	Elam	Elam	ok
+Archeologia del Vicino Oriente	Campi di studio:	Fields of study			ok
+Archeologia del Vicino Oriente	Assiriologia	Assyriology	Assiriologia	Assyriology	ok
+Archeologia del Vicino Oriente	Ittitologia	Hittitology		Hittitology	ok
+Archeologia del Vicino Oriente	Archeologia biblica	Biblical archaeology	Archeologia biblica	Biblical archaeology	ok
+Archeologia del Vicino Oriente	Iranistica	Iranian studies	Iranistica	Iranian studies	ok
+Archeologia del Vicino Oriente	Siti:	Sites			ok
+Archeologia del Vicino Oriente	Tell	Tell	Tell	Tell (archaeology)	ok
+Archeologia del Vicino Oriente	Gerico	Tell es-Sultan	Tell es-Sultan	Tell es-Sultan	ok
+Archeologia del Vicino Oriente	Megiddo	Tel Megiddo	Megiddo	Tel Megiddo	ok
+Archeologia del Vicino Oriente	Tell Halaf	Tell Halaf	Tell Halaf	Tell Halaf	ok
+Archeologia del Vicino Oriente	Nimrud	Nimrud	Nimrud	Nimrud	ok
+Archeologia del Vicino Oriente	Susa	Susa	Susa (città antica)	Susa	ok
+Archeologia del Vicino Oriente	Dura Europos	Dura-Europos	Dura Europos	Dura-Europos	ok
+Archeologia del Vicino Oriente	Hatra	Hatra	Hatra	Hatra	ok
+Archeologia del Vicino Oriente	Scritture:	Writing			ok
+Archeologia del Vicino Oriente	Cuneiforme	Cuneiform	Scrittura cuneiforme	Cuneiform	ok
+Archeologia del Vicino Oriente	Decifrazione del cuneiforme	Decipherment of cuneiform	Decifrazione della scrittura cuneiforme	Decipherment of cuneiform	ok
+Archeologia del Vicino Oriente	Tavoletta d'argilla	Clay tablet	Tavoletta d'argilla	Clay tablet	ok
+Archeologia del Vicino Oriente	Sigillo cilindrico	Cylinder seal	Sigillo cilindrico	Cylinder seal	ok
+Archeologia del Vicino Oriente	Biblioteca di Assurbanipal	Library of Ashurbanipal	Biblioteca di Assurbanipal	Library of Ashurbanipal	ok
+Archeologia del Vicino Oriente	Musei e perdite:	Museums and losses			ok
+Archeologia del Vicino Oriente	Museo iracheno	Iraq Museum	Museo nazionale iracheno	Iraq Museum	ok
+Archeologia del Vicino Oriente	Museo di Pergamo	Pergamon Museum	Pergamonmuseum	Pergamon Museum	ok
+Archeologia del Vicino Oriente	Distruzioni dello Stato Islamico	Destruction of cultural heritage by the Islamic State		Destruction of cultural heritage by the Islamic State	ok
+Archeologia del Vicino Oriente	Hasankeyf	Hasankeyf	Hasankeyf	Hasankeyf	ok
+Archeologia medievale	Abitati e luoghi:	Settlements and places			ok
+Archeologia medievale	Castello	Castle	Castello	Castle	ok
+Archeologia medievale	Motta castrale	Motte-and-bailey castle	Motta castrale	Motte-and-bailey castle	ok
+Archeologia medievale	Villaggio abbandonato	Abandoned village		Abandoned village	ok
+Archeologia medievale	Monastero	Monastery	Monastero	Monastery	ok
+Archeologia medievale	Lebbrosario	Leper colony	Lebbrosario	Leper colony	ok
+Archeologia medievale	Sepolture:	Burials			ok
+Archeologia medievale	Catacombe	Catacombs	Catacombe	Catacombs	ok
+Archeologia medievale	Sepoltura in nave	Ship burial	Nave funeraria	Ship burial	ok
+Archeologia medievale	Fossa della peste	Plague pit		Plague pit	ok
+Archeologia medievale	Reperti:	Finds			ok
+Archeologia medievale	Fibula	Fibula	Fibula (spilla)	Fibula (brooch)	ok
+Archeologia medievale	Pietra ollare	Soapstone	Steatite	Soapstone	ok
+Archeologia medievale	Ceramica invetriata	Lead-glazed earthenware		Lead-glazed earthenware	ok
+Archeologia medievale	Maiolica	Maiolica	Maiolica	Maiolica	ok
+Archeologia medievale	Manoscritti su corteccia di betulla	Birch bark manuscript	Iscrizioni novgorodiane su corteccia di betulla	Birch bark manuscript	ok
+Archeologia medievale	Siti:	Sites			ok
+Archeologia medievale	Crypta Balbi	Crypta Balbi	Museo Nazionale Romano	Museo Nazionale Romano	ok
+Archeologia medievale	Torcello	Torcello	Torcello	Torcello	ok
+Archeologia medievale	Castelseprio	Castelseprio	Parco archeologico di Castelseprio	Castelseprio (archaeological park)	ok
+Archeologia medievale	Hedeby	Hedeby	Hedeby	Hedeby	ok
+Archeologia medievale	Birka	Birka	Birka	Birka	ok
+Archeologia medievale	Wharram Percy	Wharram Percy		Wharram Percy	ok
+Archeologia medievale	L'Anse aux Meadows	L'Anse aux Meadows	L'Anse aux Meadows	L'Anse aux Meadows	ok
+Archeogenetica	DNA antico:	Ancient DNA			ok
+Archeogenetica	DNA mitocondriale	Mitochondrial DNA	DNA mitocondriale	Mitochondrial DNA	ok
+Archeogenetica	Cromosoma Y	Y chromosome		Y chromosome	ok
+Archeogenetica	DNA ambientale	Environmental DNA		Environmental DNA	ok
+Archeogenetica	Rocca petrosa	Petrous part of the temporal bone		Petrous part of the temporal bone	ok
+Archeogenetica	Metodi:	Methods			ok
+Archeogenetica	Reazione a catena della polimerasi	Polymerase chain reaction	Reazione a catena della polimerasi	Polymerase chain reaction	ok
+Archeogenetica	Sequenziamento massivo parallelo	Massive parallel sequencing	Next Generation Sequencing	Massively parallel sequencing	ok
+Archeogenetica	Orologio molecolare	Molecular clock	Orologio molecolare	Molecular clock	ok
+Archeogenetica	Aplogruppo	Haplogroup	Aplogruppo	Haplogroup	ok
+Archeogenetica	Mescolanza genetica	Genetic admixture	Commistione genetica	Genetic admixture	ok
+Archeogenetica	Deriva genetica	Genetic drift	Deriva genetica	Genetic drift	ok
+Archeogenetica	Analisi delle componenti principali	Principal component analysis	Analisi delle componenti principali	Principal component analysis	ok
+Archeogenetica	Popolazioni antiche:	Ancient populations			ok
+Archeogenetica	Storia genetica dell'Europa	Genetic history of Europe	Storia genetica dell'Europa	Genetic history of Europe	ok
+Archeogenetica	Cacciatori-raccoglitori occidentali	Western Hunter-Gatherer	Cacciatori-raccoglitori occidentali	Western hunter-gatherer	ok
+Archeogenetica	Primi agricoltori europei	Early European Farmers	Primi agricoltori europei	Early European Farmers	ok
+Archeogenetica	Pastori delle steppe occidentali	Western Steppe Herders	Pastori delle steppe occidentali	Western Steppe Herders	ok
+Archeogenetica	Antichi eurasiatici del nord	Ancient North Eurasian	Antichi eurasiatici settentrionali	Ancient North Eurasian	ok
+Archeogenetica	Eurasiatico basale	Basal Eurasian		Basal Eurasian	ok
+Archeogenetica	Genomi celebri:	Famous genomes			ok
+Archeogenetica	Genoma di Neanderthal	Neanderthal genome project		Neanderthal genome project	ok
+Archeogenetica	Uomo di Denisova	Denisovan	Homo di Denisova	Denisovan	ok
+Archeogenetica	Denny	Denny		Denny (hybrid hominin)	ok
+Archeogenetica	Uomo di Ust'-Išim	Ust'-Ishim man	Uomo di Ust'-Ishim	Ust'-Ishim man	ok
+Archeogenetica	Uomo di Cheddar	Cheddar Man	Uomo di Cheddar	Cheddar Man	ok
+Archeogenetica	Uomo di Kennewick	Kennewick Man	Uomo di Kennewick	Kennewick Man	ok
+Archeogenetica	Animali e microbi:	Animals and microbes			ok
+Archeogenetica	Domesticazione del cane	Domestication of the dog	Addomesticamento del cane	Domestication of the dog	ok
+Archeogenetica	Domesticazione del cavallo	Domestication of the horse	Domesticazione del cavallo	Domestication of the horse	ok
+Archeogenetica	Paleovirologia	Paleovirology		Paleovirology	ok
+Archeogenetica	Yersinia pestis	Yersinia pestis	Yersinia pestis	Yersinia pestis	ok
+Archeogenetica	De-estinzione	De-extinction	De-estinzione	De-extinction	ok
+Storia dell'archeologia	Origini:	Origins			ok
+Storia dell'archeologia	Antiquaria	Antiquarian	Antiquario	Antiquarian	ok
+Storia dell'archeologia	Camera delle meraviglie	Cabinet of curiosities	Wunderkammer	Cabinet of curiosities	ok
+Storia dell'archeologia	Jinshixue	Jinshixue		Archaeology of China	ok
+Storia dell'archeologia	Grand Tour	Grand Tour	Grand Tour	Grand Tour	ok
+Storia dell'archeologia	Sistema delle tre età	Three-age system	Sistema delle tre età	Three-age system	ok
+Storia dell'archeologia	Grandi scoperte:	Great discoveries			ok
+Storia dell'archeologia	Ercolano	Herculaneum	Scavi archeologici di Ercolano	Herculaneum	ok
+Storia dell'archeologia	Stele di Rosetta	Rosetta Stone	Stele di Rosetta	Rosetta Stone	ok
+Storia dell'archeologia	Troia	Troy	Troia	Troy	ok
+Storia dell'archeologia	Cnosso	Knossos	Cnosso	Knossos	ok
+Storia dell'archeologia	Lineare B	Linear B	Lineare B	Linear B	ok
+Storia dell'archeologia	Grotta di Lascaux	Lascaux	Grotte di Lascaux	Lascaux	ok
+Storia dell'archeologia	Esercito di terracotta	Terracotta Army	Esercito di terracotta	Terracotta Army	ok
+Storia dell'archeologia	Istituzioni:	Institutions			ok
+Storia dell'archeologia	Istituto archeologico germanico	German Archaeological Institute	Istituto archeologico germanico	German Archaeological Institute	ok
+Storia dell'archeologia	Scuola francese di Atene	French School at Athens	École française di Atene	French School at Athens	ok
+Storia dell'archeologia	Archaeological Survey of India	Archaeological Survey of India		Archaeological Survey of India	ok
+Storia dell'archeologia	Egypt Exploration Society	Egypt Exploration Society	Egypt Exploration Society	Egypt Exploration Society	ok
+Storia dell'archeologia	Scuola britannica di Roma	British School at Rome	British School at Rome	British School at Rome	ok
+Storia dell'archeologia	Pseudoarcheologia:	Pseudoarchaeology			ok
+Storia dell'archeologia	Atlantide	Atlantis	Atlantide	Atlantis	ok
+Storia dell'archeologia	Continente di Mu	Mu	Mu (continente)	Mu (mythical lost continent)	ok
+Storia dell'archeologia	Antichi astronauti	Ancient astronauts	Teoria degli antichi astronauti	Ancient astronauts	ok
+Storia dell'archeologia	Teschi di cristallo	Crystal skull	Teschio di cristallo	Crystal skull	ok
+Storia dell'archeologia	Piramidi bosniache	Bosnian pyramid claims	Piramidi bosniache	Bosnian pyramid claims	ok
+Teoria archeologica	Scuole:	Schools			ok
+Teoria archeologica	Archeologia storico-culturale	Culture-historical archaeology	Archeologia storico-culturale	Culture-historical archaeology	ok
+Teoria archeologica	Archeologia processuale	Processual archaeology	New Archaeology	Processual archaeology	ok
+Teoria archeologica	Archeologia postprocessuale	Post-processual archaeology	Archeologia post-processuale	Post-processual archaeology	ok
+Teoria archeologica	Archeologia marxista	Marxist archaeology	Archeologia marxista	Marxist archaeology	ok
+Teoria archeologica	Archeologia comportamentale	Behavioral archaeology		Behavioural archaeology	ok
+Teoria archeologica	Archeologia evoluzionistica	Evolutionary archaeology		Evolutionary archaeology	ok
+Teoria archeologica	Archeologia cognitiva	Cognitive archaeology	Archeologia cognitiva	Cognitive archaeology	ok
+Teoria archeologica	Prospettive:	Perspectives			ok
+Teoria archeologica	Archeologia del paesaggio	Landscape archaeology	Archeologia dei paesaggi	Landscape archaeology	ok
+Teoria archeologica	Archeologia di genere	Gender archaeology		Gender archaeology	ok
+Teoria archeologica	Archeologia femminista	Feminist archaeology		Feminist archaeology	ok
+Teoria archeologica	Archeologia indigena	Indigenous archaeology		Indigenous archaeology	ok
+Teoria archeologica	Archeologia di comunità	Community archaeology		Community archaeology	ok
+Teoria archeologica	Garbologia	Garbology		Garbology	ok
+Teoria archeologica	Concetti:	Concepts			ok
+Teoria archeologica	Cultura archeologica	Archaeological culture	Cultura archeologica	Archaeological culture	ok
+Teoria archeologica	Cultura materiale	Material culture		Material culture	ok
+Teoria archeologica	Teoria di medio raggio	Middle-range theory		Middle-range theory (archaeology)	ok
+Teoria archeologica	Etnoarcheologia	Ethnoarchaeology	Etnoarcheologia	Ethnoarchaeology	ok
+Teoria archeologica	Catena operativa	Chaîne opératoire		Chaîne opératoire	ok
+Teoria archeologica	Diffusionismo	Trans-cultural diffusion	Diffusionismo	Cultural diffusion	ok
+Teoria archeologica	Società antiche:	Ancient societies			ok
+Teoria archeologica	Chiefdom	Chiefdom	Dominio (antropologia)	Chiefdom	ok
+Teoria archeologica	Formazione dello Stato	State formation		State formation	ok
+Teoria archeologica	Rivoluzione urbana	Urban revolution	Rivoluzione urbana	Urban revolution	ok
+Teoria archeologica	Sistema-mondo	World-systems theory	Sistema-mondo	World-systems theory	ok
+Teoria archeologica	Collasso delle società	Societal collapse		Societal collapse	ok
+Saccheggio e tutela	Saccheggio:	Looting			ok
+Saccheggio e tutela	Profanazione di tombe	Grave robbery		Grave robbery	ok
+Saccheggio e tutela	Traffico di antichità	Antiquities trade		Antiquities trade	ok
+Saccheggio e tutela	Opere depredate	Looted art	Arte trafugata	Looted art	ok
+Saccheggio e tutela	Metal detector	Metal detector	Metal detector	Metal detector	ok
+Saccheggio e tutela	Leggi e convenzioni:	Laws and conventions			ok
+Saccheggio e tutela	Convenzione dell'Aia del 1954	1954 Hague Convention	Convenzione dell'Aia (1954)	Hague Convention for the Protection of Cultural Property in the Event of Armed Conflict	ok
+Saccheggio e tutela	Convenzione Unesco del 1970	1970 UNESCO Convention		UNESCO 1970 Convention	ok
+Saccheggio e tutela	Convenzione della Valletta	Valletta Treaty		Valletta Treaty	ok
+Saccheggio e tutela	Treasure Act	Treasure Act		Treasure Act 1996	ok
+Saccheggio e tutela	NAGPRA	NAGPRA		Native American Graves Protection and Repatriation Act	ok
+Saccheggio e tutela	Restituzioni:	Returns			ok
+Saccheggio e tutela	Rimpatrio dei beni culturali	Repatriation of cultural property	Rimpatrio dei beni culturali	Repatriation (cultural property)	ok
+Saccheggio e tutela	Marmi del Partenone	Elgin Marbles	Marmi di Elgin	Elgin Marbles	ok
+Saccheggio e tutela	Cratere di Eufronio	Euphronios Krater	Cratere di Eufronio	Euphronios Krater	ok
+Saccheggio e tutela	Atleta di Fano	Victorious Youth	Atleta di Fano	Victorious Youth	ok
+Saccheggio e tutela	Conservare i siti:	Conserving sites			ok
+Saccheggio e tutela	Archeologia preventiva	Rescue archaeology	Archeologia preventiva	Rescue archaeology	ok
+Saccheggio e tutela	Gestione delle risorse culturali	Cultural resource management		Cultural resource management	ok
+Saccheggio e tutela	Conservazione dei siti archeologici	Conservation of archaeological sites	Conservazione e restauro dei siti archeologici	Conservation and restoration of archaeological sites	ok
+Saccheggio e tutela	Anastilosi	Anastylosis	Anastilosi	Anastylosis	ok
+Saccheggio e tutela	Patrimonio mondiale	World Heritage Site	Patrimonio dell'umanità	World Heritage Site	ok
+Petra	Monumenti:	Monuments			ok
+Petra	Siq	Siq	Siq (Petra)	Siq	ok
+Petra	Il Tesoro	Al-Khazneh	El Khasneh al Faroun	Al-Khazneh	ok
+Petra	Il Monastero	Ad Deir	Al Deir	Ed-Deir, Petra	ok
+Petra	Grande Tempio	Great Temple		Great Temple (Petra)	ok
+Petra	Qasr al-Bint	Qasr al-Bint	Qasr al-Bint	Qasr al-Bint	ok
+Petra	Piccola Petra	Little Petra	Piccola Petra	Little Petra	ok
+Petra	Mondo nabateo:	Nabataean world			ok
+Petra	Nabatei	Nabataeans	Nabatei	Nabataeans	ok
+Petra	Regno nabateo	Nabataean Kingdom	Regno nabateo	Nabataean Kingdom	ok
+Petra	Architettura nabatea	Nabataean architecture	Architettura nabatea	Nabataean architecture	ok
+Petra	Religione nabatea	Nabataean religion	Religione nabatea	Nabataean religion	ok
+Petra	Alfabeto nabateo	Nabataean script	Alfabeto nabateo	Nabataean script	ok
+Petra	Territorio:	Territory			ok
+Petra	Wadi Musa	Wadi Musa	Wadi Musa	Wadi Musa	ok
+Petra	Wadi Araba	Arabah	Wadi ʿAraba	Arabah	ok
+Petra	Via dei Re	King's Highway	Via Regia	King's Highway (ancient)	ok
+Petra	Via dell'incenso	Incense trade route	Via dell'incenso	Incense trade route	ok
+Petra	Città nabatee:	Nabataean cities			ok
+Petra	Hegra	Hegra	Mada'in Salih	Hegra	ok
+Petra	Avdat	Avdat	Avdat	Avdat	ok
+Petra	Shivta	Shivta	Shivta	Shivta	ok
+Petra	Mamshit	Mamshit		Mampsis	ok
+Petra	Bosra	Bosra	Bosra	Bosra	ok
+Petra	Storia:	History			ok
+Petra	Arabia Petrea	Arabia Petraea	Arabia (provincia romana)	Arabia Petraea	ok
+Petra	Terremoto di Galilea del 363	Galilee earthquake of 363		363 Galilee earthquake	ok
+Petra	Oltregiordano	Oultrejordain	Oltregiordano	Lordship of Transjordan	ok
+Isola di Pasqua	Statue:	Statues			ok
+Isola di Pasqua	Moai	Moai	Moai	Moai	ok
+Isola di Pasqua	Ahu Tongariki	Ahu Tongariki		Ahu Tongariki	ok
+Isola di Pasqua	Ahu Akivi	Ahu Akivi	Ahu Akivi	Ahu Akivi	ok
+Isola di Pasqua	Pukao	Pukao		Pukao	ok
+Isola di Pasqua	Hoa Hakananai'a	Hoa Hakananai'a		Hoa Hakananai'a	ok
+Isola di Pasqua	Moai kavakava	Moai kavakava		Moai kavakava	ok
+Isola di Pasqua	Luoghi:	Places			ok
+Isola di Pasqua	Rano Raraku	Rano Raraku		Rano Raraku	ok
+Isola di Pasqua	Rano Kau	Rano Kau	Rano Kau	Rano Kau	ok
+Isola di Pasqua	Orongo	Orongo	Orongo	Orongo	ok
+Isola di Pasqua	Motu Nui	Motu Nui	Isola di Motu Nui	Motu Nui	ok
+Isola di Pasqua	Anakena	Anakena	Anakena	Anakena	ok
+Isola di Pasqua	Hanga Roa	Hanga Roa	Hanga Roa	Hanga Roa	ok
+Isola di Pasqua	Cultura rapanui:	Rapa Nui culture			ok
+Isola di Pasqua	Popolo rapanui	Rapa Nui people		Rapa Nui people	ok
+Isola di Pasqua	Lingua rapanui	Rapa Nui language	Lingua rapanui	Rapa Nui language	ok
+Isola di Pasqua	Rongorongo	Rongorongo	Rongorongo	Rongorongo	ok
+Isola di Pasqua	Tangata manu	Tangata manu	Tangata manu	Tangata manu	ok
+Isola di Pasqua	Makemake	Makemake	Makemake (divinità)	Makemake (deity)	ok
+Isola di Pasqua	Arrivo e declino:	Arrival and decline			ok
+Isola di Pasqua	Hotu Matu'a	Hotu Matu'a	Hotu Matuʻa	Hotu Matuꞌa	ok
+Isola di Pasqua	Palma dell'isola di Pasqua	Paschalococos		Paschalococos	ok
+Isola di Pasqua	Ratto polinesiano	Polynesian rat	Rattus exulans	Polynesian rat	ok
+Isola di Pasqua	Deforestazione	Deforestation	Diboscamento	Deforestation	ok
+Isola di Pasqua	Blackbirding	Blackbirding	Blackbirding	Blackbirding	ok
+Siti europei	Italia:	Italy			ok
+Siti europei	Ostia	Ostia Antica	Ostia (città antica)	Ostia Antica	ok
+Siti europei	Aquileia	Aquileia	Aquileia	Aquileia	ok
+Siti europei	Villa Adriana	Hadrian's Villa	Villa Adriana	Hadrian's Villa	ok
+Siti europei	Velia	Velia	Velia (città antica)	Velia	ok
+Siti europei	Selinunte	Selinunte	Selinunte	Selinunte	ok
+Siti europei	Valle dei Templi	Valle dei Templi	Valle dei Templi	Valle dei Templi	ok
+Siti europei	Villa del Casale	Villa Romana del Casale	Villa romana del Casale	Villa Romana del Casale	ok
+Siti europei	Nora	Nora, Italy	Nora (Italia)	Nora, Italy	ok
+Siti europei	Grecia ed Egeo:	Greece and the Aegean			ok
+Siti europei	Micene	Mycenae	Micene	Mycenae	ok
+Siti europei	Akrotiri	Akrotiri	Akrotiri (Santorini)	Akrotiri (prehistoric city)	ok
+Siti europei	Delo	Delos	Delo	Delos	ok
+Siti europei	Epidauro	Epidaurus	Epidauro	Epidaurus	ok
+Siti europei	Verghina	Vergina	Verghina	Vergina	ok
+Siti europei	Olinto	Olynthus	Olinto	Olynthus	ok
+Siti europei	Francia e isole britanniche:	France and the British Isles			ok
+Siti europei	Allineamenti di Carnac	Carnac stones	Allineamenti di Carnac	Carnac stones	ok
+Siti europei	Glanum	Glanum	Glanum	Glanum	ok
+Siti europei	Pont du Gard	Pont du Gard	Pont du Gard	Pont du Gard	ok
+Siti europei	Maiden Castle	Maiden Castle, Dorset	Maiden Castle	Maiden Castle, Dorset	ok
+Siti europei	Terme romane di Bath	Roman Baths	Terme romane di Bath	Roman Baths (Bath)	ok
+Siti europei	Vindolanda	Vindolanda	Vindolanda	Vindolanda	ok
+Siti europei	Collina di Tara	Hill of Tara	Collina di Tara	Hill of Tara	ok
+Siti europei	Europa centrale e orientale:	Central and Eastern Europe			ok
+Siti europei	Biskupin	Biskupin	Biskupin	Biskupin	ok
+Siti europei	Kernavė	Kernavė	Kernavė	Kernavė	ok
+Siti europei	Carnuntum	Carnuntum	Carnunto	Carnuntum	ok
+Siti europei	Colonia Ulpia Traiana	Colonia Ulpia Traiana	Colonia Ulpia Traiana	Colonia Ulpia Traiana	ok
+Siti europei	Viminacium	Viminacium	Viminacium	Viminacium	ok
+Siti europei	Felix Romuliana	Gamzigrad	Gamzigrad	Gamzigrad	ok
+Siti europei	Penisola iberica:	Iberian Peninsula			ok
+Siti europei	Atapuerca	Archaeological site of Atapuerca	Sito archeologico di Atapuerca	Archaeological site of Atapuerca	ok
+Siti europei	Numanzia	Numantia	Numanzia	Numantia	ok
+Siti europei	Italica	Italica	Italica	Italica	ok
+Siti europei	Conimbriga	Conímbriga	Conimbriga	Conímbriga	ok
+Siti europei	Medina Azahara	Medina Azahara	Madinat al-Zahra'	Madinat al-Zahra	ok
+Siti africani	Nordafrica:	North Africa			ok
+Siti africani	Leptis Magna	Leptis Magna	Leptis Magna	Leptis Magna	ok
+Siti africani	Sabratha	Sabratha	Sabrata	Sabratha	ok
+Siti africani	Dougga	Dougga	Thugga	Dougga	ok
+Siti africani	Anfiteatro di El Jem	Amphitheatre of El Jem	Anfiteatro romano di El Jem	Amphitheatre of El Jem	ok
+Siti africani	Timgad	Timgad	Timgad	Timgad	ok
+Siti africani	Djémila	Djémila	Djémila	Djémila	ok
+Siti africani	Volubilis	Volubilis	Volubilis	Volubilis	ok
+Siti africani	Sigilmassa	Sijilmasa	Sigilmassa	Sijilmasa	ok
+Siti africani	Nubia ed Etiopia:	Nubia and Ethiopia			ok
+Siti africani	Kerma	Kerma		Kerma	ok
+Siti africani	Meroe	Meroë	Meroe	Meroë	ok
+Siti africani	Dongola antica	Old Dongola	Dongola (sito archeologico)	Old Dongola	ok
+Siti africani	Axum	Axum	Axum	Axum	ok
+Siti africani	Lalibela	Lalibela	Lalibela	Lalibela	ok
+Siti africani	Tiya	Tiya		Tiya (archaeological site)	ok
+Siti africani	Africa occidentale:	West Africa			ok
+Siti africani	Djenné-Djenno	Djenné-Djenno	Jenné-Jeno	Djenné-Djenno	ok
+Siti africani	Koumbi Saleh	Koumbi Saleh	Koumbi Saleh	Koumbi Saleh	ok
+Siti africani	Igbo-Ukwu	Archaeology of Igbo-Ukwu		Archaeology of Igbo-Ukwu	ok
+Siti africani	Mura del Benin	Walls of Benin		Benin Moat	ok
+Siti africani	Eredo di Sungbo	Sungbo's Eredo	Eredo di Sungbo	Sungbo's Eredo	ok
+Siti africani	Rovine di Loropéni	Ruins of Loropéni	Rovine di Loropéni	Ruins of Loropéni	ok
+Siti africani	Africa orientale e australe:	East and Southern Africa			ok
+Siti africani	Engaruka	Engaruka	Engaruka	Engaruka	ok
+Siti africani	Thimlich Ohinga	Thimlich Ohinga	Thimlich Ohinga	Thimlich Ohinga	ok
+Siti africani	Kilwa Kisiwani	Kilwa Kisiwani	Kilwa Kisiwani	Kilwa Kisiwani	ok
+Siti africani	Bigo bya Mugenyi	Bigo bya Mugenyi		Bigo bya Mugenyi	ok
+Siti africani	Mapungubwe	Mapungubwe		Kingdom of Mapungubwe	ok
+Siti africani	Rovine del Grande Zimbabwe	Great Zimbabwe	Grande Zimbabwe	Great Zimbabwe	ok
+Siti africani	Khami	Khami	Khami	Khami	ok
+Siti asiatici	Asia occidentale:	West Asia			ok
+Siti asiatici	Çatalhöyük	Çatalhöyük	Çatalhöyük	Çatalhöyük	ok
+Siti asiatici	Hattuša	Hattusa	Ḫattuša	Hattusa	ok
+Siti asiatici	Persepoli	Persepolis	Persepoli	Persepolis	ok
+Siti asiatici	Efeso	Ephesus	Efeso	Ephesus	ok
+Siti asiatici	Masada	Masada	Masada	Masada	ok
+Siti asiatici	Baalbek	Baalbek	Baalbek	Baalbek	ok
+Siti asiatici	Palmira	Palmyra	Palmira	Palmyra	ok
+Siti asiatici	Gerasa	Jerash	Jerash	Jerash	ok
+Siti asiatici	Asia meridionale:	South Asia			ok
+Siti asiatici	Taxila	Taxila	Taxila	Taxila	ok
+Siti asiatici	Sanchi	Sanchi	Monumenti buddisti presso Sanchi	Sanchi Stupa	ok
+Siti asiatici	Mahasthangarh	Mahasthangarh		Mahasthangarh	ok
+Siti asiatici	Anuradhapura	Anuradhapura	Anurādhapura	Anuradhapura	ok
+Siti asiatici	Sigiriya	Sigiriya	Sigiriya	Sigiriya	ok
+Siti asiatici	Nalanda	Nalanda mahavihara	Nālandā	Nalanda mahavihara	ok
+Siti asiatici	Somapura Mahavihara	Somapura Mahavihara	Somapura Mahavihara	Somapura Mahavihara	ok
+Siti asiatici	Hampi	Hampi	Hampi	Hampi	ok
+Siti asiatici	Grande muraglia:	Great Wall			ok
+Siti asiatici	Passo Jiayu	Jiayu Pass	Passo Jiayu	Jiayu Pass	ok
+Siti asiatici	Passo Yumen	Yumen Pass	Passo Yumen	Yumen Pass	ok
+Siti asiatici	Passo Shanhai	Shanhai Pass	Passo Shanhai	Shanhai Pass	ok
+Siti asiatici	Passo Juyong	Juyong Pass	Passo Juyong	Juyong Pass	ok
+Siti asiatici	Badaling	Badaling	Badaling	Badaling	ok
+Siti asiatici	Mutianyu	Mutianyu	Mutianyu	Mutianyu	ok
+Siti asiatici	Simatai	Simatai	Simatai	Simatai	ok
+Siti asiatici	Cina e Giappone:	China and Japan			ok
+Siti asiatici	Shimao	Shimao		Shimao	ok
+Siti asiatici	Taosi	Taosi	Taosi	Taosi	ok
+Siti asiatici	Yinxu	Yinxu	Yin Xu	Yinxu	ok
+Siti asiatici	Grotte di Mogao	Mogao Caves	Grotte di Mogao	Mogao Caves	ok
+Siti asiatici	Yoshinogari	Yoshinogari site		Yoshinogari site	ok
+Siti asiatici	Sud-est asiatico:	Southeast Asia			ok
+Siti asiatici	Ban Chiang	Ban Chiang	Ban Chiang	Ban Chiang	ok
+Siti asiatici	Mỹ Sơn	Mỹ Sơn Sanctuary	Mỹ Sơn	Mỹ Sơn Sanctuary	ok
+Siti asiatici	Borobudur	Borobudur	Borobudur	Borobudur	ok
+Siti asiatici	Prambanan	Prambanan	Prambanan	Prambanan	ok
+Siti asiatici	Bagan	Bagan	Bagan	Bagan	ok
+Siti asiatici	Sukhothai	Sukhothai Historical Park	Parco storico di Sukhothai	Sukhothai Historical Park	ok
+Siti asiatici	Ayutthaya	Ayutthaya Historical Park	Parco storico di Ayutthaya	Ayutthaya Historical Park	ok
+Siti asiatici	Trowulan	Trowulan	Trowulan	Trowulan	ok
+Siti americani	America del Nord:	North America			ok
+Siti americani	Head-Smashed-In	Head-Smashed-In Buffalo Jump	Salto del Bufalo schiantato	Head-Smashed-In Buffalo Jump	ok
+Siti americani	Poverty Point	Poverty Point	Poverty Point	Poverty Point	ok
+Siti americani	Serpent Mound	Serpent Mound	Great Serpent Mound	Serpent Mound	ok
+Siti americani	Chaco Canyon	Chaco Culture National Historical Park	Parco nazionale storico della cultura Chaco	Chaco Culture National Historical Park	ok
+Siti americani	Mesa Verde	Mesa Verde National Park	Parco nazionale di Mesa Verde	Mesa Verde National Park	ok
+Siti americani	Canyon de Chelly	Canyon de Chelly National Monument	Canyon de Chelly	Canyon de Chelly National Monument	ok
+Siti americani	Cahokia	Cahokia	Cahokia	Cahokia	ok
+Siti americani	Mesoamerica:	Mesoamerica			ok
+Siti americani	Teotihuacan	Teotihuacan	Teotihuacan	Teotihuacan	ok
+Siti americani	Monte Albán	Monte Albán	Monte Albán	Monte Albán	ok
+Siti americani	Tikal	Tikal	Tikal	Tikal	ok
+Siti americani	Palenque	Palenque	Palenque	Palenque	ok
+Siti americani	Copán	Copán	Copán	Copán	ok
+Siti americani	Chichén Itzá	Chichen Itza	Chichén Itzá	Chichen Itza	ok
+Siti americani	Xochicalco	Xochicalco	Xochicalco	Xochicalco	ok
+Siti americani	Templo Mayor	Templo Mayor	Templo Mayor	Templo Mayor	ok
+Siti americani	Colombia ed Ecuador:	Colombia and Ecuador			ok
+Siti americani	Parco di San Agustín	San Agustín Archaeological Park	Parco archeologico San Agustín	San Agustín Archaeological Park	ok
+Siti americani	Ciudad Perdida	Ciudad Perdida	Ciudad Perdida	Ciudad Perdida	ok
+Siti americani	Bacatá	Bacatá		Bacatá	ok
+Siti americani	Ingapirca	Ingapirca		Ingapirca	ok
+Siti americani	Ande e Amazzonia:	Andes and Amazonia			ok
+Siti americani	Caral	Caral	Caral	Caral	ok
+Siti americani	Chavín de Huántar	Chavín de Huántar	Chavín de Huantar	Chavín de Huántar	ok
+Siti americani	Cahuachi	Cahuachi	Cahuachi	Cahuachi	ok
+Siti americani	Tiahuanaco	Tiwanaku	Tiahuanaco	Tiwanaku	ok
+Siti americani	Chan Chan	Chan Chan	Chan Chan	Chan Chan	ok
+Siti americani	Kuélap	Kuélap		Kuélap	ok
+Siti americani	Samaipata	El Fuerte de Samaipata	Forte di Samaipata	El Fuerte de Samaipata	ok
+Siti americani	Kuhikugu	Kuhikugu		Kuhikugu	ok
+Siti dell'Oceania	Australia:	Australia			ok
+Siti dell'Oceania	Paesaggio culturale di Budj Bim	Budj Bim heritage areas		Budj Bim heritage areas	ok
+Siti dell'Oceania	Lago Mungo	Lake Mungo	Lago Mungo	Lake Mungo	ok
+Siti dell'Oceania	Madjedbebe	Madjedbebe		Madjedbebe	ok
+Siti dell'Oceania	Ubirr	Ubirr		Ubirr	ok
+Siti dell'Oceania	Melanesia e Micronesia:	Melanesia and Micronesia			ok
+Siti dell'Oceania	Palude di Kuk	Kuk Swamp	Kuk (sito archeologico)	Kuk Swamp	ok
+Siti dell'Oceania	Dominio del capo Roi Mata	Chief Roi Mata's Domain	Roi Mata	Roi Mata	ok
+Siti dell'Oceania	Nan Madol	Nan Madol	Nan Madol	Nan Madol	ok
+Siti dell'Oceania	Pietre latte	Latte stone		Latte stone	ok
+Siti dell'Oceania	Pietre rai	Rai stones	Rai (moneta)	Rai stones	ok
+Siti dell'Oceania	Polinesia:	Polynesia			ok
+Siti dell'Oceania	Taputapuātea	Taputapuatea marae		Taputapuatea marae	ok
+Siti dell'Oceania	Haʻamonga ʻa Maui	Haʻamonga ʻa Maui		Haʻamonga ʻa Maui	ok
+Siti dell'Oceania	Tumulo di Pulemelei	Pulemelei Mound		Pulemelei Mound	ok
+Siti dell'Oceania	Puʻuhonua o Hōnaunau	Puʻuhonua o Hōnaunau National Historical Park		Puʻuhonua o Hōnaunau National Historical Park	ok
+Siti dell'Oceania	Wairau Bar	Wairau Bar		Wairau Bar	ok

@@ -4,6 +4,9 @@
 	Segmentazione	Segmentation	Segmentazione (marketing)	Market segmentation	ok
 	Posizionamento	Positioning	Posizionamento	Positioning (marketing)	ok
 	Comportamento del consumatore	Consumer behaviour	Comportamento d'acquisto	Consumer behaviour	ok
+	Strategia di marketing	Marketing strategy	Strategia di marketing	Marketing strategy	ok
+	Settori del marketing	Fields of marketing	Marketing	Marketing	ok
+	Tutela del consumatore	Consumer protection	Tutela del consumatore	Consumer protection	ok
 	Offerta:	Offering			ok
 	Prodotto	Product	Prodotto (economia)	Product (business)	ok
 	Prezzo	Price	Prezzo	Price	ok
@@ -20,17 +23,24 @@
 	Copywriting	Copywriting		Copywriting	ok
 	Pianificazione dei media	Media planning	Planner (marketing)	Media planning	ok
 	Sponsorizzazioni	Sponsorships	Sponsor	Sponsor (commercial)	ok
+	Linguaggio pubblicitario	Advertising language	Pubblicità	Advertising	ok
+	Storia della pubblicità	History of advertising		History of advertising	ok
 	Digitale:	Digital			ok
 	SEO	SEO	Ottimizzazione per i motori di ricerca	Search engine optimization	ok
 	Commercio elettronico	E-commerce	Commercio elettronico	E-commerce	ok
 	Email marketing	Email marketing	E-mail marketing	Email marketing	ok
 	Pubblicità online	Online advertising	Internet marketing	Online advertising	ok
 	Analisi web	Web analytics	Web analytics	Web analytics	ok
+	Social media marketing	Social media marketing	Social media marketing	Social media marketing	ok
+	Marketing dei contenuti	Content marketing	Content marketing	Content marketing	ok
 	Vendita:	Selling			ok
 	Negoziazione	Negotiation	Negoziato	Negotiation	ok
 	Vendita consultiva	Consultative selling		Solution selling	ok
 	Commercio al dettaglio	Retail	Vendita al dettaglio	Retail	ok
 	Gestione dei clienti	Customer management	Customer relationship management	Customer relationship management	ok
+	Commercio	Commerce		Commerce	ok
+	Negozi	Shops	Vendita al dettaglio	Retail	ok
+	Promozioni	Sales promotions	Promozione delle vendite	Sales promotion	ok
 Ricerche di mercato	Metodi qualitativi:	Qualitative methods			ok
 Ricerche di mercato	Gruppo di discussione	Focus group	Focus group	Focus group	ok
 Ricerche di mercato	Intervista in profondità	In-depth interview		Research interview	ok
@@ -149,6 +159,7 @@ Comportamento del consumatore	Consumismo	Consumerism	Consumismo	Consumerism	ok
 Comportamento del consumatore	Consumo critico	Ethical consumerism	Consumo critico	Ethical consumerism	ok
 Comportamento del consumatore	Società dei consumi	Consumer society		Consumer capitalism	ok
 Comportamento del consumatore	Oniomania	Oniomania	Sindrome da acquisto compulsivo	Compulsive buying disorder	ok
+Comportamento del consumatore	Shopping	Shopping	Shopping	Shopping	ok
 Prodotto	Tipi di beni:	Types of goods			ok
 Prodotto	Beni di largo consumo	Fast-moving consumer goods	Beni di largo consumo	Fast-moving consumer goods	ok
 Prodotto	Beni durevoli	Durable goods		Durable good	ok
@@ -615,6 +626,7 @@ Commercio elettronico	Alibaba	Alibaba	Alibaba Group	Alibaba Group	ok
 Commercio elettronico	Shopify	Shopify	Shopify	Shopify	ok
 Commercio elettronico	Mercado Libre	Mercado Libre	Mercado Libre	MercadoLibre	ok
 Commercio elettronico	Jumia	Jumia		Jumia	ok
+Commercio elettronico	Taobao	Taobao	Taobao	Taobao	ok
 Email marketing	Tipi di messaggi:	Types of message			ok
 Email marketing	Notiziario	Newsletter	Newsletter	Newsletter	ok
 Email marketing	Email transazionale	Transactional email	E-mail marketing	Email marketing	ok
@@ -843,6 +855,7 @@ Gestione dei clienti	Fidelizzazione	Customer retention		Customer retention	ok
 Gestione dei clienti	Successo del cliente	Customer success		Customer success	ok
 Gestione dei clienti	Inserimento del cliente	Customer onboarding		Onboarding	ok
 Gestione dei clienti	Coinvolgimento del cliente	Customer engagement		Customer engagement	ok
+Gestione dei clienti	Cliente	Customer	Clientela (economia)	Customer	ok
 Gestione dei clienti	Analisi:	Analysis			ok
 Gestione dei clienti	Valore nel tempo del cliente	Customer lifetime value	Lifetime value	Customer lifetime value	ok
 Gestione dei clienti	Analisi RFM	RFM analysis		RFM (market research)	ok
@@ -860,3 +873,191 @@ Gestione dei clienti	Consenso	Consent	Consenso informato	Informed consent	ok
 Gestione dei clienti	Protezione dei dati	Data protection	Trattamento dei dati personali	Information privacy	ok
 Gestione dei clienti	Profilazione	Profiling	Profilazione dell'utente	Profiling (information science)	ok
 Gestione dei clienti	Qualità dei dati	Data quality	Qualità dei dati	Data quality	ok
+Strategia di marketing	Crescita:	Growth			ok
+Strategia di marketing	Penetrazione del mercato	Market penetration	Penetrazione del mercato	Market penetration	ok
+Strategia di marketing	Sviluppo del mercato	Market development		Market development	ok
+Strategia di marketing	Sviluppo del prodotto	Product development		New product development	ok
+Strategia di marketing	Diversificazione	Diversification	Diversificazione (strategia)	Diversification (marketing strategy)	ok
+Strategia di marketing	Orientamenti:	Orientations			ok
+Strategia di marketing	Orientamento al mercato	Market orientation		Market orientation	ok
+Strategia di marketing	Marketing relazionale	Relationship marketing	Marketing relazionale	Relationship marketing	ok
+Strategia di marketing	Marketing verde	Green marketing	Marketing verde	Green marketing	ok
+Strategia di marketing	Demarketing	Demarketing		Demarketing	ok
+Strategia di marketing	Piano:	Plan			ok
+Strategia di marketing	Piano di marketing	Marketing plan		Marketing plan	ok
+Strategia di marketing	Marketing mix	Marketing mix	Marketing mix	Marketing mix	ok
+Strategia di marketing	Strategia di ingresso sul mercato	Go-to-market strategy		Go-to-market strategy	ok
+Strategia di marketing	Mosse competitive:	Competitive moves			ok
+Strategia di marketing	Guerra di marketing	Marketing warfare		Marketing warfare strategies	ok
+Strategia di marketing	Vantaggio della prima mossa	First-mover advantage		First-mover advantage	ok
+Strategia di marketing	Nicchia di mercato	Niche market	Nicchia di mercato	Niche market	ok
+Settori del marketing	Per mercato:	By market			ok
+Settori del marketing	Marketing internazionale	Global marketing		Global marketing	ok
+Settori del marketing	Marketing B2B	Business marketing		Business marketing	ok
+Settori del marketing	Marketing multiculturale	Multicultural marketing		Multicultural marketing	ok
+Settori del marketing	Per settore:	By industry			ok
+Settori del marketing	Marketing dei servizi	Services marketing		Services marketing	ok
+Settori del marketing	Marketing farmaceutico	Pharmaceutical marketing		Pharmaceutical marketing	ok
+Settori del marketing	Marketing sportivo	Sports marketing	Sportmarketing	Sports marketing	ok
+Settori del marketing	Marketing alimentare	Food marketing		Food marketing	ok
+Settori del marketing	Senza scopo di lucro:	Not for profit			ok
+Settori del marketing	Marketing sociale	Social marketing	Marketing sociale	Social marketing	ok
+Settori del marketing	Marketing territoriale	Place branding	Place branding	Place branding	ok
+Settori del marketing	Raccolta fondi	Fundraising	Raccolta di fondi	Fundraising	ok
+Tutela del consumatore	Diritti:	Rights			ok
+Tutela del consumatore	Periodo di ripensamento	Cooling-off period		Cooling-off period (consumer rights)	ok
+Tutela del consumatore	Garanzia implicita	Implied warranty		Implied warranty	ok
+Tutela del consumatore	Responsabilità del produttore	Product liability		Product liability	ok
+Tutela del consumatore	Diritto alla riparazione	Right to repair		Right to repair	ok
+Tutela del consumatore	Richiamo di prodotto	Product recall		Product recall	ok
+Tutela del consumatore	Abusi:	Abuses			ok
+Tutela del consumatore	Pubblicità ingannevole	False advertising	Pubblicità ingannevole	False advertising	ok
+Tutela del consumatore	Dark pattern	Dark patterns	Dark pattern	Dark pattern	ok
+Tutela del consumatore	Shrinkflation	Shrinkflation	Sgrammatura	Shrinkflation	ok
+Tutela del consumatore	Ecologismo di facciata	Greenwashing	Greenwashing	Greenwashing	ok
+Tutela del consumatore	Obsolescenza programmata	Planned obsolescence	Obsolescenza programmata	Planned obsolescence	ok
+Tutela del consumatore	Chi tutela:	Who protects consumers			ok
+Tutela del consumatore	Associazione dei consumatori	Consumer organization		Consumer organization	ok
+Tutela del consumatore	Altroconsumo	Altroconsumo	Altroconsumo		ok
+Tutela del consumatore	Consumer Reports	Consumer Reports	Consumer Reports	Consumer Reports	ok
+Tutela del consumatore	Stiftung Warentest	Stiftung Warentest	Stiftung Warentest	Stiftung Warentest	ok
+Tutela del consumatore	Federal Trade Commission	Federal Trade Commission	Federal Trade Commission	Federal Trade Commission	ok
+Tutela del consumatore	Azione collettiva	Class action	Azione collettiva	Class action	ok
+Linguaggio pubblicitario	Suono e voce:	Sound and voice			ok
+Linguaggio pubblicitario	Musica nella pubblicità	Music in advertising		Music in advertising	ok
+Linguaggio pubblicitario	Jingle	Jingle	Jingle	Jingle	ok
+Linguaggio pubblicitario	Voce fuori campo	Voice-over	Fuori campo (cinema)	Voice-over	ok
+Linguaggio pubblicitario	Formati:	Formats			ok
+Linguaggio pubblicitario	Infomercial	Infomercial		Infomercial	ok
+Linguaggio pubblicitario	Spot televisivo	Television advertisement	Pubblicità televisiva	Television advertisement	ok
+Linguaggio pubblicitario	Annuncio di pubblica utilità	Public service announcement	Pubblicità pubblica	Public service announcement	ok
+Linguaggio pubblicitario	Campagna teaser	Teaser campaign		Teaser trailer	ok
+Linguaggio pubblicitario	Richiami:	Appeals			ok
+Linguaggio pubblicitario	Appello alla paura	Fear appeal		Fear appeal	ok
+Linguaggio pubblicitario	Sesso nella pubblicità	Sex in advertising	Pubblicità erotica	Sex in advertising	ok
+Linguaggio pubblicitario	Celebrità come testimonial	Celebrity branding		Celebrity branding	ok
+Linguaggio pubblicitario	Pubblicità comparativa	Comparative advertising	Pubblicità comparativa	Comparative advertising	ok
+Linguaggio pubblicitario	Ricerca:	Research			ok
+Linguaggio pubblicitario	Ricerca pubblicitaria	Advertising research		Advertising research	ok
+Linguaggio pubblicitario	Copy testing	Copy testing		Copy testing	ok
+Linguaggio pubblicitario	Monitoraggio della pubblicità	Ad tracking		Ad tracking	ok
+Linguaggio pubblicitario	Critiche:	Criticism			ok
+Linguaggio pubblicitario	Critica della pubblicità	Criticism of advertising		Criticism of advertising	ok
+Linguaggio pubblicitario	Pubblicità rivolta ai bambini	Advertising to children		Advertising to children	ok
+Linguaggio pubblicitario	Stereotipi di genere negli annunci	Gender advertisement	Pubblicità di genere	Gender in advertising	ok
+Linguaggio pubblicitario	Culture jamming	Culture jamming	Culture jamming	Culture jamming	ok
+Storia della pubblicità	Prime forme:	Early forms			ok
+Storia della pubblicità	Insegna	Signage		Signage	ok
+Storia della pubblicità	Banditore	Town crier	Banditore	Town crier	ok
+Storia della pubblicità	Manifesto	Poster	Manifesto (stampato)	Poster	ok
+Storia della pubblicità	Uomo sandwich	Sandwich board		Sandwich board	ok
+Storia della pubblicità	Medicine brevettate	Patent medicine		Patent medicine	ok
+Storia della pubblicità	Il Novecento:	Twentieth century			ok
+Storia della pubblicità	Madison Avenue	Madison Avenue	Madison Avenue	Madison Avenue	ok
+Storia della pubblicità	Soap opera sponsorizzate	Sponsored soap operas	Soap opera	Soap opera	ok
+Storia della pubblicità	Carosello	Carosello	Carosello	Carosello	ok
+Storia della pubblicità	I persuasori occulti	The Hidden Persuaders	Vance Packard	Vance Packard	ok
+Storia della pubblicità	Campagne celebri:	Famous campaigns			ok
+Storia della pubblicità	Marlboro Man	Marlboro Man	Marlboro Man	Marlboro Man	ok
+Storia della pubblicità	Think Small	Think Small		Think Small	ok
+Storia della pubblicità	Just Do It	Just Do It	Just Do It (Nike)	Just Do It	ok
+Storia della pubblicità	Spot 1984 di Apple	Apple's 1984 ad	1984 (spot)	1984 (advertisement)	ok
+Storia della pubblicità	Got Milk?	Got Milk?		Got Milk?	ok
+Social media marketing	Canali:	Channels			ok
+Social media marketing	Facebook	Facebook	Facebook	Facebook	ok
+Social media marketing	Instagram	Instagram	Instagram	Instagram	ok
+Social media marketing	TikTok	TikTok	TikTok	TikTok	ok
+Social media marketing	YouTube	YouTube	YouTube	YouTube	ok
+Social media marketing	LinkedIn	LinkedIn	LinkedIn	LinkedIn	ok
+Social media marketing	Pinterest	Pinterest	Pinterest	Pinterest	ok
+Social media marketing	WeChat	WeChat	WeChat	WeChat	ok
+Social media marketing	Attività:	Activities			ok
+Social media marketing	Marketing degli influencer	Influencer marketing	Marketing di influenza	Influencer marketing	ok
+Social media marketing	Contenuti generati dagli utenti	User-generated content	Contenuto generato dagli utenti	User-generated content	ok
+Social media marketing	Gestione della comunità	Community management	Community manager	Online community manager	ok
+Social media marketing	Live shopping	Livestream shopping		Livestream shopping	ok
+Social media marketing	Hashtag	Hashtag	Hashtag	Hashtag	ok
+Social media marketing	Misure:	Metrics			ok
+Social media marketing	Tasso di coinvolgimento	Engagement rate	Social media optimization	Social media optimization	ok
+Social media marketing	Fenomeno virale	Viral phenomenon	Diffusione virale	Viral phenomenon	ok
+Social media marketing	Analisi del sentiment	Sentiment analysis	Analisi del sentiment	Sentiment analysis	ok
+Social media marketing	Click farm	Click farm		Click farm	ok
+Marketing dei contenuti	Formati:	Formats			ok
+Marketing dei contenuti	Blog	Blog	Blog	Blog	ok
+Marketing dei contenuti	Podcast	Podcast	Podcasting	Podcast	ok
+Marketing dei contenuti	Infografica	Infographic	Infografica	Infographic	ok
+Marketing dei contenuti	Libro bianco	White paper	Libro bianco	White paper	ok
+Marketing dei contenuti	Webinar	Webinar		Web conferencing	ok
+Marketing dei contenuti	Newsletter	Newsletter	Newsletter	Newsletter	ok
+Marketing dei contenuti	Strategia:	Strategy			ok
+Marketing dei contenuti	Inbound marketing	Inbound marketing	Inbound marketing		ok
+Marketing dei contenuti	Strategia dei contenuti	Content strategy		Content strategy	ok
+Marketing dei contenuti	Contenuti di marca	Branded content	Branded entertainment	Branded content	ok
+Marketing dei contenuti	Calendario editoriale	Editorial calendar		Editorial calendar	ok
+Marketing dei contenuti	Produzione e diffusione:	Production and distribution			ok
+Marketing dei contenuti	Sistema di gestione dei contenuti	Content management system	Content management system	Content management system	ok
+Marketing dei contenuti	Cura dei contenuti	Content curation		Content curation	ok
+Marketing dei contenuti	Generazione di contatti	Lead generation	Lead generation	Lead generation	ok
+Marketing dei contenuti	Web syndication	Web syndication		Web syndication	ok
+Commercio	Forme:	Forms			ok
+Commercio	Commercio all'ingrosso	Wholesaling	Vendita all'ingrosso	Wholesaling	ok
+Commercio	Commercio al dettaglio	Retail	Vendita al dettaglio	Retail	ok
+Commercio	Baratto	Barter	Baratto	Barter	ok
+Commercio	Commercio equo e solidale	Fair trade	Commercio equo e solidale	Fair trade	ok
+Commercio	Commercio di transito	Entrepôt trade		Entrepôt	ok
+Commercio	Luoghi:	Places			ok
+Commercio	Fiera commerciale	Trade fair	Fiera	Trade show	ok
+Commercio	Caravanserraglio	Caravanserai	Caravanserraglio	Caravanserai	ok
+Commercio	Fondaco	Funduq	Fondaco	Funduq	ok
+Commercio	Emporio	Emporium	Emporio	Emporium (antiquity)	ok
+Commercio	Stazione commerciale	Trading post	Trading post	Trading post	ok
+Commercio	Contratti e documenti:	Contracts and documents			ok
+Commercio	Compravendita	Contract of sale	Compravendita	Contract of sale	ok
+Commercio	Conto deposito	Consignment	Conto vendita	Consignment	ok
+Commercio	Incoterms	Incoterms	Incoterms	Incoterms	ok
+Commercio	Polizza di carico	Bill of lading	Polizza di carico	Bill of lading	ok
+Commercio	Lettera di vettura	Waybill	Documento di trasporto	Waybill	ok
+Negozi	Alimentari:	Food shops			ok
+Negozi	Panetteria	Bakery	Panificio	Bakery	ok
+Negozi	Macelleria	Butcher's shop	Macellaio	Butcher	ok
+Negozi	Pescheria	Fishmonger	Pescivendolo	Fishmonger	ok
+Negozi	Fruttivendolo	Greengrocer		Greengrocer	ok
+Negozi	Negozio di alimentari	Grocery store		Grocery store	ok
+Negozi	Gastronomia	Delicatessen	Gastronomia (pubblico esercizio)	Delicatessen	ok
+Negozi	Pasticceria	Pâtisserie	Pasticceria (pubblico esercizio)	Pâtisserie	ok
+Negozi	Salute e abbigliamento:	Health and clothing			ok
+Negozi	Farmacia	Pharmacy	Farmacia (pubblico esercizio)	Pharmacy (shop)	ok
+Negozi	Negozio di abbigliamento	Clothes shop		Clothes shop	ok
+Negozi	Negozio di scarpe	Shoe store		Shoe store	ok
+Negozi	Boutique	Boutique	Boutique	Boutique	ok
+Negozi	Gioielleria	Jewellery store		Jewellery store	ok
+Negozi	Ottico	Optician	Ottico	Optician	ok
+Negozi	Casa e tempo libero:	Home and leisure			ok
+Negozi	Ferramenta	Hardware store		Hardware store	ok
+Negozi	Libreria	Bookshop		Bookselling	ok
+Negozi	Edicola	Newsstand	Edicola (commercio)	Newsagent's shop	ok
+Negozi	Fioraio	Florist		Floristry	ok
+Negozi	Negozio di giocattoli	Toy store		Toy store	ok
+Negozi	Negozio di animali	Pet store	Negozio per animali	Pet store	ok
+Negozi	Negozio di dischi	Record shop	Negozio di dischi	Record shop	ok
+Negozi	Catene e grandi superfici:	Chains and big stores			ok
+Negozi	Warehouse store	Warehouse store		Warehouse store	ok
+Negozi	Catena di negozi	Chain store	Catena (commercio)	Chain store	ok
+Negozi	Category killer	Category killer		Category killer	ok
+Negozi	Duty free	Duty-free shop	Duty-free shop	Duty-free shop	ok
+Promozioni	Offerte:	Offers			ok
+Promozioni	Buono sconto	Coupon	Buono acquisto	Coupon	ok
+Promozioni	Prendi due paghi uno	Buy one get one free		Buy one, get one free	ok
+Promozioni	Carta regalo	Gift card	Buono regalo	Gift card	ok
+Promozioni	Rimborso in denaro	Cashback	Carta di credito	Credit card	ok
+Promozioni	Vendita lampo	Flash sale		Deal-of-the-day	ok
+Promozioni	Coinvolgere:	Engaging customers			ok
+Promozioni	Campione gratuito	Product sample		Product sample	ok
+Promozioni	Concorso a premi	Sweepstake		Sweepstake	ok
+Promozioni	Raccolta di bollini	Trading stamps		Trading stamp	ok
+Promozioni	Gadget promozionale	Promotional merchandise		Promotional merchandise	ok
+Promozioni	Nel punto vendita:	At the point of sale			ok
+Promozioni	Espositore	Point of sale display		Point of sale display	ok
+Promozioni	Testata di gondola	Endcap		Endcap	ok
+Promozioni	Prezzo civetta	Loss leader		Loss leader	ok
+Promozioni	Volantino	Flyer	Volantino	Flyer (pamphlet)	ok

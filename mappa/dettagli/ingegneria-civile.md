@@ -53,7 +53,7 @@ Verifiche: Capacità portante, Cedimenti, Cedimento differenziale, Attrito later
 Consolidamento: Sottofondazione, Paratie, Palancole, Tiranti di ancoraggio, Consolidamento della torre di Pisa
 
 ## Gallerie
-Metodi di scavo: Scavo con esplosivo, Fresa meccanica, Scudo, Nuovo metodo austriaco, Galleria artificiale, Tubo immerso
+Metodi di scavo: Scavo con esplosivo, Fresa meccanica, Scudo, Nuovo metodo austriaco, Galleria artificiale, Tubo immerso, Tunnel sottomarino
 Sostegno: Centine, Calcestruzzo proiettato, Bulloni da roccia, Rivestimento definitivo, Conci prefabbricati
 Rocce: Meccanica delle rocce, Classificazione RMR, Indice RQD, Venute d'acqua, Colpo di tensione
 Esercizio e sicurezza: Ventilazione, Cunicolo di servizio, Vie di fuga, Impianto antincendio
@@ -65,7 +65,6 @@ Parti: Sfioratore, Scarico di fondo, Paratoie, Opera di presa, Bacino di dissipa
 Scopi: Lago artificiale, Energia idroelettrica, Irrigazione, Laminazione delle piene, Riserva d'acqua potabile
 Pericoli: Sottopressione, Sifonamento, Tracimazione, Interrimento, Crollo di una diga, Disastro del Vajont
 Ambiente: Scala di risalita per pesci, Deflusso minimo vitale, Spostamento di popolazioni, Rimozione delle dighe
-Opere famose: Sadd el-Kafara, Diga di Hoover, Diga di Assuan, Diga di Itaipú, Diga delle Tre Gole, Dujiangyan, Diga di Kariba, Diga della Grande Dixence
 
 ## Idraulica
 Idrostatica: Pressione idrostatica, Legge di Stevino, Principio di Pascal, Principio di Archimede, Carico piezometrico, Vasi comunicanti
@@ -86,7 +85,7 @@ Opere storiche: Qanat, Acquedotto romano, Pont du Gard, Castellum aquae, Cistern
 Sistemi: Fognatura mista, Fognatura separata, Rete per acque meteoriche, Fossa biologica, Drenaggio urbano sostenibile
 Parti della rete: Collettore, Tombino, Caditoia, Sifone idraulico, Impianto di sollevamento, Scaricatore di piena, Vasca di prima pioggia
 Calcolo: Portata di piena, Metodo razionale, Curva di possibilità pluviometrica, Pendenza minima, Deflusso superficiale
-Acque di scarico: Acque nere, Acque grigie, Acque meteoriche, Scarichi industriali, Fatberg, Liquami fognari
+Acque di scarico: Acque nere, Acque grigie, Acque meteoriche, Scarichi industriali, Fatberg, Liquami fognari, Ingegneria sanitaria
 Manutenzione: Videoispezione, Relining, Spurgo, Acido solfidrico
 Storia: Fogne di Mohenjo-daro, Cloaca Massima, Grande puzza, Fogne di Londra, Fogne di Parigi, Sciacquone
 
@@ -108,7 +107,7 @@ Grandi opere: Polder, Piano Delta, Zuiderzeewerken, MOSE, Barriera del Tamigi, P
 ## Strade
 Geometria: Tracciato, Clotoide, Sopraelevazione, Pendenza, Distanza di visibilità, Sezione stradale
 Pavimentazione: Sottofondo, Strato di base, Strato di usura, Conglomerato bituminoso, Asfalto drenante, Pavimentazione in calcestruzzo, Macadam
-Tipi: Autostrada, Strada extraurbana, Via urbana, Tangenziale, Pista ciclabile, Strada bianca
+Tipi: Autostrada, Strada extraurbana, Via urbana, Tangenziale, Pista ciclabile, Strada bianca, Strada rialzata
 Intersezioni: Incrocio, Rotatoria, Svincolo a quadrifoglio, Svincolo a livelli separati, Semaforo
 Attrezzature: Guardrail, Segnaletica verticale, Segnaletica orizzontale, Barriera New Jersey, Barriera antirumore, Illuminazione stradale, Cunetta
 Storia: Strade romane, Strada reale persiana, Qhapaq Ñan, Via Appia, Autostrada dei Laghi, Autobahn
@@ -119,14 +118,12 @@ Parti: Pila, Spalla, Impalcato, Apparecchi di appoggio, Giunto di dilatazione, S
 Costruzione: Centina, Costruzione a sbalzo, Varo a spinta, Costruzione per conci, Filatura dei cavi
 Azioni e pericoli: Carichi mobili, Aeroelasticità, Scalzamento, Risonanza, Fatica, Ispezione dei ponti
 Ponti tradizionali: Ponte romano, Ponte di corda, Q'eswachaka, Ponti di radici viventi, Ponte coperto, Ponte di barche
-Ponti famosi: Ponte di Anji, Iron Bridge, Ponte di Brooklyn, Golden Gate Bridge, Ponte di Tacoma, Ponte di Akashi Kaikyō, Viadotto di Millau, Ponte Morandi
-Altri ponti famosi: Ponte di Alcántara, Ponte di Rialto, Ponte Carlo, Ponte di Mehmed Paša Sokolović, Forth Bridge, Tower Bridge, Sydney Harbour Bridge, Ponte di Øresund
 
 ## Ferrovie
 Binario: Rotaia, Traversine, Massicciata, Scartamento, Binario saldato continuo, Binario senza ballast, Deviatoio
 Tracciato: Raggio di curvatura, Sopraelevazione, Pendenza massima, Raccordo parabolico, Elicoidale, Cremagliera
 Elettrificazione: Linea aerea di contatto, Terza rotaia, Sottostazione elettrica, Corrente continua a 3 kV, Corrente alternata a 25 kV
-Impianti: Stazione ferroviaria, Scalo merci, Scalo di smistamento, Passaggio a livello, Deposito locomotive, Viadotto ferroviario
+Impianti: Stazione ferroviaria, Scalo merci, Scalo di smistamento, Passaggio a livello, Deposito locomotive, Viadotto ferroviario, Salto di montone
 Manutenzione: Rincalzatrice, Molatura delle rotaie, Treno diagnostico, Ingobbimento del binario
 Grandi linee: Ferrovia Liverpool-Manchester, Ferrovia del Semmering, Transiberiana, Prima ferrovia transcontinentale, Tōkaidō Shinkansen, Ferrovia del Qinghai-Tibet
 
@@ -152,7 +149,7 @@ Rilievo moderno: Fotogrammetria, Laser scanner, Lidar, GNSS differenziale, Rilie
 Riferimenti: Geoide, Ellissoide di riferimento, Datum geodetico, Livello del mare, Capisaldo, Punto trigonometrico
 Rappresentazione: Curve di livello, Carta topografica, Modello digitale del terreno, Profilo altimetrico, Piano quotato, Scala
 In cantiere: Tracciamento, Calcolo dei volumi di terra, Catasto, Monitoraggio delle deformazioni, Teoria degli errori
-Strumenti storici e ausiliari: Grafometro, Catena di Gunter, Ruota metrica, Inclinometro, Tiltmetro
+Strumenti storici e ausiliari: Grafometro, Catena di Gunter, Ruota metrica, Inclinometro, Tiltmetro, Odometro
 
 ## Progettazione
 Fasi: Studio di fattibilità, Progetto preliminare, Progetto definitivo, Progetto esecutivo, Direzione artistica
@@ -161,6 +158,7 @@ Carichi: Carichi permanenti, Carichi variabili, Carico da neve, Azione del vento
 Norme: Eurocodici, Norme tecniche per le costruzioni, Permesso di costruire, Piano regolatore, Codice di Hammurabi, Barriere architettoniche
 Strumenti digitali: BIM, CAD, Calcolo agli elementi finiti, Progettazione parametrica, Gemello digitale
 Valutazioni: Valutazione di impatto ambientale, Analisi costi-benefici, Ciclo di vita, Sostenibilità edilizia
+Tipi di opera: Edificio, Infrastruttura, Opera pubblica, Struttura non edilizia
 
 ## Sicurezza in cantiere
 Pericoli: Caduta dall'alto, Seppellimento, Folgorazione, Caduta di oggetti, Investimento da mezzi, Crollo
@@ -168,6 +166,7 @@ Agenti nocivi: Amianto, Silice cristallina, Rumore, Vibrazioni mano-braccio, Col
 Protezione individuale: Elmetto, Imbracatura, Scarpe antinfortunistiche, Guanti, Giubbotto ad alta visibilità, Otoprotettori
 Protezione collettiva: Ponteggio, Parapetto, Rete di sicurezza, Armatura degli scavi, Segnaletica di sicurezza
 Organizzazione: Valutazione dei rischi, Piano di sicurezza e coordinamento, Coordinatore per la sicurezza, Formazione dei lavoratori, Primo soccorso, Quasi incidente
+Area di cantiere: Cantiere, Bagno chimico, Recinzione di cantiere
 
 ## Direzione dei lavori
 Figure: Committente, Direttore dei lavori, Impresa appaltatrice, Capocantiere, Subappalto, Geometra
@@ -180,7 +179,7 @@ Controlli: Collaudo, Prova di carico, Provini di calcestruzzo, Prova di abbassam
 Pietra e terra: Pietra da costruzione, Marmo, Mattoni crudi, Terra battuta, Cob, Aggregati
 Laterizi: Mattone, Tegole, Blocco forato, Piastrelle
 Leganti: Calce, Gesso, Pozzolana, Cemento Portland, Malta, Bitume
-Calcestruzzi: Calcestruzzo, Calcestruzzo romano, Calcestruzzo aerato autoclavato, Calcestruzzo fibrorinforzato, Calcestruzzo autocompattante
+Calcestruzzi: Calcestruzzo, Calcestruzzo romano, Calcestruzzo aerato autoclavato, Calcestruzzo fibrorinforzato, Calcestruzzo autocompattante, Calcestruzzo rullato, Geopolimero, Calcestruzzo autoriparante
 Legno e fibre: Legno lamellare, X-Lam, Compensato, Bambù, Balle di paglia
 Metalli e vetro: Acciaio da costruzione, Ghisa, Alluminio, Vetro strutturale, Vetrocamera
 Finiture: Intonaco, Cartongesso, Pittura murale, Linoleum, Stucco, Intonaco su listelli
@@ -204,11 +203,12 @@ Difetti: Ponte termico, Condensa interstiziale, Barriera al vapore, Muffa, Termo
 
 ## Impianti
 Idrico-sanitario: Tubazioni, Rubinetto, Autoclave, Scaldabagno, Sanitari, Colonna di scarico, Orinatoio, Gabinetto alla turca
-Riscaldamento: Caldaia a condensazione, Radiatore, Riscaldamento a pavimento, Ipocausto, Ondol, Teleriscaldamento, Termostato
+Riscaldamento: Caldaia a condensazione, Radiatore, Riscaldamento a pavimento, Ipocausto, Ondol, Teleriscaldamento, Termostato, Generatore di aria calda
 Aria: Ventilazione meccanica controllata, Climatizzatore, Unità di trattamento aria, Condotte dell'aria, Cappa e canna fumaria
 Elettrico: Quadro elettrico, Interruttore magnetotermico, Interruttore differenziale, Messa a terra, Presa elettrica, Gruppo elettrogeno
 Gas e fuoco: Impianto a gas, Sprinkler, Rivelatore di fumo, Idrante, Porta tagliafuoco, Estintore, Allarme antincendio
 Automazione: Domotica, Gestione dell'edificio, Videocitofono, Impianto antintrusione, Cablaggio strutturato
+Stufe e camini: Stufa, Caminetto, Stufa a legna, Stufa a pellet, Stufa ad accumulo in muratura, Kang
 
 ## Efficienza energetica
 Bilancio dell'edificio: Dispersioni termiche, Apporti solari, Fabbisogno energetico, Gradi giorno, Comfort termico, Tenuta all'aria
@@ -242,3 +242,84 @@ Sicurezza: Paracadute, Limitatore di velocità, Porte automatiche, Dispositivo d
 Controllo: Pulsantiera, Algoritmo dell'ascensore, Prenotazione della destinazione, Ascensori a due piani, Sky lobby
 Scale mobili e simili: Scala mobile, Tappeto mobile, Montascale, Funicolare, Ascensore inclinato
 Storia: Ascensore del Colosseo, Ascensore di Santa Justa, Ascensore dell'Equitable Building, Ascensore spaziale
+
+## Strutture in muratura
+Murature antiche: Muratura poligonale, Muratura ciclopica, Opera quadrata, Opera incerta, Opera reticolata, Opera laterizia
+Murature moderne: Blocco di calcestruzzo, Muratura armata, Muro a intercapedine, Pietra da taglio, Mattone forato
+Elementi resistenti: Arco, Volta a crociera, Cupola, Contrafforte, Arco rampante, Volta catalana, Falsa cupola, Architrave
+Posa: Apparecchio murario, Corso, Malta, Stilatura dei giunti, Centina
+
+## Strutture in legno
+Sistemi costruttivi: Telaio leggero, Travi e pilastri in legno, Pannelli X-Lam, Legno lamellare, Casa di tronchi, Gridshell
+Giunti: Mortasa e tenone, Coda di rondine, Dougong, Incastro a mezzo legno, Piastra dentata, Carpenteria giapponese
+Durata: Preservazione del legno, Funghi del legno, Termiti, Essiccazione del legno, Resistenza al fuoco
+Opere: Stavkirke, Pagoda di Yingxian, Hōryū-ji, Mjøstårnet, Metropol Parasol, Grattacielo in legno
+
+## Tensostrutture e gusci
+Strutture tese: Membrana tesa, Tensegrità, ETFE, Fune d'acciaio, Vela ombreggiante
+Strutture gonfiabili: Gonfiabile, Struttura pressostatica, Edificio gonfiabile, Castello gonfiabile, Diga gonfiabile
+Gusci e reticoli: Guscio in calcestruzzo, Guscio sottile, Struttura a iperboloide, Struttura reticolare spaziale, Cupola geodetica
+Opere: Torre Šuchov, Stadio Olimpico di Monaco, Millennium Dome, Eden Project, Khan Shatyr
+
+## Costruzioni tradizionali
+Terra cruda: Adobe, Pisé, Canniccio e argilla, Quincha, Tulou, Yaodong, Architettura sudano-saheliana
+Pietra a secco: Muro a secco, Trullo, Nuraghe, Clochán, Terrazzamento, Muratura inca
+Legno e fibre vegetali: Casa su palafitte, Mudhif, Minka, Bahay kubo, Tetto di paglia, Tetto in zolle, Costruzione in bambù
+Ripari smontabili: Iurta, Tipi, Lavvu, Wigwam, Igloo, Tenda beduina
+
+## Dighe famose
+Africa e Medio Oriente: Sadd el-Kafara, Diga di Assuan, Diga di Kariba, Diga di Akosombo, Diga di Atatürk, Diga di Tabqa, Diga della Rinascita etiope, Diga di Mosul
+Asia orientale e meridionale: Dujiangyan, Diga delle Tre Gole, Diga di Mangla, Diga di Tarbela, Diga di Sup'ung, Diga di Baihetan, Kallanai
+Asia centrale e Russia: Diga di Nurek, Diga di Rogun, Diga di Inguri, Diga di Kokaral, Diga di Bratsk
+Americhe: Diga di Hoover, Diga di Itaipú, Diga di Grand Coulee, Diga di New Croton, Diga di Fort Peck, Diga di Oroville, Diga di Guri
+Europa e Oceania: Diga della Grande Dixence, Diga del Vajont, Diga di Contra, Diga di Möhne, Diga di Gordon
+
+## Miniere
+Metodi di coltivazione: Miniera a cielo aperto, Miniera sotterranea, Camere e pilastri, Coltivazione a fronte lunga, Lisciviazione in situ, Abbattimento idraulico, Miniere in acque profonde, Cava
+Opere e macchine: Pozzo minerario, Galleria di accesso, Castelletto di estrazione, Ventilazione della miniera, Escavatore a ruota di tazze, Escavatore a benna trascinata, Autocarro da miniera, Ferrovia mineraria
+Pericoli e danni: Grisù, Esplosione di polveri, Incidente minerario, Drenaggio acido, Bacino di sterili, Disastro di Brumadinho, Subsidenza
+Storia e lavoro: Las Médulas, Cerro Rico, De re metallica, Miniera artigianale, Minerali insanguinati
+
+## Difesa dalle alluvioni
+Opere: Argine, Vasca di laminazione, Canale scolmatore, Barriera mobile, Briglia, Sacchi di sabbia, Golena
+Paesi Bassi: Difesa idraulica dei Paesi Bassi, Polder, Afsluitdijk, Maeslantkering, Enti olandesi delle acque, Mulini di Kinderdijk, Alluvione del 1953
+Previsione: Tempo di ritorno, Piena centenaria, Idrogramma, Previsione delle piene, Mappa del rischio alluvionale
+Città e pioggia: Città spugna, Pavimentazione permeabile, Giardino pluviale, Trincea drenante, Serbatoio sotterraneo di Tokyo
+
+## Ponti storici
+Antichi: Ponte di Alcántara, Ponte di Traiano, Ponte Sant'Angelo, Ponte Milvio, Ponte di Arkadiko, Ponte di Anji
+Medievali: Ponte Carlo, Kapellbrücke, Ponte Vecchio, Ponte di Avignone, Ponte di Marco Polo
+Dal Cinquecento al Settecento: Ponte di Rialto, Ponte dei Sospiri, Pont Neuf, Ponte di Mehmed Paša Sokolović, Stari Most, Si-o-se-pol, Ponte Khaju, Iron Bridge
+Ottocento: Ponte di Menai, Ponte Britannia, Ponte di Brooklyn, Forth Bridge, Tower Bridge, Ponte Alessandro III, Viadotto di Garabit
+
+## Grandi ponti moderni
+Ponti sospesi americani: Golden Gate Bridge, Ponte di Tacoma, Bay Bridge, Ponte George Washington, Ponte di Manhattan, Ponte di Verrazzano, Mackinac Bridge
+Altri ponti americani: Ponte Astoria-Megler, Confederation Bridge, Ponte delle Americhe, Ponte-tunnel della baia di Chesapeake, Rainbow Bridge del Niagara
+Europa: Viadotto di Millau, Ponte Morandi, Ponte di Øresund, Ponte del Grande Belt, Ponte Vasco da Gama, Humber Bridge, Gateshead Millennium Bridge, London Bridge
+Turchia e Medio Oriente: Ponte sul Bosforo, Ponte dei Dardanelli, Ponte Yavuz Sultan Selim, Ponte El Ferdan, Ponte Re Fahd
+Cina e Corea: Ponte Hong Kong-Zhuhai-Macao, Viadotto Danyang-Kunshan, Ponte della Baia di Qingdao, Ponte Banpo, Ponte Duge
+Giappone: Ponte di Akashi Kaikyō, Grande ponte di Seto, Rainbow Bridge di Tokyo, Aqua-Line della baia di Tokyo
+Oceania: Sydney Harbour Bridge, Ponte del Porto di Auckland, Gladesville Bridge
+
+## BIM
+Modello: Formato IFC, COBie, Gemello digitale, Modello 3D di città, CityGML
+Usi: Rilevamento delle interferenze, BIM 4D per i tempi, BIM 5D per i costi, BIM 6D per l'esercizio
+Programmi e norme: Revit, Archicad, Tekla Structures, buildingSMART, ISO 19650
+Cantiere digitale: Stampa 3D in edilizia, Scansione 3D, Realtà aumentata, Costruzione snella, Guida automatica delle macchine
+
+## Edilizia prefabbricata
+Sistemi: Calcestruzzo prefabbricato, Edificio modulare, Tilt-up, Solaio alveolare, Pannello SIP, Edilizia a grandi pannelli
+Esempi storici: Crystal Palace, Case per corrispondenza Sears, Baracca Nissen, Plattenbau, Chruščëvka, Torre Nakagin, Habitat 67
+Unità trasportabili: Casa prefabbricata, Casa container, Casa mobile, Monoblocco da cantiere
+
+## Protezione antincendio
+Incendio: Triangolo del fuoco, Classi di fuoco, Flashover, Backdraft, Carico d'incendio
+Protezione passiva: Compartimentazione, Resistenza al fuoco, Muro tagliafuoco, Porta tagliafuoco, Vernice intumescente
+Protezione attiva: Sprinkler, Rivelatore di fumo, Estintore, Spegnimento a gas, Idrante, Colonna secca
+Esodo: Uscita di emergenza, Scala antincendio, Maniglione antipanico, Illuminazione di emergenza, Evacuazione
+Incendi famosi: Grande incendio di Londra, Incendio della Triangle, Incendio del teatro Iroquois, Incendio della Grenfell Tower
+
+## Acustica edilizia
+Isolamento: Isolamento acustico, Potere fonoisolante, Classe di trasmissione sonora, Pavimento galleggiante, Doppi vetri
+Sale: Riverbero, Assorbimento acustico, Diffusione acustica, Eco, Galleria dei sussurri
+Misure e norme: Decibel, Fonometro, Camera anecoica, Camera riverberante, Norme sul rumore

@@ -6,6 +6,10 @@ Propulsione a razzo: Fisica/Quantità di moto
 Agenzie spaziali
 Portanza: Aerodinamica
 Alianti: Portanza
+Storia dell'aviazione
+Tipi di aeromobili
+Aeromobili celebri
+Volo spaziale
 
 ## Intermedio
 Stabilità del volo: Portanza

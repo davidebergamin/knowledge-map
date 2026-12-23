@@ -1,42 +1,43 @@
 # Metodo scientifico
 
 ## Ipotesi
-Da dove nasce: Osservazione, Domanda di ricerca, Analogia, Abduzione, Serendipità
+Da dove nasce: Osservazione, Domanda di ricerca, Analogia, Abduzione, Serendipità, Intuizione, Curiosità
 Tipi: Ipotesi di lavoro, Ipotesi nulla, Ipotesi alternativa, Ipotesi ad hoc, Congettura
 Dalle ipotesi alle leggi: Legge scientifica, Teoria scientifica, Postulato, Modello ipotetico-deduttivo
 Mettere alla prova: Previsione, Verifica delle ipotesi, Conferma, Confutazione, Molteplici ipotesi di lavoro
 
 ## Esperimento
 Variabili: Variabile indipendente, Variabile dipendente, Variabile di controllo, Variabile confondente, Ceteris paribus
-Tipi: Esperimento di laboratorio, Esperimento sul campo, Esperimento naturale, Quasi-esperimento, Esperimento mentale, Esperimento cruciale, Studio pilota
+Tipi: Esperimento di laboratorio, Esperimento sul campo, Esperimento naturale, Quasi-esperimento, Esperimento mentale, Esperimento cruciale, Studio pilota, Esperimento in silico
 Progettare: Disegno sperimentale, Disegno fattoriale, Randomizzazione, Replicazione, Blocchi, Dimensione del campione
-Validità: Validità interna, Validità esterna, Validità di costrutto, Artefatti
-Esperimenti celebri: Piano inclinato di Galileo, Esperimento di Michelson-Morley, Esperimenti di Redi, Esperimento della doppia fenditura, Esperimento di Meselson-Stahl
+Validità: Validità interna, Validità esterna, Validità di costrutto, Artefatti, Validità ecologica, Effetto Hawthorne, Validità statistica
+Esperimenti celebri: Piano inclinato di Galileo, Esperimento di Michelson-Morley, Esperimenti di Redi, Esperimento della doppia fenditura, Esperimento di Meselson-Stahl, Goccia d'olio di Millikan, Esperimento di Cavendish, Esperimento di Miller-Urey
+Dove si fa: In vivo, In vitro, Ex vivo, In situ, Microgravità
 
 ## Falsificabilità
 Popper: Falsificazionismo, Razionalismo critico, Corroborazione, Verosimiglianza, Logica della scoperta scientifica
 Logica: Modus tollens, Asimmetria tra verifica e confutazione, Cigno nero, Problema dell'induzione
 Difficoltà: Tesi di Duhem-Quine, Ipotesi ausiliarie, Stratagemmi ad hoc, Falsificazionismo sofisticato
-Esempi: Eclissi del 1919, Teiera di Russell, Conigli nel Precambriano, Drago nel garage
+Esempi: Eclissi del 1919, Teiera di Russell, Conigli nel Precambriano, Drago nel garage, Orbita di Mercurio, Scoperta di Nettuno, Vulcano
 
 ## Riproducibilità
 Concetti: Ripetibilità, Replicazione, Robustezza, Affidabilità
 Crisi della replicazione: Crisi di riproducibilità, P-hacking, HARKing, Bias di pubblicazione, Potenza statistica, Gradi di libertà del ricercatore
-Scienza aperta: Dati aperti, Codice aperto, Quaderno di laboratorio, Principi FAIR, Protocollo
+Scienza aperta: Dati aperti, Codice aperto, Quaderno di laboratorio, Principi FAIR, Protocollo, Contenitori software
 Rimedi: Preregistrazione, Registered report, Studi multicentrici, Studi di replicazione, Metascienza
 
 ## Rasoio di Occam
 Principio: Parsimonia, Semplicità, Entità non necessarie, Eleganza
 Nella statistica: Sovradattamento, Criterio di Akaike, Criterio bayesiano, Lunghezza minima di descrizione, Induzione di Solomonoff
 Nelle scienze: Massima parsimonia, Canone di Morgan, Eliocentrismo, Rinuncia all'etere
-Altri rasoi: Rasoio di Hanlon, Rasoio di Hitchens, Rasoio di Alder, Regola della zebra
+Altri rasoi: Rasoio di Hanlon, Rasoio di Hitchens, Rasoio di Alder, Regola della zebra, Rasoio di Hume, Ghigliottina di Hume, Standard di Sagan
 Limiti: Principio di pienezza, Dettame di Hickam, Antirasoio
 
 ## Paradigmi
-Kuhn: Scienza normale, Anomalie, Crisi, Cambio di paradigma, Incommensurabilità, Rivoluzioni scientifiche
+Kuhn: Scienza normale, Anomalie, Crisi, Cambio di paradigma, Incommensurabilità, Rivoluzioni scientifiche, Rompicapi
 Rivoluzioni: Rivoluzione copernicana, Rivoluzione chimica, Rivoluzione darwiniana, Relatività, Meccanica quantistica, Tettonica delle placche
 Alternative a Kuhn: Programmi di ricerca, Tradizioni di ricerca, Anarchismo epistemologico, Stile di pensiero, Episteme, Rottura epistemologica
-Teorie abbandonate: Sistema geocentrico, Flogisto, Calorico, Etere luminifero, Generazione spontanea, Miasma
+Teorie abbandonate: Sistema geocentrico, Flogisto, Calorico, Etere luminifero, Generazione spontanea, Miasma, Vitalismo, Lamarckismo
 
 ## Demarcazione
 Criteri: Verificabilità, Falsificabilità, Progressività dei programmi, Norme di Merton, Consenso scientifico
@@ -47,7 +48,7 @@ Dispute: Guerre della scienza, Beffa di Sokal, Lavoro sui confini, Scientismo
 
 ## Realismo scientifico
 A favore: Argomento del miracolo, Successo predittivo, Realismo strutturale, Realismo delle entità, Realismo critico
-Contro: Metainduzione pessimista, Sottodeterminazione, Strumentalismo, Empirismo costruttivo, Convenzionalismo, Costruttivismo sociale
+Contro: Metainduzione pessimista, Sottodeterminazione, Strumentalismo, Empirismo costruttivo, Convenzionalismo, Costruttivismo sociale, Antirealismo
 Che cosa è reale: Inosservabili, Atomi, Campi, Leggi di natura, Generi naturali
 Casi storici: Salvare i fenomeni, Dibattito Bohr-Einstein, Moto browniano, Interpretazione di Copenaghen
 
@@ -58,7 +59,7 @@ Alternative: Olismo, Emergentismo, Pensiero sistemico, Vitalismo, Biologia dei s
 Concetti: Emergenza, Livelli di organizzazione, Realizzabilità multipla, Causalità verso il basso, Gerarchia delle scienze
 
 ## Studi osservazionali
-Disegni: Studio di coorte, Studio caso-controllo, Studio trasversale, Studio longitudinale, Studio ecologico, Caso clinico
+Disegni: Studio di coorte, Studio caso-controllo, Studio trasversale, Studio longitudinale, Studio ecologico, Caso clinico, Coorte retrospettiva, Caso-controllo annidato
 Raccogliere dati: Indagine statistica, Osservazione naturalistica, Osservazione partecipante, Registri, Censimento, Citizen science, Ricerca qualitativa
 Distorsioni: Confondimento, Bias di selezione, Bias di memoria, Bias del sopravvissuto, Causalità inversa
 Analisi: Rischio relativo, Odds ratio, Propensity score, Stratificazione, Variabili strumentali, Linee guida STROBE
@@ -66,7 +67,7 @@ Studi celebri: Framingham Heart Study, Studio sui medici britannici, Nurses' Hea
 
 ## Studi randomizzati controllati
 Assegnazione: Randomizzazione, Randomizzazione a blocchi, Occultamento dell'assegnazione, Stratificazione
-Disegni: Studio a gruppi paralleli, Studio crossover, Studio a cluster, Studio adattivo, Test A/B, Studio di non inferiorità
+Disegni: Studio a gruppi paralleli, Studio crossover, Studio a cluster, Studio adattivo, Test A/B, Studio di non inferiorità, Studio a piattaforma, Studio a cuneo graduale
 Fasi cliniche: Studio clinico, Fase I, Fase II, Fase III, Farmacovigilanza
 Risultati: Intenzione di trattare, Endpoint clinico, Numero necessario da trattare, Valore p, Intervallo di confidenza, Dichiarazione CONSORT
 Etica: Consenso informato, Equipoise clinico, Comitato etico, Dichiarazione di Helsinki, Codice di Norimberga
@@ -86,7 +87,7 @@ Fuori dalla medicina: Degustazione alla cieca, Test ABX, Confronto all'americana
 
 ## Modelli scientifici
 Tipi: Modello matematico, Modello fisico, Modello concettuale, Modello computazionale, Modello statistico, Organismo modello
-Costruire: Astrazione, Idealizzazione, Approssimazione, Parametri, Condizioni iniziali
+Costruire: Astrazione, Idealizzazione, Approssimazione, Parametri, Condizioni iniziali, Modelli giocattolo, Modello in scala, Analogia
 Controllare: Calibrazione, Validazione, Analisi di sensitività, Quantificazione dell'incertezza, Bontà di adattamento
 Simulare: Simulazione al computer, Metodo Monte Carlo, Modelli ad agenti, Dinamica dei sistemi, Gemello digitale, Scienza computazionale
 Esempi: Modello di Bohr, Equazioni di Lotka-Volterra, Modelli climatici, Modello SIR, Doppia elica, Modello standard
@@ -101,14 +102,14 @@ Storia: Philosophical Transactions, Journal des sçavans, Nature, Science, Sider
 
 ## Revisione paritaria
 Tipi: Revisione in singolo cieco, Revisione in doppio cieco, Revisione aperta, Revisione dopo la pubblicazione
-Processo: Direttore di rivista, Revisori, Comitato editoriale, Tasso di accettazione, Lettera di risposta
+Processo: Direttore di rivista, Revisori, Comitato editoriale, Tasso di accettazione, Lettera di risposta, Rifiuto editoriale
 Difetti: Conflitto di interessi, Bias di pubblicazione, Effetto San Matteo, Falsa revisione, Beffa di Sokal, Who's Afraid of Peer Review?
 Dove si usa: Finanziamenti, Congressi scientifici, Revisione clinica, Valutazione della ricerca, PubPeer
 
 ## Metanalisi
-Rassegne: Revisione sistematica, Rassegna della letteratura, Umbrella review, Cochrane, Linee guida PRISMA, PICO
+Rassegne: Revisione sistematica, Rassegna della letteratura, Umbrella review, Cochrane, Linee guida PRISMA, PICO, Scoping review
 Combinare i dati: Dimensione dell'effetto, Modello a effetti fissi, Modello a effetti casuali, Varianza inversa, Metaregressione, Metanalisi a rete
-Leggere i risultati: Forest plot, Funnel plot, Eterogeneità, Intervallo di confidenza, Analisi di sensitività
+Leggere i risultati: Forest plot, Funnel plot, Eterogeneità, Intervallo di confidenza, Analisi di sensitività, Statistica I quadrato
 Problemi: Effetto cassetto, Mele e arance, Paradosso di Simpson, Letteratura grigia
 Forza delle prove: Gerarchia delle prove, Medicina basata sulle prove, Sistema GRADE, Linee guida cliniche
 
@@ -137,7 +138,7 @@ Chi la studia: Scetticismo scientifico, CICAP, Committee for Skeptical Inquiry, 
 ## Frodi scientifiche
 Tipi: Fabbricazione di dati, Falsificazione, Plagio, Autoplagio, Manipolazione di immagini, Autore fantasma
 Casi celebri: Uomo di Piltdown, Scandalo Schön, Caso Hwang, Frode sui vaccini e l'autismo, Caso Stapel, Theranos
-Pratiche scorrette: Paper mill, P-hacking, Autori onorari, Cartelli di citazioni, Duplicazione di pubblicazioni
+Pratiche scorrette: Paper mill, P-hacking, Autori onorari, Cartelli di citazioni, Duplicazione di pubblicazioni, Affettare i risultati, Citazioni forzate
 Controlli: Ritrattazione, Retraction Watch, PubPeer, Whistleblowing, Office of Research Integrity, Legge di Benford
 Etica: Integrità della ricerca, Etica della ricerca, Studio di Tuskegee, Codice di condotta
 
@@ -157,10 +158,10 @@ Istituzioni: BIPM, Conferenza generale dei pesi e misure, Convenzione del Metro,
 Storia: Sistema metrico decimale, Metro campione, Chilogrammo campione, Sistema CGS, Ridefinizione del 2019
 
 ## Incertezza di misura
-Errori: Errore di misura, Errore casuale, Errore sistematico, Errore di parallasse, Valore anomalo
-Qualità della misura: Accuratezza, Precisione, Risoluzione, Sensibilità, Tolleranza
+Errori: Errore di misura, Errore casuale, Errore sistematico, Errore di parallasse, Valore anomalo, Errore, Errore di quantizzazione
+Qualità della misura: Accuratezza, Precisione, Risoluzione, Sensibilità, Tolleranza, Ripetibilità
 Calcolo: Media, Scarto tipo, Propagazione dell'incertezza, Incertezza di tipo A e B, Distribuzione normale, Minimi quadrati
-Esprimerla: Cifre significative, Incertezza estesa, Intervallo di confidenza, Barre di errore, Arrotondamento, Errore relativo
+Esprimerla: Cifre significative, Incertezza estesa, Intervallo di confidenza, Barre di errore, Arrotondamento, Errore relativo, Fattore di copertura, Guida GUM
 
 ## Strumenti scientifici
 Vedere: Microscopio ottico, Microscopio elettronico, Microscopio a forza atomica, Telescopio, Raggi X, Macchina fotografica scientifica
@@ -175,4 +176,84 @@ Riferimenti: Campione di misura, Campione primario, Materiale di riferimento, Ri
 Procedura: Curva di taratura, Azzeramento, Punto fisso, Certificato di taratura, Messa a punto
 Problemi: Deriva strumentale, Isteresi, Linearità, Errore di zero
 Organizzazione: Metrologia, Metrologia legale, Istituti metrologici nazionali, Accreditamento, ISO/IEC 17025, Confronti interlaboratorio
-Esempi: Taratura delle bilance, Taratura dei termometri, Orologi atomici, Calibrazione del radiocarbonio, Candele standard
+Esempi: Taratura delle bilance, Taratura dei termometri, Orologi atomici, Calibrazione del radiocarbonio, Candele standard, Taratura delle pipette
+
+## Osservazione
+Tipi: Osservazione a occhio nudo, Osservazione strumentale, Osservazione sul campo, Telerilevamento
+Registrare: Taccuino da campo, Disegno scientifico, Campioni e collezioni, Data logger
+Problemi: Osservazione carica di teoria, Effetto dell'osservatore, Equazione personale, Pareidolia, Bias dell'osservatore
+Concetti: Fenomeno, Fatto, Dato, Evidenza empirica, Empirismo
+
+## Leggi e teorie
+Leggi: Legge empirica, Principi di conservazione, Leggi statistiche, Costanti fisiche
+Che cosa rende buona una teoria: Coerenza interna, Potere predittivo, Consilienza, Bellezza matematica
+Struttura delle teorie: Visione sintattica, Visione semantica, Enunciati di Ramsey, Principio di corrispondenza, Teoria efficace, Definizione operativa
+Grandi teorie: Gravitazione universale, Evoluzione, Teoria cellulare, Teoria dei germi, Teoria atomica, Big Bang
+
+## Spiegazione scientifica
+Modelli di spiegazione: Modello nomologico-deduttivo, Spiegazione meccanicistica, Spiegazione per unificazione, Spiegazione teleologica
+Cause: Causa prossima e causa ultima, Quattro cause, Teoria interventista, Quattro domande di Tinbergen
+Capire: Verstehen, Asimmetria della spiegazione, Lacuna esplicativa, Divario tra spiegare e prevedere
+
+## Conferma
+Teorie: Bayesianesimo, Ipotetico-deduttivismo, Bootstrap di Glymour, Logica induttiva
+Problemi: Paradosso dei corvi, Nuovo enigma dell'induzione, Alternative non concepite, Regresso dello sperimentatore
+Prove: Triangolazione, Cinque sigma, Previsione di fatti nuovi, Assenza di prove
+
+## Valori nella scienza
+Oggettività: Oggettività, Avalutatività, Conoscenza situata, Distinzione tra fatti e valori
+Critiche: Epistemologia femminista, Epistemologia sociale, Programma forte, Costruttivismo, Teoria dell'attore-rete
+Responsabilità: Doppio uso, Etica della ricerca, Sperimentazione animale, Principio delle tre R, Pugwash, Principio di precauzione, Conferenza di Asilomar
+
+## Ricerca qualitativa
+Metodi: Etnografia, Intervista in profondità, Gruppo di discussione, Studio di caso, Ricerca-azione, Autoetnografia, Ricerca partecipativa
+Analisi: Teoria fondata sui dati, Analisi del contenuto, Analisi tematica, Codifica dei dati, Analisi del discorso, Analisi narrativa
+Qualità: Riflessività, Descrizione densa, Accordo tra valutatori, Metodi misti, Emico ed etico
+
+## Scienza aperta
+Pubblicare aperto: Via verde, Via d'oro, Accesso aperto diamante, Spese di pubblicazione, Dichiarazione di Budapest, Plan S
+Dati e codice: Condivisione dei dati, Archivi di dati, Zenodo, Principi CARE, Hardware aperto
+Partecipare: Citizen science, Galaxy Zoo, Calcolo distribuito volontario, Biologia fai da te, Divulgazione scientifica
+Infrastrutture: BioRxiv, Open Science Framework, Crossref, OpenAlex
+
+## Metascienza
+Affidabilità dei risultati: Crisi della replicazione, Perché molti risultati sono falsi, Reproducibility Project, Analisi a molti gruppi, Effetto declino, Tasso di false scoperte
+Strumenti: Curva p, Analisi multiverso, Preregistrazione, Test GRIM, Registro degli studi clinici
+Misurare la scienza: Scientometria, Analisi delle citazioni, Web of Science, Scopus, Google Scholar, Legge di Lotka, Legge di Bradford
+Incentivi: Legge di Goodhart, Manifesto di Leida, Bias di finanziamento, Corsa alla priorità
+
+## Comunità scientifica
+Persone: Scienziato, Uomo universale, Ricercatore indipendente, Dottorando, Ricercatore postdoc, Professore universitario, Tecnico di laboratorio, Donne nella scienza
+Luoghi: Università, Istituto di ricerca, Laboratorio, Stazione di ricerca, Osservatorio, Museo della scienza
+Accademie: Accademia dei Lincei, Accademia del Cimento, Royal Society, Accademia francese delle scienze, Casa della sapienza, Consiglio internazionale delle scienze
+Riconoscimenti: Premio Nobel, Medaglia Fields, Premio Abel, Eponimia, Legge di Stigler, Scoperte multiple
+Collaborare: Collegio invisibile, Interdisciplinarità, Diplomazia scientifica, Convegno scientifico, Consenso scientifico
+
+## Sicurezza in laboratorio
+Protezioni: Camice, Occhiali protettivi, Guanti, Doccia di emergenza, Cabina di sicurezza biologica, Scatola a guanti
+Rischi: Rischio chimico, Rischio biologico, Radiazioni, Rischio laser, Liquidi criogenici
+Regole: Livelli di biosicurezza, Scheda di sicurezza, Pittogrammi di pericolo, Buona pratica di laboratorio, Tecnica asettica
+
+## Teoria della misurazione
+Scale: Scala nominale, Scala ordinale, Scala a intervalli, Scala logaritmica
+Concetti: Grandezza fisica, Unità di misura, Quantità, Ordine di grandezza, Grandezza adimensionale, Teorema di Buckingham
+Misurare l'invisibile: Operazionalizzazione, Costrutto, Validità del test, Misura indiretta, Attendibilità
+Limiti: Principio di indeterminazione, Problema della misura, Limite quantistico standard, Limite di rilevabilità, Rapporto segnale-rumore
+
+## Storia del metodo
+Antichità: Astronomia babilonese, Papiro Edwin Smith, Filosofia naturale, Medicina ippocratica
+Mondo islamico e Asia: Scienza islamica, Libro dell'ottica, Ricerca delle prove, Indagine delle cose, Scienza cinese
+Medioevo e Rinascimento: Scientia experimentalis, Calcolatori di Oxford, Magia naturale, Autopsia pubblica
+Rivoluzione scientifica: Nuovo Organo, Metodo baconiano, Il Saggiatore, Discorso sul metodo, Hypotheses non fingo
+Ottocento e Novecento: Analisi, Positivismo, Positivismo logico, Pragmatismo, Epistemologia storica, Epistemologia naturalizzata
+
+## Classificazione delle scienze
+Grandi gruppi: Scienze formali, Scienze naturali, Scienze sociali, Scienze umane, Scienze applicate, Scienze della vita, Scienze della Terra, Scienze dure e molli
+Discipline: Disciplina accademica, Transdisciplinarità, Specializzazione, STEM, Le due culture
+Classificazioni celebri: Arti liberali, Albero di Diderot e D'Alembert, Gerarchia di Comte, Scienze della natura e dello spirito, Classificazione decimale Dewey
+Approcci: Nomotetico e idiografico, Scienza storica, Scienza sperimentale
+
+## Saperi tradizionali
+Saperi: Conoscenza ecologica tradizionale, Conoscenza indigena, Etnoscienza, Etnobotanica, Etnomatematica, Etnoastronomia
+Esempi: Navigazione polinesiana, Incendi controllati aborigeni, Milpa, Calendari agricoli, Qanat, Quipu
+Rapporto con la scienza: Biopirateria, Protocollo di Nagoya, Biblioteca digitale dei saperi, Mātauranga Māori, Conoscenza tacita

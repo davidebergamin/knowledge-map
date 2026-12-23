@@ -34,8 +34,8 @@ Trattati storici: Trattato di Qadeš, Trattato di Tordesillas, Pace di Vestfalia
 Trattati contemporanei: Trattati di Roma, Trattato Antartico, Trattato di non proliferazione, Accordi di Camp David, Diritto del mare, Protocollo di Montréal, Trattato sullo spazio
 
 ## Ambasciate
-Sedi: Missione diplomatica, Consolato, Alto commissariato, Nunziatura apostolica, Rappresentanza permanente, Quartiere diplomatico
-Persone in missione: Ambasciatore, Console, Incaricato d'affari, Addetto, Nunzio apostolico, Corpo diplomatico
+Sedi: Missione diplomatica, Consolato, Alto commissariato, Nunziatura apostolica, Rappresentanza permanente, Quartiere diplomatico, Cancelleria diplomatica
+Persone in missione: Ambasciatore, Console, Incaricato d'affari, Addetto, Nunzio apostolico, Corpo diplomatico, Agente diplomatico, Rango diplomatico
 Regole: Immunità diplomatica, Convenzione di Vienna del 1961, Persona non grata, Valigia diplomatica, Lettere credenziali, Reciprocità, Asilo diplomatico
 Attività: Protezione consolare, Visto, Protocollo diplomatico, Dispaccio diplomatico, Diplomazia pubblica, Diplomazia culturale
 Storia: Ambasciatori veneziani, Ambasciata Macartney, Missioni giapponesi in Cina, Ambasciata Tenshō, Crisi degli ostaggi in Iran
@@ -56,10 +56,10 @@ Effetti: Elusione delle sanzioni, Conseguenze umanitarie, Eccezioni umanitarie, 
 
 ## Nazioni Unite
 Organi principali: Assemblea generale, Consiglio di sicurezza, Segretariato, Corte internazionale di giustizia, Consiglio economico e sociale, Amministrazione fiduciaria
-Agenzie specializzate: UNESCO, FAO, Organizzazione mondiale della sanità, OIL, Fondo monetario internazionale, Banca Mondiale, OMPI
+Agenzie specializzate: UNESCO, FAO, Organizzazione mondiale della sanità, OIL, Fondo monetario internazionale, Banca Mondiale, OMPI, UNIDO
 Programmi e fondi: UNICEF, UNHCR, Programma alimentare mondiale, Programma per lo sviluppo, Programma per l'ambiente, UN Women
 Funzionamento: Carta delle Nazioni Unite, Diritto di veto, Segretario generale, Risoluzione, Stati membri, Caschi blu, Osservatori permanenti
-Storia e traguardi: Società delle Nazioni, Conferenza di San Francisco, Dichiarazione dei diritti umani, Obiettivi di sviluppo sostenibile, Riforma delle Nazioni Unite
+Storia e traguardi: Società delle Nazioni, Conferenza di San Francisco, Dichiarazione dei diritti umani, Obiettivi di sviluppo sostenibile, Riforma delle Nazioni Unite, Storia delle Nazioni Unite
 
 ## Unione europea
 Istituzioni: Parlamento europeo, Consiglio europeo, Consiglio dell'Unione europea, Commissione europea, Corte di giustizia dell'Unione europea, Banca centrale europea, Corte dei conti europea
@@ -127,7 +127,7 @@ Origini e soluzioni: Uti possidetis, Accordo Sykes-Picot, Linea Radcliffe, Confe
 
 ## Sfere di influenza
 Concetti: Sfera di influenza, Stato cuscinetto, Stato satellite, Egemonia regionale, Neocolonialismo, Finlandizzazione, Protettorato
-Teorie geopolitiche: Heartland, Rimland, Potere marittimo, Spazio vitale, Grande spazio, Eurasiatismo, Scontro di civiltà
+Teorie geopolitiche: Heartland, Rimland, Potere marittimo, Spazio vitale, Grande spazio, Eurasiatismo, Scontro di civiltà, Fondamenti di geopolitica
 Dottrine: Dottrina Monroe, Politica della porta aperta, Dottrina Brežnev, Dottrina Truman, Effetto domino, Panasiatismo
 Casi storici: Sistema tributario cinese, Grande gioco, Spartizione dell'Africa, Patto Molotov-Ribbentrop, Blocco orientale, Françafrique, Conferenza di Jalta
 Iniziative recenti: Nuova via della seta, Estero vicino, Collana di perle, Diplomazia del debito, Unione economica eurasiatica, Quad
@@ -170,7 +170,7 @@ Effetti: Ricaduta radioattiva, Inverno nucleare, Hibakusha, Orologio dell'apocal
 
 ## Diritto bellico
 Principi: Jus ad bellum, Jus in bello, Distinzione, Proporzionalità, Necessità militare, Clausola Martens, Precauzione negli attacchi
-Fonti: Convenzioni di Ginevra, Convenzioni dell'Aia, Protocolli aggiuntivi, Codice Lieber, Convenzione sul genocidio, Statuto di Roma
+Fonti: Convenzioni di Ginevra, Convenzioni dell'Aia, Protocolli aggiuntivi, Codice Lieber, Convenzione sul genocidio, Statuto di Roma, Principi di Norimberga
 Persone protette: Prigioniero di guerra, Civile, Ferito di guerra, Personale sanitario, Combattente, Beni culturali in guerra, Bambini soldato
 Crimini: Crimine di guerra, Crimine contro l'umanità, Genocidio, Crimine di aggressione, Tortura, Violenza sessuale in guerra, Perfidia
 Tribunali: Corte penale internazionale, Processo di Norimberga, Processo di Tokyo, Tribunale per l'ex Jugoslavia, Tribunale per il Ruanda, Giurisdizione universale
@@ -208,7 +208,95 @@ Crisi storiche: Guerra del Biafra, Carestia in Etiopia del 1983-1985, Terremoto 
 
 ## Accordi sul clima
 Trattati: Convenzione quadro sul clima, Protocollo di Kyoto, Accordo di Parigi, Protocollo di Montréal, Emendamento di Kigali
-Conferenze: Summit della Terra, Conferenza delle parti, COP15 di Copenaghen, COP21 di Parigi, COP26 di Glasgow, COP28 di Dubai
+Conferenze: Summit della Terra, Conferenza delle parti, COP15 di Copenaghen, COP21 di Parigi, COP26 di Glasgow, COP28 di Dubai, COP29 di Baku, COP30 di Belém
 Principi: Responsabilità comuni ma differenziate, Principio chi inquina paga, Giustizia climatica, Neutralità carbonica, Limite di un grado e mezzo
 Strumenti: Contributi nazionali NDC, Mercato delle emissioni, Fondo verde per il clima, Perdite e danni, Meccanismo di sviluppo pulito, Dazio climatico europeo CBAM, REDD+
 Attori: IPCC, Alleanza dei piccoli Stati insulari, Organizzazione meteorologica mondiale, Programma per l'ambiente, Gruppo dei 77
+
+## Ordine internazionale
+Teorie: Teoria delle relazioni internazionali, Teoria marxista, Teoria verde, Geopolitica critica, Analisi della politica estera
+Divisioni del mondo: Teoria dei tre mondi, Primo mondo, Secondo mondo, Terzo mondo, Quarto mondo, Nord e Sud del mondo
+Sistemi storici: Sistema westfaliano, Concerto europeo, Sistema tributario cinese, Mandala, Nuovo ordine mondiale
+Attori: Stato sovrano, Attore non statale, Organizzazione internazionale, Impresa multinazionale, Stato canaglia
+Idee sul mondo unito: Internazionalismo, Mondialismo, Cosmopolitismo, Governance globale, Governo mondiale, Terzomondismo
+
+## Politica estera
+Orientamenti: Isolazionismo, Espansionismo, Interventismo, Unilateralismo, Multilateralismo, Neutralità, Revanscismo
+Potenze: Politica estera degli Stati Uniti, Imperialismo statunitense, Politica estera della Cina, Politica estera della Russia, Politica estera dell'India, Politica estera dell'Italia
+Dottrine: Dottrina Estrada, Cinque principi di coesistenza, Dottrina Hallstein, Ostpolitik, Dottrina Nixon, Dottrina Bush, Neo-ottomanesimo
+Forme di diplomazia: Diplomazia economica, Diplomazia scientifica, Diplomazia digitale, Diplomazia dei vaccini, Diplomazia del panda, Diplomazia delle cannoniere
+Chi la conduce: Ministro degli esteri, Vertice internazionale, Servizio europeo per l'azione esterna
+
+## Istituti di Bretton Woods
+Banca Mondiale: Gruppo della Banca Mondiale, BIRS, Agenzia internazionale per lo sviluppo, Società finanziaria internazionale, MIGA, ICSID
+Fondo monetario: Fondo monetario internazionale, Diritti speciali di prelievo, Condizionalità, Aggiustamento strutturale
+Storia: Conferenza di Bretton Woods, Sistema dei cambi fissi, Nixon shock, Crisi del debito latinoamericano, Consenso di Washington
+Altri organismi finanziari: Banca dei regolamenti internazionali, Financial Stability Board, GAFI, Club di Parigi
+
+## Organizzazioni settoriali
+Mare aria e comunicazioni: Organizzazione marittima IMO, Organizzazione idrografica, ICAO, Unione delle telecomunicazioni ITU, Unione postale universale
+Comunità di lingua e cultura: Unione latina, Commonwealth, Francofonia, Paesi di lingua portoghese, Organizzazione degli Stati turchi
+Popoli e parlamenti: Unione interparlamentare, Popoli non rappresentati UNPO, Forum permanente sui popoli indigeni
+Energia e sicurezza: AIEA, Agenzia internazionale dell'energia, IRENA, Interpol
+
+## Organizzazioni non governative
+Concetti: ONG internazionale, Società civile, Terzo settore, GONGO
+Diritti: Amnesty International, Human Rights Watch, Reporter senza frontiere, PEN International, American Civil Liberties Union, Southern Poverty Law Center
+Ambiente: WWF, Greenpeace, Friends of the Earth, IUCN, Sea Shepherd
+Salute e sviluppo: Medici senza frontiere, Oxfam, BRAC, IPPF, Planned Parenthood
+Fedi: Consiglio ecumenico delle Chiese, Congresso ebraico mondiale, Parlamento mondiale delle religioni, YMCA, Caritas Internationalis
+Scienza e sapere: International Science Council, IUPAC, Association for Computing Machinery, AAAS, Linnean Society, British Academy, Premio Nobel
+
+## Alleanze militari
+Concetti: Patto di difesa, Casus foederis, Cobelligeranza, Sicurezza collettiva
+Storiche: Lega di Delo, Santa Alleanza, Potenze dell'Asse, Patto di Varsavia, SEATO, CENTO
+In vigore: CSTO, ANZUS, AUKUS, Trattato di Rio, Alleanza degli Stati del Sahel
+
+## Organizzazioni europee
+Politica: Consiglio d'Europa, OSCE, Unione per il Mediterraneo, Benelux, Consiglio nordico, Consiglio del mar Baltico, Gruppo di Visegrád, Comunità politica europea
+Economia: Unione economica e monetaria, EFTA, CEFTA, Banca europea per gli investimenti, BERS, Meccanismo europeo di stabilità, Cooperazione del mar Nero
+Scienza e tecnica: CERN, Agenzia spaziale europea, European Southern Observatory, Eurocontrol
+Spazio postsovietico: Comunità degli Stati Indipendenti, Unione economica eurasiatica, GUAM
+
+## Organizzazioni asiatiche
+Asia: ASEAN, Cooperazione di Shanghai SCO, SAARC, Cooperazione economica ECO, BIMSTEC
+Pacifico: APEC, RCEP, CPTPP, Forum delle isole del Pacifico
+Banche di sviluppo: Banca asiatica di sviluppo, Banca asiatica AIIB, Nuova banca di sviluppo
+
+## Organizzazioni americane
+Politica: Organizzazione degli Stati Americani, UNASUR, CELAC, Vertice delle Americhe
+Commercio: Mercosur, Comunità Caraibica, Comunità andina, Alleanza del Pacifico, NAFTA, USMCA
+Sviluppo e salute: Banca interamericana di sviluppo, CEPAL, Organizzazione sanitaria panamericana
+
+## Organizzazioni arabe e islamiche
+Politica: Lega araba, Organizzazione cooperazione islamica, Consiglio di cooperazione del Golfo, Unione del Maghreb arabo
+Economia: Banca islamica per lo sviluppo, OAPEC, D-8
+Cultura e religione: ICESCO, ALECSO, Lega musulmana mondiale
+
+## Regioni strategiche
+Concetti: Hinterland, Balcanizzazione, Stato senza sbocco al mare, Choke point, Enclave ed exclave
+Regioni polari: Consiglio artico, Rivendicazioni sull'Artico, Rivendicazioni sull'Antartide, Rotta del mare del Nord, Passaggio a nord-ovest
+Asia e Pacifico: Indo-Pacifico, Stretto di Taiwan, Prima catena di isole, Asia centrale, Triangolo d'oro
+Medio Oriente e Africa: Golfo Persico, Mezzaluna sciita, Corno d'Africa, Sahel, Grandi Laghi africani
+Europa orientale: Corridoio di Suwałki, Oblast' di Kaliningrad, Mar Nero, Caucaso, Balcani occidentali
+
+## Sicurezza internazionale
+Concetti: Studi sulla sicurezza, Sicurezza collettiva, Sicurezza umana, Sicurezza nazionale, Dilemma della sicurezza
+Ambiti: Sicurezza energetica, Sicurezza alimentare, Sicurezza marittima, Sicurezza ambientale
+Minacce: Proliferazione nucleare, Criminalità transnazionale, Traffico di armi, Pirateria, Guerra ibrida, Stato fallito
+Servizi di intelligence: National Security Agency, MI5, GRU, FSB, DGSE, BND, Shin Bet, ISI
+Istituti e forum: Conferenza sulla sicurezza di Monaco, Dialogo di Shangri-La, SIPRI
+
+## Gruppi armati
+Tipi: Paramilitari, Milizia, Insorti, Signore della guerra, Compagnia militare privata
+Medio Oriente: Partito dei Lavoratori del Kurdistan, Hamas, Huthi, Al-Qa'ida, Stato Islamico, Peshmerga
+Asia: Fronte Islamico Moro, Talebani, Tigri Tamil, Viet Cong, Khmer rossi
+Americhe: Esercito Zapatista, FARC, ELN, Sendero Luminoso, Tupamaros, Contras
+Africa: Boko Haram, Al-Shabaab, Esercito di resistenza del Signore, Umkhonto we Sizwe, Movimento 23 marzo
+Europa: ETA, IRA, Brigate Rosse, UCK
+
+## Governance digitale
+Chi governa la rete: ICANN, IETF, World Wide Web Consortium, Internet Governance Forum
+Potere e confini: Sovranità digitale, Grande firewall cinese, Splinternet, Divario digitale
+Competizione tecnologica: Corsa all'intelligenza artificiale, CHIPS Act, Guerra commerciale Cina-Stati Uniti
+Intelligenza artificiale: Vertice sulla sicurezza dell'IA, Istituti per la sicurezza dell'IA, Armi autonome letali

@@ -10,6 +10,9 @@ Leggi di Newton: Cinematica
 Energia e lavoro: Leggi di Newton
 Transizioni di fase: Temperatura e calore
 Rifrazione: Riflessione
+Rami della fisica
+Materia e interazioni
+Nomi e codici dei colori: Colore
 
 ## Intermedio
 Quantità di moto: Leggi di Newton
@@ -37,6 +40,8 @@ Dualismo onda-particella: Onde elettromagnetiche, Diffrazione, Quantità di moto
 Principio di indeterminazione: Dualismo onda-particella
 Radioattività: Energia e lavoro, Chimica/Atomo
 Fisica nucleare: Radioattività, Relatività ristretta
+Simmetrie e invarianti: Moto rotatorio
+Meccanica analitica: Moto rotatorio, Matematica/Equazioni differenziali
 
 ## Avanzato
 Meccanica statistica: Entropia, Probabilità e statistica/Distribuzioni

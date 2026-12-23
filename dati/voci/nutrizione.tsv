@@ -6,6 +6,8 @@
 	Vitamine	Vitamin	Vitamine	Vitamin	ok
 	Sali minerali	Minerals	Sali minerali	Mineral (nutrient)	ok
 	Fibre	Fibre	Fibra alimentare	Dietary fiber	ok
+	Composti bioattivi	Bioactive compounds	Composto fitochimico	Phytochemical	ok
+	Digestione e assorbimento	Digestion and absorption	Digestione	Digestion	ok
 	Energia:	Energy			ok
 	Calorie	Calories	Caloria	Calorie	ok
 	Metabolismo basale	Basal metabolic rate	Metabolismo basale	Basal metabolic rate	ok
@@ -16,6 +18,9 @@
 	Dieta vegetariana	Vegetarian diet	Vegetarianismo	Vegetarianism	ok
 	Dieta vegana	Vegan diet	Veganismo	Veganism	ok
 	Digiuno	Fasting	Digiuno	Fasting	ok
+	Diete dimagranti	Weight-loss diets		Dieting	ok
+	Diete terapeutiche	Therapeutic diets		Medical nutrition therapy	ok
+	Alimentazione nel mondo	Food around the world			ok
 	Fasi della vita:	Stages of life			ok
 	Alimentazione in gravidanza	Nutrition in pregnancy		Nutrition and pregnancy	ok
 	Alimentazione dei bambini	Child nutrition	Malnutrizione	Malnutrition	ok
@@ -32,6 +37,12 @@
 	Additivi alimentari	Food additives	Additivo alimentare	Food additive	ok
 	Conservazione degli alimenti	Food preservation	Conservazione degli alimenti	Food preservation	ok
 	Alimenti fermentati	Fermented foods		Fermentation in food processing	ok
+	Trasformazione degli alimenti	Food processing	Trasformazione agroalimentare	Food processing	ok
+	Scienza e società:	Science and society			ok
+	Scienza della nutrizione	Nutrition science	Scienza della nutrizione	Nutritional science	ok
+	Linee guida alimentari	Dietary guidelines			ok
+	Valutazione nutrizionale	Nutritional assessment			ok
+	Sostenibilità alimentare	Food sustainability		Sustainable food system	ok
 Proteine alimentari	Amminoacidi ramificati:	Branched-chain amino acids			ok
 Proteine alimentari	Leucina	Leucine	Leucina	Leucine	ok
 Proteine alimentari	Isoleucina	Isoleucine	Isoleucina	Isoleucine	ok
@@ -385,6 +396,7 @@ Idratazione	Vasopressina	Vasopressin	Vasopressina	Vasopressin	ok
 Idratazione	Aldosterone	Aldosterone	Aldosterone	Aldosterone	ok
 Idratazione	Sudorazione	Sweating	Sudorazione	Perspiration	ok
 Idratazione	Urina	Urine	Urina	Urine	ok
+Idratazione	Bere	Drinking		Drinking	ok
 Idratazione	Bevande:	Drinks			ok
 Idratazione	Acqua potabile	Drinking water	Acqua potabile	Drinking water	ok
 Idratazione	Acqua minerale	Mineral water	Acqua minerale	Mineral water	ok
@@ -392,6 +404,7 @@ Idratazione	Tè	Tea	Tè	Tea	ok
 Idratazione	Tisana	Herbal tea	Tisana	Herbal tea	ok
 Idratazione	Acqua di cocco	Coconut water	Acqua di cocco	Coconut water	ok
 Idratazione	Bevande isotoniche	Sports drinks	Sport drink	Sports drink	ok
+Idratazione	Bevanda	Drink	Bevanda	Drink	ok
 Idratazione	Squilibri:	Imbalances			ok
 Idratazione	Disidratazione	Dehydration	Disidratazione	Dehydration	ok
 Idratazione	Intossicazione da acqua	Water intoxication	Intossicazione acuta da acqua	Water intoxication	ok
@@ -481,6 +494,7 @@ Dieta vegetariana	Cucina buddhista	Buddhist cuisine	Cucina buddista	Buddhist cui
 Dieta vegetariana	Shojin ryori	Shojin ryori	Cucina buddista	Buddhist cuisine	ok
 Dieta vegetariana	Falafel	Falafel	Falafel	Falafel	ok
 Dieta vegetariana	Dal	Dal	Dal (gastronomia)	Dal	ok
+Dieta vegetariana	Cucina vegetariana	Vegetarian cuisine	Cucina vegetariana	Vegetarian cuisine	ok
 Dieta vegetariana	Ragioni:	Reasons			ok
 Dieta vegetariana	Etica animale	Animal ethics	Etica animale	Animal ethics	ok
 Dieta vegetariana	Impatto ambientale della carne	Environmental impact of meat	Impatto ambientale dell'industria dei cibi animali	Environmental impacts of animal agriculture	ok
@@ -609,6 +623,7 @@ Alimentazione dei bambini	Colostro	Colostrum	Colostro	Colostrum	ok
 Alimentazione dei bambini	Latte artificiale	Infant formula	Latte artificiale	Infant formula	ok
 Alimentazione dei bambini	Banca del latte	Milk bank	Banca del latte umano	Human milk bank	ok
 Alimentazione dei bambini	Biberon	Baby bottle	Biberon	Baby bottle	ok
+Alimentazione dei bambini	Allattamento tra uomo e animali	Human–animal breastfeeding		Human–animal breastfeeding	ok
 Alimentazione dei bambini	Svezzamento:	Weaning			ok
 Alimentazione dei bambini	Alimentazione complementare	Complementary feeding	Svezzamento	Weaning	ok
 Alimentazione dei bambini	Autosvezzamento	Baby-led weaning		Baby-led weaning	ok
@@ -794,6 +809,7 @@ Diabete	Diabete gestazionale	Gestational diabetes	Diabete mellito gestazionale	G
 Diabete	Prediabete	Prediabetes		Prediabetes	ok
 Diabete	Diabete MODY	MODY	MODY	Maturity-onset diabetes of the young	ok
 Diabete	Diabete LADA	LADA		Latent autoimmune diabetes in adults	ok
+Diabete	Diabete di tipo 3c	Type 3c diabetes		Type 3c diabetes	ok
 Diabete	Meccanismi:	Mechanisms			ok
 Diabete	Pancreas	Pancreas	Pancreas	Pancreas	ok
 Diabete	Isole di Langerhans	Islets of Langerhans	Isole di Langerhans	Pancreatic islets	ok
@@ -1098,3 +1114,232 @@ Alimenti fermentati	Fermentazione acetica	Acetic fermentation	Aceto	Vinegar	ok
 Alimenti fermentati	Probiotici	Probiotics	Probiotico	Probiotic	ok
 Alimenti fermentati	Colture starter	Starter cultures		Fermentation starter	ok
 Alimenti fermentati	Tè kombucha	Kombucha	Kombucha	Kombucha	ok
+Composti bioattivi	Polifenoli:	Polyphenols			ok
+Composti bioattivi	Flavonoidi	Flavonoids	Flavonoidi	Flavonoid	ok
+Composti bioattivi	Antociani	Anthocyanins	Antociani	Anthocyanin	ok
+Composti bioattivi	Catechine	Catechins	Catechina	Catechin	ok
+Composti bioattivi	Isoflavoni	Isoflavones		Isoflavone	ok
+Composti bioattivi	Quercetina	Quercetin	Quercetina	Quercetin	ok
+Composti bioattivi	Resveratrolo	Resveratrol	Resveratrolo	Resveratrol	ok
+Composti bioattivi	Curcumina	Curcumin	Curcumina	Curcumin	ok
+Composti bioattivi	Tannini	Tannins	Tannino	Tannin	ok
+Composti bioattivi	Carotenoidi:	Carotenoids			ok
+Composti bioattivi	Beta-carotene	Beta-carotene	Beta-carotene	Β-Carotene	ok
+Composti bioattivi	Licopene	Lycopene	Licopene	Lycopene	ok
+Composti bioattivi	Luteina	Lutein	Luteina	Lutein	ok
+Composti bioattivi	Zeaxantina	Zeaxanthin	Zeaxantina	Zeaxanthin	ok
+Composti bioattivi	Astaxantina	Astaxanthin	Astaxantina	Astaxanthin	ok
+Composti bioattivi	Composti solforati:	Sulphur compounds			ok
+Composti bioattivi	Glucosinolati	Glucosinolates	Glucosinolati	Glucosinolate	ok
+Composti bioattivi	Sulforafano	Sulforaphane	Sulforafano	Sulforaphane	ok
+Composti bioattivi	Allicina	Allicin	Allicina	Allicin	ok
+Composti bioattivi	Steroli e sostanze affini alle vitamine:	Sterols and vitamin-like substances			ok
+Composti bioattivi	Fitosteroli	Phytosterols	Fitosteroli	Phytosterol	ok
+Composti bioattivi	Colina	Choline	Colina	Choline	ok
+Composti bioattivi	Carnitina	Carnitine	Carnitina	Carnitine	ok
+Composti bioattivi	Taurina	Taurine	Taurina	Taurine	ok
+Composti bioattivi	Coenzima Q10	Coenzyme Q10	Ubidecarenone	Coenzyme Q10	ok
+Composti bioattivi	Inositolo	Inositol	Inositolo	Inositol	ok
+Composti bioattivi	Antinutrienti:	Antinutrients			ok
+Composti bioattivi	Acido fitico	Phytic acid	Acido fitico	Phytic acid	ok
+Composti bioattivi	Lectine	Lectins	Lectina	Lectin	ok
+Composti bioattivi	Acido ossalico	Oxalic acid	Acido ossalico	Oxalic acid	ok
+Composti bioattivi	Gozzigeni	Goitrogens	Goitrogeno	Goitrogen	ok
+Composti bioattivi	Inibitori della tripsina	Trypsin inhibitors		Trypsin inhibitor	ok
+Digestione e assorbimento	Tappe:	Stages			ok
+Digestione e assorbimento	Masticazione	Chewing	Masticazione	Chewing	ok
+Digestione e assorbimento	Deglutizione	Swallowing	Deglutizione	Swallowing	ok
+Digestione e assorbimento	Svuotamento gastrico	Gastric emptying		Gastrointestinal physiology	ok
+Digestione e assorbimento	Chimo	Chyme	Chimo	Chyme	ok
+Digestione e assorbimento	Peristalsi	Peristalsis	Peristalsi	Peristalsis	ok
+Digestione e assorbimento	Defecazione	Defecation	Defecazione	Defecation	ok
+Digestione e assorbimento	Enzimi e succhi:	Enzymes and juices			ok
+Digestione e assorbimento	Saliva	Saliva	Saliva	Saliva	ok
+Digestione e assorbimento	Amilasi	Amylase	Amilasi	Amylase	ok
+Digestione e assorbimento	Pepsina	Pepsin	Pepsina	Pepsin	ok
+Digestione e assorbimento	Lipasi	Lipase	Lipasi	Lipase	ok
+Digestione e assorbimento	Lattasi	Lactase	Lattasi	Lactase	ok
+Digestione e assorbimento	Bile	Bile	Bile	Bile	ok
+Digestione e assorbimento	Succo gastrico	Gastric acid	Succo gastrico	Gastric acid	ok
+Digestione e assorbimento	Succo pancreatico	Pancreatic juice	Succo pancreatico	Pancreatic juice	ok
+Digestione e assorbimento	Assorbimento:	Absorption			ok
+Digestione e assorbimento	Villi intestinali	Intestinal villi	Villo intestinale	Intestinal villus	ok
+Digestione e assorbimento	Chilomicroni	Chylomicrons	Chilomicroni	Chylomicron	ok
+Digestione e assorbimento	Vena porta	Portal vein	Vena porta	Portal vein	ok
+Digestione e assorbimento	Fattore intrinseco	Intrinsic factor	Fattore intrinseco	Intrinsic factor	ok
+Digestione e assorbimento	Flora intestinale:	Gut flora			ok
+Digestione e assorbimento	Microbiota intestinale	Gut microbiota	Microbiota intestinale	Gut microbiota	ok
+Digestione e assorbimento	Probiotici	Probiotics	Probiotico	Probiotic	ok
+Digestione e assorbimento	Prebiotici	Prebiotics	Prebiotico	Prebiotic (nutrition)	ok
+Digestione e assorbimento	Simbiotici	Synbiotics		Synbiotic	ok
+Digestione e assorbimento	Postbiotici	Postbiotics	Postbiotico	Postbiotic	ok
+Digestione e assorbimento	Asse intestino-cervello	Gut–brain axis	Psicobiotica	Gut–brain axis	ok
+Digestione e assorbimento	Disturbi:	Disorders			ok
+Digestione e assorbimento	Dispepsia	Dyspepsia	Dispepsia	Indigestion	ok
+Digestione e assorbimento	Reflusso gastroesofageo	Gastroesophageal reflux	Malattia da reflusso gastroesofageo	Gastroesophageal reflux disease	ok
+Digestione e assorbimento	Malassorbimento	Malabsorption	Malassorbimento	Malabsorption	ok
+Digestione e assorbimento	Sindrome dell'intestino corto	Short bowel syndrome	Sindrome dell'intestino corto	Short bowel syndrome	ok
+Digestione e assorbimento	Sovracrescita batterica intestinale	Small intestinal bacterial overgrowth	Sindrome da iperproliferazione batterica	Small intestinal bacterial overgrowth	ok
+Diete dimagranti	Pochi carboidrati:	Low in carbohydrates			ok
+Diete dimagranti	Dieta chetogenica	Ketogenic diet	Dieta chetogenica	Ketogenic diet	ok
+Diete dimagranti	Dieta Atkins	Atkins diet	Dieta Atkins	Atkins diet	ok
+Diete dimagranti	Dieta Dukan	Dukan diet		Dukan Diet	ok
+Diete dimagranti	Dieta a zona	Zone diet	Metodo alimentare Zona	Zone diet	ok
+Diete dimagranti	Paleodieta	Paleolithic diet	Paleodieta	Paleolithic diet	ok
+Diete dimagranti	Dieta South Beach	South Beach Diet		South Beach Diet	ok
+Diete dimagranti	Dieta carnivora	Carnivore diet		Carnivore diet	ok
+Diete dimagranti	Metodi e prodotti:	Methods and products			ok
+Diete dimagranti	Dieta ipocalorica estrema	Very-low-calorie diet		Very-low-calorie diet	ok
+Diete dimagranti	Sostituti del pasto	Meal replacements	Sostituto del pasto	Meal replacement	ok
+Diete dimagranti	WeightWatchers	WeightWatchers		WW International	ok
+Diete dimagranti	Anoressizzanti	Anorectics	Anoressizzante	Anorectic	ok
+Diete dimagranti	Mode e critiche:	Fads and criticism			ok
+Diete dimagranti	Diete alla moda	Fad diets		Fad diet	ok
+Diete dimagranti	Dieta detox	Detox diet		Detoxification (alternative medicine)	ok
+Diete dimagranti	Dieta del gruppo sanguigno	Blood type diet	Dieta del gruppo sanguigno	Blood type diet	ok
+Diete dimagranti	Dieta alcalina	Alkaline diet	Dieta alcalina	Alkaline diet	ok
+Diete dimagranti	Dieta del cavolo	Cabbage soup diet		Cabbage soup diet	ok
+Diete dimagranti	Cultura della dieta	Diet culture		Diet culture	ok
+Diete dimagranti	Rapporto con il cibo:	Relationship with food			ok
+Diete dimagranti	Alimentazione intuitiva	Intuitive eating		Intuitive eating	ok
+Diete dimagranti	Alimentazione emotiva	Emotional eating		Emotional eating	ok
+Diete dimagranti	Ortoressia	Orthorexia nervosa	Ortoressia	Orthorexia nervosa	ok
+Diete dimagranti	Effetto yo-yo	Yo-yo effect	Effetto yo-yo	Weight cycling	ok
+Diete terapeutiche	Cuore e reni:	Heart and kidneys			ok
+Diete terapeutiche	Dieta DASH	DASH diet		DASH diet	ok
+Diete terapeutiche	Dieta iposodica	Low-sodium diet		Low sodium diet	ok
+Diete terapeutiche	Dieta ipoproteica	Low-protein diet		Low-protein diet	ok
+Diete terapeutiche	Dieta ipolipidica	Low-fat diet		Low-fat diet	ok
+Diete terapeutiche	Portfolio diet	Portfolio diet		Portfolio diet	ok
+Diete terapeutiche	Intestino:	Gut			ok
+Diete terapeutiche	Dieta senza glutine	Gluten-free diet		Gluten-free diet	ok
+Diete terapeutiche	Dieta a basso contenuto di FODMAP	Low-FODMAP diet		Low-FODMAP diet	ok
+Diete terapeutiche	Dieta a basso residuo	Low-residue diet		Low-fiber/low-residue diet	ok
+Diete terapeutiche	Dieta ad alto contenuto di fibre	High-fibre diet	Fibra alimentare	Dietary fiber	ok
+Diete terapeutiche	Dieta liquida	Liquid diet		Liquid diet	ok
+Diete terapeutiche	Nutrizione artificiale:	Artificial nutrition			ok
+Diete terapeutiche	Nutrizione parenterale	Parenteral nutrition	Nutrizione parenterale	Parenteral nutrition	ok
+Diete terapeutiche	Sondino nasogastrico	Nasogastric tube		Gastric intubation	ok
+Diete terapeutiche	Gastrostomia endoscopica	Percutaneous endoscopic gastrostomy	Gastrostomia endoscopica percutanea	Percutaneous endoscopic gastrostomy	ok
+Diete terapeutiche	Alimenti a fini medici speciali	Medical foods		Medical food	ok
+Alimentazione nel mondo	Alimenti di base:	Staple foods			ok
+Alimentazione nel mondo	Riso	Rice	Riso (alimento)	Rice	ok
+Alimentazione nel mondo	Mais	Maize	Zea mays	Maize	ok
+Alimentazione nel mondo	Frumento	Wheat	Triticum	Wheat	ok
+Alimentazione nel mondo	Sorgo	Sorghum	Sorghum bicolor	Sorghum	ok
+Alimentazione nel mondo	Miglio	Millet		Millet	ok
+Alimentazione nel mondo	Manioca	Cassava	Manihot esculenta	Cassava	ok
+Alimentazione nel mondo	Igname	Yam	Igname	Yam (vegetable)	ok
+Alimentazione nel mondo	Taro	Taro	Colocasia esculenta	Taro	ok
+Alimentazione nel mondo	Diete tradizionali:	Traditional diets			ok
+Alimentazione nel mondo	Dieta inuit	Inuit diet		Inuit cuisine	ok
+Alimentazione nel mondo	Dieta di Okinawa	Okinawa diet		Okinawa diet	ok
+Alimentazione nel mondo	Dieta nordica	Nordic diet	Nuova cucina nordica	Nordic cuisine	ok
+Alimentazione nel mondo	Dieta sattvica	Sattvic diet		Sattvic diet	ok
+Alimentazione nel mondo	Dietetica cinese	Chinese food therapy	Dietetica cinese	Chinese food therapy	ok
+Alimentazione nel mondo	Dieta occidentale	Western pattern diet		Western pattern diet	ok
+Alimentazione nel mondo	Pratiche:	Practices			ok
+Alimentazione nel mondo	Nixtamalizzazione	Nixtamalization		Nixtamalization	ok
+Alimentazione nel mondo	Entomofagia	Entomophagy	Entomofagia	Entomophagy	ok
+Alimentazione nel mondo	Geofagia	Geophagia	Geofagia	Geophagia	ok
+Alimentazione nel mondo	Regole religiose:	Religious rules			ok
+Alimentazione nel mondo	Kasherut	Kashrut	Casherut	Kashrut	ok
+Alimentazione nel mondo	Halal	Halal	Ḥalāl	Halal	ok
+Alimentazione nel mondo	Alimentazione giainista	Jain diet		Jain vegetarianism	ok
+Alimentazione nel mondo	Tabù alimentari	Food taboos	Tabù alimentare	Food and drink prohibitions	ok
+Trasformazione degli alimenti	Gradi di trasformazione:	Degrees of processing			ok
+Trasformazione degli alimenti	Classificazione NOVA	Nova classification		Nova classification	ok
+Trasformazione degli alimenti	Alimenti ultra-processati	Ultra-processed food	Cibi ultralavorati	Ultra-processed food	ok
+Trasformazione degli alimenti	Alimenti integrali	Whole foods		Whole food	ok
+Trasformazione degli alimenti	Cibo spazzatura	Junk food	Cibo spazzatura	Junk food	ok
+Trasformazione degli alimenti	Fast food	Fast food	Fast food	Fast food	ok
+Trasformazione degli alimenti	Piatti pronti	Ready meals		Frozen meal	ok
+Trasformazione degli alimenti	Tecniche:	Techniques			ok
+Trasformazione degli alimenti	Macinazione	Milling	Mulino	Mill (grinding)	ok
+Trasformazione degli alimenti	Estrusione degli alimenti	Food extrusion		Food extrusion	ok
+Trasformazione degli alimenti	Omogeneizzazione	Homogenisation	Omogeneizzazione	Homogenization (chemistry)	ok
+Trasformazione degli alimenti	Germinazione	Sprouting		Sprouting	ok
+Trasformazione degli alimenti	Reazione di Maillard	Maillard reaction	Reazione di Maillard	Maillard reaction	ok
+Trasformazione degli alimenti	Alimenti arricchiti e speciali:	Enriched and special foods			ok
+Trasformazione degli alimenti	Alimenti funzionali	Functional foods	Alimento funzionale	Functional food	ok
+Trasformazione degli alimenti	Alimenti fortificati	Fortified foods		Food fortification	ok
+Trasformazione degli alimenti	Integratori alimentari	Dietary supplements	Integratore alimentare	Dietary supplement	ok
+Trasformazione degli alimenti	Alimenti geneticamente modificati	Genetically modified food		Genetically modified food	ok
+Trasformazione degli alimenti	Superfood	Superfood	Superalimento	Superfood	ok
+Trasformazione degli alimenti	Nutraceutica	Nutraceuticals	Nutraceutica	Nutraceutical	ok
+Scienza della nutrizione	Discipline e professioni:	Branches and professions			ok
+Scienza della nutrizione	Nutrizione umana	Human nutrition		Human nutrition	ok
+Scienza della nutrizione	Dietetica	Dietetics	Dietetica	Dietetics	ok
+Scienza della nutrizione	Nutrizione clinica	Clinical nutrition		Clinical nutrition	ok
+Scienza della nutrizione	Nutrigenomica	Nutrigenomics		Nutrigenomics	ok
+Scienza della nutrizione	Epidemiologia nutrizionale	Nutritional epidemiology		Nutritional epidemiology	ok
+Scienza della nutrizione	Scienza degli alimenti	Food science	Scienza dell'alimentazione	Food science	ok
+Scienza della nutrizione	Dietista	Dietitian	Dietista	Dietitian	ok
+Scienza della nutrizione	Nutrizionista	Nutritionist	Nutrizionista	Nutritionist	ok
+Scienza della nutrizione	Metodi:	Methods			ok
+Scienza della nutrizione	Diario alimentare	Food diary		Dieting	ok
+Scienza della nutrizione	Questionario di frequenza alimentare	Food frequency questionnaire		Food frequency questionnaire	ok
+Scienza della nutrizione	Acqua doppiamente marcata	Doubly labelled water	Acqua doppiamente marcata	Doubly labeled water	ok
+Scienza della nutrizione	Bilancio azotato	Nitrogen balance		Nitrogen balance	ok
+Scienza della nutrizione	Studi storici:	Landmark studies			ok
+Scienza della nutrizione	Minnesota Starvation Experiment	Minnesota Starvation Experiment		Minnesota Starvation Experiment	ok
+Scienza della nutrizione	Seven Countries Study	Seven Countries Study		Seven Countries Study	ok
+Scienza della nutrizione	Women's Health Initiative	Women's Health Initiative		Women's Health Initiative	ok
+Scienza della nutrizione	Studio PREDIMED	PREDIMED study	Dieta mediterranea	Predimed	ok
+Linee guida alimentari	Riferimenti:	Reference values			ok
+Linee guida alimentari	Livelli di assunzione di riferimento	Dietary reference intakes	Dose giornaliera consigliata	Dietary Reference Intake	ok
+Linee guida alimentari	Livello massimo tollerabile	Tolerable upper intake level	Dose giornaliera consigliata	Dietary Reference Intake	ok
+Linee guida alimentari	Dose giornaliera di riferimento	Reference daily intake		Reference Daily Intake	ok
+Linee guida alimentari	Nutriente essenziale	Essential nutrient	Principi nutritivi	Nutrient	ok
+Linee guida alimentari	Guide visive:	Visual guides			ok
+Linee guida alimentari	Piramide alimentare	Food pyramid	Piramide alimentare (dietetica umana)	Food pyramid (nutrition)	ok
+Linee guida alimentari	MyPlate	MyPlate		MyPlate	ok
+Linee guida alimentari	Eatwell Guide	Eatwell Guide		Eatwell Guide	ok
+Linee guida alimentari	Guida alimentare canadese	Canada's Food Guide		Canada's Food Guide	ok
+Linee guida alimentari	Raccomandazioni:	Recommendations			ok
+Linee guida alimentari	Dieta sana	Healthy diet		Healthy diet	ok
+Linee guida alimentari	Cinque al giorno	5 A Day		5 A Day	ok
+Linee guida alimentari	Gruppi alimentari	Food groups		Food group	ok
+Linee guida alimentari	Porzione	Serving size		Serving size	ok
+Linee guida alimentari	Dieta della salute planetaria	Planetary health diet		Planetary health diet	ok
+Valutazione nutrizionale	Misure del corpo:	Body measurements			ok
+Valutazione nutrizionale	Antropometria	Anthropometry	Antropometria	Anthropometry	ok
+Valutazione nutrizionale	Indice di massa corporea	Body mass index	Indice di massa corporea	Body mass index	ok
+Valutazione nutrizionale	Circonferenza della vita	Waist circumference	Vita (anatomia)	Waist	ok
+Valutazione nutrizionale	Rapporto vita-altezza	Waist-to-height ratio		Waist-to-height ratio	ok
+Valutazione nutrizionale	Forza di presa	Grip strength		Grip strength	ok
+Valutazione nutrizionale	Composizione corporea:	Body composition			ok
+Valutazione nutrizionale	Percentuale di grasso corporeo	Body fat percentage	Massa grassa	Body fat percentage	ok
+Valutazione nutrizionale	Massa magra	Lean body mass	Massa magra	Lean body mass	ok
+Valutazione nutrizionale	Bioimpedenziometria	Bioelectrical impedance analysis	Bioimpedenziometria	Bioelectrical impedance analysis	ok
+Valutazione nutrizionale	Densitometria DEXA	DEXA scan	Osteodensitometria	Dual-energy X-ray absorptiometry	ok
+Valutazione nutrizionale	Pesata idrostatica	Hydrostatic weighing		Hydrostatic weighing	ok
+Valutazione nutrizionale	Esami del sangue:	Blood tests			ok
+Valutazione nutrizionale	Albumina sierica	Serum albumin		Human serum albumin	ok
+Valutazione nutrizionale	Prealbumina	Prealbumin	Transtiretina	Transthyretin	ok
+Valutazione nutrizionale	Transferrina	Transferrin	Transferrina	Transferrin	ok
+Valutazione nutrizionale	Ferritina	Ferritin	Ferritina	Ferritin	ok
+Valutazione nutrizionale	Emoglobina glicata	Glycated haemoglobin	Emoglobina glicata	Glycated hemoglobin	ok
+Sostenibilità alimentare	Impronta del cibo:	Food footprint			ok
+Sostenibilità alimentare	Chilometri alimentari	Food miles	Chilometro zero	Food miles	ok
+Sostenibilità alimentare	Acqua virtuale	Virtual water	Acqua virtuale	Virtual water	ok
+Sostenibilità alimentare	Impatto ambientale della carne	Environmental impact of meat	Impatto ambientale dell'industria dei cibi animali	Environmental impacts of animal agriculture	ok
+Sostenibilità alimentare	Spreco alimentare	Food waste	Spreco alimentare	Food loss and waste	ok
+Sostenibilità alimentare	Impronta di carbonio	Carbon footprint	Impronta di carbonio	Carbon footprint	ok
+Sostenibilità alimentare	Nuove fonti:	New sources			ok
+Sostenibilità alimentare	Carne coltivata	Cultured meat	Carne coltivata	Cultured meat	ok
+Sostenibilità alimentare	Novel food	Novel food	Nuovi alimenti	Novel food	ok
+Sostenibilità alimentare	Insetti come cibo	Insects as food		Insects as food	ok
+Sostenibilità alimentare	Fermentazione di precisione	Precision fermentation		Precision fermentation	ok
+Sostenibilità alimentare	Alternative alla carne	Meat alternatives		Meat alternative	ok
+Sostenibilità alimentare	Accesso al cibo:	Access to food			ok
+Sostenibilità alimentare	Sicurezza alimentare	Food security	Sicurezza alimentare	Food security	ok
+Sostenibilità alimentare	Sovranità alimentare	Food sovereignty	Sovranità alimentare	Food sovereignty	ok
+Sostenibilità alimentare	Diritto al cibo	Right to food	Diritto al cibo	Right to food	ok
+Sostenibilità alimentare	Banco alimentare	Food bank	Banco alimentare	Food bank	ok
+Sostenibilità alimentare	Deserti alimentari	Food deserts	Deserto alimentare	Food desert	ok
+Sostenibilità alimentare	Modelli alternativi:	Alternative models			ok
+Sostenibilità alimentare	Slow Food	Slow Food	Slow Food	Slow Food	ok
+Sostenibilità alimentare	Filiera corta	Short food supply chain	Filiera corta	Short food supply chains	ok
+Sostenibilità alimentare	Agroecologia	Agroecology	Agroecologia	Agroecology	ok
+Sostenibilità alimentare	Chilometro zero	Local food		Local food	ok

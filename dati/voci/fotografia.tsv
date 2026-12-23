@@ -1,28 +1,68 @@
 	Fotografia	Photography	Fotografia	Photography	ok
 	Tecnica:	Technique			ok
+	Fotocamere	Cameras		Camera	ok
 	Esposizione	Exposure	Esposizione (fotografia)	Exposure (photography)	ok
 	Diaframma	Aperture		Aperture	ok
 	Tempo di posa	Shutter speed		Shutter speed	ok
 	Obiettivi	Lenses	Obiettivo (fotografia)	Camera lens	ok
 	Luce	Light	Luce	Light	ok
+	Composizione fotografica	Photographic composition	Composizione (arte)	Composition (visual arts)	ok
 	Generi:	Genres			ok
 	Ritratto fotografico	Portrait photography	Ritratto (fotografia)	Portrait photography	ok
 	Fotografia di paesaggio	Landscape photography	Fotografia paesaggistica	Landscape photography	ok
 	Fotografia di strada	Street photography	Street photography	Street photography	ok
 	Reportage	Reportage	Reportage	Reportage	ok
+	Fotografia di guerra	War photography	Fotografia di guerra	War photography	ok
 	Fotografia di moda	Fashion photography	Fotografia di moda	Fashion photography	ok
+	Fotografia d'arte	Fine-art photography	Fotografia d'arte	Fine-art photography	ok
+	Natura e scienza:	Nature and science			ok
 	Macrofotografia	Macro photography	Macrofotografia	Macro photography	ok
+	Fotografia naturalistica	Wildlife photography		Wildlife photography	ok
+	Astrofotografia	Astrophotography	Astrofotografia	Astrophotography	ok
+	Fotografia scientifica	Scientific photography			ok
 	Procedimenti:	Processes			ok
 	Dagherrotipo	Daguerreotype	Dagherrotipia	Daguerreotype	ok
 	Pellicola	Film stock	Pellicola fotografica	Photographic film	ok
 	Camera oscura	Darkroom	Camera oscura (sviluppo fotografico)	Darkroom	ok
+	Fotografia a colori	Colour photography		Color photography	ok
 	Fotografia digitale	Digital photography	Fotografia digitale	Digital photography	ok
 	Fotoritocco	Photo retouching		Photograph manipulation	ok
 	Storia:	History			ok
 	Origini della fotografia	Origins of photography	Storia della fotografia	History of photography	ok
 	Pittorialismo	Pictorialism	Pittorialismo	Pictorialism	ok
+	Fotografia modernista	Modernist photography	Fotografia diretta	Straight photography	ok
 	Fotografia umanista	Humanist photography	Fotografia umanista	Humanist photography	ok
 	Fotografia concettuale	Conceptual photography		Conceptual photography	ok
+Fotocamere	Tipi:	Types			ok
+Fotocamere	Banco ottico	View camera	Banco ottico	View camera	ok
+Fotocamere	Reflex monobiettivo	Single-lens reflex camera	Reflex a obiettivo singolo	Single-lens reflex camera	ok
+Fotocamere	Reflex biottica	Twin-lens reflex camera	Reflex biottica	Twin-lens reflex camera	ok
+Fotocamere	Fotocamera a telemetro	Rangefinder camera	Fotocamera a telemetro	Rangefinder camera	ok
+Fotocamere	Mirrorless	Mirrorless camera	EVIL	Mirrorless camera	ok
+Fotocamere	Compatta	Point-and-shoot camera	Fotocamera compatta	Point-and-shoot camera	ok
+Fotocamere	Fotocamera panoramica	Panoramic camera	Fotografia panoramica	Panoramic photography	ok
+Fotocamere	Parti:	Parts			ok
+Fotocamere	Mirino	Viewfinder	Mirino (fotografia)	Viewfinder	ok
+Fotocamere	Otturatore	Shutter	Otturatore (fotografia)	Shutter (photography)	ok
+Fotocamere	Pentaprisma	Pentaprism	Pentaprisma	Pentaprism	ok
+Fotocamere	Schermo di messa a fuoco	Focusing screen		Focusing screen	ok
+Fotocamere	Slitta a contatto caldo	Hot shoe		Hot shoe	ok
+Fotocamere	Dorso digitale	Digital camera back	Dorso digitale	Digital camera back	ok
+Fotocamere	Modelli storici:	Historic models			ok
+Fotocamere	Kodak Brownie	Kodak Brownie	Brownie (fotocamera)	Kodak Brownie	ok
+Fotocamere	Leica I	Leica I	Leica	Leica Camera	ok
+Fotocamere	Rolleiflex	Rolleiflex	Rolleiflex	Rolleiflex	ok
+Fotocamere	Hasselblad	Hasselblad	Hasselblad	Hasselblad	ok
+Fotocamere	Nikon F	Nikon F	Nikon F	Nikon F	ok
+Fotocamere	Polaroid SX-70	Polaroid SX-70	Polaroid SX-70	Polaroid SX-70	ok
+Fotocamere	Instamatic	Instamatic		Instamatic	ok
+Fotocamere	Speed Graphic	Speed Graphic		Speed Graphic	ok
+Fotocamere	Usi particolari:	Special uses			ok
+Fotocamere	Telecamera nascosta	Hidden camera		Hidden camera	ok
+Fotocamere	Fotocamera stenopeica	Pinhole camera		Pinhole camera	ok
+Fotocamere	Fototrappola	Camera trap	Fototrappolaggio	Camera trap	ok
+Fotocamere	Fotocamera stereoscopica	Stereo camera	Fotocamera stereoscopica	Stereo camera	ok
+Fotocamere	Fotocamera spia	Spy camera		Subminiature photography	ok
 Esposizione	Triangolo dell'esposizione:	Exposure triangle			ok
 Esposizione	Diaframma	Aperture		Aperture	ok
 Esposizione	Tempo di posa	Shutter speed		Shutter speed	ok
@@ -187,6 +227,26 @@ Luce	High key	High-key lighting		High-key lighting	ok
 Luce	Low key	Low-key lighting	Low-key	Low-key lighting	ok
 Luce	Luce a farfalla	Butterfly lighting	Ritratto (fotografia)	Portrait photography	ok
 Luce	Luce di riempimento	Fill light	Luce di riempimento	Fill light	ok
+Composizione fotografica	Regole:	Rules			ok
+Composizione fotografica	Regola dei terzi	Rule of thirds	Regola dei terzi	Rule of thirds	ok
+Composizione fotografica	Inquadratura	Framing	Piano (fotografia)	Framing (visual arts)	ok
+Composizione fotografica	Spazio negativo	Negative space		Negative space	ok
+Composizione fotografica	Rapporto d'aspetto	Aspect ratio	Rapporto d'aspetto	Aspect ratio (image)	ok
+Composizione fotografica	Regola dello spazio	Lead room		Lead room	ok
+Composizione fotografica	Punto di vista	Viewpoint		Camera angle	ok
+Composizione fotografica	Inquadrature:	Shots			ok
+Composizione fotografica	Primo piano	Close-up	Primo piano	Close-up	ok
+Composizione fotografica	Campo lungo	Long shot		Wide shot	ok
+Composizione fotografica	Ripresa dal basso	Low-angle shot		Low-angle shot	ok
+Composizione fotografica	Ripresa dall'alto	High-angle shot		High-angle shot	ok
+Composizione fotografica	Inquadratura obliqua	Dutch angle	Angolo olandese	Dutch angle	ok
+Composizione fotografica	Veduta a volo d'uccello	Bird's-eye view		Bird's-eye view	ok
+Composizione fotografica	Effetti:	Effects			ok
+Composizione fotografica	Silhouette	Silhouette	Silhouette	Silhouette	ok
+Composizione fotografica	Controluce	Backlighting		Backlighting (lighting design)	ok
+Composizione fotografica	Prospettiva forzata	Forced perspective	Prospettiva forzata	Forced perspective	ok
+Composizione fotografica	Bianco e nero	Black-and-white	Bianco e nero	Black and white	ok
+Composizione fotografica	Compressione prospettica	Perspective distortion	Distorsione prospettica	Perspective distortion	ok
 Ritratto fotografico	Forme:	Forms			ok
 Ritratto fotografico	Ritratto ambientato	Environmental portrait		Environmental portrait	ok
 Ritratto fotografico	Ritratto in studio	Studio portrait	Ritratto (fotografia)	Portrait photography	ok
@@ -310,6 +370,7 @@ Reportage	Tank Man	Tank Man	Rivoltoso Sconosciuto	Tank Man	ok
 Reportage	Earthrise	Earthrise	Sorgere della Terra	Earthrise	ok
 Reportage	Pranzo in cima a un grattacielo	Lunch atop a Skyscraper	Lunch atop a Skyscraper	Lunch atop a Skyscraper	ok
 Reportage	La bambina e l'avvoltoio	The Vulture and the Little Girl		The Vulture and the Little Girl	ok
+Reportage	The Falling Man	The Falling Man	The Falling Man	The Falling Man	ok
 Reportage	Premi:	Awards			ok
 Reportage	World Press Photo	World Press Photo	World Press Photo	World Press Photo	ok
 Reportage	Premio Pulitzer	Pulitzer Prize	Premio Pulitzer	Pulitzer Prize	ok
@@ -321,6 +382,26 @@ Reportage	Fotografia manipolata	Photo manipulation		Photograph manipulation	ok
 Reportage	Fotografie in posa	Staged photographs		Staged photography	ok
 Reportage	Giornalismo embedded	Embedded journalism		Embedded journalism	ok
 Reportage	Consenso	Consent		Model release	ok
+Fotografia di guerra	Seconda guerra mondiale:	Second World War			ok
+Fotografia di guerra	Into the Jaws of Death	Into the Jaws of Death		Into the Jaws of Death	ok
+Fotografia di guerra	Kombat	Kombat	Kombat (fotografia)	Kombat (photograph)	ok
+Fotografia di guerra	Kozarčanka	Kozarčanka	Kozarčanka	Kozarčanka	ok
+Fotografia di guerra	Bandiera della Vittoria sul Reichstag	Raising a Flag over the Reichstag	La Bandiera della Vittoria sul Reichstag	Raising a Flag over the Reichstag	ok
+Fotografia di guerra	V-J Day in Times Square	V-J Day in Times Square		V-J Day in Times Square	ok
+Fotografia di guerra	Alzabandiera a Iwo Jima	Raising the Flag on Iwo Jima	Raising the Flag on Iwo Jima	Raising the Flag on Iwo Jima	ok
+Fotografia di guerra	Shoah:	The Holocaust			ok
+Fotografia di guerra	Album di Auschwitz	Auschwitz Album	Auschwitz Album	Auschwitz Album	ok
+Fotografia di guerra	Fotografia di Ivanhorod	Ivanhorod Einsatzgruppen photograph		Ivanhorod Einsatzgruppen photograph	ok
+Fotografia di guerra	Bambino del ghetto di Varsavia	Warsaw Ghetto boy	Bambini del ghetto di Varsavia	Warsaw Ghetto boy	ok
+Fotografia di guerra	Fotografie del Sonderkommando	Sonderkommando photographs	Foto del Sonderkommando	Sonderkommando photographs	ok
+Fotografia di guerra	Rapporto Stroop	Stroop Report	Rapporto Stroop	Stroop Report	ok
+Fotografia di guerra	Altri conflitti:	Other conflicts			ok
+Fotografia di guerra	Bloody Saturday	Bloody Saturday		Bloody Saturday (photograph)	ok
+Fotografia di guerra	La valle dell'ombra della morte	The Valley of the Shadow of Death		Valley of the Shadow of Death (Roger Fenton)	ok
+Fotografia di guerra	A Harvest of Death	A Harvest of Death		A Harvest of Death	ok
+Fotografia di guerra	Morte di un miliziano	The Falling Soldier		The Falling Soldier	ok
+Fotografia di guerra	The Terror of War	The Terror of War		The Terror of War	ok
+Fotografia di guerra	Esecuzione a Saigon	Saigon Execution		Saigon Execution	ok
 Fotografia di moda	Riviste:	Magazines			ok
 Fotografia di moda	Vogue	Vogue	Vogue	Vogue (magazine)	ok
 Fotografia di moda	Harper's Bazaar	Harper's Bazaar	Harper's Bazaar	Harper's Bazaar	ok
@@ -353,6 +434,25 @@ Fotografia di moda	Ritocco digitale	Digital retouching		Photograph manipulation	
 Fotografia di moda	Immagine corporea	Body image		Body image	ok
 Fotografia di moda	Calendario Pirelli	Pirelli Calendar	Calendario Pirelli	Pirelli Calendar	ok
 Fotografia di moda	Heroin chic	Heroin chic		Heroin chic	ok
+Fotografia d'arte	Generi:	Genres			ok
+Fotografia d'arte	Fotografia astratta	Abstract photography	Fotografia astratta	Abstract photography	ok
+Fotografia d'arte	Nudo fotografico	Nude photography	Fotografia di nudo	Nude photography	ok
+Fotografia d'arte	Natura morta fotografica	Still life photography	Still life (fotografia)	Still life photography	ok
+Fotografia d'arte	Fotografia in bianco e nero	Monochrome photography	Fotografia monocromatica	Monochrome photography	ok
+Fotografia d'arte	Vernacolare	Vernacular photography		Vernacular photography	ok
+Fotografia d'arte	Opere:	Works			ok
+Fotografia d'arte	Le Violon d'Ingres	Le Violon d'Ingres	Il violino d'Ingres	Le Violon d'Ingres	ok
+Fotografia d'arte	Noire et Blanche	Noire et Blanche	Noire et Blanche	Noire et Blanche	ok
+Fotografia d'arte	Pepper No. 30	Pepper No. 30		Pepper No. 30	ok
+Fotografia d'arte	Rhein II	Rhein II	Rhein II	Rhein II	ok
+Fotografia d'arte	The Ballad of Sexual Dependency	The Ballad of Sexual Dependency		The Ballad of Sexual Dependency	ok
+Fotografia d'arte	Luoghi e istituzioni:	Places and institutions			ok
+Fotografia d'arte	Galleria 291	291		291 (art gallery)	ok
+Fotografia d'arte	Aperture	Aperture	Aperture (rivista)	Aperture (magazine)	ok
+Fotografia d'arte	Rencontres d'Arles	Rencontres d'Arles	Rencontres d'Arles	Rencontres d'Arles	ok
+Fotografia d'arte	Paris Photo	Paris Photo		Paris Photo	ok
+Fotografia d'arte	International Center of Photography	International Center of Photography	International Center of Photography	International Center of Photography	ok
+Fotografia d'arte	Libro fotografico	Photo-book	Fotolibro	Photo book	ok
 Macrofotografia	Ingrandimento:	Magnification			ok
 Macrofotografia	Rapporto di riproduzione	Reproduction ratio	Macrofotografia	Macro photography	ok
 Macrofotografia	Primo piano	Close-up	Primo piano	Close-up	ok
@@ -384,6 +484,60 @@ Macrofotografia	Fotografia forense	Forensic photography		Forensic photography	ok
 Macrofotografia	Fotografia medica	Medical photography		Medical photography	ok
 Macrofotografia	Nikon Small World	Nikon Small World		Nikon Instruments	ok
 Macrofotografia	Fotografia ultravioletta	Ultraviolet photography		Ultraviolet photography	ok
+Fotografia naturalistica	Soggetti:	Subjects			ok
+Fotografia naturalistica	Fotografia subacquea	Underwater photography	Fotografia subacquea	Underwater photography	ok
+Fotografia naturalistica	Fotografia di uccelli	Bird photography		Wildlife photography	ok
+Fotografia naturalistica	Fotografia della natura	Nature photography	Fotografia naturalistica	Nature photography	ok
+Fotografia naturalistica	Attrezzatura e tecniche:	Equipment and techniques			ok
+Fotografia naturalistica	Teleobiettivo	Telephoto lens	Teleobiettivo	Telephoto lens	ok
+Fotografia naturalistica	Capanno	Bird hide		Bird hide	ok
+Fotografia naturalistica	Fototrappola	Camera trap	Fototrappolaggio	Camera trap	ok
+Fotografia naturalistica	Mimetismo	Camouflage	Camuffamento	Camouflage	ok
+Fotografia naturalistica	Premi e riviste:	Awards and magazines			ok
+Fotografia naturalistica	Wildlife Photographer of the Year	Wildlife Photographer of the Year	Wildlife Photographer of the Year	Wildlife Photographer of the Year	ok
+Fotografia naturalistica	National Geographic	National Geographic	National Geographic	National Geographic	ok
+Fotografia naturalistica	Selfie della scimmia	Monkey selfie	Autoscatto del macaco	Monkey selfie copyright dispute	ok
+Astrofotografia	Immagini celebri:	Famous images			ok
+Astrofotografia	Blue Marble	The Blue Marble	Blue Marble	The Blue Marble	ok
+Astrofotografia	Pale Blue Dot	Pale Blue Dot	Pale Blue Dot	Pale Blue Dot	ok
+Astrofotografia	Earthrise	Earthrise	Sorgere della Terra	Earthrise	ok
+Astrofotografia	Pilastri della Creazione	Pillars of Creation	Pilastri della Creazione	Pillars of Creation	ok
+Astrofotografia	Hubble Ultra-Deep Field	Hubble Ultra-Deep Field	Campo ultra profondo di Hubble	Hubble Ultra-Deep Field	ok
+Astrofotografia	The Day the Earth Smiled	The Day the Earth Smiled	Il Giorno in cui la Terra sorrise	The Day the Earth Smiled	ok
+Astrofotografia	Ritratto di famiglia	Family Portrait	Ritratto di famiglia (Voyager)	Family Portrait (Voyager)	ok
+Astrofotografia	Strumenti:	Instruments			ok
+Astrofotografia	Astrografo	Astrograph	Astrografo	Astrograph	ok
+Astrofotografia	Montatura equatoriale	Equatorial mount	Montatura equatoriale	Equatorial mount	ok
+Astrofotografia	Camera Schmidt	Schmidt camera	Telescopio Schmidt	Schmidt camera	ok
+Astrofotografia	Sensore CCD	CCD	Dispositivo ad accoppiamento di carica	Charge-coupled device	ok
+Astrofotografia	Telescopio spaziale	Space telescope	Telescopio spaziale	Space telescope	ok
+Astrofotografia	Tecniche e soggetti:	Techniques and subjects			ok
+Astrofotografia	Scia stellare	Star trail		Star trail	ok
+Astrofotografia	Lucky imaging	Lucky imaging	Lucky imaging	Lucky imaging	ok
+Astrofotografia	Via Lattea	Milky Way	Via Lattea	Milky Way	ok
+Astrofotografia	Aurora polare	Aurora	Aurora polare	Aurora	ok
+Astrofotografia	Eclissi solare	Solar eclipse	Eclissi solare	Solar eclipse	ok
+Astrofotografia	Analemma	Analemma	Analemma	Analemma	ok
+Fotografia scientifica	Oltre il visibile:	Beyond the visible			ok
+Fotografia scientifica	Radiografia	Radiography	Radiografia	Radiography	ok
+Fotografia scientifica	Fotografia infrarossa	Infrared photography		Infrared photography	ok
+Fotografia scientifica	Fotografia ultravioletta	Ultraviolet photography		Ultraviolet photography	ok
+Fotografia scientifica	Termografia	Thermography	Termografia	Thermography	ok
+Fotografia scientifica	Fotografia Schlieren	Schlieren photography	Strioscopia	Schlieren photography	ok
+Fotografia scientifica	Olografia	Holography	Olografia	Holography	ok
+Fotografia scientifica	Dall'alto:	From above			ok
+Fotografia scientifica	Fotografia aerea	Aerial photography	Fotografia aerea	Aerial photography	ok
+Fotografia scientifica	Immagini satellitari	Satellite imagery	Immagine satellitare	Satellite imagery	ok
+Fotografia scientifica	Fotogrammetria	Photogrammetry	Fotogrammetria	Photogrammetry	ok
+Fotografia scientifica	Fotografia con aquiloni	Kite aerial photography	Foto aerea con l'aquilone	Kite aerial photography	ok
+Fotografia scientifica	Fotografia con i piccioni	Pigeon photography	Fotografia aerea con i piccioni	Pigeon photography	ok
+Fotografia scientifica	Prove e misure:	Evidence and measurement			ok
+Fotografia scientifica	Cronofotografia	Chronophotography	Cronofotografia	Chronophotography	ok
+Fotografia scientifica	Fotografia ad alta velocità	High-speed photography		High-speed photography	ok
+Fotografia scientifica	Fotografia forense	Forensic photography		Forensic photography	ok
+Fotografia scientifica	Fotografia medica	Medical photography		Medical photography	ok
+Fotografia scientifica	Fotografia 51	Photo 51	Foto 51	Photo 51	ok
+Fotografia scientifica	Fotomicrografia	Photomicrography		Micrograph	ok
 Dagherrotipo	Preparazione:	Preparation			ok
 Dagherrotipo	Lastra di rame argentata	Silver-plated copper		Old Sheffield Plate	ok
 Dagherrotipo	Lucidatura	Polishing	Lucidatura	Polishing	ok
@@ -487,6 +641,26 @@ Camera oscura	Stampa alla gomma bicromata	Gum bichromate	Gomma bicromata	Gum bic
 Camera oscura	Stampa all'albumina	Albumen print	Stampa all'albume	Albumen print	ok
 Camera oscura	Van Dyke	Van Dyke brown		Van Dyke brown (printing)	ok
 Camera oscura	Bromolio	Bromoil		Oil print process	ok
+Fotografia a colori	Principi:	Principles			ok
+Fotografia a colori	Sintesi additiva	Additive color	Mescolanza additiva	Additive color	ok
+Fotografia a colori	Sintesi sottrattiva	Subtractive color	Mescolanza sottrattiva	Subtractive color	ok
+Fotografia a colori	Separazione dei colori	Color separation		Color printing	ok
+Fotografia a colori	Accoppiatore cromogeno	Dye coupler		Dye coupler	ok
+Fotografia a colori	Procedimenti:	Processes			ok
+Fotografia a colori	Autochrome	Autochrome Lumière	Autocromia	Autochrome Lumière	ok
+Fotografia a colori	Kodachrome	Kodachrome	Kodachrome	Kodachrome	ok
+Fotografia a colori	Agfacolor	Agfacolor		Agfacolor	ok
+Fotografia a colori	Dye transfer	Dye-transfer process		Dye-transfer process	ok
+Fotografia a colori	Cibachrome	Ilfochrome	Ilfochrome	Ilfochrome	ok
+Fotografia a colori	Lastra Lippmann	Lippmann plate		Lippmann plate	ok
+Fotografia a colori	Dufaycolor	Dufaycolor		Dufaycolor	ok
+Fotografia a colori	Stampa cromogenica	Chromogenic print		Chromogenic print	ok
+Fotografia a colori	Opere e raccolte:	Works and collections			ok
+Fotografia a colori	Tartan Ribbon	Tartan Ribbon	James Clerk Maxwell	James Clerk Maxwell	ok
+Fotografia a colori	Fotografie di Prokudin-Gorskij	Prokudin-Gorsky photographs	Sergej Michajlovič Prokudin-Gorskij	Sergey Prokudin-Gorsky	ok
+Fotografia a colori	Archivi del pianeta	The Archives of the Planet	Gli archivi del pianeta	The Archives of the Planet	ok
+Fotografia a colori	William Eggleston's Guide	William Eggleston's Guide	William Eggleston	William Eggleston	ok
+Fotografia a colori	The Red Ceiling	The Red Ceiling		The Red Ceiling	ok
 Fotografia digitale	Sensore:	Sensor			ok
 Fotografia digitale	Sensore CCD	CCD	Dispositivo ad accoppiamento di carica	Charge-coupled device	ok
 Fotografia digitale	Sensore CMOS	CMOS sensor	Sensore a pixel attivi	Active-pixel sensor	ok
@@ -568,6 +742,9 @@ Fotoritocco	Riempimento generativo	Generative fill	Inpainting	Inpainting	ok
 Fotoritocco	Filtri dei social	Photo filters		Filter (social media)	ok
 Fotoritocco	Analisi forense delle immagini	Image forensics	Scienza digitale forense	Digital forensics	ok
 Fotoritocco	Metadati	Metadata	Metadato	Metadata	ok
+Fotoritocco	Fotografia manipolata	Photo manipulation		Photograph manipulation	ok
+Fotoritocco	Credenziali di contenuto	Content Credentials		Content Authenticity Initiative	ok
+Fotoritocco	Immagini generate dall'IA	AI-generated images		Text-to-image model	ok
 Origini della fotografia	Prima della fotografia:	Before photography			ok
 Origini della fotografia	Camera oscura	Camera oscura	Camera oscura	Camera obscura	ok
 Origini della fotografia	Fisionotraccia	Physiognotrace		Physiognotrace	ok
@@ -604,6 +781,9 @@ Origini della fotografia	Fotografia in Giappone	Photography in Japan		Photograph
 Origini della fotografia	Fotografia in India	Photography in India		Photography in India	ok
 Origini della fotografia	Fotografia in Cina	Photography in China	Fotografia in Cina	Photography in China	ok
 Origini della fotografia	Fotografia nell'Impero ottomano	Photography in the Ottoman Empire		Abdullah Frères	ok
+Origini della fotografia	Rencontres de Bamako	Bamako Encounters	Incontri africani della fotografia	African Photography Encounters	ok
+Origini della fotografia	Drum	Drum	Drum (periodico)	DRUM (South African magazine)	ok
+Origini della fotografia	Afrapix	Afrapix		Afrapix	ok
 Pittorialismo	Gruppi:	Groups			ok
 Pittorialismo	Photo-Secession	Photo-Secession	Photo-Secession	Photo-Secession	ok
 Pittorialismo	Linked Ring	The Linked Ring	Linked Ring	The Linked Ring	ok
@@ -640,6 +820,26 @@ Pittorialismo	Reazione:	Reaction			ok
 Pittorialismo	Straight photography	Straight photography	Fotografia diretta	Straight photography	ok
 Pittorialismo	Gruppo f/64	Group f/64	Gruppo f/64	Group f/64	ok
 Pittorialismo	Nuova oggettività	New Objectivity	Nuova oggettività	New Objectivity	ok
+Fotografia modernista	Correnti:	Currents			ok
+Fotografia modernista	Straight photography	Straight photography	Fotografia diretta	Straight photography	ok
+Fotografia modernista	Nuova oggettività	New Objectivity	Nuova oggettività	New Objectivity	ok
+Fotografia modernista	Nuova visione	New Vision	Neues Sehen	Neues Sehen	ok
+Fotografia modernista	Gruppo f/64	Group f/64	Gruppo f/64	Group f/64	ok
+Fotografia modernista	Costruttivismo	Constructivism	Costruttivismo (arte)	Constructivism (art)	ok
+Fotografia modernista	Sperimentazioni:	Experiments			ok
+Fotografia modernista	Rayogramma	Rayograph		Photogram	ok
+Fotografia modernista	Solarizzazione	Solarization		Solarization (photography)	ok
+Fotografia modernista	Fotomontaggio	Photomontage	Fotomontaggio	Photomontage	ok
+Fotografia modernista	Esposizione multipla	Multiple exposure	Esposizione multipla	Multiple exposure	ok
+Fotografia modernista	Fotodinamismo	Photodynamism	Anton Giulio Bragaglia	Anton Giulio Bragaglia	ok
+Fotografia modernista	Vortografia	Vortography	Alvin Langdon Coburn	Alvin Langdon Coburn	ok
+Fotografia modernista	Opere:	Works			ok
+Fotografia modernista	Wall Street	Wall Street		Wall Street (photograph)	ok
+Fotografia modernista	Pepper No. 30	Pepper No. 30		Pepper No. 30	ok
+Fotografia modernista	Glass Tears	Glass Tears		Larmes	ok
+Fotografia modernista	Nautilus	Nautilus		Nautilus (photograph)	ok
+Fotografia modernista	La forchetta	The Fork	André Kertész	André Kertész	ok
+Fotografia modernista	Il mondo è bello	The World is Beautiful	Albert Renger-Patzsch	Albert Renger-Patzsch	ok
 Fotografia umanista	Soggetti:	Subjects			ok
 Fotografia umanista	Vita quotidiana	Everyday life		Everyday life	ok
 Fotografia umanista	Infanzia	Childhood	Infanzia	Childhood	ok
@@ -688,6 +888,7 @@ Fotografia concettuale	After Walker Evans	After Walker Evans	Sherrie Levine	Sher
 Fotografia concettuale	A Sudden Gust of Wind	A Sudden Gust of Wind		A Sudden Gust of Wind (after Hokusai)	ok
 Fotografia concettuale	99 Cent II Diptychon	99 Cent II Diptychon	99 Cent II Diptychon	99 Cent II Diptychon	ok
 Fotografia concettuale	Theaters	Theaters	Hiroshi Sugimoto	Hiroshi Sugimoto	ok
+Fotografia concettuale	Piss Christ	Piss Christ	Piss Christ	Piss Christ	ok
 Fotografia concettuale	Origini:	Origins			ok
 Fotografia concettuale	Dadaismo	Dadaism	Dadaismo	Dada	ok
 Fotografia concettuale	Surrealismo	Surrealism	Surrealismo	Surrealism	ok

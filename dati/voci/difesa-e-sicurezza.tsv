@@ -2,27 +2,48 @@
 	Strategia:	Strategy			ok
 	Strategia militare	Military strategy	Strategia militare	Military strategy	ok
 	Tattica	Tactics	Tattica militare	Military tactics	ok
+	Operazioni militari	Military operations	Operazione militare	Military operation	ok
 	Logistica militare	Military logistics	Logistica militare	Military logistics	ok
 	Deterrenza	Deterrence theory	Deterrenza	Deterrence theory	ok
 	Guerriglia	Guerrilla warfare	Guerriglia	Guerrilla warfare	ok
+	Forme di guerra:	Forms of warfare			ok
+	Tipi di guerra	Types of war	Guerra	War	ok
 	Assedi	Sieges	Assedio	Siege	ok
+	Fortificazioni	Fortifications	Fortificazione	Fortification	ok
 	Guerra di trincea	Trench warfare	Guerra di trincea	Trench warfare	ok
 	Guerra aerea	Aerial warfare	Guerra aerea	Aerial warfare	ok
 	Guerra navale	Naval warfare		Naval warfare	ok
+	Guerra con i droni	Drone warfare		Drone warfare	ok
+	Guerra spaziale	Space warfare	Guerra orbitale	Space warfare	ok
+	Guerra e società:	War and society			ok
+	Militari e società	Military and society		Civil–military relations	ok
+	Economia di guerra	War economy	Economia di guerra	War economy	ok
+	Forze private e paramilitari	Private and paramilitary forces	Organizzazione paramilitare	Paramilitary	ok
+	Vittime e memoria della guerra	War casualties and remembrance		Casualty (person)	ok
 	Forze armate:	Armed forces			ok
 	Esercito	Army		Army	ok
 	Marina militare	Navy	Marina militare	Navy	ok
 	Aeronautica militare	Air force	Aeronautica militare	Air force	ok
+	Personale militare	Military personnel		Military personnel	ok
 	Gradi militari	Military ranks	Grado militare	Military rank	ok
+	Corpi celebri	Famous corps		Military unit	ok
+	Forze armate nel mondo	Armed forces worldwide	Esercito	Military	ok
 	Armi:	Weapons			ok
 	Armi bianche	Melee weapons	Torneo medievale	Tournament (medieval)	ok
+	Spade	Swords	Spada	Sword	ok
 	Armi da fuoco	Firearms	Arma da fuoco	Firearm	ok
+	Munizioni	Ammunition	Munizione	Ammunition	ok
 	Artiglieria	Artillery	Artiglieria	Artillery	ok
 	Missili	Missiles	Missile	Missile	ok
-	Armi chimiche e biologiche	Chemical and biological weapons	Arma di distruzione di massa	Weapon of mass destruction	ok
-	Corazze e scudi	Armour and shields	Corazzatura	Armour	ok
 	Mine ed esplosivi	Mines and explosives	Mina terrestre	Land mine	ok
+	Armi chimiche e biologiche	Chemical and biological weapons	Arma di distruzione di massa	Weapon of mass destruction	ok
+	Armi non letali	Non-lethal weapons	Arma non letale	Non-lethal weapon	ok
+	Mezzi e protezioni:	Vehicles and armour			ok
+	Corazze e scudi	Armour and shields	Corazzatura	Armour	ok
 	Carri armati	Tanks	Carro armato	Tank	ok
+	Veicoli militari	Military vehicles	Veicolo militare	Military vehicle	ok
+	Aerei da combattimento	Combat aircraft	Aeromobile militare	Military aircraft	ok
+	Navi da guerra	Warships	Unità militare navale	Warship	ok
 	Informazioni:	Intelligence			ok
 	Spionaggio	Espionage	Spionaggio	Espionage	ok
 	Analisi di intelligence	Intelligence analysis		Intelligence analysis	ok
@@ -32,6 +53,7 @@
 	Polizia	Police	Polizia	Police	ok
 	Investigazione	Criminal investigation	Investigazione	Criminal investigation	ok
 	Scienze forensi	Forensic science	Scienza forense	Forensic science	ok
+	Sicurezza privata	Private security	Vigilanza privata	Security company	ok
 	Emergenze:	Emergencies			ok
 	Protezione civile	Civil protection	Protezione civile	Civil protection	ok
 	Vigili del fuoco	Firefighters	Vigile del fuoco	Firefighter	ok
@@ -50,6 +72,7 @@ Strategia militare	Sorpresa	Surprise		Surprise attack	ok
 Strategia militare	Economia delle forze	Economy of force		Economy of force	ok
 Strategia militare	Iniziativa	Initiative		Principles of war	ok
 Strategia militare	Nebbia di guerra	Fog of war	Nebbia di guerra	Fog of war	ok
+Strategia militare	Profondità strategica	Strategic depth		Strategic depth	ok
 Strategia militare	Forme:	Forms			ok
 Strategia militare	Guerra di logoramento	Attrition warfare	Strategia di logoramento	Attrition warfare	ok
 Strategia militare	Guerra di manovra	Manoeuvre warfare		Maneuver warfare	ok
@@ -58,6 +81,7 @@ Strategia militare	Guerra lampo	Blitzkrieg	Guerra lampo	Blitzkrieg	ok
 Strategia militare	Terra bruciata	Scorched earth	Terra bruciata (guerra)	Scorched earth	ok
 Strategia militare	Difesa in profondità	Defence in depth	Difesa elastica	Defence in depth	ok
 Strategia militare	Strategia fabiana	Fabian strategy		Fabian strategy	ok
+Strategia militare	Shock and awe	Shock and awe	Shock and awe	Shock and awe	ok
 Strategia militare	Tipi di conflitto:	Types of conflict			ok
 Strategia militare	Guerra convenzionale	Conventional warfare	Guerra convenzionale	Conventional warfare	ok
 Strategia militare	Guerra asimmetrica	Asymmetric warfare	Guerra asimmetrica	Asymmetric warfare	ok
@@ -89,6 +113,7 @@ Tattica	Sfondamento	Breakthrough		Breakthrough (military)	ok
 Tattica	Finta ritirata	Feigned retreat		Feigned retreat	ok
 Tattica	Imboscata	Ambush	Imboscata	Ambush	ok
 Tattica	Ritirata	Withdrawal	Ritirata	Withdrawal (military)	ok
+Tattica	Carica	Charge	Carica (guerra)	Charge (warfare)	ok
 Tattica	Formazioni:	Formations			ok
 Tattica	Falange	Phalanx	Falange (militare)	Phalanx	ok
 Tattica	Testuggine	Testudo formation	Testuggine romana	Testudo formation	ok
@@ -124,6 +149,15 @@ Tattica	Esercitazione militare	Military exercise	Esercitazione militare	Military
 Tattica	Gioco di guerra	Wargame		Professional wargaming	ok
 Tattica	Ordine chiuso	Drill	Parata militare	Military parade	ok
 Tattica	Accademia militare	Military academy	Accademia militare	Military academy	ok
+Tattica	Combattimento e assalto:	Combat and assault			ok
+Tattica	Combattimento ravvicinato	Close-quarters battle	Combattimento ravvicinato	Close-quarters battle	ok
+Tattica	Combattimento corpo a corpo	Hand-to-hand combat	Combattimento corpo a corpo	Hand-to-hand combat	ok
+Tattica	Avvolgimento	Envelopment		Envelopment	ok
+Tattica	Sconfitta in dettaglio	Defeat in detail		Defeat in detail	ok
+Tattica	Attacco a ondate umane	Human wave attack		Human wave attack	ok
+Tattica	Shoot-and-scoot	Shoot-and-scoot		Shoot-and-scoot	ok
+Tattica	Fuoco di soppressione	Suppressive fire	Fuoco di saturazione	Suppressive fire	ok
+Tattica	Fuoco e movimento	Fire and movement		Fire and movement	ok
 Logistica militare	Rifornimenti:	Supplies			ok
 Logistica militare	Linea di rifornimento	Supply line	Gestione del supporto militare	Military supply-chain management	ok
 Logistica militare	Viveri	Rations	Razione da campo	Field ration	ok
@@ -186,6 +220,7 @@ Deterrenza	Bomba all'idrogeno	Hydrogen bomb	Bomba all'idrogeno	Thermonuclear wea
 Deterrenza	Arma nucleare tattica	Tactical nuclear weapon	Arma nucleare tattica	Tactical nuclear weapon	ok
 Deterrenza	Test nucleari	Nuclear tests	Test nucleare	Nuclear weapons testing	ok
 Deterrenza	Stati con armi nucleari	Nuclear-armed states	Stati con armi nucleari	List of states with nuclear weapons	ok
+Deterrenza	Progettazione delle armi nucleari	Nuclear weapon design		Nuclear weapon design	ok
 Deterrenza	Controllo degli armamenti:	Arms control			ok
 Deterrenza	Trattato di non proliferazione	Non-proliferation treaty	Trattato di non proliferazione nucleare	Treaty on the Non-Proliferation of Nuclear Weapons	ok
 Deterrenza	Accordi SALT	SALT agreements	Accordi SALT	Strategic Arms Limitation Talks	ok
@@ -255,6 +290,7 @@ Assedi	Balista	Ballista	Balista	Ballista	ok
 Assedi	Trabucco	Trebuchet	Trabucco (arma)	Trebuchet	ok
 Assedi	Onagro	Onager	Onagro (arma)	Onager (weapon)	ok
 Assedi	Scala d'assedio	Siege ladder	Scala d'assedio	Escalade	ok
+Assedi	Manganella	Mangonel	Manganella	Mangonel	ok
 Assedi	Tecniche:	Techniques			ok
 Assedi	Circonvallazione	Circumvallation		Investment (military)	ok
 Assedi	Mina d'assedio	Undermining		Tunnel warfare	ok
@@ -321,6 +357,7 @@ Guerra aerea	Ricognizione aerea	Aerial reconnaissance		Aerial reconnaissance	ok
 Guerra aerea	Appoggio aereo ravvicinato	Close air support	Supporto aereo ravvicinato	Close air support	ok
 Guerra aerea	Rifornimento in volo	Aerial refuelling	Rifornimento in volo	Aerial refueling	ok
 Guerra aerea	Aviosbarco	Airborne assault	Truppe aviotrasportate	Airborne forces	ok
+Guerra aerea	Bombardamento incendiario	Firebombing		Firebombing	ok
 Guerra aerea	Aeromobili:	Aircraft			ok
 Guerra aerea	Aereo da caccia	Fighter aircraft	Aereo da caccia	Fighter aircraft	ok
 Guerra aerea	Bombardiere	Bomber	Bombardiere	Bomber	ok
@@ -349,6 +386,7 @@ Guerra aerea	Battaglia d'Inghilterra	Battle of Britain	Battaglia d'Inghilterra	B
 Guerra aerea	Bombardamento di Dresda	Bombing of Dresden	Bombardamento di Dresda	Bombing of Dresden	ok
 Guerra aerea	Hiroshima e Nagasaki	Hiroshima and Nagasaki	Bombardamenti atomici di Hiroshima e Nagasaki	Atomic bombings of Hiroshima and Nagasaki	ok
 Guerra aerea	Operazione Desert Storm	Operation Desert Storm	Campagna aerea della guerra del Golfo	Gulf War air campaign	ok
+Guerra aerea	Difesa del Reich	Defence of the Reich	Difesa del Reich	Defence of the Reich	ok
 Guerra navale	Strategia navale:	Naval strategy			ok
 Guerra navale	Dominio del mare	Command of the sea		Command of the sea	ok
 Guerra navale	Blocco navale	Naval blockade		Blockade	ok
@@ -371,12 +409,14 @@ Guerra navale	Sonar	Sonar	Sonar	Sonar	ok
 Guerra navale	Bomba di profondità	Depth charge	Bomba di profondità	Depth charge	ok
 Guerra navale	Branco di lupi	Wolfpack	Branco di lupi (sommergibili)	Wolfpack (naval tactic)	ok
 Guerra navale	Lotta antisommergibile	Anti-submarine warfare	Lotta antisommergibile	Anti-submarine warfare	ok
+Guerra navale	Campagna degli U-Boot	U-boat campaign		U-boat campaign	ok
 Guerra navale	Altre operazioni:	Other operations			ok
 Guerra navale	Assalto anfibio	Amphibious warfare	Guerra anfibia	Amphibious warfare	ok
 Guerra navale	Guerra di mine navali	Naval mine warfare	Mina navale	Naval mine	ok
 Guerra navale	Guerra aeronavale	Carrier warfare	Portaerei	Aircraft carrier	ok
 Guerra navale	Scorta ai convogli	Convoy escort		Convoy	ok
 Guerra navale	Bombardamento navale	Naval gunfire support		Naval gunfire support	ok
+Guerra navale	Ostruzione portuale	Boom		Boom (navigational barrier)	ok
 Guerra navale	Battaglie:	Battles			ok
 Guerra navale	Salamina	Salamis	Battaglia di Salamina	Battle of Salamis	ok
 Guerra navale	Lepanto	Lepanto	Battaglia di Lepanto	Battle of Lepanto	ok
@@ -500,6 +540,7 @@ Aeronautica militare	Aereo da addestramento	Trainer aircraft	Aereo da addestrame
 Aeronautica militare	Aerocisterna	Tanker aircraft	Rifornimento in volo	Aerial refueling	ok
 Aeronautica militare	Elicottero militare	Military helicopter		Military helicopter	ok
 Aeronautica militare	Velivolo senza pilota	Unmanned aerial vehicle	Aeromobile a pilotaggio remoto	Unmanned aerial vehicle	ok
+Aeronautica militare	Aeromobile militare	Military aircraft	Aeromobile militare	Military aircraft	ok
 Aeronautica militare	Aerei celebri:	Famous aircraft			ok
 Aeronautica militare	Supermarine Spitfire	Supermarine Spitfire	Supermarine Spitfire	Supermarine Spitfire	ok
 Aeronautica militare	Messerschmitt Bf 109	Messerschmitt Bf 109	Messerschmitt Bf 109	Messerschmitt Bf 109	ok
@@ -548,6 +589,8 @@ Gradi militari	Tenente colonnello	Lieutenant colonel	Tenente colonnello	Lieutena
 Gradi militari	Colonnello	Colonel	Colonnello	Colonel	ok
 Gradi militari	Capitano di vascello	Naval captain	Capitano (nautica)	Captain (naval)	ok
 Gradi militari	Capitano di corvetta	Lieutenant commander	Tenente comandante	Lieutenant commander	ok
+Gradi militari	Comandante	Commander	Comandante (grado militare)	Commander	ok
+Gradi militari	Commodoro	Commodore	Commodoro	Commodore (rank)	ok
 Gradi militari	Ufficiali generali:	General officers			ok
 Gradi militari	Generale di brigata	Brigadier general	Brigadier generale	Brigadier general	ok
 Gradi militari	Generale di divisione	Major general	Generale di divisione	Divisional general	ok
@@ -570,15 +613,6 @@ Gradi militari	Spalline	Epaulettes	Controspallina	Epaulette	ok
 Gradi militari	Mostrine	Collar patches	Mostrina	Gorget patches	ok
 Gradi militari	Saluto militare	Salute	Saluto militare	Salute	ok
 Gradi militari	Codici NATO dei gradi	NATO rank codes		NATO military rank codes	ok
-Armi bianche	Spade:	Swords			ok
-Armi bianche	Gladio	Gladius	Gladio (arma)	Gladius	ok
-Armi bianche	Spada lunga	Longsword	Spada a due mani	Longsword	ok
-Armi bianche	Katana	Katana	Katana	Katana	ok
-Armi bianche	Scimitarra	Scimitar	Scimitarra	Scimitar	ok
-Armi bianche	Striscia	Rapier	Striscia (arma)	Rapier	ok
-Armi bianche	Sciabola	Sabre	Sciabola	Sabre	ok
-Armi bianche	Khopesh	Khopesh	Khopesh	Khopesh	ok
-Armi bianche	Jian	Jian	Jian	Jian	ok
 Armi bianche	Lame corte:	Short blades			ok
 Armi bianche	Coltello	Knife	Coltello	Knife	ok
 Armi bianche	Pugnale	Dagger	Pugnale	Dagger	ok
@@ -586,6 +620,8 @@ Armi bianche	Stiletto	Stiletto	Stiletto	Stiletto	ok
 Armi bianche	Baionetta	Bayonet	Baionetta	Bayonet	ok
 Armi bianche	Kris	Kris	Kriss	Kris	ok
 Armi bianche	Kukri	Kukri	Kukri	Kukri	ok
+Armi bianche	Coltello a scatto	Switchblade	Coltello a scatto	Switchblade	ok
+Armi bianche	Coltello da lancio	Throwing knife		Throwing knife	ok
 Armi bianche	Armi in asta:	Polearms			ok
 Armi bianche	Lancia	Spear	Lancia (arma)	Spear	ok
 Armi bianche	Alabarda	Halberd	Alabarda	Halberd	ok
@@ -594,6 +630,7 @@ Armi bianche	Naginata	Naginata	Naginata	Naginata	ok
 Armi bianche	Sarissa	Sarissa	Sarissa	Sarissa	ok
 Armi bianche	Lancia da cavaliere	Lance	Lancia da cavalleria	Lance	ok
 Armi bianche	Tridente	Trident	Tridente	Trident	ok
+Armi bianche	Ji	Ji	Ji (arma)	Ji (polearm)	ok
 Armi bianche	Armi da botta e asce:	Blunt weapons and axes			ok
 Armi bianche	Mazza	Mace	Mazza (arma)	Mace (bludgeon)	ok
 Armi bianche	Clava	Club	Clava	Club (weapon)	ok
@@ -602,15 +639,24 @@ Armi bianche	Martello d'arme	War hammer	Martello d'arme	War hammer	ok
 Armi bianche	Mazzafrusto	Flail	Mazzafrusto	Flail (weapon)	ok
 Armi bianche	Macuahuitl	Macuahuitl	Macuahuitl	Macuahuitl	ok
 Armi bianche	Tomahawk	Tomahawk	Tomahawk	Tomahawk	ok
-Armi bianche	Armi da lancio e da tiro:	Thrown and shooting weapons			ok
-Armi bianche	Arco	Bow		Bow and arrow	ok
-Armi bianche	Arco lungo inglese	English longbow		English longbow	ok
-Armi bianche	Balestra	Crossbow	Balestra (arma)	Crossbow	ok
+Armi bianche	Armi da lancio:	Throwing weapons			ok
 Armi bianche	Frombola	Sling	Frombola	Sling (weapon)	ok
 Armi bianche	Giavellotto	Javelin	Giavellotto	Javelin	ok
 Armi bianche	Boomerang	Boomerang	Boomerang	Boomerang	ok
 Armi bianche	Pilum	Pilum	Pilum	Pilum	ok
 Armi bianche	Shuriken	Shuriken	Shuriken	Shuriken	ok
+Armi bianche	Propulsore	Spear-thrower	Propulsore (arma)	Spear-thrower	ok
+Armi bianche	Chakram	Chakram	Chakram	Chakram	ok
+Armi bianche	Cerbottana	Blowgun	Cerbottana	Blowgun	ok
+Armi bianche	Archi e balestre:	Bows and crossbows			ok
+Armi bianche	Arco	Bow		Bow and arrow	ok
+Armi bianche	Arco lungo inglese	English longbow		English longbow	ok
+Armi bianche	Balestra	Crossbow	Balestra (arma)	Crossbow	ok
+Armi bianche	Corda dell'arco	Bowstring		Bowstring	ok
+Armi bianche	Balestra a ripetizione	Repeating crossbow	Balestra a ripetizione	Repeating crossbow	ok
+Armi bianche	Arco composito	Composite bow	Arco composito	Composite bow	ok
+Armi bianche	Freccia	Arrow	Freccia	Arrow	ok
+Armi bianche	Faretra	Quiver	Faretra	Quiver	ok
 Armi bianche	Uso e fabbricazione:	Use and making			ok
 Armi bianche	Scherma storica	Historical fencing	Scherma tradizionale	Historical European martial arts	ok
 Armi bianche	Torneo medievale	Medieval tournament	Torneo medievale	Tournament (medieval)	ok
@@ -618,6 +664,14 @@ Armi bianche	Duello	Duel	Duello	Duel	ok
 Armi bianche	Acciaio di Damasco	Damascus steel	Acciaio Damasco	Damascus steel	ok
 Armi bianche	Spadaio	Swordsmith	Battitura	Bladesmith	ok
 Armi bianche	Fodero	Scabbard	Fodero	Scabbard	ok
+Armi bianche	Armi marziali:	Martial arts weapons			ok
+Armi bianche	Tirapugni	Brass knuckles	Tirapugni	Brass knuckles	ok
+Armi bianche	Nunchaku	Nunchaku	Nunchaku	Nunchaku	ok
+Armi bianche	Sai	Sai	Sai (arma)	Sai (weapon)	ok
+Armi bianche	Tonfa	Tonfa	Tonfa	Tonfa	ok
+Armi bianche	Bō	Bō	Bō	Bō	ok
+Armi bianche	Kama	Kama	Kama (arma)	Kama (tool)	ok
+Armi bianche	Kusarigama	Kusarigama	Kusarigama	Kusarigama	ok
 Armi da fuoco	Armi corte:	Handguns			ok
 Armi da fuoco	Pistola	Pistol	Pistola	Pistol	ok
 Armi da fuoco	Revolver	Revolver	Rivoltella	Revolver	ok
@@ -637,7 +691,9 @@ Armi da fuoco	Archibugio	Arquebus	Archibugio	Arquebus	ok
 Armi da fuoco	Moschetto	Musket	Moschetto	Musket	ok
 Armi da fuoco	Tanegashima	Tanegashima	Tanegashima-teppō	Tanegashima (gun)	ok
 Armi da fuoco	Mitragliatrice Gatling	Gatling gun	Gatling (mitragliatrice)	Gatling gun	ok
-Armi da fuoco	Winchester	Winchester rifle	Carabina Winchester	Winchester rifle	ok
+Armi da fuoco	Lancia da fuoco	Fire lance	Lancia da fuoco	Fire lance	ok
+Armi da fuoco	Fucile Dreyse	Dreyse needle gun	Fucile Dreyse	Dreyse needle gun	ok
+Armi da fuoco	Chassepot	Chassepot	Chassepot	Chassepot	ok
 Armi da fuoco	Parti e principi:	Parts and principles			ok
 Armi da fuoco	Canna	Gun barrel	Canna (armi)	Gun barrel	ok
 Armi da fuoco	Rigatura	Rifling	Rigatura	Rifling	ok
@@ -646,13 +702,7 @@ Armi da fuoco	Caricatore	Magazine	Caricatore	Magazine (firearms)	ok
 Armi da fuoco	Calibro	Calibre	Calibro (armi)	Caliber	ok
 Armi da fuoco	Mirino	Sight	Organi di mira	Sight (device)	ok
 Armi da fuoco	Rinculo	Recoil	Rinculo	Recoil	ok
-Armi da fuoco	Sistemi di accensione:	Ignition systems			ok
-Armi da fuoco	Acciarino a miccia	Matchlock		Matchlock	ok
-Armi da fuoco	Acciarino a ruota	Wheellock	Pistola a ruota	Wheellock	ok
-Armi da fuoco	Pietra focaia	Flintlock		Flintlock	ok
-Armi da fuoco	Percussione	Percussion cap		Caplock mechanism	ok
-Armi da fuoco	Cartuccia	Cartridge	Cartuccia (munizione)	Cartridge (firearms)	ok
-Armi da fuoco	Polvere da sparo	Gunpowder	Polvere da sparo	Gunpowder	ok
+Armi da fuoco	Grilletto	Trigger	Grilletto	Trigger (firearms)	ok
 Armi da fuoco	Modelli celebri:	Famous models			ok
 Armi da fuoco	AK-47	AK-47	AK-47	AK-47	ok
 Armi da fuoco	M16	M16	M16 (fucile d'assalto)	M16 rifle	ok
@@ -660,12 +710,23 @@ Armi da fuoco	Colt M1911	Colt M1911	Colt M1911	M1911 pistol	ok
 Armi da fuoco	Beretta 92	Beretta 92	Beretta 92	Beretta 92	ok
 Armi da fuoco	Thompson	Thompson submachine gun	Thompson Submachine Gun	Thompson submachine gun	ok
 Armi da fuoco	Mauser 98	Mauser 98	Mauser Gewehr 98	Gewehr 98	ok
+Armi da fuoco	Winchester	Winchester rifle	Carabina Winchester	Winchester rifle	ok
+Armi da fuoco	Glock	Glock	Pistole Glock	Glock	ok
 Armi da fuoco	Società e regole:	Society and rules			ok
 Armi da fuoco	Controllo delle armi	Gun control		Gun control	ok
 Armi da fuoco	Porto d'armi	Firearms licence	Porto d'armi	Firearms license	ok
 Armi da fuoco	Secondo emendamento	Second Amendment	II emendamento della Costituzione degli Stati Uniti d'America	Second Amendment to the United States Constitution	ok
 Armi da fuoco	Balistica	Ballistics	Balistica	Ballistics	ok
 Armi da fuoco	Tiro sportivo	Shooting sports		Shooting sports	ok
+Armi da fuoco	Ripetizione e automatismo:	Repeating and automatic actions			ok
+Armi da fuoco	Azione	Action	Azione (armi)	Action (firearms)	ok
+Armi da fuoco	Arma a ripetizione	Repeating firearm		Repeating firearm	ok
+Armi da fuoco	Otturatore girevole-scorrevole	Bolt action	Fucile a otturatore girevole-scorrevole	Bolt action	ok
+Armi da fuoco	Arma semiautomatica	Semi-automatic firearm	Arma semiautomatica	Semi-automatic firearm	ok
+Armi da fuoco	Arma automatica	Automatic firearm	Arma automatica	Automatic firearm	ok
+Armi da fuoco	Cannone automatico	Autocannon	Cannone automatico	Autocannon	ok
+Armi da fuoco	Arma a canne rotanti	Rotary barrel	Arma a canne rotanti moderna	Rotary barrel	ok
+Armi da fuoco	M134 Minigun	M134 Minigun	M134 Minigun	M134 Minigun	ok
 Artiglieria	Tipi:	Types			ok
 Artiglieria	Cannone	Cannon	Cannone	Cannon	ok
 Artiglieria	Obice	Howitzer	Obice	Howitzer	ok
@@ -674,6 +735,7 @@ Artiglieria	Artiglieria semovente	Self-propelled artillery	Semovente d'artiglier
 Artiglieria	Lanciarazzi multiplo	Multiple rocket launcher	Lanciarazzi multiplo	Multiple rocket launcher	ok
 Artiglieria	Cannone anticarro	Anti-tank gun	Artiglieria controcarri	Anti-tank gun	ok
 Artiglieria	Cannone ferroviario	Railway gun	Cannone ferroviario	Railway gun	ok
+Artiglieria	Artiglieria a razzo	Rocket artillery		Rocket artillery	ok
 Artiglieria	Artiglieria storica:	Historical artillery			ok
 Artiglieria	Bombarda	Bombard	Bombarda (arma)	Bombard (weapon)	ok
 Artiglieria	Colubrina	Culverin	Colubrina	Culverin	ok
@@ -681,6 +743,8 @@ Artiglieria	Falconetto	Falconet	Falconetto	Falconet (cannon)	ok
 Artiglieria	Hwacha	Hwacha	Hwacha	Hwacha	ok
 Artiglieria	Cannone Zamburak	Zamburak	Zamburak	Zamburak	ok
 Artiglieria	Carronata	Carronade	Carronata	Carronade	ok
+Artiglieria	Cannone da campagna	Field gun	Cannone da campagna	Field gun	ok
+Artiglieria	Polybolos	Polybolos	Polybolos	Polybolos	ok
 Artiglieria	Munizioni:	Ammunition			ok
 Artiglieria	Palla di cannone	Round shot	Palla di cannone	Round shot	ok
 Artiglieria	Granata	Shell	Granata (proiettile)	Shell (projectile)	ok
@@ -701,6 +765,7 @@ Artiglieria	Avancarica	Muzzle-loading	Avancarica	Muzzleloader	ok
 Artiglieria	Freno di rinculo	Recoil brake	Rinculo	Recoil	ok
 Artiglieria	Affusto	Gun carriage	Affusto	Gun carriage	ok
 Artiglieria	Fusione dei cannoni	Cannon founding	Cannone	Cannon	ok
+Artiglieria	Avantreno	Limbers and caissons	Avantreno (artiglieria)	Limbers and caissons	ok
 Artiglieria	Pezzi celebri:	Famous pieces			ok
 Artiglieria	Grande bombarda turca	Great Turkish bombard	Cannone dei Dardanelli	Dardanelles Gun	ok
 Artiglieria	Mons Meg	Mons Meg		Mons Meg	ok
@@ -749,6 +814,14 @@ Missili	Sistema Patriot	Patriot system	MIM-104 Patriot	MIM-104 Patriot	ok
 Missili	Preallarme missilistico	Missile early warning		Early-warning radar	ok
 Missili	Iniziativa di difesa strategica	Strategic Defense Initiative	Strategic Defense Initiative	Strategic Defense Initiative	ok
 Missili	Regime contro la proliferazione	Missile technology control regime		Missile Technology Control Regime	ok
+Missili	Armi portatili:	Shoulder-fired weapons			ok
+Missili	Bazooka	Bazooka	Bazooka	Bazooka	ok
+Missili	RPG	Rocket-propelled grenade	RPG (lanciarazzi)	Rocket-propelled grenade	ok
+Missili	MANPADS	Man-portable air-defense system	MANPADS	Man-portable air-defense system	ok
+Missili	Panzerfaust	Panzerfaust	Panzerfaust	Panzerfaust	ok
+Missili	Cannone senza rinculo	Recoilless rifle	Cannone senza rinculo	Recoilless rifle	ok
+Missili	FGM-148 Javelin	FGM-148 Javelin	FGM-148 Javelin	FGM-148 Javelin	ok
+Missili	FIM-92 Stinger	FIM-92 Stinger	FIM-92 Stinger	FIM-92 Stinger	ok
 Armi chimiche e biologiche	Classi chimiche:	Chemical classes			ok
 Armi chimiche e biologiche	Agenti nervini	Nerve agents	Gas nervino	Nerve agent	ok
 Armi chimiche e biologiche	Agenti vescicanti	Blister agents		Blister agent	ok
@@ -763,6 +836,7 @@ Armi chimiche e biologiche	Agente arancio	Agent Orange	Agente Arancio	Agent Oran
 Armi chimiche e biologiche	Napalm	Napalm	Napalm	Napalm	ok
 Armi chimiche e biologiche	Gas lacrimogeno	Tear gas	Gas lacrimogeno	Tear gas	ok
 Armi chimiche e biologiche	Novičok	Novichok	Novičok	Novichok	ok
+Armi chimiche e biologiche	Fosforo bianco	White phosphorus	Bomba al fosforo bianco	White phosphorus munition	ok
 Armi chimiche e biologiche	Agenti biologici:	Biological agents			ok
 Armi chimiche e biologiche	Antrace	Anthrax	Antrace	Anthrax	ok
 Armi chimiche e biologiche	Vaiolo	Smallpox	Vaiolo	Smallpox	ok
@@ -770,6 +844,8 @@ Armi chimiche e biologiche	Peste	Plague	Peste	Plague (disease)	ok
 Armi chimiche e biologiche	Tossina botulinica	Botulinum toxin	Tossina botulinica	Botulinum toxin	ok
 Armi chimiche e biologiche	Ricina	Ricin	Ricina (proteina)	Ricin	ok
 Armi chimiche e biologiche	Bioterrorismo	Bioterrorism	Bioterrorismo	Bioterrorism	ok
+Armi chimiche e biologiche	Guerra biologica	Biological warfare	Guerra tossicologica	Biological warfare	ok
+Armi chimiche e biologiche	Guerra entomologica	Entomological warfare	Guerra entomologica	Entomological warfare	ok
 Armi chimiche e biologiche	Episodi storici:	Historical events			ok
 Armi chimiche e biologiche	Seconda battaglia di Ypres	Second Battle of Ypres	Seconda battaglia di Ypres	Second Battle of Ypres	ok
 Armi chimiche e biologiche	Gas in Etiopia	Gas in Ethiopia	Guerra d'Etiopia	Second Italo-Ethiopian War	ok
@@ -849,6 +925,7 @@ Mine ed esplosivi	Bomba incendiaria	Incendiary bomb		Incendiary device	ok
 Mine ed esplosivi	Bomba guidata	Guided bomb	Bomba guidata	Guided bomb	ok
 Mine ed esplosivi	Ordigno improvvisato	Improvised explosive device	Ordigno esplosivo improvvisato	Improvised explosive device	ok
 Mine ed esplosivi	Bomba di profondità	Depth charge	Bomba di profondità	Depth charge	ok
+Mine ed esplosivi	Bomba termobarica	Thermobaric weapon	Bomba termobarica	Thermobaric weapon	ok
 Mine ed esplosivi	Esplosivi:	Explosives			ok
 Mine ed esplosivi	Polvere nera	Black powder	Polvere da sparo	Gunpowder	ok
 Mine ed esplosivi	Nitroglicerina	Nitroglycerin	Nitroglicerina	Nitroglycerin	ok
@@ -877,6 +954,14 @@ Mine ed esplosivi	Campagna contro le mine	Campaign against landmines	Campagna in
 Mine ed esplosivi	Demolizione controllata	Building implosion		Building implosion	ok
 Mine ed esplosivi	Brillamento in miniera	Rock blasting		Drilling and blasting	ok
 Mine ed esplosivi	Fuochi d'artificio	Fireworks	Fuochi d'artificio	Fireworks	ok
+Mine ed esplosivi	Trappole e spolette:	Traps and fuzes			ok
+Mine ed esplosivi	Trappola esplosiva	Booby trap	Trappola esplosiva	Booby trap	ok
+Mine ed esplosivi	Autobomba	Car bomb	Autobomba	Car bomb	ok
+Mine ed esplosivi	Bomba Molotov	Molotov cocktail	Bomba Molotov	Molotov cocktail	ok
+Mine ed esplosivi	Spoletta a contatto	Contact fuze		Contact fuze	ok
+Mine ed esplosivi	Spoletta di prossimità	Proximity fuze		Proximity fuze	ok
+Mine ed esplosivi	Bomba a orologeria	Time bomb		Time bomb	ok
+Mine ed esplosivi	Cintura esplosiva	Explosive belt	Cintura esplosiva	Explosive belt	ok
 Carri armati	Tipi:	Types			ok
 Carri armati	Carro da combattimento	Main battle tank	Carro armato da combattimento	Main battle tank	ok
 Carri armati	Carro leggero	Light tank	Carro armato leggero	Light tank	ok
@@ -898,15 +983,24 @@ Carri armati	Corazza reattiva	Reactive armour	Corazza reattiva	Reactive armour	o
 Carri armati	Corazza Chobham	Chobham armour		Chobham armour	ok
 Carri armati	Protezione attiva	Active protection system		Active protection system	ok
 Carri armati	Cortina fumogena	Smoke screen	Cortina fumogena	Smoke screen	ok
-Carri armati	Modelli:	Models			ok
+Carri armati	Modelli fino al 1945:	Models up to 1945			ok
 Carri armati	Mark I	Mark I	Carri armati britannici della prima guerra mondiale	British heavy tanks of the First World War	ok
 Carri armati	Renault FT	Renault FT	Renault FT	Renault FT	ok
 Carri armati	T-34	T-34	T-34	T-34	ok
 Carri armati	Tiger I	Tiger I	Panzer VI Tiger I	Tiger I	ok
 Carri armati	M4 Sherman	M4 Sherman	M4 Sherman	M4 Sherman	ok
+Carri armati	Panzer IV	Panzer IV	Panzer IV	Panzer IV	ok
+Carri armati	Panther	Panther tank	Panzer V Panther	Panther tank	ok
+Carri armati	KV-1	Kliment Voroshilov tank	Kliment Vorošilov (carro armato)	KV tank family	ok
+Carri armati	Modelli dopo il 1945:	Models after 1945			ok
 Carri armati	Leopard 2	Leopard 2	Leopard 2	Leopard 2	ok
 Carri armati	M1 Abrams	M1 Abrams	M1 Abrams	M1 Abrams	ok
 Carri armati	C1 Ariete	C1 Ariete	Ariete (carro armato)	Ariete	ok
+Carri armati	T-54/55	T-54/T-55	T-54/55	T-54/T-55	ok
+Carri armati	Centurion	Centurion	Centurion (carro armato)	Centurion (tank)	ok
+Carri armati	T-72	T-72	T-72	T-72	ok
+Carri armati	Merkava	Merkava	Merkava	Merkava	ok
+Carri armati	K2 Black Panther	K2 Black Panther	K2 Black Panther	K2 Black Panther	ok
 Carri armati	Impiego:	Use			ok
 Carri armati	Guerra lampo	Blitzkrieg	Guerra lampo	Blitzkrieg	ok
 Carri armati	Divisione corazzata	Armoured division	Divisione (unità militare)	Division (military)	ok
@@ -993,6 +1087,7 @@ Analisi di intelligence	Stima nazionale	National estimate		National Intelligence
 Analisi di intelligence	Rapporto quotidiano al presidente	President's daily brief	President's Daily Brief	President's Daily Brief	ok
 Analisi di intelligence	Allarme precoce	Early warning	Sistema preventivo di allerta	Early warning system	ok
 Analisi di intelligence	Intelligence strategica	Strategic intelligence		Strategic intelligence	ok
+Analisi di intelligence	Intelligence militare	Military intelligence		Military intelligence	ok
 Analisi di intelligence	Casi di studio:	Case studies			ok
 Analisi di intelligence	Pearl Harbor	Pearl Harbor	Attacco di Pearl Harbor	Attack on Pearl Harbor	ok
 Analisi di intelligence	Guerra del Kippur	Yom Kippur War	Guerra del Kippur	Yom Kippur War	ok
@@ -1036,6 +1131,13 @@ Guerra elettronica	Chain Home	Chain Home	Chain home	Chain Home	ok
 Guerra elettronica	Operazione Bolo	Operation Bolo		Operation Bolo	ok
 Guerra elettronica	Echelon	ECHELON	ECHELON	ECHELON	ok
 Guerra elettronica	Battaglia di Tsushima	Battle of Tsushima	Battaglia di Tsushima	Battle of Tsushima	ok
+Guerra elettronica	Sistemi e missioni:	Systems and missions			ok
+Guerra elettronica	Soppressione delle difese aeree	Suppression of Enemy Air Defenses	SEAD	Suppression of enemy air defenses	ok
+Guerra elettronica	EA-18G Growler	Boeing EA-18G Growler	Boeing E/A-18G Growler	Boeing EA-18G Growler	ok
+Guerra elettronica	Krasucha	Krasukha		Krasukha	ok
+Guerra elettronica	DRFM	Digital radio frequency memory	Digital Radio Frequency Memory	Digital radio frequency memory	ok
+Guerra elettronica	Flare	Flare	Flare (contromisura)	Flare (countermeasure)	ok
+Guerra elettronica	Radar a bassa intercettabilità	Low-probability-of-intercept radar		Low-probability-of-intercept radar	ok
 Guerra informatica	Attacchi:	Attacks			ok
 Guerra informatica	DDoS	DDoS	Denial of service	Denial-of-service attack	ok
 Guerra informatica	Malware	Malware	Malware	Malware	ok
@@ -1085,6 +1187,8 @@ Polizia	Polizia giudiziaria	Judicial police	Polizia giudiziaria	Judicial police	
 Polizia	Polizia stradale	Traffic police		Traffic police	ok
 Polizia	Polizia di frontiera	Border police	Polizia di frontiera	Border guard	ok
 Polizia	Polizia di prossimità	Community policing	Polizia di prossimità	Community policing	ok
+Polizia	Forze dell'ordine	Law enforcement agency		Law enforcement agency	ok
+Polizia	Applicazione della legge	Law enforcement		Law enforcement	ok
 Polizia	Corpi italiani:	Italian forces			ok
 Polizia	Polizia di Stato	State Police	Polizia di Stato	Polizia di Stato	ok
 Polizia	Arma dei Carabinieri	Carabinieri	Arma dei Carabinieri	Carabinieri	ok
@@ -1121,6 +1225,7 @@ Polizia	Profilazione razziale	Racial profiling	Profilazione razziale	Racial prof
 Polizia	Principi di Peel	Peelian principles		Peelian principles	ok
 Polizia	Diritti dell'arrestato	Miranda warning	Miranda warning	Miranda warning	ok
 Polizia	Videosorveglianza	Video surveillance	Televisione a circuito chiuso	Closed-circuit television	ok
+Polizia	Abusi di polizia	Police misconduct		Police misconduct	ok
 Investigazione	Metodo:	Method			ok
 Investigazione	Sopralluogo	Crime scene examination	Scena del crimine	Crime scene	ok
 Investigazione	Ragionamento abduttivo	Abductive reasoning	Abduzione	Abductive reasoning	ok
@@ -1234,6 +1339,18 @@ Protezione civile	Croce Rossa	Red Cross	Movimento Internazionale della Croce Ros
 Protezione civile	Meccanismo europeo	EU civil protection mechanism	Meccanismo di protezione civile dell'UE	European Union Civil Protection Mechanism	ok
 Protezione civile	FEMA	FEMA	Ente federale per la gestione delle emergenze	Federal Emergency Management Agency	ok
 Protezione civile	Difesa civile	Civil defence	Difesa civile	Civil defense	ok
+Protezione civile	Difesa civile:	Civil defence			ok
+Protezione civile	Rifugio antiatomico	Fallout shelter	Rifugio antiatomico	Fallout shelter	ok
+Protezione civile	Oscuramento	Blackout	Oscuramento	Blackout (wartime)	ok
+Protezione civile	Sirena della difesa civile	Civil defense siren		Civil defense siren	ok
+Protezione civile	Duck and cover	Duck and cover		Duck and cover	ok
+Protezione civile	Evacuazione	Emergency evacuation		Emergency evacuation	ok
+Protezione civile	Allerta nel mondo:	Warning systems worldwide			ok
+Protezione civile	J-Alert	J-Alert		J-Alert	ok
+Protezione civile	Cell broadcast	Cell Broadcast	Cell broadcast	Cell Broadcast	ok
+Protezione civile	Emergency Alert System	Emergency Alert System	Emergency Alert System	Emergency Alert System	ok
+Protezione civile	Allerta sismica precoce	Earthquake early warning system	Sistema di allerta precoce dei terremoti	Earthquake early warning system	ok
+Protezione civile	Allerta tsunami	Tsunami warning system		Tsunami warning system	ok
 Vigili del fuoco	Il fuoco:	Fire			ok
 Vigili del fuoco	Triangolo del fuoco	Fire triangle	Triangolo del fuoco	Fire triangle	ok
 Vigili del fuoco	Classi di fuoco	Fire classes		Fire classification	ok
@@ -1356,6 +1473,7 @@ Ricerca e soccorso	Barella	Stretcher	Barella	Stretcher	ok
 Ricerca e soccorso	Triage	Triage	Triage	Triage	ok
 Ricerca e soccorso	Paramedico	Paramedic	Paramedico	Paramedic	ok
 Ricerca e soccorso	Golden hour	Golden hour	Golden hour	Golden hour (medicine)	ok
+Ricerca e soccorso	Salvataggio	Rescue		Rescue	ok
 Ricerca e soccorso	Organizzazioni:	Organisations			ok
 Ricerca e soccorso	Guardia Costiera	Coast guard	Guardia costiera	Coast guard	ok
 Ricerca e soccorso	Soccorso alpino italiano	Italian alpine rescue	Soccorso alpino	Mountain rescue	ok
@@ -1363,3 +1481,662 @@ Ricerca e soccorso	RNLI	RNLI		Royal National Lifeboat Institution	ok
 Ricerca e soccorso	Convenzione SAR	SAR Convention	Convenzione internazionale sulla ricerca ed il salvataggio marittimo	International Convention on Maritime Search and Rescue	ok
 Ricerca e soccorso	Star of Life	Star of Life	Simbolo internazionale di soccorso	Star of Life	ok
 Ricerca e soccorso	ONG di soccorso	Rescue NGOs	SOS Méditerranée	SOS Méditerranée	ok
+Operazioni militari	Concetti:	Concepts			ok
+Operazioni militari	Campagna militare	Military campaign	Campagna militare	Military campaign	ok
+Operazioni militari	Battaglia	Battle	Battaglia	Battle	ok
+Operazioni militari	Offensiva	Offensive	Offensiva	Offensive (military)	ok
+Operazioni militari	Controffensiva	Counter-offensive		Counter-offensive	ok
+Operazioni militari	Ordine di battaglia	Order of battle	Ordine di battaglia	Order of battle	ok
+Operazioni militari	Cessate il fuoco	Ceasefire	Cessate il fuoco	Ceasefire	ok
+Operazioni militari	Raid militare	Raid	Raid	Raid (military)	ok
+Operazioni militari	Operazioni speciali:	Special operations			ok
+Operazioni militari	Azione diretta	Direct action	Azione diretta (militare)	Direct action (military)	ok
+Operazioni militari	Operazione clandestina	Clandestine operation		Clandestine operation	ok
+Operazioni militari	Operazione coperta	Covert operation	Operazione coperta	Covert operation	ok
+Operazioni militari	Ricerca e soccorso in combattimento	Combat search and rescue	Combat search and rescue	Combat search and rescue	ok
+Operazioni militari	Raid di Entebbe	Operation Entebbe	Operazione Entebbe	Entebbe raid	ok
+Operazioni militari	Uccisione di Osama bin Laden	Killing of Osama bin Laden	Morte di Osama bin Laden	Killing of Osama bin Laden	ok
+Operazioni militari	Inganno:	Deception			ok
+Operazioni militari	Inganno militare	Military deception	Inganno militare	Military deception	ok
+Operazioni militari	Attacco sotto falsa bandiera	False flag	False flag	False flag	ok
+Operazioni militari	Finta	Feint		Feint	ok
+Operazioni militari	Esercito fantasma	Ghost Army	Esercito Fantasma	Ghost Army	ok
+Operazioni militari	Carro armato finto	Dummy tank	Carro armato finto	Dummy tank	ok
+Operazioni militari	Operazione Mincemeat	Operation Mincemeat	Operazione Mincemeat	Operation Mincemeat	ok
+Operazioni militari	Operazioni psicologiche	Psychological warfare	Guerra psicologica	Psychological warfare	ok
+Operazioni militari	Sbarchi e presidi:	Landings and garrisons			ok
+Operazioni militari	Testa di ponte	Bridgehead	Testa di ponte	Bridgehead	ok
+Operazioni militari	Operazione aviotrasportata	Airborne forces	Truppe aviotrasportate	Airborne forces	ok
+Operazioni militari	Operazione anfibia	Amphibious warfare	Guerra anfibia	Amphibious warfare	ok
+Operazioni militari	Evacuazione di civili	Non-combatant evacuation operation	Evacuazione di non combattenti	Non-combatant evacuation operation	ok
+Operazioni militari	Zona cuscinetto	Buffer zone		Buffer zone	ok
+Operazioni militari	Dimostrazione di forza	Show of force	Dimostrazione di forza	Show of force	ok
+Operazioni militari	Operazioni celebri:	Famous operations			ok
+Operazioni militari	Sbarco in Normandia	Normandy landings	Sbarco in Normandia	Normandy landings	ok
+Operazioni militari	Operazione Barbarossa	Operation Barbarossa	Operazione Barbarossa	Operation Barbarossa	ok
+Operazioni militari	Operazione Bagration	Operation Bagration	Operazione Bagration	Operation Bagration	ok
+Operazioni militari	Operazione Market Garden	Operation Market Garden	Operazione Market Garden	Operation Market Garden	ok
+Operazioni militari	Sbarco di Inchon	Battle of Inchon	Battaglia di Incheon	Battle of Inchon	ok
+Operazioni militari	Offensiva del Têt	Tet Offensive	Offensiva del Têt	Tet Offensive	ok
+Operazioni militari	Invasione russa dell'Ucraina	Russian invasion of Ukraine	Invasione russa dell'Ucraina del 2022	Russo-Ukrainian war (2022–present)	ok
+Tipi di guerra	Per scopo:	By aim			ok
+Tipi di guerra	Guerra coloniale	Colonial war		Colonial war	ok
+Tipi di guerra	Guerra di conquista	War of conquest		Conquest	ok
+Tipi di guerra	Guerra per il petrolio	Oil war		Oil war	ok
+Tipi di guerra	Guerra di indipendenza	War of independence		War of independence	ok
+Tipi di guerra	Guerra di religione	Religious war		Religious war	ok
+Tipi di guerra	Guerra di successione	War of succession	Guerra di successione	War of succession	ok
+Tipi di guerra	Guerra di aggressione	War of aggression	Guerra di aggressione	War of aggression	ok
+Tipi di guerra	Per estensione e durata:	By scale and duration			ok
+Tipi di guerra	Guerra mondiale	World war	Guerra mondiale	World war	ok
+Tipi di guerra	Guerra perpetua	Perpetual war		Perpetual war	ok
+Tipi di guerra	Guerra limitata	Limited war		Limited war	ok
+Tipi di guerra	Conflitto a bassa intensità	Low-intensity conflict	Conflitto a bassa intensità	Low-intensity conflict	ok
+Tipi di guerra	Guerra endemica	Endemic warfare	Guerra tribale	Ritual warfare	ok
+Tipi di guerra	Conflitto congelato	Frozen conflict	Conflitto congelato	Frozen conflict	ok
+Tipi di guerra	Guerra fredda	Cold war		Cold war (term)	ok
+Tipi di guerra	Per mezzi e metodi:	By means and methods			ok
+Tipi di guerra	Guerra terrestre	Land warfare	Battaglia terrestre	Land warfare	ok
+Tipi di guerra	Guerra nucleare	Nuclear warfare	Guerra nucleare	Nuclear warfare	ok
+Tipi di guerra	Guerra economica	Economic warfare	Guerra economica	Economic warfare	ok
+Tipi di guerra	Guerra irregolare	Irregular warfare		Irregular warfare	ok
+Tipi di guerra	Guerra non convenzionale	Unconventional warfare	Guerra non convenzionale	Unconventional warfare	ok
+Tipi di guerra	Guerra meteorologica	Weather warfare	Guerra meteorologica	Weather warfare	ok
+Tipi di guerra	Lawfare	Lawfare	Lawfare	Lawfare	ok
+Tipi di guerra	Guerra nella zona grigia	Grey-zone		Grey-zone (international relations)	ok
+Tipi di guerra	Evoluzione:	Evolution			ok
+Tipi di guerra	Guerra preistorica	Prehistoric warfare	Guerra preistorica	Prehistoric warfare	ok
+Tipi di guerra	Guerra antica	Ancient warfare	Guerra antica	Ancient warfare	ok
+Tipi di guerra	Guerra medievale	Medieval warfare	Guerra medievale	Medieval warfare	ok
+Tipi di guerra	Rivoluzione militare	Military Revolution	Rivoluzione militare	Military Revolution	ok
+Tipi di guerra	Guerra industriale	Industrial warfare	Guerra industriale	Industrial warfare	ok
+Tipi di guerra	Guerra di quarta generazione	Fourth-generation warfare		Fourth-generation warfare	ok
+Tipi di guerra	Guerra incentrata sulle reti	Network-centric warfare	Network-centric warfare	Network-centric warfare	ok
+Tipi di guerra	Rivoluzione negli affari militari	Revolution in military affairs		Revolution in military affairs	ok
+Tipi di guerra	Tradizioni di guerra:	Warfare traditions			ok
+Tipi di guerra	Guerra dei fiori	Flower war	Guerra dei fiori	Flower war	ok
+Tipi di guerra	Guerra azteca	Aztec warfare	Arte militare azteca	Aztec warfare	ok
+Tipi di guerra	Guerra maya	Maya warfare		Maya warfare	ok
+Tipi di guerra	Tattiche mongole	Mongol military tactics and organization	Organizzazione militare dei Mongoli	Military of the Mongol Empire	ok
+Tipi di guerra	Impi zulu	Impi	Impi	Impi	ok
+Tipi di guerra	Caccia alle teste	Headhunting	Cacciatori di teste (antropologia)	Headhunting	ok
+Tipi di guerra	Razzia	Ghazw	Ghazi	Ghazi (warrior)	ok
+Fortificazioni	Parti:	Parts			ok
+Fortificazioni	Spalto	Glacis	Spalto	Glacis	ok
+Fortificazioni	Rivellino	Ravelin	Rivellino	Ravelin	ok
+Fortificazioni	Tenaglia	Tenaille		Tenaille	ok
+Fortificazioni	Cortina	Curtain wall	Cortina (fortificazione)	Curtain wall (fortification)	ok
+Fortificazioni	Corpo di guardia	Gatehouse	Corpo di guardia	Gatehouse	ok
+Fortificazioni	Terrapieno	Rampart		Rampart (fortification)	ok
+Fortificazioni	Barbacane	Barbican	Barbacane	Barbican	ok
+Fortificazioni	Feritoia	Embrasure	Feritoia	Embrasure	ok
+Fortificazioni	Tipi:	Types			ok
+Fortificazioni	Forte a stella	Bastion fort	Fortificazione alla moderna	Bastion fort	ok
+Fortificazioni	Forte poligonale	Polygonal fort	Fortificazione a base poligonale	Polygonal fort	ok
+Fortificazioni	Castro sulle alture	Hillfort	Fortezza di collina	Hillfort	ok
+Fortificazioni	Ridotta	Redoubt	Ridotta	Redoubt	ok
+Fortificazioni	Fortino	Blockhouse		Blockhouse	ok
+Fortificazioni	Torre Martello	Martello tower	Torre Martello	Martello tower	ok
+Fortificazioni	Torre antiaerea	Flak tower	Flakturm	Flak tower	ok
+Fortificazioni	Ostacoli:	Obstacles			ok
+Fortificazioni	Tribolo	Caltrop	Piede di corvo (arma)	Caltrop	ok
+Fortificazioni	Palizzata	Palisade	Palizzata	Palisade	ok
+Fortificazioni	Abbattuta	Abatis	Abbattuta (fortificazione)	Abatis	ok
+Fortificazioni	Cavallo di Frisia	Cheval de frise	Cavallo di Frisia	Cheval de frise	ok
+Fortificazioni	Trappola con punji	Punji stick		Punji stick	ok
+Fortificazioni	Denti di drago	Dragon's teeth	Dente di drago	Dragon's teeth (fortification)	ok
+Fortificazioni	Riccio ceco	Czech hedgehog	Riccio ceco	Czech hedgehog	ok
+Fortificazioni	Linee difensive:	Defensive lines			ok
+Fortificazioni	Grande muraglia cinese	Great Wall of China	Grande muraglia cinese	Great Wall of China	ok
+Fortificazioni	Vallo di Adriano	Hadrian's Wall	Vallo di Adriano	Hadrian's Wall	ok
+Fortificazioni	Linea Maginot	Maginot Line	Linea Maginot	Maginot Line	ok
+Fortificazioni	Linea Sigfrido	Siegfried Line	Linea Sigfrido	Siegfried Line	ok
+Fortificazioni	Vallo Atlantico	Atlantic Wall	Vallo Atlantico	Atlantic Wall	ok
+Fortificazioni	Linea Mannerheim	Mannerheim Line	Linea Mannerheim	Mannerheim Line	ok
+Fortificazioni	Linea Bar-Lev	Bar Lev Line	Linea Bar-Lev	Bar Lev Line	ok
+Fortificazioni	Linea Surovikin	Surovikin line		Surovikin line	ok
+Fortificazioni	Fortificazioni nel mondo:	Fortifications worldwide			ok
+Fortificazioni	Kasbah	Kasbah	Casba	Kasbah	ok
+Fortificazioni	Ribat	Ribat	Ribāṭ	Ribat	ok
+Fortificazioni	Pā maori	Pā	Pā	Pā	ok
+Fortificazioni	Pukara	Pucará		Pukara culture	ok
+Fortificazioni	Tulou	Fujian tulou	Yuan lou	Fujian tulou	ok
+Fortificazioni	Mura del Benin	Walls of Benin		Benin Moat	ok
+Fortificazioni	Castello giapponese	Japanese castle	Castello giapponese	Japanese castle	ok
+Guerra con i droni	Tipi di mezzi:	Types of vehicle			ok
+Guerra con i droni	Drone da combattimento	Unmanned combat aerial vehicle		Unmanned combat aerial vehicle	ok
+Guerra con i droni	Munizione circuitante	Loitering munition	Munizione circuitante	Loitering munition	ok
+Guerra con i droni	Drone FPV	First-person view	First Person View	First-person view (remote control)	ok
+Guerra con i droni	Drone navale	Unmanned surface vehicle	Imbarcazione a pilotaggio remoto	Unmanned surface vehicle	ok
+Guerra con i droni	Drone subacqueo	Unmanned underwater vehicle	Veicolo sottomarino senza equipaggio	Unmanned underwater vehicle	ok
+Guerra con i droni	Drone terrestre	Unmanned ground vehicle		Unmanned ground vehicle	ok
+Guerra con i droni	Gregario fedele	Loyal wingman		Aerial manned-unmanned teaming	ok
+Guerra con i droni	Modelli:	Models			ok
+Guerra con i droni	MQ-1 Predator	General Atomics MQ-1 Predator	General Atomics RQ-1 Predator	General Atomics MQ-1 Predator	ok
+Guerra con i droni	MQ-9 Reaper	General Atomics MQ-9 Reaper	General Atomics MQ-9 Reaper	General Atomics MQ-9 Reaper	ok
+Guerra con i droni	RQ-4 Global Hawk	Northrop Grumman RQ-4 Global Hawk	Northrop Grumman RQ-4 Global Hawk	Northrop Grumman RQ-4 Global Hawk	ok
+Guerra con i droni	Bayraktar TB2	Baykar Bayraktar TB2	Baykar Bayraktar TB2	Baykar Bayraktar TB2	ok
+Guerra con i droni	Shahed 136	HESA Shahed 136	HESA Shahed 136	HESA Shahed 136	ok
+Guerra con i droni	ZALA Lancet	ZALA Lancet	ZALA Lancet	ZALA Lancet	ok
+Guerra con i droni	Switchblade	AeroVironment Switchblade	AeroVironment Switchblade	AeroVironment Switchblade	ok
+Guerra con i droni	DJI Mavic	DJI Mavic		DJI Mavic	ok
+Guerra con i droni	Autonomia:	Autonomy			ok
+Guerra con i droni	Arma autonoma letale	Lethal autonomous weapon		Lethal autonomous weapon	ok
+Guerra con i droni	Intelligenza artificiale militare	Military applications of artificial intelligence		Military applications of artificial intelligence	ok
+Guerra con i droni	Sciame di droni	Drone swarm		Drone swarm	ok
+Guerra con i droni	Uccisione mirata	Targeted killing	Omicidio mirato	Targeted killing	ok
+Guerra con i droni	Campagna contro i robot killer	Campaign to Stop Killer Robots		Campaign to Stop Killer Robots	ok
+Guerra con i droni	Difesa dai droni:	Counter-drone defence			ok
+Guerra con i droni	Sistemi antidrone	Counter-drone systems	Aeromobile a pilotaggio remoto	Unmanned aerial vehicle	ok
+Guerra con i droni	Cannone laser	Laser weapon		Laser weapon	ok
+Guerra con i droni	Iron Beam	Iron Beam		Iron Beam	ok
+Guerra con i droni	Corazza a griglia	Slat armor		Slat armor	ok
+Guerra con i droni	Semovente Gepard	Flakpanzer Gepard	Gepard	Flakpanzer Gepard	ok
+Guerra con i droni	Impieghi e conflitti:	Use and conflicts			ok
+Guerra con i droni	Attacchi con droni in Pakistan	Drone strikes in Pakistan		American drone strikes in Pakistan	ok
+Guerra con i droni	Guerra del Nagorno Karabakh del 2020	Second Nagorno-Karabakh War	Seconda guerra del Nagorno Karabakh	Second Nagorno-Karabakh War	ok
+Guerra con i droni	Attacco di Abqaiq e Khurais	Abqaiq–Khurais attack		Abqaiq–Khurais attack	ok
+Guerra con i droni	Operazione Ragnatela	Operation Spiderweb	Operazione Ragnatela	Operation Spiderweb	ok
+Guerra spaziale	Armi:	Weapons			ok
+Guerra spaziale	Arma antisatellite	Anti-satellite weapon	Arma antisatellite	Anti-satellite weapon	ok
+Guerra spaziale	Arma spaziale	Space weapon		Space weapon	ok
+Guerra spaziale	Bombardamento cinetico	Kinetic bombardment		Kinetic bombardment	ok
+Guerra spaziale	Bombardamento orbitale frazionato	Fractional Orbital Bombardment System	Fractional Orbital Bombardment System	Fractional orbital bombardment system	ok
+Guerra spaziale	Arma a energia diretta	Directed-energy weapon	Arma ad energia diretta	Directed-energy weapon	ok
+Guerra spaziale	Satelliti militari:	Military satellites			ok
+Guerra spaziale	Satellite militare	Military satellite	Satellite militare	Military satellite	ok
+Guerra spaziale	Satellite da ricognizione	Reconnaissance satellite	Satellite spia	Reconnaissance satellite	ok
+Guerra spaziale	Programma Corona	CORONA	Corona (satelliti)	CORONA (satellite)	ok
+Guerra spaziale	SBIRS	Space-Based Infrared System	Space-Based Infrared System	Space-Based Infrared System	ok
+Guerra spaziale	COSMO-SkyMed	COSMO-SkyMed	COSMO-SkyMed	COSMO-SkyMed	ok
+Guerra spaziale	Milstar	Milstar		Milstar	ok
+Guerra spaziale	Almaz	Almaz	Almaz	Almaz program	ok
+Guerra spaziale	Organizzazioni:	Organizations			ok
+Guerra spaziale	United States Space Force	United States Space Force	United States Space Force	United States Space Force	ok
+Guerra spaziale	Comando spaziale degli Stati Uniti	United States Space Command	United States Space Command	United States Space Command	ok
+Guerra spaziale	Forze aerospaziali russe	Russian Aerospace Forces	Vozdušno-kosmičeskie sily	Russian Aerospace Forces	ok
+Guerra spaziale	Sorveglianza dello spazio	Space domain awareness		Space domain awareness	ok
+Guerra spaziale	Prove ed episodi:	Tests and episodes			ok
+Guerra spaziale	Starfish Prime	Starfish Prime	Starfish Prime	Starfish Prime	ok
+Guerra spaziale	Test antisatellite cinese del 2007	2007 Chinese anti-satellite missile test	Test antisatellite cinese del 2007	2007 Chinese anti-satellite missile test	ok
+Guerra spaziale	Mission Shakti	Mission Shakti		Mission Shakti	ok
+Guerra spaziale	Operation Burnt Frost	Operation Burnt Frost		Operation Burnt Frost	ok
+Guerra spaziale	Regole e rischi:	Rules and risks			ok
+Guerra spaziale	Trattato sullo spazio	Outer Space Treaty	Trattato sullo spazio extra-atmosferico	Outer Space Treaty	ok
+Guerra spaziale	Militarizzazione dello spazio	Militarisation of space		Militarisation of space	ok
+Guerra spaziale	Sindrome di Kessler	Kessler syndrome	Sindrome di Kessler	Kessler syndrome	ok
+Guerra spaziale	Detriti spaziali	Space debris	Detrito spaziale	Space debris	ok
+Militari e società	Militari e politica:	Military and politics			ok
+Militari e società	Controllo civile dei militari	Civil control of the military	Controllo civile dei militari	Civil control of the military	ok
+Militari e società	Relazioni civili-militari	Civil–military relations		Civil–military relations	ok
+Militari e società	Colpo di Stato	Coup d'état	Colpo di Stato	Coup d'état	ok
+Militari e società	Giunta militare	Military junta	Giunta militare	Military junta	ok
+Militari e società	Dittatura militare	Military dictatorship	Dittatura militare	Military dictatorship	ok
+Militari e società	Legge marziale	Martial law	Legge marziale	Martial law	ok
+Militari e società	Militarismo	Militarism	Militarismo	Militarism	ok
+Militari e società	Paesi senza forze armate	List of countries without armed forces	Stati senza forze armate	List of sovereign states without armed forces	ok
+Militari e società	Cittadini e servizio:	Citizens and service			ok
+Militari e società	Servizio militare	Military service	Servizio militare	Military service	ok
+Militari e società	Servizio civile sostitutivo	Alternative civilian service	Servizio civile universale	Alternative civilian service	ok
+Militari e società	Renitenza alla leva	Draft evasion	Renitenza alla leva	Draft evasion	ok
+Militari e società	Persone LGBT nelle forze armate	Sexual orientation and gender identity in military service	Legislazione sull'orientamento sessuale nelle forze armate	LGBTQ people and military service	ok
+Militari e società	Congedo militare	Military discharge	Radiazione (giustizia militare)	Military discharge	ok
+Militari e società	Cerimonie:	Ceremonies			ok
+Militari e società	Parata militare	Military parade	Parata militare	Military parade	ok
+Militari e società	Cambio della guardia	Guard mounting		Guard mounting	ok
+Militari e società	Funerale militare	Military funeral		Military funeral	ok
+Militari e società	Salva di ventuno colpi	21-gun salute		21-gun salute	ok
+Militari e società	Banda militare	Military band	Corpi bandistici militari	Military band	ok
+Militari e società	Il silenzio	Il Silenzio	Il silenzio (brano musicale)	Il Silenzio (song)	ok
+Militari e società	Bandiera a mezz'asta	Half-mast	Bandiera a mezz'asta	Half-mast	ok
+Militari e società	Studi militari:	Military studies			ok
+Militari e società	Scienze strategiche	Military science	Scienze strategiche	Military science	ok
+Militari e società	Storia militare	Military history	Storia militare	Military history	ok
+Militari e società	Sociologia militare	Military sociology		Military sociology	ok
+Militari e società	Psicologia militare	Military psychology	Psicologia militare	Military psychology	ok
+Militari e società	Geografia militare	Military geography	Geografia militare	Military geography	ok
+Economia di guerra	Popolazione in guerra:	Population at war			ok
+Economia di guerra	Sforzo bellico	War effort		War effort	ok
+Economia di guerra	Razionamento	Rationing	Razionamento	Rationing	ok
+Economia di guerra	Titoli di guerra	War bond		War bond	ok
+Economia di guerra	Orti di guerra	Victory garden		Victory garden	ok
+Economia di guerra	Fronte interno	Home front	Fronte interno	Home front	ok
+Economia di guerra	Rosie the Riveter	Rosie the Riveter	Rosie la Rivettatrice	Rosie the Riveter	ok
+Economia di guerra	Industria della difesa:	Defence industry			ok
+Economia di guerra	Tecnologia militare	Military technology	Tecnologia ed equipaggiamento militare	Military technology	ok
+Economia di guerra	Industria degli armamenti	Arms industry	Industria bellica	Arms industry	ok
+Economia di guerra	Traffico di armi	Arms trafficking	Traffico di armi	Arms trafficking	ok
+Economia di guerra	Tecnologia a duplice uso	Dual-use technology	Prodotto a duplice uso	Dual-use technology	ok
+Economia di guerra	DARPA	DARPA	Defense Advanced Research Projects Agency	DARPA	ok
+Economia di guerra	Lockheed Martin	Lockheed Martin	Lockheed Martin	Lockheed Martin	ok
+Economia di guerra	Leonardo	Leonardo	Leonardo (azienda)	Leonardo S.p.A.	ok
+Economia di guerra	Norinco	Norinco	Norinco	Norinco	ok
+Economia di guerra	Profitti e risorse:	Profits and resources			ok
+Economia di guerra	Profittatori di guerra	War profiteering	Speculazione bellica	War profiteering	ok
+Economia di guerra	Bottino di guerra	Spoils of war		War trophy	ok
+Economia di guerra	Riparazioni di guerra	War reparations	Indennità di guerra	War reparations	ok
+Economia di guerra	Minerali dei conflitti	Conflict resource		Resource war	ok
+Economia di guerra	Diamanti insanguinati	Blood diamond	Diamante insanguinato	Blood diamond	ok
+Forze private e paramilitari	Compagnie militari private:	Private military companies			ok
+Forze private e paramilitari	Compagnia militare privata	Private military company	Compagnia militare privata	Private military company	ok
+Forze private e paramilitari	Gruppo Wagner	Wagner Group	Gruppo Wagner	Wagner Group	ok
+Forze private e paramilitari	Blackwater	Blackwater	Academi	Blackwater (company)	ok
+Forze private e paramilitari	Executive Outcomes	Executive Outcomes	Executive Outcomes	Executive Outcomes	ok
+Forze private e paramilitari	Documento di Montreux	Montreux Document		Montreux Document	ok
+Forze private e paramilitari	Gruppi paramilitari:	Paramilitary groups			ok
+Forze private e paramilitari	Organizzazione paramilitare	Paramilitary	Organizzazione paramilitare	Paramilitary	ok
+Forze private e paramilitari	Camicie nere	Blackshirts	Milizia Volontaria per la Sicurezza Nazionale	Blackshirts	ok
+Forze private e paramilitari	SA	Sturmabteilung	Sturmabteilung	Sturmabteilung	ok
+Forze private e paramilitari	Squadroni della morte	Death squad	Squadrone della morte	Death squad	ok
+Forze private e paramilitari	Janjawid	Janjaweed	Janjawid	Janjaweed	ok
+Forze private e paramilitari	Autodifese unite della Colombia	United Self-Defense Forces of Colombia	Autodefensas Unidas de Colombia	United Self-Defense Forces of Colombia	ok
+Forze private e paramilitari	Corsari e predoni:	Privateers and raiders			ok
+Forze private e paramilitari	Corsaro	Privateer	Corsaro	Privateer	ok
+Forze private e paramilitari	Lettera di corsa	Letter of marque	Lettera di corsa	Letter of marque	ok
+Forze private e paramilitari	Corsari barbareschi	Barbary corsairs	Corsari barbareschi	Barbary corsairs	ok
+Forze private e paramilitari	Bucanieri	Buccaneer	Bucaniere	Buccaneer	ok
+Forze private e paramilitari	Mercenari storici:	Historical mercenaries			ok
+Forze private e paramilitari	Compagnia di ventura	Free company	Grandi Compagnie	Free company	ok
+Forze private e paramilitari	Mercenari svizzeri	Swiss mercenaries	Mercenari svizzeri	Swiss mercenaries	ok
+Forze private e paramilitari	Assiani	Hessian	Assiani (soldati mercenari)	Hessian (soldier)	ok
+Forze private e paramilitari	Compagnia catalana	Catalan Company	Compagnia Catalana	Catalan Company	ok
+Forze private e paramilitari	Rōnin	Rōnin	Ronin	Rōnin	ok
+Forze private e paramilitari	Milizie e gruppi armati:	Militias and armed groups			ok
+Forze private e paramilitari	Signori della guerra	Warlord	Signore della guerra	Warlord	ok
+Forze private e paramilitari	Gruppi armati non statali	Violent non-state actor		Violent non-state actor	ok
+Forze private e paramilitari	Vigilantismo	Vigilantism	Vigilante (sociologia)	Vigilantism	ok
+Forze private e paramilitari	Guardia nazionale	National guard	Guardia nazionale (unità militare)	National guard	ok
+Vittime e memoria della guerra	Perdite:	Losses			ok
+Vittime e memoria della guerra	Perdite militari	Casualty		Casualty (person)	ok
+Vittime e memoria della guerra	Caduto in azione	Killed in action	Morto in combattimento	Killed in action	ok
+Vittime e memoria della guerra	Disperso in azione	Missing in action	Missing in action	Missing in action	ok
+Vittime e memoria della guerra	Vittime civili	Civilian casualty		Civilian casualty	ok
+Vittime e memoria della guerra	Danno collaterale	Collateral damage		Collateral damage	ok
+Vittime e memoria della guerra	Fuoco amico	Friendly fire	Fuoco amico	Friendly fire	ok
+Vittime e memoria della guerra	Scudo umano	Human shield	Scudo umano	Human shield	ok
+Vittime e memoria della guerra	Effetti:	Effects			ok
+Vittime e memoria della guerra	Reazione da stress da combattimento	Combat stress reaction		Combat stress reaction	ok
+Vittime e memoria della guerra	Sfollato interno	Internally displaced person		Internally displaced person	ok
+Vittime e memoria della guerra	Sindrome del Golfo	Gulf War syndrome	Sindrome della guerra del Golfo	Gulf War syndrome	ok
+Vittime e memoria della guerra	Effetti ambientali della guerra	Environmental impact of war	Impatto ambientale della guerra	Environmental impact of war	ok
+Vittime e memoria della guerra	Urbicidio	Urbicide		Urbicide	ok
+Vittime e memoria della guerra	Occupazione:	Occupation			ok
+Vittime e memoria della guerra	Occupazione militare	Military occupation	Occupazione militare	Military occupation	ok
+Vittime e memoria della guerra	Collaborazionismo	Wartime collaboration	Collaborazionismo	Wartime collaboration	ok
+Vittime e memoria della guerra	Rappresaglia	Reprisal	Rappresaglia	Reprisal	ok
+Vittime e memoria della guerra	Saccheggio	Looting	Saccheggio	Looting	ok
+Vittime e memoria della guerra	Internamento	Internment		Internment	ok
+Vittime e memoria della guerra	Deportazione	Population transfer		Population transfer	ok
+Vittime e memoria della guerra	Memoria:	Remembrance			ok
+Vittime e memoria della guerra	Monumento ai caduti	War memorial	Monumento ai caduti	War memorial	ok
+Vittime e memoria della guerra	Cimitero di guerra	War cemetery	Cimitero di guerra	War grave	ok
+Vittime e memoria della guerra	Tomba del milite ignoto	Tomb of the Unknown Soldier	Milite Ignoto	Tomb of the Unknown Soldier	ok
+Vittime e memoria della guerra	Remembrance Day	Remembrance Day	Remembrance Day	Remembrance Day	ok
+Vittime e memoria della guerra	Sacrario di Redipuglia	Redipuglia War Memorial	Sacrario militare di Redipuglia	Redipuglia War Memorial	ok
+Vittime e memoria della guerra	Museo di guerra	War museum		List of military museums	ok
+Vittime e memoria della guerra	Rievocazione storica	Historical reenactment	Rievocazione storica	Historical reenactment	ok
+Personale militare	Ruoli:	Roles			ok
+Personale militare	Militare	Military personnel		Military personnel	ok
+Personale militare	Ufficiale	Officer	Ufficiale (forze armate)	Officer (armed forces)	ok
+Personale militare	Zappatore	Sapper	Zappatore (militare)	Sapper	ok
+Personale militare	Tiratore scelto	Sniper	Tiratore scelto	Sniper	ok
+Personale militare	Code talker	Code talker	Code talker	Code talker	ok
+Personale militare	Cappellano militare	Military chaplain	Cappellano militare	Military chaplain	ok
+Personale militare	Corrispondente di guerra	War correspondent		War correspondent	ok
+Personale militare	Vivandiera	Vivandière		Vivandière	ok
+Personale militare	Comando:	Command			ok
+Personale militare	Stato maggiore	Staff		Staff (military)	ok
+Personale militare	Organica militare	Military organization	Organica militare	Military organization	ok
+Personale militare	Comandante in capo	Commander-in-chief	Comandante in capo	Commander-in-chief	ok
+Personale militare	Ministro della difesa	Defence minister		Defence minister	ok
+Personale militare	Aiutante di campo	Aide-de-camp	Aiutante di campo	Aide-de-camp	ok
+Personale militare	Addetto militare	Military attaché	Addetto militare	Military attaché	ok
+Personale militare	Centro di comando	Command center	War room	Command center	ok
+Personale militare	Arruolamento:	Enlistment			ok
+Personale militare	Reclutamento militare	Military recruitment		Military recruitment	ok
+Personale militare	Arruolamento forzato	Impressment	Impressment	Impressment	ok
+Personale militare	Leva di massa	Levée en masse		Levée en masse	ok
+Personale militare	Devscirme	Devshirme	Devscirme	Devshirme	ok
+Personale militare	Formazione:	Training			ok
+Personale militare	Addestramento militare	Military education and training	Educazione e addestramento militare	Military education and training	ok
+Personale militare	Addestramento delle reclute	Recruit training	Addestramento reclute	Military recruit training	ok
+Personale militare	Cadetto	Cadet		Cadet	ok
+Personale militare	Scuola di guerra	Staff college		Staff college	ok
+Personale militare	West Point	United States Military Academy	United States Military Academy	United States Military Academy	ok
+Personale militare	Accademia di Sandhurst	Royal Military Academy Sandhurst	Reale accademia militare di Sandhurst	Royal Military Academy Sandhurst	ok
+Personale militare	Nunziatella	Nunziatella Military School	Scuola militare "Nunziatella"	Nunziatella Military School	ok
+Personale militare	Addestramento SERE	Survival, Evasion, Resistance and Escape		Survival, Evasion, Resistance and Escape	ok
+Personale militare	Vita quotidiana:	Daily life			ok
+Personale militare	Piastrina	Dog tag	Piastrina identificativa	Dog tag	ok
+Personale militare	Razione da campo	Military rations		Military rations	ok
+Personale militare	Corte marziale	Court-martial	Corte marziale	Court-martial	ok
+Personale militare	Nonnismo	Hazing	Nonnismo	Hazing	ok
+Corpi celebri	Corpi scelti:	Elite corps			ok
+Corpi celebri	Legione straniera francese	French Foreign Legion	Legione straniera francese	French Foreign Legion	ok
+Corpi celebri	Marines degli Stati Uniti	United States Marine Corps	United States Marine Corps	United States Marine Corps	ok
+Corpi celebri	Gurkha	Gurkha	Gurkha	Gurkha	ok
+Corpi celebri	Bersaglieri	Bersaglieri	Bersaglieri	Bersaglieri	ok
+Corpi celebri	Alpini	Alpini	Alpini	Alpini	ok
+Corpi celebri	Royal Marines	Royal Marines	Royal Marines	Royal Marines	ok
+Corpi celebri	Brigata Azov	Azov Brigade	12ª Brigata operazioni speciali "Azov"	Azov Brigade	ok
+Corpi celebri	Forze speciali:	Special forces			ok
+Corpi celebri	Special Air Service	Special Air Service	Special Air Service	Special Air Service	ok
+Corpi celebri	Navy SEAL	United States Navy SEALs	Navy SEAL	United States Navy SEALs	ok
+Corpi celebri	Delta Force	Delta Force	Delta Force	Delta Force	ok
+Corpi celebri	Berretti verdi	United States Army Special Forces	United States Army Special Forces	United States Army Special Forces	ok
+Corpi celebri	Specnaz	Spetsnaz	Specnaz	Spetsnaz	ok
+Corpi celebri	GIGN	GIGN	Groupe d'intervention de la Gendarmerie nationale	GIGN	ok
+Corpi celebri	COMSUBIN	COMSUBIN	Comando subacquei e incursori "Teseo Tesei"	Comando Raggruppamento Subacquei e Incursori Teseo Tesei	ok
+Corpi celebri	Sayeret Matkal	Sayeret Matkal	Sayeret Matkal	Sayeret Matkal	ok
+Corpi celebri	Corpi storici:	Historical corps			ok
+Corpi celebri	Immortali persiani	Immortals	Immortali	Immortals (Achaemenid Empire)	ok
+Corpi celebri	Battaglione sacro di Tebe	Sacred Band of Thebes	Battaglione sacro	Sacred Band of Thebes	ok
+Corpi celebri	Guardia pretoriana	Praetorian Guard	Guardia pretoriana	Praetorian Guard	ok
+Corpi celebri	Guardia variaga	Varangian Guard	Guardia variaga	Varangian Guard	ok
+Corpi celebri	Mamelucchi	Mamluk	Mamelucchi	Mamluk	ok
+Corpi celebri	Cavalieri templari	Knights Templar	Cavalieri templari	Knights Templar	ok
+Corpi celebri	Ussari alati	Polish hussars	Ussari alati di Polonia	Polish hussars	ok
+Corpi celebri	Cosacchi	Cossacks	Cosacchi	Cossacks	ok
+Corpi celebri	Guardie d'onore:	Guards of honour			ok
+Corpi celebri	Guardia svizzera pontificia	Pontifical Swiss Guard	Guardia svizzera pontificia	Swiss Guard	ok
+Corpi celebri	Corazzieri	Corazzieri	Reggimento corazzieri	Cuirassiers Regiment (Italy)	ok
+Corpi celebri	Euzoni	Evzones	Euzone	Evzones	ok
+Corpi celebri	King's Guard	King's Guard		King's Guard	ok
+Corpi celebri	Reparti aerei:	Air units			ok
+Corpi celebri	Tuskegee Airmen	Tuskegee Airmen	Tuskegee Airmen	Tuskegee Airmen	ok
+Corpi celebri	Tigri Volanti	Flying Tigers	Tigri Volanti	Flying Tigers	ok
+Corpi celebri	Streghe della notte	Night Witches	Streghe della Notte	Night Witches	ok
+Corpi celebri	Kamikaze	Kamikaze	Kamikaze	Kamikaze	ok
+Forze armate nel mondo	Europa:	Europe			ok
+Forze armate nel mondo	Forze armate britanniche	British Armed Forces	British Armed Forces	British Armed Forces	ok
+Forze armate nel mondo	Forze armate francesi	French Armed Forces	Armée française	French Armed Forces	ok
+Forze armate nel mondo	Esercito francese	French Army	Armée de terre	French Army	ok
+Forze armate nel mondo	Forze armate russe	Russian Armed Forces	Forze armate della Federazione Russa	Russian Armed Forces	ok
+Forze armate nel mondo	Forze armate italiane	Italian Armed Forces	Forze armate italiane	Italian Armed Forces	ok
+Forze armate nel mondo	Bundeswehr	Bundeswehr	Bundeswehr	Bundeswehr	ok
+Forze armate nel mondo	Forze armate ucraine	Armed Forces of Ukraine	Forze armate dell'Ucraina	Armed Forces of Ukraine	ok
+Forze armate nel mondo	Forze armate polacche	Polish Armed Forces	Siły Zbrojne Rzeczypospolitej Polskiej	Polish Armed Forces	ok
+Forze armate nel mondo	Asia:	Asia			ok
+Forze armate nel mondo	Forze armate indiane	Indian Armed Forces	Bhāratīya Saśastra Sēnāēṃ	Indian Armed Forces	ok
+Forze armate nel mondo	Forze armate pakistane	Pakistan Armed Forces	Forze armate pakistane	Pakistan Armed Forces	ok
+Forze armate nel mondo	Forze armate thailandesi	Royal Thai Armed Forces	Kong Thap Thai	Royal Thai Armed Forces	ok
+Forze armate nel mondo	Tatmadaw	Tatmadaw	Tatmadaw	Tatmadaw	ok
+Forze armate nel mondo	Esercito popolare di liberazione	People's Liberation Army	Esercito Popolare di Liberazione	People's Liberation Army	ok
+Forze armate nel mondo	Forze di autodifesa giapponesi	Japan Self-Defense Forces	Jieitai	Japan Self-Defense Forces	ok
+Forze armate nel mondo	Forze armate sudcoreane	Republic of Korea Armed Forces	Daehanminguk Gukgun	Republic of Korea Armed Forces	ok
+Forze armate nel mondo	Esercito popolare coreano	Korean People's Army	Chosŏn inmin'gun	Korean People's Army	ok
+Forze armate nel mondo	Medio Oriente e Africa:	Middle East and Africa			ok
+Forze armate nel mondo	Forze armate turche	Turkish Armed Forces	Türk Silahlı Kuvvetleri	Turkish Armed Forces	ok
+Forze armate nel mondo	Forze di difesa israeliane	Israel Defense Forces	Forze di difesa israeliane	Israel Defense Forces	ok
+Forze armate nel mondo	Pasdaran	Islamic Revolutionary Guard Corps	Corpo delle guardie della rivoluzione islamica	Islamic Revolutionary Guard Corps	ok
+Forze armate nel mondo	Forze armate egiziane	Egyptian Armed Forces	Al Quwwāt Al Musallahat Al Miṣriyya	Egyptian Armed Forces	ok
+Forze armate nel mondo	Forze armate nigeriane	Nigerian Armed Forces	Forze armate nigeriane	Nigerian Armed Forces	ok
+Forze armate nel mondo	Forze armate sudafricane	South African National Defence Force	South African National Defence Force	South African National Defence Force	ok
+Forze armate nel mondo	Forze armate etiopi	Ethiopian National Defense Force	Forza di difesa nazionale etiope	Ethiopian National Defense Force	ok
+Forze armate nel mondo	Americhe e Oceania:	Americas and Oceania			ok
+Forze armate nel mondo	Forze armate degli Stati Uniti	United States Armed Forces	United States Armed Forces	United States Armed Forces	ok
+Forze armate nel mondo	Forze armate brasiliane	Brazilian Armed Forces	Forças Armadas Brasileiras	Brazilian Armed Forces	ok
+Forze armate nel mondo	Forze armate canadesi	Canadian Armed Forces	Canadian Armed Forces	Canadian Armed Forces	ok
+Forze armate nel mondo	Forze armate messicane	Mexican Armed Forces	Forze armate del Messico	Mexican Armed Forces	ok
+Forze armate nel mondo	Forze armate colombiane	Military Forces of Colombia		Military Forces of Colombia	ok
+Forze armate nel mondo	Forze armate australiane	Australian Defence Force	Australian Defence Force	Australian Defence Force	ok
+Forze armate nel mondo	Basi e comandi:	Bases and commands			ok
+Forze armate nel mondo	Base navale di Guantánamo	Guantanamo Bay Naval Base	Base navale di Guantánamo	Guantanamo Bay Naval Base	ok
+Forze armate nel mondo	Pentagono	The Pentagon	Pentagono (edificio)	The Pentagon	ok
+Forze armate nel mondo	SHAPE	Supreme Headquarters Allied Powers Europe	Comando supremo delle potenze alleate in Europa	Supreme Headquarters Allied Powers Europe	ok
+Forze armate nel mondo	Base aerea di Ramstein	Ramstein Air Base	Ramstein Air Base	Ramstein Air Base	ok
+Forze armate nel mondo	Diego Garcia	Diego Garcia	Diego Garcia	Diego Garcia	ok
+Forze armate nel mondo	AFRICOM	United States Africa Command	United States Africa Command	United States Africa Command	ok
+Forze armate nel mondo	Base di Chmejmim	Khmeimim Air Base	Base aerea di Chmejmim	Khmeimim Air Base	ok
+Spade	Spade antiche:	Ancient swords			ok
+Spade	Gladio	Gladius	Gladio (arma)	Gladius	ok
+Spade	Khopesh	Khopesh	Khopesh	Khopesh	ok
+Spade	Spada dell'età del bronzo	Bronze Age sword	Spade dell'età del bronzo	Bronze Age sword	ok
+Spade	Xiphos	Xiphos	Xiphos	Xiphos	ok
+Spade	Falcata	Falcata	Falcata (spada)	Falcata	ok
+Spade	Spatha	Spatha	Spatha	Spatha	ok
+Spade	Spade europee:	European swords			ok
+Spade	Spada lunga	Longsword	Spada a due mani	Longsword	ok
+Spade	Striscia	Rapier	Striscia (arma)	Rapier	ok
+Spade	Claymore	Claymore	Claymore (spada)	Claymore	ok
+Spade	Spada vichinga	Viking sword	Spada carolingia	Viking sword	ok
+Spade	Spada d'armi	Knightly sword	Spada d'armi	Knightly sword	ok
+Spade	Zweihänder	Zweihänder	Zweihänder	Zweihänder	ok
+Spade	Spadino	Small sword	Spadino	Small sword	ok
+Spade	Sciabole:	Sabres			ok
+Spade	Sciabola	Sabre	Sciabola	Sabre	ok
+Spade	Scimitarra	Scimitar	Scimitarra	Scimitar	ok
+Spade	Sciabola d'abbordaggio	Cutlass	Sciabola d'abbordaggio	Cutlass	ok
+Spade	Talwar	Talwar	Talwar	Talwar	ok
+Spade	Shamshir	Shamshir	Shamshir	Shamshir	ok
+Spade	Kilij	Kilij	Kilij	Kilij	ok
+Spade	Nimcha	Nimcha	Nimcha	Nimcha	ok
+Spade	Szabla	Szabla	Szabla	Szabla	ok
+Spade	Spade dell'Asia orientale:	Swords of East Asia			ok
+Spade	Katana	Katana	Katana	Katana	ok
+Spade	Jian	Jian	Jian	Jian	ok
+Spade	Dao	Dao	Dao (arma)	Dao (Chinese sword)	ok
+Spade	Wakizashi	Wakizashi	Wakizashi	Wakizashi	ok
+Spade	Tachi	Tachi	Tachi	Tachi	ok
+Spade	Ōdachi	Ōdachi	Ōdachi	Ōdachi	ok
+Spade	Altre tradizioni:	Other traditions			ok
+Spade	Khanda	Khanda	Khanda (spada)	Khanda (sword)	ok
+Spade	Urumi	Urumi	Urumi (arma)	Urumi	ok
+Spade	Kampilan	Kampilan	Kampilan	Kampilan	ok
+Spade	Flyssa	Flyssa	Flissach	Flyssa	ok
+Spade	Shotel	Shotel	Shotel	Shotel	ok
+Spade	Takoba	Takoba	Takoba	Takoba	ok
+Spade	Ida	Ida	Ida (arma)	Ida (sword)	ok
+Spade	Kaskara	Kaskara	Kaskara	Kaskara	ok
+Spade	Parti e simboli:	Parts and symbols			ok
+Spade	Elsa	Hilt	Elsa (armi)	Hilt	ok
+Spade	Sguscio	Fuller		Fuller (groove)	ok
+Spade	Pomolo	Pommel		Hilt	ok
+Spade	Tsuba	Japanese sword mountings		Japanese sword mountings	ok
+Spade	Accollata	Accolade	Adoubement	Accolade	ok
+Spade	Excalibur	Excalibur	Excalibur	Excalibur	ok
+Munizioni	Proiettili:	Projectiles			ok
+Munizioni	Pallottola	Bullet	Pallottola	Bullet	ok
+Munizioni	Proiettile perforante	Armor-piercing bullet		Armor-piercing bullet	ok
+Munizioni	Proiettile a punta cava	Hollow-point bullet		Hollow-point bullet	ok
+Munizioni	Munizione tracciante	Tracer ammunition	Munizione tracciante	Tracer ammunition	ok
+Munizioni	Fléchette	Flechette	Fléchette	Flechette	ok
+Munizioni	Sabot	Sabot	Sabot (armi)	Sabot (firearms)	ok
+Munizioni	Proiettile incamiciato	Full metal jacket	Pallottola incamiciata	Full metal jacket	ok
+Munizioni	Cartucce:	Cartridges			ok
+Munizioni	Cartuccia da caccia	Shotgun shell		Shotgun cartridge	ok
+Munizioni	Palla per fucile da caccia	Shotgun slug		Shotgun slug	ok
+Munizioni	Cartuccia a salve	Blank		Blank (cartridge)	ok
+Munizioni	9 mm Parabellum	9×19mm Parabellum	9 × 19 mm Parabellum	9×19mm Parabellum	ok
+Munizioni	.50 BMG	.50 BMG	12,7 × 99 mm NATO	.50 BMG	ok
+Munizioni	Pallini	Shot	Pallini da caccia	Shot (pellet)	ok
+Munizioni	Sistemi di accensione:	Ignition systems			ok
+Munizioni	Acciarino a miccia	Matchlock		Matchlock	ok
+Munizioni	Acciarino a ruota	Wheellock	Pistola a ruota	Wheellock	ok
+Munizioni	Pietra focaia	Flintlock		Flintlock	ok
+Munizioni	Percussione	Caplock		Caplock mechanism	ok
+Munizioni	Cartuccia	Cartridge	Cartuccia (munizione)	Cartridge (firearms)	ok
+Munizioni	Polvere da sparo	Gunpowder	Polvere da sparo	Gunpowder	ok
+Munizioni	Percussore	Firing pin	Percussore	Firing pin	ok
+Munizioni	Capsula a percussione	Percussion cap	Capsula a percussione	Percussion cap	ok
+Munizioni	Munizioni anticarro:	Anti-tank ammunition			ok
+Munizioni	HEAT	HEAT	High-explosive anti-tank	High-explosive anti-tank	ok
+Munizioni	Penetratore autoforgiante	Explosively formed penetrator		Explosively formed penetrator	ok
+Munizioni	Penetratore a energia cinetica	Kinetic energy penetrator	Penetratore a energia cinetica	Kinetic energy penetrator	ok
+Munizioni	HESH	High-explosive squash head	High Explosive Squash Head	High-explosive squash head	ok
+Munizioni	Uranio impoverito	Depleted uranium	Uranio impoverito	Depleted uranium	ok
+Munizioni	Polveri e depositi:	Powder and storage			ok
+Munizioni	Barile di polvere	Powder keg		Powder keg	ok
+Munizioni	Cordite	Cordite	Cordite	Cordite	ok
+Munizioni	Polveriera	Gunpowder magazine		Gunpowder magazine	ok
+Munizioni	Fiasca da polvere	Powder flask		Powder flask	ok
+Munizioni	Deposito di munizioni	Ammunition dump		Ammunition dump	ok
+Munizioni	Balistica:	Ballistics			ok
+Munizioni	Balistica interna	Internal ballistics		Internal ballistics	ok
+Munizioni	Balistica terminale	Terminal ballistics	Balistica terminale	Terminal ballistics	ok
+Munizioni	Velocità alla volata	Muzzle velocity	Velocità alla volata	Muzzle velocity	ok
+Munizioni	Coefficiente balistico	Ballistic coefficient	Coefficiente balistico	Ballistic coefficient	ok
+Munizioni	Potere d'arresto	Stopping power	Potere d'arresto	Stopping power	ok
+Armi non letali	Da impatto:	Impact weapons			ok
+Armi non letali	Proiettile di gomma	Baton round		Baton round	ok
+Armi non letali	Cannone ad acqua	Water cannon		Water cannon	ok
+Armi non letali	Proiettile bean bag	Bean bag round		Bean bag round	ok
+Armi non letali	Manganello telescopico	Baton	Manganello	Baton (law enforcement)	ok
+Armi non letali	Chimiche ed elettriche:	Chemical and electric weapons			ok
+Armi non letali	Spray al peperoncino	Pepper spray	Spray al peperoncino	Pepper spray	ok
+Armi non letali	Gas CS	CS gas	Gas CS	CS gas	ok
+Armi non letali	Pistola elettrica	Electroshock weapon		Electroshock weapon	ok
+Armi non letali	Proiettile al peperoncino	Pepper-spray projectile		Pepper-spray projectile	ok
+Armi non letali	Liquido maleodorante	Skunk		Skunk (weapon)	ok
+Armi non letali	Suono luce ed energia:	Sound light and energy			ok
+Armi non letali	Granata stordente	Stun grenade	Granata stordente	Stun grenade	ok
+Armi non letali	Arma acustica	Sonic weapon		Sonic weapon	ok
+Armi non letali	LRAD	Long-range acoustic device	Long-range acoustic device	Long-range acoustic device	ok
+Armi non letali	Abbagliatore laser	Dazzler		Dazzler (weapon)	ok
+Armi non letali	Active Denial System	Active Denial System	Armi a microonde	Active Denial System	ok
+Armi non letali	Controllo della folla:	Crowd control			ok
+Armi non letali	Controllo della folla	Crowd control	Controllo della folla	Crowd control	ok
+Armi non letali	Tattiche antisommossa	Riot control		Riot control	ok
+Armi non letali	Accerchiamento dei manifestanti	Kettling	Kettling	Kettling	ok
+Armi non letali	Striscia chiodata	Spike strip		Spike strip	ok
+Armi non letali	Filo a lamette	Barbed tape	Nastro spinato	Razor wire	ok
+Veicoli militari	Animali in guerra:	Animals in warfare			ok
+Veicoli militari	Cavalli in guerra	Horses in warfare		Horses in warfare	ok
+Veicoli militari	Destriero	Destrier	Destriero	Destrier	ok
+Veicoli militari	Cammelleria	Camel cavalry		Camel cavalry	ok
+Veicoli militari	Cani da guerra	Dogs in warfare	Cane da guerra	Dogs in warfare	ok
+Veicoli militari	Piccioni da guerra	War pigeon		War pigeon	ok
+Veicoli militari	Veicoli leggeri:	Light vehicles			ok
+Veicoli militari	Tecnica	Technical	Tecnica (veicolo)	Technical (vehicle)	ok
+Veicoli militari	Jeep Willys	Willys MB	Jeep (veicolo militare)	Willys MB	ok
+Veicoli militari	Humvee	Humvee	High Mobility Multipurpose Wheeled Vehicle	Humvee	ok
+Veicoli militari	MRAP	MRAP	Mine Resistant Ambush Protected Vehicle	Mine-resistant ambush protected vehicle	ok
+Veicoli militari	Trasporto truppe:	Troop transport			ok
+Veicoli militari	Semicingolato	Half-track	Veicolo semicingolato	Half-track	ok
+Veicoli militari	M113	M113 armored personnel carrier	M113	M113 armored personnel carrier	ok
+Veicoli militari	BMP-1	BMP-1	BMP-1	BMP-1	ok
+Veicoli militari	Stryker	Stryker	Stryker	Stryker	ok
+Veicoli militari	Mezzo anfibio	Amphibious vehicle	Veicolo anfibio	Amphibious vehicle	ok
+Veicoli militari	Veicoli speciali:	Special vehicles			ok
+Veicoli militari	Carro gettaponte	Armoured vehicle-launched bridge	Veicolo gettaponte	Armoured vehicle-launched bridge	ok
+Veicoli militari	Carro recupero	Armoured recovery vehicle	Veicolo corazzato da recupero	Armoured recovery vehicle	ok
+Veicoli militari	Carro del genio	Military engineering vehicle	Veicoli militari per usi speciali	Military engineering vehicle	ok
+Veicoli militari	Treno blindato	Armoured train	Treno corazzato	Armoured train	ok
+Veicoli militari	Semovente antiaereo	Self-propelled anti-aircraft weapon	Semovente antiaereo	Self-propelled anti-aircraft weapon	ok
+Aerei da combattimento	Caccia:	Fighters			ok
+Aerei da combattimento	Caccia da superiorità aerea	Air superiority fighter	Caccia da superiorità aerea	Air superiority fighter	ok
+Aerei da combattimento	Cacciabombardiere	Fighter-bomber	Cacciabombardiere	Fighter-bomber	ok
+Aerei da combattimento	Caccia da attacco	Strike fighter	Caccia da attacco	Strike fighter	ok
+Aerei da combattimento	Aereo da interdizione	Interdictor	Aereo da interdizione	Interdictor	ok
+Aerei da combattimento	Intercettore	Interceptor aircraft	Caccia intercettore	Interceptor aircraft	ok
+Aerei da combattimento	Caccia notturno	Night fighter		Night fighter	ok
+Aerei da combattimento	Aereo imbarcato	Carrier-based aircraft	Aereo imbarcato	Carrier-based aircraft	ok
+Aerei da combattimento	Caccia di quinta generazione	Fifth-generation fighter		Fifth-generation fighter	ok
+Aerei da combattimento	Bombardieri e pattugliatori:	Bombers and patrol aircraft			ok
+Aerei da combattimento	Bombardiere pesante	Heavy bomber	Bombardiere pesante	Heavy bomber	ok
+Aerei da combattimento	Bombardiere medio	Medium bomber	Bombardiere medio	Medium bomber	ok
+Aerei da combattimento	Cannoniera volante	Gunship		Gunship	ok
+Aerei da combattimento	Aereo da pattugliamento marittimo	Maritime patrol aircraft	Aereo da pattugliamento marittimo	Maritime patrol aircraft	ok
+Aerei da combattimento	Bombardiere strategico	Strategic bomber	Bombardiere strategico	Strategic bomber	ok
+Aerei da combattimento	Bombardiere in picchiata	Dive bomber	Bombardamento in picchiata	Dive bomber	ok
+Aerei da combattimento	Aerosilurante	Torpedo bomber	Aerosilurante	Torpedo bomber	ok
+Aerei da combattimento	Caccia celebri:	Famous fighters			ok
+Aerei da combattimento	P-51 Mustang	North American P-51 Mustang	North American P-51 Mustang	North American P-51 Mustang	ok
+Aerei da combattimento	F-16 Fighting Falcon	F-16 Fighting Falcon	General Dynamics F-16 Fighting Falcon	General Dynamics F-16 Fighting Falcon	ok
+Aerei da combattimento	F-15 Eagle	F-15 Eagle	McDonnell Douglas F-15 Eagle	McDonnell Douglas F-15 Eagle	ok
+Aerei da combattimento	Dassault Rafale	Dassault Rafale	Dassault Rafale	Dassault Rafale	ok
+Aerei da combattimento	Panavia Tornado	Panavia Tornado	Panavia Tornado	Panavia Tornado	ok
+Aerei da combattimento	Sukhoi Su-27	Sukhoi Su-27	Sukhoi Su-27	Sukhoi Su-27	ok
+Aerei da combattimento	Chengdu J-20	Chengdu J-20	Chengdu J-20	Chengdu J-20	ok
+Aerei da combattimento	Fokker Dr.I	Fokker Dr.I	Fokker Dr.I	Fokker Dr.I	ok
+Aerei da combattimento	Bombardieri celebri:	Famous bombers			ok
+Aerei da combattimento	B-29 Superfortress	B-29 Superfortress	Boeing B-29 Superfortress	Boeing B-29 Superfortress	ok
+Aerei da combattimento	Enola Gay	Enola Gay	Enola Gay	Enola Gay	ok
+Aerei da combattimento	B-2 Spirit	B-2 Spirit	Northrop Grumman B-2 Spirit	Northrop B-2 Spirit	ok
+Aerei da combattimento	A-10 Thunderbolt II	A-10 Thunderbolt II	Fairchild-Republic A-10 Thunderbolt II	Fairchild Republic A-10 Thunderbolt II	ok
+Aerei da combattimento	Junkers Ju 87	Junkers Ju 87	Junkers Ju 87	Junkers Ju 87	ok
+Aerei da combattimento	Avro Lancaster	Avro Lancaster	Avro 683 Lancaster	Avro Lancaster	ok
+Aerei da combattimento	B-17 Flying Fortress	Boeing B-17 Flying Fortress	Boeing B-17 Flying Fortress	Boeing B-17 Flying Fortress	ok
+Aerei da combattimento	Tupolev Tu-95	Tupolev Tu-95	Tupolev Tu-95	Tupolev Tu-95	ok
+Aerei da combattimento	Elicotteri militari:	Military helicopters			ok
+Aerei da combattimento	AH-64 Apache	AH-64 Apache	Boeing AH-64 Apache	Boeing AH-64 Apache	ok
+Aerei da combattimento	Mil Mi-24	Mil Mi-24	Mil Mi-24	Mil Mi-24	ok
+Aerei da combattimento	UH-60 Black Hawk	UH-60 Black Hawk	Sikorsky UH-60 Black Hawk	Sikorsky UH-60 Black Hawk	ok
+Aerei da combattimento	UH-1 Iroquois	Bell UH-1 Iroquois	Bell UH-1 Iroquois	Bell UH-1 Iroquois	ok
+Aerei da combattimento	CH-47 Chinook	Boeing CH-47 Chinook	Boeing CH-47 Chinook	Boeing CH-47 Chinook	ok
+Aerei da combattimento	A129 Mangusta	Agusta A129 Mangusta	AgustaWestland AW129	Agusta A129 Mangusta	ok
+Aerei da combattimento	Trasporto e supporto:	Transport and support			ok
+Aerei da combattimento	C-130 Hercules	C-130 Hercules	Lockheed C-130 Hercules	Lockheed C-130 Hercules	ok
+Aerei da combattimento	C-17 Globemaster III	Boeing C-17 Globemaster III	Boeing C-17 Globemaster III	Boeing C-17 Globemaster III	ok
+Aerei da combattimento	Airbus A400M	Airbus A400M Atlas	Airbus A400M	Airbus A400M Atlas	ok
+Aerei da combattimento	KC-135 Stratotanker	Boeing KC-135 Stratotanker	Boeing KC-135 Stratotanker	Boeing KC-135 Stratotanker	ok
+Aerei da combattimento	E-3 Sentry	Boeing E-3 Sentry	Boeing E-3 Sentry	Boeing E-3 Sentry	ok
+Aerei da combattimento	V-22 Osprey	Bell Boeing V-22 Osprey	Bell Boeing V-22 Osprey	Bell–Boeing V-22 Osprey	ok
+Navi da guerra	Tipi storici:	Historical types			ok
+Navi da guerra	Man-of-war	Man-of-war	Man-of-war	Man-of-war	ok
+Navi da guerra	Nave corazzata	Ironclad warship	Nave corazzata	Ironclad warship	ok
+Navi da guerra	Dreadnought	Dreadnought	Dreadnought	Dreadnought	ok
+Navi da guerra	Cannoniera	Gunboat	Cannoniera	Gunboat	ok
+Navi da guerra	Monitore	Monitor	Monitore	Monitor (warship)	ok
+Navi da guerra	Incrociatore da battaglia	Battlecruiser	Incrociatore da battaglia	Battlecruiser	ok
+Navi da guerra	Torpediniera	Torpedo boat	Torpediniera	Torpedo boat	ok
+Navi da guerra	Bireme	Bireme	Bireme	Bireme	ok
+Navi da guerra	Classi di superficie:	Surface classes			ok
+Navi da guerra	Classe Nimitz	Nimitz-class aircraft carrier	Classe Nimitz	Nimitz-class aircraft carrier	ok
+Navi da guerra	Classe Iowa	Iowa-class battleship	Classe Iowa	Iowa-class battleship	ok
+Navi da guerra	Classe Yamato	Yamato-class battleship	Classe Yamato	Yamato-class battleship	ok
+Navi da guerra	Classe Arleigh Burke	Arleigh Burke-class destroyer	Classe Arleigh Burke	Arleigh Burke-class destroyer	ok
+Navi da guerra	Classe Gerald R. Ford	Gerald R. Ford-class aircraft carrier	Classe Gerald R. Ford	Gerald R. Ford-class aircraft carrier	ok
+Navi da guerra	Classe Queen Elizabeth	Queen Elizabeth-class aircraft carrier	Classe Queen Elizabeth (portaerei)	Queen Elizabeth-class aircraft carrier	ok
+Navi da guerra	FREMM	FREMM multipurpose frigate	Classe FREMM	FREMM multipurpose frigate	ok
+Navi da guerra	Classi di sottomarini:	Submarine classes			ok
+Navi da guerra	Classe Akula	Akula-class submarine	Classe Akula	Akula-class submarine	ok
+Navi da guerra	Classe Borei	Borei-class submarine	Classe Borei	Borei-class submarine	ok
+Navi da guerra	Classe Ohio	Ohio-class submarine	Classe Ohio	Ohio-class submarine	ok
+Navi da guerra	Classe Vanguard	Vanguard-class submarine	Classe Vanguard (sottomarino)	Vanguard-class submarine	ok
+Navi da guerra	Classe Virginia	Virginia-class submarine	Classe Virginia (sottomarino)	Virginia-class submarine	ok
+Navi da guerra	Classe Typhoon	Typhoon-class submarine	Classe Typhoon	Typhoon-class submarine	ok
+Navi da guerra	Tipo 212	Type 212A submarine	Classe U-212	Type 212A submarine	ok
+Navi da guerra	Tipo VII	German Type VII submarine	U-Boot Tipo VII	Type VII submarine	ok
+Navi da guerra	Navi celebri:	Famous ships			ok
+Navi da guerra	CSS Virginia	CSS Virginia	CSS Virginia	CSS Virginia	ok
+Navi da guerra	USS Monitor	USS Monitor	USS Monitor	USS Monitor	ok
+Navi da guerra	USS Constitution	USS Constitution	USS Constitution	USS Constitution	ok
+Navi da guerra	USS Arizona	USS Arizona	USS Arizona (BB-39)	USS Arizona	ok
+Navi da guerra	HMS Victory	HMS Victory	HMS Victory	HMS Victory	ok
+Navi da guerra	Vasa	Vasa	Vasa (galeone)	Vasa (ship)	ok
+Navi da guerra	Bismarck	German battleship Bismarck	Bismarck (nave da battaglia)	German battleship Bismarck	ok
+Navi da guerra	Corazzata Potëmkin	Russian battleship Potemkin	Potëmkin (nave da battaglia)	Russian battleship Potemkin	ok
+Navi da guerra	Armi e sistemi:	Weapons and systems			ok
+Navi da guerra	Rostro	Naval ram	Rostro (arma)	Naval ram	ok
+Navi da guerra	Cannone navale	Naval artillery	Artiglieria navale	Naval artillery	ok
+Navi da guerra	Sistema Aegis	Aegis Combat System	Sistema Aegis	Aegis Combat System	ok
+Navi da guerra	CIWS	Close-in weapon system	Close-In Weapon System	Close-in weapon system	ok
+Navi da guerra	Lancio verticale	Vertical launching system	Vertical Launching System	Vertical launching system	ok
+Navi da guerra	Catapulta d'aereo	Aircraft catapult	Catapulta per aerei	Aircraft catapult	ok
+Navi da guerra	Ponte di volo	Flight deck	Ponte di volo	Flight deck	ok
+Sicurezza privata	Persone:	People			ok
+Sicurezza privata	Guardia giurata	Security guard	Guardia particolare giurata	Security guard	ok
+Sicurezza privata	Guardia del corpo	Bodyguard	Guardia del corpo	Bodyguard	ok
+Sicurezza privata	Buttafuori	Bouncer	Buttafuori	Bouncer	ok
+Sicurezza privata	Istituto di vigilanza	Security company	Vigilanza privata	Security company	ok
+Sicurezza privata	Addetto antitaccheggio	Store detective		Store detective	ok
+Sicurezza privata	Sistemi elettronici:	Electronic systems			ok
+Sicurezza privata	Antifurto	Security alarm	Antifurto	Security alarm	ok
+Sicurezza privata	Telecamere a circuito chiuso	Closed-circuit television	Televisione a circuito chiuso	Closed-circuit television	ok
+Sicurezza privata	Controllo degli accessi	Access control	Controllo accessi	Access control	ok
+Sicurezza privata	Rilevatore di movimento	Motion detector		Motion detector	ok
+Sicurezza privata	Biometria	Biometrics	Biometria	Biometrics	ok
+Sicurezza privata	Difese fisiche:	Physical defences			ok
+Sicurezza privata	Cassaforte	Safe	Cassaforte	Safe	ok
+Sicurezza privata	Caveau	Bank vault	Caveau	Bank vault	ok
+Sicurezza privata	Furgone portavalori	Armored car	Furgone blindato	Armored car (valuables)	ok
+Sicurezza privata	Dissuasore	Bollard		Traffic bollard	ok
+Sicurezza privata	Stanza antipanico	Panic room	Panic room	Safe room	ok
+Sicurezza privata	Progettazione contro il crimine	Crime prevention through environmental design	Prevenzione del crimine attraverso la progettazione ambientale	Crime prevention through environmental design	ok
+Sicurezza privata	Controlli:	Screening			ok
+Sicurezza privata	Metal detector	Metal detector	Metal detector	Metal detector	ok
+Sicurezza privata	Body scanner	Full body scanner	Body scanner	Full body scanner	ok
+Sicurezza privata	Cane da fiuto	Detection dog		Detection dog	ok
+Sicurezza privata	Perquisizione personale	Frisking		Frisking	ok
+Sicurezza privata	Teatro della sicurezza	Security theater		Security theater	ok

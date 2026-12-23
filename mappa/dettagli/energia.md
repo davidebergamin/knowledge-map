@@ -11,7 +11,7 @@ Danni: Piogge acide, Smog, Grande smog di Londra, Pneumoconiosi dei carbonai, Ce
 ## Petrolio
 Origine: Roccia madre, Roccia serbatoio, Trappola petrolifera, Giacimento petrolifero, Kerogene, Teoria abiotica
 Esplorazione e perforazione: Sismica a riflessione, Pozzo petrolifero, Torre di perforazione, Piattaforma petrolifera, Fango di perforazione, Perforazione direzionale, Carotaggio geofisico, Ingegneria petrolifera
-Produzione: Pompa a cavalletto, Recupero assistito, Fratturazione idraulica, Sabbie bituminose, Scisti bituminosi, Petrolio di scisto
+Produzione: Pompa a cavalletto, Recupero assistito, Fratturazione idraulica, Sabbie bituminose, Scisti bituminosi, Petrolio di scisto, Estrazione dell'olio di scisto
 Trasporto: Oleodotto, Petroliera, Barile, Terminale petrolifero, Stretto di Hormuz, Riserva strategica
 Economia e politica: OPEC, Crisi petrolifera del 1973, Crisi energetica del 1979, Picco del petrolio, Brent, West Texas Intermediate, Sette sorelle
 Disastri: Marea nera, Deepwater Horizon, Exxon Valdez, Disastro della Amoco Cadiz, Incendi dei pozzi in Kuwait
@@ -53,7 +53,6 @@ Impianti: Centrale idroelettrica, Impianto a bacino, Impianto ad acqua fluente, 
 Opere: Diga, Condotta forzata, Pozzo piezometrico, Canale di derivazione, Sfioratore, Scala di risalita per pesci
 Turbine: Turbina Pelton, Turbina Francis, Turbina Kaplan, Turbina Banki, Turbina a bulbo, Coclea idraulica, Ruota idraulica
 Fisica: Salto idraulico utile, Portata, Energia potenziale, Cavitazione, Colpo d'ariete
-Energia del mare: Energia mareomotrice, Moto ondoso, Correnti marine, Energia talassotermica, Gradiente salino, Centrale della Rance
 Grandi impianti: Diga delle Tre Gole, Itaipú, Diga di Assuan, Diga di Hoover, Diga del Vajont, Grand Ethiopian Renaissance Dam, Diga di Grand Coulee
 
 ## Energia geotermica
@@ -80,12 +79,12 @@ Modelli: Modello a goccia, Fissione spontanea, Isomeri di fissione, Fotofissione
 Storia: Chicago Pile-1, Ragazzi di via Panisperna, Progetto Manhattan, Lettera Einstein-Szilárd, Reattore naturale di Oklo
 
 ## Reattori nucleari
-Tipi: Reattore ad acqua pressurizzata, Reattore ad acqua bollente, Reattore CANDU, Reattore RBMK, Reattore a gas, Reattore veloce autofertilizzante, Reattore di ricerca
+Tipi: Reattore ad acqua pressurizzata, Reattore ad acqua bollente, Reattore CANDU, Reattore RBMK, Reattore a gas, Reattore veloce autofertilizzante, Reattore di ricerca, Reattore ad acqua pesante
 Componenti: Nocciolo, Barre di combustibile, Barre di controllo, Moderatore, Refrigerante, Edificio di contenimento, Generatore di vapore
 Nuove generazioni: Reattori di IV generazione, EPR, AP1000, Piccoli reattori modulari, Reattore a sali fusi, Reattore a letto di sfere
 Sicurezza: Fusione del nocciolo, Arresto di emergenza, Calore di decadimento, Raffreddamento di emergenza, Difesa in profondità, Sicurezza passiva, Scala INES
 Incidenti: Disastro di Černobyl', Disastro di Fukushima Dai-ichi, Incidente di Three Mile Island, Disastro di Kyštym, Incendio di Windscale
-Impieghi: Centrale nucleare, Propulsione nucleare navale, Produzione di radioisotopi, Centrale di Obninsk, Centrale di Calder Hall, Ingegneria nucleare
+Impieghi: Centrale nucleare, Propulsione nucleare navale, Produzione di radioisotopi, Centrale di Obninsk, Centrale di Calder Hall, Ingegneria nucleare, Tecnologia nucleare
 Istituzioni: AIEA, Trattato di non proliferazione, Euratom, Referendum italiani sul nucleare, Movimento antinucleare
 
 ## Fusione nucleare
@@ -93,7 +92,7 @@ Reazioni: Deuterio-trizio, Catena protone-protone, Ciclo CNO, Fusione aneutronic
 Combustibili: Deuterio, Trizio, Elio-3, Litio, Mantello fertile
 Confinamento magnetico: Tokamak, Stellarator, Reversed field pinch, Tokamak sferico, Specchio magnetico, Divertore, Magneti superconduttori
 Confinamento inerziale: Fusione laser, National Ignition Facility, Z-pinch, Implosione del bersaglio, Fusore
-Condizioni: Plasma, Criterio di Lawson, Guadagno di fusione, Ignizione, Riscaldamento a fasci neutri, Instabilità del plasma
+Condizioni: Plasma, Criterio di Lawson, Guadagno di fusione, Ignizione, Riscaldamento a fasci neutri, Instabilità del plasma, Energia da fusione
 Esperimenti: ITER, JET, Wendelstein 7-X, EAST, Divertor Tokamak Test, SPARC, DEMO
 
 ## Scorie radioattive
@@ -126,7 +125,6 @@ Macchine: Pompa-turbina reversibile, Turbina Francis, Turbina Pelton, Motore-gen
 Tipi: Ciclo chiuso, Ciclo misto, Pompaggio marino, Pompaggio sotterraneo
 Funzione in rete: Carico di punta, Livellamento del carico, Arbitraggio dei prezzi, Riserva rotante, Avviamento da zero, Rendimento di ciclo
 Impianti: Centrale di Bath County, Centrale di Fengning, Centrale di Dinorwig, Centrale di Entracque, Centrale di Presenzano, Centrale di Okinawa
-Altri accumuli meccanici: Aria compressa, Aria liquida, Volano, Accumulo a gravità
 
 ## Accumulo termico
 Calore sensibile: Capacità termica, Serbatoio d'acqua calda, Sali fusi, Batteria di sabbia, Mattoni refrattari, Letto di rocce
@@ -137,7 +135,7 @@ Edifici: Massa termica, Stufa ad accumulo, Accumulatore elettrico di calore, Mur
 Centrali: Solare a concentrazione, Batteria di Carnot, Accumulatore di vapore, Andasol, Archimede
 
 ## Centrali elettriche
-Termoelettriche: Centrale a carbone, Ciclo combinato, Centrale turbogas, Centrale nucleare, Centrale geotermica, Gruppo elettrogeno, Centrale termoelettrica
+Termoelettriche: Centrale a carbone, Ciclo combinato, Centrale turbogas, Centrale nucleare, Centrale geotermica, Gruppo elettrogeno, Centrale termoelettrica, Centrale a combustibili fossili
 Rinnovabili: Centrale idroelettrica, Parco eolico, Parco fotovoltaico, Solare a concentrazione, Centrale a biomasse, Centrale mareomotrice
 Macchine: Turbina a vapore, Turbina a gas, Caldaia, Alternatore, Condensatore di vapore, Torre di raffreddamento, Generatore di vapore a recupero
 Cicli termodinamici: Ciclo di Carnot, Ciclo Rankine, Ciclo Brayton, Surriscaldamento, Fluido supercritico, Rendimento termico, Cogenerazione
@@ -147,7 +145,7 @@ Fumi: Desolforazione dei fumi, Precipitatore elettrostatico, Riduzione catalitic
 ## Reti intelligenti
 Tecnologie: Contatore intelligente, SCADA, Sincrofasore, Onde convogliate, Linee ad alta temperatura, FACTS, Internet delle cose
 Struttura: Generazione distribuita, Microrete, Centrale elettrica virtuale, Super rete, Rete in corrente continua, Funzionamento in isola, Microgenerazione
-Domanda: Gestione della domanda, Tariffe orarie, Aggregatore, Domotica, Ricarica intelligente, Dal veicolo alla rete
+Domanda: Gestione della domanda, Tariffe orarie, Aggregatore, Domotica, Ricarica intelligente, Dal veicolo alla rete, Domanda dinamica
 Attori: Prosumatore, Comunità energetica, Gestore della rete di trasmissione, Gestore della distribuzione, Scambio sul posto
 Funzioni: Autoriparazione della rete, Previsione della domanda, Previsione eolica, Stima dello stato, Bilanciamento della rete, Regolazione a statismo, Centrali a inseguimento, Fonti non programmabili
 Rischi: Attacchi informatici, Attacco alla rete ucraina del 2015, Privacy dei consumi, Industroyer, Blackout
@@ -175,6 +173,7 @@ Fotometria: Lumen, Lux, Intensità luminosa, Efficienza luminosa, Temperatura di
 Componenti: Filamento di tungsteno, Reattore, Attacco Edison, Apparecchio di illuminazione, Dimmer, Interruttore della luce
 Applicazioni: Illuminazione stradale, Illuminotecnica, Illuminazione scenica, Luce naturale, Illuminazione di emergenza, Faro, Torcia elettrica, Condotto solare
 Effetti: Inquinamento luminoso, Abbagliamento, Ritmo circadiano, Sfarfallio, Fine delle lampade a incandescenza, Cartello Phoebus
+Luce del giorno: Illuminazione a prismi, Prisma da ponte, Lucernario, Mensola di luce
 
 ## Efficienza energetica
 Concetti: Rendimento, Intensità energetica, Effetto rimbalzo, Paradosso di Jevons, Risparmio energetico, Negawatt, Exergia
@@ -206,3 +205,44 @@ Edifici: Pompa di calore, Cottura a induzione, Scaldacqua a pompa di calore, Ele
 Industria: Forno ad arco elettrico, Forno a induzione, Pompe di calore industriali, Elettrolisi, Processo Hall-Héroult, Riscaldamento dielettrico
 Accesso all'elettricità: Elettrificazione rurale, Minireti, Sistemi solari domestici, Piano GOELRO, Rural Electrification Act, Tennessee Valley Authority, Povertà energetica
 Effetti sulla rete: Carico di punta, Potenziamento della rete, Accumulo di energia, Accoppiamento dei settori, Gestione della domanda
+
+## Combustibili
+Tipi: Combustibile fossile, Combustibile solido, Combustibile liquido, Gas combustibile, Combustibile sintetico, Metanolo combustibile, Propellente
+Proprietà: Potere calorifico, Punto di infiammabilità, Temperatura di autoaccensione, Limiti di infiammabilità, Densità di energia
+Combustione: Fiamma, Rapporto aria-combustibile, Ossidi di azoto, Monossido di carbonio, Fuliggine, Particolato
+
+## Fotovoltaico
+Celle: Silicio cristallino, Cella a eterogiunzione, Cella bifacciale, Cella a perovskite, Cella a multigiunzione, Cella organica, Cella CIGS, Cella a film sottile
+Impianto: Pannello solare, Inverter solare, Microinverter, Inseguimento della massima potenza, Inseguitore solare, Balance of system, Regolatore di carica
+Installazioni: Fotovoltaico su tetto, Fotovoltaico galleggiante, Agrivoltaico, Fotovoltaico integrato, Impianto isolato dalla rete, Parco solare di Bhadla, Energia solare spaziale
+Prestazioni e costi: Efficienza della cella solare, Potenza di picco, Degradazione indotta dal potenziale, Legge di Swanson, Grid parity
+Filiera: Silicio policristallino, Processo Czochralski, Wafer, Etilene vinil acetato
+
+## Energia marina
+Fonti: Energia mareomotrice, Moto ondoso, Correnti marine, Energia talassotermica, Gradiente salino
+Maree e correnti: Sbarramento mareale, Turbina mareale, Mulino a marea, Centrale della Rance, Centrale del lago Sihwa, MeyGen
+Onde: Colonna d'acqua oscillante, Pelamis, Anatra di Salter, Islay LIMPET
+
+## Reattori avanzati
+Reattori modulari: Piccolo reattore modulare, Microreattore nucleare, Centrale nucleare galleggiante, Akademik Lomonosov, ACP100, HTR-PM
+Quarta generazione: Reattore a gas ad alta temperatura, Reattore a sali fusi, Reattore veloce al sodio, Reattore veloce al piombo, Reattore veloce a gas, Reattore ad acqua supercritica
+Altri schemi: Reattore autofertilizzante, Reattore subcritico, Reattore a onda viaggiante, Reattore ibrido fusione-fissione
+Combustibili: Uranio a basso arricchimento HALEU, Ciclo del torio, Combustibile TRISO
+Impianti sperimentali: Superphénix, Reattore di Monju, BN-800, Esperimento MSRE
+
+## Accumulo in rete
+Accumuli meccanici: Aria compressa, Aria liquida, Volano, Accumulo a gravità, Pompaggio idroelettrico
+Accumuli elettrochimici: Centrale a batterie, Batteria al vanadio, Batteria sodio-zolfo, Batteria metallo-aria, Hornsdale Power Reserve, Moss Landing
+Accumuli elettrici: Supercondensatore, Accumulo magnetico superconduttore, Condensatore agli ioni di litio
+Servizi alla rete: Regolazione automatica di generazione, Riserva operativa, Spostamento del carico, Avviamento da zero
+
+## Fonti di energia
+Classificazione: Energia primaria, Vettore energetico, Energia rinnovabile, Risorsa non rinnovabile, Energia sostenibile, Energia nucleare
+Conversione: Produzione di energia elettrica, Energia idraulica, Conversione dell'energia, Generatore termoelettrico, Generatore magnetoidrodinamico, Generatore a radioisotopi
+Unità: Joule, Chilowattora, Tonnellata equivalente di petrolio, British thermal unit, Barile equivalente di petrolio
+Bilanci: Ritorno energetico, Consumo mondiale di energia, Transizione energetica, Densità di potenza superficiale, Scala di Kardašëv
+
+## Cogenerazione
+Forme: Microcogenerazione, Teleriscaldamento, Teleraffrescamento, Trigenerazione
+Macchine: Motore Stirling, Motore a gas, Ciclo Rankine organico, Cella a combustibile, Turbina a vapore
+Recupero di calore: Calore di scarto, Recuperatore di calore, Frigorifero ad assorbimento, Scambiatore di calore

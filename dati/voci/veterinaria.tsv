@@ -11,15 +11,27 @@
 	Comportamento animale	Animal behaviour	Etologia	Ethology	ok
 	Animali da allevamento:	Livestock			ok
 	Bovini	Cattle	Bos taurus	Cattle	ok
+	Pecore e capre	Sheep and goats	Ovinicoltura	Sheep farming	ok
 	Suini	Pigs	Sus scrofa domesticus	Pig	ok
 	Pollame	Poultry	Pollame	Poultry	ok
+	Conigli	Rabbits	Oryctolagus cuniculus domesticus	Domestic rabbit	ok
 	Cavalli	Horses	Equus ferus caballus	Horse	ok
+	Camelidi	Camelids	Camelidae	Camelidae	ok
+	Pesci d'allevamento	Farmed fish	Itticoltura	Fish farming	ok
 	Api	Bees	Anthophila	Bee	ok
+	Razze e ibridi:	Breeds and hybrids			ok
+	Razze di cani	Dog breeds		Dog breed	ok
+	Razze di gatti	Cat breeds		Cat breed	ok
+	Razze di bovini	Cattle breeds			ok
+	Razze di cavalli	Horse breeds	Progetto:Forme di vita/Cavallo/Razze equine	List of horse breeds	ok
+	Ibridi animali	Animal hybrids	Ibrido	Hybrid (biology)	ok
 	Clinica:	Clinical practice			ok
 	Diagnosi veterinaria	Veterinary diagnosis	Medicina veterinaria	Veterinary medicine	ok
 	Chirurgia veterinaria	Veterinary surgery		Veterinary surgery	ok
 	Parassiti degli animali	Animal parasites		Veterinary parasitology	ok
 	Vaccini veterinari	Veterinary vaccines		Animal vaccination	ok
+	Specialità veterinarie	Veterinary specialties	Medicina veterinaria	Veterinary medicine	ok
+	Emergenze veterinarie	Veterinary emergencies			ok
 	Animali e persone:	Animals and people			ok
 	Zoonosi	Zoonosis	Zoonosi	Zoonosis	ok
 	Ispezione degli alimenti	Food inspection		Food safety	ok
@@ -216,12 +228,14 @@ Medicina del cane	Valvulopatia mitralica	Mitral valve disease	Insufficienza mitr
 Medicina del cane	Sindrome di Cushing	Cushing's syndrome		Cushing's syndrome (veterinary)	ok
 Medicina del cane	Piometra	Pyometra	Piometra	Pyometra	ok
 Medicina del cane	Mastocitoma	Mast cell tumour		Mastocytoma	ok
+Medicina del cane	Diabete canino	Diabetes in dogs		Diabetes in dogs	ok
 Medicina del cane	Razze e selezione:	Breeds and selection			ok
 Medicina del cane	Razza canina	Dog breed		Dog breed	ok
 Medicina del cane	Sindrome brachicefalica	Brachycephalic syndrome		Brachycephalic obstructive airway syndrome	ok
 Medicina del cane	Atrofia progressiva della retina	Progressive retinal atrophy		Progressive retinal atrophy	ok
 Medicina del cane	Allevamento canino	Dog breeding		Dog breeding	ok
 Medicina del cane	Cane meticcio	Mongrel dog	Cane meticcio	Mongrel	ok
+Medicina del cane	Incrocio di razze canine	Dog crossbreed		Dog crossbreed	ok
 Medicina del cane	Cura quotidiana:	Everyday care			ok
 Medicina del cane	Alimentazione del cane	Dog nutrition	Cibo per cani	Dog food	ok
 Medicina del cane	Vaccinazione del cane	Dog vaccination		Vaccination of dogs	ok
@@ -229,15 +243,6 @@ Medicina del cane	Sterilizzazione	Neutering		Neutering	ok
 Medicina del cane	Toelettatura	Grooming	Toelettatura	Dog grooming	ok
 Medicina del cane	Microchip	Microchip	Microchip (identificazione animali)	Microchip implant (animal)	ok
 Medicina del cane	Educazione cinofila	Dog training		Dog training	ok
-Medicina del cane	Razze note:	Well-known breeds			ok
-Medicina del cane	Pastore tedesco	German Shepherd	Cane da pastore tedesco	German Shepherd	ok
-Medicina del cane	Labrador retriever	Labrador Retriever	Labrador retriever	Labrador Retriever	ok
-Medicina del cane	Golden retriever	Golden Retriever	Golden retriever	Golden Retriever	ok
-Medicina del cane	Barboncino	Poodle	Barbone (razza canina)	Poodle	ok
-Medicina del cane	Bulldog	Bulldog	Bulldog inglese	Bulldog	ok
-Medicina del cane	Beagle	Beagle	Beagle (razza canina)	Beagle	ok
-Medicina del cane	Levriero	Sighthound	Levriero	Sighthound	ok
-Medicina del cane	Chihuahua	Chihuahua	Chihuahua (razza canina)	Chihuahua (dog breed)	ok
 Medicina del gatto	Malattie virali:	Viral diseases			ok
 Medicina del gatto	Panleucopenia felina	Feline panleukopenia		Carnivore protoparvovirus 1	ok
 Medicina del gatto	FIV	FIV	Virus dell'immunodeficienza felina	Feline immunodeficiency virus	ok
@@ -277,15 +282,6 @@ Medicina del gatto	Sterilizzazione	Neutering		Neutering	ok
 Medicina del gatto	Vaccinazione del gatto	Cat vaccination		Feline vaccination	ok
 Medicina del gatto	Colonia felina	Cat colony		Feral cat	ok
 Medicina del gatto	Programma TNR	Trap-neuter-return		Trap–neuter–return	ok
-Medicina del gatto	Razze:	Breeds			ok
-Medicina del gatto	Persiano	Persian cat	Persiano (gatto)	Persian cat	ok
-Medicina del gatto	Maine Coon	Maine Coon	Maine Coon	Maine Coon	ok
-Medicina del gatto	Sphynx	Sphynx cat	Sphynx	Sphynx cat	ok
-Medicina del gatto	Ragdoll	Ragdoll	Ragdoll (gatto)	Ragdoll	ok
-Medicina del gatto	Sacro di Birmania	Birman	Gatto sacro di Birmania	Birman	ok
-Medicina del gatto	Blu di Russia	Russian Blue	Blu di Russia	Russian Blue	ok
-Medicina del gatto	Abissino	Abyssinian cat	Abissino	Abyssinian cat	ok
-Medicina del gatto	Soriano	Tabby cat	Gatto soriano	Tabby cat	ok
 Animali esotici	Piccoli mammiferi:	Small mammals			ok
 Animali esotici	Coniglio domestico	Domestic rabbit	Oryctolagus cuniculus domesticus	Domestic rabbit	ok
 Animali esotici	Porcellino d'India	Guinea pig	Cavia porcellus	Guinea pig	ok
@@ -300,6 +296,9 @@ Animali esotici	Pappagallino ondulato	Budgerigar	Melopsittacus undulatus	Budgeri
 Animali esotici	Pappagallo cenerino	Grey parrot	Psittacus erithacus	Grey parrot	ok
 Animali esotici	Calopsitta	Cockatiel	Nymphicus hollandicus	Cockatiel	ok
 Animali esotici	Ara	Macaw		Macaw	ok
+Animali esotici	Padda	Java sparrow	Lonchura oryzivora	Java sparrow	ok
+Animali esotici	Diamante di Gould	Gouldian finch	Erythrura gouldiae	Gouldian finch	ok
+Animali esotici	Gracula religiosa	Hill myna	Gracula religiosa	Common hill myna	ok
 Animali esotici	Rettili e anfibi:	Reptiles and amphibians			ok
 Animali esotici	Testuggini	Tortoises	Testudinidae	Tortoise	ok
 Animali esotici	Pogona	Bearded dragon	Pogona	Pogona	ok
@@ -307,12 +306,17 @@ Animali esotici	Geco leopardino	Leopard gecko	Eublepharis macularius	Leopard gec
 Animali esotici	Serpente del grano	Corn snake	Pantherophis guttatus	Corn snake	ok
 Animali esotici	Iguana verde	Green iguana	Iguana iguana	Green iguana	ok
 Animali esotici	Axolotl	Axolotl	Ambystoma mexicanum	Axolotl	ok
+Animali esotici	Scinchi dalla lingua blu	Blue-tongued skinks	Tiliqua	Blue-tongued skink	ok
+Animali esotici	Camaleonte di Jackson	Jackson's chameleon	Trioceros jacksonii	Jackson's chameleon	ok
 Animali esotici	Pesci e invertebrati:	Fish and invertebrates			ok
 Animali esotici	Pesce rosso	Goldfish	Carassius auratus	Goldfish	ok
 Animali esotici	Pesce combattente	Siamese fighting fish	Betta splendens	Siamese fighting fish	ok
 Animali esotici	Carpa koi	Koi	Carpa koi	Koi	ok
 Animali esotici	Tarantole	Tarantulas	Theraphosidae	Tarantula	ok
 Animali esotici	Insetti stecco	Stick insects	Phasmatodea	Phasmatodea	ok
+Animali esotici	Scorpione imperatore	Emperor scorpion	Pandinus imperator	Emperor scorpion	ok
+Animali esotici	Brachypelma hamorii	Mexican redknee tarantula		Brachypelma hamorii	ok
+Animali esotici	Scimmie di mare	Sea-Monkeys		Sea-Monkeys	ok
 Animali esotici	Malattie:	Diseases			ok
 Animali esotici	Malattia ossea metabolica	Metabolic bone disease	Malattia ossea metabolica	Metabolic bone disease	ok
 Animali esotici	Psittacosi	Psittacosis	Psittacosi	Psittacosis	ok
@@ -373,14 +377,14 @@ Comportamento animale	Medicina comportamentale	Veterinary behaviour medicine		An
 Comportamento animale	Addestramento	Animal training		Animal training	ok
 Comportamento animale	Etogramma	Ethogram	Etogramma	Ethogram	ok
 Comportamento animale	Cognizione animale	Animal cognition		Animal cognition	ok
-Bovini	Specie e razze:	Species and breeds			ok
+Bovini	Specie:	Species			ok
 Bovini	Uro	Aurochs	Bos primigenius	Aurochs	ok
 Bovini	Zebù	Zebu	Bos taurus indicus	Zebu	ok
 Bovini	Yak	Yak	Bos grunniens	Yak	ok
-Bovini	Frisona	Holstein Friesian	Frisona	Holstein Friesian	ok
-Bovini	Chianina	Chianina	Chianina	Chianina	ok
-Bovini	Angus	Angus	Aberdeen Angus	Aberdeen Angus	ok
 Bovini	Bufalo d'acqua	Water buffalo	Bubalus bubalis	Water buffalo	ok
+Bovini	Gaur	Gaur	Bos gaurus	Gaur	ok
+Bovini	Gayal	Gayal	Bos frontalis	Gayal	ok
+Bovini	Banteng	Banteng	Bos javanicus	Banteng	ok
 Bovini	Allevamento:	Farming			ok
 Bovini	Bovini da latte	Dairy cattle		Dairy cattle	ok
 Bovini	Bovini da carne	Beef cattle		Beef cattle	ok
@@ -416,15 +420,6 @@ Bovini	Trasferimento di embrioni	Embryo transfer		Embryo transfer	ok
 Bovini	Parto distocico	Difficult calving		Obstructed labour	ok
 Bovini	Vitellone	Bullock		Ox	ok
 Bovini	Toro	Bull		Bull	ok
-Bovini	Razze nel mondo:	Breeds around the world			ok
-Bovini	Charolaise	Charolais cattle	Charolaise	Charolais cattle	ok
-Bovini	Limousine	Limousin cattle	Limousine (razza bovina)	Limousin cattle	ok
-Bovini	Hereford	Hereford cattle	Hereford (razza bovina)	Hereford cattle	ok
-Bovini	Simmental	Simmental cattle	Simmental (razza bovina)	Simmental cattle	ok
-Bovini	Jersey	Jersey cattle	Jersey (razza bovina)	Jersey cattle	ok
-Bovini	Highland	Highland cattle	Highlander (razza bovina)	Highland cattle	ok
-Bovini	Brahman	American Brahman		American Brahman	ok
-Bovini	Toro da combattimento	Spanish Fighting Bull	Toro de lidia	Spanish Fighting Bull	ok
 Suini	Specie e razze:	Species and breeds			ok
 Suini	Cinghiale	Wild boar	Sus scrofa	Wild boar	ok
 Suini	Large White	Large White	Large White	Large White pig	ok
@@ -467,6 +462,13 @@ Suini	Prosciutto	Ham	Prosciutto	Ham	ok
 Suini	Eparina	Heparin	Eparina	Heparin	ok
 Suini	Xenotrapianto	Xenotransplantation		Xenotransplantation	ok
 Suini	Deiezioni suine	Pig manure	Letame	Manure	ok
+Suini	Altre razze:	Other breeds			ok
+Suini	Maialino vietnamita	Vietnamese Pot-bellied pig	Maialino pancia a tazza	Vietnamese Pot-bellied	ok
+Suini	Duroc	Duroc	Duroc (maiale)	Duroc pig	ok
+Suini	Hampshire	Hampshire	Hampshire (maiale)	Hampshire pig	ok
+Suini	Piétrain	Piétrain		Piétrain	ok
+Suini	Mangalica	Mangalica	Mangalica	Mangalica	ok
+Suini	Göttingen minipig	Göttingen minipig		Göttingen Minipig	ok
 Pollame	Specie:	Species			ok
 Pollame	Gallina	Chicken	Gallus gallus domesticus	Chicken	ok
 Pollame	Tacchino	Turkey		Domestic turkey	ok
@@ -511,14 +513,18 @@ Pollame	Muta forzata	Forced moulting		Forced molting	ok
 Pollame	Uccisione dei pulcini maschi	Chick culling	Uccisione dei pulcini	Chick culling	ok
 Pollame	Gavage	Gavage	Alimentazione forzata	Force-feeding	ok
 Pollame	Becchettatura	Feather pecking		Feather pecking	ok
-Cavalli	Tipi e razze:	Types and breeds			ok
-Cavalli	Purosangue inglese	Thoroughbred	Purosangue inglese	Thoroughbred	ok
-Cavalli	Cavallo arabo	Arabian horse	Cavallo arabo	Arabian horse	ok
+Pollame	Razze di piccioni:	Pigeon breeds			ok
+Pollame	Piccione ornamentale	Fancy pigeon		Fancy pigeon	ok
+Pollame	Piccione viaggiatore	Homing pigeon	Piccione viaggiatore	Homing pigeon	ok
+Pollame	Piccione pavoncello	Fantail pigeon		Fantail pigeon	ok
+Pollame	Piccione gozzuto inglese	English Pouter		English Pouter	ok
+Cavalli	Tipi:	Types			ok
 Cavalli	Cavallo da tiro	Draft horse		Draft horse	ok
 Cavalli	Pony	Pony	Pony	Pony	ok
-Cavalli	Maremmano	Maremmano	Equus ferus caballus	Horse	ok
-Cavalli	Lipizzano	Lipizzan	Lipizzano	Lipizzan	ok
 Cavalli	Cavallo di Przewalski	Przewalski's horse	Equus ferus przewalskii	Przewalski's horse	ok
+Cavalli	Purosangue	Thoroughbred	Purosangue inglese	Thoroughbred	ok
+Cavalli	Mezzosangue	Warmblood		Warmblood	ok
+Cavalli	Cavallo inselvatichito	Feral horse	Cavallo inselvatichito	Feral horse	ok
 Cavalli	Zoccoli e zampe:	Hooves and legs			ok
 Cavalli	Mascalcia	Farriery	Maniscalco	Farrier	ok
 Cavalli	Ferro di cavallo	Horseshoe	Ferro di cavallo	Horseshoe	ok
@@ -555,14 +561,12 @@ Cavalli	Ippica	Horse racing	Ippica	Horse racing	ok
 Cavalli	Doma	Horse breaking		Horse training	ok
 Cavalli	Ippoterapia	Hippotherapy	Ippoterapia	Equine-assisted therapy	ok
 Cavalli	Medicina sportiva equina	Equine sports medicine	Equus ferus caballus	Horse	ok
-Cavalli	Altre razze:	Other breeds			ok
-Cavalli	Andaluso	Andalusian horse	Andaluso	Andalusian horse	ok
-Cavalli	Frisone	Friesian horse	Frisone (cavallo)	Friesian horse	ok
-Cavalli	Clydesdale	Clydesdale horse	Clydesdale (cavallo)	Clydesdale horse	ok
-Cavalli	Appaloosa	Appaloosa	Appaloosa	Appaloosa	ok
-Cavalli	Mustang	Mustang	Mustang (cavallo)	Mustang	ok
-Cavalli	Pony Shetland	Shetland pony	Shetland (cavallo)	Shetland pony	ok
-Cavalli	Cavallo miniatura	Miniature horse		Miniature horse	ok
+Cavalli	Asini:	Donkeys			ok
+Cavalli	Asino domestico	Donkey	Equus africanus asinus	Donkey	ok
+Cavalli	Asino del Poitou	Poitou donkey		Baudet du Poitou	ok
+Cavalli	Asino dell'Amiata	Amiata donkey	Amiata (asino)	Amiatina	ok
+Cavalli	Asino miniatura mediterraneo	Miniature donkey		North American donkeys	ok
+Cavalli	Latte d'asina	Donkey milk	Latte di asina	Donkey milk	ok
 Api	Specie:	Species			ok
 Api	Apis mellifera	Western honey bee	Apis mellifera	Western honey bee	ok
 Api	Apis cerana	Apis cerana	Apis cerana	Apis cerana	ok
@@ -571,6 +575,7 @@ Api	Ape carnica	Carniolan honey bee	Apis mellifera carnica	Carniolan honey bee	o
 Api	Bombi	Bumblebees	Bombus	Bumblebee	ok
 Api	Api senza pungiglione	Stingless bees	Meliponini	Stingless bee	ok
 Api	Api solitarie	Solitary bees	Anthophila	Bee	ok
+Api	Ape nera europea	European dark bee	Apis mellifera mellifera	European dark bee	ok
 Api	Colonia:	Colony			ok
 Api	Ape regina	Queen bee	Ape regina	Queen bee	ok
 Api	Ape operaia	Worker bee	Ape operaia	Worker bee	ok
@@ -688,6 +693,7 @@ Parassiti degli animali	Flebotomi	Sandflies		Phlebotominae	ok
 Parassiti degli animali	Tafani	Horseflies	Tabanidae	Tabanidae	ok
 Parassiti degli animali	Miasi	Myiasis	Miasi	Myiasis	ok
 Parassiti degli animali	Mosca tse-tse	Tsetse fly	Glossina	Tsetse fly	ok
+Parassiti degli animali	Pulce del cane	Dog flea	Ctenocephalides canis	Dog flea	ok
 Parassiti degli animali	Zecche e acari:	Ticks and mites			ok
 Parassiti degli animali	Zecche	Ticks	Ixodida	Tick	ok
 Parassiti degli animali	Rogna	Mange	Rogna (malattia)	Mange	ok
@@ -1049,3 +1055,372 @@ Fauna selvatica	Caccia	Hunting	Caccia	Hunting	ok
 Fauna selvatica	Cane da guardiania	Livestock guardian dog	Cane da guardiania	Livestock guardian dog	ok
 Fauna selvatica	Fauna urbana	Urban wildlife	Fauna urbana	Urban wildlife	ok
 Fauna selvatica	Attacchi di animali	Animal attacks		Animal attack	ok
+Pecore e capre	Razze di pecore:	Sheep breeds			ok
+Pecore e capre	Jacob	Jacob sheep	Jacob (pecora)	Jacob sheep	ok
+Pecore e capre	Leicester Longwool	Leicester Longwool		Leicester Longwool	ok
+Pecore e capre	Rambouillet americana	American Rambouillet		American Rambouillet	ok
+Pecore e capre	Romney	Romney sheep		Romney sheep	ok
+Pecore e capre	Merino	Merino	Merino (pecora)	Merino	ok
+Pecore e capre	Suffolk	Suffolk	Suffolk (pecora)	Suffolk sheep	ok
+Pecore e capre	Karakul	Karakul	Karakul (pecora)	Karakul sheep	ok
+Pecore e capre	Awassi	Awassi		Awassi	ok
+Pecore e capre	Razze di capre:	Goat breeds			ok
+Pecore e capre	Capra d'Angora	Angora goat	Capra d'Angora	Angora goat	ok
+Pecore e capre	Capra alpina americana	American Alpine goat		Alpine (American goat breed)	ok
+Pecore e capre	Capra cashmere	Cashmere goat		Cashmere goat	ok
+Pecore e capre	Capra nana nigeriana	Nigerian Dwarf goat	Capra nana nigeriana	Nigerian Dwarf	ok
+Pecore e capre	Saanen	Saanen	Capra Saanen	Saanen goat	ok
+Pecore e capre	Boera	Boer goat	Capra boera	Boer goat	ok
+Pecore e capre	Anglo-nubiana	Anglo-Nubian goat	Capra anglo-nubiana	Anglo-Nubian	ok
+Pecore e capre	Girgentana	Girgentana	Capra girgentana	Girgentana	ok
+Pecore e capre	Allevamento:	Farming			ok
+Pecore e capre	Pastorizia	Pastoralism	Pastorizia	Pastoralism	ok
+Pecore e capre	Tosatura	Sheep shearing		Sheep shearing	ok
+Pecore e capre	Agnello	Lamb	Carne ovina	Lamb and mutton	ok
+Pecore e capre	Montone	Ram	Ovis aries	Sheep	ok
+Pecore e capre	Cane da pastore	Sheepdog		Sheep dog	ok
+Pecore e capre	Malattie:	Diseases			ok
+Pecore e capre	Scrapie	Scrapie	Scrapie	Scrapie	ok
+Pecore e capre	Febbre catarrale degli ovini	Bluetongue	Febbre catarrale dei piccoli ruminanti	Bluetongue disease	ok
+Pecore e capre	Peste dei piccoli ruminanti	Peste des petits ruminants		Ovine rinderpest	ok
+Pecore e capre	Pedaina	Foot rot		Footrot	ok
+Pecore e capre	Visna-maedi	Visna-maedi		Visna-maedi virus	ok
+Pecore e capre	Ectima contagioso	Orf	Ectima contagioso	Orf (disease)	ok
+Pecore e capre	Prodotti:	Products			ok
+Pecore e capre	Lana	Wool	Lana	Wool	ok
+Pecore e capre	Cashmere	Cashmere	Cashmere	Cashmere wool	ok
+Pecore e capre	Mohair	Mohair	Mohair	Mohair	ok
+Pecore e capre	Latte di pecora	Sheep milk	Latte pecorino	Sheep milk	ok
+Pecore e capre	Latte di capra	Goat milk	Latte caprino	Goat milk	ok
+Conigli	Razze:	Breeds			ok
+Conigli	Coniglio d'Angora	Angora rabbit	Coniglio d'Angora	Angora rabbit	ok
+Conigli	Coniglio cincillà	Chinchilla rabbit		Chinchilla rabbit	ok
+Conigli	Coniglio nano	Dwarf rabbit		Dwarf rabbit	ok
+Conigli	Gigante di Fiandra	Flemish Giant		Flemish Giant rabbit	ok
+Conigli	Rex	Rex rabbit		Rex rabbit	ok
+Conigli	Ariete	Lop rabbit	Coniglio ariete	Lop rabbit	ok
+Conigli	Bianco di Nuova Zelanda	New Zealand White		New Zealand rabbit	ok
+Conigli	Malattie:	Diseases			ok
+Conigli	Mixomatosi	Myxomatosis	Mixomatosi	Myxomatosis	ok
+Conigli	Malattia emorragica virale	Rabbit haemorrhagic disease		Rabbit hemorrhagic disease	ok
+Conigli	Stasi gastrointestinale	Gastrointestinal stasis		Rabbit health	ok
+Conigli	Malocclusione dentale	Dental malocclusion	Malocclusione	Malocclusion	ok
+Conigli	Encefalitozoonosi	Encephalitozoonosis		Encephalitozoon cuniculi	ok
+Conigli	Allevamento e cura:	Farming and care			ok
+Conigli	Cunicoltura	Rabbit farming	Coniglicoltura	Cuniculture	ok
+Conigli	Conigliera	Hutch	Conigliera	Hutch (animal cage)	ok
+Conigli	Ciecotrofia	Cecotrophy		Cecotrope	ok
+Conigli	Kaninhop	Rabbit show jumping		Rabbit show jumping	ok
+Camelidi	Specie:	Species			ok
+Camelidi	Dromedario	Dromedary	Camelus dromedarius	Dromedary	ok
+Camelidi	Cammello della Battriana	Bactrian camel	Camelus bactrianus	Bactrian camel	ok
+Camelidi	Cammello selvatico	Wild Bactrian camel	Camelus ferus	Wild Bactrian camel	ok
+Camelidi	Lama	Llama	Lama glama	Llama	ok
+Camelidi	Alpaca	Alpaca		Alpaca	ok
+Camelidi	Guanaco	Guanaco	Lama guanicoe	Guanaco	ok
+Camelidi	Vigogna	Vicuña	Vicugna vicugna	Vicuña	ok
+Camelidi	Uso:	Use			ok
+Camelidi	Latte di cammella	Camel milk	Latte di cammella	Camel milk	ok
+Camelidi	Fibra di alpaca	Alpaca fiber	Lana di alpaca	Alpaca fiber	ok
+Camelidi	Corse di cammelli	Camel racing		Camel racing	ok
+Camelidi	Carovana di cammelli	Camel train		Camel train	ok
+Camelidi	Malattie:	Diseases			ok
+Camelidi	Vaiolo dei cammelli	Camelpox		Camelpox	ok
+Camelidi	MERS	MERS	MERS	MERS	ok
+Camelidi	Surra	Surra		Trypanosoma brucei evansi	ok
+Pesci d'allevamento	Specie:	Species			ok
+Pesci d'allevamento	Salmone atlantico	Atlantic salmon	Salmo salar	Atlantic salmon	ok
+Pesci d'allevamento	Trota iridea	Rainbow trout	Oncorhynchus mykiss	Rainbow trout	ok
+Pesci d'allevamento	Carpa comune	Common carp	Cyprinus carpio	Common carp	ok
+Pesci d'allevamento	Tilapia	Tilapia		Tilapia	ok
+Pesci d'allevamento	Orata	Gilt-head bream	Sparus aurata	Gilt-head bream	ok
+Pesci d'allevamento	Branzino	European bass	Dicentrarchus labrax	European seabass	ok
+Pesci d'allevamento	Pangasio	Iridescent shark	Pangasianodon hypophthalmus	Iridescent shark	ok
+Pesci d'allevamento	Storione	Sturgeon	Acipenseridae	Sturgeon	ok
+Pesci d'allevamento	Malattie e parassiti:	Diseases and parasites			ok
+Pesci d'allevamento	Pidocchio di mare	Sea louse	Caligidae	Sea louse	ok
+Pesci d'allevamento	Anemia infettiva del salmone	Infectious salmon anemia		Infectious salmon anemia virus	ok
+Pesci d'allevamento	Setticemia emorragica virale	Viral hemorrhagic septicemia		Viral hemorrhagic septicemia	ok
+Pesci d'allevamento	Malattia del torneo	Whirling disease	Myxobolus cerebralis	Myxobolus cerebralis	ok
+Pesci d'allevamento	Saprolegnosi	Saprolegnia	Saprolegnia	Saprolegnia	ok
+Pesci d'allevamento	Foruncolosi	Furunculosis		Aeromonas salmonicida	ok
+Pesci d'allevamento	Benessere e cura:	Welfare and care			ok
+Pesci d'allevamento	Acquacoltura a ricircolo	Recirculating aquaculture		Recirculating aquaculture system	ok
+Pesci d'allevamento	Anestesia dei pesci	Tricaine mesylate	Tricaina metansolfonato	Tricaine mesylate	ok
+Pesci d'allevamento	Dolore nei pesci	Pain in fish		Pain in fish	ok
+Specialità veterinarie	Specialità cliniche:	Clinical specialties			ok
+Specialità veterinarie	Odontoiatria veterinaria	Veterinary dentistry		Veterinary dentistry	ok
+Specialità veterinarie	Oncologia veterinaria	Veterinary oncology		Veterinary oncology	ok
+Specialità veterinarie	Anestesia veterinaria	Veterinary anaesthesia		Veterinary anesthesia	ok
+Specialità veterinarie	Cardiologia veterinaria	Veterinary cardiology	Cardiologia	Cardiology	ok
+Specialità veterinarie	Dermatologia veterinaria	Veterinary dermatology	Dermatologia	Dermatology	ok
+Specialità veterinarie	Oculistica veterinaria	Veterinary ophthalmology	Oftalmologia	Ophthalmology	ok
+Specialità veterinarie	Neurologia veterinaria	Veterinary neurology	Neurologia	Neurology	ok
+Specialità veterinarie	Discipline di laboratorio:	Laboratory disciplines			ok
+Specialità veterinarie	Patologia veterinaria	Veterinary pathology		Veterinary pathology	ok
+Specialità veterinarie	Parassitologia veterinaria	Veterinary parasitology		Veterinary parasitology	ok
+Specialità veterinarie	Virologia veterinaria	Veterinary virology		Veterinary virology	ok
+Specialità veterinarie	Per gruppi di animali:	By group of animals			ok
+Specialità veterinarie	Medicina degli animali da zoo	Zoological medicine		Zoological medicine	ok
+Specialità veterinarie	Medicina dei rifugi	Shelter medicine		Association of Shelter Veterinarians	ok
+Specialità veterinarie	Medicina della conservazione	Conservation medicine		Conservation medicine	ok
+Specialità veterinarie	Cure tradizionali e complementari:	Traditional and complementary care			ok
+Specialità veterinarie	Etnoveterinaria	Ethnoveterinary medicine	Etnoveterinaria	Ethnoveterinary medicine	ok
+Specialità veterinarie	Agopuntura veterinaria	Veterinary acupuncture	Agopuntura	Acupuncture	ok
+Specialità veterinarie	Fisioterapia veterinaria	Veterinary physiotherapy	Fisioterapia	Physical therapy	ok
+Specialità veterinarie	Chiropratica veterinaria	Veterinary chiropractic		Veterinary chiropractic	ok
+Specialità veterinarie	Testi antichi:	Ancient texts			ok
+Specialità veterinarie	Hippiatrica	Hippiatrica		Hippiatrica	ok
+Specialità veterinarie	Shalihotra Samhita	Shalihotra Samhita		Shalihotra	ok
+Specialità veterinarie	Digesta artis mulomedicinae	Digesta Artis Mulomedicinae	Publio Vegezio Renato	Vegetius	ok
+Emergenze veterinarie	Avvelenamenti:	Poisonings			ok
+Emergenze veterinarie	Avvelenamento da cioccolato	Chocolate poisoning	Avvelenamento da cioccolato	Theobromine poisoning	ok
+Emergenze veterinarie	Avvelenamento da xilitolo	Xylitol poisoning	Xilitolo	Xylitol	ok
+Emergenze veterinarie	Avvelenamento da antigelo	Antifreeze poisoning		Ethylene glycol poisoning	ok
+Emergenze veterinarie	Avvelenamento da gigli	Lily poisoning	Lilium	Lilium	ok
+Emergenze veterinarie	Avvelenamento da rodenticidi	Rodenticide poisoning	Rodenticida	Rodenticide	ok
+Emergenze veterinarie	Urgenze:	Urgent conditions			ok
+Emergenze veterinarie	Dilatazione e torsione gastrica	Gastric dilatation-volvulus	Torsione dello stomaco	Gastric dilatation volvulus	ok
+Emergenze veterinarie	Colpo di calore	Heat stroke	Insolazione (medicina)	Heat stroke	ok
+Emergenze veterinarie	Colica equina	Horse colic		Horse colic	ok
+Emergenze veterinarie	Ostruzione urinaria del gatto	Feline urinary obstruction		Feline lower urinary tract disease	ok
+Emergenze veterinarie	Crisi epilettiche	Seizures		Epilepsy in animals	ok
+Emergenze veterinarie	Distocia	Dystocia		Obstructed labour	ok
+Emergenze veterinarie	Interventi:	Treatment			ok
+Emergenze veterinarie	Fluidoterapia	Fluid therapy	Fleboclisi	Intravenous therapy	ok
+Emergenze veterinarie	Trasfusione di sangue	Blood transfusion	Trasfusione	Blood transfusion	ok
+Emergenze veterinarie	Rianimazione cardiopolmonare	Cardiopulmonary resuscitation	Rianimazione cardiopolmonare	Cardiopulmonary resuscitation	ok
+Emergenze veterinarie	Ossigenoterapia	Oxygen therapy	Ossigenoterapia	Oxygen therapy	ok
+Emergenze veterinarie	Triage	Triage	Triage	Triage	ok
+Razze di cani	Cani da pastore:	Herding dogs			ok
+Razze di cani	Pastore tedesco	German Shepherd	Cane da pastore tedesco	German Shepherd	ok
+Razze di cani	Collie	Collie		Collie	ok
+Razze di cani	Border collie	Border collie	Border Collie	Border Collie	ok
+Razze di cani	Pastore australiano	Australian Shepherd	Australian Shepherd	Australian Shepherd	ok
+Razze di cani	Pastore belga	Belgian Shepherd	Cane da pastore belga	Belgian Shepherd	ok
+Razze di cani	Pastore maremmano abruzzese	Maremma sheepdog	Cane da pastore abruzzese maremmano	Maremmano-Abruzzese Sheepdog	ok
+Razze di cani	Welsh corgi	Welsh corgi		Welsh Corgi	ok
+Razze di cani	Puli	Puli	Puli	Puli dog	ok
+Razze di cani	Molossi e cani da guardia:	Molossers and guard dogs			ok
+Razze di cani	Mastino	Mastiff	Mastino	Mastiff	ok
+Razze di cani	Bulldog	Bulldog	Bulldog inglese	Bulldog	ok
+Razze di cani	Bulldog francese	French Bulldog	Bulldog francese	French Bulldog	ok
+Razze di cani	Alano	Great Dane	Alano	Great Dane	ok
+Razze di cani	Rottweiler	Rottweiler	Rottweiler	Rottweiler	ok
+Razze di cani	Boxer	Boxer	Deutscher boxer	Boxer (dog breed)	ok
+Razze di cani	San Bernardo	St. Bernard	Cane di San Bernardo	St. Bernard (dog breed)	ok
+Razze di cani	Dobermann	Dobermann	Dobermann	Dobermann	ok
+Razze di cani	Terrier e bassotti:	Terriers and dachshunds			ok
+Razze di cani	Bull terrier	Bull Terrier	Bull terrier	Bull Terrier	ok
+Razze di cani	Fox terrier	Fox Terrier	Fox terrier	Fox Terrier	ok
+Razze di cani	Jack Russell terrier	Jack Russell terrier	Jack Russell terrier	Jack Russell Terrier	ok
+Razze di cani	Yorkshire terrier	Yorkshire terrier	Yorkshire terrier	Yorkshire Terrier	ok
+Razze di cani	Airedale terrier	Airedale terrier	Airedale terrier	Airedale Terrier	ok
+Razze di cani	West Highland white terrier	West Highland white terrier	West Highland white terrier	West Highland White Terrier	ok
+Razze di cani	Pit bull	Pit bull		Pit bull	ok
+Razze di cani	Bassotto	Dachshund	Bassotto tedesco	Dachshund	ok
+Razze di cani	Spitz e cani primitivi:	Spitz and primitive dogs			ok
+Razze di cani	Spitz	Spitz	Spitz (razza canina)	Spitz	ok
+Razze di cani	Chow chow	Chow Chow	Chow chow	Chow Chow	ok
+Razze di cani	Husky	Husky		Husky	ok
+Razze di cani	Laika	Laika		Laika (dog type)	ok
+Razze di cani	Basenji	Basenji	Basenji	Basenji	ok
+Razze di cani	Cane pariah	Pye-dog	Cane pariah	Pye-dog	ok
+Razze di cani	Akita	Akita	Akita (razza canina)	Akita (dog breed)	ok
+Razze di cani	Shiba	Shiba Inu	Shiba (razza canina)	Shiba Inu	ok
+Razze di cani	Segugi e levrieri:	Hounds and sighthounds			ok
+Razze di cani	Cane da seguita	Scent hound	Cane da seguita	Scent hound	ok
+Razze di cani	Basset hound	Basset Hound	Basset hound	Basset Hound	ok
+Razze di cani	Bloodhound	Bloodhound	Chien de Saint-Hubert	Bloodhound	ok
+Razze di cani	Coonhound	Coonhound		Coonhound	ok
+Razze di cani	Foxhound	Foxhound		Foxhound	ok
+Razze di cani	Beagle	Beagle	Beagle (razza canina)	Beagle	ok
+Razze di cani	Levriero	Sighthound	Levriero	Sighthound	ok
+Razze di cani	Greyhound	Greyhound	Greyhound	Greyhound	ok
+Razze di cani	Cani da caccia:	Hunting dogs			ok
+Razze di cani	Cane da penna	Gun dog		Gun dog	ok
+Razze di cani	Cane da ferma	Pointing dog	Cane da ferma	Pointing dog	ok
+Razze di cani	Cane da riporto	Retriever	Cane da riporto	Retriever	ok
+Razze di cani	Setter	Setter	Setter	Setter	ok
+Razze di cani	Spaniel	Spaniel		Spaniel	ok
+Razze di cani	Cane d'acqua	Water dog		Water dog	ok
+Razze di cani	Labrador retriever	Labrador retriever	Labrador retriever	Labrador Retriever	ok
+Razze di cani	Golden retriever	Golden retriever	Golden retriever	Golden Retriever	ok
+Razze di cani	Cani da compagnia:	Companion dogs			ok
+Razze di cani	Cane toy	Toy dog		Toy dog	ok
+Razze di cani	Bichon	Bichon	Bichon	Bichon	ok
+Razze di cani	Barboncino	Poodle	Barbone (razza canina)	Poodle	ok
+Razze di cani	Chihuahua	Chihuahua	Chihuahua (razza canina)	Chihuahua (dog breed)	ok
+Razze di cani	Carlino	Pug	Carlino (razza canina)	Pug	ok
+Razze di cani	Maltese	Maltese	Maltese (razza canina)	Maltese dog	ok
+Razze di cani	Pechinese	Pekingese	Pechinese	Pekingese	ok
+Razze di gatti	Persiani e affini:	Persians and relatives			ok
+Razze di gatti	Persiano	Persian cat	Persiano (gatto)	Persian cat	ok
+Razze di gatti	Himalayano	Himalayan cat	Gatto himalaiano	Himalayan cat	ok
+Razze di gatti	Exotic shorthair	Exotic Shorthair	Exotic shorthair	Exotic Shorthair	ok
+Razze di gatti	Ragdoll	Ragdoll	Ragdoll (gatto)	Ragdoll	ok
+Razze di gatti	Ragamuffin	Ragamuffin cat	Ragamuffin (gatto)	Ragamuffin cat	ok
+Razze di gatti	Sacro di Birmania	Birman	Gatto sacro di Birmania	Birman	ok
+Razze di gatti	A pelo semilungo:	Semi-longhaired			ok
+Razze di gatti	Maine Coon	Maine Coon	Maine Coon	Maine Coon	ok
+Razze di gatti	Norvegese delle foreste	Norwegian Forest cat	Gatto delle foreste norvegesi	Norwegian Forest Cat	ok
+Razze di gatti	Siberiano	Siberian cat	Gatto siberiano	Siberian cat	ok
+Razze di gatti	Angora turco	Turkish Angora	Gatto d'Angora	Turkish Angora	ok
+Razze di gatti	Turco Van	Turkish Van	Turco di Van	Turkish Van	ok
+Razze di gatti	Somalo	Somali cat	Somalo (gatto)	Somali cat	ok
+Razze di gatti	A pelo corto:	Shorthaired			ok
+Razze di gatti	Blu di Russia	Russian Blue	Blu di Russia	Russian Blue	ok
+Razze di gatti	American shorthair	American Shorthair	American shorthair	American Shorthair	ok
+Razze di gatti	British Shorthair	British Shorthair	British shorthair	British Shorthair	ok
+Razze di gatti	Certosino	Chartreux	Certosino (gatto)	Chartreux	ok
+Razze di gatti	Abissino	Abyssinian cat	Abissino	Abyssinian cat	ok
+Razze di gatti	Bombay	Bombay	Bombay americano	Bombay cat	ok
+Razze di gatti	Korat	Korat	Gatto Korat	Korat	ok
+Razze di gatti	Mau egiziano	Egyptian Mau	Mau egiziano	Egyptian Mau	ok
+Razze di gatti	Orientali:	Oriental			ok
+Razze di gatti	Siamese	Siamese cat	Siamese (gatto)	Siamese cat	ok
+Razze di gatti	Balinese	Balinese cat	Balinese	Balinese cat	ok
+Razze di gatti	Burmese	Burmese cat	Burmese (gatto)	Burmese cat	ok
+Razze di gatti	Oriental Shorthair	Oriental Shorthair	Orientale (gatto)	Oriental Shorthair	ok
+Razze di gatti	Tonchinese	Tonkinese cat	Tonchinese	Tonkinese cat	ok
+Razze di gatti	Rex e gatti nudi:	Rex and hairless cats			ok
+Razze di gatti	Cornish Rex	Cornish Rex	Cornish Rex	Cornish Rex	ok
+Razze di gatti	Devon rex	Devon Rex	Devon rex	Devon Rex	ok
+Razze di gatti	Selkirk Rex	Selkirk Rex	Selkirk rex	Selkirk Rex	ok
+Razze di gatti	Sphynx	Sphynx cat	Sphynx	Sphynx cat	ok
+Razze di gatti	Donskoy	Donskoy	Don Sphynx	Donskoy cat	ok
+Razze di gatti	Peterbald	Peterbald	Gatto Peterbald	Peterbald	ok
+Razze di gatti	Da incroci e mutazioni:	From crosses and mutations			ok
+Razze di gatti	Bengala	Bengal cat	Bengala (gatto)	Bengal cat	ok
+Razze di gatti	Savannah	Savannah	Savannah (gatto)	Savannah cat	ok
+Razze di gatti	Scottish Fold	Scottish Fold	Scottish Fold	Scottish Fold	ok
+Razze di gatti	Munchkin	Munchkin	Munchkin (gatto)	Munchkin cat	ok
+Razze di gatti	Manx	Manx	Gatto dell'Isola di Man	Manx cat	ok
+Razze di gatti	Bobtail giapponese	Japanese Bobtail	Bobtail giapponese	Japanese Bobtail	ok
+Razze di gatti	Gatti comuni e mantelli:	Common cats and coats			ok
+Razze di gatti	Gatto senza pedigree	Moggy		Moggy	ok
+Razze di gatti	Soriano	Tabby cat	Gatto soriano	Tabby cat	ok
+Razze di gatti	Calico	Calico	Gatto calicò	Calico cat	ok
+Razze di gatti	Squama di tartaruga	Tortoiseshell	Gatto tartarugato	Tortoiseshell cat	ok
+Razze di gatti	Gatto nero	Black cat	Gatto nero	Black cat	ok
+Razze di gatti	Point	Point		Points (coat color)	ok
+Razze di bovini	Da latte:	Dairy			ok
+Razze di bovini	Frisona	Holstein Friesian	Frisona	Holstein Friesian	ok
+Razze di bovini	Jersey	Jersey	Jersey (razza bovina)	Jersey cattle	ok
+Razze di bovini	Guernsey	Guernsey cattle		Guernsey cattle	ok
+Razze di bovini	Ayrshire	Ayrshire	Ayrshire (razza bovina)	Ayrshire cattle	ok
+Razze di bovini	Bruna	Braunvieh	Braunvieh	Braunvieh	ok
+Razze di bovini	Rossa norvegese	Norwegian Red		Norwegian Red	ok
+Razze di bovini	Da carne:	Beef			ok
+Razze di bovini	Angus	Angus	Aberdeen Angus	Aberdeen Angus	ok
+Razze di bovini	Charolaise	Charolaise	Charolaise	Charolais cattle	ok
+Razze di bovini	Limousine	Limousine	Limousine (razza bovina)	Limousin cattle	ok
+Razze di bovini	Hereford	Hereford	Hereford (razza bovina)	Hereford cattle	ok
+Razze di bovini	Chianina	Chianina	Chianina	Chianina	ok
+Razze di bovini	Piemontese	Piemontese	Razza bovina Piemontese	Piedmontese cattle	ok
+Razze di bovini	Blu belga	Belgian Blue	Blu belga	Belgian Blue	ok
+Razze di bovini	Wagyu	Wagyu	Wagyū	Wagyu	ok
+Razze di bovini	Rustiche e a duplice attitudine:	Hardy and dual-purpose			ok
+Razze di bovini	Simmental	Simmental	Simmental (razza bovina)	Simmental cattle	ok
+Razze di bovini	Highland	Highland	Highlander (razza bovina)	Highland cattle	ok
+Razze di bovini	Maremmana	Maremmana	Maremmana (razza bovina)	Maremmana	ok
+Razze di bovini	Texas Longhorn	Texas Longhorn	Longhorn del Texas	Texas Longhorn	ok
+Razze di bovini	Toro da combattimento	Spanish Fighting Bull	Toro de lidia	Spanish Fighting Bull	ok
+Razze di bovini	Shorthorn	Shorthorn		Shorthorn	ok
+Razze di bovini	Zebuine e africane:	Zebu and African			ok
+Razze di bovini	Brahman	American Brahman		American Brahman	ok
+Razze di bovini	Nellore	Nellore		Nelore	ok
+Razze di bovini	Gir	Gir		Gyr cattle	ok
+Razze di bovini	Sahiwal	Sahiwal		Sahiwal cattle	ok
+Razze di bovini	Boran	Boran		Boran cattle	ok
+Razze di bovini	Ankole-Watusi	Ankole-Watusi	Ankole-Watusi	Ankole-Watusi	ok
+Razze di bovini	N'Dama	N'Dama		N'Dama	ok
+Razze di bovini	In miniatura:	Miniature			ok
+Razze di bovini	Lowline australiana	Australian Lowline		Australian Lowline	ok
+Razze di bovini	Dexter	Dexter cattle		Dexter cattle	ok
+Razze di bovini	Vechur	Vechur cattle		Vechur cattle	ok
+Razze di cavalli	Da sella:	Riding			ok
+Razze di cavalli	Purosangue inglese	Thoroughbred	Purosangue inglese	Thoroughbred	ok
+Razze di cavalli	Cavallo arabo	Arabian horse	Cavallo arabo	Arabian horse	ok
+Razze di cavalli	Andaluso	Andalusian horse	Andaluso	Andalusian horse	ok
+Razze di cavalli	Lusitano	Lusitano	Lusitano (cavallo)	Lusitano	ok
+Razze di cavalli	Lipizzano	Lipizzan	Lipizzano	Lipizzan	ok
+Razze di cavalli	Hannover	Hanoverian horse	Hannover (cavallo)	Hanoverian horse	ok
+Razze di cavalli	Akhal-Teke	Akhal-Teke	Akhal-Teke	Akhal-Teke	ok
+Razze di cavalli	Trottatore americano	Standardbred	Trottatore americano	Standardbred	ok
+Razze di cavalli	Da tiro:	Draught			ok
+Razze di cavalli	Frisone	Friesian horse	Frisone (cavallo)	Friesian horse	ok
+Razze di cavalli	Clydesdale	Clydesdale	Clydesdale (cavallo)	Clydesdale horse	ok
+Razze di cavalli	Shire	Shire	Shire (cavallo)	Shire horse	ok
+Razze di cavalli	Percheron	Percheron	Percheron	Percheron	ok
+Razze di cavalli	Belga da tiro	Belgian Draught	Belga da tiro	Belgian Draught	ok
+Razze di cavalli	Ardennese	Ardennes horse	Ardennese	Ardennais	ok
+Razze di cavalli	Noriker	Noriker	Noriker	Noriker	ok
+Razze di cavalli	Pony e piccoli cavalli:	Ponies and small horses			ok
+Razze di cavalli	Pony Shetland	Shetland pony	Shetland (cavallo)	Shetland pony	ok
+Razze di cavalli	Cavallo miniatura	Miniature horse		Miniature horse	ok
+Razze di cavalli	Islandese	Icelandic horse	Cavallo islandese	Icelandic horse	ok
+Razze di cavalli	Connemara	Connemara	Connemara (cavallo)	Connemara pony	ok
+Razze di cavalli	Fjord	Fjord	Fjord (cavallo)	Fjord horse	ok
+Razze di cavalli	Haflinger	Haflinger	Avelignese	Haflinger	ok
+Razze di cavalli	Welsh	Welsh	Welsh Pony	Welsh Pony and Cob	ok
+Razze di cavalli	Falabella	Falabella	Falabella	Falabella	ok
+Razze di cavalli	Americane:	American			ok
+Razze di cavalli	Appaloosa	Appaloosa	Appaloosa	Appaloosa	ok
+Razze di cavalli	Mustang	Mustang	Mustang (cavallo)	Mustang	ok
+Razze di cavalli	Quarter Horse	Quarter Horse	Quarter Horse	American Quarter Horse	ok
+Razze di cavalli	Paint Horse	Paint Horse	Paint Horse	American Paint Horse	ok
+Razze di cavalli	Morgan	Morgan		Morgan horse	ok
+Razze di cavalli	Criollo	Criollo	Criollo (cavallo)	Criollo horse	ok
+Razze di cavalli	Paso Fino	Paso Fino	Paso Fino	Paso Fino	ok
+Razze di cavalli	Italiane:	Italian			ok
+Razze di cavalli	Maremmano	Maremmano	Maremmano (cavallo)	Maremmano	ok
+Razze di cavalli	Murgese	Murgese	Murgese	Murgese	ok
+Razze di cavalli	Bardigiano	Bardigiano	Bardigiano	Bardigiano	ok
+Razze di cavalli	Tolfetano	Tolfetano	Tolfetano	Tolfetano	ok
+Razze di cavalli	Asiatiche e africane:	Asian and African			ok
+Razze di cavalli	Cavallo mongolo	Mongolian horse	Cavallo mongolo	Mongolian horse	ok
+Razze di cavalli	Marwari	Marwari		Marwari horse	ok
+Razze di cavalli	Berbero	Barb horse	Berbero (cavallo)	Barb horse	ok
+Razze di cavalli	Cavallo del Don	Don horse	Cavallo del Don	Russian Don	ok
+Razze di cavalli	Caspico	Caspian horse	Caspian (cavallo)	Caspian horse	ok
+Razze di cavalli	Mantelli:	Coat colours			ok
+Razze di cavalli	Palomino	Palomino	Palomino (cavallo)	Palomino	ok
+Razze di cavalli	Baio	Bay	Baio (cavallo)	Bay (horse)	ok
+Razze di cavalli	Sauro	Chestnut	Sauro (cavallo)	Chestnut (horse color)	ok
+Razze di cavalli	Morello	Black	Morello (cavallo)	Black horse	ok
+Razze di cavalli	Grigio	Grey	Grigio (cavallo)	Gray horse	ok
+Razze di cavalli	Roano	Roan	Roano (cavallo)	Roan (horse)	ok
+Razze di cavalli	Pezzato	Pinto		Pinto horse	ok
+Razze di cavalli	Leopardo	Leopard		Leopard complex	ok
+Ibridi animali	Equidi:	Equids			ok
+Ibridi animali	Mulo	Mule	Mulo	Mule	ok
+Ibridi animali	Bardotto	Hinny	Bardotto	Hinny	ok
+Ibridi animali	Zebroide	Zebroid	Zony	Zebroid	ok
+Ibridi animali	Bovidi:	Bovids			ok
+Ibridi animali	Ibrido tra pecora e capra	Sheep–goat hybrid	Ibrido capra-pecora	Sheep–goat hybrid	ok
+Ibridi animali	Beefalo	Beefalo	Beefalo	Beefalo	ok
+Ibridi animali	Dzo	Dzo	Dzo	Dzo	ok
+Ibridi animali	Żubroń	Żubroń	Zubron	Żubroń	ok
+Ibridi animali	Felini:	Felids			ok
+Ibridi animali	Ligre	Liger	Ligre	Liger	ok
+Ibridi animali	Tigone	Tigon	Tigone	Tigon	ok
+Ibridi animali	Leopone	Leopon	Leopone	Leopon	ok
+Ibridi animali	Pumapardo	Pumapard	Pumapardo	Pumapard	ok
+Ibridi animali	Canidi:	Canids			ok
+Ibridi animali	Cane lupo ibrido	Wolfdog	Lupo ibrido	Wolfdog	ok
+Ibridi animali	Coydog	Coydog	Coyote ibrido	Coydog	ok
+Ibridi animali	Coywolf	Coywolf	Coywolf	Coywolf	ok
+Ibridi animali	Orsi e camelidi:	Bears and camelids			ok
+Ibridi animali	Ibridi di orso	Ursid hybrid		Ursid hybrid	ok
+Ibridi animali	Ibrido tra grizzly e orso polare	Grizzly–polar bear hybrid	Orso grolare	Grizzly–polar bear hybrid	ok
+Ibridi animali	Cama	Cama	Cama (zoologia)	Cama (animal)	ok
+Ibridi animali	Uccelli e cetacei:	Birds and cetaceans			ok
+Ibridi animali	Anatra mulard	Mulard		Mulard	ok
+Ibridi animali	Ibridi di uccelli	Bird hybrids		Bird hybrid	ok
+Ibridi animali	Wolphin	Wolphin	Wholphin	Wholphin	ok
+Ibridi animali	Genetica:	Genetics			ok
+Ibridi animali	Vigore ibrido	Heterosis	Eterosi	Heterosis	ok
+Ibridi animali	Regola di Haldane	Haldane's rule		Haldane's rule	ok
+Ibridi animali	Introgressione	Introgression	Introgressione	Introgression	ok
+Ibridi animali	Isolamento riproduttivo	Reproductive isolation		Reproductive isolation	ok

@@ -10,7 +10,7 @@ Tradizioni: Opus caementicium, Trullo, Muratura inca, Tadelakt, Terra battuta, M
 
 ## Idraulica domestica
 Impianto idrico: Tubo, Rubinetto, Valvola di chiusura, Contatore dell'acqua, Autoclave, Pressione dell'acqua, Raccordo
-Sanitari: Gabinetto, Lavandino, Doccia, Vasca da bagno, Bidet, Sciacquone, Washlet
+Sanitari: Gabinetto, Lavandino, Doccia, Vasca da bagno, Bidet, Sciacquone, Washlet, Tavoletta del water
 Scarichi: Sifone, Tubo di scarico, Fognatura, Fossa biologica, Pozzetto
 Acqua calda e calore: Scaldabagno, Caldaia, Radiatore, Riscaldamento a pavimento, Pompa di calore, Pannello solare termico, Termostato
 Riparazioni: Sturalavandini, Chiave a pappagallo, Nastro in PTFE, Perdita d'acqua, Guarnizione, Intasamento, Tubo gelato
@@ -48,7 +48,7 @@ Nemici: Polvere, Calcare, Muffa, Macchia, Acaro della polvere, Grasso, Ruggine, 
 Come funziona: Tensioattivi, Disinfezione, Solventi, Micelle, Enzimi, Pulizia a vapore
 Lavori: Pulizia dei vetri, Pulizia del bagno, Pulizie di primavera, Lavaggio dei piatti, Pulizia dei tappeti, Spolveratura
 Pericoli e ambiente: Miscele di candeggina, Avvelenamento domestico, Detergenti ecologici, Fosfati nei detersivi, Inquinamento indoor
-Chi pulisce: Lavoro domestico, Addetto alle pulizie, Impresa di pulizie, Ōsōji, Divisione dei lavori di casa
+Chi pulisce: Lavoro domestico, Addetto alle pulizie, Impresa di pulizie, Ōsōji, Divisione dei lavori di casa, Governante, Maggiordomo, Custode
 
 ## Bucato
 Lavaggio: Lavatrice, Lavaggio a mano, Asse da lavare, Centrifuga, Lavatoio, Ammollo
@@ -60,7 +60,7 @@ Luoghi e lavoro: Lavanderia a gettoni, Lavandaia, Dhobi, Dhobi Ghat, Lavanderie 
 
 ## Organizzazione degli spazi
 Riordino: Decluttering, Metodo KonMari, Danshari, Döstädning, Metodo 5S, Organizzatore professionale
-Contenere: Armadio, Cabina armadio, Scaffale, Cassetto, Scatola, Appendiabiti, Ripostiglio, Dispensa
+Contenere: Armadio, Cabina armadio, Scaffale, Cassetto, Scatola, Ripostiglio, Dispensa, Appendiabiti
 Stanze: Cucina, Bagno, Camera da letto, Soggiorno, Ingresso, Garage, Soffitta, Cantina
 Progettare la cucina: Triangolo di lavoro, Cucina di Francoforte, Cucina componibile, Isola, Ergonomia
 Piccoli spazi: Monolocale, Micro appartamento, Letto a scomparsa, Letto a soppalco, Open space, Coabitazione
@@ -76,7 +76,7 @@ Tradizioni: Feng shui, Vastu shastra, Wabi-sabi, Tokonoma, Hygge, Majlis, Riad
 Mestieri e luoghi: Arredatore, Home staging, Showroom, IKEA, Salone del Mobile, Antiquariato, Mercato delle pulci
 
 ## Elettrodomestici
-Freddo: Frigorifero, Congelatore, Condizionatore, Ventilatore, Ghiacciaia, Refrigeratore ad argilla
+Freddo: Frigorifero, Congelatore, Condizionatore, Ventilatore, Ghiacciaia, Refrigeratore ad argilla, Erogatore d'acqua
 Cottura: Forno, Forno a microonde, Piano cottura a induzione, Fornello a gas, Tostapane, Cuociriso, Bollitore elettrico, Friggitrice ad aria
 Preparazione: Frullatore, Robot da cucina, Sbattitore, Macchina per il caffè, Spremiagrumi, Macinacaffè
 Lavare e pulire: Lavatrice, Asciugatrice, Lavastoviglie, Aspirapolvere, Ferro da stiro, Robot aspirapolvere
@@ -86,18 +86,19 @@ Consumi e vita: Etichetta energetica, Classe di efficienza, Obsolescenza program
 ## Mobili
 Sedersi: Sedia, Poltrona, Divano, Sgabello, Panca, Sedia a dondolo, Pouf, Amaca
 Dormire: Letto, Materasso, Letto a castello, Culla, Letto a baldacchino, Divano letto, Futon, Charpai
-Appoggiare: Tavolo, Scrivania, Comodino, Tavolino, Consolle, Kotatsu
-Contenere: Armadio, Libreria, Cassettone, Credenza, Baule, Vetrina, Tansu
+Appoggiare: Tavolo, Scrivania, Comodino, Tavolino, Consolle, Kotatsu, Toeletta
+Contenere: Armadio, Libreria, Cassettone, Credenza, Baule, Vetrina, Tansu, Schedario
 Materiali e montaggio: Legno massello, Truciolato, Rattan, Mobile in kit, Tappezzeria, Brugola, Sicurezza antiribaltamento
-Icone del design: Sedia Thonet n. 14, Wassily, Poltrona Barcelona, Eames Lounge Chair, Superleggera, Panton Chair, Sacco
+Icone del design: Sedia Thonet n. 14, Wassily, Poltrona Barcelona, Eames Lounge Chair, Superleggera, Panton Chair, Sacco, Poltrona reclinabile
 
 ## Stoviglie
 Piatti e ciotole: Piatto, Ciotola, Zuppiera, Vassoio, Bento, Thali, Piatto monouso
 Bere: Bicchiere, Calice, Tazza, Tazza da tè, Caraffa, Brocca, Thermos, Boccale
-Posate: Forchetta, Coltello da tavola, Cucchiaio, Bacchette, Cucchiaino, Posate d'argento, Spork
+Posate: Forchetta, Coltello da tavola, Cucchiaio, Bacchette, Cucchiaino, Posate d'argento, Spork, Forchetta da dolce
 Pentole: Pentola, Padella, Wok, Casseruola, Pentola di ghisa, Pentola antiaderente, Teglia
 Materiali: Porcellana, Bone china, Vetro, Acciaio inossidabile, Melammina, Peltro, Lacca giapponese, Pyrex
 Tavola: Apparecchiatura, Tovaglia, Tovagliolo, Tovaglietta, Centrotavola, Saliera e pepiera, Sottobicchiere
+Bicchieri e tazze: Bicchiere da birra, Tazzina da caffè, Bicchiere di carta, Cannuccia, Flûte, Bicchierino
 
 ## Cura dei bambini
 Cure quotidiane: Pannolino, Bagnetto, Allattamento al seno, Biberon, Svezzamento, Sonno del neonato, Ninna nanna, Ciuccio
@@ -200,7 +201,7 @@ Tradizioni: Diritto romano, Diritto ereditario islamico, Diritto ereditario ind�
 Comandi: Volante, Frizione, Freno, Acceleratore, Cambio manuale, Cambio automatico, Cruscotto, Freno a mano
 Manovre: Parcheggio parallelo, Partenza in salita, Sorpasso, Inversione a U, Retromarcia, Punta-tacco, Controsterzo
 Regole: Codice della strada, Segnale stradale, Semaforo, Limite di velocità, Precedenza, Rotatoria, Guida a destra e a sinistra
-Imparare: Patente di guida, Scuola guida, Foglio rosa, Esame di guida, Guida difensiva, Simulatore di guida
+Imparare: Patente di guida, Scuola guida, Foglio rosa, Esame di guida, Guida difensiva, Simulatore di guida, Istruttore di guida
 Sicurezza: Cintura di sicurezza, Airbag, ABS, Distanza di sicurezza, Spazio di frenata, Angolo cieco, Aquaplaning
 Pericoli: Guida in stato di ebbrezza, Colpo di sonno, Telefono alla guida, Incidente stradale, Nebbia, Ghiaccio nero, Aggressività al volante
 Tecnologia e ambiente: Navigatore satellitare, Cruise control, Guida autonoma, Auto elettrica, Guida ecologica, Car sharing, Assistenza alla guida
@@ -230,3 +231,163 @@ Telaio e assetto: Telaio, Forcella, Manubrio, Sella, Serie sterzo, Altezza della
 Attrezzi: Pompa, Chiave a brugola, Smagliacatena, Leve per copertoni, Kit per forature, Cavalletto da lavoro, Multiattrezzo
 Lavori: Lubrificazione della catena, Riparazione di una foratura, Regolazione del cambio, Usura della catena, Pulizia, Montaggio della ruota
 Luoghi e accessori: Ciclofficina popolare, Luci, Lucchetto, Parafango, Batteria della bici elettrica, Portapacchi
+
+## Igiene in cucina
+Contaminanti: Salmonella, Escherichia coli, Listeria monocytogenes, Campylobacter, Norovirus, Clostridium botulinum, Staphylococcus aureus, Bacillus cereus
+Malattie: Intossicazione alimentare, Salmonellosi, Botulismo, Listeriosi, Toxoplasmosi, Epatite A
+Pratiche: Lavaggio delle mani, Contaminazione crociata, Lavaggio dei piatti, Sanificazione, Taglieri separati, Disinfezione, Cuffia per capelli
+Temperature: Zona di pericolo, Catena del freddo, Refrigerazione, Scongelamento, Termometro da carne, Pastorizzazione, Frigorifero
+Conservazione: Data di scadenza, FIFO, Contenitori per alimenti, Pellicola alimentare, Dispensa, Deterioramento degli alimenti, Stoccaggio degli alimenti
+Regole: HACCP, Codex Alimentarius, Allergeni, Etichetta alimentare, Tracciabilità, Ispezione sanitaria, ISO 22000
+
+## Ristrutturazione
+Interventi: Ristrutturazione, Ampliamento, Recupero del sottotetto, Retrofit energetico, Manutenzione della casa
+Tetto: Tetto, Grondaia, Tegola, Lucernario, Infiltrazione d'acqua, Membrana bituminosa
+Isolamento: Isolamento termico, Cappotto termico, Lana di vetro, Lana di roccia, Polistirene espanso, Ponte termico, Isolamento acustico, Barriera al vapore
+Attrezzi: Trapano, Martello, Cacciavite, Metro a nastro, Livella laser, Tassello, Vite, Chiodo
+Chi ci lavora: Impresa edile, Muratore, Idraulico, Imbianchino, Tuttofare, Architetto
+Regole e materiali pericolosi: Permesso di costruire, Regolamento edilizio, Preventivo, Amianto, Radon, Barriere architettoniche
+
+## Porte e finestre
+Porte: Porta, Porta scorrevole, Porta blindata, Maniglia, Cerniera, Stipite, Spioncino, Zerbino
+Finestre: Finestra, Finestra a ghigliottina, Doppi vetri, Infisso, Davanzale, Bovindo, Portafinestra, Vasistas
+Oscurare e schermare: Veneziana, Tapparella, Persiana, Zanzariera, Tenda da sole, Shoji, Mashrabiya
+Serrature: Serratura, Chiave, Serratura a cilindro, Catenaccio, Lucchetto, Serratura elettronica, Fabbro ferraio
+Vetro e tenuta: Vetraio, Mastice, Guarnizione adesiva, Vetro temperato, Vetro stratificato
+
+## Riscaldamento e clima
+Fuoco in casa: Camino, Stufa a legna, Stufa a pellet, Stufa in maiolica, Braciere, Canna fumaria, Spazzacamino
+Impianti di riscaldamento: Riscaldamento centralizzato, Caldaia a condensazione, Termosifone, Valvola termostatica, Pompa di calore, Riscaldamento a pavimento, Ondol
+Combustibili: Legna da ardere, Pellet, Gas naturale, Gpl, Gasolio da riscaldamento, Carbone
+Fresco e aria: Condizionatore, Ventilatore da soffitto, Ventilazione meccanica, Raffrescamento evaporativo, Torre del vento, Punkah
+Benessere e rischi: Comfort termico, Umidità relativa, Condensa, Monossido di carbonio, Rilevatore di monossido, Fuga di gas
+
+## Abitazioni
+Case singole: Casa unifamiliare, Cottage, Villa padronale, Villa, Bungalow, Casa colonica, Chalet
+Case in città: Appartamento, Casa a schiera signorile, Casa a schiera, Bifamiliare, Condominio, Attico, Loft, Monolocale
+Case condivise: Casa-famiglia, Studentato, Cohousing, Pensione, Kommunalka, Casa di riposo, Kibbutz
+Case mobili: Casa galleggiante, Roulotte, Camper, Casa mobile, Iurta, Tenda
+Modi di abitare: Titolo di godimento, Proprietà della casa, Affitto, Casa vacanze, Seconda casa, Occupazione, Vita fuori dalla rete
+Senza una casa: Senzatetto, Baraccopoli, Dormitorio pubblico, Housing first, Diritto alla casa, Sovraffollamento
+
+## Stanze e spazi
+Zona giorno: Soggiorno, Sala da pranzo, Salone, Studio, Cucina, Biblioteca di casa, Sala giochi
+Zona notte: Camera da letto, Cameretta, Camera degli ospiti, Cabina armadio, Boudoir, Alcova
+Bagni: Stanza da bagno, Gabinetto, Latrina, Toilette pubblica, Bagni pubblici, Turca, Toilette compostante, Vaso da notte
+Ingressi e passaggi: Portico, Ingresso, Corridoio, Scala, Pianerottolo, Balcone, Veranda, Genkan
+Spazi di servizio: Cantina, Soffitta, Dispensa, Lavanderia, Garage, Ripostiglio, Stanza sicura
+Fuori casa: Cortile, Recinzione, Cancello, Giardino, Patio, Terrazza, Vialetto d'accesso, Cassetta delle lettere
+
+## Tessili per la casa
+Letto: Lenzuolo, Coperta, Piumone, Federa, Trapunta, Coprimaterasso, Coperta elettrica, Coperta ponderata
+Cuscini: Guanciale, Cuscino decorativo, Cuscino cilindrico, Dakimakura, Zafu
+Bagno e cucina: Asciugamano, Strofinaccio, Presina, Tovaglia, Tenda da doccia, Furoshiki
+Tende e tappeti: Tenda, Mantovana, Bastone per tende, Tappeto, Zerbino, Tappeto intrecciato, Tenda di perline
+Qualità e cura: Densità dei fili, Percalle, Spugna di cotone, Imbottitura in piuma, Corredo nuziale, Rifare il letto
+
+## Utensili da cucina
+Attrezzi a mano: Utensile da cucina, Mestolo, Schiumarola, Spatola, Cucchiaio di legno, Pinza da cucina, Schiacciapatate, Spremiaglio
+Pentole e piastre: Piastra, Spiedino, Colapasta, Coperchio, Casseruola, Teglia, Karahi, Tawa
+Per i dolci: Sac à poche, Frusta, Mattarello, Stampo per torte, Tagliabiscotti, Setaccio, Carta da forno, Pennello da cucina
+Misurare: Bilancia da cucina, Misurino, Cucchiaio dosatore, Timer da cucina, Termometro da cucina
+Aprire e servire: Apriscatole, Cavatappi, Apribottiglie, Coltello da burro, Pelapatate, Schiaccianoci, Imbuto
+Nel mondo: Molcajete, Suribachi, Makisu, Mortaio di pietra, Batán, Molinillo
+
+## Parassiti in casa
+Insetti: Scarafaggio, Formica, Cimice dei letti, Zanzara, Mosca domestica, Pesciolino d'argento, Pulce, Vespa
+Chi mangia legno e stoffe: Termite, Tarlo, Tarma dei vestiti, Tarma alimentare, Punteruolo del grano, Antreno
+Topi e altri animali: Topo domestico, Ratto, Piccione, Geco, Ragno domestico
+Difendersi: Disinfestazione, Trappola per topi, Insetticida, Rodenticida, Naftalina, Carta moschicida, Zanzariera, Citronella
+Danni e rischi: Leptospirosi, Dengue, Avvelenamento da pesticidi, Fumigazione, Resistenza agli insetticidi
+
+## Abiti
+Abiti eleganti da donna: Abito da sera, Abito da ballo, Abito da cocktail, Abito lungo, Abito senza spalline, Tubino nero, Abito da sposa, Prendisole
+Abiti eleganti da uomo: Completo, Smoking, Frac, Tight, Blazer, Panciotto, Redingote, Camicia elegante
+Come vestirsi: Codice di abbigliamento, Abbigliamento formale, Casual, Business casual, Black tie, White tie, Abbigliamento sportivo, Abito da lutto
+Vestiti da lavoro: Grembiule, Tuta da lavoro, Camice bianco, Divisa da cuoco, Uniforme, Uniforme scolastica, Gilet ad alta visibilità, Salopette
+Abiti nel mondo: Sarong, Tunica, Kimono, Sari, Thawb, Dirndl, Boubou, Salwar kameez
+Vestiti e società: Crossdressing, Naturismo, Topless, Moda unisex, Costume in maschera, Drag, Vestiti usati
+
+## Capi di tutti i giorni
+Maglie e camicie: Top, Blusa, Canottiera, Top a fascia, Maglietta, Polo, Camicia, Dolcevita
+Maglioni e felpe: Felpa, Felpa con cappuccio, Maglione, Cardigan, Gilet di lana, Pile
+Pantaloni e gonne: Pantaloncini, Leggings, Tuta intera, Chino, Jeans, Pantaloni cargo, Gonna, Minigonna
+Giacche: Giubbotto, Piumino, Bomber, Giacca di jeans, Giacca di pelle, Giacca a vento, Parka, Blazer
+Cappotti e mantelli: Cappotto, Impermeabile, Mantello, Cappa, Pelliccia, Trench, Montgomery, Poncho
+Per dormire: Indumenti da notte, Pigiama, Camicia da notte, Vestaglia, Accappatoio, Pantofole
+Costumi da bagno: Costume intero, Slip, Bikini, Burkini, Pantaloncini da mare, Muta
+
+## Biancheria intima
+Da donna: Lingerie, Reggiseno, Reggiseno sportivo, Mutande, Perizoma, Canotta con spalline, Sottogonna, Body
+Da uomo: Slip, Boxer, Maglietta intima, Boxer aderenti, Mutandoni, Sospensorio
+Calze: Calzetteria, Calze, Collant, Calzini, Autoreggenti, Reggicalze, Scaldamuscoli, Calze a compressione
+Dare forma al corpo: Corsetto, Guaina contenitiva, Bustier, Crinolina
+Nel passato e nel mondo: Fundoshi, Strophium, Braghe, Perizoma antico, Dudou, Chemise
+
+## Cappelli e veli
+Cappelli con la tesa: Cappello di paglia, Cappello da cowboy, Bombetta, Cilindro, Tricorno, Fedora, Panama, Sombrero
+Berretti: Berretto da baseball, Berretto di maglia, Zuccotto, Berretto frigio, Colbacco, Basco, Coppola, Berretto con visiera
+Veli e scialli: Fazzoletto da testa, Scialle, Burqa, Niqab, Hijab, Chador, Velo da sposa, Bandana
+Cappelli dal mondo: Cappello a cono di paglia, Turbante, Fez, Kippah, Kefiah, Chullo, Gat, Gele
+Proteggere la testa: Casco, Elmetto da cantiere, Cappello da sole, Cuffia da bagno, Passamontagna, Paraorecchie
+Copricapi solenni: Copricapo, Corona, Diadema, Mitra, Tocco accademico, Tiara papale, Tiara
+
+## Accessori
+Collo e polsi: Cravatta, Papillon, Plastron, Cravatta di cuoio, Gemelli, Fermacravatta, Nodo Windsor, Sciarpa
+Borse: Borsetta, Valigetta, Borsa a tracolla, Zaino, Marsupio, Borsa di tela, Borsone, Portafoglio
+In vita e sulle mani: Cintura, Cordone in vita, Obi, Bretelle, Guanti, Muffole, Manicotto
+Da portare addosso: Cavigliera, Orologio da polso, Occhiali da sole, Occhiali da vista, Fazzoletto, Spilla, Fede nuziale
+Scarpe: Scarpa elegante, Stivale di gomma, Scarpa da calcio, Scarpa da ginnastica, Scarponi da trekking, Infradito, Mocassino, Zoccoli
+Premi e distintivi: Onorificenza, Distintivo, Trofeo, Medaglia, Coccarda, Spilletta, Nastrino
+
+## Acconciature e trucco
+Tagli: Caschetto, Frangia, Rasatura a macchinetta, Capelli a spazzola, Flattop, Capelli lunghi, Pixie cut, Mullet
+Trecce e raccolti: Treccia, Cornrows, Codini, Coda di cavallo, Chignon, Dreadlock, Treccia alla francese
+Stili celebri: Afro, Mohawk, Pompadour, Riporto, Tonsura, Eton crop, Codino mancese, Chonmage
+Barba e baffi: Peli del viso, Barba, Pizzetto, Baffi, Basette, Barba di pochi giorni, Mosca
+Capelli finti: Extension, Toupet, Parrucca, Parrucchino da tribunale
+Mestieri e attrezzi: Barbiere, Parrucchiere, Fermaglio, Prodotti per lo styling, Pettine, Spazzola, Bigodini, Macchinetta tagliacapelli
+Trucco: Correttore, Pennello da trucco, Cosmetica maschile, Truccatore, Ciglia finte, Trucco teatrale
+
+## Feste in casa
+Occasioni: Compleanno, Festa a sorpresa, Baby shower, Cena tra amici, Inaugurazione della casa, Quinceañera, Anniversario di matrimonio
+Addobbi: Palloncino, Festone, Coriandoli, Stelle filanti, Albero di Natale, Presepe, Luminarie
+Doni e auguri: Regalo, Carta da regalo, Biglietto d'auguri, Invito, Lista nozze, Bomboniera, Hóngbāo
+Mangiare insieme: Buffet, Potluck, Grigliata, Torta di compleanno, Brindisi
+Buona ospitalità: Ospitalità, Disposizione dei posti, Segnaposto, Intrattenimento per bambini
+
+## Tasse e assicurazioni
+Tasse sulle persone: Imposta sul reddito, Dichiarazione dei redditi, Codice fiscale, Scaglioni di reddito, Detrazione fiscale, Credito d'imposta, Ritenuta alla fonte
+Tasse su casa e consumi: Imposta sugli immobili, IVA, Accisa, Bollo auto, Tassa sui rifiuti, Canone televisivo
+Assicurare le cose: Assicurazione auto, Assicurazione sulla casa, Assicurazione sul mutuo, Assicurazione di viaggio, Assicurazione per animali
+Assicurare le persone: Assicurazione sanitaria, Assicurazione sulla vita, Assicurazione contro gli infortuni, Assicurazione di invalidità, Long term care
+Come funziona una polizza: Polizza, Premio assicurativo, Franchigia, Massimale, Bonus malus, Denuncia di sinistro, Broker assicurativo, Responsabilità civile
+Controlli e aiuti: Commercialista, Evasione fiscale, Accertamento fiscale, Agenzia fiscale, Condono fiscale
+
+## Acquisti
+Dove comprare: Negozio, Centro commerciale, Grande magazzino, Commercio elettronico, Vendita per corrispondenza, Outlet, Mercatino dell'usato
+Pagare: Contanti, Carta di credito, Carta contactless, Pagamento mobile, Pagamento a rate, Carta regalo, Scontrino
+Prezzi e offerte: Saldi, Black Friday, Contrattazione, Comparatore di prezzi, Programma fedeltà, Prezzo psicologico
+Diritti del consumatore: Tutela del consumatore, Garanzia, Diritto di recesso, Reso, Richiamo del prodotto, Associazione dei consumatori, Class action
+Comprare bene: Recensione dei clienti, Consumo critico, Acquisto d'impulso, Shopping compulsivo, Seconda mano, Contraffazione, Costo totale di possesso
+
+## Sicurezza in casa
+Contro i furti: Furto in casa, Antifurto, Videosorveglianza, Cassaforte, Videocitofono, Sorveglianza di quartiere, Cane da guardia, Citofono
+Contro il fuoco: Rilevatore di fumo, Estintore, Coperta antifiamma, Via di fuga, Incendio domestico, Vigili del fuoco
+Incidenti domestici: Caduta, Ustione, Avvelenamento, Folgorazione, Soffocamento, Annegamento, Tagli e ferite
+Proteggere i bambini: Casa a prova di bambino, Cancelletto, Chiusura di sicurezza, Copripresa, Baby monitor
+Lavorare in sicurezza: Guanti di gomma, Occhiali protettivi, Mascherina, Scala a pioli, Pittogrammi di pericolo, Cassetta di pronto soccorso
+
+## Emergenze
+Chiedere aiuto: Numero di emergenza, Numero unico 112, Ambulanza, Pronto soccorso, Polizia, Centro antiveleni, Protezione civile
+Prepararsi: Kit di emergenza, Piano di evacuazione, Torcia elettrica, Gruppo elettrogeno, Prepper, Zaino d'emergenza
+Calamità: Terremoto, Alluvione, Blackout, Ondata di calore, Uragano, Incendio boschivo, Frana
+Che cosa fare: Evacuazione, Confinamento in casa, Potabilizzare l'acqua, Sacchi di sabbia
+Avvisi e rifugi: Allerta pubblica, Sirena, IT-alert, Rifugio antiaereo, Rifugio antitornado, Tendopoli
+
+## Sicurezza digitale
+Accessi: Password, Gestore di password, Passkey, Autenticazione a due fattori, Codice PIN, Riconoscimento facciale
+Truffe: Phishing, Truffa telefonica, SMS truffa, Truffa romantica, Truffa alla nigeriana, Deepfake, Furto d'identità
+Dispositivi: Antivirus, Aggiornamento del software, Backup, Rete Wi-Fi di casa, Router, Ransomware
+Privacy: Privacy su internet, Cookie, Eredità digitale, Impronta digitale in rete, Spam, Crittografia da punto a punto
+Bambini e rete: Filtro famiglia, Cyberbullismo, Adescamento online, Tempo davanti allo schermo, Classificazione per età

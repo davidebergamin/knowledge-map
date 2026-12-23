@@ -4,12 +4,18 @@
 	Comunicazione non verbale	Nonverbal communication	Comunicazione non verbale	Nonverbal communication	ok
 	Retorica	Rhetoric	Retorica	Rhetoric	ok
 	Ascolto	Listening		Listening	ok
+	Gesti	Gestures	Gesto	Gesture	ok
+	Conversazione	Conversation	Conversazione	Conversation	ok
+	Simboli	Symbols	Simbolo	Symbol	ok
+	Studi sulla comunicazione	Communication studies		Communication studies	ok
 	Giornalismo:	Journalism			ok
 	Notizia	News	Notizia	News	ok
 	Inchiesta	Investigative reporting	Giornalismo investigativo	Investigative journalism	ok
 	Verifica dei fatti	Fact-checking	Verifica dei fatti	Fact-checking	ok
 	Etica giornalistica	Journalism ethics		Journalism ethics and standards	ok
 	Fotogiornalismo	Photojournalism	Fotogiornalismo	Photojournalism	ok
+	Tipi di giornalismo	Types of journalism	Giornalismo	Journalism	ok
+	Agenzie di stampa	News agencies	Agenzia di stampa	News agency	ok
 	Media:	Media			ok
 	Stampa	Press		News media	ok
 	Radio	Radio	Radio (elettronica)	Radio	ok
@@ -18,6 +24,17 @@
 	Podcast	Podcasts	Podcasting	Podcast	ok
 	Libri	Books	Libro	Book	ok
 	Riviste	Magazines	Rivista	Magazine	ok
+	Nuovi media	New media	Nuovi media	New media	ok
+	Testate ed emittenti:	Publications and broadcasters			ok
+	Quotidiani europei	European newspapers	Giornale	Newspaper	ok
+	Quotidiani extraeuropei	Newspapers beyond Europe	Giornale	Newspaper	ok
+	Riviste nel mondo	Magazines of the world	Rivista	Magazine	ok
+	Emittenti nel mondo	Broadcasters of the world	Broadcasting	Broadcasting	ok
+	Piattaforme digitali	Digital platforms	Social media	Social media	ok
+	Strumenti:	Tools			ok
+	Posta	Mail	Servizio postale	Mail	ok
+	Segnali a distanza	Long-distance signals	Telecomunicazione	Telecommunications	ok
+	Apparecchi audio e video	Audio and video equipment	Elettronica di consumo	Consumer electronics	ok
 	Effetti:	Effects			ok
 	Propaganda	Propaganda	Propaganda	Propaganda	ok
 	Agenda setting	Agenda-setting theory	Agenda setting	Agenda-setting theory	ok
@@ -83,6 +100,8 @@ Comunicazione non verbale	Contatto visivo	Eye contact	Contatto visivo	Eye contac
 Comunicazione non verbale	Sorriso	Smile	Sorriso	Smile	ok
 Comunicazione non verbale	Sistema FACS	Facial Action Coding System	Sistema di codifica delle espressioni facciali	Facial Action Coding System	ok
 Comunicazione non verbale	Dilatazione delle pupille	Pupillary response		Pupillary response	ok
+Comunicazione non verbale	Rossore	Blushing		Blushing	ok
+Comunicazione non verbale	Cipiglio	Frown		Frown	ok
 Comunicazione non verbale	Voce:	Voice			ok
 Comunicazione non verbale	Paralinguaggio	Paralanguage	Paralinguistica	Paralanguage	ok
 Comunicazione non verbale	Intonazione	Intonation	Intonazione (linguistica)	Intonation (linguistics)	ok
@@ -147,6 +166,7 @@ Retorica	Asianesimo e atticismo	Asianism and Atticism	Asianesimo	Asiatic style	o
 Retorica	Trivio	Trivium	Trivio	Trivium	ok
 Retorica	Retorica araba	Arabic rhetoric		Balagha	ok
 Retorica	Ars dictaminis	Ars dictaminis	Ars dictandi	Ars dictaminis	ok
+Retorica	De oratore	De Oratore	De oratore	De Oratore	ok
 Ascolto	Forme:	Kinds			ok
 Ascolto	Ascolto attivo	Active listening		Active listening	ok
 Ascolto	Ascolto riflessivo	Reflective listening		Reflective listening	ok
@@ -416,6 +436,13 @@ Stampa	Quarto potere	Fourth estate	Quarto potere (sociologia)	Fourth estate	ok
 Stampa	Primo emendamento	First Amendment	I emendamento della Costituzione degli Stati Uniti d'America	First Amendment to the United States Constitution	ok
 Stampa	Areopagitica	Areopagitica	Areopagitica	Areopagitica	ok
 Stampa	Samizdat	Samizdat	Samizdat	Samizdat	ok
+Stampa	Stampa popolare e alternativa:	Popular and alternative press			ok
+Stampa	National Enquirer	National Enquirer	National Enquirer	National Enquirer	ok
+Stampa	The Onion	The Onion	The Onion	The Onion	ok
+Stampa	The Village Voice	The Village Voice	The Village Voice	The Village Voice	ok
+Stampa	Stampa alternativa	Alternative newspaper		Alternative newspaper	ok
+Stampa	Giornale satirico	News satire		News satire	ok
+Stampa	Giornale di strada	Street newspaper	Giornale di strada	Street newspaper	ok
 Radio	Tecnica:	Technology			ok
 Radio	Onde radio	Radio waves	Onde radio	Radio wave	ok
 Radio	Modulazione di ampiezza	Amplitude modulation	Modulazione di ampiezza	Amplitude modulation	ok
@@ -455,6 +482,22 @@ Radio	La guerra dei mondi	The War of the Worlds broadcast	The War of the Worlds 
 Radio	Discorsi al caminetto	Fireside chats		Fireside chats	ok
 Radio	Radio delle mille colline	Radio des Mille Collines	Radio Télévision Libre des Mille Collines	Radio Télévision Libre des Mille Collines	ok
 Radio	Volksempfänger	Volksempfänger	Volksempfänger	Volksempfänger	ok
+Radio	Formati radiofonici:	Radio formats			ok
+Radio	Rete radiofonica	Radio network		Radio network	ok
+Radio	Radio all news	All-news radio	All-news	All-news radio	ok
+Radio	Radio sportiva	Sports radio		Sports radio	ok
+Radio	Radio meteorologica	Weather radio		Weather radio	ok
+Radio	Radio pirata	Pirate radio	Radio pirata	Pirate radio	ok
+Radio	Radio universitaria	Campus radio		Campus radio	ok
+Radio	Trasmissioni storiche:	Classic programmes			ok
+Radio	All Things Considered	All Things Considered		All Things Considered	ok
+Radio	The Archers	The Archers		The Archers	ok
+Radio	Democracy Now!	Democracy Now!		Democracy Now!	ok
+Radio	The Goon Show	The Goon Show	The Goon Show	The Goon Show	ok
+Radio	Guida galattica per gli autostoppisti	The Hitchhiker's Guide to the Galaxy	Guida galattica per gli autostoppisti (serie)	The Hitchhiker's Guide to the Galaxy	ok
+Radio	The Howard Stern Show	The Howard Stern Show	The Howard Stern Show	The Howard Stern Show	ok
+Radio	I'm Sorry I Haven't a Clue	I'm Sorry I Haven't a Clue		I'm Sorry I Haven't a Clue	ok
+Radio	The Shadow	The Shadow	Uomo Ombra	The Shadow	ok
 Televisione	Tecnica:	Technology			ok
 Televisione	Tubo catodico	Cathode-ray tube	Tubo a raggi catodici	Cathode ray tube	ok
 Televisione	Disco di Nipkow	Nipkow disk	Disco di Nipkow	Nipkow disk	ok
@@ -470,6 +513,8 @@ Televisione	Televisione via cavo	Cable television	Televisione via cavo	Cable tel
 Televisione	Streaming	Streaming	Streaming	Streaming media	ok
 Televisione	Video su richiesta	Video on demand	Video on demand	Video on demand	ok
 Televisione	Smart TV	Smart TV	Smart TV	Smart TV	ok
+Televisione	Rete televisiva	Television broadcaster		Television broadcaster	ok
+Televisione	Emittente televisiva	Television station	Emittente televisiva	Television station	ok
 Televisione	Generi:	Genres			ok
 Televisione	Telegiornale	Television news	Telegiornale	News broadcasting	ok
 Televisione	Serie televisiva	Television series	Programma televisivo	Television show	ok
@@ -495,6 +540,7 @@ Televisione	Al Jazeera	Al Jazeera		Al Jazeera Media Network	ok
 Televisione	NHK	NHK	NHK	NHK	ok
 Televisione	TV Globo	TV Globo	TV Globo	TV Globo	ok
 Televisione	Netflix	Netflix	Netflix	Netflix	ok
+Televisione	Nickelodeon	Nickelodeon	Nickelodeon (Stati Uniti d'America)	Nickelodeon	ok
 Televisione	Effetti sociali:	Social effects			ok
 Televisione	Evento mediatico	Media event		Media event	ok
 Televisione	Dibattito televisivo	Televised debate		Leaders' debate	ok
@@ -603,6 +649,7 @@ Libri	Audiolibro	Audiobook	Audiolibro	Audiobook	ok
 Libri	Libro illustrato	Picture book	Albo illustrato	Picture book	ok
 Libri	Libro animato	Pop-up book	Libro animato	Pop-up book	ok
 Libri	Codice	Codex	Codice (filologia)	Codex	ok
+Libri	Lettore di ebook	E-reader	Lettore di ebook	E-reader	ok
 Libri	Generi:	Genres			ok
 Libri	Romanzo	Novel	Romanzo	Novel	ok
 Libri	Saggio	Non-fiction	Non-fiction	Non-fiction	ok
@@ -611,6 +658,7 @@ Libri	Biografia	Biography	Biografia	Biography	ok
 Libri	Fumetto	Comic book	Comic book	Comic book	ok
 Libri	Libro per bambini	Children's books	Letteratura per ragazzi	Children's literature	ok
 Libri	Libro di testo	Textbook	Libro di testo	Textbook	ok
+Libri	Manuale di auto-aiuto	Self-help book		Self-help book	ok
 Libri	Lettori:	Readers			ok
 Libri	Lettura	Reading	Lettura	Reading	ok
 Libri	Club del libro	Book club		Book discussion club	ok
@@ -627,6 +675,7 @@ Libri	Fiera del libro	Book fair		Book fair	ok
 Libri	Premio letterario	Literary award	Premio letterario	Literary award	ok
 Libri	Diritto d'autore	Copyright	Copyright	Copyright	ok
 Libri	Libri usati	Used books		Used book	ok
+Libri	Amazon Kindle	Amazon Kindle	Amazon Kindle	Amazon Kindle	ok
 Libri	Divieti e distruzioni:	Bans and destruction			ok
 Libri	Indice dei libri proibiti	Index of forbidden books	Indice dei libri proibiti	Index Librorum Prohibitorum	ok
 Libri	Roghi di libri	Book burning	Rogo di libri	Book burning	ok
@@ -671,6 +720,14 @@ Riviste	Inserto	Newspaper supplement		Supplement (publishing)	ok
 Riviste	Posta dei lettori	Letters to the editor		Letter to the editor	ok
 Riviste	Pubblicità	Advertising	Pubblicità	Advertising	ok
 Riviste	Fumetto a strisce	Comic strip	Striscia a fumetti	Comic strip	ok
+Riviste	Riviste di settore:	Specialized magazines			ok
+Riviste	Rivista musicale	Music magazine		Music magazine	ok
+Riviste	Rivista online	Online magazine	Rivista on-line	Online magazine	ok
+Riviste	Rivista pornografica	Pornographic magazine		Pornographic magazine	ok
+Riviste	Rivista professionale	Trade magazine		Trade magazine	ok
+Riviste	Rivista maschile	Men's magazine		Men's magazine	ok
+Riviste	Rivista per adolescenti	Teen magazine	Rivista per ragazzi	Teen magazine	ok
+Riviste	Rivista di informatica	Computer magazine		Computer magazine	ok
 Propaganda	Tecniche:	Techniques			ok
 Propaganda	Ripetizione	Repetition	Ad nauseam	Ad nauseam	ok
 Propaganda	Grande bugia	Big lie		Big lie	ok
@@ -865,6 +922,7 @@ Teorie del complotto	Complotto massonico	Masonic conspiracy theories		Masonic co
 Teorie del complotto	Protocolli dei Savi di Sion	Protocols of the Elders of Zion	Protocolli dei Savi di Sion	The Protocols of the Elders of Zion	ok
 Teorie del complotto	Gruppo Bilderberg	Bilderberg meeting	Gruppo Bilderberg	Bilderberg Meeting	ok
 Teorie del complotto	Rettiliani	Reptilians	Teoria del complotto rettiliano	Reptilian conspiracy theory	ok
+Teorie del complotto	Complotto giudaico	International Jewish conspiracy		International Jewish conspiracy	ok
 Teorie del complotto	Scienza e salute:	Science and health			ok
 Teorie del complotto	Complotto lunare	Moon landing conspiracy theories	Teoria del complotto lunare	Moon landing conspiracy theories	ok
 Teorie del complotto	Scie chimiche	Chemtrails	Teoria del complotto sulle scie chimiche	Chemtrail conspiracy theory	ok
@@ -1010,6 +1068,8 @@ Divulgazione scientifica	Dal big bang ai buchi neri	A Brief History of Time	Dal 
 Divulgazione scientifica	Scientific American	Scientific American	Scientific American	Scientific American	ok
 Divulgazione scientifica	Primavera silenziosa	Silent Spring	Primavera silenziosa	Silent Spring	ok
 Divulgazione scientifica	Libro di divulgazione	Popular science books		Popular science	ok
+Divulgazione scientifica	La fisica di Feynman	The Feynman Lectures on Physics	La fisica di Feynman	The Feynman Lectures on Physics	ok
+Divulgazione scientifica	Gödel Escher Bach	Gödel, Escher, Bach	Gödel, Escher, Bach: un'eterna ghirlanda brillante	Gödel, Escher, Bach	ok
 Divulgazione scientifica	Televisione e rete:	Television and web			ok
 Divulgazione scientifica	Cosmos	Cosmos	Cosmo (programma televisivo)	Cosmos: A Personal Voyage	ok
 Divulgazione scientifica	Quark	Quark	Piero Angela	Piero Angela	ok
@@ -1191,3 +1251,649 @@ Presentazioni	Morte da PowerPoint	Death by PowerPoint	Microsoft PowerPoint	Micro
 Presentazioni	Sovraccarico cognitivo	Cognitive overload	Carico di lavoro mentale	Cognitive load	ok
 Presentazioni	Sovraccarico informativo	Information overload	Sovraccarico cognitivo	Information overload	ok
 Presentazioni	Decorazione inutile	Chartjunk		Chartjunk	ok
+Gesti	Saluti:	Greetings			ok
+Gesti	Agitare la mano	Waving	Agitare la mano	Waving	ok
+Gesti	Dare il cinque	High five	Dare il cinque	High five	ok
+Gesti	Riverenza	Curtsy		Curtsy	ok
+Gesti	Stretta di mano	Handshake	Stretta di mano	Handshake	ok
+Gesti	Baciamano	Hand-kissing	Baciamano	Hand-kissing	ok
+Gesti	Pugno contro pugno	Fist bump	Pugno contro pugno	Fist bump	ok
+Gesti	Saluto militare	Salute	Saluto militare	Salute	ok
+Gesti	Cenni del corpo:	Body gestures			ok
+Gesti	Annuire	Nod		Nod (gesture)	ok
+Gesti	Scuotere la testa	Head shake		Head shake	ok
+Gesti	Alzata di spalle	Shrug		Shrug	ok
+Gesti	Indicare	Pointing		Pointing	ok
+Gesti	Inginocchiarsi	Kneeling		Kneeling	ok
+Gesti	Occhiolino	Wink	Occhiolino	Wink	ok
+Gesti	Facepalm	Facepalm	Facepalm	Facepalm	ok
+Gesti	Segni con le dita:	Hand signs			ok
+Gesti	Pollice alzato	Thumb signal	Pollice alzato	Thumb signal	ok
+Gesti	Gesto dell'okay	OK gesture	Gesto dell'okay	OK gesture	ok
+Gesti	Dita a V	V sign	Dita a V	V sign	ok
+Gesti	Dita incrociate	Crossed fingers	Dita incrociate	Crossed fingers	ok
+Gesti	Gesto delle corna	Sign of the horns	Gesto delle corna	Sign of the horns	ok
+Gesti	Gesto shaka	Shaka sign	Segno dello Shaka	Shaka sign	ok
+Gesti	Cuore con le dita	Finger heart		Finger heart	ok
+Gesti	Gesti offensivi:	Offensive gestures			ok
+Gesti	Gesti osceni	Obscene gesture		Obscene gesture	ok
+Gesti	Gesto del dito medio	The finger	Gesto del dito medio	The finger	ok
+Gesti	Gesto dell'ombrello	Bras d'honneur	Gesto dell'ombrello	Bras d'honneur	ok
+Gesti	Gesto della fica	Fig sign	Gesto delle fiche	Fig sign	ok
+Gesti	Reazioni del pubblico:	Audience reactions			ok
+Gesti	Applauso	Applause	Applauso	Applause	ok
+Gesti	Battito delle mani	Clapping	Battito delle mani	Clapping	ok
+Gesti	Fischi di disapprovazione	Booing		Booing	ok
+Gesti	Ovazione in piedi	Standing ovation	Standing ovation	Standing ovation	ok
+Gesti	Ululazione	Ululation		Ululation	ok
+Gesti	Ola	Stadium wave	Ola (sport)	Wave (audience)	ok
+Gesti	Gesti religiosi e politici:	Religious and political gestures			ok
+Gesti	Segno della croce	Sign of the cross	Segno della croce	Sign of the cross	ok
+Gesti	Mudra	Mudra	Mudra	Mudra	ok
+Gesti	Prostrazione	Prostration	Prosternazione	Prostration	ok
+Gesti	Pugno alzato	Raised fist	Pugno chiuso	Raised fist	ok
+Gesti	Saluto romano	Roman salute	Saluto romano	Roman salute	ok
+Conversazione	Forme:	Forms			ok
+Conversazione	Chiacchiere di circostanza	Small talk		Small talk	ok
+Conversazione	Dialogo	Dialogue	Dialogo	Dialogue	ok
+Conversazione	Pettegolezzo	Gossip	Pettegolezzo	Gossip	ok
+Conversazione	Monologo	Monologue	Monologo	Monologue	ok
+Conversazione	Intervista	Interview		Interview	ok
+Conversazione	Barzelletta	Joke	Barzelletta	Joke	ok
+Conversazione	Regole:	Rules			ok
+Conversazione	Principio di cooperazione	Cooperative principle		Cooperative principle	ok
+Conversazione	Turni di parola	Turn-taking		Turn-taking	ok
+Conversazione	Cortesia linguistica	Politeness theory		Politeness theory	ok
+Conversazione	Netiquette	Netiquette	Netiquette	Etiquette in technology	ok
+Conversazione	Regola di Chatham House	Chatham House Rule	Chatham House Rule	Chatham House Rule	ok
+Conversazione	Sottintesi:	Implied meanings			ok
+Conversazione	Insinuazione	Innuendo	Insinuazione	Innuendo	ok
+Conversazione	Metacomunicazione	Meta-communication	Metacomunicazione	Meta-communication	ok
+Conversazione	Doppio senso	Double entendre	Doppio senso (linguistica)	Double entendre	ok
+Conversazione	Sarcasmo	Sarcasm	Sarcasmo	Sarcasm	ok
+Conversazione	Sottotesto	Subtext	Sottotesto	Subtext	ok
+Conversazione	Implicatura	Implicature		Implicature	ok
+Conversazione	Riunioni e assemblee:	Meetings and assemblies			ok
+Conversazione	Assemblea popolare	Popular assembly		Popular assembly	ok
+Conversazione	Vertice	Summit		Summit (meeting)	ok
+Conversazione	Assemblea cittadina	Town hall meeting		Town hall meeting	ok
+Conversazione	Audioconferenza	Conference call	Audioconferenza	Conference call	ok
+Conversazione	Riunione	Meeting	Riunione	Meeting	ok
+Conversazione	Regole d'ordine di Robert	Robert's Rules of Order		Robert's Rules of Order	ok
+Conversazione	Kgotla	Kgotla		Kgotla	ok
+Conversazione	Majlis	Majlis	Majlis	Majlis	ok
+Conversazione	Studio:	Study			ok
+Conversazione	Analisi della conversazione	Conversation analysis	Analisi conversazionale	Conversation analysis	ok
+Conversazione	Analisi del discorso	Discourse analysis		Discourse analysis	ok
+Conversazione	Etnografia della comunicazione	Ethnography of communication		Ethnography of communication	ok
+Conversazione	Interazionismo simbolico	Symbolic interactionism	Interazionismo simbolico	Symbolic interactionism	ok
+Simboli	Simboli grafici:	Graphic symbols			ok
+Simboli	Cuore	Heart symbol	Cuore (simbolo)	Heart symbol	ok
+Simboli	Teschio e tibie incrociate	Skull and crossbones	Teschio e tibie incrociate	Skull and crossbones	ok
+Simboli	Simbolo della pace	Peace symbol		Peace symbols	ok
+Simboli	Segno di spunta	Check mark	Segno di spunta	Check mark	ok
+Simboli	Freccia	Arrow		Arrow (symbol)	ok
+Simboli	Simbolo del riciclaggio	Recycling symbol	Simbolo di riciclaggio	Recycling symbol	ok
+Simboli	Simbolo di accessibilità	International Symbol of Access	Simbolo internazionale di accesso	International Symbol of Access	ok
+Simboli	Faccine:	Emoticons and emoji			ok
+Simboli	Smiley	Smiley	Smiley	Smiley	ok
+Simboli	Emoticon	Emoticon	Emoticon	Emoticon	ok
+Simboli	Emoji	Emoji	Emoji	Emoji	ok
+Simboli	Kaomoji	Kaomoji		Kaomoji	ok
+Simboli	Sticker	Stickers		Sticker (messaging)	ok
+Simboli	Simboli di avvertimento:	Warning symbols			ok
+Simboli	Simboli di rischio	Hazard symbols	Simboli di rischio chimico	Hazard symbol	ok
+Simboli	Simbolo di rischio biologico	Biohazard symbol	Biorischio	Biological hazard	ok
+Simboli	Segnale di divieto	No symbol		No symbol	ok
+Simboli	Segnale di pericolo	Warning sign	Segnale di pericolo	Traffic warning sign	ok
+Simboli	Emblemi della Croce Rossa	Red Cross emblems		Emblems of the International Red Cross and Red Crescent Movement	ok
+Simboli	Emblemi:	Emblems			ok
+Simboli	Bandiera	Flag	Bandiera	Flag	ok
+Simboli	Stemma	Coat of arms	Stemma	Coat of arms	ok
+Simboli	Mon giapponesi	Japanese mon	Mon (emblema)	Mon (emblem)	ok
+Simboli	Simboli adinkra	Adinkra symbols		Adinkra symbols	ok
+Simboli	Totem	Totem	Totem	Totem	ok
+Simboli	Logo	Logo	Logo	Logo	ok
+Simboli	Simboli politici e religiosi:	Political and religious symbols			ok
+Simboli	Falce e martello	Hammer and sickle	Falce e martello	Hammer and sickle	ok
+Simboli	Fascio littorio	Fasces	Fascio littorio	Fasces	ok
+Simboli	Svastica	Swastika	Svastica	Swastika	ok
+Simboli	Croce cristiana	Christian cross	Croce cristiana	Christian cross	ok
+Simboli	Stella di David	Star of David	Stella di David	Star of David	ok
+Simboli	Mezzaluna e stella	Star and crescent	Mezzaluna e stella	Star and crescent	ok
+Simboli	Bandiera arcobaleno	Rainbow flag		Rainbow flag	ok
+Simboli	Taijitu	Taijitu	Taijitu	Taijitu	ok
+Studi sulla comunicazione	Oggetti di studio:	Objects of study			ok
+Studi sulla comunicazione	Comunicazione umana	Human communication	Antroposemiosi	Human communication	ok
+Studi sulla comunicazione	Mezzi di comunicazione	Means of communication		Means of communication	ok
+Studi sulla comunicazione	Mass media	Mass media	Mezzo di comunicazione di massa	Mass media	ok
+Studi sulla comunicazione	Pubblico dei media	Media audience	Spettatore	Audience	ok
+Studi sulla comunicazione	Cultura di massa	Popular culture	Cultura popolare	Popular culture	ok
+Studi sulla comunicazione	Comunicazione animale	Animal communication	Comunicazione animale	Animal communication	ok
+Studi sulla comunicazione	Discipline:	Disciplines			ok
+Studi sulla comunicazione	Psicologia dei media	Media psychology		Media psychology	ok
+Studi sulla comunicazione	Studi televisivi	Television studies		Television studies	ok
+Studi sulla comunicazione	Studi sui media	Media studies		Media studies	ok
+Studi sulla comunicazione	Ecologia dei media	Media ecology	Ecologia dei media	Media ecology	ok
+Studi sulla comunicazione	Economia politica della comunicazione	Political economy of communication		Political economy of communications	ok
+Studi sulla comunicazione	Archeologia dei media	Media archaeology		Media archaeology	ok
+Studi sulla comunicazione	Studi su Internet	Internet studies		Internet studies	ok
+Studi sulla comunicazione	Scuole:	Schools			ok
+Studi sulla comunicazione	Scuola di Francoforte	Frankfurt School	Scuola di Francoforte	Frankfurt School	ok
+Studi sulla comunicazione	Scuola di Toronto	Toronto School		Toronto school of communication theory	ok
+Studi sulla comunicazione	Studi culturali	Cultural studies	Studi culturali	Cultural studies	ok
+Studi sulla comunicazione	Scuola di Palo Alto	Palo Alto School	Mental Research Institute	Mental Research Institute	ok
+Studi sulla comunicazione	Idee chiave:	Key ideas			ok
+Studi sulla comunicazione	Il medium è il messaggio	The medium is the message		The medium is the message	ok
+Studi sulla comunicazione	Villaggio globale	Global village	Villaggio globale	Global village	ok
+Studi sulla comunicazione	Industria culturale	Culture industry	Industria culturale	Culture industry	ok
+Studi sulla comunicazione	Determinismo tecnologico	Technological determinism	Determinismo tecnologico	Technological determinism	ok
+Studi sulla comunicazione	Imperialismo culturale	Cultural imperialism	Imperialismo culturale	Cultural imperialism	ok
+Studi sulla comunicazione	Interazione parasociale	Parasocial interaction		Parasocial interaction	ok
+Studi sulla comunicazione	Campi applicati:	Applied fields			ok
+Studi sulla comunicazione	Comunicazione tecnica	Technical communication		Technical communication	ok
+Studi sulla comunicazione	Comunicazione visiva	Visual communication	Comunicazione visiva	Visual communication	ok
+Studi sulla comunicazione	Comunicazione sanitaria	Health communication		Health communication	ok
+Studi sulla comunicazione	Comunicazione ambientale	Environmental communication		Environmental communication	ok
+Studi sulla comunicazione	Comunicazione per lo sviluppo	Development communication		Development communication	ok
+Studi sulla comunicazione	Comunicazione aumentativa	Augmentative communication	Comunicazione aumentativa e alternativa	Augmentative and alternative communication	ok
+Studi sulla comunicazione	Metodi:	Methods			ok
+Studi sulla comunicazione	Analisi del contenuto	Content analysis	Analisi del contenuto	Content analysis	ok
+Studi sulla comunicazione	Analisi critica del discorso	Critical discourse analysis		Critical discourse analysis	ok
+Studi sulla comunicazione	Netnografia	Netnography	Netnografia	Netnography	ok
+Studi sulla comunicazione	Focus group	Focus group	Focus group	Focus group	ok
+Studi sulla comunicazione	Analisi delle reti sociali	Social network analysis	Analisi delle reti sociali	Social network analysis	ok
+Tipi di giornalismo	Per argomento:	By subject			ok
+Tipi di giornalismo	Giornalismo culturale	Arts journalism		Arts journalism	ok
+Tipi di giornalismo	Giornalismo economico	Business journalism		Business journalism	ok
+Tipi di giornalismo	Giornalismo di spettacolo	Entertainment journalism		Entertainment journalism	ok
+Tipi di giornalismo	Giornalismo politico	Political journalism		Political journalism	ok
+Tipi di giornalismo	Esteri	World news		World news	ok
+Tipi di giornalismo	Giornalismo ambientale	Environmental journalism		Environmental journalism	ok
+Tipi di giornalismo	Giornalismo scientifico	Science journalism		Science journalism	ok
+Tipi di giornalismo	Giornalismo sportivo	Sports journalism	Giornalismo sportivo	Sports journalism	ok
+Tipi di giornalismo	Per approccio:	By approach			ok
+Tipi di giornalismo	Giornalismo militante	Advocacy journalism		Advocacy journalism	ok
+Tipi di giornalismo	Giornalismo scandalistico	Tabloid journalism		Tabloid journalism	ok
+Tipi di giornalismo	Giornalismo gonzo	Gonzo journalism	Gonzo (giornalismo)	Gonzo journalism	ok
+Tipi di giornalismo	Giornalismo di pace	Peace journalism		Peace journalism	ok
+Tipi di giornalismo	Giornalismo civico	Civic journalism		Civic journalism	ok
+Tipi di giornalismo	Giornalismo narrativo	Narrative journalism		Narrative journalism	ok
+Tipi di giornalismo	Giornalismo lento	Slow journalism		Slow journalism	ok
+Tipi di giornalismo	Per mezzo:	By medium			ok
+Tipi di giornalismo	Giornalismo radiotelevisivo	Broadcast journalism		Broadcast journalism	ok
+Tipi di giornalismo	Giornalismo digitale	Digital journalism	Giornalismo on-line	Digital journalism	ok
+Tipi di giornalismo	Videogiornalismo	Video journalism		Video journalism	ok
+Tipi di giornalismo	Giornalismo con lo smartphone	Mobile journalism		Mobile journalism	ok
+Tipi di giornalismo	Giornalismo automatico	Automated journalism		Automated journalism	ok
+Tipi di giornalismo	Giornalismo a fumetti	Comics journalism	Graphic journalism	Comics journalism	ok
+Tipi di giornalismo	Professionisti:	Professionals			ok
+Tipi di giornalismo	Giornalista	Journalist	Giornalista	Journalist	ok
+Tipi di giornalismo	Conduttore di telegiornale	News presenter	Anchorman	News presenter	ok
+Tipi di giornalismo	Editorialista	Columnist		Columnist	ok
+Tipi di giornalismo	Corrispondente di guerra	War correspondent		War correspondent	ok
+Tipi di giornalismo	Freelance	Freelancer	Freelance	Freelancer	ok
+Tipi di giornalismo	Stringer	Stringer		Stringer (journalism)	ok
+Tipi di giornalismo	Vignettista	Editorial cartoonist		Editorial cartoonist	ok
+Tipi di giornalismo	Proprietà e comunità:	Ownership and communities			ok
+Tipi di giornalismo	Media etnici	Ethnic media		Ethnic media	ok
+Tipi di giornalismo	Media indipendenti	Independent media		Independent media	ok
+Tipi di giornalismo	Media di Stato	State media		State media	ok
+Tipi di giornalismo	Media alternativi	Alternative media	Controinformazione	Alternative media	ok
+Tipi di giornalismo	Media comunitari	Community media		Community media	ok
+Tipi di giornalismo	Stampa studentesca	Student press		Student publication	ok
+Tipi di giornalismo	Giornalismo senza scopo di lucro	Nonprofit journalism		Nonprofit journalism	ok
+Agenzie di stampa	Agenzie internazionali:	International agencies			ok
+Agenzie di stampa	Agence France-Presse	Agence France-Presse	Agence France-Presse	Agence France-Presse	ok
+Agenzie di stampa	Bloomberg News	Bloomberg News	Bloomberg News	Bloomberg News	ok
+Agenzie di stampa	United Press International	United Press International	United Press International	United Press International	ok
+Agenzie di stampa	UN News	UN News		UN News	ok
+Agenzie di stampa	Reuters	Reuters	Reuters	Reuters	ok
+Agenzie di stampa	Associated Press	Associated Press	Associated Press	Associated Press	ok
+Agenzie di stampa	Inter Press Service	Inter Press Service	Inter press service	Inter Press Service	ok
+Agenzie di stampa	Europa e Russia:	Europe and Russia			ok
+Agenzie di stampa	EFE	EFE	EFE (agenzia di stampa)	EFE	ok
+Agenzie di stampa	TASS	TASS	TASS	TASS	ok
+Agenzie di stampa	ANSA	ANSA	ANSA	Agenzia Nazionale Stampa Associata	ok
+Agenzie di stampa	Deutsche Presse-Agentur	Deutsche Presse-Agentur	Deutsche Presse-Agentur	Deutsche Presse-Agentur	ok
+Agenzie di stampa	Interfax	Interfax	Interfax	Interfax	ok
+Agenzie di stampa	Tanjug	Tanjug	Tanjug	Tanjug	ok
+Agenzie di stampa	Ukrinform	Ukrinform		Ukrinform	ok
+Agenzie di stampa	Asia:	Asia			ok
+Agenzie di stampa	Kyodo News	Kyodo News	Kyodo News	Kyodo News	ok
+Agenzie di stampa	Press Trust of India	Press Trust of India		Press Trust of India	ok
+Agenzie di stampa	Agenzia Nuova Cina	Xinhua News Agency	Agenzia Nuova Cina	Xinhua News Agency	ok
+Agenzie di stampa	Yonhap	Yonhap		Yonhap News Agency	ok
+Agenzie di stampa	KCNA	KCNA	Korean Central News Agency	Korean Central News Agency	ok
+Agenzie di stampa	Antara	Antara		Antara (news agency)	ok
+Agenzie di stampa	Agenzia Anadolu	Anadolu Agency	Anadolu Ajansı	Anadolu Agency	ok
+Agenzie di stampa	IRNA	IRNA	Agenzia di stampa della Repubblica Islamica	Islamic Republic News Agency	ok
+Agenzie di stampa	Africa e America Latina:	Africa and Latin America			ok
+Agenzie di stampa	Middle East News Agency	Middle East News Agency		Middle East News Agency	ok
+Agenzie di stampa	Panapress	Panapress		PanaPress	ok
+Agenzie di stampa	News Agency of Nigeria	News Agency of Nigeria		News Agency of Nigeria	ok
+Agenzie di stampa	Prensa Latina	Prensa Latina	Prensa Latina	Prensa Latina	ok
+Agenzie di stampa	Agência Brasil	Agência Brasil		Agência Brasil	ok
+Agenzie di stampa	Funzionamento:	How they work			ok
+Agenzie di stampa	Syndication giornalistica	Print syndication	Syndication (editoria)	Print syndication	ok
+Agenzie di stampa	Telescrivente	Teleprinter	Telescrivente	Teleprinter	ok
+Agenzie di stampa	Corrispondente	Correspondent	Corrispondente	Correspondent	ok
+Agenzie di stampa	Embargo giornalistico	News embargo		News embargo	ok
+Nuovi media	Concetti:	Concepts			ok
+Nuovi media	Comunicazione mediata dal computer	Computer-mediated communication	Comunicazione mediata dal computer	Computer-mediated communication	ok
+Nuovi media	Media elettronici	Electronic media		Electronic media	ok
+Nuovi media	Multimedialità	Multimedia	Multimedialità	Multimedia	ok
+Nuovi media	Media tradizionali	Old media		Old media	ok
+Nuovi media	Ipertesto	Hypertext	Ipertesto	Hypertext	ok
+Nuovi media	Convergenza tecnologica	Technological convergence	Convergenza (multimedialità)	Technological convergence	ok
+Nuovi media	Interattività	Interactivity	Interattività	Interactivity	ok
+Nuovi media	Realtà virtuale	Virtual reality	Realtà virtuale	Virtual reality	ok
+Nuovi media	Distribuzione:	Distribution			ok
+Nuovi media	Distribuzione digitale	Digital distribution	Distribuzione digitale	Digital distribution	ok
+Nuovi media	Web syndication	Web syndication		Web syndication	ok
+Nuovi media	Newsletter	Newsletter	Newsletter	Newsletter	ok
+Nuovi media	Web TV	Streaming television	Internet TV	Streaming television	ok
+Nuovi media	Aggregatore di notizie	News aggregator	Aggregatore	News aggregator	ok
+Nuovi media	Contenuti generati dagli utenti	User-generated content	Contenuto generato dagli utenti	User-generated content	ok
+Nuovi media	Cultura di Internet:	Internet culture			ok
+Nuovi media	Avatar	Avatar	Avatar (realtà virtuale)	Avatar (computing)	ok
+Nuovi media	Rickrolling	Rickrolling	Rickrolling	Rickrolling	ok
+Nuovi media	Meme di Internet	Internet meme	Meme di Internet	Internet meme	ok
+Nuovi media	Gergo di Internet	Internet slang	Gergo di Internet	Internet slang	ok
+Nuovi media	Copypasta	Copypasta	Copypasta	Copypasta	ok
+Nuovi media	Cultura partecipativa	Participatory culture	Cultura partecipativa	Participatory culture	ok
+Nuovi media	Lurker	Lurker	Lurker	Lurker	ok
+Nuovi media	Comunità storiche:	Early communities			ok
+Nuovi media	BBS	Bulletin board system	Bulletin board system	Bulletin board system	ok
+Nuovi media	Usenet	Usenet	Usenet	Usenet	ok
+Nuovi media	Mailing list	Mailing list	Mailing list	Mailing list	ok
+Nuovi media	Internet Relay Chat	Internet Relay Chat	Internet Relay Chat	IRC	ok
+Nuovi media	GeoCities	GeoCities	Yahoo! GeoCities	GeoCities	ok
+Nuovi media	Minitel	Minitel	Minitel	Minitel	ok
+Nuovi media	Media e intelligenza artificiale:	Media and artificial intelligence			ok
+Nuovi media	Media sintetici	Synthetic media		Synthetic media	ok
+Nuovi media	AI slop	AI slop	Slop (intelligenza artificiale)	AI slop	ok
+Nuovi media	Chatbot	Chatbot	Chat bot	Chatbot	ok
+Nuovi media	Teoria dell'Internet morto	Dead Internet theory	Teoria di Internet morto	Dead Internet theory	ok
+Nuovi media	Filigrana digitale	Digital watermarking	Watermark (informatica)	Digital watermarking	ok
+Nuovi media	Content Authenticity Initiative	Content Authenticity Initiative		Content Authenticity Initiative	ok
+Nuovi media	Uso e accesso:	Use and access			ok
+Nuovi media	Divario digitale	Digital divide	Divario digitale	Digital divide	ok
+Nuovi media	Alfabetizzazione digitale	Digital literacy	Alfabetizzazione digitale	Digital literacy	ok
+Nuovi media	Nativi digitali	Digital natives	Nativo digitale	Digital native	ok
+Nuovi media	Tempo davanti allo schermo	Screen time	Tempo schermo	Screen time	ok
+Nuovi media	Doomscrolling	Doomscrolling	Doomscrolling	Doomscrolling	ok
+Nuovi media	Disintossicazione digitale	Digital detox	Disintossicazione digitale	Digital detox	ok
+Quotidiani europei	Regno Unito e Irlanda:	United Kingdom and Ireland			ok
+Quotidiani europei	The Daily Telegraph	The Daily Telegraph	The Daily Telegraph	The Daily Telegraph	ok
+Quotidiani europei	Financial Times	Financial Times	Financial Times	Financial Times	ok
+Quotidiani europei	The Guardian	The Guardian	The Guardian	The Guardian	ok
+Quotidiani europei	The Times	The Times	The Times	The Times	ok
+Quotidiani europei	The Independent	The Independent	The Independent	The Independent	ok
+Quotidiani europei	The Irish Times	The Irish Times	The Irish Times	The Irish Times	ok
+Quotidiani europei	Francia e Belgio:	France and Belgium			ok
+Quotidiani europei	Le Figaro	Le Figaro	Le Figaro	Le Figaro	ok
+Quotidiani europei	Libération	Libération	Libération	Libération	ok
+Quotidiani europei	Le Monde	Le Monde	Le Monde	Le Monde	ok
+Quotidiani europei	L'Équipe	L'Équipe	L'Équipe	L'Équipe	ok
+Quotidiani europei	Le Soir	Le Soir	Le Soir	Le Soir	ok
+Quotidiani europei	Italia Spagna e Portogallo:	Italy, Spain and Portugal			ok
+Quotidiani europei	El Mundo	El Mundo	El Mundo	El Mundo (Spain)	ok
+Quotidiani europei	El País	El País	El País	El País	ok
+Quotidiani europei	Corriere della Sera	Corriere della Sera	Corriere della Sera	Corriere della Sera	ok
+Quotidiani europei	la Repubblica	la Repubblica	La Repubblica (quotidiano)	La Repubblica	ok
+Quotidiani europei	Il Sole 24 Ore	Il Sole 24 Ore	Il Sole 24 Ore	Il Sole 24 Ore	ok
+Quotidiani europei	L'Osservatore Romano	L'Osservatore Romano	L'Osservatore Romano	L'Osservatore Romano	ok
+Quotidiani europei	Público	Público	Público (Portogallo)	Público (Portugal)	ok
+Quotidiani europei	Paesi di lingua tedesca:	German-speaking countries			ok
+Quotidiani europei	Die Welt	Die Welt	Die Welt	Die Welt	ok
+Quotidiani europei	Die Zeit	Die Zeit	Die Zeit	Die Zeit	ok
+Quotidiani europei	Frankfurter Allgemeine Zeitung	Frankfurter Allgemeine Zeitung	Frankfurter Allgemeine Zeitung	Frankfurter Allgemeine Zeitung	ok
+Quotidiani europei	Süddeutsche Zeitung	Süddeutsche Zeitung	Süddeutsche Zeitung	Süddeutsche Zeitung	ok
+Quotidiani europei	Neue Zürcher Zeitung	Neue Zürcher Zeitung	Neue Zürcher Zeitung	Neue Zürcher Zeitung	ok
+Quotidiani europei	Der Standard	Der Standard	Der Standard	Der Standard	ok
+Quotidiani europei	Paesi nordici:	Nordic countries			ok
+Quotidiani europei	Aftenposten	Aftenposten	Aftenposten	Aftenposten	ok
+Quotidiani europei	Dagens Nyheter	Dagens Nyheter	Dagens Nyheter	Dagens Nyheter	ok
+Quotidiani europei	Helsingin Sanomat	Helsingin Sanomat	Helsingin Sanomat	Helsingin Sanomat	ok
+Quotidiani europei	Politiken	Politiken		Politiken	ok
+Quotidiani europei	Morgunblaðið	Morgunblaðið	Morgunblaðið	Morgunblaðið	ok
+Quotidiani europei	Europa orientale e Russia:	Eastern Europe and Russia			ok
+Quotidiani europei	Gazeta Wyborcza	Gazeta Wyborcza	Gazeta Wyborcza	Gazeta Wyborcza	ok
+Quotidiani europei	Izvestija	Izvestia	Izvestija	Izvestia	ok
+Quotidiani europei	Kommersant	Kommersant	Kommersant	Kommersant	ok
+Quotidiani europei	Novaja Gazeta	Novaya Gazeta	Novaja Gazeta	Novaya Gazeta	ok
+Quotidiani europei	Pravda	Pravda	Pravda	Pravda	ok
+Quotidiani europei	Ukraïns'ka Pravda	Ukrainska Pravda	Ukraïns'ka pravda	Ukrainska Pravda	ok
+Quotidiani europei	Giornali popolari:	Tabloid newspapers			ok
+Quotidiani europei	Bild	Bild	Bild	Bild	ok
+Quotidiani europei	Fakt	Fakt	Fakt	Fakt	ok
+Quotidiani europei	Daily Mail	Daily Mail	Daily Mail	Daily Mail	ok
+Quotidiani europei	News of the World	News of the World	News of the World (periodico)	News of the World	ok
+Quotidiani europei	The Sun	The Sun	The Sun (periodico britannico)	The Sun (United Kingdom)	ok
+Quotidiani europei	Daily Mirror	Daily Mirror	Daily Mirror	Daily Mirror	ok
+Quotidiani europei	Kronen Zeitung	Kronen Zeitung	Kronen Zeitung	Kronen Zeitung	ok
+Quotidiani extraeuropei	Stati Uniti:	United States			ok
+Quotidiani extraeuropei	Chicago Tribune	Chicago Tribune	Chicago Tribune	Chicago Tribune	ok
+Quotidiani extraeuropei	The Christian Science Monitor	The Christian Science Monitor	The Christian Science Monitor	The Christian Science Monitor	ok
+Quotidiani extraeuropei	Los Angeles Times	Los Angeles Times	Los Angeles Times	Los Angeles Times	ok
+Quotidiani extraeuropei	New York Post	New York Post	New York Post	New York Post	ok
+Quotidiani extraeuropei	USA Today	USA Today	USA Today	USA Today	ok
+Quotidiani extraeuropei	The Wall Street Journal	The Wall Street Journal	The Wall Street Journal	The Wall Street Journal	ok
+Quotidiani extraeuropei	The Washington Post	The Washington Post	The Washington Post	The Washington Post	ok
+Quotidiani extraeuropei	The New York Times	The New York Times	The New York Times	The New York Times	ok
+Quotidiani extraeuropei	Canada e America Latina:	Canada and Latin America			ok
+Quotidiani extraeuropei	Clarín	Clarín	Clarín	Clarín (Argentine newspaper)	ok
+Quotidiani extraeuropei	El Universal	El Universal	El Universal (Messico)	El Universal (Mexico City)	ok
+Quotidiani extraeuropei	Folha de S. Paulo	Folha de S.Paulo	Folha de S. Paulo	Folha de S.Paulo	ok
+Quotidiani extraeuropei	The Globe and Mail	The Globe and Mail	The Globe and Mail	The Globe and Mail	ok
+Quotidiani extraeuropei	La Nación	La Nación	La Nación (Argentina)	La Nación	ok
+Quotidiani extraeuropei	O Globo	O Globo	O Globo	O Globo	ok
+Quotidiani extraeuropei	El Tiempo	El Tiempo	El Tiempo (Colombia)	El Tiempo (Colombia)	ok
+Quotidiani extraeuropei	El Mercurio	El Mercurio	El Mercurio	El Mercurio	ok
+Quotidiani extraeuropei	Cina e Corea:	China and Korea			ok
+Quotidiani extraeuropei	The Chosun Ilbo	The Chosun Ilbo	The Chosun Ilbo	The Chosun Ilbo	ok
+Quotidiani extraeuropei	Global Times	Global Times	Global Times	Global Times	ok
+Quotidiani extraeuropei	Quotidiano del Popolo	People's Daily	Quotidiano del Popolo	People's Daily	ok
+Quotidiani extraeuropei	South China Morning Post	South China Morning Post	South China Morning Post	South China Morning Post	ok
+Quotidiani extraeuropei	The Dong-a Ilbo	The Dong-a Ilbo	The Dong-a Ilbo	The Dong-A Ilbo	ok
+Quotidiani extraeuropei	Rodong Sinmun	Rodong Sinmun	Rodong Sinmun	Rodong Sinmun	ok
+Quotidiani extraeuropei	Giappone:	Japan			ok
+Quotidiani extraeuropei	Mainichi Shinbun	Mainichi Shimbun	Mainichi Shinbun	Mainichi Shimbun	ok
+Quotidiani extraeuropei	Nihon Keizai Shinbun	The Nikkei	Nihon Keizai Shinbun	The Nikkei	ok
+Quotidiani extraeuropei	Sankei Shimbun	The Sankei Shimbun	Sankei Shimbun	The Sankei Shimbun	ok
+Quotidiani extraeuropei	Yomiuri Shinbun	The Yomiuri Shimbun	Yomiuri Shinbun	The Yomiuri Shimbun	ok
+Quotidiani extraeuropei	Asahi Shimbun	The Asahi Shimbun	Asahi Shinbun	The Asahi Shimbun	ok
+Quotidiani extraeuropei	India e Sud-est asiatico:	India and Southeast Asia			ok
+Quotidiani extraeuropei	Kompas	Kompas		Kompas	ok
+Quotidiani extraeuropei	The Straits Times	The Straits Times	The Straits Times	The Straits Times	ok
+Quotidiani extraeuropei	Dainik Bhaskar	Dainik Bhaskar		Dainik Bhaskar	ok
+Quotidiani extraeuropei	Dainik Jagran	Dainik Jagran		Dainik Jagran	ok
+Quotidiani extraeuropei	The Economic Times	The Economic Times	The Economic Times	The Economic Times	ok
+Quotidiani extraeuropei	The Hindu	The Hindu	The Hindu	The Hindu	ok
+Quotidiani extraeuropei	The Times of India	The Times of India	The Times of India	The Times of India	ok
+Quotidiani extraeuropei	Dawn	Dawn	Dawn (quotidiano)	Dawn (newspaper)	ok
+Quotidiani extraeuropei	Medio Oriente e Africa:	Middle East and Africa			ok
+Quotidiani extraeuropei	Cumhuriyet	Cumhuriyet	Cumhuriyet (quotidiano)	Cumhuriyet	ok
+Quotidiani extraeuropei	Haaretz	Haaretz	Haaretz	Haaretz	ok
+Quotidiani extraeuropei	Al-Ahram	Al-Ahram	Al-Ahram	Al-Ahram	ok
+Quotidiani extraeuropei	Asharq al-Awsat	Asharq Al-Awsat	Asharq al-Awsat	Asharq Al-Awsat	ok
+Quotidiani extraeuropei	An-Nahar	An-Nahar	An-Nahar	An-Nahar	ok
+Quotidiani extraeuropei	Mail and Guardian	Mail & Guardian	Mail & Guardian	Mail & Guardian	ok
+Quotidiani extraeuropei	Daily Nation	Daily Nation		Daily Nation	ok
+Quotidiani extraeuropei	Oceania:	Oceania			ok
+Quotidiani extraeuropei	The Sydney Morning Herald	The Sydney Morning Herald	The Sydney Morning Herald	The Sydney Morning Herald	ok
+Quotidiani extraeuropei	The Age	The Age	The Age	The Age	ok
+Quotidiani extraeuropei	The Australian	The Australian	The Australian	The Australian	ok
+Quotidiani extraeuropei	The New Zealand Herald	The New Zealand Herald	The New Zealand Herald	The New Zealand Herald	ok
+Riviste nel mondo	Attualità:	News			ok
+Riviste nel mondo	The Atlantic	The Atlantic	The Atlantic	The Atlantic	ok
+Riviste nel mondo	India Today	India Today	India Today	India Today	ok
+Riviste nel mondo	National Review	National Review	National Review	National Review	ok
+Riviste nel mondo	New Statesman	The New Statesman	New Statesman	The New Statesman	ok
+Riviste nel mondo	Newsweek	Newsweek	Newsweek	Newsweek	ok
+Riviste nel mondo	Stern	Stern	Stern (periodico)	Stern (magazine)	ok
+Riviste nel mondo	Time	Time	Time	Time (magazine)	ok
+Riviste nel mondo	Jeune Afrique	Jeune Afrique	Jeune Afrique	Jeune Afrique	ok
+Riviste nel mondo	Cultura e idee:	Culture and ideas			ok
+Riviste nel mondo	Foreign Affairs	Foreign Affairs	Foreign Affairs (rivista)	Foreign Affairs	ok
+Riviste nel mondo	Harper's Magazine	Harper's Magazine	Harper's Magazine	Harper's Magazine	ok
+Riviste nel mondo	The New York Review of Books	The New York Review of Books	The New York Review of Books	The New York Review of Books	ok
+Riviste nel mondo	Reader's Digest	Reader's Digest	Reader's Digest	Reader's Digest	ok
+Riviste nel mondo	The New Yorker	The New Yorker	The New Yorker	The New Yorker	ok
+Riviste nel mondo	Granta	Granta	Granta	Granta	ok
+Riviste nel mondo	Les Temps modernes	Les Temps modernes	Les Temps Modernes	Les Temps modernes	ok
+Riviste nel mondo	Economia e consumi:	Business and consumers			ok
+Riviste nel mondo	Bloomberg Businessweek	Bloomberg Businessweek	Bloomberg Businessweek	Bloomberg Businessweek	ok
+Riviste nel mondo	Consumer Reports	Consumer Reports	Consumer Reports	Consumer Reports	ok
+Riviste nel mondo	Forbes	Forbes	Forbes	Forbes	ok
+Riviste nel mondo	Fortune	Fortune	Fortune	Fortune (magazine)	ok
+Riviste nel mondo	The Economist	The Economist	The Economist	The Economist	ok
+Riviste nel mondo	Harvard Business Review	Harvard Business Review	Harvard Business Review	Harvard Business Review	ok
+Riviste nel mondo	Moda e costume:	Fashion and lifestyle			ok
+Riviste nel mondo	Cosmopolitan	Cosmopolitan	Cosmopolitan (periodico)	Cosmopolitan (magazine)	ok
+Riviste nel mondo	Elle	Elle	Elle (rivista francese)	Elle (magazine)	ok
+Riviste nel mondo	Esquire	Esquire	Esquire (periodico)	Esquire (magazine)	ok
+Riviste nel mondo	GQ	GQ	GQ (periodico)	GQ	ok
+Riviste nel mondo	Marie Claire	Marie Claire	Marie Claire	Marie Claire	ok
+Riviste nel mondo	Penthouse	Penthouse	Penthouse	Penthouse (magazine)	ok
+Riviste nel mondo	Playboy	Playboy	Playboy (periodico)	Playboy	ok
+Riviste nel mondo	Vogue	Vogue	Vogue	Vogue (magazine)	ok
+Riviste nel mondo	Spettacolo e musica:	Entertainment and music			ok
+Riviste nel mondo	The Hollywood Reporter	The Hollywood Reporter	The Hollywood Reporter	The Hollywood Reporter	ok
+Riviste nel mondo	NME	NME	NME	NME	ok
+Riviste nel mondo	People	People	People (rivista)	People (magazine)	ok
+Riviste nel mondo	Rolling Stone	Rolling Stone	Rolling Stone	Rolling Stone	ok
+Riviste nel mondo	TV Guide	TV Guide	TV Guide	TV Guide (magazine)	ok
+Riviste nel mondo	Variety	Variety	Variety (periodico)	Variety (magazine)	ok
+Riviste nel mondo	Billboard	Billboard	Billboard	Billboard (magazine)	ok
+Riviste nel mondo	Cahiers du cinéma	Cahiers du Cinéma	Cahiers du cinéma	Cahiers du Cinéma	ok
+Riviste nel mondo	Scienza tecnologia e sport:	Science, technology and sport			ok
+Riviste nel mondo	New Scientist	New Scientist	New Scientist	New Scientist	ok
+Riviste nel mondo	Sports Illustrated	Sports Illustrated	Sports Illustrated	Sports Illustrated	ok
+Riviste nel mondo	Wired	Wired	Wired	Wired (magazine)	ok
+Riviste nel mondo	Scientific American	Scientific American	Scientific American	Scientific American	ok
+Riviste nel mondo	National Geographic	National Geographic	National Geographic	National Geographic	ok
+Riviste nel mondo	Popular Science	Popular Science	Popular Science	Popular Science	ok
+Riviste nel mondo	Fumetto e satira:	Comics and satire			ok
+Riviste nel mondo	Action Comics	Action Comics	Action Comics	Action Comics	ok
+Riviste nel mondo	Mad	Mad	Mad Magazine	Mad (magazine)	ok
+Riviste nel mondo	Weekly Shōnen Magazine	Weekly Shōnen Magazine	Weekly Shōnen Magazine	Weekly Shōnen Magazine	ok
+Riviste nel mondo	Punch	Punch	Punch (rivista)	Punch (magazine)	ok
+Riviste nel mondo	Charlie Hebdo	Charlie Hebdo	Charlie Hebdo	Charlie Hebdo	ok
+Riviste nel mondo	Le Canard enchaîné	Le Canard enchaîné	Le Canard enchaîné	Le Canard enchaîné	ok
+Riviste nel mondo	Private Eye	Private Eye		Private Eye	ok
+Riviste nel mondo	Krokodil	Krokodil	Krokodil (rivista)	Krokodil	ok
+Emittenti nel mondo	Servizio pubblico:	Public service			ok
+Emittenti nel mondo	CBC	Canadian Broadcasting Corporation	CBC (azienda)	Canadian Broadcasting Corporation	ok
+Emittenti nel mondo	RTÉ	RTÉ	RTÉ	RTÉ	ok
+Emittenti nel mondo	PBS	PBS	PBS (azienda)	PBS	ok
+Emittenti nel mondo	Australian Broadcasting Corporation	Australian Broadcasting Corporation	Australian Broadcasting Corporation	Australian Broadcasting Corporation	ok
+Emittenti nel mondo	ARD	ARD	ARD	ARD (broadcaster)	ok
+Emittenti nel mondo	ZDF	ZDF	ZDF	ZDF	ok
+Emittenti nel mondo	BBC	BBC	BBC	BBC	ok
+Emittenti nel mondo	NHK	NHK	NHK	NHK	ok
+Emittenti nel mondo	Reti commerciali:	Commercial networks			ok
+Emittenti nel mondo	ABC	American Broadcasting Company	ABC (emittente televisiva statunitense)	American Broadcasting Company	ok
+Emittenti nel mondo	CBS	CBS	CBS	CBS	ok
+Emittenti nel mondo	The CW	The CW	The CW	The CW	ok
+Emittenti nel mondo	Nine Network	Nine Network	Nine Network	Nine Network	ok
+Emittenti nel mondo	ITV	ITV	ITV (rete televisiva)	ITV (TV network)	ok
+Emittenti nel mondo	NBC	NBC	NBC	NBC	ok
+Emittenti nel mondo	Fox	Fox	Fox	Fox Broadcasting Company	ok
+Emittenti nel mondo	TV Globo	TV Globo	TV Globo	TV Globo	ok
+Emittenti nel mondo	Canali di notizie:	News channels			ok
+Emittenti nel mondo	Euronews	Euronews	Euronews	Euronews	ok
+Emittenti nel mondo	Fox News	Fox News	Fox News	Fox News	ok
+Emittenti nel mondo	Deutsche Welle	Deutsche Welle	Deutsche Welle	Deutsche Welle	ok
+Emittenti nel mondo	CNN	CNN	CNN	CNN	ok
+Emittenti nel mondo	Al Jazeera	Al Jazeera		Al Jazeera Media Network	ok
+Emittenti nel mondo	France 24	France 24	France 24	France 24	ok
+Emittenti nel mondo	TeleSUR	TeleSUR	Telesur	Telesur	ok
+Emittenti nel mondo	Emittenti di Stato:	State broadcasters			ok
+Emittenti nel mondo	CCTV	China Central Television	CCTV (azienda)	China Central Television	ok
+Emittenti nel mondo	Doordarshan	Doordarshan	Doordarshan	Doordarshan	ok
+Emittenti nel mondo	Press TV	Press TV	Press TV	Press TV	ok
+Emittenti nel mondo	Pervyj kanal	Channel One	Pervyj kanal	Channel One (Russia)	ok
+Emittenti nel mondo	Rossija 1	Russia-1	Rossija 1	Russia-1	ok
+Emittenti nel mondo	RT	RT	RT (rete televisiva)	RT (TV network)	ok
+Emittenti nel mondo	Canali tematici:	Specialty channels			ok
+Emittenti nel mondo	Cartoon Network	Cartoon Network	Cartoon Network	Cartoon Network	ok
+Emittenti nel mondo	Adult Swim	Adult Swim	Adult Swim	Adult Swim	ok
+Emittenti nel mondo	Discovery Channel	Discovery Channel	Discovery Channel (Stati Uniti d'America)	Discovery Channel	ok
+Emittenti nel mondo	Disney Channel	Disney Channel	Disney Channel	Disney Channel	ok
+Emittenti nel mondo	ESPN	ESPN	ESPN	ESPN	ok
+Emittenti nel mondo	HBO	HBO	HBO	HBO	ok
+Emittenti nel mondo	MTV	MTV	MTV	MTV	ok
+Emittenti nel mondo	Arte	Arte	Arte (rete televisiva)	Arte	ok
+Emittenti nel mondo	Emittenti radiofoniche:	Radio broadcasters			ok
+Emittenti nel mondo	NPR	NPR	NPR (emittente radiofonica)	NPR	ok
+Emittenti nel mondo	RTHK	RTHK		RTHK	ok
+Emittenti nel mondo	BBC World Service	BBC World Service	BBC World Service	BBC World Service	ok
+Emittenti nel mondo	Radio France internationale	Radio France Internationale	Radio France Internationale	Radio France Internationale	ok
+Emittenti nel mondo	Radio Free Europe	Radio Free Europe/Radio Liberty	Radio Free Europe	Radio Free Europe/Radio Liberty	ok
+Emittenti nel mondo	Radio Vaticana	Vatican Radio	Radio Vaticana	Vatican Radio	ok
+Emittenti nel mondo	Organismi e premi:	Bodies and awards			ok
+Emittenti nel mondo	Nielsen Media Research	Nielsen Media Research	Nielsen Media Research	Nielsen Media Research	ok
+Emittenti nel mondo	Unione europea di radiodiffusione	European Broadcasting Union	Unione europea di radiodiffusione	European Broadcasting Union	ok
+Emittenti nel mondo	Peabody Award	Peabody Awards	Peabody Award	Peabody Awards	ok
+Emittenti nel mondo	Asia-Pacific Broadcasting Union	Asia-Pacific Broadcasting Union	Asia-Pacific Broadcasting Union	Asia-Pacific Broadcasting Union	ok
+Emittenti nel mondo	Premi Emmy	Emmy Awards	Premio Emmy	Emmy Awards	ok
+Piattaforme digitali	Reti sociali:	Social networks			ok
+Piattaforme digitali	LinkedIn	LinkedIn	LinkedIn	LinkedIn	ok
+Piattaforme digitali	Myspace	Myspace	Myspace	Myspace	ok
+Piattaforme digitali	VKontakte	VK	VKontakte	VK (service)	ok
+Piattaforme digitali	REDnote	RedNote	REDnote	RedNote	ok
+Piattaforme digitali	Facebook	Facebook	Facebook	Facebook	ok
+Piattaforme digitali	Orkut	Orkut	Orkut	Orkut	ok
+Piattaforme digitali	Mixi	Mixi	Mixi	Mixi	ok
+Piattaforme digitali	Messaggistica:	Messaging			ok
+Piattaforme digitali	Discord	Discord	Discord	Discord	ok
+Piattaforme digitali	Line	Line	Line (software)	Line (software)	ok
+Piattaforme digitali	Skype	Skype	Skype	Skype	ok
+Piattaforme digitali	Snapchat	Snapchat	Snapchat	Snapchat	ok
+Piattaforme digitali	Telegram	Telegram	Telegram	Telegram (software)	ok
+Piattaforme digitali	QQ	Tencent QQ	QQ (instant messenger)	Tencent QQ	ok
+Piattaforme digitali	WhatsApp	WhatsApp	WhatsApp	WhatsApp	ok
+Piattaforme digitali	Signal	Signal	Signal (software)	Signal (software)	ok
+Piattaforme digitali	Blog e microblog:	Blogs and microblogs			ok
+Piattaforme digitali	Blogger	Blogger	Blogger (piattaforma)	Blogger (service)	ok
+Piattaforme digitali	Tumblr	Tumblr	Tumblr	Tumblr	ok
+Piattaforme digitali	Sina Weibo	Weibo	Sina Weibo	Weibo	ok
+Piattaforme digitali	Bluesky	Bluesky	Bluesky	Bluesky	ok
+Piattaforme digitali	Mastodon	Mastodon	Mastodon (software)	Mastodon (social network)	ok
+Piattaforme digitali	Threads	Threads	Threads (social network)	Threads (social network)	ok
+Piattaforme digitali	Medium	Medium	Medium (sito web)	Medium (website)	ok
+Piattaforme digitali	Substack	Substack	Substack	Substack	ok
+Piattaforme digitali	Immagini e video:	Images and video			ok
+Piattaforme digitali	Pornhub	Pornhub	Pornhub	Pornhub	ok
+Piattaforme digitali	DeviantArt	DeviantArt	DeviantArt	DeviantArt	ok
+Piattaforme digitali	Pinterest	Pinterest	Pinterest	Pinterest	ok
+Piattaforme digitali	YouTube	YouTube	YouTube	YouTube	ok
+Piattaforme digitali	TikTok	TikTok	TikTok	TikTok	ok
+Piattaforme digitali	Twitch	Twitch	Twitch	Twitch (service)	ok
+Piattaforme digitali	Flickr	Flickr	Flickr	Flickr	ok
+Piattaforme digitali	Bilibili	Bilibili	Bilibili	Bilibili	ok
+Piattaforme digitali	Forum e domande:	Forums and Q&A			ok
+Piattaforme digitali	2channel	2channel	2channel	2channel	ok
+Piattaforme digitali	4chan	4chan	4chan	4chan	ok
+Piattaforme digitali	Reddit	Reddit	Reddit	Reddit	ok
+Piattaforme digitali	Quora	Quora	Quora	Quora	ok
+Piattaforme digitali	Stack Overflow	Stack Overflow	Stack Overflow (sito)	Stack Overflow	ok
+Piattaforme digitali	Zhihu	Zhihu		Zhihu	ok
+Piattaforme digitali	Portali e banche dati:	Portals and databases			ok
+Piattaforme digitali	MSN	MSN	MSN	MSN	ok
+Piattaforme digitali	Naver	Naver	Naver	Naver	ok
+Piattaforme digitali	IMDb	IMDb	IMDb	IMDb	ok
+Piattaforme digitali	Rotten Tomatoes	Rotten Tomatoes	Rotten Tomatoes	Rotten Tomatoes	ok
+Piattaforme digitali	Yahoo!	Yahoo	Yahoo!	Yahoo	ok
+Piattaforme digitali	Google News	Google News	Google News	Google News	ok
+Piattaforme digitali	Craigslist	Craigslist	Craigslist	Craigslist	ok
+Piattaforme digitali	Funzionamento e regole:	Operation and rules			ok
+Piattaforme digitali	Effetto di rete	Network effect	Economie di rete	Network effect	ok
+Piattaforme digitali	Economia delle piattaforme	Platform economy		Platform economy	ok
+Piattaforme digitali	Moderazione dei contenuti	Content moderation		Content moderation	ok
+Piattaforme digitali	Shadow ban	Shadow banning	Shadow ban	Shadow banning	ok
+Piattaforme digitali	Fediverso	Fediverse	Fediverso	Fediverse	ok
+Piattaforme digitali	Enshittification	Enshittification	Enshittification	Enshittification	ok
+Posta	Servizio:	Service			ok
+Posta	Servizio postale	Mail	Servizio postale	Mail	ok
+Posta	Ufficio postale	Post office		Post office	ok
+Posta	Postino	Mail carrier		Mail carrier	ok
+Posta	Cassetta delle lettere	Letter box		Letter box	ok
+Posta	Codice postale	Postal code	Codice postale	Postal code	ok
+Posta	Unione postale universale	Universal Postal Union	Unione postale universale	Universal Postal Union	ok
+Posta	Corriere espresso	Courier	Corriere espresso	Courier	ok
+Posta	Che cosa si spedisce:	Items sent			ok
+Posta	Lettera	Letter	Lettera (messaggio)	Letter (message)	ok
+Posta	Cartolina	Postcard	Cartolina postale	Postcard	ok
+Posta	Busta	Envelope	Busta	Envelope	ok
+Posta	Biglietto di auguri	Greeting card	Biglietto di auguri	Greeting card	ok
+Posta	Pacco	Parcel	Collo (logistica)	Parcel (package)	ok
+Posta	Francobollo	Postage stamp	Francobollo	Postage stamp	ok
+Posta	Reti storiche:	Historical networks			ok
+Posta	Posta con i piccioni	Pigeon post		Pigeon post	ok
+Posta	Via reale persiana	Royal Road	Via Reale di Persia	Royal Road	ok
+Posta	Cursus publicus	Cursus publicus	Cursus publicus	Cursus publicus	ok
+Posta	Chasqui	Chasqui	Chaski	Chasqui	ok
+Posta	Yam mongolo	Mongol yam		Yam (route)	ok
+Posta	Pony Express	Pony Express	Pony Express	Pony Express	ok
+Posta	Posta pneumatica	Pneumatic tube mail	Posta pneumatica	Pneumatic tube	ok
+Posta	Avvisi e cancelleria:	Notices and stationery			ok
+Posta	Bacheca	Bulletin board	Bacheca	Bulletin board	ok
+Posta	Cancelleria	Stationery	Cancelleria (merceologia)	Stationery	ok
+Posta	Volantino	Flyer	Volantino	Flyer (pamphlet)	ok
+Posta	Post-it	Post-it note	Post-it	Post-it note	ok
+Posta	Carta intestata	Letterhead		Letterhead	ok
+Posta	Posta digitale:	Digital mail			ok
+Posta	Posta elettronica	Email	Posta elettronica	Email	ok
+Posta	Allegato	Email attachment	Allegato di posta elettronica	Email attachment	ok
+Posta	Spam	Spam	Email spam	Email spam	ok
+Posta	Filtro antispam	Email filtering		Email filtering	ok
+Segnali a distanza	Segnali visivi:	Visual signals			ok
+Segnali a distanza	Segnali di fumo	Smoke signals	Segnali di fumo	Smoke signal	ok
+Segnali a distanza	Fuochi di segnalazione	Beacons		Beacon	ok
+Segnali a distanza	Telegrafo ottico	Optical telegraph	Telegrafo di Chappe	Optical telegraph	ok
+Segnali a distanza	Eliografo	Heliograph	Eliografo	Heliograph	ok
+Segnali a distanza	Alfabeto semaforico	Flag semaphore	Alfabeto semaforico	Flag semaphore	ok
+Segnali a distanza	Bandiere nautiche	Signal flags	Codice internazionale nautico	International maritime signal flags	ok
+Segnali a distanza	Lampada di segnalazione	Signal lamp		Signal lamp	ok
+Segnali a distanza	Segnali sonori:	Sound signals			ok
+Segnali a distanza	Tamburi parlanti	Drums in communication		Drums in communication	ok
+Segnali a distanza	Lingue fischiate	Whistled language	Lingue fischiate	Whistled language	ok
+Segnali a distanza	Campana	Bell	Campana	Bell	ok
+Segnali a distanza	Sirena d'allarme	Siren	Sirena (acustica)	Siren (alarm)	ok
+Segnali a distanza	Corno da nebbia	Foghorn	Nautofono	Foghorn	ok
+Segnali a distanza	Telegrafo:	Telegraph			ok
+Segnali a distanza	Telegrafo elettrico	Electrical telegraph		Electrical telegraph	ok
+Segnali a distanza	Telegramma	Telegram		Telegraphy	ok
+Segnali a distanza	Codice Morse	Morse code	Codice Morse	Morse code	ok
+Segnali a distanza	Telex	Telex	Telex	Telex	ok
+Segnali a distanza	Cavo telegrafico transatlantico	Transatlantic telegraph cable		Transatlantic telegraph cable	ok
+Segnali a distanza	Pantelegrafo	Pantelegraph	Pantelegrafo	Pantelegraph	ok
+Segnali a distanza	Messaggi personali:	Personal messages			ok
+Segnali a distanza	Telefonata	Telephone call		Telephone call	ok
+Segnali a distanza	SMS	SMS	SMS	SMS	ok
+Segnali a distanza	Cercapersone	Pager	Cercapersone	Pager	ok
+Segnali a distanza	Segreteria telefonica	Voicemail		Voicemail	ok
+Segnali a distanza	Messaggio in bottiglia	Message in a bottle	Messaggio in bottiglia	Message in a bottle	ok
+Apparecchi audio e video	Ascolto:	Listening			ok
+Apparecchi audio e video	Alta fedeltà	High fidelity	Alta fedeltà	High fidelity	ok
+Apparecchi audio e video	Altoparlante	Loudspeaker	Altoparlante	Loudspeaker	ok
+Apparecchi audio e video	Subwoofer	Subwoofer	Subwoofer	Subwoofer	ok
+Apparecchi audio e video	Connettore jack	Phone connector	Connettore jack	Phone connector (audio)	ok
+Apparecchi audio e video	Cuffie	Headphones	Auricolari	Headphones	ok
+Apparecchi audio e video	Amplificatore audio	Audio amplifier		Audio power amplifier	ok
+Apparecchi audio e video	Suono surround	Surround sound	Surround	Surround sound	ok
+Apparecchi audio e video	Altoparlante intelligente	Smart speaker	Altoparlante intelligente	Smart speaker	ok
+Apparecchi audio e video	Riproduttori:	Players			ok
+Apparecchi audio e video	Lettore CD	CD player	Riproduttore di CD audio	CD player	ok
+Apparecchi audio e video	Lettore multimediale portatile	Portable media player		Portable media player	ok
+Apparecchi audio e video	IPod	IPod	IPod	IPod	ok
+Apparecchi audio e video	Grammofono	Phonograph	Fonografo	Phonograph	ok
+Apparecchi audio e video	Giradischi	Turntable	Fonografo	Phonograph	ok
+Apparecchi audio e video	Walkman	Walkman	Walkman	Walkman	ok
+Apparecchi audio e video	Registratore a nastro	Tape recorder	Registratore a nastro	Tape recorder	ok
+Apparecchi audio e video	Lettore DVD	DVD player	Lettore DVD	DVD player	ok
+Apparecchi audio e video	Ripresa e registrazione:	Recording			ok
+Apparecchi audio e video	Videocamera	Video camera	Videocamera	Video camera	ok
+Apparecchi audio e video	Video digitale	Digital video	Video digitale	Digital video	ok
+Apparecchi audio e video	Videoregistratore	Videocassette recorder	Videoregistratore	Videocassette recorder	ok
+Apparecchi audio e video	Videoregistratore digitale	Digital video recorder	Videoregistratore digitale	Digital video recorder	ok
+Apparecchi audio e video	Webcam	Webcam	Webcam	Webcam	ok
+Apparecchi audio e video	Action cam	Action camera	Telecamera sportiva	Action camera	ok
+Apparecchi audio e video	Schermi:	Displays			ok
+Apparecchi audio e video	Schermo piatto	Flat-panel display	Schermo piatto	Flat-panel display	ok
+Apparecchi audio e video	Schermo di proiezione	Projection screen	Schermo di proiezione	Projection screen	ok
+Apparecchi audio e video	Display a segmenti	Segment display		Segment display	ok
+Apparecchi audio e video	Schermo a cristalli liquidi	Liquid-crystal display	Display a cristalli liquidi	Liquid-crystal display	ok
+Apparecchi audio e video	Schermo OLED	OLED display	OLED	OLED	ok
+Apparecchi audio e video	Schermo al plasma	Plasma display	Schermo al plasma	Plasma display	ok
+Apparecchi audio e video	Carta elettronica	Electronic paper	Carta elettronica	Electronic paper	ok
+Apparecchi audio e video	Supporti:	Media formats			ok
+Apparecchi audio e video	Disco in vinile	Phonograph record	Disco fonografico	Phonograph record	ok
+Apparecchi audio e video	Musicassetta	Cassette tape	Audiocassetta	Cassette tape	ok
+Apparecchi audio e video	Compact disc	Compact disc	Compact disc	Compact disc	ok
+Apparecchi audio e video	VHS	VHS	VHS	VHS	ok
+Apparecchi audio e video	DVD	DVD	DVD	DVD	ok
+Apparecchi audio e video	Blu-ray	Blu-ray	Blu-ray Disc	Blu-ray	ok

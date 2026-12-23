@@ -9,41 +9,66 @@
 	Sintassi	Syntax	Sintassi	Syntax	ok
 	Parti del discorso	Part of speech	Parti del discorso	Part of speech	ok
 	Grammatica	Grammar	Grammatica	Grammar	ok
+	Tipologia linguistica	Linguistic typology	Tipologia linguistica	Linguistic typology	ok
 	Significato:	Meaning			ok
 	Semantica	Semantics	Semantica	Semantics	ok
 	Pragmatica	Pragmatics	Pragmatica	Pragmatics	ok
 	Lessico	Lexicon	Lessico	Lexicon	ok
 	Metafora	Metaphor	Metafora	Metaphor	ok
+	Onomastica	Onomastics	Onomastica	Onomastics	ok
 	Lingue nel tempo:	Languages over time			ok
 	Linguistica storica	Historical linguistics	Linguistica storica	Historical linguistics	ok
 	Etimologia	Etymology	Etimologia	Etymology	ok
 	Famiglie linguistiche	Language families	Famiglia linguistica	Language family	ok
+	Lingue isolate	Language isolates	Lingua isolata	Language isolate	ok
 	Lingue morte	Dead languages	Lingua estinta	Extinct language	ok
+	Famiglie di Eurasia e Africa:	Families of Eurasia and Africa			ok
+	Lingue indoeuropee	Indo-European languages	Lingue indoeuropee	Indo-European languages	ok
+	Lingue uraliche	Uralic languages	Lingue uraliche	Uralic languages	ok
+	Lingue altaiche	Altaic languages	Lingue altaiche	Altaic languages	ok
+	Lingue caucasiche	Caucasian languages	Lingue caucasiche	Languages of the Caucasus	ok
+	Lingue afroasiatiche	Afroasiatic languages	Lingue afro-asiatiche	Afroasiatic languages	ok
+	Lingue nilo-sahariane	Nilo-Saharan languages	Lingue nilo-sahariane	Nilo-Saharan languages	ok
+	Lingue khoisan	Khoisan languages	Lingue khoisan	Khoisan languages	ok
+	Famiglie di America e Oceania:	Families of the Americas and Oceania			ok
+	Lingue del Nord America	Languages of North America	Lingue native americane	Indigenous languages of the Americas	ok
+	Lingue mesoamericane	Mesoamerican languages		Mesoamerican languages	ok
+	Lingue del Sudamerica	Languages of South America		Indigenous languages of South America	ok
+	Lingue austronesiane	Austronesian languages	Lingue austronesiane	Austronesian languages	ok
+	Lingue papuane	Papuan languages	Lingue papuane	Papuan languages	ok
+	Lingue australiane	Australian Aboriginal languages	Lingue australiane aborigene	Australian Aboriginal languages	ok
 	Lingua e società:	Language and society			ok
 	Sociolinguistica	Sociolinguistics	Sociolinguistica	Sociolinguistics	ok
 	Dialetti	Dialects	Dialetto	Dialect	ok
 	Bilinguismo	Bilingualism	Bilinguismo	Bilingualism	ok
 	Lingue in pericolo	Endangered languages	Lingua in pericolo	Endangered language	ok
 	Lingue creole	Creole languages	Lingua creola	Creole language	ok
+	Linguistica antropologica	Anthropological linguistics		Anthropological linguistics	ok
+	Linguistica applicata	Applied linguistics	Linguistica applicata	Applied linguistics	ok
 	Lingua e mente:	Language and mind			ok
 	Acquisizione del linguaggio	Language acquisition	Acquisizione del linguaggio	Language acquisition	ok
 	Psicolinguistica	Psycholinguistics	Psicolinguistica	Psycholinguistics	ok
 	Grammatica universale	Universal grammar	Grammatica universale	Universal grammar	ok
 	Afasia	Aphasia	Afasia	Aphasia	ok
+	Teorie linguistiche	Linguistic theories		Theoretical linguistics	ok
+	Linguistica computazionale	Computational linguistics	Linguistica computazionale	Computational linguistics	ok
 	Scrittura e segni:	Writing and signs			ok
 	Sistemi di scrittura	Writing systems	Sistema di scrittura	Writing system	ok
 	Alfabeto	Alphabet	Alfabeto	Alphabet	ok
-	Semiotica	Semiotics	Semiotica	Semiotics	ok
-	Lingue dei segni	Sign languages	Lingua dei segni	Sign language	ok
+	Alfabeto cirillico	Cyrillic script	Alfabeto cirillico	Cyrillic script	ok
+	Scritture brahmi	Brahmic scripts	Famiglia di scritture brahmi	Brahmic scripts	ok
+	Caratteri cinesi	Chinese characters	Caratteri cinesi	Chinese characters	ok
 	Punteggiatura	Punctuation	Punteggiatura	Punctuation	ok
 	Braille	Braille	Braille	Braille	ok
-	Caratteri cinesi	Chinese characters	Caratteri cinesi	Chinese characters	ok
-	Alfabeto cirillico	Cyrillic script	Alfabeto cirillico	Cyrillic script	ok
+	Lingue dei segni	Sign languages	Lingua dei segni	Sign language	ok
+	Semiotica	Semiotics	Semiotica	Semiotics	ok
 Fonetica	Rami della fonetica:	Branches of phonetics			ok
 Fonetica	Fonetica articolatoria	Articulatory phonetics	Fonetica articolatoria	Articulatory phonetics	ok
 Fonetica	Fonetica acustica	Acoustic phonetics	Fonetica acustica	Acoustic phonetics	ok
 Fonetica	Fonetica uditiva	Auditory phonetics	Fonetica percettiva	Auditory phonetics	ok
 Fonetica	Fonetica forense	Forensic phonetics	Linguistica forense	Forensic linguistics	ok
+Fonetica	Fonetica sperimentale	Experimental phonetics		Experimental phonetics	ok
+Fonetica	Fonetica clinica	Clinical phonetics		Clinical linguistics	ok
 Fonetica	Apparato fonatorio:	Vocal tract			ok
 Fonetica	Corde vocali	Vocal cords	Corde vocali	Vocal cords	ok
 Fonetica	Laringe	Larynx	Laringe	Larynx	ok
@@ -52,6 +77,7 @@ Fonetica	Lingua	Tongue	Lingua (anatomia)	Tongue	ok
 Fonetica	Palato	Palate	Palato	Palate	ok
 Fonetica	Fonazione	Phonation	Fonazione	Phonation	ok
 Fonetica	Sonorità	Voicing		Voice (phonetics)	ok
+Fonetica	Parlato	Speech		Speech	ok
 Fonetica	Modi di articolazione:	Manners of articulation			ok
 Fonetica	Occlusive	Plosives	Consonante occlusiva	Plosive	ok
 Fonetica	Fricative	Fricatives	Consonante fricativa	Fricative	ok
@@ -85,6 +111,15 @@ Fonetica	Spettrogramma	Spectrogram	Spettrogramma	Spectrogram	ok
 Fonetica	Formanti	Formants	Formante (acustica)	Formant	ok
 Fonetica	Voice onset time	Voice onset time	Tempo di attacco della sonorità	Voice onset time	ok
 Fonetica	Coarticolazione	Coarticulation	Coarticolazione	Coarticulation	ok
+Fonetica	Classi di consonanti:	Consonant classes			ok
+Fonetica	Consonanti liquide	Liquid consonants	Consonante liquida	Liquid consonant	ok
+Fonetica	Consonanti rotiche	Rhotic consonants		Rhotic consonant	ok
+Fonetica	Sibilanti	Sibilant		Sibilant	ok
+Fonetica	Ostruenti	Obstruent	Consonante costrittiva	Obstruent	ok
+Fonetica	Sonoranti	Sonorant	Sonante	Sonorant	ok
+Fonetica	Eiettive	Ejective consonant	Consonante eiettiva	Ejective consonant	ok
+Fonetica	Implosive	Implosive consonant	Consonante implosiva	Implosive consonant	ok
+Fonetica	Consonanti aspirate	Aspirated consonant	Aspirazione (fonetica)	Aspirated consonant	ok
 Fonologia	Unità:	Units			ok
 Fonologia	Fonema	Phoneme	Fonema	Phoneme	ok
 Fonologia	Allofono	Allophone	Allofono	Allophone	ok
@@ -122,6 +157,7 @@ Fonologia	Fonologia autosegmentale	Autosegmental phonology		Autosegmental phonol
 Fonologia	Teoria dell'ottimalità	Optimality theory	Teoria dell'ottimalità	Optimality theory	ok
 Fonologia	Fonologia lessicale	Lexical phonology	Fonologia	Phonology	ok
 Fonologia	Neutralizzazione	Neutralisation	Fonema	Phoneme	ok
+Fonologia	Morfofonologia	Morphophonology	Morfofonologia	Morphophonology	ok
 Accento	Posizione:	Position			ok
 Accento	Parola tronca	Oxytone	Parola tronca	Oxytone	ok
 Accento	Parola piana	Paroxytone	Parola piana	Paroxytone	ok
@@ -145,6 +181,7 @@ Accento	Clitici	Clitics	Clitico	Clitic	ok
 Accento	Proclitici	Proclitics	Clitico	Clitic	ok
 Accento	Enclitici	Enclitics	Clitico	Clitic	ok
 Accento	Raddoppiamento fonosintattico	Syntactic gemination	Raddoppiamento fonosintattico	Syntactic gemination	ok
+Accento	Contrazioni	Contractions		Contraction (grammar)	ok
 Accento	Segni grafici:	Written marks			ok
 Accento	Accento acuto	Acute accent	Accento acuto	Acute accent	ok
 Accento	Accento grave	Grave accent	Accento grave	Grave accent	ok
@@ -156,6 +193,7 @@ Accento	Accento straniero	Foreign accent	Accento (sociolinguistica)	Accent (soci
 Accento	Pronuncia standard	Standard pronunciation	Lingua standard	Standard language	ok
 Accento	Shibboleth	Shibboleth	Shibboleth	Shibboleth	ok
 Accento	Dizione	Diction	Dizione	Diction	ok
+Accento	Pronuncia	Pronunciation	Pronuncia	Pronunciation	ok
 Intonazione	Componenti:	Components			ok
 Intonazione	Frequenza fondamentale	Fundamental frequency	Frequenza fondamentale	Fundamental frequency	ok
 Intonazione	Altezza	Pitch	Altezza (acustica)	Pitch (music)	ok
@@ -270,12 +308,15 @@ Sintassi	Reggenza e legamento	Government and binding theory		Government and bind
 Sintassi	Programma minimalista	Minimalist program		Minimalist program	ok
 Sintassi	Grammatica delle costruzioni	Construction grammar	Construction Grammar	Construction grammar	ok
 Sintassi	Funzionalismo	Functional linguistics		Functional linguistics	ok
+Sintassi	Ruoli theta	Theta roles		Theta role	ok
 Sintassi	Analisi:	Analysis			ok
 Sintassi	Analisi logica	Sentence analysis	Parsing	Parsing	ok
 Sintassi	Albero sintattico	Parse tree	Albero sintattico	Parse tree	ok
 Sintassi	Analisi in costituenti	Constituent analysis		Immediate constituent analysis	ok
 Sintassi	Grammaticalità	Grammaticality		Grammaticality	ok
 Sintassi	Ambiguità sintattica	Syntactic ambiguity	Ambiguità sintattica	Syntactic ambiguity	ok
+Sintassi	Parole vuote	Empty category		Empty category	ok
+Sintassi	Test di costituenza	Constituency tests		Constituent (linguistics)	ok
 Parti del discorso	Nomi e simili:	Nouns and related words			ok
 Parti del discorso	Nome	Noun	Sostantivo	Noun	ok
 Parti del discorso	Nome proprio	Proper noun	Nome proprio	Proper noun	ok
@@ -307,6 +348,7 @@ Parti del discorso	Congiunzione	Conjunction	Congiunzione (linguistica)	Conjuncti
 Parti del discorso	Interiezione	Interjection	Interiezione	Interjection	ok
 Parti del discorso	Particella	Particle	Particella (grammatica)	Grammatical particle	ok
 Parti del discorso	Ideofoni	Ideophones	Ideofono	Ideophone	ok
+Parti del discorso	Intensificatori	Intensifiers		Intensifier	ok
 Parti del discorso	Classificarle:	Classifying them			ok
 Parti del discorso	Analisi grammaticale	Word class analysis	Parti del discorso	Part of speech	ok
 Parti del discorso	Classi aperte	Open classes	Parti del discorso	Part of speech	ok
@@ -315,6 +357,23 @@ Parti del discorso	Parole contenuto	Content words		Content word	ok
 Parti del discorso	Parole funzione	Function words	Parola funzione	Function word	ok
 Parti del discorso	Classificatori	Classifiers	Classificatore (linguistica)	Classifier (linguistics)	ok
 Parti del discorso	Etichettatura grammaticale	Part-of-speech tagging	Analisi grammaticale	Part-of-speech tagging	ok
+Parti del discorso	Tempi del verbo:	Verb tenses			ok
+Parti del discorso	Presente	Present		Present tense	ok
+Parti del discorso	Passato	Past		Past tense	ok
+Parti del discorso	Futuro	Future		Future tense	ok
+Parti del discorso	Imperfetto	Imperfect	Indicativo imperfetto	Imperfect	ok
+Parti del discorso	Perfetto	Perfect	Perfetto	Perfect (grammar)	ok
+Parti del discorso	Piuccheperfetto	Pluperfect	Trapassato prossimo	Pluperfect	ok
+Parti del discorso	Aoristo	Aorist	Aoristo	Aorist	ok
+Parti del discorso	Aggettivi e pronomi:	Adjectives and pronouns			ok
+Parti del discorso	Gradi di comparazione	Degrees of comparison		Degrees of comparison of adjectives and adverbs	ok
+Parti del discorso	Possessivi	Possessives		Possessive	ok
+Parti del discorso	Dimostrativi	Demonstrative		Demonstrative	ok
+Parti del discorso	Pronomi personali	Personal pronoun	Pronome personale	Personal pronoun	ok
+Parti del discorso	Pronomi relativi	Relative pronoun	Pronome relativo	Relative pronoun	ok
+Parti del discorso	Interrogativi	Interrogative word		Interrogative word	ok
+Parti del discorso	Pronomi indefiniti	Indefinite pronoun		Indefinite pronoun	ok
+Parti del discorso	Pronomi riflessivi	Reflexive pronoun	Pronome riflessivo	Reflexive pronoun	ok
 Grammatica	Livelli della lingua:	Levels of language			ok
 Grammatica	Ortografia	Orthography	Ortografia	Orthography	ok
 Grammatica	Fonologia	Phonology	Fonologia	Phonology	ok
@@ -374,6 +433,7 @@ Semantica	Ruoli tematici	Thematic roles	Ruolo semantico	Thematic relation	ok
 Semantica	Modalità	Modality		Modality (semantics)	ok
 Semantica	Ambiguità	Ambiguity	Ambiguità	Ambiguity	ok
 Semantica	Vaghezza	Vagueness		Vagueness	ok
+Semantica	Affermazione e negazione	Affirmation and negation		Affirmation and negation	ok
 Semantica	Approcci:	Approaches			ok
 Semantica	Semantica lessicale	Lexical semantics	Semantica lessicale	Lexical semantics	ok
 Semantica	Semantica formale	Formal semantics		Formal semantics (natural language)	ok
@@ -521,6 +581,7 @@ Linguistica storica	Legge di Grassmann	Grassmann's law	Legge di Grassmann (lingu
 Linguistica storica	Teoria delle laringali	Laryngeal theory	Teoria delle laringali	Laryngeal theory	ok
 Linguistica storica	Grande spostamento vocalico	Great Vowel Shift	Grande spostamento vocalico	Great Vowel Shift	ok
 Linguistica storica	Rotacismo	Rhotacism	Rotacismo	Rhotacism (sound change)	ok
+Linguistica storica	Mutamento fonologico	Phonological change		Phonological change	ok
 Linguistica storica	Altri mutamenti:	Other kinds of change			ok
 Linguistica storica	Analogia	Analogy		Morphological leveling	ok
 Linguistica storica	Grammaticalizzazione	Grammaticalization	Grammaticalizzazione	Grammaticalization	ok
@@ -528,6 +589,8 @@ Linguistica storica	Mutamento semantico	Semantic change		Semantic change	ok
 Linguistica storica	Rianalisi	Reanalysis	Rianalisi	Rebracketing	ok
 Linguistica storica	Deriva linguistica	Linguistic drift		Drift (linguistics)	ok
 Linguistica storica	Mutamento sintattico	Syntactic change		Syntactic change	ok
+Linguistica storica	Evoluzione delle lingue	Evolution of languages		Evolution of languages	ok
+Linguistica storica	Cambiamento linguistico	Language change	Cambiamento linguistico	Language change	ok
 Linguistica storica	Contatto tra lingue:	Language contact			ok
 Linguistica storica	Prestito linguistico	Borrowing	Prestito linguistico	Loanword	ok
 Linguistica storica	Sostrato	Substrate		Stratum (linguistics)	ok
@@ -654,6 +717,7 @@ Lingue morte	Lingua gotica	Gothic	Lingua gotica	Gothic language	ok
 Lingue morte	Lingua gallica	Gaulish	Lingua gallica	Gaulish	ok
 Lingue morte	Antico slavo ecclesiastico	Old Church Slavonic	Lingua slava ecclesiastica antica	Old Church Slavonic	ok
 Lingue morte	Lingua dalmatica	Dalmatian	Lingua dalmatica	Dalmatian language	ok
+Lingue morte	Lingua messapica	Messapic	Lingua messapica	Messapic language	ok
 Lingue morte	Asia e Americhe:	Asia and the Americas			ok
 Lingue morte	Sanscrito	Sanskrit	Lingua sanscrita	Sanskrit	ok
 Lingue morte	Lingua avestica	Avestan	Lingua avestica	Avestan	ok
@@ -661,6 +725,8 @@ Lingue morte	Lingue tocarie	Tocharian languages	Lingue tocarie	Tocharian languag
 Lingue morte	Lingua sogdiana	Sogdian	Lingua sogdiana	Sogdian language	ok
 Lingue morte	Nahuatl classico	Classical Nahuatl	Lingua nahuatl classica	Classical Nahuatl	ok
 Lingue morte	Lingua maya classica	Classic Maya		Classic Maya language	ok
+Lingue morte	Lingua tangut	Tangut	Lingua tangut	Tangut language	ok
+Lingue morte	Lingua pyu	Pyu		Pyu language (Sino-Tibetan)	ok
 Lingue morte	Decifrare:	Decipherment			ok
 Lingue morte	Stele di Rosetta	Rosetta Stone	Stele di Rosetta	Rosetta Stone	ok
 Lingue morte	Iscrizione di Bisotun	Behistun Inscription	Iscrizioni di Bisotun	Behistun inscription	ok
@@ -677,12 +743,22 @@ Lingue morte	Rinascita dell'ebraico	Revival of Hebrew		Revival of the Hebrew lan
 Lingue morte	Lingua cornica	Cornish	Lingua cornica	Cornish language	ok
 Lingue morte	Lingua di corpus	Corpus language		Corpus language	ok
 Lingue morte	Ultimo parlante	Last speakers		List of last known speakers of languages	ok
+Lingue morte	Anatolia e dintorni:	Anatolia and nearby			ok
+Lingue morte	Lingua hurrita	Hurrian	Lingua hurrita	Hurrian language	ok
+Lingue morte	Lingua urartea	Urartian	Lingua urartea	Urartian language	ok
+Lingue morte	Lingua luvia	Luwian	Lingua luvia	Luwian language	ok
+Lingue morte	Lingua licia	Lycian	Lingua licia	Lycian language	ok
+Lingue morte	Lingua lidia	Lydian	Lingua lidia	Lydian language	ok
+Lingue morte	Lingua frigia	Phrygian	Lingua frigia	Phrygian language	ok
+Lingue morte	Lingua hattica	Hattic	Lingua hattica	Hattic language	ok
+Lingue morte	Lingua palaica	Palaic	Lingua palaica	Palaic language	ok
 Sociolinguistica	Variazione:	Variation			ok
 Sociolinguistica	Variazione diatopica	Regional variation	Dialettologia	Dialectology	ok
 Sociolinguistica	Variazione diastratica	Social variation	Socioletto	Sociolect	ok
 Sociolinguistica	Variazione diafasica	Stylistic variation		Style (sociolinguistics)	ok
 Sociolinguistica	Variazione diamesica	Variation by medium		Variation (linguistics)	ok
 Sociolinguistica	Variabile linguistica	Linguistic variable		Variation (linguistics)	ok
+Sociolinguistica	Varietà linguistica	Linguistic variety	Varietà (linguistica)	Variety (linguistics)	ok
 Sociolinguistica	Varietà:	Varieties			ok
 Sociolinguistica	Registro	Register	Registro (linguistica)	Register (sociolinguistics)	ok
 Sociolinguistica	Socioletto	Sociolect	Socioletto	Sociolect	ok
@@ -691,6 +767,7 @@ Sociolinguistica	Lingua standard	Standard language	Lingua standard	Standard lang
 Sociolinguistica	Gergo	Argot		Cant	ok
 Sociolinguistica	Linguaggio giovanile	Youth language		Youth slang	ok
 Sociolinguistica	Inglese afroamericano	African-American English	Inglese afro-americano vernacolare	African-American Vernacular English	ok
+Sociolinguistica	Lingua letteraria	Literary language	Lingua letteraria	Literary language	ok
 Sociolinguistica	Più lingue insieme:	Languages together			ok
 Sociolinguistica	Diglossia	Diglossia	Diglossia	Diglossia	ok
 Sociolinguistica	Repertorio linguistico	Linguistic repertoire	Sociolinguistica	Sociolinguistics	ok
@@ -698,6 +775,8 @@ Sociolinguistica	Alternanza di codice	Code-switching	Commutazione di codice	Code
 Sociolinguistica	Lingua franca	Lingua franca	Lingua franca	Lingua franca	ok
 Sociolinguistica	Lingue pidgin	Pidgins	Pidgin	Pidgin	ok
 Sociolinguistica	Plurilinguismo	Multilingualism	Multilinguismo	Multilingualism	ok
+Sociolinguistica	Lingua mondiale	World language		World language	ok
+Sociolinguistica	Lingua pluricentrica	Pluricentric language		Pluricentric language	ok
 Sociolinguistica	Potere e identità:	Power and identity			ok
 Sociolinguistica	Prestigio	Prestige	Prestigio (linguistica)	Prestige (sociolinguistics)	ok
 Sociolinguistica	Politica linguistica	Language policy	Politica linguistica	Language policy	ok
@@ -839,6 +918,7 @@ Lingue in pericolo	Carta europea delle lingue minoritarie	European minority lang
 Lingue in pericolo	Diritti linguistici	Linguistic rights	Diritti linguistici	Linguistic rights	ok
 Lingue in pericolo	Lingue indigene	Indigenous languages		Indigenous language	ok
 Lingue in pericolo	Diversità linguistica	Linguistic diversity		Linguistic diversity index	ok
+Lingue in pericolo	Salvaguardia delle lingue	Language preservation		Language preservation	ok
 Lingue creole	Come nascono:	How they arise			ok
 Lingue creole	Lingue pidgin	Pidgins	Pidgin	Pidgin	ok
 Lingue creole	Creolizzazione	Creolization		Creolization	ok
@@ -877,6 +957,7 @@ Lingue creole	Palenquero	Palenquero	Palenquero	Palenquero	ok
 Lingue creole	Sango	Sango	Lingua sango	Sango language	ok
 Lingue creole	Creolo della Guinea-Bissau	Guinea-Bissau Creole	Lingua creola della Guinea-Bissau	Guinea-Bissau Creole	ok
 Lingue creole	Nubi	Nubi		Nubi language	ok
+Lingue creole	Berbice	Berbice Creole Dutch		Berbice Creole Dutch	ok
 Lingue creole	Storia e società:	History and society			ok
 Lingue creole	Tratta atlantica degli schiavi	Atlantic slave trade	Tratta atlantica degli schiavi africani	Atlantic slave trade	ok
 Lingue creole	Piantagioni	Plantations	Piantagione	Plantation	ok
@@ -891,6 +972,7 @@ Acquisizione del linguaggio	Fase delle due parole	Two-word stage		Telegraphic sp
 Acquisizione del linguaggio	Linguaggio telegrafico	Telegraphic speech		Telegraphic speech	ok
 Acquisizione del linguaggio	Esplosione del vocabolario	Vocabulary spurt		Vocabulary development	ok
 Acquisizione del linguaggio	Sviluppo del linguaggio	Language development		Language development	ok
+Acquisizione del linguaggio	Sviluppo fonologico	Phonological development		Phonological development	ok
 Acquisizione del linguaggio	Nel bambino:	In children			ok
 Acquisizione del linguaggio	Percezione del parlato	Speech perception		Speech perception	ok
 Acquisizione del linguaggio	Mappatura rapida	Fast mapping		Fast mapping	ok
@@ -899,6 +981,7 @@ Acquisizione del linguaggio	Ipergeneralizzazione	Overregularisation		Regularizat
 Acquisizione del linguaggio	Wug test	Wug test		Jean Berko Gleason	ok
 Acquisizione del linguaggio	Attenzione condivisa	Joint attention		Joint attention	ok
 Acquisizione del linguaggio	Baby talk	Baby talk	Baby talk	Baby talk	ok
+Acquisizione del linguaggio	Ripetizione del parlato	Speech repetition		Speech repetition	ok
 Acquisizione del linguaggio	Teorie:	Theories			ok
 Acquisizione del linguaggio	Innatismo	Nativism		Psychological nativism	ok
 Acquisizione del linguaggio	Comportamentismo	Behaviourism	Comportamentismo	Behaviorism	ok
@@ -974,6 +1057,7 @@ Grammatica universale	Povertà dello stimolo	Poverty of the stimulus	Povertà de
 Grammatica universale	Competenza linguistica	Linguistic competence	Competenza linguistica	Linguistic competence	ok
 Grammatica universale	Esecuzione linguistica	Linguistic performance		Linguistic performance	ok
 Grammatica universale	Innatismo	Nativism		Psychological nativism	ok
+Grammatica universale	Lingua naturale	Natural language		Natural language	ok
 Grammatica universale	Modelli:	Models			ok
 Grammatica universale	Principi e parametri	Principles and parameters	Principi e parametri	Principles and parameters	ok
 Grammatica universale	Parametro del soggetto nullo	Null-subject parameter		Null-subject language	ok
@@ -1083,6 +1167,7 @@ Sistemi di scrittura	Scrittura vai	Vai script		Vai syllabary	ok
 Sistemi di scrittura	Sillabario cherokee	Cherokee syllabary	Sillabario cherokee	Cherokee syllabary	ok
 Sistemi di scrittura	Sillabario canadese	Canadian syllabics	Sillabario aborigeno canadese	Canadian Aboriginal syllabics	ok
 Sistemi di scrittura	Quipu	Quipu	Quipu	Quipu	ok
+Sistemi di scrittura	Adlam	Adlam script	Alfabeto adlam	Adlam script	ok
 Sistemi di scrittura	Elementi:	Elements			ok
 Sistemi di scrittura	Grafema	Grapheme	Grafema	Grapheme	ok
 Sistemi di scrittura	Glifo	Glyph	Glifo	Glyph	ok
@@ -1099,6 +1184,14 @@ Sistemi di scrittura	Epigrafia	Epigraphy	Epigrafia	Epigraphy	ok
 Sistemi di scrittura	Decifrazione	Decipherment		Decipherment	ok
 Sistemi di scrittura	Traslitterazione	Transliteration	Traslitterazione	Transliteration	ok
 Sistemi di scrittura	Rebus	Rebus	Rebus	Rebus	ok
+Sistemi di scrittura	Regole e riforme:	Rules and reforms			ok
+Sistemi di scrittura	Scrittura ufficiale	Official script		Official script	ok
+Sistemi di scrittura	Riforma ortografica	Spelling reform	Riforma ortografica	Spelling reform	ok
+Sistemi di scrittura	Lettere mute	Silent letters		Silent letter	ok
+Sistemi di scrittura	Pronuncia ortografica	Spelling pronunciation		Spelling pronunciation	ok
+Sistemi di scrittura	Profondità ortografica	Orthographic depth	Trasparenza fonologica	Orthographic depth	ok
+Sistemi di scrittura	Digrafia	Digraphia		Digraphia	ok
+Sistemi di scrittura	Ortografia fonemica	Phonemic orthography		Phonemic orthography	ok
 Alfabeto	Origini:	Origins			ok
 Alfabeto	Alfabeto protosinaitico	Proto-Sinaitic script	Alfabeto proto-sinaitico	Proto-Sinaitic script	ok
 Alfabeto	Alfabeto ugaritico	Ugaritic alphabet	Alfabeto ugaritico	Ugaritic alphabet	ok
@@ -1114,6 +1207,7 @@ Alfabeto	Alfabeto cirillico	Cyrillic script	Alfabeto cirillico	Cyrillic script	o
 Alfabeto	Alfabeto glagolitico	Glagolitic script	Alfabeto glagolitico	Glagolitic script	ok
 Alfabeto	Alfabeto gotico	Gothic alphabet	Alfabeto gotico	Gothic alphabet	ok
 Alfabeto	Fuþark antico	Elder Futhark	Fuþark antico	Elder Futhark	ok
+Alfabeto	Alfabeto inglese	English alphabet	Alfabeto inglese	English alphabet	ok
 Alfabeto	Alfabeti di Asia e Africa:	Alphabets of Asia and Africa			ok
 Alfabeto	Alfabeto ebraico	Hebrew alphabet	Alfabeto ebraico	Hebrew alphabet	ok
 Alfabeto	Alfabeto arabo	Arabic alphabet	Alfabeto arabo	Arabic alphabet	ok
@@ -1131,6 +1225,7 @@ Alfabeto	Digrammi	Digraphs	Digramma	Digraph (orthography)	ok
 Alfabeto	Segni diacritici	Diacritics	Segno diacritico	Diacritic	ok
 Alfabeto	Lettere doppie	Double letters	Geminazione consonantica	Gemination	ok
 Alfabeto	Ordine alfabetico	Alphabetical order	Ordine alfabetico	Alphabetical order	ok
+Alfabeto	Lettera	Letter	Lettera (grafematica)	Letter (alphabet)	ok
 Alfabeto	Alfabeti speciali:	Special alphabets			ok
 Alfabeto	Alfabeto fonetico internazionale	International Phonetic Alphabet	Alfabeto fonetico internazionale	International Phonetic Alphabet	ok
 Alfabeto	Alfabeto fonetico NATO	NATO phonetic alphabet	Alfabeto fonetico NATO	NATO phonetic alphabet	ok
@@ -1143,6 +1238,13 @@ Alfabeto	Lipogramma	Lipogram	Lipogramma	Lipogram	ok
 Alfabeto	Anagramma	Anagram	Anagramma	Anagram	ok
 Alfabeto	Abecedario	Abecedarium		Abecedarium	ok
 Alfabeto	Acrostico	Acrostic	Acrostico	Acrostic	ok
+Alfabeto	Scrivere con lettere latine:	Writing in Latin letters			ok
+Alfabeto	Romanizzazione	Romanization	Romanizzazione (linguistica)	Romanization	ok
+Alfabeto	Romanizzazione del cinese	Romanization of Chinese	Romanizzazione della lingua cinese	Romanization of Chinese	ok
+Alfabeto	Romanizzazione del giapponese	Romanization of Japanese	Rōmaji	Romanization of Japanese	ok
+Alfabeto	Romanizzazione dell'arabo	Romanization of Arabic	Traslitterazione dell'arabo	Romanization of Arabic	ok
+Alfabeto	ISO 9	ISO 9	ISO 9	ISO 9	ok
+Alfabeto	Traslitterazione	Transliteration	Traslitterazione	Transliteration	ok
 Semiotica	Segno:	Sign			ok
 Semiotica	Segno linguistico	Linguistic sign		Sign (semiotics)	ok
 Semiotica	Significante	Signifier		Signified and signifier	ok
@@ -1159,6 +1261,7 @@ Semiotica	Asse paradigmatico	Paradigmatic axis		Paradigmatic analysis	ok
 Semiotica	Denotazione	Denotation		Denotation (semiotics)	ok
 Semiotica	Connotazione	Connotation	Connotazione	Connotation (semiotics)	ok
 Semiotica	Semiosfera	Semiosphere	Semiosfera	Semiosphere	ok
+Semiotica	Linguaggio visivo	Visual language		Visual language	ok
 Semiotica	Testo e racconto:	Text and narrative			ok
 Semiotica	Quadrato semiotico	Semiotic square	Quadrato semiotico	Semiotic square	ok
 Semiotica	Modello attanziale	Actantial model		Actantial model	ok
@@ -1227,6 +1330,23 @@ Lingue dei segni	Università Gallaudet	Gallaudet University	Gallaudet University
 Lingue dei segni	Audismo	Audism	Audismo	Audism	ok
 Lingue dei segni	Impianto cocleare	Cochlear implant	Impianto cocleare	Cochlear implant	ok
 Lingue dei segni	Interprete di lingua dei segni	Sign language interpreter	Interpretazione (linguistica)	Language interpretation	ok
+Lingue dei segni	Altre lingue dei segni:	Other sign languages			ok
+Lingue dei segni	Lingua dei segni tedesca	German Sign Language	Lingua dei segni tedesca	German Sign Language	ok
+Lingue dei segni	Lingua dei segni russa	Russian Sign Language		Russian Sign Language	ok
+Lingue dei segni	Lingua dei segni brasiliana	Brazilian Sign Language	Lingua dei segni brasiliana	Brazilian Sign Language	ok
+Lingue dei segni	Lingua dei segni indo-pakistana	Indo-Pakistani Sign Language		Indo-Pakistani Sign Language	ok
+Lingue dei segni	Lingua dei segni araba levantina	Levantine Arabic Sign Language		Levantine Arabic Sign Language	ok
+Lingue dei segni	Auslan	Auslan	Lingua dei segni australiana	Auslan	ok
+Lingue dei segni	Lingua dei segni neozelandese	New Zealand Sign Language	Lingua dei segni neozelandese	New Zealand Sign Language	ok
+Lingue dei segni	Lingua dei segni coreana	Korean Sign Language	Lingua dei segni coreana	Korean Sign Language	ok
+Lingue dei segni	Famiglie e villaggi:	Families and villages			ok
+Lingue dei segni	Famiglia francese	French Sign Language family		French Sign Language family	ok
+Lingue dei segni	Famiglia BANZSL	BANZSL		BANZSL	ok
+Lingue dei segni	Lingue dei segni di villaggio	Village sign		Village sign language	ok
+Lingue dei segni	Lingua dei segni di Al-Sayyid	Al-Sayyid Bedouin Sign Language		Al-Sayyid Bedouin Sign Language	ok
+Lingue dei segni	Kata kolok	Kata Kolok		Kata Kolok	ok
+Lingue dei segni	Lingua dei segni di Adamorobe	Adamorobe Sign Language		Adamorobe Sign Language	ok
+Lingue dei segni	Lingua dei segni nera americana	Black American Sign Language		Black American Sign Language	ok
 Punteggiatura	Fine e pausa:	Ends and pauses			ok
 Punteggiatura	Punto	Full stop	Punto fermo	Full stop	ok
 Punteggiatura	Virgola	Comma	Virgola	Comma	ok
@@ -1257,6 +1377,7 @@ Punteggiatura	Cancelletto	Hash	Cancelletto	Number sign	ok
 Punteggiatura	Piè di mosca	Pilcrow	Piede di mosca	Pilcrow	ok
 Punteggiatura	Interrobang	Interrobang	Interrobang	Interrobang	ok
 Punteggiatura	Emoticon	Emoticon	Emoticon	Emoticon	ok
+Punteggiatura	Barra rovesciata	Backslash	Barra rovesciata	Backslash	ok
 Punteggiatura	Nella storia:	In history			ok
 Punteggiatura	Scriptio continua	Scriptio continua	Scriptio continua	Scriptio continua	ok
 Punteggiatura	Punto mediano	Interpunct	Punto mediano	Middle dot	ok
@@ -1271,6 +1392,15 @@ Punteggiatura	Danda	Danda		Daṇḍa	ok
 Punteggiatura	Punteggiatura ebraica	Hebrew punctuation		Hebrew punctuation	ok
 Punteggiatura	Punti interrogativi rovesciati	Inverted question marks		Upside-down question and exclamation marks	ok
 Punteggiatura	Virgolette caporali	Guillemets	Guillemet	Guillemet	ok
+Punteggiatura	Simboli tipografici:	Typographical symbols			ok
+Punteggiatura	Obelo	Dagger	Obelisco (segno)	Dagger (mark)	ok
+Punteggiatura	Segno di paragrafo	Section sign	Paragrafo (segno)	Section sign	ok
+Punteggiatura	Trattino basso	Underscore	Trattino basso	Underscore	ok
+Punteggiatura	Tilde	Tilde	Tilde	Tilde	ok
+Punteggiatura	Barra verticale	Vertical bar	Barra verticale	Vertical bar	ok
+Punteggiatura	Segno di percentuale	Percent sign	Simbolo di percentuale	Percent sign	ok
+Punteggiatura	Simbolo di grado	Degree symbol	Grado (simbolo)	Degree symbol	ok
+Punteggiatura	Simbolo di numero	Numero sign	Numero (simbolo)	Numero sign	ok
 Braille	Codice:	Code			ok
 Braille	Cella braille	Braille cell	Braille	Braille	ok
 Braille	Alfabeto braille	Braille alphabet	Braille	Braille	ok
@@ -1339,6 +1469,8 @@ Caratteri cinesi	Chữ Nôm	Chữ Nôm	Chữ Nôm	Chữ Nôm	ok
 Caratteri cinesi	Man'yōgana	Man'yōgana	Man'yōgana	Man'yōgana	ok
 Caratteri cinesi	Kokuji	Kokuji	Kanji	Kanji	ok
 Caratteri cinesi	Scrittura tangut	Tangut script	Scrittura tangut	Tangut script	ok
+Caratteri cinesi	Scrittura giapponese	Japanese writing system	Sistema di scrittura giapponese	Japanese writing system	ok
+Caratteri cinesi	Sawndip	Sawndip	Sawndip	Sawndip	ok
 Caratteri cinesi	Pronuncia e trascrizione:	Pronunciation and transcription			ok
 Caratteri cinesi	Pinyin	Pinyin	Pinyin	Pinyin	ok
 Caratteri cinesi	Bopomofo	Bopomofo	Bopomofo	Bopomofo	ok
@@ -1377,6 +1509,8 @@ Alfabeto cirillico	Alfabeto kazako	Kazakh alphabets	Alfabeti kazaki	Kazakh alpha
 Alfabeto cirillico	Alfabeto kirghiso	Kyrgyz alphabets		Kyrgyz alphabets	ok
 Alfabeto cirillico	Alfabeto tagico	Tajik alphabet	Alfabeto tagico	Tajik alphabets	ok
 Alfabeto cirillico	Alfabeto tataro	Tatar alphabet		Tatar alphabets	ok
+Alfabeto cirillico	Alfabeto abcaso	Abkhaz alphabet	Alfabeto abcaso	Abkhaz alphabet	ok
+Alfabeto cirillico	Alfabeto ciuvascio	Chuvash alphabet	Lingua ciuvascia	Chuvash language	ok
 Alfabeto cirillico	Lettere e forme:	Letters and shapes			ok
 Alfabeto cirillico	Segno molle	Soft sign	Ь	Soft sign	ok
 Alfabeto cirillico	Segno duro	Hard sign	Ъ	Hard sign	ok
@@ -1391,3 +1525,913 @@ Alfabeto cirillico	Riforma ortografica russa	Russian spelling reform	Riforme ort
 Alfabeto cirillico	Latinizzazione in Unione Sovietica	Latinisation in the Soviet Union	Latinizzazione nell'Unione Sovietica	Latinisation in the Soviet Union	ok
 Alfabeto cirillico	Traslitterazione del cirillico	Romanisation of Cyrillic		Romanization of Russian	ok
 Alfabeto cirillico	Digrafia serba	Serbian digraphia		Digraphia	ok
+Tipologia linguistica	Ordine delle parole:	Word order			ok
+Tipologia linguistica	Soggetto-verbo-oggetto	Subject–verb–object word order	Soggetto-verbo-oggetto	Subject–verb–object word order	ok
+Tipologia linguistica	Soggetto-oggetto-verbo	Subject–object–verb word order	Soggetto-oggetto-verbo	Subject–object–verb word order	ok
+Tipologia linguistica	Verbo-soggetto-oggetto	Verb–subject–object word order	Verbo-soggetto-oggetto	Verb–subject–object word order	ok
+Tipologia linguistica	Verbo-oggetto-soggetto	Verb–object–subject word order	Verbo-oggetto-soggetto	Verb–object–subject word order	ok
+Tipologia linguistica	Oggetto-verbo-soggetto	Object–verb–subject word order	Oggetto-verbo-soggetto	Object–verb–subject word order	ok
+Tipologia linguistica	Verbo in seconda posizione	V2 word order		V2 word order	ok
+Tipologia linguistica	Lingue non configurazionali	Non-configurational language		Non-configurational language	ok
+Tipologia linguistica	Allineamento:	Alignment			ok
+Tipologia linguistica	Allineamento nominativo-accusativo	Nominative–accusative alignment	Lingua nominativo-accusativa	Nominative–accusative alignment	ok
+Tipologia linguistica	Ergatività	Ergative–absolutive alignment	Lingua ergativo-assolutiva	Ergative–absolutive alignment	ok
+Tipologia linguistica	Ergatività scissa	Split ergativity		Split ergativity	ok
+Tipologia linguistica	Allineamento attivo-stativo	Active–stative alignment	Lingua attivo-stativa	Active–stative alignment	ok
+Tipologia linguistica	Allineamento tripartito	Tripartite alignment		Tripartite alignment	ok
+Tipologia linguistica	Allineamento diretto-inverso	Direct–inverse alignment	Allineamento diretto inverso	Direct–inverse alignment	ok
+Tipologia linguistica	Allineamento austronesiano	Symmetrical voice		Symmetrical voice	ok
+Tipologia linguistica	Struttura della parola:	Word structure			ok
+Tipologia linguistica	Lingue isolanti	Isolating language	Lingua isolante	Isolating language	ok
+Tipologia linguistica	Lingue agglutinanti	Agglutinative language	Lingua agglutinante	Agglutinative language	ok
+Tipologia linguistica	Lingue flessive	Fusional language	Lingua flessiva	Fusional language	ok
+Tipologia linguistica	Lingue polisintetiche	Polysynthetic language	Lingua polisintetica	Polysynthetic language	ok
+Tipologia linguistica	Lingue sintetiche	Synthetic language	Sinteticità	Synthetic language	ok
+Tipologia linguistica	Lingue analitiche	Analytic language		Analytic language	ok
+Tipologia linguistica	Incorporazione	Incorporation		Incorporation (linguistics)	ok
+Tipologia linguistica	Marcare le relazioni:	Marking relations			ok
+Tipologia linguistica	Marcatura della testa	Head-marking language		Head-marking language	ok
+Tipologia linguistica	Marcatura del dipendente	Dependent-marking language		Dependent-marking language	ok
+Tipologia linguistica	Doppia marcatura	Double-marking language		Double-marking language	ok
+Tipologia linguistica	Soggetto nullo	Null-subject language		Null-subject language	ok
+Tipologia linguistica	Lingue a tema prominente	Topic-prominent language		Topic-prominent language	ok
+Tipologia linguistica	Tipologia dei verbi di moto	Verb framing	Framing verbale	Verb framing	ok
+Tipologia linguistica	Categorie rare in Europa:	Categories rare in Europe			ok
+Tipologia linguistica	Evidenzialità	Evidentiality		Evidentiality	ok
+Tipologia linguistica	Miratività	Mirativity		Mirativity	ok
+Tipologia linguistica	Noi inclusivo ed esclusivo	Clusivity	Noi inclusivo ed esclusivo	Clusivity	ok
+Tipologia linguistica	Classi nominali	Noun class		Noun class	ok
+Tipologia linguistica	Classificatori	Classifier	Classificatore (linguistica)	Classifier (linguistics)	ok
+Tipologia linguistica	Switch-reference	Switch-reference		Switch-reference	ok
+Tipologia linguistica	Verbi seriali	Serial verb construction		Serial verb construction	ok
+Tipologia linguistica	Distributivo	Distributive numeral		Distributive numeral	ok
+Tipologia linguistica	Confrontare le lingue:	Comparing languages			ok
+Tipologia linguistica	Universali linguistici	Linguistic universal	Universale linguistico	Linguistic universal	ok
+Tipologia linguistica	Marcatezza	Markedness	Marcatezza	Markedness	ok
+Tipologia linguistica	Area linguistica	Sprachbund	Lega linguistica	Sprachbund	ok
+Tipologia linguistica	Complessità linguistica	Language complexity		Language complexity	ok
+Tipologia linguistica	World Atlas of Language Structures	World Atlas of Language Structures		World Atlas of Language Structures	ok
+Tipologia linguistica	Glottolog	Glottolog	Glottolog	Glottolog	ok
+Tipologia linguistica	Ethnologue	Ethnologue	Ethnologue	Ethnologue	ok
+Onomastica	Nomi di persona:	Personal names			ok
+Onomastica	Nome	Name		Name	ok
+Onomastica	Prenome	Given name	Prenome	Given name	ok
+Onomastica	Cognome	Surname		Surname	ok
+Onomastica	Secondo nome	Middle name	Secondo nome	Middle name	ok
+Onomastica	Patronimico	Patronymic	Patronimico	Patronymic	ok
+Onomastica	Matronimico	Matronymic		Matronymic	ok
+Onomastica	Mononimo	Mononym		Mononym	ok
+Onomastica	Nome teoforico	Theophoric name	Nome teoforico	Theophoric name	ok
+Onomastica	Nomi scelti o dati da altri:	Chosen and given names			ok
+Onomastica	Pseudonimo	Pseudonym	Pseudonimo	Pseudonym	ok
+Onomastica	Soprannome	Nickname	Soprannome	Nickname	ok
+Onomastica	Ipocoristico	Hypocorism	Ipocoristico	Hypocorism	ok
+Onomastica	Epiteto	Epithet	Epiteto	Epithet	ok
+Onomastica	Nome d'arte	Stage name		Stage name	ok
+Onomastica	Tecnonimia	Teknonymy		Teknonymy	ok
+Onomastica	Nome postumo	Posthumous name	Nome postumo	Posthumous name	ok
+Onomastica	Titoli e allocutivi:	Titles and forms of address			ok
+Onomastica	Titoli onorifici	Honorifics		Honorific	ok
+Onomastica	Mister	Mr.	Mister	Mr.	ok
+Onomastica	Mrs.	Mrs.	Mrs.	Mrs.	ok
+Onomastica	Miss	Miss	Miss	Miss	ok
+Onomastica	Ms.	Ms.	Ms.	Ms.	ok
+Onomastica	Sir	Sir	Sir	Sir	ok
+Onomastica	Madame	Madam		Madam	ok
+Onomastica	Titoli accademici	Academic titles		List of academic ranks	ok
+Onomastica	Usanze dei popoli:	Naming customs			ok
+Onomastica	Nomi romani	Roman naming conventions	Onomastica romana	Roman naming conventions	ok
+Onomastica	Nomi cinesi	Chinese name	Onomastica cinese	Chinese name	ok
+Onomastica	Nomi giapponesi	Japanese name	Onomastica giapponese	Japanese name	ok
+Onomastica	Nomi arabi	Arabic name	Onomastica araba	Arabic name	ok
+Onomastica	Nomi islandesi	Icelandic name	Onomastica islandese	Icelandic name	ok
+Onomastica	Nomi spagnoli	Spanish naming customs	Onomastica spagnola	Spanish naming customs	ok
+Onomastica	Nomi akan	Akan names	Onomastica Akan	Akan name	ok
+Onomastica	Nomi indiani	Indian name	Onomastica indiana	Indian name	ok
+Onomastica	Nomi di luoghi e popoli:	Names of places and peoples			ok
+Onomastica	Toponimo	Toponymy	Toponomastica	Toponymy	ok
+Onomastica	Esonimo ed endonimo	Endonym and exonym	Esonimo ed endonimo	Endonym and exonym	ok
+Onomastica	Idronimo	Hydronym	Idronimo	Hydronym	ok
+Onomastica	Etnonimo	Ethnonym	Etnonimo	Ethnonym	ok
+Onomastica	Nome degli abitanti	Demonym	Etnico (onomastica)	Demonym	ok
+Onomastica	Odonimo	Odonymy	Odonomastica	Street name	ok
+Onomastica	Effetti e riti del nome:	Effects and rites of names			ok
+Onomastica	Eponimo	Eponym	Eponimo	Eponym	ok
+Onomastica	Aptonimo	Aptronym	Attronimo	Aptronym	ok
+Onomastica	Determinismo nominativo	Nominative determinism		Nominative determinism	ok
+Onomastica	Onomastico	Name day	Onomastico	Name day	ok
+Onomastica	Cerimonia del nome	Naming ceremony		Naming ceremony	ok
+Onomastica	Cambio di nome	Name change		Name change	ok
+Linguistica applicata	Insegnare le lingue:	Teaching languages			ok
+Linguistica applicata	Insegnamento delle lingue	Language education		Language education	ok
+Linguistica applicata	Approccio comunicativo	Communicative language teaching		Communicative language teaching	ok
+Linguistica applicata	Metodo grammaticale-traduttivo	Grammar–translation method		Grammar–translation method	ok
+Linguistica applicata	Metodo audio-orale	Audio-lingual method		Audio-lingual method	ok
+Linguistica applicata	Metodo diretto	Direct method		Direct method (education)	ok
+Linguistica applicata	Total physical response	Total physical response		Total physical response	ok
+Linguistica applicata	Apprendimento per compiti	Task-based language learning		Task-based language teaching	ok
+Linguistica applicata	CLIL	Content and language integrated learning	CLIL	Content and language integrated learning	ok
+Linguistica applicata	Imparare da adulti:	Learning as adults			ok
+Linguistica applicata	Immersione linguistica	Language immersion	Immersione linguistica	Language immersion	ok
+Linguistica applicata	Scambio linguistico	Language exchange	Tandem linguistico	Language exchange	ok
+Linguistica applicata	Lettura estensiva	Extensive reading	Lettura libera volontaria	Extensive reading	ok
+Linguistica applicata	Tandem linguistico	Tandem language learning		Tandem language learning	ok
+Linguistica applicata	Apprendimento assistito dal computer	Computer-assisted language learning		Computer-assisted language learning	ok
+Linguistica applicata	Motivazione linguistica	Motivation in second-language learning		Motivation in second-language learning	ok
+Linguistica applicata	Ansia linguistica	Foreign language anxiety	Ansia verso le lingue straniere	Foreign language anxiety	ok
+Linguistica applicata	Misurare la competenza:	Measuring proficiency			ok
+Linguistica applicata	Quadro comune europeo	Common European Framework of Reference for Languages	Quadro comune europeo di riferimento per la conoscenza delle lingue	Common European Framework of Reference for Languages	ok
+Linguistica applicata	Valutazione linguistica	Language assessment		Language assessment	ok
+Linguistica applicata	Test di completamento	Cloze test	Cloze test	Cloze test	ok
+Linguistica applicata	TOEFL	Test of English as a Foreign Language	TOEFL	Test of English as a Foreign Language	ok
+Linguistica applicata	Scala ILR	ILR scale		ILR scale	ok
+Linguistica applicata	Lingue per il lavoro:	Languages for work			ok
+Linguistica applicata	Lingue per scopi specifici	Language for specific purposes		Language for specific purposes	ok
+Linguistica applicata	Inglese aeronautico	Aviation English		Aviation English	ok
+Linguistica applicata	Inglese marittimo	Seaspeak	Seaspeak	Seaspeak	ok
+Linguistica applicata	Inglese giuridico	Legal English		Legal English	ok
+Linguistica applicata	Terminologia	Terminology	Terminologia	Terminology	ok
+Linguistica applicata	Linguaggio semplice	Plain		Plain language	ok
+Linguistica applicata	Linguistica forense:	Forensic linguistics			ok
+Linguistica applicata	Linguistica forense	Forensic linguistics	Linguistica forense	Forensic linguistics	ok
+Linguistica applicata	Stilometria	Stylometry	Stilometria	Stylometry	ok
+Linguistica applicata	Riconoscimento del parlante	Speaker recognition	Riconoscimento del parlatore	Speaker recognition	ok
+Linguistica applicata	Analisi:	Analysis			ok
+Linguistica applicata	Analisi contrastiva	Contrastive analysis	Analisi contrastiva	Contrastive analysis	ok
+Linguistica applicata	Analisi degli errori	Error analysis		Error analysis (linguistics)	ok
+Linguistica applicata	Analisi critica del discorso	Critical discourse analysis		Critical discourse analysis	ok
+Linguistica applicata	Linguistica dei corpora	Corpus linguistics		Corpus linguistics	ok
+Linguistica applicata	Paesaggio linguistico	Linguistic landscape		Linguistic landscape	ok
+Linguistica antropologica	Oralità:	Orality			ok
+Linguistica antropologica	Lingua parlata	Spoken language		Spoken language	ok
+Linguistica antropologica	Oralità	Orality	Oralità	Orality	ok
+Linguistica antropologica	Tradizione orale	Oral tradition	Tradizione orale	Oral tradition	ok
+Linguistica antropologica	Letteratura orale	Oral literature	Letteratura orale	Oral literature	ok
+Linguistica antropologica	Etnopoetica	Ethnopoetics		Ethnopoetics	ok
+Linguistica antropologica	Teoria della formula orale	Oral-formulaic composition	Teoria dell'oralità	Oral-formulaic composition	ok
+Linguistica antropologica	Lingua e cultura:	Language and culture			ok
+Linguistica antropologica	Etnolinguistica	Ethnolinguistics	Etnolinguistica	Ethnolinguistics	ok
+Linguistica antropologica	Relatività linguistica	Linguistic relativity	Ipotesi di Sapir-Whorf	Linguistic relativity	ok
+Linguistica antropologica	Termini di parentela	Kinship terminology	Singenionimo	Kinship terminology	ok
+Linguistica antropologica	Termini di colore	Color term	Nomi dei colori	Color term	ok
+Linguistica antropologica	Classificazioni popolari	Folk taxonomy		Folk taxonomy	ok
+Linguistica antropologica	Parole che fanno:	Words that act			ok
+Linguistica antropologica	Lingua sacra	Sacred language	Lingua sacra	Sacred language	ok
+Linguistica antropologica	Formula magica	Incantation	Incantesimo	Incantation	ok
+Linguistica antropologica	Glossolalia	Speaking in tongues	Glossolalia	Speaking in tongues	ok
+Linguistica antropologica	Tabù linguistico	Word taboo		Word taboo	ok
+Linguistica antropologica	Indovinelli	Riddle	Indovinello	Riddle	ok
+Linguistica antropologica	Insulti rituali	Flyting		Flyting	ok
+Linguistica antropologica	Lingue di evitamento	Avoidance speech	Lingua della suocera	Avoidance speech	ok
+Linguistica antropologica	Performatività	Performativity		Performativity	ok
+Linguistica antropologica	Parlare senza parole:	Speaking without words			ok
+Linguistica antropologica	Lingua fischiata	Whistled language	Lingue fischiate	Whistled language	ok
+Linguistica antropologica	Silbo gomero	Silbo Gomero	Silbo gomero	Silbo Gomero	ok
+Linguistica antropologica	Tamburi parlanti	Drums in communication		Drums in communication	ok
+Linguistica antropologica	Gesti	Gesture	Gesto	Gesture	ok
+Linguistica antropologica	Segnali di fumo	Smoke signal	Segnali di fumo	Smoke signal	ok
+Linguistica antropologica	Società e ideologia:	Society and ideology			ok
+Linguistica antropologica	Ideologia linguistica	Language ideology		Language ideology	ok
+Linguistica antropologica	Socializzazione linguistica	Language socialization	Socializzazione	Socialization	ok
+Linguistica antropologica	Indessicalità	Indexicality		Indexicality	ok
+Linguistica antropologica	Purismo linguistico	Linguistic purism	Purismo (linguistica)	Linguistic purism	ok
+Linguistica antropologica	Metodi sul campo:	Field methods			ok
+Linguistica antropologica	Etnografia della comunicazione	Ethnography of communication		Ethnography of communication	ok
+Linguistica antropologica	Osservazione partecipante	Participant observation	Osservazione partecipante	Participant observation	ok
+Linguistica antropologica	Documentazione linguistica	Language documentation		Language documentation	ok
+Linguistica antropologica	Glossa interlineare	Interlinear gloss	Glossa interlineare	Interlinear gloss	ok
+Linguistica antropologica	Informante	Informant		Informant (linguistics)	ok
+Teorie linguistiche	Strutturalismo:	Structuralism			ok
+Teorie linguistiche	Linguistica strutturale	Structural linguistics	Strutturalismo (linguistica)	Structural linguistics	ok
+Teorie linguistiche	Corso di linguistica generale	Course in General Linguistics	Corso di linguistica generale	Course in General Linguistics	ok
+Teorie linguistiche	Circolo linguistico di Praga	Prague linguistic circle	Circolo linguistico di Praga	Prague linguistic circle	ok
+Teorie linguistiche	Scuola di Copenaghen	Copenhagen School	Circolo linguistico di Copenaghen	Copenhagen School (linguistics)	ok
+Teorie linguistiche	Glossematica	Glossematics	Glossematica	Glossematics	ok
+Teorie linguistiche	Distribuzionalismo	Distributionalism	Distribuzionalismo	Distributionalism	ok
+Teorie linguistiche	Generativismo:	Generativism			ok
+Teorie linguistiche	Grammatica generativa	Generative grammar	Grammatica generativa	Generative grammar	ok
+Teorie linguistiche	Grammatica trasformazionale	Transformational grammar	Grammatica trasformazionale	Transformational grammar	ok
+Teorie linguistiche	Le strutture della sintassi	Syntactic Structures		Syntactic Structures	ok
+Teorie linguistiche	Programma minimalista	Minimalist program		Minimalist program	ok
+Teorie linguistiche	Grammatica lessico-funzionale	Lexical functional grammar		Lexical functional grammar	ok
+Teorie linguistiche	HPSG	Head-driven phrase structure grammar		Head-driven phrase structure grammar	ok
+Teorie linguistiche	Grammatica sintagmatica generalizzata	Generalized phrase structure grammar	Grammatica a struttura sintagmatica generalizzata	Generalized phrase structure grammar	ok
+Teorie linguistiche	Guerre linguistiche	Linguistics wars	Guerre linguistiche	Linguistics wars	ok
+Teorie linguistiche	Funzionalismo:	Functionalism			ok
+Teorie linguistiche	Linguistica sistemico-funzionale	Systemic functional linguistics		Systemic functional linguistics	ok
+Teorie linguistiche	Metafunzione	Metafunction		Metafunction	ok
+Teorie linguistiche	Grammatica funzionale del discorso	Functional discourse grammar	Grammatica funzionale	Functional discourse grammar	ok
+Teorie linguistiche	Role and Reference Grammar	Role and reference grammar		Role and reference grammar	ok
+Teorie linguistiche	Linguistica funzionale	Functional linguistics		Functional linguistics	ok
+Teorie linguistiche	Cognitivismo:	Cognitivism			ok
+Teorie linguistiche	Linguistica cognitiva	Cognitive linguistics	Linguistica cognitiva	Cognitive linguistics	ok
+Teorie linguistiche	Grammatica cognitiva	Cognitive grammar		Cognitive grammar	ok
+Teorie linguistiche	Grammatica delle costruzioni	Construction grammar	Construction Grammar	Construction grammar	ok
+Teorie linguistiche	Semantica dei frame	Frame semantics	Frame semantico	Frame semantics (linguistics)	ok
+Teorie linguistiche	Metafora concettuale	Conceptual metaphor	Metafora concettuale	Conceptual metaphor	ok
+Teorie linguistiche	Modelli basati sull'uso	Usage-based models of		Usage-based models of language	ok
+Teorie linguistiche	Dipendenze e logica:	Dependencies and logic			ok
+Teorie linguistiche	Grammatica della dipendenza	Dependency grammar	Grammatica valenziale	Dependency grammar	ok
+Teorie linguistiche	Teoria senso-testo	Meaning–text theory		Meaning–text theory	ok
+Teorie linguistiche	Word grammar	Word grammar		Word Grammar	ok
+Teorie linguistiche	Grammatica categoriale	Categorial grammar		Categorial grammar	ok
+Teorie linguistiche	Grammatica categoriale combinatoria	Combinatory categorial grammar		Combinatory categorial grammar	ok
+Teorie linguistiche	Grammatica di Montague	Montague grammar		Montague grammar	ok
+Teorie linguistiche	Storia delle idee:	History of ideas			ok
+Teorie linguistiche	Storia della linguistica	History of linguistics	Storia della linguistica	History of linguistics	ok
+Teorie linguistiche	Vyākaraṇa	Vyākaraṇa		Vyākaraṇa	ok
+Teorie linguistiche	Tradizione grammaticale araba	Arabic grammar	Grammatica araba	Arabic grammar	ok
+Teorie linguistiche	Modisti	Modistae	Scuola modista	Modistae	ok
+Teorie linguistiche	Neogrammatici	Neogrammarian school	Neogrammatici	Neogrammarian school	ok
+Teorie linguistiche	Linguistica comparativa	Comparative linguistics	Linguistica comparativa	Comparative linguistics	ok
+Linguistica computazionale	Raccolte di dati:	Data collections			ok
+Linguistica computazionale	Corpus	Text corpus	Corpus	Text corpus	ok
+Linguistica computazionale	Corpus parallelo	Parallel text		Parallel text	ok
+Linguistica computazionale	Corpus del parlato	Speech corpus		Speech corpus	ok
+Linguistica computazionale	Treebank	Treebank		Treebank	ok
+Linguistica computazionale	WordNet	WordNet	WordNet	WordNet	ok
+Linguistica computazionale	FrameNet	FrameNet	FrameNet	FrameNet	ok
+Linguistica computazionale	Universal Dependencies	Universal Dependencies		Universal Dependencies	ok
+Linguistica computazionale	Common Crawl	Common Crawl		Common Crawl	ok
+Linguistica computazionale	Linguaggi formali:	Formal languages			ok
+Linguistica computazionale	Linguaggio formale	Formal language	Linguaggio formale	Formal language	ok
+Linguistica computazionale	Grammatica formale	Formal grammar	Grammatica formale	Formal grammar	ok
+Linguistica computazionale	Gerarchia di Chomsky	Chomsky hierarchy	Gerarchia di Chomsky	Chomsky hierarchy	ok
+Linguistica computazionale	Grammatica libera dal contesto	Context-free grammar	Grammatica libera dal contesto	Context-free grammar	ok
+Linguistica computazionale	Trasduttori a stati finiti	Finite-state transducer		Finite-state transducer	ok
+Linguistica computazionale	Espressioni regolari	Regular expression	Espressione regolare	Regular expression	ok
+Linguistica computazionale	Grammatica ad alberi aggiunti	Tree-adjoining grammar		Tree-adjoining grammar	ok
+Linguistica computazionale	Analizzare il testo:	Analyzing text			ok
+Linguistica computazionale	Lemmatizzazione	Lemmatization	Lemmatizzazione	Lemmatization	ok
+Linguistica computazionale	Stemming	Stemming	Stemming	Stemming	ok
+Linguistica computazionale	Etichettatura grammaticale	Part-of-speech tagging	Analisi grammaticale	Part-of-speech tagging	ok
+Linguistica computazionale	Analisi sintattica	Syntactic parsing		Syntactic parsing (computational linguistics)	ok
+Linguistica computazionale	Riconoscimento di entità	Named-entity recognition		Named-entity recognition	ok
+Linguistica computazionale	Disambiguazione	Word-sense disambiguation	Disambiguazione	Word-sense disambiguation	ok
+Linguistica computazionale	Risoluzione della coreferenza	Coreference		Coreference	ok
+Linguistica computazionale	Contare le parole:	Counting words			ok
+Linguistica computazionale	Linguistica dei corpora	Corpus linguistics		Corpus linguistics	ok
+Linguistica computazionale	Concordanze	Concordance	Concordanze	Concordance (publishing)	ok
+Linguistica computazionale	Parola chiave in contesto	Key Word in Context	Indice KWIC	Key Word in Context	ok
+Linguistica computazionale	Collocazioni	Collocation	Collocazione (linguistica)	Collocation	ok
+Linguistica computazionale	N-grammi	N-gram	N-gramma	N-gram	ok
+Linguistica computazionale	Linguistica quantitativa	Quantitative linguistics		Quantitative linguistics	ok
+Linguistica computazionale	Google Ngram Viewer	Google Ngram Viewer	Google Ngram Viewer	Google Books Ngram Viewer	ok
+Linguistica computazionale	Modelli:	Models			ok
+Linguistica computazionale	Modello linguistico	Language model		Language model	ok
+Linguistica computazionale	Semantica distribuzionale	Distributional semantics	Semantica distribuzionale	Distributional semantics	ok
+Linguistica computazionale	Vettori di parole	Word embedding	Word embedding	Word embedding	ok
+Linguistica computazionale	Grandi modelli linguistici	Large language model	Modello linguistico di grandi dimensioni	Large language model	ok
+Linguistica computazionale	Perplessità	Perplexity	Perplessità	Perplexity	ok
+Linguistica computazionale	Grammatica probabilistica	Probabilistic context-free grammar		Probabilistic context-free grammar	ok
+Linguistica computazionale	Voce:	Voice			ok
+Linguistica computazionale	Elaborazione del parlato	Speech processing		Speech processing	ok
+Linguistica computazionale	Riconoscimento vocale	Speech recognition	Riconoscimento vocale	Speech recognition	ok
+Linguistica computazionale	Sintesi vocale	Speech synthesis	Sintesi vocale	Speech synthesis	ok
+Linguistica computazionale	Riconoscimento del parlante	Speaker recognition	Riconoscimento del parlatore	Speaker recognition	ok
+Linguistica computazionale	Diarizzazione	Speaker diarisation		Speaker diarisation	ok
+Linguistica computazionale	Applicazioni:	Applications			ok
+Linguistica computazionale	Traduzione automatica	Machine translation	Traduzione automatica	Machine translation	ok
+Linguistica computazionale	Correttore ortografico	Spell checker	Controllo ortografico	Spell checker	ok
+Linguistica computazionale	Identificazione della lingua	Language identification		Language identification	ok
+Linguistica computazionale	Estrazione di informazioni	Information extraction	Estrazione dell'informazione	Information extraction	ok
+Linguistica computazionale	Generazione di testo	Natural language generation		Natural language generation	ok
+Linguistica computazionale	Sistemi di dialogo	Dialogue system		Dialogue system	ok
+Linguistica computazionale	Riassunto automatico	Automatic summarization		Automatic summarization	ok
+Lingue isolate	In Eurasia:	In Eurasia			ok
+Lingue isolate	Lingua basca	Basque	Lingua basca	Basque language	ok
+Lingue isolate	Burushaski	Burushaski	Lingua burushaski	Burushaski	ok
+Lingue isolate	Lingua ainu	Ainu	Lingua ainu	Ainu language	ok
+Lingue isolate	Lingua kusunda	Kusunda	Lingua kusunda	Kusunda language	ok
+Lingue isolate	Lingua nihali	Nihali	Lingua nihali	Nihali language	ok
+Lingue isolate	Lingua nivkh	Nivkh languages	Lingua nivch	Nivkh languages	ok
+Lingue isolate	In Africa:	In Africa			ok
+Lingue isolate	Lingua hadza	Hadza	Lingua hadza	Hadza language	ok
+Lingue isolate	Lingua sandawe	Sandawe	Lingua sandawe	Sandawe language	ok
+Lingue isolate	Bangime	Bangime		Bangime language	ok
+Lingue isolate	Lingua laal	Laal		Laal language	ok
+Lingue isolate	Lingua jalaa	Jalaa		Jalaa language	ok
+Lingue isolate	Lingua shabo	Shabo		Shabo language	ok
+Lingue isolate	Nel Nord e Centro America:	In North and Central America			ok
+Lingue isolate	Lingua purépecha	Purépecha	Lingua P'urhépecha	Purépecha language	ok
+Lingue isolate	Lingua zuni	Zuni	Lingua zuni	Zuni language	ok
+Lingue isolate	Lingua haida	Haida	Lingua haida	Haida language	ok
+Lingue isolate	Lingua kutenai	Kutenai		Kutenai language	ok
+Lingue isolate	Lingua seri	Seri		Seri language	ok
+Lingue isolate	Lingua huave	Huave	Lingua huave	Huave language	ok
+Lingue isolate	Lingua yuchi	Yuchi		Yuchi language	ok
+Lingue isolate	Lingua karok	Karuk		Karuk language	ok
+Lingue isolate	In Sud America:	In South America			ok
+Lingue isolate	Lingua mapudungun	Mapudungun	Lingua mapudungun	Mapudungun	ok
+Lingue isolate	Lingua warao	Warao	Lingua warao	Warao language	ok
+Lingue isolate	Lingua ticuna	Ticuna		Ticuna language	ok
+Lingue isolate	Lingua yámana	Yahgan		Yahgan language	ok
+Lingue isolate	Lingua kawésqar	Kawésqar		Kawésqar language	ok
+Lingue isolate	Lingua cofán	Cofán		Cofán language	ok
+Lingue isolate	Lingua cayubaba	Cayubaba		Cayubaba language	ok
+Lingue isolate	In Oceania:	In Oceania			ok
+Lingue isolate	Lingua tiwi	Tiwi	Lingua tiwi	Tiwi language	ok
+Lingue isolate	Lingua yele	Yele	Lingua yele	Yele language	ok
+Lingue isolate	Lingua kuot	Kuot		Kuot language	ok
+Lingue isolate	Lingua abinomn	Abinomn		Abinomn language	ok
+Lingue isolate	Nell'antichità:	In antiquity			ok
+Lingue isolate	Lingua sumera	Sumerian	Lingua sumera	Sumerian language	ok
+Lingue isolate	Lingua elamica	Elamite	Lingua elamica	Elamite language	ok
+Lingue isolate	Lingua hattica	Hattic	Lingua hattica	Hattic language	ok
+Lingue isolate	Lingua cassita	Kassite	Lingua cassita	Kassite language	ok
+Lingue isolate	Lingua iberica	Iberian	Lingua iberica	Iberian language	ok
+Lingue isolate	Lingua tartessica	Tartessian	Lingua tartessica	Tartessian language	ok
+Lingue isolate	Casi dubbi:	Doubtful cases			ok
+Lingue isolate	Lingue non classificate	Unclassified language	Lingua non classificata	Unclassified language	ok
+Lingue isolate	Popoli non contattati	Uncontacted peoples	Tribù mai contattate	Uncontacted peoples	ok
+Lingue isolate	Lingue dene-caucasiche	Dené–Caucasian languages	Lingue dene-caucasiche	Dené–Caucasian languages	ok
+Lingue isolate	Lingua sentinelese	Sentinelese	Lingua sentinellese	Sentinelese language	ok
+Lingue indoeuropee	Germaniche:	Germanic			ok
+Lingue indoeuropee	Lingue germaniche occidentali	West Germanic languages	Lingue germaniche occidentali	West Germanic languages	ok
+Lingue indoeuropee	Lingue germaniche settentrionali	North Germanic languages	Lingue germaniche settentrionali	North Germanic languages	ok
+Lingue indoeuropee	Lingue germaniche orientali	East Germanic languages	Lingue germaniche orientali	East Germanic languages	ok
+Lingue indoeuropee	Lingue anglo-frisoni	Anglo-Frisian languages	Lingue anglo-frisoni	Anglo-Frisian languages	ok
+Lingue indoeuropee	Italiche e romanze:	Italic and Romance			ok
+Lingue indoeuropee	Lingue italiche	Italic languages	Lingue italiche	Italic languages	ok
+Lingue indoeuropee	Lingue iberoromanze	Ibero-Romance languages	Lingue ibero-romanze	Iberian Romance languages	ok
+Lingue indoeuropee	Lingue galloromanze	Gallo-Romance languages	Lingue galloromanze	Gallo-Romance languages	ok
+Lingue indoeuropee	Lingue italo-dalmate	Italo-Dalmatian languages	Lingue italo-dalmate	Italo-Dalmatian languages	ok
+Lingue indoeuropee	Lingue romanze orientali	Eastern Romance languages	Lingue romanze orientali	Eastern Romance languages	ok
+Lingue indoeuropee	Lingue retoromanze	Rhaeto-Romance languages	Lingue retoromanze	Rhaeto-Romance languages	ok
+Lingue indoeuropee	Balto-slave:	Balto-Slavic			ok
+Lingue indoeuropee	Lingue balto-slave	Balto-Slavic languages	Lingue balto-slave	Balto-Slavic languages	ok
+Lingue indoeuropee	Lingue baltiche	Baltic languages	Lingue baltiche	Baltic languages	ok
+Lingue indoeuropee	Lingue slave orientali	East Slavic languages	Lingue slave orientali	East Slavic languages	ok
+Lingue indoeuropee	Lingue slave occidentali	West Slavic languages	Lingue slave occidentali	West Slavic languages	ok
+Lingue indoeuropee	Lingue slave meridionali	South Slavic languages	Lingue slave meridionali	South Slavic languages	ok
+Lingue indoeuropee	Indoiraniche:	Indo-Iranian			ok
+Lingue indoeuropee	Lingue indoiraniche	Indo-Iranian languages	Lingue indoiraniche	Indo-Iranian languages	ok
+Lingue indoeuropee	Lingue indoarie	Indo-Aryan languages	Lingue indoarie	Indo-Aryan languages	ok
+Lingue indoeuropee	Lingue iraniche	Iranian languages	Lingue iraniche	Iranian languages	ok
+Lingue indoeuropee	Lingue dardiche	Dardic languages	Lingue dardiche	Dardic languages	ok
+Lingue indoeuropee	Lingue nuristane	Nuristani languages	Lingue nuristane	Nuristani languages	ok
+Lingue indoeuropee	Celtiche e altri rami vivi:	Celtic and other living branches			ok
+Lingue indoeuropee	Lingue celtiche	Celtic languages	Lingue celtiche	Celtic languages	ok
+Lingue indoeuropee	Lingue elleniche	Hellenic languages	Lingue elleniche	Hellenic languages	ok
+Lingue indoeuropee	Lingua albanese	Albanian	Lingua albanese	Albanian language	ok
+Lingue indoeuropee	Lingua armena	Armenian	Lingua armena	Armenian language	ok
+Lingue indoeuropee	Rami estinti:	Extinct branches			ok
+Lingue indoeuropee	Lingue anatoliche	Anatolian languages	Lingue anatoliche	Anatolian languages	ok
+Lingue indoeuropee	Lingue tocarie	Tocharian languages	Lingue tocarie	Tocharian languages	ok
+Lingue indoeuropee	Lingua frigia	Phrygian	Lingua frigia	Phrygian language	ok
+Lingue indoeuropee	Lingua tracia	Thracian	Lingua tracica	Thracian language	ok
+Lingue indoeuropee	Lingua illirica	Illyrian	Lingua illirica	Illyrian language	ok
+Lingue indoeuropee	Lingua messapica	Messapic	Lingua messapica	Messapic language	ok
+Lingue indoeuropee	Lingua venetica	Venetic	Lingua venetica	Venetic language	ok
+Lingue indoeuropee	Origine e ricostruzione:	Origin and reconstruction			ok
+Lingue indoeuropee	Protoindoeuropeo	Proto-Indo-European	Lingua protoindoeuropea	Proto-Indo-European language	ok
+Lingue indoeuropee	Indoeuropeistica	Indo-European studies	Indoeuropeistica	Indo-European studies	ok
+Lingue indoeuropee	Lingue centum e satem	Centum and satem languages	Isoglossa centum-satem	Centum and satem languages	ok
+Lingue indoeuropee	Ipotesi kurganica	Kurgan hypothesis	Ipotesi kurganica	Steppe theory	ok
+Lingue indoeuropee	Ipotesi anatolica	Anatolian hypothesis	Ipotesi anatolica	Anatolian hypothesis	ok
+Lingue indoeuropee	Patria originaria indoeuropea	Proto-Indo-European homeland	Urheimat protoindoeuropea	Proto-Indo-European homeland	ok
+Lingue indoeuropee	Migrazioni indoeuropee	Indo-European migrations		Indo-European migrations	ok
+Lingue indoeuropee	Apofonia indoeuropea	Indo-European ablaut		Indo-European ablaut	ok
+Lingue uraliche	Baltofinniche:	Finnic			ok
+Lingue uraliche	Lingue baltofinniche	Finnic languages	Lingue baltofinniche	Finnic languages	ok
+Lingue uraliche	Lingua finlandese	Finnish	Lingua finlandese	Finnish language	ok
+Lingue uraliche	Lingua estone	Estonian	Lingua estone	Estonian language	ok
+Lingue uraliche	Lingua careliana	Karelian	Lingua careliana	Karelian language	ok
+Lingue uraliche	Lingua vepsa	Veps	Lingua vepsa	Veps language	ok
+Lingue uraliche	Lingua votica	Votic	Lingua votica	Votic language	ok
+Lingue uraliche	Lingua livone	Livonian	Lingua livone	Livonian language	ok
+Lingue uraliche	Lingua ingrica	Ingrian	Lingua ingrica	Ingrian language	ok
+Lingue uraliche	Sami:	Sámi			ok
+Lingue uraliche	Lingua sami settentrionale	Northern Sámi	Lingua sami settentrionale	Northern Sámi	ok
+Lingue uraliche	Lingua sami di Lule	Lule Sámi	Lingua sami di Lule	Lule Sámi	ok
+Lingue uraliche	Lingua sami meridionale	Southern Sámi	Lingua sami meridionale	Southern Sámi	ok
+Lingue uraliche	Lingua sami di Inari	Inari Sámi	Lingua sami di Inari	Inari Sámi language	ok
+Lingue uraliche	Lingua sami skolt	Skolt Sámi	Lingua sami skolt	Skolt Sámi	ok
+Lingue uraliche	Lingua sami di Kildin	Kildin Sámi	Lingua sami di Kildin	Kildin Sámi	ok
+Lingue uraliche	Volga e Urali:	Volga and Urals			ok
+Lingue uraliche	Lingua erza	Erzya	Lingua erza	Erzya language	ok
+Lingue uraliche	Lingua moksha	Moksha	Lingua mokša	Moksha language	ok
+Lingue uraliche	Lingue mari	Mari	Lingua mari	Mari language	ok
+Lingue uraliche	Lingue permiche	Permic languages	Lingue permiche	Permic languages	ok
+Lingue uraliche	Lingua komi	Komi	Lingua komi	Komi language	ok
+Lingue uraliche	Lingua udmurta	Udmurt	Lingua udmurta	Udmurt language	ok
+Lingue uraliche	Ugriche e samoiede:	Ugric and Samoyedic			ok
+Lingue uraliche	Lingue ugriche	Ugric languages	Lingue ugriche	Ugric languages	ok
+Lingue uraliche	Lingua chanty	Khanty languages	Lingua ostiaca	Khanty languages	ok
+Lingue uraliche	Lingua mansi	Mansi languages	Lingua vogula	Mansi languages	ok
+Lingue uraliche	Lingue samoiede	Samoyedic languages	Lingue samoiede	Samoyedic languages	ok
+Lingue uraliche	Lingue nenec	Nenets languages	Lingua nenec	Nenets languages	ok
+Lingue uraliche	Lingua nganasan	Nganasan	Lingua nganasan	Nganasan language	ok
+Lingue uraliche	Lingua selcupa	Selkup	Lingua selcupa	Selkup languages	ok
+Lingue uraliche	Altre lingue della Siberia:	Other languages of Siberia			ok
+Lingue uraliche	Lingue paleosiberiane	Paleo-Siberian languages	Lingue paleosiberiane	Paleo-Siberian languages	ok
+Lingue uraliche	Lingue ciukotko-kamciatke	Chukotko-Kamchatkan languages	Lingue ciukotko-kamciatke	Chukotko-Kamchatkan languages	ok
+Lingue uraliche	Lingua ciukcia	Chukchi	Lingua ciukcia	Chukchi language	ok
+Lingue uraliche	Lingue ienisseiane	Yeniseian languages	Lingue ienisseiane	Yeniseian languages	ok
+Lingue uraliche	Lingua ket	Ket	Lingua ket	Ket language	ok
+Lingue uraliche	Lingue jukaghire	Yukaghir languages	Lingue jukaghire	Yukaghir languages	ok
+Lingue uraliche	Origine e tratti comuni:	Origin and shared traits			ok
+Lingue uraliche	Protouralico	Proto-Uralic	Lingua proto-uralica	Proto-Uralic language	ok
+Lingue uraliche	Lingue ugrofinniche	Finno-Ugric languages	Lingue ugrofinniche	Finno-Ugric languages	ok
+Lingue uraliche	Gradazione consonantica	Consonant gradation	Gradazione consonantica	Consonant gradation	ok
+Lingue uraliche	Lingue uralo-siberiane	Uralo-Siberian languages		Uralo-Siberian languages	ok
+Lingue altaiche	Turche oghuz e karluk:	Oghuz and Karluk Turkic			ok
+Lingue altaiche	Lingue oghuz	Oghuz languages	Lingue oghuz	Oghuz languages	ok
+Lingue altaiche	Lingua gagauza	Gagauz	Lingua gagauza	Gagauz language	ok
+Lingue altaiche	Lingua turkmena	Turkmen	Lingua turkmena	Turkmen language	ok
+Lingue altaiche	Lingua qashqai	Qashqai	Lingua qashqai	Qashqai language	ok
+Lingue altaiche	Lingue karluk	Karluk languages		Karluk languages	ok
+Lingue altaiche	Lingua uzbeca	Uzbek	Lingua uzbeca	Uzbek language	ok
+Lingue altaiche	Lingua uigura	Uyghur	Lingua uigura	Uyghur language	ok
+Lingue altaiche	Lingua salar	Salar		Salar language	ok
+Lingue altaiche	Turche kipčak:	Kipchak Turkic			ok
+Lingue altaiche	Lingue kipčak	Kipchak languages	Lingue kipchak	Kipchak languages	ok
+Lingue altaiche	Lingua kazaka	Kazakh	Lingua kazaka	Kazakh language	ok
+Lingue altaiche	Lingua kirghisa	Kyrgyz	Lingua kirghisa	Kyrgyz language	ok
+Lingue altaiche	Lingua tatara	Tatar	Lingua tatara	Tatar language	ok
+Lingue altaiche	Lingua baschira	Bashkir	Lingua baschira	Bashkir language	ok
+Lingue altaiche	Lingua tatara di Crimea	Crimean Tatar	Lingua tatara di Crimea	Crimean Tatar language	ok
+Lingue altaiche	Lingua karakalpaka	Karakalpak	Lingua karakalpaka	Karakalpak language	ok
+Lingue altaiche	Lingua nogai	Nogai	Lingua nogai	Nogai language	ok
+Lingue altaiche	Turche del Volga e della Siberia:	Volga and Siberian Turkic			ok
+Lingue altaiche	Lingua ciuvascia	Chuvash	Lingua ciuvascia	Chuvash language	ok
+Lingue altaiche	Lingue oghur	Oghuric languages		Oghuric languages	ok
+Lingue altaiche	Lingue turche siberiane	Siberian Turkic languages		Siberian Turkic languages	ok
+Lingue altaiche	Lingua tuvana	Tuvan	Lingua tuvana	Tuvan language	ok
+Lingue altaiche	Lingua jakuta	Yakut	Lingua sacha	Yakut language	ok
+Lingue altaiche	Lingua chakassa	Khakas	Lingua chakassa	Khakas language	ok
+Lingue altaiche	Lingua dolgana	Dolgan		Dolgan language	ok
+Lingue altaiche	Mongoliche:	Mongolic			ok
+Lingue altaiche	Lingue mongoliche	Mongolic languages	Lingue mongoliche	Mongolic languages	ok
+Lingue altaiche	Lingua mongola	Mongolian	Lingua mongola	Mongolian language	ok
+Lingue altaiche	Lingua buriata	Buryat	Lingua buriata	Buryat language	ok
+Lingue altaiche	Lingua oirata	Oirat		Oirat language	ok
+Lingue altaiche	Calmucco	Kalmyk Oirat	Lingua calmucca	Kalmyk Oirat	ok
+Lingue altaiche	Medio mongolo	Middle Mongol		Middle Mongol	ok
+Lingue altaiche	Lingua daur	Dagur	Lingua daur	Dagur language	ok
+Lingue altaiche	Tunguse:	Tungusic			ok
+Lingue altaiche	Lingue tunguse	Tungusic languages	Lingue tunguse	Tungusic languages	ok
+Lingue altaiche	Lingua mancese	Manchu	Lingua mancese	Manchu language	ok
+Lingue altaiche	Lingua xibe	Xibe	Lingua xibe	Xibe language	ok
+Lingue altaiche	Lingua evenki	Evenki	Lingua evenki	Evenki language	ok
+Lingue altaiche	Lingua even	Even	Lingua even	Even language	ok
+Lingue altaiche	Lingua nanai	Nanai	Lingua nanai	Nanai language	ok
+Lingue altaiche	Lingua jurchen	Jurchen		Jurchen language	ok
+Lingue altaiche	Un'ipotesi discussa:	A disputed hypothesis			ok
+Lingue altaiche	Prototurco	Proto-Turkic		Proto-Turkic language	ok
+Lingue altaiche	Protomongolo	Proto-Mongolic		Proto-Mongolic language	ok
+Lingue altaiche	Lingue nipponiche	Japonic languages	Lingue nipponiche	Japonic languages	ok
+Lingue altaiche	Lingue coreaniche	Koreanic languages		Koreanic languages	ok
+Lingue altaiche	Lingue nostratiche	Nostratic languages	Lingue nostratiche	Nostratic languages	ok
+Lingue caucasiche	Cartveliche:	Kartvelian			ok
+Lingue caucasiche	Lingue cartveliche	Kartvelian languages	Lingue cartveliche	Kartvelian languages	ok
+Lingue caucasiche	Lingua georgiana	Georgian	Lingua georgiana	Georgian language	ok
+Lingue caucasiche	Lingua mingrelia	Mingrelian	Lingua mengrelia	Mingrelian language	ok
+Lingue caucasiche	Lingua laz	Laz	Lingua laz	Laz language	ok
+Lingue caucasiche	Lingua svan	Svan	Lingua svan	Svan language	ok
+Lingue caucasiche	Georgiano antico	Old Georgian	Lingua georgiana antica	Old Georgian	ok
+Lingue caucasiche	Nord-occidentali:	Northwest			ok
+Lingue caucasiche	Lingue caucasiche nordoccidentali	Northwest Caucasian languages	Lingue caucasiche nordoccidentali	Northwest Caucasian languages	ok
+Lingue caucasiche	Lingua abcasa	Abkhaz	Lingua abcasa	Abkhaz language	ok
+Lingue caucasiche	Lingua abaza	Abaza	Lingua abazina	Abaza language	ok
+Lingue caucasiche	Lingua adighè	Adyghe	Lingua adighè	Adyghe language	ok
+Lingue caucasiche	Lingua cabarda	Kabardian	Lingua cabarda	Kabardian language	ok
+Lingue caucasiche	Lingua ubykh	Ubykh	Lingua ubykh	Ubykh language	ok
+Lingue caucasiche	Nord-orientali:	Northeast			ok
+Lingue caucasiche	Lingue caucasiche nordorientali	Northeast Caucasian languages	Lingue caucasiche nordorientali	Northeast Caucasian languages	ok
+Lingue caucasiche	Lingua cecena	Chechen	Lingua cecena	Chechen language	ok
+Lingue caucasiche	Lingua inguscia	Ingush	Lingua inguscia	Ingush language	ok
+Lingue caucasiche	Lingua bats	Bats	Lingua bats	Bats language	ok
+Lingue caucasiche	Lingua avara	Avar	Lingua avara	Avar language	ok
+Lingue caucasiche	Lingua lak	Lak	Lingua lak	Lak language	ok
+Lingue caucasiche	Lingua lezgina	Lezgian	Lingua lesga	Lezgian language	ok
+Lingue caucasiche	Lingua tabassarana	Tabasaran	Lingua tabasarana	Tabasaran language	ok
+Lingue caucasiche	Suoni, scrittura e ipotesi:	Sounds writing and hypotheses			ok
+Lingue caucasiche	Lingue caucasiche settentrionali	North Caucasian languages	Lingue caucasiche settentrionali	North Caucasian languages	ok
+Lingue caucasiche	Consonanti eiettive	Ejective consonant	Consonante eiettiva	Ejective consonant	ok
+Lingue caucasiche	Ergatività	Ergative–absolutive alignment	Lingua ergativo-assolutiva	Ergative–absolutive alignment	ok
+Lingue caucasiche	Alfabeti georgiani	Georgian scripts	Alfabeti georgiani	Georgian scripts	ok
+Lingue caucasiche	Scrittura albanese caucasica	Caucasian Albanian script		Caucasian Albanian script	ok
+Lingue afroasiatiche	Semitiche:	Semitic			ok
+Lingue afroasiatiche	Lingue semitiche	Semitic languages	Lingue semitiche	Semitic languages	ok
+Lingue afroasiatiche	Lingua araba	Arabic	Lingua araba	Arabic	ok
+Lingue afroasiatiche	Lingua aramaica	Aramaic	Lingua aramaica	Aramaic	ok
+Lingue afroasiatiche	Lingua siriaca	Syriac	Lingua siriaca	Syriac language	ok
+Lingue afroasiatiche	Lingue neoaramaiche	Neo-Aramaic languages		Neo-Aramaic languages	ok
+Lingue afroasiatiche	Lingue cananee	Canaanite languages	Lingue cananaiche	Canaanite languages	ok
+Lingue afroasiatiche	Lingue etiosemitiche	Ethio-Semitic languages	Lingue semitiche dell'Etiopia	Ethio-Semitic languages	ok
+Lingue afroasiatiche	Lingue sudarabiche moderne	Modern South Arabian languages	Lingue sudarabiche moderne	Modern South Arabian	ok
+Lingue afroasiatiche	Cuscitiche:	Cushitic			ok
+Lingue afroasiatiche	Lingue cuscitiche	Cushitic languages	Lingue cuscitiche	Cushitic languages	ok
+Lingue afroasiatiche	Lingua oromo	Oromo	Lingua oromonica	Oromo language	ok
+Lingue afroasiatiche	Lingua somala	Somali	Lingua somala	Somali language	ok
+Lingue afroasiatiche	Lingua afar	Afar	Lingua afar	Afar language	ok
+Lingue afroasiatiche	Lingua begia	Beja	Lingua begia	Beja language	ok
+Lingue afroasiatiche	Lingua saho	Saho	Lingua saho	Saho language	ok
+Lingue afroasiatiche	Lingua sidamo	Sidama		Sidama language	ok
+Lingue afroasiatiche	Lingua iraqw	Iraqw		Iraqw language	ok
+Lingue afroasiatiche	Ciadiche:	Chadic			ok
+Lingue afroasiatiche	Lingue ciadiche	Chadic languages	Lingue ciadiche	Chadic languages	ok
+Lingue afroasiatiche	Lingua hausa	Hausa	Lingua hausa	Hausa language	ok
+Lingue afroasiatiche	Lingua kera	Kera		Kera language	ok
+Lingue afroasiatiche	Lingua bole	Bole		Bole language	ok
+Lingue afroasiatiche	Lingua mafa	Mafa		Mafa language	ok
+Lingue afroasiatiche	Lingua ngizim	Ngizim		Ngizim language	ok
+Lingue afroasiatiche	Altri rami:	Other branches			ok
+Lingue afroasiatiche	Lingue berbere	Berber languages	Lingua berbera	Berber languages	ok
+Lingue afroasiatiche	Lingua egizia	Egyptian	Lingua egizia	Egyptian language	ok
+Lingue afroasiatiche	Lingua copta	Coptic	Lingua copta	Coptic language	ok
+Lingue afroasiatiche	Lingue omotiche	Omotic languages	Lingue omotiche	Omotic languages	ok
+Lingue afroasiatiche	Lingua wolaitta	Wolaitta		Wolaytta language	ok
+Lingue afroasiatiche	Origine e tratti comuni:	Origin and shared traits			ok
+Lingue afroasiatiche	Protoafroasiatico	Proto-Afroasiatic		Proto-Afroasiatic language	ok
+Lingue afroasiatiche	Patria originaria afroasiatica	Afroasiatic homeland		Proto-Afroasiatic homeland	ok
+Lingue afroasiatiche	Radice consonantica	Semitic root		Semitic root	ok
+Lingue afroasiatiche	Plurale fratto	Broken plural	Plurale fratto	Broken plural	ok
+Lingue afroasiatiche	Consonanti enfatiche	Emphatic consonant		Emphatic consonant	ok
+Lingue nilo-sahariane	Nilotiche:	Nilotic			ok
+Lingue nilo-sahariane	Lingue nilotiche	Nilotic languages	Lingue nilotiche	Nilotic languages	ok
+Lingue nilo-sahariane	Lingua dinka	Dinka		Dinka language	ok
+Lingue nilo-sahariane	Lingua nuer	Nuer	Lingua nuer	Nuer language	ok
+Lingue nilo-sahariane	Lingua luo	Dholuo		Dholuo	ok
+Lingue nilo-sahariane	Lingua masai	Maasai	Lingua masai	Maasai language	ok
+Lingue nilo-sahariane	Lingue kalenjin	Kalenjin		Nandi–Markweta languages	ok
+Lingue nilo-sahariane	Lingua turkana	Turkana		Turkana language	ok
+Lingue nilo-sahariane	Lingua shilluk	Shilluk		Shilluk language	ok
+Lingue nilo-sahariane	Sahariane:	Saharan			ok
+Lingue nilo-sahariane	Lingue sahariane	Saharan languages	Lingue sahariane	Saharan languages	ok
+Lingue nilo-sahariane	Lingua kanuri	Kanuri	Lingua kanuri	Kanuri language	ok
+Lingue nilo-sahariane	Lingua kanembu	Kanembu		Kanembu language	ok
+Lingue nilo-sahariane	Lingua tedaga	Tedaga		Teda language	ok
+Lingue nilo-sahariane	Lingua dazaga	Dazaga		Daza language	ok
+Lingue nilo-sahariane	Lingua zaghawa	Zaghawa	Lingua zaghawa	Zaghawa language	ok
+Lingue nilo-sahariane	Nubiane e della valle del Nilo:	Nubian and Nile Valley			ok
+Lingue nilo-sahariane	Lingue nubiane	Nubian languages	Lingue nubiane	Nubian languages	ok
+Lingue nilo-sahariane	Lingua nubiana antica	Old Nubian	Lingua nubiana antica	Old Nubian	ok
+Lingue nilo-sahariane	Lingua nobiin	Nobiin	Lingua nobiin	Nobiin	ok
+Lingue nilo-sahariane	Lingua dongolawi	Dongolawi	Lingua andaandi	Dongolawi language	ok
+Lingue nilo-sahariane	Lingua meroitica	Meroitic		Meroitic language	ok
+Lingue nilo-sahariane	Songhai e Sudan centrale:	Songhay and Central Sudanic			ok
+Lingue nilo-sahariane	Lingue songhai	Songhay languages	Lingue songhay	Songhay languages	ok
+Lingue nilo-sahariane	Lingua zarma	Zarma		Zarma language	ok
+Lingue nilo-sahariane	Lingue sudaniche centrali	Central Sudanic languages	Lingue sudaniche centrali	Central Sudanic languages	ok
+Lingue nilo-sahariane	Lingua lugbara	Lugbara		Lugbara language	ok
+Lingue nilo-sahariane	Lingua mangbetu	Mangbetu		Mangbetu language	ok
+Lingue nilo-sahariane	Lingua sara	Sara languages		Sara languages	ok
+Lingue nilo-sahariane	Ai margini della famiglia:	At the edges of the family			ok
+Lingue nilo-sahariane	Lingua fur	Fur	Lingue fur	Fur language	ok
+Lingue nilo-sahariane	Lingua kunama	Kunama	Lingua cunama	Kunama language	ok
+Lingue nilo-sahariane	Lingue maban	Maban languages		Maban languages	ok
+Lingue nilo-sahariane	Lingua gumuz	Gumuz		Gumuz language	ok
+Lingue nilo-sahariane	Lingue kadu	Kadu languages		Kadu languages	ok
+Lingue khoisan	Khoe:	Khoe			ok
+Lingue khoisan	Lingue khoe	Khoe languages	Lingue khoe	Khoe languages	ok
+Lingue khoisan	Lingua khoekhoe	Khoekhoe	Lingua nama	Khoekhoe language	ok
+Lingue khoisan	Lingua naro	Naro	Lingua naro	Naro language	ok
+Lingue khoisan	Lingua khoemana	Khoemana	Lingua korana	Khoemana	ok
+Lingue khoisan	Kx'a e tuu:	Kx'a and Tuu			ok
+Lingue khoisan	Lingue kx'a	Kxʼa languages		Kxʼa languages	ok
+Lingue khoisan	Lingue !kung	ǃKung languages	Lingua ǃkung	ǃKung languages	ok
+Lingue khoisan	Lingua ju'hoan	Juǀʼhoan	Lingua juǀ'hoan	Juǀʼhoan language	ok
+Lingue khoisan	Lingue tuu	Tuu languages	Lingue tuu	Tuu languages	ok
+Lingue khoisan	Lingua taa	Taa	Lingua ǃxóõ	Taa language	ok
+Lingue khoisan	Lingua n'uu	Nǁng	Lingua nǀu	Nǁng language	ok
+Lingue khoisan	Lingua xam	ǀXam	Lingua ǀxam	ǀXam language	ok
+Lingue khoisan	Africa orientale:	East Africa			ok
+Lingue khoisan	Lingua sandawe	Sandawe	Lingua sandawe	Sandawe language	ok
+Lingue khoisan	Lingua hadza	Hadza	Lingua hadza	Hadza language	ok
+Lingue khoisan	Popolo hadza	Hadza people	Hadza	Hadza people	ok
+Lingue khoisan	Clic:	Clicks			ok
+Lingue khoisan	Consonanti clic	Click consonant	Consonante clic	Click consonant	ok
+Lingue khoisan	Clic bilabiali	Bilabial click	Clic bilabiale	Bilabial click	ok
+Lingue khoisan	Clic dentali	Dental click	Clic dentale	Dental click	ok
+Lingue khoisan	Clic alveolari	Alveolar click		Alveolar click	ok
+Lingue khoisan	Clic palatali	Palatal click		Palatal click	ok
+Lingue khoisan	Clic laterali	Lateral click		Lateral click	ok
+Lingue khoisan	Lettere dei clic	Click letter		Click letter	ok
+Lingue khoisan	Chi le parla:	Who speaks them			ok
+Lingue khoisan	San	San people	San (popolo)	San peoples	ok
+Lingue khoisan	Khoekhoe	Khoekhoe	Khoi	Khoekhoe	ok
+Lingue khoisan	Popolo nama	Nama people	Nama	Nama people	ok
+Lingue del Nord America	Algiche:	Algic			ok
+Lingue del Nord America	Lingue algiche	Algic languages	Lingue algiche	Algic languages	ok
+Lingue del Nord America	Lingue algonchine	Algonquian languages	Lingue algonchine	Algonquian languages	ok
+Lingue del Nord America	Lingua cree	Cree	Lingua cree	Cree language	ok
+Lingue del Nord America	Lingua ojibwe	Ojibwe	Lingua ojibwe	Ojibwe language	ok
+Lingue del Nord America	Lingua piedi neri	Blackfoot	Lingua piedi neri	Blackfoot language	ok
+Lingue del Nord America	Lingua cheyenne	Cheyenne	Lingua cheyenne	Cheyenne language	ok
+Lingue del Nord America	Lingua mi'kmaq	Mi'kmaq	Lingua micmac	Miꞌkmaq language	ok
+Lingue del Nord America	Lingua massachusett	Massachusett		Massachusett language	ok
+Lingue del Nord America	Irochesi e sioux:	Iroquoian and Siouan			ok
+Lingue del Nord America	Lingue irochesi	Iroquoian languages	Lingue irochesi	Iroquoian languages	ok
+Lingue del Nord America	Lingua cherokee	Cherokee	Lingua cherokee	Cherokee language	ok
+Lingue del Nord America	Lingua mohawk	Mohawk		Mohawk language	ok
+Lingue del Nord America	Lingua seneca	Seneca	Lingua seneca	Seneca language	ok
+Lingue del Nord America	Lingue siouan	Siouan languages		Siouan languages	ok
+Lingue del Nord America	Lingua lakota	Lakota	Lingua lakota	Lakota language	ok
+Lingue del Nord America	Lingua dakota	Dakota	Lingua dakota	Dakota language	ok
+Lingue del Nord America	Lingua crow	Crow		Crow language	ok
+Lingue del Nord America	Na-dene:	Na-Dene			ok
+Lingue del Nord America	Lingue na-dene	Na-Dene languages	Lingue na-dene	Na-Dene languages	ok
+Lingue del Nord America	Lingue athabaska	Athabaskan languages	Lingue athabaska	Athabaskan languages	ok
+Lingue del Nord America	Lingua navajo	Navajo	Lingua navajo	Navajo language	ok
+Lingue del Nord America	Lingue athabaska meridionali	Southern Athabaskan languages	Lingue apache	Southern Athabaskan languages	ok
+Lingue del Nord America	Lingua tlingit	Tlingit	Lingua tlingit	Tlingit language	ok
+Lingue del Nord America	Lingua gwich'in	Gwichʼin	Lingua gwich'in	Gwichʼin language	ok
+Lingue del Nord America	Lingua chipewyan	Chipewyan	Lingua chipewyan	Chipewyan language	ok
+Lingue del Nord America	Eschimo-aleutine:	Eskaleut			ok
+Lingue del Nord America	Lingue eschimo-aleutine	Eskaleut languages	Lingue eschimo-aleutine	Eskaleut languages	ok
+Lingue del Nord America	Lingue inuit	Inuit languages	Lingua inuit	Inuit languages	ok
+Lingue del Nord America	Lingua groenlandese	Greenlandic	Lingua groenlandese	Greenlandic language	ok
+Lingue del Nord America	Lingua inupiaq	Iñupiaq	Lingua inupiaq	Iñupiaq language	ok
+Lingue del Nord America	Inuktitut	Inuktitut	Lingua inuktitut	Inuktitut	ok
+Lingue del Nord America	Lingua yupik centrale	Central Alaskan Yupʼik		Central Alaskan Yupʼik	ok
+Lingue del Nord America	Lingua aleutina	Aleut	Lingua aleutina	Aleut language	ok
+Lingue del Nord America	Sud-est e pianure:	Southeast and Plains			ok
+Lingue del Nord America	Lingue muskogee	Muskogean languages	Lingue muskogean	Muskogean languages	ok
+Lingue del Nord America	Lingua choctaw	Choctaw		Choctaw language	ok
+Lingue del Nord America	Lingua creek	Muscogee	Lingua creek	Muscogee language	ok
+Lingue del Nord America	Lingue caddoan	Caddoan languages	Lingue caddoan	Caddoan languages	ok
+Lingue del Nord America	Lingua kiowa	Kiowa		Kiowa language	ok
+Lingue del Nord America	Lingua osage	Osage		Osage language	ok
+Lingue del Nord America	Sud-ovest e Grande Bacino:	Southwest and Great Basin			ok
+Lingue del Nord America	Lingue uto-azteche	Uto-Aztecan languages	Lingue uto-azteche	Uto-Aztecan languages	ok
+Lingue del Nord America	Lingua hopi	Hopi	Lingua hopi	Hopi language	ok
+Lingue del Nord America	Lingua shoshoni	Shoshoni		Shoshoni language	ok
+Lingue del Nord America	Lingua comanche	Comanche	Lingua comanche	Comanche language	ok
+Lingue del Nord America	Lingua o'odham	Oʼodham	Lingua o'odham	Oʼodham language	ok
+Lingue del Nord America	Lingue yuman-cochimí	Yuman–Cochimí languages	Lingue yumane	Yuman–Cochimí languages	ok
+Lingue del Nord America	Lingue keres	Keresan languages	Lingue keres	Keres language	ok
+Lingue del Nord America	Costa del Pacifico:	Pacific coast			ok
+Lingue del Nord America	Lingue salish	Salishan languages	Lingue salish	Salishan languages	ok
+Lingue del Nord America	Lingue wakash	Wakashan languages	Lingue wakashan	Wakashan languages	ok
+Lingue del Nord America	Lingue penuti	Penutian languages	Lingue penuti	Penutian languages	ok
+Lingue del Nord America	Lingue hoka	Hokan languages	Lingue hokan	Hokan languages	ok
+Lingue del Nord America	Lingue tsimshian	Tsimshianic languages	Lingue tsimshian	Tsimshianic languages	ok
+Lingue del Nord America	Lingua nuu-chah-nulth	Nuu-chah-nulth		Nuu-chah-nulth language	ok
+Lingue del Nord America	Lingue chinook	Chinookan languages	Lingue chinook	Chinookan languages	ok
+Lingue mesoamericane	Uto-azteche:	Uto-Aztecan			ok
+Lingue mesoamericane	Lingua nahuatl	Nahuatl	Lingua nahuatl	Nahuatl	ok
+Lingue mesoamericane	Nahuatl classico	Classical Nahuatl	Lingua nahuatl classica	Classical Nahuatl	ok
+Lingue mesoamericane	Lingua pipil	Nawat		Nawat language	ok
+Lingue mesoamericane	Lingua huichol	Huichol		Huichol language	ok
+Lingue mesoamericane	Lingua cora	Cora		Cora language	ok
+Lingue mesoamericane	Lingua tarahumara	Tarahumara		Rarámuri language	ok
+Lingue mesoamericane	Lingua yaqui	Yaqui		Yaqui language	ok
+Lingue mesoamericane	Maya:	Mayan			ok
+Lingue mesoamericane	Lingue maya	Mayan languages	Lingue maya	Mayan languages	ok
+Lingue mesoamericane	Maya yucateco	Yucatec Maya	Lingua maya yucateca	Yucatec Maya language	ok
+Lingue mesoamericane	Lingua quiché	Kʼicheʼ	Lingua k'iche'	Kʼicheʼ language	ok
+Lingue mesoamericane	Lingua cakchiquel	Kaqchikel		Kaqchikel language	ok
+Lingue mesoamericane	Lingua kekchí	Qʼeqchiʼ		Qʼeqchiʼ language	ok
+Lingue mesoamericane	Lingua mam	Mam		Mam language	ok
+Lingue mesoamericane	Lingua tzotzil	Tzotzil	Lingua tzotzil	Tzotzil language	ok
+Lingue mesoamericane	Lingua huasteca	Huastec		Tének language	ok
+Lingue mesoamericane	Oto-mangue:	Oto-Manguean			ok
+Lingue mesoamericane	Lingue oto-mangue	Oto-Manguean languages	Lingue oto-mangue	Oto-Manguean languages	ok
+Lingue mesoamericane	Lingue zapoteche	Zapotec languages	Lingue zapoteche	Zapotec languages	ok
+Lingue mesoamericane	Lingue mixteche	Mixtec		Mixtec languages	ok
+Lingue mesoamericane	Lingua otomí	Otomi	Lingua otomí	Otomi language	ok
+Lingue mesoamericane	Lingua mazahua	Mazahua		Mazahua language	ok
+Lingue mesoamericane	Lingue mazateche	Mazatecan languages		Mazatecan languages	ok
+Lingue mesoamericane	Lingue chinanteche	Chinantecan languages		Chinantecan languages	ok
+Lingue mesoamericane	Altre famiglie:	Other families			ok
+Lingue mesoamericane	Lingue mixe-zoque	Mixe–Zoque languages	Lingue mixe-zoque	Mixe–Zoque languages	ok
+Lingue mesoamericane	Lingue totonache	Totonacan languages	Lingue totonacan	Totonacan languages	ok
+Lingue mesoamericane	Lingue misumalpan	Misumalpan languages	Lingue misumalpa	Misumalpan languages	ok
+Lingue mesoamericane	Lingua miskito	Miskito		Miskito language	ok
+Lingue mesoamericane	Lingua garifuna	Garifuna	Lingua garifuna	Garifuna language	ok
+Lingue mesoamericane	Lingue xinca	Xincan languages		Xincan languages	ok
+Lingue mesoamericane	Lingue lenca	Lencan languages		Lencan languages	ok
+Lingue mesoamericane	Area e scritture:	Area and scripts			ok
+Lingue mesoamericane	Area linguistica mesoamericana	Mesoamerican language area		Mesoamerican language area	ok
+Lingue mesoamericane	Scrittura maya	Maya script	Scrittura maya	Maya script	ok
+Lingue mesoamericane	Scrittura azteca	Aztec script	Scrittura azteca	Aztec script	ok
+Lingue mesoamericane	Scrittura zapoteca	Zapotec script		Zapotec script	ok
+Lingue mesoamericane	Codice fiorentino	Florentine Codex	Codice fiorentino	Florentine Codex	ok
+Lingue mesoamericane	Popol Vuh	Popol Vuh	Popol Vuh	Popol Vuh	ok
+Lingue del Sudamerica	Tupi:	Tupian			ok
+Lingue del Sudamerica	Lingue tupi	Tupian languages	Lingue tupi	Tupian languages	ok
+Lingue del Sudamerica	Lingue tupi-guaraní	Tupi–Guarani languages	Lingue tupi-guaraní	Tupi–Guarani languages	ok
+Lingue del Sudamerica	Lingua guaraní	Guarani	Lingua guaraní	Guarani language	ok
+Lingue del Sudamerica	Lingua tupi	Tupi	Lingua tupi antica	Tupi language	ok
+Lingue del Sudamerica	Nheengatu	Nheengatu	Lingua nheengatu	Nheengatu	ok
+Lingue del Sudamerica	Língua Geral	Língua Geral	Língua geral	General Language	ok
+Lingue del Sudamerica	Aruache e caribiche:	Arawakan and Cariban			ok
+Lingue del Sudamerica	Lingue aruache	Arawakan languages	Lingue arawak	Arawakan languages	ok
+Lingue del Sudamerica	Lingua wayuu	Wayuu		Wayuu language	ok
+Lingue del Sudamerica	Lingua taino	Taíno		Taíno language	ok
+Lingue del Sudamerica	Lingua asháninka	Asháninka		Asháninka language	ok
+Lingue del Sudamerica	Lingue caribiche	Cariban languages		Cariban languages	ok
+Lingue del Sudamerica	Lingua pemon	Pemon	Lingua pemon	Pemon language	ok
+Lingue del Sudamerica	Lingua lokono	Lokono		Lokono language	ok
+Lingue del Sudamerica	Ande:	Andes			ok
+Lingue del Sudamerica	Lingue quechua	Quechuan languages	Lingue quechua	Quechuan languages	ok
+Lingue del Sudamerica	Lingue aymara	Aymaran languages	Lingue aymara	Aymaran languages	ok
+Lingue del Sudamerica	Lingua jaqaru	Jaqaru		Jaqaru language	ok
+Lingue del Sudamerica	Lingue uru-chipaya	Uru–Chipaya languages		Uru–Chipaya languages	ok
+Lingue del Sudamerica	Lingua mochica	Mochica		Mochica language	ok
+Lingue del Sudamerica	Lingue chibcha	Chibchan languages	Lingue chibcha	Chibchan languages	ok
+Lingue del Sudamerica	Lingua muisca	Chibcha	Lingua chibcha	Muisca language	ok
+Lingue del Sudamerica	Lingue barbacoa	Barbacoan languages	Lingue barbacoan	Barbacoan languages	ok
+Lingue del Sudamerica	Amazzonia:	Amazonia			ok
+Lingue del Sudamerica	Lingue pano-tacana	Pano-Tacanan languages		Pano-Tacanan languages	ok
+Lingue del Sudamerica	Lingua shipibo	Shipibo		Shipibo–Konibo language	ok
+Lingue del Sudamerica	Lingue tucano	Tucanoan languages	Lingue tucano	Tucanoan languages	ok
+Lingue del Sudamerica	Lingue yanomami	Yanomaman languages		Yanomaman languages	ok
+Lingue del Sudamerica	Lingue jívaro	Jivaroan languages		Chicham languages	ok
+Lingue del Sudamerica	Lingua shuar	Shuar	Lingua shuar	Shuar language	ok
+Lingue del Sudamerica	Lingua pirahã	Pirahã		Pirahã language	ok
+Lingue del Sudamerica	Lingue nambikwara	Nambikwaran languages		Nambikwaran languages	ok
+Lingue del Sudamerica	Brasile orientale:	Eastern Brazil			ok
+Lingue del Sudamerica	Lingue macro-jê	Macro-Jê languages	Lingue macro-gê	Macro-Jê languages	ok
+Lingue del Sudamerica	Lingue jê	Jê languages	Lingue gê	Jê languages	ok
+Lingue del Sudamerica	Lingua kaingang	Kaingang	Lingue kaingang	Kaingang language	ok
+Lingue del Sudamerica	Lingua xavante	Xavante	Lingua xavánte	Xavante language	ok
+Lingue del Sudamerica	Lingua bororo	Bororo	Lingua bororo	Bororo language	ok
+Lingue del Sudamerica	Chaco e Cono Sud:	Chaco and Southern Cone			ok
+Lingue del Sudamerica	Lingue guaicurú	Guaicuruan languages		Guaicuruan languages	ok
+Lingue del Sudamerica	Lingue mataco	Matacoan languages		Mataguayan languages	ok
+Lingue del Sudamerica	Lingue chon	Chonan languages	Lingue chon	Chonan languages	ok
+Lingue del Sudamerica	Lingua tehuelche	Tehuelche		Tehuelche language	ok
+Lingue del Sudamerica	Lingua ona	Selkʼnam		Selkʼnam language	ok
+Lingue del Sudamerica	Lingua toba	Toba Qom		Toba Qom language	ok
+Lingue austronesiane	Taiwan:	Taiwan			ok
+Lingue austronesiane	Lingue formosane	Formosan languages	Lingue formosane	Formosan languages	ok
+Lingue austronesiane	Lingua amis	Amis	Lingua amis	Amis language	ok
+Lingue austronesiane	Lingua atayal	Atayal	Lingua atayal	Atayal language	ok
+Lingue austronesiane	Lingua paiwan	Paiwan	Lingua paiwan	Paiwan language	ok
+Lingue austronesiane	Lingua bunun	Bunun	Lingua bunun	Bunun language	ok
+Lingue austronesiane	Filippine:	Philippines			ok
+Lingue austronesiane	Lingue filippine	Philippine languages	Lingue filippine	Philippine languages	ok
+Lingue austronesiane	Lingua filippina	Filipino	Lingua filippina	Filipino language	ok
+Lingue austronesiane	Lingua tagalog	Tagalog	Lingua tagalog	Tagalog language	ok
+Lingue austronesiane	Lingua cebuana	Cebuano	Lingua cebuana	Cebuano language	ok
+Lingue austronesiane	Lingua ilocana	Ilocano	Lingua ilocana	Ilocano language	ok
+Lingue austronesiane	Lingua hiligaynon	Hiligaynon	Lingua hiligaynon	Hiligaynon language	ok
+Lingue austronesiane	Lingua kapampangan	Kapampangan	Lingua kapampangan	Kapampangan language	ok
+Lingue austronesiane	Lingua waray	Waray	Lingua waray-waray	Waray language	ok
+Lingue austronesiane	Indonesia e Madagascar:	Indonesia and Madagascar			ok
+Lingue austronesiane	Lingua giavanese	Javanese	Lingua giavanese	Javanese language	ok
+Lingue austronesiane	Lingua sundanese	Sundanese	Lingua sundanese	Sundanese language	ok
+Lingue austronesiane	Lingua madurese	Madurese	Lingua madurese	Madurese language	ok
+Lingue austronesiane	Lingua balinese	Balinese	Lingua balinese	Balinese language	ok
+Lingue austronesiane	Lingua accinese	Acehnese	Lingua aceh	Acehnese language	ok
+Lingue austronesiane	Lingua bugi	Buginese	Lingua buginese	Buginese language	ok
+Lingue austronesiane	Lingue batak	Batak languages	Lingue batak	Batak languages	ok
+Lingue austronesiane	Lingua malgascia	Malagasy	Lingua malgascia	Malagasy language	ok
+Lingue austronesiane	Micronesia:	Micronesia			ok
+Lingue austronesiane	Lingua chamorro	Chamorro	Lingua chamorro	Chamorro language	ok
+Lingue austronesiane	Lingua gilbertese	Kiribati	Lingua gilbertese	Kiribati language	ok
+Lingue austronesiane	Lingua marshallese	Marshallese	Lingua marshallese	Marshallese language	ok
+Lingue austronesiane	Lingua palauana	Palauan	Lingua palauana	Palauan language	ok
+Lingue austronesiane	Lingua chuukese	Chuukese	Lingua chuukese	Chuukese language	ok
+Lingue austronesiane	Lingua pohnpeiana	Pohnpeian	Lingua pohnpeiana	Pohnpeian language	ok
+Lingue austronesiane	Lingua nauruana	Nauruan	Lingua nauruana	Nauruan language	ok
+Lingue austronesiane	Lingua yapese	Yapese	Lingua yapese	Yapese language	ok
+Lingue austronesiane	Melanesia:	Melanesia			ok
+Lingue austronesiane	Lingue oceaniche	Oceanic languages	Lingue oceaniche	Oceanic languages	ok
+Lingue austronesiane	Lingua figiana	Fijian	Lingua figiana	Fijian language	ok
+Lingue austronesiane	Lingua hiri motu	Hiri Motu	Lingua hiri motu	Hiri Motu	ok
+Lingue austronesiane	Lingua motu	Motu		Motu language	ok
+Lingue austronesiane	Lingue della Nuova Caledonia	New Caledonian languages	Lingue canache	New Caledonian languages	ok
+Lingue austronesiane	Lingua drehu	Drehu		Drehu language	ok
+Lingue austronesiane	Lingua rotumana	Rotuman	Lingua rotumana	Rotuman language	ok
+Lingue austronesiane	Polinesia:	Polynesia			ok
+Lingue austronesiane	Lingue polinesiane	Polynesian languages	Lingue polinesiane	Polynesian languages	ok
+Lingue austronesiane	Lingua samoana	Samoan	Lingua samoana	Samoan language	ok
+Lingue austronesiane	Lingua tongana	Tongan	Lingua tongana	Tongan language	ok
+Lingue austronesiane	Lingua tahitiana	Tahitian	Lingua tahitiana	Tahitian language	ok
+Lingue austronesiane	Lingua tuvaluana	Tuvaluan	Lingua tuvaluana	Tuvaluan language	ok
+Lingue austronesiane	Lingua māori	Māori	Lingua maori	Māori language	ok
+Lingue austronesiane	Lingua hawaiana	Hawaiian	Lingua hawaiana	Hawaiian language	ok
+Lingue austronesiane	Lingua rapa nui	Rapa Nui	Lingua rapanui	Rapa Nui language	ok
+Lingue austronesiane	Origine e tratti comuni:	Origin and shared traits			ok
+Lingue austronesiane	Protoaustronesiano	Proto-Austronesian	Lingua proto-austronesiana	Proto-Austronesian language	ok
+Lingue austronesiane	Lingue maleo-polinesiache	Malayo-Polynesian languages	Lingue maleo-polinesiache	Malayo-Polynesian languages	ok
+Lingue austronesiane	Protooceanico	Proto-Oceanic	Protooceanico	Proto-Oceanic language	ok
+Lingue austronesiane	Allineamento austronesiano	Symmetrical voice		Symmetrical voice	ok
+Lingue austronesiane	Reduplicazione	Reduplication	Raddoppiamento (linguistica)	Reduplication	ok
+Lingue papuane	Trans-Nuova Guinea:	Trans–New Guinea			ok
+Lingue papuane	Lingue trans-Nuova Guinea	Trans–New Guinea languages	Lingue trans-Nuova Guinea	Trans–New Guinea languages	ok
+Lingue papuane	Lingua enga	Enga	Lingua enga	Enga language	ok
+Lingue papuane	Lingua huli	Huli		Huli language	ok
+Lingue papuane	Lingua melpa	Melpa		Melpa language	ok
+Lingue papuane	Lingue dani	Dani languages		Baliem Valley languages	ok
+Lingue papuane	Lingua ekari	Ekari		Ekari language	ok
+Lingue papuane	Lingue asmat	Asmat		Asmat languages	ok
+Lingue papuane	Sepik e costa nord:	Sepik and north coast			ok
+Lingue papuane	Lingue sepik	Sepik languages		Sepik languages	ok
+Lingue papuane	Lingua iatmul	Iatmul		Iatmul language	ok
+Lingue papuane	Lingua yimas	Yimas		Yimas language	ok
+Lingue papuane	Lingue torricelli	Torricelli languages	Lingue torricelli	Torricelli languages	ok
+Lingue papuane	Lingue skou	Skou languages		Skou languages	ok
+Lingue papuane	Lingue ramu	Ramu languages		Ramu languages	ok
+Lingue papuane	Ovest e Timor:	West and Timor			ok
+Lingue papuane	Lingue papuane occidentali	West Papuan languages	Lingue di Papua occidentale	West Papuan languages	ok
+Lingue papuane	Lingue halmahera settentrionali	North Halmahera languages		North Halmahera languages	ok
+Lingue papuane	Lingua ternate	Ternate	Lingua ternateana	Ternate language	ok
+Lingue papuane	Lingua bunak	Bunak		Bunak language	ok
+Lingue papuane	Lingua makasae	Makasae		Makasae language	ok
+Lingue papuane	Lingua fataluku	Fataluku		Fataluku language	ok
+Lingue papuane	Isole orientali:	Eastern islands			ok
+Lingue papuane	Lingue papuane orientali	East Papuan languages	Lingue papuasiche orientali	East Papuan languages	ok
+Lingue papuane	Lingua rotokas	Rotokas	Lingua rotokas	Rotokas language	ok
+Lingue papuane	Lingue baining	Baining languages		Baining languages	ok
+Lingue papuane	Lingua kuot	Kuot		Kuot language	ok
+Lingue papuane	Lingua yele	Yele	Lingua yele	Yele language	ok
+Lingue papuane	Lingua savosavo	Savosavo		Savosavo language	ok
+Lingue papuane	Contesto e tratti:	Context and traits			ok
+Lingue papuane	Lingue della Papua Nuova Guinea	Languages of Papua New Guinea		Languages of Papua New Guinea	ok
+Lingue papuane	Switch-reference	Switch-reference		Switch-reference	ok
+Lingue papuane	Tok pisin	Tok Pisin	Lingua tok pisin	Tok Pisin	ok
+Lingue papuane	Verbi seriali	Serial verb construction		Serial verb construction	ok
+Lingue australiane	Pama-nyunga del centro e dell'ovest:	Central and western Pama–Nyungan			ok
+Lingue australiane	Lingue pama-nyunga	Pama–Nyungan languages	Lingue pama-nyunga	Pama–Nyungan languages	ok
+Lingue australiane	Lingua warlpiri	Warlpiri	Lingua warlpiri	Warlpiri language	ok
+Lingue australiane	Lingue arrernte	Arrernte	Lingua arrernte	Arrernte language	ok
+Lingue australiane	Lingua del Deserto occidentale	Western Desert		Western Desert language	ok
+Lingue australiane	Pitjantjatjara	Pitjantjatjara dialect	Lingua pitjantjatjara	Pitjantjatjara dialect	ok
+Lingue australiane	Lingua noongar	Noongar		Noongar language	ok
+Lingue australiane	Lingua kaurna	Kaurna		Kaurna language	ok
+Lingue australiane	Pama-nyunga del nord e dell'est:	Northern and eastern Pama–Nyungan			ok
+Lingue australiane	Lingue yolŋu	Yolŋu languages	Yolŋu Matha	Yolŋu languages	ok
+Lingue australiane	Lingua dyirbal	Dyirbal	Lingua dyirbal	Dyirbal language	ok
+Lingue australiane	Lingua guugu yimithirr	Guugu Yimithirr		Guugu Yimithirr language	ok
+Lingue australiane	Lingua wiradjuri	Wiradjuri		Wiradjuri language	ok
+Lingue australiane	Lingua gamilaraay	Gamilaraay		Gamilaraay language	ok
+Lingue australiane	Kala Lagaw Ya	Kala Lagaw Ya		Kalaw Lagaw Ya	ok
+Lingue australiane	Lingua dharug	Dharug	Lingua Dharug	Dharug language	ok
+Lingue australiane	Altre famiglie del nord:	Other northern families			ok
+Lingue australiane	Lingua tiwi	Tiwi	Lingua tiwi	Tiwi language	ok
+Lingue australiane	Lingua murrinh-patha	Murrinh-patha		Murrinh-patha language	ok
+Lingue australiane	Bininj Kunwok	Bininj Kunwok		Bininj Kunwok	ok
+Lingue australiane	Lingue gunwinyguane	Gunwinyguan languages	Lingue gunwinyguan	Gunwinyguan languages	ok
+Lingue australiane	Lingue nyulnyul	Nyulnyulan languages	Lingue nyulnyulan	Nyulnyulan languages	ok
+Lingue australiane	Lingue bunuba	Bunuban languages	Lingue bunaban	Bunuban languages	ok
+Lingue australiane	Tasmania:	Tasmania			ok
+Lingue australiane	Lingue tasmaniane	Tasmanian languages	Lingua tasmaniana	Tasmanian languages	ok
+Lingue australiane	Palawa kani	Palawa kani		Palawa kani	ok
+Lingue australiane	Aborigeni tasmaniani	Aboriginal Tasmanians	Aborigeni della Tasmania	Aboriginal Tasmanians	ok
+Lingue australiane	Lingue nate dal contatto:	Contact languages			ok
+Lingue australiane	Kriol australiano	Australian Kriol		Australian Kriol	ok
+Lingue australiane	Creolo dello stretto di Torres	Torres Strait Creole		Torres Strait Creole	ok
+Lingue australiane	Inglese aborigeno australiano	Australian Aboriginal English		Australian Aboriginal English	ok
+Lingue australiane	Warlpiri leggero	Light Warlpiri		Light Warlpiri	ok
+Lingue australiane	Gurindji kriol	Gurindji Kriol		Gurindji Kriol language	ok
+Lingue australiane	Parola e cultura:	Speech and culture			ok
+Lingue australiane	Lingue di evitamento	Avoidance speech	Lingua della suocera	Avoidance speech	ok
+Lingue australiane	Damin	Damin		Damin	ok
+Lingue australiane	Lingue dei segni aborigene	Australian Aboriginal sign languages		Australian Aboriginal sign languages	ok
+Lingue australiane	Vie dei canti	Songline		Songline	ok
+Lingue australiane	Bastoni messaggio	Message stick		Message stick	ok
+Scritture brahmi	Origini e principi:	Origins and principles			ok
+Scritture brahmi	Brahmi	Brahmi script	Alfabeto brahmi	Brahmi script	ok
+Scritture brahmi	Kharosthi	Kharosthi	Kharoṣṭhī	Kharosthi	ok
+Scritture brahmi	Scrittura gupta	Gupta script		Gupta script	ok
+Scritture brahmi	Editti di Ashoka	Edicts of Ashoka	Editti di Aśoka	Edicts of Ashoka	ok
+Scritture brahmi	Abugida	Abugida	Alfasillabario	Abugida	ok
+Scritture brahmi	Vocale inerente	Inherent vowel	Vocale intrinseca	Inherent vowel	ok
+Scritture brahmi	Virama	Virama	Virama	Virama	ok
+Scritture brahmi	India settentrionale:	Northern India			ok
+Scritture brahmi	Devanagari	Devanagari	Alfabeto devanagari	Devanagari	ok
+Scritture brahmi	Scrittura bengalese-assamese	Bengali–Assamese script		Bengali–Assamese script	ok
+Scritture brahmi	Gurmukhi	Gurmukhi	Alfabeto gurmukhi	Gurmukhi	ok
+Scritture brahmi	Alfabeto gujarati	Gujarati script	Alfasillabario gujarātī	Gujarati script	ok
+Scritture brahmi	Alfabeto oriya	Odia script	Scrittura odia	Odia script	ok
+Scritture brahmi	Scrittura nāgarī	Nāgarī script		Nāgarī script	ok
+Scritture brahmi	Scrittura śāradā	Sharada script		Sharada script	ok
+Scritture brahmi	Scrittura modi	Modi script		Modi script	ok
+Scritture brahmi	India meridionale e Sri Lanka:	Southern India and Sri Lanka			ok
+Scritture brahmi	Alfabeto tamil	Tamil script	Scrittura tamil	Tamil script	ok
+Scritture brahmi	Alfabeto telugu	Telugu script	Scrittura telugu	Telugu script	ok
+Scritture brahmi	Alfabeto kannada	Kannada script	Scrittura kannaḍa	Kannada script	ok
+Scritture brahmi	Alfabeto malayalam	Malayalam script	Alfabeto malayāḷaṁ	Malayalam script	ok
+Scritture brahmi	Alfabeto singalese	Sinhala script	Alfabeto singalese	Sinhala script	ok
+Scritture brahmi	Alfabeto grantha	Grantha script		Grantha script	ok
+Scritture brahmi	Vatteluttu	Vatteluttu	Vatteluttu	Vatteluttu	ok
+Scritture brahmi	Himalaya e Asia centrale:	Himalaya and Central Asia			ok
+Scritture brahmi	Alfabeto tibetano	Tibetan script	Alfabeto tibetano	Tibetan script	ok
+Scritture brahmi	Alfabeto siddham	Siddhaṃ script	Alfabeto siddham	Siddhaṃ script	ok
+Scritture brahmi	Scrittura 'phags-pa	ʼPhags-pa script	Scrittura ʼPhags-pa	ʼPhags-pa script	ok
+Scritture brahmi	Scrittura lepcha	Lepcha script		Lepcha script	ok
+Scritture brahmi	Scrittura limbu	Limbu script		Limbu script	ok
+Scritture brahmi	Scrittura meitei	Meitei script		Meitei script	ok
+Scritture brahmi	Scrittura ranjana	Ranjana script		Ranjana script	ok
+Scritture brahmi	Indocina:	Mainland Southeast Asia			ok
+Scritture brahmi	Scrittura birmana	Mon–Burmese script	Scrittura birmana	Mon–Burmese script	ok
+Scritture brahmi	Alfabeto khmer	Khmer script	Alfabeto khmer	Khmer script	ok
+Scritture brahmi	Alfabeto thailandese	Thai script	Alfabeto thailandese	Thai script	ok
+Scritture brahmi	Alfabeto lao	Lao script	Alfabeto laotiano	Lao script	ok
+Scritture brahmi	Scrittura tai tham	Tai Tham script	Alfabeto tai tham	Tai Tham script	ok
+Scritture brahmi	Scrittura cham	Cham script		Cham script	ok
+Scritture brahmi	Scrittura pallava	Pallava script	Alfabeto Pallava	Pallava script	ok
+Scritture brahmi	Indonesia e Filippine:	Indonesia and Philippines			ok
+Scritture brahmi	Alfabeto kawi	Kawi script	Kawi	Kawi script	ok
+Scritture brahmi	Alfabeto giavanese	Javanese script	Alfabeto giavanese	Javanese script	ok
+Scritture brahmi	Alfabeto balinese	Balinese script	Alfabeto balinese	Balinese script	ok
+Scritture brahmi	Baybayin	Baybayin	Baybayin	Baybayin	ok
+Scritture brahmi	Lontara	Lontara script	Lontara	Lontara script	ok
+Scritture brahmi	Alfabeto sundanese	Sundanese script		Sundanese script	ok
+Scritture brahmi	Alfabeto batak	Batak script	Alfabeto batak	Batak script	ok
+Scritture brahmi	Alfabeto rejang	Rejang script	Scrittura rejang	Rejang script	ok

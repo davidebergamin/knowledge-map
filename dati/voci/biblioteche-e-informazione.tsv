@@ -4,6 +4,8 @@
 	Catalogazione	Cataloguing		Cataloging (library science)	ok
 	Classificazione decimale Dewey	Dewey Decimal Classification	Classificazione decimale Dewey	Dewey Decimal Classification	ok
 	Biblioteche digitali	Digital libraries	Biblioteca digitale	Digital library	ok
+	Grandi biblioteche	Great libraries	Biblioteca	Library	ok
+	Servizi bibliotecari	Library services		Public library	ok
 	Archivi:	Archives			ok
 	Archivistica	Archival science	Archivistica	Archival science	ok
 	Documenti	Documents	Documento	Document	ok
@@ -15,22 +17,28 @@
 	Revisione paritaria	Peer review	Revisione paritaria	Peer review	ok
 	Bibliometria	Bibliometrics	Bibliometria	Bibliometrics	ok
 	Accesso aperto	Open access	Open access	Open access	ok
+	Riviste scientifiche	Scientific journals		Scientific journal	ok
+	Accademie e società del sapere	Academies and learned societies	Società scientifica	Learned society	ok
 	Organizzare il sapere:	Organising knowledge			ok
 	Enciclopedie	Encyclopedias	Enciclopedia	Encyclopedia	ok
 	Tassonomie	Taxonomies	Tassonomia	Taxonomy	ok
 	Ontologie	Ontologies	Ontologia (informatica)	Ontology (information science)	ok
 	Metadati	Metadata	Metadato	Metadata	ok
+	Scienza dell'informazione	Information science		Information science	ok
+	Opere di consultazione	Reference works	Opera di riferimento	Reference work	ok
 	Libro:	Books			ok
 	Storia del libro	History of books	Storia del libro	History of books	ok
 	Editoria	Publishing	Editoria	Publishing	ok
 	Stampa a caratteri mobili	Movable type	Stampa a caratteri mobili	Movable type	ok
 	Manoscritti	Manuscripts	Manoscritto	Manuscript	ok
+	Bibliofilia	Bibliophilia	Bibliofilia	Bookworm	ok
 Biblioteconomia	Principi:	Principles			ok
 Biblioteconomia	Cinque leggi della biblioteconomia	Five laws of library science		Five laws of library science	ok
 Biblioteconomia	Scienza dell'informazione	Information science		Information science	ok
 Biblioteconomia	Diritto alla lettura	Freedom to read		Intellectual freedom	ok
 Biblioteconomia	Manifesto UNESCO delle biblioteche	Public Library Manifesto		UNESCO Public Library Manifesto	ok
 Biblioteconomia	Diritti delle biblioteche	Library Bill of Rights		Library Bill of Rights	ok
+Biblioteconomia	Gestione dell'informazione	Information management		Information management	ok
 Biblioteconomia	Tipi di biblioteca:	Kinds of library			ok
 Biblioteconomia	Biblioteca pubblica	Public library		Public library	ok
 Biblioteconomia	Biblioteca nazionale	National library	Biblioteca nazionale	National library	ok
@@ -205,6 +213,10 @@ Archivistica	Sfragistica	Sigillography	Sfragistica	Sigillography	ok
 Archivistica	Cronologia	Chronology	Cronologia	Chronology	ok
 Archivistica	Araldica	Heraldry	Araldica	Heraldry	ok
 Archivistica	Restauro della carta	Paper conservation	Restauro del libro	Conservation and restoration of books, manuscripts, documents and ephemera	ok
+Archivistica	Archivi e comunità:	Archives and communities			ok
+Archivistica	Archivio di comunità	Community archive		Community archives	ok
+Archivistica	Storia orale	Oral history	Storia orale	Oral history	ok
+Archivistica	Archivio personale	Personal archive		Personal archiving	ok
 Documenti	Tipi:	Types			ok
 Documenti	Atto notarile	Notarial act	Atto notarile	Notarial act	ok
 Documenti	Certificato di nascita	Birth certificate	Atto di nascita	Birth certificate	ok
@@ -284,6 +296,7 @@ Archivi storici	Archivi nazionali statunitensi	US National Archives	National Arc
 Archivi storici	Archivio centrale dello Stato	Central Archives of the State	Archivio Centrale dello Stato	Central Archives of the State (Italy)	ok
 Archivi storici	Primi archivi storici della Cina	First Historical Archives of China		First Historical Archives of China	ok
 Archivi storici	Archivi nazionali dell'India	National Archives of India		National Archives of India	ok
+Archivi storici	Archivio nazionale del Giappone	National Archives of Japan		National Archives of Japan	ok
 Archivi storici	Archivi celebri:	Famous archives			ok
 Archivi storici	Archivio apostolico vaticano	Vatican Apostolic Archive	Archivio apostolico vaticano	Vatican Apostolic Archive	ok
 Archivi storici	Archivio delle Indie	Archive of the Indies	Archivio Generale delle Indie	General Archive of the Indies	ok
@@ -324,6 +337,7 @@ Ricerca delle fonti	Fonti terziarie	Tertiary sources	Fonte terziaria	Tertiary so
 Ricerca delle fonti	Letteratura grigia	Grey literature	Letteratura grigia	Grey literature	ok
 Ricerca delle fonti	Fonti orali	Oral sources	Storia orale	Oral history	ok
 Ricerca delle fonti	Dati aperti	Open data	Dati aperti	Open data	ok
+Ricerca delle fonti	Almanacco	Almanac	Almanacco	Almanac	ok
 Ricerca delle fonti	Strumenti:	Tools			ok
 Ricerca delle fonti	Motori di ricerca	Search engines		Search engine	ok
 Ricerca delle fonti	Google Scholar	Google Scholar	Google Scholar	Google Scholar	ok
@@ -529,6 +543,7 @@ Enciclopedie	Grande enciclopedia sovietica	Great Soviet Encyclopedia	Grande enci
 Enciclopedie	Enciclopedia Espasa	Enciclopedia Espasa	Enciclopedia universal ilustrada europeo-americana	Enciclopedia universal ilustrada europeo-americana	ok
 Enciclopedie	I Quindici	Childcraft	I Quindici	Childcraft	ok
 Enciclopedie	Enciclopedia dell'Islam	Encyclopaedia of Islam	Encyclopaedia of Islam	Encyclopaedia of Islam	ok
+Enciclopedie	Guinness dei primati	Guinness World Records	Guinness dei primati	Guinness World Records	ok
 Enciclopedie	Digitali:	Digital			ok
 Enciclopedie	Wikipedia	Wikipedia	Wikipedia	Wikipedia	ok
 Enciclopedie	Encarta	Encarta	Encarta	Encarta	ok
@@ -543,6 +558,7 @@ Enciclopedie	Ordine alfabetico	Alphabetical order	Ordine alfabetico	Alphabetical
 Enciclopedie	Rimando	Cross-reference		Cross-reference	ok
 Enciclopedie	Enciclopedia specialistica	Specialised encyclopedia		Lists of encyclopedias	ok
 Enciclopedie	Dizionario enciclopedico	Encyclopedic dictionary	Dizionario enciclopedico	Encyclopedic dictionary	ok
+Enciclopedie	Opera di consultazione	Reference work	Opera di riferimento	Reference work	ok
 Tassonomie	Strutture:	Structures			ok
 Tassonomie	Gerarchia	Hierarchy	Gerarchia	Hierarchy	ok
 Tassonomie	Albero	Tree structure		Tree structure	ok
@@ -836,3 +852,211 @@ Manoscritti	Critica testuale	Textual criticism	Critica testuale	Textual criticis
 Manoscritti	Stemma codicum	Stemma codicum	Critica testuale	Textual criticism	ok
 Manoscritti	Palinsesto	Palimpsest	Palinsesto (filologia)	Palimpsest	ok
 Manoscritti	Edizione critica	Critical edition	Critica testuale	Textual criticism	ok
+Grandi biblioteche	Americhe:	Americas			ok
+Grandi biblioteche	Biblioteche Carnegie	Carnegie library	Biblioteca Carnegie	Carnegie library	ok
+Grandi biblioteche	Library and Archives Canada	Library and Archives Canada	Library and Archives Canada	Library and Archives Canada	ok
+Grandi biblioteche	New York Public Library	New York Public Library	New York Public Library	New York Public Library	ok
+Grandi biblioteche	Biblioteca del Congresso	Library of Congress	Biblioteca del Congresso	Library of Congress	ok
+Grandi biblioteche	Boston Public Library	Boston Public Library	Boston Public Library	Boston Public Library	ok
+Grandi biblioteche	Biblioteca nazionale del Brasile	National Library of Brazil	Biblioteca Nacional do Brasil	National Library of Brazil	ok
+Grandi biblioteche	Biblioteca Palafoxiana	Biblioteca Palafoxiana		Biblioteca Palafoxiana	ok
+Grandi biblioteche	Europa occidentale:	Western Europe			ok
+Grandi biblioteche	Biblioteca Bodleiana	Bodleian Library	Biblioteca Bodleiana	Bodleian Library	ok
+Grandi biblioteche	British Library	British Library	British Library	British Library	ok
+Grandi biblioteche	Biblioteca nazionale di Spagna	Biblioteca Nacional de España	Biblioteca nazionale di Spagna	Biblioteca Nacional de España	ok
+Grandi biblioteche	Biblioteca nazionale di Francia	Bibliothèque nationale de France	Biblioteca nazionale di Francia	Bibliothèque nationale de France	ok
+Grandi biblioteche	Biblioteca del Trinity College	Library of Trinity College Dublin		Library of Trinity College Dublin	ok
+Grandi biblioteche	Biblioteca Ambrosiana	Biblioteca Ambrosiana	Biblioteca Ambrosiana	Biblioteca Ambrosiana	ok
+Grandi biblioteche	Biblioteca nazionale di Firenze	National Central Library of Florence	Biblioteca Nazionale Centrale di Firenze	National Central Library (Florence)	ok
+Grandi biblioteche	Biblioteca Marciana	Biblioteca Marciana	Biblioteca nazionale Marciana	Biblioteca Marciana	ok
+Grandi biblioteche	Europa centrale e del Nord:	Central and Northern Europe			ok
+Grandi biblioteche	Biblioteca di Stato di Berlino	Berlin State Library	Biblioteca di Stato di Berlino	Berlin State Library	ok
+Grandi biblioteche	Biblioteca reale danese	Royal Library, Denmark	Biblioteca reale (Danimarca)	Royal Library, Denmark	ok
+Grandi biblioteche	Biblioteca nazionale tedesca	German National Library	Biblioteca nazionale tedesca	German National Library	ok
+Grandi biblioteche	Biblioteca nazionale svedese	National Library of Sweden	Biblioteca nazionale svedese	National Library of Sweden	ok
+Grandi biblioteche	Biblioteca nazionale austriaca	Austrian National Library	Biblioteca nazionale austriaca	Austrian National Library	ok
+Grandi biblioteche	Biblioteca dell'abbazia di San Gallo	Abbey Library of Saint Gall	Biblioteca dell'Abbazia di San Gallo	Abbey library of Saint Gall	ok
+Grandi biblioteche	Russia ed Europa orientale:	Russia and Eastern Europe			ok
+Grandi biblioteche	Biblioteca di Stato russa	Russian State Library	Biblioteca di Stato russa	Russian State Library	ok
+Grandi biblioteche	Biblioteca nazionale russa	National Library of Russia	Biblioteca nazionale russa	National Library of Russia	ok
+Grandi biblioteche	Clementinum	Clementinum	Clementinum	Clementinum	ok
+Grandi biblioteche	Biblioteca nazionale polacca	National Library of Poland	Biblioteca nazionale polacca	National Library of Poland	ok
+Grandi biblioteche	Biblioteca nazionale Vernads'kyj	Vernadsky National Library	Biblioteca nazionale ucraina Vernadskij	Vernadsky National Library of Ukraine	ok
+Grandi biblioteche	Asia:	Asia			ok
+Grandi biblioteche	Biblioteca nazionale della Cina	National Library of China	Biblioteca nazionale della Cina	National Library of China	ok
+Grandi biblioteche	Biblioteca nazionale dell'India	National Library of India		National Library of India	ok
+Grandi biblioteche	Biblioteca nazionale di Israele	National Library of Israel	Biblioteca nazionale di Israele	National Library of Israel	ok
+Grandi biblioteche	Biblioteca della Dieta nazionale	National Diet Library	Biblioteca della Dieta nazionale del Giappone	National Diet Library	ok
+Grandi biblioteche	Biblioteca di Shanghai	Shanghai Library		Shanghai Library	ok
+Grandi biblioteche	Biblioteca nazionale della Corea	National Library of Korea	Biblioteca nazionale della Corea	National Library of Korea	ok
+Grandi biblioteche	Biblioteca Khuda Bakhsh	Khuda Bakhsh Library		Khuda Bakhsh Oriental Library	ok
+Grandi biblioteche	Africa e mondo islamico:	Africa and the Islamic world			ok
+Grandi biblioteche	Bibliotheca Alexandrina	Bibliotheca Alexandrina	Bibliotheca Alexandrina	Bibliotheca Alexandrina	ok
+Grandi biblioteche	Biblioteca nazionale egiziana	Egyptian National Library	Dār al-kutub	Egyptian National Library and Archives	ok
+Grandi biblioteche	Al-Qarawiyyin	University of al-Qarawiyyin	Università al-Qarawiyyin	University of al-Qarawiyyin	ok
+Grandi biblioteche	Biblioteca Süleymaniye	Süleymaniye Library		Süleymaniye Library	ok
+Grandi biblioteche	Biblioteche di Chinguetti	Chinguetti libraries	Chinguetti	Chinguetti	ok
+Servizi bibliotecari	Consultare e chiedere:	Asking and consulting			ok
+Servizi bibliotecari	Reference	Reference desk		Reference desk	ok
+Servizi bibliotecari	Reference digitale	Digital reference		Digital reference	ok
+Servizi bibliotecari	Consigli di lettura	Readers' advisory		Readers' advisory	ok
+Servizi bibliotecari	Istruzione all'uso della biblioteca	Library instruction		Library instruction	ok
+Servizi bibliotecari	Prestito:	Lending			ok
+Servizi bibliotecari	Prestito bibliotecario	Library circulation		Library circulation	ok
+Servizi bibliotecari	Tessera della biblioteca	Library card		Library card	ok
+Servizi bibliotecari	Multa per ritardo	Library fine		Library fine	ok
+Servizi bibliotecari	Prestito di libri elettronici	E-book lending		E-book lending	ok
+Servizi bibliotecari	Diritto di prestito pubblico	Public Lending Right		Public lending right	ok
+Servizi bibliotecari	Attività:	Activities			ok
+Servizi bibliotecari	Gruppo di lettura	Book discussion club		Book discussion club	ok
+Servizi bibliotecari	Biblioteca vivente	Human Library		The Human Library	ok
+Servizi bibliotecari	Laboratorio creativo in biblioteca	Library makerspace		Library makerspace	ok
+Servizi bibliotecari	Programma di lettura estiva	Summer reading program		Summer reading program	ok
+Servizi bibliotecari	Lettori e accessibilità:	Readers and accessibility			ok
+Servizi bibliotecari	Biblioteca per ciechi	Library for the blind		National Library Service for the Blind and Print Disabled	ok
+Servizi bibliotecari	Audiolibro	Audiobook	Audiolibro	Audiobook	ok
+Servizi bibliotecari	DAISY	DAISY Digital Talking Book	Sistema di informazione digitale accessibile	Digital Accessible Information System	ok
+Servizi bibliotecari	Trattato di Marrakech	Marrakesh Treaty	Trattato di Marrakech	Marrakesh VIP Treaty	ok
+Servizi bibliotecari	Libri a grandi caratteri	Large-print books		Large-print	ok
+Servizi bibliotecari	Biblioteche fuori sede:	Outreach libraries			ok
+Servizi bibliotecari	Bibliobus	Bookmobile	Bibliobus	Bookmobile	ok
+Servizi bibliotecari	Biblioburro	Biblioburro	Biblioburro	Biblioburro	ok
+Servizi bibliotecari	Piccola biblioteca gratuita	Little Free Library		Little Free Library	ok
+Servizi bibliotecari	Biblioteca itinerante	Traveling library		Traveling library	ok
+Riviste scientifiche	Riviste generali:	Multidisciplinary journals			ok
+Riviste scientifiche	Comptes rendus	Comptes rendus de l'Académie des Sciences	Comptes rendus de l'Académie des sciences	Comptes rendus de l'Académie des Sciences	ok
+Riviste scientifiche	PLOS One	PLOS One	PLOS One	PLOS One	ok
+Riviste scientifiche	PNAS	Proceedings of the National Academy of Sciences of the United States of America	Proceedings of the National Academy of Sciences	Proceedings of the National Academy of Sciences of the United States of America	ok
+Riviste scientifiche	Proceedings of the Royal Society	Proceedings of the Royal Society		Proceedings of the Royal Society	ok
+Riviste scientifiche	Scientific Reports	Scientific Reports	Scientific Reports	Scientific Reports	ok
+Riviste scientifiche	Nature	Nature	Nature	Nature (journal)	ok
+Riviste scientifiche	Science	Science	Science	Science (journal)	ok
+Riviste scientifiche	Philosophical Transactions	Philosophical Transactions	Philosophical Transactions of the Royal Society	Philosophical Transactions of the Royal Society	ok
+Riviste scientifiche	Medicina e biologia:	Medicine and biology			ok
+Riviste scientifiche	British Medical Journal	The BMJ	British Medical Journal	The BMJ	ok
+Riviste scientifiche	JAMA	JAMA	Journal of the American Medical Association	JAMA	ok
+Riviste scientifiche	The Lancet	The Lancet	The Lancet	The Lancet	ok
+Riviste scientifiche	The New England Journal of Medicine	The New England Journal of Medicine	The New England Journal of Medicine	The New England Journal of Medicine	ok
+Riviste scientifiche	Annals of Internal Medicine	Annals of Internal Medicine	Annals of Internal Medicine	Annals of Internal Medicine	ok
+Riviste scientifiche	Cell	Cell	Cell (rivista)	Cell (journal)	ok
+Riviste scientifiche	Fisica astronomia e chimica:	Physics, astronomy and chemistry			ok
+Riviste scientifiche	Annalen der Physik	Annalen der Physik	Annalen der Physik	Annalen der Physik	ok
+Riviste scientifiche	Astronomy and Astrophysics	Astronomy & Astrophysics	Astronomy and Astrophysics	Astronomy & Astrophysics	ok
+Riviste scientifiche	Physical Review Letters	Physical Review Letters	Physical Review Letters	Physical Review Letters	ok
+Riviste scientifiche	The Astrophysical Journal	The Astrophysical Journal	The Astrophysical Journal	The Astrophysical Journal	ok
+Riviste scientifiche	Angewandte Chemie	Angewandte Chemie	Angewandte Chemie	Angewandte Chemie	ok
+Riviste scientifiche	Scienze umane e sociali:	Humanities and social sciences			ok
+Riviste scientifiche	Bulletin of the Atomic Scientists	Bulletin of the Atomic Scientists	Bulletin of the Atomic Scientists	Bulletin of the Atomic Scientists	ok
+Riviste scientifiche	Harvard Law Review	Harvard Law Review		Harvard Law Review	ok
+Riviste scientifiche	The American Economic Review	American Economic Review		American Economic Review	ok
+Riviste scientifiche	American Journal of Sociology	American Journal of Sociology		American Journal of Sociology	ok
+Riviste scientifiche	Mind	Mind	Mind (periodico britannico)	Mind (journal)	ok
+Riviste scientifiche	Annales	Annales		Annales. Histoire, Sciences Sociales	ok
+Riviste scientifiche	Repertori e indici:	Indexes and abstracts			ok
+Riviste scientifiche	The Zoological Record	The Zoological Record	The Zoological Record	The Zoological Record	ok
+Riviste scientifiche	Index Medicus	Index Medicus	Index Medicus	Index Medicus	ok
+Riviste scientifiche	Chemical Abstracts Service	Chemical Abstracts Service	Chemical Abstracts Service	Chemical Abstracts Service	ok
+Riviste scientifiche	zbMATH	zbMATH	Zentralblatt MATH	ZbMATH Open	ok
+Riviste scientifiche	MathSciNet	MathSciNet		MathSciNet	ok
+Riviste scientifiche	SciELO	SciELO	SciELO	SciELO	ok
+Riviste scientifiche	Forma e tipi:	Forms and types			ok
+Riviste scientifiche	Megarivista	Mega journal		Mega journal	ok
+Riviste scientifiche	Articolo di rassegna	Review article	Articolo di revisione	Review article	ok
+Riviste scientifiche	Lettera all'editore	Letter to the editor		Letter to the editor	ok
+Riviste scientifiche	Abstract	Abstract	Abstract	Abstract (summary)	ok
+Scienza dell'informazione	Concetti:	Concepts			ok
+Scienza dell'informazione	Informazione	Information	Informazione	Information	ok
+Scienza dell'informazione	Piramide della conoscenza	DIKW pyramid		DIKW pyramid	ok
+Scienza dell'informazione	Dati	Data	Dato	Data	ok
+Scienza dell'informazione	Sovraccarico informativo	Information overload	Sovraccarico cognitivo	Information overload	ok
+Scienza dell'informazione	Società dell'informazione	Information society	Società dell'informazione	Information society	ok
+Scienza dell'informazione	Comportamenti:	Behaviours			ok
+Scienza dell'informazione	Ricerca di informazioni	Information seeking		Information seeking	ok
+Scienza dell'informazione	Foraggiamento di informazioni	Information foraging		Information foraging	ok
+Scienza dell'informazione	Alfabetizzazione informativa	Information literacy	Information literacy	Information literacy	ok
+Scienza dell'informazione	Gestione personale delle informazioni	Personal information management		Personal information management	ok
+Scienza dell'informazione	Progettare e gestire:	Design and management			ok
+Scienza dell'informazione	Architettura dell'informazione	Information architecture	Architettura dell'informazione	Information architecture	ok
+Scienza dell'informazione	Gestione della conoscenza	Knowledge management	Knowledge management	Knowledge management	ok
+Scienza dell'informazione	Cura dei dati	Data curation	Data curation	Data curation	ok
+Scienza dell'informazione	Gestione dei dati	Data management		Data management	ok
+Scienza dell'informazione	Governance dell'informazione	Information governance		Information governance	ok
+Scienza dell'informazione	Etica e politica:	Ethics and policy			ok
+Scienza dell'informazione	Etica dell'informazione	Information ethics		Information ethics	ok
+Scienza dell'informazione	Privacy	Information privacy	Trattamento dei dati personali	Information privacy	ok
+Scienza dell'informazione	Libertà d'informazione	Freedom of information	Libertà d'informazione	Freedom of information	ok
+Scienza dell'informazione	Sovranità dei dati indigeni	Indigenous data sovereignty		Indigenous data sovereignty	ok
+Scienza dell'informazione	Politica dell'informazione	Information policy		Information policy	ok
+Scienza dell'informazione	Informatica del sapere:	Knowledge computing			ok
+Scienza dell'informazione	Umanistica digitale	Digital humanities	Informatica umanistica	Digital humanities	ok
+Scienza dell'informazione	Recupero dell'informazione	Information retrieval	Information retrieval	Information retrieval	ok
+Scienza dell'informazione	Estrazione di testo	Text mining	Text mining	Text mining	ok
+Scienza dell'informazione	Ricerca semantica	Semantic search	Ricerca semantica	Semantic search	ok
+Scienza dell'informazione	Generazione aumentata dal recupero	Retrieval-augmented generation	Retrieval augmented generation	Retrieval-augmented generation	ok
+Scienza dell'informazione	Memex	Memex	Memex	Memex	ok
+Opere di consultazione	Per le parole:	For words			ok
+Opere di consultazione	Dizionario	Dictionary	Dizionario	Dictionary	ok
+Opere di consultazione	Dizionario dei sinonimi	Thesaurus	Thesaurus	Thesaurus	ok
+Opere di consultazione	Dizionario etimologico	Etymological dictionary	Dizionario etimologico	Etymological dictionary	ok
+Opere di consultazione	Dizionario bilingue	Bilingual dictionary	Dizionario bilingue	Bilingual dictionary	ok
+Opere di consultazione	Glossario	Glossary	Glossario	Glossary	ok
+Opere di consultazione	Per i luoghi e i fatti:	For places and facts			ok
+Opere di consultazione	Atlante	Atlas	Atlante (libro)	Atlas	ok
+Opere di consultazione	Dizionario geografico	Gazetteer		Gazetteer	ok
+Opere di consultazione	Almanacco	Almanac	Almanacco	Almanac	ok
+Opere di consultazione	Annuario	Yearbook		Yearbook	ok
+Opere di consultazione	Cronologia	Timeline	Linea del tempo (rappresentazione grafica)	Timeline	ok
+Opere di consultazione	Per persone e indirizzi:	For people and addresses			ok
+Opere di consultazione	Dizionario biografico	Biographical dictionary	Dizionario biografico	Biographical dictionary	ok
+Opere di consultazione	Elenco telefonico	Telephone directory	Elenco telefonico	Telephone directory	ok
+Opere di consultazione	Pagine gialle	Yellow pages	Pagine gialle	Yellow pages	ok
+Opere di consultazione	Who's Who	Who's Who	Who's Who	Who's Who	ok
+Opere di consultazione	Per lavorare:	For work			ok
+Opere di consultazione	Manuale	Handbook	Manuale	Handbook	ok
+Opere di consultazione	Tavole numeriche	Mathematical tables	Tavola matematica	Mathematical table	ok
+Opere di consultazione	Guida di stile	Style guide		Style guide	ok
+Opere di consultazione	Opere celebri:	Famous works			ok
+Opere di consultazione	Oxford English Dictionary	Oxford English Dictionary	Oxford English Dictionary	Oxford English Dictionary	ok
+Opere di consultazione	Dizionario di Samuel Johnson	A Dictionary of the English Language	A Dictionary of the English Language	A Dictionary of the English Language	ok
+Opere di consultazione	Vocabolario della Crusca	Vocabolario della Crusca	Vocabolario degli Accademici della Crusca	Vocabolario degli Accademici della Crusca	ok
+Opere di consultazione	Dizionario Kangxi	Kangxi Dictionary	Dizionario di Kangxi	Kangxi Dictionary	ok
+Opere di consultazione	Deutsches Wörterbuch	Deutsches Wörterbuch	Deutsches Wörterbuch	Deutsches Wörterbuch	ok
+Opere di consultazione	Theatrum Orbis Terrarum	Theatrum Orbis Terrarum	Theatrum Orbis Terrarum	Theatrum Orbis Terrarum	ok
+Bibliofilia	Raccogliere libri:	Collecting books			ok
+Bibliofilia	Collezionismo librario	Book collecting		Book collecting	ok
+Bibliofilia	Prima edizione	First edition	Edizione	Edition (book)	ok
+Bibliofilia	Libri usati	Used books		Used book	ok
+Bibliofilia	Grolier Club	Grolier Club		Grolier Club	ok
+Bibliofilia	Bibliomania	Bibliomania	Bibliomania	Bibliomania	ok
+Bibliofilia	Segni e tracce:	Marks and traces			ok
+Bibliofilia	Ex libris	Bookplate	Ex libris	Ex libris (bookplate)	ok
+Bibliofilia	Marginalia	Marginalia	Marginalia	Marginalia	ok
+Bibliofilia	Marca tipografica	Printer's mark	Marca tipografica	Printer's mark	ok
+Bibliofilia	Filigrana	Watermark	Filigrana (carta)	Watermark	ok
+Bibliofilia	Libro incatenato	Chained library		Chained library	ok
+Bibliofilia	Libri particolari:	Unusual books			ok
+Bibliofilia	Libro in miniatura	Miniature book		Miniature book	ok
+Bibliofilia	Libro d'artista	Artist's book	Libro d'arte	Artist's book	ok
+Bibliofilia	Edizione limitata	Limited edition		Special edition	ok
+Bibliofilia	Libro rilegato in pelle umana	Anthropodermic bibliopegy	Bibliopegia antropodermica	Anthropodermic bibliopegy	ok
+Bibliofilia	Private press	Private press		Private press	ok
+Accademie e società del sapere	Accademie storiche:	Historical academies			ok
+Accademie e società del sapere	Accademia di Platone	Platonic Academy	Accademia di Atene	Platonic Academy	ok
+Accademie e società del sapere	Accademia Hanlin	Hanlin Academy	Accademia Hanlin	Hanlin Academy	ok
+Accademie e società del sapere	Accademia della Crusca	Accademia della Crusca	Accademia della Crusca	Accademia della Crusca	ok
+Accademie e società del sapere	Accademia dei Lincei	Accademia dei Lincei	Accademia dei Lincei	Accademia dei Lincei	ok
+Accademie e società del sapere	Académie française	Académie Française	Académie française	Académie Française	ok
+Accademie e società del sapere	Royal Society	Royal Society	Royal Society	Royal Society	ok
+Accademie e società del sapere	Accademie nazionali:	National academies			ok
+Accademie e società del sapere	Accademia cinese delle scienze	Chinese Academy of Sciences		Chinese Academy of Sciences	ok
+Accademie e società del sapere	Accademia russa delle scienze	Russian Academy of Sciences	Accademia russa delle scienze	Russian Academy of Sciences	ok
+Accademie e società del sapere	National Academy of Sciences	National Academy of Sciences	Accademia nazionale delle scienze (Stati Uniti d'America)	National Academy of Sciences	ok
+Accademie e società del sapere	Accademia Leopoldina	Leopoldina	Accademia Cesarea Leopoldina	German National Academy of Sciences Leopoldina	ok
+Accademie e società del sapere	Accademia indiana delle scienze	Indian National Science Academy	Indian National Science Academy	Indian National Science Academy	ok
+Accademie e società del sapere	Accademia africana delle scienze	African Academy of Sciences		African Academy of Sciences	ok
+Accademie e società del sapere	Enti e reti:	Bodies and networks			ok
+Accademie e società del sapere	CNRS	CNRS	Centre national de la recherche scientifique	French National Centre for Scientific Research	ok
+Accademie e società del sapere	Società Max Planck	Max Planck Society	Società Max Planck	Max Planck Society	ok
+Accademie e società del sapere	AAAS	AAAS	American Association for the Advancement of Science	American Association for the Advancement of Science	ok
+Accademie e società del sapere	Accademia mondiale delle scienze	The World Academy of Sciences	TWAS, the academy of sciences for the developing world	The World Academy of Sciences	ok
+Accademie e società del sapere	Consiglio internazionale della scienza	International Science Council		International Science Council	ok

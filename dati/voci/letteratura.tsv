@@ -30,6 +30,7 @@
 	Mahabharata	Mahabharata	Mahābhārata	Mahabharata	ok
 	Letteratura latina	Latin literature	Letteratura latina	Latin literature	ok
 	Letteratura italiana:	Italian literature			ok
+	Letteratura italiana	Italian literature	Storia della letteratura italiana	Italian literature	ok
 	Dante	Dante	Dante Alighieri	Dante Alighieri	ok
 	Petrarca	Petrarch	Francesco Petrarca	Petrarch	ok
 	Boccaccio	Boccaccio	Giovanni Boccaccio	Giovanni Boccaccio	ok
@@ -73,12 +74,15 @@ Poesia	Inno	Hymn	Inno	Hymn	ok
 Poesia	Epigramma	Epigram	Epigramma	Epigram	ok
 Poesia	Idillio	Idyll	Idillio	Idyll	ok
 Poesia	Lirica greca	Greek lyric	Lirica greca	Greek lyric	ok
+Poesia	Epitalamio	Epithalamium	Epitalamio	Epithalamium	ok
 Poesia	Poesia narrativa e didascalica:	Narrative and didactic poetry			ok
 Poesia	Ballata	Ballad	Ballata (musica tradizionale)	Ballad	ok
 Poesia	Poema didascalico	Didactic poem		Didacticism	ok
 Poesia	Poema cavalleresco	Chivalric romance	Letteratura cavalleresca	Chivalric romance	ok
 Poesia	Poema in prosa	Prose poem		Prose poetry	ok
 Poesia	Romanzo in versi	Verse novel	Romanzo in versi	Verse novel	ok
+Poesia	A Visit from St. Nicholas	A Visit from St. Nicholas	A Visit from St. Nicholas	A Visit from St. Nicholas	ok
+Poesia	Aniara	Aniara	Aniara	Aniara	ok
 Poesia	Forme fisse:	Fixed forms			ok
 Poesia	Sonetto	Sonnet	Sonetto	Sonnet	ok
 Poesia	Canzone	Canzone	Canzone (metrica)	Canzone	ok
@@ -86,6 +90,8 @@ Poesia	Sestina	Sestina	Sestina	Sestina	ok
 Poesia	Madrigale	Madrigal		Madrigal (poetry)	ok
 Poesia	Villanella	Villanelle	Villanelle	Villanelle	ok
 Poesia	Limerick	Limerick	Limerick (poesia)	Limerick (poetry)	ok
+Poesia	Rondeau	Rondeau	Rondò (poesia)	Rondeau (forme fixe)	ok
+Poesia	Acrostico	Acrostic	Acrostico	Acrostic	ok
 Poesia	Forme di altre culture:	Forms from other cultures			ok
 Poesia	Haiku	Haiku	Haiku	Haiku	ok
 Poesia	Tanka	Tanka	Tanka	Tanka	ok
@@ -94,12 +100,16 @@ Poesia	Quartina persiana	Rubai	Rubaʿi	Ruba'i	ok
 Poesia	Qasida	Qasida	Qaṣīda	Qasida	ok
 Poesia	Shi	Shi		Shi (poetry)	ok
 Poesia	Pantun	Pantun		Pantun	ok
+Poesia	Sijo	Sijo	Sijo	Sijo	ok
 Poesia	Poesia del Novecento:	Twentieth-century poetry			ok
 Poesia	Verso libero	Free verse	Verso libero	Free verse	ok
 Poesia	Ermetismo	Hermeticism	Ermetismo (letteratura)	Hermeticism (poetry)	ok
 Poesia	Imagismo	Imagism	Imagismo	Imagism	ok
 Poesia	Poesia concreta	Concrete poetry	Poesia concreta	Concrete poetry	ok
 Poesia	Poesia sonora	Sound poetry	Poesia sonora	Sound poetry	ok
+Poesia	Nei campi di Fiandra	In Flanders Fields	Nei campi di Fiandra	In Flanders Fields	ok
+Poesia	Sonetti a Orfeo	Sonnets to Orpheus	Sonetti a Orfeo	Sonnets to Orpheus	ok
+Poesia	Urlo	Howl	Urlo (poema)	Howl (poem)	ok
 Poesia	Poesia ad alta voce:	Spoken poetry			ok
 Poesia	Poesia orale	Oral poetry		Oral poetry	ok
 Poesia	Aedi	Aoidoi	Aedo	Aoidos	ok
@@ -107,6 +117,16 @@ Poesia	Trovatori	Troubadours	Trovatore	Troubadour	ok
 Poesia	Griot	Griot	Griot	Griot	ok
 Poesia	Poetry slam	Poetry slam	Poetry slam	Poetry slam	ok
 Poesia	Improvvisazione poetica	Improvised poetry	Improvvisazione	Improvisation	ok
+Poesia	Letteratura di cordel	Cordel literature	Letteratura di cordel	Cordel literature	ok
+Poesia	Poesie celebri:	Famous poems			ok
+Poesia	I Wandered Lonely as a Cloud	I Wandered Lonely as a Cloud	I Wandered Lonely as a Cloud	I Wandered Lonely as a Cloud	ok
+Poesia	Annabel Lee	Annabel Lee	Annabel Lee	Annabel Lee	ok
+Poesia	Because I could not stop for Death	Because I could not stop for Death		Because I could not stop for Death	ok
+Poesia	O capitano! Mio capitano!	O Captain! My Captain!	O capitano! Mio capitano!	O Captain! My Captain!	ok
+Poesia	Il nuovo Colosso	The New Colossus	Il nuovo Colosso	The New Colossus	ok
+Poesia	Se	If—	Se (poesia)	If—	ok
+Poesia	La strada non presa	The Road Not Taken		The Road Not Taken	ok
+Poesia	Do not go gentle into that good night	Do not go gentle into that good night	Do not go gentle into that good night	Do not go gentle into that good night	ok
 Romanzo	Origini:	Origins			ok
 Romanzo	Romanzo ellenistico	Ancient Greek novel	Romanzo greco	Ancient Greek novel	ok
 Romanzo	Romanzo cavalleresco	Chivalric romance	Letteratura cavalleresca	Chivalric romance	ok
@@ -120,24 +140,51 @@ Romanzo	Romanzo epistolare	Epistolary novel	Romanzo epistolare	Epistolary novel	
 Romanzo	Romanzo psicologico	Psychological novel	Romanzo psicologico	Psychological fiction	ok
 Romanzo	Romanzo rosa	Romance novel	Romanzo rosa	Romance novel	ok
 Romanzo	Romanzo di avventura	Adventure novel		Adventure fiction	ok
+Romanzo	Romanzo rosa storico	Historical romance		Historical romance	ok
+Romanzo	Narrativa western	Western fiction literature	Narrativa western	Western fiction literature	ok
 Romanzo	Romanzo e società:	Novel and society			ok
 Romanzo	Romanzo sociale	Social novel	Romanzo a sfondo sociale	Social novel	ok
 Romanzo	Saga familiare	Family saga		Family saga	ok
 Romanzo	Romanzo distopico	Dystopian novel		Dystopian fiction	ok
 Romanzo	Romanzo a chiave	Roman à clef	Romanzo a chiave	Roman à clef	ok
 Romanzo	Romanzo di guerra	War novel		War novel	ok
+Romanzo	Fantapolitica	Political fiction	Fantapolitica	Political fiction	ok
+Romanzo	Ritorno a Brideshead	Brideshead Revisited	Ritorno a Brideshead (romanzo)	Brideshead Revisited	ok
+Romanzo	L'amante di Lady Chatterley	Lady Chatterley's Lover	L'amante di Lady Chatterley	Lady Chatterley's Lover	ok
 Romanzo	Forme e formati:	Forms and formats			ok
 Romanzo	Romanzo d'appendice	Serial novel	Romanzo d'appendice	Serial (literature)	ok
 Romanzo	Romanzo breve	Novella	Novella	Novella	ok
 Romanzo	Ciclo di romanzi	Novel cycle		Novel sequence	ok
 Romanzo	Romanzo grafico	Graphic novel	Romanzo a fumetti	Graphic novel	ok
 Romanzo	Light novel	Light novel	Light novel	Light novel	ok
+Romanzo	Letteratura elettronica	Electronic literature	Letteratura elettronica	Electronic literature	ok
 Romanzo	Romanzo sperimentale:	Experimental novel			ok
 Romanzo	Flusso di coscienza	Stream of consciousness	Flusso di coscienza	Stream of consciousness	ok
 Romanzo	Antiromanzo	Antinovel	Antiromanzo	Antinovel	ok
 Romanzo	Nouveau roman	Nouveau roman	Nouveau roman	Nouveau roman	ok
 Romanzo	Metaromanzo	Metafiction	Metafinzione	Metafiction	ok
 Romanzo	Romanzo polifonico	Polyphonic novel		Polyphony (literature)	ok
+Romanzo	Molloy	Molloy	Molloy	Molloy (novel)	ok
+Romanzo	Il taccuino d'oro	The Golden Notebook	Il taccuino d'oro	The Golden Notebook	ok
+Romanzo	L'insostenibile leggerezza dell'essere	The Unbearable Lightness of Being	L'insostenibile leggerezza dell'essere (romanzo)	The Unbearable Lightness of Being	ok
+Romanzo	Romanzi storici:	Historical novels			ok
+Romanzo	Ivanhoe	Ivanhoe	Ivanhoe	Ivanhoe	ok
+Romanzo	Le due città	A Tale of Two Cities	Le due città (romanzo Charles Dickens)	A Tale of Two Cities	ok
+Romanzo	Ben-Hur	Ben-Hur: A Tale of the Christ	Ben-Hur (romanzo)	Ben-Hur: A Tale of the Christ	ok
+Romanzo	Quo vadis?	Quo Vadis	Quo vadis? (romanzo)	Quo Vadis (novel)	ok
+Romanzo	Io Claudio	I, Claudius	Io, Claudio	I, Claudius	ok
+Romanzo	La buona terra	The Good Earth	La buona terra (romanzo)	The Good Earth	ok
+Romanzo	Sinuhe l'egiziano	The Egyptian	Sinuhe l'egiziano (romanzo)	The Egyptian	ok
+Romanzo	Radici	Roots: The Saga of an American Family	Radici (romanzo)	Roots: The Saga of an American Family	ok
+Romanzo	Romanzi di grande successo:	Best-selling novels			ok
+Romanzo	Via col vento	Gone with the Wind	Via col vento (romanzo)	Gone with the Wind (novel)	ok
+Romanzo	Uccelli di rovo	The Thorn Birds	Uccelli di rovo (romanzo)	The Thorn Birds	ok
+Romanzo	L'alchimista	The Alchemist	L'alchimista (Coelho)	The Alchemist (novel)	ok
+Romanzo	La straniera	Outlander	La straniera (romanzo)	Outlander (novel)	ok
+Romanzo	I ponti di Madison County	The Bridges of Madison County	I ponti di Madison County (romanzo)	The Bridges of Madison County	ok
+Romanzo	Il diario di Bridget Jones	Bridget Jones's Diary	Il diario di Bridget Jones	Bridget Jones's Diary (novel)	ok
+Romanzo	Il codice da Vinci	The Da Vinci Code	Il codice da Vinci	The Da Vinci Code	ok
+Romanzo	Il cacciatore di aquiloni	The Kite Runner	Il cacciatore di aquiloni	The Kite Runner	ok
 Racconto	Forme brevi:	Short forms			ok
 Racconto	Novella	Renaissance novella	Novella	Novella	ok
 Racconto	Aneddoto	Anecdote	Aneddoto	Anecdote	ok
@@ -170,6 +217,16 @@ Racconto	Gente di Dublino	Dubliners	Gente di Dublino	Dubliners	ok
 Racconto	Finzioni	Ficciones	Finzioni	Ficciones	ok
 Racconto	Racconti di Pietroburgo	Petersburg Tales	Nikolaj Vasil'evič Gogol'	Nikolai Gogol	ok
 Racconto	I quarantanove racconti	The Forty-Nine Stories	I quarantanove racconti	The Fifth Column and the First Forty-Nine Stories	ok
+Racconto	Il circolo della fortuna	The Joy Luck Club	Il circolo della fortuna e della felicità (romanzo)	The Joy Luck Club (novel)	ok
+Racconto	Racconti e romanzi brevi:	Stories and novellas			ok
+Racconto	La morte di Ivan Il'ič	The Death of Ivan Ilyich	La morte di Ivan Il'ič	The Death of Ivan Ilyich	ok
+Racconto	La carta da parati gialla	The Yellow Wallpaper		The Yellow Wallpaper	ok
+Racconto	La signora con il cagnolino	The Lady with the Dog	La signora con il cagnolino	The Lady with the Dog	ok
+Racconto	Ethan Frome	Ethan Frome	Ethan Frome (romanzo)	Ethan Frome	ok
+Racconto	Uomini e topi	Of Mice and Men	Uomini e topi (romanzo)	Of Mice and Men	ok
+Racconto	La biblioteca di Babele	The Library of Babel	La biblioteca di Babele	The Library of Babel	ok
+Racconto	Gli anni fulgenti di Miss Brodie	The Prime of Miss Jean Brodie	Gli anni fulgenti di Miss Brodie	The Prime of Miss Jean Brodie	ok
+Racconto	Quelli che si allontanano da Omelas	The Ones Who Walk Away from Omelas		The Ones Who Walk Away from Omelas	ok
 Teatro	Generi drammatici:	Dramatic genres			ok
 Teatro	Tragedia	Tragedy	Tragedia	Tragedy	ok
 Teatro	Commedia	Comedy	Commedia	Comedy	ok
@@ -205,6 +262,9 @@ Teatro	Teatro epico	Epic theatre	Teatro epico	Epic theatre	ok
 Teatro	Teatro della crudeltà	Theatre of Cruelty	Teatro della crudeltà	Theatre of Cruelty	ok
 Teatro	Metateatro	Metatheatre	Teatro nel teatro	Metatheatre	ok
 Teatro	Teatro dell'oppresso	Theatre of the Oppressed	Teatro dell'oppresso	Theatre of the Oppressed	ok
+Teatro	Il cerchio di gesso del Caucaso	The Caucasian Chalk Circle	Il cerchio di gesso del Caucaso	The Caucasian Chalk Circle	ok
+Teatro	Il compleanno	The Birthday Party	Il compleanno (Pinter)	The Birthday Party (play)	ok
+Teatro	Rosencrantz e Guildenstern sono morti	Rosencrantz and Guildenstern Are Dead	Rosencrantz e Guildenstern sono morti	Rosencrantz and Guildenstern Are Dead	ok
 Teatro	Drammi dell'Asia:	Drama of Asia			ok
 Teatro	Nō	Noh	Nō	Noh	ok
 Teatro	Kabuki	Kabuki	Kabuki	Kabuki	ok
@@ -212,6 +272,15 @@ Teatro	Kyōgen	Kyōgen	Kyōgen	Kyōgen	ok
 Teatro	Dramma sanscrito	Sanskrit drama		Indian classical drama	ok
 Teatro	Opera cinese	Chinese opera	Opera cinese	Chinese opera	ok
 Teatro	Zaju	Zaju	Zájù	Zaju	ok
+Teatro	Drammi americani:	American drama			ok
+Teatro	Lungo viaggio verso la notte	Long Day's Journey into Night	Lungo viaggio verso la notte	Long Day's Journey into Night	ok
+Teatro	Piccola città	Our Town	Piccola città	Our Town	ok
+Teatro	Un tram che si chiama Desiderio	A Streetcar Named Desire	Un tram che si chiama Desiderio (opera teatrale)	A Streetcar Named Desire	ok
+Teatro	Morte di un commesso viaggiatore	Death of a Salesman	Morte di un commesso viaggiatore	Death of a Salesman	ok
+Teatro	Il crogiuolo	The Crucible	Il crogiuolo	The Crucible	ok
+Teatro	La gatta sul tetto che scotta	Cat on a Hot Tin Roof	La gatta sul tetto che scotta (opera teatrale)	Cat on a Hot Tin Roof	ok
+Teatro	Chi ha paura di Virginia Woolf?	Who's Afraid of Virginia Woolf?	Chi ha paura di Virginia Woolf?	Who's Afraid of Virginia Woolf?	ok
+Teatro	Angels in America	Angels in America	Angels in America - Fantasia gay su temi nazionali	Angels in America	ok
 Saggio	Origini:	Origins			ok
 Saggio	Saggi di Montaigne	Essays of Montaigne	Saggi (Montaigne)	Essays (Montaigne)	ok
 Saggio	Saggi di Bacone	Essays of Francis Bacon	Saggi (Bacone)	Essays (Francis Bacon)	ok
@@ -246,6 +315,16 @@ Saggio	Il mito di Sisifo	The Myth of Sisyphus	Il mito di Sisifo	The Myth of Sisy
 Saggio	Il secondo sesso	The Second Sex	Il secondo sesso	The Second Sex	ok
 Saggio	Lezioni americane	Six Memos for the Next Millennium	Lezioni americane	Six Memos for the Next Millennium	ok
 Saggio	Contro l'interpretazione	Against Interpretation	Contro l'interpretazione	Against Interpretation	ok
+Saggio	J'accuse	J'Accuse...!	J'accuse	J'Accuse...!	ok
+Saggio	Le anime del popolo nero	The Souls of Black Folk		The Souls of Black Folk	ok
+Saggio	Saggio e giornalismo:	Essay and journalism			ok
+Saggio	New journalism	New Journalism	Nuovo giornalismo	New Journalism	ok
+Saggio	Giornalismo gonzo	Gonzo journalism	Gonzo (giornalismo)	Gonzo journalism	ok
+Saggio	Reportage letterario	Literary journalism		Creative nonfiction	ok
+Saggio	A sangue freddo	In Cold Blood	A sangue freddo (Truman Capote)	In Cold Blood	ok
+Saggio	Paura e disgusto a Las Vegas	Fear and Loathing in Las Vegas	Paura e disgusto a Las Vegas	Fear and Loathing in Las Vegas	ok
+Saggio	Letteratura di viaggio	Travel literature	Letteratura di viaggio	Travel literature	ok
+Saggio	Scrittura naturalistica	Nature writing		Nature writing	ok
 Epica	Poemi antichi:	Ancient poems			ok
 Epica	Iliade	Iliad	Iliade	Iliad	ok
 Epica	Odissea	Odyssey	Odissea	Odyssey	ok
@@ -261,6 +340,7 @@ Epica	Nibelunghi	Song of the Nibelungs	La canzone dei Nibelunghi	Nibelungenlied	
 Epica	Cantare della schiera di Igor	The Tale of Igor's Campaign	Canto della schiera di Igor'	The Tale of Igor's Campaign	ok
 Epica	Edda poetica	Poetic Edda	Edda poetica	Poetic Edda	ok
 Epica	Digenis Akritas	Digenis Akritas	Digenis Akritas	Digenes Akritas	ok
+Epica	Táin Bó Cúailnge	Táin Bó Cúailnge	Táin Bó Cúailnge	Táin Bó Cúailnge	ok
 Epica	Poemi moderni:	Early modern poems			ok
 Epica	Orlando furioso	Orlando furioso	Orlando furioso	Orlando Furioso	ok
 Epica	Orlando innamorato	Orlando innamorato	Orlando innamorato	Orlando Innamorato	ok
@@ -268,6 +348,7 @@ Epica	Gerusalemme liberata	Jerusalem Delivered	Gerusalemme liberata	Jerusalem De
 Epica	I Lusiadi	The Lusiads	I Lusiadi	Os Lusíadas	ok
 Epica	Paradiso perduto	Paradise Lost	Paradiso perduto	Paradise Lost	ok
 Epica	Franciade	La Franciade		Franciade (poem)	ok
+Epica	La canzone di Hiawatha	The Song of Hiawatha	La canzone di Hiawatha	The Song of Hiawatha	ok
 Epica	Epica di altri popoli:	Epics of other peoples			ok
 Epica	Shahnameh	Shahnameh	Shāh-Nāmeh	Shahnameh	ok
 Epica	Epopea di Sundiata	Epic of Sundiata	Epopea di Sundiata	Epic of Sundiata	ok
@@ -276,6 +357,7 @@ Epica	Re Gesar	Epic of King Gesar	Epica di Gesar di Ling	Epic of King Gesar	ok
 Epica	Kalevala	Kalevala	Kalevala	Kalevala	ok
 Epica	Popol Vuh	Popol Vuh	Popol Vuh	Popol Vuh	ok
 Epica	Davide di Sasun	Daredevils of Sassoun	I temerari di Sassun	Daredevils of Sassoun	ok
+Epica	Saga di Njáll	Njáls saga	Njáls saga	Njáls saga	ok
 Epica	Tradizione orale:	Oral tradition			ok
 Epica	Aedo	Aoidos	Aedo	Aoidos	ok
 Epica	Rapsodo	Rhapsode	Rapsodo	Rhapsode	ok
@@ -290,6 +372,14 @@ Epica	Eroe epico	Epic hero	Eroe	Hero	ok
 Epica	Catalogo delle navi	Catalogue of Ships	Catalogo delle navi	Catalogue of Ships	ok
 Epica	Discesa agli inferi	Descent to the underworld	Catabasi	Katabasis	ok
 Epica	Poema eroicomico	Mock-heroic poem	Poema eroicomico	Mock-heroic	ok
+Epica	Il ricciolo rapito	The Rape of the Lock	Il ricciolo rapito	The Rape of the Lock	ok
+Epica	Eroi e nemici:	Heroes and foes			ok
+Epica	Grendel	Grendel	Grendel	Grendel	ok
+Epica	Rostam	Rostam	Rostam	Rostam	ok
+Epica	Orlando	Roland	Orlando (paladino)	Roland	ok
+Epica	Sigfrido	Sigurd	Sigfrido	Sigurd	ok
+Epica	Rama	Rama	Rāma	Rama	ok
+Epica	Cú Chulainn	Cú Chulainn	Cú Chulainn	Cú Chulainn	ok
 Fiaba	Raccolte:	Collections			ok
 Fiaba	Le fiabe dei Grimm	Grimms' Fairy Tales	Le fiabe del focolare	Grimms' Fairy Tales	ok
 Fiaba	I racconti di Mamma Oca	Tales of Mother Goose	I racconti di Mamma Oca	Histoires ou contes du temps passé	ok
@@ -304,9 +394,9 @@ Fiaba	Cappuccetto Rosso	Little Red Riding Hood	Cappuccetto Rosso	Little Red Ridi
 Fiaba	Biancaneve	Snow White	Biancaneve	Snow White	ok
 Fiaba	La bella addormentata	Sleeping Beauty	La bella addormentata	Sleeping Beauty	ok
 Fiaba	Hansel e Gretel	Hansel and Gretel	Hänsel e Gretel	Hansel and Gretel	ok
-Fiaba	La bella e la bestia	Beauty and the Beast	La bella e la bestia	Beauty and the Beast	ok
 Fiaba	Raperonzolo	Rapunzel	Raperonzolo	Rapunzel	ok
 Fiaba	Barbablù	Bluebeard	Barbablù	Bluebeard	ok
+Fiaba	Tremotino	Rumpelstiltskin	Tremotino	Rumpelstiltskin	ok
 Fiaba	Fiabe di altri paesi:	Tales from other countries			ok
 Fiaba	Ye Xian	Ye Xian	Ye Xian	Ye Xian	ok
 Fiaba	Aladino	Aladdin	Aladino e la lampada meravigliosa	Aladdin	ok
@@ -315,12 +405,16 @@ Fiaba	Momotarō	Momotarō	Momotarō	Momotarō	ok
 Fiaba	Principessa Splendente	The Bamboo Cutter	Taketori monogatari	The Tale of the Bamboo Cutter	ok
 Fiaba	Vasilisa la bella	Vasilisa the Beautiful	Vasilisa la Bella	Vasilisa the Beautiful	ok
 Fiaba	Anansi	Anansi	Anansi	Anansi	ok
+Fiaba	Jack e la pianta di fagioli	Jack and the Beanstalk	Jack e la pianta di fagioli	Jack and the Beanstalk	ok
 Fiaba	Fiabe d'autore:	Literary fairy tales			ok
+Fiaba	La bella e la bestia	Beauty and the Beast	La bella e la bestia	Beauty and the Beast	ok
 Fiaba	La sirenetta	The Little Mermaid	La sirenetta	The Little Mermaid	ok
 Fiaba	Il brutto anatroccolo	The Ugly Duckling	Il brutto anatroccolo	The Ugly Duckling	ok
 Fiaba	La regina delle nevi	The Snow Queen	La regina delle nevi	The Snow Queen	ok
 Fiaba	Il principe felice	The Happy Prince	Il principe felice e altri racconti	The Happy Prince and Other Tales	ok
 Fiaba	Lo schiaccianoci e il re dei topi	The Nutcracker and the Mouse King	Schiaccianoci e il re dei topi	The Nutcracker and the Mouse King	ok
+Fiaba	I vestiti nuovi dell'imperatore	The Emperor's New Clothes	I vestiti nuovi dell'imperatore	The Emperor's New Clothes	ok
+Fiaba	Pollicina	Thumbelina	Pollicina	Thumbelina	ok
 Fiaba	Personaggi e oggetti:	Characters and objects			ok
 Fiaba	Fata	Fairy	Fata	Fairy	ok
 Fiaba	Strega	Witch	Stregoneria	Witchcraft	ok
@@ -329,6 +423,7 @@ Fiaba	Matrigna	Stepmother		Stepmother	ok
 Fiaba	Baba Jaga	Baba Yaga	Baba Jaga	Baba Yaga	ok
 Fiaba	Aiutante magico	Magic helper		Donor (fairy tale)	ok
 Fiaba	Oggetto magico	Magic item	Oggetto magico	Magic item	ok
+Fiaba	Mamma Oca	Mother Goose	Mamma Oca	Mother Goose	ok
 Fiaba	Studio:	Study			ok
 Fiaba	Morfologia della fiaba	Morphology of the Folktale	Vladimir Jakovlevič Propp	Vladimir Propp	ok
 Fiaba	Funzioni di Propp	Propp's functions	Vladimir Jakovlevič Propp	Vladimir Propp	ok
@@ -336,6 +431,15 @@ Fiaba	Indice Aarne-Thompson-Uther	Aarne–Thompson–Uther Index	Aarne-Thompson	
 Fiaba	Motivo	Motif		Motif (folkloristics)	ok
 Fiaba	Il mondo incantato	The Uses of Enchantment		The Uses of Enchantment	ok
 Fiaba	Tradizione orale	Oral tradition	Tradizione orale	Oral tradition	ok
+Fiaba	Figure delle feste e dell'infanzia:	Holiday and childhood figures			ok
+Fiaba	Babbo Natale	Santa Claus	Babbo Natale	Santa Claus	ok
+Fiaba	Father Christmas	Father Christmas	Father Christmas	Father Christmas	ok
+Fiaba	Sinterklaas	Sinterklaas	Sinterklaas	Sinterklaas	ok
+Fiaba	Nonno Gelo	Ded Moroz	Nonno Gelo	Ded Moroz	ok
+Fiaba	Befana	Befana	Befana	Befana	ok
+Fiaba	Krampus	Krampus	Krampus	Krampus	ok
+Fiaba	Coniglietto pasquale	Easter Bunny	Coniglietto pasquale	Easter Bunny	ok
+Fiaba	Fatina dei denti	Tooth fairy	Fatina dei denti	Tooth fairy	ok
 Favola	Raccolte:	Collections			ok
 Favola	Favole di Esopo	Aesop's Fables	Favole (Esopo)	Aesop's Fables	ok
 Favola	Pañcatantra	Panchatantra	Pañcatantra	Panchatantra	ok
@@ -350,6 +454,8 @@ Favola	La lepre e la tartaruga	The Tortoise and the Hare	La lepre e la tartaruga
 Favola	Il lupo e l'agnello	The Wolf and the Lamb	Il lupo e l'agnello (Fedro)	The Wolf and the Lamb	ok
 Favola	Il corvo e la volpe	The Fox and the Crow	Il corvo e la volpe	The Fox and the Crow (Aesop)	ok
 Favola	La gallina dalle uova d'oro	The Goose that Laid the Golden Eggs	La gallina dalle uova d'oro	The Goose that Laid the Golden Eggs	ok
+Favola	Al lupo! Al lupo!	The Boy Who Cried Wolf	Al lupo! Al lupo!	The Boy Who Cried Wolf	ok
+Favola	I tre porcellini	The Three Little Pigs	I tre porcellini	The Three Little Pigs	ok
 Favola	Elementi:	Elements			ok
 Favola	Morale	Moral		Moral	ok
 Favola	Animali parlanti	Talking animals		Anthropomorphization of animals	ok
@@ -402,6 +508,23 @@ Biografia	Dizionario biografico	Biographical dictionary	Dizionario biografico	Bi
 Biografia	Patto autobiografico	Autobiographical pact	Philippe Lejeune	Philippe Lejeune	ok
 Biografia	Autofiction	Autofiction		Autofiction	ok
 Biografia	Prosopografia	Prosopography	Prosopografia	Prosopography	ok
+Biografia	Memorie del Novecento:	20th-century memoirs			ok
+Biografia	L'educazione di Henry Adams	The Education of Henry Adams		The Education of Henry Adams	ok
+Biografia	La mia Africa	Out of Africa	La mia Africa (romanzo)	Out of Africa	ok
+Biografia	Se questo è un uomo	If This Is a Man	Se questo è un uomo	If This Is a Man	ok
+Biografia	La notte	Night	La notte (romanzo)	Night (memoir)	ok
+Biografia	Festa mobile	A Moveable Feast	Festa mobile (autobiografia)	A Moveable Feast	ok
+Biografia	Il canto del silenzio	I Know Why the Caged Bird Sings		I Know Why the Caged Bird Sings	ok
+Biografia	L'anno del pensiero magico	The Year of Magical Thinking		The Year of Magical Thinking	ok
+Biografia	Romanzi autobiografici:	Autobiographical novels			ok
+Biografia	Così muore la carne	The Way of All Flesh	Così muore la carne	The Way of All Flesh	ok
+Biografia	Figli e amanti	Sons and Lovers	Figli e amanti (romanzo)	Sons and Lovers	ok
+Biografia	Schiavo d'amore	Of Human Bondage	Schiavo d'amore (romanzo)	Of Human Bondage	ok
+Biografia	Ritratto dell'artista da giovane	A Portrait of the Artist as a Young Man	Ritratto dell'artista da giovane	A Portrait of the Artist as a Young Man	ok
+Biografia	Orlando	Orlando: A Biography	Orlando (romanzo)	Orlando: A Biography	ok
+Biografia	Tropico del Cancro	Tropic of Cancer	Tropico del Cancro (romanzo)	Tropic of Cancer (novel)	ok
+Biografia	Tenera è la notte	Tender Is the Night	Tenera è la notte	Tender Is the Night	ok
+Biografia	Una casa per il signor Biswas	A House for Mr Biswas		A House for Mr Biswas	ok
 Satira	Satira antica:	Ancient satire			ok
 Satira	Satira menippea	Menippean satire	Satira menippea	Menippean satire	ok
 Satira	Satire di Orazio	Satires of Horace	Satire (Orazio)	Satires (Horace)	ok
@@ -441,6 +564,13 @@ Satira	Satira sociale	Social satire	Satira	Satire	ok
 Satira	Giornale satirico	Satirical magazine		List of satirical magazines	ok
 Satira	Vignetta	Editorial cartoon		Political cartoon	ok
 Satira	Notizie satiriche	News satire		News satire	ok
+Satira	Romanzi satirici del Novecento:	20th-century satirical novels			ok
+Satira	Camera con vista	A Room with a View	Camera con vista (romanzo)	A Room with a View	ok
+Satira	Fortezza assediata	Fortress Besieged		Fortress Besieged	ok
+Satira	Lamento di Portnoy	Portnoy's Complaint	Lamento di Portnoy	Portnoy's Complaint	ok
+Satira	Una banda di idioti	A Confederacy of Dunces	Una banda di idioti	A Confederacy of Dunces	ok
+Satira	Il falò delle vanità	The Bonfire of the Vanities	Il falò delle vanità (romanzo)	The Bonfire of the Vanities	ok
+Satira	American Psycho	American Psycho	American Psycho (romanzo)	American Psycho	ok
 Fantascienza	Sottogeneri:	Subgenres			ok
 Fantascienza	Fantascienza hard	Hard science fiction	Fantascienza hard	Hard science fiction	ok
 Fantascienza	Space opera	Space opera	Space opera	Space opera	ok
@@ -458,12 +588,14 @@ Fantascienza	Primo contatto	First contact		First contact (science fiction)	ok
 Fantascienza	Viaggio interstellare	Interstellar travel	Viaggio interstellare	Interstellar travel	ok
 Fantascienza	Realtà simulata	Simulated reality		Simulated reality	ok
 Fantascienza	Universi paralleli	Parallel universes	Universi paralleli nella fantascienza	Parallel universes in fiction	ok
+Fantascienza	Teletrasporto	Teleportation	Teletrasporto	Teleportation	ok
 Fantascienza	Società immaginate:	Imagined societies			ok
 Fantascienza	Utopia	Utopia	Utopia	Utopia	ok
 Fantascienza	Distopia	Dystopia	Distopia	Dystopia	ok
 Fantascienza	Apocalisse	Apocalypse	Fantascienza apocalittica e postapocalittica	Apocalyptic and post-apocalyptic fiction	ok
 Fantascienza	Colonizzazione dello spazio	Space colonization	Colonizzazione dello spazio	Space colonization	ok
 Fantascienza	Transumanesimo	Transhumanism		Transhumanism in fiction	ok
+Fantascienza	Cyberspazio	Cyberspace	Cyberspazio	Cyberspace	ok
 Fantascienza	Precursori:	Forerunners			ok
 Fantascienza	Storia vera	A True Story	La storia vera	A True Story	ok
 Fantascienza	Frankenstein	Frankenstein	Frankenstein o il moderno Prometeo	Frankenstein	ok
@@ -471,6 +603,7 @@ Fantascienza	Dalla Terra alla Luna	From the Earth to the Moon	Dalla Terra alla L
 Fantascienza	La macchina del tempo	The Time Machine	La macchina del tempo (romanzo)	The Time Machine	ok
 Fantascienza	La guerra dei mondi	The War of the Worlds	La guerra dei mondi (romanzo)	The War of the Worlds	ok
 Fantascienza	Noi	We	Noi (Zamjatin)	We (novel)	ok
+Fantascienza	Un americano alla corte di re Artù	A Connecticut Yankee in King Arthur's Court	Un americano alla corte di re Artù	A Connecticut Yankee in King Arthur's Court	ok
 Fantascienza	Classici:	Classics			ok
 Fantascienza	Ciclo delle Fondazioni	Foundation series	Ciclo delle Fondazioni	Foundation (novel series)	ok
 Fantascienza	Fahrenheit 451	Fahrenheit 451	Fahrenheit 451	Fahrenheit 451	ok
@@ -479,6 +612,7 @@ Fantascienza	Solaris	Solaris	Solaris (romanzo)	Solaris (novel)	ok
 Fantascienza	La mano sinistra delle tenebre	The Left Hand of Darkness	La mano sinistra delle tenebre	The Left Hand of Darkness	ok
 Fantascienza	Neuromante	Neuromancer	Neuromante	Neuromancer	ok
 Fantascienza	Il problema dei tre corpi	The Three-Body Problem	Il problema dei tre corpi	The Three-Body Problem (novel)	ok
+Fantascienza	Cronache marziane	The Martian Chronicles	Cronache marziane	The Martian Chronicles	ok
 Fantascienza	Storia del genere:	History of the genre			ok
 Fantascienza	Pulp magazine	Pulp magazines	Pulp magazine	Pulp magazine	ok
 Fantascienza	Età d'oro della fantascienza	Golden Age of Science Fiction	Epoca d'oro della fantascienza	Golden Age of Science Fiction	ok
@@ -486,6 +620,16 @@ Fantascienza	New Wave	New Wave	New Wave (fantascienza)	New Wave (science fiction
 Fantascienza	Afrofuturismo	Afrofuturism	Afrofuturismo	Afrofuturism	ok
 Fantascienza	Premio Hugo	Hugo Award	Premio Hugo	Hugo Award	ok
 Fantascienza	Tre leggi della robotica	Three Laws of Robotics	Tre leggi della robotica	Three Laws of Robotics	ok
+Fantascienza	Fantascienza cinese	Chinese science fiction		Chinese science fiction	ok
+Fantascienza	Romanzi e racconti celebri:	Famous novels and stories			ok
+Fantascienza	Fanteria dello spazio	Starship Troopers	Fanteria dello spazio	Starship Troopers	ok
+Fantascienza	Straniero in terra straniera	Stranger in a Strange Land	Straniero in terra straniera	Stranger in a Strange Land	ok
+Fantascienza	Arancia meccanica	A Clockwork Orange	Arancia meccanica (romanzo)	A Clockwork Orange (novel)	ok
+Fantascienza	Non ho bocca e devo urlare	I Have No Mouth, and I Must Scream	Non ho bocca, e devo urlare	I Have No Mouth, and I Must Scream	ok
+Fantascienza	Il cacciatore di androidi	Do Androids Dream of Electric Sheep?	Il cacciatore di androidi	Do Androids Dream of Electric Sheep?	ok
+Fantascienza	Il gioco di Ender	Ender's Game	Il gioco di Ender	Ender's Game	ok
+Fantascienza	Il racconto dell'ancella	The Handmaid's Tale	Il racconto dell'ancella (romanzo)	The Handmaid's Tale	ok
+Fantascienza	Hunger Games	The Hunger Games	Hunger Games (serie di romanzi)	The Hunger Games	ok
 Fantasy	Sottogeneri:	Subgenres			ok
 Fantasy	High fantasy	High fantasy	High fantasy	High fantasy	ok
 Fantasy	Sword and sorcery	Sword and sorcery	Sword and sorcery	Sword and sorcery	ok
@@ -500,6 +644,7 @@ Fantasy	Ciclo arturiano	Arthurian legend	Materia di Bretagna	Matter of Britain	o
 Fantasy	Saghe norrene	Norse sagas	Saga	Saga	ok
 Fantasy	Fiaba	Fairy tale	Fiaba	Fairy tale	ok
 Fantasy	Le mille e una notte	One Thousand and One Nights	Le mille e una notte	One Thousand and One Nights	ok
+Fantasy	La donna eterna	She: A History of Adventure	La donna eterna	She: A History of Adventure	ok
 Fantasy	Elementi:	Elements			ok
 Fantasy	Mondo immaginario	Fictional world	Universo immaginario	Fictional universe	ok
 Fantasy	Magia	Magic		Magic in fiction	ok
@@ -524,12 +669,20 @@ Fantasy	Queste oscure materie	His Dark Materials	Queste oscure materie	His Dark 
 Fantasy	La Ruota del Tempo	The Wheel of Time	La Ruota del Tempo	The Wheel of Time	ok
 Fantasy	The Witcher	The Witcher	Saga di Geralt di Rivia	The Witcher	ok
 Fantasy	Figli di sangue e ossa	Children of Blood and Bone		Children of Blood and Bone	ok
+Fantasy	Twilight	Twilight	Twilight (serie)	Twilight (novel series)	ok
 Fantasy	Costruire un mondo:	Building a world			ok
 Fantasy	Worldbuilding	Worldbuilding	Worldbuilding	Worldbuilding	ok
 Fantasy	Mappa fantastica	Fantasy map		Fantasy cartography	ok
 Fantasy	Sistema magico	Magic system		Magic system	ok
 Fantasy	Terra di Mezzo	Middle-earth	Terra di Mezzo	Middle-earth	ok
 Fantasy	Bestiario	Bestiary	Bestiario	Bestiary	ok
+Fantasy	Canone narrativo	Canon	Canone (fiction)	Canon (fiction)	ok
+Fantasy	Personaggi:	Characters			ok
+Fantasy	Mago	Magician		Magician (fantasy)	ok
+Fantasy	Gandalf	Gandalf	Gandalf	Gandalf	ok
+Fantasy	Frodo Baggins	Frodo Baggins	Frodo Baggins	Frodo Baggins	ok
+Fantasy	Gollum	Gollum	Gollum	Gollum	ok
+Fantasy	Geralt di Rivia	Geralt of Rivia	Geralt di Rivia	Geralt of Rivia	ok
 Giallo	Sottogeneri:	Subgenres			ok
 Giallo	Giallo classico	Whodunit	Giallo classico	Whodunit	ok
 Giallo	Hard boiled	Hardboiled	Hard boiled	Hardboiled	ok
@@ -554,6 +707,7 @@ Giallo	Miss Marple	Miss Marple	Miss Marple	Miss Marple	ok
 Giallo	Maigret	Maigret	Commissario Maigret	Jules Maigret	ok
 Giallo	Philip Marlowe	Philip Marlowe	Philip Marlowe	Philip Marlowe	ok
 Giallo	Salvo Montalbano	Salvo Montalbano	Salvo Montalbano	Salvo Montalbano	ok
+Giallo	Nancy Drew	Nancy Drew	Nancy Drew	Nancy Drew	ok
 Giallo	Opere:	Works			ok
 Giallo	I delitti della rue Morgue	The Murders in the Rue Morgue	I delitti della Rue Morgue	The Murders in the Rue Morgue	ok
 Giallo	La pietra di luna	The Moonstone	La pietra di Luna	The Moonstone	ok
@@ -568,12 +722,30 @@ Giallo	Giallo giapponese	Japanese detective fiction		Honkaku	ok
 Giallo	Gialli del giudice Dee	Judge Dee stories		Judge Dee	ok
 Giallo	Giallo scandinavo	Nordic noir	Noir scandinavo	Nordic noir	ok
 Giallo	Gialli Mondadori	Gialli Mondadori	Il Giallo Mondadori	Il Giallo Mondadori	ok
+Giallo	Romanzi e racconti celebri:	Famous novels and stories			ok
+Giallo	Uno studio in rosso	A Study in Scarlet	Uno studio in rosso	A Study in Scarlet	ok
+Giallo	Le avventure di Sherlock Holmes	The Adventures of Sherlock Holmes	Le avventure di Sherlock Holmes	The Adventures of Sherlock Holmes	ok
+Giallo	L'assassinio di Roger Ackroyd	The Murder of Roger Ackroyd	L'assassinio di Roger Ackroyd	The Murder of Roger Ackroyd	ok
+Giallo	Assassinio sull'Orient Express	Murder on the Orient Express	Assassinio sull'Orient Express	Murder on the Orient Express	ok
+Giallo	Il grande sonno	The Big Sleep	Il grande sonno (romanzo)	The Big Sleep	ok
+Giallo	La figlia del tempo	The Daughter of Time	La figlia del tempo	The Daughter of Time	ok
+Giallo	Trappola per topi	The Mousetrap	Trappola per topi (Christie)	The Mousetrap	ok
+Giallo	Uomini che odiano le donne	The Girl with the Dragon Tattoo	Uomini che odiano le donne	The Girl with the Dragon Tattoo	ok
+Giallo	Aiutanti e criminali:	Sidekicks and criminals			ok
+Giallo	Dottor Watson	Dr. Watson	Dottor Watson	Dr. Watson	ok
+Giallo	Professor Moriarty	Professor Moriarty	Professor Moriarty	Professor Moriarty	ok
+Giallo	Arsenio Lupin	Arsène Lupin	Arsenio Lupin	Arsène Lupin	ok
+Giallo	Fantômas	Fantômas	Fantômas	Fantômas	ok
+Giallo	Sweeney Todd	Sweeney Todd	Sweeney Todd (personaggio)	Sweeney Todd	ok
+Giallo	Hannibal Lecter	Hannibal Lecter	Hannibal Lecter	Hannibal Lecter	ok
 Horror	Romanzo gotico:	Gothic fiction			ok
 Horror	Il castello di Otranto	The Castle of Otranto	Il castello di Otranto	The Castle of Otranto	ok
 Horror	I misteri di Udolpho	The Mysteries of Udolpho	I misteri di Udolpho	The Mysteries of Udolpho	ok
 Horror	Il monaco	The Monk	Il monaco (romanzo)	The Monk	ok
 Horror	Castello in rovina	Haunted castle		Gothic fiction	ok
 Horror	Gotico sudista	Southern Gothic	Gotico sudista	Southern Gothic	ok
+Horror	Cronache dei vampiri	The Vampire Chronicles	Cronache dei vampiri	The Vampire Chronicles	ok
+Horror	Fiori senza sole	Flowers in the Attic	Fiori senza sole	Flowers in the Attic	ok
 Horror	Mostri:	Monsters			ok
 Horror	Vampiro	Vampire	Vampiro	Vampire	ok
 Horror	Licantropo	Werewolf	Licantropo	Werewolf	ok
@@ -581,6 +753,8 @@ Horror	Zombie	Zombie	Zombi	Zombie	ok
 Horror	Fantasma	Ghost	Fantasma	Ghost	ok
 Horror	Demone	Demon		Demon	ok
 Horror	Doppio	Doppelgänger	Doppelgänger	Doppelgänger	ok
+Horror	Conte Dracula	Count Dracula	Conte Dracula	Count Dracula	ok
+Horror	Cthulhu	Cthulhu	Cthulhu	Cthulhu	ok
 Horror	Opere dell'Ottocento:	Nineteenth-century works			ok
 Horror	Frankenstein	Frankenstein	Frankenstein o il moderno Prometeo	Frankenstein	ok
 Horror	Dracula	Dracula	Dracula (romanzo)	Dracula	ok
@@ -588,6 +762,8 @@ Horror	Carmilla	Carmilla	Carmilla	Carmilla	ok
 Horror	Lo strano caso del dottor Jekyll	Dr Jekyll and Mr Hyde	Lo strano caso del dottor Jekyll e del signor Hyde	Strange Case of Dr Jekyll and Mr Hyde	ok
 Horror	La caduta della casa degli Usher	The Fall of the House of Usher	La caduta della casa degli Usher	The Fall of the House of Usher	ok
 Horror	Il giro di vite	The Turn of the Screw	Il giro di vite	The Turn of the Screw	ok
+Horror	Il cuore rivelatore	The Tell-Tale Heart	Il cuore rivelatore	The Tell-Tale Heart	ok
+Horror	Il Re Giallo	The King in Yellow	Il Re Giallo	The King in Yellow	ok
 Horror	Opere del Novecento:	Twentieth-century works			ok
 Horror	Miti di Cthulhu	Cthulhu Mythos	Ciclo di Cthulhu	Cthulhu Mythos	ok
 Horror	L'incubo di Hill House	The Haunting of Hill House	L'incubo di Hill House	The Haunting of Hill House	ok
@@ -595,6 +771,8 @@ Horror	Io sono leggenda	I Am Legend	Io sono leggenda	I Am Legend (novel)	ok
 Horror	Shining	The Shining	Shining (romanzo)	The Shining (novel)	ok
 Horror	It	It	It (romanzo)	It (novel)	ok
 Horror	Ring	Ring	Ring (romanzo)	Ring (Suzuki novel)	ok
+Horror	Rebecca la prima moglie	Rebecca	Rebecca, la prima moglie (romanzo)	Rebecca (novel)	ok
+Horror	L'ombra dello scorpione	The Stand	L'ombra dello scorpione	The Stand	ok
 Horror	Sottogeneri:	Subgenres			ok
 Horror	Orrore cosmico	Cosmic horror		Lovecraftian horror	ok
 Horror	Horror psicologico	Psychological horror	Horror psicologico	Psychological horror	ok
@@ -609,48 +787,69 @@ Horror	Jinn	Jinn	Jinn	Jinn	ok
 Horror	Jiangshi	Jiangshi	Jiangshi	Jiangshi	ok
 Horror	La Llorona	La Llorona	Llorona	La Llorona	ok
 Horror	Leggenda metropolitana	Urban legend	Leggenda metropolitana	Urban legend	ok
-Letteratura per ragazzi	Età e formati:	Ages and formats			ok
-Letteratura per ragazzi	Albo illustrato	Picture book	Albo illustrato	Picture book	ok
+Letteratura per ragazzi	Generi e premi:	Genres and awards			ok
 Letteratura per ragazzi	Filastrocca	Nursery rhyme	Filastrocca	Nursery rhyme	ok
 Letteratura per ragazzi	Prime letture	Early readers	Lettura	Reading	ok
 Letteratura per ragazzi	Narrativa per giovani adulti	Young adult fiction	Young adult (letteratura)	Young adult literature	ok
-Letteratura per ragazzi	Libro pop-up	Pop-up book	Libro animato	Pop-up book	ok
 Letteratura per ragazzi	Libro game	Gamebook	Librogame	Gamebook	ok
+Letteratura per ragazzi	Premio Andersen	Hans Christian Andersen Award	Premio Hans Christian Andersen	Hans Christian Andersen Award	ok
+Letteratura per ragazzi	Medaglia Newbery	Newbery Medal	Medaglia Newbery	Newbery Medal	ok
+Letteratura per ragazzi	Medaglia Caldecott	Caldecott Medal	Medaglia Caldecott	Caldecott Medal	ok
+Letteratura per ragazzi	Grammatica della fantasia	The Grammar of Fantasy	Gianni Rodari	Gianni Rodari	ok
+Letteratura per ragazzi	Libri illustrati:	Picture books			ok
+Letteratura per ragazzi	Albo illustrato	Picture book	Albo illustrato	Picture book	ok
+Letteratura per ragazzi	Libro pop-up	Pop-up book	Libro animato	Pop-up book	ok
+Letteratura per ragazzi	Illustrazione per ragazzi	Children's book illustration	Letteratura per ragazzi	Children's literature	ok
+Letteratura per ragazzi	Libro da colorare	Coloring book	Libro da colorare	Coloring book	ok
+Letteratura per ragazzi	Il gatto col cappello	The Cat in the Hat	Il gatto col cappello	The Cat in the Hat	ok
+Letteratura per ragazzi	Prosciutto e uova verdi	Green Eggs and Ham	Prosciutto e uova verdi	Green Eggs and Ham	ok
+Letteratura per ragazzi	Il piccolo Bruco Maisazio	The Very Hungry Caterpillar	Il piccolo Bruco Maisazio	The Very Hungry Caterpillar	ok
+Letteratura per ragazzi	Dov'è Wally?	Where's Wally?	Dov'è Wally?	Where's Wally?	ok
 Letteratura per ragazzi	Classici europei:	European classics			ok
 Letteratura per ragazzi	Pinocchio	The Adventures of Pinocchio	Le avventure di Pinocchio. Storia di un burattino	The Adventures of Pinocchio	ok
 Letteratura per ragazzi	Cuore	Heart	Cuore (romanzo)	Heart (novel)	ok
+Letteratura per ragazzi	Il piccolo principe	The Little Prince	Il piccolo principe	The Little Prince	ok
+Letteratura per ragazzi	Heidi	Heidi	Heidi (romanzo)	Heidi	ok
+Letteratura per ragazzi	Pippi Calzelunghe	Pippi Longstocking	Pippi Calzelunghe (romanzo)	Pippi Longstocking (novel)	ok
+Letteratura per ragazzi	I Mumin	Moomins	Mumin	Moomins	ok
+Letteratura per ragazzi	Favole al telefono	Telephone Tales	Gianni Rodari	Gianni Rodari	ok
+Letteratura per ragazzi	Momo	Momo	Momo (romanzo)	Momo (novel)	ok
+Letteratura per ragazzi	Classici britannici:	British classics			ok
 Letteratura per ragazzi	Alice nel Paese delle Meraviglie	Alice's Adventures in Wonderland	Le avventure di Alice nel Paese delle Meraviglie	Alice's Adventures in Wonderland	ok
 Letteratura per ragazzi	Peter Pan	Peter Pan	Peter e Wendy	Peter Pan (play and novel)	ok
 Letteratura per ragazzi	Winnie the Pooh	Winnie the Pooh	Winnie the Pooh	Winnie-the-Pooh	ok
-Letteratura per ragazzi	Il piccolo principe	The Little Prince	Il piccolo principe	The Little Prince	ok
-Letteratura per ragazzi	Pippi Calzelunghe	Pippi Longstocking	Pippi Calzelunghe	Pippi Longstocking	ok
-Letteratura per ragazzi	Heidi	Heidi	Heidi (romanzo)	Heidi	ok
+Letteratura per ragazzi	La fabbrica di cioccolato	Charlie and the Chocolate Factory	La fabbrica di cioccolato (romanzo)	Charlie and the Chocolate Factory	ok
+Letteratura per ragazzi	Attraverso lo specchio	Through the Looking-Glass	Attraverso lo specchio e quel che Alice vi trovò	Through the Looking-Glass	ok
+Letteratura per ragazzi	Black Beauty	Black Beauty	Black Beauty (romanzo)	Black Beauty	ok
+Letteratura per ragazzi	Mary Poppins	Mary Poppins	Mary Poppins (serie di romanzi)	Mary Poppins (book series)	ok
+Letteratura per ragazzi	Il vento tra i salici	The Wind in the Willows	Il vento tra i salici	The Wind in the Willows	ok
 Letteratura per ragazzi	Classici americani:	American classics			ok
 Letteratura per ragazzi	Piccole donne	Little Women	Piccole donne	Little Women	ok
 Letteratura per ragazzi	Le avventure di Tom Sawyer	The Adventures of Tom Sawyer	Le avventure di Tom Sawyer	The Adventures of Tom Sawyer	ok
 Letteratura per ragazzi	Il mago di Oz	The Wizard of Oz	Il meraviglioso mago di Oz	The Wonderful Wizard of Oz	ok
-Letteratura per ragazzi	Zanna Bianca	White Fang	Zanna Bianca	White Fang	ok
-Letteratura per ragazzi	Nel paese dei mostri selvaggi	Where the Wild Things Are	Nel paese dei mostri selvaggi	Where the Wild Things Are	ok
 Letteratura per ragazzi	Anna dai capelli rossi	Anne of Green Gables	Anna dai capelli rossi (romanzo)	Anne of Green Gables	ok
+Letteratura per ragazzi	Nel paese dei mostri selvaggi	Where the Wild Things Are	Nel paese dei mostri selvaggi	Where the Wild Things Are	ok
+Letteratura per ragazzi	Il principe e il povero	The Prince and the Pauper	Il principe e il povero	The Prince and the Pauper	ok
+Letteratura per ragazzi	La piccola casa nella prateria	Little House on the Prairie		Little House on the Prairie	ok
+Letteratura per ragazzi	La tela di Carlotta	Charlotte's Web	La tela di Carlotta (romanzo)	Charlotte's Web	ok
 Letteratura per ragazzi	Avventura:	Adventure			ok
 Letteratura per ragazzi	L'isola del tesoro	Treasure Island	L'isola del tesoro	Treasure Island	ok
 Letteratura per ragazzi	Il libro della giungla	The Jungle Book	Il libro della giungla	The Jungle Book	ok
 Letteratura per ragazzi	Ventimila leghe sotto i mari	Twenty Thousand Leagues	Ventimila leghe sotto i mari	Twenty Thousand Leagues Under the Seas	ok
 Letteratura per ragazzi	Sandokan	Sandokan	Sandokan	Sandokan	ok
 Letteratura per ragazzi	I ragazzi della via Pál	The Paul Street Boys	I ragazzi della via Pál	The Paul Street Boys	ok
-Letteratura per ragazzi	Opere del secondo Novecento:	Later twentieth-century works			ok
-Letteratura per ragazzi	Favole al telefono	Telephone Tales	Gianni Rodari	Gianni Rodari	ok
-Letteratura per ragazzi	La fabbrica di cioccolato	Charlie and the Chocolate Factory	La fabbrica di cioccolato (romanzo)	Charlie and the Chocolate Factory	ok
+Letteratura per ragazzi	Zanna Bianca	White Fang	Zanna Bianca	White Fang	ok
+Letteratura per ragazzi	Viaggio al centro della Terra	Journey to the Centre of the Earth	Viaggio al centro della Terra	Journey to the Centre of the Earth	ok
+Letteratura per ragazzi	Kim	Kim	Kim (romanzo)	Kim (novel)	ok
+Letteratura per ragazzi	Dagli anni Sessanta:	Since the 1960s			ok
 Letteratura per ragazzi	Matilde	Matilda	Matilde (romanzo)	Matilda (novel)	ok
-Letteratura per ragazzi	I Mumin	Moomins	Mumin	Moomins	ok
-Letteratura per ragazzi	Momo	Momo	Momo (romanzo)	Momo (novel)	ok
 Letteratura per ragazzi	Piccoli brividi	Goosebumps	Piccoli brividi	Goosebumps	ok
-Letteratura per ragazzi	Premi e studio:	Awards and study			ok
-Letteratura per ragazzi	Premio Andersen	Hans Christian Andersen Award	Premio Hans Christian Andersen	Hans Christian Andersen Award	ok
-Letteratura per ragazzi	Medaglia Newbery	Newbery Medal	Medaglia Newbery	Newbery Medal	ok
-Letteratura per ragazzi	Medaglia Caldecott	Caldecott Medal	Medaglia Caldecott	Caldecott Medal	ok
-Letteratura per ragazzi	Grammatica della fantasia	The Grammar of Fantasy	Gianni Rodari	Gianni Rodari	ok
-Letteratura per ragazzi	Illustrazione per ragazzi	Children's book illustration	Letteratura per ragazzi	Children's literature	ok
+Letteratura per ragazzi	Un ponte per Terabithia	Bridge to Terabithia	Un ponte per Terabithia (romanzo)	Bridge to Terabithia (novel)	ok
+Letteratura per ragazzi	I ragazzi della 56ª strada	The Outsiders	I ragazzi della 56ª strada (romanzo)	The Outsiders (novel)	ok
+Letteratura per ragazzi	Il mondo di Sofia	Sophie's World	Il mondo di Sofia	Sophie's World	ok
+Letteratura per ragazzi	Una serie di sfortunati eventi	A Series of Unfortunate Events	Una serie di sfortunati eventi	A Series of Unfortunate Events	ok
+Letteratura per ragazzi	Diario di una schiappa	Diary of a Wimpy Kid	Diario di una schiappa (serie di libri)	Diary of a Wimpy Kid	ok
+Letteratura per ragazzi	Colpa delle stelle	The Fault in Our Stars	Colpa delle stelle	The Fault in Our Stars	ok
 Metrica	Sistemi:	Systems			ok
 Metrica	Metrica quantitativa	Quantitative metre	Metrica	Metre (poetry)	ok
 Metrica	Metrica accentuativa	Accentual verse		Accentual verse	ok
@@ -663,6 +862,7 @@ Metrica	Settenario	Heptasyllable	Metrica	Metre (poetry)	ok
 Metrica	Ottonario	Octosyllable	Ottosillabo	Octosyllable	ok
 Metrica	Novenario	Enneasyllable	Metrica	Metre (poetry)	ok
 Metrica	Verso sciolto	Blank verse	Blank verse	Blank verse	ok
+Metrica	Decasillabo	Decasyllable	Decasillabo	Decasyllable	ok
 Metrica	Versi di altre lingue:	Lines in other languages			ok
 Metrica	Esametro	Hexameter	Esametro	Hexameter	ok
 Metrica	Pentametro giambico	Iambic pentameter	Pentametro giambico	Iambic pentameter	ok
@@ -670,12 +870,17 @@ Metrica	Alessandrino	Alexandrine	Alessandrino (metrica)	Alexandrine	ok
 Metrica	Distico elegiaco	Elegiac couplet	Distico elegiaco	Elegiac couplet	ok
 Metrica	Trimetro giambico	Iambic trimeter	Trimetro giambico	Iambic trimeter	ok
 Metrica	Shloka	Shloka	Śloka	Shloka	ok
+Metrica	Verso saturnio	Saturnian verse	Saturnio	Saturnian (poetry)	ok
+Metrica	Verso allitterativo	Alliterative verse	Metro allitterativo	Alliterative verse	ok
 Metrica	Piedi:	Feet			ok
 Metrica	Giambo	Iamb	Giambo	Iamb (poetry)	ok
 Metrica	Trocheo	Trochee	Trocheo	Trochee	ok
 Metrica	Dattilo	Dactyl	Dattilo (metrica)	Dactyl (poetry)	ok
 Metrica	Anapesto	Anapaest	Anapesto	Anapaest	ok
 Metrica	Spondeo	Spondee	Spondeo	Spondee	ok
+Metrica	Anfibraco	Amphibrach	Anfibraco	Amphibrach	ok
+Metrica	Cretico	Cretic	Cretico	Cretic	ok
+Metrica	Pirrichio	Pyrrhic	Pirrichio	Pyrrhic	ok
 Metrica	Strofe:	Stanzas			ok
 Metrica	Distico	Couplet	Distico	Couplet	ok
 Metrica	Terzina	Tercet	Terzina (metrica)	Tercet	ok
@@ -684,6 +889,7 @@ Metrica	Quartina	Quatrain	Quartina (metrica)	Quatrain	ok
 Metrica	Ottava rima	Ottava rima	Ottava rima	Ottava rima	ok
 Metrica	Strofa saffica	Sapphic stanza	Strofe saffica	Sapphic stanza	ok
 Metrica	Strofa	Stanza	Stanza (poesia)	Stanza	ok
+Metrica	Verso	Verse	Verso (metrica)	Verse (poetry)	ok
 Metrica	Rima e suono:	Rhyme and sound			ok
 Metrica	Rima	Rhyme	Rima	Rhyme	ok
 Metrica	Schema metrico	Rhyme scheme	Schema rimico	Rhyme scheme	ok
@@ -712,12 +918,15 @@ Figure retoriche	Onomatopea	Onomatopoeia	Onomatopea	Onomatopoeia	ok
 Figure retoriche	Paronomasia	Paronomasia	Paronomasia	Paronomasia	ok
 Figure retoriche	Omoteleuto	Homeoteleuton	Omoteleuto	Homeoteleuton	ok
 Figure retoriche	Assonanza	Assonance	Assonanza	Assonance	ok
+Figure retoriche	Consonanza	Consonance		Literary consonance	ok
+Figure retoriche	Calembour	Pun	Calembour	Pun	ok
 Figure retoriche	Figure di ripetizione:	Figures of repetition			ok
 Figure retoriche	Anafora	Anaphora	Anafora (figura retorica)	Anaphora (rhetoric)	ok
 Figure retoriche	Epifora	Epiphora	Epifora (figura retorica)	Epistrophe	ok
 Figure retoriche	Anadiplosi	Anadiplosis	Anadiplosi	Anadiplosis	ok
 Figure retoriche	Poliptoto	Polyptoton	Polittoto	Polyptoton	ok
 Figure retoriche	Epanalessi	Epanalepsis	Epanalessi	Epanadiplosis	ok
+Figure retoriche	Epanadiplosi	Epanadiplosis	Epanalessi	Epanadiplosis	ok
 Figure retoriche	Figure di ordine:	Figures of order			ok
 Figure retoriche	Chiasmo	Chiasmus	Chiasmo (figura retorica)	Chiasmus	ok
 Figure retoriche	Anastrofe	Anastrophe	Anastrofe	Anastrophe	ok
@@ -726,6 +935,7 @@ Figure retoriche	Asindeto	Asyndeton	Asindeto	Asyndeton	ok
 Figure retoriche	Polisindeto	Polysyndeton	Polisindeto	Polysyndeton	ok
 Figure retoriche	Climax	Climax	Climax (figura retorica)	Climax (rhetoric)	ok
 Figure retoriche	Zeugma	Zeugma	Zeugma (figura retorica)	Zeugma and syllepsis	ok
+Figure retoriche	Parallelismo	Parallelism	Parallelismo (figura retorica)	Parallelism (rhetoric)	ok
 Figure retoriche	Figure di pensiero:	Figures of thought			ok
 Figure retoriche	Similitudine	Simile	Similitudine (figura retorica)	Simile	ok
 Figure retoriche	Iperbole	Hyperbole	Iperbole (figura retorica)	Hyperbole	ok
@@ -742,6 +952,7 @@ Figure retoriche	Preterizione	Paralipsis	Preterizione	Apophasis	ok
 Figure retoriche	Reticenza	Aposiopesis	Aposiopesi	Aposiopesis	ok
 Figure retoriche	Ellissi	Ellipsis	Ellissi grammaticale	Ellipsis (linguistics)	ok
 Figure retoriche	Domanda retorica	Rhetorical question	Domanda retorica	Rhetorical question	ok
+Figure retoriche	Adynaton	Adynaton	Adynaton	Adynaton	ok
 Narratore	Tipi:	Types			ok
 Narratore	Narratore onnisciente	Omniscient narrator	Narrativa	Narration	ok
 Narratore	Narratore interno	First-person narrator	Prima persona (narrativa)	First-person narrative	ok
@@ -823,6 +1034,8 @@ Trama	Vendetta	Revenge tragedy	Vendetta	Revenge	ok
 Trama	Amore contrastato	Star-crossed lovers		Star-crossed	ok
 Trama	Rovesciamento di fortuna	Reversal of fortune		Peripeteia	ok
 Trama	Trentasei situazioni drammatiche	Thirty-six dramatic situations		The Thirty-Six Dramatic Situations	ok
+Trama	Motivo narrativo	Motif		Motif (narrative)	ok
+Trama	Giustizia poetica	Poetic justice	Giustizia poetica	Poetic justice	ok
 Personaggio	Ruoli:	Roles			ok
 Personaggio	Protagonista	Protagonist	Protagonista	Protagonist	ok
 Personaggio	Antagonista	Antagonist	Antagonista	Antagonist	ok
@@ -830,6 +1043,7 @@ Personaggio	Deuteragonista	Deuteragonist	Deuteragonista	Deuteragonist	ok
 Personaggio	Aiutante	Sidekick		Sidekick	ok
 Personaggio	Spalla comica	Comic relief		Comic relief	ok
 Personaggio	Personaggio specchio	Foil		Foil (narrative)	ok
+Personaggio	Personaggio secondario	Supporting character		Supporting character	ok
 Personaggio	Tipi:	Types			ok
 Personaggio	Eroe	Hero	Eroe	Hero	ok
 Personaggio	Antieroe	Antihero	Antieroe	Antihero	ok
@@ -850,6 +1064,7 @@ Personaggio	Archetipo	Archetype	Archetipo	Archetype	ok
 Personaggio	Eroe dai mille volti	The Hero with a Thousand Faces	L'eroe dai mille volti	The Hero with a Thousand Faces	ok
 Personaggio	Caratteri di Teofrasto	Characters of Theophrastus	Teofrasto	Theophrastus	ok
 Personaggio	Funzione del personaggio	Character function	Vladimir Jakovlevič Propp	Vladimir Propp	ok
+Personaggio	Strega	Witch		Witch (archetype)	ok
 Personaggio	Figure ricorrenti:	Recurring figures			ok
 Personaggio	Dongiovanni	Don Juan	Don Giovanni	Don Juan	ok
 Personaggio	Femme fatale	Femme fatale	Femme fatale	Femme fatale	ok
@@ -866,6 +1081,16 @@ Personaggio	Sun Wukong	Sun Wukong	Sun Wukong	Sun Wukong	ok
 Personaggio	Anna Karenina	Anna Karenina	Anna Karenina	Anna Karenina	ok
 Personaggio	Madame Bovary	Emma Bovary	Madame Bovary	Madame Bovary	ok
 Personaggio	Sherlock Holmes	Sherlock Holmes	Sherlock Holmes	Sherlock Holmes	ok
+Personaggio	Elizabeth Bennet	Elizabeth Bennet	Elizabeth Bennet	Elizabeth Bennet	ok
+Personaggio	Personaggi popolari e per ragazzi:	Popular and children's characters			ok
+Personaggio	Humpty Dumpty	Humpty Dumpty	Humpty Dumpty	Humpty Dumpty	ok
+Personaggio	Ebenezer Scrooge	Ebenezer Scrooge	Ebenezer Scrooge	Ebenezer Scrooge	ok
+Personaggio	Mowgli	Mowgli	Mowgli	Mowgli	ok
+Personaggio	Tarzan	Tarzan	Tarzan	Tarzan	ok
+Personaggio	Zorro	Zorro	Zorro	Zorro	ok
+Personaggio	Hardy Boys	The Hardy Boys	Hardy Boys (serie)	The Hardy Boys	ok
+Personaggio	Gli orsi Berenstain	Berenstain Bears	Gli orsi Berenstain	Berenstain Bears	ok
+Personaggio	Grinch	Grinch	Grinch	Grinch	ok
 Omero	Iliade:	Iliad			ok
 Omero	Ira di Achille	Wrath of Achilles	Iliade	Iliad	ok
 Omero	Guerra di Troia	Trojan War	Guerra di Troia	Trojan War	ok
@@ -909,6 +1134,15 @@ Omero	Batracomiomachia	Batrachomyomachia	Batracomiomachia	Batrachomyomachia	ok
 Omero	Ciclo epico	Epic Cycle	Ciclo epico	Epic Cycle	ok
 Omero	Margite	Margites	Margite	Margites	ok
 Omero	Cypria	Cypria	Cypria	Cypria	ok
+Omero	Letteratura greca:	Greek literature			ok
+Omero	Letteratura greca antica	Ancient Greek literature	Letteratura greca	Ancient Greek literature	ok
+Omero	Letteratura in lingua greca	Greek literature		Greek literature	ok
+Omero	Le opere e i giorni	Works and Days	Le opere e i giorni	Works and Days	ok
+Omero	Le Argonautiche	Argonautica	Le Argonautiche	Argonautica	ok
+Omero	Ciropedia	Cyropaedia	Ciropedia	Cyropaedia	ok
+Omero	Zorba il greco	Zorba the Greek	Zorba il greco (libro)	Zorba the Greek	ok
+Omero	Storie di Polibio	Polybius' Histories	Storie (Polibio)	Histories (Polybius)	ok
+Omero	Letteratura bizantina	Byzantine literature	Letteratura bizantina	Byzantine literature	ok
 Tragedia greca	Struttura:	Structure			ok
 Tragedia greca	Prologo	Prologue	Prologo	Prologue	ok
 Tragedia greca	Parodo	Parodos	Parodoi	Parodos	ok
@@ -930,6 +1164,7 @@ Tragedia greca	Edipo a Colono	Oedipus at Colonus	Edipo a Colono	Oedipus at Colon
 Tragedia greca	Elettra di Sofocle	Sophocles' Electra	Elettra (Sofocle)	Electra (Sophocles play)	ok
 Tragedia greca	Aiace	Ajax	Aiace (Sofocle)	Ajax (play)	ok
 Tragedia greca	Filottete	Philoctetes	Filottete (Sofocle)	Philoctetes (Sophocles play)	ok
+Tragedia greca	Trachinie	Women of Trachis	Le Trachinie	Women of Trachis	ok
 Tragedia greca	Euripide:	Euripides			ok
 Tragedia greca	Medea	Medea	Medea (Euripide)	Medea (play)	ok
 Tragedia greca	Baccanti	The Bacchae	Le Baccanti	The Bacchae	ok
@@ -1023,6 +1258,8 @@ Epopea di Gilgamesh	Enuma Elish	Enūma Eliš	Enūma eliš	Enūma Eliš	ok
 Epopea di Gilgamesh	Discesa di Inanna	Descent of Inanna	Discesa di Inanna negli Inferi	Descent of Inanna into the Underworld	ok
 Epopea di Gilgamesh	Epopea di Erra	Epic of Erra	Erra	Erra (god)	ok
 Epopea di Gilgamesh	Ludlul bel nemeqi	Ludlul bel nemeqi	Ludlul bēl nēmeqi	Ludlul bēl nēmeqi	ok
+Epopea di Gilgamesh	Istruzioni di Shuruppak	Instructions of Shuruppak		Instructions of Shuruppak	ok
+Epopea di Gilgamesh	Inno al tempio di Kesh	Kesh temple hymn		Kesh temple hymn	ok
 Mahabharata	Pandava e Kaurava:	Pandavas and Kauravas			ok
 Mahabharata	Yudhishthira	Yudhishthira	Yudhiṣṭhira	Yudhishthira	ok
 Mahabharata	Bhima	Bhima	Bhīma	Bhima	ok
@@ -1093,18 +1330,61 @@ Letteratura latina	Satyricon	Satyricon	Satyricon	Satyricon	ok
 Letteratura latina	Annali di Tacito	Annals of Tacitus	Annales (Tacito)	Annals (Tacitus)	ok
 Letteratura latina	Epigrammi di Marziale	Epigrams of Martial	Marco Valerio Marziale	Martial	ok
 Letteratura latina	L'asino d'oro	The Golden Ass	Le metamorfosi (Apuleio)	The Golden Ass	ok
+Letteratura latina	Storie di Tacito	Tacitus' Histories	Historiae (Tacito)	Histories (Tacitus)	ok
 Letteratura latina	Tarda antichità e Medioevo:	Late Antiquity and Middle Ages			ok
 Letteratura latina	Le confessioni	Confessions	Confessioni (Agostino)	Confessions (Augustine)	ok
 Letteratura latina	Vulgata	Vulgate	Vulgata	Vulgate	ok
 Letteratura latina	De consolatione philosophiae	The Consolation of Philosophy	De consolatione philosophiae	On the Consolation of Philosophy	ok
 Letteratura latina	Carmina Burana	Carmina Burana	Carmina Burana	Carmina Burana	ok
 Letteratura latina	Latino umanistico	Renaissance Latin		Renaissance Latin	ok
+Letteratura latina	Letteratura cristiana	Christian literature	Letteratura cristiana	Christian literature	ok
+Letteratura latina	La città di Dio	The City of God	La città di Dio	The City of God	ok
+Letteratura latina	Waltharius	Waltharius	Waltharius	Waltharius	ok
 Letteratura latina	Generi:	Genres			ok
 Letteratura latina	Satira	Satire	Satira	Satire	ok
 Letteratura latina	Oratoria	Oratory	Oratoria	Public speaking	ok
 Letteratura latina	Storiografia romana	Roman historiography	Storiografia romana	Roman historiography	ok
 Letteratura latina	Epistolografia	Letter writing		Epistolography	ok
 Letteratura latina	Commedia latina	Roman comedy	Teatro nell'antica Roma	Theatre of ancient Rome	ok
+Letteratura italiana	Origini:	Origins			ok
+Letteratura italiana	Scuola siciliana	Sicilian School	Scuola siciliana	Sicilian School	ok
+Letteratura italiana	Cantico delle creature	Canticle of the Sun	Cantico delle creature	Canticle of the Sun	ok
+Letteratura italiana	Lauda	Lauda	Lauda (musica)	Lauda (song)	ok
+Letteratura italiana	Dolce stil novo	Dolce Stil Novo	Dolce stil novo	Dolce Stil Novo	ok
+Letteratura italiana	Il Milione	The Travels of Marco Polo	Il Milione	The Travels of Marco Polo	ok
+Letteratura italiana	Il Tesoretto	Il Tesoretto	Tesoretto (Brunetto Latini)		ok
+Letteratura italiana	Rinascimento:	Renaissance			ok
+Letteratura italiana	Morgante	Morgante	Morgante (poema)	Morgante	ok
+Letteratura italiana	Orlando innamorato	Orlando innamorato	Orlando innamorato	Orlando Innamorato	ok
+Letteratura italiana	Arcadia di Sannazaro	Sannazaro's Arcadia	Arcadia (poema)	Arcadia (poem)	ok
+Letteratura italiana	Orlando furioso	Orlando furioso	Orlando furioso	Orlando Furioso	ok
+Letteratura italiana	La mandragola	The Mandrake	Mandragola (commedia)	The Mandrake	ok
+Letteratura italiana	Il Cortegiano	The Book of the Courtier	Il Cortegiano	The Book of the Courtier	ok
+Letteratura italiana	Gerusalemme liberata	Jerusalem Delivered	Gerusalemme liberata	Jerusalem Delivered	ok
+Letteratura italiana	Aminta	Aminta	Aminta (Tasso)	Aminta	ok
+Letteratura italiana	Dal Seicento all'Ottocento:	17th to 19th century			ok
+Letteratura italiana	Marinismo	Marinism	Marinismo	Marinism	ok
+Letteratura italiana	Accademia dell'Arcadia	Academy of Arcadia	Accademia dell'Arcadia	Pontifical Academy of Arcadia	ok
+Letteratura italiana	La locandiera	The Mistress of the Inn	La locandiera	The Mistress of the Inn	ok
+Letteratura italiana	Il Caffè	Il Caffè	Il Caffè (periodico 1764)	Il Caffè	ok
+Letteratura italiana	Il giorno	Il giorno	Il giorno (Parini)		ok
+Letteratura italiana	Dei sepolcri	Sepulchres	Dei sepolcri	Dei Sepolcri	ok
+Letteratura italiana	Poesia moderna:	Modern poetry			ok
+Letteratura italiana	Odi barbare	Odi barbare	Odi barbare		ok
+Letteratura italiana	Myricae	Myricae	Myricae		ok
+Letteratura italiana	Alcyone	Alcyone	Alcyone		ok
+Letteratura italiana	Canzoniere di Saba	Saba's Canzoniere	Canzoniere (Saba)		ok
+Letteratura italiana	L'allegria	L'allegria	L'allegria		ok
+Letteratura italiana	Ossi di seppia	Cuttlefish Bones	Ossi di seppia		ok
+Letteratura italiana	Romanzi del Novecento:	20th-century novels			ok
+Letteratura italiana	Il fu Mattia Pascal	The Late Mattia Pascal	Il fu Mattia Pascal	The Late Mattia Pascal	ok
+Letteratura italiana	La coscienza di Zeno	Zeno's Conscience	La coscienza di Zeno	Zeno's Conscience	ok
+Letteratura italiana	Il deserto dei Tartari	The Tartar Steppe	Il deserto dei Tartari	The Tartar Steppe	ok
+Letteratura italiana	Cristo si è fermato a Eboli	Christ Stopped at Eboli	Cristo si è fermato a Eboli	Christ Stopped at Eboli	ok
+Letteratura italiana	La luna e i falò	The Moon and the Bonfires	La luna e i falò	The Moon and the Bonfires	ok
+Letteratura italiana	Ragazzi di vita	Ragazzi di vita	Ragazzi di vita	Ragazzi di vita	ok
+Letteratura italiana	La Storia	History	La Storia (romanzo)	History (novel)	ok
+Letteratura italiana	L'amica geniale	Neapolitan Novels	L'amica geniale (serie di romanzi)	Neapolitan Novels	ok
 Dante	Divina Commedia:	Divine Comedy			ok
 Dante	Inferno	Inferno	Inferno (Divina Commedia)	Inferno (Dante)	ok
 Dante	Purgatorio	Purgatorio	Purgatorio (Divina Commedia)	Purgatorio	ok
@@ -1327,6 +1607,8 @@ Letteratura inglese	I racconti di Canterbury	The Canterbury Tales	I racconti di 
 Letteratura inglese	Sir Gawain e il Cavaliere Verde	Sir Gawain and the Green Knight	Sir Gawain e il Cavaliere Verde	Sir Gawain and the Green Knight	ok
 Letteratura inglese	Piers Plowman	Piers Plowman	Piero l'Aratore	Piers Plowman	ok
 Letteratura inglese	La morte di Artù	Le Morte d'Arthur	La morte di Artù	Le Morte d'Arthur	ok
+Letteratura inglese	Inno di Cædmon	Cædmon's Hymn		Cædmon's Hymn	ok
+Letteratura inglese	Troilo e Criseide	Troilus and Criseyde	Troilo e Criseide	Troilus and Criseyde	ok
 Letteratura inglese	Rinascimento e Seicento:	Renaissance and seventeenth century			ok
 Letteratura inglese	Teatro elisabettiano	Elizabethan theatre	Teatro elisabettiano	English Renaissance theatre	ok
 Letteratura inglese	Dottor Faust	Doctor Faustus	La tragica storia del Dottor Faust	Doctor Faustus (play)	ok
@@ -1334,18 +1616,25 @@ Letteratura inglese	La regina delle fate	The Faerie Queene	La regina delle fate 
 Letteratura inglese	Poeti metafisici	Metaphysical poets	Poesia metafisica	Metaphysical poets	ok
 Letteratura inglese	Paradiso perduto	Paradise Lost	Paradiso perduto	Paradise Lost	ok
 Letteratura inglese	Il pellegrinaggio del cristiano	The Pilgrim's Progress	Il pellegrinaggio del cristiano	The Pilgrim's Progress	ok
+Letteratura inglese	Sonetti sacri	Holy Sonnets		Holy Sonnets	ok
 Letteratura inglese	Settecento:	Eighteenth century			ok
 Letteratura inglese	Robinson Crusoe	Robinson Crusoe	Robinson Crusoe	Robinson Crusoe	ok
 Letteratura inglese	I viaggi di Gulliver	Gulliver's Travels	I viaggi di Gulliver	Gulliver's Travels	ok
 Letteratura inglese	Pamela	Pamela	Pamela, o la virtù premiata	Pamela; or, Virtue Rewarded	ok
 Letteratura inglese	Tom Jones	Tom Jones	Tom Jones (romanzo)	The History of Tom Jones, a Foundling	ok
 Letteratura inglese	Tristram Shandy	Tristram Shandy	Vita e opinioni di Tristram Shandy, gentiluomo	The Life and Opinions of Tristram Shandy, Gentleman	ok
+Letteratura inglese	Moll Flanders	Moll Flanders	Fortune e sfortune della famosa Moll Flanders	Moll Flanders	ok
+Letteratura inglese	Clarissa	Clarissa; or, The History of a Young Lady	Clarissa (romanzo)	Clarissa; or, The History of a Young Lady	ok
+Letteratura inglese	Fanny Hill	Fanny Hill	Fanny Hill. Memorie di una donna di piacere	Fanny Hill	ok
 Letteratura inglese	Romanticismo:	Romanticism			ok
 Letteratura inglese	Ballate liriche	Lyrical Ballads	Ballate liriche	Lyrical Ballads	ok
 Letteratura inglese	La ballata del vecchio marinaio	The Rime of the Ancient Mariner	La ballata del vecchio marinaio	The Rime of the Ancient Mariner	ok
 Letteratura inglese	Don Juan di Byron	Byron's Don Juan	Don Giovanni (Byron)	Don Juan (poem)	ok
 Letteratura inglese	Odi di Keats	Keats's odes		John Keats's 1819 odes	ok
 Letteratura inglese	Orgoglio e pregiudizio	Pride and Prejudice	Orgoglio e pregiudizio	Pride and Prejudice	ok
+Letteratura inglese	Ragione e sentimento	Sense and Sensibility	Ragione e sentimento	Sense and Sensibility	ok
+Letteratura inglese	Emma	Emma	Emma (romanzo)	Emma (novel)	ok
+Letteratura inglese	Persuasione	Persuasion	Persuasione (romanzo)	Persuasion (novel)	ok
 Letteratura inglese	Età vittoriana:	Victorian age			ok
 Letteratura inglese	Cime tempestose	Wuthering Heights	Cime tempestose	Wuthering Heights	ok
 Letteratura inglese	Jane Eyre	Jane Eyre	Jane Eyre	Jane Eyre	ok
@@ -1354,6 +1643,7 @@ Letteratura inglese	Grandi speranze	Great Expectations	Grandi speranze	Great Exp
 Letteratura inglese	Middlemarch	Middlemarch	Middlemarch	Middlemarch	ok
 Letteratura inglese	Tess dei d'Urberville	Tess of the d'Urbervilles	Tess dei d'Urberville	Tess of the d'Urbervilles	ok
 Letteratura inglese	Il ritratto di Dorian Gray	The Picture of Dorian Gray	Il ritratto di Dorian Gray	The Picture of Dorian Gray	ok
+Letteratura inglese	David Copperfield	David Copperfield	David Copperfield (romanzo)	David Copperfield	ok
 Letteratura inglese	Novecento:	Twentieth century			ok
 Letteratura inglese	Cuore di tenebra	Heart of Darkness	Cuore di tenebra	Heart of Darkness	ok
 Letteratura inglese	La signora Dalloway	Mrs Dalloway	La signora Dalloway	Mrs Dalloway	ok
@@ -1361,12 +1651,17 @@ Letteratura inglese	La terra desolata	The Waste Land	La terra desolata	The Waste
 Letteratura inglese	1984	Nineteen Eighty-Four	1984 (romanzo)	Nineteen Eighty-Four	ok
 Letteratura inglese	Il signore delle mosche	Lord of the Flies	Il signore delle mosche	Lord of the Flies	ok
 Letteratura inglese	I figli della mezzanotte	Midnight's Children	I figli della mezzanotte	Midnight's Children	ok
-Letteratura inglese	Letteratura irlandese:	Irish literature			ok
+Letteratura inglese	Passaggio in India	A Passage to India	Passaggio in India (romanzo)	A Passage to India	ok
+Letteratura inglese	Quel che resta del giorno	The Remains of the Day	Quel che resta del giorno (romanzo)	The Remains of the Day	ok
+Letteratura inglese	Irlanda Canada e Australia:	Ireland, Canada and Australia			ok
 Letteratura inglese	Cicli mitologici irlandesi	Irish myth cycles	Mitologia irlandese	Irish mythology	ok
 Letteratura inglese	Ulisse di Joyce	Joyce's Ulysses	Ulisse (Joyce)	Ulysses (novel)	ok
 Letteratura inglese	Rinascimento celtico	Celtic Revival		Celtic Revival	ok
 Letteratura inglese	Aspettando Godot	Waiting for Godot	Aspettando Godot	Waiting for Godot	ok
 Letteratura inglese	Pigmalione	Pygmalion	Pigmalione (Shaw)	Pygmalion (play)	ok
+Letteratura inglese	Letteratura irlandese	Irish literature	Letteratura irlandese	Irish literature	ok
+Letteratura inglese	Letteratura canadese	Canadian literature	Letteratura canadese	Canadian literature	ok
+Letteratura inglese	Letteratura australiana	Australian literature	Letteratura australiana	Australian literature	ok
 Letteratura francese	Medioevo:	Middle Ages			ok
 Letteratura francese	Chanson de geste	Chanson de geste	Canzone di gesta	Chanson de geste	ok
 Letteratura francese	Chanson de Roland	The Song of Roland	Chanson de Roland	Song of Roland	ok
@@ -1388,6 +1683,7 @@ Letteratura francese	Lettere persiane	Persian Letters	Lettere persiane	Persian L
 Letteratura francese	Enciclopedia	Encyclopédie	Encyclopédie	Encyclopédie	ok
 Letteratura francese	Giulia o la nuova Eloisa	The New Heloise	Giulia o la nuova Eloisa	Julie; or, The New Heloise	ok
 Letteratura francese	Le relazioni pericolose	Dangerous Liaisons	Le relazioni pericolose (romanzo)	Les Liaisons dangereuses	ok
+Letteratura francese	Le 120 giornate di Sodoma	The 120 Days of Sodom	Le 120 giornate di Sodoma	The 120 Days of Sodom	ok
 Letteratura francese	Ottocento in prosa:	Nineteenth-century prose			ok
 Letteratura francese	La commedia umana	The Human Comedy	La commedia umana	La Comédie humaine	ok
 Letteratura francese	Il rosso e il nero	The Red and the Black	Il rosso e il nero	The Red and the Black	ok
@@ -1396,12 +1692,14 @@ Letteratura francese	I tre moschettieri	The Three Musketeers	I tre moschettieri	
 Letteratura francese	Il conte di Montecristo	The Count of Monte Cristo	Il conte di Montecristo	The Count of Monte Cristo	ok
 Letteratura francese	Madame Bovary	Madame Bovary	Madame Bovary	Madame Bovary	ok
 Letteratura francese	Germinale	Germinal	Germinale (romanzo)	Germinal (novel)	ok
+Letteratura francese	L'educazione sentimentale	Sentimental Education	L'educazione sentimentale	Sentimental Education	ok
 Letteratura francese	Ottocento in versi:	Nineteenth-century verse			ok
 Letteratura francese	I fiori del male	The Flowers of Evil	I fiori del male	Les Fleurs du mal	ok
 Letteratura francese	Poeti maledetti	Accursed poets	Poeti maledetti	Poète maudit	ok
 Letteratura francese	Parnassianesimo	Parnassianism	Parnassianesimo	Parnassianism	ok
 Letteratura francese	Una stagione all'inferno	A Season in Hell	Una stagione all'inferno	A Season in Hell	ok
 Letteratura francese	Contemplazioni	Contemplations	Le contemplazioni	Les Contemplations	ok
+Letteratura francese	Cyrano de Bergerac	Cyrano de Bergerac	Cyrano de Bergerac (Rostand)	Cyrano de Bergerac (play)	ok
 Letteratura francese	Novecento:	Twentieth century			ok
 Letteratura francese	Alla ricerca del tempo perduto	In Search of Lost Time	Alla ricerca del tempo perduto	In Search of Lost Time	ok
 Letteratura francese	Surrealismo	Surrealism	Surrealismo	Surrealism	ok
@@ -1409,12 +1707,16 @@ Letteratura francese	Lo straniero	The Stranger	Lo straniero (Camus)	The Stranger
 Letteratura francese	La nausea	Nausea	La nausea	Nausea (novel)	ok
 Letteratura francese	Nouveau roman	Nouveau roman	Nouveau roman	Nouveau roman	ok
 Letteratura francese	Memorie di Adriano	Memoirs of Hadrian	Memorie di Adriano	Memoirs of Hadrian	ok
+Letteratura francese	Viaggio al termine della notte	Journey to the End of the Night	Viaggio al termine della notte	Journey to the End of the Night	ok
+Letteratura francese	La peste	The Plague	La peste (romanzo)	The Plague (novel)	ok
 Letteratura francese	Francofonia:	Francophone world			ok
 Letteratura francese	Négritude	Négritude	Negritudine	Négritude	ok
 Letteratura francese	Diario di un ritorno al paese natale	Notebook of a Return to the Native Land		Cahier d'un retour au pays natal	ok
 Letteratura francese	Letteratura del Québec	Quebec literature		Quebec literature	ok
 Letteratura francese	L'amante	The Lover	L'amante (romanzo)	The Lover (Duras novel)	ok
 Letteratura francese	Letteratura beur	Beur literature	Beur	Beur	ok
+Letteratura francese	Letteratura caraibica	Caribbean literature		Caribbean literature	ok
+Letteratura francese	Letteratura haitiana	Haitian literature		Haitian literature	ok
 Letteratura tedesca	Medioevo e Riforma:	Middle Ages and Reformation			ok
 Letteratura tedesca	Nibelunghi	Song of the Nibelungs	La canzone dei Nibelunghi	Nibelungenlied	ok
 Letteratura tedesca	Minnesang	Minnesang	Minnesang	Minnesang	ok
@@ -1444,6 +1746,7 @@ Letteratura tedesca	Espressionismo letterario	Literary Expressionism	Espressioni
 Letteratura tedesca	Berlin Alexanderplatz	Berlin Alexanderplatz	Berlin Alexanderplatz	Berlin Alexanderplatz	ok
 Letteratura tedesca	Il lupo della steppa	Steppenwolf	Il lupo della steppa	Steppenwolf (novel)	ok
 Letteratura tedesca	Niente di nuovo sul fronte occidentale	All Quiet on the Western Front	Niente di nuovo sul fronte occidentale	All Quiet on the Western Front	ok
+Letteratura tedesca	Siddharta	Siddhartha	Siddharta (romanzo)	Siddhartha (novel)	ok
 Letteratura tedesca	Autori di Praga e Vienna:	Authors of Prague and Vienna			ok
 Letteratura tedesca	La metamorfosi	The Metamorphosis	La metamorfosi	The Metamorphosis	ok
 Letteratura tedesca	Il processo	The Trial	Il processo	The Trial	ok
@@ -1451,6 +1754,8 @@ Letteratura tedesca	Il castello	The Castle	Il castello	The Castle (novel)	ok
 Letteratura tedesca	L'uomo senza qualità	The Man Without Qualities	L'uomo senza qualità	The Man Without Qualities	ok
 Letteratura tedesca	La cripta dei cappuccini	The Emperor's Tomb	La cripta dei cappuccini	The Emperor's Tomb	ok
 Letteratura tedesca	Auto da fé	Auto da fé	Auto da fé (romanzo)	Auto-da-Fé (novel)	ok
+Letteratura tedesca	Letteratura austriaca	Austrian literature		Austrian literature	ok
+Letteratura tedesca	Il buon soldato Sc'vèik	The Good Soldier Švejk	Il buon soldato Sc'vèik	The Good Soldier Švejk	ok
 Letteratura tedesca	Dopo il 1945:	After 1945			ok
 Letteratura tedesca	Letteratura delle macerie	Rubble literature	Trümmerliteratur	Trümmerliteratur	ok
 Letteratura tedesca	Gruppo 47	Group 47	Gruppo 47	Group 47	ok
@@ -1458,6 +1763,16 @@ Letteratura tedesca	Il tamburo di latta	The Tin Drum	Il tamburo di latta (romanz
 Letteratura tedesca	Letteratura della DDR	East German literature		Culture of East Germany	ok
 Letteratura tedesca	Austerlitz	Austerlitz		Austerlitz (novel)	ok
 Letteratura tedesca	La visita della vecchia signora	The Visit	La visita della vecchia signora	The Visit (play)	ok
+Letteratura tedesca	Doctor Faustus	Doctor Faustus	Doctor Faustus (romanzo)	Doctor Faustus (novel)	ok
+Letteratura tedesca	Paesi nordici e vicini:	Nordic and neighbouring countries			ok
+Letteratura tedesca	Letterature nordiche	Scandinavian literature		Scandinavian literature	ok
+Letteratura tedesca	Letteratura danese	Danish literature		Danish literature	ok
+Letteratura tedesca	Letteratura norvegese	Norwegian literature	Letteratura norvegese	Norwegian literature	ok
+Letteratura tedesca	Letteratura svedese	Swedish literature	Letteratura svedese	Swedish literature	ok
+Letteratura tedesca	Letteratura islandese	Icelandic literature	Letteratura islandese	Icelandic literature	ok
+Letteratura tedesca	Letteratura finlandese	Finnish literature	Letteratura finlandese	Finnish literature	ok
+Letteratura tedesca	Letteratura olandese	Dutch-language literature	Letteratura olandese	Dutch-language literature	ok
+Letteratura tedesca	Letteratura svizzera	Swiss literature	Letteratura svizzera	Swiss literature	ok
 Letteratura spagnola	Medioevo:	Middle Ages			ok
 Letteratura spagnola	Cantare del Cid	Poem of the Cid	Poema del mio Cid	Cantar de mio Cid	ok
 Letteratura spagnola	Mester de clerecía	Mester de clerecía		Mester de clerecía	ok
@@ -1501,12 +1816,21 @@ Letteratura spagnola	Cantares gallegos	Cantares gallegos	Rosalía de Castro	Rosa
 Letteratura spagnola	Rexurdimento	Rexurdimento		Rexurdimento	ok
 Letteratura spagnola	Letteratura basca	Basque literature	Letteratura basca	Basque literature	ok
 Letteratura spagnola	La piazza del Diamante	The Time of the Doves	La piazza del Diamante	The Time of the Doves	ok
+Letteratura spagnola	Portogallo:	Portugal			ok
+Letteratura spagnola	Letteratura portoghese	Portuguese literature	Letteratura portoghese	Portuguese literature	ok
+Letteratura spagnola	Lirica galiziano-portoghese	Galician-Portuguese lyric	Lirica galiziano-portoghese	Galician-Portuguese lyric	ok
+Letteratura spagnola	I Lusiadi	The Lusiads	I Lusiadi	Os Lusíadas	ok
+Letteratura spagnola	I Maia	Os Maias	I Maia	Os Maias	ok
+Letteratura spagnola	Messaggio	Message		Mensagem	ok
+Letteratura spagnola	Libro dell'inquietudine	The Book of Disquiet	Libro dell'inquietudine	The Book of Disquiet	ok
+Letteratura spagnola	Memoriale del convento	Baltasar and Blimunda	Memoriale del convento	Baltasar and Blimunda	ok
 Letteratura russa	Origini e Settecento:	Origins and eighteenth century			ok
 Letteratura russa	Cantare della schiera di Igor	The Tale of Igor's Campaign	Canto della schiera di Igor'	The Tale of Igor's Campaign	ok
 Letteratura russa	Cronaca degli anni passati	Primary Chronicle	Cronaca degli anni passati	Primary Chronicle	ok
 Letteratura russa	Byliny	Bylinas	Bylina	Bylina	ok
 Letteratura russa	Vita dell'arciprete Avvakum	Life of Archpriest Avvakum	Avvakum	Avvakum	ok
 Letteratura russa	Povera Liza	Poor Liza		Poor Liza	ok
+Letteratura russa	Viaggio da Pietroburgo a Mosca	Journey from St. Petersburg to Moscow		Journey from St. Petersburg to Moscow	ok
 Letteratura russa	Età d'oro:	Golden Age			ok
 Letteratura russa	Evgenij Onegin	Eugene Onegin	Eugenio Onegin	Eugene Onegin	ok
 Letteratura russa	Un eroe del nostro tempo	A Hero of Our Time	Un eroe del nostro tempo (Lermontov)	A Hero of Our Time	ok
@@ -1522,6 +1846,7 @@ Letteratura russa	I fratelli Karamazov	The Brothers Karamazov	I fratelli Karamaz
 Letteratura russa	L'idiota	The Idiot	L'idiota	The Idiot	ok
 Letteratura russa	Padri e figli	Fathers and Sons	Padri e figli (romanzo)	Fathers and Sons (novel)	ok
 Letteratura russa	Oblomov	Oblomov	Oblomov	Oblomov	ok
+Letteratura russa	I demoni	Demons	I demoni	Demons (Dostoevsky novel)	ok
 Letteratura russa	Teatro:	Drama			ok
 Letteratura russa	Il revisore	The Government Inspector	L'ispettore generale	The Government Inspector	ok
 Letteratura russa	Il gabbiano	The Seagull	Il gabbiano	The Seagull	ok
@@ -1544,6 +1869,16 @@ Letteratura russa	Realismo socialista	Socialist realism	Realismo socialista	Soci
 Letteratura russa	Samizdat	Samizdat	Samizdat	Samizdat	ok
 Letteratura russa	Arcipelago Gulag	The Gulag Archipelago	Arcipelago Gulag	The Gulag Archipelago	ok
 Letteratura russa	Vita e destino	Life and Fate	Vita e destino	Life and Fate	ok
+Letteratura russa	Il placido Don	And Quiet Flows the Don	Il placido Don (romanzo)	And Quiet Flows the Don	ok
+Letteratura russa	Europa orientale:	Eastern Europe			ok
+Letteratura russa	Letteratura polacca	Polish literature	Letteratura polacca	Polish literature	ok
+Letteratura russa	Letteratura ceca	Czech literature	Letteratura ceca	Czech literature	ok
+Letteratura russa	Letteratura ucraina	Ukrainian literature	Letteratura ucraina	Ukrainian literature	ok
+Letteratura russa	Letteratura serba	Serbian literature	Letteratura serba	Serbian literature	ok
+Letteratura russa	Letteratura croata	Croatian literature		Croatian literature	ok
+Letteratura russa	Letteratura bulgara	Bulgarian literature	Letteratura bulgara	Bulgarian literature	ok
+Letteratura russa	Letteratura rumena	Romanian literature	Letteratura rumena	Romanian literature	ok
+Letteratura russa	Letteratura ungherese	Hungarian literature	Letteratura ungherese	Hungarian literature	ok
 Shakespeare	Tragedie:	Tragedies			ok
 Shakespeare	Amleto	Hamlet	Amleto	Hamlet	ok
 Shakespeare	Romeo e Giulietta	Romeo and Juliet	Romeo e Giulietta	Romeo and Juliet	ok
@@ -1552,6 +1887,7 @@ Shakespeare	Otello	Othello	Otello	Othello	ok
 Shakespeare	Re Lear	King Lear	Re Lear	King Lear	ok
 Shakespeare	Giulio Cesare	Julius Caesar	Giulio Cesare (Shakespeare)	Julius Caesar (play)	ok
 Shakespeare	Antonio e Cleopatra	Antony and Cleopatra	Antonio e Cleopatra (Shakespeare)	Antony and Cleopatra	ok
+Shakespeare	Troilo e Cressida	Troilus and Cressida	Troilo e Cressida	Troilus and Cressida	ok
 Shakespeare	Commedie:	Comedies			ok
 Shakespeare	Sogno di una notte di mezza estate	A Midsummer Night's Dream	Sogno di una notte di mezza estate	A Midsummer Night's Dream	ok
 Shakespeare	La dodicesima notte	Twelfth Night	La dodicesima notte	Twelfth Night	ok
@@ -1560,17 +1896,16 @@ Shakespeare	Il mercante di Venezia	The Merchant of Venice	Il mercante di Venezia
 Shakespeare	La bisbetica domata	The Taming of the Shrew	La bisbetica domata	The Taming of the Shrew	ok
 Shakespeare	Come vi piace	As You Like It	Come vi piace	As You Like It	ok
 Shakespeare	Misura per misura	Measure for Measure	Misura per misura	Measure for Measure	ok
-Shakespeare	Drammi storici:	Histories			ok
-Shakespeare	Riccardo III	Richard III	Riccardo III (Shakespeare)	Richard III (play)	ok
+Shakespeare	La tempesta	The Tempest	La tempesta	The Tempest	ok
+Shakespeare	Drammi storici e romanzeschi:	Histories and romances			ok
 Shakespeare	Riccardo II	Richard II	Riccardo II (Shakespeare)	Richard II (play)	ok
 Shakespeare	Enrico IV	Henry IV	Enrico IV, parte I	Henry IV, Part 1	ok
 Shakespeare	Enrico V	Henry V	Enrico V (Shakespeare)	Henry V (play)	ok
+Shakespeare	Riccardo III	Richard III	Riccardo III (Shakespeare)	Richard III (play)	ok
 Shakespeare	Enrico VIII	Henry VIII	Enrico VIII (Shakespeare)	Henry VIII (play)	ok
-Shakespeare	Drammi romanzeschi:	Late romances			ok
-Shakespeare	La tempesta	The Tempest	La tempesta	The Tempest	ok
-Shakespeare	Il racconto d'inverno	The Winter's Tale	Il racconto d'inverno	The Winter's Tale	ok
-Shakespeare	Cimbelino	Cymbeline	Cimbelino	Cymbeline	ok
 Shakespeare	Pericle principe di Tiro	Pericles	Pericle, principe di Tiro	Pericles, Prince of Tyre	ok
+Shakespeare	Cimbelino	Cymbeline	Cimbelino	Cymbeline	ok
+Shakespeare	Il racconto d'inverno	The Winter's Tale	Il racconto d'inverno	The Winter's Tale	ok
 Shakespeare	Poesia e lingua:	Poetry and language			ok
 Shakespeare	Sonetti di Shakespeare	Shakespeare's sonnets	Sonetti (Shakespeare)	Shakespeare's sonnets	ok
 Shakespeare	Dark Lady	Dark Lady		Dark Lady (Shakespeare)	ok
@@ -1578,6 +1913,8 @@ Shakespeare	Venere e Adone	Venus and Adonis	Venere e Adone	Venus and Adonis (Sha
 Shakespeare	Blank verse	Blank verse	Blank verse	Blank verse	ok
 Shakespeare	Essere o non essere	To be or not to be	Essere o non essere	To be, or not to be	ok
 Shakespeare	Parole coniate da Shakespeare	Words coined by Shakespeare	Influenza di Shakespeare	Influence of William Shakespeare	ok
+Shakespeare	Sonetto 18	Sonnet 18	Sonnet 18	Sonnet 18	ok
+Shakespeare	Sonetto 20	Sonnet 20	Sonnet 20	Sonnet 20	ok
 Shakespeare	Teatro del tempo:	Theatre of the time			ok
 Shakespeare	Globe Theatre	Globe Theatre	Globe Theatre	Globe Theatre	ok
 Shakespeare	Lord Chamberlain's Men	Lord Chamberlain's Men	The Lord Chamberlain's Men	Lord Chamberlain's Men	ok
@@ -1590,6 +1927,13 @@ Shakespeare	Edizioni in quarto	Quarto editions		Early texts of Shakespeare's wor
 Shakespeare	Questione dell'autore	Authorship question	Attribuzione delle opere di Shakespeare	Shakespeare authorship question	ok
 Shakespeare	Cronologia delle opere	Chronology of the plays	Cronologia delle opere di William Shakespeare	Chronology of Shakespeare's plays	ok
 Shakespeare	Royal Shakespeare Company	Royal Shakespeare Company	Royal Shakespeare Company	Royal Shakespeare Company	ok
+Shakespeare	Personaggi:	Characters			ok
+Shakespeare	Falstaff	John Falstaff	Falstaff	John Falstaff	ok
+Shakespeare	Iago	Iago		Iago	ok
+Shakespeare	Lady Macbeth	Lady Macbeth	Lady Macbeth	Lady Macbeth	ok
+Shakespeare	Shylock	Shylock	Shylock	Shylock	ok
+Shakespeare	Ofelia	Ophelia	Ofelia	Ophelia	ok
+Shakespeare	Puck	Puck	Puck (Sogno di una notte di mezza estate)	Puck (A Midsummer Night's Dream)	ok
 Cervantes	Don Chisciotte della Mancia:	Don Quixote			ok
 Cervantes	Don Chisciotte	Don Quixote	Don Chisciotte della Mancia	Don Quixote	ok
 Cervantes	Sancho Panza	Sancho Panza	Sancio Panza	Sancho Panza	ok
@@ -1671,6 +2015,7 @@ Letteratura americana	Letteratura dei nativi americani	Native American literatur
 Letteratura americana	Racconti di schiavi	Slave narratives		Slave narrative	ok
 Letteratura americana	La leggenda di Sleepy Hollow	The Legend of Sleepy Hollow	La leggenda di Sleepy Hollow	The Legend of Sleepy Hollow	ok
 Letteratura americana	L'ultimo dei Mohicani	The Last of the Mohicans	L'ultimo dei Mohicani	The Last of the Mohicans	ok
+Letteratura americana	Paul Bunyan	Paul Bunyan	Paul Bunyan	Paul Bunyan	ok
 Letteratura americana	Rinascimento americano:	American Renaissance			ok
 Letteratura americana	Trascendentalismo	Transcendentalism	Trascendentalismo	Transcendentalism	ok
 Letteratura americana	Moby Dick	Moby Dick	Moby Dick	Moby-Dick	ok
@@ -1679,12 +2024,15 @@ Letteratura americana	Foglie d'erba	Leaves of Grass	Foglie d'erba	Leaves of Gras
 Letteratura americana	Walden ovvero Vita nei boschi	Walden	Walden ovvero Vita nei boschi	Walden	ok
 Letteratura americana	Il corvo	The Raven	Il corvo (poesia)	The Raven	ok
 Letteratura americana	La capanna dello zio Tom	Uncle Tom's Cabin	La capanna dello zio Tom	Uncle Tom's Cabin	ok
+Letteratura americana	Capitano Achab	Captain Ahab	Capitano Achab	Captain Ahab	ok
 Letteratura americana	Realismo e naturalismo:	Realism and naturalism			ok
 Letteratura americana	Le avventure di Huckleberry Finn	Adventures of Huckleberry Finn	Le avventure di Huckleberry Finn	Adventures of Huckleberry Finn	ok
 Letteratura americana	Ritratto di signora	The Portrait of a Lady	Ritratto di signora (romanzo)	The Portrait of a Lady	ok
 Letteratura americana	Il segno rosso del coraggio	The Red Badge of Courage	Il segno rosso del coraggio	The Red Badge of Courage	ok
 Letteratura americana	Il richiamo della foresta	The Call of the Wild	Il richiamo della foresta	The Call of the Wild	ok
 Letteratura americana	L'età dell'innocenza	The Age of Innocence	L'età dell'innocenza (romanzo)	The Age of Innocence	ok
+Letteratura americana	La casa della gioia	The House of Mirth	La casa della gioia	The House of Mirth	ok
+Letteratura americana	La mia Ántonia	My Ántonia		My Ántonia	ok
 Letteratura americana	Generazione perduta e anni Trenta:	Lost Generation and the 1930s			ok
 Letteratura americana	Generazione perduta	Lost Generation	Generazione perduta	Lost Generation	ok
 Letteratura americana	Il grande Gatsby	The Great Gatsby	Il grande Gatsby	The Great Gatsby	ok
@@ -1692,6 +2040,8 @@ Letteratura americana	Addio alle armi	A Farewell to Arms	Addio alle armi	A Farew
 Letteratura americana	L'urlo e il furore	The Sound and the Fury	L'urlo e il furore	The Sound and the Fury	ok
 Letteratura americana	Furore	The Grapes of Wrath	Furore (romanzo)	The Grapes of Wrath	ok
 Letteratura americana	Il vecchio e il mare	The Old Man and the Sea	Il vecchio e il mare	The Old Man and the Sea	ok
+Letteratura americana	Fiesta	The Sun Also Rises	Fiesta (Il sole sorgerà ancora)	The Sun Also Rises	ok
+Letteratura americana	Per chi suona la campana	For Whom the Bell Tolls	Per chi suona la campana	For Whom the Bell Tolls	ok
 Letteratura americana	Letteratura afroamericana:	African-American literature			ok
 Letteratura americana	Harlem Renaissance	Harlem Renaissance	Rinascimento di Harlem	Harlem Renaissance	ok
 Letteratura americana	I loro occhi guardavano Dio	Their Eyes Were Watching God	I loro occhi guardavano Dio	Their Eyes Were Watching God	ok
@@ -1699,6 +2049,8 @@ Letteratura americana	Uomo invisibile	Invisible Man	Uomo invisibile (romanzo)	In
 Letteratura americana	Amatissima	Beloved	Amatissima	Beloved (novel)	ok
 Letteratura americana	Il colore viola	The Color Purple	Il colore viola (romanzo)	The Color Purple	ok
 Letteratura americana	Un grappolo di sole	A Raisin in the Sun	A Raisin in the Sun (opera teatrale)	A Raisin in the Sun	ok
+Letteratura americana	Paura di Richard Wright	Native Son	Paura (Richard Wright)	Native Son	ok
+Letteratura americana	Fences	Fences	Fences	Fences (play)	ok
 Letteratura americana	Dopoguerra:	Postwar			ok
 Letteratura americana	Beat Generation	Beat Generation	Beat Generation	Beat Generation	ok
 Letteratura americana	Il giovane Holden	The Catcher in the Rye	Il giovane Holden	The Catcher in the Rye	ok
@@ -1707,12 +2059,16 @@ Letteratura americana	Il buio oltre la siepe	To Kill a Mockingbird	Il buio oltre
 Letteratura americana	Lolita	Lolita	Lolita (romanzo)	Lolita	ok
 Letteratura americana	Mattatoio n. 5	Slaughterhouse-Five	Mattatoio n. 5	Slaughterhouse-Five	ok
 Letteratura americana	La campana di vetro	The Bell Jar	La campana di vetro	The Bell Jar	ok
-Letteratura americana	Teatro:	Drama			ok
-Letteratura americana	Un tram che si chiama Desiderio	A Streetcar Named Desire	Un tram che si chiama Desiderio (opera teatrale)	A Streetcar Named Desire	ok
-Letteratura americana	Morte di un commesso viaggiatore	Death of a Salesman	Morte di un commesso viaggiatore	Death of a Salesman	ok
-Letteratura americana	Lungo viaggio verso la notte	Long Day's Journey into Night	Lungo viaggio verso la notte	Long Day's Journey into Night	ok
-Letteratura americana	Chi ha paura di Virginia Woolf?	Who's Afraid of Virginia Woolf?	Chi ha paura di Virginia Woolf?	Who's Afraid of Virginia Woolf?	ok
-Letteratura americana	Angels in America	Angels in America	Angels in America - Fantasia gay su temi nazionali	Angels in America	ok
+Letteratura americana	Canto di Salomone	Song of Solomon	Canto di Salomone	Song of Solomon (novel)	ok
+Letteratura americana	Grandi romanzi del Novecento:	Great 20th-century novels			ok
+Letteratura americana	Mentre morivo	As I Lay Dying	Mentre morivo	As I Lay Dying	ok
+Letteratura americana	Il cuore è un cacciatore solitario	The Heart Is a Lonely Hunter	Il cuore è un cacciatore solitario	The Heart Is a Lonely Hunter	ok
+Letteratura americana	Tutti gli uomini del re	All the King's Men		All the King's Men	ok
+Letteratura americana	La valle dell'Eden	East of Eden	La valle dell'Eden (romanzo)	East of Eden (novel)	ok
+Letteratura americana	Le avventure di Augie March	The Adventures of Augie March	Le avventure di Augie March	The Adventures of Augie March	ok
+Letteratura americana	Corri Coniglio	Rabbit, Run	Corri, Coniglio	Rabbit, Run	ok
+Letteratura americana	Qualcuno volò sul nido del cuculo	One Flew Over the Cuckoo's Nest	Qualcuno volò sul nido del cuculo (romanzo)	One Flew Over the Cuckoo's Nest (novel)	ok
+Letteratura americana	Herzog	Herzog	Herzog (romanzo)	Herzog (novel)	ok
 Letteratura latinoamericana	Letteratura precolombiana:	Pre-Columbian literature			ok
 Letteratura latinoamericana	Popol Vuh	Popol Vuh	Popol Vuh	Popol Vuh	ok
 Letteratura latinoamericana	Poesia nahuatl	Nahuatl poetry		Aztec literature	ok
@@ -1732,6 +2088,7 @@ Letteratura latinoamericana	Memorie postume di Brás Cubas	The Posthumous Memoir
 Letteratura latinoamericana	Modernismo ispanoamericano	Hispanic American modernismo	Modernismo (letteratura ispanoamericana)	Modernismo	ok
 Letteratura latinoamericana	Letteratura gauchesca	Gaucho literature		Gaucho literature	ok
 Letteratura latinoamericana	María	María		María (novel)	ok
+Letteratura latinoamericana	Don Casmurro	Dom Casmurro	Don Casmurro	Dom Casmurro	ok
 Letteratura latinoamericana	Prosa del Novecento:	Twentieth-century prose			ok
 Letteratura latinoamericana	Finzioni	Ficciones	Finzioni	Ficciones	ok
 Letteratura latinoamericana	Pedro Páramo	Pedro Páramo	Pedro Páramo	Pedro Páramo	ok
@@ -1759,6 +2116,7 @@ Letteratura latinoamericana	2666	2666	2666	2666	ok
 Letteratura latinoamericana	L'ora della stella	The Hour of the Star		The Hour of the Star	ok
 Letteratura latinoamericana	McOndo	McOndo	McOndo	McOndo	ok
 Letteratura latinoamericana	Letteratura testimoniale	Testimonial literature		Testimonio	ok
+Letteratura latinoamericana	L'amore ai tempi del colera	Love in the Time of Cholera	L'amore ai tempi del colera	Love in the Time of Cholera	ok
 Letteratura cinese	Classici antichi:	Ancient classics			ok
 Letteratura cinese	Classico della poesia	Classic of Poetry	Shijing	Classic of Poetry	ok
 Letteratura cinese	Canti di Chu	Verses of Chu	Chu Ci	Chu Ci	ok
@@ -1766,6 +2124,8 @@ Letteratura cinese	Dialoghi di Confucio	Analects of Confucius	Dialoghi (Confucio
 Letteratura cinese	Zhuangzi	Zhuangzi	Zhuāngzǐ (libro)	Zhuangzi (book)	ok
 Letteratura cinese	Memorie di uno storico	Records of the Grand Historian	Shiji	Shiji	ok
 Letteratura cinese	Quattro libri e cinque classici	Four Books and Five Classics		Four Books and Five Classics	ok
+Letteratura cinese	Testi classici cinesi	Chinese classics		Chinese classics	ok
+Letteratura cinese	Classico dei documenti	Book of Documents	Shujing	Book of Documents	ok
 Letteratura cinese	Poesia:	Poetry			ok
 Letteratura cinese	Fu	Fu	Fu (poesia)	Fu (poetry)	ok
 Letteratura cinese	Shi	Shi		Shi (poetry)	ok
@@ -1774,6 +2134,7 @@ Letteratura cinese	Jueju	Jueju		Jueju	ok
 Letteratura cinese	Ci	Ci	Ci (poesia)	Ci (poetry)	ok
 Letteratura cinese	Poesia Tang	Tang poetry	Poesia Tang	Tang poetry	ok
 Letteratura cinese	Trecento poesie Tang	Three Hundred Tang Poems	Trecento poesie Tang	Three Hundred Tang Poems	ok
+Letteratura cinese	Pensiero in una notte quieta	Quiet Night Thought		Quiet Night Thought	ok
 Letteratura cinese	Grandi romanzi classici:	Great classical novels			ok
 Letteratura cinese	Il romanzo dei Tre Regni	Romance of the Three Kingdoms	Il romanzo dei Tre Regni	Romance of the Three Kingdoms	ok
 Letteratura cinese	I briganti	Water Margin	I briganti (romanzo)	Water Margin	ok
@@ -1781,6 +2142,7 @@ Letteratura cinese	Viaggio in Occidente	Journey to the West	Il viaggio in Occide
 Letteratura cinese	Il sogno della camera rossa	Dream of the Red Chamber	Il sogno della camera rossa	Dream of the Red Chamber	ok
 Letteratura cinese	Jin Ping Mei	Jin Ping Mei	Chin P'ing Mei	Jin Ping Mei	ok
 Letteratura cinese	I letterati	The Scholars	Rulin Waishi	The Scholars (novel)	ok
+Letteratura cinese	Lu Zhishen	Lu Zhishen		Lu Zhishen	ok
 Letteratura cinese	Racconto e teatro:	Tales and drama			ok
 Letteratura cinese	Chuanqi	Chuanqi		Chuanqi (short story and novella)	ok
 Letteratura cinese	Huaben	Huaben	Huaben	Huaben	ok
@@ -1795,6 +2157,7 @@ Letteratura cinese	La vera storia di Ah Q	The True Story of Ah Q		The True Story
 Letteratura cinese	Famiglia	Family		Family (Ba Jin novel)	ok
 Letteratura cinese	Il ragazzo del risciò	Rickshaw Boy	Risciò (romanzo)	Rickshaw Boy	ok
 Letteratura cinese	Casa da tè	Teahouse	La casa del tè	Teahouse (play)	ok
+Letteratura cinese	Mezzanotte di Mao Dun	Mao Dun's Midnight		Ziye	ok
 Letteratura cinese	Letteratura contemporanea:	Contemporary literature			ok
 Letteratura cinese	Letteratura delle cicatrici	Scar literature		Scar literature	ok
 Letteratura cinese	Poeti nebbiosi	Misty Poets		Misty Poets	ok
@@ -1808,6 +2171,7 @@ Letteratura cinese	Baihua	Written vernacular Chinese	Baihua	Written vernacular C
 Letteratura cinese	Wenxin diaolong	Wenxin diaolong	Wenxin Diaolong	The Literary Mind and the Carving of Dragons	ok
 Letteratura cinese	Saggio in otto parti	Eight-legged essay		Eight-legged essay	ok
 Letteratura cinese	Chengyu	Chengyu	Chengyu	Chengyu	ok
+Letteratura cinese	Wen Xuan	Wen Xuan		Wen Xuan	ok
 Letteratura giapponese	Età antica e Heian:	Ancient and Heian age			ok
 Letteratura giapponese	Kojiki	Kojiki	Kojiki	Kojiki	ok
 Letteratura giapponese	Man'yōshū	Man'yōshū	Man'yōshū	Man'yōshū	ok
@@ -1815,6 +2179,7 @@ Letteratura giapponese	Kokin Wakashū	Kokin Wakashū	Kokinwakashū	Kokin Wakash�
 Letteratura giapponese	Storia di Genji	The Tale of Genji	Genji monogatari	The Tale of Genji	ok
 Letteratura giapponese	Note del guanciale	The Pillow Book	Note del guanciale	The Pillow Book	ok
 Letteratura giapponese	Storie di Ise	The Tales of Ise	Ise monogatari	The Tales of Ise	ok
+Letteratura giapponese	Hikaru Genji	Hikaru Genji		Hikaru Genji	ok
 Letteratura giapponese	Medioevo:	Middle Ages			ok
 Letteratura giapponese	Heike monogatari	The Tale of the Heike	Heike monogatari	The Tale of the Heike	ok
 Letteratura giapponese	Hōjōki	Hōjōki	Hōjōki	Hōjōki	ok
@@ -1851,6 +2216,8 @@ Letteratura giapponese	Un'esperienza personale	A Personal Matter		A Personal Mat
 Letteratura giapponese	Norwegian Wood	Norwegian Wood	Norwegian Wood (romanzo)	Norwegian Wood (novel)	ok
 Letteratura giapponese	Kitchen	Kitchen	Kitchen	Kitchen (novel)	ok
 Letteratura giapponese	La ragazza del convenience store	Convenience Store Woman	La ragazza del convenience store	Convenience Store Woman	ok
+Letteratura giapponese	Il mare della fertilità	The Sea of Fertility	Il mare della fertilità	The Sea of Fertility	ok
+Letteratura giapponese	L'uccello che girava le viti del mondo	The Wind-Up Bird Chronicle	L'uccello che girava le viti del mondo	The Wind-Up Bird Chronicle	ok
 Letteratura giapponese	Estetica:	Aesthetics			ok
 Letteratura giapponese	Mono no aware	Mono no aware	Mono no aware	Mono no aware	ok
 Letteratura giapponese	Yūgen	Yūgen	Estetica giapponese	Japanese aesthetics	ok
@@ -1863,6 +2230,7 @@ Letteratura indiana	Upanishad	Upanishads	Upaniṣad	Upanishads	ok
 Letteratura indiana	Mahabharata	Mahabharata	Mahābhārata	Mahabharata	ok
 Letteratura indiana	Ramayana	Ramayana	Rāmāyaṇa	Ramayana	ok
 Letteratura indiana	Purana	Puranas	Purāṇa	Puranas	ok
+Letteratura indiana	Kumārasambhava	Kumārasambhava		Kumārasambhava	ok
 Letteratura indiana	Letteratura sanscrita:	Sanskrit literature			ok
 Letteratura indiana	Shakuntala	Shakuntala	Abhijñānaśākuntalam	Shakuntala (play)	ok
 Letteratura indiana	Meghaduta	Meghaduta		Meghadūta	ok
@@ -1871,6 +2239,7 @@ Letteratura indiana	Pañcatantra	Panchatantra	Pañcatantra	Panchatantra	ok
 Letteratura indiana	Kavya	Kavya		Kāvya	ok
 Letteratura indiana	Gita Govinda	Gita Govinda	Gītagovinda	Gita Govinda	ok
 Letteratura indiana	Kamasutra	Kamasutra	Kāma Sūtra	Kama Sutra	ok
+Letteratura indiana	Kādambari	Kādambarī	Kādambari	Kādambarī	ok
 Letteratura indiana	Letteratura tamil:	Tamil literature			ok
 Letteratura indiana	Letteratura Sangam	Sangam literature	Letteratura Sangam	Sangam literature	ok
 Letteratura indiana	Tirukkural	Tirukkural		Kural	ok
@@ -1889,6 +2258,9 @@ Letteratura indiana	Diwan-e-Ghalib	Diwan-e-Ghalib		Diwan-e-Ghalib	ok
 Letteratura indiana	Godaan	Godaan	Il dono della vacca	Godaan	ok
 Letteratura indiana	Toba Tek Singh	Toba Tek Singh		Toba Tek Singh (short story)	ok
 Letteratura indiana	Umrao Jaan Ada	Umrao Jaan Ada		Umrao Jaan Ada	ok
+Letteratura indiana	Letteratura urdu	Urdu literature	Letteratura urdu	Urdu literature	ok
+Letteratura indiana	Letteratura hindi	Hindi literature		Hindi literature	ok
+Letteratura indiana	Anarkali	Anarkali		Anarkali	ok
 Letteratura indiana	Letteratura bengalese:	Bengali literature			ok
 Letteratura indiana	Rinascimento bengalese	Bengal Renaissance		Bengal Renaissance	ok
 Letteratura indiana	Gitanjali	Gitanjali	Gītāñjali	Gitanjali	ok
@@ -1938,12 +2310,22 @@ Letteratura araba	Trilogia del Cairo	Cairo Trilogy		Cairo Trilogy	ok
 Letteratura araba	La stagione della migrazione a nord	Season of Migration to the North	La stagione della migrazione a Nord	Season of Migration to the North	ok
 Letteratura araba	Uomini sotto il sole	Men in the Sun		Men in the Sun	ok
 Letteratura araba	Verso libero arabo	Arabic free verse	Poesia araba	Arabic poetry	ok
+Letteratura araba	Il rione dei ragazzi	Children of Gebelawi	Il rione dei ragazzi	Children of Gebelawi	ok
 Letteratura araba	Narrativa contemporanea:	Contemporary fiction			ok
 Letteratura araba	Firdaus	Woman at Point Zero	Firdaus. Storia di una donna egiziana	Woman at Point Zero	ok
 Letteratura araba	La memoria del corpo	Memory in the Flesh		Memory in the Flesh	ok
 Letteratura araba	Palazzo Yacoubian	The Yacoubian Building	Palazzo Yacoubian	The Yacoubian Building	ok
 Letteratura araba	Corpi celesti	Celestial Bodies	Corpi celesti (romanzo)	Celestial Bodies	ok
 Letteratura araba	Premio per la narrativa araba	International Prize for Arabic Fiction	International Prize for Arabic Fiction	International Prize for Arabic Fiction	ok
+Letteratura araba	Medio Oriente e Caucaso:	Middle East and Caucasus			ok
+Letteratura araba	Letteratura egiziana	Egyptian literature		Egyptian literature	ok
+Letteratura araba	Letteratura siriana	Syrian literature	Letteratura siriana	Syrian literature	ok
+Letteratura araba	Letteratura ebraica	Jewish literature	Letteratura ebraica	Jewish literature	ok
+Letteratura araba	Letteratura in lingua ebraica	Hebrew literature		Hebrew literature	ok
+Letteratura araba	Letteratura turca	Turkish literature	Letteratura turca	Turkish literature	ok
+Letteratura araba	Il libro di Dede Korkut	Book of Dede Korkut	Il libro di Dede Korkut	Book of Dede Korkut	ok
+Letteratura araba	Letteratura armena	Armenian literature	Letteratura armena	Armenian literature	ok
+Letteratura araba	Il cavaliere dalla pelle di leopardo	The Knight in the Panther's Skin	Il cavaliere dalla pelle di leopardo	The Knight in the Panther's Skin	ok
 Letteratura persiana	Epica e corti:	Epic and courts			ok
 Letteratura persiana	Shahnameh	Shahnameh	Shāh-Nāmeh	Shahnameh	ok
 Letteratura persiana	Vis e Ramin	Vis and Rāmin	Vis e Rāmin	Vis and Rāmin	ok
@@ -2015,6 +2397,7 @@ Letteratura africana	Cara Mariama	So Long a Letter		So Long a Letter	ok
 Letteratura africana	Xala	Xala		Xala (novel)	ok
 Letteratura africana	I soli delle indipendenze	The Suns of Independence	Ahmadou Kourouma	Ahmadou Kourouma	ok
 Letteratura africana	Letteratura di Onitsha	Onitsha market literature		Onitsha Market Literature	ok
+Letteratura africana	Letteratura nigeriana	Nigerian literature		Nigerian literature	ok
 Letteratura africana	Africa australe:	Southern Africa			ok
 Letteratura africana	Letteratura dell'apartheid	Apartheid literature	Letteratura sudafricana	South African literature	ok
 Letteratura africana	Vergogna	Disgrace	Vergogna (romanzo)	Disgrace	ok
@@ -2022,6 +2405,7 @@ Letteratura africana	Piangi terra amata	Cry the Beloved Country		Cry, the Belove
 Letteratura africana	Chaka	Chaka	Chaka (romanzo)	Chaka (novel)	ok
 Letteratura africana	Una questione di potere	A Question of Power		A Question of Power	ok
 Letteratura africana	Terra sonnambula	Sleepwalking Land		Sleepwalking Land	ok
+Letteratura africana	Letteratura sudafricana	South African literature	Letteratura sudafricana	South African literature	ok
 Letteratura africana	Africa orientale e lingue:	East Africa and languages			ok
 Letteratura africana	Decolonizzare la mente	Decolonising the Mind	Decolonizzare la mente	Decolonising the Mind	ok
 Letteratura africana	Il diavolo sulla croce	Devil on the Cross		Devil on the Cross	ok
@@ -2029,6 +2413,13 @@ Letteratura africana	Paradiso di Gurnah	Gurnah's Paradise		Paradise (Gurnah nove
 Letteratura africana	Canto di Lawino	Song of Lawino		Song of Lawino	ok
 Letteratura africana	Letteratura in lingua yoruba	Yoruba literature		Yoruba literature	ok
 Letteratura africana	Letteratura in amarico	Amharic literature		Ethiopian literature	ok
+Letteratura africana	Nord Africa:	North Africa			ok
+Letteratura africana	Letteratura berbera	Berber literature	Letteratura berbera		ok
+Letteratura africana	Letteratura algerina	Algerian literature		Algerian literature	ok
+Letteratura africana	Letteratura marocchina	Moroccan literature		Moroccan literature	ok
+Letteratura africana	Letteratura tunisina	Tunisian literature	Letteratura tunisina	Tunisian literature	ok
+Letteratura africana	Nedjma	Nedjma	Nedjma	Nedjma	ok
+Letteratura africana	Il pane nudo	For Bread Alone	Il pane nudo	For Bread Alone	ok
 Romanticismo	Idee:	Ideas			ok
 Romanticismo	Sublime	Sublime	Sublime	Sublime (philosophy)	ok
 Romanticismo	Genio	Genius	Genio (filosofia)	Genius	ok
@@ -2050,12 +2441,15 @@ Romanticismo	Canti di Ossian	Poems of Ossian	Ossian	Ossian	ok
 Romanticismo	Romanzo gotico	Gothic novel		Gothic fiction	ok
 Romanticismo	Eroe byroniano	Byronic hero		Byronic hero	ok
 Romanticismo	Canti dell'innocenza e dell'esperienza	Songs of Innocence and of Experience	Songs of Innocence and of Experience	Songs of Innocence and of Experience	ok
+Romanticismo	Kubla Khan	Kubla Khan	Kubla Khan	Kubla Khan	ok
+Romanticismo	Ozymandias	Ozymandias	Ozymandias (poesia)	Ozymandias	ok
 Romanticismo	Francia:	France			ok
 Romanticismo	René	René	René (romanzo)	René (novella)	ok
 Romanticismo	Hernani	Hernani	Hernani (dramma)	Hernani (drama)	ok
 Romanticismo	Notre-Dame de Paris	The Hunchback of Notre-Dame	Notre-Dame de Paris (romanzo)	The Hunchback of Notre-Dame	ok
 Romanticismo	Meditazioni poetiche	Poetic Meditations	Alphonse de Lamartine	Alphonse de Lamartine	ok
 Romanticismo	De l'Allemagne	On Germany		On Germany	ok
+Romanticismo	La Certosa di Parma	The Charterhouse of Parma	La Certosa di Parma	The Charterhouse of Parma	ok
 Romanticismo	Italia:	Italy			ok
 Romanticismo	Ultime lettere di Jacopo Ortis	The Last Letters of Jacopo Ortis	Ultime lettere di Jacopo Ortis	The Last Letters of Jacopo Ortis	ok
 Romanticismo	Dei sepolcri	Sepulchres	Dei sepolcri	Dei Sepolcri	ok
@@ -2068,6 +2462,7 @@ Romanticismo	Evgenij Onegin	Eugene Onegin	Eugenio Onegin	Eugene Onegin	ok
 Romanticismo	Romanticismo spagnolo	Spanish Romanticism		Romanticism in Spanish literature	ok
 Romanticismo	Romanticismo americano	American Romanticism		Romantic literature in English	ok
 Romanticismo	Poesia di Eminescu	Poetry of Eminescu	Mihai Eminescu	Mihai Eminescu	ok
+Romanticismo	The Last Rose of Summer	The Last Rose of Summer	The Last Rose of Summer (poesia)	The Last Rose of Summer	ok
 Romanticismo	Motivi:	Motifs			ok
 Romanticismo	Notte	Night	Notte	Night	ok
 Romanticismo	Rovine	Ruins	Rovine	Ruins	ok
@@ -2090,6 +2485,8 @@ Realismo letterario	Madame Bovary	Madame Bovary	Madame Bovary	Madame Bovary	ok
 Realismo letterario	I Rougon-Macquart	Les Rougon-Macquart	I Rougon-Macquart	Les Rougon-Macquart	ok
 Realismo letterario	Il romanzo sperimentale	The Experimental Novel	Émile Zola	Émile Zola	ok
 Realismo letterario	Bel Ami	Bel Ami	Bel Ami	Bel-Ami	ok
+Realismo letterario	Papà Goriot	Père Goriot	Papà Goriot	Père Goriot	ok
+Realismo letterario	Illusioni perdute	Illusions perdues	Illusioni perdute	Illusions perdues	ok
 Realismo letterario	Italia:	Italy			ok
 Realismo letterario	I Malavoglia	I Malavoglia	I Malavoglia	I Malavoglia	ok
 Realismo letterario	Mastro-don Gesualdo	Mastro-don Gesualdo	Mastro-don Gesualdo	Mastro-don Gesualdo	ok
@@ -2097,6 +2494,7 @@ Realismo letterario	Rosso Malpelo	Rosso Malpelo	Giovanni Verga	Giovanni Verga	ok
 Realismo letterario	Ideale dell'ostrica	Ideal of the oyster	Giovanni Verga	Giovanni Verga	ok
 Realismo letterario	I Viceré	I Viceré	I Viceré	The Viceroys (novel)	ok
 Realismo letterario	Scapigliatura	Scapigliatura	Scapigliatura	Scapigliatura	ok
+Realismo letterario	Il Gattopardo	The Leopard	Il Gattopardo	The Leopard	ok
 Realismo letterario	Altri paesi:	Other countries			ok
 Realismo letterario	Middlemarch	Middlemarch	Middlemarch	Middlemarch	ok
 Realismo letterario	Anna Karenina	Anna Karenina	Anna Karenina	Anna Karenina	ok
@@ -2105,6 +2503,7 @@ Realismo letterario	Effi Briest	Effi Briest	Effi Briest	Effi Briest	ok
 Realismo letterario	La Regenta	La Regenta	La presidentessa (romanzo)	La regenta	ok
 Realismo letterario	I Maia	Os Maias	I Maia	Os Maias	ok
 Realismo letterario	La signorina Julie	Miss Julie	La signorina Julie	Miss Julie	ok
+Realismo letterario	Hedda Gabler	Hedda Gabler	Hedda Gabler	Hedda Gabler	ok
 Realismo letterario	Tecniche:	Techniques			ok
 Realismo letterario	Impersonalità	Impersonality of the author	Gustave Flaubert	Gustave Flaubert	ok
 Realismo letterario	Discorso indiretto libero	Free indirect speech	Discorso indiretto libero	Free indirect speech	ok
@@ -2118,6 +2517,15 @@ Realismo letterario	Borghesia	Bourgeoisie	Borghesia	Bourgeoisie	ok
 Realismo letterario	Questione sociale	Social question		Social question	ok
 Realismo letterario	Rivoluzione industriale	Industrial Revolution	Rivoluzione industriale	Industrial Revolution	ok
 Realismo letterario	Romanzo d'appendice	Serial novel	Romanzo d'appendice	Serial (literature)	ok
+Realismo letterario	Gran Bretagna e Stati Uniti:	Britain and the United States			ok
+Realismo letterario	Oliver Twist	Oliver Twist	Oliver Twist	Oliver Twist	ok
+Realismo letterario	La fiera della vanità	Vanity Fair	La fiera della vanità	Vanity Fair (novel)	ok
+Realismo letterario	Casa desolata	Bleak House	Casa desolata	Bleak House	ok
+Realismo letterario	Il mulino sulla Floss	The Mill on the Floss	Il mulino sulla Floss	The Mill on the Floss	ok
+Realismo letterario	Jude l'oscuro	Jude the Obscure	Jude l'oscuro	Jude the Obscure	ok
+Realismo letterario	La saga dei Forsyte	The Forsyte Saga	La saga dei Forsyte	The Forsyte Saga	ok
+Realismo letterario	Una tragedia americana	An American Tragedy	Una tragedia americana (romanzo)	An American Tragedy	ok
+Realismo letterario	Ricorda con rabbia	Look Back in Anger	Ricorda con rabbia	Look Back in Anger	ok
 Simbolismo	Idee:	Ideas			ok
 Simbolismo	Corrispondenze	Correspondences	Charles Baudelaire	Charles Baudelaire	ok
 Simbolismo	Poesia pura	Pure poetry	Simbolismo	Symbolism (movement)	ok
@@ -2167,6 +2575,7 @@ Modernismo	La coscienza di Zeno	Zeno's Conscience	La coscienza di Zeno	Zeno's Co
 Modernismo	L'uomo senza qualità	The Man Without Qualities	L'uomo senza qualità	The Man Without Qualities	ok
 Modernismo	Il processo	The Trial	Il processo	The Trial	ok
 Modernismo	L'urlo e il furore	The Sound and the Fury	L'urlo e il furore	The Sound and the Fury	ok
+Modernismo	Le onde	The Waves	Le onde (romanzo)	The Waves	ok
 Modernismo	Poesia:	Poetry			ok
 Modernismo	La terra desolata	The Waste Land	La terra desolata	The Waste Land	ok
 Modernismo	Cantos	Cantos	The Cantos	The Cantos	ok
@@ -2175,6 +2584,7 @@ Modernismo	L'allegria	L'allegria	Giuseppe Ungaretti	Giuseppe Ungaretti	ok
 Modernismo	Messaggio	Message		Mensagem	ok
 Modernismo	Elegie duinesi	Duino Elegies	Elegie duinesi	Duino Elegies	ok
 Modernismo	Alcools	Alcools	Alcools	Alcools	ok
+Modernismo	La seconda venuta	The Second Coming	La seconda venuta	The Second Coming (poem)	ok
 Modernismo	Avanguardie:	Avant-gardes			ok
 Modernismo	Futurismo	Futurism	Futurismo	Futurism	ok
 Modernismo	Dadaismo	Dada	Dadaismo	Dada	ok
@@ -2204,6 +2614,16 @@ Modernismo	Manifesto antropofago	Cannibalist Manifesto	Manifesto antropofago	Man
 Modernismo	Movimento del 4 maggio	May Fourth Movement	Movimento del 4 maggio 1919	May Fourth Movement	ok
 Modernismo	Shinkankakuha	Shinkankakuha		Shinkankakuha	ok
 Modernismo	Orpheu	Orpheu	Generazione di Orpheu	Geração de Orpheu	ok
+Modernismo	Fame	Hunger	Fame (romanzo)	Hunger (Hamsun novel)	ok
+Modernismo	Romanzi inglesi e americani:	British and American novels			ok
+Modernismo	Lord Jim	Lord Jim	Lord Jim (romanzo)	Lord Jim	ok
+Modernismo	Gli ambasciatori	The Ambassadors	Gli ambasciatori (romanzo)	The Ambassadors (novel)	ok
+Modernismo	Il buon soldato	The Good Soldier	Il buon soldato	The Good Soldier	ok
+Modernismo	Donne innamorate	Women in Love	Donne innamorate	Women in Love	ok
+Modernismo	Trilogia USA	U.S.A.		U.S.A. (trilogy)	ok
+Modernismo	Luce d'agosto	Light in August		Light in August	ok
+Modernismo	Assalonne Assalonne!	Absalom, Absalom!	Assalonne, Assalonne!	Absalom, Absalom!	ok
+Modernismo	Sotto il vulcano	Under the Volcano	Sotto il vulcano (romanzo)	Under the Volcano	ok
 Postmodernismo	Tecniche:	Techniques			ok
 Postmodernismo	Metanarrazione	Metafiction	Metafinzione	Metafiction	ok
 Postmodernismo	Intertestualità	Intertextuality	Intertestualità	Intertextuality	ok
@@ -2219,6 +2639,8 @@ Postmodernismo	Mattatoio n. 5	Slaughterhouse-Five	Mattatoio n. 5	Slaughterhouse-
 Postmodernismo	Rumore bianco	White Noise	Rumore bianco (romanzo)	White Noise (novel)	ok
 Postmodernismo	Infinite Jest	Infinite Jest	Infinite Jest	Infinite Jest	ok
 Postmodernismo	Trilogia di New York	The New York Trilogy	Trilogia di New York	The New York Trilogy	ok
+Postmodernismo	Meridiano di sangue	Blood Meridian	Meridiano di sangue	Blood Meridian	ok
+Postmodernismo	Il mondo secondo Garp	The World According to Garp	Il mondo secondo Garp (romanzo)	The World According to Garp	ok
 Postmodernismo	Romanzi di altri paesi:	Novels from other countries			ok
 Postmodernismo	Se una notte d'inverno un viaggiatore	If on a Winter's Night a Traveller	Se una notte d'inverno un viaggiatore	If on a winter's night a traveler	ok
 Postmodernismo	Il nome della rosa	The Name of the Rose	Il nome della rosa	The Name of the Rose	ok
@@ -2226,6 +2648,8 @@ Postmodernismo	I figli della mezzanotte	Midnight's Children	I figli della mezzan
 Postmodernismo	La donna del tenente francese	The French Lieutenant's Woman	La donna del tenente francese (romanzo)	The French Lieutenant's Woman	ok
 Postmodernismo	La vita istruzioni per l'uso	Life A User's Manual	La vita, istruzioni per l'uso	Life: A User's Manual	ok
 Postmodernismo	Il mio nome è rosso	My Name Is Red	Il mio nome è Rosso	My Name Is Red	ok
+Postmodernismo	Il pendolo di Foucault	Foucault's Pendulum	Il pendolo di Foucault	Foucault's Pendulum	ok
+Postmodernismo	I versi satanici	The Satanic Verses	I versi satanici	The Satanic Verses	ok
 Postmodernismo	Precursori:	Forerunners			ok
 Postmodernismo	Tristram Shandy	Tristram Shandy	Vita e opinioni di Tristram Shandy, gentiluomo	The Life and Opinions of Tristram Shandy, Gentleman	ok
 Postmodernismo	Finzioni	Ficciones	Finzioni	Ficciones	ok
@@ -2246,6 +2670,15 @@ Postmodernismo	Realismo isterico	Hysterical realism	Realismo isterico	Hysterical
 Postmodernismo	Avantpop	Avant-pop		Avant-pop	ok
 Postmodernismo	Letteratura postcoloniale	Postcolonial literature	Letteratura postcoloniale	Postcolonial literature	ok
 Postmodernismo	Post-postmodernismo	Post-postmodernism		Post-postmodernism	ok
+Postmodernismo	Romanzi del Duemila:	21st-century novels			ok
+Postmodernismo	Espiazione	Atonement	Espiazione (romanzo)	Atonement (novel)	ok
+Postmodernismo	Le correzioni	The Corrections	Le correzioni	The Corrections	ok
+Postmodernismo	Vita di Pi	Life of Pi	Vita di Pi	Life of Pi	ok
+Postmodernismo	Middlesex	Middlesex	Middlesex (romanzo)	Middlesex (novel)	ok
+Postmodernismo	L'atlante delle nuvole	Cloud Atlas	L'atlante delle nuvole	Cloud Atlas (novel)	ok
+Postmodernismo	Non lasciarmi	Never Let Me Go	Non lasciarmi	Never Let Me Go (novel)	ok
+Postmodernismo	La strada	The Road	La strada (romanzo)	The Road	ok
+Postmodernismo	La breve favolosa vita di Oscar Wao	The Brief Wondrous Life of Oscar Wao	La breve favolosa vita di Oscar Wao	The Brief Wondrous Life of Oscar Wao	ok
 Critica letteraria	Scuole:	Schools			ok
 Critica letteraria	Critica storicista	Historicist criticism	Storicismo	Historicism	ok
 Critica letteraria	Critica stilistica	Stylistic criticism	Stilistica	Stylistics	ok
@@ -2254,6 +2687,7 @@ Critica letteraria	Critica marxista	Marxist criticism	Critica letteraria marxist
 Critica letteraria	Critica psicoanalitica	Psychoanalytic criticism		Psychoanalytic literary criticism	ok
 Critica letteraria	Critica femminista	Feminist criticism	Critica letteraria femminista	Feminist literary criticism	ok
 Critica letteraria	Critica archetipica	Archetypal criticism		Archetypal literary criticism	ok
+Critica letteraria	Critica genetica	Genetic criticism		Genetic editing	ok
 Critica letteraria	Strumenti:	Tools			ok
 Critica letteraria	Lettura ravvicinata	Close reading	Close reading	Close reading	ok
 Critica letteraria	Commento	Commentary		Commentary (philology)	ok
@@ -2273,6 +2707,8 @@ Critica letteraria	Premio letterario	Literary prize	Premio letterario	Literary a
 Critica letteraria	Premio Nobel per la letteratura	Nobel Prize in Literature	Premio Nobel per la letteratura	Nobel Prize in Literature	ok
 Critica letteraria	Stroncatura	Harsh review	Recensione	Review	ok
 Critica letteraria	Ricezione	Reception		Reception theory	ok
+Critica letteraria	Booker Prize	Booker Prize	Booker Prize	Booker Prize	ok
+Critica letteraria	Premio Goncourt	Prix Goncourt	Premio Goncourt	Prix Goncourt	ok
 Critica letteraria	Opere:	Works			ok
 Critica letteraria	Poetica	Poetics	Poetica (Aristotele)	Poetics (Aristotle)	ok
 Critica letteraria	Del sublime	On the Sublime	Trattato del Sublime	On the Sublime	ok
@@ -2286,6 +2722,14 @@ Critica letteraria	Dhvani	Dhvani	Critica letteraria	Literary criticism	ok
 Critica letteraria	Natyashastra	Natyashastra	Nātyaśāstra	Natya Shastra	ok
 Critica letteraria	Wenxin diaolong	Wenxin diaolong	Wenxin Diaolong	The Literary Mind and the Carving of Dragons	ok
 Critica letteraria	Critica poetica araba	Arabic poetic criticism	Poesia araba	Arabic poetry	ok
+Critica letteraria	Storia letteraria:	Literary history			ok
+Critica letteraria	Storia della letteratura	History of literature	Storia della letteratura	History of literature	ok
+Critica letteraria	Movimento letterario	Literary movement		List of literary movements	ok
+Critica letteraria	Letteratura antica	Ancient literature		Ancient literature	ok
+Critica letteraria	Letteratura medievale	Medieval literature	Letteratura medievale	Medieval literature	ok
+Critica letteraria	Letteratura rinascimentale	Renaissance literature		Renaissance literature	ok
+Critica letteraria	Letteratura barocca	Baroque literature	Letteratura barocca	Baroque literature	ok
+Critica letteraria	Letteratura occidentale	Western literature		Western literature	ok
 Filologia	Critica del testo:	Textual criticism			ok
 Filologia	Metodo di Lachmann	Lachmann's method	Critica testuale	Textual criticism	ok
 Filologia	Recensio	Recensio	Critica testuale	Textual criticism	ok
@@ -2341,12 +2785,14 @@ Letterature comparate	Intertestualità	Intertextuality	Intertestualità	Intertex
 Letterature comparate	Riscrittura	Rewriting		Literary adaptation	ok
 Letterature comparate	Plagio	Plagiarism	Plagio (diritto d'autore)	Plagiarism	ok
 Letterature comparate	Poligenesi	Polygenesis	Letteratura comparata	Comparative literature	ok
+Letterature comparate	Il grande mare dei Sargassi	Wide Sargasso Sea	Il grande mare dei Sargassi	Wide Sargasso Sea	ok
 Letterature comparate	Traduzione e circolazione:	Translation and circulation			ok
 Letterature comparate	Traduzione letteraria	Literary translation	Traduzione	Translation	ok
 Letterature comparate	Studi sulla traduzione	Translation studies	Scienza della traduzione	Translation studies	ok
 Letterature comparate	Intraducibilità	Untranslatability	Intraducibilità	Untranslatability	ok
 Letterature comparate	Lingua franca	Lingua franca	Lingua franca	Lingua franca	ok
 Letterature comparate	Repubblica delle lettere	Republic of Letters	Repubblica delle lettere	Republic of Letters	ok
+Letterature comparate	Letteratura della migrazione	Migrant literature	Letteratura migrante	Migrant literature	ok
 Letterature comparate	Letteratura e altre arti:	Literature and other arts			ok
 Letterature comparate	Ecfrasi	Ekphrasis	Ecfrasi	Ekphrasis	ok
 Letterature comparate	Adattamento cinematografico	Film adaptation	Adattamento cinematografico	Film adaptation	ok
@@ -2367,6 +2813,16 @@ Letterature comparate	Ulisse	Odysseus	Ulisse	Odysseus	ok
 Letterature comparate	Medea	Medea	Medea	Medea	ok
 Letterature comparate	Antigone	Antigone	Antigone (figlia di Edipo)	Antigone	ok
 Letterature comparate	Majnun	Majnun	Layla e Majnun	Layla and Majnun	ok
+Letterature comparate	Ebreo errante	Wandering Jew	Ebreo errante	Wandering Jew	ok
+Letterature comparate	Letterature d'Asia:	Asian literatures			ok
+Letterature comparate	Letteratura coreana	Korean literature	Letteratura coreana	Korean literature	ok
+Letterature comparate	Letteratura vietnamita	Vietnamese literature		Vietnamese literature	ok
+Letterature comparate	La storia di Kieu	The Tale of Kieu	La storia di Kieu	The Tale of Kieu	ok
+Letterature comparate	Letteratura thailandese	Thai literature	Letteratura thailandese	Thai literature	ok
+Letterature comparate	Letteratura indonesiana	Indonesian literature		Indonesian literature	ok
+Letterature comparate	Nagarakretagama	Nagarakretagama	Nagarakretagama	Nagarakretagama	ok
+Letterature comparate	Annali malesi	Malay Annals		Malay Annals	ok
+Letterature comparate	Noli me tangere	Noli Me Tángere	Noli me tangere (romanzo Rizal)	Noli Me Tángere (novel)	ok
 Teoria della letteratura	Correnti:	Currents			ok
 Teoria della letteratura	Formalismo russo	Russian formalism	Formalismo russo	Russian formalism	ok
 Teoria della letteratura	Strutturalismo	Structuralism	Strutturalismo (sociologia)	Structuralism	ok
@@ -2389,6 +2845,7 @@ Teoria della letteratura	Focalizzazione	Focalization	Focalizzazione (narratologi
 Teoria della letteratura	Cronotopo	Chronotope		Chronotope	ok
 Teoria della letteratura	Modello attanziale	Actantial model		Actantial model	ok
 Teoria della letteratura	Mondi possibili	Possible worlds	Mondo possibile	Possible world	ok
+Teoria della letteratura	Testo narrativo	Narrative	Testo narrativo	Narrative	ok
 Teoria della letteratura	Rapporti tra i testi:	Relations between texts			ok
 Teoria della letteratura	Intertestualità	Intertextuality	Intertestualità	Intertextuality	ok
 Teoria della letteratura	Transtestualità	Transtextuality		Transtextuality	ok
@@ -2403,9 +2860,23 @@ Teoria della letteratura	Teoria postcoloniale	Postcolonial theory	Postcolonialis
 Teoria della letteratura	Subalterno	Subaltern	Subalterno (postcolonialismo)	Subaltern (postcolonialism)	ok
 Teoria della letteratura	Studi di genere	Gender studies	Studi di genere	Gender studies	ok
 Teoria della letteratura	Teoria critica della razza	Critical race theory		Critical race theory	ok
+Teoria della letteratura	Letteratura femminile	Women's writing		Women's writing (literary category)	ok
+Teoria della letteratura	Letteratura LGBT	LGBTQ literature		LGBTQ literature	ok
 Teoria della letteratura	Generi letterari:	Literary genres			ok
 Teoria della letteratura	Teoria dei generi	Genre theory		Genre studies	ok
 Teoria della letteratura	Lirica epica dramma	Lyric epic and drama	Genere letterario	Literary genre	ok
 Teoria della letteratura	Mimesi	Mimesis	Mimesi	Mimesis	ok
 Teoria della letteratura	Finzione	Fiction	Fiction	Fiction	ok
 Teoria della letteratura	Fantastico	The fantastic		Fantastique	ok
+Teoria della letteratura	Genere	Genre	Genere (arte)	Genre	ok
+Teoria della letteratura	Narrativa speculativa	Speculative fiction		Speculative fiction	ok
+Teoria della letteratura	Letteratura erotica	Erotic literature	Letteratura erotica	Erotic literature	ok
+Teoria della letteratura	Autori:	Authors			ok
+Teoria della letteratura	Scrittore	Writer	Scrittore	Writer	ok
+Teoria della letteratura	Autore	Author	Autore	Author	ok
+Teoria della letteratura	Romanziere	Novelist		Novelist	ok
+Teoria della letteratura	Poeta	Poet	Poeta	Poet	ok
+Teoria della letteratura	Drammaturgo	Playwright	Drammaturgo	Playwright	ok
+Teoria della letteratura	Scrittore fantasma	Ghostwriter	Ghostwriter	Ghostwriter	ok
+Teoria della letteratura	Pseudonimo	Pen name		Pen name	ok
+Teoria della letteratura	Poeta laureato	Poet laureate	Poeta laureato	Poet laureate	ok

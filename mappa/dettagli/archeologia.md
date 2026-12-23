@@ -78,7 +78,7 @@ Scrivere e misurare: Stilo, Tavoletta cerata, Sigillo, Pesi, Abaco, Bilancia
 Studio: Tracce d'uso, Archeologia sperimentale, Etnoarcheologia, Cultura materiale, Catena operativa, Biografia degli oggetti
 
 ## Resti umani
-Identificare: Determinazione del sesso, Età alla morte, Statura, Numero minimo di individui, Usura dei denti
+Identificare: Determinazione del sesso, Età alla morte, Statura, Numero minimo di individui, Usura dei denti, Osteologia, Paleodemografia
 Salute: Paleopatologia, Tubercolosi, Lebbra, Traumi, Ipoplasia dello smalto, Linee di Harris, Trapanazione
 Analisi: DNA antico, Isotopi stabili, Isotopi dello stronzio, Paleoproteomica, Tartaro dentale, Tomografia computerizzata
 Corpi conservati: Mummie egizie, Mummie di palude, Ötzi, Fanciulla di Llullaillaco, Signora di Dai, Mummie del Tarim, Calchi di Pompei
@@ -97,12 +97,13 @@ Contesti: Torbiere, Latrine, Chiocciolai, Grotte, Relitti, Permafrost
 Architettura greca: Tempio greco, Ordini architettonici, Partenone, Teatro greco, Stoà
 Architettura romana: Foro, Anfiteatro, Terme, Domus, Arco trionfale, Acquedotto
 Scultura e pittura: Kouros, Scultura greca, Copie romane, Ritratto romano, Pittura romana, Mosaico romano
-Siti: Olimpia, Delfi, Agorà di Atene, Ercolano, Paestum, Efeso, Leptis Magna
+Siti: Olimpia, Delfi, Agorà di Atene, Ercolano, Paestum, Efeso, Leptis Magna, Filippi
 Storia della disciplina: Antiquaria, Grand Tour, Marmi di Elgin, Neoclassicismo, Istituto archeologico germanico
 Fonti: Epigrafia, Numismatica, Periegesi di Pausania, Vasi attici, Papiri di Ossirinco
+Campo di studio: Antichità classica, Antica Grecia, Antica Roma, Magna Grecia
 
 ## Egittologia
-Campo e lingua: Geroglifici, Stele di Rosetta, Cronologia egizia, Papirologia, Lingua copta
+Campo e lingua: Geroglifici, Stele di Rosetta, Cronologia egizia, Papirologia, Lingua copta, Storia dell'antico Egitto
 Siti: Valle dei Re, Saqqara, Giza, Karnak, Amarna, Abido, Tanis
 Scoperte: Tomba di Tutankhamon, Tomba di Kha, Cachette di Deir el-Bahari, Busto di Nefertiti, Tomba di Nefertari, Papiri di Wadi al-Jarf
 Imprese: Campagna d'Egitto di Napoleone, Description de l'Égypte, Spedizione franco-toscana, Salvataggio dei templi della Nubia, Egypt Exploration Society
@@ -111,10 +112,10 @@ Musei: Museo egizio del Cairo, Grande museo egizio, Museo egizio di Torino, Neue
 
 ## Archeologia subacquea
 Tecniche: Immersione subacquea, Sorbona, Quadrettatura subacquea, Fotogrammetria, Palloni di sollevamento, Campana subacquea
-Ricerca: Sonar a scansione laterale, Magnetometro, ROV, Ecoscandaglio multifascio, Archeologia d'alto mare
-Relitti antichi: Relitto di Uluburun, Relitto di Capo Gelidonya, Relitto di Anticitera, Navi di Nemi, Relitto di Mahdia, Relitto di Kyrenia
-Relitti successivi: Vasa, Mary Rose, Relitto di Belitung, Nanhai One, Batavia, Titanic, Endurance
-Siti sommersi: Baia, Thonis-Heracleion, Pavlopetri, Port Royal, Atlit Yam, Cenote sacro, Hoyo Negro
+Ricerca: Sonar a scansione laterale, Magnetometro, ROV, Ecoscandaglio multifascio, Archeologia d'alto mare, Archeologia marittima, Veicolo subacqueo autonomo
+Relitti antichi: Relitto di Uluburun, Relitto di Capo Gelidonya, Relitto di Anticitera, Navi di Nemi, Relitto di Mahdia, Relitto di Kyrenia, Relitto di Dokos, Nave punica di Marsala
+Relitti successivi: Vasa, Mary Rose, Relitto di Belitung, Nanhai One, Batavia, Titanic, Endurance, Clotilda
+Siti sommersi: Baia, Thonis-Heracleion, Pavlopetri, Port Royal, Atlit Yam, Cenote sacro, Hoyo Negro, Doggerland
 Conservazione e tutela: Glicole polietilenico, Legno bagnato, Dissalazione, Convenzione Unesco del 2001, Cacciatori di tesori, Bronzi di Riace
 
 ## Archeologia industriale
@@ -178,3 +179,106 @@ Acqua: Baray, Baray occidentale, Baray orientale, Tonlé Sap, Kbal Spean, Risaie
 Arte e religione: Tempio-montagna, Apsara, Devaraja, Zangolatura del mare di latte, Monte Meru, Buddhismo theravada, Volti di Avalokiteśvara
 Storia: Impero Khmer, Champa, Sacco di Angkor, Ospedali di Jayavarman VII, Scrittura khmer, Siccità e alluvioni
 Restauro e tutela: Scuola francese dell'Estremo Oriente, Anastilosi, Autorità APSARA, Saccheggio dei templi, Radici degli alberi
+
+## Datazioni geologiche e chimiche
+Radiometriche: Potassio-argo, Argo-argo, Uranio-torio, Tracce di fissione, Nuclidi cosmogenici
+Chimiche: Racemizzazione degli amminoacidi, Idratazione dell'ossidiana, Reidrossilazione, Assorbimento del fluoro
+Magnetiche: Archeomagnetismo, Paleomagnetismo, Inversione geomagnetica, Escursione di Laschamp
+Strati e crescita: Varve, Carote di ghiaccio, Speleotemi, Tefrocronologia, Lichenometria
+Cronologie: Datazione assoluta, Datazione relativa, Cronologia del Vicino Oriente antico, Cronologia egizia, Stadi isotopici marini
+
+## Archeometria
+Composizione: Fluorescenza a raggi X, Attivazione neutronica, Spettroscopia Raman, PIXE, Diffrazione a raggi X, Spettrometria di massa
+Struttura: Petrografia, Metallografia, Microscopio elettronico a scansione, Radiografia, Microtomografia a raggi X
+Isotopi e biomolecole: Analisi isotopica, Isotopi del piombo, Gascromatografia, Paleoproteomica
+Metodi digitali: Archeologia computazionale, Fotogrammetria, Modelli basati su agenti, Vesuvius Challenge
+Falsi smascherati: Falso archeologico, Uomo di Piltdown, Tiara di Saitaferne, Pietra runica di Kensington, Guerrieri etruschi di terracotta
+
+## Tesori e corredi
+Tesori: Ripostiglio, Tesoro dell'Oxus, Tesoro di Hildesheim, Tesoro di Boscoreale, Tesoro di Mildenhall, Tesoro di Hoxne, Tesoro dello Staffordshire, Tesoro di Preslav
+Tombe reali: Cimitero reale di Ur, Tomba di Tutankhamon, Mausoleo di Qin Shi Huang, Signore di Sipán, Sutton Hoo
+Oggetti funerari: Corredo funerario, Maschera funeraria, Ushabti, Vasi canopi, Unguentario, Obolo di Caronte
+Manoscritti ritrovati: Rotoli del Mar Morto, Biblioteca di Nag Hammadi, Papiri di Ossirinco, Papiri di Ercolano, Tavolette di Vindolanda, Geniza del Cairo, Listelli di Guodian
+Sculture: Bronzi di Sanxingdui, Auriga di Delfi, Giovane di Mozia, Bronzi di Riace, Pugile in riposo, Testa in bronzo di Ife, Bronzi del Benin
+
+## Archeologia del Vicino Oriente
+Regioni: Vicino Oriente antico, Mezzaluna fertile, Mesopotamia, Levante antico, Anatolia, Elam
+Campi di studio: Assiriologia, Ittitologia, Archeologia biblica, Iranistica
+Siti: Tell, Gerico, Megiddo, Tell Halaf, Nimrud, Susa, Dura Europos, Hatra
+Scritture: Cuneiforme, Decifrazione del cuneiforme, Tavoletta d'argilla, Sigillo cilindrico, Biblioteca di Assurbanipal
+Musei e perdite: Museo iracheno, Museo di Pergamo, Distruzioni dello Stato Islamico, Hasankeyf
+
+## Archeologia medievale
+Abitati e luoghi: Castello, Motta castrale, Villaggio abbandonato, Monastero, Lebbrosario
+Sepolture: Catacombe, Sepoltura in nave, Fossa della peste
+Reperti: Fibula, Pietra ollare, Ceramica invetriata, Maiolica, Manoscritti su corteccia di betulla
+Siti: Crypta Balbi, Torcello, Castelseprio, Hedeby, Birka, Wharram Percy, L'Anse aux Meadows
+
+## Archeogenetica
+DNA antico: DNA mitocondriale, Cromosoma Y, DNA ambientale, Rocca petrosa
+Metodi: Reazione a catena della polimerasi, Sequenziamento massivo parallelo, Orologio molecolare, Aplogruppo, Mescolanza genetica, Deriva genetica, Analisi delle componenti principali
+Popolazioni antiche: Storia genetica dell'Europa, Cacciatori-raccoglitori occidentali, Primi agricoltori europei, Pastori delle steppe occidentali, Antichi eurasiatici del nord, Eurasiatico basale
+Genomi celebri: Genoma di Neanderthal, Uomo di Denisova, Denny, Uomo di Ust'-Išim, Uomo di Cheddar, Uomo di Kennewick
+Animali e microbi: Domesticazione del cane, Domesticazione del cavallo, Paleovirologia, Yersinia pestis, De-estinzione
+
+## Storia dell'archeologia
+Origini: Antiquaria, Camera delle meraviglie, Jinshixue, Grand Tour, Sistema delle tre età
+Grandi scoperte: Ercolano, Stele di Rosetta, Troia, Cnosso, Lineare B, Grotta di Lascaux, Esercito di terracotta
+Istituzioni: Istituto archeologico germanico, Scuola francese di Atene, Archaeological Survey of India, Egypt Exploration Society, Scuola britannica di Roma
+Pseudoarcheologia: Atlantide, Continente di Mu, Antichi astronauti, Teschi di cristallo, Piramidi bosniache
+
+## Teoria archeologica
+Scuole: Archeologia storico-culturale, Archeologia processuale, Archeologia postprocessuale, Archeologia marxista, Archeologia comportamentale, Archeologia evoluzionistica, Archeologia cognitiva
+Prospettive: Archeologia del paesaggio, Archeologia di genere, Archeologia femminista, Archeologia indigena, Archeologia di comunità, Garbologia
+Concetti: Cultura archeologica, Cultura materiale, Teoria di medio raggio, Etnoarcheologia, Catena operativa, Diffusionismo
+Società antiche: Chiefdom, Formazione dello Stato, Rivoluzione urbana, Sistema-mondo, Collasso delle società
+
+## Saccheggio e tutela
+Saccheggio: Profanazione di tombe, Traffico di antichità, Opere depredate, Metal detector
+Leggi e convenzioni: Convenzione dell'Aia del 1954, Convenzione Unesco del 1970, Convenzione della Valletta, Treasure Act, NAGPRA
+Restituzioni: Rimpatrio dei beni culturali, Marmi del Partenone, Cratere di Eufronio, Atleta di Fano
+Conservare i siti: Archeologia preventiva, Gestione delle risorse culturali, Conservazione dei siti archeologici, Anastilosi, Patrimonio mondiale
+
+## Petra
+Monumenti: Siq, Il Tesoro, Il Monastero, Grande Tempio, Qasr al-Bint, Piccola Petra
+Mondo nabateo: Nabatei, Regno nabateo, Architettura nabatea, Religione nabatea, Alfabeto nabateo
+Territorio: Wadi Musa, Wadi Araba, Via dei Re, Via dell'incenso
+Città nabatee: Hegra, Avdat, Shivta, Mamshit, Bosra
+Storia: Arabia Petrea, Terremoto di Galilea del 363, Oltregiordano
+
+## Isola di Pasqua
+Statue: Moai, Ahu Tongariki, Ahu Akivi, Pukao, Hoa Hakananai'a, Moai kavakava
+Luoghi: Rano Raraku, Rano Kau, Orongo, Motu Nui, Anakena, Hanga Roa
+Cultura rapanui: Popolo rapanui, Lingua rapanui, Rongorongo, Tangata manu, Makemake
+Arrivo e declino: Hotu Matu'a, Palma dell'isola di Pasqua, Ratto polinesiano, Deforestazione, Blackbirding
+
+## Siti europei
+Italia: Ostia, Aquileia, Villa Adriana, Velia, Selinunte, Valle dei Templi, Villa del Casale, Nora
+Grecia ed Egeo: Micene, Akrotiri, Delo, Epidauro, Verghina, Olinto
+Francia e isole britanniche: Allineamenti di Carnac, Glanum, Pont du Gard, Maiden Castle, Terme romane di Bath, Vindolanda, Collina di Tara
+Europa centrale e orientale: Biskupin, Kernavė, Carnuntum, Colonia Ulpia Traiana, Viminacium, Felix Romuliana
+Penisola iberica: Atapuerca, Numanzia, Italica, Conimbriga, Medina Azahara
+
+## Siti africani
+Nordafrica: Leptis Magna, Sabratha, Dougga, Anfiteatro di El Jem, Timgad, Djémila, Volubilis, Sigilmassa
+Nubia ed Etiopia: Kerma, Meroe, Dongola antica, Axum, Lalibela, Tiya
+Africa occidentale: Djenné-Djenno, Koumbi Saleh, Igbo-Ukwu, Mura del Benin, Eredo di Sungbo, Rovine di Loropéni
+Africa orientale e australe: Engaruka, Thimlich Ohinga, Kilwa Kisiwani, Bigo bya Mugenyi, Mapungubwe, Rovine del Grande Zimbabwe, Khami
+
+## Siti asiatici
+Asia occidentale: Çatalhöyük, Hattuša, Persepoli, Efeso, Masada, Baalbek, Palmira, Gerasa
+Asia meridionale: Taxila, Sanchi, Mahasthangarh, Anuradhapura, Sigiriya, Nalanda, Somapura Mahavihara, Hampi
+Grande muraglia: Passo Jiayu, Passo Yumen, Passo Shanhai, Passo Juyong, Badaling, Mutianyu, Simatai
+Cina e Giappone: Shimao, Taosi, Yinxu, Grotte di Mogao, Yoshinogari
+Sud-est asiatico: Ban Chiang, Mỹ Sơn, Borobudur, Prambanan, Bagan, Sukhothai, Ayutthaya, Trowulan
+
+## Siti americani
+America del Nord: Head-Smashed-In, Poverty Point, Serpent Mound, Chaco Canyon, Mesa Verde, Canyon de Chelly, Cahokia
+Mesoamerica: Teotihuacan, Monte Albán, Tikal, Palenque, Copán, Chichén Itzá, Xochicalco, Templo Mayor
+Colombia ed Ecuador: Parco di San Agustín, Ciudad Perdida, Bacatá, Ingapirca
+Ande e Amazzonia: Caral, Chavín de Huántar, Cahuachi, Tiahuanaco, Chan Chan, Kuélap, Samaipata, Kuhikugu
+
+## Siti dell'Oceania
+Australia: Paesaggio culturale di Budj Bim, Lago Mungo, Madjedbebe, Ubirr
+Melanesia e Micronesia: Palude di Kuk, Dominio del capo Roi Mata, Nan Madol, Pietre latte, Pietre rai
+Polinesia: Taputapuātea, Haʻamonga ʻa Maui, Tumulo di Pulemelei, Puʻuhonua o Hōnaunau, Wairau Bar

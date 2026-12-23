@@ -18,6 +18,8 @@ Programmazione a oggetti: Linguaggi di programmazione
 Programmazione funzionale: Linguaggi di programmazione
 Ricerca: Linguaggi di programmazione
 Ordinamento: Linguaggi di programmazione
+Componenti del computer
+Storia dei computer
 
 ## Intermedio
 Memoria: Porte logiche
@@ -42,6 +44,7 @@ Interazione uomo-computer: Software applicativo
 Automi: Linguaggi di programmazione, Logica/Teoria degli insiemi
 Teoria dell'informazione: Codice binario, Probabilità e statistica/Variabili casuali
 Computer grafica: Linguaggi di programmazione, Matematica/Matrici
+Collaudo del software: Debugging
 
 ## Avanzato
 Compilatori: Automi, Processore, Alberi
@@ -55,3 +58,5 @@ Cloud computing: Virtualizzazione, Sistemi distribuiti
 Big data: SQL, Sistemi distribuiti
 Realtà virtuale: Computer grafica, Interazione uomo-computer
 Computer quantistici: Porte logiche, Fisica/Meccanica quantistica
+Verifica formale: Automi, Logica/Logica dei predicati
+Sicurezza del software: Memoria, Debugging

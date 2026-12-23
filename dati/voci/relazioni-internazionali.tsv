@@ -4,24 +4,36 @@
 	Liberalismo internazionale	Liberal internationalism		Liberal internationalism	ok
 	Costruttivismo	Constructivism		Constructivism (international relations)	ok
 	Equilibrio di potenza	Balance of power	Politica dell'equilibrio	Balance of power (international relations)	ok
+	Ordine internazionale	International order		International order	ok
 	Diplomazia:	Diplomacy			ok
 	Trattati	Treaties	Trattato internazionale	Treaty	ok
 	Ambasciate	Embassies	Missione diplomatica	Diplomatic mission	ok
 	Negoziato	Negotiation	Negoziato	Negotiation	ok
 	Sanzioni	Sanctions		International sanctions	ok
+	Politica estera	Foreign policy	Politica estera	Foreign policy	ok
 	Organizzazioni:	Organisations			ok
 	Nazioni Unite	United Nations	Organizzazione delle Nazioni Unite	United Nations	ok
-	Unione europea	European Union	Unione europea	European Union	ok
-	NATO	NATO	NATO	NATO	ok
 	Organizzazione mondiale del commercio	World Trade Organization	Organizzazione mondiale del commercio	World Trade Organization	ok
-	Unione africana	African Union	Unione africana	African Union	ok
-	Croce Rossa	Red Cross	Movimento Internazionale della Croce Rossa e della Mezzaluna Rossa	International Red Cross and Red Crescent Movement	ok
 	G20	G20	G20 (paesi industrializzati)	G20	ok
+	Croce Rossa	Red Cross	Movimento Internazionale della Croce Rossa e della Mezzaluna Rossa	International Red Cross and Red Crescent Movement	ok
+	Istituti di Bretton Woods	Bretton Woods institutions			ok
+	Organizzazioni settoriali	Specialised organisations	Organizzazione internazionale	International organization	ok
+	Organizzazioni non governative	Non-governmental organisations	Organizzazione non governativa	Non-governmental organization	ok
+	Organizzazioni regionali:	Regional organisations			ok
+	Unione europea	European Union	Unione europea	European Union	ok
+	Unione africana	African Union	Unione africana	African Union	ok
+	NATO	NATO	NATO	NATO	ok
+	Alleanze militari	Military alliances	Alleanza militare	Military alliance	ok
+	Organizzazioni europee	European organisations			ok
+	Organizzazioni asiatiche	Asian organisations			ok
+	Organizzazioni americane	American organisations			ok
+	Organizzazioni arabe e islamiche	Arab and Islamic organisations			ok
 	Geopolitica:	Geopolitics			ok
 	Risorse strategiche	Strategic resources		Strategic material	ok
 	Superpotenze	Superpowers	Superpotenza	Superpower	ok
 	Confini contesi	Disputed borders	Disputa territoriale	Territorial dispute	ok
 	Sfere di influenza	Spheres of influence	Sfera di influenza	Sphere of influence	ok
+	Regioni strategiche	Strategic regions	Geostrategia	Geostrategy	ok
 	Guerra e pace:	War and peace			ok
 	Cause della guerra	Causes of war	Guerra	War	ok
 	Peacekeeping	Peacekeeping	Mantenimento della pace	Peacekeeping	ok
@@ -30,11 +42,14 @@
 	Armi nucleari	Nuclear weapons	Arma nucleare	Nuclear weapon	ok
 	Diritto bellico	Law of war	Diritto bellico	Law of war	ok
 	Pacifismo	Pacifism	Pacifismo	Pacifism	ok
+	Sicurezza internazionale	International security		International security	ok
+	Gruppi armati	Armed groups		Violent non-state actor	ok
 	Temi globali:	Global issues			ok
 	Migrazioni internazionali	International migration	Migrazione umana	Human migration	ok
 	Cooperazione allo sviluppo	Development aid	Cooperazione allo sviluppo	Development aid	ok
 	Crisi umanitarie	Humanitarian crises	Crisi umanitaria	Humanitarian crisis	ok
 	Accordi sul clima	Climate agreements	Accordo di Parigi (2015)	Paris Agreement	ok
+	Governance digitale	Digital governance	Internet Governance	Internet governance	ok
 Realismo	Idee:	Ideas			ok
 Realismo	Anarchia internazionale	International anarchy		Anarchy (international relations)	ok
 Realismo	Interesse nazionale	National interest	Ragion di Stato	National interest	ok
@@ -197,6 +212,7 @@ Ambasciate	Alto commissariato	High commission	Alto commissario	High commissioner
 Ambasciate	Nunziatura apostolica	Apostolic nunciature	Nunziatura apostolica	Apostolic nunciature	ok
 Ambasciate	Rappresentanza permanente	Permanent representation	Missione diplomatica	Diplomatic mission	ok
 Ambasciate	Quartiere diplomatico	Diplomatic quarter	Missione diplomatica	Diplomatic mission	ok
+Ambasciate	Cancelleria diplomatica	Chancery		Chancery (diplomacy)	ok
 Ambasciate	Persone in missione:	Diplomatic staff			ok
 Ambasciate	Ambasciatore	Ambassador	Ambasciatore	Ambassador	ok
 Ambasciate	Console	Consul	Agente consolare	Consul (diplomacy)	ok
@@ -204,6 +220,8 @@ Ambasciate	Incaricato d'affari	Chargé d'affaires	Incaricato d'affari	Chargé d'
 Ambasciate	Addetto	Attaché	Addetto (diplomazia)	Attaché	ok
 Ambasciate	Nunzio apostolico	Apostolic nuncio	Nunzio apostolico	Nuncio	ok
 Ambasciate	Corpo diplomatico	Diplomatic corps		Diplomatic corps	ok
+Ambasciate	Agente diplomatico	Diplomat	Agente diplomatico	Diplomat	ok
+Ambasciate	Rango diplomatico	Diplomatic rank		Diplomatic rank	ok
 Ambasciate	Regole:	Rules			ok
 Ambasciate	Immunità diplomatica	Diplomatic immunity	Immunità diplomatica	Diplomatic immunity	ok
 Ambasciate	Convenzione di Vienna del 1961	Vienna Convention of 1961	Convenzione di Vienna sulle relazioni diplomatiche	Vienna Convention on Diplomatic Relations	ok
@@ -309,6 +327,7 @@ Nazioni Unite	OIL	International Labour Organization	Organizzazione internazional
 Nazioni Unite	Fondo monetario internazionale	International Monetary Fund	Fondo Monetario Internazionale	International Monetary Fund	ok
 Nazioni Unite	Banca Mondiale	World Bank	Banca Mondiale	World Bank	ok
 Nazioni Unite	OMPI	WIPO	Organizzazione mondiale per la proprietà intellettuale	World Intellectual Property Organization	ok
+Nazioni Unite	UNIDO	UNIDO	Organizzazione delle Nazioni Unite per lo sviluppo industriale	United Nations Industrial Development Organization	ok
 Nazioni Unite	Programmi e fondi:	Programmes and funds			ok
 Nazioni Unite	UNICEF	UNICEF	UNICEF	UNICEF	ok
 Nazioni Unite	UNHCR	UNHCR	Alto commissariato delle Nazioni Unite per i rifugiati	United Nations High Commissioner for Refugees	ok
@@ -330,6 +349,7 @@ Nazioni Unite	Conferenza di San Francisco	San Francisco Conference	Conferenza di
 Nazioni Unite	Dichiarazione dei diritti umani	Universal Declaration of Human Rights	Dichiarazione universale dei diritti umani	Universal Declaration of Human Rights	ok
 Nazioni Unite	Obiettivi di sviluppo sostenibile	Sustainable Development Goals	Obiettivi di sviluppo sostenibile	Sustainable Development Goals	ok
 Nazioni Unite	Riforma delle Nazioni Unite	Reform of the United Nations		Reform of the United Nations	ok
+Nazioni Unite	Storia delle Nazioni Unite	History of the United Nations	Storia delle Nazioni Unite	History of the United Nations	ok
 Unione europea	Istituzioni:	Institutions			ok
 Unione europea	Parlamento europeo	European Parliament	Parlamento europeo	European Parliament	ok
 Unione europea	Consiglio europeo	European Council	Consiglio europeo	European Council	ok
@@ -658,6 +678,7 @@ Sfere di influenza	Spazio vitale	Lebensraum	Lebensraum	Lebensraum	ok
 Sfere di influenza	Grande spazio	Großraum	Sfera di influenza	Sphere of influence	ok
 Sfere di influenza	Eurasiatismo	Eurasianism	Eurasiatismo	Eurasianism	ok
 Sfere di influenza	Scontro di civiltà	Clash of civilizations	Lo scontro delle civiltà	Clash of Civilizations	ok
+Sfere di influenza	Fondamenti di geopolitica	Foundations of Geopolitics		Foundations of Geopolitics	ok
 Sfere di influenza	Dottrine:	Doctrines			ok
 Sfere di influenza	Dottrina Monroe	Monroe Doctrine	Dottrina Monroe	Monroe Doctrine	ok
 Sfere di influenza	Politica della porta aperta	Open Door Policy	Politica della porta aperta	Open Door Policy	ok
@@ -882,6 +903,7 @@ Diritto bellico	Protocolli aggiuntivi	Additional Protocols		Protocol I to the Ge
 Diritto bellico	Codice Lieber	Lieber Code	Codice Lieber	Lieber Code	ok
 Diritto bellico	Convenzione sul genocidio	Genocide Convention	Convenzione sul genocidio	Genocide Convention	ok
 Diritto bellico	Statuto di Roma	Rome Statute	Statuto di Roma	Rome Statute	ok
+Diritto bellico	Principi di Norimberga	Nuremberg principles	Principi di Norimberga	Nuremberg principles	ok
 Diritto bellico	Persone protette:	Protected persons			ok
 Diritto bellico	Prigioniero di guerra	Prisoner of war	Prigioniero di guerra	Prisoner of war	ok
 Diritto bellico	Civile	Civilian	Civile (status)	Civilian	ok
@@ -1081,6 +1103,8 @@ Accordi sul clima	COP15 di Copenaghen	Copenhagen COP15	Conferenza ONU sui cambia
 Accordi sul clima	COP21 di Parigi	Paris COP21	XXI Conferenza delle Parti dell'UNFCCC	2015 United Nations Climate Change Conference	ok
 Accordi sul clima	COP26 di Glasgow	Glasgow COP26	XXVI Conferenza delle Parti dell'UNFCCC	2021 United Nations Climate Change Conference	ok
 Accordi sul clima	COP28 di Dubai	Dubai COP28	XXVIII Conferenza delle Parti dell'UNFCCC	2023 United Nations Climate Change Conference	ok
+Accordi sul clima	COP29 di Baku	COP29 Baku	XXIX Conferenza delle Parti dell'UNFCCC	2024 United Nations Climate Change Conference	ok
+Accordi sul clima	COP30 di Belém	COP30 Belém	XXX Conferenza delle Parti dell'UNFCCC	2025 United Nations Climate Change Conference	ok
 Accordi sul clima	Principi:	Principles			ok
 Accordi sul clima	Responsabilità comuni ma differenziate	Differentiated responsibilities		Common But Differentiated Responsibilities	ok
 Accordi sul clima	Principio chi inquina paga	Polluter pays principle		Polluter pays principle	ok
@@ -1101,3 +1125,355 @@ Accordi sul clima	Alleanza dei piccoli Stati insulari	Alliance of Small Island S
 Accordi sul clima	Organizzazione meteorologica mondiale	World Meteorological Organization	Organizzazione meteorologica mondiale	World Meteorological Organization	ok
 Accordi sul clima	Programma per l'ambiente	UN Environment Programme	Programma delle Nazioni Unite per l'ambiente	United Nations Environment Programme	ok
 Accordi sul clima	Gruppo dei 77	Group of 77	G77 (politica)	Group of 77	ok
+Ordine internazionale	Teorie:	Theories			ok
+Ordine internazionale	Teoria delle relazioni internazionali	International relations theory		International relations theory	ok
+Ordine internazionale	Teoria marxista	Marxist theory		Marxist international relations theory	ok
+Ordine internazionale	Teoria verde	Green theory		Green theory	ok
+Ordine internazionale	Geopolitica critica	Critical geopolitics		Critical geopolitics	ok
+Ordine internazionale	Analisi della politica estera	Foreign policy analysis		Foreign policy analysis	ok
+Ordine internazionale	Divisioni del mondo:	Divisions of the world			ok
+Ordine internazionale	Teoria dei tre mondi	Three-world model		Three-world model	ok
+Ordine internazionale	Primo mondo	First World	Primo mondo	First World	ok
+Ordine internazionale	Secondo mondo	Second World	Secondo mondo	Second World	ok
+Ordine internazionale	Terzo mondo	Third World	Terzo mondo	Third World	ok
+Ordine internazionale	Quarto mondo	Fourth World	Quarto mondo	Fourth World	ok
+Ordine internazionale	Nord e Sud del mondo	Global North and South	Divisione Nord-Sud	Global North and Global South	ok
+Ordine internazionale	Sistemi storici:	Historical systems			ok
+Ordine internazionale	Sistema westfaliano	Westphalian system	Sovranità territoriale	Westphalian system	ok
+Ordine internazionale	Concerto europeo	Concert of Europe	Concerto europeo	Concert of Europe	ok
+Ordine internazionale	Sistema tributario cinese	Chinese tributary system	Sistema tributario della Cina imperiale	Tributary system of China	ok
+Ordine internazionale	Mandala	Mandala	Mandala (politica)	Mandala (political model)	ok
+Ordine internazionale	Nuovo ordine mondiale	New world order		New world order (politics)	ok
+Ordine internazionale	Attori:	Actors			ok
+Ordine internazionale	Stato sovrano	Sovereign state	Stato sovrano	Sovereign state	ok
+Ordine internazionale	Attore non statale	Non-state actor	Attore non statale	Non-state actor	ok
+Ordine internazionale	Organizzazione internazionale	International organisation	Organizzazione internazionale	International organization	ok
+Ordine internazionale	Impresa multinazionale	Multinational corporation	Multinazionale	Multinational corporation	ok
+Ordine internazionale	Stato canaglia	Rogue state	Stato canaglia	Rogue state	ok
+Ordine internazionale	Idee sul mondo unito:	Ideas of a united world			ok
+Ordine internazionale	Internazionalismo	Internationalism	Internazionalismo	Internationalism (politics)	ok
+Ordine internazionale	Mondialismo	Globalism	Mondialismo	Globalism	ok
+Ordine internazionale	Cosmopolitismo	Cosmopolitanism	Cosmopolitismo	Cosmopolitanism	ok
+Ordine internazionale	Governance globale	Global governance	Governance globale	Global governance	ok
+Ordine internazionale	Governo mondiale	World government	Governo mondiale	World government	ok
+Ordine internazionale	Terzomondismo	Third-Worldism	Terzomondismo	Third-worldism	ok
+Politica estera	Orientamenti:	Orientations			ok
+Politica estera	Isolazionismo	Isolationism	Isolazionismo	Isolationism	ok
+Politica estera	Espansionismo	Expansionism	Espansionismo	Expansionism	ok
+Politica estera	Interventismo	Interventionism	Interventismo	Interventionism (politics)	ok
+Politica estera	Unilateralismo	Unilateralism	Unilateralismo	Unilateralism	ok
+Politica estera	Multilateralismo	Multilateralism	Multilateralismo	Multilateralism	ok
+Politica estera	Neutralità	Neutrality	Neutralità	Neutral country	ok
+Politica estera	Revanscismo	Revanchism	Revanscismo	Revanchism	ok
+Politica estera	Potenze:	Powers			ok
+Politica estera	Politica estera degli Stati Uniti	US foreign policy		Foreign policy of the United States	ok
+Politica estera	Imperialismo statunitense	American imperialism	Imperialismo statunitense	American imperialism	ok
+Politica estera	Politica estera della Cina	Chinese foreign policy		Foreign policy of China	ok
+Politica estera	Politica estera della Russia	Russian foreign relations	Relazioni internazionali della Russia	Foreign relations of Russia	ok
+Politica estera	Politica estera dell'India	Indian foreign relations		Foreign relations of India	ok
+Politica estera	Politica estera dell'Italia	Italian foreign relations	Relazioni internazionali dell'Italia	Foreign relations of Italy	ok
+Politica estera	Dottrine:	Doctrines			ok
+Politica estera	Dottrina Estrada	Estrada Doctrine		Estrada Doctrine	ok
+Politica estera	Cinque principi di coesistenza	Five Principles of Coexistence		Five Principles of Peaceful Coexistence	ok
+Politica estera	Dottrina Hallstein	Hallstein Doctrine	Dottrina Hallstein	Hallstein Doctrine	ok
+Politica estera	Ostpolitik	Ostpolitik	Ostpolitik	Ostpolitik	ok
+Politica estera	Dottrina Nixon	Nixon Doctrine	Dottrina Nixon	Nixon Doctrine	ok
+Politica estera	Dottrina Bush	Bush Doctrine	Dottrina Bush	Bush Doctrine	ok
+Politica estera	Neo-ottomanesimo	Neo-Ottomanism	Neo-ottomanesimo	Neo-Ottomanism	ok
+Politica estera	Forme di diplomazia:	Forms of diplomacy			ok
+Politica estera	Diplomazia economica	Economic diplomacy		Economic statecraft	ok
+Politica estera	Diplomazia scientifica	Science diplomacy		Science diplomacy	ok
+Politica estera	Diplomazia digitale	Digital diplomacy		Digital diplomacy	ok
+Politica estera	Diplomazia dei vaccini	Vaccine diplomacy		Vaccine diplomacy	ok
+Politica estera	Diplomazia del panda	Panda diplomacy		Panda diplomacy	ok
+Politica estera	Diplomazia delle cannoniere	Gunboat diplomacy	Diplomazia delle cannoniere	Gunboat diplomacy	ok
+Politica estera	Chi la conduce:	Who conducts it			ok
+Politica estera	Ministro degli esteri	Foreign minister	Ministro degli esteri	Foreign minister	ok
+Politica estera	Vertice internazionale	Summit		Summit (meeting)	ok
+Politica estera	Servizio europeo per l'azione esterna	European External Action Service	Servizio europeo per l'azione esterna	European External Action Service	ok
+Istituti di Bretton Woods	Banca Mondiale:	World Bank			ok
+Istituti di Bretton Woods	Gruppo della Banca Mondiale	World Bank Group	Gruppo della Banca mondiale	World Bank Group	ok
+Istituti di Bretton Woods	BIRS	IBRD	Banca internazionale per la ricostruzione e lo sviluppo	International Bank for Reconstruction and Development	ok
+Istituti di Bretton Woods	Agenzia internazionale per lo sviluppo	International Development Association	Agenzia internazionale per lo sviluppo	International Development Association	ok
+Istituti di Bretton Woods	Società finanziaria internazionale	International Finance Corporation	Società finanziaria internazionale	International Finance Corporation	ok
+Istituti di Bretton Woods	MIGA	MIGA	Agenzia multilaterale di garanzia degli investimenti	Multilateral Investment Guarantee Agency	ok
+Istituti di Bretton Woods	ICSID	ICSID	Centro internazionale per il regolamento delle controversie relative ad investimenti	International Centre for Settlement of Investment Disputes	ok
+Istituti di Bretton Woods	Fondo monetario:	Monetary Fund			ok
+Istituti di Bretton Woods	Fondo monetario internazionale	International Monetary Fund	Fondo Monetario Internazionale	International Monetary Fund	ok
+Istituti di Bretton Woods	Diritti speciali di prelievo	Special drawing rights	Diritti speciali di prelievo	Special drawing rights	ok
+Istituti di Bretton Woods	Condizionalità	Conditionality		Conditionality	ok
+Istituti di Bretton Woods	Aggiustamento strutturale	Structural adjustment	Aggiustamento strutturale	Structural adjustment	ok
+Istituti di Bretton Woods	Storia:	History			ok
+Istituti di Bretton Woods	Conferenza di Bretton Woods	Bretton Woods Conference		Bretton Woods Conference	ok
+Istituti di Bretton Woods	Sistema dei cambi fissi	Bretton Woods system	Accordi di Bretton Woods	Bretton Woods system	ok
+Istituti di Bretton Woods	Nixon shock	Nixon shock	Fine della convertibilità del dollaro in oro	Nixon shock	ok
+Istituti di Bretton Woods	Crisi del debito latinoamericano	Latin American debt crisis		Latin American debt crisis	ok
+Istituti di Bretton Woods	Consenso di Washington	Washington Consensus	Washington consensus	Washington Consensus	ok
+Istituti di Bretton Woods	Altri organismi finanziari:	Other financial bodies			ok
+Istituti di Bretton Woods	Banca dei regolamenti internazionali	Bank for International Settlements	Banca dei regolamenti internazionali	Bank for International Settlements	ok
+Istituti di Bretton Woods	Financial Stability Board	Financial Stability Board	Consiglio per la stabilità finanziaria	Financial Stability Board	ok
+Istituti di Bretton Woods	GAFI	Financial Action Task Force	Gruppo di azione finanziaria internazionale	Financial Action Task Force	ok
+Istituti di Bretton Woods	Club di Parigi	Paris Club	Club di Parigi	Paris Club	ok
+Organizzazioni settoriali	Mare aria e comunicazioni:	Sea air and communications			ok
+Organizzazioni settoriali	Organizzazione marittima IMO	International Maritime Organization	Organizzazione marittima internazionale	International Maritime Organization	ok
+Organizzazioni settoriali	Organizzazione idrografica	International Hydrographic Organization	Organizzazione idrografica internazionale	International Hydrographic Organization	ok
+Organizzazioni settoriali	ICAO	ICAO	Organizzazione internazionale dell'aviazione civile	International Civil Aviation Organization	ok
+Organizzazioni settoriali	Unione delle telecomunicazioni ITU	ITU	Unione internazionale delle telecomunicazioni	International Telecommunication Union	ok
+Organizzazioni settoriali	Unione postale universale	Universal Postal Union	Unione postale universale	Universal Postal Union	ok
+Organizzazioni settoriali	Comunità di lingua e cultura:	Language and culture communities			ok
+Organizzazioni settoriali	Unione latina	Latin Union	Unione latina	Latin Union	ok
+Organizzazioni settoriali	Commonwealth	Commonwealth of Nations	Commonwealth delle nazioni	Commonwealth of Nations	ok
+Organizzazioni settoriali	Francofonia	Francophonie	Organizzazione internazionale della francofonia	Organisation internationale de la Francophonie	ok
+Organizzazioni settoriali	Paesi di lingua portoghese	Portuguese-speaking countries	Comunità dei Paesi di lingua portoghese	Community of Portuguese Language Countries	ok
+Organizzazioni settoriali	Organizzazione degli Stati turchi	Organization of Turkic States	Organizzazione degli Stati turchi	Organization of Turkic States	ok
+Organizzazioni settoriali	Popoli e parlamenti:	Peoples and parliaments			ok
+Organizzazioni settoriali	Unione interparlamentare	Inter-Parliamentary Union	Unione interparlamentare	Inter-Parliamentary Union	ok
+Organizzazioni settoriali	Popoli non rappresentati UNPO	UNPO	Organizzazione delle nazioni e dei popoli non rappresentati	Unrepresented Nations and Peoples Organization	ok
+Organizzazioni settoriali	Forum permanente sui popoli indigeni	Permanent Forum on Indigenous Issues		United Nations Permanent Forum on Indigenous Issues	ok
+Organizzazioni settoriali	Energia e sicurezza:	Energy and security			ok
+Organizzazioni settoriali	AIEA	IAEA	Agenzia internazionale per l'energia atomica	International Atomic Energy Agency	ok
+Organizzazioni settoriali	Agenzia internazionale dell'energia	International Energy Agency	Agenzia internazionale dell'energia	International Energy Agency	ok
+Organizzazioni settoriali	IRENA	IRENA	Agenzia internazionale per le energie rinnovabili	International Renewable Energy Agency	ok
+Organizzazioni settoriali	Interpol	Interpol	Interpol	Interpol	ok
+Organizzazioni non governative	Concetti:	Concepts			ok
+Organizzazioni non governative	ONG internazionale	International NGO		International non-governmental organization	ok
+Organizzazioni non governative	Società civile	Civil society	Società civile	Civil society	ok
+Organizzazioni non governative	Terzo settore	Voluntary sector	Terzo settore	Voluntary sector	ok
+Organizzazioni non governative	GONGO	GONGO		Government-organized non-governmental organization	ok
+Organizzazioni non governative	Diritti:	Rights			ok
+Organizzazioni non governative	Amnesty International	Amnesty International	Amnesty International	Amnesty International	ok
+Organizzazioni non governative	Human Rights Watch	Human Rights Watch	Human Rights Watch	Human Rights Watch	ok
+Organizzazioni non governative	Reporter senza frontiere	Reporters Without Borders	Reporter senza frontiere	Reporters Without Borders	ok
+Organizzazioni non governative	PEN International	PEN International	PEN International	PEN International	ok
+Organizzazioni non governative	American Civil Liberties Union	American Civil Liberties Union	American Civil Liberties Union	American Civil Liberties Union	ok
+Organizzazioni non governative	Southern Poverty Law Center	Southern Poverty Law Center	Southern Poverty Law Center	Southern Poverty Law Center	ok
+Organizzazioni non governative	Ambiente:	Environment			ok
+Organizzazioni non governative	WWF	WWF	WWF	World Wildlife Fund	ok
+Organizzazioni non governative	Greenpeace	Greenpeace	Greenpeace	Greenpeace	ok
+Organizzazioni non governative	Friends of the Earth	Friends of the Earth	Friends of the Earth	Friends of the Earth	ok
+Organizzazioni non governative	IUCN	IUCN	Unione internazionale per la conservazione della natura	International Union for Conservation of Nature	ok
+Organizzazioni non governative	Sea Shepherd	Sea Shepherd	Sea Shepherd Conservation Society	Sea Shepherd Conservation Society	ok
+Organizzazioni non governative	Salute e sviluppo:	Health and development			ok
+Organizzazioni non governative	Medici senza frontiere	Médecins Sans Frontières	Medici senza frontiere	Médecins Sans Frontières	ok
+Organizzazioni non governative	Oxfam	Oxfam	Oxfam	Oxfam	ok
+Organizzazioni non governative	BRAC	BRAC	BRAC	BRAC (organisation)	ok
+Organizzazioni non governative	IPPF	IPPF		International Planned Parenthood Federation	ok
+Organizzazioni non governative	Planned Parenthood	Planned Parenthood	Planned Parenthood	Planned Parenthood	ok
+Organizzazioni non governative	Fedi:	Faiths			ok
+Organizzazioni non governative	Consiglio ecumenico delle Chiese	World Council of Churches	Consiglio ecumenico delle Chiese	World Council of Churches	ok
+Organizzazioni non governative	Congresso ebraico mondiale	World Jewish Congress	Congresso ebraico mondiale	World Jewish Congress	ok
+Organizzazioni non governative	Parlamento mondiale delle religioni	Parliament of the World's Religions		Parliament of the World's Religions	ok
+Organizzazioni non governative	YMCA	YMCA	YMCA (associazione)	YMCA	ok
+Organizzazioni non governative	Caritas Internationalis	Caritas Internationalis	Caritas internationalis	Caritas Internationalis	ok
+Organizzazioni non governative	Scienza e sapere:	Science and learning			ok
+Organizzazioni non governative	International Science Council	International Science Council		International Science Council	ok
+Organizzazioni non governative	IUPAC	IUPAC	Unione internazionale di chimica pura e applicata	International Union of Pure and Applied Chemistry	ok
+Organizzazioni non governative	Association for Computing Machinery	Association for Computing Machinery	Association for Computing Machinery	Association for Computing Machinery	ok
+Organizzazioni non governative	AAAS	AAAS	American Association for the Advancement of Science	American Association for the Advancement of Science	ok
+Organizzazioni non governative	Linnean Society	Linnean Society of London	Linnean Society of London	Linnean Society of London	ok
+Organizzazioni non governative	British Academy	British Academy	British Academy	British Academy	ok
+Organizzazioni non governative	Premio Nobel	Nobel Prize	Premio Nobel	Nobel Prize	ok
+Alleanze militari	Concetti:	Concepts			ok
+Alleanze militari	Patto di difesa	Defence pact		Defense pact	ok
+Alleanze militari	Casus foederis	Casus foederis	Casus foederis	Casus foederis	ok
+Alleanze militari	Cobelligeranza	Co-belligerence	Cobelligeranza	Co-belligerence	ok
+Alleanze militari	Sicurezza collettiva	Collective security		Collective security	ok
+Alleanze militari	Storiche:	Historical			ok
+Alleanze militari	Lega di Delo	Delian League	Lega delio-attica	Delian League	ok
+Alleanze militari	Santa Alleanza	Holy Alliance	Santa Alleanza	Holy Alliance	ok
+Alleanze militari	Potenze dell'Asse	Axis powers	Potenze dell'Asse	Axis powers	ok
+Alleanze militari	Patto di Varsavia	Warsaw Pact	Patto di Varsavia	Warsaw Pact	ok
+Alleanze militari	SEATO	SEATO	Southeast Asia Treaty Organization	Southeast Asia Treaty Organization	ok
+Alleanze militari	CENTO	CENTO	CENTO	Central Treaty Organization	ok
+Alleanze militari	In vigore:	In force			ok
+Alleanze militari	CSTO	CSTO	Organizzazione del trattato di sicurezza collettiva	Collective Security Treaty Organization	ok
+Alleanze militari	ANZUS	ANZUS	ANZUS	ANZUS	ok
+Alleanze militari	AUKUS	AUKUS	AUKUS	AUKUS	ok
+Alleanze militari	Trattato di Rio	Rio Treaty	Trattato interamericano di assistenza reciproca	Inter-American Treaty of Reciprocal Assistance	ok
+Alleanze militari	Alleanza degli Stati del Sahel	Alliance of Sahel States	Alleanza degli Stati del Sahel	Alliance of Sahel States	ok
+Organizzazioni europee	Politica:	Politics			ok
+Organizzazioni europee	Consiglio d'Europa	Council of Europe	Consiglio d'Europa	Council of Europe	ok
+Organizzazioni europee	OSCE	OSCE	Organizzazione per la sicurezza e la cooperazione in Europa	Organization for Security and Co-operation in Europe	ok
+Organizzazioni europee	Unione per il Mediterraneo	Union for the Mediterranean	Unione per il Mediterraneo	Union for the Mediterranean	ok
+Organizzazioni europee	Benelux	Benelux	Benelux	Benelux	ok
+Organizzazioni europee	Consiglio nordico	Nordic Council	Consiglio nordico	Nordic Council	ok
+Organizzazioni europee	Consiglio del mar Baltico	Council of the Baltic Sea States	Consiglio degli Stati del mar Baltico	Council of the Baltic Sea States	ok
+Organizzazioni europee	Gruppo di Visegrád	Visegrád Group	Gruppo di Visegrád	Visegrád Group	ok
+Organizzazioni europee	Comunità politica europea	European Political Community	Comunità politica europea (2022)	European Political Community	ok
+Organizzazioni europee	Economia:	Economy			ok
+Organizzazioni europee	Unione economica e monetaria	Economic and Monetary Union	Unione economica e monetaria dell'Unione europea	Economic and Monetary Union of the European Union	ok
+Organizzazioni europee	EFTA	EFTA	Associazione europea di libero scambio	European Free Trade Association	ok
+Organizzazioni europee	CEFTA	CEFTA	Accordo centroeuropeo di libero scambio	Central European Free Trade Agreement	ok
+Organizzazioni europee	Banca europea per gli investimenti	European Investment Bank	Banca europea per gli investimenti	European Investment Bank	ok
+Organizzazioni europee	BERS	EBRD	Banca europea per la ricostruzione e lo sviluppo	European Bank for Reconstruction and Development	ok
+Organizzazioni europee	Meccanismo europeo di stabilità	European Stability Mechanism	Meccanismo europeo di stabilità	European Stability Mechanism	ok
+Organizzazioni europee	Cooperazione del mar Nero	Black Sea Economic Cooperation	Organizzazione della cooperazione economica del mar Nero	Organization of the Black Sea Economic Cooperation	ok
+Organizzazioni europee	Scienza e tecnica:	Science and technology			ok
+Organizzazioni europee	CERN	CERN	CERN	CERN	ok
+Organizzazioni europee	Agenzia spaziale europea	European Space Agency	Agenzia spaziale europea	European Space Agency	ok
+Organizzazioni europee	European Southern Observatory	European Southern Observatory	Osservatorio europeo australe	European Southern Observatory	ok
+Organizzazioni europee	Eurocontrol	Eurocontrol	EUROCONTROL	Eurocontrol	ok
+Organizzazioni europee	Spazio postsovietico:	Post-Soviet space			ok
+Organizzazioni europee	Comunità degli Stati Indipendenti	Commonwealth of Independent States	Comunità degli Stati Indipendenti	Commonwealth of Independent States	ok
+Organizzazioni europee	Unione economica eurasiatica	Eurasian Economic Union	Unione economica eurasiatica	Eurasian Economic Union	ok
+Organizzazioni europee	GUAM	GUAM	GUAM Organizzazione per la democrazia e lo sviluppo economico	GUAM Organization for Democracy and Economic Development	ok
+Organizzazioni asiatiche	Asia:	Asia			ok
+Organizzazioni asiatiche	ASEAN	ASEAN	Associazione delle Nazioni del Sud-est asiatico	ASEAN	ok
+Organizzazioni asiatiche	Cooperazione di Shanghai SCO	Shanghai Cooperation Organisation	Organizzazione per la Cooperazione di Shanghai	Shanghai Cooperation Organisation	ok
+Organizzazioni asiatiche	SAARC	SAARC	Associazione sud-asiatica per la cooperazione regionale	South Asian Association for Regional Cooperation	ok
+Organizzazioni asiatiche	Cooperazione economica ECO	Economic Cooperation Organization	Organizzazione di cooperazione economica	Economic Cooperation Organization	ok
+Organizzazioni asiatiche	BIMSTEC	BIMSTEC		BIMSTEC	ok
+Organizzazioni asiatiche	Pacifico:	Pacific			ok
+Organizzazioni asiatiche	APEC	APEC	Asia-Pacific Economic Cooperation	Asia-Pacific Economic Cooperation	ok
+Organizzazioni asiatiche	RCEP	RCEP	Partenariato Economico Globale Regionale	Regional Comprehensive Economic Partnership	ok
+Organizzazioni asiatiche	CPTPP	CPTPP	Comprehensive and Progressive Agreement for Trans-Pacific Partnership	Comprehensive and Progressive Agreement for Trans-Pacific Partnership	ok
+Organizzazioni asiatiche	Forum delle isole del Pacifico	Pacific Islands Forum	Forum delle isole del Pacifico	Pacific Islands Forum	ok
+Organizzazioni asiatiche	Banche di sviluppo:	Development banks			ok
+Organizzazioni asiatiche	Banca asiatica di sviluppo	Asian Development Bank	Asian Development Bank	Asian Development Bank	ok
+Organizzazioni asiatiche	Banca asiatica AIIB	AIIB	Banca Asiatica d'Investimento per le Infrastrutture	Asian Infrastructure Investment Bank	ok
+Organizzazioni asiatiche	Nuova banca di sviluppo	New Development Bank	Nuova banca di sviluppo	New Development Bank	ok
+Organizzazioni americane	Politica:	Politics			ok
+Organizzazioni americane	Organizzazione degli Stati Americani	Organization of American States	Organizzazione degli Stati Americani	Organization of American States	ok
+Organizzazioni americane	UNASUR	UNASUR	Unione delle nazioni sudamericane	Union of South American Nations	ok
+Organizzazioni americane	CELAC	CELAC	Comunità di Stati Latinoamericani e dei Caraibi	Community of Latin American and Caribbean States	ok
+Organizzazioni americane	Vertice delle Americhe	Summits of the Americas	Vertice delle Americhe	Summit of the Americas	ok
+Organizzazioni americane	Commercio:	Trade			ok
+Organizzazioni americane	Mercosur	Mercosur	Mercosur	Mercosur	ok
+Organizzazioni americane	Comunità Caraibica	Caribbean Community	Comunità Caraibica	Caribbean Community	ok
+Organizzazioni americane	Comunità andina	Andean Community	Comunità andina	Andean Community	ok
+Organizzazioni americane	Alleanza del Pacifico	Pacific Alliance		Pacific Alliance	ok
+Organizzazioni americane	NAFTA	NAFTA	Accordo nordamericano per il libero scambio	North American Free Trade Agreement	ok
+Organizzazioni americane	USMCA	USMCA	Accordo Stati Uniti-Messico-Canada	United States–Mexico–Canada Agreement	ok
+Organizzazioni americane	Sviluppo e salute:	Development and health			ok
+Organizzazioni americane	Banca interamericana di sviluppo	Inter-American Development Bank	Banca Interamericana di Sviluppo	Inter-American Development Bank	ok
+Organizzazioni americane	CEPAL	ECLAC	Commissione economica per l'America Latina e i Caraibi	United Nations Economic Commission for Latin America and the Caribbean	ok
+Organizzazioni americane	Organizzazione sanitaria panamericana	Pan American Health Organization		Pan American Health Organization	ok
+Organizzazioni arabe e islamiche	Politica:	Politics			ok
+Organizzazioni arabe e islamiche	Lega araba	Arab League	Lega araba	Arab League	ok
+Organizzazioni arabe e islamiche	Organizzazione cooperazione islamica	Organisation of Islamic Cooperation	Organizzazione della cooperazione islamica	Organisation of Islamic Cooperation	ok
+Organizzazioni arabe e islamiche	Consiglio di cooperazione del Golfo	Gulf Cooperation Council	Consiglio di cooperazione del Golfo	Gulf Cooperation Council	ok
+Organizzazioni arabe e islamiche	Unione del Maghreb arabo	Arab Maghreb Union	Unione del Maghreb arabo	Arab Maghreb Union	ok
+Organizzazioni arabe e islamiche	Economia:	Economy			ok
+Organizzazioni arabe e islamiche	Banca islamica per lo sviluppo	Islamic Development Bank	Banca islamica per lo sviluppo	Islamic Development Bank	ok
+Organizzazioni arabe e islamiche	OAPEC	OAPEC	Organizzazione dei Paesi Arabi Esportatori di Petrolio	Organization of Arab Petroleum Exporting Countries	ok
+Organizzazioni arabe e islamiche	D-8	D-8		D-8 Organization for Economic Cooperation	ok
+Organizzazioni arabe e islamiche	Cultura e religione:	Culture and religion			ok
+Organizzazioni arabe e islamiche	ICESCO	ICESCO	Organizzazione islamica per l'educazione, le scienze e la cultura	ICESCO	ok
+Organizzazioni arabe e islamiche	ALECSO	ALECSO		Arab League Educational, Cultural and Scientific Organization	ok
+Organizzazioni arabe e islamiche	Lega musulmana mondiale	Muslim World League	Lega musulmana mondiale	Muslim World League	ok
+Regioni strategiche	Concetti:	Concepts			ok
+Regioni strategiche	Hinterland	Hinterland	Hinterland	Hinterland	ok
+Regioni strategiche	Balcanizzazione	Balkanization	Balcanizzazione	Balkanization	ok
+Regioni strategiche	Stato senza sbocco al mare	Landlocked country	Stato senza sbocco al mare	Landlocked country	ok
+Regioni strategiche	Choke point	Choke point		Choke point	ok
+Regioni strategiche	Enclave ed exclave	Enclave and exclave	Enclave ed exclave	Enclave and exclave	ok
+Regioni strategiche	Regioni polari:	Polar regions			ok
+Regioni strategiche	Consiglio artico	Arctic Council	Consiglio artico	Arctic Council	ok
+Regioni strategiche	Rivendicazioni sull'Artico	Arctic claims	Rivendicazioni territoriali nell'Artide	Territorial claims in the Arctic	ok
+Regioni strategiche	Rivendicazioni sull'Antartide	Antarctic claims	Rivendicazioni territoriali in Antartide	Territorial claims in Antarctica	ok
+Regioni strategiche	Rotta del mare del Nord	Northern Sea Route	Rotta artica	Northern Sea Route	ok
+Regioni strategiche	Passaggio a nord-ovest	Northwest Passage	Passaggio a nord-ovest	Northwest Passage	ok
+Regioni strategiche	Asia e Pacifico:	Asia and Pacific			ok
+Regioni strategiche	Indo-Pacifico	Indo-Pacific	Indo-Pacifico	Indo-Pacific	ok
+Regioni strategiche	Stretto di Taiwan	Taiwan Strait	Stretto di Formosa	Taiwan Strait	ok
+Regioni strategiche	Prima catena di isole	First island chain		First island chain	ok
+Regioni strategiche	Asia centrale	Central Asia	Asia centrale	Central Asia	ok
+Regioni strategiche	Triangolo d'oro	Golden Triangle	Triangolo d'oro (Asia)	Golden Triangle (Southeast Asia)	ok
+Regioni strategiche	Medio Oriente e Africa:	Middle East and Africa			ok
+Regioni strategiche	Golfo Persico	Persian Gulf	Golfo Persico	Persian Gulf	ok
+Regioni strategiche	Mezzaluna sciita	Shia Crescent		Shia Crescent	ok
+Regioni strategiche	Corno d'Africa	Horn of Africa	Corno d'Africa	Horn of Africa	ok
+Regioni strategiche	Sahel	Sahel	Sahel	Sahel	ok
+Regioni strategiche	Grandi Laghi africani	African Great Lakes	Grandi Laghi (Africa)	African Great Lakes	ok
+Regioni strategiche	Europa orientale:	Eastern Europe			ok
+Regioni strategiche	Corridoio di Suwałki	Suwałki Gap	Corridoio di Suwałki	Suwałki Gap	ok
+Regioni strategiche	Oblast' di Kaliningrad	Kaliningrad Oblast	Oblast' di Kaliningrad	Kaliningrad Oblast	ok
+Regioni strategiche	Mar Nero	Black Sea	Mar Nero	Black Sea	ok
+Regioni strategiche	Caucaso	Caucasus	Caucaso	Caucasus	ok
+Regioni strategiche	Balcani occidentali	Western Balkans	Penisola balcanica	Balkans	ok
+Sicurezza internazionale	Concetti:	Concepts			ok
+Sicurezza internazionale	Studi sulla sicurezza	Security studies		Security studies	ok
+Sicurezza internazionale	Sicurezza collettiva	Collective security		Collective security	ok
+Sicurezza internazionale	Sicurezza umana	Human security	Sicurezza umanitaria	Human security	ok
+Sicurezza internazionale	Sicurezza nazionale	National security		National security	ok
+Sicurezza internazionale	Dilemma della sicurezza	Security dilemma		Security dilemma	ok
+Sicurezza internazionale	Ambiti:	Areas			ok
+Sicurezza internazionale	Sicurezza energetica	Energy security	Sicurezza energetica	Energy security	ok
+Sicurezza internazionale	Sicurezza alimentare	Food security	Sicurezza alimentare	Food security	ok
+Sicurezza internazionale	Sicurezza marittima	Maritime security		Maritime security	ok
+Sicurezza internazionale	Sicurezza ambientale	Environmental security		Environmental security	ok
+Sicurezza internazionale	Minacce:	Threats			ok
+Sicurezza internazionale	Proliferazione nucleare	Nuclear proliferation		Nuclear proliferation	ok
+Sicurezza internazionale	Criminalità transnazionale	Transnational organized crime	Criminalità organizzata transnazionale	Transnational organized crime	ok
+Sicurezza internazionale	Traffico di armi	Arms trafficking	Traffico di armi	Arms trafficking	ok
+Sicurezza internazionale	Pirateria	Piracy	Pirateria	Piracy	ok
+Sicurezza internazionale	Guerra ibrida	Hybrid warfare	Guerra ibrida	Hybrid warfare	ok
+Sicurezza internazionale	Stato fallito	Failed state	Stato fallito	Failed state	ok
+Sicurezza internazionale	Servizi di intelligence:	Intelligence services			ok
+Sicurezza internazionale	National Security Agency	National Security Agency	National Security Agency	National Security Agency	ok
+Sicurezza internazionale	MI5	MI5	MI5	MI5	ok
+Sicurezza internazionale	GRU	GRU	Glavnoe razvedyvatel'noe upravlenie	GRU (Russian Federation)	ok
+Sicurezza internazionale	FSB	FSB	Federal'naja služba bezopasnosti	Federal Security Service	ok
+Sicurezza internazionale	DGSE	DGSE	Direction générale de la Sécurité extérieure	Directorate General for External Security	ok
+Sicurezza internazionale	BND	BND	Bundesnachrichtendienst	Federal Intelligence Service	ok
+Sicurezza internazionale	Shin Bet	Shin Bet	Shin Bet	Shin Bet	ok
+Sicurezza internazionale	ISI	ISI	Inter-Services Intelligence	Inter-Services Intelligence	ok
+Sicurezza internazionale	Istituti e forum:	Institutes and forums			ok
+Sicurezza internazionale	Conferenza sulla sicurezza di Monaco	Munich Security Conference	Conferenza di Monaco sulla sicurezza	Munich Security Conference	ok
+Sicurezza internazionale	Dialogo di Shangri-La	Shangri-La Dialogue		Shangri-La Dialogue	ok
+Sicurezza internazionale	SIPRI	SIPRI	Istituto Internazionale di Ricerche sulla Pace di Stoccolma	Stockholm International Peace Research Institute	ok
+Gruppi armati	Tipi:	Types			ok
+Gruppi armati	Paramilitari	Paramilitary	Organizzazione paramilitare	Paramilitary	ok
+Gruppi armati	Milizia	Militia	Milizia	Militia	ok
+Gruppi armati	Insorti	Insurgency	Insurrezione	Insurgency	ok
+Gruppi armati	Signore della guerra	Warlord	Signore della guerra	Warlord	ok
+Gruppi armati	Compagnia militare privata	Private military company	Compagnia militare privata	Private military company	ok
+Gruppi armati	Medio Oriente:	Middle East			ok
+Gruppi armati	Partito dei Lavoratori del Kurdistan	Kurdistan Workers' Party	Partito dei Lavoratori del Kurdistan	Kurdistan Workers' Party	ok
+Gruppi armati	Hamas	Hamas	Hamas	Hamas	ok
+Gruppi armati	Huthi	Houthis	Huthi	Houthis	ok
+Gruppi armati	Al-Qa'ida	Al-Qaeda	Al Qaida	Al-Qaeda	ok
+Gruppi armati	Stato Islamico	Islamic State	Stato Islamico (organizzazione)	Islamic State	ok
+Gruppi armati	Peshmerga	Peshmerga	Peshmerga	Peshmerga	ok
+Gruppi armati	Asia:	Asia			ok
+Gruppi armati	Fronte Islamico Moro	Moro Islamic Liberation Front	Fronte di Liberazione Islamico Moro	Moro Islamic Liberation Front	ok
+Gruppi armati	Talebani	Taliban	Talebani	Taliban	ok
+Gruppi armati	Tigri Tamil	Tamil Tigers	Tigri Tamil	Liberation Tigers of Tamil Eelam	ok
+Gruppi armati	Viet Cong	Viet Cong	Viet Cong	Viet Cong	ok
+Gruppi armati	Khmer rossi	Khmer Rouge	Khmer rossi	Khmer Rouge	ok
+Gruppi armati	Americhe:	Americas			ok
+Gruppi armati	Esercito Zapatista	Zapatista Army	Esercito Zapatista di Liberazione Nazionale	Zapatista Army of National Liberation	ok
+Gruppi armati	FARC	FARC	Forze Armate Rivoluzionarie della Colombia - Esercito del Popolo	Revolutionary Armed Forces of Colombia	ok
+Gruppi armati	ELN	ELN	Esercito di Liberazione Nazionale (Colombia)	National Liberation Army (Colombia)	ok
+Gruppi armati	Sendero Luminoso	Shining Path	Sendero Luminoso	Shining Path	ok
+Gruppi armati	Tupamaros	Tupamaros	Tupamaros	Tupamaros	ok
+Gruppi armati	Contras	Contras	Contras	Contras	ok
+Gruppi armati	Africa:	Africa			ok
+Gruppi armati	Boko Haram	Boko Haram	Boko Haram	Boko Haram	ok
+Gruppi armati	Al-Shabaab	Al-Shabaab	Al-Shabaab	Al-Shabaab (militant group)	ok
+Gruppi armati	Esercito di resistenza del Signore	Lord's Resistance Army	Esercito di resistenza del Signore	Lord's Resistance Army	ok
+Gruppi armati	Umkhonto we Sizwe	uMkhonto weSizwe	Umkhonto we Sizwe	UMkhonto weSizwe	ok
+Gruppi armati	Movimento 23 marzo	March 23 Movement	Movimento del 23 marzo (Congo)	March 23 Movement	ok
+Gruppi armati	Europa:	Europe			ok
+Gruppi armati	ETA	ETA	Euskadi Ta Askatasuna	ETA (separatist group)	ok
+Gruppi armati	IRA	IRA	Provisional Irish Republican Army	Provisional Irish Republican Army	ok
+Gruppi armati	Brigate Rosse	Red Brigades	Brigate Rosse	Red Brigades	ok
+Gruppi armati	UCK	Kosovo Liberation Army	Ushtria Çlirimtare e Kosovës	Kosovo Liberation Army	ok
+Governance digitale	Chi governa la rete:	Who governs the Internet			ok
+Governance digitale	ICANN	ICANN	ICANN	ICANN	ok
+Governance digitale	IETF	IETF	Internet Engineering Task Force	Internet Engineering Task Force	ok
+Governance digitale	World Wide Web Consortium	World Wide Web Consortium	World Wide Web Consortium	World Wide Web Consortium	ok
+Governance digitale	Internet Governance Forum	Internet Governance Forum	Internet Governance Forum	Internet Governance Forum	ok
+Governance digitale	Potere e confini:	Power and borders			ok
+Governance digitale	Sovranità digitale	Digital sovereignty		Digital sovereignty	ok
+Governance digitale	Grande firewall cinese	Great Firewall	Great Firewall	Great Firewall	ok
+Governance digitale	Splinternet	Splinternet		Splinternet	ok
+Governance digitale	Divario digitale	Digital divide	Divario digitale	Digital divide	ok
+Governance digitale	Competizione tecnologica:	Technological competition			ok
+Governance digitale	Corsa all'intelligenza artificiale	AI arms race		Artificial intelligence arms race	ok
+Governance digitale	CHIPS Act	CHIPS Act	CHIPS and Science Act	CHIPS and Science Act	ok
+Governance digitale	Guerra commerciale Cina-Stati Uniti	China–US trade war	Guerra commerciale tra Repubblica Popolare Cinese e Stati Uniti d'America	China–United States trade war	ok
+Governance digitale	Intelligenza artificiale:	Artificial intelligence			ok
+Governance digitale	Vertice sulla sicurezza dell'IA	AI Safety Summit	AI Safety Summit	AI Safety Summit 2023	ok
+Governance digitale	Istituti per la sicurezza dell'IA	AI Safety Institutes		Artificial intelligence safety institute	ok
+Governance digitale	Armi autonome letali	Lethal autonomous weapons		Lethal autonomous weapon	ok

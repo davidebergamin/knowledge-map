@@ -1,7 +1,7 @@
 # Benessere
 
 ## Yoga
-Stili: Hatha yoga, Ashtanga Vinyasa Yoga, Iyengar Yoga, Kundalini yoga, Yin yoga, Bikram yoga, Vinyasa
+Stili: Hatha yoga, Ashtanga Vinyasa Yoga, Iyengar Yoga, Kundalini yoga, Yin yoga, Bikram yoga, Vinyasa, Yoga come esercizio fisico
 Posizioni: Posizione del loto, Saluto al sole, Cane a testa in giù, Posizione del cobra, Posizione dell'albero, Guerriero, Verticale sulla testa, Posizione del cadavere
 Respiro ed energia: Pranayama, Prana, Chakra, Bandha, Nadi, Mudra
 Vie dello yoga: Raja yoga, Karma yoga, Bhakti yoga, Jnana yoga, Tantra
@@ -33,7 +33,7 @@ Benefici: Equilibrio, Prevenzione delle cadute, Rilassamento, Coordinazione moto
 Arti vicine: Qigong, Baguazhang, Xingyiquan, Arti marziali interne, Baduanjin, Kung fu
 
 ## Camminata
-Forme: Camminata veloce, Nordic walking, Escursionismo, Trekking, Marcia, Passeggiata, Camminata a piedi nudi
+Forme: Camminata veloce, Nordic walking, Escursionismo, Trekking, Marcia, Passeggiata, Camminata a piedi nudi, Plogging
 Movimento del corpo: Bipedismo, Ciclo del passo, Arco plantare, Oscillazione delle braccia, Velocità di camminata
 Salute: Frequenza cardiaca, Esercizio aerobico, Pressione arteriosa, Umore, Densità ossea
 Misura: Diecimila passi, Contapassi, Regola di Naismith, Activity tracker
@@ -97,7 +97,7 @@ Recupero della mente: Affaticamento mentale, Rigenerazione dell'attenzione, Noia
 
 ## Cura della pelle
 Struttura della pelle: Epidermide, Derma, Strato corneo, Film idrolipidico, Collagene, Melanina, Microbiota cutaneo
-Routine: Detersione, Idratazione della pelle, Esfoliazione, Tonico, Siero, Maschera viso
+Routine: Detersione, Idratazione della pelle, Esfoliazione, Tonico, Siero, Maschera viso, Balsamo per labbra
 Protezione dal sole: Crema solare, Fattore di protezione solare, Raggi ultravioletti, Scottatura, Abbronzatura, Fotoinvecchiamento, Scala Fitzpatrick
 Principi attivi: Retinolo, Acido ialuronico, Vitamina C, Niacinamide, Acido salicilico, Acido glicolico, Ceramidi
 Problemi comuni: Acne, Pelle secca, Rosacea, Rughe, Dermatite atopica, Iperpigmentazione, Cellulite
@@ -105,17 +105,18 @@ Tradizioni: Cosmetica coreana, Sapone di Aleppo, Cold cream, Burro di karité, G
 
 ## Cosmetica
 Trucco: Fondotinta, Rossetto, Mascara, Ombretto, Eyeliner, Fard, Cipria, Smalto per unghie
-Prodotti per l'igiene: Sapone, Shampoo, Dentifricio, Deodorante, Bagnoschiuma, Crema da barba
+Prodotti per l'igiene: Sapone, Shampoo, Dentifricio, Deodorante, Bagnoschiuma, Crema da barba, Igiene femminile, Lucidalabbra
 Profumi: Profumo, Acqua di Colonia, Piramide olfattiva, Olio essenziale, Attar
 Ingredienti: Emulsione, Tensioattivi, Glicerina, Parabeni, Siliconi, Lanolina, Pigmenti
 Sicurezza e leggi: INCI, Regolamento europeo sui cosmetici, Test cosmetici sugli animali, Dermatite da contatto, Microplastiche
 Cosmetici nel mondo: Kajal, Henné, Biacca, Oshiroi, Trucco nell'antico Egitto, Ocra rossa, Belletto romano
+Unghie: Manicure, Pedicure, Nail art, Unghie finte, Smalto semipermanente
 
 ## Cura dei capelli
 Struttura del capello: Follicolo pilifero, Cheratina, Cuticola, Sebo, Cuoio capelluto, Crescita dei capelli
-Tipi: Capelli lisci, Capelli ricci, Capelli afro, Capelli grassi, Capelli bianchi, Colore dei capelli
+Tipi: Capelli lisci, Capelli ricci, Capelli afro, Capelli grassi, Capelli bianchi, Colore dei capelli, Capelli rossi
 Lavaggio e nutrimento: Shampoo, Balsamo, Olio per capelli, Maschera per capelli, Shampoo secco, Olio di argan
-Taglio e piega: Taglio di capelli, Asciugacapelli, Piastra, Permanente, Trecce, Dreadlock, Gel per capelli
+Taglio e piega: Taglio di capelli, Asciugacapelli, Piastra, Permanente, Trecce, Dreadlock, Gel per capelli, Spazzola per capelli
 Colore: Tinta per capelli, Decolorazione, Henné, Colpi di sole, Balayage
 Problemi: Forfora, Alopecia androgenetica, Alopecia areata, Doppie punte, Pidocchi, Dermatite seborroica, Trapianto di capelli
 
@@ -171,7 +172,7 @@ Percezione del tempo: Percezione del tempo, Cronotipo, Puntualità, Tempo monocr
 Criteri: Obiettivi SMART, Specificità, Difficoltà dell'obiettivo, Scadenza, Feedback
 Tipi: Obiettivi a breve termine, Obiettivi a lungo termine, Buoni propositi, Obiettivi di apprendimento, Lista dei desideri, Ikigai
 Metodi: OKR, Gestione per obiettivi, WOOP, Intenzioni di implementazione, Pianificazione a ritroso, Piano d'azione, Kaizen
-Motivazione: Motivazione intrinseca, Teoria dell'autodeterminazione, Autoefficacia, Mentalità di crescita, Grinta, Gratificazione differita
+Motivazione: Motivazione intrinseca, Teoria dell'autodeterminazione, Autoefficacia, Mentalità di crescita, Grinta, Gratificazione differita, Crescita personale
 Abitudini: Formazione delle abitudini, Autodisciplina, Monitoraggio dei progressi, Patto di Ulisse, Coaching, Visualizzazione
 Ostacoli: Paura del fallimento, Procrastinazione, Costi sommersi, Affaticamento da decisione, Legge di Goodhart
 
@@ -182,3 +183,47 @@ Distrazioni: Notifiche, Multitasking, Mente che vaga, Rumore, Economia dell'atte
 Allenamento: Meditazione, Lavoro profondo, Tecnica del pomodoro, Lettura, Scacchi, Pause
 Condizioni favorevoli: Sonno, Musica di sottofondo, Rumore bianco, Caffeina, Luce naturale, Legge di Yerkes-Dodson, Silenzio
 Difficoltà: ADHD, Affaticamento mentale, Ansia, Noia, Nebbia mentale, Dipendenza da smartphone
+
+## Fitness
+Qualità fisiche: Forza muscolare, Resistenza, Flessibilità, Composizione corporea, Massimo consumo di ossigeno
+Esercizi a corpo libero: Piegamenti, Trazioni alla sbarra, Crunch, Jumping jack, Squat, Affondi, Plank, Burpee
+Attrezzi: Manubrio, Bilanciere, Kettlebell, Tapis roulant, Cyclette, Vogatore, Ellittica, Banda elastica
+Corsi di gruppo: Aerobica, Step, Zumba, Spinning, Acquagym, CrossFit
+Allenamento: Esercizio aerobico, Esercizio anaerobico, Allenamento a intervalli, Allenamento a circuito, Allenamento con i pesi, Calistenia
+Luoghi e figure: Centro fitness, Palestra, Palestra all'aperto, Percorso vita, Personal trainer
+
+## Meditazione
+Tradizioni indiane e buddhiste: Vipassana, Samatha, Zazen, Dzogchen, Tonglen, Meditazione trascendentale, Meditazione giainista
+Altre tradizioni spirituali: Neidan, Dhikr, Esicasmo, Contemplazione cristiana, Meditazione ebraica
+Tecniche: Mantra, Metta, Trataka, Meditazione camminata, Meditazione guidata, Attenzione al respiro
+Oggetti e luoghi: Zafu, Mala, Campana tibetana, Mandala, Ritiro spirituale
+Stati ed effetti: Dhyana, Samadhi, Kensho, Effetti della meditazione
+
+## Barba e depilazione
+Barba: Barba, Baffi, Pizzetto, Basette, Olio da barba, Barbiere
+Rasatura: Rasoio a mano libera, Rasoio di sicurezza, Rasoio elettrico, Pennello da barba, Schiuma da barba, Dopobarba
+Depilazione: Ceretta, Epilatore elettrico, Crema depilatoria, Depilazione con lo zucchero, Depilazione con il filo, Epilazione laser, Elettrodepilazione
+
+## Massaggio
+Tradizioni asiatiche: Shiatsu, Tuina, Massaggio thailandese, Abhyanga, Champissage
+Tradizioni occidentali e del Pacifico: Massaggio svedese, Lomi lomi, Rolfing, Linfodrenaggio, Massaggio dei tessuti profondi
+Punti e riflessi: Riflessologia plantare, Digitopressione, Punto trigger, Rilascio miofasciale
+Forme: Massaggio sportivo, Massaggio infantile, Poltrona massaggiante
+
+## Terme e bagni
+Tradizioni del bagno: Terme romane, Hammam, Sauna, Banja, Onsen, Sentō, Jjimjilbang, Temazcal
+Trattamenti: Idroterapia, Balneoterapia, Talassoterapia, Fangoterapia, Crioterapia, Immersione in acqua fredda, Aromaterapia
+Luoghi e impianti: Stazione termale, Sorgente termale, Vasca idromassaggio, Bagno di vapore, Day spa
+
+## Incontri
+Forme: Appuntamento, Appuntamento al buio, Speed date, Matrimonio combinato
+Online: Incontri online, App di incontri, Tinder, Catfishing, Truffa sentimentale
+Conoscersi: Attrazione interpersonale, Flirt, Infatuazione, Limerenza, Consenso sessuale
+Intermediari: Agenzia matrimoniale, Omiai, Shidduch
+Comportamenti difficili: Ghosting, Gaslighting, Love bombing, Stalking, Rifiuto sociale
+
+## Vita semplice
+Idee: Semplicità volontaria, Lagom, Hygge, Wabi-sabi, Decrescita
+Pratiche: Decluttering, Metodo KonMari, Orto domestico, Autosufficienza, Fai da te
+Scelte di vita: Downshifting, Tiny house, Ecovillaggio, FIRE, Nomade digitale
+Movimenti slow: Movimento slow, Slow Food, Slow fashion, Cittaslow

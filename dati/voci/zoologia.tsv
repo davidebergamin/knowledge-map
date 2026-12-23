@@ -74,13 +74,12 @@ Spugne	Spongocele	Spongocoel		Spongocoel	ok
 Spugne	Mesoilo	Mesohyl	Mesoilo	Mesohyl	ok
 Spugne	Spicole	Spicules	Spicola (spugne)	Sponge spicule	ok
 Spugne	Spongina	Spongin	Spongina	Spongin	ok
-Spugne	Cellule:	Cells			ok
+Spugne	Cellule e forme:	Cells and forms			ok
 Spugne	Coanociti	Choanocytes		Choanocyte	ok
 Spugne	Pinacociti	Pinacocytes		Pinacocyte	ok
 Spugne	Archeociti	Archaeocytes		Archaeocyte	ok
 Spugne	Porociti	Porocytes		Porocyte	ok
 Spugne	Sclerociti	Sclerocytes		Sclerocyte	ok
-Spugne	Forme:	Body forms			ok
 Spugne	Ascon	Asconoid	Porifera	Sponge	ok
 Spugne	Sycon	Sycon	Sycon	Sycon	ok
 Spugne	Leucon	Leuconoid	Porifera	Sponge	ok
@@ -101,6 +100,13 @@ Spugne	Con l'uomo:	With people			ok
 Spugne	Pesca delle spugne	Sponge fishing		Sponge diving	ok
 Spugne	Farmaci dalle spugne	Drugs from sponges		Sponge isolates	ok
 Spugne	Barriere di spugne	Sponge reefs		Sponge reef	ok
+Spugne	Altri animali semplici:	Other simple animals			ok
+Spugne	Placozoi	Placozoans	Placozoa	Placozoa	ok
+Spugne	Trichoplax	Trichoplax		Trichoplax	ok
+Spugne	Diciemidi	Dicyemids		Dicyemida	ok
+Spugne	Ortonettidi	Orthonectids	Orthonectida	Orthonectida	ok
+Spugne	Xenacelomorfi	Xenacoelomorphs	Xenacoelomorpha	Xenacoelomorpha	ok
+Spugne	Parazoi	Parazoans	Parazoa	Parazoa	ok
 Meduse e coralli	Gruppi:	Groups			ok
 Meduse e coralli	Cnidari	Cnidarians	Cnidaria	Cnidaria	ok
 Meduse e coralli	Scifozoi	Scyphozoans	Scyphozoa	Scyphozoa	ok
@@ -117,11 +123,15 @@ Meduse e coralli	Simmetria raggiata	Radial symmetry		Symmetry in biology	ok
 Meduse e coralli	Tentacoli	Tentacles	Tentacolo	Tentacle	ok
 Meduse e coralli	Mesoglea	Mesoglea	Mesoglea	Mesoglea	ok
 Meduse e coralli	Cavità gastrovascolare	Gastrovascular cavity	Cavità gastrovascolare	Gastrovascular cavity	ok
-Meduse e coralli	Difesa e caccia:	Defence and hunting			ok
+Meduse e coralli	Difesa e rapporti con l'uomo:	Defence and humans			ok
 Meduse e coralli	Cnidociti	Cnidocytes		Cnidocyte	ok
 Meduse e coralli	Nematocisti	Nematocysts	Nematocisti	Cnidocyte	ok
 Meduse e coralli	Veleno	Venom	Zootossina	Venom	ok
 Meduse e coralli	Bioluminescenza	Bioluminescence	Bioluminescenza	Bioluminescence	ok
+Meduse e coralli	Punture di medusa	Jellyfish stings		Jellyfish dermatitis	ok
+Meduse e coralli	Invasioni di meduse	Jellyfish blooms		Jellyfish bloom	ok
+Meduse e coralli	Gioielli in corallo	Coral jewellery	Corallium rubrum	Precious coral	ok
+Meduse e coralli	Proteina fluorescente verde	Green fluorescent protein	Green fluorescent protein	Green fluorescent protein	ok
 Meduse e coralli	Ciclo vitale:	Life cycle			ok
 Meduse e coralli	Planula	Planula	Planula	Planula	ok
 Meduse e coralli	Scifistoma	Scyphistoma	Scyphozoa	Scyphozoa	ok
@@ -146,11 +156,15 @@ Meduse e coralli	Grande barriera corallina	Great Barrier Reef	Grande barriera co
 Meduse e coralli	Sbiancamento dei coralli	Coral bleaching	Sbiancamento dei coralli	Coral bleaching	ok
 Meduse e coralli	Acidificazione degli oceani	Ocean acidification	Acidificazione degli oceani	Ocean acidification	ok
 Meduse e coralli	Coralli cervello	Brain coral		Brain coral	ok
-Meduse e coralli	Con l'uomo:	With people			ok
-Meduse e coralli	Proteina fluorescente verde	Green fluorescent protein	Green fluorescent protein	Green fluorescent protein	ok
-Meduse e coralli	Gioielli in corallo	Coral jewellery	Corallium rubrum	Precious coral	ok
-Meduse e coralli	Punture di medusa	Jellyfish stings		Jellyfish dermatitis	ok
-Meduse e coralli	Invasioni di meduse	Jellyfish blooms		Jellyfish bloom	ok
+Meduse e coralli	Altri cnidari:	Other cnidarians			ok
+Meduse e coralli	Sifonofori	Siphonophores	Siphonophora	Siphonophore	ok
+Meduse e coralli	Praya dubia	Praya dubia	Praya dubia	Praya dubia	ok
+Meduse e coralli	Penne di mare	Sea pens		Sea pen	ok
+Meduse e coralli	Chrysaora fuscescens	Chrysaora fuscescens	Chrysaora fuscescens	Chrysaora fuscescens	ok
+Meduse e coralli	Stauromeduse	Stalked jellyfish	Staurozoa	Staurozoa	ok
+Meduse e coralli	Coralli neri	Black corals	Antipatharia	Black coral	ok
+Meduse e coralli	Zoantari	Zoanthids	Zoantharia	Zoantharia	ok
+Meduse e coralli	Corallo di fuoco	Fire coral	Millepora	Fire coral	ok
 Molluschi	Gruppi:	Groups			ok
 Molluschi	Gasteropodi	Gastropods	Gastropoda	Gastropod	ok
 Molluschi	Bivalvi	Bivalves	Bivalvia	Bivalvia	ok
@@ -159,6 +173,7 @@ Molluschi	Scafopodi	Tusk shells	Scaphopoda	Tusk shell	ok
 Molluschi	Poliplacofori	Chitons	Polyplacophora	Chiton	ok
 Molluschi	Monoplacofori	Monoplacophorans	Monoplacophora	Monoplacophora	ok
 Molluschi	Aplacofori	Aplacophora	Aplacophora	Aplacophora	ok
+Molluschi	Unionidi	Freshwater mussels	Unionoida	Unionida	ok
 Molluschi	Corpo:	Body			ok
 Molluschi	Mantello	Mantle	Mantello (invertebrati)	Mantle (mollusc)	ok
 Molluschi	Piede	Foot	Mollusca	Mollusca	ok
@@ -167,6 +182,7 @@ Molluschi	Conchiglia	Seashell	Conchiglia	Seashell	ok
 Molluschi	Branchie	Gills	Branchia	Gill	ok
 Molluschi	Sacco dei visceri	Visceral mass	Mollusca	Mollusca	ok
 Molluschi	Madreperla	Nacre	Madreperla	Nacre	ok
+Molluschi	Torsione	Torsion		Torsion (gastropod)	ok
 Molluschi	Gasteropodi:	Gastropods			ok
 Molluschi	Chiocciola	Snail	Chiocciola	Snail	ok
 Molluschi	Limaccia	Slug	Lumaca	Slug	ok
@@ -194,26 +210,32 @@ Molluschi	Calamaro gigante	Giant squid	Architeuthis dux	Giant squid	ok
 Molluschi	Argonauta	Argonaut	Argonauta (zoologia)	Argonaut (animal)	ok
 Molluschi	Polpo dagli anelli blu	Blue-ringed octopus	Hapalochlaena	Blue-ringed octopus	ok
 Molluschi	Calamaro colossale	Colossal squid	Mesonychoteuthis hamiltoni	Colossal squid	ok
-Molluschi	Capacità:	Abilities			ok
+Molluschi	Capacità e usi:	Abilities and uses			ok
 Molluschi	Inchiostro	Ink	Inchiostro (cefalopodi)	Cephalopod ink	ok
-Molluschi	Cromatofori	Chromatophores	Cromatofori	Chromatophore	ok
-Molluschi	Torsione	Torsion		Torsion (gastropod)	ok
 Molluschi	Intelligenza dei cefalopodi	Cephalopod intelligence		Cephalopod intelligence	ok
 Molluschi	Rigenerazione delle braccia	Arm regeneration		Cephalopod limb	ok
 Molluschi	Assone gigante	Giant axon	Assone gigante di calamaro	Squid giant axon	ok
-Molluschi	Con l'uomo:	With people			ok
 Molluschi	Perle	Pearls	Perla	Pearl	ok
 Molluschi	Porpora	Tyrian purple	Porpora	Tyrian purple	ok
 Molluschi	Molluschicoltura	Mollusc farming	Acquacoltura	Aquaculture	ok
 Molluschi	Elicicoltura	Heliciculture	Elicicoltura	Heliciculture	ok
-Molluschi	Conchiglie come moneta	Shell money		Shell money	ok
-Molluschi	Schistosomiasi	Schistosomiasis	Schistosomiasi	Schistosomiasis	ok
+Molluschi	Altri molluschi marini:	Other marine molluscs			ok
+Molluschi	Cannolicchi	Razor clams		Ensis	ok
+Molluschi	Geoduck	Geoduck	Panopea generosa	Geoduck	ok
+Molluschi	Lepri di mare	Sea hares	Aplysiida	Aplysiida	ok
+Molluschi	Polpo gigante del Pacifico	Giant Pacific octopus	Enteroctopus dofleini	Giant Pacific octopus	ok
+Molluschi	Spirula	Spirula	Spirula spirula	Spirula	ok
+Molluschi	Tritoni	Tritons	Charonia	Charonia	ok
+Molluschi	Buccini	Whelks		Whelk	ok
+Molluschi	Strombi	Conchs		Conch	ok
 Echinodermi	Gruppi:	Groups			ok
 Echinodermi	Stelle marine	Starfish	Asteroidea	Starfish	ok
 Echinodermi	Ricci di mare	Sea urchins	Echinoidea	Sea urchin	ok
 Echinodermi	Oloturie	Sea cucumbers	Holothuroidea	Sea cucumber	ok
 Echinodermi	Ofiure	Brittle stars	Ophiuroidea	Brittle star	ok
 Echinodermi	Crinoidi	Crinoids	Crinoidea	Crinoid	ok
+Echinodermi	Blastoidi	Blastoids	Blastoidea	Blastoid	ok
+Echinodermi	Cistoidei	Cystoids		Cystoidea	ok
 Echinodermi	Struttura:	Structure			ok
 Echinodermi	Simmetria pentaraggiata	Fivefold symmetry		Symmetry in biology	ok
 Echinodermi	Dermascheletro	Dermal skeleton	Esoscheletro (zoologia)	Exoskeleton	ok
@@ -247,6 +269,12 @@ Echinodermi	Specie chiave	Keystone species	Specie chiave	Keystone species	ok
 Echinodermi	Deserti di ricci	Urchin barrens		Urchin barren	ok
 Echinodermi	Oloturie alimentari	Edible sea cucumbers	Trepang	Sea cucumbers as food	ok
 Echinodermi	Modello di embriologia	Embryology model	Echinoidea	Sea urchin	ok
+Echinodermi	Altri deuterostomi:	Other deuterostomes			ok
+Echinodermi	Salpe	Salps	Salpida	Salp	ok
+Echinodermi	Vetulicoli	Vetulicolians	Vetulicolia	Vetulicolia	ok
+Echinodermi	Enteropneusti	Acorn worms	Enteropneusta	Acorn worm	ok
+Echinodermi	Pterobranchi	Pterobranchs	Pterobranchia	Pterobranchia	ok
+Echinodermi	Appendicolarie	Larvaceans	Larvacea	Larvacean	ok
 Anellidi	Gruppi:	Groups			ok
 Anellidi	Policheti	Polychaetes	Polychaeta	Polychaete	ok
 Anellidi	Oligocheti	Oligochaetes	Oligochaeta	Oligochaeta	ok
@@ -254,6 +282,8 @@ Anellidi	Irudinei	Leeches	Hirudinea	Leech	ok
 Anellidi	Clitellati	Clitellates	Clitellata	Clitellata	ok
 Anellidi	Echiuridi	Spoon worms	Echiura	Spoon worm	ok
 Anellidi	Sipunculidi	Peanut worms	Sipuncula	Sipuncula	ok
+Anellidi	Nereididi	Nereidids	Nereididae	Nereididae	ok
+Anellidi	Siboglinidi	Siboglinids	Siboglinidae	Siboglinidae	ok
 Anellidi	Struttura:	Structure			ok
 Anellidi	Metameria	Metamerism	Metameria	Metamerism (biology)	ok
 Anellidi	Celoma idrostatico	Hydrostatic coelom	Scheletro idrostatico	Hydrostatic skeleton	ok
@@ -335,6 +365,13 @@ Platelminti	Teniasi	Taeniasis	Teniasi	Taeniasis	ok
 Platelminti	Echinococcosi	Echinococcosis	Echinococcosi	Echinococcosis	ok
 Platelminti	Cisticercosi	Cysticercosis	Cisticercosi	Cysticercosis	ok
 Platelminti	Distomatosi	Trematodiasis	Distomatosi	Trematodiasis	ok
+Platelminti	Phyla vicini:	Related phyla			ok
+Platelminti	Gnatostomulidi	Gnathostomulids	Gnathostomulida	Gnathostomulid	ok
+Platelminti	Limnognathia	Limnognathia		Limnognathia	ok
+Platelminti	Acantocefali	Acanthocephalans	Acanthocephala	Acanthocephala	ok
+Platelminti	Chetognati	Arrow worms	Chaetognatha	Chaetognatha	ok
+Platelminti	Symbion	Symbion	Symbion	Symbion	ok
+Platelminti	Spirali	Spiralians		Spiralia	ok
 Nematodi	Struttura:	Structure			ok
 Nematodi	Corpo cilindrico	Cylindrical body	Nematoda	Nematode	ok
 Nematodi	Cuticola	Cuticle		Cuticle	ok
@@ -356,6 +393,7 @@ Nematodi	Anchilostoma	Hookworm		Hookworm	ok
 Nematodi	Trichinella	Trichinella	Trichinella	Trichinella	ok
 Nematodi	Filarie	Filarial worms		Filarioidea	ok
 Nematodi	Trichuris trichiura	Trichuris trichiura	Trichuris trichiura	Trichuris trichiura	ok
+Nematodi	Strongyloides stercoralis	Strongyloides stercoralis	Strongyloides stercoralis	Strongyloides stercoralis	ok
 Nematodi	Malattie:	Diseases			ok
 Nematodi	Filariosi linfatica	Lymphatic filariasis	Filariasi linfatica	Lymphatic filariasis	ok
 Nematodi	Oncocercosi	Onchocerciasis	Oncocercosi	Onchocerciasis	ok
@@ -380,6 +418,8 @@ Nematodi	Onicofori	Onychophora	Onychophora	Onychophora	ok
 Nematodi	Priapulidi	Priapulida	Priapulida	Priapulida	ok
 Nematodi	Chinorinchi	Kinorhyncha	Kinorhyncha	Kinorhyncha	ok
 Nematodi	Loriciferi	Loricifera	Loricifera	Loricifera	ok
+Nematodi	Lobopodi	Lobopodians	Lobopodia	Lobopodia	ok
+Nematodi	Tardigradi	Tardigrades	Tardigrada	Tardigrade	ok
 Insetti	Ordini principali:	Main orders			ok
 Insetti	Coleotteri	Beetles	Coleoptera	Beetle	ok
 Insetti	Lepidotteri	Butterflies and moths	Lepidoptera	Lepidoptera	ok
@@ -409,27 +449,21 @@ Insetti	Ali	Wings	Ala degli insetti	Insect wing	ok
 Insetti	Trachee	Tracheae	Apparato respiratorio degli insetti	Respiratory system of insects	ok
 Insetti	Insetti noti:	Well-known insects			ok
 Insetti	Mosca	Housefly	Musca domestica	Housefly	ok
-Insetti	Zanzara	Mosquito	Culicidae	Mosquito	ok
-Insetti	Moscerino della frutta	Fruit fly	Drosophila melanogaster	Drosophila melanogaster	ok
-Insetti	Libellula	Dragonfly	Anisoptera	Dragonfly	ok
-Insetti	Cavalletta	Grasshopper		Grasshopper	ok
 Insetti	Grillo	Cricket		Cricket (insect)	ok
-Insetti	Cicala	Cicada	Cicadoidea	Cicada	ok
-Insetti	Cimice dei letti	Bed bug	Infestazione da cimice dei letti	Bed bug	ok
-Insetti	Ciclo vitale:	Life cycle			ok
-Insetti	Uovo	Egg		Insect reproductive system	ok
+Insetti	Formicaleone	Antlion	Myrmeleontidae	Antlion	ok
+Insetti	Blatta americana	American cockroach	Periplaneta americana	American cockroach	ok
+Insetti	Blatta tedesca	German cockroach	Blattella germanica	German cockroach	ok
+Insetti	Blatta fischiante del Madagascar	Hissing cockroach	Gromphadorhina portentosa	Madagascar hissing cockroach	ok
+Insetti	Pidocchio del capo	Head louse	Pediculus humanus capitis	Head louse	ok
+Insetti	Piattola	Crab louse	Pthirus pubis	Crab louse	ok
+Insetti	Vita:	Life			ok
 Insetti	Larva	Larva	Larva	Larva	ok
 Insetti	Pupa	Pupa	Pupa	Pupa	ok
-Insetti	Adulto	Imago	Imago (zoologia)	Imago	ok
 Insetti	Muta	Moulting		Ecdysis	ok
 Insetti	Metamorfosi completa	Complete metamorphosis	Olometabolia	Holometabolism	ok
 Insetti	Metamorfosi incompleta	Incomplete metamorphosis		Hemimetabolism	ok
-Insetti	Vita:	Life			ok
-Insetti	Feromoni	Pheromones	Feromone	Pheromone	ok
 Insetti	Diapausa	Diapause	Diapausa	Diapause	ok
-Insetti	Stridulazione	Stridulation	Stridulazione	Stridulation	ok
-Insetti	Volo	Flight		Insect flight	ok
-Insetti	Mimetismo	Mimicry	Mimetismo	Mimicry	ok
+Insetti	Feromoni	Pheromones	Feromone	Pheromone	ok
 Insetti	Insetti sociali	Social insects	Eusocialità	Eusociality	ok
 Insetti	Con l'uomo:	With people			ok
 Insetti	Impollinazione	Pollination	Impollinazione	Pollination	ok
@@ -439,6 +473,15 @@ Insetti	Entomofagia	Entomophagy	Entomofagia	Entomophagy	ok
 Insetti	Seta	Silk	Seta	Silk	ok
 Insetti	Lotta biologica	Biological pest control	Lotta biologica	Biological pest control	ok
 Insetti	Entomologia forense	Forensic entomology	Entomologia forense	Forensic entomology	ok
+Insetti	Ordini minori:	Minor orders			ok
+Insetti	Archeognati	Jumping bristletails	Machilida	Archaeognatha	ok
+Insetti	Embiotteri	Webspinners	Embioptera	Embioptera	ok
+Insetti	Grilloblattidi	Ice crawlers		Grylloblattidae	ok
+Insetti	Mantofasmatidi	Heelwalkers		Mantophasmatidae	ok
+Insetti	Mecotteri	Scorpionflies	Mecoptera	Mecoptera	ok
+Insetti	Rafidiotteri	Snakeflies		Snakefly	ok
+Insetti	Strepsitteri	Twisted-wing insects	Strepsiptera	Strepsiptera	ok
+Insetti	Zoratteri	Angel insects	Zoraptera	Zoraptera	ok
 Aracnidi	Gruppi:	Groups			ok
 Aracnidi	Ragni	Spiders	Araneae	Spider	ok
 Aracnidi	Scorpioni	Scorpions	Scorpiones	Scorpion	ok
@@ -456,12 +499,16 @@ Aracnidi	Pedipalpi	Pedipalps	Pedipalpi	Pedipalp	ok
 Aracnidi	Otto zampe	Eight legs	Arachnida	Arachnid	ok
 Aracnidi	Polmoni a libro	Book lungs	Polmoni a libro	Book lung	ok
 Aracnidi	Filiere	Spinnerets	Seritteri	Spinneret	ok
-Aracnidi	Seta e ragnatele:	Silk and webs			ok
+Aracnidi	Digestione esterna	External digestion	Arachnida	Arachnid	ok
+Aracnidi	Seta e comportamento:	Silk and behaviour			ok
 Aracnidi	Seta di ragno	Spider silk	Seta di ragno	Spider silk	ok
 Aracnidi	Ragnatela orbicolare	Orb web	Ragnatela	Spider web	ok
 Aracnidi	Ragnatela a imbuto	Funnel web	Ragnatela	Spider web	ok
 Aracnidi	Volo con la seta	Ballooning	Ballooning	Ballooning (spider)	ok
 Aracnidi	Ooteca	Ootheca	Ooteca	Ootheca	ok
+Aracnidi	Caccia in agguato	Ambush hunting	Predatore da imboscata	Ambush predator	ok
+Aracnidi	Danza di corteggiamento	Courtship dance		Courtship display	ok
+Aracnidi	Cannibalismo sessuale	Sexual cannibalism		Sexual cannibalism	ok
 Aracnidi	Ragni noti:	Well-known spiders			ok
 Aracnidi	Tarantola	Tarantula	Theraphosidae	Tarantula	ok
 Aracnidi	Vedova nera	Black widow	Latrodectus	Latrodectus	ok
@@ -471,12 +518,6 @@ Aracnidi	Ragno crociato	European garden spider	Araneus diadematus	Araneus diadem
 Aracnidi	Argiroeta	Wasp spider	Argiope bruennichi	Argiope bruennichi	ok
 Aracnidi	Migalomorfi	Mygalomorphs	Mygalomorphae	Mygalomorphae	ok
 Aracnidi	Ragno lupo	Wolf spider	Lycosidae	Wolf spider	ok
-Aracnidi	Comportamento:	Behaviour			ok
-Aracnidi	Caccia in agguato	Ambush hunting	Predatore da imboscata	Ambush predator	ok
-Aracnidi	Danza di corteggiamento	Courtship dance		Courtship display	ok
-Aracnidi	Cannibalismo sessuale	Sexual cannibalism		Sexual cannibalism	ok
-Aracnidi	Cure materne	Maternal care		Parental care	ok
-Aracnidi	Digestione esterna	External digestion	Arachnida	Arachnid	ok
 Aracnidi	Veleni e malattie:	Venoms and diseases			ok
 Aracnidi	Veleno di ragno	Spider venom	Morsicatura di ragno	Spider bite	ok
 Aracnidi	Veleno di scorpione	Scorpion venom		Scorpion toxin	ok
@@ -484,11 +525,26 @@ Aracnidi	Malattia di Lyme	Lyme disease	Malattia di Lyme	Lyme disease	ok
 Aracnidi	Scabbia	Scabies	Scabbia	Scabies	ok
 Aracnidi	Allergia agli acari	Dust mite allergy		House dust mite	ok
 Aracnidi	Aracnofobia	Arachnophobia	Aracnofobia	Arachnophobia	ok
-Aracnidi	Parenti degli aracnidi:	Arachnid relatives			ok
+Aracnidi	Leiurus quinquestriatus	Deathstalker	Leiurus quinquestriatus	Deathstalker	ok
+Aracnidi	Atracidi	Australian funnel-web spiders	Atracidae	Australian funnel-web spider	ok
+Aracnidi	Altri ordini e parenti:	Other orders and relatives			ok
 Aracnidi	Chelicerati	Chelicerates	Chelicerata	Chelicerata	ok
 Aracnidi	Limuli	Horseshoe crabs	Limulidae	Horseshoe crab	ok
 Aracnidi	Ragni di mare	Sea spiders	Pycnogonida	Sea spider	ok
 Aracnidi	Euripteridi	Sea scorpions	Eurypterida	Eurypterid	ok
+Aracnidi	Palpigradi	Palpigrades	Palpigradi	Palpigradi	ok
+Aracnidi	Ricinulei	Hooded tickspiders	Ricinulei	Ricinulei	ok
+Aracnidi	Schizomidi	Short-tailed whipscorpions	Schizomida	Schizomida	ok
+Aracnidi	Uropigi	Whip scorpions	Uropygi	Uropygi	ok
+Aracnidi	Altri ragni:	Other spiders			ok
+Aracnidi	Ragno palombaro	Diving bell spider	Argyroneta aquatica	Diving bell spider	ok
+Aracnidi	Tomisidi	Crab spiders	Thomisidae	Thomisidae	ok
+Aracnidi	Sparassidi	Huntsman spiders	Sparassidae	Huntsman spider	ok
+Aracnidi	Folcidi	Cellar spiders	Pholcidae	Pholcidae	ok
+Aracnidi	Linifidi	Sheet weavers	Linyphiidae	Linyphiidae	ok
+Aracnidi	Phoneutria	Wandering spiders	Phoneutria	Phoneutria	ok
+Aracnidi	Theraphosa blondi	Goliath birdeater	Theraphosa blondi	Goliath birdeater	ok
+Aracnidi	Mesoteli	Mesothelae	Mesothelae	Mesothelae	ok
 Crostacei	Decapodi:	Decapods			ok
 Crostacei	Granchi	Crabs		Crab	ok
 Crostacei	Gamberi	Shrimps		Shrimp	ok
@@ -507,20 +563,15 @@ Crostacei	Anfipodi	Amphipods	Amphipoda	Amphipoda	ok
 Crostacei	Stomatopodi	Mantis shrimps	Stomatopoda	Mantis shrimp	ok
 Crostacei	Ostracodi	Ostracods	Ostracoda	Ostracod	ok
 Crostacei	Branchiopodi	Branchiopods	Branchiopoda	Branchiopoda	ok
-Crostacei	Struttura:	Structure			ok
-Crostacei	Carapace	Carapace	Carapace	Carapace	ok
+Crostacei	Struttura e sviluppo:	Structure and development			ok
 Crostacei	Cefalotorace	Cephalothorax	Cefalotorace	Cephalothorax	ok
 Crostacei	Chele	Pincers	Chela	Chelae	ok
 Crostacei	Appendici birame	Biramous appendages		Arthropod leg	ok
 Crostacei	Due paia di antenne	Two pairs of antennae	Antenna (zoologia)	Antenna (zoology)	ok
-Crostacei	Branchie	Gills	Branchia	Gill	ok
 Crostacei	Telson	Telson	Telson	Telson	ok
-Crostacei	Ciclo vitale:	Life cycle			ok
 Crostacei	Nauplio	Nauplius		Crustacean larva	ok
 Crostacei	Zoea	Zoea		Crustacean larva	ok
 Crostacei	Megalopa	Megalopa		Crustacean larva	ok
-Crostacei	Muta	Moulting		Ecdysis	ok
-Crostacei	Autotomia	Autotomy	Autotomia	Autotomy	ok
 Crostacei	Specie note:	Well-known species			ok
 Crostacei	Granchio blu	Blue crab	Callinectes sapidus	Callinectes sapidus	ok
 Crostacei	Granchio gigante del Giappone	Japanese spider crab	Macrocheira kaempferi	Japanese spider crab	ok
@@ -530,24 +581,42 @@ Crostacei	Artemia salina	Artemia salina	Artemia salina	Artemia salina	ok
 Crostacei	Canocchia pavone	Peacock mantis shrimp	Odontodactylus scyllarus	Odontodactylus scyllarus	ok
 Crostacei	Porcellino di terra	Woodlouse	Oniscidea	Woodlouse	ok
 Crostacei	Granchio del cocco	Coconut crab	Birgus latro	Coconut crab	ok
-Crostacei	Ambienti:	Habitats			ok
+Crostacei	Vita e usi:	Life and uses			ok
 Crostacei	Mare aperto	Open sea	Dominio pelagico	Pelagic zone	ok
 Crostacei	Barriere coralline	Coral reefs	Barriera corallina	Coral reef	ok
-Crostacei	Acque dolci	Freshwater	Acqua dolce	Fresh water	ok
 Crostacei	Terraferma	Dry land		Terrestrial crab	ok
 Crostacei	Grotte	Caves		Stygofauna	ok
 Crostacei	Vita da parassita	Parasitic life	Parassitismo	Parasitism	ok
-Crostacei	Con l'uomo:	With people			ok
 Crostacei	Pesca	Fishing	Crustacea	Crustacean	ok
 Crostacei	Gambericoltura	Shrimp farming		Shrimp farming	ok
-Crostacei	Chitina	Chitin	Chitina	Chitin	ok
 Crostacei	Incrostazioni delle navi	Ship fouling		Biofouling	ok
-Crostacei	Specie invasive	Invasive species	Specie alloctona	Invasive species	ok
+Crostacei	Granchi e affini:	Crabs and relatives			ok
+Crostacei	Granciporro	Brown crab	Cancer pagurus	Cancer pagurus	ok
+Crostacei	Granchio ripario	Shore crab	Carcinus maenas	Carcinus maenas	ok
+Crostacei	Granchi violinisti	Fiddler crabs	Uca (zoologia)	Fiddler crab	ok
+Crostacei	Granchi fantasma	Ghost crabs	Ocypodinae	Ghost crab	ok
+Crostacei	Granseola	Spider crab	Maja squinado	Maja squinado	ok
+Crostacei	Granchi delle nevi	Snow crabs		Chionoecetes	ok
+Crostacei	Granchi porcellana	Porcelain crabs	Porcellanidae	Porcelain crab	ok
+Crostacei	Galatee	Squat lobsters		Squat lobster	ok
+Crostacei	Gruppi minori:	Minor groups			ok
+Crostacei	Malacostraci	Malacostracans	Malacostraca	Malacostraca	ok
+Crostacei	Cladoceri	Water fleas	Cladocera	Cladocera	ok
+Crostacei	Notostraci	Tadpole shrimps	Notostraca	Notostraca	ok
+Crostacei	Cumacei	Hooded shrimps	Cumacea	Cumacea	ok
+Crostacei	Leptostraci	Leptostracans	Leptostraca	Leptostraca	ok
+Crostacei	Argulidi	Fish lice		Argulidae	ok
+Crostacei	Anomuri	Anomurans	Anomura	Anomura	ok
+Crostacei	Stenopodidei	Boxer shrimps	Stenopodidea	Stenopodidea	ok
 Miriapodi	Gruppi:	Groups			ok
 Miriapodi	Chilopodi	Centipedes	Chilopoda	Centipede	ok
 Miriapodi	Diplopodi	Millipedes	Diplopoda	Millipede	ok
 Miriapodi	Pauropodi	Pauropods	Pauropoda	Pauropoda	ok
 Miriapodi	Sinfili	Symphylans	Symphyla	Symphyla	ok
+Miriapodi	Iulidi	Julida		Julida	ok
+Miriapodi	Oniscomorfi	Pill millipedes		Pill millipede	ok
+Miriapodi	Scolopendromorfi	Scolopendromorphs	Scolopendromorpha	Scolopendromorpha	ok
+Miriapodi	Polidesmidi	Flat-backed millipedes		Polydesmida	ok
 Miriapodi	Struttura:	Structure			ok
 Miriapodi	Segmenti	Segments		Segmentation (biology)	ok
 Miriapodi	Capo con antenne	Head with antennae	Antenna (zoologia)	Antenna (zoology)	ok
@@ -566,22 +635,25 @@ Miriapodi	Glomeris	Pill millipede		Glomeris	ok
 Miriapodi	Julus	Snake millipede	Myriapoda	Myriapoda	ok
 Miriapodi	Archispirostreptus gigas	Giant African millipede		Archispirostreptus gigas	ok
 Miriapodi	Eumillipes persephone	Eumillipes persephone		Eumillipes	ok
-Miriapodi	Difesa:	Defence			ok
+Miriapodi	Vita e difesa:	Life and defence			ok
 Miriapodi	Avvolgimento a palla	Rolling into a ball		Volvation	ok
 Miriapodi	Secrezioni repellenti	Repellent secretions		Chemical defense	ok
 Miriapodi	Veleno	Venom	Zootossina	Venom	ok
 Miriapodi	Colori di avvertimento	Warning colours	Aposematismo	Aposematism	ok
-Miriapodi	Bioluminescenza	Bioluminescence	Bioluminescenza	Bioluminescence	ok
-Miriapodi	Vita:	Life			ok
 Miriapodi	Suolo e lettiera	Soil and leaf litter	Lettiera	Plant litter	ok
 Miriapodi	Decomposizione	Decomposition	Decomposizione (biologia)	Decomposition	ok
 Miriapodi	Predazione	Predation	Predazione	Predation	ok
-Miriapodi	Muta	Moulting		Ecdysis	ok
 Miriapodi	Cure delle uova	Egg care		Parental care	ok
 Miriapodi	Storia:	History			ok
 Miriapodi	Arthropleura	Arthropleura	Arthropleura	Arthropleura	ok
 Miriapodi	Pneumodesmus	Pneumodesmus	Pneumodesmus	Pneumodesmus	ok
 Miriapodi	Prime tracce sulla terraferma	First traces on land	Pneumodesmus	Pneumodesmus	ok
+Miriapodi	Parentela tra gli artropodi:	Arthropod relationships			ok
+Miriapodi	Artropodi	Arthropods	Arthropoda	Arthropod	ok
+Miriapodi	Esapodi	Hexapods	Hexapoda	Hexapoda	ok
+Miriapodi	Pterigoti	Winged insects	Pterygota	Pterygota	ok
+Miriapodi	Mandibolati	Mandibulates	Mandibulata	Mandibulata	ok
+Miriapodi	Pancrostacei	Pancrustaceans	Pancrustacea	Pancrustacea	ok
 Api e formiche	Api:	Bees			ok
 Api e formiche	Ape mellifera	Western honey bee	Apis mellifera	Western honey bee	ok
 Api e formiche	Bombi	Bumblebees	Bombus	Bumblebee	ok
@@ -608,23 +680,22 @@ Api e formiche	Sinfiti	Sawflies	Symphyta	Sawfly	ok
 Api e formiche	Cinipidi	Gall wasp	Cynipidae	Gall wasp	ok
 Api e formiche	Calabrone gigante asiatico	Asian giant hornet	Vespa mandarinia	Asian giant hornet	ok
 Api e formiche	Vespa cacciatrice di tarantole	Tarantula hawk		Tarantula hawk	ok
-Api e formiche	Società:	Society			ok
+Api e formiche	Vespula	Yellowjackets		Yellowjacket	ok
+Api e formiche	Società e comunicazione:	Society and communication			ok
 Api e formiche	Eusocialità	Eusociality	Eusocialità	Eusociality	ok
 Api e formiche	Regina	Queen	Ape regina	Queen bee	ok
 Api e formiche	Operaie	Workers	Ape operaia	Worker bee	ok
 Api e formiche	Fuchi	Drones	Fuco	Drone (bee)	ok
-Api e formiche	Caste	Castes	Eusocialità	Eusociality	ok
 Api e formiche	Aplodiploidia	Haplodiploidy	Aplodiploidia	Haplodiploidy	ok
-Api e formiche	Selezione di parentela	Kin selection	Selezione parentale	Kin selection	ok
-Api e formiche	Comunicazione:	Communication			ok
-Api e formiche	Danza delle api	Waggle dance	Danza dell'addome	Waggle dance	ok
 Api e formiche	Feromoni di traccia	Trail pheromones		Trail pheromone	ok
 Api e formiche	Trofallassi	Trophallaxis	Trofallassi	Trophallaxis	ok
 Api e formiche	Feromone reale	Queen pheromone		Queen mandibular pheromone	ok
-Api e formiche	Nido:	Nest			ok
+Api e formiche	Vita nel nido:	Life in the nest			ok
 Api e formiche	Alveare	Beehive	Arnia	Beehive	ok
 Api e formiche	Favo	Honeycomb	Favo	Honeycomb	ok
 Api e formiche	Formicaio	Ant nest		Ant colony	ok
+Api e formiche	Caste	Castes	Eusocialità	Eusociality	ok
+Api e formiche	Danza delle api	Waggle dance	Danza dell'addome	Waggle dance	ok
 Api e formiche	Sciamatura	Swarming	Sciamatura (ape)	Swarming (honey bee)	ok
 Api e formiche	Termoregolazione del nido	Nest thermoregulation	Termoregolazione	Thermoregulation	ok
 Api e formiche	Volo nuziale	Nuptial flight	Volo nuziale	Nuptial flight	ok
@@ -635,6 +706,14 @@ Api e formiche	Cera d'api	Beeswax	Cera d'api	Beeswax	ok
 Api e formiche	Propoli	Propolis	Propoli	Propolis	ok
 Api e formiche	Varroa	Varroa		Varroa	ok
 Api e formiche	Sindrome dello spopolamento	Colony collapse disorder	Sindrome dello spopolamento degli alveari	Colony collapse disorder	ok
+Api e formiche	Altre formiche:	Other ants			ok
+Api e formiche	Formiche mietitrici	Harvester ants		Harvester ant	ok
+Api e formiche	Formiche mellifere	Honeypot ants	Formiche mellifere	Honeypot ant	ok
+Api e formiche	Myrmecia	Bull ants	Myrmecia	Myrmecia (ant)	ok
+Api e formiche	Formica fantasma	Ghost ant		Tapinoma melanocephalum	ok
+Api e formiche	Tapinoma sessile	Odorous house ant		Tapinoma sessile	ok
+Api e formiche	Formica pazza gialla	Yellow crazy ant	Anoplolepis gracilipes	Yellow crazy ant	ok
+Api e formiche	Formica proiettile	Bullet ant	Paraponera clavata	Paraponera clavata	ok
 Farfalle	Famiglie:	Families			ok
 Farfalle	Papilionidi	Swallowtails	Papilionidae	Swallowtail butterfly	ok
 Farfalle	Pieridi	Whites and sulphurs	Pieridae	Pieridae	ok
@@ -643,6 +722,7 @@ Farfalle	Licenidi	Gossamer-winged butterflies	Lycaenidae	Lycaenidae	ok
 Farfalle	Esperidi	Skippers	Hesperiidae	Skipper (butterfly)	ok
 Farfalle	Erebidi	Erebidae	Erebidae	Erebidae	ok
 Farfalle	Tortricidi	Tortricidae	Tortricidae	Tortricidae	ok
+Farfalle	Riodinidi	Metalmarks	Riodinidae	Riodinidae	ok
 Farfalle	Falene:	Moths			ok
 Farfalle	Sfingi	Hawk moths	Sphingidae	Sphingidae	ok
 Farfalle	Saturnidi	Emperor moths	Saturniidae	Saturniidae	ok
@@ -667,20 +747,15 @@ Farfalle	Spirotromba	Proboscis	Proboscide	Proboscis	ok
 Farfalle	Antenne clavate	Clubbed antennae	Antenna (zoologia)	Antenna (zoology)	ok
 Farfalle	Colori strutturali	Structural colours	Colorazione strutturale	Structural coloration	ok
 Farfalle	Ocelli	Ocelli	Ocello	Simple eye in invertebrates	ok
-Farfalle	Ciclo vitale:	Life cycle			ok
+Farfalle	Ciclo vitale e vita:	Life cycle and life			ok
 Farfalle	Uovo	Egg	Lepidoptera	Lepidoptera	ok
 Farfalle	Bruco	Caterpillar	Bruco	Caterpillar	ok
 Farfalle	Crisalide	Chrysalis	Pupa	Pupa	ok
 Farfalle	Bozzolo	Cocoon	Bozzolo	Cocoon (pupa)	ok
 Farfalle	Adulto	Imago	Imago (zoologia)	Imago	ok
-Farfalle	Metamorfosi	Metamorphosis	Metamorfosi (zoologia)	Metamorphosis	ok
-Farfalle	Vita:	Life			ok
-Farfalle	Migrazione	Animal migration	Migrazione	Animal migration	ok
-Farfalle	Mimetismo batesiano	Batesian mimicry		Batesian mimicry	ok
-Farfalle	Mimetismo mülleriano	Müllerian mimicry		Müllerian mimicry	ok
 Farfalle	Piante nutrici	Host plants	Ospite (biologia)	Host (biology)	ok
-Farfalle	Impollinazione	Pollination	Impollinazione	Pollination	ok
 Farfalle	Pudding dei maschi	Puddling	Mud-puddling	Puddling (behavior)	ok
+Farfalle	Migrazione	Animal migration	Migrazione	Animal migration	ok
 Farfalle	Con l'uomo:	With people			ok
 Farfalle	Baco da seta	Silkworm	Bombyx mori	Bombyx mori	ok
 Farfalle	Bachicoltura	Sericulture	Bachicoltura	Sericulture	ok
@@ -690,6 +765,14 @@ Farfalle	Melanismo industriale	Industrial melanism		Industrial melanism	ok
 Farfalle	Processionaria	Pine processionary	Thaumetopoea pityocampa	Pine processionary	ok
 Farfalle	Tarma dei vestiti	Clothes moth		Clothes moth	ok
 Farfalle	Bombice dispari	Lymantria dispar	Lymantria dispar	Lymantria dispar	ok
+Farfalle	Altre specie:	Other species			ok
+Farfalle	Actias luna	Luna moth	Actias luna	Luna moth	ok
+Farfalle	Acherontia lachesis	Acherontia lachesis		Acherontia lachesis	ok
+Farfalle	Ornitottere	Birdwings		Birdwing	ok
+Farfalle	Morpho	Morpho		Morpho (genus)	ok
+Farfalle	Vanessa io	Peacock butterfly	Aglais io	Aglais io	ok
+Farfalle	Falena atlante	Atlas moth	Attacus atlas	Attacus atlas	ok
+Farfalle	Sfinge testa di morto	Death's-head hawkmoth	Acherontia	Death's-head hawkmoth	ok
 Coleotteri	Famiglie:	Families			ok
 Coleotteri	Scarabeidi	Scarab beetles	Scarabaeidae	Scarabaeidae	ok
 Coleotteri	Cerambicidi	Longhorn beetles	Cerambycidae	Longhorn beetle	ok
@@ -714,13 +797,10 @@ Coleotteri	Ali membranose	Hindwings	Ala degli insetti	Insect wing	ok
 Coleotteri	Mandibole	Mandibles	Mandibola (entomologia)	Mandible (insect mouthpart)	ok
 Coleotteri	Pronoto	Pronotum		Prothorax	ok
 Coleotteri	Antenne	Antennae	Antenna (zoologia)	Antenna (zoology)	ok
-Coleotteri	Ciclo vitale:	Life cycle			ok
-Coleotteri	Uovo	Egg		Insect reproductive system	ok
+Coleotteri	Vita:	Life			ok
 Coleotteri	Larva	Larva	Larva	Larva	ok
 Coleotteri	Pupa	Pupa	Pupa	Pupa	ok
-Coleotteri	Adulto	Imago	Imago (zoologia)	Imago	ok
 Coleotteri	Larve del legno	Wood-boring larvae		Woodboring beetle	ok
-Coleotteri	Vita:	Life			ok
 Coleotteri	Bioluminescenza	Bioluminescence	Bioluminescenza	Bioluminescence	ok
 Coleotteri	Combattimenti tra maschi	Male combat	Selezione sessuale	Sexual selection	ok
 Coleotteri	Decomposizione del legno	Wood decay	Xilofago	Xylophagy	ok
@@ -735,15 +815,33 @@ Coleotteri	Bostrico tipografo	Spruce bark beetle	Ips typographus	European spruce
 Coleotteri	Cantaridina	Cantharidin	Cantaridina	Cantharidin	ok
 Coleotteri	Lotta agli afidi	Aphid control	Lotta biologica	Biological pest control	ok
 Coleotteri	Tarma della farina	Mealworm	Tenebrio molitor	Mealworm	ok
+Coleotteri	Altre famiglie:	Other families			ok
+Coleotteri	Meloidi	Blister beetles	Meloidae	Blister beetle	ok
+Coleotteri	Cleridi	Checkered beetles	Cleridae	Cleridae	ok
+Coleotteri	Crisomelidi	Leaf beetles	Chrysomelidae	Leaf beetle	ok
+Coleotteri	Stafilinidi	Rove beetles	Staphylinidae	Rove beetle	ok
+Coleotteri	Girinidi	Whirligig beetles	Gyrinidae	Whirligig beetle	ok
+Coleotteri	Dermestidi	Skin beetles	Dermestidae	Dermestidae	ok
+Coleotteri	Elateridi	Click beetles	Elateridae	Click beetle	ok
+Coleotteri	Tenebrionidi	Darkling beetles	Tenebrionidae	Darkling beetle	ok
+Coleotteri	Altre specie:	Other species			ok
+Coleotteri	Scarabeo rinoceronte giapponese	Japanese rhinoceros beetle	Trypoxylus dichotomus	Japanese rhinoceros beetle	ok
+Coleotteri	Trachelophorus giraffa	Giraffe weevil	Trachelophorus giraffa	Giraffe weevil	ok
+Coleotteri	Pyrochroa coccinea	Cardinal beetle	Pyrochroa coccinea	Cardinal beetle	ok
+Coleotteri	Paederus	Nairobi fly		Nairobi fly	ok
+Coleotteri	Coleotteri acquatici	Water beetles		Water beetle	ok
+Coleotteri	Ditisco	Diving beetle	Dytiscus	Dytiscus	ok
+Coleotteri	Coccinella arlecchino	Harlequin ladybird	Harmonia axyridis	Harmonia axyridis	ok
+Coleotteri	Tribolium castaneum	Red flour beetle	Tribolium castaneum	Red flour beetle	ok
 Mosche e cavallette	Mosche:	Flies			ok
 Mosche e cavallette	Mosca domestica	Housefly	Musca domestica	Housefly	ok
 Mosche e cavallette	Mosconi	Blow flies	Calliphoridae	Calliphoridae	ok
 Mosche e cavallette	Tafani	Horse flies	Tabanidae	Tabanidae	ok
 Mosche e cavallette	Estri	Botflies	Oestridae	Botfly	ok
-Mosche e cavallette	Sirfidi	Hoverflies	Syrphidae	Hoverfly	ok
 Mosche e cavallette	Moscerino della frutta	Fruit fly	Drosophila melanogaster	Drosophila melanogaster	ok
 Mosche e cavallette	Mosca tse-tse	Tsetse fly	Glossina	Tsetse fly	ok
 Mosche e cavallette	Mosca soldato	Black soldier fly	Hermetia illucens	Hermetia illucens	ok
+Mosche e cavallette	Tefritidi	Fruit flies	Tephritidae	Tephritidae	ok
 Mosche e cavallette	Zanzare e affini:	Mosquitoes and allies			ok
 Mosche e cavallette	Zanzare	Mosquitoes	Culicidae	Mosquito	ok
 Mosche e cavallette	Tipule	Crane flies	Tipuloidea	Crane fly	ok
@@ -752,6 +850,7 @@ Mosche e cavallette	Chironomidi	Non-biting midges	Chironomidae	Chironomidae	ok
 Mosche e cavallette	Flebotomi	Sandflies		Phlebotominae	ok
 Mosche e cavallette	Psicodidi	Psychodidae	Psychodidae	Psychodidae	ok
 Mosche e cavallette	Cecidomidi	Cecidomyiidae	Cecidomyiidae	Cecidomyiidae	ok
+Mosche e cavallette	Culex	Culex	Culex	Culex	ok
 Mosche e cavallette	Cicale e afidi:	Cicadas and aphids			ok
 Mosche e cavallette	Cicale	Cicadas	Cicadoidea	Cicada	ok
 Mosche e cavallette	Cicaline	Leafhoppers	Cicadellidae	Leafhopper	ok
@@ -765,11 +864,11 @@ Mosche e cavallette	Cimici:	True bugs			ok
 Mosche e cavallette	Cimice dei letti	Bed bug	Infestazione da cimice dei letti	Bed bug	ok
 Mosche e cavallette	Cimice asiatica	Brown marmorated stink bug	Halyomorpha halys	Brown marmorated stink bug	ok
 Mosche e cavallette	Gerridi	Water striders	Gerridae	Gerridae	ok
-Mosche e cavallette	Notonette	Backswimmers	Notonectidae	Notonectidae	ok
 Mosche e cavallette	Triatomine	Kissing bugs	Triatominae	Triatominae	ok
 Mosche e cavallette	Reduvidi	Reduviidae	Reduviidae	Reduviidae	ok
 Mosche e cavallette	Coreidi	Coreidae	Coreidae	Coreidae	ok
-Mosche e cavallette	Belostomatidi	Belostomatidae	Belostomatidae	Belostomatidae	ok
+Mosche e cavallette	Pyrrhocoris apterus	Firebug	Pyrrhocoris apterus	Pyrrhocoris apterus	ok
+Mosche e cavallette	Pentatomoidei	Shield bugs	Pentatomoidea	Pentatomoidea	ok
 Mosche e cavallette	Cavallette e grilli:	Grasshoppers and crickets			ok
 Mosche e cavallette	Cavallette	Grasshoppers		Grasshopper	ok
 Mosche e cavallette	Locusta migratoria	Migratory locust	Locusta migratoria	Migratory locust	ok
@@ -781,21 +880,22 @@ Mosche e cavallette	Weta	Wētā	Wētā	Wētā	ok
 Mosche e cavallette	Tetrigidi	Tetrigidae	Tetrigidae	Tetrigidae	ok
 Mosche e cavallette	Insetti delle acque:	Freshwater insects			ok
 Mosche e cavallette	Libellule	Dragonflies	Anisoptera	Dragonfly	ok
+Mosche e cavallette	Libellula imperatore	Emperor dragonfly	Anax imperator	Emperor dragonfly	ok
 Mosche e cavallette	Damigelle	Damselflies	Zygoptera	Damselfly	ok
-Mosche e cavallette	Effimere	Mayflies	Ephemeroptera	Mayfly	ok
 Mosche e cavallette	Plecotteri	Stoneflies	Plecoptera	Plecoptera	ok
 Mosche e cavallette	Tricotteri	Caddisflies	Trichoptera	Caddisfly	ok
 Mosche e cavallette	Megalotteri	Megaloptera	Megaloptera	Megaloptera	ok
-Mosche e cavallette	Libellula imperatore	Emperor dragonfly	Anax imperator	Emperor dragonfly	ok
+Mosche e cavallette	Notonette	Backswimmers	Notonectidae	Notonectidae	ok
+Mosche e cavallette	Belostomatidi	Belostomatidae	Belostomatidae	Belostomatidae	ok
 Mosche e cavallette	Altri esapodi:	Other hexapods			ok
 Mosche e cavallette	Collemboli	Springtails	Collembola	Springtail	ok
 Mosche e cavallette	Pesciolino d'argento	Silverfish	Lepisma saccharina	Silverfish	ok
 Mosche e cavallette	Blatte	Cockroaches		Cockroach	ok
-Mosche e cavallette	Termiti	Termites	Isoptera	Termite	ok
 Mosche e cavallette	Pulci	Fleas	Siphonaptera	Flea	ok
 Mosche e cavallette	Pidocchio del corpo	Body louse	Pediculus humanus corporis	Body louse	ok
 Mosche e cavallette	Dipluri	Diplura	Diplura	Diplura	ok
 Mosche e cavallette	Proturi	Protura	Protura	Protura	ok
+Mosche e cavallette	Psocotteri	Booklice	Psocoptera	Psocoptera	ok
 Pesci senza mascelle	Lamprede:	Lampreys			ok
 Pesci senza mascelle	Lampreda di mare	Sea lamprey	Petromyzon marinus	Sea lamprey	ok
 Pesci senza mascelle	Lampreda di fiume	River lamprey	Lampetra fluviatilis	European river lamprey	ok
@@ -834,6 +934,13 @@ Pesci senza mascelle	Anfiosso	Lancelet		Lancelet	ok
 Pesci senza mascelle	Tunicati	Tunicate	Tunicata	Tunicate	ok
 Pesci senza mascelle	Ascidie	Ascidiacea	Ascidiacea	Ascidiacea	ok
 Pesci senza mascelle	Emicordati	Hemichordate	Hemichordata	Hemichordate	ok
+Pesci senza mascelle	Generi fossili:	Fossil genera			ok
+Pesci senza mascelle	Cephalaspis	Cephalaspis	Cephalaspis	Cephalaspis	ok
+Pesci senza mascelle	Arandaspis	Arandaspis	Arandaspis prionotolepis	Arandaspis	ok
+Pesci senza mascelle	Haikouichthys	Haikouichthys	Haikouichthys	Haikouichthys	ok
+Pesci senza mascelle	Myllokunmingia	Myllokunmingia		Myllokunmingia	ok
+Pesci senza mascelle	Pteraspis	Pteraspis	Pteraspis	Pteraspis	ok
+Pesci senza mascelle	Astraspis	Astraspis		Astraspis	ok
 Pesci ossei	Gruppi:	Groups			ok
 Pesci ossei	Attinotterigi	Ray-finned fish	Actinopterygii	Actinopterygii	ok
 Pesci ossei	Sarcopterigi	Lobe-finned fish	Sarcopterygii	Sarcopterygii	ok
@@ -843,56 +950,58 @@ Pesci ossei	Dipnoi	Lungfish	Dipnoi	Lungfish	ok
 Pesci ossei	Celacanti	Coelacanths	Coelacanthiformes	Coelacanth	ok
 Pesci ossei	Perciformi	Perciforms	Perciformes	Perciformes	ok
 Pesci ossei	Cipriniformi	Cypriniforms	Cypriniformes	Cypriniformes	ok
-Pesci ossei	Struttura:	Structure			ok
+Pesci ossei	Struttura e vita:	Structure and life			ok
 Pesci ossei	Lisca	Fish bones		Fish bone	ok
 Pesci ossei	Pinne	Fins	Pinna	Fish fin	ok
 Pesci ossei	Squame	Scales		Fish scale	ok
 Pesci ossei	Opercolo	Operculum	Opercolo (pesci)	Operculum (fish)	ok
-Pesci ossei	Branchie	Gills		Fish gill	ok
 Pesci ossei	Vescica natatoria	Swim bladder	Vescica natatoria	Swim bladder	ok
-Pesci ossei	Linea laterale	Lateral line	Linea laterale	Lateral line	ok
-Pesci ossei	Specie marine:	Marine species			ok
+Pesci ossei	Fregola	Spawning	Fregola	Spawning	ok
+Pesci ossei	Avannotti	Fry	Avannotto	Juvenile fish	ok
+Pesci ossei	Cambio di sesso	Sex change	Dicogamia	Sequential hermaphroditism	ok
+Pesci ossei	Specie note:	Well-known species			ok
 Pesci ossei	Tonno rosso	Atlantic bluefin tuna	Thunnus thynnus	Atlantic bluefin tuna	ok
-Pesci ossei	Merluzzo	Cod	Merluzzo	Cod	ok
-Pesci ossei	Acciuga	Anchovy	Engraulidae	Anchovy	ok
-Pesci ossei	Sardina	Sardine		Sardine	ok
-Pesci ossei	Cernia	Grouper	Epinephelinae	Grouper	ok
-Pesci ossei	Pesce spada	Swordfish	Xiphias gladius	Swordfish	ok
 Pesci ossei	Pesce luna	Ocean sunfish	Mola mola	Ocean sunfish	ok
-Pesci ossei	Sogliola	Sole	Sogliola	Sole (fish)	ok
-Pesci ossei	Specie d'acqua dolce:	Freshwater species			ok
 Pesci ossei	Salmone	Salmon	Salmone	Salmon	ok
-Pesci ossei	Trota	Trout	Trota	Trout	ok
-Pesci ossei	Carpa	Carp		Carp	ok
-Pesci ossei	Luccio	Pike	Esox lucius	Northern pike	ok
 Pesci ossei	Storione	Sturgeon	Acipenseridae	Sturgeon	ok
-Pesci ossei	Siluro	Wels catfish	Silurus glanis	Wels catfish	ok
 Pesci ossei	Anguilla	Eel	Anguilliformes	Eel	ok
 Pesci ossei	Piranha	Piranha		Piranha	ok
+Pesci ossei	Murene	Moray eels	Muraenidae	Moray eel	ok
+Pesci ossei	Grongo	Conger eel	Conger conger	European conger	ok
 Pesci ossei	Forme particolari:	Unusual forms			ok
 Pesci ossei	Cavalluccio marino	Seahorse	Hippocampus	Seahorse	ok
 Pesci ossei	Pesce pagliaccio	Clownfish	Amphiprioninae	Clownfish	ok
 Pesci ossei	Pesce palla	Pufferfish	Tetraodontidae	Tetraodontidae	ok
-Pesci ossei	Rana pescatrice	Anglerfish	Lophiiformes	Anglerfish	ok
-Pesci ossei	Pesce volante	Flying fish	Exocoetidae	Flying fish	ok
 Pesci ossei	Anguilla elettrica	Electric eel	Electrophorus	Electric eel	ok
-Pesci ossei	Celacanto	Coelacanth	Coelacanthiformes	Coelacanth	ok
 Pesci ossei	Drago marino foglia	Leafy seadragon	Phycodurus eques	Leafy seadragon	ok
-Pesci ossei	Vita:	Life			ok
-Pesci ossei	Banchi di pesci	Fish schooling	Banco (pesci)	Shoaling and schooling	ok
-Pesci ossei	Fregola	Spawning	Fregola	Spawning	ok
-Pesci ossei	Avannotti	Fry	Avannotto	Juvenile fish	ok
-Pesci ossei	Cambio di sesso	Sex change	Dicogamia	Sequential hermaphroditism	ok
-Pesci ossei	Migrazione dei salmoni	Salmon run		Salmon run	ok
+Pesci ossei	Pesci ago	Pipefish	Syngnathinae	Pipefish	ok
+Pesci ossei	Pesci scatola	Boxfish	Ostraciidae	Ostraciidae	ok
+Pesci ossei	Pesci balestra	Triggerfish	Balistidae	Triggerfish	ok
+Pesci ossei	Per ambiente:	By habitat			ok
 Pesci ossei	Pesci abissali	Deep-sea fish	Pesce abissale	Deep-sea fish	ok
 Pesci ossei	Pesci pelagici	Pelagic fish		Pelagic fish	ok
 Pesci ossei	Pesci demersali	Demersal fish	Demersale	Demersal fish	ok
+Pesci ossei	Pesci costieri	Coastal fish		Coastal fish	ok
+Pesci ossei	Pesci d'acqua fredda	Coldwater fish		Coldwater fish	ok
+Pesci ossei	Pesci di barriera	Coral reef fish		Coral reef fish	ok
+Pesci ossei	Pesci marini	Marine fish		Marine fish	ok
+Pesci ossei	Pesci tropicali	Tropical fish		Tropical fish	ok
 Pesci ossei	Con l'uomo:	With people			ok
 Pesci ossei	Pesca	Fishing	Pesca (attività)	Fishing	ok
 Pesci ossei	Acquacoltura	Aquaculture	Acquacoltura	Aquaculture	ok
 Pesci ossei	Acquariofilia	Fishkeeping	Acquariofilia	Fishkeeping	ok
 Pesci ossei	Pesca eccessiva	Overfishing	Sovrapesca	Overfishing	ok
 Pesci ossei	Pesce zebra	Zebrafish	Danio rerio	Zebrafish	ok
+Pesci ossei	Menhaden	Menhaden		Menhaden	ok
+Pesci ossei	Altri ordini:	Other orders			ok
+Pesci ossei	Clupeiformi	Clupeiforms	Clupeiformes	Clupeiformes	ok
+Pesci ossei	Gadiformi	Gadiforms	Gadiformes	Gadiformes	ok
+Pesci ossei	Tetraodontiformi	Tetraodontiforms	Tetraodontiformes	Tetraodontiformes	ok
+Pesci ossei	Scorpeniformi	Scorpaeniforms	Scorpaeniformes	Scorpaeniformes	ok
+Pesci ossei	Beloniformi	Beloniforms	Beloniformes	Beloniformes	ok
+Pesci ossei	Singnatiformi	Syngnathiforms	Syngnathiformes	Syngnathiformes	ok
+Pesci ossei	Stomiiformi	Stomiiforms	Stomiiformes	Stomiiformes	ok
+Pesci ossei	Osteoglossiformi	Osteoglossiforms	Osteoglossiformes	Osteoglossiformes	ok
 Pesci di mare e di fiume	Mare aperto:	Open sea			ok
 Pesci di mare e di fiume	Tonno	Tuna		Tuna	ok
 Pesci di mare e di fiume	Pesce spada	Swordfish	Xiphias gladius	Swordfish	ok
@@ -965,19 +1074,15 @@ Rane	Dendrobatidi	Poison dart frogs	Dendrobatidae	Poison dart frog	ok
 Rane	Pipidi	Pipid frogs	Pipidae	Pipidae	ok
 Rane	Rospi ostetrici	Midwife toads	Alytes	Midwife toad	ok
 Rane	Leptodattilidi	Leptodactylids	Leptodactylidae	Leptodactylidae	ok
-Rane	Struttura:	Structure			ok
+Rane	Struttura e sviluppo:	Structure and development			ok
 Rane	Zampe posteriori lunghe	Long hind legs	Anura	Frog	ok
-Rane	Pelle umida	Moist skin	Amphibia	Amphibian	ok
 Rane	Lingua estroflessibile	Projectile tongue	Anura	Frog	ok
 Rane	Sacco vocale	Vocal sac		Vocal sac	ok
 Rane	Timpano	Eardrum	Timpano (anatomia)	Eardrum	ok
 Rane	Dita adesive	Adhesive toe pads		Tree frog	ok
-Rane	Ciclo vitale:	Life cycle			ok
 Rane	Uova gelatinose	Jelly-coated eggs	Anura	Frog	ok
 Rane	Girino	Tadpole	Girino	Tadpole	ok
-Rane	Metamorfosi	Metamorphosis	Metamorfosi (zoologia)	Metamorphosis	ok
 Rane	Amplesso	Amplexus	Amplesso	Amplexus	ok
-Rane	Cure parentali	Parental care		Parental care	ok
 Rane	Specie note:	Well-known species			ok
 Rane	Rana verde	Green frog	Pelophylax esculentus	Edible frog	ok
 Rane	Rospo comune	Common toad	Bufo bufo	Common toad	ok
@@ -1000,6 +1105,24 @@ Rane	Chitridiomicosi	Chytridiomycosis	Chitridiomicosi	Chytridiomycosis	ok
 Rane	Esperimenti di Galvani	Galvani's experiments	Luigi Galvani	Luigi Galvani	ok
 Rane	Test di gravidanza con le rane	Frog pregnancy test	Test di gravidanza	Pregnancy test	ok
 Rane	Bioindicatori	Bioindicators	Indicatore biologico	Bioindicator	ok
+Rane	Altri gruppi:	Other groups			ok
+Rane	Ceratofridi	Horned frogs	Ceratophryidae	Ceratophryidae	ok
+Rane	Alitidi	Painted frogs	Alytidae	Alytidae	ok
+Rane	Pelobatidi	Spadefoot toads		European spadefoot toad	ok
+Rane	Rane di vetro	Glass frogs	Centrolenidae	Glass frog	ok
+Rane	Rane con la coda	Tailed frogs	Ascaphus	Tailed frog	ok
+Rane	Mantelle	Mantellas	Mantella (zoologia)	Mantella	ok
+Rane	Microilidi	Narrow-mouthed frogs	Microhylidae	Microhylidae	ok
+Rane	Racoforidi	Shrub frogs	Rhacophoridae	Rhacophoridae	ok
+Rane	Altre specie:	Other species			ok
+Rane	Rana toro africana	African bullfrog		African bullfrog	ok
+Rane	Kaloula pulchra	Banded bullfrog		Banded bullfrog	ok
+Rane	Rana di Darwin	Darwin's frog	Rhinoderma darwinii	Darwin's frog	ok
+Rane	Ululoni	Fire-bellied toads		Fire-bellied toad	ok
+Rane	Rospo ostetrico comune	Common midwife toad	Alytes obstetricans	Common midwife toad	ok
+Rane	Duttaphrynus melanostictus	Asian common toad	Duttaphrynus melanostictus	Duttaphrynus melanostictus	ok
+Rane	Rana temporaria	Common frog	Rana temporaria	Common frog	ok
+Rane	Phyllobates terribilis	Golden poison frog	Phyllobates terribilis	Golden poison frog	ok
 Salamandre	Gruppi:	Groups			ok
 Salamandre	Urodeli	Urodeles	Caudata	Salamander	ok
 Salamandre	Salamandridi	Salamandrids	Salamandridae	Salamandridae	ok
@@ -1015,6 +1138,9 @@ Salamandre	Labirintodonti	Labyrinthodonts	Labyrinthodontia	Labyrinthodontia	ok
 Salamandre	Ichthyostega	Ichthyostega	Ichthyostega	Ichthyostega	ok
 Salamandre	Lepospondili	Lepospondyli	Lepospondyli	Lepospondyli	ok
 Salamandre	Diplocaulus	Diplocaulus	Diplocaulus	Diplocaulus	ok
+Salamandre	Microsauri	Microsaurs	Microsauria	Microsauria	ok
+Salamandre	Stereospondili	Stereospondyls		Stereospondyli	ok
+Salamandre	Rettiliomorfi	Reptiliomorphs	Reptiliomorpha	Reptiliomorpha	ok
 Salamandre	Specie note:	Well-known species			ok
 Salamandre	Salamandra pezzata	Fire salamander	Salamandra salamandra	Fire salamander	ok
 Salamandre	Tritone crestato	Crested newt	Triturus cristatus	Northern crested newt	ok
@@ -1024,17 +1150,14 @@ Salamandre	Salamandra gigante cinese	Chinese giant salamander	Andrias davidianus
 Salamandre	Geotritone	Cave salamander	Speleomantes	Speleomantes	ok
 Salamandre	Salamandra alpina	Alpine salamander	Salamandra atra	Alpine salamander	ok
 Salamandre	Salamandrina dagli occhiali	Spectacled salamander	Salamandrina	Salamandrina	ok
-Salamandre	Struttura:	Structure			ok
-Salamandre	Coda	Tail	Coda	Tail	ok
+Salamandre	Struttura e capacità:	Structure and abilities			ok
 Salamandre	Pelle umida	Moist skin	Amphibia	Amphibian	ok
 Salamandre	Branchie esterne	External gills		External gills	ok
 Salamandre	Ghiandole velenifere	Poison glands	Caudata	Salamander	ok
 Salamandre	Lingua proiettile	Projectile tongue	Caudata	Salamander	ok
-Salamandre	Capacità:	Abilities			ok
 Salamandre	Rigenerazione degli arti	Limb regeneration	Rigenerazione (biologia)	Regeneration (biology)	ok
 Salamandre	Neotenia	Neoteny	Neotenia	Neoteny	ok
 Salamandre	Respirazione cutanea	Cutaneous respiration	Respirazione cutanea	Cutaneous respiration	ok
-Salamandre	Colori di avvertimento	Warning colours	Aposematismo	Aposematism	ok
 Salamandre	Vita nelle grotte	Cave life		List of troglobites	ok
 Salamandre	Ciclo vitale:	Life cycle			ok
 Salamandre	Corteggiamento	Courtship	Corteggiamento	Courtship	ok
@@ -1047,27 +1170,41 @@ Salamandre	Leggende sul fuoco	Fire legends	Salamandra (mitologia)	Salamanders in
 Salamandre	Organizzatore di Spemann	Spemann organizer		Spemann–Mangold organizer	ok
 Salamandre	Fungo delle salamandre	Salamander chytrid	Batrachochytrium salamandrivorans	Batrachochytrium salamandrivorans	ok
 Salamandre	Specie minacciate	Threatened species	Specie a rischio	Threatened species	ok
+Salamandre	Altre salamandre:	Other salamanders			ok
+Salamandre	Inobiidi	Asiatic salamanders	Hynobiidae	Asiatic salamander	ok
+Salamandre	Salamandra gigante giapponese	Japanese giant salamander	Andrias japonicus	Japanese giant salamander	ok
+Salamandre	Necturi	Mudpuppies	Necturus	Necturus	ok
+Salamandre	Tritone orientale	Eastern newt		Eastern newt	ok
+Salamandre	Tritone dalla pelle ruvida	Rough-skinned newt		Rough-skinned newt	ok
+Salamandre	Anfiume	Amphiumas	Amphiuma	Amphiuma	ok
+Salamandre	Salamandra alligatore	Hellbender	Cryptobranchus alleganiensis	Hellbender	ok
 Squali e razze	Gruppi:	Groups			ok
 Squali e razze	Condroitti	Cartilaginous fish	Chondrichthyes	Chondrichthyes	ok
 Squali e razze	Elasmobranchi	Elasmobranchs	Elasmobranchii	Elasmobranchii	ok
 Squali e razze	Olocefali	Holocephalans	Holocephali	Holocephali	ok
 Squali e razze	Squali	Sharks	Selachimorpha	Shark	ok
 Squali e razze	Razze	Skates and rays	Batomorphi	Batomorphi	ok
-Squali e razze	Mante	Manta rays	Manta (zoologia)	Manta ray	ok
-Squali e razze	Torpedini	Electric rays	Torpediniformes	Electric ray	ok
-Squali e razze	Pesci sega	Sawfish	Pristidae	Sawfish	ok
-Squali e razze	Struttura:	Structure			ok
-Squali e razze	Scheletro cartilagineo	Cartilage skeleton	Tessuto cartilagineo	Cartilage	ok
+Squali e razze	Lamniformi	Mackerel sharks	Lamniformes	Lamniformes	ok
+Squali e razze	Orettolobiformi	Carpet sharks	Orectolobiformes	Carpet shark	ok
+Squali e razze	Carcarinidi	Requiem sharks	Carcharhinidae	Requiem shark	ok
+Squali e razze	Struttura e riproduzione:	Structure and reproduction			ok
 Squali e razze	Dentelli dermici	Dermal denticles		Fish scale	ok
 Squali e razze	Fessure branchiali	Gill slits	Fessura branchiale	Gill slit	ok
 Squali e razze	Denti che ricrescono	Replaceable teeth	Glossopetra	Shark tooth	ok
 Squali e razze	Fegato ricco di olio	Oil-rich liver		Shark liver oil	ok
 Squali e razze	Coda eterocerca	Heterocercal tail	Pinna	Fish fin	ok
-Squali e razze	Sensi:	Senses			ok
+Squali e razze	Oviparità	Oviparity	Oviparità	Oviparity	ok
+Squali e razze	Borsa di sirena	Mermaid's purse	Borsellino della sirena	Egg case (Chondrichthyes)	ok
+Squali e razze	Cannibalismo intrauterino	Intrauterine cannibalism	Cannibalismo	Cannibalism	ok
+Squali e razze	Sensi e vita:	Senses and life			ok
 Squali e razze	Ampolle di Lorenzini	Ampullae of Lorenzini	Ampolle di Lorenzini	Ampullae of Lorenzini	ok
-Squali e razze	Olfatto	Sense of smell	Olfatto	Sense of smell	ok
 Squali e razze	Linea laterale	Lateral line	Linea laterale	Lateral line	ok
-Squali e razze	Tappeto lucido	Tapetum lucidum	Tapetum lucidum	Tapetum lucidum	ok
+Squali e razze	Superpredatori	Apex predators	Superpredatore	Apex predator	ok
+Squali e razze	Filtratori	Filter feeders	Organismo filtratore	Filter feeder	ok
+Squali e razze	Migrazioni oceaniche	Ocean migrations	Migrazione ittica	Fish migration	ok
+Squali e razze	Pesci pulitori	Cleaner fish		Cleaner fish	ok
+Squali e razze	Scariche elettriche	Electric discharges	Pesci elettrofori	Electric fish	ok
+Squali e razze	Fecondazione interna	Internal fertilization		Internal fertilization	ok
 Squali e razze	Squali noti:	Well-known sharks			ok
 Squali e razze	Squalo bianco	Great white shark	Carcharodon carcharias	Great white shark	ok
 Squali e razze	Squalo balena	Whale shark	Rhincodon typus	Whale shark	ok
@@ -1077,25 +1214,30 @@ Squali e razze	Verdesca	Blue shark	Prionace glauca	Blue shark	ok
 Squali e razze	Squalo elefante	Basking shark	Cetorhinus maximus	Basking shark	ok
 Squali e razze	Squalo della Groenlandia	Greenland shark	Somniosus microcephalus	Greenland shark	ok
 Squali e razze	Megalodonte	Megalodon	Otodus megalodon	Megalodon	ok
-Squali e razze	Riproduzione:	Reproduction			ok
-Squali e razze	Oviparità	Oviparity	Oviparità	Oviparity	ok
-Squali e razze	Ovoviviparità	Ovoviviparity	Ovoviviparità	Ovoviviparity	ok
-Squali e razze	Viviparità	Viviparity	Viviparità	Viviparity	ok
-Squali e razze	Fecondazione interna	Internal fertilization		Internal fertilization	ok
-Squali e razze	Cannibalismo intrauterino	Intrauterine cannibalism	Cannibalismo	Cannibalism	ok
-Squali e razze	Borsa di sirena	Mermaid's purse	Borsellino della sirena	Egg case (Chondrichthyes)	ok
-Squali e razze	Vita:	Life			ok
-Squali e razze	Superpredatori	Apex predators	Superpredatore	Apex predator	ok
-Squali e razze	Filtratori	Filter feeders	Organismo filtratore	Filter feeder	ok
-Squali e razze	Migrazioni oceaniche	Ocean migrations	Migrazione ittica	Fish migration	ok
-Squali e razze	Pesci pulitori	Cleaner fish		Cleaner fish	ok
-Squali e razze	Scariche elettriche	Electric discharges	Pesci elettrofori	Electric fish	ok
 Squali e razze	Con l'uomo:	With people			ok
 Squali e razze	Spinnamento	Shark finning	Spinnamento dello squalo	Shark finning	ok
 Squali e razze	Attacchi di squalo	Shark attacks	Attacco di squalo	Shark attack	ok
 Squali e razze	Pesca accidentale	Bycatch	Bycatch	Bycatch	ok
 Squali e razze	Santuari degli squali	Shark sanctuaries		Shark sanctuary	ok
 Squali e razze	Pelle di razza	Shagreen		Shagreen	ok
+Squali e razze	Tipi di razze:	Kinds of rays			ok
+Squali e razze	Mante	Manta rays	Manta (zoologia)	Manta ray	ok
+Squali e razze	Torpedini	Electric rays	Torpediniformes	Electric ray	ok
+Squali e razze	Pesci sega	Sawfish	Pristidae	Sawfish	ok
+Squali e razze	Aquile di mare	Eagle rays	Myliobatidae	Eagle ray	ok
+Squali e razze	Pesci chitarra	Guitarfish	Rhinobatidae	Guitarfish	ok
+Squali e razze	Raiformi	Skates	Rajiformes	Skate (fish)	ok
+Squali e razze	Dasiatidi	Whiptail stingrays	Dasyatidae	Whiptail stingray	ok
+Squali e razze	Razze d'acqua dolce	River stingrays	Potamotrygonidae	Potamotrygonidae	ok
+Squali e razze	Altri squali:	Other sharks			ok
+Squali e razze	Squali angelo	Angelsharks	Squatina	Angelshark	ok
+Squali e razze	Squalo nutrice	Nurse shark	Ginglymostoma cirratum	Nurse shark	ok
+Squali e razze	Squalo tagliatore	Cookiecutter shark	Isistius brasiliensis	Cookiecutter shark	ok
+Squali e razze	Squalo dal collare	Frilled shark	Chlamydoselachus anguineus	Frilled shark	ok
+Squali e razze	Squalo bocca grande	Megamouth shark	Megachasma pelagios	Megamouth shark	ok
+Squali e razze	Squalo toro	Sand tiger shark	Carcharias taurus	Sand tiger shark	ok
+Squali e razze	Squali volpe	Thresher sharks	Alopias	Thresher shark	ok
+Squali e razze	Squalo leuca	Bull shark	Carcharhinus leucas	Bull shark	ok
 Serpenti	Famiglie:	Families			ok
 Serpenti	Viperidi	Vipers	Viperidae	Viper	ok
 Serpenti	Elapidi	Elapids	Elapidae	Elapidae	ok
@@ -1130,18 +1272,16 @@ Serpenti	Vertebre numerose	Many vertebrae		Snake skeleton	ok
 Serpenti	Squame ventrali	Ventral scales		Snake scale	ok
 Serpenti	Denti veleniferi	Fangs	Veleno di serpente	Snake venom	ok
 Serpenti	Zampe vestigiali	Vestigial legs		Pelvic spur	ok
-Serpenti	Sensi:	Senses			ok
+Serpenti	Muta della pelle	Skin shedding		Ecdysis	ok
+Serpenti	Sensi e vita:	Senses and life			ok
 Serpenti	Lingua biforcuta	Forked tongue		Forked tongue	ok
 Serpenti	Organo di Jacobson	Jacobson's organ	Organo vomeronasale	Vomeronasal organ	ok
 Serpenti	Fossette termiche	Heat pits		Infrared sensing in snakes	ok
 Serpenti	Percezione delle vibrazioni	Vibration sensing	Serpentes	Snake	ok
-Serpenti	Vita:	Life			ok
 Serpenti	Costrizione	Constriction		Constriction	ok
 Serpenti	Locomozione dei serpenti	Snake locomotion	Serpentes	Snake	ok
-Serpenti	Muta della pelle	Skin shedding		Ecdysis	ok
-Serpenti	Letargo	Brumation	Quiescenza	Dormancy	ok
-Serpenti	Ovoviviparità	Ovoviviparity	Ovoviviparità	Ovoviviparity	ok
 Serpenti	Morte apparente	Playing dead	Tanatosi	Apparent death	ok
+Serpenti	Ovoviviparità	Ovoviviparity	Ovoviviparità	Ovoviviparity	ok
 Serpenti	Con l'uomo:	With people			ok
 Serpenti	Veleno	Venom	Veleno di serpente	Snake venom	ok
 Serpenti	Siero antivipera	Antivenom		Antivenom	ok
@@ -1149,6 +1289,15 @@ Serpenti	Avvelenamento da morso	Snakebite envenoming		Snakebite	ok
 Serpenti	Bastone di Asclepio	Rod of Asclepius	Bastone di Asclepio	Rod of Asclepius	ok
 Serpenti	Incantatori di serpenti	Snake charmers		Snake charming	ok
 Serpenti	Ofidiofobia	Ophidiophobia	Ofidiofobia	Ophidiophobia	ok
+Serpenti	Altri serpenti:	Other snakes			ok
+Serpenti	Naja	Naja cobras	Naja (zoologia)	Naja	ok
+Serpenti	Mamba	Mambas	Dendroaspis	Mamba	ok
+Serpenti	Bungari	Kraits	Bungarus	Bungarus	ok
+Serpenti	Pitone reale	Ball python	Python regius	Ball python	ok
+Serpenti	Serpenti giarrettiera	Garter snakes		Garter snake	ok
+Serpenti	Serpenti re	Kingsnakes	Lampropeltis	Kingsnake	ok
+Serpenti	Laticauda	Sea kraits	Laticauda (genere)	Sea krait	ok
+Serpenti	Vipera della morte	Common death adder	Acanthophis antarcticus	Common death adder	ok
 Lucertole	Gruppi:	Groups			ok
 Lucertole	Lacertidi	Wall lizards	Lacertidae	Lacertidae	ok
 Lucertole	Gechi	Geckos		Gecko	ok
@@ -1174,19 +1323,17 @@ Lucertole	Mosasauri	Mosasaurs	Mosasauridae	Mosasaur	ok
 Lucertole	Tuatara	Tuatara	Sphenodon	Tuatara	ok
 Lucertole	Anfisbene	Worm lizards	Amphisbaenia	Amphisbaenia	ok
 Lucertole	Iguana verde	Green iguana	Iguana iguana	Green iguana	ok
-Lucertole	Struttura:	Structure			ok
-Lucertole	Squame	Scales		Reptile scale	ok
+Lucertole	Squamati	Squamates	Squamata	Squamata	ok
+Lucertole	Rincocefali	Rhynchocephalians	Rhynchocephalia	Rhynchocephalia	ok
+Lucertole	Struttura e vita:	Structure and life			ok
 Lucertole	Lamelle adesive dei gechi	Gecko toe pads		Gecko feet	ok
 Lucertole	Lingua proiettile	Projectile tongue	Chamaeleonidae	Chameleon	ok
 Lucertole	Occhio pineale	Parietal eye	Occhio parietale	Parietal eye	ok
 Lucertole	Occhi indipendenti	Independent eyes		Chameleon vision	ok
-Lucertole	Vita:	Life			ok
 Lucertole	Autotomia della coda	Tail autotomy	Autotomia	Autotomy	ok
 Lucertole	Cambio di colore	Colour change	Livrea	Animal coloration	ok
 Lucertole	Termoregolazione al sole	Basking	Termoregolazione	Thermoregulation	ok
 Lucertole	Partenogenesi	Parthenogenesis	Partenogenesi	Parthenogenesis	ok
-Lucertole	Territorialità	Territoriality	Territorio (biologia)	Territory (animal)	ok
-Lucertole	Planata	Gliding		Flying and gliding animals	ok
 Lucertole	Con l'uomo:	With people			ok
 Lucertole	Radiazione degli anolidi	Anole radiation	Radiazione adattativa	Adaptive radiation	ok
 Lucertole	Lucertole delle isole	Island lizards	Gigantismo insulare	Island gigantism	ok
@@ -1202,6 +1349,15 @@ Lucertole	Lucertola vivipara	Viviparous lizard	Zootoca vivipara	Viviparous lizar
 Lucertole	Geco tokay	Tokay gecko	Gekko gecko	Tokay gecko	ok
 Lucertole	Teidi	Teiidae	Teiidae	Teiidae	ok
 Lucertole	Cordilidi	Cordylidae	Cordylidae	Cordylidae	ok
+Lucertole	Altre specie:	Other species			ok
+Lucertole	Geco verrucoso	Mediterranean house gecko	Hemidactylus turcicus	Mediterranean house gecko	ok
+Lucertole	Eublepharis	Leopard geckos	Eublepharis	Eublepharis	ok
+Lucertole	Varano acquatico asiatico	Asian water monitor	Varanus salvator	Asian water monitor	ok
+Lucertole	Perentie	Perentie	Varanus giganteus	Perentie	ok
+Lucertole	Lucertole cornute	Horned lizards		Horned lizard	ok
+Lucertole	Lucertola dal collare	Common collared lizard	Crotaphytus collaris	Common collared lizard	ok
+Lucertole	Hydrosaurus	Sailfin lizards	Hydrosaurus	Hydrosaurus	ok
+Lucertole	Calotes versicolor	Oriental garden lizard	Calotes versicolor	Oriental garden lizard	ok
 Tartarughe	Gruppi:	Groups			ok
 Tartarughe	Criptodiri	Hidden-necked turtles	Cryptodira	Cryptodira	ok
 Tartarughe	Pleurodiri	Side-necked turtles	Pleurodira	Pleurodira	ok
@@ -1209,12 +1365,16 @@ Tartarughe	Testuggini terrestri	Tortoises	Testudinidae	Tortoise	ok
 Tartarughe	Tartarughe marine	Sea turtles	Chelonioidea	Sea turtle	ok
 Tartarughe	Tartarughe palustri	Pond turtles	Emydidae	Emydidae	ok
 Tartarughe	Trionichidi	Softshell turtles	Trionychidae	Trionychidae	ok
+Tartarughe	Cheloniidi	Cheloniids	Cheloniidae	Cheloniidae	ok
+Tartarughe	Chelidridi	Snapping turtles	Chelydridae	Chelydridae	ok
 Tartarughe	Specie marine:	Marine species			ok
 Tartarughe	Caretta caretta	Loggerhead sea turtle	Caretta caretta	Loggerhead sea turtle	ok
 Tartarughe	Tartaruga verde	Green sea turtle	Chelonia mydas	Green sea turtle	ok
 Tartarughe	Tartaruga liuto	Leatherback sea turtle	Dermochelys coriacea	Leatherback sea turtle	ok
 Tartarughe	Tartaruga embricata	Hawksbill sea turtle	Eretmochelys imbricata	Hawksbill sea turtle	ok
 Tartarughe	Tartaruga olivacea	Olive ridley sea turtle	Lepidochelys olivacea	Olive ridley sea turtle	ok
+Tartarughe	Tartaruga di Kemp	Kemp's ridley sea turtle	Lepidochelys kempii	Kemp's ridley sea turtle	ok
+Tartarughe	Tartaruga a dorso piatto	Flatback sea turtle	Natator depressus	Flatback sea turtle	ok
 Tartarughe	Specie di terra e d'acqua dolce:	Land and freshwater species			ok
 Tartarughe	Testuggine di Hermann	Hermann's tortoise	Testudo hermanni	Hermann's tortoise	ok
 Tartarughe	Testuggine delle Galápagos	Galápagos tortoise		Galápagos tortoise	ok
@@ -1224,35 +1384,44 @@ Tartarughe	Tartaruga alligatore	Alligator snapping turtle	Macrochelys temminckii
 Tartarughe	Tartaruga dalle orecchie rosse	Red-eared slider	Trachemys scripta elegans	Red-eared slider	ok
 Tartarughe	Tartaruga azzannatrice	Common snapping turtle	Chelydra serpentina	Common snapping turtle	ok
 Tartarughe	Tartaruga dipinta	Painted turtle	Chrysemys picta	Painted turtle	ok
-Tartarughe	Struttura:	Structure			ok
+Tartarughe	Struttura e ciclo vitale:	Structure and life cycle			ok
 Tartarughe	Carapace	Carapace	Carapace	Carapace	ok
 Tartarughe	Piastrone	Plastron	Guscio di tartaruga	Turtle shell	ok
 Tartarughe	Scuti	Scutes	Squama	Scute	ok
 Tartarughe	Becco corneo	Horny beak	Becco	Beak	ok
 Tartarughe	Collo retrattile	Retractable neck	Cryptodira	Cryptodira	ok
-Tartarughe	Pinne	Flippers		Flipper (anatomy)	ok
-Tartarughe	Ciclo vitale:	Life cycle			ok
 Tartarughe	Deposizione sulla spiaggia	Beach nesting	Chelonioidea	Sea turtle	ok
-Tartarughe	Sesso deciso dalla temperatura	Temperature-set sex		Temperature-dependent sex determination	ok
 Tartarughe	Schiusa	Hatching		Hatching	ok
 Tartarughe	Ritorno alla spiaggia natale	Natal homing		Natal homing	ok
-Tartarughe	Longevità	Longevity	Longevità	Longevity	ok
 Tartarughe	Origine:	Origins			ok
 Tartarughe	Odontochelys	Odontochelys	Odontochelys semitestacea	Odontochelys	ok
 Tartarughe	Proganochelys	Proganochelys	Proganochelys	Proganochelys	ok
 Tartarughe	Archelon	Archelon	Archelon ischyros	Archelon	ok
 Tartarughe	Meiolania	Meiolania	Meiolania	Meiolania	ok
 Tartarughe	Stupendemys	Stupendemys	Stupendemys	Stupendemys	ok
+Tartarughe	Eunotosaurus	Eunotosaurus		Eunotosaurus	ok
 Tartarughe	Minacce e tutela:	Threats and protection			ok
 Tartarughe	Plastica in mare	Plastic in the sea	Inquinamento marino causato dalla plastica	Marine plastic pollution	ok
 Tartarughe	Catture accidentali	Bycatch	Bycatch	Bycatch	ok
 Tartarughe	Commercio illegale	Illegal trade		Wildlife trade	ok
 Tartarughe	Protezione dei nidi	Nest protection	Chelonioidea	Sea turtle	ok
 Tartarughe	Solitario George	Lonesome George	Lonesome George	Lonesome George	ok
+Tartarughe	Altre specie:	Other species			ok
+Tartarughe	Tartarughe scatola	Box turtles	Terrapene	North American box turtle	ok
+Tartarughe	Chelodina	Snake-necked turtles		Chelodina	ok
+Tartarughe	Malaclemys terrapin	Diamondback terrapin	Malaclemys terrapin	Diamondback terrapin	ok
+Tartarughe	Testuggine africana sulcata	African spurred tortoise	Centrochelys sulcata	African spurred tortoise	ok
+Tartarughe	Testudo	Testudo	Testudo (zoologia)	Testudo (genus)	ok
+Tartarughe	Tartaruga dei boschi	Wood turtle		Wood turtle	ok
+Tartarughe	Matamata	Mata mata	Chelus	Chelus	ok
+Tartarughe	Tartaruga naso di porcello	Pig-nosed turtle	Carettochelys insculpta	Pig-nosed turtle	ok
 Coccodrilli	Famiglie:	Families			ok
 Coccodrilli	Crocodilidi	Crocodiles	Crocodylidae	Crocodile	ok
 Coccodrilli	Alligatoridi	Alligators and caimans	Alligatoridae	Alligatoridae	ok
 Coccodrilli	Gavialidi	Gharials	Gavialidae	Gavialidae	ok
+Coccodrilli	Alligatori	Alligators	Alligator (genere)	Alligator	ok
+Coccodrilli	Caimani	Caimans	Caimaninae	Caiman	ok
+Coccodrilli	Crocodili	Crocodilians	Crocodylia	Crocodylia	ok
 Coccodrilli	Specie note:	Well-known species			ok
 Coccodrilli	Coccodrillo del Nilo	Nile crocodile	Crocodylus niloticus	Nile crocodile	ok
 Coccodrilli	Coccodrillo marino	Saltwater crocodile	Crocodylus porosus	Saltwater crocodile	ok
@@ -1269,27 +1438,38 @@ Coccodrilli	Cuore a quattro camere	Four-chambered heart	Cuore	Heart	ok
 Coccodrilli	Membrana nittitante	Nictitating membrane	Membrana nittitante	Nictitating membrane	ok
 Coccodrilli	Palato secondario	Secondary palate		Secondary palate	ok
 Coccodrilli	Recettori della pressione	Pressure receptors	Crocodylia	Crocodylia	ok
-Coccodrilli	Caccia:	Hunting			ok
+Coccodrilli	Caccia e vita:	Hunting and life			ok
 Coccodrilli	Agguato	Ambush	Predatore da imboscata	Ambush predator	ok
 Coccodrilli	Rotazione della morte	Death roll		Death roll	ok
 Coccodrilli	Forza del morso	Bite force		Bite force quotient	ok
 Coccodrilli	Gastroliti	Gastroliths	Gastrolite	Gastrolith	ok
-Coccodrilli	Vita:	Life			ok
 Coccodrilli	Cure materne	Maternal care		Parental care	ok
-Coccodrilli	Nido	Nest	Nido	Nest	ok
 Coccodrilli	Vocalizzazioni	Vocalizations	Comunicazione animale	Animal communication	ok
 Coccodrilli	Sesso deciso dalla temperatura	Temperature-set sex		Temperature-dependent sex determination	ok
 Coccodrilli	Termoregolazione	Thermoregulation	Termoregolazione	Thermoregulation	ok
-Coccodrilli	Antenati:	Ancestors			ok
+Coccodrilli	Antenati e parentela:	Ancestors and kinship			ok
 Coccodrilli	Arcosauri	Archosaurs	Archosauria	Archosaur	ok
 Coccodrilli	Pseudosuchi	Pseudosuchians	Pseudosuchia	Pseudosuchia	ok
 Coccodrilli	Deinosuchus	Deinosuchus	Deinosuchus	Deinosuchus	ok
 Coccodrilli	Sarcosuchus	Sarcosuchus	Sarcosuchus imperator	Sarcosuchus	ok
+Coccodrilli	Rettili	Reptiles	Reptilia	Reptile	ok
+Coccodrilli	Sauropsidi	Sauropsids	Sauropsida	Sauropsida	ok
+Coccodrilli	Sauri	Saurians	Sauria	Sauria	ok
+Coccodrilli	Arcosauromorfi	Archosauromorphs	Archosauromorpha	Archosauromorpha	ok
 Coccodrilli	Con l'uomo:	With people			ok
 Coccodrilli	Sobek	Sobek	Sobek	Sobek	ok
 Coccodrilli	Allevamento per la pelle	Skin farming		Crocodile farm	ok
 Coccodrilli	Attacchi all'uomo	Attacks on humans		Crocodile attack	ok
 Coccodrilli	Conservazione	Conservation	Biologia della conservazione	Conservation biology	ok
+Coccodrilli	Altre specie:	Other species			ok
+Coccodrilli	Caimano nano di Cuvier	Cuvier's dwarf caiman	Paleosuchus palpebrosus	Cuvier's dwarf caiman	ok
+Coccodrilli	Coccodrillo nano	Dwarf crocodile	Osteolaemus tetraspis	Dwarf crocodile	ok
+Coccodrilli	Coccodrillo australiano d'acqua dolce	Freshwater crocodile	Crocodylus johnsoni	Freshwater crocodile	ok
+Coccodrilli	Coccodrillo palustre	Mugger crocodile	Crocodylus palustris	Mugger crocodile	ok
+Coccodrilli	Coccodrillo americano	American crocodile	Crocodylus acutus	American crocodile	ok
+Coccodrilli	Coccodrillo cubano	Cuban crocodile	Crocodylus rhombifer	Cuban crocodile	ok
+Coccodrilli	Coccodrillo dell'Orinoco	Orinoco crocodile	Crocodylus intermedius	Orinoco crocodile	ok
+Coccodrilli	Coccodrillo siamese	Siamese crocodile	Crocodylus siamensis	Siamese crocodile	ok
 Uccelli	Gruppi:	Groups			ok
 Uccelli	Passeriformi	Passerines	Passeriformes	Passerine	ok
 Uccelli	Galliformi	Gamebirds	Galliformes	Galliformes	ok
@@ -1319,38 +1499,40 @@ Uccelli	Carena	Keel	Carena (uccelli)	Keel (bird anatomy)	ok
 Uccelli	Ventriglio	Gizzard	Ventriglio	Gizzard	ok
 Uccelli	Uccelli noti:	Well-known birds			ok
 Uccelli	Passero	Sparrow	Passer domesticus	House sparrow	ok
-Uccelli	Merlo	Blackbird	Turdus merula	Common blackbird	ok
-Uccelli	Pettirosso	Robin	Erithacus rubecula	European robin	ok
-Uccelli	Usignolo	Nightingale	Luscinia megarhynchos	Common nightingale	ok
 Uccelli	Corvo	Raven	Corvus corax	Common raven	ok
-Uccelli	Gazza	Magpie	Pica pica	Eurasian magpie	ok
-Uccelli	Storno	Starling	Sturnus vulgaris	Common starling	ok
-Uccelli	Colibrì	Hummingbird	Trochilidae	Hummingbird	ok
-Uccelli	Uccelli d'acqua:	Water birds			ok
 Uccelli	Cigno	Swan	Cygnus (zoologia)	Swan	ok
 Uccelli	Anatra	Duck	Anatra	Duck	ok
 Uccelli	Airone	Heron	Ardeidae	Heron	ok
 Uccelli	Fenicottero	Flamingo	Phoenicopteridae	Flamingo	ok
-Uccelli	Pellicano	Pelican	Pelecanus	Pelican	ok
-Uccelli	Gabbiano	Gull	Larinae	Gull	ok
-Uccelli	Albatro	Albatross	Diomedeidae	Albatross	ok
 Uccelli	Gru	Crane	Gruidae	Crane (bird)	ok
-Uccelli	Vita:	Life			ok
-Uccelli	Canto degli uccelli	Birdsong	Vocalizzazione degli uccelli	Bird vocalization	ok
-Uccelli	Corteggiamento	Courtship	Corteggiamento	Courtship	ok
+Uccelli	Aquila	Eagle		Eagle	ok
+Uccelli	Vita e rapporti con l'uomo:	Life and humans			ok
 Uccelli	Nido	Bird nest		Bird nest	ok
 Uccelli	Cova	Incubation	Cova delle uova	Egg incubation	ok
-Uccelli	Imprinting	Imprinting	Imprinting	Imprinting (psychology)	ok
-Uccelli	Stormi	Flocking		Flocking	ok
-Uccelli	Migrazione	Bird migration		Bird migration	ok
 Uccelli	Parassitismo di cova	Brood parasitism	Parassitismo di cova	Brood parasitism	ok
-Uccelli	Con l'uomo:	With people			ok
+Uccelli	Canto degli uccelli	Birdsong	Vocalizzazione degli uccelli	Bird vocalization	ok
+Uccelli	Stormi	Flocking		Flocking	ok
 Uccelli	Birdwatching	Birdwatching	Osservazione degli uccelli	Birdwatching	ok
-Uccelli	Inanellamento	Bird ringing	Inanellamento	Bird ringing	ok
 Uccelli	Pollame	Poultry	Pollame	Poultry	ok
 Uccelli	Piccione viaggiatore	Homing pigeon	Piccione viaggiatore	Homing pigeon	ok
-Uccelli	Guano	Guano	Guano	Guano	ok
-Uccelli	Falconeria	Falconry	Falconeria	Falconry	ok
+Uccelli	Altri gruppi:	Other groups			ok
+Uccelli	Paleognati	Palaeognaths	Palaeognathae	Palaeognathae	ok
+Uccelli	Galloanseri	Fowl	Galloanserae	Fowl	ok
+Uccelli	Gruiformi	Gruiforms	Gruiformes	Gruiformes	ok
+Uccelli	Svassi	Grebes	Podicipedidae	Grebe	ok
+Uccelli	Uccelli topo	Mousebirds	Coliidae	Mousebird	ok
+Uccelli	Grandule	Sandgrouse	Pteroclidae	Sandgrouse	ok
+Uccelli	Mesitornitidi	Mesites	Mesitornithidae	Mesite	ok
+Uccelli	Seriema	Seriemas	Cariamidae	Seriema	ok
+Uccelli	Famiglie isolate:	Isolated families			ok
+Uccelli	Kagu	Kagu	Rhynochetos jubatus	Kagu	ok
+Uccelli	Eurypyga helias	Sunbittern	Eurypyga helias	Sunbittern	ok
+Uccelli	Fetonti	Tropicbirds	Phaethon	Tropicbird	ok
+Uccelli	Leptosomo	Cuckoo-roller	Leptosomus discolor	Cuckoo-roller	ok
+Uccelli	Egoteli	Owlet-nightjars		Owlet-nightjar	ok
+Uccelli	Emiprocnidi	Treeswifts		Treeswift	ok
+Uccelli	Anhimidi	Screamers	Anhimidae	Screamer	ok
+Uccelli	Aramus guarauna	Limpkin	Aramus guarauna	Limpkin	ok
 Uccelli canori	Corvi e averle:	Crows and shrikes			ok
 Uccelli canori	Corvidi	Corvids	Corvidae	Corvidae	ok
 Uccelli canori	Corvo imperiale	Common raven	Corvus corax	Common raven	ok
@@ -1395,6 +1577,7 @@ Uccelli canori	Parulidi	New World warblers	Parulidae	New World warbler	ok
 Uccelli canori	Mimidi	Mockingbirds		Mockingbird	ok
 Uccelli canori	Tanagre	Tanager	Thraupidae	Tanager	ok
 Uccelli canori	Vireonidi	Vireo	Vireonidae	Vireo	ok
+Uccelli canori	Mimo poliglotta	Northern mockingbird	Mimus polyglottos	Northern mockingbird	ok
 Uccelli canori	Canori di Africa Asia e Oceania:	African and Australasian songbirds			ok
 Uccelli canori	Uccelli del paradiso	Birds-of-paradise	Paradisaeidae	Bird-of-paradise	ok
 Uccelli canori	Uccelli lira	Lyrebirds	Menura	Lyrebird	ok
@@ -1404,12 +1587,15 @@ Uccelli canori	Bulbul	Bulbuls	Pycnonotidae	Bulbul	ok
 Uccelli canori	Tessitori	Weavers	Ploceidae	Ploceidae	ok
 Uccelli canori	Rigogoli	Old World oriole	Oriolidae	Old World oriole	ok
 Uccelli canori	Drongo	Drongo	Dicrurus	Drongo	ok
-Uccelli canori	Canto:	Song			ok
-Uccelli canori	Siringe	Syrinx	Siringe	Syrinx (bird anatomy)	ok
-Uccelli canori	Apprendimento del canto	Song learning		Vocal learning	ok
-Uccelli canori	Dialetti	Dialects	Vocalizzazione degli uccelli	Bird vocalization	ok
-Uccelli canori	Coro dell'alba	Dawn chorus		Dawn chorus (birds)	ok
-Uccelli canori	Difesa del territorio	Territorial defence	Territorio (biologia)	Territory (animal)	ok
+Uccelli canori	Altri piccoli canori:	Other small songbirds			ok
+Uccelli canori	Regoli	Kinglets		Kinglet	ok
+Uccelli canori	Prunelle	Accentors	Prunella (zoologia)	Accentor	ok
+Uccelli canori	Ballerine	Wagtails	Motacilla	Wagtail	ok
+Uccelli canori	Pispole	Pipits	Anthus	Pipit	ok
+Uccelli canori	Picchi muratori	Nuthatches	Sitta	Nuthatch	ok
+Uccelli canori	Picchio muraiolo	Wallcreeper	Tichodroma muraria	Wallcreeper	ok
+Uccelli canori	Pendolini	Penduline tits	Remizidae	Penduline tit	ok
+Uccelli canori	Beccofrusoni	Waxwings	Bombycilla	Waxwing	ok
 Uccelli acquatici	Anatre e cigni:	Ducks and swans			ok
 Uccelli acquatici	Germano reale	Mallard	Anas platyrhynchos	Mallard	ok
 Uccelli acquatici	Alzavola	Eurasian teal	Anas crecca	Eurasian teal	ok
@@ -1436,6 +1622,7 @@ Uccelli acquatici	Gallinella d'acqua	Common moorhen	Gallinula chloropus	Common m
 Uccelli acquatici	Pollo sultano	Western swamphen	Porphyrio porphyrio	Western swamphen	ok
 Uccelli acquatici	Gru coronata grigia	Grey crowned crane	Balearica regulorum	Grey crowned crane	ok
 Uccelli acquatici	Damigella di Numidia	Demoiselle crane	Grus virgo	Demoiselle crane	ok
+Uccelli acquatici	Trombettieri	Trumpeters	Psophia	Psophia	ok
 Uccelli acquatici	Limicoli:	Shorebirds			ok
 Uccelli acquatici	Scolopacidi	Sandpipers	Scolopacidae	Sandpiper	ok
 Uccelli acquatici	Beccaccia	Eurasian woodcock	Scolopax rusticola	Eurasian woodcock	ok
@@ -1462,12 +1649,15 @@ Uccelli acquatici	Pellicani	Pelicans	Pelecanus	Pelican	ok
 Uccelli acquatici	Strolaghe	Loons	Gavia (zoologia)	Loon	ok
 Uccelli acquatici	Svasso maggiore	Great crested grebe	Podiceps cristatus	Great crested grebe	ok
 Uccelli acquatici	Marangone dal ciuffo	European shag	Phalacrocorax aristotelis	European shag	ok
-Uccelli acquatici	Adattamenti:	Adaptations			ok
-Uccelli acquatici	Zampe palmate	Webbed feet		Webbed foot	ok
-Uccelli acquatici	Ghiandola dell'uropigio	Preen gland	Uropigio	Uropygial gland	ok
-Uccelli acquatici	Ghiandola del sale	Salt gland	Ghiandole del sale	Salt gland	ok
-Uccelli acquatici	Becco filtratore	Filter-feeding bill	Organismo filtratore	Filter feeder	ok
-Uccelli acquatici	Nidificazione in colonie	Colonial nesting		Bird colony	ok
+Uccelli acquatici	Altre anatre e oche:	Other ducks and geese			ok
+Uccelli acquatici	Codone	Northern pintail	Anas acuta	Northern pintail	ok
+Uccelli acquatici	Mestolone	Northern shoveler	Spatula clypeata	Northern shoveler	ok
+Uccelli acquatici	Moretta codona	Long-tailed duck	Clangula hyemalis	Long-tailed duck	ok
+Uccelli acquatici	Smerghi	Mergansers	Mergus	Mergus	ok
+Uccelli acquatici	Volpoche	Shelducks	Tadorna	Tadorna	ok
+Uccelli acquatici	Dendrocigne	Whistling ducks	Dendrocygna	Whistling duck	ok
+Uccelli acquatici	Oca delle nevi	Snow goose	Anser caerulescens	Snow goose	ok
+Uccelli acquatici	Anatra muta	Muscovy duck	Cairina moschata	Muscovy duck	ok
 Uccelli terrestri	Volatili domestici:	Domestic fowl			ok
 Uccelli terrestri	Pollo	Chicken	Gallus gallus domesticus	Chicken	ok
 Uccelli terrestri	Tacchino	Domestic turkey		Domestic turkey	ok
@@ -1475,6 +1665,8 @@ Uccelli terrestri	Faraona	Guinea fowl	Numididae	Guinea fowl	ok
 Uccelli terrestri	Pavone	Peafowl		Peafowl	ok
 Uccelli terrestri	Gallo rosso della giungla	Red junglefowl	Gallus gallus	Red junglefowl	ok
 Uccelli terrestri	Tortora domestica	Barbary dove		Barbary dove	ok
+Uccelli terrestri	Quaglia domestica	Domesticated quail		Domesticated quail	ok
+Uccelli terrestri	Piccione di città	Feral pigeon		Feral pigeon	ok
 Uccelli terrestri	Selvaggina di penna:	Game birds			ok
 Uccelli terrestri	Fagiano comune	Common pheasant	Phasianus colchicus	Common pheasant	ok
 Uccelli terrestri	Quaglia comune	Common quail	Coturnix coturnix	Common quail	ok
@@ -1500,6 +1692,8 @@ Uccelli terrestri	Torcicollo	Eurasian wryneck	Jynx torquilla	Eurasian wryneck	ok
 Uccelli terrestri	Tucani	Toucans	Ramphastidae	Toucan	ok
 Uccelli terrestri	Indicatori	Honeyguides	Indicatoridae	Honeyguide	ok
 Uccelli terrestri	Giacamar	Jacamar	Galbulidae	Jacamar	ok
+Uccelli terrestri	Barbuti africani	African barbets	Lybiidae	Lybiidae	ok
+Uccelli terrestri	Barbuti asiatici	Asian barbets	Megalaimidae	Megalaimidae	ok
 Uccelli terrestri	Martin pescatori e upupe:	Kingfishers and hoopoes			ok
 Uccelli terrestri	Martin pescatore	Common kingfisher	Alcedo atthis	Common kingfisher	ok
 Uccelli terrestri	Kookaburra	Kookaburra	Dacelo	Kookaburra	ok
@@ -1517,6 +1711,7 @@ Uccelli terrestri	Succiacapre	European nightjar	Caprimulgus europaeus	European n
 Uccelli terrestri	Guaciaro	Oilbird	Steatornis caripensis	Oilbird	ok
 Uccelli terrestri	Nittibi	Potoo		Potoo	ok
 Uccelli terrestri	Podargi	Frogmouth	Podargidae	Frogmouth	ok
+Uccelli terrestri	Salangane	Swiftlets		Swiftlet	ok
 Uccelli terrestri	Suboscini:	Suboscines			ok
 Uccelli terrestri	Tiranni	Tyrant flycatchers	Tyrannidae	Tyrant flycatcher	ok
 Uccelli terrestri	Formicari	Antbirds	Thamnophilidae	Antbird	ok
@@ -1525,6 +1720,7 @@ Uccelli terrestri	Pitte	Pittas	Pittidae	Pitta	ok
 Uccelli terrestri	Cotinga	Cotinga	Cotingidae	Cotinga	ok
 Uccelli terrestri	Galletto di roccia	Cock-of-the-rock	Rupicola (zoologia)	Cock-of-the-rock	ok
 Uccelli terrestri	Manachini	Manakin	Pipridae	Manakin	ok
+Uccelli terrestri	Acantisittidi	New Zealand wrens	Acanthisittidae	New Zealand wren	ok
 Rapaci	Diurni:	Diurnal raptors			ok
 Rapaci	Aquila reale	Golden eagle	Aquila chrysaetos	Golden eagle	ok
 Rapaci	Falco pellegrino	Peregrine falcon	Falco peregrinus	Peregrine falcon	ok
@@ -1560,19 +1756,16 @@ Rapaci	Aquila di mare di Steller	Steller's sea eagle	Haliaeetus pelagicus	Stelle
 Rapaci	Aquila di Haast	Haast's eagle	Harpagornis moorei	Haast's eagle	ok
 Rapaci	Aquila delle steppe	Steppe eagle	Aquila nipalensis	Steppe eagle	ok
 Rapaci	Aquila cuneata	Wedge-tailed eagle	Aquila audax	Wedge-tailed eagle	ok
-Rapaci	Adattamenti:	Adaptations			ok
-Rapaci	Artigli	Talons	Artiglio	Claw	ok
+Rapaci	Aquila marziale	Martial eagle	Polemaetus bellicosus	Martial eagle	ok
+Rapaci	Adattamenti e caccia:	Adaptations and hunting			ok
 Rapaci	Becco adunco	Hooked beak	Becco	Beak	ok
 Rapaci	Vista acuta	Sharp eyesight		Bird vision	ok
 Rapaci	Volo silenzioso	Silent flight	Strigiformes	Owl	ok
 Rapaci	Udito asimmetrico	Asymmetric hearing	Strigiformes	Owl	ok
 Rapaci	Disco facciale	Facial disc		Facial disc	ok
-Rapaci	Caccia:	Hunting			ok
 Rapaci	Picchiata	Stoop	Falco peregrinus	Peregrine falcon	ok
 Rapaci	Spirito santo	Hovering	Gheppio	Kestrel	ok
-Rapaci	Volo in termica	Thermal soaring		Lift (soaring)	ok
 Rapaci	Borre	Pellets	Borra (biologia)	Pellet (ornithology)	ok
-Rapaci	Necrofagia	Scavenging	Spazzino (zoologia)	Scavenger	ok
 Rapaci	Con l'uomo:	With people			ok
 Rapaci	Falconeria	Falconry	Falconeria	Falconry	ok
 Rapaci	Avvelenamento da DDT	DDT poisoning	DDT (insetticida)	DDT	ok
@@ -1580,6 +1773,15 @@ Rapaci	Centri di recupero	Rescue centres		Wildlife rehabilitation	ok
 Rapaci	Reintroduzione	Species reintroduction	Reintroduzione	Species reintroduction	ok
 Rapaci	Diclofenac e avvoltoi	Diclofenac and vultures		Indian vulture crisis	ok
 Rapaci	Aquila come simbolo	Eagle as a symbol	Aquila (araldica)	Eagle (heraldry)	ok
+Rapaci	Altri rapaci:	Other raptors			ok
+Rapaci	Girfalco	Gyrfalcon	Falco rusticolus	Gyrfalcon	ok
+Rapaci	Caracara crestato	Crested caracara	Caracara plancus	Crested caracara	ok
+Rapaci	Falco giocoliere	Bateleur	Terathopius ecaudatus	Bateleur	ok
+Rapaci	Falco pecchiaiolo	European honey buzzard	Pernis apivorus	European honey buzzard	ok
+Rapaci	Elanini	Elanine kites	Elaninae	Elaninae	ok
+Rapaci	Aquile di mare	Sea eagles		Sea eagle	ok
+Rapaci	Falchi	Falcons	Falco	Falcon	ok
+Rapaci	Avvoltoi del Vecchio Mondo	Old World vultures		Old World vulture	ok
 Pinguini	Pinguini dei mari antartici:	Antarctic penguins			ok
 Pinguini	Pinguino imperatore	Emperor penguin	Aptenodytes forsteri	Emperor penguin	ok
 Pinguini	Pinguino reale	King penguin	Aptenodytes patagonicus	King penguin	ok
@@ -1604,8 +1806,11 @@ Pinguini	Ossa compatte	Solid bones	Spheniscidae	Penguin	ok
 Pinguini	Strato di grasso	Fat layer	Grasso di balena	Blubber	ok
 Pinguini	Penne impermeabili	Waterproof feathers		Preening	ok
 Pinguini	Scambio di calore in controcorrente	Countercurrent heat exchange	Scambio in controcorrente	Countercurrent exchange	ok
+Pinguini	Ghiandola del sale	Salt gland	Ghiandole del sale	Salt gland	ok
+Pinguini	Ghiandola dell'uropigio	Preen gland	Uropigio	Uropygial gland	ok
 Pinguini	Vita:	Life			ok
 Pinguini	Colonie	Colonies		Bird colony	ok
+Pinguini	Nidificazione in colonie	Colonial nesting		Bird colony	ok
 Pinguini	Cova sulle zampe	Incubation on the feet	Aptenodytes forsteri	Emperor penguin	ok
 Pinguini	Asili di pulcini	Chick crèches		Crèche (zoology)	ok
 Pinguini	Immersioni	Diving	Spheniscidae	Penguin	ok
@@ -1616,11 +1821,18 @@ Pinguini	Riduzione del ghiaccio marino	Sea ice loss	Declino del ghiaccio marino 
 Pinguini	Pesca del krill	Krill fishing		Krill fishery	ok
 Pinguini	Petrolio in mare	Oil spills	Disastro petrolifero	Oil spill	ok
 Pinguini	Foca leopardo	Leopard seal	Hydrurga leptonyx	Leopard seal	ok
+Pinguini	Pinguini fossili:	Fossil penguins			ok
+Pinguini	Inkayacu	Inkayacu	Inkayacu	Inkayacu	ok
+Pinguini	Waimanu	Waimanu	Waimanu	Waimanu	ok
+Pinguini	Palaeeudyptes	Palaeeudyptes	Palaeeudyptes	Palaeeudyptes	ok
+Pinguini	Anthropornis	Anthropornis	Anthropornis	Anthropornis	ok
+Pinguini	Kumimanu	Kumimanu		Kumimanu	ok
 Pappagalli	Famiglie:	Families			ok
 Pappagalli	Psittacidi	True parrots	Psittacidae	Psittacidae	ok
 Pappagalli	Cacatuidi	Cockatoos	Cacatuidae	Cockatoo	ok
 Pappagalli	Psittaculidi	Old World parrots	Psittaculidae	Psittaculidae	ok
 Pappagalli	Strigopidi	New Zealand parrots	Strigopidae	New Zealand parrot	ok
+Pappagalli	Psittacoidei	True parrots		True parrot	ok
 Pappagalli	Specie note:	Well-known species			ok
 Pappagalli	Ara scarlatta	Scarlet macaw	Ara macao	Scarlet macaw	ok
 Pappagalli	Ara giacinto	Hyacinth macaw	Anodorhynchus hyacinthinus	Hyacinth macaw	ok
@@ -1638,12 +1850,12 @@ Pappagalli	Parrocchetto dal collare	Rose-ringed parakeet	Psittacula krameri	Rose
 Pappagalli	Conuri	Conures		Conure	ok
 Pappagalli	Roselle	Rosella	Platycercus	Rosella	ok
 Pappagalli	Lorichetto arcobaleno	Rainbow lorikeet	Trichoglossus moluccanus	Rainbow lorikeet	ok
-Pappagalli	Struttura:	Structure			ok
+Pappagalli	Are	Macaws	Ara (zoologia)	Ara (bird)	ok
+Pappagalli	Struttura e intelligenza:	Structure and intelligence			ok
 Pappagalli	Becco ricurvo	Curved beak	Becco	Beak	ok
 Pappagalli	Zampe zigodattili	Zygodactyl feet		Dactyly	ok
 Pappagalli	Lingua carnosa	Fleshy tongue	Psittaciformes	Parrot	ok
 Pappagalli	Colori da psittacofulvine	Psittacofulvin colours		Psittacofulvin	ok
-Pappagalli	Intelligenza:	Intelligence			ok
 Pappagalli	Imitazione della voce	Vocal mimicry		Talking bird	ok
 Pappagalli	Uso di strumenti	Tool use	Utilizzo di strumenti da parte di non umani	Tool use by non-human animals	ok
 Pappagalli	Soluzione di problemi	Problem solving		Bird intelligence	ok
@@ -1661,6 +1873,14 @@ Pappagalli	Ara di Spix	Spix's macaw	Cyanopsitta spixii	Spix's macaw	ok
 Pappagalli	Parrocchetto della Carolina	Carolina parakeet	Conuropsis carolinensis	Carolina parakeet	ok
 Pappagalli	Popolazioni in città	Urban populations		Feral parrot	ok
 Pappagalli	Psittacosi	Psittacosis	Psittacosi	Psittacosis	ok
+Pappagalli	Altre specie:	Other species			ok
+Pappagalli	Cacatua gang-gang	Gang-gang cockatoo	Callocephalon fimbriatum	Gang-gang cockatoo	ok
+Pappagalli	Parrocchetti	Parakeets		Parakeet	ok
+Pappagalli	Ara gialloblù	Blue-and-yellow macaw	Ara ararauna	Blue-and-yellow macaw	ok
+Pappagalli	Parrocchetto monaco	Monk parakeet	Myiopsitta monachus	Monk parakeet	ok
+Pappagalli	Kaka	Kaka	Nestor meridionalis	Kākā	ok
+Pappagalli	Cacatua delle palme	Palm cockatoo	Probosciger aterrimus	Palm cockatoo	ok
+Pappagalli	Cacatua rosato	Galah	Eolophus roseicapilla	Galah	ok
 Monotremi	Specie:	Species			ok
 Monotremi	Ornitorinco	Platypus	Ornithorhynchus anatinus	Platypus	ok
 Monotremi	Echidna istrice	Short-beaked echidna	Tachyglossus aculeatus	Short-beaked echidna	ok
@@ -1694,6 +1914,15 @@ Monotremi	Steropodon	Steropodon		Steropodon	ok
 Monotremi	Obdurodon	Obdurodon	Obdurodon	Obdurodon	ok
 Monotremi	Teinolophos	Teinolophos		Teinolophos	ok
 Monotremi	Dibattito sull'ornitorinco	Platypus debate	Ornithorhynchus anatinus	Platypus	ok
+Monotremi	Posto tra i mammiferi:	Place among mammals			ok
+Monotremi	Mammiferi	Mammals	Mammalia	Mammal	ok
+Monotremi	Prototeri	Prototherians	Prototheria	Prototheria	ok
+Monotremi	Teri	Therians	Theria	Theria	ok
+Monotremi	Euteri	Eutherians	Eutheria	Eutheria	ok
+Monotremi	Placentati	Placental mammals		Placentalia	ok
+Monotremi	Afroteri	Afrotherians	Afrotheria	Afrotheria	ok
+Monotremi	Laurasiateri	Laurasiatherians	Laurasiatheria	Laurasiatheria	ok
+Monotremi	Euarcontogliri	Euarchontoglires	Euarchontoglires	Euarchontoglires	ok
 Marsupiali	Gruppi:	Groups			ok
 Marsupiali	Diprotodonti	Diprotodonts	Diprotodontia	Diprotodontia	ok
 Marsupiali	Dasiuromorfi	Dasyuromorphs	Dasyuromorphia	Dasyuromorphia	ok
@@ -1702,6 +1931,7 @@ Marsupiali	Didelfimorfi	Opossums	Didelphidae	Opossum	ok
 Marsupiali	Notorittemorfi	Marsupial moles	Notoryctes	Marsupial mole	ok
 Marsupiali	Paucitubercolati	Shrew opossums	Paucituberculata	Paucituberculata	ok
 Marsupiali	Falangeriformi	Phalangeriformes	Phalangeriformes	Phalangeriformes	ok
+Marsupiali	Vombatiformi	Vombatiforms	Vombatiformes	Vombatiformes	ok
 Marsupiali	Australiani:	Australian species			ok
 Marsupiali	Canguro rosso	Red kangaroo	Osphranter rufus	Red kangaroo	ok
 Marsupiali	Wallaby	Wallaby	Wallaby	Wallaby	ok
@@ -1711,18 +1941,20 @@ Marsupiali	Diavolo della Tasmania	Tasmanian devil	Sarcophilus harrisii	Tasmanian
 Marsupiali	Quokka	Quokka	Setonix brachyurus	Quokka	ok
 Marsupiali	Petauro dello zucchero	Sugar glider	Petaurus breviceps	Sugar glider	ok
 Marsupiali	Numbat	Numbat	Myrmecobius fasciatus	Numbat	ok
-Marsupiali	Americani:	American species			ok
+Marsupiali	Altre specie:	Other species			ok
 Marsupiali	Opossum della Virginia	Virginia opossum	Didelphis virginiana	Virginia opossum	ok
 Marsupiali	Monito del monte	Monito del monte		Monito del monte	ok
 Marsupiali	Opossum acquatico	Water opossum	Chironectes minimus	Water opossum	ok
 Marsupiali	Opossum topo	Mouse opossums		Marmosa	ok
-Marsupiali	Struttura:	Structure			ok
+Marsupiali	Quoll	Quolls	Dasyurus	Quoll	ok
+Marsupiali	Bandicoot	Bandicoots	Bandicoot	Bandicoot	ok
+Marsupiali	Bilby	Bilbies	Macrotis	Macrotis	ok
+Marsupiali	Tricosuro volpino	Common brushtail possum	Trichosurus vulpecula	Common brushtail possum	ok
+Marsupiali	Struttura e riproduzione:	Structure and reproduction			ok
 Marsupiali	Marsupio	Pouch	Marsupio (marsupiali)	Pouch (marsupial)	ok
 Marsupiali	Ossa epipubiche	Epipubic bones	Ossa epipubiche	Epipubic bone	ok
 Marsupiali	Doppia vagina	Double vagina	Metatheria	Marsupial	ok
-Marsupiali	Coda prensile	Prehensile tail		Prehensile tail	ok
 Marsupiali	Zampe da salto	Hopping legs	Macropodidae	Macropodidae	ok
-Marsupiali	Riproduzione:	Reproduction			ok
 Marsupiali	Gestazione breve	Short gestation	Metatheria	Marsupial	ok
 Marsupiali	Sviluppo nel marsupio	Development in the pouch	Marsupio (marsupiali)	Pouch (marsupial)	ok
 Marsupiali	Diapausa embrionale	Embryonic diapause		Embryonic diapause	ok
@@ -1734,12 +1966,23 @@ Marsupiali	Leone marsupiale	Marsupial lion	Thylacoleo	Thylacoleo	ok
 Marsupiali	Procoptodon	Procoptodon	Procoptodon	Procoptodon	ok
 Marsupiali	Stenuro	Sthenurus		Sthenurus	ok
 Marsupiali	Tilacosmilo	Thylacosmilus	Thylacosmilus	Thylacosmilus	ok
+Marsupiali	Didelphodon	Didelphodon	Didelphodon	Didelphodon	ok
+Marsupiali	Sparassodonti	Sparassodonts	Sparassodonta	Sparassodonta	ok
 Marsupiali	Storia e tutela:	History and protection			ok
 Marsupiali	Gondwana	Gondwana	Gondwana	Gondwana	ok
 Marsupiali	Convergenza evolutiva	Convergent evolution	Convergenza evolutiva	Convergent evolution	ok
 Marsupiali	Tumore facciale del diavolo	Devil facial tumour disease	Tumore facciale del diavolo	Devil facial tumour disease	ok
 Marsupiali	Clamidia dei koala	Koala chlamydia		Chlamydia pecorum	ok
 Marsupiali	Predatori introdotti	Introduced predators	Specie naturalizzata	Introduced species	ok
+Marsupiali	Canguri e wallaby:	Kangaroos and wallabies			ok
+Marsupiali	Canguri	Kangaroos		Kangaroo	ok
+Marsupiali	Canguro grigio orientale	Eastern grey kangaroo	Macropus giganteus	Eastern grey kangaroo	ok
+Marsupiali	Canguro grigio occidentale	Western grey kangaroo	Macropus fuliginosus	Western grey kangaroo	ok
+Marsupiali	Petrogale	Rock-wallabies	Petrogale	Rock-wallaby	ok
+Marsupiali	Wallaroo	Wallaroos		Wallaroo	ok
+Marsupiali	Canguri arboricoli	Tree-kangaroos	Dendrolagus	Tree-kangaroo	ok
+Marsupiali	Potoroo	Potoroos	Potorous	Potoroo	ok
+Marsupiali	Pademelon	Pademelons	Thylogale	Pademelon	ok
 Insettivori e sdentati	Insettivori:	Insectivores			ok
 Insettivori e sdentati	Riccio europeo	European hedgehog	Erinaceus europaeus	European hedgehog	ok
 Insettivori e sdentati	Talpa europea	European mole	Talpa europaea	European mole	ok
@@ -1756,6 +1999,8 @@ Insettivori e sdentati	Formichiere gigante	Giant anteater	Myrmecophaga tridactyl
 Insettivori e sdentati	Tamandua	Tamandua	Tamandua	Tamandua	ok
 Insettivori e sdentati	Armadillo a nove fasce	Nine-banded armadillo	Dasypus novemcinctus	Nine-banded armadillo	ok
 Insettivori e sdentati	Armadillo gigante	Giant armadillo	Priodontes maximus	Giant armadillo	ok
+Insettivori e sdentati	Formichieri	Anteaters	Vermilingua	Anteater	ok
+Insettivori e sdentati	Armadilli	Armadillos		Armadillo	ok
 Insettivori e sdentati	Pangolini e oritteropi:	Pangolins and aardvarks			ok
 Insettivori e sdentati	Pangolino gigante	Giant pangolin	Manis gigantea	Giant pangolin	ok
 Insettivori e sdentati	Pangolino cinese	Chinese pangolin	Manis pentadactyla	Chinese pangolin	ok
@@ -1775,6 +2020,15 @@ Insettivori e sdentati	Conservazione:	Conservation			ok
 Insettivori e sdentati	Traffico di pangolini	Pangolin trade		Pangolin trade	ok
 Insettivori e sdentati	Riccio nei giardini	Garden hedgehogs	Erinaceinae	Hedgehog	ok
 Insettivori e sdentati	Specie minacciata	Threatened species	Specie a rischio	Threatened species	ok
+Insettivori e sdentati	Gruppi:	Groups			ok
+Insettivori e sdentati	Folidoti	Pangolins	Pholidota (zoologia)	Pangolin	ok
+Insettivori e sdentati	Tupaie	Treeshrews	Scandentia	Treeshrew	ok
+Insettivori e sdentati	Erinaceidi	Hedgehogs and gymnures	Erinaceidae	Erinaceidae	ok
+Insettivori e sdentati	Soricidi	Shrews	Soricidae	Shrew	ok
+Insettivori e sdentati	Eulipotifli	Eulipotyphlans	Eulipotyphla	Eulipotyphla	ok
+Insettivori e sdentati	Xenartri	Xenarthrans	Xenarthra	Xenarthra	ok
+Insettivori e sdentati	Cingolati	Cingulates	Cingulata	Cingulata	ok
+Insettivori e sdentati	Talpidi	Talpids	Talpidae	Talpidae	ok
 Carnivori	Famiglie:	Families			ok
 Carnivori	Felidi	Cats	Felidae	Felidae	ok
 Carnivori	Canidi	Dogs	Canidae	Canidae	ok
@@ -1799,9 +2053,9 @@ Carnivori	Foca monaca	Monk seal	Monachus	Monk seal	ok
 Carnivori	Otaria della California	California sea lion	Zalophus californianus	California sea lion	ok
 Carnivori	Tricheco	Walrus	Odobenus rosmarus	Walrus	ok
 Carnivori	Elefante marino	Elephant seal	Mirounga	Elephant seal	ok
-Carnivori	Foca leopardo	Leopard seal	Hydrurga leptonyx	Leopard seal	ok
 Carnivori	Otaridi	Eared seals	Otariidae	Eared seal	ok
 Carnivori	Focidi	True seals	Phocidae	Earless seal	ok
+Carnivori	Arctocefalini	Fur seals	Arctocephalinae	Fur seal	ok
 Carnivori	Altri carnivori:	Other carnivores			ok
 Carnivori	Iena macchiata	Spotted hyena	Crocuta crocuta	Spotted hyena	ok
 Carnivori	Suricato	Meerkat	Suricata suricatta	Meerkat	ok
@@ -1811,25 +2065,33 @@ Carnivori	Genetta	Genet	Genetta	Genet (animal)	ok
 Carnivori	Puzzola americana	Striped skunk	Mephitis mephitis	Striped skunk	ok
 Carnivori	Panda rosso	Red panda	Ailurus fulgens	Red panda	ok
 Carnivori	Binturong	Binturong	Arctictis binturong	Binturong	ok
-Carnivori	Struttura:	Structure			ok
+Carnivori	Struttura e territorio:	Structure and territory			ok
 Carnivori	Denti ferini	Carnassial teeth	Carnassiali	Carnassial	ok
 Carnivori	Canini	Canine teeth	Canino	Canine tooth	ok
 Carnivori	Artigli	Claws	Artiglio	Claw	ok
 Carnivori	Digitigradi	Digitigrades	Digitigradi	Digitigrade	ok
 Carnivori	Plantigradi	Plantigrades	Plantigradi	Plantigrade	ok
 Carnivori	Ghiandole odorose	Scent glands	Ghiandole odorifere	Scent gland	ok
-Carnivori	Vita:	Life			ok
-Carnivori	Caccia in gruppo	Pack hunting		Pack hunter	ok
 Carnivori	Territorio	Territory	Territorio (biologia)	Territory (animal)	ok
 Carnivori	Marcatura	Scent marking	Territorio (biologia)	Territory (animal)	ok
+Carnivori	Dieta e rapporti con l'uomo:	Diet and humans			ok
 Carnivori	Necrofagia	Scavenging	Spazzino (zoologia)	Scavenger	ok
-Carnivori	Dieta onnivora	Omnivorous diet	Onnivoro	Omnivore	ok
-Carnivori	Con l'uomo:	With people			ok
 Carnivori	Conflitti con gli allevatori	Conflicts with farmers		Human–wildlife conflict	ok
 Carnivori	Commercio di pellicce	Fur trade	Commercio delle pellicce	Fur trade	ok
-Carnivori	Rabbia	Rabies	Rabbia (malattia)	Rabies	ok
 Carnivori	Lotta biologica fallita	Failed biological control		Small Indian mongoose	ok
-Carnivori	Reintroduzione	Species reintroduction	Reintroduzione	Species reintroduction	ok
+Carnivori	Insettivori	Insectivores	Insettivoro	Insectivore	ok
+Carnivori	Ipocarnivori	Hypocarnivores		Hypocarnivore	ok
+Carnivori	Mesocarnivori	Mesocarnivores		Mesocarnivore	ok
+Carnivori	Ipercarnivori	Hypercarnivores	Ipercarnivoro	Hypercarnivore	ok
+Carnivori	Altri mustelidi:	Other mustelids			ok
+Carnivori	Martore	Martens	Martes	Marten	ok
+Carnivori	Tasso del miele	Honey badger	Mellivora capensis	Honey badger	ok
+Carnivori	Tasso americano	American badger	Taxidea taxus	American badger	ok
+Carnivori	Lontra gigante	Giant otter	Pteronura brasiliensis	Giant otter	ok
+Carnivori	Puzzola europea	European polecat	Mustela putorius	European polecat	ok
+Carnivori	Visone europeo	European mink	Mustela lutreola	European mink	ok
+Carnivori	Martora dalla gola gialla	Yellow-throated marten	Martes flavigula	Yellow-throated marten	ok
+Carnivori	Neogale	Neogale	Neogale	Neogale	ok
 Primati	Gruppi:	Groups			ok
 Primati	Lemuri	Lemurs	Lemuroidea	Lemur	ok
 Primati	Lorisidi	Lorises	Lorisidae	Lorisidae	ok
@@ -1857,32 +2119,41 @@ Primati	Scimmia urlatrice	Howler monkey	Alouatta	Howler monkey	ok
 Primati	Uistitì	Marmoset		Marmoset	ok
 Primati	Catta	Ring-tailed lemur	Lemur catta	Ring-tailed lemur	ok
 Primati	Aye-aye	Aye-aye	Daubentonia madagascariensis	Aye-aye	ok
-Primati	Struttura:	Structure			ok
+Primati	Struttura e rapporti con l'uomo:	Structure and humans			ok
 Primati	Pollice opponibile	Opposable thumb	Pollice (dito)	Thumb	ok
 Primati	Visione stereoscopica	Stereoscopic vision		Stereopsis	ok
 Primati	Cervello sviluppato	Large brain	Primates	Primate	ok
 Primati	Unghie piatte	Flat nails	Unghia	Nail (anatomy)	ok
-Primati	Brachiazione	Brachiation	Brachiazione	Brachiation	ok
-Primati	Coda prensile	Prehensile tail		Prehensile tail	ok
-Primati	Vita sociale:	Social life			ok
+Primati	Perdita di habitat	Habitat loss	Distruzione dell'habitat	Habitat destruction	ok
+Primati	Ricerca biomedica	Biomedical research		Animal testing on non-human primates	ok
+Primati	Santuari	Sanctuaries		Animal sanctuary	ok
+Primati	Virus passati all'uomo	Viruses that jumped to humans	Zoonosi	Zoonosis	ok
+Primati	Vita sociale e intelligenza:	Social life and intelligence			ok
 Primati	Spulciamento	Grooming	Tolettatura	Social grooming	ok
 Primati	Gerarchie	Hierarchies	Gerarchia di dominanza (zoologia)	Dominance hierarchy	ok
 Primati	Cure parentali lunghe	Long parental care		Parental care	ok
 Primati	Alleanze	Alliances	Coalizione	Coalition	ok
 Primati	Conflitti tra gruppi	Intergroup conflict	Guerra degli scimpanzé del Gombe	Gombe Chimpanzee War	ok
 Primati	Riconciliazione	Reconciliation	Primates	Primate	ok
-Primati	Intelligenza:	Intelligence			ok
-Primati	Uso di strumenti	Tool use	Utilizzo di strumenti da parte di non umani	Tool use by non-human animals	ok
 Primati	Culture degli scimpanzé	Chimpanzee cultures		Animal culture	ok
 Primati	Linguaggio dei segni insegnato	Taught sign language		Great ape language	ok
-Primati	Autoriconoscimento allo specchio	Mirror self-recognition	Test dello specchio	Mirror test	ok
-Primati	Pulizia delle patate dolci	Sweet potato washing	Macaca fuscata	Japanese macaque	ok
-Primati	Con l'uomo:	With people			ok
-Primati	Bracconaggio	Poaching	Bracconaggio	Poaching	ok
-Primati	Perdita di habitat	Habitat loss	Distruzione dell'habitat	Habitat destruction	ok
-Primati	Ricerca biomedica	Biomedical research		Animal testing on non-human primates	ok
-Primati	Santuari	Sanctuaries		Animal sanctuary	ok
-Primati	Virus passati all'uomo	Viruses that jumped to humans	Zoonosi	Zoonosis	ok
+Primati	Scimmie americane:	American monkeys			ok
+Primati	Leontocebi	Lion tamarins	Leontopithecus	Lion tamarin	ok
+Primati	Uistitì pigmeo	Pygmy marmoset	Cebuella	Pygmy marmoset	ok
+Primati	Scimmie notturne	Night monkeys	Aotus	Night monkey	ok
+Primati	Scimmie scoiattolo	Squirrel monkeys	Saimiri	Squirrel monkey	ok
+Primati	Tamarini	Tamarins	Saguinus	Tamarin	ok
+Primati	Uacari	Uakaris	Cacajao	Uakari	ok
+Primati	Scimmie ragno	Spider monkeys	Ateles	Spider monkey	ok
+Primati	Scimmie africane e asiatiche:	African and Asian monkeys			ok
+Primati	Colobi	Colobus monkeys	Colobus	Colobus	ok
+Primati	Nasica	Proboscis monkey	Nasalis larvatus	Proboscis monkey	ok
+Primati	Semnopithecus	Grey langurs	Semnopithecus	Semnopithecus	ok
+Primati	Amadriade	Hamadryas baboon	Papio hamadryas	Hamadryas baboon	ok
+Primati	Gelada	Gelada	Theropithecus gelada	Gelada	ok
+Primati	Cercopitechi verdi	Green monkeys	Chlorocebus	Chlorocebus	ok
+Primati	Macaco cinomolgo	Crab-eating macaque	Macaca fascicularis	Macaca fascicularis	ok
+Primati	Cercocebi	Mangabeys	Cercocebus	White-eyelid mangabey	ok
 Cetacei	Misticeti:	Baleen whales			ok
 Cetacei	Balenottera azzurra	Blue whale	Balaenoptera musculus	Blue whale	ok
 Cetacei	Megattera	Humpback whale	Megaptera novaeangliae	Humpback whale	ok
@@ -1901,29 +2172,33 @@ Cetacei	Beluga	Beluga	Delphinapterus leucas	Beluga whale	ok
 Cetacei	Narvalo	Narwhal	Monodon monoceros	Narwhal	ok
 Cetacei	Focena	Porpoise	Phocoenidae	Porpoise	ok
 Cetacei	Zifio	Beaked whale	Ziphiidae	Beaked whale	ok
-Cetacei	Delfini di fiume:	River dolphins			ok
+Cetacei	Altri delfini e focene:	Other dolphins and porpoises			ok
 Cetacei	Inia	Amazon river dolphin	Inia geoffrensis	Amazon river dolphin	ok
 Cetacei	Platanista del Gange	Ganges river dolphin	Platanista gangetica	Ganges river dolphin	ok
 Cetacei	Baiji	Baiji	Lipotes vexillifer	Baiji	ok
-Cetacei	Struttura:	Structure			ok
+Cetacei	Globicefali	Pilot whales	Globicephala	Pilot whale	ok
+Cetacei	Grampo	Risso's dolphin	Grampus griseus	Risso's dolphin	ok
+Cetacei	Pseudorca	False killer whale	Pseudorca crassidens	False killer whale	ok
+Cetacei	Focena di Dall	Dall's porpoise	Phocoenoides dalli	Dall's porpoise	ok
+Cetacei	Lissodelfini	Right whale dolphins	Lissodelphis	Right whale dolphin	ok
+Cetacei	Struttura e capacità:	Structure and abilities			ok
 Cetacei	Sfiatatoio	Blowhole	Sfiatatoio	Blowhole (anatomy)	ok
 Cetacei	Fanoni	Baleen	Fanone	Baleen	ok
 Cetacei	Pinna caudale	Tail fluke	Comportamenti di superficie dei cetacei	Cetacean surfacing behaviour	ok
 Cetacei	Melone	Melon	Melone (Odontoceti)	Melon (cetacean)	ok
 Cetacei	Grasso isolante	Blubber	Grasso di balena	Blubber	ok
-Cetacei	Ossa pelviche ridotte	Reduced pelvic bones	Vestigia (biologia)	Vestigiality	ok
-Cetacei	Capacità:	Abilities			ok
-Cetacei	Ecolocalizzazione	Echolocation	Ecolocalizzazione	Animal echolocation	ok
-Cetacei	Canto delle balene	Whale song	Canto delle balene	Whale vocalization	ok
 Cetacei	Immersioni profonde	Deep diving		Physiology of underwater diving	ok
 Cetacei	Sonno con metà cervello	Half-brain sleep		Unihemispheric slow-wave sleep	ok
 Cetacei	Rete di bolle	Bubble-net feeding		Bubble-net feeding	ok
 Cetacei	Origine:	Origins			ok
+Cetacei	Ossa pelviche ridotte	Reduced pelvic bones	Vestigia (biologia)	Vestigiality	ok
 Cetacei	Pakicetus	Pakicetus	Pakicetus	Pakicetus	ok
 Cetacei	Ambulocetus	Ambulocetus	Ambulocetus	Ambulocetus	ok
 Cetacei	Basilosaurus	Basilosaurus	Basilosaurus	Basilosaurus	ok
 Cetacei	Parentela con gli ippopotami	Kinship with hippos	Whippomorpha	Whippomorpha	ok
 Cetacei	Dorudon	Dorudon	Dorudon	Dorudon	ok
+Cetacei	Odobenocetops	Odobenocetops	Odobenocetops	Odobenocetops	ok
+Cetacei	Remingtonocetidi	Remingtonocetids	Remingtonocetidae	Remingtonocetidae	ok
 Cetacei	Con l'uomo:	With people			ok
 Cetacei	Caccia alla balena	Whaling	Caccia alla balena	Whaling	ok
 Cetacei	Moratoria del 1986	1986 moratorium	Commissione internazionale per la caccia alle balene	International Whaling Commission	ok
@@ -1932,6 +2207,13 @@ Cetacei	Spiaggiamento	Stranding	Spiaggiamento di cetacei	Cetacean stranding	ok
 Cetacei	Delfini in cattività	Captive dolphins	Delfinario	Dolphinarium	ok
 Cetacei	Ambra grigia	Ambergris	Ambra grigia	Ambergris	ok
 Cetacei	Vaquita	Vaquita	Phocoena sinus	Vaquita	ok
+Cetacei	Altri odontoceti:	Other toothed whales			ok
+Cetacei	Delfinidi	Oceanic dolphins	Delphinidae	Oceanic dolphin	ok
+Cetacei	Delfini di fiume	River dolphins		River dolphin	ok
+Cetacei	Mesoplodonti	Mesoplodont whales	Mesoplodon	Mesoplodon	ok
+Cetacei	Cogia di De Blainville	Pygmy sperm whale	Kogia breviceps	Pygmy sperm whale	ok
+Cetacei	Cefalorinco di Hector	Hector's dolphin	Cephalorhynchus hectori	Hector's dolphin	ok
+Cetacei	Focene senza pinna	Finless porpoises	Neophocaena	Finless porpoise	ok
 Roditori	Topi e simili:	Mice and relatives			ok
 Roditori	Topo comune	House mouse	Mus musculus	House mouse	ok
 Roditori	Ratto norvegico	Brown rat	Rattus norvegicus	Brown rat	ok
@@ -1959,24 +2241,24 @@ Roditori	Cincillà	Chinchilla	Chinchilla	Chinchilla	ok
 Roditori	Nutria	Coypu	Myocastor coypus	Nutria	ok
 Roditori	Eterocefalo glabro	Naked mole-rat	Heterocephalus glaber	Naked mole-rat	ok
 Roditori	Aguti	Agouti	Dasyprocta	Agouti	ok
-Roditori	Struttura:	Structure			ok
+Roditori	Struttura e vita:	Structure and life			ok
 Roditori	Incisivi a crescita continua	Ever-growing incisors	Rodentia	Rodent	ok
 Roditori	Diastema	Diastema	Diastema	Diastema	ok
 Roditori	Tasche guanciali	Cheek pouches	Tasca guanciale	Cheek pouch	ok
 Roditori	Vibrisse	Whiskers	Vibrissa	Whiskers	ok
 Roditori	Smalto arancione	Orange enamel	Rodentia	Rodent	ok
-Roditori	Vita:	Life			ok
 Roditori	Tane	Burrows	Tana	Burrow	ok
 Roditori	Dighe dei castori	Beaver dams		Beaver dam	ok
-Roditori	Scorte di cibo	Food hoarding		Hoarding (animal behavior)	ok
-Roditori	Letargo	Hibernation	Ibernazione	Hibernation	ok
 Roditori	Cicli di popolazione	Population cycles		Population cycle	ok
-Roditori	Eusocialità	Eusociality	Eusocialità	Eusociality	ok
 Roditori	Parenti vicini:	Close relatives			ok
 Roditori	Lagomorfi	Lagomorphs	Lagomorpha	Lagomorpha	ok
 Roditori	Coniglio	Rabbit	Coniglio	Rabbit	ok
 Roditori	Lepre	Hare	Lepus	Hare	ok
 Roditori	Pica	Pika	Ochotona	Pika	ok
+Roditori	Lepre europea	European hare	Lepus europaeus	European hare	ok
+Roditori	Lepre scarpa da neve	Snowshoe hare	Lepus americanus	Snowshoe hare	ok
+Roditori	Silvilaghi	Cottontail rabbits	Sylvilagus	Cottontail rabbit	ok
+Roditori	Coniglio selvatico europeo	European rabbit	Oryctolagus cuniculus	European rabbit	ok
 Roditori	Con l'uomo:	With people			ok
 Roditori	Animali da laboratorio	Laboratory animals	Ratto da laboratorio	Laboratory rat	ok
 Roditori	Peste	Plague	Peste	Plague (disease)	ok
@@ -1984,6 +2266,15 @@ Roditori	Leptospirosi	Leptospirosis	Leptospirosi	Leptospirosis	ok
 Roditori	Danni ai raccolti	Crop damage	Rodentia	Rodent	ok
 Roditori	Animali da compagnia	Pets	Animale da compagnia	Pet	ok
 Roditori	Specie invasive	Invasive species	Specie alloctona	Invasive species	ok
+Roditori	Scavatori e saltatori:	Burrowers and jumpers			ok
+Roditori	Batiergidi	Blesmols	Bathyergidae	Blesmol	ok
+Roditori	Geomiidi	Gophers	Geomyidae	Gopher	ok
+Roditori	Dipodidi	Jerboas	Dipodidae	Jerboa	ok
+Roditori	Lepri saltatrici	Springhares	Pedetes	Pedetes	ok
+Roditori	Spalax	Blind mole-rats	Spalax	Spalax	ok
+Roditori	Citelli	Ground squirrels	Spermophilus	Spermophilus	ok
+Roditori	Degu	Common degu	Octodon degus	Common degu	ok
+Roditori	Viscacce	Viscachas		Viscacha	ok
 Felini	Grandi felini:	Big cats			ok
 Felini	Leone	Lion	Panthera leo	Lion	ok
 Felini	Tigre	Tiger	Panthera tigris	Tiger	ok
@@ -2002,25 +2293,22 @@ Felini	Caracal	Caracal	Caracal caracal	Caracal	ok
 Felini	Servalo	Serval	Leptailurus serval	Serval	ok
 Felini	Ocelot	Ocelot	Leopardus pardalis	Ocelot	ok
 Felini	Manul	Pallas's cat	Otocolobus manul	Pallas's cat	ok
-Felini	Gatto:	Cat			ok
+Felini	Gatti:	Cats			ok
 Felini	Gatto selvatico	Wildcat	Felis silvestris	European wildcat	ok
 Felini	Gatto domestico	Domestic cat	Felis silvestris catus	Cat	ok
 Felini	Razze di gatto	Cat breeds		Cat breed	ok
 Felini	Domesticazione del gatto	Cat domestication		Domestication of the cat	ok
 Felini	Fusa	Purr	Fusa	Purr	ok
 Felini	Gatto siamese	Siamese cat	Siamese (gatto)	Siamese cat	ok
-Felini	Struttura:	Structure			ok
+Felini	Gatto pescatore	Fishing cat	Prionailurus viverrinus	Fishing cat	ok
+Felini	Gatto rugginoso	Rusty-spotted cat	Prionailurus rubiginosus	Rusty-spotted cat	ok
+Felini	Struttura e vita:	Structure and life			ok
 Felini	Artigli retrattili	Retractable claws	Artiglio	Claw	ok
 Felini	Canini lunghi	Long canines	Canino	Canine tooth	ok
 Felini	Tappeto lucido	Tapetum lucidum	Tapetum lucidum	Tapetum lucidum	ok
-Felini	Vibrisse	Whiskers	Vibrissa	Whiskers	ok
 Felini	Lingua ruvida	Rough tongue		Cat anatomy	ok
 Felini	Osso ioide	Hyoid bone	Osso ioide	Hyoid bone	ok
-Felini	Vita:	Life			ok
-Felini	Agguato	Ambush	Predatore da imboscata	Ambush predator	ok
 Felini	Branco di leoni	Lion pride	Panthera leo	Lion	ok
-Felini	Vita solitaria	Solitary life		Sociality	ok
-Felini	Marcatura del territorio	Territory marking	Territorio (biologia)	Territory (animal)	ok
 Felini	Velocità del ghepardo	Cheetah speed	Acinonyx jubatus	Cheetah	ok
 Felini	Ruggito	Roar		Roar	ok
 Felini	Estinti:	Extinct			ok
@@ -2031,12 +2319,24 @@ Felini	Tigre del Caspio	Caspian tiger	Panthera tigris virgata	Caspian tiger	ok
 Felini	Leone americano	American lion	Panthera leo atrox	American lion	ok
 Felini	Macairodonti	Machairodontinae	Machairodontinae	Machairodontinae	ok
 Felini	Dinofelis	Dinofelis	Dinofelis	Dinofelis	ok
-Felini	Tutela:	Protection			ok
-Felini	Bracconaggio	Poaching	Bracconaggio	Poaching	ok
+Felini	Leone berbero	Barbary lion	Leone berbero	Barbary lion	ok
+Felini	Tigri e tutela:	Tigers and conservation			ok
 Felini	Project Tiger	Project Tiger		Project Tiger	ok
+Felini	Leoni di Asia	Asiatic lions	Leone asiatico	Asiatic lion	ok
 Felini	Corridoi ecologici	Wildlife corridors	Corridoio biologico	Wildlife corridor	ok
 Felini	Trappole fotografiche	Camera traps	Fototrappolaggio	Camera trap	ok
-Felini	Leoni di Asia	Asiatic lions	Leone asiatico	Asiatic lion	ok
+Felini	Tigre del Bengala	Bengal tiger	Panthera tigris tigris	Bengal tiger	ok
+Felini	Tigre bianca	White tiger		White tiger	ok
+Felini	Tigre di Sumatra	Sumatran tiger	Panthera tigris sumatrae	Sumatran tiger	ok
+Felini	Parenti dei felini:	Cat relatives			ok
+Felini	Fossa	Fossa	Cryptoprocta ferox	Fossa (animal)	ok
+Felini	Nandinia	African palm civet	Nandinia binotata	African palm civet	ok
+Felini	Prionodon	Asiatic linsangs	Prionodon	Asiatic linsang	ok
+Felini	Eupleridi	Malagasy carnivorans	Eupleridae	Eupleridae	ok
+Felini	Protele	Aardwolf	Proteles cristatus	Aardwolf	ok
+Felini	Icneumone	Egyptian mongoose	Herpestes ichneumon	Egyptian mongoose	ok
+Felini	Civetta africana	African civet	Civettictis civetta	African civet	ok
+Felini	Civetta delle palme fasciata	Banded palm civet	Hemigalus derbyanus	Banded palm civet	ok
 Canidi	Lupi e simili:	Wolves and relatives			ok
 Canidi	Lupo grigio	Grey wolf	Canis lupus	Wolf	ok
 Canidi	Coyote	Coyote	Canis latrans	Coyote	ok
@@ -2070,17 +2370,14 @@ Canidi	Cani randagi	Stray dogs	Cani randagi	Free-ranging dog	ok
 Canidi	Cani da pastore	Herding dogs	Cane da pastore	Herding dog	ok
 Canidi	Segugi	Hounds	Segugio	Hound	ok
 Canidi	Terrier	Terriers	Terrier	Terrier	ok
-Canidi	Struttura:	Structure			ok
+Canidi	Struttura e vita:	Structure and life			ok
 Canidi	Olfatto	Sense of smell	Olfatto	Sense of smell	ok
 Canidi	Zampe da corsa	Running legs		Cursorial	ok
 Canidi	Muso allungato	Long snout	Muso	Snout	ok
 Canidi	Denti carnassiali	Carnassial teeth	Carnassiali	Carnassial	ok
-Canidi	Vita:	Life			ok
-Canidi	Branco	Pack		Pack (canine)	ok
 Canidi	Ululato	Howling	Canis lupus	Wolf	ok
 Canidi	Coppia riproduttiva	Breeding pair		Breeding pair	ok
 Canidi	Caccia in gruppo	Pack hunting		Pack hunter	ok
-Canidi	Tana	Den	Tana	Burrow	ok
 Canidi	Marcatura del territorio	Territory marking	Territorio (biologia)	Territory (animal)	ok
 Canidi	Con l'uomo:	With people			ok
 Canidi	Lupo a Yellowstone	Wolves in Yellowstone		History of wolves in Yellowstone	ok
@@ -2088,6 +2385,16 @@ Canidi	Lupo appenninico	Apennine wolf	Canis lupus italicus	Italian wolf	ok
 Canidi	Volpi addomesticate	Tamed foxes	Volpe rossa domestica	Domesticated silver fox	ok
 Canidi	Rabbia	Rabies	Rabbia (malattia)	Rabies	ok
 Canidi	Lupo nelle fiabe	Wolf in fairy tales	Lupo cattivo	Big Bad Wolf	ok
+Canidi	Cucciolo di cane	Puppy		Puppy	ok
+Canidi	Generi e ibridi:	Genera and hybrids			ok
+Canidi	Canini	Canines	Caninae	Caninae	ok
+Canidi	Canis	Canis	Canis	Canis	ok
+Canidi	Vulpes	Vulpes	Vulpes	Vulpes	ok
+Canidi	Lycalopex	South American foxes	Lycalopex	South American fox	ok
+Canidi	Coywolf	Coywolf	Coywolf	Coywolf	ok
+Canidi	Lupo ibrido	Wolfdog	Lupo ibrido	Wolfdog	ok
+Canidi	Lupo rosso	Red wolf	Canis lupus rufus	Red wolf	ok
+Canidi	Lupo africano	African wolf	Canis lupaster	African wolf	ok
 Orsi	Specie:	Species			ok
 Orsi	Orso bruno	Brown bear	Ursus arctos	Brown bear	ok
 Orsi	Orso polare	Polar bear	Ursus maritimus	Polar bear	ok
@@ -2116,10 +2423,13 @@ Orsi	Pesca dei salmoni	Salmon fishing		Salmon run	ok
 Orsi	Dieta di bambù	Bamboo diet	Ailuropoda melanoleuca	Giant panda	ok
 Orsi	Iperfagia	Hyperphagia	Iperfagia	Polyphagia	ok
 Orsi	Cure dei cuccioli	Cub care		Parental care	ok
+Orsi	Tana di maternità	Maternity den		Maternity den	ok
 Orsi	Estinti:	Extinct			ok
 Orsi	Orso delle caverne	Cave bear	Ursus spelaeus	Cave bear	ok
 Orsi	Orso dal muso corto	Short-faced bear	Arctodus	Arctodus	ok
 Orsi	Orso dell'Atlante	Atlas bear	Ursus arctos crowtheri	Atlas bear	ok
+Orsi	Anficionidi	Bear dogs	Amphicyonidae	Amphicyonidae	ok
+Orsi	Arctotherium	Arctotherium	Arctotherium	Arctotherium	ok
 Orsi	Con l'uomo:	With people			ok
 Orsi	Convivenza con gli orsi	Living with bears		Human–wildlife conflict	ok
 Orsi	Orsi delle Alpi	Bears of the Alps	Ursus arctos	Brown bear	ok
@@ -2127,11 +2437,21 @@ Orsi	Diplomazia del panda	Panda diplomacy		Panda diplomacy	ok
 Orsi	Fattorie della bile	Bile farms	Fattoria della bile	Bile bear	ok
 Orsi	Orsacchiotto	Teddy bear	Orsacchiotto	Teddy bear	ok
 Orsi	Ghiaccio marino in ritiro	Retreating sea ice	Declino del ghiaccio marino artico	Arctic sea ice decline	ok
+Orsi	Altri arctoidi:	Other arctoids			ok
+Orsi	Coati	Coatis	Coati	Coati	ok
+Orsi	Cercoletto	Kinkajou	Potos flavus	Kinkajou	ok
+Orsi	Bassarisco	Ringtail	Bassariscus astutus	Ringtail	ok
+Orsi	Olinghi	Olingos	Bassaricyon	Bassaricyon	ok
+Orsi	Mefitidi	Mephitids	Mephitidae	Mephitidae	ok
+Orsi	Moffette	Skunks	Moffetta	Skunk	ok
+Orsi	Moffette macchiate	Spotted skunks	Spilogale	Spotted skunk	ok
+Orsi	Ailuridi	Ailurids		Ailuridae	ok
 Elefanti	Specie:	Species			ok
 Elefanti	Elefante africano di savana	African bush elephant	Loxodonta africana	African bush elephant	ok
 Elefanti	Elefante africano di foresta	African forest elephant	Loxodonta cyclotis	African forest elephant	ok
 Elefanti	Elefante asiatico	Asian elephant	Elephas maximus	Asian elephant	ok
 Elefanti	Elefante nordafricano	North African elephant	Loxodonta pharaoensis	North African elephant	ok
+Elefanti	Elefantidi	Elephantids	Elephantidae	Elephantidae	ok
 Elefanti	Parenti ed estinti:	Relatives and extinct forms			ok
 Elefanti	Proboscidati	Proboscideans	Proboscidea	Proboscidea	ok
 Elefanti	Mammut lanoso	Woolly mammoth	Mammuthus primigenius	Woolly mammoth	ok
@@ -2148,17 +2468,14 @@ Elefanti	Orecchie grandi	Large ears	Elefante	Elephant	ok
 Elefanti	Molari sostituiti	Replaced molars	Elefante	Elephant	ok
 Elefanti	Zampe a colonna	Column-like legs	Elefante	Elephant	ok
 Elefanti	Pelle rugosa	Wrinkled skin	Elefante	Elephant	ok
-Elefanti	Vita sociale:	Social life			ok
+Elefanti	Vita sociale e capacità:	Social life and abilities			ok
 Elefanti	Matriarca	Matriarch	Matriarcato	Matriarchy	ok
 Elefanti	Gruppo familiare	Family group	Elefante	Elephant	ok
 Elefanti	Maschi solitari	Solitary males	Elefante	Elephant	ok
 Elefanti	Musth	Musth	Musth	Musth	ok
 Elefanti	Lutto degli elefanti	Elephant mourning		Elephant cognition	ok
-Elefanti	Capacità:	Abilities			ok
 Elefanti	Memoria	Memory	Memoria	Memory	ok
-Elefanti	Infrasuoni	Infrasound	Infrasuono	Infrasound	ok
 Elefanti	Autoriconoscimento allo specchio	Mirror self-recognition	Test dello specchio	Mirror test	ok
-Elefanti	Uso di strumenti	Tool use	Utilizzo di strumenti da parte di non umani	Tool use by non-human animals	ok
 Elefanti	Percezione sismica	Seismic sensing	Comunicazione vibrazionale	Seismic communication	ok
 Elefanti	Ruolo nell'ambiente:	Role in the environment			ok
 Elefanti	Ingegneri dell'ecosistema	Ecosystem engineers	Ingegnere ecosistemico	Ecosystem engineer	ok
@@ -2172,6 +2489,12 @@ Elefanti	Elefanti da guerra	War elephants	Elefante da guerra	War elephant	ok
 Elefanti	Elefanti da lavoro	Working elephants		Working animal	ok
 Elefanti	Conflitto con i contadini	Conflict with farmers		Human–wildlife conflict	ok
 Elefanti	Ganesh	Ganesha	Gaṇeśa	Ganesha	ok
+Elefanti	Sirenii e iraci:	Sirenians and hyraxes			ok
+Elefanti	Dugongo	Dugong	Dugong dugon	Dugong	ok
+Elefanti	Lamantini	Manatees	Trichechus	Manatee	ok
+Elefanti	Ritina di Steller	Steller's sea cow	Hydrodamalis gigas	Steller's sea cow	ok
+Elefanti	Irace delle rocce	Rock hyrax	Procavia capensis	Rock hyrax	ok
+Elefanti	Lamantino dei Caraibi	West Indian manatee	Trichechus manatus	West Indian manatee	ok
 Ungulati	Artiodattili:	Artiodactyls			ok
 Ungulati	Bovidi	Bovids	Bovidae	Bovidae	ok
 Ungulati	Cervidi	Deer	Cervidae	Deer	ok
@@ -2202,12 +2525,12 @@ Ungulati	Alce	Moose	Alces alces	Moose	ok
 Ungulati	Selvatici del mondo:	Wild species worldwide			ok
 Ungulati	Zebra	Zebra	Zebra	Zebra	ok
 Ungulati	Giraffa	Giraffe	Giraffa	Giraffe	ok
-Ungulati	Gnu	Wildebeest	Connochaetes	Wildebeest	ok
 Ungulati	Ippopotamo	Hippopotamus	Hippopotamus amphibius	Hippopotamus	ok
 Ungulati	Bisonte americano	American bison	Bison bison	American bison	ok
 Ungulati	Okapi	Okapi	Okapia johnstoni	Okapi	ok
 Ungulati	Rinoceronte bianco	White rhinoceros	Ceratotherium simum	White rhinoceros	ok
-Ungulati	Renna	Reindeer	Rangifer tarandus	Reindeer	ok
+Ungulati	Facoceri	Warthogs	Phacochoerus	Warthog	ok
+Ungulati	Vigogna	Vicuña	Vicugna vicugna	Vicuña	ok
 Ungulati	Domestici:	Domestic species			ok
 Ungulati	Bovino	Cattle	Bos taurus	Cattle	ok
 Ungulati	Pecora	Sheep	Ovis aries	Sheep	ok
@@ -2217,19 +2540,24 @@ Ungulati	Cavallo	Horse	Equus ferus caballus	Horse	ok
 Ungulati	Asino	Donkey	Equus africanus asinus	Donkey	ok
 Ungulati	Dromedario	Dromedary	Camelus dromedarius	Dromedary	ok
 Ungulati	Lama	Llama	Lama glama	Llama	ok
-Ungulati	Struttura:	Structure			ok
+Ungulati	Struttura e vita:	Structure and life			ok
 Ungulati	Zoccoli	Hooves	Zoccolo (zoologia)	Hoof	ok
 Ungulati	Corna	Horns		Horn (anatomy)	ok
 Ungulati	Palchi	Antlers	Palchi	Antler	ok
-Ungulati	Rumine	Rumen	Rumine	Rumen	ok
-Ungulati	Fermentazione nell'intestino cieco	Hindgut fermentation		Hindgut fermentation	ok
 Ungulati	Denti da erbivoro	Herbivore teeth		Hypsodont	ok
-Ungulati	Vita:	Life			ok
+Ungulati	Fermentazione nell'intestino cieco	Hindgut fermentation		Hindgut fermentation	ok
 Ungulati	Ruminazione	Rumination	Ruminazione	Rumination (digestion)	ok
 Ungulati	Mandrie	Herds	Branco	Herd	ok
-Ungulati	Grande migrazione del Serengeti	Great Serengeti migration	Serengeti	Serengeti	ok
-Ungulati	Combattimenti tra maschi	Fights between males	Selezione sessuale	Sexual selection	ok
 Ungulati	Bramito	Rutting calls	Periodo degli amori	Rut (mammalian reproduction)	ok
+Ungulati	Antilopi:	Antelopes			ok
+Ungulati	Impala	Impala	Aepyceros melampus	Impala	ok
+Ungulati	Kudu maggiore	Greater kudu	Tragelaphus strepsiceros	Greater kudu	ok
+Ungulati	Orici	Oryxes	Oryx	Oryx	ok
+Ungulati	Springbok	Springbok	Antidorcas marsupialis	Springbok	ok
+Ungulati	Dik-dik	Dik-dik	Madoqua	Dik-dik	ok
+Ungulati	Cefalofi	Duikers	Cephalophini	Duiker	ok
+Ungulati	Gerenuk	Gerenuk	Litocranius walleri	Gerenuk	ok
+Ungulati	Antilope cervicapra	Blackbuck	Antilope cervicapra	Blackbuck	ok
 Pipistrelli	Gruppi:	Groups			ok
 Pipistrelli	Volpi volanti	Flying foxes	Pteropus	Pteropus	ok
 Pipistrelli	Rinolofidi	Horseshoe bats		Horseshoe bat	ok
@@ -2238,6 +2566,7 @@ Pipistrelli	Molossidi	Free-tailed bats	Molossidae	Free-tailed bat	ok
 Pipistrelli	Fillostomidi	Leaf-nosed bats	Phyllostomidae	Leaf-nosed bat	ok
 Pipistrelli	Emballonuridi	Sheath-tailed bats	Emballonuridae	Emballonuridae	ok
 Pipistrelli	Microchirotteri	Microbat	Microchiroptera	Microbat	ok
+Pipistrelli	Vampiri	Vampire bats		Vampire bat	ok
 Pipistrelli	Specie note:	Notable species			ok
 Pipistrelli	Pipistrello nano	Common pipistrelle	Pipistrellus pipistrellus	Common pipistrelle	ok
 Pipistrelli	Pipistrello albolimbato	Kuhl's pipistrelle	Pipistrellus kuhlii	Kuhl's pipistrelle	ok
@@ -2307,6 +2636,7 @@ Etologia	Cure parentali	Parental care		Parental care	ok
 Etologia	Territorialità	Territoriality	Territorio (biologia)	Territory (animal)	ok
 Etologia	Gioco	Play	Gioco	Play (activity)	ok
 Etologia	Foraggiamento	Foraging	Foraggiamento	Foraging	ok
+Etologia	Toelettatura	Grooming		Personal grooming	ok
 Etologia	Rami:	Branches			ok
 Etologia	Ecologia comportamentale	Behavioral ecology	Ecologia comportamentale	Behavioral ecology	ok
 Etologia	Sociobiologia	Sociobiology	Sociobiologia	Sociobiology	ok
@@ -2320,6 +2650,16 @@ Etologia	Osservazione sul campo	Field observation	Ricerca sul campo	Field resear
 Etologia	Marcatura individuale	Individual marking		Animal identification	ok
 Etologia	Esperimenti con sagome	Model experiments	Stimolo supernormale	Supernormal stimulus	ok
 Etologia	Radiocollare	Radio collar	Radiocollare	Tracking collar	ok
+Etologia	Gabbia di Skinner	Skinner box		Operant conditioning chamber	ok
+Etologia	Discipline zoologiche:	Zoological disciplines			ok
+Etologia	Entomologia	Entomology	Entomologia	Entomology	ok
+Etologia	Erpetologia	Herpetology	Erpetologia	Herpetology	ok
+Etologia	Ittiologia	Ichthyology	Ittiologia	Ichthyology	ok
+Etologia	Malacologia	Malacology	Malacologia	Malacology	ok
+Etologia	Mammologia	Mammalogy	Mammologia	Mammalogy	ok
+Etologia	Ornitologia	Ornithology	Ornitologia	Ornithology	ok
+Etologia	Aracnologia	Arachnology	Aracnologia	Arachnology	ok
+Etologia	Primatologia	Primatology	Primatologia	Primatology	ok
 Migrazione animale	Migratori dell'aria:	Air migrants			ok
 Migrazione animale	Sterna codalunga	Arctic tern	Sterna paradisaea	Arctic tern	ok
 Migrazione animale	Rondine	Barn swallow	Hirundo rustica	Barn swallow	ok
@@ -2328,12 +2668,14 @@ Migrazione animale	Pittima minore	Bar-tailed godwit	Limosa lapponica	Bar-tailed 
 Migrazione animale	Oca indiana	Bar-headed goose	Anser indicus	Bar-headed goose	ok
 Migrazione animale	Farfalla monarca	Monarch butterfly	Danaus plexippus	Monarch butterfly	ok
 Migrazione animale	Libellula Pantala flavescens	Globe skimmer		Pantala flavescens	ok
+Migrazione animale	Colibrì rossiccio	Rufous hummingbird	Selasphorus rufus	Rufous hummingbird	ok
 Migrazione animale	Migratori dell'acqua:	Water migrants			ok
-Migrazione animale	Salmone	Salmon	Salmone	Salmon	ok
+Migrazione animale	Migrazione dei salmoni	Salmon run		Salmon run	ok
 Migrazione animale	Anguilla europea	European eel	Anguilla anguilla	European eel	ok
 Migrazione animale	Megattera	Humpback whale	Megaptera novaeangliae	Humpback whale	ok
 Migrazione animale	Tartaruga liuto	Leatherback sea turtle	Dermochelys coriacea	Leatherback sea turtle	ok
 Migrazione animale	Tonno rosso	Bluefin tuna	Thunnus thynnus	Atlantic bluefin tuna	ok
+Migrazione animale	Salmoni del Pacifico	Pacific salmon	Oncorhynchus	Oncorhynchus	ok
 Migrazione animale	Migratori della terra:	Land migrants			ok
 Migrazione animale	Gnu	Wildebeest	Connochaetes	Wildebeest	ok
 Migrazione animale	Renna	Reindeer	Rangifer tarandus	Reindeer	ok
@@ -2341,6 +2683,7 @@ Migrazione animale	Granchio rosso dell'Isola di Natale	Christmas Island red crab
 Migrazione animale	Zebra di pianura	Plains zebra	Equus quagga	Plains zebra	ok
 Migrazione animale	Antilocapra	Pronghorn	Antilocapra americana	Pronghorn	ok
 Migrazione animale	Wapiti	Elk	Cervus canadensis	Elk	ok
+Migrazione animale	Grande migrazione del Serengeti	Great Serengeti migration	Serengeti	Serengeti	ok
 Migrazione animale	Orientamento:	Orientation			ok
 Migrazione animale	Bussola solare	Sun compass		Sun compass in animals	ok
 Migrazione animale	Bussola stellare	Star compass	Orientamento negli animali	Animal navigation	ok
@@ -2367,6 +2710,8 @@ Migrazione animale	Zone umide di sosta	Stopover wetlands	Zona umida	Wetland	ok
 Migrazione animale	Ostacoli e barriere	Obstacles and barriers	Passaggio faunistico	Wildlife crossing	ok
 Comunicazione animale	Segnali sonori:	Sound signals			ok
 Comunicazione animale	Canto degli uccelli	Birdsong	Vocalizzazione degli uccelli	Bird vocalization	ok
+Comunicazione animale	Apprendimento del canto	Song learning		Vocal learning	ok
+Comunicazione animale	Coro dell'alba	Dawn chorus		Dawn chorus (birds)	ok
 Comunicazione animale	Canto delle balene	Whale song	Canto delle balene	Whale vocalization	ok
 Comunicazione animale	Ultrasuoni	Ultrasound	Ultrasuoni	Ultrasound	ok
 Comunicazione animale	Infrasuoni	Infrasound	Infrasuono	Infrasound	ok
@@ -2378,6 +2723,8 @@ Comunicazione animale	Posture	Postures		Display (zoology)	ok
 Comunicazione animale	Danze	Dances		Courtship display	ok
 Comunicazione animale	Bioluminescenza	Bioluminescence	Bioluminescenza	Bioluminescence	ok
 Comunicazione animale	Espressioni del muso	Facial expressions	Mimica facciale	Facial expression	ok
+Comunicazione animale	Anomalopidi	Flashlight fish	Anomalopidae	Anomalopidae	ok
+Comunicazione animale	Pesci accetta d'abisso	Marine hatchetfish		Marine hatchetfish	ok
 Comunicazione animale	Segnali chimici:	Chemical signals			ok
 Comunicazione animale	Feromoni	Pheromones	Feromone	Pheromone	ok
 Comunicazione animale	Marcatura con l'urina	Urine marking	Territorio (biologia)	Territory (animal)	ok
@@ -2387,6 +2734,9 @@ Comunicazione animale	Altri canali:	Other channels			ok
 Comunicazione animale	Vibrazioni	Vibrations	Comunicazione vibrazionale	Seismic communication	ok
 Comunicazione animale	Segnali elettrici	Electrical signals	Elettrocomunicazione	Electrocommunication	ok
 Comunicazione animale	Contatto fisico	Physical contact	Tolettatura	Social grooming	ok
+Comunicazione animale	Gimnotiformi	American knifefishes	Gymnotiformes	Gymnotiformes	ok
+Comunicazione animale	Mormiridi	Elephantfish	Mormyridae	Mormyridae	ok
+Comunicazione animale	Pesce coltello nero	Black ghost knifefish	Apteronotus albifrons	Black ghost knifefish	ok
 Comunicazione animale	Scopi:	Purposes			ok
 Comunicazione animale	Corteggiamento	Courtship	Corteggiamento	Courtship	ok
 Comunicazione animale	Difesa del territorio	Territory defence	Territorio (biologia)	Territory (animal)	ok
@@ -2407,6 +2757,7 @@ Comunicazione animale	Koko	Koko	Koko (gorilla)	Koko (gorilla)	ok
 Comunicazione animale	Washoe	Washoe	Washoe (scimpanzé)	Washoe (chimpanzee)	ok
 Comunicazione animale	Clever Hans	Clever Hans	Hans l'intelligente	Clever Hans	ok
 Società animali	Forme di gruppo:	Kinds of group			ok
+Società animali	Vita solitaria	Solitary life		Sociality	ok
 Società animali	Coppia	Pair		Pair bond	ok
 Società animali	Branco	Pack		Pack (canine)	ok
 Società animali	Stormo	Flock	Stormo	Flock (birds)	ok
@@ -2419,6 +2770,7 @@ Società animali	Formiche	Ants	Formicidae	Ant	ok
 Società animali	Termiti	Termites	Isoptera	Termite	ok
 Società animali	Eterocefalo glabro	Naked mole-rat	Heterocephalus glaber	Naked mole-rat	ok
 Società animali	Caste	Castes	Eusocialità	Eusociality	ok
+Società animali	Macrotermes bellicosus	Macrotermes bellicosus		Macrotermes bellicosus	ok
 Società animali	Ruoli:	Roles			ok
 Società animali	Gerarchia di dominanza	Dominance hierarchy	Gerarchia di dominanza (zoologia)	Dominance hierarchy	ok
 Società animali	Ordine di beccata	Pecking order		Pecking order	ok
@@ -2438,11 +2790,15 @@ Società animali	Poliginia	Polygyny		Polygyny in animals	ok
 Società animali	Poliandria	Polyandry		Polyandry in animals	ok
 Società animali	Promiscuità	Promiscuity	Promiscuità	Promiscuity	ok
 Società animali	Harem	Harem		Harem (zoology)	ok
+Società animali	Combattente	Ruff	Calidris pugnax	Ruff (bird)	ok
+Società animali	Jacane	Jacanas	Jacanidae	Jacanidae	ok
+Società animali	Lek	Lek	Lek (biologia)	Lek mating	ok
 Società animali	Movimenti collettivi:	Collective movement			ok
 Società animali	Intelligenza dello sciame	Swarm intelligence	Swarm intelligence	Swarm intelligence	ok
 Società animali	Autorganizzazione	Self-organisation	Auto-organizzazione	Self-organization	ok
 Società animali	Stigmergia	Stigmergy	Stigmergia	Stigmergy	ok
 Società animali	Mormorii degli storni	Starling murmurations		Flocking	ok
+Società animali	Quelea beccorosso	Red-billed quelea	Quelea quelea	Red-billed quelea	ok
 Società animali	Costi e vantaggi:	Costs and benefits			ok
 Società animali	Difesa dai predatori	Defence against predators	Adattamento antipredatorio	Anti-predator adaptation	ok
 Società animali	Parassiti e malattie	Parasites and disease	Parassitismo	Parasitism	ok
@@ -2461,6 +2817,7 @@ Uso di strumenti negli animali	Fringuello picchio	Woodpecker finch	Camarhynchus 
 Uso di strumenti negli animali	Capovaccaio	Egyptian vulture	Neophron percnopterus	Egyptian vulture	ok
 Uso di strumenti negli animali	Uccello giardiniere	Bowerbird	Ptilonorhynchidae	Bowerbird	ok
 Uso di strumenti negli animali	Cacatua di Goffin	Goffin's cockatoo	Cacatua goffiniana	Tanimbar corella	ok
+Uso di strumenti negli animali	Corvo comune	Rook	Corvus frugilegus	Rook (bird)	ok
 Uso di strumenti negli animali	Mammiferi marini:	Marine mammals			ok
 Uso di strumenti negli animali	Lontra marina	Sea otter	Enhydra lutris	Sea otter	ok
 Uso di strumenti negli animali	Spugne dei delfini	Dolphin sponging	Tursiops	Bottlenose dolphin	ok
@@ -2471,11 +2828,13 @@ Uso di strumenti negli animali	Polpo venato	Veined octopus	Amphioctopus marginat
 Uso di strumenti negli animali	Pesci labridi	Wrasses	Labridae	Wrasse	ok
 Uso di strumenti negli animali	Granchio pugile	Boxer crab		Lybia tessellata	ok
 Uso di strumenti negli animali	Formiche	Ants	Formicidae	Ant	ok
+Uso di strumenti negli animali	Pesci arciere	Archerfish	Toxotidae	Archerfish	ok
 Uso di strumenti negli animali	Capacità:	Abilities			ok
 Uso di strumenti negli animali	Costruzione di strumenti	Tool making	Utilizzo di strumenti da parte di non umani	Tool use by non-human animals	ok
 Uso di strumenti negli animali	Pianificazione	Planning	Pianificazione	Planning	ok
 Uso di strumenti negli animali	Apprendimento sociale	Social learning		Social learning in animals	ok
 Uso di strumenti negli animali	Cultura animale	Animal culture		Animal culture	ok
+Uso di strumenti negli animali	Pulizia delle patate dolci	Sweet potato washing	Macaca fuscata	Japanese macaque	ok
 Uso di strumenti negli animali	Metastrumenti	Metatool use	Utilizzo di strumenti da parte di non umani	Tool use by non-human animals	ok
 Uso di strumenti negli animali	Confini della definizione:	Limits of the definition			ok
 Uso di strumenti negli animali	Esche per la pesca	Fishing with bait	Utilizzo di strumenti da parte di non umani	Tool use by non-human animals	ok
@@ -2489,6 +2848,7 @@ Anatomia comparata	Organi vestigiali	Vestigial organs	Vestigia (biologia)	Vestig
 Anatomia comparata	Piano corporeo	Body plan	Piano corporeo	Body plan	ok
 Anatomia comparata	Omologia seriale	Serial homology	Omologia (biologia)	Homology (biology)	ok
 Anatomia comparata	Convergenza evolutiva	Convergent evolution	Convergenza evolutiva	Convergent evolution	ok
+Anatomia comparata	Invertebrati	Invertebrates	Invertebrata	Invertebrate	ok
 Anatomia comparata	Simmetria e strati:	Symmetry and layers			ok
 Anatomia comparata	Simmetria raggiata	Radial symmetry		Symmetry in biology	ok
 Anatomia comparata	Simmetria bilaterale	Bilateral symmetry	Bilateria	Bilateria	ok
@@ -2513,12 +2873,14 @@ Anatomia comparata	Branchie	Gills	Branchia	Gill	ok
 Anatomia comparata	Polmoni	Lungs	Polmone	Lung	ok
 Anatomia comparata	Trachee	Tracheae	Trachea	Trachea	ok
 Anatomia comparata	Archi aortici	Aortic arches		Aortic arches	ok
+Anatomia comparata	Pesci ghiaccio	Crocodile icefish	Channichthyidae	Channichthyidae	ok
 Anatomia comparata	Digestione:	Digestion			ok
 Anatomia comparata	Cavità gastrovascolare	Gastrovascular cavity	Cavità gastrovascolare	Gastrovascular cavity	ok
 Anatomia comparata	Rumine	Rumen	Rumine	Rumen	ok
 Anatomia comparata	Ventriglio	Gizzard	Ventriglio	Gizzard	ok
 Anatomia comparata	Intestino cieco	Caecum	Cieco (anatomia)	Cecum	ok
 Anatomia comparata	Denti	Teeth	Dente	Tooth	ok
+Anatomia comparata	Becco filtratore	Filter-feeding bill	Organismo filtratore	Filter feeder	ok
 Anatomia comparata	Sistema nervoso e sensi:	Nervous system and senses			ok
 Anatomia comparata	Rete nervosa	Nerve net	Rete nervosa	Nerve net	ok
 Anatomia comparata	Gangli	Ganglia	Ganglio	Ganglion	ok
@@ -2532,6 +2894,9 @@ Anatomia comparata	Pinna	Fin	Pinna	Fish fin	ok
 Anatomia comparata	Ala	Wing		Wing	ok
 Anatomia comparata	Zampa da corsa	Running leg		Cursorial	ok
 Anatomia comparata	Zampa da scavo	Digging leg	Fossorio	Fossorial	ok
+Anatomia comparata	Brachiazione	Brachiation	Brachiazione	Brachiation	ok
+Anatomia comparata	Coda prensile	Prehensile tail		Prehensile tail	ok
+Anatomia comparata	Bipedismo facoltativo	Facultative bipedalism		Facultative bipedalism	ok
 Scheletro	Tipi:	Types			ok
 Scheletro	Endoscheletro	Endoskeleton		Endoskeleton	ok
 Scheletro	Esoscheletro	Exoskeleton	Esoscheletro (zoologia)	Exoskeleton	ok
@@ -2621,6 +2986,7 @@ Volo	Rondone comune	Common swift	Apus apus	Common swift	ok
 Volo	Falco pellegrino	Peregrine falcon	Falco peregrinus	Peregrine falcon	ok
 Volo	Colibrì	Hummingbirds	Trochilidae	Hummingbird	ok
 Volo	Grifone di Rüppell	Rüppell's vulture	Gyps rueppelli	Rüppell's vulture	ok
+Volo	Colibrì gigante	Giant hummingbird		Patagona	ok
 Mimetismo	Nascondersi:	Hiding			ok
 Mimetismo	Criptismo	Crypsis	Criptismo	Crypsis	ok
 Mimetismo	Colorazione disruptiva	Disruptive coloration	Colorazione disruptiva	Disruptive coloration	ok
@@ -2645,12 +3011,17 @@ Mimetismo	Camaleonte	Chameleon	Chamaeleonidae	Chameleon	ok
 Mimetismo	Seppia	Cuttlefish	Sepiidae	Cuttlefish	ok
 Mimetismo	Lepre variabile	Mountain hare	Lepus timidus	Mountain hare	ok
 Mimetismo	Polpo mimetico	Mimic octopus	Thaumoctopus mimicus	Mimic octopus	ok
+Mimetismo	Mantidi dei fiori	Flower mantises		Flower mantis	ok
+Mimetismo	Drago marino comune	Common seadragon	Phyllopteryx taeniolatus	Common seadragon	ok
 Mimetismo	Esempi di imitazione:	Mimicry examples			ok
 Mimetismo	Falsi coralli	False coral snakes		Coral snake	ok
 Mimetismo	Sirfidi	Hoverflies	Syrphidae	Hoverfly	ok
 Mimetismo	Ragni formica	Ant-mimicking spiders	Myrmarachne	Myrmarachne	ok
 Mimetismo	Cuculo	Cuckoo	Cuculus canorus	Common cuckoo	ok
 Mimetismo	Rana pescatrice	Anglerfish	Lophiiformes	Anglerfish	ok
+Mimetismo	Pesci rana	Frogfish	Antennariidae	Frogfish	ok
+Mimetismo	Portia	Portia	Portia (zoologia)	Portia (spider)	ok
+Mimetismo	Clamator	Clamator	Clamator	Clamator	ok
 Mimetismo	Meccanismi:	Mechanisms			ok
 Mimetismo	Cromatofori	Chromatophores	Cromatofori	Chromatophore	ok
 Mimetismo	Iridofori	Iridophores	Cromatofori	Chromatophore	ok

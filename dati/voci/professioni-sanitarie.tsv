@@ -4,11 +4,16 @@
 	Triage	Triage	Triage	Triage	ok
 	Medicazioni	Wound dressing	Medicazione	Dressing (medicine)	ok
 	Assistenza domiciliare	Home care		Home care	ok
+	Professioni della salute	Health professions	Professionista sanitario	Health professional	ok
 	Riabilitazione:	Rehabilitation			ok
 	Fisioterapia	Physical therapy	Fisioterapia	Physical therapy	ok
 	Logopedia	Speech therapy	Logopedia	Speech–language pathology	ok
 	Terapia occupazionale	Occupational therapy	Terapia occupazionale	Occupational therapy	ok
 	Ortottica	Orthoptics	Ortottica	Orthoptics	ok
+	Medicina riabilitativa	Rehabilitation medicine	Medicina fisica e riabilitativa	Physical medicine and rehabilitation	ok
+	Podologia	Podiatry		Podiatry	ok
+	Audiologia	Audiology	Audiologia	Audiology	ok
+	Ottica e optometria	Optometry	Optometria	Optometry	ok
 	Denti:	Teeth			ok
 	Odontoiatria	Dentistry	Odontoiatria	Dentistry	ok
 	Ortodonzia	Orthodontics	Ortodonzia	Orthodontics	ok
@@ -45,6 +50,7 @@ Assistenza infermieristica	Catetere venoso	Venous catheter	Catetere venoso perif
 Assistenza infermieristica	Cateterismo vescicale	Urinary catheterization	Cateterismo urinario	Urinary catheterization	ok
 Assistenza infermieristica	Sondino nasogastrico	Nasogastric tube		Gastric intubation	ok
 Assistenza infermieristica	Clistere	Enema	Clistere	Enema	ok
+Assistenza infermieristica	Terapia endovenosa	Intravenous therapy	Fleboclisi	Intravenous therapy	ok
 Assistenza infermieristica	Cura della persona:	Personal care			ok
 Assistenza infermieristica	Igiene del paziente	Patient hygiene	Attività della vita quotidiana	Activities of daily living	ok
 Assistenza infermieristica	Mobilizzazione	Patient mobilization	Assistenza infermieristica	Nursing	ok
@@ -64,11 +70,14 @@ Assistenza infermieristica	Operatore socio-sanitario	Nursing assistant	Operatore
 Assistenza infermieristica	Infermiere specializzato	Nurse practitioner		Nurse practitioner	ok
 Assistenza infermieristica	Infermiere pediatrico	Pediatric nurse		Pediatric nursing	ok
 Assistenza infermieristica	Infermiere di sala operatoria	Operating room nurse		Perioperative nursing	ok
+Assistenza infermieristica	Infermiere di famiglia	Community nurse		Community nursing	ok
+Assistenza infermieristica	Infermiere anestesista	Nurse anesthetist	Tecnico di anestesia	Nurse anesthetist	ok
 Assistenza infermieristica	Scale di valutazione:	Rating scales			ok
 Assistenza infermieristica	Scala di Braden	Braden scale		Braden Scale for Predicting Pressure Ulcer Risk	ok
 Assistenza infermieristica	Indice di Barthel	Barthel index	Indice di Barthel	Barthel scale	ok
 Assistenza infermieristica	Scala di Norton	Norton scale		Waterlow score	ok
 Assistenza infermieristica	Scala del dolore	Pain scale		Pain scale	ok
+Assistenza infermieristica	Scala di Morse	Morse Fall Scale		Morse Fall Scale	ok
 Triage	Codici di priorità:	Priority codes			ok
 Triage	Codice rosso	Red code		Triage tag	ok
 Triage	Codice arancione	Orange code	Triage	Triage	ok
@@ -118,6 +127,7 @@ Medicazioni	Cerotto	Adhesive bandage	Cerotto	Adhesive bandage	ok
 Medicazioni	Benda	Bandage	Fasciatura	Bandage	ok
 Medicazioni	Cotone idrofilo	Absorbent cotton		Cotton pad	ok
 Medicazioni	Garza grassa	Paraffin gauze		Tulle gras	ok
+Medicazioni	Medicazione	Dressing	Medicazione	Dressing (medicine)	ok
 Medicazioni	Medicazioni avanzate:	Advanced dressings			ok
 Medicazioni	Idrocolloidi	Hydrocolloids		Hydrocolloid dressing	ok
 Medicazioni	Idrogel	Hydrogel		Hydrogel dressing	ok
@@ -175,6 +185,7 @@ Fisioterapia	Mobilizzazione articolare	Joint mobilization	Mobilizzazione passiva
 Fisioterapia	Manipolazione articolare	Joint manipulation		Joint manipulation	ok
 Fisioterapia	Linfodrenaggio	Lymphatic drainage	Linfodrenaggio	Manual lymphatic drainage	ok
 Fisioterapia	Terapia miofasciale	Myofascial therapy		Myofascial release	ok
+Fisioterapia	Taping neuromuscolare	Elastic therapeutic tape		Elastic therapeutic tape	ok
 Fisioterapia	Esercizio terapeutico:	Therapeutic exercise			ok
 Fisioterapia	Stretching	Stretching	Stretching	Stretching	ok
 Fisioterapia	Rinforzo muscolare	Strength training	Allenamento contro resistenza	Strength training	ok
@@ -189,6 +200,8 @@ Fisioterapia	Ultrasuonoterapia	Ultrasound therapy		Therapeutic ultrasound	ok
 Fisioterapia	Tecarterapia	Diathermy	Diatermia	Diathermy	ok
 Fisioterapia	Crioterapia	Cryotherapy	Crioterapia	Cryotherapy	ok
 Fisioterapia	Onde d'urto	Shockwave therapy	Terapia con onde d'urto	Extracorporeal shockwave therapy	ok
+Fisioterapia	Termoterapia	Heat therapy	Terapia termica	Heat therapy	ok
+Fisioterapia	Laserterapia	Low-level laser therapy	Biostimolazione	Low-level laser therapy	ok
 Fisioterapia	Campi:	Fields			ok
 Fisioterapia	Riabilitazione ortopedica	Orthopedic rehabilitation	Fisioterapia	Physical therapy	ok
 Fisioterapia	Riabilitazione neurologica	Neurological rehabilitation	Medicina fisica e riabilitativa	Physical medicine and rehabilitation	ok
@@ -222,12 +235,14 @@ Logopedia	Afasia di Wernicke	Wernicke's aphasia		Receptive aphasia	ok
 Logopedia	Ritardo del linguaggio	Language delay		Language delay	ok
 Logopedia	Disturbo primario del linguaggio	Developmental language disorder		Developmental language disorder	ok
 Logopedia	Dislessia	Dyslexia	Dislessia	Dyslexia	ok
+Logopedia	Afasia	Aphasia	Afasia	Aphasia	ok
 Logopedia	Voce:	Voice			ok
 Logopedia	Disfonia	Hoarse voice	Disfonia	Hoarse voice	ok
 Logopedia	Afonia	Aphonia	Afonia	Aphonia	ok
 Logopedia	Noduli vocali	Vocal nodules	Noduli vocali	Vocal cord nodule	ok
 Logopedia	Paralisi delle corde vocali	Vocal cord paralysis		Vocal cord paresis	ok
 Logopedia	Voce esofagea	Esophageal speech		Esophageal speech	ok
+Logopedia	Foniatria	Phoniatrics	Foniatria	Phoniatrics	ok
 Logopedia	Deglutizione:	Swallowing			ok
 Logopedia	Disfagia	Dysphagia	Disfagia	Dysphagia	ok
 Logopedia	Deglutizione atipica	Tongue thrust		Tongue thrust	ok
@@ -339,12 +354,14 @@ Odontoiatria	Devitalizzazione	Root canal treatment	Devitalizzazione	Root canal t
 Odontoiatria	Amalgama	Amalgam	Amalgama dentario	Amalgam (dentistry)	ok
 Odontoiatria	Resina composita	Composite resin		Dental composite	ok
 Odontoiatria	Intarsio	Inlay	Otturazione (odontoiatria)	Inlays and onlays	ok
+Odontoiatria	Endodonzia	Endodontics	Endodonzia	Endodontics	ok
 Odontoiatria	Protesi:	Prosthodontics			ok
 Odontoiatria	Corona	Crown	Capsula (odontoiatria)	Crown (dental restoration)	ok
 Odontoiatria	Ponte	Bridge		Bridge (dentistry)	ok
 Odontoiatria	Dentiera	Dentures		Dentures	ok
 Odontoiatria	Faccette	Veneers	Faccette estetiche	Veneer (dentistry)	ok
 Odontoiatria	Impronta dentale	Dental impression		Dental impression	ok
+Odontoiatria	Odontoiatria digitale	CAD/CAM dentistry	CAD/CAM (odontotecnica)	CAD/CAM dentistry	ok
 Odontoiatria	Chirurgia orale:	Oral surgery			ok
 Odontoiatria	Estrazione dentale	Tooth extraction	Estrazione dentaria	Dental extraction	ok
 Odontoiatria	Apicectomia	Apicoectomy	Apicectomia	Apicoectomy	ok
@@ -357,6 +374,14 @@ Odontoiatria	Specchietto	Dental mirror		Mouth mirror	ok
 Odontoiatria	Radiografia panoramica	Panoramic radiograph	Ortopantomografia	Panoramic radiograph	ok
 Odontoiatria	Poltrona odontoiatrica	Dental chair		Dental engine	ok
 Odontoiatria	Diga di gomma	Rubber dam	Dental dam	Dental dam	ok
+Odontoiatria	Radiografia dentale	Dental radiography	Radiografia dentale	Dental radiography	ok
+Odontoiatria	Figure e campi:	Roles and fields			ok
+Odontoiatria	Dentista	Dentist	Dentista	Dentist	ok
+Odontoiatria	Odontotecnico	Dental technician	Odontotecnica	Dental technician	ok
+Odontoiatria	Assistente alla poltrona	Dental assistant		Dental assistant	ok
+Odontoiatria	Odontoiatria pediatrica	Pediatric dentistry	Pedodonzia	Pediatric dentistry	ok
+Odontoiatria	Odontoiatria estetica	Cosmetic dentistry		Cosmetic dentistry	ok
+Odontoiatria	Paura del dentista	Dental fear	Odontofobia	Dental fear	ok
 Ortodonzia	Malocclusioni:	Malocclusions			ok
 Ortodonzia	Classi di Angle	Angle classes	Malocclusione	Malocclusion	ok
 Ortodonzia	Morso profondo	Deep bite		Overbite	ok
@@ -411,6 +436,7 @@ Parodontologia	Tartaro	Tartar	Tartaro (medicina)	Dental calculus	ok
 Parodontologia	Porphyromonas gingivalis	Porphyromonas gingivalis		Porphyromonas gingivalis	ok
 Parodontologia	Fumo	Smoking		Tobacco smoking	ok
 Parodontologia	Diabete	Diabetes	Diabete mellito	Diabetes	ok
+Parodontologia	Microbiologia orale	Oral microbiology	Microbioma orale	Oral microbiology	ok
 Parodontologia	Diagnosi:	Diagnosis			ok
 Parodontologia	Sondaggio parodontale	Periodontal probing		Periodontal probe	ok
 Parodontologia	Tasca parodontale	Periodontal pocket	Tasca parodontale	Gingival and periodontal pocket	ok
@@ -436,6 +462,7 @@ Igiene orale	Ablazione del tartaro	Teeth cleaning		Teeth cleaning	ok
 Igiene orale	Sigillatura dei solchi	Dental sealant		Dental sealant	ok
 Igiene orale	Sbiancamento dei denti	Tooth whitening	Sbiancamento dentale	Tooth whitening	ok
 Igiene orale	Applicazione di fluoro	Fluoride treatment		Fluoride varnish	ok
+Igiene orale	Lucidatura dei denti	Tooth polishing		Tooth polishing	ok
 Igiene orale	Problemi:	Problems			ok
 Igiene orale	Placca dentale	Dental plaque	Placca batterica	Dental plaque	ok
 Igiene orale	Tartaro	Tartar	Tartaro (medicina)	Dental calculus	ok
@@ -502,6 +529,7 @@ Analisi di laboratorio	Urinocoltura	Urine culture	Batteriuria	Bacteriuria	ok
 Analisi di laboratorio	Tampone faringeo	Throat swab		Throat culture	ok
 Analisi di laboratorio	Colorazione di Gram	Gram stain	Colorazione di Gram	Gram stain	ok
 Analisi di laboratorio	Antibiogramma	Antibiogram	Antibiogramma	Antibiotic sensitivity testing	ok
+Analisi di laboratorio	Esame delle feci	Stool test	Coprocoltura	Stool test	ok
 Analisi di laboratorio	Biologia molecolare e immunologia:	Molecular biology and immunology			ok
 Analisi di laboratorio	PCR	PCR	Reazione a catena della polimerasi	Polymerase chain reaction	ok
 Analisi di laboratorio	ELISA	ELISA	ELISA (biochimica)	ELISA	ok
@@ -522,6 +550,7 @@ Analisi di laboratorio	Intervallo di riferimento	Reference range		Reference rang
 Analisi di laboratorio	Controllo di qualità	Quality control		Laboratory quality control	ok
 Analisi di laboratorio	Esame delle urine	Urinalysis	Esame delle urine	Urinalysis	ok
 Analisi di laboratorio	Tecnico di laboratorio	Laboratory technician	Tecnico sanitario di laboratorio biomedico	Medical laboratory scientist	ok
+Analisi di laboratorio	Analisi al letto del paziente	Point-of-care testing	Point-of-care	Point-of-care testing	ok
 Radiologia	Radiografia:	Radiography			ok
 Radiologia	Raggi X	X-rays	Raggi X	X-ray	ok
 Radiologia	Radiografia del torace	Chest radiograph	Radiografia del torace	Chest radiograph	ok
@@ -535,6 +564,8 @@ Radiologia	Unità Hounsfield	Hounsfield units	Scala Hounsfield	Hounsfield scale	
 Radiologia	TAC spirale	Spiral CT		Spiral computed tomography	ok
 Radiologia	Ricostruzione tomografica	Tomographic reconstruction	Algoritmi di ricostruzione tomografica	Tomographic reconstruction	ok
 Radiologia	Trasformata di Radon	Radon transform	Trasformata di Radon	Radon transform	ok
+Radiologia	Angio-TC	CT angiography		Computed tomography angiography	ok
+Radiologia	Colonscopia virtuale	Virtual colonoscopy	Colonscopia virtuale	Virtual colonoscopy	ok
 Radiologia	Risonanza magnetica:	Magnetic resonance imaging			ok
 Radiologia	RM	MRI	Imaging a risonanza magnetica	Magnetic resonance imaging	ok
 Radiologia	Tesla	Tesla	Tesla (unità di misura)	Tesla (unit)	ok
@@ -604,6 +635,7 @@ Medicina nucleare	PET	PET	Tomografia a emissione di positroni	Positron emission 
 Medicina nucleare	SPECT	SPECT	Tomografia a emissione di fotone singolo	Single-photon emission computed tomography	ok
 Medicina nucleare	PET-TC	PET-CT		PET–CT	ok
 Medicina nucleare	PET-RM	PET-MRI		PET/MRI	ok
+Medicina nucleare	Imaging molecolare	Molecular imaging	Imaging molecolare	Molecular imaging	ok
 Medicina nucleare	Esami:	Tests			ok
 Medicina nucleare	Scintigrafia ossea	Bone scan	Scintigrafia ossea	Bone scintigraphy	ok
 Medicina nucleare	Scintigrafia tiroidea	Thyroid scan		Radioactive iodine uptake test	ok
@@ -641,11 +673,13 @@ Radioterapia	Adroterapia	Particle therapy	Terapia adronica	Particle therapy	ok
 Radioterapia	Ioni carbonio	Carbon ions	Terapia adronica	Particle therapy	ok
 Radioterapia	Picco di Bragg	Bragg peak	Picco di Bragg	Bragg peak	ok
 Radioterapia	Cattura neutronica del boro	Boron neutron capture	Boroterapia	Neutron capture therapy of cancer	ok
+Radioterapia	Radioterapia FLASH	FLASH radiotherapy		FLASH radiotherapy	ok
 Radioterapia	Radioterapia interna:	Internal radiotherapy			ok
 Radioterapia	Brachiterapia	Brachytherapy	Brachiterapia	Brachytherapy	ok
 Radioterapia	Iridio-192	Iridium-192		Iridium-192	ok
 Radioterapia	Radioterapia intraoperatoria	Intraoperative radiotherapy	Radioterapia intraoperatoria	Intraoperative radiation therapy	ok
 Radioterapia	Radioterapia metabolica	Radionuclide therapy		Radionuclide therapy	ok
+Radioterapia	Radioembolizzazione	Radioembolization	Radioembolizzazione intrarteriosa delle neoplasie primitive e delle metastasi epatiche	Selective internal radiation therapy	ok
 Radioterapia	Pianificazione:	Planning			ok
 Radioterapia	Gray	Gray	Gray (unità di misura)	Gray (unit)	ok
 Radioterapia	Frazionamento della dose	Dose fractionation		Dose fractionation	ok
@@ -684,6 +718,7 @@ Gravidanza	Trimestri	Trimesters	Gravidanza	Pregnancy	ok
 Gravidanza	Aumento di peso	Weight gain	Gravidanza	Pregnancy	ok
 Gravidanza	Contrazioni di Braxton Hicks	Braxton Hicks contractions	Contrazioni di Braxton Hicks	Braxton Hicks contractions	ok
 Gravidanza	Movimenti fetali	Fetal movement		Fetal movement	ok
+Gravidanza	Linea nigra	Linea nigra	Linea nigra	Linea nigra	ok
 Gravidanza	Controlli:	Checkups			ok
 Gravidanza	Ecografia ostetrica	Obstetric ultrasound	Ecografia ostetrica	Obstetric ultrasonography	ok
 Gravidanza	Amniocentesi	Amniocentesis	Amniocentesi	Amniocentesis	ok
@@ -698,6 +733,8 @@ Gravidanza	Gravidanza extrauterina	Ectopic pregnancy	Gravidanza ectopica	Ectopic
 Gravidanza	Placenta previa	Placenta previa	Placenta previa	Placenta praevia	ok
 Gravidanza	Aborto spontaneo	Miscarriage	Aborto spontaneo	Miscarriage	ok
 Gravidanza	Incompatibilità Rh	Rh incompatibility		Rh disease	ok
+Gravidanza	Iperemesi gravidica	Hyperemesis gravidarum		Hyperemesis gravidarum	ok
+Gravidanza	Morte fetale	Stillbirth	Morte endouterina fetale	Stillbirth	ok
 Gravidanza	Cura di sé:	Self-care			ok
 Gravidanza	Acido folico	Folic acid	Acido folico	Folate	ok
 Gravidanza	Corso di preparazione al parto	Childbirth classes	Parto	Childbirth	ok
@@ -726,6 +763,7 @@ Parto	Episiotomia	Episiotomy	Episiotomia	Episiotomy	ok
 Parto	Ventosa ostetrica	Vacuum extraction	Ventosa ostetrica	Vacuum extraction	ok
 Parto	Forcipe	Forceps	Forcipe	Obstetrical forceps	ok
 Parto	Induzione del travaglio	Labor induction		Labor induction	ok
+Parto	Rivolgimento cefalico esterno	External cephalic version	Rivolgimento per manovre esterne	External cephalic version	ok
 Parto	Complicanze:	Complications			ok
 Parto	Emorragia post partum	Postpartum hemorrhage		Postpartum bleeding	ok
 Parto	Distocia di spalla	Shoulder dystocia	Distocia di spalla	Shoulder dystocia	ok
@@ -746,6 +784,7 @@ Parto	Metodo Lamaze	Lamaze technique		Lamaze technique	ok
 Parto	Posizioni del parto	Birthing positions	Posizioni per il parto	Childbirth positions	ok
 Parto	Puerperio	Postpartum period	Puerperio	Postpartum period	ok
 Parto	Violenza ostetrica	Obstetric violence		Abuse during childbirth	ok
+Parto	Casa maternità	Birth centre		Birthing center	ok
 Allattamento	Latte:	Milk			ok
 Allattamento	Colostro	Colostrum	Colostro	Colostrum	ok
 Allattamento	Latte materno	Breast milk	Latte materno	Breast milk	ok
@@ -826,11 +865,13 @@ Primo soccorso	Chiamata al 112	Calling 112	112 (numero di emergenza)	112 (emerge
 Primo soccorso	Valutazione ABC	ABC assessment	ABC (soccorso)	ABC (medicine)	ok
 Primo soccorso	Posizione laterale di sicurezza	Recovery position	Posizione laterale di sicurezza	Recovery position	ok
 Primo soccorso	Legge del buon samaritano	Good Samaritan law		Good Samaritan law	ok
+Primo soccorso	Cassetta di pronto soccorso	First aid kit	Kit di pronto soccorso	First aid kit	ok
 Primo soccorso	Soffocamento:	Choking			ok
 Primo soccorso	Manovra di Heimlich	Heimlich maneuver	Manovra di Heimlich	Heimlich maneuver	ok
 Primo soccorso	Colpi sulla schiena	Back blows		Choking	ok
 Primo soccorso	Disostruzione nel lattante	Infant choking relief		Choking	ok
 Primo soccorso	Annegamento	Drowning	Annegamento	Drowning	ok
+Primo soccorso	Soffocamento	Choking		Choking	ok
 Primo soccorso	Ferite e traumi:	Wounds and injuries			ok
 Primo soccorso	Emorragia	Bleeding	Emorragia	Bleeding	ok
 Primo soccorso	Laccio emostatico	Tourniquet		Tourniquet	ok
@@ -859,6 +900,7 @@ Primo soccorso	Centro antiveleni	Poison control center	Centro antiveleni	Poison 
 Primo soccorso	Morso di vipera	Viper bite		Snakebite	ok
 Primo soccorso	Puntura d'insetto	Insect sting	Puntura di insetto	Insect bites and stings	ok
 Primo soccorso	Puntura di medusa	Jellyfish sting	Medusa (zoologia)	Jellyfish	ok
+Primo soccorso	Puntura di scorpione	Scorpion sting		Scorpion sting	ok
 Rianimazione cardiopolmonare	Catena della sopravvivenza:	Chain of survival			ok
 Rianimazione cardiopolmonare	Arresto cardiaco	Cardiac arrest	Arresto cardiaco	Cardiac arrest	ok
 Rianimazione cardiopolmonare	Riconoscimento precoce	Early recognition	Catena della sopravvivenza	Chain of survival	ok
@@ -913,6 +955,7 @@ Soccorso extraospedaliero	Collare cervicale	Cervical collar	Collare cervicale	Ce
 Soccorso extraospedaliero	Materasso a depressione	Vacuum mattress	Materassino a depressione	Vacuum mattress	ok
 Soccorso extraospedaliero	Estricatore	Extrication device	Kendrick Extrication Device	Kendrick extrication device	ok
 Soccorso extraospedaliero	Monitor defibrillatore	Monitor-defibrillator	Defibrillazione	Defibrillation	ok
+Soccorso extraospedaliero	Coperta isotermica	Space blanket	Coperta isotermica	Space blanket	ok
 Soccorso extraospedaliero	Trattamento del trauma:	Trauma care			ok
 Soccorso extraospedaliero	Ora d'oro	Golden hour	Golden hour	Golden hour (medicine)	ok
 Soccorso extraospedaliero	Protocollo ABCDE	ABCDE protocol	ABC (soccorso)	ABC (medicine)	ok
@@ -967,3 +1010,151 @@ Medicina delle catastrofi	Sistema di comando incidenti	Incident Command System	I
 Medicina delle catastrofi	Piano di emergenza ospedaliero	Hospital emergency plan		Hospital incident command system (US)	ok
 Medicina delle catastrofi	Progetto Sphere	Sphere Project		Sphere (organization)	ok
 Medicina delle catastrofi	Diritto umanitario	Humanitarian law	Diritto internazionale umanitario	International humanitarian law	ok
+Medicina delle catastrofi	Medici senza frontiere	Doctors Without Borders	Medici senza frontiere	Médecins Sans Frontières	ok
+Professioni della salute	Cura e diagnosi:	Care and diagnosis			ok
+Professioni della salute	Medico	Physician	Medico	Medical doctor	ok
+Professioni della salute	Infermiere	Nurse	Assistenza infermieristica	Nursing	ok
+Professioni della salute	Farmacista	Pharmacist	Farmacista	Pharmacist	ok
+Professioni della salute	Psicologo	Psychologist	Psicologo	Psychologist	ok
+Professioni della salute	Veterinario	Veterinarian		Veterinarian	ok
+Professioni della salute	Assistente medico	Physician assistant		Physician assistant	ok
+Professioni della salute	Riabilitazione:	Rehabilitation			ok
+Professioni della salute	Fisioterapista	Physiotherapist	Fisioterapia	Physical therapy	ok
+Professioni della salute	Logopedista	Speech-language pathologist	Logopedia	Speech–language pathology	ok
+Professioni della salute	Terapista occupazionale	Occupational therapist		Occupational therapist	ok
+Professioni della salute	Dietista	Dietitian	Dietista	Dietitian	ok
+Professioni della salute	Musicoterapeuta	Music therapist	Musicoterapia	Music therapy	ok
+Professioni della salute	Tecnici:	Technicians			ok
+Professioni della salute	Tecnico di radiologia medica	Radiographer	Tecnico sanitario di radiologia medica	Radiographer	ok
+Professioni della salute	Tecnico di laboratorio biomedico	Medical laboratory scientist	Tecnico sanitario di laboratorio biomedico	Medical laboratory scientist	ok
+Professioni della salute	Perfusionista	Perfusionist	Perfusionista	Perfusionist	ok
+Professioni della salute	Tecnico ortopedico	Prosthetist	Tecnico ortopedico	Prosthetist	ok
+Professioni della salute	Tecnico di sala operatoria	Surgical technologist		Surgical technologist	ok
+Professioni della salute	Assistenza di comunità:	Community care			ok
+Professioni della salute	Operatore sanitario di comunità	Community health worker		Community health worker	ok
+Professioni della salute	Levatrice tradizionale	Traditional birth attendant		Traditional birth attendant	ok
+Professioni della salute	Assistente sanitario	Health visitor		Health visitor	ok
+Professioni della salute	Igienista ambientale	Environmental health officer		Environmental health officer	ok
+Professioni della salute	Medicine tradizionali:	Traditional medicines			ok
+Professioni della salute	Medicina tradizionale	Traditional medicine	Medicina popolare	Traditional medicine	ok
+Professioni della salute	Guaritore popolare	Folk healer	Guaritore	Folk healer	ok
+Professioni della salute	Uomo di medicina	Medicine man	Guaritore	Folk healer	ok
+Professioni della salute	Erborista	Herbalist	Erboristeria	Herbal medicine	ok
+Professioni della salute	Aggiustaossa	Bonesetter		Bone-setting	ok
+Professioni della salute	Regole:	Rules			ok
+Professioni della salute	Abilitazione professionale	Professional licensure		Occupational licensing	ok
+Professioni della salute	Segreto medico	Physician–patient privilege		Physician–patient privilege	ok
+Professioni della salute	Ambito di competenza	Scope of practice		Scope of practice	ok
+Professioni della salute	Divisa ospedaliera	Scrubs		Scrubs (clothing)	ok
+Medicina riabilitativa	Campi:	Fields			ok
+Medicina riabilitativa	Riabilitazione neurologica	Neurorehabilitation		Rehabilitation (neuropsychology)	ok
+Medicina riabilitativa	Riabilitazione cardiologica	Cardiac rehabilitation		Cardiac rehabilitation	ok
+Medicina riabilitativa	Riabilitazione respiratoria	Pulmonary rehabilitation		Pulmonary rehabilitation	ok
+Medicina riabilitativa	Riabilitazione vestibolare	Vestibular rehabilitation		Vestibular rehabilitation	ok
+Medicina riabilitativa	Riabilitazione del pavimento pelvico	Pelvic floor physical therapy		Pelvic floor physical therapy	ok
+Medicina riabilitativa	Condizioni:	Conditions			ok
+Medicina riabilitativa	Disabilità motoria	Physical disability		Physical disability	ok
+Medicina riabilitativa	Paraplegia	Paraplegia	Paraplegia	Paraplegia	ok
+Medicina riabilitativa	Tetraplegia	Tetraplegia	Tetraplegia	Tetraplegia	ok
+Medicina riabilitativa	Emiparesi	Hemiparesis	Emiparesi	Hemiparesis	ok
+Medicina riabilitativa	Paralisi cerebrale	Cerebral palsy	Paralisi cerebrale infantile	Cerebral palsy	ok
+Medicina riabilitativa	Spasticità	Spasticity	Spasticità	Spasticity	ok
+Medicina riabilitativa	Amputazione	Amputation	Amputazione	Amputation	ok
+Medicina riabilitativa	Ausili:	Aids			ok
+Medicina riabilitativa	Ortesi	Orthotics		Orthotics	ok
+Medicina riabilitativa	Protesi	Prosthesis	Protesi	Prosthesis	ok
+Medicina riabilitativa	Stampelle	Crutches	Stampella	Crutch	ok
+Medicina riabilitativa	Bastone da passeggio	Walking stick	Bastone da passeggio	Walking stick	ok
+Medicina riabilitativa	Deambulatore	Walker	Deambulatore	Walker (mobility)	ok
+Medicina riabilitativa	Sedia a rotelle	Wheelchair	Sedia a rotelle	Wheelchair	ok
+Medicina riabilitativa	Esoscheletro	Powered exoskeleton	Esoscheletro (tecnologia)	Exoskeleton (human)	ok
+Medicina riabilitativa	Valutazione:	Assessment			ok
+Medicina riabilitativa	Classificazione ICF	ICF	Classificazione internazionale del funzionamento, della disabilità e della salute	International Classification of Functioning, Disability and Health	ok
+Medicina riabilitativa	Analisi del cammino	Gait analysis	Gait analysis	Gait analysis	ok
+Medicina riabilitativa	Scala di Rankin	Modified Rankin Scale		Modified Rankin Scale	ok
+Medicina riabilitativa	Elettromiografia	Electromyography	Elettromiografia ed elettroneurografia	Electromyography	ok
+Medicina riabilitativa	Ampiezza di movimento	Range of motion		Range of motion	ok
+Medicina riabilitativa	Terapie:	Therapies			ok
+Medicina riabilitativa	Elettroterapia	Electrotherapy	Elettroterapia	Electrotherapy	ok
+Medicina riabilitativa	Idroterapia	Hydrotherapy	Idroterapia	Hydrotherapy	ok
+Medicina riabilitativa	Ippoterapia	Hippotherapy	Ippoterapia	Equine-assisted therapy	ok
+Medicina riabilitativa	Riabilitazione con realtà virtuale	Virtual rehabilitation		Virtual rehabilitation	ok
+Medicina riabilitativa	Stimolazione elettrica funzionale	Functional electrical stimulation	Stimolazione elettrica funzionale	Functional electrical stimulation	ok
+Podologia	Forma del piede:	Foot shape			ok
+Podologia	Arco plantare	Arches of the foot		Arches of the foot	ok
+Podologia	Piede piatto	Flat feet	Piede piatto	Flat feet	ok
+Podologia	Piede cavo	Pes cavus	Piede cavo	Pes cavus	ok
+Podologia	Alluce valgo	Bunion	Alluce valgo	Bunion	ok
+Podologia	Dito a martello	Hammer toe		Hammer toe	ok
+Podologia	Pelle e unghie:	Skin and nails			ok
+Podologia	Calli e duroni	Corns and calluses		Callus	ok
+Podologia	Verruca plantare	Plantar wart	Verruca plantare	Plantar wart	ok
+Podologia	Unghia incarnita	Ingrown nail	Onicocriptosi	Ingrown nail	ok
+Podologia	Onicomicosi	Onychomycosis	Onicomicosi	Onychomycosis	ok
+Podologia	Piede diabetico	Diabetic foot	Piede diabetico	Diabetic foot	ok
+Podologia	Dolori:	Pain			ok
+Podologia	Fascite plantare	Plantar fasciitis	Fasciosi plantare	Plantar fasciitis	ok
+Podologia	Metatarsalgia	Metatarsalgia	Metatarsalgia	Metatarsalgia	ok
+Podologia	Sperone calcaneare	Calcaneal spur		Calcaneal spur	ok
+Podologia	Neuroma di Morton	Morton's neuroma	Neuroma di Morton	Morton's neuroma	ok
+Podologia	Esami e cure:	Tests and treatments			ok
+Podologia	Baropodometria	Pedobarography		Pedobarography	ok
+Podologia	Analisi del cammino	Gait analysis	Gait analysis	Gait analysis	ok
+Podologia	Plantare	Shoe insert		Orthotics	ok
+Podologia	Pedicure	Pedicure	Pedicure	Pedicure	ok
+Audiologia	Esami dell'udito:	Hearing tests			ok
+Audiologia	Audiometria	Audiometry	Esame audiometrico	Audiometry	ok
+Audiologia	Audiogramma	Audiogram	Audiogramma	Audiogram	ok
+Audiologia	Timpanometria	Tympanometry	Timpanometria	Tympanometry	ok
+Audiologia	Emissioni otoacustiche	Otoacoustic emissions		Otoacoustic emission	ok
+Audiologia	Potenziali evocati uditivi	Auditory brainstem response		Auditory brainstem response	ok
+Audiologia	Screening uditivo neonatale	Newborn hearing screening		Universal neonatal hearing screening	ok
+Audiologia	Perdita dell'udito:	Hearing loss			ok
+Audiologia	Sordità	Hearing loss	Perdita dell'udito	Hearing loss	ok
+Audiologia	Ipoacusia trasmissiva	Conductive hearing loss		Conductive hearing loss	ok
+Audiologia	Ipoacusia neurosensoriale	Sensorineural hearing loss	Ipoacusia	Sensorineural hearing loss	ok
+Audiologia	Ipoacusia da rumore	Noise-induced hearing loss		Noise-induced hearing loss	ok
+Audiologia	Presbiacusia	Presbycusis	Presbiacusia	Presbycusis	ok
+Audiologia	Ototossicità	Ototoxicity	Ototossicità	Ototoxicity	ok
+Audiologia	Altri disturbi:	Other disorders			ok
+Audiologia	Acufene	Tinnitus	Acufene	Tinnitus	ok
+Audiologia	Iperacusia	Hyperacusis	Iperacusia	Hyperacusis	ok
+Audiologia	Misofonia	Misophonia	Misofonia	Misophonia	ok
+Audiologia	Disturbo dell'elaborazione uditiva	Auditory processing disorder	Sindrome di King-Kopetzky	Auditory processing disorder	ok
+Audiologia	Apparecchi:	Devices			ok
+Audiologia	Apparecchio acustico	Hearing aid	Apparecchio acustico	Hearing aid	ok
+Audiologia	Impianto cocleare	Cochlear implant	Impianto cocleare	Cochlear implant	ok
+Audiologia	Impianto a conduzione ossea	Bone-anchored hearing aid	Apparecchio acustico ancorato alle ossa	Bone-anchored hearing aid	ok
+Audiologia	Impianto uditivo del tronco	Auditory brainstem implant		Auditory brainstem implant	ok
+Audiologia	Anello a induzione	Induction loop		Audio induction loop	ok
+Audiologia	Comunicare:	Communicating			ok
+Audiologia	Lingua dei segni	Sign language	Lingua dei segni	Sign language	ok
+Audiologia	Lettura labiale	Lip reading		Lip reading	ok
+Audiologia	Cultura sorda	Deaf culture	Cultura sorda	Deaf culture	ok
+Audiologia	Sottotitoli per non udenti	Closed captioning		Closed captioning	ok
+Ottica e optometria	Lenti:	Lenses			ok
+Ottica e optometria	Occhiali	Glasses	Occhiale	Glasses	ok
+Ottica e optometria	Lenti a contatto	Contact lenses	Lente a contatto	Contact lens	ok
+Ottica e optometria	Lenti progressive	Progressive lenses	Lente progressiva	Progressive lens	ok
+Ottica e optometria	Lenti bifocali	Bifocals		Bifocals	ok
+Ottica e optometria	Occhiali da sole	Sunglasses	Occhiali da sole	Sunglasses	ok
+Ottica e optometria	Trattamento antiriflesso	Anti-reflective coating	Trattamento antiriflesso	Anti-reflective coating	ok
+Ottica e optometria	Misurare la vista:	Measuring sight			ok
+Ottica e optometria	Acuità visiva	Visual acuity	Acutezza visiva	Visual acuity	ok
+Ottica e optometria	Tavola di Snellen	Snellen chart		Snellen chart	ok
+Ottica e optometria	Diottria	Dioptre	Diottria	Dioptre	ok
+Ottica e optometria	Forottero	Phoropter	Forottero	Phoropter	ok
+Ottica e optometria	Retinoscopia	Retinoscopy	Retinoscopia	Retinoscopy	ok
+Ottica e optometria	Autorefrattometro	Autorefractor		Autorefractor	ok
+Ottica e optometria	Distanza interpupillare	Pupillary distance	Distanza interpupillare	Pupillary distance	ok
+Ottica e optometria	Figure:	Roles			ok
+Ottica e optometria	Ottico	Optician	Ottico	Optician	ok
+Ottica e optometria	Optometrista	Optometrist	Optometria	Optometry	ok
+Ottica e optometria	Oculista	Ophthalmologist	Oftalmologia	Ophthalmology	ok
+Ottica e optometria	Problemi di vista:	Vision problems			ok
+Ottica e optometria	Miopia	Myopia	Miopia	Myopia	ok
+Ottica e optometria	Ipermetropia	Far-sightedness	Ipermetropia	Farsightedness	ok
+Ottica e optometria	Astigmatismo	Astigmatism	Astigmatismo (oftalmologia)	Astigmatism	ok
+Ottica e optometria	Presbiopia	Presbyopia	Presbiopia	Presbyopia	ok
+Ottica e optometria	Affaticamento visivo	Eye strain	Astenopia	Eye strain	ok
+Ottica e optometria	Ortocheratologia	Orthokeratology	Ortocheratologia	Orthokeratology	ok

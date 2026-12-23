@@ -5,12 +5,18 @@
 	Omeostasi	Homeostasis	Omeostasi	Homeostasis	ok
 	Cibernetica	Cybernetics	Cibernetica	Cybernetics	ok
 	Dinamica dei sistemi	System dynamics	Dinamica dei sistemi	System dynamics	ok
+	Pensiero sistemico	Systems thinking	Pensiero sistemico	Systems thinking	ok
+	Autopoiesi	Autopoiesis	Autopoiesi	Autopoiesis	ok
+	Ingegneria dei sistemi	Systems engineering	Ingegneria dei sistemi	Systems engineering	ok
 	Complessità:	Complexity			ok
 	Teoria del caos	Chaos theory	Teoria del caos	Chaos theory	ok
 	Emergenza	Emergence	Comportamento emergente	Emergence	ok
 	Auto-organizzazione	Self-organization	Auto-organizzazione	Self-organization	ok
 	Frattali	Fractals	Frattale	Fractal	ok
 	Automi cellulari	Cellular automata	Automa cellulare	Cellular automaton	ok
+	Sincronizzazione	Synchronization		Synchronization	ok
+	Vita artificiale	Artificial life	Vita artificiale	Artificial life	ok
+	Leggi di scala	Scaling laws	Legge di potenza	Power law	ok
 	Reti:	Networks			ok
 	Reti complesse	Complex networks		Complex network	ok
 	Reti sociali	Social networks	Rete sociale	Social network	ok
@@ -21,32 +27,51 @@
 	Controllo PID	PID controller	Controllo PID	PID controller	ok
 	Stabilità	Stability	Teoria della stabilità	Stability theory	ok
 	Filtro di Kalman	Kalman filter	Filtro di Kalman	Kalman filter	ok
+	Controllo ottimo	Optimal control	Controllo ottimo	Optimal control	ok
+	Struttura dei sistemi	System structure	Controllabilità	Controllability	ok
+	Identificazione dei sistemi	System identification	Identificazione di sistemi dinamici	System identification	ok
+	Controllo non lineare	Nonlinear control	Controllo non lineare	Nonlinear control	ok
+	Sistemi a eventi discreti	Discrete event systems		Discrete-event dynamic system	ok
 	Teoria delle decisioni:	Decision theory			ok
 	Teoria delle decisioni	Decision theory	Teoria della decisione	Decision theory	ok
 	Programmazione lineare	Linear programming	Programmazione lineare	Linear programming	ok
 	Analisi del rischio	Risk analysis		Risk analysis	ok
 	Simulazione	Simulation	Simulazione	Simulation	ok
+	Analisi multicriterio	Multicriteria analysis		Multiple-criteria decision analysis	ok
+	Scelte collettive	Collective choices	Teoria della scelta sociale	Social choice theory	ok
+	Affidabilità	Reliability	Ingegneria dell'affidabilità	Reliability engineering	ok
 	Modelli:	Models			ok
 	Modelli ad agenti	Agent-based models	Modello basato sull'agente	Agent-based model	ok
 	Modelli preda-predatore	Predator-prey models	Equazioni di Lotka-Volterra	Lotka–Volterra equations	ok
 	Modelli epidemiologici	Epidemic models		Compartmental models (epidemiology)	ok
 	Punti di non ritorno	Tipping points		Tipping points in the climate system	ok
+	Reazione e diffusione	Reaction and diffusion	Reazione-diffusione	Reaction–diffusion system	ok
+	Dinamica delle opinioni	Opinion dynamics	Fisica sociale	Social physics	ok
+	Modelli globali	Global models			ok
+	Modelli del traffico	Traffic models		Traffic flow	ok
 Teoria dei sistemi	Basi:	Basics			ok
 Teoria dei sistemi	Elementi	Elements	Elemento (insiemistica)	Element of a set	ok
 Teoria dei sistemi	Relazioni	Relations	Relazione binaria	Binary relation	ok
 Teoria dei sistemi	Confine	Boundary	Sistema	System	ok
 Teoria dei sistemi	Ambiente	Environment	Ambiente (termodinamica)	Environment (systems)	ok
 Teoria dei sistemi	Struttura	Structure		Structure	ok
+Teoria dei sistemi	Stato del sistema	System state	Variabile di stato	State variable	ok
+Teoria dei sistemi	Ingressi e uscite	Inputs and outputs	Input/output	Input/output	ok
 Teoria dei sistemi	Tipi:	Types			ok
 Teoria dei sistemi	Sistema aperto	Open system	Sistema aperto	Open system (systems theory)	ok
 Teoria dei sistemi	Sistema chiuso	Closed system	Sistema chiuso	Closed system	ok
 Teoria dei sistemi	Sistema isolato	Isolated system	Sistema isolato	Isolated system	ok
 Teoria dei sistemi	Sistema adattativo	Adaptive system		Adaptive system	ok
+Teoria dei sistemi	Sistema dinamico	Dynamical system	Sistema dinamico	Dynamical system	ok
+Teoria dei sistemi	Sistema complesso	Complex system	Sistema complesso	Complex system	ok
 Teoria dei sistemi	Idee:	Ideas			ok
 Teoria dei sistemi	Il tutto e le parti	The whole and the parts	Olismo	Holism	ok
 Teoria dei sistemi	Olismo	Holism	Olismo	Holism	ok
 Teoria dei sistemi	Gerarchia di sistemi	Hierarchy of systems		Hierarchy theory	ok
 Teoria dei sistemi	Equifinalità	Equifinality		Equifinality	ok
+Teoria dei sistemi	Olone	Holon	Olone	Holon (philosophy)	ok
+Teoria dei sistemi	Complessità	Complexity	Epistemologia della complessità	Complexity	ok
+Teoria dei sistemi	Entropia negativa	Negentropy	Neghentropia	Negentropy	ok
 Teoria dei sistemi	Applicazioni:	Applications			ok
 Teoria dei sistemi	Sistemi sociali	Social systems		Social system	ok
 Teoria dei sistemi	Pensiero sistemico	Systems thinking	Pensiero sistemico	Systems thinking	ok
@@ -67,11 +92,16 @@ Retroazione	Termostato	Thermostat	Termostato	Thermostat	ok
 Retroazione	Regolatore di Watt	Watt governor	Regolatore centrifugo	Centrifugal governor	ok
 Retroazione	Glicemia	Blood sugar	Glicemia	Blood sugar level	ok
 Retroazione	Effetto Larsen	Audio feedback	Effetto Larsen	Audio feedback	ok
+Retroazione	Galleggiante dello sciacquone	Toilet float valve		Ballcock	ok
+Retroazione	Amplificatore a retroazione negativa	Negative-feedback amplifier		Negative-feedback amplifier	ok
 Retroazione	In natura e società:	In nature and society			ok
 Retroazione	Circolo vizioso	Vicious circle		Vicious circle	ok
 Retroazione	Scioglimento dei ghiacci	Melting ice	Retroazione dell'albedo del ghiaccio	Ice–albedo feedback	ok
 Retroazione	Bolle speculative	Speculative bubbles	Bolla speculativa	Economic bubble	ok
 Retroazione	Profezia che si autoavvera	Self-fulfilling prophecy	Profezia che si autoadempie	Self-fulfilling prophecy	ok
+Retroazione	Corsa agli armamenti evolutiva	Evolutionary arms race	Corsa agli armamenti evolutiva	Evolutionary arms race	ok
+Retroazione	Corsa agli sportelli	Bank run	Panico bancario	Bank run	ok
+Retroazione	Biofeedback	Biofeedback	Biofeedback	Biofeedback	ok
 Omeostasi	Basi:	Basics			ok
 Omeostasi	Ambiente interno	Internal environment		Internal environment	ok
 Omeostasi	Valore di riferimento	Set point		Setpoint (control system)	ok
@@ -88,11 +118,15 @@ Omeostasi	Glicemia	Blood sugar	Glicemia	Blood sugar level	ok
 Omeostasi	Pressione sanguigna	Blood pressure	Pressione del sangue	Blood pressure	ok
 Omeostasi	Equilibrio idrico	Water balance	Osmoregolazione	Osmoregulation	ok
 Omeostasi	pH del sangue	Blood pH	Equilibrio acido-base	Acid–base homeostasis	ok
+Omeostasi	Calcemia	Blood calcium		Calcium metabolism	ok
 Omeostasi	Estensioni:	Extensions			ok
 Omeostasi	Allostasi	Allostasis	Allostasi	Allostasis	ok
 Omeostasi	Omeostato	Homeostat		Homeostat	ok
 Omeostasi	Ipotesi Gaia	Gaia hypothesis	Ipotesi Gaia	Gaia hypothesis	ok
 Omeostasi	Resilienza	Resilience	Resilienza (biologia)	Ecological resilience	ok
+Omeostasi	Omeoresi	Homeorhesis		Homeorhesis	ok
+Omeostasi	Ormesi	Hormesis	Ormesi	Hormesis	ok
+Omeostasi	Carico allostatico	Allostatic load		Allostatic load	ok
 Cibernetica	Basi:	Basics			ok
 Cibernetica	Controllo	Control	Controllo automatico	Control theory	ok
 Cibernetica	Comunicazione	Communication	Comunicazione	Communication	ok
@@ -103,16 +137,26 @@ Cibernetica	Legge della varietà necessaria	Law of requisite variety		Variety (c
 Cibernetica	Scatola nera	Black box	Modello black box	Black box	ok
 Cibernetica	Autopoiesi	Autopoiesis	Autopoiesi	Autopoiesis	ok
 Cibernetica	Circolarità	Circularity		Second-order cybernetics	ok
+Cibernetica	Teorema del buon regolatore	Good regulator theorem		Good regulator theorem	ok
+Cibernetica	Doppio legame	Double bind	Doppio legame (psicologia)	Double bind	ok
+Cibernetica	Teleologia	Teleology	Teleologia	Teleology	ok
+Cibernetica	Rumore	Noise		Noise (signal processing)	ok
 Cibernetica	Correnti:	Schools			ok
 Cibernetica	Cibernetica di primo ordine	First-order cybernetics	Cibernetica	Cybernetics	ok
 Cibernetica	Cibernetica di secondo ordine	Second-order cybernetics		Second-order cybernetics	ok
 Cibernetica	Biocibernetica	Biocybernetics		Biocybernetics	ok
 Cibernetica	Cibernetica della gestione	Management cybernetics		Management cybernetics	ok
+Cibernetica	Cibernetica sociale	Sociocybernetics		Sociocybernetics	ok
+Cibernetica	Teoria del controllo percettivo	Perceptual control theory		Perceptual control theory	ok
+Cibernetica	Cibernetica sovietica	Soviet cybernetics		Cybernetics in the Soviet Union	ok
 Cibernetica	Storia:	History			ok
 Cibernetica	Conferenze Macy	Macy conferences		Macy conferences	ok
 Cibernetica	Omeostato	Homeostat		Homeostat	ok
 Cibernetica	Tartarughe di Grey Walter	Grey Walter's tortoises	William Grey Walter	William Grey Walter	ok
 Cibernetica	Progetto Cybersyn	Project Cybersyn	Progetto Cybersyn	Project Cybersyn	ok
+Cibernetica	Laboratorio di informatica biologica	Biological Computer Laboratory		Biological Computer Laboratory	ok
+Cibernetica	OGAS	OGAS	OGAS	OGAS	ok
+Cibernetica	Cyborg	Cyborg	Cyborg	Cyborg	ok
 Dinamica dei sistemi	Elementi:	Elements			ok
 Dinamica dei sistemi	Stock	Stocks	Stock e flussi	Stock and flow	ok
 Dinamica dei sistemi	Flussi	Flows	Stock e flussi	Stock and flow	ok
@@ -132,11 +176,15 @@ Dinamica dei sistemi	Limiti allo sviluppo	Limits to growth	Rapporto sui limiti d
 Dinamica dei sistemi	Tragedia dei beni comuni	Tragedy of the commons	Tragedia dei beni comuni	Tragedy of the commons	ok
 Dinamica dei sistemi	Spostamento del peso	Shifting the burden		System archetype	ok
 Dinamica dei sistemi	Escalation	Escalation	Spirale bellica	Conflict escalation	ok
+Dinamica dei sistemi	Erosione degli obiettivi	Eroding goals		Creeping normality	ok
 Dinamica dei sistemi	Esempi:	Examples			ok
 Dinamica dei sistemi	Effetto frusta	Bullwhip effect	Effetto Forrester	Bullwhip effect	ok
 Dinamica dei sistemi	World3	World3		World3	ok
 Dinamica dei sistemi	Dinamica urbana	Urban dynamics	Jay Forrester	Jay Wright Forrester	ok
 Dinamica dei sistemi	Gestione delle scorte	Inventory management	Gestione delle scorte	Inventory management (business)	ok
+Dinamica dei sistemi	Gioco della birra	Beer distribution game		Beer distribution game	ok
+Dinamica dei sistemi	Modello di Bass	Bass model		Bass diffusion model	ok
+Dinamica dei sistemi	Picco del petrolio	Peak oil	Picco di Hubbert	Hubbert peak theory	ok
 Teoria del caos	Basi:	Basics			ok
 Teoria del caos	Sensibilità alle condizioni iniziali	Sensitivity to initial conditions	Effetto farfalla	Butterfly effect	ok
 Teoria del caos	Effetto farfalla	Butterfly effect	Effetto farfalla	Butterfly effect	ok
@@ -147,6 +195,9 @@ Teoria del caos	Attrattore strano	Strange attractor	Attrattore	Attractor	ok
 Teoria del caos	Attrattore di Lorenz	Lorenz system	Attrattore di Lorenz	Lorenz system	ok
 Teoria del caos	Mappa logistica	Logistic map	Mappa logistica	Logistic map	ok
 Teoria del caos	Biforcazioni	Bifurcations	Teoria delle biforcazioni	Bifurcation theory	ok
+Teoria del caos	Attrattore di Rössler	Rössler attractor		Rössler attractor	ok
+Teoria del caos	Mappa di Hénon	Hénon map	Attrattore di Hénon	Hénon map	ok
+Teoria del caos	Ferro di cavallo di Smale	Horseshoe map	Mappa a ferro di cavallo	Horseshoe map	ok
 Teoria del caos	Misure:	Measures			ok
 Teoria del caos	Esponente di Ljapunov	Lyapunov exponent	Esponente di Ljapunov	Lyapunov exponent	ok
 Teoria del caos	Orizzonte di previsione	Predictability horizon	Tempo di Ljapunov	Lyapunov time	ok
@@ -156,6 +207,16 @@ Teoria del caos	Meteo	Weather	Tempo (meteorologia)	Weather	ok
 Teoria del caos	Pendolo doppio	Double pendulum	Doppio pendolo	Double pendulum	ok
 Teoria del caos	Problema dei tre corpi	Three-body problem	Problema dei tre corpi	Three-body problem	ok
 Teoria del caos	Rubinetto che gocciola	Dripping faucet	Teoria del caos	Chaos theory	ok
+Teoria del caos	Biliardi dinamici	Dynamical billiards		Dynamical billiards	ok
+Teoria del caos	Circuito di Chua	Chua's circuit		Chua's circuit	ok
+Teoria del caos	Mulino di Lorenz	Lorenz waterwheel		Malkus waterwheel	ok
+Teoria del caos	Strumenti:	Tools			ok
+Teoria del caos	Sezione di Poincaré	Poincaré map	Mappa di Poincaré	Poincaré map	ok
+Teoria del caos	Spazio delle fasi	Phase space	Spazio delle fasi	Phase space	ok
+Teoria del caos	Diagramma di biforcazione	Bifurcation diagram		Bifurcation diagram	ok
+Teoria del caos	Raddoppio del periodo	Period doubling		Period-doubling bifurcation	ok
+Teoria del caos	Teorema KAM	KAM theorem	Teorema di Kolmogorov-Arnol'd-Moser	Kolmogorov–Arnold–Moser theorem	ok
+Teoria del caos	Grafico di ricorrenza	Recurrence plot		Recurrence plot	ok
 Emergenza	Basi:	Basics			ok
 Emergenza	Livelli di organizzazione	Levels of organization		Biological organisation	ok
 Emergenza	Proprietà emergenti	Emergent properties	Comportamento emergente	Emergence	ok
@@ -166,6 +227,7 @@ Emergenza	Emergenza debole	Weak emergence	Comportamento emergente	Emergence	ok
 Emergenza	Emergenza forte	Strong emergence	Comportamento emergente	Emergence	ok
 Emergenza	Causalità verso il basso	Downward causation		Downward causation	ok
 Emergenza	Riduzionismo	Reductionism	Riduzionismo (filosofia)	Reductionism	ok
+Emergenza	Sopravvenienza	Supervenience	Supervenienza	Supervenience	ok
 Emergenza	Esempi:	Examples			ok
 Emergenza	Stormi	Flocking		Flocking	ok
 Emergenza	Colonie di formiche	Ant colonies		Ant colony	ok
@@ -187,6 +249,9 @@ Auto-organizzazione	Celle di Bénard	Bénard cells	Convezione di Rayleigh-Bénar
 Auto-organizzazione	Cristalli	Crystals	Cristallo	Crystal	ok
 Auto-organizzazione	Dune	Dunes	Duna	Dune	ok
 Auto-organizzazione	Reazione di Belousov-Zhabotinsky	Belousov–Zhabotinsky reaction	Reazione di Belousov-Zhabotinsky	Belousov–Zhabotinsky reaction	ok
+Auto-organizzazione	Bolle di sapone	Soap bubbles	Bolla di sapone	Soap bubble	ok
+Auto-organizzazione	Fiocchi di neve	Snowflakes	Fiocco di neve	Snowflake	ok
+Auto-organizzazione	Autoassemblaggio molecolare	Molecular self-assembly	Auto-assemblaggio molecolare	Molecular self-assembly	ok
 Auto-organizzazione	Esempi viventi:	Living examples			ok
 Auto-organizzazione	Strutture di Turing	Turing patterns		Turing pattern	ok
 Auto-organizzazione	Stigmergia	Stigmergy	Stigmergia	Stigmergy	ok
@@ -208,6 +273,9 @@ Frattali	Insieme di Julia	Julia set	Insieme di Julia	Julia set	ok
 Frattali	Fiocco di neve di Koch	Koch snowflake	Curva di Koch	Koch snowflake	ok
 Frattali	Triangolo di Sierpiński	Sierpiński triangle	Triangolo di Sierpiński	Sierpiński triangle	ok
 Frattali	Insieme di Cantor	Cantor set	Insieme di Cantor	Cantor set	ok
+Frattali	Curva del drago	Dragon curve	Curva del drago di Heighway	Dragon curve	ok
+Frattali	Curva di Peano	Peano curve	Curva di Peano	Peano curve	ok
+Frattali	Spugna di Menger	Menger sponge	Spugna di Menger	Menger sponge	ok
 Frattali	In natura:	In nature			ok
 Frattali	Coste	Coastlines		Coastline paradox	ok
 Frattali	Felci	Ferns		Barnsley fern	ok
@@ -219,6 +287,15 @@ Frattali	Iterazione	Iteration	Iterazione	Iteration	ok
 Frattali	Sistemi di funzioni iterate	Iterated function systems	Sistema di funzioni iterate	Iterated function system	ok
 Frattali	Sistemi di Lindenmayer	L-systems	Sistema di Lindenmayer	L-system	ok
 Frattali	Frattali casuali	Random fractals	Frattale	Fractal	ok
+Frattali	Gioco del caos	Chaos game		Chaos game	ok
+Frattali	Moto browniano frazionario	Fractional Brownian motion		Fractional Brownian motion	ok
+Frattali	Aggregazione limitata dalla diffusione	Diffusion-limited aggregation		Diffusion-limited aggregation	ok
+Frattali	Usi:	Uses			ok
+Frattali	Paesaggi frattali	Fractal landscapes		Fractal landscape	ok
+Frattali	Compressione frattale	Fractal compression	Compressione frattale	Fractal compression	ok
+Frattali	Antenne frattali	Fractal antennas		Fractal antenna	ok
+Frattali	Multifrattali	Multifractals		Multifractal system	ok
+Frattali	Arte frattale	Fractal art	Arte frattale	Fractal art	ok
 Automi cellulari	Parti:	Parts			ok
 Automi cellulari	Griglia	Grid		Lattice graph	ok
 Automi cellulari	Celle	Cells	Automa cellulare	Cellular automaton	ok
@@ -230,16 +307,26 @@ Automi cellulari	Gioco della vita	Conway's Game of Life	Gioco della vita	Conway'
 Automi cellulari	Regola 30	Rule 30		Rule 30	ok
 Automi cellulari	Regola 110	Rule 110		Rule 110	ok
 Automi cellulari	Formica di Langton	Langton's ant	Formica di Langton	Langton's ant	ok
+Automi cellulari	Regola 90	Rule 90		Rule 90	ok
+Automi cellulari	Regola 184	Rule 184		Rule 184	ok
+Automi cellulari	Wireworld	Wireworld		Wireworld	ok
+Automi cellulari	Automa ciclico	Cyclic cellular automaton		Cyclic cellular automaton	ok
 Automi cellulari	Figure:	Patterns			ok
 Automi cellulari	Aliante	Glider	Navicella (automa cellulare)	Glider (Conway's Game of Life)	ok
 Automi cellulari	Oscillatori	Oscillators	Oscillatore (automa cellulare)	Oscillator (cellular automaton)	ok
 Automi cellulari	Nature morte	Still lifes	Still life (automa cellulare)	Still life (cellular automaton)	ok
 Automi cellulari	Cannone di alianti	Glider gun		Gun (cellular automaton)	ok
+Automi cellulari	Astronavi	Spaceships		Spaceship (cellular automaton)	ok
+Automi cellulari	Giardino dell'Eden	Garden of Eden		Garden of Eden (cellular automaton)	ok
+Automi cellulari	Matusalemme	Methuselah		Methuselah (cellular automaton)	ok
 Automi cellulari	Idee:	Ideas			ok
 Automi cellulari	Macchina autoriproduttrice	Self-replicating machine	Macchina autoreplicante	Self-replicating machine	ok
 Automi cellulari	Universalità	Universality	Turing equivalenza	Turing completeness	ok
 Automi cellulari	Classi di Wolfram	Wolfram classes		Elementary cellular automaton	ok
 Automi cellulari	Irriducibilità computazionale	Computational irreducibility		Computational irreducibility	ok
+Automi cellulari	Automi cellulari quantistici	Quantum cellular automata		Quantum cellular automaton	ok
+Automi cellulari	Automi cellulari reversibili	Reversible cellular automata		Reversible cellular automaton	ok
+Automi cellulari	Reticolo di Boltzmann	Lattice Boltzmann	Metodi reticolari di Boltzmann	Lattice Boltzmann methods	ok
 Automi cellulari	Usi:	Uses			ok
 Automi cellulari	Traffico	Traffic	Traffico	Traffic	ok
 Automi cellulari	Incendi boschivi	Forest fires		Forest-fire model	ok
@@ -251,16 +338,27 @@ Reti complesse	Coefficiente di raggruppamento	Clustering coefficient	Coefficient
 Reti complesse	Lunghezza dei cammini	Path length		Average path length	ok
 Reti complesse	Centralità	Centrality		Centrality	ok
 Reti complesse	Modularità	Modularity	Modularità (reti)	Modularity (networks)	ok
+Reti complesse	Assortatività	Assortativity		Assortativity	ok
+Reti complesse	Distribuzione dei gradi	Degree distribution		Degree distribution	ok
+Reti complesse	Diametro	Diameter		Distance (graph theory)	ok
 Reti complesse	Modelli:	Models			ok
 Reti complesse	Grafo casuale	Random graph	Grafo aleatorio	Random graph	ok
 Reti complesse	Rete a invarianza di scala	Scale-free network	Rete a invarianza di scala	Scale-free network	ok
 Reti complesse	Collegamento preferenziale	Preferential attachment		Preferential attachment	ok
 Reti complesse	Rete mondo piccolo	Small-world network		Small-world network	ok
+Reti complesse	Modello di Erdős-Rényi	Erdős–Rényi model		Erdős–Rényi model	ok
+Reti complesse	Modello di Barabási-Albert	Barabási–Albert model		Barabási–Albert model	ok
+Reti complesse	Modello a blocchi stocastici	Stochastic block model		Stochastic block model	ok
+Reti complesse	Modello delle configurazioni	Configuration model		Configuration model	ok
 Reti complesse	Struttura:	Structure			ok
 Reti complesse	Hub	Hubs		Hub (network science)	ok
 Reti complesse	Comunità	Communities		Community structure	ok
 Reti complesse	Legami deboli	Weak ties		Interpersonal ties	ok
 Reti complesse	Componente gigante	Giant component		Giant component	ok
+Reti complesse	Struttura nucleo-periferia	Core–periphery structure		Core–periphery structure	ok
+Reti complesse	Motivi di rete	Network motifs		Network motif	ok
+Reti complesse	Degenerazione di un grafo	Graph degeneracy		Degeneracy (graph theory)	ok
+Reti complesse	Struttura in comunità	Community structure		Community structure	ok
 Reti complesse	Comportamento:	Behavior			ok
 Reti complesse	Robustezza	Robustness		Robustness of complex networks	ok
 Reti complesse	Guasti a cascata	Cascading failures		Cascading failure	ok
@@ -271,6 +369,17 @@ Reti complesse	Internet	Internet	Internet	Internet	ok
 Reti complesse	Reti alimentari	Food webs	Rete alimentare	Food web	ok
 Reti complesse	Reti di proteine	Protein networks	Interattoma	Interactome	ok
 Reti complesse	Rete elettrica	Electrical grid	Rete elettrica	Electrical grid	ok
+Reti complesse	Connettoma	Connectome	Connettoma	Connectome	ok
+Reti complesse	World Wide Web	World Wide Web	World Wide Web	World Wide Web	ok
+Reti complesse	Reti di citazioni	Citation networks		Citation graph	ok
+Reti complesse	Reti particolari:	Special networks			ok
+Reti complesse	Reti multistrato	Multilayer networks		Multidimensional network	ok
+Reti complesse	Reti temporali	Temporal networks		Temporal network	ok
+Reti complesse	Reti bipartite	Bipartite networks	Grafo bipartito	Bipartite graph	ok
+Reti complesse	Reti spaziali	Spatial networks		Spatial network	ok
+Reti complesse	Reti pesate	Weighted networks		Weighted network	ok
+Reti complesse	Ipergrafi	Hypergraphs	Ipergrafo	Hypergraph	ok
+Reti complesse	Reti interdipendenti	Interdependent networks		Interdependent networks	ok
 Reti sociali	Elementi:	Elements			ok
 Reti sociali	Attori	Actors		Agency (sociology)	ok
 Reti sociali	Legami forti	Strong ties		Interpersonal ties	ok
@@ -281,16 +390,24 @@ Reti sociali	Centralità di grado	Degree centrality		Centrality	ok
 Reti sociali	Centralità di intermediazione	Betweenness centrality		Betweenness centrality	ok
 Reti sociali	Densità	Density	Densità di un grafo	Dense graph	ok
 Reti sociali	Reciprocità	Reciprocity		Reciprocity (network science)	ok
+Reti sociali	Centralità di vicinanza	Closeness centrality		Closeness centrality	ok
+Reti sociali	Centralità dell'autovettore	Eigenvector centrality		Eigenvector centrality	ok
 Reti sociali	Fenomeni:	Phenomena			ok
 Reti sociali	Omofilia	Homophily	Omofilia	Homophily	ok
 Reti sociali	Buchi strutturali	Structural holes		Structural holes	ok
 Reti sociali	Capitale sociale	Social capital	Capitale sociale (scienze sociali)	Social capital	ok
 Reti sociali	Paradosso dell'amicizia	Friendship paradox	Paradosso dell'amicizia	Friendship paradox	ok
 Reti sociali	Camera dell'eco	Echo chamber	Camera dell'eco (media)	Echo chamber (media)	ok
+Reti sociali	Chiusura triadica	Triadic closure		Triadic closure	ok
+Reti sociali	Teoria dell'equilibrio	Balance theory	Teoria dell'equilibrio cognitivo	Balance theory	ok
+Reti sociali	Effetto San Matteo	Matthew effect	Effetto San Matteo	Matthew effect	ok
 Reti sociali	Metodi:	Methods			ok
 Reti sociali	Sociogramma	Sociogram	Sociogramma di Moreno	Sociogram	ok
 Reti sociali	Analisi delle reti sociali	Social network analysis	Analisi delle reti sociali	Social network analysis	ok
 Reti sociali	Numero di Dunbar	Dunbar's number	Numero di Dunbar	Dunbar's number	ok
+Reti sociali	Rete egocentrica	Egocentric network	Analisi delle reti sociali	Social network analysis	ok
+Reti sociali	Modelli ERGM	ERGM		Exponential family random graph models	ok
+Reti sociali	Club di karate di Zachary	Zachary's karate club		Zachary's karate club	ok
 Mondo piccolo	Idee:	Ideas			ok
 Mondo piccolo	Sei gradi di separazione	Six degrees of separation	Sei gradi di separazione	Six degrees of separation	ok
 Mondo piccolo	Cammini brevi	Short paths		Average path length	ok
@@ -315,11 +432,16 @@ Contagio nelle reti	Informazioni	Information	Informazione	Information	ok
 Contagio nelle reti	Innovazioni	Innovations		Diffusion of innovations	ok
 Contagio nelle reti	Comportamenti	Behaviors		Social contagion	ok
 Contagio nelle reti	Crisi finanziarie	Financial crises		Financial contagion	ok
+Contagio nelle reti	Voci	Rumors	Rumor	Rumor	ok
+Contagio nelle reti	Meme	Memes	Meme	Meme	ok
+Contagio nelle reti	Emozioni	Emotions	Contagio emotivo	Emotional contagion	ok
 Contagio nelle reti	Modelli:	Models			ok
 Contagio nelle reti	Contagio semplice	Simple contagion		Complex contagion	ok
 Contagio nelle reti	Contagio complesso	Complex contagion		Complex contagion	ok
 Contagio nelle reti	Soglie	Thresholds	Soglie	Threshold model	ok
 Contagio nelle reti	Cascate informative	Information cascades		Information cascade	ok
+Contagio nelle reti	Modello a cascata indipendente	Independent cascade model		Global cascades model	ok
+Contagio nelle reti	Modello a soglia	Threshold model		Threshold model	ok
 Contagio nelle reti	Struttura:	Structure			ok
 Contagio nelle reti	Superdiffusori	Superspreaders		Superspreading event	ok
 Contagio nelle reti	Hub	Hubs		Hub (network science)	ok
@@ -340,16 +462,25 @@ Controlli automatici	Anello aperto	Open loop		Open-loop controller	ok
 Controlli automatici	Anello chiuso	Closed loop		Closed-loop controller	ok
 Controlli automatici	Retroazione	Feedback	Retroazione	Feedback	ok
 Controlli automatici	Controllo in avanti	Feedforward control		Feed forward (control)	ok
+Controlli automatici	Controllo in cascata	Cascade control	Controllo PID	PID controller	ok
+Controlli automatici	Predittore di Smith	Smith predictor		Smith predictor	ok
+Controlli automatici	Controllo digitale	Digital control	Controllo digitale	Digital control	ok
 Controlli automatici	Modelli:	Models			ok
 Controlli automatici	Funzione di trasferimento	Transfer function	Funzione di trasferimento	Transfer function	ok
 Controlli automatici	Spazio degli stati	State space	Rappresentazione in spazio di stato	State-space representation	ok
 Controlli automatici	Schema a blocchi	Block diagram	Diagramma a blocchi	Block diagram	ok
 Controlli automatici	Risposta al gradino	Step response		Step response	ok
+Controlli automatici	Trasformata di Laplace	Laplace transform	Trasformata di Laplace	Laplace transform	ok
+Controlli automatici	Trasformata zeta	Z-transform	Trasformata zeta	Z-transform	ok
+Controlli automatici	Costante di tempo	Time constant	Costante di tempo (fisica)	Time constant	ok
 Controlli automatici	Avanzati:	Advanced			ok
 Controlli automatici	Controllo ottimo	Optimal control	Controllo ottimo	Optimal control	ok
 Controlli automatici	Controllo adattativo	Adaptive control	Controllo adattativo	Adaptive control	ok
 Controlli automatici	Controllo robusto	Robust control	Controllo robusto	Robust control	ok
 Controlli automatici	Controllo predittivo	Predictive control		Model predictive control	ok
+Controlli automatici	Controllo distribuito	Distributed control	Sistema di controllo distribuito	Distributed control system	ok
+Controlli automatici	Controllo in rete	Networked control		Networked control system	ok
+Controlli automatici	Controllo per apprendimento iterativo	Iterative learning control		Iterative learning control	ok
 Controlli automatici	Dispositivi:	Devices			ok
 Controlli automatici	PLC	PLC	Controllore logico programmabile	Programmable logic controller	ok
 Controlli automatici	Servomeccanismo	Servomechanism	Servomeccanismo	Servomechanism	ok
@@ -390,6 +521,9 @@ Stabilità	Criterio di Routh-Hurwitz	Routh–Hurwitz stability criterion	Criteri
 Stabilità	Criterio di Nyquist	Nyquist stability criterion	Criterio di Nyquist	Nyquist stability criterion	ok
 Stabilità	Metodo di Ljapunov	Lyapunov method	Stabilità interna	Lyapunov stability	ok
 Stabilità	Margine di fase	Phase margin		Phase margin	ok
+Stabilità	Margine di guadagno	Gain margin		Phase margin	ok
+Stabilità	Stabilità BIBO	BIBO stability	Stabilità esterna	BIBO stability	ok
+Stabilità	Criterio di Jury	Jury stability criterion	Criterio di Jury	Jury stability criterion	ok
 Stabilità	Strumenti:	Tools			ok
 Stabilità	Diagramma di Bode	Bode plot	Diagramma di Bode	Bode plot	ok
 Stabilità	Luogo delle radici	Root locus	Luogo delle radici	Root locus analysis	ok
@@ -399,6 +533,9 @@ Stabilità	Perdere stabilità:	Losing stability			ok
 Stabilità	Biforcazione	Bifurcation	Teoria delle biforcazioni	Bifurcation theory	ok
 Stabilità	Risonanza	Resonance	Risonanza (fisica)	Resonance	ok
 Stabilità	Retroazione positiva	Positive feedback	Retroazione positiva	Positive feedback	ok
+Stabilità	Biforcazione di Hopf	Hopf bifurcation	Biforcazione di Hopf	Hopf bifurcation	ok
+Stabilità	Biforcazione a nodo sella	Saddle-node bifurcation	Biforcazione a nodo sella	Saddle-node bifurcation	ok
+Stabilità	Aeroelasticità	Aeroelasticity	Aeroelasticità	Aeroelasticity	ok
 Filtro di Kalman	Passi:	Steps			ok
 Filtro di Kalman	Previsione	Prediction	Filtro di Kalman	Kalman filter	ok
 Filtro di Kalman	Aggiornamento	Update	Filtro di Kalman	Kalman filter	ok
@@ -409,15 +546,23 @@ Filtro di Kalman	Modello dinamico	Dynamic model	Sistema dinamico	Dynamical syste
 Filtro di Kalman	Rumore di misura	Measurement noise	Errore di misurazione	Observational error	ok
 Filtro di Kalman	Rumore di processo	Process noise	Filtro di Kalman	Kalman filter	ok
 Filtro di Kalman	Matrice di covarianza	Covariance matrix	Matrice delle covarianze	Covariance matrix	ok
+Filtro di Kalman	Filtro di Wiener	Wiener filter	Filtro di Wiener	Wiener filter	ok
+Filtro di Kalman	Stima bayesiana ricorsiva	Recursive Bayesian estimation		Recursive Bayesian estimation	ok
 Filtro di Kalman	Varianti:	Variants			ok
 Filtro di Kalman	Filtro esteso	Extended filter		Extended Kalman filter	ok
 Filtro di Kalman	Filtro unscented	Unscented filter	Filtro di Kalman	Kalman filter	ok
 Filtro di Kalman	Filtro particellare	Particle filter		Particle filter	ok
+Filtro di Kalman	Filtro di insieme	Ensemble Kalman filter		Ensemble Kalman filter	ok
+Filtro di Kalman	Filtro alfa-beta	Alpha–beta filter		Alpha beta filter	ok
 Filtro di Kalman	Usi:	Uses			ok
 Filtro di Kalman	Navigazione	Navigation	Navigazione	Navigation	ok
 Filtro di Kalman	GPS	Global Positioning System	GPS	Global Positioning System	ok
 Filtro di Kalman	Tracciamento radar	Radar tracking		Radar tracker	ok
 Filtro di Kalman	Missioni Apollo	Apollo missions	Programma Apollo	Apollo program	ok
+Filtro di Kalman	Fusione di sensori	Sensor fusion		Sensor fusion	ok
+Filtro di Kalman	Assimilazione dei dati	Data assimilation		Data assimilation	ok
+Filtro di Kalman	SLAM	SLAM	SLAM (robotica)	Simultaneous localization and mapping	ok
+Filtro di Kalman	Navigazione inerziale	Inertial navigation	Sistema di navigazione inerziale	Inertial navigation system	ok
 Teoria delle decisioni	Basi:	Basics			ok
 Teoria delle decisioni	Alternative	Alternatives	Scelta	Choice	ok
 Teoria delle decisioni	Stati del mondo	States of the world	Teoria della decisione	Decision theory	ok
@@ -429,11 +574,18 @@ Teoria delle decisioni	Utilità attesa	Expected utility	Teoria dell'utilità att
 Teoria delle decisioni	Maximin	Maximin	Minimax	Minimax	ok
 Teoria delle decisioni	Minimo rammarico	Minimax regret		Regret (decision theory)	ok
 Teoria delle decisioni	Principio di dominanza	Dominance principle	Dominanza (teoria dei giochi)	Strategic dominance	ok
+Teoria delle decisioni	Criterio di Hurwicz	Hurwicz criterion	Leonid Hurwicz	Leonid Hurwicz	ok
+Teoria delle decisioni	Principio della cosa sicura	Sure-thing principle		Sure-thing principle	ok
+Teoria delle decisioni	Assiomi di von Neumann-Morgenstern	Von Neumann–Morgenstern axioms		Von Neumann–Morgenstern utility theorem	ok
 Teoria delle decisioni	Decidere davvero:	Real decisions			ok
 Teoria delle decisioni	Razionalità limitata	Bounded rationality	Razionalità limitata	Bounded rationality	ok
 Teoria delle decisioni	Teoria del prospetto	Prospect theory	Teoria del prospetto	Prospect theory	ok
 Teoria delle decisioni	Euristiche	Heuristics		Heuristic (psychology)	ok
 Teoria delle decisioni	Avversione alle perdite	Loss aversion		Loss aversion	ok
+Teoria delle decisioni	Effetto cornice	Framing effect		Framing effect (psychology)	ok
+Teoria delle decisioni	Sconto iperbolico	Hyperbolic discounting		Hyperbolic discounting	ok
+Teoria delle decisioni	Costi irrecuperabili	Sunk costs	Costo irrecuperabile	Sunk cost	ok
+Teoria delle decisioni	Avversione all'ambiguità	Ambiguity aversion		Ambiguity aversion	ok
 Teoria delle decisioni	Più obiettivi:	Multiple objectives			ok
 Teoria delle decisioni	Analisi multicriterio	Multi-criteria analysis		Multiple-criteria decision analysis	ok
 Teoria delle decisioni	Ottimo paretiano	Pareto efficiency	Ottimo paretiano	Pareto efficiency	ok
@@ -443,6 +595,11 @@ Teoria delle decisioni	Scelta sociale	Social choice	Teoria della scelta sociale	
 Teoria delle decisioni	Teorema di Arrow	Arrow's theorem	Teorema dell'impossibilità di Arrow	Arrow's impossibility theorem	ok
 Teoria delle decisioni	Voto	Voting	Voto (elezione)	Voting	ok
 Teoria delle decisioni	Paradosso di Condorcet	Condorcet paradox	Paradosso di Condorcet	Condorcet paradox	ok
+Teoria delle decisioni	Decisioni famose:	Famous decisions			ok
+Teoria delle decisioni	Paradosso di Newcomb	Newcomb's paradox		Newcomb's problem	ok
+Teoria delle decisioni	Dilemma del prigioniero	Prisoner's dilemma	Dilemma del prigioniero	Prisoner's dilemma	ok
+Teoria delle decisioni	Scommessa di Pascal	Pascal's wager	Scommessa di Pascal	Pascal's wager	ok
+Teoria delle decisioni	Asino di Buridano	Buridan's ass	Asino di Buridano	Buridan's ass	ok
 Programmazione lineare	Elementi:	Elements			ok
 Programmazione lineare	Funzione obiettivo	Objective function	Funzione obiettivo	Loss function	ok
 Programmazione lineare	Vincoli	Constraints	Vincolo (matematica)	Constraint (mathematics)	ok
@@ -453,15 +610,23 @@ Programmazione lineare	Metodo grafico	Graphical method	Programmazione lineare	Li
 Programmazione lineare	Algoritmo del simplesso	Simplex algorithm	Algoritmo del simplesso	Simplex algorithm	ok
 Programmazione lineare	Metodo dei punti interni	Interior point methods		Interior-point method	ok
 Programmazione lineare	Metodo dell'ellissoide	Ellipsoid method		Ellipsoid method	ok
+Programmazione lineare	Generazione di colonne	Column generation		Column generation	ok
+Programmazione lineare	Branch and bound	Branch and bound	Branch and bound	Branch and bound	ok
+Programmazione lineare	Piani di taglio	Cutting planes		Cutting-plane method	ok
 Programmazione lineare	Teoria:	Theory			ok
 Programmazione lineare	Dualità	Duality	Problema primale standard	Duality (optimization)	ok
 Programmazione lineare	Prezzi ombra	Shadow prices	Prezzo ombra	Shadow price	ok
 Programmazione lineare	Analisi di sensibilità	Sensitivity analysis		Sensitivity analysis	ok
 Programmazione lineare	Vertici	Vertices	Vertice (geometria)	Vertex (geometry)	ok
+Programmazione lineare	Lemma di Farkas	Farkas' lemma		Farkas' lemma	ok
+Programmazione lineare	Poliedri convessi	Convex polyhedra		Convex polytope	ok
 Programmazione lineare	Estensioni:	Extensions			ok
 Programmazione lineare	Programmazione intera	Integer programming		Integer programming	ok
 Programmazione lineare	Programmazione quadratica	Quadratic programming		Quadratic programming	ok
 Programmazione lineare	Flussi su reti	Network flows	Rete di flusso	Flow network	ok
+Programmazione lineare	Programmazione semidefinita	Semidefinite programming	Programmazione semidefinita	Semidefinite programming	ok
+Programmazione lineare	Programmazione stocastica	Stochastic programming		Stochastic programming	ok
+Programmazione lineare	Ottimizzazione robusta	Robust optimization		Robust optimization	ok
 Programmazione lineare	Usi:	Uses			ok
 Programmazione lineare	Problema della dieta	Carrying capacity	Capacità portante dell'ambiente	Carrying capacity	ok
 Programmazione lineare	Trasporti	Transportation		Transportation theory (mathematics)	ok
@@ -478,11 +643,16 @@ Analisi del rischio	Albero dei guasti	Fault tree		Fault tree analysis	ok
 Analisi del rischio	Albero degli eventi	Event tree		Event tree analysis	ok
 Analisi del rischio	Matrice dei rischi	Risk matrix		Risk matrix	ok
 Analisi del rischio	Analisi dei modi di guasto	Failure mode analysis	Analisi dei modi e degli effetti dei guasti	Failure mode and effects analysis	ok
+Analisi del rischio	HAZOP	HAZOP	HAZOP	Hazard and operability study	ok
+Analisi del rischio	Valutazione probabilistica del rischio	Probabilistic risk assessment	Valutazione probabilistica del rischio	Probabilistic risk assessment	ok
 Analisi del rischio	Misure:	Measures			ok
 Analisi del rischio	Valore a rischio	Value at risk	Valore a rischio	Value at risk	ok
 Analisi del rischio	Perdita attesa	Expected loss	Perdita attesa	Expected loss	ok
 Analisi del rischio	Affidabilità	Reliability	Ingegneria dell'affidabilità	Reliability engineering	ok
 Analisi del rischio	Tempo medio tra i guasti	Mean time between failures	Tempo medio fra i guasti	Mean time between failures	ok
+Analisi del rischio	Expected shortfall	Expected shortfall		Expected shortfall	ok
+Analisi del rischio	Micromort	Micromort	Micromort	Micromort	ok
+Analisi del rischio	Rischio sistemico	Systemic risk	Rischio sistemico	Systemic risk	ok
 Analisi del rischio	Trattare il rischio:	Treating risk			ok
 Analisi del rischio	Evitare	Avoidance	Gestione del rischio	Risk management	ok
 Analisi del rischio	Ridurre	Reduction	Gestione del rischio	Risk management	ok
@@ -493,11 +663,18 @@ Analisi del rischio	Principio di precauzione	Precautionary principle	Principio d
 Analisi del rischio	Cigno nero	Black swan	Teoria del cigno nero	Black swan theory	ok
 Analisi del rischio	Percezione del rischio	Risk perception		Risk perception	ok
 Analisi del rischio	Modello del formaggio svizzero	Swiss cheese model		Swiss cheese model	ok
+Analisi del rischio	Rischio residuo	Residual risk		Residual risk	ok
+Analisi del rischio	Principio ALARP	ALARP principle		As low as reasonably practicable	ok
+Analisi del rischio	Compensazione del rischio	Risk compensation		Risk compensation	ok
+Analisi del rischio	Antifragilità	Antifragility	Principio di antifragilità	Antifragility	ok
 Simulazione	Tipi:	Types			ok
 Simulazione	Simulazione a eventi discreti	Discrete-event simulation		Discrete-event simulation	ok
 Simulazione	Simulazione continua	Continuous simulation		Continuous simulation	ok
 Simulazione	Simulazione Monte Carlo	Monte Carlo simulation	Metodo Monte Carlo	Monte Carlo method	ok
 Simulazione	Simulazione ad agenti	Agent-based simulation	Modello basato sull'agente	Agent-based model	ok
+Simulazione	Simulazione dinamica molecolare	Molecular dynamics	Dinamica molecolare	Molecular dynamics	ok
+Simulazione	Co-simulazione	Co-simulation		Co-simulation	ok
+Simulazione	Simulazione in tempo reale	Real-time simulation		Real-time simulation	ok
 Simulazione	Passi:	Steps			ok
 Simulazione	Modello concettuale	Conceptual model		Conceptual model	ok
 Simulazione	Implementazione	Implementation	Implementazione	Implementation	ok
@@ -509,6 +686,8 @@ Simulazione	Numeri pseudocasuali	Pseudorandom numbers		Pseudorandom number gener
 Simulazione	Gemello digitale	Digital twin	Gemello digitale	Digital twin	ok
 Simulazione	Simulatore di volo	Flight simulator	Simulatore di volo	Flight simulator	ok
 Simulazione	Supercomputer	Supercomputer	Supercomputer	Supercomputer	ok
+Simulazione	Simulink	Simulink	Simulink	Simulink	ok
+Simulazione	Modelica	Modelica	Modelica	Modelica	ok
 Simulazione	Usi:	Uses			ok
 Simulazione	Previsioni del tempo	Weather forecasts	Modelli numerici di previsione meteorologica	Numerical weather prediction	ok
 Simulazione	Crash test virtuali	Virtual crash tests		Crash simulation	ok
@@ -528,6 +707,7 @@ Modelli ad agenti	Modello di segregazione di Schelling	Schelling's segregation m
 Modelli ad agenti	Sugarscape	Sugarscape		Sugarscape	ok
 Modelli ad agenti	Boids	Boids	Boids	Boids	ok
 Modelli ad agenti	Mercati artificiali	Artificial markets		Agent-based computational economics	ok
+Modelli ad agenti	El Farol bar	El Farol Bar problem		El Farol Bar problem	ok
 Modelli ad agenti	Idee:	Ideas			ok
 Modelli ad agenti	Emergenza	Emergence	Comportamento emergente	Emergence	ok
 Modelli ad agenti	Eterogeneità	Heterogeneity	Omogeneità ed eterogeneità	Homogeneity and heterogeneity	ok
@@ -543,6 +723,9 @@ Modelli preda-predatore	Equazioni di Lotka-Volterra	Lotka–Volterra equations	E
 Modelli preda-predatore	Tasso di crescita	Growth rate	Crescita demografica	Population growth	ok
 Modelli preda-predatore	Tasso di predazione	Predation rate	Predazione	Predation	ok
 Modelli preda-predatore	Equilibrio	Equilibrium	Punto di equilibrio	Equilibrium point (mathematics)	ok
+Modelli preda-predatore	Equazione logistica	Logistic equation	Funzione logistica	Logistic function	ok
+Modelli preda-predatore	Lotka-Volterra competitivo	Competitive Lotka–Volterra equations		Competitive Lotka–Volterra equations	ok
+Modelli preda-predatore	Matrice di Leslie	Leslie matrix		Leslie matrix	ok
 Modelli preda-predatore	Comportamento:	Behavior			ok
 Modelli preda-predatore	Oscillazioni	Oscillations	Oscillazione	Oscillation	ok
 Modelli preda-predatore	Sfasamento	Phase lag	Fase (fisica)	Phase (waves)	ok
@@ -553,6 +736,10 @@ Modelli preda-predatore	Capacità portante	Carrying capacity	Capacità portante 
 Modelli preda-predatore	Risposta funzionale	Functional response		Functional response	ok
 Modelli preda-predatore	Competizione	Competition	Competizione	Competition (biology)	ok
 Modelli preda-predatore	Rifugi	Refuges		Refuge (ecology)	ok
+Modelli preda-predatore	Modello di Rosenzweig-MacArthur	Rosenzweig–MacArthur model	Equazioni di Lotka-Volterra	Lotka–Volterra equations	ok
+Modelli preda-predatore	Paradosso dell'arricchimento	Paradox of enrichment		Paradox of enrichment	ok
+Modelli preda-predatore	Effetto Allee	Allee effect	Effetto Allee	Allee effect	ok
+Modelli preda-predatore	Modello di Nicholson-Bailey	Nicholson–Bailey model	Equazione di Nicholson-Bailey	Nicholson–Bailey model	ok
 Modelli preda-predatore	Esempi:	Examples			ok
 Modelli preda-predatore	Linci e lepri	Lynx and hares	Lynx canadensis	Canada lynx	ok
 Modelli preda-predatore	Pesca nell'Adriatico	Adriatic fishing	Vito Volterra	Vito Volterra	ok
@@ -567,16 +754,23 @@ Modelli epidemiologici	Modello SIR	SIR model		Compartmental models (epidemiology
 Modelli epidemiologici	Modello SEIR	SEIR model		Compartmental models (epidemiology)	ok
 Modelli epidemiologici	Modello SIS	SIS model		Compartmental models (epidemiology)	ok
 Modelli epidemiologici	Modelli stocastici	Stochastic models	Processo stocastico	Stochastic process	ok
+Modelli epidemiologici	Modello SIRS	SIRS model		Compartmental models (epidemiology)	ok
+Modelli epidemiologici	Modelli a metapopolazioni	Metapopulation models	Metapopolazione	Metapopulation	ok
 Modelli epidemiologici	Numeri:	Numbers			ok
 Modelli epidemiologici	Numero di riproduzione di base	Basic reproduction number	Numero di riproduzione di base	Basic reproduction number	ok
 Modelli epidemiologici	Numero di riproduzione effettivo	Effective reproduction number	Numero di riproduzione di base	Basic reproduction number	ok
 Modelli epidemiologici	Tempo di generazione	Generation time		Serial interval	ok
 Modelli epidemiologici	Immunità di gregge	Herd immunity	Immunità di gregge	Herd immunity	ok
+Modelli epidemiologici	Intervallo seriale	Serial interval		Serial interval	ok
+Modelli epidemiologici	Tempo di raddoppio	Doubling time		Doubling time	ok
 Modelli epidemiologici	Interventi:	Interventions			ok
 Modelli epidemiologici	Vaccinazione	Vaccination	Vaccinazione	Vaccination	ok
 Modelli epidemiologici	Distanziamento	Social distancing	Distanziamento sociale	Social distancing	ok
 Modelli epidemiologici	Isolamento	Isolation		Isolation (health care)	ok
 Modelli epidemiologici	Appiattire la curva	Flattening the curve		Flattening the curve	ok
+Modelli epidemiologici	Tracciamento dei contatti	Contact tracing	Tracciamento dei contatti	Contact tracing	ok
+Modelli epidemiologici	Lockdown	Lockdown	Misure di confinamento	Lockdown	ok
+Modelli epidemiologici	Prevenzione sanitaria	Preventive healthcare	Medicina preventiva	Preventive healthcare	ok
 Punti di non ritorno	Basi:	Basics			ok
 Punti di non ritorno	Soglia critica	Critical threshold		Tipping point (physics)	ok
 Punti di non ritorno	Cambiamento brusco	Abrupt change		Abrupt climate change	ok
@@ -591,6 +785,10 @@ Punti di non ritorno	Calotta della Groenlandia	Greenland ice sheet	Calotta glaci
 Punti di non ritorno	Foresta amazzonica	Amazon rainforest		Amazon rainforest	ok
 Punti di non ritorno	Circolazione atlantica	Atlantic circulation	Capovolgimento meridionale della circolazione atlantica	Atlantic meridional overturning circulation	ok
 Punti di non ritorno	Permafrost	Permafrost	Permafrost	Permafrost	ok
+Punti di non ritorno	Calotta dell'Antartide occidentale	West Antarctic Ice Sheet	Calotta glaciale dell'Antartide occidentale	West Antarctic Ice Sheet	ok
+Punti di non ritorno	Monsoni	Monsoons	Monsone	Monsoon	ok
+Punti di non ritorno	Ipotesi del fucile a clatrati	Clathrate gun hypothesis		Clathrate gun hypothesis	ok
+Punti di non ritorno	Terra a palla di neve	Snowball Earth	Terra a palla di neve	Snowball Earth	ok
 Punti di non ritorno	Altri sistemi:	Other systems			ok
 Punti di non ritorno	Laghi eutrofici	Eutrophic lakes	Eutrofizzazione	Eutrophication	ok
 Punti di non ritorno	Barriere coralline	Coral reefs	Barriera corallina	Coral reef	ok
@@ -600,3 +798,387 @@ Punti di non ritorno	Teorie:	Theories			ok
 Punti di non ritorno	Teoria delle catastrofi	Catastrophe theory	Teoria delle catastrofi	Catastrophe theory	ok
 Punti di non ritorno	Resilienza	Resilience	Resilienza (biologia)	Ecological resilience	ok
 Punti di non ritorno	Limiti planetari	Planetary boundaries		Planetary boundaries	ok
+Punti di non ritorno	Ciclo adattativo	Adaptive cycle		Adaptive capacity	ok
+Punti di non ritorno	Panarchia	Panarchy		Ecological resilience	ok
+Punti di non ritorno	Cigno nero	Black swan	Teoria del cigno nero	Black swan theory	ok
+Pensiero sistemico	Idee:	Ideas			ok
+Pensiero sistemico	Punti di leva	Leverage points		Twelve leverage points	ok
+Pensiero sistemico	Conseguenze impreviste	Unintended consequences		Unintended consequences	ok
+Pensiero sistemico	Causalità circolare	Circular causality	Diagramma causale	Causal loop diagram	ok
+Pensiero sistemico	Effetto cobra	Cobra effect		Perverse incentive	ok
+Pensiero sistemico	Problemi complessi e malposti	Wicked problems		Wicked problem	ok
+Pensiero sistemico	Apprendimento a doppio ciclo	Double-loop learning		Double-loop learning	ok
+Pensiero sistemico	Metodi:	Methods			ok
+Pensiero sistemico	Metodologia dei sistemi soffici	Soft systems methodology		Soft systems methodology	ok
+Pensiero sistemico	Modello dei sistemi vitali	Viable system model		Viable system model	ok
+Pensiero sistemico	Euristica critica dei sistemi	Critical systems heuristics		Critical systems thinking	ok
+Pensiero sistemico	Mappe cognitive	Cognitive maps	Mappa cognitiva	Cognitive map	ok
+Pensiero sistemico	Rich picture	Rich picture		Rich picture	ok
+Pensiero sistemico	Cynefin	Cynefin		Cynefin framework	ok
+Pensiero sistemico	Campi:	Fields			ok
+Pensiero sistemico	Organizzazione che apprende	Learning organization		Learning organization	ok
+Pensiero sistemico	Teoria sociotecnica	Sociotechnical theory		Sociotechnical system	ok
+Pensiero sistemico	Ecologia dei sistemi	Systems ecology		Systems ecology	ok
+Pensiero sistemico	Teoria del sistema-mondo	World-systems theory	Sistema-mondo	World-systems theory	ok
+Pensiero sistemico	Teoria della contingenza	Contingency theory		Contingency theory	ok
+Pensiero sistemico	Tradizioni affini:	Related traditions			ok
+Pensiero sistemico	Tectologia	Tektology		Tektology	ok
+Pensiero sistemico	Olismo	Holism	Olismo	Holism	ok
+Pensiero sistemico	Originazione interdipendente	Dependent origination	Pratītyasamutpāda	Pratītyasamutpāda	ok
+Pensiero sistemico	Wu xing	Wuxing	Wu Xing	Wuxing (Chinese philosophy)	ok
+Pensiero sistemico	Conoscenza ecologica tradizionale	Traditional ecological knowledge		Traditional ecological knowledge	ok
+Autopoiesi	Idee:	Ideas			ok
+Autopoiesi	Chiusura operazionale	Operational closure	Autopoiesi	Autopoiesis	ok
+Autopoiesi	Accoppiamento strutturale	Structural coupling	Accoppiamento (informatica)	Coupling (computer programming)	ok
+Autopoiesi	Autoriferimento	Self-reference	Autoreferenza	Self-reference	ok
+Autopoiesi	Enattivismo	Enactivism		Enactivism	ok
+Autopoiesi	Agentività	Agency		Agency (philosophy)	ok
+Autopoiesi	Modelli affini:	Related models			ok
+Autopoiesi	Insiemi autocatalitici	Autocatalytic sets	Insieme autocatalitico	Autocatalytic set	ok
+Autopoiesi	Iperciclo	Hypercycle		Hypercycle (chemistry)	ok
+Autopoiesi	Sistemi metabolismo-riparazione	Metabolism–repair systems		Robert Rosen (biologist)	ok
+Autopoiesi	Chemoton	Chemoton		Chemoton	ok
+Autopoiesi	Protocellula	Protocell	Protobionti	Protocell	ok
+Autopoiesi	Estensioni:	Extensions			ok
+Autopoiesi	Sistemi sociali autopoietici	Autopoietic social systems	Niklas Luhmann	Niklas Luhmann	ok
+Autopoiesi	Biologia della cognizione	Biology of cognition		Santiago theory of cognition	ok
+Autopoiesi	Costruttivismo radicale	Radical constructivism		Radical constructivism	ok
+Autopoiesi	Ipotesi Gaia	Gaia hypothesis	Ipotesi Gaia	Gaia hypothesis	ok
+Ingegneria dei sistemi	Ciclo di vita:	Life cycle			ok
+Ingegneria dei sistemi	Requisiti	Requirements		Requirement	ok
+Ingegneria dei sistemi	Architettura del sistema	System architecture		Systems architecture	ok
+Ingegneria dei sistemi	Modello a V	V-model	V-Model	V-model	ok
+Ingegneria dei sistemi	Integrazione	Integration		System integration	ok
+Ingegneria dei sistemi	Verifica e validazione	Verification and validation		Verification and validation	ok
+Ingegneria dei sistemi	Dismissione	Decommissioning		Product lifecycle	ok
+Ingegneria dei sistemi	Strumenti:	Tools			ok
+Ingegneria dei sistemi	SysML	SysML		Systems modeling language	ok
+Ingegneria dei sistemi	Ingegneria basata su modelli	Model-based systems engineering		Model-based systems engineering	ok
+Ingegneria dei sistemi	Analisi funzionale	Functional analysis		Function model	ok
+Ingegneria dei sistemi	Matrice delle dipendenze	Design structure matrix		Design structure matrix	ok
+Ingegneria dei sistemi	Diagramma a blocchi funzionali	Functional block diagram		Functional block diagram	ok
+Ingegneria dei sistemi	Struttura analitica del progetto	Work breakdown structure	Work breakdown structure	Work breakdown structure	ok
+Ingegneria dei sistemi	Sistemi grandi:	Large systems			ok
+Ingegneria dei sistemi	Sistemi di sistemi	Systems of systems		System of systems	ok
+Ingegneria dei sistemi	Sistemi ciberfisici	Cyber-physical systems	Sistema ciberfisico	Cyber-physical system	ok
+Ingegneria dei sistemi	Infrastrutture critiche	Critical infrastructure	Infrastrutture critiche	Critical infrastructure	ok
+Ingegneria dei sistemi	Sistemi embedded	Embedded systems	Sistema embedded	Embedded system	ok
+Ingegneria dei sistemi	Compromessi:	Trade-offs			ok
+Ingegneria dei sistemi	Interfacce	Interfaces	Interfaccia (informatica)	Interface (computing)	ok
+Ingegneria dei sistemi	Modularità	Modularity		Modularity	ok
+Ingegneria dei sistemi	Fattori umani	Human factors	Ergonomia	Ergonomics	ok
+Ingegneria dei sistemi	Legge di Conway	Conway's law	Legge di Conway	Conway's law	ok
+Sincronizzazione	Modelli:	Models			ok
+Sincronizzazione	Modello di Kuramoto	Kuramoto model	Modello di Kuramoto	Kuramoto model	ok
+Sincronizzazione	Oscillatori accoppiati	Coupled oscillators	Oscillazione	Oscillation	ok
+Sincronizzazione	Aggancio di fase	Phase locking	Phase-locked loop	Phase-locked loop	ok
+Sincronizzazione	Lingue di Arnold	Arnold tongues		Arnold tongue	ok
+Sincronizzazione	Stati chimera	Chimera states		Kuramoto model	ok
+Sincronizzazione	Oscillatore di van der Pol	Van der Pol oscillator	Oscillatore di van der Pol	Van der Pol oscillator	ok
+Sincronizzazione	Esempi:	Examples			ok
+Sincronizzazione	Orologi di Huygens	Huygens's clocks	Injection locking	Injection locking	ok
+Sincronizzazione	Lucciole	Fireflies	Lampyridae	Firefly	ok
+Sincronizzazione	Millennium Bridge	Millennium Bridge	Millennium Bridge	Millennium Bridge, London	ok
+Sincronizzazione	Applauso ritmico	Rhythmic applause	Battito delle mani	Clapping	ok
+Sincronizzazione	Cellule pacemaker	Pacemaker cells	Pacemaker cardiaco	Natural pacemaker	ok
+Sincronizzazione	Nel tempo dei viventi:	In living time			ok
+Sincronizzazione	Ritmi circadiani	Circadian rhythms	Ritmo circadiano	Circadian rhythm	ok
+Sincronizzazione	Trascinamento	Entrainment		Entrainment (chronobiology)	ok
+Sincronizzazione	Onde cerebrali	Brain waves	Onde cerebrali	Neural oscillation	ok
+Sincronizzazione	Sincronia mestruale	Menstrual synchrony		Menstrual synchrony	ok
+Sincronizzazione	Nella tecnica:	In technology			ok
+Sincronizzazione	Sincronizzazione del caos	Synchronization of chaos		Synchronization of chaos	ok
+Sincronizzazione	Frequenza di rete	Utility frequency		Utility frequency	ok
+Sincronizzazione	Sincronizzazione degli orologi	Clock synchronization		Clock synchronization	ok
+Sincronizzazione	Algoritmi di consenso	Consensus algorithms		Consensus (computer science)	ok
+Vita artificiale	Simulazioni:	Simulations			ok
+Vita artificiale	Tierra	Tierra	Tierra (simulazione)	Tierra (computer simulation)	ok
+Vita artificiale	Avida	Avida		Avida (software)	ok
+Vita artificiale	Creature di Karl Sims	Karl Sims's creatures		Karl Sims	ok
+Vita artificiale	Lenia	Lenia		Lenia	ok
+Vita artificiale	Core War	Core War		Core War	ok
+Vita artificiale	Autoreplicazione:	Self-replication			ok
+Vita artificiale	Autoreplicazione	Self-replication	Autoreplicazione	Self-replication	ok
+Vita artificiale	Costruttore universale	Universal constructor	Costruttore universale di von Neumann	Von Neumann universal constructor	ok
+Vita artificiale	Anelli di Langton	Langton's loops		Langton's loops	ok
+Vita artificiale	Quine	Quine	Quine (informatica)	Quine (computing)	ok
+Vita artificiale	Sonde di von Neumann	Von Neumann probes		Self-replicating spacecraft	ok
+Vita artificiale	Evoluzione al computer:	Evolution on computers			ok
+Vita artificiale	Algoritmi genetici	Genetic algorithms	Algoritmo genetico	Genetic algorithm	ok
+Vita artificiale	Programmazione genetica	Genetic programming	Programmazione genetica	Genetic programming	ok
+Vita artificiale	Paesaggio adattativo	Fitness landscape		Fitness landscape	ok
+Vita artificiale	Neuroevoluzione	Neuroevolution	Neuroevoluzione	Neuroevolution	ok
+Vita artificiale	Modello NK	NK model		NK model	ok
+Vita artificiale	Vita materiale:	Material life			ok
+Vita artificiale	Biologia sintetica	Synthetic biology	Biologia di sintesi	Synthetic biology	ok
+Vita artificiale	Xenobot	Xenobot	Xenobot	Xenobot	ok
+Vita artificiale	Robotica evolutiva	Evolutionary robotics		Evolutionary robotics	ok
+Vita artificiale	Robotica di sciame	Swarm robotics	Robotica degli sciami	Swarm robotics	ok
+Vita artificiale	Intelligenza collettiva:	Collective intelligence			ok
+Vita artificiale	Intelligenza di sciame	Swarm intelligence	Swarm intelligence	Swarm intelligence	ok
+Vita artificiale	Algoritmo delle formiche	Ant colony optimization	Algoritmo delle colonie di formiche	Ant colony optimization algorithms	ok
+Vita artificiale	Sciame di particelle	Particle swarm optimization	Particle Swarm Optimization	Particle swarm optimization	ok
+Vita artificiale	Sistemi complessi adattativi	Complex adaptive systems		Complex adaptive system	ok
+Controllo ottimo	Principi:	Principles			ok
+Controllo ottimo	Principio di Pontrjagin	Pontryagin's maximum principle	Principio di Pontryagin	Pontryagin's maximum principle	ok
+Controllo ottimo	Equazione di Hamilton-Jacobi-Bellman	Hamilton–Jacobi–Bellman equation		Hamilton–Jacobi–Bellman equation	ok
+Controllo ottimo	Programmazione dinamica	Dynamic programming	Programmazione dinamica	Dynamic programming	ok
+Controllo ottimo	Funzionale di costo	Cost functional	Funzione obiettivo	Loss function	ok
+Controllo ottimo	Equazione di Bellman	Bellman equation		Bellman equation	ok
+Controllo ottimo	Regolatori:	Regulators			ok
+Controllo ottimo	Regolatore LQR	Linear–quadratic regulator	Regolatore lineare quadratico	Linear–quadratic regulator	ok
+Controllo ottimo	Regolatore LQG	LQG regulator	Controllo lineare quadratico gaussiano	Linear–quadratic–Gaussian control	ok
+Controllo ottimo	Controllo predittivo	Model predictive control		Model predictive control	ok
+Controllo ottimo	Equazione di Riccati	Riccati equation		Algebraic Riccati equation	ok
+Controllo ottimo	Controllo stocastico	Stochastic control		Stochastic control	ok
+Controllo ottimo	Più decisori:	Many decision makers			ok
+Controllo ottimo	Giochi differenziali	Differential games		Differential game	ok
+Controllo ottimo	Giochi a campo medio	Mean-field games		Mean-field game theory	ok
+Controllo ottimo	Controesempio di Witsenhausen	Witsenhausen's counterexample		Witsenhausen's counterexample	ok
+Controllo ottimo	Usi:	Uses			ok
+Controllo ottimo	Traiettorie spaziali	Space trajectories		Trajectory optimization	ok
+Controllo ottimo	Problema del razzo di Goddard	Goddard problem		Goddard problem	ok
+Controllo ottimo	Modello di Ramsey	Ramsey model		Ramsey–Cass–Koopmans model	ok
+Controllo ottimo	Controllo della trazione	Traction control	Controllo della trazione	Traction control system	ok
+Struttura dei sistemi	Proprietà:	Properties			ok
+Struttura dei sistemi	Controllabilità	Controllability	Controllabilità	Controllability	ok
+Struttura dei sistemi	Osservabilità	Observability	Osservabilità	Observability	ok
+Struttura dei sistemi	Stabilizzabilità	Stabilizability	Controllabilità	Controllability	ok
+Struttura dei sistemi	Passività	Passivity		Passivity (engineering)	ok
+Struttura dei sistemi	Analisi:	Analysis			ok
+Struttura dei sistemi	Decomposizione di Kalman	Kalman decomposition		Kalman decomposition	ok
+Struttura dei sistemi	Gramiano di controllabilità	Controllability Gramian	Matrice gramiana di controllabilità	Controllability Gramian	ok
+Struttura dei sistemi	Realizzazione minima	Minimal realization	Realizzazione minima	Minimal realization	ok
+Struttura dei sistemi	Poli e zeri	Poles and zeros		Pole–zero plot	ok
+Struttura dei sistemi	Sistemi a fase minima	Minimum-phase systems		Minimum phase	ok
+Struttura dei sistemi	Sintesi:	Synthesis			ok
+Struttura dei sistemi	Retroazione dello stato	State feedback		Full state feedback	ok
+Struttura dei sistemi	Osservatore dello stato	State observer	Osservatore dello stato	State observer	ok
+Struttura dei sistemi	Principio di separazione	Separation principle		Separation principle	ok
+Struttura dei sistemi	Osservatore di Luenberger	Luenberger observer	Osservatore dello stato	State observer	ok
+Struttura dei sistemi	Tipi di sistemi:	Types of systems			ok
+Struttura dei sistemi	Sistemi lineari tempo-invarianti	Linear time-invariant systems	Sistema dinamico lineare stazionario	Linear time-invariant system	ok
+Struttura dei sistemi	Sistemi MIMO	MIMO systems	Multiple-input and multiple-output	MIMO	ok
+Struttura dei sistemi	Sistemi a tempo discreto	Discrete-time systems		Discrete time and continuous time	ok
+Struttura dei sistemi	Sistemi con ritardo	Delay systems		Delay differential equation	ok
+Struttura dei sistemi	Sistemi a parametri distribuiti	Distributed parameter systems		Distributed parameter system	ok
+Struttura dei sistemi	Sistemi ibridi	Hybrid systems		Hybrid system	ok
+Analisi multicriterio	Metodi:	Methods			ok
+Analisi multicriterio	Processo analitico gerarchico	Analytic hierarchy process	Analytic Hierarchy Process	Analytic hierarchy process	ok
+Analisi multicriterio	ELECTRE	ELECTRE	ELECTRE	ÉLECTRE	ok
+Analisi multicriterio	TOPSIS	TOPSIS		TOPSIS	ok
+Analisi multicriterio	PROMETHEE	PROMETHEE		Preference ranking organization method for enrichment evaluation	ok
+Analisi multicriterio	Utilità multiattributo	Multi-attribute utility		Multi-attribute utility	ok
+Analisi multicriterio	Somma pesata	Weighted sum		Weighted sum model	ok
+Analisi multicriterio	Strumenti:	Tools			ok
+Analisi multicriterio	Matrice decisionale	Decision matrix		Decision matrix	ok
+Analisi multicriterio	Albero delle decisioni	Decision tree	Albero di decisione	Decision tree	ok
+Analisi multicriterio	Diagramma di influenza	Influence diagram		Influence diagram	ok
+Analisi multicriterio	Frontiera di Pareto	Pareto frontier		Pareto frontier	ok
+Analisi multicriterio	Programmazione per obiettivi	Goal programming		Goal programming	ok
+Analisi multicriterio	Analisi costi-benefici	Cost–benefit analysis	Analisi costi-benefici	Cost–benefit analysis	ok
+Analisi multicriterio	Decidere nell'incertezza:	Deciding under uncertainty			ok
+Analisi multicriterio	Valore dell'informazione	Value of information	Valore dell'informazione	Value of information	ok
+Analisi multicriterio	Analisi di scenario	Scenario analysis		Scenario planning	ok
+Analisi multicriterio	Incertezza profonda	Deep uncertainty		Robust decision-making	ok
+Analisi multicriterio	Decisioni robuste	Robust decision-making		Robust decision-making	ok
+Analisi multicriterio	Opzioni reali	Real options		Real options valuation	ok
+Analisi multicriterio	Metodo Delphi	Delphi method	Metodo Delphi	Delphi method	ok
+Analisi multicriterio	Supporto:	Support			ok
+Analisi multicriterio	Sistemi di supporto alle decisioni	Decision support systems	Decision support system	Decision support system	ok
+Analisi multicriterio	Paralisi da analisi	Analysis paralysis		Analysis paralysis	ok
+Analisi multicriterio	Ciclo OODA	OODA loop	OODA loop	OODA loop	ok
+Analisi multicriterio	Soddisfazione	Satisficing	Satisficing	Satisficing	ok
+Scelte collettive	Metodi di voto:	Voting methods			ok
+Scelte collettive	Metodo Borda	Borda count	Metodo Borda	Borda count	ok
+Scelte collettive	Metodo Condorcet	Condorcet method	Metodo Condorcet	Condorcet method	ok
+Scelte collettive	Voto per approvazione	Approval voting	Voto per approvazione	Approval voting	ok
+Scelte collettive	Voto alternativo	Instant-runoff voting	Voto alternativo	Instant-runoff voting	ok
+Scelte collettive	Metodo Schulze	Schulze method	Metodo Schulze	Schulze method	ok
+Scelte collettive	Voto quadratico	Quadratic voting		Quadratic voting	ok
+Scelte collettive	Maggioranza semplice	Plurality		Plurality voting	ok
+Scelte collettive	Teoremi:	Theorems			ok
+Scelte collettive	Teorema di Gibbard-Satterthwaite	Gibbard–Satterthwaite theorem	Teorema di Gibbard-Satterthwaite	Gibbard–Satterthwaite theorem	ok
+Scelte collettive	Teorema della giuria di Condorcet	Condorcet's jury theorem		Condorcet's jury theorem	ok
+Scelte collettive	Teorema di May	May's theorem	Teorema di May	May's theorem	ok
+Scelte collettive	Paradosso liberale	Liberal paradox		Liberal paradox	ok
+Scelte collettive	Teorema dell'elettore mediano	Median voter theorem	Teorema dell'elettore mediano	Median voter theorem	ok
+Scelte collettive	Paradosso dottrinale	Doctrinal paradox		Doctrinal paradox	ok
+Scelte collettive	Dividere:	Dividing			ok
+Scelte collettive	Taglio della torta	Cake cutting	Problema del taglio della torta	Fair cake-cutting	ok
+Scelte collettive	Valore di Shapley	Shapley value	Valore di Shapley	Shapley value	ok
+Scelte collettive	Spartizione dei seggi	Apportionment		Apportionment (politics)	ok
+Scelte collettive	Matrimoni stabili	Stable marriages	Problema del matrimonio stabile	Stable matching problem	ok
+Scelte collettive	Indice di Banzhaf	Banzhaf power index		Banzhaf power index	ok
+Scelte collettive	Gruppi:	Groups			ok
+Scelte collettive	Saggezza della folla	Wisdom of crowds	La saggezza delle folle	The Wisdom of Crowds	ok
+Scelte collettive	Pensiero di gruppo	Groupthink	Groupthink	Groupthink	ok
+Scelte collettive	Mercati predittivi	Prediction markets		Prediction market	ok
+Scelte collettive	Decisione per consenso	Consensus decision-making	Metodo del consenso	Consensus decision-making	ok
+Scelte collettive	Paradosso di Abilene	Abilene paradox	Paradosso di Abilene	Abilene paradox	ok
+Affidabilità	Misure:	Measures			ok
+Affidabilità	Disponibilità	Availability	Disponibilità	Availability	ok
+Affidabilità	Tasso di guasto	Failure rate	Tasso di guasto	Failure rate	ok
+Affidabilità	Tempo medio di riparazione	Mean time to repair	Tempo medio di riparazione	Mean time to repair	ok
+Affidabilità	Manutenibilità	Maintainability	Manutenibilità	Maintainability	ok
+Affidabilità	Curva a vasca da bagno	Bathtub curve	Curva a vasca da bagno	Bathtub curve	ok
+Affidabilità	Livello di integrità di sicurezza	Safety integrity level	Safety Integrity Level	Safety integrity level	ok
+Affidabilità	Progettare:	Design			ok
+Affidabilità	Ridondanza	Redundancy	Ridondanza (ingegneria)	Redundancy (engineering)	ok
+Affidabilità	Tolleranza ai guasti	Fault tolerance	Tolleranza ai guasti	Fault tolerance	ok
+Affidabilità	Fail-safe	Fail-safe		Fail-safe	ok
+Affidabilità	Fattore di sicurezza	Factor of safety	Coefficiente di sicurezza	Factor of safety	ok
+Affidabilità	Punto singolo di guasto	Single point of failure	Single point of failure	Single point of failure	ok
+Affidabilità	Capire gli incidenti:	Understanding accidents			ok
+Affidabilità	Incidenti normali	Normal accidents		Normal Accidents	ok
+Affidabilità	Analisi delle cause profonde	Root cause analysis		Root-cause analysis	ok
+Affidabilità	Normalizzazione della devianza	Normalization of deviance		Normalization of deviance	ok
+Affidabilità	Ingegneria della resilienza	Resilience engineering	Resilience Engineering	Resilience engineering	ok
+Affidabilità	Organizzazioni ad alta affidabilità	High reliability organizations	High Reliability Organization	High reliability organization	ok
+Affidabilità	Errore umano	Human error		Human error	ok
+Affidabilità	Diagramma a farfalla	Bow-tie diagram		Bow-tie diagram	ok
+Affidabilità	Manutenzione:	Maintenance			ok
+Affidabilità	Manutenzione preventiva	Preventive maintenance	Manutenzione preventiva	Preventive maintenance	ok
+Affidabilità	Manutenzione predittiva	Predictive maintenance	Manutenzione predittiva	Predictive maintenance	ok
+Affidabilità	Diagnosi dei guasti	Fault diagnosis		Fault detection and isolation	ok
+Affidabilità	Manutenzione basata sull'affidabilità	Reliability-centered maintenance	Reliability Centered Maintenance	Reliability-centered maintenance	ok
+Reazione e diffusione	Modelli:	Models			ok
+Reazione e diffusione	Equazione di Fisher-KPP	Fisher–KPP equation	Equazione di Fisher (matematica)	KPP–Fisher equation	ok
+Reazione e diffusione	Brusselatore	Brusselator		Brusselator	ok
+Reazione e diffusione	Oregonatore	Oregonator	Oregonatore	Oregonator	ok
+Reazione e diffusione	Modello di FitzHugh-Nagumo	FitzHugh–Nagumo model	Modello di FitzHugh-Nagumo	FitzHugh–Nagumo model	ok
+Reazione e diffusione	Forme:	Patterns			ok
+Reazione e diffusione	Strutture di Turing	Turing patterns		Turing pattern	ok
+Reazione e diffusione	Onde a spirale	Spiral waves		Excitable medium	ok
+Reazione e diffusione	Onde viaggianti	Traveling waves	Onda	Wave	ok
+Reazione e diffusione	Mezzi eccitabili	Excitable media		Excitable medium	ok
+Reazione e diffusione	Esempi:	Examples			ok
+Reazione e diffusione	Manto degli animali	Animal coats		Pattern formation	ok
+Reazione e diffusione	Orologi chimici	Chemical clocks	Reazione oscillante	Chemical clock	ok
+Reazione e diffusione	Chemiotassi	Chemotaxis	Chemiotassi	Chemotaxis	ok
+Reazione e diffusione	Potenziale d'azione	Action potential	Potenziale d'azione	Action potential	ok
+Reazione e diffusione	Specie invasive	Invasive species	Specie alloctona	Invasive species	ok
+Dinamica delle opinioni	Modelli:	Models			ok
+Dinamica delle opinioni	Modello del votante	Voter model		Voter model	ok
+Dinamica delle opinioni	Modello di DeGroot	DeGroot model		DeGroot learning	ok
+Dinamica delle opinioni	Modello di Axelrod	Axelrod model		Robert Axelrod (political scientist)	ok
+Dinamica delle opinioni	Modello di Sznajd	Sznajd model		Sznajd model	ok
+Dinamica delle opinioni	Fenomeni:	Phenomena			ok
+Dinamica delle opinioni	Polarizzazione	Polarization		Group polarization	ok
+Dinamica delle opinioni	Spirale del silenzio	Spiral of silence	Spirale del silenzio	Spiral of silence	ok
+Dinamica delle opinioni	Ignoranza pluralistica	Pluralistic ignorance	Ignoranza pluralistica	Pluralistic ignorance	ok
+Dinamica delle opinioni	Finestra di Overton	Overton window	Finestra di Overton	Overton window	ok
+Dinamica delle opinioni	Campi:	Fields			ok
+Dinamica delle opinioni	Sociofisica	Sociophysics	Fisica sociale	Social physics	ok
+Dinamica delle opinioni	Econofisica	Econophysics	Econofisica	Econophysics	ok
+Dinamica delle opinioni	Scienze sociali computazionali	Computational social science		Computational social science	ok
+Dinamica delle opinioni	Cliodinamica	Cliodynamics	Cliodinamica	Cliodynamics	ok
+Modelli globali	Il pianeta:	The planet			ok
+Modelli globali	World3	World3		World3	ok
+Modelli globali	Modelli climatici	Climate models	Modello del clima	Climate model	ok
+Modelli globali	Modelli del sistema Terra	Earth system models	Scienza del sistema Terra	Earth system science	ok
+Modelli globali	Modelli integrati di valutazione	Integrated assessment models		Integrated assessment modelling	ok
+Modelli globali	Daisyworld	Daisyworld		Daisyworld	ok
+Modelli globali	Confini planetari	Planetary boundaries		Planetary boundaries	ok
+Modelli globali	L'economia:	The economy			ok
+Modelli globali	Tavole input-output	Input–output tables	Sistema input-output	Input–output model	ok
+Modelli globali	Equilibrio generale calcolabile	Computable general equilibrium		Computable general equilibrium	ok
+Modelli globali	Modelli DSGE	DSGE models	Modelli dinamici e stocastici di equilibrio economico generale	Dynamic stochastic general equilibrium	ok
+Modelli globali	Modello DICE	DICE model		DICE model	ok
+Modelli globali	Computer MONIAC	MONIAC computer		Phillips Machine	ok
+Modelli globali	Il futuro:	The future			ok
+Modelli globali	I limiti dello sviluppo	The Limits to Growth	Rapporto sui limiti dello sviluppo	The Limits to Growth	ok
+Modelli globali	Scenari SSP	SSP scenarios		Shared Socioeconomic Pathways	ok
+Modelli globali	Equazione IPAT	IPAT equation		I = PAT	ok
+Modelli globali	Rischio catastrofico globale	Global catastrophic risk		Global catastrophic risk	ok
+Modelli globali	Collasso delle società	Societal collapse		Societal collapse	ok
+Modelli globali	Futurologia	Futures studies	Futurologia	Futures studies	ok
+Leggi di scala	Leggi:	Laws			ok
+Leggi di scala	Legge di Zipf	Zipf's law	Legge di Zipf	Zipf's law	ok
+Leggi di scala	Principio di Pareto	Pareto principle	Principio di Pareto	Pareto principle	ok
+Leggi di scala	Legge di Heaps	Heaps' law		Heaps's law	ok
+Leggi di scala	Legge di Kleiber	Kleiber's law	Legge di Kleiber	Kleiber's law	ok
+Leggi di scala	Legge di Gutenberg-Richter	Gutenberg–Richter law	Legge di Gutenberg-Richter	Gutenberg–Richter law	ok
+Leggi di scala	Legge quadrato-cubo	Square–cube law	Legge del cubo quadrato	Square–cube law	ok
+Leggi di scala	Meccanismi:	Mechanisms			ok
+Leggi di scala	Collegamento preferenziale	Preferential attachment		Preferential attachment	ok
+Leggi di scala	Distribuzione di Yule-Simon	Yule–Simon distribution		Yule–Simon distribution	ok
+Leggi di scala	Criticalità auto-organizzata	Self-organized criticality	Criticalità auto-organizzata	Self-organized criticality	ok
+Leggi di scala	Modello della pila di sabbia	Sandpile model		Abelian sandpile model	ok
+Leggi di scala	Rumore rosa	Pink noise	Rumore rosa	Pink noise	ok
+Leggi di scala	Gruppo di rinormalizzazione	Renormalization group	Gruppo di rinormalizzazione	Renormalization group	ok
+Leggi di scala	In natura e nelle città:	In nature and cities			ok
+Leggi di scala	Allometria	Allometry	Allometria	Allometry	ok
+Leggi di scala	Scala delle città	Urban scaling		Urban scaling	ok
+Leggi di scala	Legge di Gibrat	Gibrat's law		Gibrat's law	ok
+Leggi di scala	Relazione specie-area	Species–area relationship		Species–area relationship	ok
+Leggi di scala	Curva di esperienza	Experience curve	Curva di esperienza	Experience curve effect	ok
+Identificazione dei sistemi	Modelli:	Models			ok
+Identificazione dei sistemi	Modelli autoregressivi	Autoregressive models	Modello autoregressivo	Autoregressive model	ok
+Identificazione dei sistemi	Scatola grigia	Grey box		Grey box model	ok
+Identificazione dei sistemi	Scatola nera	Black box	Modello black box	Black box	ok
+Identificazione dei sistemi	Metodi:	Methods			ok
+Identificazione dei sistemi	Minimi quadrati ricorsivi	Recursive least squares		Recursive least squares filter	ok
+Identificazione dei sistemi	Identificazione a sottospazi	Subspace identification		Subspace identification method	ok
+Identificazione dei sistemi	Risposta impulsiva	Impulse response	Risposta impulsiva	Impulse response	ok
+Identificazione dei sistemi	Risposta in frequenza	Frequency response	Risposta in frequenza	Frequency response	ok
+Identificazione dei sistemi	Dai dati alle equazioni:	From data to equations			ok
+Identificazione dei sistemi	Regressione simbolica	Symbolic regression	Regressione simbolica	Symbolic regression	ok
+Identificazione dei sistemi	Teorema di Takens	Takens's theorem		Takens's theorem	ok
+Identificazione dei sistemi	Decomposizione modale dinamica	Dynamic mode decomposition		Dynamic mode decomposition	ok
+Identificazione dei sistemi	Riduzione dell'ordine del modello	Model order reduction		Model order reduction	ok
+Controllo non lineare	Tecniche:	Techniques			ok
+Controllo non lineare	Linearizzazione mediante retroazione	Feedback linearization	Controllo in feedback linearization	Feedback linearization	ok
+Controllo non lineare	Controllo sliding mode	Sliding mode control	Controllo sliding mode	Sliding mode control	ok
+Controllo non lineare	Backstepping	Backstepping		Backstepping	ok
+Controllo non lineare	Gain scheduling	Gain scheduling	Gain scheduling	Gain scheduling	ok
+Controllo non lineare	Funzione di Ljapunov di controllo	Control-Lyapunov function		Control Lyapunov function	ok
+Controllo non lineare	Analisi:	Analysis			ok
+Controllo non lineare	Piano delle fasi	Phase plane		Phase plane	ok
+Controllo non lineare	Funzione descrittiva	Describing function		Describing function	ok
+Controllo non lineare	Criterio del cerchio	Circle criterion		Circle criterion	ok
+Controllo non lineare	Criterio di Popov	Popov criterion		Popov criterion	ok
+Controllo non lineare	Principio di invarianza di LaSalle	LaSalle's invariance principle	Teorema di LaSalle	LaSalle's invariance principle	ok
+Controllo non lineare	Robusto e adattativo:	Robust and adaptive			ok
+Controllo non lineare	Controllo H-infinito	H-infinity control	H-infinito	H-infinity methods in control theory	ok
+Controllo non lineare	Teorema del piccolo guadagno	Small-gain theorem		Small-gain theorem	ok
+Controllo non lineare	Adattativo a modello di riferimento	Model reference adaptive control		Adaptive control	ok
+Controllo non lineare	Autotaratura	Self-tuning		Self-tuning	ok
+Controllo non lineare	Sistemi:	Systems			ok
+Controllo non lineare	Pendolo inverso	Inverted pendulum		Inverted pendulum	ok
+Controllo non lineare	Sistemi sottoattuati	Underactuated systems		Underactuation	ok
+Controllo non lineare	Controllo del caos	Control of chaos		Control of chaos	ok
+Controllo non lineare	Controllo intelligente	Intelligent control		Intelligent control	ok
+Sistemi a eventi discreti	Modelli:	Models			ok
+Sistemi a eventi discreti	Reti di Petri	Petri nets	Rete di Petri	Petri net	ok
+Sistemi a eventi discreti	Automi a stati finiti	Finite-state machines	Automa a stati finiti	Finite-state machine	ok
+Sistemi a eventi discreti	Diagrammi di stato	State diagrams	Diagramma di stato (informatica)	State diagram	ok
+Sistemi a eventi discreti	Algebra max-plus	Max-plus algebra		Max-plus algebra	ok
+Sistemi a eventi discreti	Automi temporizzati	Timed automata		Timed automaton	ok
+Sistemi a eventi discreti	Controllo:	Control			ok
+Sistemi a eventi discreti	Controllo supervisivo	Supervisory control		Supervisory control theory	ok
+Sistemi a eventi discreti	Grafcet	Grafcet		Sequential function chart	ok
+Sistemi a eventi discreti	Linguaggio a contatti	Ladder logic	Ladder diagram	Ladder logic	ok
+Sistemi a eventi discreti	SCADA	SCADA	SCADA	SCADA	ok
+Sistemi a eventi discreti	Interblocchi	Interlocks	Interblocco	Interlock (engineering)	ok
+Sistemi a eventi discreti	Esempi:	Examples			ok
+Sistemi a eventi discreti	Ascensore	Elevator	Ascensore	Elevator	ok
+Sistemi a eventi discreti	Semafori	Traffic lights	Semaforo	Traffic light	ok
+Sistemi a eventi discreti	Linea di produzione	Production line		Production line	ok
+Sistemi a eventi discreti	Distributore automatico	Vending machine	Distributore automatico	Vending machine	ok
+Modelli del traffico	Modelli:	Models			ok
+Modelli del traffico	Intelligent driver model	Intelligent driver model		Intelligent driver model	ok
+Modelli del traffico	Modello di Nagel-Schreckenberg	Nagel–Schreckenberg model		Nagel–Schreckenberg model	ok
+Modelli del traffico	Diagramma fondamentale del traffico	Fundamental diagram of traffic flow		Fundamental diagram of traffic flow	ok
+Modelli del traffico	Flusso di traffico	Traffic flow		Traffic flow	ok
+Modelli del traffico	Simulazione delle folle	Crowd simulation	Crowd simulation	Crowd simulation	ok
+Modelli del traffico	Fenomeni:	Phenomena			ok
+Modelli del traffico	Onde di traffico	Traffic waves		Traffic wave	ok
+Modelli del traffico	Paradosso di Braess	Braess's paradox	Paradosso di Braess	Braess's paradox	ok
+Modelli del traffico	Domanda indotta	Induced demand	Traffico indotto	Induced demand	ok
+Modelli del traffico	Colli di bottiglia	Traffic bottlenecks		Traffic bottleneck	ok
+Modelli del traffico	Ressa	Crowd crush		Crowd collapses and crushes	ok
+Modelli del traffico	Pianificare:	Planning			ok
+Modelli del traffico	Previsione della domanda di trasporto	Transportation forecasting		Transportation forecasting	ok
+Modelli del traffico	Distribuzione degli spostamenti	Trip distribution		Trip distribution	ok
+Modelli del traffico	Assegnazione dei percorsi	Route assignment		Route assignment	ok

@@ -6,7 +6,8 @@ Regni: Regno visigoto, Regno ostrogoto, Regno dei Vandali, Regno dei Franchi, Re
 Migrazioni e guerre: Invasioni barbariche, Sacco di Roma del 410, Battaglia dei Campi Catalaunici, Battaglia di Vouillé, Guerra gotica
 Leggi: Legge salica, Editto di Rotari, Codice di Eurico, Breviario alariciano, Guidrigildo, Faida
 Società e potere: Hospitalitas, Arimanni, Gastaldi, Maestri di palazzo, Comitatus
-Religione: Arianesimo, Conversione dei Franchi, Concilio di Toledo del 589, Cristianizzazione degli Anglosassoni, Paganesimo germanico
+Religione: Arianesimo, Conversione dei Franchi, Concilio di Toledo del 589, Cristianizzazione degli Anglosassoni, Paganesimo germanico, Historia ecclesiastica gentis Anglorum, Bibbia gotica
+Terre dei Franchi: Austrasia, Neustria, Merovingi, Battaglia di Tolbiaco, Vaso di Soissons
 
 ## Carlo Magno
 Dinastia: Pipinidi, Carolingi, Merovingi, Donazione di Pipino
@@ -17,27 +18,27 @@ Rinascita carolingia: Schola palatina, Minuscola carolina, Admonitio generalis, 
 Divisione: Giuramenti di Strasburgo, Trattato di Verdun, Lotaringia, Francia occidentale, Francia orientale
 
 ## Vichinghi
-Navi e viaggi: Drakkar, Knarr, Nave di Oseberg, Nave di Gokstad, Navigazione vichinga
-Incursioni: Sacco di Lindisfarne, Assedio di Parigi, Grande armata danese, Danelaw, Danegeld, Battaglia di Stamford Bridge
-Insediamenti: Islanda, Groenlandia, Vinland, L'Anse aux Meadows, Normandia, Jórvík, Dublino vichinga
+Navi e viaggi: Drakkar, Knarr, Nave di Oseberg, Nave di Gokstad, Navigazione vichinga, Colonizzazione vichinga dell'America
+Incursioni: Sacco di Lindisfarne, Assedio di Parigi, Grande armata danese, Danelaw, Danegeld, Battaglia di Stamford Bridge, Vichinghi nelle isole britanniche, Impero del Mare del Nord
+Insediamenti: Islanda, Groenlandia, Vinland, L'Anse aux Meadows, Normandia, Jórvík, Dublino vichinga, Stato libero d'Islanda
 Commerci: Birka, Hedeby, Variaghi, Rotta dai Variaghi ai Greci, Guardia variaga, Schiavi vichinghi
-Società: Thing, Althing, Jarl, Berserker, Volve, Cristianizzazione della Scandinavia
-Cultura: Religione norrena, Rune, Pietre runiche, Saghe degli Islandesi, Edda poetica, Pietre di Jelling, Sepoltura in nave
+Società: Thing, Althing, Jarl, Berserker, Volve, Cristianizzazione della Scandinavia, Età vichinga
+Cultura: Religione norrena, Rune, Pietre runiche, Saghe degli Islandesi, Edda poetica, Pietre di Jelling, Sepoltura in nave, Heimskringla
 
 ## Feudalesimo
 Rapporto feudale: Vassallaggio, Omaggio feudale, Investitura, Beneficio, Fedeltà feudale, Fellonia
-Gerarchia: Signore feudale, Valvassori, Valvassini, Cavaliere, Castellano, Ministeriali
+Gerarchia: Signore feudale, Valvassori, Valvassini, Cavaliere, Castellano, Ministeriali, Matrimoni dinastici
 Signoria e terra: Feudo, Signoria fondiaria, Pars dominica, Mansi, Terre comuni, Allodio
 Contadini: Servitù della gleba, Corvée, Decima, Banalità, Affrancamento, Rivolte contadine
-Leggi e istituzioni: Capitolare di Quierzy, Constitutio de feudis, Immunità, Incastellamento, Maggiorasco, Magna Carta
+Leggi e istituzioni: Capitolare di Quierzy, Constitutio de feudis, Immunità, Incastellamento, Maggiorasco, Magna Carta, Libertà frisona, Tregua di Dio
 Campagne medievali: Rotazione triennale, Aratro pesante, Mulino ad acqua, Dissodamenti, Villaggio medievale
 
 ## Sacro Romano Impero
-Dinastie: Ottoni, Dinastia salica, Hohenstaufen, Lussemburgo, Asburgo
-Istituzioni: Imperatore del Sacro Romano Impero, Principi elettori, Bolla d'oro, Dieta imperiale, Città imperiali, Re dei Romani
+Dinastie: Ottoni, Dinastia salica, Hohenstaufen, Lussemburgo, Asburgo, Wittelsbach
+Istituzioni: Imperatore del Sacro Romano Impero, Principi elettori, Bolla d'oro, Dieta imperiale, Città imperiali, Re dei Romani, Translatio imperii
 Papato e impero: Lotta per le investiture, Umiliazione di Canossa, Concordato di Worms, Dictatus papae, Guelfi e ghibellini, Privilegium Othonis
 Italia: Regno d'Italia medievale, Discese del Barbarossa, Pace di Costanza, Regno di Sicilia, Costituzioni di Melfi
-Territori: Regno di Germania, Regno di Boemia, Regno di Arles, Austria medievale, Ostsiedlung
+Territori: Regno di Germania, Regno di Boemia, Regno di Arles, Austria medievale, Ostsiedlung, Elettorato di Sassonia, Ducato di Baviera
 Economia e crisi: Lega anseatica, Grande interregno, Pace territoriale, Guerre hussite
 
 ## Comuni
@@ -46,7 +47,7 @@ Società urbana: Arti e corporazioni, Borghesia, Magnati, Popolo grasso, Contado
 Conflitti: Lega Lombarda, Battaglia di Legnano, Battaglia di Montaperti, Guelfi e ghibellini, Tumulto dei Ciompi, Battaglia di Cortenuova
 Città: Firenze medievale, Milano medievale, Bologna medievale, Siena medievale, Comuni fiamminghi, Città anseatiche
 Economia: Fiere della Champagne, Lettera di cambio, Fiorino, Banchieri medievali, Commenda
-Repubbliche marinare: Repubblica di Venezia, Repubblica di Genova, Repubblica di Pisa, Ducato di Amalfi, Repubblica di Ragusa, Arsenale di Venezia
+Repubbliche marinare: Repubblica di Venezia, Repubblica di Genova, Repubblica di Pisa, Ducato di Amalfi, Repubblica di Ragusa, Arsenale di Venezia, Repubblica di Ancona, Guerre veneziano-genovesi
 Dai comuni alle signorie: Signorie, Visconti, Scaligeri, Ordinamenti di giustizia, Vicario imperiale
 
 ## Guerra dei cent'anni
@@ -56,6 +57,7 @@ Battaglie: Battaglia di Sluis, Battaglia di Crécy, Battaglia di Poitiers, Batta
 Armi e tattiche: Arco lungo inglese, Balestra, Bombarda, Chevauchée, Compagnie di ventura
 Trattati: Trattato di Brétigny, Trattato di Troyes, Trattato di Arras, Auld Alliance
 Crisi interne: Jacquerie, Rivolta dei contadini inglesi, Armagnacchi e Borgognoni, Guerra delle due rose, Processo di Giovanna d'Arco
+Francia medievale: Regno di Francia, Capetingi, Battaglia di Bouvines, Ducato di Bretagna, Ducato di Borgogna
 
 ## Peste nera
 Malattia: Yersinia pestis, Peste bubbonica, Peste polmonare, Pulci, Ratto nero, Bubboni
@@ -80,10 +82,11 @@ Avversari musulmani: Taifa, Almoravidi, Almohadi, Sultanato di Granada
 Ordini militari iberici: Ordine di Calatrava, Ordine di Santiago, Ordine di Alcántara, Ordine di Aviz
 Ripopolamento: Repoblación, Fueros, Cammino di Santiago, Scuola di traduttori di Toledo
 Minoranze: Mudéjar, Moriscos, Conversos, Mozarabi, Decreto dell'Alhambra, Inquisizione spagnola
+Terre della Corona d'Aragona: Regno d'Aragona, Principato di Catalogna, Regno di Valencia, Regno di Maiorca, Compromesso di Caspe
 
 ## Rus' di Kiev
 Origini: Variaghi, Slavi orientali, Popolo dei Rus', Cazari, Questione normanna
-Principati e città: Novgorod, Kiev, Principato di Černigov, Galizia-Volinia, Vladimir-Suzdal', Repubblica di Novgorod
+Principati e città: Novgorod, Kiev, Principato di Černigov, Galizia-Volinia, Vladimir-Suzdal', Repubblica di Novgorod, Repubblica di Pskov, Rutenia
 Potere e leggi: Rjurikidi, Družina, Veče, Russkaja Pravda, Boiari, Consiglio di Ljubeč
 Religione e cultura: Battesimo della Rus', Alfabeto cirillico, Cattedrale di Santa Sofia a Kiev, Monastero delle grotte di Kiev, Cronaca degli anni passati, Canto della schiera di Igor'
 Commerci: Rotta dai Variaghi ai Greci, Rotta del Volga, Trattati con Bisanzio, Pellicce
@@ -94,7 +97,7 @@ Origini orientali: Padri del deserto, Eremiti, Cenobitismo, Stiliti, Monachesimo
 Regole: Regola di san Benedetto, Regola di sant'Agostino, Regola di san Basilio, Regola di san Colombano, Voti religiosi
 Ordini: Benedettini, Cluniacensi, Cistercensi, Certosini, Camaldolesi
 Ordini mendicanti: Francescani, Domenicani, Clarisse, Carmelitani, Agostiniani
-Vita nel monastero: Abate, Scriptorium, Liturgia delle ore, Chiostro, Orto dei semplici, Biblioteca monastica
+Vita nel monastero: Abate, Scriptorium, Liturgia delle ore, Chiostro, Orto dei semplici, Biblioteca monastica, Monaca
 Monasteri: Abbazia di Montecassino, Abbazia di Cluny, Abbazia di San Gallo, Abbazia di Bobbio, Abbazia di Clairvaux, Monastero di Santa Caterina
 Monachesimo buddhista: Sangha, Nalanda, Monastero di Shaolin, Monasteri tibetani, Vinaya
 
@@ -110,15 +113,15 @@ Concili e giubilei: Concilio Lateranense IV, Concilio di Lione, Giubileo del 130
 Origini: Concilio di Clermont, Guerra santa, Indulgenza, Pellegrinaggio in Terra santa, Santo Sepolcro
 Spedizioni: Crociata dei poveri, Prima crociata, Seconda crociata, Terza crociata, Quarta crociata, Quinta crociata, Sesta crociata, Settima crociata
 Stati crociati: Regno di Gerusalemme, Contea di Edessa, Principato di Antiochia, Contea di Tripoli, Regno di Cipro, Impero latino
-Battaglie e assedi: Assedio di Gerusalemme del 1099, Assedio di Antiochia, Battaglia di Hattin, Assedio di San Giovanni d'Acri, Caduta di Acri
+Battaglie e assedi: Assedio di Gerusalemme del 1099, Assedio di Antiochia, Battaglia di Hattin, Assedio di San Giovanni d'Acri, Caduta di Acri, Assedio di Gerusalemme del 1187
 Mondo musulmano: Zengidi, Ayyubidi, Nizariti, Jihad, Mamelucchi
-Altre crociate: Crociata albigese, Crociate del Nord, Crociata dei fanciulli, Crociata di Nicopoli, Crociate hussite
+Altre crociate: Crociata albigese, Crociate del Nord, Crociata dei fanciulli, Crociata di Nicopoli, Crociate hussite, Crociata del 1101, Crociata dei baroni, Ottava crociata
 Eredità: Krak dei Cavalieri, Ordini monastico-militari, Sacco di Costantinopoli, Commercio col Levante, Assise di Gerusalemme
 
 ## Scisma d'Oriente
 Dottrina: Filioque, Processione dello Spirito Santo, Primato papale, Purgatorio, Esicasmo
 Riti e usi: Pane azzimo, Rito bizantino, Rito romano, Matrimonio dei preti, Greco e latino
-Rotture precedenti: Scisma acaciano, Iconoclastia, Scisma di Fozio, Concilio Quinisesto, Pentarchia
+Rotture precedenti: Scisma acaciano, Iconoclastia, Scisma di Fozio, Concilio Quinisesto, Pentarchia, Concilio di Calcedonia
 Il 1054: Scomuniche del 1054, Patriarcato di Costantinopoli, Basilica di Santa Sofia, Legati papali
 Tentativi di unione: Secondo concilio di Lione, Concilio di Firenze, Chiese uniati, Dichiarazione del 1965
 Chiese ortodosse: Chiesa ortodossa, Autocefalia, Chiesa ortodossa russa, Chiesa ortodossa bulgara, Chiesa ortodossa serba
@@ -129,43 +132,44 @@ Movimenti pauperistici: Valdesi, Patarini, Umiliati, Fraticelli, Dolciniani, Apo
 Verso la Riforma: Lollardi, Hussiti, Taboriti, Utraquisti, Traduzione della Bibbia
 Dottrine antiche: Arianesimo, Nestorianesimo, Monofisismo, Pelagianesimo, Donatismo, Adozionismo
 Movimenti mistici: Fratelli del Libero Spirito, Gioachimismo, Beghine e begardi, Millenarismo
-Repressione: Inquisizione medievale, Crociata albigese, Assedio di Montségur, Ad abolendam, Rogo, Manuale dell'inquisitore
+Repressione: Inquisizione medievale, Crociata albigese, Assedio di Montségur, Ad abolendam, Rogo, Manuale dell'inquisitore, Malleus Maleficarum
 
 ## Impero bizantino
 Capitale: Costantinopoli, Basilica di Santa Sofia, Mura teodosiane, Ippodromo di Costantinopoli, Gran Palazzo
-Dinastie: Dinastia giustinianea, Dinastia eracliana, Dinastia isaurica, Dinastia macedone, Comneni, Paleologi
+Dinastie: Dinastia giustinianea, Dinastia eracliana, Dinastia isaurica, Dinastia macedone, Comneni, Paleologi, Impero di Nicea, Impero di Trebisonda
 Stato e diritto: Corpus iuris civilis, Temi bizantini, Cesaropapismo, Burocrazia bizantina, Esarcato di Ravenna, Solido
-Guerre: Guerre contro i Sasanidi, Guerre arabo-bizantine, Guerre contro i Bulgari, Battaglia di Manzicerta, Fuoco greco, Caduta di Costantinopoli
+Guerre: Guerre contro i Sasanidi, Guerre arabo-bizantine, Guerre contro i Bulgari, Battaglia di Manzicerta, Fuoco greco, Caduta di Costantinopoli, Guerre bizantino-selgiuchidi, Guerre bizantino-ottomane
 Religione: Iconoclastia, Icone, Chiesa ortodossa, Missione di Cirillo e Metodio, Monte Athos
-Società e cultura: Rivolta di Nika, Mosaici bizantini, Suda, Seta bizantina, Rinascenza paleologa, Eunuchi di corte
+Società e cultura: Rivolta di Nika, Mosaici bizantini, Suda, Seta bizantina, Rinascenza paleologa, Eunuchi di corte, Alessiade, Terremoto di Antiochia del 526
+Armenia e Georgia: Armenia bagratide, Regno armeno di Cilicia, Ani, Regno di Georgia, Bagration, Tao-Klarjeti, Alania
 
 ## Nascita dell'islam
 Arabia preislamica: Beduini, Quraysh, Politeismo arabo, La Mecca, Jahiliyya, Vie dell'incenso
 Vita del Profeta: Rivelazione, Egira, Costituzione di Medina, Battaglia di Badr, Conquista della Mecca, Pellegrinaggio dell'addio
 Fondamenti: Corano, Hadith, Sunna, Cinque pilastri dell'islam, Umma, Kaʿba
 Primi califfi: Califfato dei Rashidun, Guerre della ridda, Compilazione del Corano, Calendario islamico
-Prime conquiste: Battaglia dello Yarmuk, Battaglia di al-Qadisiyya, Conquista islamica dell'Egitto, Conquista islamica della Persia, Dhimmi, Jizya
-Divisioni: Sunniti, Sciiti, Kharigiti, Prima fitna, Battaglia di Kerbela
+Prime conquiste: Battaglia dello Yarmuk, Battaglia di al-Qadisiyya, Conquista islamica dell'Egitto, Conquista islamica della Persia, Dhimmi, Jizya, Espansione islamica, Conquista islamica della Siria
+Divisioni: Sunniti, Sciiti, Kharigiti, Prima fitna, Battaglia di Kerbela, Assassinio di ʿUthmān
 
 ## Califfato abbaside
 Ascesa: Rivoluzione abbaside, Battaglia dello Zab, Khorasan, Battaglia del Talas
 Città: Baghdad, Città rotonda di Baghdad, Samarra, Bassora, Grande moschea di Samarra
 Governo: Califfo, Visir, Barmecidi, Diwan, Dinar, Barid
-Scienza e sapere: Casa della sapienza, Traduzioni dal greco, Algebra araba, Medicina islamica, Carta, Bimaristan
+Scienza e sapere: Casa della sapienza, Traduzioni dal greco, Algebra araba, Medicina islamica, Carta, Bimaristan, Età dell'oro islamica
 Religione e pensiero: Mutaziliti, Mihna, Scuole giuridiche islamiche, Sufismo
-Frammentazione: Rivolta degli Zanj, Buyidi, Fatimidi, Tulunidi, Samanidi, Sacco di Baghdad
+Frammentazione: Rivolta degli Zanj, Buyidi, Fatimidi, Tulunidi, Samanidi, Sacco di Baghdad, Quarta Fitna, Carmati
 
 ## Al-Andalus
 Fasi politiche: Conquista islamica della Spagna, Emirato di Cordova, Califfato di Cordova, Taifa, Almoravidi, Almohadi, Nasridi
 Luoghi: Moschea di Cordova, Medina Azahara, Alhambra, Giralda, Generalife
-Società: Mozarabi, Muladi, Ebrei sefarditi, Berberi, Convivencia, Lingua mozarabica
+Società: Mozarabi, Muladi, Ebrei sefarditi, Berberi, Convivencia, Lingua mozarabica, Mori
 Economia: Irrigazione, Coltura della seta, Cuoio di Cordova, Agrumi e riso, Orti andalusi
 Sapere: Filosofia andalusa, Medicina andalusa, Astrolabio, Biblioteca di Cordova, Tavole toledane
 Letteratura e musica: Muwashshah, Zajal, Kharja, Musica andalusa, Il collare della colomba
 
 ## Califfato omayyade
 Potere: Dinastia omayyade, Damasco, Successione ereditaria, Seconda fitna, Marwanidi
-Conquiste: Conquista islamica del Maghreb, Conquista islamica della Spagna, Conquista islamica del Sindh, Conquista della Transoxiana, Assedio di Costantinopoli del 717, Battaglia di Poitiers del 732
+Conquiste: Conquista islamica del Maghreb, Conquista islamica della Spagna, Conquista islamica del Sindh, Conquista della Transoxiana, Assedio di Costantinopoli del 717, Battaglia di Poitiers del 732, Assedio di Costantinopoli del 674
 Amministrazione: Arabizzazione, Dinar, Diwan, Province omayyadi, Jizya, Kharaj
 Architettura: Cupola della Roccia, Grande moschea degli Omayyadi, Moschea al-Aqsa, Castelli del deserto, Qusayr ʿAmra, Moschea di Qayrawan
 Società: Mawali, Dhimmi, Tribù arabe, Poesia omayyade
@@ -182,14 +186,14 @@ Avversari e fine: Nizariti, Prima crociata, Impero corasmio, Battaglia di Köse 
 ## Mamelucchi
 Origini: Soldati schiavi, Ayyubidi, Kipčaki, Circassi, Cittadella del Cairo
 Sultanato: Sultanato mamelucco, Mamelucchi bahri, Mamelucchi burji, Califfi abbasidi del Cairo, Iqta
-Guerre: Battaglia di Ain Jalut, Battaglia di al-Mansura, Assedio di Acri del 1291, Battaglia di Marj Dabiq, Battaglia di Ridaniya
+Guerre: Battaglia di Ain Jalut, Battaglia di al-Mansura, Assedio di Acri del 1291, Battaglia di Marj Dabiq, Battaglia di Ridaniya, Invasioni mongole della Siria
 Economia: Commercio delle spezie, Mar Rosso, Alessandria, Khan el-Khalili, Mercanti karimi
 Arte e sapere: Architettura mamelucca, Complesso di Qalawun, Moschea del sultano Hasan, Vetri smaltati, Università di al-Azhar, Furusiyya
 Dopo la conquista ottomana: Egitto ottomano, Battaglia delle Piramidi, Massacro della Cittadella, Mamelucchi della Guardia imperiale
 
 ## Dinastia Tang
 Politica: Dinastia Sui, Chang'an, Tre dipartimenti e sei ministeri, Codice Tang, Dinastia Zhou di Wu Zetian, Sistema dei campi uguali
-Società: Esami imperiali, Funzionari letterati, Tè, Polo
+Società: Esami imperiali, Funzionari letterati, Tè, Polo, Nobiltà cinese
 Commercio e frontiere: Via della seta, Sogdiani, Protettorato di Anxi, Impero tibetano, Göktürk, Battaglia del Talas, Guangzhou
 Religione: Buddhismo cinese, Taoismo, Chiesa d'Oriente in Cina, Stele nestoriana, Persecuzione del buddhismo, Grotte di Mogao
 Arti e tecnica: Poesia Tang, Ceramica sancai, Xilografia, Sutra del diamante, Polvere da sparo, Calligrafia cinese
@@ -204,10 +208,10 @@ Società e arte: Lingua khmer, Scultura khmer, Apsara, Ospedali di Jayavarman, S
 
 ## Dinastia Song
 Periodi: Song settentrionali, Song meridionali, Kaifeng, Hangzhou, Incidente di Jingkang
-Vicini e guerre: Dinastia Liao, Dinastia Jin, Xia occidentali, Trattato di Chanyuan, Battaglia di Yamen, Conquista mongola dei Song
+Vicini e guerre: Dinastia Liao, Dinastia Jin, Xia occidentali, Trattato di Chanyuan, Battaglia di Yamen, Conquista mongola dei Song, Kitai, Guerre Jin-Song
 Economia: Cartamoneta, Rivoluzione commerciale, Riso Champa, Quanzhou, Giunca, Altiforni
-Tecnica e scienza: Caratteri mobili, Bussola magnetica, Armi da fuoco, Orologio astronomico di Su Song, Saggi dal torrente dei sogni, Chiusa di navigazione
-Politica e pensiero: Nuove leggi, Neoconfucianesimo, Esami imperiali, Funzionari letterati
+Tecnica e scienza: Caratteri mobili, Bussola magnetica, Armi da fuoco, Orologio astronomico di Su Song, Saggi dal torrente dei sogni, Chiusa di navigazione, Wujing Zongyao
+Politica e pensiero: Nuove leggi, Neoconfucianesimo, Esami imperiali, Funzionari letterati, Zizhi Tongjian
 Arte e vita quotidiana: Pittura di paesaggio cinese, Lungo il fiume durante il Qingming, Porcellana Song, Poesia ci, Fasciatura dei piedi, Case da tè
 
 ## Giappone feudale
@@ -228,11 +232,11 @@ Altri regni indiani: Impero Vijayanagara, Sultanato bahmanide, Sultanato del Ben
 
 ## Impero mongolo
 Origini: Mongoli, Steppa eurasiatica, Kurultai, Khan, Storia segreta dei mongoli
-Conquiste: Conquista mongola della Cina, Conquista mongola della Corasmia, Invasione mongola dell'Europa, Battaglia di Legnica, Battaglia di Mohi, Sacco di Baghdad, Invasioni mongole del Giappone
-Khanati: Dinastia Yuan, Orda d'Oro, Ilkhanato, Khanato Chagatai
+Conquiste: Conquista mongola della Cina, Conquista mongola della Corasmia, Invasione mongola dell'Europa, Battaglia di Legnica, Battaglia di Mohi, Sacco di Baghdad, Invasioni mongole del Giappone, Conquista mongola dell'Asia centrale
+Khanati: Dinastia Yuan, Orda d'Oro, Ilkhanato, Khanato Chagatai, Divisione dell'Impero mongolo, Dinastia Yuan settentrionale
 Esercito: Arcieri a cavallo, Arco composito, Tumen, Ritirata simulata, Assedi mongoli, Kheshig
 Governo: Yassa, Yam, Pax mongolica, Paiza, Tolleranza religiosa, Karakorum, Khanbaliq
-Vita e cultura: Iurta, Tengrismo, Scrittura mongola, Kumis, Naadam
+Vita e cultura: Iurta, Tengrismo, Scrittura mongola, Kumis, Naadam, Jami' al-tawarikh
 
 ## Orda d'Oro
 Formazione: Ulus di Jochi, Invasione mongola della Rus', Kipčaki, Tatari, Orda Bianca, Orda Blu
@@ -307,7 +311,7 @@ Potere e popoli: Chichimechi, Nahua, Nonoalca, Ordini di guerrieri, Culhuacán
 Religione: Quetzalcoatl, Tezcatlipoca, Tlaloc, Chac Mool, Tzompantli
 Arti e mestieri: Ossidiana, Ceramica plumbate, Rilievi di serpenti piumati, Colonne a serpente
 Memoria azteca: Toltecayotl, Annali di Cuauhtitlan, Codice Boturini, Codice fiorentino, Mito di Tollan
-Contemporanei: Teotihuacan, Mixtechi, Zapotechi, Xochicalco, El Tajín, Cahokia, Pueblo ancestrali
+Contemporanei: Teotihuacan, Mixtechi, Zapotechi, Xochicalco, El Tajín, Cahokia, Pueblo ancestrali, Impero purépecha
 
 ## Aztechi
 Storia politica: Mexica, Aztlán, Triplice alleanza azteca, Tlatoani, Guerra tepaneca, Guerre dei fiori
@@ -324,4 +328,105 @@ Economia: Mita, Ayllu, Terrazzamenti andini, Patata, Chuño, Lama, Qullqa
 Comunicazione: Quipu, Rete stradale inca, Chasqui, Ponti di corda inca, Lingua quechua, Tambo
 Religione: Inti, Viracocha, Pachamama, Huaca, Inti Raymi, Capacocha
 Tecnica e arte: Architettura inca, Tessuti andini, Oreficeria andina, Trapanazione del cranio, Yupana
-Culture precedenti: Chimú, Huari, Tiwanaku, Chan Chan, Moche
+Altri popoli andini: Chimú, Huari, Tiwanaku, Chan Chan, Moche, Confederazione muisca, Tairona, Chachapoya
+
+## Isole britanniche
+Regni anglosassoni: Anglia orientale, Essex, Northumbria, Mercia, Wessex, Kent, Sussex
+Inghilterra: Regno d'Inghilterra, Conquista normanna, Battaglia di Hastings, Domesday Book, Anarchia inglese, Impero angioino, Magna Carta, Plantageneti
+Scozia: Pitti, Dalriada, Regno di Alba, Regno di Strathclyde, Scozia scandinava, Regno delle Isole, Guerre di indipendenza scozzesi, Battaglia di Bannockburn
+Irlanda: Irlanda gaelica, Re supremo d'Irlanda, Leggi brehon, Battaglia di Clontarf, Invasione normanna dell'Irlanda, Signoria d'Irlanda, The Pale
+Galles: Regno di Gwynedd, Regno di Powys, Deheubarth, Vallo di Offa, Conquista del Galles, Principato di Galles
+Arte e testi: Arte insulare, Libro di Kells, Evangeliario di Lindisfarne, Beowulf, Cronaca anglosassone, Arazzo di Bayeux
+
+## Cultura medievale
+Periodi: Medioevo, Alto Medioevo, Pieno Medioevo, Basso Medioevo, Secoli bui, Età postclassica
+Rinascite: Rinascita carolingia, Rinascita ottoniana, Rinascimento del XII secolo, Traduzioni latine del XII secolo
+Università e sapere: Università medievale, Università di Bologna, Università di Parigi, Trivio, Quadrivio, Scolastica, Scuola medica salernitana, Goliardi
+Libri: Codice miniato, Libro d'ore, Bestiario, Pergamena, Etymologiae, Mappa mundi
+Arte e musica: Architettura romanica, Architettura gotica, Vetrata, Reliquiario, Canto gregoriano, Dramma liturgico
+Vita quotidiana: Cucina medievale, Medicina medievale, Fiera, Carnevale, Giullare, Alchimia
+
+## Italia medievale
+Ducati longobardi e bizantini: Ducato di Spoleto, Ducato di Benevento, Principato di Salerno, Principato di Capua, Ducato di Napoli, Ducato di Gaeta, Giudicati sardi
+Musulmani in Italia: Sicilia islamica, Conquista islamica della Sicilia, Emirato di Bari, Kalbiti
+Normanni nel sud: Normanni, Conquista normanna del sud Italia, Altavilla, Contea di Sicilia, Battaglia di Civitate, Cappella Palatina di Palermo, Tabula Rogeriana
+Angioini e Aragonesi: Battaglia di Benevento, Battaglia di Tagliacozzo, Vespri siciliani, Guerre del Vespro, Almogaveri, Pace di Caltabellotta, Regno di Napoli
+Stati del centro-nord: Ducato di Savoia, Marchesato del Monferrato, Marca di Tuscia, Patriarcato di Aquileia, Ducato di Milano
+
+## Slavi e Balcani
+Slavi: Protoslavi, Sclaveni, Anti, Venedi, Slavi occidentali, Slavi meridionali, Migrazioni slave nei Balcani, Paganesimo slavo
+Primi Stati slavi: Regno di Samo, Carantania, Grande Moravia, Regno di Croazia, Croazia in unione con l'Ungheria, Banato di Bosnia
+Bulgaria: Proto-bulgari, Grande Bulgaria antica, Primo Impero bulgaro, Cristianizzazione della Bulgaria, Scuola letteraria di Preslav, Battaglia di Klyuch, Secondo Impero bulgaro
+Serbia e principati danubiani: Regno di Serbia, Dinastia Nemanjić, Impero serbo, Codice di Dušan, Battaglia del Kosovo, Valacchia, Moldavia
+Scrittura slava: Alfabeto glagolitico, Alfabeto cirillico, Antico slavo ecclesiastico
+Popoli delle steppe: Avari, Cazari, Guerre arabo-cazare, Bulgaria del Volga, Peceneghi, Cumania
+
+## Europa centrale e nordica
+Ungheria: Conquista magiara, Invasioni ungare, Battaglia di Lechfeld, Principato d'Ungheria, Regno d'Ungheria, Dinastia Árpád, Bolla d'oro del 1222
+Boemia e Polonia: Ducato di Boemia, Přemyslidi, Dinastia Piast, Battesimo della Polonia, Unione di Krewo
+Popoli baltici: Pruzzi, Granducato di Lituania, Samogizia, Letgalli, Curi
+Ordini crociati del nord: Crociata livoniana, Cavalieri portaspada, Terra Mariana, Crociata prussiana, Stato dell'Ordine teutonico, Guerra polacco-lituano-teutonica, Battaglia di Grunwald, Castello di Malbork
+Scandinavia: Unione di Kalmar, Guerre civili norvegesi, Crociate svedesi, Folkung
+Commercio baltico: Lega anseatica, Kontor, Cocca, Visby
+
+## Dinastie islamiche
+Iran: Intermezzo iraniano, Tahiridi, Saffaridi, Samanidi, Ziyaridi, Buyidi, Impero corasmio
+Maghreb: Idrisidi, Rustamidi, Aghlabidi, Ziridi, Banu Hilal, Hafsidi, Merinidi, Zayyanidi
+Fatimidi: Califfato fatimide, Conquista fatimide dell'Egitto, Ismailismo, Kutama, Moschea di al-Azhar
+Siria e Mesopotamia: Hamdanidi, Mirdasidi, Uqaylidi, Zengidi, Ayyubidi, Artuqidi
+Arabia e Yemen: Sceriffato della Mecca, Sulayhidi, Rasulidi, Uyunidi
+
+## Asia centrale medievale
+Khaganati turchi: Clan Ashina, Primo Khaganato turco, Khaganato turco orientale, Khaganato turco occidentale, Secondo Khaganato turco, Iscrizioni dell'Orkhon, Türgesh
+Altri Stati turchi: Khaganato uiguro, Regno di Qocho, Kirghisi dello Enisej, Karluk, Karakhanidi, Kara Khitay, Turk Shahi
+Migrazioni e cultura: Migrazioni turche, Turchizzazione, Antico turco, Tradizione turco-persiana
+Oasi del Tarim: Regno di Khotan, Loulan, Kucha, Gaochang, Karashahr
+Tibet e Himalaya: Zhang Zhung, Impero tibetano, Era della frammentazione, Regno di Guge, Maryul, Oḍḍiyāna
+
+## India medievale
+Regni del Deccan: Chalukya, Rashtrakuta, Ganga occidentali, Chalukya orientali, Chalukya occidentali, Impero Hoysala, Seuna, Kakatiya
+Regni del sud: Pallava, Chola, Regno di Polonnaruwa, Regno di Jaffna, Impero Vijayanagara
+Regni del nord: Maitraka, Chavda, Gurjara-Pratihara, Hindu Shahi, Paramara, Chaulukya, Chandela, Chauhan
+Regni dell'est: Regno di Gauda, Kamarupa, Impero Pala, Sena, Ganga orientali, Regno Ahom, Regno Chutia
+Guerre e religioni: Lotta tripartita, Conquiste musulmane dell'India, Declino del buddhismo in India, Movimento bhakti
+Templi: Grotte di Ellora, Monumenti di Mahabalipuram, Templi di Khajuraho, Tempio del Sole di Konark, Templi di Dilwara, Architettura dravidica
+
+## Corea medievale
+Regni: Silla unificato, Balhae, Tre Regni posteriori, Taebong, Goryeo, Joseon
+Guerre: Guerra Goguryeo-Sui, Battaglia di Salsu, Guerra Goguryeo-Tang, Guerra Silla-Tang, Guerre Goryeo-Kitai, Invasioni mongole della Corea
+Società: Sistema del rango d'osso, Hwarang, Yangban, Esami gwageo
+Arte e tecnica: Cheomseongdae, Bulguksa, Seokguram, Celadon di Goryeo, Tripitaka Koreana, Jikji
+Cronache: Samguk Sagi, Samguk Yusa, Goryeosa
+
+## Sud-est asiatico medievale
+Birmania e Siam: Dvaravati, Regno di Pagan, Prima invasione mongola della Birmania, Chiang Hung, Regno di Sukhothai, Lanna, Regno di Ayutthaya, Regno di Hanthawaddy
+Vietnam e Yunnan: Nanzhao, Regno di Dali, Đại Việt, Dinastia Lý, Dinastia Trần, Champa, Invasioni mongole del Vietnam
+Penisola malese: Langkasuka, Tambralinga, Regno di Singapura, Sultanato di Malacca
+Giava e Sumatra: Srivijaya, Sailendra, Regno di Mataram, Regno di Kediri, Regno di Sunda, Singhasari, Majapahit, Nagarakretagama
+Borneo e Filippine: Impero del Brunei, Regno di Butuan, Tondo, Sultanato di Sulu, Iscrizione di Laguna
+
+## Nubia e Corno d'Africa
+Nubia: Nobazia, Makuria, Alodia, Baqt, Faras, Sultanato di Sennar
+Somalia: Sultanato di Mogadiscio, Sultanato degli Agiuran, Sultanato di Ifat, Sultanato di Adal, Zeila
+Eritrea ed Etiopia: Medri Bahri, Regno del Simien, Regno di Damot, Sultanato di Hadiya, Beja
+Fedi e lingue: Antico nubiano, Beta Israel, Islam in Somalia
+
+## Sahel e foresta africana
+Sahel: Regni saheliani, Takrur, Impero di Kanem-Bornu, Impero Wolof, Regni mossi, Città-Stato hausa, Sultanato di Bagirmi
+Yoruba Igbo ed Edo: Ife, Regno di Nri, Regno del Benin, Impero di Oyo, Bronzi del Benin
+Costa della Guinea: Bonoman, Akan, Kaabu
+Africa centrale: Regno del Congo, Regno di Loango, Regno di Ndongo, Regno Luba, Regno Lunda, Regno Kuba
+Grandi Laghi: Impero di Kitara, Bunyoro, Buganda, Regno del Ruanda
+
+## Nordamerica precolombiana
+Periodi e aree: Età precolombiana, Periodo Woodland, Oasisamerica, Aridoamerica
+Valle del Mississippi: Cultura del Mississippi, Cahokia, Monks Mound, Moundville, Etowah, Cultura Fort Ancient, Cultura Plaquemine, Complesso cerimoniale del Sud-Est
+Sud-ovest: Pueblo ancestrali, Mogollon, Hohokam, Sinagua, Cultura Fremont, Casas Grandes, Kiva, Cultura Mimbres
+Nord e coste: Thule, Irochesi, Haida, Potlatch, Wampum
+
+## Oceania precoloniale
+Micronesia: Dinastia Saudeleur, Nan Madol, Pietre rai, Chamorro
+Polinesia occidentale: Impero tongano, Tui Manuʻa, Haʻamonga ʻa Maui
+Polinesia orientale: Ariki, Marae, Heiau, Kapu, Arioi, Ahupuaʻa
+Nuova Zelanda: Māori, Canoe migratorie māori, Pā, Moriori
+Navigazione: Esplorazione del Pacifico, Navigazione polinesiana, Hawaiki, Contatti transoceanici precolombiani

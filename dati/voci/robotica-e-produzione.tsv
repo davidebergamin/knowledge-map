@@ -5,16 +5,19 @@
 	Percezione robotica	Robot perception		Machine perception	ok
 	Robot umanoidi	Humanoid robots		Humanoid robot	ok
 	Robot mobili	Mobile robots		Mobile robot	ok
+	Robot medici e di servizio	Medical and service robots		Service robot	ok
 	Controllo dei robot:	Robot control			ok
 	Pianificazione del moto	Motion planning		Motion planning	ok
 	Localizzazione e mappatura	Localisation and mapping	SLAM (robotica)	Simultaneous localization and mapping	ok
 	Robot collaborativi	Collaborative robots	Cobot	Cobot	ok
 	Manipolazione	Manipulation		Robotic arm	ok
+	Apprendimento dei robot	Robot learning		Robot learning	ok
 	Automazione:	Automation			ok
 	PLC	PLC	Controllore logico programmabile	Programmable logic controller	ok
 	Catena di montaggio	Assembly line	Catena di montaggio	Assembly line	ok
 	Fabbrica digitale	Digital factory	Digital manufacturing	Digital manufacturing	ok
 	Manutenzione predittiva	Predictive maintenance	Manutenzione predittiva	Predictive maintenance	ok
+	Movimentazione dei materiali	Material handling	Movimentazione dei materiali	Material handling	ok
 	Organizzazione:	Organisation			ok
 	Produzione snella	Lean manufacturing	Produzione snella	Lean manufacturing	ok
 	Controllo qualità	Quality control	Controllo della qualità	Quality control	ok
@@ -30,6 +33,8 @@
 	Brevetti	Patents	Brevetto	Patent	ok
 	Storia della tecnologia	History of technology	Storia della tecnologia	History of technology	ok
 	Biomimetica	Biomimicry	Biomimesi	Biomimetics	ok
+	Tecnologia e società	Technology and society		Technology and society	ok
+	Professione dell'ingegnere	The engineering profession	Ingegnere	Engineer	ok
 Cinematica dei robot	Struttura:	Structure			ok
 Cinematica dei robot	Catena cinematica	Kinematic chain	Catena cinematica	Kinematic chain	ok
 Cinematica dei robot	Coppia cinematica	Kinematic pair	Coppia cinematica	Kinematic pair	ok
@@ -192,6 +197,9 @@ Robot mobili	Robot esapode	Hexapod robot		Hexapod (robotics)	ok
 Robot mobili	BigDog	BigDog	BigDog	BigDog	ok
 Robot mobili	Generatore centrale di ritmo	Central pattern generator		Central pattern generator	ok
 Robot mobili	Andature	Gaits		Gait	ok
+Robot mobili	Meccanismo a zampe	Leg mechanism		Leg mechanism	ok
+Robot mobili	Meccanismo di Jansen	Jansen's linkage		Jansen's linkage	ok
+Robot mobili	Meccanismo di Klann	Klann linkage		Klann linkage	ok
 Robot mobili	In acqua e in aria:	In water and air			ok
 Robot mobili	Drone	Drone	Aeromobile a pilotaggio remoto	Unmanned aerial vehicle	ok
 Robot mobili	Veicolo sottomarino autonomo	Autonomous underwater vehicle	Sottomarino autonomo	Autonomous underwater vehicle	ok
@@ -362,6 +370,7 @@ PLC	PROFINET	PROFINET		Profinet	ok
 PLC	EtherCAT	EtherCAT		EtherCAT	ok
 PLC	OPC UA	OPC UA		OPC Unified Architecture	ok
 PLC	CAN bus	CAN bus	Controller Area Network	CAN bus	ok
+PLC	IO-Link	IO-Link	IO-Link	IO-Link	ok
 PLC	Sistemi di controllo:	Control systems			ok
 PLC	SCADA	SCADA	SCADA	SCADA	ok
 PLC	Sistema di controllo distribuito	Distributed control system	Sistema di controllo distribuito	Distributed control system	ok
@@ -424,6 +433,7 @@ Fabbrica digitale	Controllo numerico	Numerical control	Controllo numerico comput
 Fabbrica digitale	Produzione additiva	Additive manufacturing	Stampa 3D	3D printing	ok
 Fabbrica digitale	Simulazione a eventi discreti	Discrete-event simulation		Discrete-event simulation	ok
 Fabbrica digitale	Messa in servizio virtuale	Virtual commissioning	Gemello digitale	Digital twin	ok
+Fabbrica digitale	Progettazione generativa	Generative design		Generative design	ok
 Fabbrica digitale	Software gestionali:	Management software			ok
 Fabbrica digitale	MES	MES	Manufacturing Execution System	Manufacturing execution system	ok
 Fabbrica digitale	ERP	ERP	Enterprise resource planning	Enterprise resource planning	ok
@@ -542,6 +552,7 @@ Controllo qualità	Audit di qualità	Quality audit		Quality audit	ok
 Controllo qualità	Marcatura CE	CE marking	Marcatura CE	CE marking	ok
 Controllo qualità	Tracciabilità	Traceability	Tracciabilità	Traceability	ok
 Controllo qualità	Richiamo di prodotto	Product recall		Product recall	ok
+Controllo qualità	Ente di normazione	Standards organization		Standards organization	ok
 Ergonomia	Ergonomia fisica:	Physical ergonomics			ok
 Ergonomia	Antropometria	Anthropometry	Antropometria	Anthropometry	ok
 Ergonomia	Biomeccanica	Biomechanics	Biomeccanica	Biomechanics	ok
@@ -802,6 +813,7 @@ Prototipazione	Hackerspace	Hackerspace	Hackerspace	Hackerspace	ok
 Prototipazione	Cultura maker	Maker culture	Artigiano digitale	Maker culture	ok
 Prototipazione	Skunk Works	Skunk Works	Skunk Works	Skunk Works	ok
 Prototipazione	Hardware libero	Open-source hardware	Hardware libero	Open-source hardware	ok
+Prototipazione	Repair café	Repair café		Repair Café	ok
 Brevetti	Requisiti:	Requirements			ok
 Brevetti	Novità	Novelty	Novità (brevetto)	Novelty (patent)	ok
 Brevetti	Attività inventiva	Inventive step		Inventive step and non-obviousness	ok
@@ -874,23 +886,19 @@ Storia della tecnologia	Rivoluzione digitale	Digital Revolution	Rivoluzione digi
 Storia della tecnologia	Macchina a vapore	Steam engine	Motore a vapore	Steam engine	ok
 Storia della tecnologia	Telaio jacquard	Jacquard loom	Telaio Jacquard	Jacquard machine	ok
 Storia della tecnologia	Elettrificazione	Electrification		Electrification	ok
-Storia della tecnologia	Come cambia la tecnica:	How technology changes			ok
-Storia della tecnologia	Innovazione	Innovation	Innovazione	Innovation	ok
-Storia della tecnologia	Diffusione delle innovazioni	Diffusion of innovations		Diffusion of innovations	ok
-Storia della tecnologia	Trasferimento tecnologico	Technology transfer	Trasferimento tecnologico	Technology transfer	ok
-Storia della tecnologia	Scoperte multiple	Multiple discovery	Scoperta indipendente	Multiple discovery	ok
-Storia della tecnologia	Distruzione creatrice	Creative destruction	Distruzione creativa	Creative destruction	ok
-Storia della tecnologia	Legge di Moore	Moore's law	Legge di Moore	Moore's law	ok
-Storia della tecnologia	Tecnologie emergenti	Emerging technologies	Tecnologie emergenti	Emerging technologies	ok
-Storia della tecnologia	Ciclo di adozione	Technology adoption		Technology adoption life cycle	ok
-Storia della tecnologia	Idee sulla tecnica:	Ideas about technology			ok
-Storia della tecnologia	Determinismo tecnologico	Technological determinism	Determinismo tecnologico	Technological determinism	ok
-Storia della tecnologia	Costruzione sociale della tecnologia	Social construction of technology	Costruzione sociale della tecnologia	Social construction of technology	ok
-Storia della tecnologia	Luddismo	Luddism	Luddismo	Luddites	ok
-Storia della tecnologia	Filosofia della tecnologia	Philosophy of technology		Philosophy of technology	ok
-Storia della tecnologia	Tecnologia appropriata	Appropriate technology	Tecnologia appropriata	Appropriate technology	ok
-Storia della tecnologia	Archeologia industriale	Industrial archaeology	Archeologia industriale	Industrial archaeology	ok
-Storia della tecnologia	Valutazione delle tecnologie	Technology assessment		Technology assessment	ok
+Storia della tecnologia	Africa Americhe e Oceania:	Africa, the Americas and Oceania			ok
+Storia della tecnologia	Metallurgia del ferro in Africa	Iron metallurgy in Africa		Iron metallurgy in Africa	ok
+Storia della tecnologia	Quipu	Quipu	Quipu	Quipu	ok
+Storia della tecnologia	Chinampa	Chinampa	Chinampa	Chinampa	ok
+Storia della tecnologia	Terra preta	Terra preta	Terra preta	Terra preta	ok
+Storia della tecnologia	Navigazione polinesiana	Polynesian navigation		Polynesian navigation	ok
+Storia della tecnologia	Boomerang	Boomerang	Boomerang	Boomerang	ok
+Storia della tecnologia	Novecento e Duemila:	20th and 21st centuries			ok
+Storia della tecnologia	Era atomica	Atomic Age	Era atomica	Atomic Age	ok
+Storia della tecnologia	Era spaziale	Space Age	Era spaziale	Space Age	ok
+Storia della tecnologia	Era dell'informazione	Information Age	Era dell'informazione	Information Age	ok
+Storia della tecnologia	Rivoluzione verde	Green Revolution	Rivoluzione verde	Green Revolution	ok
+Storia della tecnologia	Storia di Internet	History of the Internet	Storia di Internet	History of the internet	ok
 Biomimetica	Superfici:	Surfaces			ok
 Biomimetica	Effetto loto	Lotus effect	Effetto loto	Lotus effect	ok
 Biomimetica	Adesione del geco	Gecko adhesion		Gecko feet	ok
@@ -929,3 +937,140 @@ Biomimetica	Architettura biomimetica	Biomimetic architecture		Biomimetic archite
 Biomimetica	Fotosintesi artificiale	Artificial photosynthesis	Fotosintesi artificiale	Artificial photosynthesis	ok
 Biomimetica	Raccolta dell'acqua dalla nebbia	Fog collection		Fog collection	ok
 Biomimetica	Ecologia industriale	Industrial ecology	Ecologia industriale	Industrial ecology	ok
+Robot medici e di servizio	Medicina e cura:	Medicine and care			ok
+Robot medici e di servizio	Robot chirurgico	Robot-assisted surgery	Chirurgia robotica	Robotic surgery	ok
+Robot medici e di servizio	Da Vinci	Da Vinci Surgical System	Sistema chirurgico da Vinci	Da Vinci Surgical System	ok
+Robot medici e di servizio	Esoscheletro	Powered exoskeleton	Esoscheletro (tecnologia)	Exoskeleton (human)	ok
+Robot medici e di servizio	Robotica riabilitativa	Rehabilitation robotics		Rehabilitation robotics	ok
+Robot medici e di servizio	Paro	Paro (robot)	Paro (robot)	Paro (robot)	ok
+Robot medici e di servizio	Robot di telepresenza	Telepresence robot		Telerobotics	ok
+Robot medici e di servizio	Città e casa:	City and home			ok
+Robot medici e di servizio	Robot per consegne	Delivery robot	Robot per le consegne	Delivery robot	ok
+Robot medici e di servizio	Robot sociale	Social robot	Robot sociale	Social robot	ok
+Robot medici e di servizio	Aibo	AIBO	Aibo	AIBO	ok
+Robot medici e di servizio	Pepper	Pepper	Pepper (robot)	Pepper (robot)	ok
+Robot medici e di servizio	Robot tagliaerba	Robotic lawn mower		Robotic lawn mower	ok
+Robot medici e di servizio	Ambienti estremi:	Extreme environments			ok
+Robot medici e di servizio	Robot sottomarino filoguidato	Remotely operated underwater vehicle	Sottomarino a comando remoto	Remotely operated underwater vehicle	ok
+Robot medici e di servizio	Canadarm	Canadarm	Remote Manipulator System	Canadarm	ok
+Robot medici e di servizio	Robot di soccorso	Rescue robot		Search and rescue robot	ok
+Robot medici e di servizio	Robonaut	Robonaut	Robonauta	Robonaut	ok
+Robot medici e di servizio	Robot militare	Military robot	Robot militare	Military robot	ok
+Robot medici e di servizio	Regole ed etica:	Rules and ethics			ok
+Robot medici e di servizio	Etica dei robot	Robot ethics	Roboetica	Robot ethics	ok
+Robot medici e di servizio	Tassa sui robot	Robot tax	Robot tax	Robot tax	ok
+Robot medici e di servizio	Arma autonoma	Lethal autonomous weapon		Lethal autonomous weapon	ok
+Robot medici e di servizio	Disoccupazione tecnologica	Technological unemployment	Disoccupazione tecnologica	Technological unemployment	ok
+Apprendimento dei robot	Metodi:	Methods			ok
+Apprendimento dei robot	Apprendimento per rinforzo	Reinforcement learning	Apprendimento per rinforzo	Reinforcement learning	ok
+Apprendimento dei robot	Apprendimento per imitazione	Imitation learning		Imitation learning	ok
+Apprendimento dei robot	Metodi del gradiente della politica	Policy gradient method		Policy gradient method	ok
+Apprendimento dei robot	Q-learning	Q-learning	Q-learning	Q-learning	ok
+Apprendimento dei robot	Robotica evolutiva	Evolutionary robotics		Evolutionary robotics	ok
+Apprendimento dei robot	Robotica dello sviluppo	Developmental robotics		Developmental robotics	ok
+Apprendimento dei robot	Modelli:	Models			ok
+Apprendimento dei robot	Modello visione-linguaggio-azione	Vision-language-action model	Modello visione-linguaggio-azione	Vision–language–action model	ok
+Apprendimento dei robot	Modello fondazionale	Foundation model		Foundation model	ok
+Apprendimento dei robot	Modello di diffusione	Diffusion model	Modello di diffusione	Diffusion model	ok
+Apprendimento dei robot	Transformer	Transformer	Trasformatore (informatica)	Transformer (deep learning)	ok
+Apprendimento dei robot	Simulazione e dati:	Simulation and data			ok
+Apprendimento dei robot	Simulatore robotico	Robotics simulator		Robotics simulator	ok
+Apprendimento dei robot	Gazebo	Gazebo		Gazebo (simulator)	ok
+Apprendimento dei robot	MuJoCo	MuJoCo		MuJoCo	ok
+Apprendimento dei robot	Cattura del movimento	Motion capture	Motion capture	Motion capture	ok
+Movimentazione dei materiali	Trasportatori:	Conveyors			ok
+Movimentazione dei materiali	Trasportatore	Conveyor system		Conveyor system	ok
+Movimentazione dei materiali	Nastro trasportatore	Conveyor belt	Nastro trasportatore	Conveyor belt	ok
+Movimentazione dei materiali	Trasportatore a coclea	Screw conveyor		Screw conveyor	ok
+Movimentazione dei materiali	Elevatore a tazze	Bucket elevator		Bucket elevator	ok
+Movimentazione dei materiali	Trasportatore a rulli	Roller conveyor		Lineshaft roller conveyor	ok
+Movimentazione dei materiali	Trasportatore a catena	Chain conveyor		Chain conveyor	ok
+Movimentazione dei materiali	Trasportatore vibrante	Vibrating conveyor		Conveyor system	ok
+Movimentazione dei materiali	Veicoli:	Vehicles			ok
+Movimentazione dei materiali	Veicolo a guida automatica	Automated guided vehicle	Automated guided vehicle	Automated guided vehicle	ok
+Movimentazione dei materiali	Robot mobile autonomo	Autonomous mobile robot		Autonomous robot	ok
+Movimentazione dei materiali	Carrello elevatore	Forklift	Carrello elevatore	Forklift	ok
+Movimentazione dei materiali	Transpallet	Pallet jack	Transpallet	Pallet jack	ok
+Movimentazione dei materiali	Unità di carico:	Unit loads			ok
+Movimentazione dei materiali	Pallet	Pallet	Pallet	Pallet	ok
+Movimentazione dei materiali	Cassa	Crate		Crate	ok
+Movimentazione dei materiali	Big bag	Flexible intermediate bulk container	Saccone	Flexible intermediate bulk container	ok
+Movimentazione dei materiali	Cassetta Euro	Euro container		Euro container	ok
+Movimentazione dei materiali	Pellicola estensibile	Stretch wrap	Film estensibile	Stretch wrap	ok
+Movimentazione dei materiali	Materiali sfusi:	Bulk materials			ok
+Movimentazione dei materiali	Silo	Silo	Silo	Silo	ok
+Movimentazione dei materiali	Tramoggia	Hopper	Tramoggia	Hopper (particulate collection container)	ok
+Movimentazione dei materiali	Angolo di riposo	Angle of repose	Angolo di resistenza al taglio	Angle of repose	ok
+Movimentazione dei materiali	Flusso granulare	Granular flow	Materia granulare	Granular material	ok
+Tecnologia e società	Come cambia la tecnica:	How technology changes			ok
+Tecnologia e società	Innovazione	Innovation	Innovazione	Innovation	ok
+Tecnologia e società	Diffusione delle innovazioni	Diffusion of innovations		Diffusion of innovations	ok
+Tecnologia e società	Trasferimento tecnologico	Technology transfer	Trasferimento tecnologico	Technology transfer	ok
+Tecnologia e società	Scoperte multiple	Multiple discovery	Scoperta indipendente	Multiple discovery	ok
+Tecnologia e società	Distruzione creatrice	Creative destruction	Distruzione creativa	Creative destruction	ok
+Tecnologia e società	Legge di Moore	Moore's law	Legge di Moore	Moore's law	ok
+Tecnologia e società	Tecnologie emergenti	Emerging technologies	Tecnologie emergenti	Emerging technologies	ok
+Tecnologia e società	Ciclo di adozione	Technology adoption		Technology adoption life cycle	ok
+Tecnologia e società	Idee sulla tecnica:	Ideas about technology			ok
+Tecnologia e società	Determinismo tecnologico	Technological determinism	Determinismo tecnologico	Technological determinism	ok
+Tecnologia e società	Costruzione sociale della tecnologia	Social construction of technology	Costruzione sociale della tecnologia	Social construction of technology	ok
+Tecnologia e società	Luddismo	Luddism	Luddismo	Luddites	ok
+Tecnologia e società	Filosofia della tecnologia	Philosophy of technology		Philosophy of technology	ok
+Tecnologia e società	Tecnologia appropriata	Appropriate technology	Tecnologia appropriata	Appropriate technology	ok
+Tecnologia e società	Archeologia industriale	Industrial archaeology	Archeologia industriale	Industrial archaeology	ok
+Tecnologia e società	Valutazione delle tecnologie	Technology assessment		Technology assessment	ok
+Tecnologia e società	Dalla ricerca all'uso:	From research to use			ok
+Tecnologia e società	Scienza applicata	Applied science	Scienza applicata	Applied science	ok
+Tecnologia e società	Ciclo di vita di una tecnologia	Technology life cycle		Technology life cycle	ok
+Tecnologia e società	Convergenza tecnologica	Technological convergence	Convergenza (multimedialità)	Technological convergence	ok
+Tecnologia e società	Livello di maturità tecnologica	Technology readiness level	Technology Readiness Level	Technology readiness level	ok
+Tecnologia e società	Ciclo dell'hype	Gartner hype cycle	Hype cycle	Gartner hype cycle	ok
+Tecnologia e società	Obsolescenza	Obsolescence	Obsolescenza	Obsolescence	ok
+Tecnologia e società	Effetti e rischi:	Effects and risks			ok
+Tecnologia e società	Divario digitale	Digital divide	Divario digitale	Digital divide	ok
+Tecnologia e società	Singolarità tecnologica	Technological singularity	Singolarità tecnologica	Technological singularity	ok
+Tecnologia e società	Tecnofobia	Technophobia		Technophobia	ok
+Tecnologia e società	Principio di precauzione	Precautionary principle	Principio di precauzione	Precautionary principle	ok
+Tecnologia e società	Dilemma di Collingridge	Collingridge dilemma		Collingridge dilemma	ok
+Tecnologia e società	Conseguenze inattese	Unintended consequences		Unintended consequences	ok
+Professione dell'ingegnere	Costruzioni e ambiente:	Construction and environment			ok
+Professione dell'ingegnere	Ingegneria edile	Architectural engineering	Ingegneria edile	Architectural engineering	ok
+Professione dell'ingegnere	Ingegneria delle costruzioni	Construction engineering		Construction engineering	ok
+Professione dell'ingegnere	Ingegneria ambientale	Environmental engineering	Ingegneria ambientale	Environmental engineering	ok
+Professione dell'ingegnere	Ingegneria idraulica	Hydraulic engineering	Ingegneria idraulica	Hydraulic engineering	ok
+Professione dell'ingegnere	Ingegneria mineraria	Mining engineering	Ingegneria mineraria	Mining engineering	ok
+Professione dell'ingegnere	Ingegneria dei trasporti	Transportation engineering	Ingegneria dei trasporti	Transportation engineering	ok
+Professione dell'ingegnere	Ingegneria stradale	Highway engineering		Highway engineering	ok
+Professione dell'ingegnere	Ingegneria geotecnica	Geotechnical engineering	Geotecnica	Geotechnical engineering	ok
+Professione dell'ingegnere	Industria e materia:	Industry and matter			ok
+Professione dell'ingegnere	Ingegneria industriale	Industrial engineering	Ingegneria industriale	Industrial engineering	ok
+Professione dell'ingegnere	Ingegneria della produzione	Manufacturing engineering		Manufacturing engineering	ok
+Professione dell'ingegnere	Ingegneria della sicurezza	Security engineering		Security engineering	ok
+Professione dell'ingegnere	Ingegneria fisica	Engineering physics	Ingegneria fisica	Engineering physics	ok
+Professione dell'ingegnere	Ingegneria biologica	Biological engineering		Biological engineering	ok
+Professione dell'ingegnere	Ingegneria meccanica	Mechanical engineering	Ingegneria meccanica	Mechanical engineering	ok
+Professione dell'ingegnere	Ingegneria chimica	Chemical engineering	Ingegneria chimica	Chemical engineering	ok
+Professione dell'ingegnere	Ingegneria aerospaziale	Aerospace engineering	Ingegneria aerospaziale	Aerospace engineering	ok
+Professione dell'ingegnere	Elettricità e informazione:	Electricity and information			ok
+Professione dell'ingegnere	Ingegneria elettrica	Power engineering	Ingegneria elettrica	Power engineering	ok
+Professione dell'ingegnere	Ingegneria energetica	Energy engineering	Ingegneria energetica	Energy engineering	ok
+Professione dell'ingegnere	Ingegneria elettronica	Electronic engineering	Ingegneria elettronica	Electronics engineering	ok
+Professione dell'ingegnere	Ingegneria delle telecomunicazioni	Telecommunications engineering	Ingegneria delle telecomunicazioni	Telecommunications engineering	ok
+Professione dell'ingegnere	Ingegneria dell'automazione	Control engineering	Ingegneria dell'automazione	Control engineering	ok
+Professione dell'ingegnere	Radiotecnica	Radio-frequency engineering	Radiotecnica	Radio-frequency engineering	ok
+Professione dell'ingegnere	Ingegneria informatica	Computer engineering	Ingegneria informatica	Computer engineering	ok
+Professione dell'ingegnere	Ingegneria del software	Software engineering	Ingegneria del software	Software engineering	ok
+Professione dell'ingegnere	Metodo:	Method			ok
+Professione dell'ingegnere	Processo di progettazione	Engineering design process		Engineering design process	ok
+Professione dell'ingegnere	Specifica tecnica	Technical specification	Specifica tecnica	Specification (technical standard)	ok
+Professione dell'ingegnere	Norma tecnica	Technical standard	Norma tecnica	Technical standard	ok
+Professione dell'ingegnere	Fattore di sicurezza	Factor of safety	Coefficiente di sicurezza	Factor of safety	ok
+Professione dell'ingegnere	Ottimizzazione ingegneristica	Engineering optimization		Engineering optimization	ok
+Professione dell'ingegnere	Ingegneria concorrente	Concurrent engineering	Concurrent engineering	Concurrent engineering	ok
+Professione dell'ingegnere	Problema di Fermi	Fermi problem	Problema di Fermi	Fermi problem	ok
+Professione dell'ingegnere	Gestione e responsabilità:	Management and responsibility			ok
+Professione dell'ingegnere	Etica dell'ingegneria	Engineering ethics		Engineering ethics	ok
+Professione dell'ingegnere	Ingegneria gestionale	Engineering management	Ingegneria gestionale	Engineering management	ok
+Professione dell'ingegnere	Economia applicata all'ingegneria	Engineering economics		Engineering economics	ok
+Professione dell'ingegnere	Abilitazione professionale	Professional licensure		Regulation and licensure in engineering	ok
+Professione dell'ingegnere	Iron Ring	Iron Ring		Iron Ring	ok

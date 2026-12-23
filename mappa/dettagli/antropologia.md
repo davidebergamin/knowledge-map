@@ -18,7 +18,7 @@ Custodi: Griot, Anziani, Cantastorie, Tesoro nazionale vivente, UNESCO
 Tabù alimentari: Tabù del cibo, Carne di maiale, Vacca sacra, Kashrut, Halal, Cannibalismo, Entomofagia
 Tabù del corpo: Tabù dell'incesto, Mestruazioni, Nudità, Contatto con i morti, Escrementi
 Tabù di parola: Parole proibite, Bestemmia, Eufemismo, Nome dei defunti, Lingua di evitamento, Tetragramma
-Concetti: Tapu, Mana, Sacro e profano, Contaminazione rituale, Noa
+Concetti: Tapu, Mana, Sacro e profano, Contaminazione rituale, Noa, Astinenza
 Spiegazioni: Purezza e pericolo, Totem e tabù, Materialismo culturale, Effetto Westermarck, Teoria dell'alleanza
 
 ## Dono
@@ -26,7 +26,7 @@ Scambi rituali: Kula, Potlatch, Moka, Hau, Koha, Guanxi
 Teorie: Saggio sul dono, Reciprocità, Beni inalienabili, Economia del dono, Dono puro, Fatto sociale totale
 Forme di reciprocità: Reciprocità generalizzata, Reciprocità equilibrata, Reciprocità negativa, Redistribuzione, Baratto
 Antropologia economica: Formalismo e sostanzialismo, Moneta primitiva, Pietre di Yap, Società dell'abbondanza originaria, Economia di prestigio, Grande uomo
-Occasioni: Regalo di nozze, Regalo di compleanno, Omiyage, Busta rossa, Elemosina, Offerta votiva
+Occasioni: Regalo di nozze, Regalo di compleanno, Omiyage, Busta rossa, Elemosina, Offerta votiva, Biglietto di auguri
 
 ## Relativismo culturale
 Idee: Etnocentrismo, Particolarismo storico, Emico ed etico, Olismo, Relatività linguistica, Shock culturale
@@ -39,7 +39,7 @@ Convivenza: Multiculturalismo, Interculturalità, Assimilazione culturale, Plura
 Gesti di saluto: Stretta di mano, Inchino, Bacio sulla guancia, Abbraccio, Namasté, Wai, Hongi, Kowtow
 Parole di saluto: Salam, Shalom, Aloha, Ciao, Ubuntu
 A tavola: Buone maniere a tavola, Uso delle bacchette, Mangiare con le mani, Brindisi, Cerimonia del tè giapponese, Ospitalità
-Cortesia: Teoria della cortesia, Forme di cortesia, Faccia, Puntualità, Biglietto da visita, Cavalleria
+Cortesia: Teoria della cortesia, Forme di cortesia, Faccia, Puntualità, Biglietto da visita, Cavalleria, Saluto
 Codici e libri: Galateo di Della Casa, Netiquette, Protocollo, Li, Taarof, Processo di civilizzazione
 Corpo e distanza: Prossemica, Contatto visivo, Gestualità, Togliersi le scarpe, Sputare
 
@@ -48,7 +48,7 @@ Pelle: Tatuaggio, Scarificazione, Marchiatura, Henné, Pittura corporea, Tatuagg
 Tradizioni del tatuaggio: Tā moko, Irezumi, Tatuaggio polinesiano, Tatuaggio criminale russo, Kakiniit, Sak yant, Batok
 Fori e ornamenti: Piercing, Piattello labiale, Dilatazione dei lobi, Anelli da collo, Naso forato
 Forma del corpo: Deformazione cranica, Fasciatura dei piedi, Corsetto, Limatura dei denti, Ohaguro, Chirurgia estetica
-Interventi rituali: Circoncisione, Mutilazioni genitali femminili, Avulsione dentaria rituale, Subincisione, Flagellazione rituale
+Interventi rituali: Circoncisione, Mutilazioni genitali femminili, Avulsione dentaria rituale, Subincisione, Flagellazione rituale, Modificazioni dei genitali
 Pratiche contemporanee: Primitivi moderni, Body art, Biohacking, Trucco permanente, Impianti sottopelle, Rimozione del tatuaggio
 
 ## Abbigliamento
@@ -69,11 +69,12 @@ Comportamenti: Avuncolato, Relazioni di scherzo, Evitamento della suocera, Culto
 
 ## Matrimonio
 Forme: Monogamia, Poliginia, Poliandria, Matrimonio di gruppo, Matrimonio egualitario, Matrimonio fantasma, Matrimonio a visita
-Regole: Endogamia, Esogamia, Matrimonio tra cugini, Cugini incrociati e paralleli, Levirato, Sororato, Ipergamia
+Regole: Endogamia, Esogamia, Matrimonio tra cugini, Cugini incrociati e paralleli, Levirato, Sororato, Ipergamia, Matrimonio interreligioso
 Scambi: Dote, Ricchezza della sposa, Servizio della sposa, Scambio di sorelle, Mahr
-Come nasce: Matrimonio combinato, Matrimonio d'amore, Matrimonio forzato, Ratto della sposa, Matrimonio precoce, Fidanzamento, Sensale di matrimoni
+Come nasce: Matrimonio combinato, Matrimonio d'amore, Matrimonio forzato, Ratto della sposa, Matrimonio precoce, Fidanzamento, Sensale di matrimoni, Matrimonio di convenienza
 Riti nuziali: Nozze, Anello nuziale, Nozze indù, Matrimonio ebraico, San-san-kudo, Luna di miele
 Fine del matrimonio: Divorzio, Ripudio, Vedovanza, Annullamento, Sati
+Altre unioni: Concubinato, Bigamia, Matrimonio common law, Poliamore, Convivenza, Poligamia, Matrimonio morganatico, Matrimonio temporaneo
 
 ## Clan
 Unità: Lignaggio, Fratria, Metà, Sib, Tribù, Gens
@@ -126,7 +127,7 @@ Visione del mondo: Animismo, Asse del mondo, Mondi superiore e inferiore, Prospe
 Sostanze: Ayahuasca, Peyote, Funghi psilocibinici, Amanita muscaria, Tabacco, Iboga
 
 ## Feste
-Tipi: Festa religiosa, Festa del raccolto, Capodanno, Carnevale, Festa patronale, Festa nazionale, Compleanno
+Tipi: Festa religiosa, Festa del raccolto, Capodanno, Carnevale, Festa patronale, Festa nazionale, Compleanno, Giorno festivo
 Feste del mondo: Diwali, Capodanno cinese, Giorno dei morti, Holi, Eid al-Fitr, Nawrūz, Inti Raymi, Natale
 Feste italiane: Palio di Siena, Carnevale di Venezia, Corsa dei ceri, Festa di San Gennaro, Ferragosto, Sagra
 Elementi: Processione, Banchetto, Danza, Maschera, Falò, Fuochi d'artificio, Sacrificio
@@ -136,9 +137,10 @@ Teorie: Inversione rituale, Carnevalesco, Effervescenza collettiva, Tempo sacro,
 Trattamento del corpo: Sepoltura, Cremazione, Imbalsamazione, Mummificazione, Sepoltura celeste, Sepoltura in mare, Seconda sepoltura, Compostaggio umano
 Riti: Veglia funebre, Lamento funebre, Corteo funebre, Elogio funebre, Banchetto funebre, Famadihana
 Lutto: Abito da lutto, Shiva, Anniversario della morte, Prefiche, Endocannibalismo
-Luoghi: Cimitero, Tomba, Mausoleo, Catacombe, Ossario, Torre del silenzio, Tumulo
+Luoghi: Cimitero, Tomba, Mausoleo, Catacombe, Ossario, Torre del silenzio, Tumulo, Colombario
 Tradizioni: Funerali toraja, Antyesti, Funerale jazz, Funerale vichingo, Bare fantasia del Ghana, Janazah, Funerale giapponese
 Idee: Corredo funerario, Aldilà, Culto degli antenati, Morte sociale, Tanatologia, Tabù della morte
+Servizi e oggetti: Impresa funebre, Bara, Urna cineraria, Carro funebre, Lapide, Epitaffio, Necrologio
 
 ## Antropologia fisica
 Campi: Paleoantropologia, Primatologia, Osteologia umana, Paleopatologia, Bioarcheologia, Antropologia molecolare, Ecologia comportamentale umana
@@ -149,7 +151,7 @@ Vita e corpo: Crescita umana, Alimentazione antica, Stress scheletrico, Stima de
 Passato discusso: Razza, Eugenetica, Uomo di Piltdown, Frenologia, Collezioni di resti umani
 
 ## Variabilità umana
-Tratti visibili: Colore della pelle, Colore degli occhi, Colore dei capelli, Statura, Plica epicantica, Forma del corpo
+Tratti visibili: Colore della pelle, Colore degli occhi, Colore dei capelli, Statura, Plica epicantica, Forma del corpo, Differenze tra i sessi
 Adattamenti: Adattamento all'alta quota, Tolleranza al lattosio, Anemia falciforme e malaria, Regola di Bergmann, Regola di Allen, Milza dei Bajau
 Genetica delle popolazioni: Gruppi sanguigni, Aplogruppo, Deriva genetica, Effetto del fondatore, Flusso genico, Eva mitocondriale, Clina
 Origini e migrazioni: Origine africana recente, Ipotesi multiregionale, Prime migrazioni umane, Popolamento delle Americhe, Incroci con i Neanderthal
@@ -217,12 +219,13 @@ Arte e lingua: Inuktitut, Canto di gola inuit, Inuksuk, Arte inuit, Sillabico in
 Storia recente: Trasferimenti nell'Alto Artico, Scuole residenziali indiane, Nome eschimese, Autogoverno della Groenlandia, Consiglio circumpolare inuit, Scioglimento dei ghiacci
 
 ## Nativi americani
-Popoli del Nord America: Irochesi, Cherokee, Lakota, Navajo, Apache, Hopi, Cree, Comanche
-Popoli del Centro e Sud America: Maya, Nahua, Zapotechi, Quechua, Aymara, Mapuche, Tupi, Taino
-Aree culturali: Grandi Pianure, Foreste orientali, Costa nord-occidentale, Sud-ovest, Mesoamerica, Ande, Amazzonia
-Vita e cultura: Tipi, Wampum, Tre sorelle, Pow wow, Pueblo, Danza del sole, Calumet, Kachina
+Popoli dell'Est: Irochesi, Cherokee, Uroni, Chickasaw, Choctaw, Creek, Seminole, Shawnee
+Popoli delle Pianure e del Nord: Lakota, Cree, Comanche, Sioux, Ojibway, Cheyenne, Piedi Neri, Tlingit
+Popoli dell'Ovest: Navajo, Apache, Hopi, Pueblo, Chumash, Scioscioni, Ute
+Aree culturali: Grandi Pianure, Foreste orientali, Costa nord-occidentale, Sud-ovest, California, Gran Bacino, Subartico
+Vita e cultura: Tipi, Wampum, Tre sorelle, Pow wow, Danza del sole, Calumet, Kachina
 Conquista e resistenza: Colonizzazione delle Americhe, Guerre indiane, Sentiero delle lacrime, Little Bighorn, Massacro di Wounded Knee, Danza degli spiriti, Crollo demografico
-Dal Novecento: Riserva indiana, Nazioni originarie del Canada, American Indian Movement, Collegi indiani, Proteste di Standing Rock, Sovranità tribale
+Dal Novecento: Riserva indiana, Nazioni originarie del Canada, American Indian Movement, Collegi indiani, Proteste di Standing Rock, Sovranità tribale, Popoli indigeni del Canada
 
 ## Popoli romanì
 Gruppi: Rom, Sinti, Kalé, Manouche, Romanichal, Kalderash, Lovari, Caminanti
@@ -253,6 +256,7 @@ Elementi: Lingua madre, Origine comune, Religione etnica, Territorio, Cucina etn
 Teorie: Primordialismo, Strumentalismo, Costruttivismo, Etnosimbolismo, Comunità immaginata
 Conflitto: Nazionalismo etnico, Conflitto etnico, Pulizia etnica, Genocidio del Ruanda, Separatismo, Politica dell'identità
 Mescolanza: Meticciato, Crogiolo, Assimilazione culturale, Identità col trattino, Matrimonio misto, Passing
+Categorie razziali: Neri, Bianchi, Asiatici, Persone multirazziali, Latinoamericani, Regola dell'unica goccia, Quanto di sangue, Identità ispanica
 
 ## Studi postcoloniali
 Concetti: Orientalismo, Subalterno, Ibridità, Alterità, Mimetismo coloniale, Eurocentrismo, Decolonialità
@@ -289,3 +293,129 @@ Concetti: Artefatto, Biografia degli oggetti, Feticcio, Agentività degli oggett
 Mestieri: Fabbro, Vasaio, Tessitore, Falegname, Bottaio, Impagliatore di sedie
 Raccolte: Museo etnografico, Museo all'aperto, Ecomuseo, Pitt Rivers Museum, Museo del quai Branly, Museo di San Michele, Gabinetto delle curiosità
 Arte e religiosità popolare: Arte popolare, Ex voto, Carretto siciliano, Presepe, Santini, Maschere rituali
+
+## Antropologia culturale
+Campi: Etnologia, Antropologia sociale, Antropologia linguistica, Antropologia economica, Antropologia politica, Antropologia delle religioni, Antropologia urbana, Antropologia digitale
+Campi applicati: Antropologia applicata, Antropologia visiva, Antropologia dello sviluppo, Etnobiologia, Antropologia ecologica, Antropologia femminista, Antropologia del cibo
+Scuole: Evoluzionismo culturale, Antropologia boasiana, Cultura e personalità, Funzionalismo, Strutturalismo, Scuola di Manchester, Materialismo culturale, Antropologia interpretativa
+Svolte recenti: Svolta ontologica, Teoria dell'attore-rete, Antropologia cyborg, Etnografia multispecie, Teoria della pratica
+Metodi: Lavoro sul campo, Osservazione partecipante, Confronto interculturale, Human Relations Area Files, Film etnografico, Etnologia di salvataggio
+Opere: Cultura primitiva, Modelli di cultura, L'adolescenza in Samoa, Tristi tropici, Il crisantemo e la spada, I Nuer, Interpretazione di culture
+
+## Culture del mondo
+Europa: Cultura europea, Cultura italiana, Cultura francese, Cultura tedesca, Cultura britannica, Cultura spagnola, Cultura greca, Cultura olandese
+Europa orientale e Occidente: Cultura occidentale, Cultura russa, Cultura polacca, Cultura ucraina, Cultura ungherese, Cultura scandinava
+Mondo islamico e Vicino Oriente: Cultura islamica, Cultura araba, Cultura iraniana, Cultura irachena, Cultura turca, Cultura egiziana, Cultura ebraica, Cultura marocchina
+Asia orientale: Culture dell'Asia, Cultura cinese, Cultura giapponese, Cultura popolare giapponese, Kawaii, Cultura coreana, Onda coreana, Cultura mongola
+Asia meridionale e sudorientale: Cultura indiana, Cultura buddhista, Cultura indonesiana, Cultura thailandese, Cultura vietnamita, Cultura filippina, Cultura bengalese, Cultura tibetana
+Africa e Oceania: Culture africane, Cultura nigeriana, Cultura sudafricana, Cultura etiope, Cultura ghanese, Culture dell'Oceania, Cultura australiana, Cultura polinesiana
+Americhe: Cultura latinoamericana, Cultura messicana, Culture del Sud America, Cultura argentina, Cultura brasiliana, Cultura statunitense, Cultura peruviana, Cultura caraibica
+
+## Parenti
+Genitori: Padre, Madre, Genitore, Padrino e madrina
+Figli: Figlio, Figlia, Primogenito, Figlio unico, Gemelli, Figlio illegittimo
+Fratelli: Fratello, Sorella, Fratellastro e sorellastra, Fratello di latte
+Coniugi: Coniuge, Marito, Moglie, Vedovo e vedova
+Nonni zii e cugini: Nonni, Zio, Zia, Nipoti, Cugino
+Parenti acquisiti: Suoceri, Cognati, Patrigno, Matrigna, Figliastro, Famiglia ricostituita
+Nomi e rapporti: Terminologia di parentela, Teknonimia, Grado di parentela, Rapporto avuncolare, Rivalità tra fratelli
+
+## Feste delle religioni abramitiche
+Natale: Albero di Natale, Vigilia di Natale, Tradizioni natalizie, Boxing Day, Babbo Natale, Calendario dell'Avvento, Canto natalizio, Befana
+Quaresima e Pasqua: Mercoledì delle ceneri, Domenica delle palme, Venerdì santo, Martedì grasso, Domenica di Pasqua, Lunedì dell'Angelo, Uovo di Pasqua, Coniglio pasquale
+Carnevale: Carnevale brasiliano, Carnevale di Viareggio, Carnevale di Ivrea, Carnevale di Colonia, Mardi Gras a New Orleans, Carnevale di Trinidad e Tobago, Carnevale di Oruro
+Santi e Maria: Festa di san Patrizio, San Nicola, Santa Lucia, San Giovanni, San Martino, Corpus Domini, Assunzione di Maria
+Feste ebraiche: Sabato di riposo, Shemini Atzeret, Simchat Torah, Tisha b'Av, Lag BaOmer, Tu BiShvat, Mimouna
+Feste islamiche: Capodanno islamico, Bishwa Ijtema, Laylat al-Qadr, Iftar, Arba'in, Isra e Mi'raj
+
+## Feste asiatiche
+Capodanni: Capodanno lunare, Capodanno giapponese, Capodanno coreano, Tết, Pahela Baishakh, Losar, Songkran, Nyepi
+Cina: Festa dei cibi freddi, Dongzhi, Festa del doppio tre, Festa del doppio nove, Festa di Qixi, Festa delle lanterne, Festa delle barche drago, Festa di Qingming
+Giappone e Corea: Tanabata, Setsubun, Matsuri, Hanami, Hinamatsuri, Gion Matsuri, Chuseok, Dano
+Asia meridionale: Maha Shivaratri, Raksha Bandhan, Durga Puja, Onam, Lohri, Janmashtami, Vasant Panchami
+Feste buddhiste: Compleanno di Buddha, Giorno del Risveglio, Uposatha, Māgha Pūjā, Kathina, Esala Perahera
+Sud-est asiatico e Asia centrale: Loy Krathong, Galungan, Thaipusam, Naadam, Ati-Atihan
+
+## Feste civili e stagionali
+Capodanno: Primo dell'anno, Notte di San Silvestro, Hogmanay, Rosh haShanah, Yennayer
+Stagioni: Yule, Giorno della marmotta, Solstizio d'inverno, Mezza estate, Notte di Valpurga, Calendimaggio, Beltane, Oktoberfest
+Scherzi e travestimenti: Pesce d'aprile, Dolcetto o scherzetto, Halloween, Notte di Guy Fawkes, Krampus
+Affetti e famiglia: Festa del papà, Festa della mamma, San Valentino, Festa dei nonni, Festa dei bambini, Onomastico
+Nazioni e lavoro: Festività pubblica, Festa dei lavoratori, Kwanzaa, Giorno del Ringraziamento, Giorno dell'indipendenza, Presa della Bastiglia, Festa della Repubblica Italiana, Juneteenth
+Memoria: Giorno dell'Armistizio, Remembrance Day, Giornata della vittoria, Giorno della Memoria, Festa della Liberazione, Anzac Day, Giorno dei caduti
+Raduni: Burning Man, Coachella, Spring break, Woodstock, La Tomatina, San Fermín, Esposizione universale
+
+## Contadini e pescatori
+Chi sono: Agricoltore, Pescatore, Contadino, Mezzadro, Bracciante, Allevatore
+Modi di coltivare: Agricoltura di sussistenza, Taglia e brucia, Orticoltura, Terrazzamenti, Risaia, Milpa, Chinampa
+Pescare: Pesca artigianale, Pesca con il cormorano, Trabucco, Ama, Haenyeo
+Vita di villaggio: Villaggio, Famiglia contadina, Terre comuni, Mercato settimanale, Lavoro collettivo, Mir
+Teorie e conflitti: Economia morale, Immagine del bene limitato, Rivolta contadina, Riforma agraria, Via Campesina
+
+## Popoli dell'America Latina
+Messico e Mesoamerica: Popoli indigeni del Messico, Maya, Nahua, Zapotechi, Mixtechi, Huichol, Otomí, Rarámuri
+Caraibi: Aruachi, Caribi, Taino, Garifuna, Miskito
+Ande e Sud: Popoli indigeni del Sud America, Quechua, Aymara, Mapuche, Muisca, Tehuelche, Selknam
+Amazzonia e Brasile: Tupi, Guaraní, Yanomami, Shuar, Ticuna, Bororo, Nambikwara, Pirahã
+Aree culturali: Mesoamerica, Ande, Amazzonia
+Vita e idee: Ayllu, Quipu, Maloca, Buen vivir, Foglia di coca, Tessuti andini
+Storia e diritti: Encomienda, Riduzioni gesuite, Rivolta di Túpac Amaru, Rivolta zapatista, FUNAI, Indigenismo
+
+## Popoli dell'Oceania
+Grandi gruppi: Melanesiani, Micronesiani, Polinesiani, Papuani
+Polinesia: Hawaiani, Maori, Samoani, Tongani, Tahitiani, Rapa Nui
+Melanesia e Micronesia: Kanak, Trobriandesi, Asmat, Huli, Figiani, Chamorro
+Saperi e cultura: Navigazione polinesiana, Canoa a bilanciere, Haka, Hula, Kava, Kapa haka, Marae, Mappe di bastoncini
+Storia e diritti: Trattato di Waitangi, Blackbirding, Rinascimento hawaiano, Movimento per la sovranità hawaiana, Indipendenza della Nuova Caledonia
+
+## Popoli dell'Africa
+Africa occidentale: Dogon, Ewe, Hausa, Igbo, Yoruba, Ashanti, Wolof, Mandingo
+Corno d'Africa: Habesha, Amhara, Oromo, Tigrini, Somali, Afar
+Africa centrale e orientale: Bantu, Kongo, Kikuyu, Luba, Hutu, Tutsi, Dinka, Swahili
+Africa meridionale: Khoikhoi, Zulu, Xhosa, Shona, Ndebele, Afrikaner, Malgasci
+Nord Africa e Sahara: Berberi, Cabili, Tuareg, Copti, Nubiani, Sahrawi
+Idee e pratiche: Ubuntu, Migrazioni bantu, Ifá, Ujamaa, Griot, Lobolo
+
+## Popoli dell'Asia occidentale
+Popoli semitici: Arabi, Ebrei, Assiri, Beduini, Palestinesi, Drusi
+Popoli iranici: Curdi, Pashtun, Beluci, Persiani, Tagiki, Hazara, Luri
+Popoli turchi: Popoli turchi, Turchi, Azeri, Uzbeki, Kazaki, Kirghisi, Turkmeni
+Caucaso e Anatolia: Cumucchi, Armeni, Georgiani, Circassi, Ceceni, Osseti
+Gruppi etnico-religiosi: Yazidi, Mandei, Samaritani, Aleviti, Parsi
+
+## Popoli dell'Asia meridionale
+Grandi famiglie: Indoari, Dravida, Popoli munda, Adivasi
+India del Nord e Pakistan: Punjabi, Sindhi, Rajput, Kashmiri, Gujarati, Kalash
+India del Sud e Sri Lanka: Tamil, Telugu, Malayali, Singalesi, Vedda, Toda
+Bengala e Nord-est: Bengalesi, Rohingya, Assamesi, Naga, Garo, Santal
+Himalaya: Gurkha, Sherpa, Newar, Ladakhi, Lepcha
+
+## Popoli dell'Asia orientale
+Cina: Minoranze etniche in Cina, Han, Cantonesi, Hakka, Hui, Hoklo
+Cina meridionale: Yi, Zhuang, Miao, Dai, Bai, Naxi
+Tibet e Asia interna: Tibetani, Uiguri, Tungusi, Mongoli, Manciù, Buriati, Jakuti
+Giappone e Corea: Yamato, Ryukyuani, Coreani, Giapponesi, Ainu
+Idee e politiche: Zhonghua minzu, Sinizzazione, Faccia, Pietà filiale, Nihonjinron
+
+## Popoli del Sud-est asiatico
+Continente: Birmani, Thai, Viet, Khmer, Lao, Mon, Shan
+Popoli delle montagne: Hmong, Karen, Akha, Kachin, Montagnard
+Indonesia e Malesia: Giavanesi, Malesi, Sundanesi, Balinesi, Batak, Bugis, Toraja, Minangkabau
+Filippine e isole: Moro, Sentinelesi, Tagalog, Visaya, Ilocano, Bajau, Negritos
+Studi e concetti: Popoli austronesiani, Zomia, Modello mandala, Gotong royong
+
+## Popoli d'Europa
+Mediterraneo: Italiani, Spagnoli, Portoghesi, Baschi, Greci, Catalani, Sardi, Maltesi
+Europa occidentale: Francesi, Olandesi, Tedeschi, Fiamminghi, Bretoni, Frisoni
+Isole britanniche: Inglesi, Irlandesi, Scozzesi, Gallesi, Popolo cornico
+Slavi: Popoli slavi, Slavi occidentali, Polacchi, Russi, Ucraini, Cechi, Serbi, Croati
+Nord e Baltico: Svedesi, Norvegesi, Danesi, Islandesi, Finlandesi, Lituani, Lettoni
+Balcani Danubio e steppe: Gagauzi, Ungheresi, Romeni, Albanesi, Tatari, Calmucchi
+Minoranze in Italia: Ladini, Arbëreshë, Walser, Griko, Cimbri, Occitani
+
+## Afrodiscendenti e creoli
+Afrodiscendenti: Afroamericani, Afrobrasiliani, Afrocubani, Afrocolombiani, Siddi, Afroeuropei
+Creoli e meticci: Creoli, Zambo, Mestizo, Mulatti, Métis, Cajun, Coloured
+Cimarroni: Cimarroni, Saramaka, Quilombola, Seminole neri, Gullah
+Cultura: Cultura afroamericana, Soul food, Capoeira, Vudù haitiano, Spiritual, Cucina creola della Louisiana
+Idee: Créolité, Afrocentrismo, Afrofuturismo, Ritorno in Africa, Democrazia razziale

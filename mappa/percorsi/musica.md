@@ -32,6 +32,12 @@ Metal
 Gamelan
 Flamenco
 Musica africana
+Punk e rock alternativo
+Musica latinoamericana
+Musica sacra
+Canti popolari e inni
+Musica dell'Asia orientale
+Musica araba e mediorientale
 
 ## Intermedio
 Notazione musicale: Melodia

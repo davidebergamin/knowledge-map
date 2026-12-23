@@ -26,8 +26,16 @@ Australopitechi: Primati, Darwinismo
 Genere Homo: Australopitechi
 Neanderthal: Genere Homo
 Uscita dall'Africa: Genere Homo
+Evoluzione sperimentale: Selezione naturale, Mutazione
+Biogeografia: Speciazione
+Pluricellularità: Prime cellule
+Evoluzione delle piante: Conquista delle terre emerse
+Evoluzione culturale: Genere Homo
+Pensiero evoluzionistico: Darwinismo
+Medicina evoluzionistica: Coevoluzione
 
 ## Avanzato
 Orologio molecolare: Omologia, Deriva genetica
 Biologia evolutiva dello sviluppo: Omologia, Sintesi moderna, Genetica/Espressione genica
 Selezione di parentela: Sintesi moderna
+Evoluzione molecolare: Deriva genetica

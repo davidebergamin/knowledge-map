@@ -1,26 +1,30 @@
 	Meteorologia e clima	Meteorology and climate	Meteorologia	Meteorology	ok
 	Atmosfera:	Atmosphere			ok
+	Scienze dell'atmosfera	Atmospheric sciences	Scienza dell'atmosfera	Atmospheric sciences	ok
 	Strati dell'atmosfera	Layers of the atmosphere	Atmosfera terrestre	Atmosphere of Earth	ok
 	Pressione atmosferica	Atmospheric pressure	Pressione atmosferica	Atmospheric pressure	ok
 	Umidità	Humidity	Umidità	Humidity	ok
 	Effetto serra	Greenhouse effect	Effetto serra	Greenhouse effect	ok
 	Ozono	Ozone	Ozono	Ozone	ok
-	Tempo:	Weather			ok
+	Nubi e precipitazioni:	Clouds and precipitation			ok
 	Nuvole	Clouds	Nuvola	Cloud	ok
+	Specie e varietà di nubi	Cloud species and varieties		List of cloud types	ok
 	Precipitazioni	Precipitation	Precipitazione (meteorologia)	Precipitation	ok
+	Neve e grandine	Snow and hail	Neve	Snow	ok
+	Nebbia	Fog	Nebbia	Fog	ok
+	Tempo:	Weather			ok
 	Venti	Winds	Vento	Wind	ok
 	Fronti	Fronts	Fronte meteorologico	Weather front	ok
-	Temporali	Thunderstorms	Temporale	Thunderstorm	ok
 	Cicloni e anticicloni	Cyclones and anticyclones	Ciclone	Cyclone	ok
+	Temporali	Thunderstorms	Temporale	Thunderstorm	ok
 	Fulmini	Lightning	Fulmine	Lightning	ok
-	Nebbia	Fog	Nebbia	Fog	ok
-	Neve e grandine	Snow and hail	Neve	Snow	ok
 	Arcobaleni	Rainbows	Arcobaleno	Rainbow	ok
 	Eventi estremi:	Extreme events			ok
 	Cicloni tropicali	Tropical cyclones	Ciclone tropicale	Tropical cyclone	ok
 	Tornado	Tornadoes	Tromba d'aria	Tornado	ok
 	Siccità	Drought	Siccità	Drought	ok
 	Ondate di calore	Heat waves	Ondata di caldo	Heat wave	ok
+	Ondate di freddo	Cold waves	Ondata di freddo	Cold wave	ok
 	Alluvioni	Floods	Inondazione	Flood	ok
 	Clima:	Climate			ok
 	Fasce climatiche	Climate zones		Climate classification	ok
@@ -31,6 +35,8 @@
 	Stagioni	Seasons	Stagione	Season	ok
 	Clima che cambia:	Changing climate			ok
 	Riscaldamento globale	Global warming	Riscaldamento globale	Global warming	ok
+	Effetti del cambiamento climatico	Effects of climate change		Effects of climate change	ok
+	Cambiamento climatico nel mondo	Climate change by region	Cambiamento climatico	Climate change	ok
 	Ciclo del carbonio	Carbon cycle	Ciclo del carbonio	Carbon cycle	ok
 	Paleoclimatologia	Paleoclimatology	Paleoclimatologia	Paleoclimatology	ok
 	Modelli climatici	Climate models	Modello del clima	Climate model	ok
@@ -39,6 +45,7 @@
 	Stazioni meteorologiche	Weather stations	Stazione meteorologica	Weather station	ok
 	Satelliti meteorologici	Weather satellites	Satellite meteorologico	Weather satellite	ok
 	Radar meteorologico	Weather radar	Radar meteorologico	Weather radar	ok
+	Carte meteorologiche	Weather maps	Carta meteorologica	Weather map	ok
 	Modelli numerici	Numerical models	Modelli numerici di previsione meteorologica	Numerical weather prediction	ok
 Strati dell'atmosfera	Strati:	Layers			ok
 Strati dell'atmosfera	Troposfera	Troposphere	Troposfera	Troposphere	ok
@@ -126,6 +133,7 @@ Ozono	Formazione:	Formation			ok
 Ozono	Radiazione ultravioletta	Ultraviolet	Radiazione ultravioletta	Ultraviolet	ok
 Ozono	Ciclo dell'ozono	Ozone cycle	Meccanismo di Chapman	Ozone–oxygen cycle	ok
 Ozono	Ossigeno atomico	Atomic oxygen		Allotropes of oxygen	ok
+Ozono	Indice UV	Ultraviolet index	Indice UV	Ultraviolet index	ok
 Ozono	Dove sta:	Where it is			ok
 Ozono	Ozonosfera	Ozone layer	Ozonosfera	Ozone layer	ok
 Ozono	Ozono troposferico	Tropospheric ozone		Ground-level ozone	ok
@@ -153,6 +161,7 @@ Nuvole	Fratti	Fractus		Fractus cloud	ok
 Nuvole	A sviluppo verticale:	Vertical development			ok
 Nuvole	Cumulonembi	Cumulonimbus	Cumulonembo	Cumulonimbus cloud	ok
 Nuvole	Cumuli congesti	Cumulus congestus	Cumulus congestus	Cumulus congestus cloud	ok
+Nuvole	Cumulonembi a incudine	Anvil clouds	Cumulonimbus incus	Cumulonimbus incus	ok
 Nuvole	Formazione:	Formation			ok
 Nuvole	Nuclei di condensazione	Cloud condensation nuclei	Nuclei di condensazione	Cloud condensation nuclei	ok
 Nuvole	Aria che sale	Rising air	Stabilità dell'aria	Atmospheric convection	ok
@@ -163,15 +172,11 @@ Nuvole	Nubi lenticolari	Lenticular clouds	Altocumulus lenticularis	Lenticular cl
 Nuvole	Nubi nottilucenti	Noctilucent clouds	Nubi nottilucenti	Noctilucent cloud	ok
 Nuvole	Scie di condensazione	Contrails	Scia di condensazione	Contrail	ok
 Nuvole	Mammatus	Mammatus cloud	Mammatus	Mammatus cloud	ok
-Precipitazioni	Tipi:	Types			ok
+Precipitazioni	Pioggia:	Rain			ok
 Precipitazioni	Pioggia	Rain	Pioggia	Rain	ok
-Precipitazioni	Neve	Snow	Neve	Snow	ok
-Precipitazioni	Grandine	Hail	Grandine	Hail	ok
 Precipitazioni	Pioviggine	Drizzle	Pioviggine	Drizzle	ok
-Precipitazioni	Nevischio	Snow grains	Nevischio	Snow grains	ok
 Precipitazioni	Pioggia congelantesi	Freezing rain	Pioggia sopraffusa	Freezing rain	ok
-Precipitazioni	Palline di ghiaccio	Ice pellets	Pioggia gelata	Ice pellets	ok
-Precipitazioni	Neve tonda	Graupel	Neve tonda	Graupel	ok
+Precipitazioni	Acquaneve	Rain and snow mixed	Acquaneve	Rain and snow mixed	ok
 Precipitazioni	Origine:	Origin			ok
 Precipitazioni	Coalescenza	Coalescence	Coalescenza	Coalescence (physics)	ok
 Precipitazioni	Processo di Bergeron	Bergeron process	Processo Wegener-Bergeron-Findeisen	Wegener–Bergeron–Findeisen process	ok
@@ -188,8 +193,14 @@ Precipitazioni	Piogge acide	Acid rain	Pioggia acida	Acid rain	ok
 Precipitazioni	Inseminazione delle nuvole	Cloud seeding	Inseminazione delle nuvole	Cloud seeding	ok
 Precipitazioni	Pioggia di sabbia	Sand rain		Rain dust	ok
 Precipitazioni	Nubifragio	Cloudburst	Nubifragio	Cloudburst	ok
-Precipitazioni	Polvere di diamante	Diamond dust		Diamond dust	ok
 Precipitazioni	Ghiaccioli	Icicle	Ghiacciolo (meteorologia)	Icicle	ok
+Precipitazioni	Neve e ghiaccio:	Snow and ice			ok
+Precipitazioni	Neve	Snow	Neve	Snow	ok
+Precipitazioni	Grandine	Hail	Grandine	Hail	ok
+Precipitazioni	Nevischio	Snow grains	Nevischio	Snow grains	ok
+Precipitazioni	Palline di ghiaccio	Ice pellets	Pioggia gelata	Ice pellets	ok
+Precipitazioni	Neve tonda	Graupel	Neve tonda	Graupel	ok
+Precipitazioni	Polvere di diamante	Diamond dust		Diamond dust	ok
 Venti	Planetari:	Planetary			ok
 Venti	Alisei	Trade winds	Alisei	Trade winds	ok
 Venti	Venti occidentali	Westerlies	Venti occidentali	Westerlies	ok
@@ -214,6 +225,26 @@ Venti	Scala di Beaufort	Beaufort scale	Scala di Beaufort	Beaufort scale	ok
 Venti	Anemometro	Anemometer	Anemometro	Anemometer	ok
 Venti	Manica a vento	Windsock	Manica a vento	Windsock	ok
 Venti	Rosa dei venti	Compass rose	Rosa dei venti	Compass rose	ok
+Venti	Venti del Mediterraneo:	Mediterranean winds			ok
+Venti	Meltemi	Meltemi	Meltemi	Etesian	ok
+Venti	Libeccio	Libeccio	Libeccio	Libeccio	ok
+Venti	Grecale	Gregale	Grecale	Gregale	ok
+Venti	Levante	Levant	Levante (vento)	Levant (wind)	ok
+Venti	Ponente	Ponente	Ponente	Ponente	ok
+Venti	Ostro	Ostro	Ostro (vento)	Ostro	ok
+Venti	Venti del mondo:	Winds of the world			ok
+Venti	Chinook	Chinook wind	Chinook (vento)	Chinook wind	ok
+Venti	Santa Ana	Santa Ana winds		Santa Ana winds	ok
+Venti	Pampero	Pampero	Pampero (vento)	Pampero (wind)	ok
+Venti	Zonda	Zonda wind	Zonda (vento)	Zonda wind	ok
+Venti	Khamsin	Khamsin	Khamsin	Khamsin	ok
+Venti	Simun	Simoom	Simun	Simoom	ok
+Venti	Shamal	Shamal	Shamal (vento)	Shamal (wind)	ok
+Venti	Fisica del vento:	Physics of wind			ok
+Venti	Vento catabatico	Katabatic wind	Vento catabatico	Katabatic wind	ok
+Venti	Vento anabatico	Anabatic wind	Vento anabatico	Anabatic wind	ok
+Venti	Vento termico	Thermal wind	Vento termico	Thermal wind	ok
+Venti	Wind shear	Wind shear	Wind shear	Wind shear	ok
 Fronti	Tipi:	Types			ok
 Fronti	Fronte freddo	Cold front		Cold front	ok
 Fronti	Fronte caldo	Warm front		Warm front	ok
@@ -238,6 +269,8 @@ Temporali	Temporale a cella singola	Single-cell storm		Air-mass thunderstorm	ok
 Temporali	Multicella	Multicell		Multicellular thunderstorm	ok
 Temporali	Supercella	Supercell	Supercella	Supercell	ok
 Temporali	Linea di groppo	Squall line	Linea di groppo	Squall line	ok
+Temporali	Sistema convettivo a mesoscala	Mesoscale convective system	Sistema convettivo a mesoscala	Mesoscale convective system	ok
+Temporali	Derecho	Derecho	Derecho	Derecho	ok
 Temporali	Fasi:	Stages			ok
 Temporali	Sviluppo	Development	Temporale	Thunderstorm	ok
 Temporali	Maturità	Maturity	Temporale	Thunderstorm	ok
@@ -253,6 +286,8 @@ Temporali	Tuono	Thunder	Tuono	Thunder	ok
 Temporali	Grandine	Hail	Grandine	Hail	ok
 Temporali	Raffiche discendenti	Downbursts	Raffica discendente	Downburst	ok
 Temporali	Rovesci	Showers	Pioggia	Rain	ok
+Temporali	Microburst	Microburst	Microburst	Microburst	ok
+Temporali	Haboob	Haboob	Haboob	Haboob	ok
 Cicloni e anticicloni	Cicloni:	Cyclones			ok
 Cicloni e anticicloni	Ciclone extratropicale	Extratropical cyclone	Ciclone extratropicale	Extratropical cyclone	ok
 Cicloni e anticicloni	Ciclone tropicale	Tropical cyclone	Ciclone tropicale	Tropical cyclone	ok
@@ -279,6 +314,7 @@ Fulmini	Nube-nube	Cloud-to-cloud	Fulmine	Lightning	ok
 Fulmini	Fulmine globulare	Ball lightning	Fulmine globulare	Ball lightning	ok
 Fulmini	Fulmine a ciel sereno	Bolt from the blue	Fulmine	Lightning	ok
 Fulmini	Spiritelli rossi	Red sprites	Spettro rosso	Sprite (lightning)	ok
+Fulmini	Eventi luminosi transienti	Transient luminous events		Upper-atmospheric lightning	ok
 Fulmini	Come nasce:	How it forms			ok
 Fulmini	Separazione delle cariche	Charge separation	Fulmine	Lightning	ok
 Fulmini	Canale ionizzato	Ionized channel	Fulmine	Lightning	ok
@@ -357,6 +393,16 @@ Arcobaleni	Miraggio	Mirage	Miraggio	Mirage	ok
 Arcobaleni	Raggio verde	Green flash	Raggio verde	Green flash	ok
 Arcobaleni	Colonna di luce	Light pillar	Pilastro di luce	Light pillar	ok
 Arcobaleni	Fata Morgana	Fata Morgana	Fata Morgana (ottica)	Fata Morgana (mirage)	ok
+Arcobaleni	Aloni e archi:	Halos and arcs			ok
+Arcobaleni	Alone di 22 gradi	22° halo	Alone di 22°	22° halo	ok
+Arcobaleni	Arco circumzenitale	Circumzenithal arc		Circumzenithal arc	ok
+Arcobaleni	Paraselene	Moon dog	Paraselenio	Moon dog	ok
+Arcobaleni	Luci del cielo:	Lights in the sky			ok
+Arcobaleni	Crepuscolo	Twilight	Crepuscolo	Twilight	ok
+Arcobaleni	Raggi crepuscolari	Crepuscular rays	Raggi crepuscolari	Crepuscular rays	ok
+Arcobaleni	Cintura di Venere	Belt of Venus	Cintura di Venere (astronomia)	Belt of Venus	ok
+Arcobaleni	Enrosadira	Alpenglow	Enrosadira	Alpenglow	ok
+Arcobaleni	Nubi iridescenti	Cloud iridescence		Cloud iridescence	ok
 Cicloni tropicali	Nomi:	Names			ok
 Cicloni tropicali	Uragano	Hurricane	Ciclone tropicale	Tropical cyclone	ok
 Cicloni tropicali	Tifone	Typhoon		Typhoon	ok
@@ -388,6 +434,12 @@ Cicloni tropicali	Tecnica di Dvorak	Dvorak technique		Dvorak technique	ok
 Cicloni tropicali	Previsione della traiettoria	Tropical cyclone track forecasting		Tropical cyclone track forecasting	ok
 Cicloni tropicali	Previsione delle piogge	Tropical cyclone rainfall forecasting		Tropical cyclone rainfall forecasting	ok
 Cicloni tropicali	Preparazione ai cicloni	Tropical cyclone preparedness		Tropical cyclone preparedness	ok
+Cicloni tropicali	Bacini e stagioni:	Basins and seasons			ok
+Cicloni tropicali	Uragani atlantici	Atlantic hurricanes	Uragano atlantico	Atlantic hurricane	ok
+Cicloni tropicali	Stagione degli uragani atlantici	Atlantic hurricane season		Atlantic hurricane season	ok
+Cicloni tropicali	Uragani del Pacifico	Pacific hurricanes		Pacific hurricane	ok
+Cicloni tropicali	Cicloni dell'Indiano settentrionale	North Indian Ocean cyclones		North Indian Ocean tropical cyclone	ok
+Cicloni tropicali	Ciclone subtropicale	Subtropical cyclone		Subtropical cyclone	ok
 Tornado	Formazione:	Formation			ok
 Tornado	Supercella	Supercell	Supercella	Supercell	ok
 Tornado	Mesociclone	Mesocyclone	Mesociclone	Mesocyclone	ok
@@ -399,17 +451,19 @@ Tornado	Scala Fujita avanzata	Enhanced Fujita scale	Scala Fujita avanzata	Enhanc
 Tornado	Radar Doppler	Doppler radar	Radar Doppler	Doppler radar	ok
 Tornado	Varianti:	Variants			ok
 Tornado	Tromba marina	Waterspout	Tromba marina	Waterspout	ok
-Tornado	Diavolo di sabbia	Dust devil	Diavolo di sabbia	Dust devil	ok
 Tornado	Tempesta di sabbia	Dust storm	Tempesta di sabbia	Dust storm	ok
 Tornado	Tornado multivortice	Multiple-vortex tornado		Multiple-vortex tornado	ok
 Tornado	Landspout	Landspout		Landspout	ok
-Tornado	Gustnado	Gustnado		Gustnado	ok
-Tornado	Turbine	Whirlwind		Whirlwind	ok
-Tornado	Turbine di fuoco	Fire whirl	Vortice di fuoco	Fire whirl	ok
 Tornado	Dove:	Where			ok
 Tornado	Tornado Alley	Tornado Alley	Tornado Alley	Tornado Alley	ok
 Tornado	Pianura Padana	Po Valley	Pianura Padana	Po Valley	ok
 Tornado	Bangladesh	Bangladesh	Bangladesh	Bangladesh	ok
+Tornado	Altri vortici:	Other whirlwinds			ok
+Tornado	Diavolo di sabbia	Dust devil	Diavolo di sabbia	Dust devil	ok
+Tornado	Diavolo di vapore	Steam devil		Steam devil	ok
+Tornado	Turbine	Whirlwind		Whirlwind	ok
+Tornado	Turbine di fuoco	Fire whirl	Vortice di fuoco	Fire whirl	ok
+Tornado	Gustnado	Gustnado		Gustnado	ok
 Siccità	Tipi:	Types			ok
 Siccità	Siccità meteorologica	Meteorological drought	Siccità	Drought	ok
 Siccità	Siccità agricola	Agricultural drought	Siccità	Drought	ok
@@ -503,6 +557,9 @@ Fasce climatiche	Climogramma	Climograph	Climogramma	Climograph	ok
 Fasce climatiche	Latitudine	Latitude	Latitudine	Latitude	ok
 Fasce climatiche	Altitudine	Altitude	Altitudine	Altitude	ok
 Fasce climatiche	Continentalità	Continentality	Clima continentale	Continental climate	ok
+Fasce climatiche	Classificazione di Trewartha	Trewartha classification		Trewartha climate classification	ok
+Fasce climatiche	Zone di vita di Holdridge	Holdridge life zones	Sistema a zone di vita di Holdridge	Holdridge life zones	ok
+Fasce climatiche	Zone di rusticità	Hardiness zones		Hardiness zone	ok
 Circolazione atmosferica	Celle:	Cells			ok
 Circolazione atmosferica	Cella di Hadley	Hadley cell	Cella di Hadley	Hadley cell	ok
 Circolazione atmosferica	Cella di Ferrel	Ferrel cell	Cella di Ferrel	Ferrel cell	ok
@@ -522,6 +579,11 @@ Circolazione atmosferica	Oscillazioni:	Oscillations			ok
 Circolazione atmosferica	Oscillazione nord atlantica	North Atlantic Oscillation	Oscillazione Nord Atlantica	North Atlantic oscillation	ok
 Circolazione atmosferica	Oscillazione artica	Arctic oscillation	Oscillazione artica	Arctic oscillation	ok
 Circolazione atmosferica	Oscillazione di Madden-Julian	Madden–Julian oscillation	Oscillazione di Madden-Julian	Madden–Julian oscillation	ok
+Circolazione atmosferica	Oscillazione antartica	Antarctic oscillation	Oscillazione antartica	Antarctic oscillation	ok
+Circolazione atmosferica	Oscillazione quasi biennale	Quasi-biennial oscillation	Oscillazione quasi biennale	Quasi-biennial oscillation	ok
+Circolazione atmosferica	Oscillazione pacifica decadale	Pacific decadal oscillation	Oscillazione pacifica decadale	Pacific decadal oscillation	ok
+Circolazione atmosferica	Oscillazione atlantica multidecennale	Atlantic multidecadal oscillation	Indice AMO	Atlantic multidecadal oscillation	ok
+Circolazione atmosferica	Dipolo dell'Oceano Indiano	Indian Ocean Dipole		Indian Ocean Dipole	ok
 El Niño	Fasi:	Phases			ok
 El Niño	El Niño	El Niño	El Niño	El Niño	ok
 El Niño	La Niña	La Niña		La Niña	ok
@@ -588,6 +650,7 @@ Stagioni	Estate indiana	Indian summer	Estate di San Martino	Indian summer	ok
 Stagioni	Tropicali:	Tropical			ok
 Stagioni	Stagione secca	Dry season	Stagione secca	Dry season	ok
 Stagioni	Stagione delle piogge	Wet season	Stagione delle piogge	Wet season	ok
+Stagioni	Monsone	Monsoon	Monsone	Monsoon	ok
 Stagioni	Causa:	Cause			ok
 Stagioni	Inclinazione dell'asse	Axial tilt	Inclinazione assiale	Axial tilt	ok
 Stagioni	Solstizi	Solstices	Solstizio	Solstice	ok
@@ -633,6 +696,12 @@ Riscaldamento globale	Accordo di Parigi	Paris Agreement	Accordo di Parigi (2015)
 Riscaldamento globale	Neutralità carbonica	Carbon neutrality	Neutralità carbonica	Carbon neutrality	ok
 Riscaldamento globale	Economia del clima	Economic analysis of climate change		Economic analysis of climate change	ok
 Riscaldamento globale	Politica climatica	Politics of climate change		Politics of climate change	ok
+Riscaldamento globale	Convenzione quadro UNFCCC	UNFCCC	Convenzione quadro delle Nazioni Unite sui cambiamenti climatici	United Nations Framework Convention on Climate Change	ok
+Riscaldamento globale	Conferenze delle parti	Conferences of the Parties		United Nations Climate Change Conference	ok
+Riscaldamento globale	Dibattito pubblico:	Public debate			ok
+Riscaldamento globale	Consenso scientifico	Scientific consensus		Scientific consensus on climate change	ok
+Riscaldamento globale	Movimento per il clima	Climate movement		Climate movement	ok
+Riscaldamento globale	Negazionismo climatico	Climate change denial	Negazione del riscaldamento globale	Climate change denial	ok
 Ciclo del carbonio	Serbatoi:	Reservoirs			ok
 Ciclo del carbonio	Atmosfera	Atmosphere	Atmosfera	Atmosphere	ok
 Ciclo del carbonio	Oceani	Oceans	Oceano	Ocean	ok
@@ -676,6 +745,7 @@ Paleoclimatologia	Cicli:	Cycles			ok
 Paleoclimatologia	Cicli di Milanković	Milankovitch cycles	Cicli di Milanković	Milankovitch cycles	ok
 Paleoclimatologia	Eventi di Dansgaard-Oeschger	Dansgaard-Oeschger events	Evento di Dansgaard-Oeschger	Dansgaard–Oeschger event	ok
 Paleoclimatologia	Dryas recente	Younger Dryas	Dryas recente	Younger Dryas	ok
+Paleoclimatologia	Variabilità del clima	Climate variability		Climate variability and change	ok
 Modelli climatici	Tipi:	Types			ok
 Modelli climatici	Bilancio energetico	Energy balance models	Modello del clima	Climate model	ok
 Modelli climatici	Circolazione generale	General circulation models	Modello generale della circolazione	General circulation model	ok
@@ -740,6 +810,7 @@ Stazioni meteorologiche	Osservatori	Weather observatories	Stazione meteorologica
 Satelliti meteorologici	Orbite:	Orbits			ok
 Satelliti meteorologici	Geostazionaria	Geostationary	Orbita geostazionaria	Geostationary orbit	ok
 Satelliti meteorologici	Polare	Polar	Orbita polare	Polar orbit	ok
+Satelliti meteorologici	Eliosincrona	Sun-synchronous	Orbita eliosincrona	Sun-synchronous orbit	ok
 Satelliti meteorologici	Satelliti:	Satellites			ok
 Satelliti meteorologici	TIROS-1	TIROS-1	Tiros-I	TIROS-1	ok
 Satelliti meteorologici	Meteosat	Meteosat	Meteosat	Meteosat	ok
@@ -789,3 +860,139 @@ Modelli numerici	Storia:	History			ok
 Modelli numerici	Fabbrica del tempo	Richardson's forecast factory	Lewis Fry Richardson	Lewis Fry Richardson	ok
 Modelli numerici	ENIAC	ENIAC	ENIAC	ENIAC	ok
 Modelli numerici	Equazioni primitive	Primitive equations	Equazioni primitive dei moti geofisici	Primitive equations	ok
+Scienze dell'atmosfera	Discipline:	Disciplines			ok
+Scienze dell'atmosfera	Climatologia	Climatology	Climatologia	Climate science	ok
+Scienze dell'atmosfera	Meteorologia	Meteorology	Meteorologia	Meteorology	ok
+Scienze dell'atmosfera	Fisica dell'atmosfera	Atmospheric physics	Fisica dell'atmosfera	Atmospheric physics	ok
+Scienze dell'atmosfera	Aeronomia	Aeronomy	Aeronomia	Aeronomy	ok
+Scienze dell'atmosfera	Idrometeorologia	Hydrometeorology		Hydrometeorology	ok
+Scienze dell'atmosfera	Biometeorologia	Biometeorology		Biometeorology	ok
+Scienze dell'atmosfera	Scale dei fenomeni:	Scales of motion			ok
+Scienze dell'atmosfera	Scala sinottica	Synoptic scale	Meteorologia sinottica	Synoptic scale meteorology	ok
+Scienze dell'atmosfera	Mesoscala	Mesoscale	Mesoscala	Mesoscale meteorology	ok
+Scienze dell'atmosfera	Microscala	Microscale		Microscale meteorology	ok
+Scienze dell'atmosfera	Termodinamica dell'aria:	Thermodynamics of air			ok
+Scienze dell'atmosfera	Convezione atmosferica	Atmospheric convection	Stabilità dell'aria	Atmospheric convection	ok
+Scienze dell'atmosfera	Instabilità atmosferica	Atmospheric instability		Atmospheric instability	ok
+Scienze dell'atmosfera	Temperatura potenziale	Potential temperature	Temperatura potenziale	Potential temperature	ok
+Scienze dell'atmosfera	CAPE	CAPE		Convective available potential energy	ok
+Scienze dell'atmosfera	Strato limite planetario	Planetary boundary layer	Strato limite planetario	Planetary boundary layer	ok
+Scienze dell'atmosfera	Vorticità potenziale	Potential vorticity	Vorticità potenziale	Potential vorticity	ok
+Scienze dell'atmosfera	Particelle nell'aria:	Particles in the air			ok
+Scienze dell'atmosfera	Aerosol	Aerosol	Aerosol	Aerosol	ok
+Scienze dell'atmosfera	Polvere minerale	Mineral dust		Mineral dust	ok
+Scienze dell'atmosfera	Spray marino	Sea spray		Sea spray	ok
+Scienze dell'atmosfera	Black carbon	Black carbon		Black carbon	ok
+Scienze dell'atmosfera	Storia della meteorologia:	History of meteorology			ok
+Scienze dell'atmosfera	Meteorologica di Aristotele	Aristotle's Meteorology	Meteorologica	Meteorology (Aristotle)	ok
+Scienze dell'atmosfera	Proverbi meteorologici	Weather lore	Meteorognostica	Weather lore	ok
+Scienze dell'atmosfera	Modello norvegese dei cicloni	Norwegian cyclone model		Norwegian cyclone model	ok
+Specie e varietà di nubi	Specie:	Species			ok
+Specie e varietà di nubi	Cirrus fibratus	Cirrus fibratus	Cirro	Cirrus cloud	ok
+Specie e varietà di nubi	Cirrus uncinus	Cirrus uncinus	Cirrus uncinus	Cirrus uncinus cloud	ok
+Specie e varietà di nubi	Cirrus spissatus	Cirrus spissatus	Cirrus spissatus	Cirrus spissatus cloud	ok
+Specie e varietà di nubi	Altocumulus castellanus	Altocumulus castellanus	Altocumulus castellanus	Altocumulus castellanus cloud	ok
+Specie e varietà di nubi	Varietà:	Varieties			ok
+Specie e varietà di nubi	Altostratus undulatus	Altostratus undulatus	Altostratus undulatus	Altostratus undulatus cloud	ok
+Specie e varietà di nubi	Cirrus intortus	Cirrus intortus	Intortus	Cirrus intortus cloud	ok
+Specie e varietà di nubi	Cirrus vertebratus	Cirrus vertebratus	Cirro	Cirrus cloud	ok
+Specie e varietà di nubi	Forme accessorie:	Accessory features			ok
+Specie e varietà di nubi	Virga	Virga	Virga	Virga	ok
+Specie e varietà di nubi	Pileus	Pileus	Pileus	Pileus (meteorology)	ok
+Specie e varietà di nubi	Arcus	Arcus cloud	Arcus (nubi)	Arcus cloud	ok
+Specie e varietà di nubi	Nube a muro	Wall cloud	Nube a muro	Wall cloud	ok
+Specie e varietà di nubi	Asperitas	Asperitas		Asperitas (cloud)	ok
+Specie e varietà di nubi	Cavum	Fallstreak hole	Cavum	Fallstreak hole	ok
+Specie e varietà di nubi	Nubi di Kelvin-Helmholtz	Kelvin–Helmholtz clouds	Instabilità di Kelvin-Helmholtz	Kelvin–Helmholtz instability	ok
+Specie e varietà di nubi	Nubi di origine particolare:	Clouds of special origin			ok
+Specie e varietà di nubi	Pirocumuli	Flammagenitus clouds		Flammagenitus cloud	ok
+Specie e varietà di nubi	Pirocumulonembi	Pyrocumulonimbus	Cumulonimbus flammagenitus	Cumulonimbus flammagenitus	ok
+Specie e varietà di nubi	Nubi a cappello	Cap clouds	Pileus	Pileus (meteorology)	ok
+Specie e varietà di nubi	Morning Glory	Morning Glory cloud	Morning Glory (nuvole)	Morning Glory cloud	ok
+Specie e varietà di nubi	Nube a fungo	Mushroom cloud	Nube a fungo	Mushroom cloud	ok
+Ondate di freddo	Cause:	Causes			ok
+Ondate di freddo	Vortice polare	Polar vortex	Vortice polare	Polar vortex	ok
+Ondate di freddo	Riscaldamento stratosferico improvviso	Sudden stratospheric warming	Riscaldamento stratosferico	Sudden stratospheric warming	ok
+Ondate di freddo	Anticiclone siberiano	Siberian High	Anticiclone russo-siberiano	Siberian high	ok
+Ondate di freddo	Effetti:	Effects			ok
+Ondate di freddo	Gelata	Frost	Brina	Frost	ok
+Ondate di freddo	Ipotermia	Hypothermia	Ipotermia	Hypothermia	ok
+Ondate di freddo	Congelamento	Frostbite	Congelamento (medicina)	Frostbite	ok
+Ondate di freddo	Wind chill	Wind chill		Wind chill	ok
+Ondate di freddo	Eventi:	Events			ok
+Ondate di freddo	Grande inverno del 1709	Great Frost of 1709	Ondata di freddo dell'inverno 1709	Great Frost of 1709	ok
+Ondate di freddo	Anno senza estate	Year Without a Summer	Anno senza estate	Year Without a Summer	ok
+Ondate di freddo	Inverno 1962-1963	Winter of 1962–1963	Inverno del 1962-1963 nel Regno Unito	Winter of 1962–1963 in the United Kingdom	ok
+Ondate di freddo	Texas 2021	Texas 2021		2021 Texas power crisis	ok
+Effetti del cambiamento climatico	Acqua e ghiacci:	Water and ice			ok
+Effetti del cambiamento climatico	Ritiro dei ghiacciai	Retreat of glaciers	Ritiro dei ghiacciai	Retreat of glaciers since 1850	ok
+Effetti del cambiamento climatico	Declino del ghiaccio artico	Arctic sea ice decline	Declino del ghiaccio marino artico	Arctic sea ice decline	ok
+Effetti del cambiamento climatico	Innalzamento del livello del mare	Sea level rise	Aumento del livello del mare	Sea level rise	ok
+Effetti del cambiamento climatico	Ciclo dell'acqua più intenso	Intensified water cycle		Effects of climate change on the water cycle	ok
+Effetti del cambiamento climatico	Ondate di calore marine	Marine heatwaves		Marine heatwave	ok
+Effetti del cambiamento climatico	Natura:	Nature			ok
+Effetti del cambiamento climatico	Rischio di estinzione	Extinction risk		Extinction risk from climate change	ok
+Effetti del cambiamento climatico	Sbiancamento dei coralli	Coral bleaching	Sbiancamento dei coralli	Coral bleaching	ok
+Effetti del cambiamento climatico	Spostamento dei biomi	Shifting biomes		Effects of climate change on biomes	ok
+Effetti del cambiamento climatico	Incendi boschivi	Wildfires	Incendio boschivo	Wildfire	ok
+Effetti del cambiamento climatico	Società:	Society			ok
+Effetti del cambiamento climatico	Effetti sulla salute	Effects on health		Effects of climate change on human health	ok
+Effetti del cambiamento climatico	Effetti sull'agricoltura	Effects on agriculture		Effects of climate change on agriculture	ok
+Effetti del cambiamento climatico	Migrazioni climatiche	Climate migration	Migrazione climatica	Climate migration	ok
+Effetti del cambiamento climatico	Sicurezza climatica	Climate security		Climate security	ok
+Effetti del cambiamento climatico	Perdite e danni	Loss and damage	Perdite e danni	Loss and damage (climate change)	ok
+Effetti del cambiamento climatico	Ecoansia	Eco-anxiety	Ecoansia	Eco-anxiety	ok
+Effetti del cambiamento climatico	Punti di non ritorno:	Tipping points			ok
+Effetti del cambiamento climatico	Calotta della Groenlandia	Greenland ice sheet	Calotta glaciale groenlandese	Greenland ice sheet	ok
+Effetti del cambiamento climatico	Calotta dell'Antartide occidentale	West Antarctic Ice Sheet	Calotta glaciale dell'Antartide occidentale	West Antarctic Ice Sheet	ok
+Effetti del cambiamento climatico	Circolazione atlantica meridionale	Atlantic meridional overturning circulation	Capovolgimento meridionale della circolazione atlantica	Atlantic meridional overturning circulation	ok
+Effetti del cambiamento climatico	Disgelo del permafrost	Permafrost thaw		Permafrost carbon cycle	ok
+Cambiamento climatico nel mondo	Africa e Medio Oriente:	Africa and the Middle East			ok
+Cambiamento climatico nel mondo	Africa	Climate change in Africa		Climate change in Africa	ok
+Cambiamento climatico nel mondo	Medio Oriente e Nordafrica	Middle East and North Africa		Climate change in the Middle East and North Africa	ok
+Cambiamento climatico nel mondo	Sudafrica	South Africa		Climate change in South Africa	ok
+Cambiamento climatico nel mondo	Nigeria	Nigeria		Climate change in Nigeria	ok
+Cambiamento climatico nel mondo	Egitto	Egypt		Climate change in Egypt	ok
+Cambiamento climatico nel mondo	Asia:	Asia			ok
+Cambiamento climatico nel mondo	India	India		Climate change in India	ok
+Cambiamento climatico nel mondo	Indonesia	Indonesia		Climate change in Indonesia	ok
+Cambiamento climatico nel mondo	Giappone	Japan		Climate change in Japan	ok
+Cambiamento climatico nel mondo	Cina	China		Climate change in China	ok
+Cambiamento climatico nel mondo	Bangladesh	Bangladesh		Climate change in Bangladesh	ok
+Cambiamento climatico nel mondo	Russia	Russia		Climate change in Russia	ok
+Cambiamento climatico nel mondo	Americhe:	Americas			ok
+Cambiamento climatico nel mondo	Brasile	Brazil		Climate change in Brazil	ok
+Cambiamento climatico nel mondo	Canada	Canada		Climate change in Canada	ok
+Cambiamento climatico nel mondo	Stati Uniti	United States		Climate change in the United States	ok
+Cambiamento climatico nel mondo	Messico	Mexico		Climate change in Mexico	ok
+Cambiamento climatico nel mondo	Caraibi	Caribbean		Climate change in the Caribbean	ok
+Cambiamento climatico nel mondo	Europa e Oceania:	Europe and Oceania			ok
+Cambiamento climatico nel mondo	Europa	Europe		Climate change in Europe	ok
+Cambiamento climatico nel mondo	Italia	Italy		Climate change in Italy	ok
+Cambiamento climatico nel mondo	Regno Unito	United Kingdom		Climate change in the United Kingdom	ok
+Cambiamento climatico nel mondo	Australia	Australia		Climate change in Australia	ok
+Cambiamento climatico nel mondo	Nuova Zelanda	New Zealand		Climate change in New Zealand	ok
+Cambiamento climatico nel mondo	Tuvalu	Tuvalu		Climate change in Tuvalu	ok
+Cambiamento climatico nel mondo	Regioni polari:	Polar regions			ok
+Cambiamento climatico nel mondo	Antartide	Antarctica		Climate change in Antarctica	ok
+Cambiamento climatico nel mondo	Artico	Arctic		Climate change in the Arctic	ok
+Cambiamento climatico nel mondo	Amplificazione polare	Polar amplification	Amplificazione polare	Polar amplification	ok
+Carte meteorologiche	Leggere le carte:	Reading the maps			ok
+Carte meteorologiche	Analisi al suolo	Surface weather analysis		Surface weather analysis	ok
+Carte meteorologiche	Modello di stazione	Station model		Station model	ok
+Carte meteorologiche	Isolinee	Contour lines		Contour line	ok
+Carte meteorologiche	Diagrammi:	Diagrams			ok
+Carte meteorologiche	Diagrammi termodinamici	Thermodynamic diagrams	Diagramma termodinamico	Thermodynamic diagrams	ok
+Carte meteorologiche	Skew-T	Skew-T log-P diagram	Nomogramma di Herloffson	Skew-T log-P diagram	ok
+Carte meteorologiche	Odografo	Hodograph		Hodograph	ok
+Carte meteorologiche	Meteogramma	Meteogram		Meteogram	ok
+Carte meteorologiche	Bollettini:	Bulletins			ok
+Carte meteorologiche	METAR	METAR	METAR	METAR	ok
+Carte meteorologiche	TAF	TAF	Terminal Aerodrome Forecast	Terminal aerodrome forecast	ok
+Carte meteorologiche	SYNOP	SYNOP	SYNOP	SYNOP	ok
+Carte meteorologiche	SIGMET	SIGMET	SIGMET	SIGMET	ok
+Carte meteorologiche	Bollettino del mare	Shipping Forecast		Shipping Forecast	ok
+Carte meteorologiche	Fare previsioni:	Making forecasts			ok
+Carte meteorologiche	Previsione del tempo	Weather forecasting	Previsione meteorologica	Weather forecasting	ok
+Carte meteorologiche	Nowcasting	Nowcasting	Nowcasting	Nowcasting (meteorology)	ok
+Carte meteorologiche	Probabilità di precipitazione	Probability of precipitation		Probability of precipitation	ok

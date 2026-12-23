@@ -10,6 +10,8 @@
 	Rendiconto finanziario	Cash flow statement	Rendiconto finanziario	Cash flow statement	ok
 	Nota integrativa	Notes to the accounts	Nota integrativa	Notes to financial statements	ok
 	Principi contabili	Accounting standards		Accounting standard	ok
+	Bilancio consolidato	Consolidated financial statements	Bilancio consolidato	Consolidated financial statement	ok
+	Analisi di bilancio	Financial statement analysis		Financial statement analysis	ok
 	Controllo di gestione:	Management control			ok
 	Budget	Budget	Budget	Budget	ok
 	Costi fissi e variabili	Fixed and variable costs		Cost accounting	ok
@@ -20,10 +22,18 @@
 	Imposte sul reddito	Income taxes	Imposta sul reddito	Income tax	ok
 	Dichiarazione dei redditi	Tax return	Dichiarazione dei redditi	Tax return	ok
 	Regimi fiscali	Tax regimes	Imposta	Tax	ok
+	Imposte sul patrimonio	Taxes on wealth	Imposta patrimoniale	Wealth tax	ok
+	Dogane e accise	Customs and excise	Dogana	Customs	ok
 	Verifica:	Auditing			ok
 	Revisione contabile	Financial audit	Revisione contabile	Financial audit	ok
 	Frodi contabili	Accounting fraud	Falso in bilancio	Accounting scandal	ok
 	Controlli interni	Internal controls	Sistema di controllo interno	Internal control	ok
+	Campi e professione:	Fields and profession			ok
+	Contabilità finanziaria	Financial accounting	Contabilità finanziaria	Financial accounting	ok
+	Contabilità pubblica	Government accounting	Contabilità pubblica	Governmental accounting	ok
+	Rendicontazione di sostenibilità	Sustainability reporting		Sustainability reporting	ok
+	Professione contabile	Accounting profession	Ragioniere commercialista	Accountant	ok
+	Storia della contabilità	History of accounting		History of accounting	ok
 Partita doppia	Regole:	Rules			ok
 Partita doppia	Dare e avere	Debits and credits		Debits and credits	ok
 Partita doppia	Conto	Account	Conto	Account (bookkeeping)	ok
@@ -204,6 +214,7 @@ Conto economico	Valore aggiunto	Value added	Valore aggiunto	Value added	ok
 Conto economico	EBITDA	EBITDA	Margine operativo lordo	Earnings before interest, taxes, depreciation and amortization	ok
 Conto economico	EBIT	EBIT	Risultato ante oneri finanziari	Earnings before interest and taxes	ok
 Conto economico	Utile netto	Net income		Net income	ok
+Conto economico	Utile contabile	Accounting profit		Profit (accounting)	ok
 Conto economico	Schemi:	Formats			ok
 Conto economico	Conto economico scalare	Multi-step income statement	Conto economico	Income statement	ok
 Conto economico	Conto economico a costo del venduto	Income statement by function	Conto economico	Income statement	ok
@@ -452,6 +463,7 @@ IVA	Imposta sulle vendite	Sales tax		Sales tax	ok
 IVA	Imposta generale sull'entrata	Turnover tax		Turnover tax	ok
 IVA	GST indiana	Indian GST		Goods and Services Tax (India)	ok
 IVA	Accise	Excise	Accisa	Excise	ok
+IVA	Imposta sui consumi	Consumption tax		Consumption tax	ok
 IVA	Frodi e controlli:	Fraud and controls			ok
 IVA	Frode carosello	Carousel fraud		Missing trader fraud	ok
 IVA	Divario IVA	VAT gap		Tax noncompliance	ok
@@ -551,6 +563,7 @@ Regimi fiscali	Concorrenza fiscale	Tax competition	Concorrenza fiscale	Tax compe
 Regimi fiscali	Società di comodo	Shell companies	Società di comodo	Shell corporation	ok
 Regimi fiscali	Double Irish	Double Irish	Accordo Double Irish	Double Irish arrangement	ok
 Regimi fiscali	Scambio automatico di informazioni	Common Reporting Standard		Common Reporting Standard	ok
+Regimi fiscali	Centro finanziario offshore	Offshore financial centre		Offshore financial centre	ok
 Revisione contabile	Fasi:	Stages			ok
 Revisione contabile	Pianificazione della revisione	Audit planning		Audit plan	ok
 Revisione contabile	Valutazione del rischio	Audit risk		Audit risk	ok
@@ -650,3 +663,157 @@ Controlli interni	Test di conformità	Compliance tests		Conformance testing	ok
 Controlli interni	Test di sostanza	Substantive tests		Audit substantive test	ok
 Controlli interni	Controllo continuo	Continuous auditing		Continuous auditing	ok
 Controlli interni	Fondo cassa	Petty cash		Petty cash	ok
+Bilancio consolidato	Gruppo:	Group			ok
+Bilancio consolidato	Società controllante	Parent company	Società madre	Parent company	ok
+Bilancio consolidato	Società controllata	Subsidiary	Società controllata	Subsidiary	ok
+Bilancio consolidato	Società collegata	Associate company	Società collegata	Associate company	ok
+Bilancio consolidato	Holding	Holding company	Holding	Holding company	ok
+Bilancio consolidato	Joint venture	Joint venture	Joint venture	Joint venture	ok
+Bilancio consolidato	Metodi:	Methods			ok
+Bilancio consolidato	Consolidamento integrale	Full consolidation		Consolidation (business)	ok
+Bilancio consolidato	Metodo del patrimonio netto	Equity method		Equity method	ok
+Bilancio consolidato	Allocazione del prezzo di acquisto	Purchase price allocation		Purchase price allocation	ok
+Bilancio consolidato	Voci tipiche:	Typical items			ok
+Bilancio consolidato	Interessi di minoranza	Minority interest		Minority interest	ok
+Bilancio consolidato	Avviamento	Goodwill	Avviamento d'azienda	Goodwill (accounting)	ok
+Bilancio consolidato	Prezzi di trasferimento	Transfer pricing	Transfer pricing	Transfer pricing	ok
+Analisi di bilancio	Metodi:	Methods			ok
+Analisi di bilancio	Analisi per indici	Financial ratio analysis		Financial ratio	ok
+Analisi di bilancio	Analisi DuPont	DuPont analysis		DuPont analysis	ok
+Analisi di bilancio	Analisi fondamentale	Fundamental analysis	Analisi fondamentale	Fundamental analysis	ok
+Analisi di bilancio	Indici di redditività:	Profitability ratios			ok
+Analisi di bilancio	ROE	Return on equity	Return on equity	Return on equity	ok
+Analisi di bilancio	ROA	Return on assets	Return on assets	Return on assets	ok
+Analisi di bilancio	ROI	Return on investment	Return on investment	Return on investment	ok
+Analisi di bilancio	ROCE	Return on capital employed	Rendimento del capitale investito	Return on capital employed	ok
+Analisi di bilancio	Margine lordo	Gross margin	Margine commerciale	Gross margin	ok
+Analisi di bilancio	Indici di solidità:	Solvency ratios			ok
+Analisi di bilancio	Indice di liquidità corrente	Current ratio	Current ratio	Current ratio	ok
+Analisi di bilancio	Indice di liquidità immediata	Quick ratio		Quick ratio	ok
+Analisi di bilancio	Rapporto di indebitamento	Debt-to-equity ratio		Debt-to-equity ratio	ok
+Analisi di bilancio	Copertura degli interessi	Times interest earned		Times interest earned	ok
+Analisi di bilancio	Qualità dei dati:	Data quality			ok
+Analisi di bilancio	Qualità degli utili	Earnings quality		Earnings quality	ok
+Analisi di bilancio	Manipolazione degli utili	Earnings management		Earnings management	ok
+Analisi di bilancio	Operazioni fuori bilancio	Off-balance-sheet items	Debito fuori bilancio	Off-balance-sheet	ok
+Imposte sul patrimonio	Sugli immobili:	On property			ok
+Imposte sul patrimonio	Imposta sugli immobili	Property tax		Property tax	ok
+Imposte sul patrimonio	Imposta sul valore della terra	Land value tax	Imposta sul valore fondiario	Land value tax	ok
+Imposte sul patrimonio	Council tax	Council Tax		Council Tax	ok
+Imposte sul patrimonio	Sui trasferimenti:	On transfers			ok
+Imposte sul patrimonio	Imposta di successione	Inheritance tax	Imposta di successione	Inheritance tax	ok
+Imposte sul patrimonio	Imposta sulle donazioni	Gift tax		Gift tax	ok
+Imposte sul patrimonio	Imposta di bollo	Stamp duty	Imposta di bollo	Stamp duty	ok
+Imposte sul patrimonio	Tassa sulle transazioni finanziarie	Financial transaction tax	Tassa sulle transazioni finanziarie	Financial transaction tax	ok
+Imposte sul patrimonio	Sulla ricchezza:	On net wealth			ok
+Imposte sul patrimonio	Imposta patrimoniale	Wealth tax	Imposta patrimoniale	Wealth tax	ok
+Imposte sul patrimonio	Prelievo sul capitale	Capital levy		Capital levy	ok
+Imposte sul patrimonio	Imposta di solidarietà francese	Solidarity tax on wealth		Solidarity tax on wealth	ok
+Imposte sul patrimonio	Exit tax	Exit tax		Exit tax	ok
+Dogane e accise	Dazi:	Duties			ok
+Dogane e accise	Dazio doganale	Tariff	Dazio	Tariff	ok
+Dogane e accise	Dazio compensativo	Countervailing duties		Countervailing duties	ok
+Dogane e accise	Imposta ad valorem	Ad valorem tax		Ad valorem tax	ok
+Dogane e accise	Sistema di preferenze generalizzate	Generalised System of Preferences		Generalized System of Preferences	ok
+Dogane e accise	Accise:	Excise duties			ok
+Dogane e accise	Accisa	Excise	Accisa	Excise	ok
+Dogane e accise	Accisa sui carburanti	Fuel tax		Fuel tax	ok
+Dogane e accise	Imposta sulle bevande zuccherate	Sugary drink tax	Tassa sulle bibite zuccherate	Sugary drink tax	ok
+Dogane e accise	Sin tax	Sin tax		Sin tax	ok
+Dogane e accise	Carbon tax	Carbon tax	Carbon tax	Carbon tax	ok
+Dogane e accise	Procedure:	Procedures			ok
+Dogane e accise	Dichiarazione doganale	Customs declaration		Customs declaration	ok
+Dogane e accise	Sistema armonizzato	Harmonized System	Sistema armonizzato	Harmonized System	ok
+Dogane e accise	Spedizioniere doganale	Customs broker	Doganalista	Customs broker	ok
+Dogane e accise	Deposito doganale	Bonded warehouse		Bonded warehouse	ok
+Dogane e accise	Carnet ATA	ATA Carnet	Carnet ATA	ATA Carnet	ok
+Dogane e accise	Convenzione TIR	TIR Convention	Trasporto internazionale su gomma	TIR Convention	ok
+Dogane e accise	Porto franco	Free port	Porto franco (economia)	Free-trade zone	ok
+Dogane e accise	Controlli:	Enforcement			ok
+Dogane e accise	Guardia di Finanza	Guardia di Finanza	Guardia di Finanza	Guardia di Finanza	ok
+Dogane e accise	Contrabbando	Smuggling	Contrabbando	Smuggling	ok
+Dogane e accise	Organizzazione mondiale delle dogane	World Customs Organization		World Customs Organization	ok
+Contabilità finanziaria	Prospetti:	Statements			ok
+Contabilità finanziaria	Bilancio d'esercizio	Financial statements	Bilancio d'esercizio	Financial statement	ok
+Contabilità finanziaria	Variazioni del patrimonio netto	Statement of changes in equity		Statement of changes in equity	ok
+Contabilità finanziaria	Relazione annuale	Annual report	Relazione sulla gestione	Annual report	ok
+Contabilità finanziaria	Modulo 10-K	Form 10-K		Form 10-K	ok
+Contabilità finanziaria	Destinatari:	Users			ok
+Contabilità finanziaria	Azionisti	Shareholders	Azionista	Shareholder	ok
+Contabilità finanziaria	Creditori	Creditors		Creditor	ok
+Contabilità finanziaria	Portatori di interesse	Stakeholders	Stakeholder	Stakeholder (corporate)	ok
+Contabilità finanziaria	Autorità fiscali	Tax authorities		Revenue service	ok
+Contabilità finanziaria	Questioni tecniche:	Technical issues			ok
+Contabilità finanziaria	Riconoscimento dei ricavi	Revenue recognition		Revenue recognition	ok
+Contabilità finanziaria	Valutazione al prezzo di mercato	Mark-to-market accounting	Mark to market	Mark-to-market accounting	ok
+Contabilità finanziaria	Imposte differite	Deferred tax		Deferred tax	ok
+Contabilità finanziaria	Hedge accounting	Hedge accounting		Hedge accounting	ok
+Contabilità pubblica	Regole e bilanci:	Rules and budgets			ok
+Contabilità pubblica	Bilancio dello Stato	Government budget	Bilancio dello Stato	Government budget	ok
+Contabilità pubblica	Contabilità per fondi	Fund accounting		Fund accounting	ok
+Contabilità pubblica	Principi IPSAS	IPSAS		International Public Sector Accounting Standards	ok
+Contabilità pubblica	Organi di controllo:	Audit institutions			ok
+Contabilità pubblica	Istituzione superiore di controllo	Supreme audit institution		Supreme audit institution	ok
+Contabilità pubblica	Corte dei conti europea	European Court of Auditors	Corte dei conti europea	European Court of Auditors	ok
+Contabilità pubblica	Government Accountability Office	Government Accountability Office	Government Accountability Office	United States Government Accountability Office	ok
+Contabilità pubblica	INTOSAI	INTOSAI	INTOSAI	International Organization of Supreme Audit Institutions	ok
+Contabilità pubblica	Conti nazionali:	National accounts			ok
+Contabilità pubblica	Contabilità nazionale	National accounts	Contabilità nazionale	National accounts	ok
+Contabilità pubblica	Sistema dei conti nazionali	System of National Accounts	System of National Accounts	System of National Accounts	ok
+Contabilità pubblica	Sistema europeo dei conti	European system of accounts	Contabilità nazionale	National accounts	ok
+Contabilità pubblica	Eurostat	Eurostat	Eurostat	Eurostat	ok
+Rendicontazione di sostenibilità	Norme:	Standards			ok
+Rendicontazione di sostenibilità	Global Reporting Initiative	Global Reporting Initiative	Global Reporting Initiative	Global Reporting Initiative	ok
+Rendicontazione di sostenibilità	Direttiva CSRD	CSRD		Sustainability reporting	ok
+Rendicontazione di sostenibilità	ISSB	ISSB		International Sustainability Standards Board	ok
+Rendicontazione di sostenibilità	SASB	SASB		Sustainability Accounting Standards Board	ok
+Rendicontazione di sostenibilità	Bilancio integrato	Integrated reporting		Integrated reporting	ok
+Rendicontazione di sostenibilità	Emissioni e impronte:	Emissions and footprints			ok
+Rendicontazione di sostenibilità	Contabilità del carbonio	Carbon accounting		Carbon accounting	ok
+Rendicontazione di sostenibilità	Protocollo GHG	GHG Protocol		Carbon accounting	ok
+Rendicontazione di sostenibilità	Impronta di carbonio	Carbon footprint	Impronta di carbonio	Carbon footprint	ok
+Rendicontazione di sostenibilità	Impronta idrica	Water footprint	Impronta idrica	Water footprint	ok
+Rendicontazione di sostenibilità	Carbon Disclosure Project	Carbon Disclosure Project		Carbon Disclosure Project	ok
+Rendicontazione di sostenibilità	Approcci:	Approaches			ok
+Rendicontazione di sostenibilità	Contabilità ambientale	Environmental accounting		Environmental accounting	ok
+Rendicontazione di sostenibilità	Contabilità sociale	Social accounting	Accountability (governance)	Social accounting	ok
+Rendicontazione di sostenibilità	Triple bottom line	Triple bottom line		Triple bottom line	ok
+Professione contabile	Figure:	Roles			ok
+Professione contabile	Commercialista	Accountant	Ragioniere commercialista	Accountant	ok
+Professione contabile	Contabile	Bookkeeper		Bookkeeping	ok
+Professione contabile	Revisore dei conti	Auditor		Auditor	ok
+Professione contabile	Direttore finanziario	Chief financial officer	Direttore finanziario	Chief financial officer	ok
+Professione contabile	Controller	Comptroller		Comptroller	ok
+Professione contabile	Consulente fiscale	Tax advisor	Commercialista	Tax advisor	ok
+Professione contabile	Certified Public Accountant	Certified Public Accountant		Certified Public Accountant	ok
+Professione contabile	Grandi società:	Big firms			ok
+Professione contabile	Deloitte	Deloitte	Deloitte	Deloitte	ok
+Professione contabile	Ernst & Young	Ernst & Young	Ernst & Young	Ernst & Young	ok
+Professione contabile	KPMG	KPMG	KPMG	KPMG	ok
+Professione contabile	PwC	PwC	PricewaterhouseCoopers	PwC	ok
+Professione contabile	BDO	BDO Global	BDO (azienda)	BDO Global	ok
+Professione contabile	Arthur Andersen	Arthur Andersen	Arthur Andersen	Arthur Andersen	ok
+Professione contabile	Organizzazioni:	Organizations			ok
+Professione contabile	IFAC	IFAC		International Federation of Accountants	ok
+Professione contabile	ACCA	ACCA		Association of Chartered Certified Accountants	ok
+Professione contabile	AICPA	AICPA		American Institute of Certified Public Accountants	ok
+Professione contabile	ICAEW	ICAEW		Institute of Chartered Accountants in England and Wales	ok
+Professione contabile	Strumenti:	Tools			ok
+Professione contabile	Software di contabilità	Accounting software		Accounting software	ok
+Professione contabile	Foglio elettronico	Spreadsheet	Foglio elettronico	Spreadsheet	ok
+Professione contabile	XBRL	XBRL	XBRL	XBRL	ok
+Storia della contabilità	Primi conti:	Early records			ok
+Storia della contabilità	Bulla	Bulla	Bulla (Vicino Oriente antico)	Bulla (seal)	ok
+Storia della contabilità	Protocuneiforme	Proto-cuneiform		Proto-cuneiform	ok
+Storia della contabilità	Bastoni di conteggio	Tally stick	Bastone da conteggio	Tally stick	ok
+Storia della contabilità	Quipu	Quipu	Quipu	Quipu	ok
+Storia della contabilità	Numeri di Suzhou	Suzhou numerals	Numerazione Suzhou	Suzhou numerals	ok
+Storia della contabilità	Medioevo e Rinascimento:	Middle Ages and Renaissance			ok
+Storia della contabilità	Domesday Book	Domesday Book	Domesday Book	Domesday Book	ok
+Storia della contabilità	Rotoli dello Scacchiere	Pipe rolls		Pipe rolls	ok
+Storia della contabilità	Summa di Luca Pacioli	Summa de arithmetica	Summa de arithmetica	Summa de arithmetica	ok
+Storia della contabilità	Macchine e industria:	Machines and industry			ok
+Storia della contabilità	Contabilità dei costi	Cost accounting		Cost accounting	ok
+Storia della contabilità	Registratore di cassa	Cash register	Registratore di cassa	Cash register	ok
+Storia della contabilità	Macchina tabulatrice	Tabulating machine	Macchina tabulatrice	Tabulating machine	ok
+Storia della contabilità	VisiCalc	VisiCalc	VisiCalc	VisiCalc	ok

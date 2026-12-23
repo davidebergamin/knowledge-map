@@ -4,6 +4,7 @@
 	Temperatura del mare	Sea temperature	Temperatura superficiale marina	Sea surface temperature	ok
 	Densità	Density	Densità	Density	ok
 	Ghiaccio marino	Sea ice	Banchisa	Sea ice	ok
+	Livello del mare	Sea level	Livello del mare	Sea level	ok
 	Movimento:	Motion			ok
 	Correnti oceaniche	Ocean currents	Corrente oceanica	Ocean current	ok
 	Onde marine	Ocean waves	Onda marina	Wind wave	ok
@@ -15,7 +16,9 @@
 	Fosse oceaniche	Oceanic trenches	Fossa oceanica	Oceanic trench	ok
 	Piattaforma continentale	Continental shelf	Piattaforma continentale	Continental shelf	ok
 	Sorgenti idrotermali	Hydrothermal vents	Sorgente idrotermale	Hydrothermal vent	ok
+	Sedimenti marini	Marine sediments		Marine sediment	ok
 	Vita:	Life			ok
+	Zone dell'oceano	Ocean zones	Dominio pelagico	Pelagic zone	ok
 	Plancton	Plankton	Plancton	Plankton	ok
 	Barriere coralline	Coral reefs	Barriera corallina	Coral reef	ok
 	Ecosistemi abissali	Deep-sea ecosystems		Deep-sea community	ok
@@ -27,10 +30,13 @@
 	Coste e acque dolci:	Coasts and fresh water			ok
 	Coste	Coasts	Costa	Coast	ok
 	Estuari	Estuaries	Estuario	Estuary	ok
+	Corsi d'acqua	Watercourses		Stream	ok
 	Laghi	Lakes	Lago	Lake	ok
 	Zone umide	Wetlands	Zona umida	Wetland	ok
 	Ciclo dell'acqua	Water cycle	Ciclo dell'acqua	Water cycle	ok
 	Esplorazione:	Exploration			ok
+	Discipline oceanografiche	Branches of oceanography	Oceanografia	Oceanography	ok
+	Strumenti oceanografici	Oceanographic instruments	Nave da ricerca	Research vessel	ok
 	Sonar	Sonar	Sonar	Sonar	ok
 	Batiscafi	Bathyscaphes	Batiscafo	Bathyscaphe	ok
 	Boe	Buoys	Boa (nautica)	Buoy	ok
@@ -56,6 +62,12 @@ Salinità	Mar Morto	Dead Sea	Mar Morto	Dead Sea	ok
 Salinità	Mar Baltico	Baltic Sea	Mar Baltico	Baltic Sea	ok
 Salinità	Mar Rosso	Red Sea	Mar Rosso	Red Sea	ok
 Salinità	Mediterraneo	Mediterranean	Mar Mediterraneo	Mediterranean Sea	ok
+Salinità	Tipi di acqua:	Types of water			ok
+Salinità	Acqua salata	Saline water		Saline water	ok
+Salinità	Acqua di mare	Seawater	Acqua di mare	Seawater	ok
+Salinità	Salamoia	Brine	Salamoia	Brine	ok
+Salinità	Acqua salmastra	Brackish water	Acqua salmastra	Brackish water	ok
+Salinità	Acqua dolce	Fresh water	Acqua dolce	Fresh water	ok
 Temperatura del mare	Strati:	Layers			ok
 Temperatura del mare	Strato rimescolato	Mixed layer	Strato miscelato	Mixed layer	ok
 Temperatura del mare	Termoclino	Thermocline	Termoclino	Thermocline	ok
@@ -97,6 +109,7 @@ Ghiaccio marino	Ghiaccio di terra in mare:	Land ice at sea			ok
 Ghiaccio marino	Iceberg	Iceberg	Iceberg	Iceberg	ok
 Ghiaccio marino	Piattaforme di ghiaccio	Ice shelves	Piattaforma di ghiaccio	Ice shelf	ok
 Ghiaccio marino	Distacco	Calving	Distacco del ghiaccio	Ice calving	ok
+Ghiaccio marino	Barriera di Filchner-Ronne	Filchner–Ronne Ice Shelf	Piattaforma di ghiaccio Filchner-Ronne	Filchner–Ronne Ice Shelf	ok
 Ghiaccio marino	Ruolo:	Role			ok
 Ghiaccio marino	Albedo	Albedo	Albedo	Albedo	ok
 Ghiaccio marino	Formazione di acqua densa	Dense water formation	North Atlantic Deep Water	North Atlantic Deep Water	ok
@@ -121,6 +134,7 @@ Correnti oceaniche	Altre:	Others			ok
 Correnti oceaniche	Corrente circumpolare antartica	Antarctic Circumpolar Current	Corrente circumpolare antartica	Antarctic Circumpolar Current	ok
 Correnti oceaniche	Correnti di marea	Tidal currents	Marea	Tide	ok
 Correnti oceaniche	Correnti di ritorno	Rip currents	Corrente di risacca	Rip current	ok
+Correnti oceaniche	Mulinelli	Whirlpools	Mulinello (idrologia)	Whirlpool	ok
 Correnti oceaniche	Cause:	Causes			ok
 Correnti oceaniche	Vento	Wind	Vento	Wind	ok
 Correnti oceaniche	Forza di Coriolis	Coriolis force	Forza di Coriolis	Coriolis force	ok
@@ -284,6 +298,7 @@ Sorgenti idrotermali	Chemiosintesi	Chemosynthesis	Chemiosintesi batterica	Chemos
 Sorgenti idrotermali	Vermi tubo giganti	Giant tube worms		Riftia	ok
 Sorgenti idrotermali	Batteri termofili	Thermophilic bacteria	Organismo termofilo	Thermophile	ok
 Sorgenti idrotermali	Gamberi ciechi	Blind shrimps		Rimicaris exoculata	ok
+Sorgenti idrotermali	Granchio yeti	Yeti crab	Kiwa hirsuta	Kiwa hirsuta	ok
 Sorgenti idrotermali	Importanza:	Importance			ok
 Sorgenti idrotermali	Origine della vita	Origin of life	Origine della vita	Origin of life	ok
 Sorgenti idrotermali	Giacimenti minerari	Mineral deposits		Seafloor massive sulfide deposits	ok
@@ -300,6 +315,7 @@ Plancton	Krill	Krill	Euphausiacea	Krill	ok
 Plancton	Copepodi	Copepods	Copepoda	Copepod	ok
 Plancton	Meduse	Jellyfish	Medusa (zoologia)	Jellyfish	ok
 Plancton	Coccolitofori	Coccolithophores	Coccolitoforo	Coccolithophore	ok
+Plancton	Angelo di mare	Sea angel		Clione limacina	ok
 Plancton	Ruolo:	Role			ok
 Plancton	Produzione di ossigeno	Oxygen production	Fotosintesi clorofilliana	Photosynthesis	ok
 Plancton	Base della catena alimentare	Base of the food chain	Catena alimentare	Food chain	ok
@@ -324,6 +340,9 @@ Barriere coralline	Squali di barriera	Reef sharks	Carcharhinus amblyrhynchos	Gre
 Barriere coralline	Tartarughe marine	Sea turtles	Chelonioidea	Sea turtle	ok
 Barriere coralline	Spugne	Sponges	Porifera	Sponge	ok
 Barriere coralline	Stelle marine	Starfish	Asteroidea	Starfish	ok
+Barriere coralline	Gamberi pulitori	Cleaner shrimp		Cleaner shrimp	ok
+Barriere coralline	Pesci farfalla	Butterflyfish	Chaetodontidae	Butterflyfish	ok
+Barriere coralline	Pesci pappagallo	Parrotfish	Scarinae	Parrotfish	ok
 Barriere coralline	Minacce:	Threats			ok
 Barriere coralline	Sbiancamento	Bleaching	Sbiancamento dei coralli	Coral bleaching	ok
 Barriere coralline	Acidificazione	Acidification	Acidificazione degli oceani	Ocean acidification	ok
@@ -334,12 +353,6 @@ Barriere coralline	Grande barriera corallina	Great Barrier Reef	Grande barriera 
 Barriere coralline	Triangolo dei coralli	Coral Triangle	Triangolo dei coralli	Coral Triangle	ok
 Barriere coralline	Mar Rosso	Red Sea	Mar Rosso	Red Sea	ok
 Barriere coralline	Belize	Belize	Belize	Belize	ok
-Ecosistemi abissali	Zone:	Zones			ok
-Ecosistemi abissali	Zona mesopelagica	Mesopelagic zone	Zona mesopelagica	Mesopelagic zone	ok
-Ecosistemi abissali	Zona batipelagica	Bathypelagic zone	Piano batiale	Bathypelagic zone	ok
-Ecosistemi abissali	Zona abissale	Abyssal zone	Piano abissale	Abyssal zone	ok
-Ecosistemi abissali	Zona adale	Hadal zone	Piano adale	Hadal zone	ok
-Ecosistemi abissali	Zona fotica	Photic zone	Zona eufotica	Photic zone	ok
 Ecosistemi abissali	Adattamenti:	Adaptations			ok
 Ecosistemi abissali	Bioluminescenza	Bioluminescence	Bioluminescenza	Bioluminescence	ok
 Ecosistemi abissali	Gigantismo abissale	Deep-sea gigantism	Gigantismo abissale	Deep-sea gigantism	ok
@@ -350,10 +363,19 @@ Ecosistemi abissali	Rana pescatrice	Anglerfish	Lophiiformes	Anglerfish	ok
 Ecosistemi abissali	Calamaro gigante	Giant squid	Architeuthis dux	Giant squid	ok
 Ecosistemi abissali	Isopode gigante	Giant isopod	Bathynomus	Giant isopod	ok
 Ecosistemi abissali	Squalo goblin	Goblin shark	Mitsukurina owstoni	Goblin shark	ok
+Ecosistemi abissali	Pesci vipera	Viperfish	Chauliodus	Viperfish	ok
+Ecosistemi abissali	Anguilla pellicano	Pelican eel	Eurypharynx pelecanoides	Pelican eel	ok
+Ecosistemi abissali	Pesce treppiede	Tripodfish	Bathypterois grallator	Bathypterois grallator	ok
+Ecosistemi abissali	Vampiro degli abissi	Vampire squid	Vampyroteuthis infernalis	Vampire squid	ok
 Ecosistemi abissali	Nutrimento:	Feeding			ok
 Ecosistemi abissali	Neve marina	Marine snow	Neve marina	Marine snow	ok
 Ecosistemi abissali	Carcasse di balena	Whale falls		Whale fall	ok
 Ecosistemi abissali	Chemiosintesi	Chemosynthesis	Chemiosintesi batterica	Chemosynthesis	ok
+Ecosistemi abissali	Ambienti abissali:	Deep-sea environments			ok
+Ecosistemi abissali	Coralli di acque profonde	Deep-water corals	Comunità a coralli bianchi di profondità	Deep-water coral	ok
+Ecosistemi abissali	Emissioni fredde	Cold seeps	Infiltrazione fredda	Cold seep	ok
+Ecosistemi abissali	Laghi di salamoia	Brine pools	Lago sottomarino	Brine pool	ok
+Ecosistemi abissali	Montagne sottomarine	Seamounts	Montagna sottomarina	Seamount	ok
 Foreste di alghe	Alghe:	Algae			ok
 Foreste di alghe	Kelp gigante	Giant kelp	Macrocystis pyrifera	Macrocystis pyrifera	ok
 Foreste di alghe	Laminarie	Oarweeds	Laminaria	Laminaria	ok
@@ -461,6 +483,7 @@ Coste	Isola corallina	Coral island		Coral island	ok
 Coste	Isola vulcanica	Volcanic island		Volcanic island	ok
 Coste	Isola di marea	Tidal island	Isola tidale	Tidal island	ok
 Coste	Isolotto	Islet	Isolotto	Islet	ok
+Coste	Isola lacustre	Lake island		Lake island	ok
 Estuari	Tipi:	Types			ok
 Estuari	Estuario a cuneo salino	Salt wedge estuary	Estuario	Estuary	ok
 Estuari	Estuario misto	Partially mixed estuary	Estuario	Estuary	ok
@@ -471,6 +494,9 @@ Estuari	Acqua salmastra	Brackish water	Acqua salmastra	Brackish water	ok
 Estuari	Vivai di pesci	Fish nurseries		Nursery habitat	ok
 Estuari	Uccelli migratori	Migratory bird	Uccelli migratori	Migratory bird	ok
 Estuari	Ostriche	Oysters		Oyster	ok
+Estuari	Perioftalmi	Mudskippers	Oxudercinae	Mudskipper	ok
+Estuari	Beccacce di mare	Oystercatchers	Haematopus	Oystercatcher	ok
+Estuari	Voltapietre	Turnstones	Arenaria (zoologia)	Turnstone	ok
 Estuari	Dinamica:	Dynamics			ok
 Estuari	Maree	Tides	Marea	Tide	ok
 Estuari	Sedimenti	Sediments	Sedimento	Sediment	ok
@@ -506,12 +532,15 @@ Laghi	Lago Vittoria	Lake Victoria	Lago Vittoria	Lake Victoria	ok
 Laghi	Mar Caspio	Caspian Sea	Mar Caspio	Caspian Sea	ok
 Laghi	Lago Vostok	Lake Vostok	Lago Vostok	Lake Vostok	ok
 Laghi	Garda	Lake Garda	Lago di Garda	Lake Garda	ok
+Laghi	Lago Bonneville	Lake Bonneville	Lago Bonneville	Lake Bonneville	ok
+Laghi	Lago Missoula	Glacial Lake Missoula	Lago Missoula	Glacial Lake Missoula	ok
 Laghi	Altri tipi:	Other types			ok
 Laghi	Lago alpino	Alpine lake		Alpine lake	ok
 Laghi	Lago sotterraneo	Underground lake	Lago sotterraneo	Underground lake	ok
 Laghi	Lago effimero	Dry lake		Dry lake	ok
 Laghi	Salar	Salt flat	Salina (geologia)	Salt flat	ok
 Laghi	Pozzanghera	Puddle	Pozzanghera	Puddle	ok
+Laghi	Lago craterico	Volcanic crater lake		Volcanic crater lake	ok
 Zone umide	Tipi:	Types			ok
 Zone umide	Palude	Marsh	Palude	Marsh	ok
 Zone umide	Torbiera	Bog	Torbiera	Bog	ok
@@ -578,6 +607,7 @@ Sonar	Sottomarini	Submarines	Sottomarino	Submarine	ok
 Sonar	Effetti:	Effects			ok
 Sonar	Rumore sottomarino	Underwater noise	Inquinamento acustico	Noise pollution	ok
 Sonar	Disturbo ai cetacei	Disturbance to whales		Marine mammals and sonar	ok
+Sonar	Spiaggiamento dei cetacei	Whale stranding	Spiaggiamento di cetacei	Cetacean stranding	ok
 Batiscafi	Mezzi:	Vehicles			ok
 Batiscafi	Batisfera	Bathysphere	Batisfera	Bathysphere	ok
 Batiscafi	Batiscafo Trieste	Trieste bathyscaphe	Trieste (batiscafo)	Trieste (bathyscaphe)	ok
@@ -636,3 +666,101 @@ Mappatura dei fondali	Cavi sottomarini	Submarine cables	Cavo sottomarino	Submari
 Mappatura dei fondali	Navigazione	Navigation	Navigazione	Navigation	ok
 Mappatura dei fondali	Geologia	Geology	Geologia	Geology	ok
 Mappatura dei fondali	Pesca	Fishing	Pesca (attività)	Fishing	ok
+Livello del mare	Misurarlo:	Measuring it			ok
+Livello del mare	Topografia della superficie marina	Ocean surface topography		Ocean surface topography	ok
+Livello del mare	Mareografo	Tide gauge	Mareografo	Tide gauge	ok
+Livello del mare	Altimetria satellitare	Satellite altimetry	Geodesia satellitare	Satellite geodesy	ok
+Livello del mare	Geoide	Geoid	Geoide	Geoid	ok
+Livello del mare	Variazioni:	Changes			ok
+Livello del mare	Eustatismo	Eustasy		Eustatic sea level	ok
+Livello del mare	Innalzamento del livello del mare	Sea level rise	Aumento del livello del mare	Sea level rise	ok
+Livello del mare	Trasgressione marina	Marine transgression	Trasgressione marina	Marine transgression	ok
+Livello del mare	Regressione marina	Marine regression	Regressione marina	Marine regression	ok
+Livello del mare	Impulso di fusione 1A	Meltwater pulse 1A		Meltwater pulse 1A	ok
+Livello del mare	Terre sommerse:	Drowned lands			ok
+Livello del mare	Doggerland	Doggerland	Doggerland	Doggerland	ok
+Livello del mare	Beringia	Beringia	Beringia	Beringia	ok
+Livello del mare	Sundaland	Sundaland	Sundaland	Sundaland	ok
+Livello del mare	Sahul	Sahul		Sahul	ok
+Sedimenti marini	Origine:	Origin			ok
+Sedimenti marini	Sedimenti pelagici	Pelagic sediment		Pelagic sediment	ok
+Sedimenti marini	Sedimenti terrigeni	Terrigenous sediment		Terrigenous sediment	ok
+Sedimenti marini	Argilla rossa abissale	Pelagic red clay		Pelagic red clay	ok
+Sedimenti marini	Trasporto glaciale marino	Ice rafting		Ice rafting	ok
+Sedimenti marini	Forme di accumulo:	Accumulation forms			ok
+Sedimenti marini	Conoide sottomarina	Submarine fan		Abyssal fan	ok
+Sedimenti marini	Contouriti	Contourites	Contourite	Contourite	ok
+Sedimenti marini	Frana di Storegga	Storegga Slide	Frana di Storegga	Storegga Slide	ok
+Sedimenti marini	Chimica e risorse:	Chemistry and resources			ok
+Sedimenti marini	Profondità di compensazione	Compensation depth	Profondità di compensazione dei carbonati	Carbonate compensation depth	ok
+Sedimenti marini	Noduli di manganese	Manganese nodules	Noduli di manganese	Manganese nodule	ok
+Sedimenti marini	Idrati di metano	Methane clathrate	Idrato di metano-II	Methane clathrate	ok
+Sedimenti marini	Estrazione mineraria abissale	Deep sea mining	Attività mineraria in acque profonde	Deep sea mining	ok
+Zone dell'oceano	Dalla riva al largo:	From shore to open sea			ok
+Zone dell'oceano	Zona intertidale	Intertidal zone	Piano mesolitorale	Intertidal zone	ok
+Zone dell'oceano	Zona litorale	Littoral zone	Battigia	Littoral zone	ok
+Zone dell'oceano	Zona neritica	Neritic zone		Neritic zone	ok
+Zone dell'oceano	Zona oceanica	Oceanic zone		Oceanic zone	ok
+Zone dell'oceano	Dalla superficie agli abissi:	From surface to abyss			ok
+Zone dell'oceano	Zona fotica	Photic zone	Zona eufotica	Photic zone	ok
+Zone dell'oceano	Zona afotica	Aphotic zone	Zona afotica	Aphotic zone	ok
+Zone dell'oceano	Zona mesopelagica	Mesopelagic zone	Zona mesopelagica	Mesopelagic zone	ok
+Zone dell'oceano	Zona batipelagica	Bathypelagic zone	Piano batiale	Bathypelagic zone	ok
+Zone dell'oceano	Zona abissale	Abyssal zone	Piano abissale	Abyssal zone	ok
+Zone dell'oceano	Zona adale	Hadal zone	Piano adale	Hadal zone	ok
+Zone dell'oceano	Vicino al fondo:	Near the bottom			ok
+Zone dell'oceano	Zona bentonica	Benthic zone	Zona bentonica	Benthic zone	ok
+Zone dell'oceano	Zona demersale	Demersal zone	Zona demersale	Demersal zone	ok
+Zone dell'oceano	Strato limite bentonico	Benthic boundary layer		Benthic boundary layer	ok
+Corsi d'acqua	Portata e piene:	Flow and floods			ok
+Corsi d'acqua	Deflusso fluviale	Streamflow		Streamflow	ok
+Corsi d'acqua	Portata	Discharge		Discharge (hydrology)	ok
+Corsi d'acqua	Idrogramma	Hydrograph	Idrogramma	Hydrograph	ok
+Corsi d'acqua	Piena	Flood	Inondazione	Flood	ok
+Corsi d'acqua	Stramazzo	Weir	Briglia (opera idraulica)	Weir	ok
+Corsi d'acqua	Rete:	Network			ok
+Corsi d'acqua	Bacino idrografico	Drainage basin	Bacino idrografico	Drainage basin	ok
+Corsi d'acqua	Spartiacque	Drainage divide	Spartiacque	Drainage divide	ok
+Corsi d'acqua	Numero di Strahler	Strahler number	Numero di Strahler	Strahler number	ok
+Corsi d'acqua	Affluente	Tributary	Affluente	Tributary	ok
+Corsi d'acqua	Alveo:	Channel			ok
+Corsi d'acqua	Avulsione fluviale	Avulsion	Inalveazione	Avulsion (river)	ok
+Corsi d'acqua	Letto del fiume	Stream bed	Alveo	Stream bed	ok
+Corsi d'acqua	Zona riparia	Riparian zone	Zona riparia	Riparian zone	ok
+Corsi d'acqua	Zona iporreica	Hyporheic zone	Zona iporreica	Hyporheic zone	ok
+Corsi d'acqua	Tipi:	Types			ok
+Corsi d'acqua	Fiume	River	Fiume	River	ok
+Corsi d'acqua	Torrente	Torrent		Stream	ok
+Corsi d'acqua	Wadi	Wadi	Uadi	Wadi	ok
+Corsi d'acqua	Canale	Canal	Canale artificiale	Canal	ok
+Discipline oceanografiche	Settori:	Fields			ok
+Discipline oceanografiche	Chimica marina	Marine chemistry		Marine chemistry	ok
+Discipline oceanografiche	Oceanografia fisica	Physical oceanography	Oceanografia fisica	Physical oceanography	ok
+Discipline oceanografiche	Biologia marina	Marine biology	Biologia marina	Marine biology	ok
+Discipline oceanografiche	Geologia marina	Marine geology	Geologia marina	Marine geology	ok
+Discipline oceanografiche	Paleoceanografia	Paleoceanography	Paleoceanografia	Paleoceanography	ok
+Discipline oceanografiche	Acustica subacquea	Underwater acoustics		Underwater acoustics	ok
+Discipline oceanografiche	Programmi:	Programmes			ok
+Discipline oceanografiche	World Ocean Circulation Experiment	World Ocean Circulation Experiment		World Ocean Circulation Experiment	ok
+Discipline oceanografiche	Deep Sea Drilling Project	Deep Sea Drilling Project		Deep Sea Drilling Project	ok
+Discipline oceanografiche	International Ocean Discovery Program	International Ocean Discovery Program		International Ocean Discovery Program	ok
+Discipline oceanografiche	Satelliti per il mare:	Ocean satellites			ok
+Discipline oceanografiche	Seasat	Seasat	SeaSat	Seasat	ok
+Discipline oceanografiche	TOPEX/Poseidon	TOPEX/Poseidon		TOPEX/Poseidon	ok
+Discipline oceanografiche	SWOT	SWOT		Surface Water and Ocean Topography	ok
+Strumenti oceanografici	Prelevare campioni:	Sampling			ok
+Strumenti oceanografici	Bottiglia di Niskin	Niskin bottle	Bottiglia di Nansen	Nansen bottle	ok
+Strumenti oceanografici	Rete da plancton	Plankton net	Retino da plancton	Plankton net	ok
+Strumenti oceanografici	Carotiere	Core sampler	Carotaggio	Core sample	ok
+Strumenti oceanografici	Draga oceanografica	Dredge	Dragaggio	Dredging	ok
+Strumenti oceanografici	Misurare:	Measuring			ok
+Strumenti oceanografici	Sonda CTD	CTD	Sonda CTD	Conductivity–temperature–depth instrument	ok
+Strumenti oceanografici	Correntometro	Current meter	Correntometro	Current meter	ok
+Strumenti oceanografici	Profilatore acustico ADCP	ADCP		Acoustic Doppler current profiler	ok
+Strumenti oceanografici	Idrofono	Hydrophone	Idrofono	Hydrophone	ok
+Strumenti oceanografici	Disco di Secchi	Secchi disk	Disco di Secchi	Secchi disk	ok
+Strumenti oceanografici	Lavorare in mare:	Working at sea			ok
+Strumenti oceanografici	Nave oceanografica	Research vessel	Nave da ricerca	Research vessel	ok
+Strumenti oceanografici	Habitat subacqueo	Underwater habitat		Underwater habitat	ok
+Strumenti oceanografici	Immersione scientifica	Scientific diving		Scientific diving	ok
+Strumenti oceanografici	Osservatorio sottomarino	Ocean observatory		Ocean observations	ok

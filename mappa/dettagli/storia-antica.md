@@ -1,15 +1,15 @@
 # Storia antica
 
 ## Sumeri
-Città: Uruk, Ur, Eridu, Lagash, Nippur, Kish, Umma
-Epoche: Periodo di Uruk, Periodo protodinastico, Impero di Akkad, Terza dinastia di Ur
+Città: Uruk, Ur, Eridu, Lagash, Nippur, Kish, Umma, Akkad
+Epoche: Periodo di Uruk, Periodo protodinastico, Impero di Akkad, Terza dinastia di Ur, Gutei
 Scrittura e testi: Cuneiforme, Tavolette d'argilla, Epopea di Gilgamesh, Lista reale sumerica, Codice di Ur-Nammu, Lingua sumera
 Società: Città-stato, Lugal, Ensi, Scribi, Economia templare, Sistema sessagesimale
 Religione: Anu, Enlil, Enki, Inanna, Ziggurat, Mito del diluvio
 Opere: Canali di irrigazione, Stendardo di Ur, Tombe reali di Ur, Stele degli avvoltoi, Sigilli cilindrici, Ziggurat di Ur
 
 ## Babilonesi
-Periodi: Prima dinastia di Babilonia, Cassiti, Impero neobabilonese, Caduta di Babilonia
+Periodi: Prima dinastia di Babilonia, Cassiti, Impero neobabilonese, Caduta di Babilonia, Caldei
 Legge e società: Codice di Hammurabi, Legge del taglione, Awilum, Tamkarum, Schiavitù babilonese
 Scienza: Matematica babilonese, Astronomia babilonese, Plimpton 322, Astrologia babilonese, MUL.APIN, Calendario babilonese
 Babilonia: Porta di Ishtar, Etemenanki, Giardini pensili, Esagila, Via delle processioni
@@ -41,11 +41,12 @@ Religione: Baal, Astarte, Melqart, Eshmun, Tofet
 
 ## Ebrei
 Storia biblica: Patriarchi, Esodo, Dodici tribù d'Israele, Giudici, Regno unito d'Israele
-Regni e domini: Regno d'Israele, Regno di Giuda, Esilio babilonese, Giudea persiana, Asmonei, Giudea romana
+Regni e domini: Regno d'Israele, Regno di Giuda, Esilio babilonese, Giudea persiana, Asmonei, Giudea romana, Periodo del Secondo Tempio
 Religione: Monoteismo, YHWH, Tempio di Salomone, Secondo Tempio, Arca dell'Alleanza, Shabbat
-Testi: Torah, Bibbia ebraica, Septuaginta, Rotoli del Mar Morto, Mishnah
-Gruppi: Farisei, Sadducei, Esseni, Zeloti, Samaritani
-Rivolte e diaspora: Rivolta dei Maccabei, Prima guerra giudaica, Masada, Rivolta di Bar Kokhba, Diaspora ebraica
+Testi: Torah, Bibbia ebraica, Septuaginta, Rotoli del Mar Morto, Mishnah, Antichità giudaiche
+Gruppi: Farisei, Sadducei, Esseni, Zeloti, Samaritani, Israeliti
+Rivolte e diaspora: Rivolta dei Maccabei, Prima guerra giudaica, Masada, Rivolta di Bar Kokhba, Diaspora ebraica, Guerre giudaiche
+Luoghi: Gerusalemme, Silo, Hebron, Lachiš, Samaria, Ascalona, Cesarea marittima, Qumran
 
 ## Persiani
 Impero: Impero achemenide, Medi, Satrapia, Strada reale persiana, Darico, Conquista dell'Egitto
@@ -53,7 +54,7 @@ Capitali: Persepoli, Pasargadae, Susa, Ecbatana, Naqsh-e Rostam
 Scritture: Iscrizione di Behistun, Cilindro di Ciro, Antico persiano, Cuneiforme persiano antico, Aramaico imperiale
 Religione: Zoroastrismo, Ahura Mazda, Avestā, Magi, Tempio del fuoco
 Opere e vita: Qanat, Giardino persiano, Apadana, Angarium, Canale dei faraoni
-Guerra: Immortali, Rivolta ionica, Guerre persiane, Battaglia di Gaugamela, Spedizione dei Diecimila
+Guerra: Immortali, Rivolta ionica, Guerre persiane, Battaglia di Gaugamela, Spedizione dei Diecimila, Anabasi di Senofonte
 
 ## Parti e Sasanidi
 Parti: Impero partico, Arsacidi, Ctesifonte, Nisa, Hatra, Battaglia di Carre
@@ -64,11 +65,12 @@ Religioni: Zoroastrismo, Manicheismo, Mazdakismo, Chiesa d'Oriente, Zurvanismo
 Fine: Guerra romano-persiana del 602-628, Battaglia di al-Qadisiyya, Battaglia di Nihavand, Conquista islamica della Persia
 
 ## Faraoni
-Periodi: Periodo predinastico, Antico Regno, Medio Regno, Nuovo Regno, Periodi intermedi, Periodo tardo
+Periodi: Periodo predinastico, Antico Regno, Medio Regno, Nuovo Regno, Periodo tardo, Periodo protodinastico, Secondo periodo intermedio, Terzo periodo intermedio
 Potere: Corona dell'Alto e Basso Egitto, Visir, Nomarca, Heb Sed, Cartiglio, Lista reale
 Religione: Ra, Osiride, Iside, Amon, Maat, Atonismo, Libro dei morti
-Luoghi: Menfi, Tebe, Valle dei Re, Abu Simbel, Tempio di Karnak, Amarna
-Vicende: Unificazione dell'Egitto, Hyksos, Battaglia di Megiddo, Battaglia di Qadeš, Popoli del Mare, Faraoni neri
+Terre e città: Menfi, Tebe, Amarna, Alto Egitto, Basso Egitto, Eliopoli, Avaris, Delta del Nilo
+Monumenti: Valle dei Re, Abu Simbel, Tempio di Karnak, Tempio di Luxor, Ramesseum, Obelisco
+Vicende: Unificazione dell'Egitto, Hyksos, Battaglia di Megiddo, Battaglia di Qadeš, Popoli del Mare, Faraoni neri, Primo periodo intermedio
 Vita quotidiana: Piena del Nilo, Papiro, Mummificazione, Medicina egizia, Calendario egizio, Deir el-Medina
 
 ## Piramidi
@@ -137,15 +139,15 @@ Dopo: Egemonia spartana, Egemonia tebana, Guerra di Corinto, Battaglia di Leuttr
 
 ## Alessandro Magno
 Origini: Regno di Macedonia, Pella, Battaglia di Cheronea, Lega di Corinto, Bucefalo
-Conquista: Battaglia del Granico, Battaglia di Isso, Assedio di Tiro, Battaglia di Gaugamela, Incendio di Persepoli, Battaglia dell'Idaspe
+Conquista: Battaglia del Granico, Battaglia di Isso, Assedio di Tiro, Battaglia di Gaugamela, Incendio di Persepoli, Battaglia dell'Idaspe, Guerre di Alessandro Magno
 Esercito: Falange macedone, Sarissa, Eteri, Ipaspisti, Argiraspidi
 Luoghi e simboli: Alessandria d'Egitto, Oasi di Siwa, Nodo gordiano, Alessandria Eschate, Babilonia
 Politica: Nozze di Susa, Proscinesi, Ammutinamento di Opi, Fusione dei popoli
-Eredità: Diadochi, Guerre dei diadochi, Tomba di Alessandro, Romanzo di Alessandro, Mosaico di Alessandro, Ellenismo
+Eredità: Diadochi, Guerre dei diadochi, Tomba di Alessandro, Romanzo di Alessandro, Mosaico di Alessandro, Ellenismo, Battaglia di Ipso
 
 ## Ellenismo
 Regni: Impero seleucide, Regno tolemaico, Dinastia antigonide, Regno di Pergamo, Regno greco-battriano, Regno indo-greco, Regno del Ponto
-Leghe e città: Lega etolica, Lega achea, Antiochia, Rodi, Delo, Ai Khanoum
+Leghe e città: Lega etolica, Lega achea, Antiochia, Rodi, Delo, Ai Khanoum, Pergamo, Nicomedia
 Cultura: Koinè, Ellenizzazione, Biblioteca di Pergamo, Commedia nuova, Poesia alessandrina
 Filosofia: Stoicismo, Epicureismo, Scetticismo, Cinismo
 Scienza e tecnica: Eliocentrismo di Aristarco, Macchina di Anticitera, Vite di Archimede, Medicina alessandrina
@@ -163,9 +165,10 @@ Lingua e storia: Lingua etrusca, Alfabeto etrusco, Origine degli Etruschi, Batta
 Magistrature: Console, Pretore, Censore, Edile, Questore, Dittatore, Tribuno della plebe, Cursus honorum
 Istituzioni: Senato romano, Comizi centuriati, Comizi tributi, SPQR, Leggi delle XII tavole
 Conflitti sociali: Conflitto degli ordini, Patrizi, Plebei, Riforme dei Gracchi, Guerra sociale, Rivolta di Spartaco
-Espansione: Sacco di Roma dei Galli, Guerre sannitiche, Guerra contro Pirro, Guerre macedoniche, Province romane
+Espansione: Sacco di Roma dei Galli, Guerre sannitiche, Guerra contro Pirro, Guerre macedoniche, Province romane, Conquista romana dell'Italia
 Esercito e strade: Legione romana, Manipolo, Riforme mariane, Via Appia, Colonia romana
-Crisi finale: Ottimati e popolari, Proscrizioni, Congiura di Catilina, Primo triumvirato, Secondo triumvirato
+Crisi finale: Ottimati e popolari, Proscrizioni, Congiura di Catilina, Primo triumvirato, Secondo triumvirato, Crisi della Repubblica romana
+Dai re alla Repubblica: Fondazione di Roma, Latini, Sette colli di Roma, Età regia di Roma, Re di Roma, Costituzione serviana, Cacciata dei Tarquini
 
 ## Guerre puniche
 Prima guerra: Mamertini, Battaglia di Milazzo, Corvo, Battaglia di Capo Ecnomo, Battaglia delle Egadi, Rivolta dei mercenari
@@ -177,12 +180,12 @@ Conseguenze: Provincia di Sicilia, Hispania, Latifondo, Trattati tra Roma e Cart
 ## Giulio Cesare
 Ascesa: Gens Iulia, Pontefice massimo, Primo triumvirato, Consolato del 59 a.C., Pirati cilici
 Gallia: Guerre galliche, Battaglia di Alesia, Assedio di Avarico, Spedizioni in Britannia, Ponte sul Reno, De bello Gallico
-Guerra civile: Passaggio del Rubicone, Battaglia di Farsalo, Battaglia di Tapso, Battaglia di Munda, Battaglia di Zela, De bello civili
+Guerra civile: Passaggio del Rubicone, Battaglia di Farsalo, Battaglia di Tapso, Battaglia di Munda, Battaglia di Zela, De bello civili, Guerra civile tra Cesare e Pompeo
 Governo: Dittatore perpetuo, Calendario giuliano, Foro di Cesare, Riforme di Cesare, Clementia Caesaris
 Morte ed eredità: Idi di marzo, Assassinio di Cesare, Divus Iulius, Cesare come titolo, Battaglia di Filippi
 
 ## Augusto
-Presa del potere: Secondo triumvirato, Battaglia di Filippi, Battaglia di Nauloco, Battaglia di Azio, Annessione dell'Egitto
+Presa del potere: Secondo triumvirato, Battaglia di Filippi, Battaglia di Nauloco, Battaglia di Azio, Annessione dell'Egitto, Guerra contro i cesaricidi, Guerra di Azio
 Principato: Princeps, Imperium proconsolare, Potestà tribunizia, Pater patriae, Prima sistemazione augustea
 Riforme: Guardia pretoriana, Leggi matrimoniali augustee, Vigili, Aerarium militare, Censimento, Regioni augustee
 Monumenti: Ara Pacis, Foro di Augusto, Mausoleo di Augusto, Pantheon di Agrippa, Augusto di Prima Porta, Res gestae
@@ -190,18 +193,19 @@ Cultura: Circolo di Mecenate, Eneide, Ab Urbe condita, Letteratura augustea, Cul
 Confini e successione: Battaglia di Teutoburgo, Guerre cantabriche, Pax romana, Dinastia giulio-claudia
 
 ## Impero romano
-Dinastie: Dinastia giulio-claudia, Dinastia flavia, Imperatori adottivi, Dinastia severiana, Anarchia militare, Tetrarchia
+Dinastie: Dinastia giulio-claudia, Dinastia flavia, Imperatori adottivi, Dinastia severiana, Anarchia militare, Tetrarchia, Imperatore romano
 Confini: Limes, Vallo di Adriano, Conquista della Dacia, Britannia, Guerre romano-persiane
 Costruzioni: Colosseo, Acquedotto romano, Strade romane, Terme, Foro romano, Calcestruzzo romano
 Società: Schiavitù romana, Gladiatori, Constitutio Antoniniana, Diritto romano, Villa romana, Insula
 Economia: Denario, Annona, Commercio con l'India, Garum, Peste antonina
-Religione: Culto imperiale, Mitraismo, Nascita del cristianesimo, Persecuzioni dei cristiani, Editto di Milano, Primo concilio di Nicea
+Religione: Culto imperiale, Mitraismo, Nascita del cristianesimo, Persecuzioni dei cristiani, Editto di Milano, Primo concilio di Nicea, Costantino e il cristianesimo
+Eventi: Grande incendio di Roma, Anno dei quattro imperatori, Eruzione del Vesuvio del 79, Guerre marcomanniche, Impero delle Gallie, Regno di Palmira
 
 ## Caduta dell'Impero romano
 Crisi interna: Crisi del terzo secolo, Inflazione, Divisione dell'impero, Peste di Cipriano, Colonato
-Popoli: Visigoti, Ostrogoti, Vandali, Unni, Franchi, Burgundi, Alani
+Popoli: Visigoti, Ostrogoti, Vandali, Unni, Franchi, Burgundi, Alani, Barbari
 Battaglie e sacchi: Battaglia di Adrianopoli, Attraversamento del Reno, Sacco di Roma del 410, Battaglia dei Campi Catalaunici, Sacco di Roma del 455
-Fine dell'Occidente: Foederati, Ravenna, Deposizione di Romolo Augusto, Regni romano-barbarici, Regno di Odoacre
+Fine dell'Occidente: Foederati, Ravenna, Deposizione di Romolo Augusto, Regni romano-barbarici, Regno di Odoacre, Impero romano d'Occidente
 Continuità: Impero romano d'Oriente, Costantinopoli, Codice teodosiano, Editto di Tessalonica, Tarda antichità
 Interpretazioni: Declino e caduta di Gibbon, Tesi di Pirenne, Migrazioni barbariche, Avvelenamento da piombo, Trasformazione del mondo romano
 
@@ -239,10 +243,10 @@ Caduta: Xianyang, Rivolta di Chen Sheng e Wu Guang, Battaglia di Julu, Contesa C
 ## Dinastia Han
 Periodi: Han occidentali, Dinastia Xin, Han orientali, Contesa Chu-Han
 Governo: Confucianesimo di Stato, Accademia imperiale, Monopolio di sale e ferro, Esami e raccomandazioni, Eunuchi
-Espansione: Guerra Han-Xiongnu, Xiongnu, Missione di Zhang Qian, Regioni occidentali, Commanderie in Corea, Nanyue
+Espansione: Guerra Han-Xiongnu, Xiongnu, Missione di Zhang Qian, Regioni occidentali, Commanderie in Corea, Nanyue, Espansione verso sud
 Invenzioni: Carta, Sismoscopio di Zhang Heng, Carriola, Altoforo, Timone
 Cultura: Shiji, Libro degli Han, Shuowen Jiezi, Fu, Mawangdui, Vestito di giada, Nove capitoli sull'arte matematica
-Crisi: Rivolta dei Turbanti Gialli, Battaglia delle Scogliere Rosse, Tre Regni, Sopracciglia rosse
+Crisi: Rivolta dei Turbanti Gialli, Battaglia delle Scogliere Rosse, Tre Regni, Sopracciglia rosse, Rivolta dei Sette Regni, Fine della dinastia Han
 
 ## Impero Gupta
 Governo: Pataliputra, Pilastro di Allahabad, Feudatari, Concessioni di terre, Commercio Gupta
@@ -307,3 +311,126 @@ Culture degli altopiani: Chavín, Tiahuanaco, Wari, Pukara, Recuay
 Siti: Chavín de Huántar, Sipán, Huaca del Sol, Puma Punku, Cahuachi, Chankillo
 Opere e arte: Linee di Nazca, Ceramica moche, Tessuti andini, Puquios, Campi rialzati, Lanzón
 Vita e credenze: Quipu, Lama, Foglia di coca, Dio dei bastoni, Trapanazione del cranio, Ayllu
+Colombia ed Ecuador: Cultura Chorrera, Cultura Tumaco-La Tolita, Cultura San Agustín, Tierradentro, Cultura Calima, Quimbaya
+
+## Siria e Canaan
+Città: Tell Brak, Ebla, Mari, Alalakh, Qatna, Urkeš, Emar, Ugarit
+Popoli e terre: Canaan, Amorrei, Aramei, Filistei, Moab, Edom, Ammon
+Regni: Yamhad, Amurru, Aram-Damasco, Sam'al, Bit Adini
+Testi: Tavolette di Ebla, Statua di Idrimi, Alfabeto ugaritico, Ciclo di Baal, Stele di Mesha, Stele di Tel Dan, Alfabeto aramaico
+Lingue: Lingua eblaita, Lingua amorrea, Lingua ugaritica, Lingue cananaiche, Lingua aramaica
+Dei: El, Baal, Hadad, Asherah, Anat, Mot, Yam
+
+## Anatolia e Caucaso antichi
+Hurriti e Urartu: Hurriti, Mitanni, Lingua hurrita, Nairi, Urartu, Tušpa, Lingua urartea
+Regni anatolici: Frigia, Lidia, Caria, Licia, Cilicia, Bitinia, Cappadocia, Galazia
+Luoghi: Gordio, Sardi, Xanto, Alicarnasso, Mausoleo di Alicarnasso, Nemrut Dağı
+Armenia: Regno d'Armenia, Dinastia artasside, Dinastia arsacide d'Armenia, Tigranocerta, Sofene, Gordiene, Tempio di Garni, Alfabeto armeno
+Caucaso: Cultura di Koban, Colchide, Regno di Iberia, Mtskheta, Albania caucasica, Lazica
+Culti e miti: Cibele, Attis, Mida, Vello d'oro
+
+## Arabia antica
+Regni del sud: Regno di Saba, Ma'in, Qataban, Himyar
+Regni del nord: Qedariti, Lihyan, Regno nabateo, Lakhmidi, Ghassanidi, Regno di Kinda
+Golfo: Dilmun, Magan, Cultura Umm al-Nar, Tumuli di Dilmun, Qal'at al-Bahrain, Gerrha
+Città: Petra, Hegra, Tayma, Palmira, Ma'rib, Qaryat al-Faw
+Commerci e acqua: Via dell'incenso, Franchincenso, Mirra, Dromedario, Diga di Ma'rib
+Scritture e dei: Alfabeto sudarabico, Alfabeto nabateo, Almaqah, Dushara, Hubal, Al-Lat
+
+## Colonie greche
+Istituzioni: Ecista, Cleruchia, Emporio
+Magna Grecia: Cuma, Parco archeologico di Sibari, Crotone, Metaponto, Locri Epizefiri, Poseidonia, Elea
+Sicilia: Naxos, Siracusa, Megara Iblea, Gela, Selinunte, Imera, Agrigento
+Asia Minore: Smirne, Mileto, Efeso, Focea, Priene, Lega ionica
+Mar Nero: Bisanzio, Olbia Pontica, Panticapeo, Chersoneso Taurica, Regno del Bosforo Cimmerio
+Africa e Occidente: Cirene, Naucrati, Massalia, Alalia, Ampurias
+
+## Province romane
+Conquista: Conquista della penisola iberica, Guerre galliche, Conquista della Britannia, Guerre daciche di Traiano, Rivolta di Boudicca, Rivolta batava
+Europa: Hispania, Gallia romana, Britannia, Germania inferiore, Pannonia, Illirico, Dacia romana, Acaia
+Oriente: Asia, Bitinia e Ponto, Galazia romana, Siria romana, Giudea, Arabia Petrea
+Africa: Africa proconsolare, Tunisia romana, Numidia, Mauretania, Creta e Cirene, Egitto romano
+Città: Londinium, Lutezia, Lugdunum, Augusta Treverorum, Vindobona, Tarraco, Emerita Augusta
+Governo: Governatore romano, Proconsole, Legato, Municipio, Cittadinanza romana, Romanizzazione, Diocesi romana, Prefettura del pretorio
+
+## Celti
+Popoli: Galli, Belgi, Celtiberi, Britanni, Galati, Elvezi, Boi, Arverni
+Insediamenti: Oppidum, Heuneburg, Bibracte, Alesia, Gergovia, Oppidum di Manching, Numanzia
+Società: Druidi, Bardi, Vergobreto, Nemeton
+Arte e oggetti: Arte celtica, Torque, Carnyx, Calderone di Gundestrup, Scudo di Battersea, Calendario di Coligny, Murus gallicus
+Lingue: Lingue celtiche, Lepontico, Lingua gallica, Lingua celtiberica, Ogham
+Dei: Lúg, Cernunnos, Epona, Taranis, Belenos, Toutatis, Matronae
+Guerre: Battaglia dell'Allia, Battaglia di Talamone, Guerre celtibere, Guerre galliche
+
+## Germani
+Popoli occidentali: Sassoni, Angli, Juti, Frisoni, Suebi, Cherusci, Marcomanni, Batavi
+Popoli orientali: Bastarni, Goti, Vandali, Burgundi, Gepidi, Eruli, Rugi
+Società: Thing, Regalità germanica, Diritto germanico, Guidrigildo
+Lingua e scrittura: Protogermanico, Lingue germaniche, Lingua gotica, Rune, Fuþark antico, Germania di Tacito
+Religione: Paganesimo germanico, Wodan, Týr, Nerthus, Irminsul
+Guerre contro Roma: Guerra cimbrica, Battaglia di Teutoburgo, Guerre marcomanniche, Battaglia di Strasburgo
+
+## Traci e Daci
+Popoli: Traci, Geti, Daci, Triballi, Illiri, Dardani
+Terre e regni: Tracia, Regno degli Odrisi, Dacia, Mesia, Peonia, Epiro
+Luoghi: Seuthopolis, Perperikon, Sarmizegetusa Regia, Butrinto
+Tombe e tesori: Tesoro di Panagyurishte, Tesoro di Rogozen, Tomba di Kazanlăk, Tomba di Sveštari, Elmo di Coțofenești, Bracciali dacici
+Armi e culti: Falce dacica, Rhomphaia, Peltasta, Draco dacico, Zalmoxis, Bendis, Cavaliere trace
+Guerre: Guerre illiriche, Guerra dacica di Domiziano, Guerre daciche di Traiano, Colonna Traiana, Tropaeum Traiani
+
+## Dinastia Zhou
+Periodi: Zhou occidentali, Zhou orientali, Primavere e autunni, Stati combattenti
+Stati: Stato di Jin, Stato di Qi, Stato di Chu, Stato di Song, Stato di Yan, Stato di Wu, Stato di Yue, Stato di Lu
+Vicende: Battaglia di Muye, Ribellione delle tre guardie, Cinque egemoni, Battaglia di Chengpu, Partizione di Jin, Battaglia di Changping
+Società: Mandato del Cielo, Fengjian, Sistema dei campi a pozzo, Quattro occupazioni, Riti di Zhou
+Pensiero: Cento scuole di pensiero, Confucianesimo, Taoismo, Moismo, Legismo, Scuola dei nomi, Scuola dello yin e yang
+Testi e arte: Libro dei mutamenti, Classico della poesia, Annali delle primavere e degli autunni, Dialoghi di Confucio, L'arte della guerra, Campane del marchese Yi di Zeng
+
+## Tre Regni e Sei dinastie
+Tre Regni: Battaglia di Guandu, Battaglia delle Scogliere Rosse, Cao Wei, Shu Han, Wu orientale, Romanzo dei Tre Regni
+Dinastia Jin: Unificazione Jin, Guerra degli otto principi, Rivolta dei cinque barbari, Disastro di Yongjia, Battaglia del fiume Fei
+Regni del nord: Sedici regni, Han Zhao, Qin anteriori, Wei settentrionali, Qi settentrionali, Zhou settentrionali, Sinizzazione
+Dinastie del sud: Dinastie del Nord e del Sud, Jiankang, Dinastia Liu Song, Qi meridionali, Dinastia Liang, Dinastia Chen
+Governo: Sistema dei nove ranghi, Sistema dei campi uguali, Milizia fubing
+Buddhismo e cultura: Grotte di Yungang, Grotte di Longmen, Monastero di Shaolin, Xuanxue, Sette saggi del boschetto di bambù
+
+## Corea e Giappone antichi
+Prime entità coreane: Gojoseon, Commanderia di Lelang, Buyeo, Okjeo, Dongye, Samhan, Periodo dei Proto-Tre Regni, Confederazione di Gaya
+Tre Regni di Corea: Goguryeo, Baekje, Silla, Stele di Gwanggaeto, Corone di Silla
+Periodi giapponesi: Periodo Yayoi, Yamatai, Periodo Yamato, Periodo Kofun, Periodo Asuka, Periodo Nara
+Capitali e riforme: Costituzione dei diciassette articoli, Riforma Taika, Ritsuryō, Fujiwara-kyō, Heijō-kyō, Heian-kyō
+Oggetti e testi giapponesi: Dōtaku, Haniwa, Magatama, Sigillo d'oro del re di Na, Daisen Kofun, Hōryū-ji, Kojiki, Nihon Shoki
+
+## Sud-est asiatico antico
+Vietnam: Baiyue, Dinastia Hồng Bàng, Âu Lạc, Cittadella di Cổ Loa, Nanyue, Rivolta delle sorelle Trưng, Lâm Ấp
+Mekong e Birmania: Funan, Óc Eo, Chenla, Città-Stato pyu, Sri Ksetra, Beikthano, Suvarnabhumi
+Arcipelago malese: Cultura Buni, Salakanagara, Tarumanagara, Valle di Bujang
+Scambi e cultura: Tamburi di Dong Son, Cultura di Sa Huynh, Indianizzazione, Alfabeto pallava, Iscrizione di Võ Cạnh
+
+## Regni dell'India antica
+Età vedica: Periodo vedico, Battaglia dei dieci re, Regno Kuru, Panchala, Kosala, Videha, Avanti, Magadha
+Nord-ovest: Gandhara, Taxila, Regno indo-greco, Indo-sciti, Regno indo-parto, Impero Kushan, Kshatrapa occidentali
+Deccan: Satavahana, Mahameghavahana, Vakataka, Kadamba
+Regni tamil: Chera, Pandya, Primi Chola, Periodo Sangam, Letteratura Sangam, Muziris, Arikamedu
+Religione e società: Veda, Upanishad, Varna, Śramaṇa, Buddhismo, Giainismo
+
+## Steppe e Asia centrale
+Steppe occidentali: Cimmeri, Scizia, Saka, Massageti, Sarmati, Alani, Unni
+Steppe orientali: Donghu, Xiongnu, Yuezhi, Wusun, Dingling, Xianbei, Rouran
+Regni e regioni: Battriana, Sogdiana, Corasmia, Margiana, Atropatene, Regno greco-battriano, Dayuan, Eftaliti
+Bacino del Tarim: Mummie del Tarim, Tocari, Lingue tocarie, Kucha, Turfan
+Arte e tombe: Arte scita, Tombe di Pazyryk, Principessa di Ukok, Kurgan di Issyk, Tillya Tepe, Amazzoni
+
+## Africa antica
+Nordafrica: Berberi, Libu, Garamanti, Getuli, Numidia, Mauretania, Guerra giugurtina
+Corno d'Africa: Paese di Punt, Dʿmt, Macrobi, Opone, Malao
+Africa occidentale e centrale: Dhar Tichitt, Cultura Nok, Djenné-Djenno, Cerchi di pietre del Senegambia, Civiltà Sao
+Africa orientale e australe: Khoisan, Espansione bantu, Urewe, Azania, Rhapta
+Contatti: Periplo del Mar Eritreo, Commercio transahariano, Commercio nell'oceano Indiano, Romani a sud del Sahara
+
+## Mesoamerica antica
+Teotihuacan: Piramide del Sole, Piramide della Luna, Tempio del Serpente piumato, Viale dei Morti, Talud-tablero
+Zapotechi: San José Mogote, Monte Albán, Mitla, Scrittura zapoteca
+Mixtechi: Civiltà mixteca, Tilantongo, Scrittura mixteca, Codice Zouche-Nuttall
+Golfo e altri centri: Cuicuilco, Grande piramide di Cholula, Cultura di Veracruz, El Tajín, Totonachi, Huastechi, Tombe a pozzo
+Tratti comuni: Cronologia mesoamericana, Calendari mesoamericani, Scritture mesoamericane, Piramidi mesoamericane, Gioco della palla

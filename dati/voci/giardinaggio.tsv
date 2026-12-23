@@ -5,12 +5,18 @@
 	Orto sul balcone	Balcony garden		Container garden	ok
 	Consociazioni	Companion planting		Companion planting	ok
 	Raccolto	Harvest	Raccolta	Harvest	ok
+	Frutteto di casa	Home orchard	Frutteto	Orchard	ok
 	Giardino:	Garden			ok
 	Prato	Lawn	Tappeto erboso	Lawn	ok
 	Siepi	Hedges	Siepe	Hedge	ok
 	Alberi ornamentali	Ornamental trees	Pianta ornamentale	Ornamental plant	ok
-	Rose	Roses	Rosa (botanica)	Rose	ok
 	Progetto del giardino	Garden design		Garden design	ok
+	Fiori e arbusti:	Flowers and shrubs			ok
+	Fiori da aiuola	Bedding flowers		Bedding (horticulture)	ok
+	Bulbose	Bulbous plants	Bulbo	Bulb	ok
+	Arbusti da fiore	Flowering shrubs	Arbusto	Shrub	ok
+	Rampicanti	Climbing plants	Pianta rampicante	Vine	ok
+	Rose	Roses	Rosa (botanica)	Rose	ok
 	In vaso:	In pots			ok
 	Piante da interno	Houseplants	Pianta da appartamento	Houseplant	ok
 	Bonsai	Bonsai	Bonsai	Bonsai	ok
@@ -22,6 +28,9 @@
 	Talea	Cuttings	Talea	Cutting (plant)	ok
 	Annaffiatura	Watering	Irrigazione	Irrigation	ok
 	Rinvaso	Repotting	Rinvaso	Repotting	ok
+	Attrezzi da giardino	Garden tools		Garden tool	ok
+	Serre	Greenhouses	Serra	Greenhouse	ok
+	Nemici del giardino	Garden pests and diseases		Pest (organism)	ok
 	Arti floreali:	Floral arts			ok
 	Ikebana	Ikebana	Ikebana	Ikebana	ok
 	Composizioni floreali	Flower arranging	Design floreale	Floral design	ok
@@ -154,6 +163,7 @@ Orto sul balcone	Orto sul tetto	Rooftop garden	Verde pensile	Roof garden	ok
 Orto sul balcone	Orto quadrato	Square foot gardening		Square foot gardening	ok
 Orto sul balcone	Organopónicos	Organopónicos		Organopónicos	ok
 Orto sul balcone	Guerrilla gardening	Guerrilla gardening	Guerrilla gardening	Guerrilla gardening	ok
+Orto sul balcone	Orticoltura urbana	Urban horticulture		Urban horticulture	ok
 Consociazioni	Abbinamenti classici:	Classic pairings			ok
 Consociazioni	Tre sorelle	Three Sisters	Tre sorelle (agricoltura)	Three Sisters (agriculture)	ok
 Consociazioni	Pomodoro e basilico	Tomato and basil		Companion planting	ok
@@ -449,6 +459,7 @@ Progetto del giardino	Giardino all'inglese	English landscape garden	Giardino all
 Progetto del giardino	Hortus conclusus	Hortus conclusus	Hortus conclusus	Hortus conclusus	ok
 Progetto del giardino	Cottage garden	Cottage garden		Cottage garden	ok
 Progetto del giardino	Giardino all'olandese	Dutch garden		Dutch garden	ok
+Progetto del giardino	Giardino spagnolo	Spanish garden		Spanish garden	ok
 Progetto del giardino	Stili del mondo:	World styles			ok
 Progetto del giardino	Giardino giapponese	Japanese garden	Giardino giapponese	Japanese garden	ok
 Progetto del giardino	Giardino zen	Zen garden	Karesansui	Japanese dry garden	ok
@@ -1025,3 +1036,204 @@ Fiori recisi	Tulipomania	Tulip mania	Bolla dei tulipani	Tulip mania	ok
 Fiori recisi	Fiori del Kenya	Kenyan flowers	Floricoltura	Floriculture	ok
 Fiori recisi	Fiori della Colombia	Colombian flowers	Floricoltura	Floriculture	ok
 Fiori recisi	Slow flowers	Slow flowers		Local food	ok
+Frutteto di casa	Alberi e arbusti:	Trees and shrubs			ok
+Frutteto di casa	Melo	Apple tree	Mela	Apple	ok
+Frutteto di casa	Pero	Pear tree	Pyrus	Pear	ok
+Frutteto di casa	Ciliegio	Cherry tree	Ciliegia	Cherry	ok
+Frutteto di casa	Pesco	Peach tree	Prunus persica	Peach	ok
+Frutteto di casa	Fico	Fig tree	Ficus carica	Fig	ok
+Frutteto di casa	Nocciolo	Hazel	Corylus	Hazel	ok
+Frutteto di casa	Lampone	Raspberry	Lampone	Raspberry	ok
+Frutteto di casa	Uva spina	Gooseberry		Gooseberry	ok
+Frutteto di casa	Impianto:	Layout			ok
+Frutteto di casa	Impollinazione dei fruttiferi	Fruit tree pollination		Fruit tree pollination	ok
+Frutteto di casa	Portainnesto	Rootstock	Portinnesto	Rootstock	ok
+Frutteto di casa	Spalliera	Espalier	Palmetta	Espalier	ok
+Frutteto di casa	Frutteto comunitario	Community orchard		Community orchard	ok
+Frutteto di casa	Cure:	Care			ok
+Frutteto di casa	Potatura degli alberi da frutto	Fruit tree pruning		Fruit tree pruning	ok
+Frutteto di casa	Innesto a gemma	Budding	Gemmazione	Budding	ok
+Frutteto di casa	Olio bianco	Horticultural oil		Horticultural oil	ok
+Frutteto di casa	Raccolta della frutta	Fruit picking		Fruit picking	ok
+Fiori da aiuola	Annuali:	Annuals			ok
+Fiori da aiuola	Petunia	Petunia	Petunia	Petunia	ok
+Fiori da aiuola	Tagete	Marigold	Tagetes	Tagetes	ok
+Fiori da aiuola	Zinnia	Zinnia	Zinnia	Zinnia	ok
+Fiori da aiuola	Bocca di leone	Snapdragon	Antirrhinum majus	Antirrhinum majus	ok
+Fiori da aiuola	Alisso	Sweet alyssum	Lobularia maritima	Lobularia maritima	ok
+Fiori da aiuola	Cosmea	Garden cosmos	Cosmos bipinnatus	Cosmos bipinnatus	ok
+Fiori da aiuola	Nigella	Love-in-a-mist	Nigella damascena	Nigella damascena	ok
+Fiori da aiuola	Impatiens	Impatiens	Impatiens	Impatiens	ok
+Fiori da aiuola	Biennali e perenni:	Biennials and perennials			ok
+Fiori da aiuola	Viola del pensiero	Pansy	Viola × wittrockiana	Pansy	ok
+Fiori da aiuola	Digitale	Foxglove	Digitalis	Digitalis	ok
+Fiori da aiuola	Malvarosa	Hollyhock	Alcea rosea	Alcea rosea	ok
+Fiori da aiuola	Peonia	Peony	Paeonia	Peony	ok
+Fiori da aiuola	Hosta	Hosta	Hosta (botanica)	Hosta	ok
+Fiori da aiuola	Emerocallide	Daylily	Hemerocallis	Daylily	ok
+Fiori da aiuola	Garofano	Carnation	Dianthus caryophyllus	Dianthus caryophyllus	ok
+Fiori da aiuola	Lupino	Lupinus	Lupinus	Lupinus	ok
+Fiori da aiuola	Fiori d'autunno e d'inverno:	Autumn and winter flowers			ok
+Fiori da aiuola	Crisantemo	Chrysanthemum	Chrysanthemum	Chrysanthemum	ok
+Fiori da aiuola	Dalia	Dahlia	Dahlia (botanica)	Dahlia	ok
+Fiori da aiuola	Settembrino	Michaelmas daisy	Symphyotrichum novi-belgii	Symphyotrichum novi-belgii	ok
+Fiori da aiuola	Elleboro	Hellebore	Helleborus	Hellebore	ok
+Fiori da aiuola	Primula	Primula	Primula	Primula	ok
+Fiori da aiuola	Graminacee e tappezzanti:	Grasses and ground covers			ok
+Fiori da aiuola	Erba della pampa	Pampas grass	Cortaderia selloana	Cortaderia selloana	ok
+Fiori da aiuola	Festuca glauca	Blue fescue		Festuca glauca	ok
+Fiori da aiuola	Pachisandra	Pachysandra		Pachysandra	ok
+Fiori da aiuola	Pervinca minore	Lesser periwinkle	Vinca minor	Vinca minor	ok
+Fiori da aiuola	Bugula	Bugle	Ajuga reptans	Ajuga reptans	ok
+Fiori da aiuola	Timo serpillo	Creeping thyme	Thymus serpyllum	Thymus serpyllum	ok
+Bulbose	Di primavera:	Spring bulbs			ok
+Bulbose	Tulipano	Tulip	Tulipa	Tulip	ok
+Bulbose	Narciso	Narcissus	Narcissus	Narcissus (plant)	ok
+Bulbose	Giacinto	Hyacinth	Hyacinthus	Hyacinth	ok
+Bulbose	Croco	Crocus	Crocus	Crocus	ok
+Bulbose	Muscari	Muscari	Muscari	Muscari	ok
+Bulbose	Bucaneve	Snowdrop	Galanthus	Galanthus	ok
+Bulbose	Scilla	Scilla	Scilla (botanica)	Scilla	ok
+Bulbose	Fritillaria	Fritillaria	Fritillaria	Fritillaria	ok
+Bulbose	D'estate e d'autunno:	Summer and autumn bulbs			ok
+Bulbose	Giglio	Lily	Lilium	Lilium	ok
+Bulbose	Gladiolo	Gladiolus	Gladiolus	Gladiolus	ok
+Bulbose	Fresia	Freesia	Freesia	Freesia	ok
+Bulbose	Canna indica	Canna	Canna (botanica)	Canna (plant)	ok
+Bulbose	Begonia tuberosa	Begonia × tuberhybrida		Begonia × tuberhybrida	ok
+Bulbose	Amaryllis	Amaryllis	Amaryllis	Amaryllis	ok
+Bulbose	Agapanto	Agapanthus	Agapanthus	Agapanthus	ok
+Bulbose	Colchico	Colchicum	Colchicum	Colchicum	ok
+Bulbose	Organi di riserva:	Storage organs			ok
+Bulbose	Bulbo	Bulb	Bulbo	Bulb	ok
+Bulbose	Bulbo-tubero	Corm	Cormo	Corm	ok
+Bulbose	Tubero	Tuber	Tubero	Tuber	ok
+Bulbose	Rizoma	Rhizome	Rizoma	Rhizome	ok
+Bulbose	Radice tuberosa	Tuberous root	Tubero	Tuber	ok
+Bulbose	Coltivazione:	Growing			ok
+Bulbose	Forzatura dei bulbi	Bulb forcing		Forcing (horticulture)	ok
+Bulbose	Naturalizzazione	Naturalising		Naturalisation (biology)	ok
+Bulbose	Piantabulbi	Bulb planter		Garden tool	ok
+Bulbose	Bulbillo	Bulbil		Bulbil	ok
+Arbusti da fiore	Terreno acido:	Acid soil			ok
+Arbusti da fiore	Camelia	Camellia	Camellia	Camellia	ok
+Arbusti da fiore	Azalea	Azalea		Azalea	ok
+Arbusti da fiore	Rododendro	Rhododendron	Rhododendron	Rhododendron	ok
+Arbusti da fiore	Ortensia	Hydrangea	Hydrangea	Hydrangea	ok
+Arbusti da fiore	Gardenia	Gardenia	Gardenia	Gardenia	ok
+Arbusti da fiore	Pieris	Pieris	Pieris (botanica)	Pieris (plant)	ok
+Arbusti da fiore	Clima mediterraneo:	Mediterranean climate			ok
+Arbusti da fiore	Lavanda	Lavender	Lavandula	Lavandula	ok
+Arbusti da fiore	Oleandro	Oleander	Nerium oleander	Nerium	ok
+Arbusti da fiore	Cisto	Rockrose	Cistus	Cistus	ok
+Arbusti da fiore	Rosmarino	Rosemary	Salvia rosmarinus	Rosemary	ok
+Arbusti da fiore	Mirto	Myrtle	Myrtus communis	Myrtus communis	ok
+Arbusti da fiore	Viburno tino	Laurustinus	Viburnum tinus	Viburnum tinus	ok
+Arbusti da fiore	Callistemon	Bottlebrush		Callistemon	ok
+Arbusti da fiore	Fioriture di primavera:	Spring blossom			ok
+Arbusti da fiore	Lillà	Lilac	Syringa vulgaris	Syringa vulgaris	ok
+Arbusti da fiore	Forsizia	Forsythia	Forsythia	Forsythia	ok
+Arbusti da fiore	Spirea	Spiraea	Spiraea	Spiraea	ok
+Arbusti da fiore	Weigela	Weigela	Weigela	Weigela	ok
+Arbusti da fiore	Deutzia	Deutzia		Deutzia	ok
+Arbusti da fiore	Filadelfo	Mock orange	Philadelphus	Philadelphus	ok
+Arbusti da fiore	Cotogno giapponese	Flowering quince		Chaenomeles	ok
+Arbusti da fiore	Kerria	Kerria japonica	Kerria japonica	Kerria japonica	ok
+Arbusti da fiore	Estate e inverno:	Summer and winter			ok
+Arbusti da fiore	Ibisco cinese	Chinese hibiscus	Hibiscus rosa-sinensis	Hibiscus × rosa-sinensis	ok
+Arbusti da fiore	Buddleja	Butterfly bush	Buddleja davidii	Buddleja davidii	ok
+Arbusti da fiore	Fucsia	Fuchsia	Fuchsia	Fuchsia	ok
+Arbusti da fiore	Lagerstroemia	Crape myrtle	Lagerstroemia indica	Lagerstroemia indica	ok
+Arbusti da fiore	Calicanto	Wintersweet	Chimonanthus praecox	Chimonanthus praecox	ok
+Arbusti da fiore	Amamelide	Witch-hazel	Hamamelis	Witch-hazel	ok
+Arbusti da fiore	Mahonia	Mahonia	Mahonia	Mahonia	ok
+Rampicanti	Da fiore:	Flowering climbers			ok
+Rampicanti	Glicine	Wisteria	Wisteria	Wisteria	ok
+Rampicanti	Clematide	Clematis	Clematis	Clematis	ok
+Rampicanti	Bougainvillea	Bougainvillea	Bougainvillea	Bougainvillea	ok
+Rampicanti	Falso gelsomino	Star jasmine	Trachelospermum jasminoides	Trachelospermum jasminoides	ok
+Rampicanti	Caprifoglio	Honeysuckle	Lonicera	Honeysuckle	ok
+Rampicanti	Passiflora	Passionflower	Passiflora	Passiflora	ok
+Rampicanti	Campsis	Trumpet vine	Campsis radicans	Campsis radicans	ok
+Rampicanti	Pisello odoroso	Sweet pea	Lathyrus odoratus	Sweet pea	ok
+Rampicanti	Da foglia:	Foliage climbers			ok
+Rampicanti	Edera	Common ivy	Hedera helix	Hedera helix	ok
+Rampicanti	Vite americana	Virginia creeper	Parthenocissus quinquefolia	Parthenocissus quinquefolia	ok
+Rampicanti	Parthenocissus tricuspidata	Boston ivy		Parthenocissus tricuspidata	ok
+Rampicanti	Actinidia kolomikta	Actinidia kolomikta	Actinidia kolomikta	Actinidia kolomikta	ok
+Rampicanti	Come si arrampicano:	How they climb			ok
+Rampicanti	Viticci	Tendrils	Viticcio	Tendril	ok
+Rampicanti	Fusti volubili	Twining stems	Pianta rampicante	Vine	ok
+Rampicanti	Radici aeree	Aerial roots	Radice aerea	Aerial root	ok
+Rampicanti	Sostegni:	Supports			ok
+Rampicanti	Pergola	Pergola	Pergola (giardinaggio)	Pergola	ok
+Rampicanti	Graticcio	Trellis		Trellis	ok
+Rampicanti	Arco da giardino	Garden arch	Pergola (giardinaggio)	Pergola	ok
+Rampicanti	Muro verde	Green wall	Giardino verticale	Green wall	ok
+Attrezzi da giardino	Terreno:	Soil			ok
+Attrezzi da giardino	Vanga	Spade	Vanga	Spade	ok
+Attrezzi da giardino	Forca-vanga	Garden fork		Garden fork	ok
+Attrezzi da giardino	Zappa	Hoe	Zappa (attrezzo)	Hoe (tool)	ok
+Attrezzi da giardino	Rastrello	Rake	Rastrello	Rake (tool)	ok
+Attrezzi da giardino	Paletta	Trowel		Trowel	ok
+Attrezzi da giardino	Motozappa	Rotary tiller		Cultivator	ok
+Attrezzi da giardino	Taglio:	Cutting			ok
+Attrezzi da giardino	Forbici da potatura	Pruning shears	Cesoia (giardinaggio)	Pruning shears	ok
+Attrezzi da giardino	Troncarami	Loppers		Loppers	ok
+Attrezzi da giardino	Tagliasiepi	Hedge trimmer		Hedge trimmer	ok
+Attrezzi da giardino	Motosega	Chainsaw	Motosega	Chainsaw	ok
+Attrezzi da giardino	Tosaerba	Lawn mower	Tosaerba	Lawn mower	ok
+Attrezzi da giardino	Decespugliatore	String trimmer	Decespugliatore	String trimmer	ok
+Attrezzi da giardino	Falce	Scythe	Falce (attrezzo)	Scythe	ok
+Attrezzi da giardino	Trasporto e pulizia:	Moving and tidying			ok
+Attrezzi da giardino	Carriola	Wheelbarrow	Carriola	Wheelbarrow	ok
+Attrezzi da giardino	Soffiatore	Leaf blower		Leaf blower	ok
+Attrezzi da giardino	Biotrituratore	Garden shredder	Cippatrice	Woodchipper	ok
+Attrezzi da giardino	Annaffiatoio	Watering can	Annaffiatoio	Watering can	ok
+Attrezzi da giardino	Secchio	Bucket	Secchio	Bucket	ok
+Serre	Tipi:	Types			ok
+Serre	Serra fredda	Cold frame		Cold frame	ok
+Serre	Letto caldo	Hotbed		Hotbed	ok
+Serre	Tunnel di plastica	Polytunnel		Polytunnel	ok
+Serre	Limonaia	Orangery	Giardino d'inverno	Orangery	ok
+Serre	Giardino d'inverno	Conservatory	Conservatory (architettura)	Conservatory (greenhouse)	ok
+Serre	Serra seminterrata	Pit greenhouse		Walipini	ok
+Serre	Campana	Cloche		Cloche (agriculture)	ok
+Serre	Clima:	Climate			ok
+Serre	Effetto serra	Greenhouse effect	Effetto serra	Greenhouse effect	ok
+Serre	Ventilazione	Ventilation	Aerazione	Ventilation (architecture)	ok
+Serre	Luci per piante	Grow lights		Grow light	ok
+Serre	Ombreggiante	Shade cloth		Shade sail	ok
+Serre	Serre celebri:	Famous greenhouses			ok
+Serre	Kibble Palace	Kibble Palace	Giardino botanico di Glasgow	Glasgow Botanic Gardens	ok
+Serre	Crystal Palace	The Crystal Palace	Crystal Palace (palazzo)	The Crystal Palace	ok
+Serre	Eden Project	Eden Project	Eden Project	Eden Project	ok
+Serre	Gardens by the Bay	Gardens by the Bay	Gardens by the Bay	Gardens by the Bay	ok
+Serre	Serre reali di Laeken	Royal Greenhouses of Laeken	Serre reali di Laeken	Royal Greenhouses of Laeken	ok
+Nemici del giardino	Animali:	Animals			ok
+Nemici del giardino	Afidi	Aphids	Aphidoidea	Aphid	ok
+Nemici del giardino	Cocciniglie	Scale insects	Coccoidea	Scale insect	ok
+Nemici del giardino	Chiocciole	Snails	Chiocciola	Snail	ok
+Nemici del giardino	Limacce	Slugs	Lumaca	Slug	ok
+Nemici del giardino	Ragnetto rosso	Red spider mite	Tetranychus urticae	Tetranychus urticae	ok
+Nemici del giardino	Grillotalpa	Mole cricket	Gryllotalpidae	Mole cricket	ok
+Nemici del giardino	Oziorrinco	Vine weevil	Otiorhynchus sulcatus	Vine weevil	ok
+Nemici del giardino	Popillia japonica	Japanese beetle	Popillia japonica	Japanese beetle	ok
+Nemici del giardino	Malattie:	Diseases			ok
+Nemici del giardino	Oidio	Powdery mildew	Oidio	Powdery mildew	ok
+Nemici del giardino	Peronospora	Downy mildew	Peronospora	Downy mildew	ok
+Nemici del giardino	Ruggine	Rust	Uredinales	Rust (fungus)	ok
+Nemici del giardino	Muffa grigia	Grey mould	Botrytis cinerea	Botrytis cinerea	ok
+Nemici del giardino	Fumaggine	Sooty mold	Fumaggine	Sooty mold	ok
+Nemici del giardino	Moria delle piantine	Damping off		Damping off	ok
+Nemici del giardino	Infestanti:	Weeds			ok
+Nemici del giardino	Erba infestante	Weed	Piante infestanti	Weed	ok
+Nemici del giardino	Gramigna	Bermuda grass	Cynodon dactylon	Cynodon dactylon	ok
+Nemici del giardino	Podagraria	Ground elder	Aegopodium podagraria	Aegopodium podagraria	ok
+Nemici del giardino	Poligono giapponese	Japanese knotweed	Reynoutria japonica	Reynoutria japonica	ok
+Nemici del giardino	Difesa naturale:	Natural control			ok
+Nemici del giardino	Coccinelle	Ladybirds	Coccinellidae	Coccinellidae	ok
+Nemici del giardino	Crisopa	Lacewings	Chrysopidae	Chrysopidae	ok
+Nemici del giardino	Sapone insetticida	Insecticidal soap	Sapone molle	Insecticidal soap	ok
+Nemici del giardino	Olio di neem	Neem oil	Olio di neem	Neem oil	ok
+Nemici del giardino	Hotel per insetti	Insect hotel	Albergo per insetti	Insect hotel	ok

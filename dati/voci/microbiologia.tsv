@@ -4,19 +4,26 @@
 	Biofilm	Biofilm	Biofilm	Biofilm	ok
 	Resistenza agli antibiotici	Antimicrobial resistance	Resistenza agli antibiotici	Antimicrobial resistance	ok
 	Cianobatteri	Cyanobacteria	Cyanobacteria	Cyanobacteria	ok
+	Batteri patogeni	Pathogenic bacteria		Pathogenic bacteria	ok
+	Gruppi di batteri	Bacterial groups		Bacterial phyla	ok
+	Metabolismo dei microbi	Microbial metabolism		Microbial metabolism	ok
 	Virus e prioni:	Viruses and prions			ok
 	Struttura dei virus	Viral structure	Virus (biologia)	Virus	ok
 	Replicazione virale	Viral replication	Replicazione virale	Viral replication	ok
 	Batteriofagi	Bacteriophages	Batteriofago	Bacteriophage	ok
 	Retrovirus	Retroviruses	Retroviridae	Retrovirus	ok
 	Prioni	Prions	Prione	Prion	ok
+	Classificazione dei virus	Virus classification	Classificazione dei virus	Virus classification	ok
+	Virus umani	Human viruses		Human virome	ok
 	Altri microbi:	Other microbes			ok
 	Archei	Archaea	Archaea	Archaea	ok
 	Protozoi	Protozoa	Protozoa	Protozoa	ok
 	Lieviti	Yeasts	Lievito	Yeast	ok
 	Microalghe	Microalgae		Microalgae	ok
+	Protisti	Protists	Protista	Protist	ok
 	Funghi e licheni:	Fungi and lichens			ok
 	Funghi	Fungi	Fungi	Fungus	ok
+	Specie di funghi e licheni	Species of fungi and lichens	Fungi	Fungus	ok
 	Micorrize	Mycorrhizae	Micorriza	Mycorrhiza	ok
 	Licheni	Lichens	Lichene	Lichen	ok
 	Muffe	Moulds	Muffa	Mold	ok
@@ -24,6 +31,8 @@
 	Microbiota intestinale	Gut microbiota	Microbiota intestinale	Gut microbiota	ok
 	Microbiota della pelle	Skin microbiota		Skin flora	ok
 	Microbi del suolo	Soil microbes		Soil microbiology	ok
+	Studio del microbioma	Microbiome research	Microbioma	Microbiome	ok
+	Microbi marini	Marine microbes	Microrganismi marini	Marine microorganisms	ok
 	Parassiti:	Parasites			ok
 	Parassitologia	Parasitology	Parassitologia	Parasitology	ok
 	Malaria	Malaria	Malaria	Malaria	ok
@@ -34,6 +43,7 @@
 	Colture batteriche	Bacterial cultures	Coltura di microrganismi	Microbiological culture	ok
 	Colorazione di Gram	Gram stain	Colorazione di Gram	Gram stain	ok
 	Sterilizzazione	Sterilisation	Sterilizzazione (igiene)	Sterilization (microbiology)	ok
+	Identificazione dei microbi	Identifying microbes		Diagnostic microbiology	ok
 	Usi:	Uses			ok
 	Fermentazione	Fermentation	Fermentazione	Fermentation	ok
 	Produzione di antibiotici	Antibiotic production		Production of antibiotics	ok
@@ -59,6 +69,8 @@ Struttura dei batteri	Flagelli batterici	Bacterial flagella	Flagello (biologia)	
 Struttura dei batteri	Pili	Pili	Pilo (biologia)	Pilus	ok
 Struttura dei batteri	Fimbrie	Fimbriae		Fimbria (bacteriology)	ok
 Struttura dei batteri	Sistemi di secrezione	Secretion systems		Bacterial secretion system	ok
+Struttura dei batteri	Strato S	S-layer	S-Layer	S-layer	ok
+Struttura dei batteri	Nanofili batterici	Bacterial nanowires		Bacterial nanowires	ok
 Struttura dei batteri	Forme:	Shapes			ok
 Struttura dei batteri	Cocchi	Cocci	Cocco (biologia)	Coccus	ok
 Struttura dei batteri	Bacilli	Bacilli		Bacillus (shape)	ok
@@ -73,11 +85,14 @@ Struttura dei batteri	Scissione binaria	Binary fission	Scissione (biologia)	Fiss
 Struttura dei batteri	Quorum sensing	Quorum sensing	Quorum sensing	Quorum sensing	ok
 Struttura dei batteri	Chemiotassi	Chemotaxis	Chemiotassi	Chemotaxis	ok
 Struttura dei batteri	Cellule persistenti	Persister cells		Persister cells	ok
+Struttura dei batteri	Forma L	L-form bacteria		L-form bacteria	ok
 Struttura dei batteri	Scambio di geni:	Gene exchange			ok
 Struttura dei batteri	Coniugazione batterica	Bacterial conjugation	Coniugazione batterica	Bacterial conjugation	ok
 Struttura dei batteri	Trasformazione batterica	Bacterial transformation	Trasformazione batterica	Genetic transformation	ok
 Struttura dei batteri	Trasduzione	Transduction	Trasduzione genetica	Transduction (genetics)	ok
 Struttura dei batteri	Trasposoni	Transposons	Trasposone	Transposable element	ok
+Struttura dei batteri	Competenza naturale	Natural competence	Competenza (biologia)	Natural competence	ok
+Struttura dei batteri	Plasmide F	Fertility factor	Plasmide F	F-plasmid	ok
 Struttura dei batteri	Gruppi:	Groups			ok
 Struttura dei batteri	Gram-positivi	Gram-positive bacteria	Batteri Gram-positivi	Gram-positive bacteria	ok
 Struttura dei batteri	Gram-negativi	Gram-negative bacteria	Batteri Gram-negativi	Gram-negative bacteria	ok
@@ -291,6 +306,7 @@ Batteriofagi	Enzimi di restrizione	Restriction enzymes	Deossiribonucleasi II (si
 Batteriofagi	CRISPR	CRISPR	CRISPR	CRISPR	ok
 Batteriofagi	Infezione abortiva	Abortive infection		Viral transformation	ok
 Batteriofagi	Mutazione dei recettori	Receptor mutation	Batteriofago	Bacteriophage	ok
+Batteriofagi	Sistema tossina-antitossina	Toxin–antitoxin system		Toxin–antitoxin system	ok
 Batteriofagi	Esperimenti:	Experiments			ok
 Batteriofagi	Esperimento di Hershey-Chase	Hershey–Chase experiment	Esperimento di Hershey-Chase	Hershey–Chase experiment	ok
 Batteriofagi	Esperimento di Luria-Delbrück	Luria–Delbrück experiment	Esperimento di Luria-Delbrück	Luria–Delbrück experiment	ok
@@ -382,6 +398,7 @@ Archei	Thaumarchaeota	Thaumarchaeota		Nitrososphaerota	ok
 Archei	Archei di Asgard	Asgard archaea	Asgard (Archaea)	Asgard archaea	ok
 Archei	Nanoarchaeota	Nanoarchaeota	Nanoarchaeota	Nanobdellota	ok
 Archei	Korarchaeota	Korarchaeota	Korarchaeota	Korarchaeota	ok
+Archei	Nitrososphaeria	Nitrososphaeria		Nitrososphaeria	ok
 Archei	Estremofili:	Extremophiles			ok
 Archei	Termofili	Thermophiles	Organismo termofilo	Thermophile	ok
 Archei	Ipertermofili	Hyperthermophiles	Organismo ipertermofilo	Hyperthermophile	ok
@@ -400,12 +417,19 @@ Archei	Pyrococcus furiosus	Pyrococcus furiosus	Pyrococcus furiosus	Pyrococcus fu
 Archei	Halobacterium salinarum	Halobacterium salinarum	Halobacterium salinarum	Halobacterium salinarum	ok
 Archei	Methanocaldococcus jannaschii	Methanocaldococcus jannaschii		Methanocaldococcus jannaschii	ok
 Archei	Haloquadratum walsbyi	Haloquadratum walsbyi	Haloquadratum walsbyi	Haloquadratum walsbyi	ok
+Archei	Methanobacterium	Methanobacterium		Methanobacterium	ok
+Archei	Halobacterium	Halobacterium	Alobatterio	Halobacterium	ok
+Archei	Thermoplasma	Thermoplasma	Thermoplasma	Thermoplasma	ok
 Archei	Scoperta e usi:	Discovery and uses			ok
 Archei	RNA ribosomiale 16S	16S ribosomal RNA	RNA ribosomale 16S	16S ribosomal RNA	ok
 Archei	Sistema a tre domini	Three-domain system		Three-domain system	ok
 Archei	Enzimi termostabili	Thermostable enzymes	Archaea	Archaea	ok
 Archei	Batteriorodopsina	Bacteriorhodopsin	Batteriorodopsina	Bacteriorhodopsin	ok
 Archei	Biogas	Biogas	Biogas	Biogas	ok
+Archei	Regni:	Kingdoms			ok
+Archei	Nanobdellati	Nanobdellati		Nanobdellati	ok
+Archei	Methanobacteriati	Methanobacteriati		Methanobacteriati	ok
+Archei	Thermoproteati	Thermoproteati		Thermoproteati	ok
 Protozoi	Movimento:	Movement			ok
 Protozoi	Flagelli	Flagella	Flagello (biologia)	Flagellum	ok
 Protozoi	Ciglia	Cilia	Ciglia (citologia)	Cilium	ok
@@ -546,6 +570,7 @@ Funghi	Mucoromiceti	Mucoromycetes		Mucoromycota	ok
 Funghi	Chitridiomiceti	Chytrids	Chytridiomycota	Chytridiomycota	ok
 Funghi	Glomeromiceti	Glomeromycetes	Glomeromycota	Glomeromycota	ok
 Funghi	Microsporidi	Microsporidia	Microsporidia	Microsporidia	ok
+Funghi	Deuteromiceti	Deuteromycota	Deuteromycotina	Fungi imperfecti	ok
 Funghi	Nutrizione:	Nutrition			ok
 Funghi	Saprotrofi	Saprotrophs		Saprotroph	ok
 Funghi	Funghi parassiti	Parasitic fungi		Pathogenic fungus	ok
@@ -933,6 +958,7 @@ Vettori di malattie	Flebotomi	Sandflies		Phlebotominae	ok
 Vettori di malattie	Mosca tse-tse	Tsetse fly	Glossina	Tsetse fly	ok
 Vettori di malattie	Cimici triatomine	Triatomine bugs	Triatominae	Triatominae	ok
 Vettori di malattie	Simulidi	Black flies	Simuliidae	Black fly	ok
+Vettori di malattie	Pulce del ratto	Oriental rat flea	Xenopsylla cheopis	Oriental rat flea	ok
 Vettori di malattie	Aracnidi:	Arachnids			ok
 Vettori di malattie	Zecche	Ticks	Ixodida	Tick	ok
 Vettori di malattie	Zecca dei boschi	Castor bean tick	Ixodes ricinus	Ixodes ricinus	ok
@@ -1131,6 +1157,8 @@ Fermentazione	Streptococcus thermophilus	Streptococcus thermophilus	Streptococcu
 Fermentazione	Acetobacter	Acetobacter	Acetobacter	Acetobacter	ok
 Fermentazione	Aspergillus oryzae	Aspergillus oryzae	Aspergillus oryzae	Aspergillus oryzae	ok
 Fermentazione	Leuconostoc	Leuconostoc	Leuconostoc	Leuconostoc	ok
+Fermentazione	Lactococcus lactis	Lactococcus lactis		Lactococcus lactis	ok
+Fermentazione	Lactobacillus bulgaricus	Lactobacillus bulgaricus	Lactobacillus delbrueckii subsp. bulgaricus	Lactobacillus delbrueckii subsp. bulgaricus	ok
 Fermentazione	Bevande:	Drinks			ok
 Fermentazione	Vino	Wine	Vino	Wine	ok
 Fermentazione	Birra	Beer	Birra	Beer	ok
@@ -1264,9 +1292,340 @@ Microbiologia industriale	Corynebacterium glutamicum	Corynebacterium glutamicum	
 Microbiologia industriale	Aspergillus niger	Aspergillus niger	Aspergillus niger	Aspergillus niger	ok
 Microbiologia industriale	Ingegneria metabolica	Metabolic engineering		Metabolic engineering	ok
 Microbiologia industriale	Collezioni di ceppi	Culture collections	Coltura di microrganismi	Microbiological culture	ok
+Microbiologia industriale	Bacillus subtilis	Bacillus subtilis	Bacillus subtilis	Bacillus subtilis	ok
 Microbiologia industriale	Alimenti e ambiente:	Food and environment			ok
 Microbiologia industriale	Proteine unicellulari	Single-cell protein	Proteine da cellula singola	Single-cell protein	ok
 Microbiologia industriale	Biogas	Biogas	Biogas	Biogas	ok
 Microbiologia industriale	Fanghi attivi	Activated sludge	Fanghi attivi	Activated sludge	ok
 Microbiologia industriale	Biolisciviazione	Bioleaching		Bioleaching	ok
 Microbiologia industriale	Microbiologia degli alimenti	Food microbiology	Microbiologia alimentare	Food microbiology	ok
+Batteri patogeni	Vie respiratorie:	Respiratory tract			ok
+Batteri patogeni	Streptococcus pneumoniae	Streptococcus pneumoniae	Streptococcus pneumoniae	Streptococcus pneumoniae	ok
+Batteri patogeni	Streptococcus pyogenes	Streptococcus pyogenes	Streptococcus pyogenes	Streptococcus pyogenes	ok
+Batteri patogeni	Mycobacterium tuberculosis	Mycobacterium tuberculosis	Mycobacterium tuberculosis	Mycobacterium tuberculosis	ok
+Batteri patogeni	Bordetella pertussis	Bordetella pertussis	Bordetella pertussis	Bordetella pertussis	ok
+Batteri patogeni	Legionella pneumophila	Legionella pneumophila	Legionella pneumophila	Legionella pneumophila	ok
+Batteri patogeni	Corynebacterium diphtheriae	Corynebacterium diphtheriae	Corynebacterium diphtheriae	Corynebacterium diphtheriae	ok
+Batteri patogeni	Mycoplasma pneumoniae	Mycoplasma pneumoniae	Mycoplasma pneumoniae	Mycoplasma pneumoniae	ok
+Batteri patogeni	Chlamydia pneumoniae	Chlamydia pneumoniae		Chlamydia pneumoniae	ok
+Batteri patogeni	Intestino:	Gut			ok
+Batteri patogeni	Campylobacter jejuni	Campylobacter jejuni	Campylobacter jejuni	Campylobacter jejuni	ok
+Batteri patogeni	Shigella	Shigella	Shigella	Shigella	ok
+Batteri patogeni	Bacteroides fragilis	Bacteroides fragilis	Bacteroides fragilis	Bacteroides fragilis	ok
+Batteri patogeni	Salmonella	Salmonella	Salmonella	Salmonella	ok
+Batteri patogeni	Vibrio cholerae	Vibrio cholerae	Vibrio cholerae	Vibrio cholerae	ok
+Batteri patogeni	Listeria monocytogenes	Listeria monocytogenes	Listeria monocytogenes	Listeria monocytogenes	ok
+Batteri patogeni	Yersinia enterocolitica	Yersinia enterocolitica	Yersinia enterocolitica	Yersinia enterocolitica	ok
+Batteri patogeni	Trasmissione sessuale:	Sexually transmitted			ok
+Batteri patogeni	Neisseria gonorrhoeae	Neisseria gonorrhoeae	Neisseria gonorrhoeae	Neisseria gonorrhoeae	ok
+Batteri patogeni	Chlamydia trachomatis	Chlamydia trachomatis	Chlamydia trachomatis	Chlamydia trachomatis	ok
+Batteri patogeni	Treponema pallidum	Treponema pallidum	Treponema pallidum	Treponema pallidum	ok
+Batteri patogeni	Haemophilus ducreyi	Haemophilus ducreyi	Haemophilus ducreyi	Haemophilus ducreyi	ok
+Batteri patogeni	Mycoplasma genitalium	Mycoplasma genitalium	Mycoplasma genitalium	Mycoplasma genitalium	ok
+Batteri patogeni	Spore e tossine:	Spores and toxins			ok
+Batteri patogeni	Bacillus anthracis	Bacillus anthracis	Bacillus anthracis	Bacillus anthracis	ok
+Batteri patogeni	Clostridium perfringens	Clostridium perfringens	Clostridium perfringens	Clostridium perfringens	ok
+Batteri patogeni	Clostridium tetani	Clostridium tetani	Clostridium tetani	Clostridium tetani	ok
+Batteri patogeni	Clostridium botulinum	Clostridium botulinum	Clostridium botulinum	Clostridium botulinum	ok
+Batteri patogeni	Nervi e sangue:	Nerves and blood			ok
+Batteri patogeni	Neisseria meningitidis	Neisseria meningitidis	Neisseria meningitidis	Neisseria meningitidis	ok
+Batteri patogeni	Mycobacterium leprae	Mycobacterium leprae	Mycobacterium leprae	Mycobacterium leprae	ok
+Batteri patogeni	Borrelia	Borrelia	Borrelia	Borrelia	ok
+Batteri patogeni	Yersinia pestis	Yersinia pestis	Yersinia pestis	Yersinia pestis	ok
+Batteri patogeni	Rickettsia	Rickettsia	Rickettsia	Rickettsia	ok
+Batteri patogeni	Brucella	Brucella	Brucella	Brucella	ok
+Batteri patogeni	Leptospira	Leptospira	Leptospira	Leptospira	ok
+Batteri patogeni	Armi dei batteri:	Bacterial weapons			ok
+Batteri patogeni	Fattori di virulenza	Virulence factors		Virulence factor	ok
+Batteri patogeni	Esotossine	Exotoxins	Esotossina	Exotoxin	ok
+Batteri patogeni	Adesine batteriche	Bacterial adhesins		Bacterial adhesin	ok
+Batteri patogeni	Superantigeni	Superantigens	Superantigene	Superantigen	ok
+Batteri patogeni	Isole di patogenicità	Pathogenicity islands		Pathogenicity island	ok
+Batteri patogeni	Siderofori	Siderophores	Sideroforo	Siderophore	ok
+Gruppi di batteri	Phyla:	Phyla			ok
+Gruppi di batteri	Acidobatteri	Acidobacteriota		Acidobacteriota	ok
+Gruppi di batteri	Aquificota	Aquificota	Aquificae	Aquificota	ok
+Gruppi di batteri	Chloroflexota	Chloroflexota		Chloroflexota	ok
+Gruppi di batteri	Fibrobacterota	Fibrobacterota		Fibrobacterota	ok
+Gruppi di batteri	Pseudomonadota	Pseudomonadota	Pseudomonadota	Pseudomonadota	ok
+Gruppi di batteri	Bacillota	Bacillota	Bacillota	Bacillota	ok
+Gruppi di batteri	Planctomycetota	Planctomycetota		Planctomycetota	ok
+Gruppi di batteri	Deinococcota	Deinococcota		Deinococcota	ok
+Gruppi di batteri	Generi:	Genera			ok
+Gruppi di batteri	Bacteroides	Bacteroides	Bacteroides	Bacteroides	ok
+Gruppi di batteri	Chlamydia	Chlamydia	Chlamydia	Chlamydia (bacterium)	ok
+Gruppi di batteri	Mycobacterium	Mycobacterium	Mycobacterium	Mycobacterium	ok
+Gruppi di batteri	Staphylococcus	Staphylococcus	Staphylococcus	Staphylococcus	ok
+Gruppi di batteri	Pseudomonas	Pseudomonas	Pseudomonas	Pseudomonas	ok
+Gruppi di batteri	Lactobacillus	Lactobacillus	Lactobacillus	Lactobacillus	ok
+Gruppi di batteri	Caulobacter	Caulobacter	Caulobacter crescentus	Caulobacter crescentus	ok
+Gruppi di batteri	Specie particolari:	Remarkable species			ok
+Gruppi di batteri	Thermus aquaticus	Thermus aquaticus	Thermus aquaticus	Thermus aquaticus	ok
+Gruppi di batteri	Aliivibrio fischeri	Aliivibrio fischeri	Aliivibrio fischeri	Aliivibrio fischeri	ok
+Gruppi di batteri	Thiomargarita namibiensis	Thiomargarita namibiensis	Thiomargarita namibiensis	Thiomargarita namibiensis	ok
+Gruppi di batteri	Thiomargarita magnifica	Thiomargarita magnifica	Thiomargarita magnifica	Thiomargarita magnifica	ok
+Gruppi di batteri	Batteri magnetotattici	Magnetotactic bacteria	Batteri magnetotattici	Magnetotactic bacteria	ok
+Gruppi di batteri	Bdellovibrio	Bdellovibrio		Bdellovibrio	ok
+Gruppi di batteri	Myxococcus xanthus	Myxococcus xanthus		Myxococcus xanthus	ok
+Gruppi di batteri	Classificare i batteri:	Classifying bacteria			ok
+Gruppi di batteri	Evoluzione dei batteri	Evolution of bacteria		Evolution of bacteria	ok
+Gruppi di batteri	Tassonomia batterica	Bacterial taxonomy		Bacterial taxonomy	ok
+Gruppi di batteri	Ceppo	Strain		Strain (biology)	ok
+Gruppi di batteri	Sierotipo	Serotype	Sierotipo	Serotype	ok
+Gruppi di batteri	Candidatus	Candidatus		Candidatus	ok
+Gruppi di batteri	Candidate phyla radiation	Candidate phyla radiation		Candidate phyla radiation	ok
+Metabolismo dei microbi	Energia dalla chimica:	Energy from chemistry			ok
+Metabolismo dei microbi	Chemiolitotrofi	Lithotrophs		Lithotroph	ok
+Metabolismo dei microbi	Batteri idrogeno-ossidanti	Hydrogen-oxidizing bacteria		Hydrogen-oxidizing bacteria	ok
+Metabolismo dei microbi	Batteri ferro-ossidanti	Iron-oxidizing bacteria	Ferrobatteri	Iron-oxidizing bacteria	ok
+Metabolismo dei microbi	Metanotrofi	Methanotrophs		Methanotroph	ok
+Metabolismo dei microbi	Batteri nitrificanti	Nitrifying bacteria	Batteri nitrificanti e denitrificanti	Nitrifying bacteria	ok
+Metabolismo dei microbi	Respirare senza ossigeno:	Breathing without oxygen			ok
+Metabolismo dei microbi	Batteri solfato-riduttori	Sulfate-reducing bacteria	Batterio solforiduttore	Sulfate-reducing microorganism	ok
+Metabolismo dei microbi	Batteri denitrificanti	Denitrifying bacteria		Denitrifying bacteria	ok
+Metabolismo dei microbi	Batteri esoelettrogeni	Exoelectrogens		Exoelectrogen	ok
+Metabolismo dei microbi	Acetogenesi	Acetogenesis	Acetogenesi	Acetogenesis	ok
+Metabolismo dei microbi	Sintrofia	Syntrophy		Syntrophy	ok
+Metabolismo dei microbi	Energia dalla luce:	Energy from light			ok
+Metabolismo dei microbi	Batteri purpurei	Purple bacteria		Purple bacteria	ok
+Metabolismo dei microbi	Batteri verdi sulfurei	Green sulfur bacteria	Chlorobi	Green sulfur bacteria	ok
+Metabolismo dei microbi	Eliobatteri	Heliobacteria	Heliobacteriaceae	Heliobacteria	ok
+Metabolismo dei microbi	Proteorodopsina	Proteorhodopsin		Proteorhodopsin	ok
+Metabolismo dei microbi	Fissare il carbonio:	Fixing carbon			ok
+Metabolismo dei microbi	Ciclo di Calvin	Calvin cycle	Ciclo di Calvin	Calvin cycle	ok
+Metabolismo dei microbi	Ciclo di Krebs inverso	Reverse Krebs cycle		Reverse Krebs cycle	ok
+Metabolismo dei microbi	Via di Wood-Ljungdahl	Wood–Ljungdahl pathway		Wood–Ljungdahl pathway	ok
+Metabolismo dei microbi	Rapporto con l'ossigeno:	Relationship with oxygen			ok
+Metabolismo dei microbi	Aerobi obbligati	Obligate aerobes		Obligate aerobe	ok
+Metabolismo dei microbi	Anaerobi facoltativi	Facultative anaerobes		Facultative anaerobic organism	ok
+Metabolismo dei microbi	Microaerofili	Microaerophiles		Microaerophile	ok
+Metabolismo dei microbi	Anaerobi obbligati	Obligate anaerobes		Obligate anaerobe	ok
+Classificazione dei virus	Regni ICTV:	ICTV realms			ok
+Classificazione dei virus	Riboviria	Riboviria	Riboviria	Riboviria	ok
+Classificazione dei virus	Duplodnaviria	Duplodnaviria		Duplodnaviria	ok
+Classificazione dei virus	Monodnaviria	Monodnaviria		Floreoviria	ok
+Classificazione dei virus	Varidnaviria	Varidnaviria		Varidnaviria	ok
+Classificazione dei virus	Ribozyviria	Ribozyviria		Ribozyviria	ok
+Classificazione dei virus	Adnaviria	Adnaviria		Adnaviria	ok
+Classificazione dei virus	Gruppi di Baltimore:	Baltimore groups			ok
+Classificazione dei virus	Virus a DNA a doppio filamento	Double-stranded DNA viruses	Virus a DNA	DNA virus	ok
+Classificazione dei virus	Virus a DNA a filamento singolo	Single-stranded DNA viruses	Virus a DNA	DNA virus	ok
+Classificazione dei virus	Virus a RNA a doppio filamento	Double-stranded RNA viruses		Double-stranded RNA viruses	ok
+Classificazione dei virus	Virus a RNA positivo	Positive-strand RNA viruses		Positive-strand RNA virus	ok
+Classificazione dei virus	Virus a RNA negativo	Negative-strand RNA viruses	Negarnaviricota	Negative-strand RNA virus	ok
+Classificazione dei virus	Pararetrovirus	Pararetroviruses	Classificazione di Baltimore	Baltimore classification	ok
+Classificazione dei virus	Famiglie:	Families			ok
+Classificazione dei virus	Paramyxoviridae	Paramyxoviridae	Paramyxoviridae	Paramyxoviridae	ok
+Classificazione dei virus	Rhabdoviridae	Rhabdoviridae	Rhabdoviridae	Rhabdoviridae	ok
+Classificazione dei virus	Reovirales	Reovirales	Reoviridae	Reovirales	ok
+Classificazione dei virus	Papillomaviridae	Papillomaviridae		Papillomaviridae	ok
+Classificazione dei virus	Parvoviridae	Parvoviridae	Parvoviridae	Parvoviridae	ok
+Classificazione dei virus	Caliciviridae	Caliciviridae	Caliciviridae	Caliciviridae	ok
+Classificazione dei virus	Togaviridae	Togaviridae	Togaviridae	Togaviridae	ok
+Classificazione dei virus	Baculoviridae	Baculoviridae	Baculoviridae	Baculoviridae	ok
+Classificazione dei virus	Virus delle piante:	Plant viruses			ok
+Classificazione dei virus	Fitovirus	Plant viruses		Plant virus	ok
+Classificazione dei virus	Geminiviridae	Geminiviridae	Geminiviridae	Geminiviridae	ok
+Classificazione dei virus	Virus del mosaico del cavolfiore	Cauliflower mosaic virus		Cauliflower mosaic virus	ok
+Classificazione dei virus	Virus Y della patata	Potato virus Y		Potato virus Y	ok
+Classificazione dei virus	Virus degli animali:	Animal viruses			ok
+Classificazione dei virus	Virus dell'afta epizootica	Foot-and-mouth disease virus		Foot-and-mouth disease virus	ok
+Classificazione dei virus	Virus della peste suina africana	African swine fever virus	Virus della peste suina africana	African swine fever virus	ok
+Classificazione dei virus	Virus del cimurro	Canine distemper virus	Cimurro	Canine distemper	ok
+Classificazione dei virus	Virus del mixoma	Myxoma virus		Myxoma virus	ok
+Classificazione dei virus	Studiare i virus:	Studying viruses			ok
+Classificazione dei virus	Viroma	Virome		Virome	ok
+Classificazione dei virus	Metagenomica virale	Viral metagenomics		Viral metagenomics	ok
+Classificazione dei virus	Specie virale	Virus species	Classificazione dei virus	Virus classification	ok
+Virus umani	Respiratori:	Respiratory viruses			ok
+Virus umani	Virus dell'influenza A	Influenza A virus	Influenzavirus A	Influenza A virus	ok
+Virus umani	H5N1	Influenza A virus subtype H5N1	H5N1	Influenza A virus subtype H5N1	ok
+Virus umani	Virus dell'influenza B	Influenza B virus	Influenzavirus B	Influenza B virus	ok
+Virus umani	Virus respiratorio sinciziale	Respiratory syncytial virus	Virus respiratorio sinciziale umano	Respiratory syncytial virus	ok
+Virus umani	SARS-CoV-2	SARS-CoV-2	SARS-CoV-2	SARS-CoV-2	ok
+Virus umani	MERS-CoV	MERS-CoV	MERS-CoV	MERS-related coronavirus	ok
+Virus umani	Rhinovirus	Rhinovirus	Rhinovirus	Rhinovirus	ok
+Virus umani	Metapneumovirus umano	Human metapneumovirus	Human metapneumovirus	Human metapneumovirus	ok
+Virus umani	Herpesvirus:	Herpesviruses			ok
+Virus umani	Virus dell'herpes simplex	Herpes simplex virus	Virus dell'herpes simplex	Herpes simplex virus	ok
+Virus umani	Virus della varicella-zoster	Varicella zoster virus	Herpesvirus umano 3	Varicella zoster virus	ok
+Virus umani	Virus di Epstein-Barr	Epstein–Barr virus	Herpesvirus umano 4	Epstein–Barr virus	ok
+Virus umani	Citomegalovirus umano	Human cytomegalovirus	Herpesvirus umano 5	Human cytomegalovirus	ok
+Virus umani	Herpesvirus del sarcoma di Kaposi	Kaposi's sarcoma-associated herpesvirus	Herpesvirus umano 8	Kaposi's sarcoma-associated herpesvirus	ok
+Virus umani	Epatite:	Hepatitis viruses			ok
+Virus umani	Virus dell'epatite C	Hepatitis C virus	Virus dell'epatite C	Hepatitis C virus	ok
+Virus umani	Virus dell'epatite A	Hepatitis A virus	Epatite A	Hepatitis A	ok
+Virus umani	Virus dell'epatite B	Hepatitis B virus	Virus dell'epatite B	Hepatitis B virus	ok
+Virus umani	Virus dell'epatite D	Hepatitis D virus		Hepatitis D virus	ok
+Virus umani	Virus dell'epatite E	Hepatitis E virus	Virus dell'epatite E	Hepatitis E virus	ok
+Virus umani	Portati da zanzare e zecche:	Mosquito- and tick-borne			ok
+Virus umani	Virus dengue	Dengue virus	Dengue virus	Dengue virus	ok
+Virus umani	Virus Zika	Zika virus	Virus Zika	Zika virus	ok
+Virus umani	Virus della febbre gialla	Yellow fever virus		Yellow fever virus	ok
+Virus umani	Virus del Nilo occidentale	West Nile virus	Virus del Nilo occidentale	West Nile virus	ok
+Virus umani	Virus Chikungunya	Chikungunya virus		Chikungunya virus	ok
+Virus umani	Febbri emorragiche e zoonosi:	Haemorrhagic fevers and zoonoses			ok
+Virus umani	Virus Ebola	Ebolavirus	Orthoebolavirus	Ebolavirus	ok
+Virus umani	Virus Marburg	Marburg virus	Marburg (virus)	Marburg virus	ok
+Virus umani	Virus Lassa	Lassa virus	Virus Lassa	Lassa virus	ok
+Virus umani	Hantavirus	Hantaviruses	Orthohantavirus	Hantavirus	ok
+Virus umani	Virus Nipah	Nipah virus	Nipah virus	Nipah virus	ok
+Virus umani	Virus della rabbia	Rabies virus	Virus della rabbia	Rabies virus	ok
+Virus umani	Infanzia e intestino:	Childhood and gut			ok
+Virus umani	Virus del morbillo	Measles virus		Measles virus	ok
+Virus umani	Virus della rosolia	Rubella virus	Rubivirus	Rubella virus	ok
+Virus umani	Poliovirus	Poliovirus	Poliovirus	Poliovirus	ok
+Virus umani	Rotavirus	Rotavirus	Rotavirus	Rotavirus	ok
+Virus umani	Norovirus	Norovirus	Norovirus	Norovirus	ok
+Virus umani	Pelle e tumori:	Skin and tumours			ok
+Virus umani	Papillomavirus umano	Human papillomavirus	Virus del papilloma umano	Human papillomavirus infection	ok
+Virus umani	Virus del vaiolo	Smallpox virus	Vaiolo	Smallpox	ok
+Virus umani	Virus mpox	Monkeypox virus	Orthopoxvirus monkeypox	Monkeypox virus	ok
+Virus umani	Poliomavirus delle cellule di Merkel	Merkel cell polyomavirus		Merkel cell polyomavirus	ok
+Protisti	Amebe e parenti degli animali:	Amoebae and relatives of animals			ok
+Protisti	Amebozoi	Amoebozoa	Amoebozoa	Amoebozoa	ok
+Protisti	Mixogastri	Myxogastria	Myxogastria	Myxogastria	ok
+Protisti	Dictyostelium discoideum	Dictyostelium discoideum	Dictyostelium discoideum	Dictyostelium discoideum	ok
+Protisti	Olozoi	Holozoa	Holozoa	Holozoa	ok
+Protisti	Coanoflagellati	Choanoflagellates	Choanomonada	Choanoflagellate	ok
+Protisti	Ittiosporei	Ichthyosporea	Ichthyosporea	Ichthyosporea	ok
+Protisti	Diaphoretickes:	Diaphoretickes			ok
+Protisti	Diaforetichi	Diaphoretickes	Diaphoretickes	Diaphoretickes	ok
+Protisti	Cercozoi	Cercozoa		Cercozoa	ok
+Protisti	Stramenopili	Stramenopiles	Heterokonta	Stramenopile	ok
+Protisti	Alveolati	Alveolates	Alveolata	Alveolate	ok
+Protisti	Criptisti	Cryptista	Cryptista	Cryptista	ok
+Protisti	Alghe:	Algae			ok
+Protisti	Macroalghe	Seaweeds		Seaweed	ok
+Protisti	Glaucofite	Glaucophytes	Glaucophyta	Glaucophyte	ok
+Protisti	Porphyra	Porphyra	Porphyra (botanica)	Porphyra	ok
+Protisti	Desmidiali	Desmids		Desmidiales	ok
+Protisti	Aptofite	Haptophytes		Haptophyte	ok
+Protisti	Alghe dorate	Golden algae	Chrysophyceae	Golden algae	ok
+Protisti	Alghe giallo-verdi	Yellow-green algae		Yellow-green algae	ok
+Protisti	Flagellati e parassiti:	Flagellates and parasites			ok
+Protisti	Cinetoplastidi	Kinetoplastids	Kinetoplastea	Kinetoplastid	ok
+Protisti	Trypanosoma cruzi	Trypanosoma cruzi	Trypanosoma cruzi	Trypanosoma cruzi	ok
+Protisti	Giardia lamblia	Giardia duodenalis	Giardia lamblia	Giardia duodenalis	ok
+Protisti	Cryptosporidium	Cryptosporidium	Cryptosporidium	Cryptosporidium	ok
+Protisti	Diplomonadi	Diplomonads	Diplomonadida	Diplomonad	ok
+Protisti	Cinetoplasto	Kinetoplast	Cinetoplasto	Kinetoplast	ok
+Protisti	Gruppi discussi:	Disputed groups			ok
+Protisti	Biconti	Bikonts	Bikonta	Bikont	ok
+Protisti	Cromalveolati	Chromalveolata	Chromalveolata	Chromalveolata	ok
+Protisti	Parakaryon	Parakaryon		Parakaryon	ok
+Protisti	Uniconti	Unikonts	Amorphea	Amorphea	ok
+Protisti	Hemimastigophora	Hemimastigophora	Hemimastigophora	Hemimastigophora	ok
+Studio del microbioma	Concetti:	Concepts			ok
+Studio del microbioma	Microbioma umano	Human microbiome	Microbiota umano	Human microbiome	ok
+Studio del microbioma	Olobionte	Holobiont		Holobiont	ok
+Studio del microbioma	Micobioma	Mycobiome		Mycobiome	ok
+Studio del microbioma	Commensalismo	Commensalism	Commensalismo	Commensalism	ok
+Studio del microbioma	Ecologia microbica	Microbial ecology	Ecologia microbica	Microbial ecology	ok
+Studio del microbioma	Leggere le comunità:	Reading communities			ok
+Studio del microbioma	Gene 16S	16S ribosomal RNA	RNA ribosomale 16S	16S ribosomal RNA	ok
+Studio del microbioma	Metagenomica	Metagenomics	Metagenomica	Metagenomics	ok
+Studio del microbioma	Metatrascrittomica	Metatranscriptomics		Metatranscriptomics	ok
+Studio del microbioma	Metaproteomica	Metaproteomics		Metaproteomics	ok
+Studio del microbioma	Culturomica	Culturomics		Culturomics (microbiology)	ok
+Studio del microbioma	Unità tassonomica operativa	Operational taxonomic unit		Operational taxonomic unit	ok
+Studio del microbioma	Misurare la diversità:	Measuring diversity			ok
+Studio del microbioma	Diversità alfa	Alpha diversity		Alpha diversity	ok
+Studio del microbioma	Diversità beta	Beta diversity		Beta diversity	ok
+Studio del microbioma	Indice di Shannon	Shannon index	Indice di diversità	Diversity index	ok
+Studio del microbioma	UniFrac	UniFrac		UniFrac	ok
+Studio del microbioma	Altri microbiomi:	Other microbiomes			ok
+Studio del microbioma	Microbioma delle piante	Plant microbiome		Plant microbiome	ok
+Studio del microbioma	Microbioma delle radici	Root microbiome		Root microbiome	ok
+Studio del microbioma	Microbi degli edifici	Microbiomes of the built environment		Microbiomes of the built environment	ok
+Studio del microbioma	Earth Microbiome Project	Earth Microbiome Project	Microbioma	Microbiome	ok
+Microbi marini	Abitanti:	Inhabitants			ok
+Microbi marini	Pelagibacter ubique	Pelagibacter ubique		Pelagibacterales	ok
+Microbi marini	Batterioplancton	Bacterioplankton	Bacterioplancton	Bacterioplankton	ok
+Microbi marini	Picoplancton	Picoplankton	Picoplancton	Picoplankton	ok
+Microbi marini	Procarioti marini	Marine prokaryotes		Marine prokaryotes	ok
+Microbi marini	Virus marini	Marine viruses		Marine viruses	ok
+Microbi marini	Funghi marini	Marine fungi		Marine fungi	ok
+Microbi marini	Processi:	Processes			ok
+Microbi marini	Ciclo microbico	Microbial loop		Microbial loop	ok
+Microbi marini	Shunt virale	Viral shunt		Viral shunt	ok
+Microbi marini	Cicli biogeochimici marini	Marine biogeochemical cycles		Marine biogeochemical cycles	ok
+Microbi marini	Ossidazione anaerobica del metano	Anaerobic oxidation of methane		Anaerobic oxidation of methane	ok
+Microbi marini	Ambienti e spedizioni:	Environments and expeditions			ok
+Microbi marini	Biosfera profonda	Deep biosphere		Deep biosphere	ok
+Microbi marini	Infiltrazioni fredde	Cold seeps	Infiltrazione fredda	Cold seep	ok
+Microbi marini	Mare di latte	Milky seas effect		Milky seas effect	ok
+Identificazione dei microbi	Prove biochimiche:	Biochemical tests			ok
+Identificazione dei microbi	Prova della catalasi	Catalase test	Catalasi	Catalase	ok
+Identificazione dei microbi	Prova dell'ossidasi	Oxidase test	Prova dell'ossidasi	Oxidase test	ok
+Identificazione dei microbi	Prova della coagulasi	Coagulase test		Coagulase	ok
+Identificazione dei microbi	Test rapido dell'ureasi	Rapid urease test		Rapid urease test	ok
+Identificazione dei microbi	Prova dell'indolo	Indole test		Indole test	ok
+Identificazione dei microbi	Prove sierologiche:	Serological tests			ok
+Identificazione dei microbi	Sierologia	Serology	Sierologia	Serology	ok
+Identificazione dei microbi	ELISA	ELISA	ELISA (biochimica)	ELISA	ok
+Identificazione dei microbi	Agglutinazione	Agglutination	Agglutinazione (biologia)	Agglutination (biology)	ok
+Identificazione dei microbi	Emoagglutinazione	Hemagglutination	Emoagglutinazione	Hemagglutination	ok
+Identificazione dei microbi	Test rapido antigenico	Rapid antigen test		Rapid antigen test	ok
+Identificazione dei microbi	Prove genetiche:	Genetic tests			ok
+Identificazione dei microbi	Tipizzazione MLST	Multilocus sequence typing	MLST	Multilocus sequence typing	ok
+Identificazione dei microbi	Sequenziamento dell'intero genoma	Whole genome sequencing		Whole genome sequencing	ok
+Identificazione dei microbi	PCR in tempo reale	Real-time PCR	Real time PCR	Real-time polymerase chain reaction	ok
+Identificazione dei microbi	Prove sui virus:	Virus tests			ok
+Identificazione dei microbi	Coltura virale	Viral culture		Viral culture	ok
+Identificazione dei microbi	Saggio delle placche	Plaque assay		Viral plaque	ok
+Identificazione dei microbi	Quantificazione dei virus	Virus quantification	Titolazione virale	Virus quantification	ok
+Identificazione dei microbi	Sicurezza:	Safety			ok
+Identificazione dei microbi	Livelli di biosicurezza	Biosafety levels	Livello di biosicurezza	Biosafety level	ok
+Identificazione dei microbi	Cappa biologica	Biosafety cabinet		Biosafety cabinet	ok
+Identificazione dei microbi	Tecnica asettica	Aseptic technique	Asepsi	Asepsis	ok
+Identificazione dei microbi	Infezioni di laboratorio	Laboratory-acquired infections		Laboratory-acquired infection	ok
+Specie di funghi e licheni	Corpi fruttiferi:	Fruiting bodies			ok
+Specie di funghi e licheni	Fungo epigeo	Mushroom	Fungo epigeo	Mushroom	ok
+Specie di funghi e licheni	Cappello	Cap	Cappello (micologia)	Pileus (mycology)	ok
+Specie di funghi e licheni	Lamelle	Gills	Lamella (micologia)	Lamella (mycology)	ok
+Specie di funghi e licheni	Volva	Volva	Volva (micologia)	Volva (mycology)	ok
+Specie di funghi e licheni	Anello	Ring	Anello (micologia)	Annulus (mycology)	ok
+Specie di funghi e licheni	Vescia	Puffball		Puffball	ok
+Specie di funghi e licheni	Fungo a mensola	Bracket fungus		Bracket fungus	ok
+Specie di funghi e licheni	Cerchio delle streghe	Fairy ring	Cerchio delle streghe	Fairy ring	ok
+Specie di funghi e licheni	Classificazione:	Classification			ok
+Specie di funghi e licheni	Evoluzione dei funghi	Evolution of fungi		Evolution of fungi	ok
+Specie di funghi e licheni	Zigomiceti	Zygomycota	Zygomycota	Zygomycota	ok
+Specie di funghi e licheni	Mucoromicotini	Mucoromycotina		Mucoromycotina	ok
+Specie di funghi e licheni	Blastocladiomiceti	Blastocladiomycota	Blastocladiales	Blastocladiomycota	ok
+Specie di funghi e licheni	Neocallimastigomiceti	Neocallimastigomycota		Neocallimastigomycota	ok
+Specie di funghi e licheni	Aphelida	Aphelida		Aphelida	ok
+Specie di funghi e licheni	Deuteromiceti	Deuteromycetes	Deuteromycotina	Fungi imperfecti	ok
+Specie di funghi e licheni	Funghi dimorfi	Dimorphic fungi		Dimorphic fungus	ok
+Specie di funghi e licheni	Funghi commestibili:	Edible fungi			ok
+Specie di funghi e licheni	Porcino	Penny bun	Boletus edulis	Boletus edulis	ok
+Specie di funghi e licheni	Agaricus	Agaricus	Agaricus	Agaricus	ok
+Specie di funghi e licheni	Finferlo	Chanterelle	Cantharellus cibarius	Cantharellus cibarius	ok
+Specie di funghi e licheni	Spugnola	Common morel	Morchella esculenta	Morchella esculenta	ok
+Specie di funghi e licheni	Pleurotus	Pleurotus	Pleurotus	Pleurotus	ok
+Specie di funghi e licheni	Shimeji	Shimeji		Shimeji	ok
+Specie di funghi e licheni	Shiitake	Shiitake	Lentinula edodes	Shiitake	ok
+Specie di funghi e licheni	Tuber	Truffles	Tuber (micologia)	Tuber (fungus)	ok
+Specie di funghi e licheni	Funghi velenosi:	Poisonous fungi			ok
+Specie di funghi e licheni	Amanita falloide	Death cap	Amanita phalloides	Amanita phalloides	ok
+Specie di funghi e licheni	Ovolo malefico	Fly agaric	Amanita muscaria	Amanita muscaria	ok
+Specie di funghi e licheni	Falsa spugnola	False morel	Gyromitra esculenta	Gyromitra esculenta	ok
+Specie di funghi e licheni	Galerina marginata	Galerina marginata	Galerina marginata	Galerina marginata	ok
+Specie di funghi e licheni	Cortinarius orellanus	Cortinarius orellanus	Cortinarius orellanus	Cortinarius orellanus	ok
+Specie di funghi e licheni	Funghi medicinali e parassiti:	Medicinal and parasitic fungi			ok
+Specie di funghi e licheni	Cordyceps	Cordyceps	Cordyceps	Cordyceps	ok
+Specie di funghi e licheni	Ophiocordyceps sinensis	Caterpillar fungus		Ophiocordyceps sinensis	ok
+Specie di funghi e licheni	Ophiocordyceps unilateralis	Zombie-ant fungus	Ophiocordyceps unilateralis	Ophiocordyceps unilateralis	ok
+Specie di funghi e licheni	Psilocybe	Psilocybe	Psilocybe	Psilocybe	ok
+Specie di funghi e licheni	Chiodino	Honey fungus	Armillaria mellea	Armillaria mellea	ok
+Specie di funghi e licheni	Chaga	Inonotus obliquus		Inonotus obliquus	ok
+Specie di funghi e licheni	Licheni:	Lichens			ok
+Specie di funghi e licheni	Lecanorali	Lecanorales	Lecanorales	Lecanorales	ok
+Specie di funghi e licheni	Parmeliacee	Parmeliaceae	Parmeliaceae	Parmeliaceae	ok
+Specie di funghi e licheni	Muschio quercino	Oakmoss	Evernia prunastri	Oakmoss	ok
+Specie di funghi e licheni	Parmotrema perlatum	Black stone flower		Parmotrema perlatum	ok
+Specie di funghi e licheni	Pseudevernia furfuracea	Tree moss		Pseudevernia furfuracea	ok
+Specie di funghi e licheni	Usnea	Usnea	Usnea	Usnea	ok
+Specie di funghi e licheni	Lichene polmonario	Lungwort lichen		Lobaria pulmonaria	ok
+Specie di funghi e licheni	Lichene delle renne	Reindeer lichen	Cladonia rangiferina	Cladonia rangiferina	ok

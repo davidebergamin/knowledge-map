@@ -15,12 +15,15 @@
 	Volt	Volt	Volt	Volt	ok
 	Hertz	Hertz	Hertz	Hertz	ok
 	Becquerel	Becquerel	Becquerel	Becquerel	ok
+	Ohm	Ohm	Ohm	Ohm	ok
+	Tesla	Tesla	Tesla (unità di misura)	Tesla (unit)	ok
 	Sistemi di misura:	Measurement systems			ok
 	Sistema internazionale	International System of Units	Sistema internazionale di unità di misura	International System of Units	ok
 	Sistema imperiale	Imperial system	Sistema imperiale britannico	Imperial units	ok
 	Sistema CGS	CGS system	Sistema CGS	Centimetre–gram–second system of units	ok
 	Unità naturali	Natural units	Unità naturali	Natural units	ok
 	Misure antiche	Ancient measures		History of measurement	ok
+	Misure tradizionali del mondo	Traditional measures of the world		History of measurement	ok
 	Grandezze:	Quantities			ok
 	Lunghezza	Length	Lunghezza	Length	ok
 	Massa	Mass	Massa (fisica)	Mass	ok
@@ -29,6 +32,7 @@
 	Angolo	Angle	Angolo	Angle	ok
 	Energia	Energy	Energia	Energy	ok
 	Analisi dimensionale	Dimensional analysis	Analisi dimensionale	Dimensional analysis	ok
+	Quantità di informazione	Amount of information	Unità di informazione	Units of information	ok
 	Orologi:	Clocks			ok
 	Meridiana	Sundial	Meridiana	Sundial	ok
 	Clessidra	Hourglass	Clessidra	Hourglass	ok
@@ -44,6 +48,8 @@
 	Calendario cinese	Chinese calendar	Calendario cinese	Chinese calendar	ok
 	Calendario maya	Maya calendar	Calendario maya	Maya calendar	ok
 	Anno bisestile	Leap year	Anno bisestile	Leap year	ok
+	Calendari del mondo	Calendars of the world		List of calendars	ok
+	Mesi e settimana	Months and week	Mese	Month	ok
 	Ora nel mondo:	World time			ok
 	Fusi orari	Time zones	Fuso orario	Time zone	ok
 	Tempo coordinato universale	Coordinated Universal Time	Tempo coordinato universale	Coordinated Universal Time	ok
@@ -57,7 +63,7 @@
 	Cronometro	Stopwatch		Stopwatch	ok
 	Spettrometro	Spectrometer	Spettrometro	Spectrometer	ok
 Metro	Definizioni:	Definitions			ok
-Metro	Decimilionesima parte del quarto di meridiano	Meridian-based definition		History of the metre	ok
+Metro	Frazione del meridiano terrestre	Fraction of the Earth's meridian		History of the metre	ok
 Metro	Metro campione	Prototype metre bar		History of the metre	ok
 Metro	Lunghezza d'onda del kripton	Krypton wavelength	Kripton	Krypton	ok
 Metro	Velocità della luce	Speed of light	Velocità della luce	Speed of light	ok
@@ -96,6 +102,8 @@ Secondo	Definizioni:	Definitions			ok
 Secondo	Frazione del giorno solare	Fraction of the solar day	Tempo solare	Solar time	ok
 Secondo	Secondo delle effemeridi	Ephemeris second	Tempo effemeride	Ephemeris time	ok
 Secondo	Transizione del cesio-133	Caesium-133 transition		Caesium standard	ok
+Secondo	Orologi ottici	Optical clocks	Orologio atomico	Atomic clock	ok
+Secondo	Nuova definizione	New definition	Secondo	Second	ok
 Secondo	Parti:	Parts			ok
 Secondo	Millisecondo	Millisecond	Millisecondo	Millisecond	ok
 Secondo	Microsecondo	Microsecond	Microsecondo	Microsecond	ok
@@ -106,14 +114,15 @@ Secondo	Origine:	Origin			ok
 Secondo	Sistema sessagesimale	Sexagesimal system	Sistema numerico sessagesimale	Sexagesimal	ok
 Secondo	Minuti primi	Prime minutes	Minuto	Minute	ok
 Secondo	Minuti secondi	Second minutes	Secondo	Second	ok
-Secondo	Futuro:	Future			ok
-Secondo	Orologi ottici	Optical clocks	Orologio atomico	Atomic clock	ok
-Secondo	Nuova definizione	New definition	Secondo	Second	ok
 Secondo	Multipli:	Multiples			ok
 Secondo	Ora	Hour	Ora	Hour	ok
 Secondo	Decennio	Decade	Decennio	Decade	ok
 Secondo	Millennio	Millennium	Millennio	Millennium	ok
 Secondo	Eone	Aeon	Eone (cosmologia)	Aeon	ok
+Secondo	Momento	Moment	Momento (unità di misura)	Moment (unit)	ok
+Secondo	Giorno	Day	Giorno	Day	ok
+Secondo	Anno	Year	Anno	Year	ok
+Secondo	Secolo	Century	Secolo	Century	ok
 Ampere	Definizioni:	Definitions			ok
 Ampere	Forza tra due fili	Force between two wires		Ampère's force law	ok
 Ampere	Carica elementare	Elementary charge	Carica elementare	Elementary charge	ok
@@ -175,13 +184,13 @@ Mole	Volume molare	Molar volume	Volume molare	Molar volume	ok
 Mole	Concentrazione	Concentration	Concentrazione (chimica)	Concentration	ok
 Mole	Katal	Katal	Katal	Katal	ok
 Mole	Unità enzimatica	Enzyme unit	Unità enzimatica	Enzyme unit	ok
-Mole	Curiosità:	Curiosities			ok
-Mole	Giorno della mole	Mole Day	Giorno della mole	Mole Day	ok
+Mole	Il numero:	The number			ok
+Mole	Numero di Loschmidt	Loschmidt constant	Costante di Loschmidt	Loschmidt constant	ok
 Mole	Quanto è grande il numero	How big the number is	Grandi numeri	Large numbers	ok
-Newton	Definizione:	Definition			ok
+Mole	Giorno della mole	Mole Day	Giorno della mole	Mole Day	ok
+Newton	Definizione e altre unità:	Definition and other units			ok
 Newton	Massa per accelerazione	Mass times acceleration	Principi della dinamica	Newton's laws of motion	ok
-Newton	Chilogrammo per metro al secondo quadrato	Kilogram metre per second squared	Metro al secondo quadrato	Metre per second squared	ok
-Newton	Altre unità:	Other units			ok
+Newton	Chilogrammo metro al secondo quadrato	Kilogram metre per second squared	Newton (unità di misura)	Newton (unit)	ok
 Newton	Chilogrammo-forza	Kilogram-force	Chilogrammo forza	Kilogram-force	ok
 Newton	Dina	Dyne	Dyne	Dyne	ok
 Newton	Libbra-forza	Pound-force	Libbra forza	Pound (force)	ok
@@ -195,10 +204,9 @@ Newton	Esempi:	Examples			ok
 Newton	Peso di una mela	Weight of an apple	Forza peso	Weight	ok
 Newton	Spinta di un razzo	Rocket thrust	Spinta	Thrust	ok
 Newton	Forza di presa	Grip strength		Grip strength	ok
-Joule	Definizione:	Definition			ok
+Joule	Definizione e altre unità:	Definition and other units			ok
 Joule	Newton per metro	Newton metre	Newton metro	Newton-metre	ok
 Joule	Watt per secondo	Watt second	Joule	Joule	ok
-Joule	Altre unità:	Other units			ok
 Joule	Caloria	Calorie	Caloria	Calorie	ok
 Joule	Chilowattora	Kilowatt-hour		Kilowatt-hour	ok
 Joule	Elettronvolt	Electronvolt	Elettronvolt	Electronvolt	ok
@@ -214,10 +222,9 @@ Joule	Energia di un pasto	Energy in a meal		Food energy	ok
 Joule	Benzina	Gasoline	Benzina	Gasoline	ok
 Joule	Fulmine	Lightning	Fulmine	Lightning	ok
 Joule	Bomba atomica	Atomic bomb	Bomba atomica	Atomic bomb	ok
-Watt	Definizione:	Definition			ok
+Watt	Definizione e altre unità:	Definition and other units			ok
 Watt	Joule al secondo	Joule per second	Watt	Watt	ok
 Watt	Volt per ampere	Volt-ampere	Voltampere	Volt-ampere	ok
-Watt	Altre unità:	Other units			ok
 Watt	Cavallo vapore	Horsepower	Cavallo vapore	Horsepower	ok
 Watt	Chilowatt	Kilowatt	Chilowatt	Kilowatt	ok
 Watt	Megawatt	Megawatt	Watt	Watt	ok
@@ -232,9 +239,8 @@ Watt	Lampadina a LED	LED bulb	Lampada a LED	LED lamp	ok
 Watt	Ciclista	Cyclist		Cycling power meter	ok
 Watt	Centrale elettrica	Power station	Centrale elettrica	Power station	ok
 Watt	Sole	Sun	Sole	Sun	ok
-Pascal	Definizione:	Definition			ok
+Pascal	Definizione e altre unità:	Definition and other units			ok
 Pascal	Newton per metro quadrato	Newton per square metre	Pascal (unità di misura)	Pascal (unit)	ok
-Pascal	Altre unità:	Other units			ok
 Pascal	Bar	Bar	Bar (unità di misura)	Bar (unit)	ok
 Pascal	Atmosfera	Atmosphere	Atmosfera	Atmosphere	ok
 Pascal	Millimetro di mercurio	Millimetre of mercury		Millimetre of mercury	ok
@@ -253,6 +259,7 @@ Pascal	Fondo dell'oceano	Ocean floor	Fondale marino	Seabed	ok
 Volt	Definizione:	Definition			ok
 Volt	Joule per coulomb	Joule per coulomb	Volt	Volt	ok
 Volt	Differenza di potenziale	Potential difference	Tensione elettrica	Voltage	ok
+Volt	Forza elettromotrice	Electromotive force	Forza elettromotrice	Electromotive force	ok
 Volt	Misurare:	Measuring			ok
 Volt	Voltmetro	Voltmeter	Voltmetro	Voltmeter	ok
 Volt	Oscilloscopio	Oscilloscope	Oscilloscopio	Oscilloscope	ok
@@ -285,10 +292,9 @@ Hertz	La a 440	A440		A440 (pitch standard)	ok
 Hertz	Radio FM	FM radio		FM broadcasting	ok
 Hertz	Processore	Processor	Processore	Processor (computing)	ok
 Hertz	Luce visibile	Visible light	Spettro visibile	Visible spectrum	ok
-Becquerel	Definizione:	Definition			ok
+Becquerel	Definizione e unità legate:	Definition and related units			ok
 Becquerel	Decadimenti al secondo	Decays per second	Becquerel	Becquerel	ok
 Becquerel	Attività di una sorgente	Activity of a source	Decadimento radioattivo	Radioactive decay	ok
-Becquerel	Unità legate:	Related units			ok
 Becquerel	Curie	Curie	Curie (unità di misura)	Curie (unit)	ok
 Becquerel	Gray	Gray	Gray (unità di misura)	Gray (unit)	ok
 Becquerel	Sievert	Sievert	Sievert	Sievert	ok
@@ -304,6 +310,33 @@ Becquerel	Banana	Banana	Banana	Banana	ok
 Becquerel	Radon	Radon	Radon	Radon	ok
 Becquerel	Radiografia	Radiography	Radiografia	Radiography	ok
 Becquerel	Corpo umano	Human body	Corpo umano	Human body	ok
+Ohm	Grandezze legate:	Related quantities			ok
+Ohm	Resistenza elettrica	Electrical resistance		Electrical resistance and conductance	ok
+Ohm	Resistività	Resistivity		Electrical resistivity and conductivity	ok
+Ohm	Impedenza	Impedance	Impedenza	Electrical impedance	ok
+Ohm	Altre unità elettriche:	Other electrical units			ok
+Ohm	Siemens	Siemens	Siemens (unità di misura)	Siemens (unit)	ok
+Ohm	Farad	Farad	Farad	Farad	ok
+Ohm	Henry	Henry	Henry (unità di misura)	Henry (unit)	ok
+Ohm	Misurare:	Measuring			ok
+Ohm	Ohmmetro	Ohmmeter	Ohmmetro	Ohmmeter	ok
+Ohm	Ponte di Wheatstone	Wheatstone bridge	Ponte di Wheatstone	Wheatstone bridge	ok
+Ohm	Effetto Hall quantistico	Quantum Hall effect	Effetto Hall quantistico	Quantum Hall effect	ok
+Tesla	Grandezze e unità legate:	Related quantities and units			ok
+Tesla	Campo magnetico	Magnetic field	Campo magnetico	Magnetic field	ok
+Tesla	Flusso magnetico	Magnetic flux	Flusso magnetico	Magnetic flux	ok
+Tesla	Weber	Weber	Weber (unità di misura)	Weber (unit)	ok
+Tesla	Gauss	Gauss	Gauss (unità di misura)	Gauss (unit)	ok
+Tesla	Maxwell	Maxwell	Maxwell (unità di misura)	Maxwell (unit)	ok
+Tesla	Misurare:	Measuring			ok
+Tesla	Magnetometro	Magnetometer	Magnetometro	Magnetometer	ok
+Tesla	Sensore a effetto Hall	Hall effect sensor		Hall-effect sensor	ok
+Tesla	SQUID	SQUID	SQUID	SQUID	ok
+Tesla	Esempi:	Examples			ok
+Tesla	Campo magnetico terrestre	Earth's magnetic field	Campo geomagnetico	Earth's magnetic field	ok
+Tesla	Magnete al neodimio	Neodymium magnet	Magnete al neodimio	Neodymium magnet	ok
+Tesla	Risonanza magnetica	Magnetic resonance imaging	Imaging a risonanza magnetica	Magnetic resonance imaging	ok
+Tesla	Magnetar	Magnetar	Magnetar	Magnetar	ok
 Sistema internazionale	Unità di base:	Base units			ok
 Sistema internazionale	Metro	Metre	Metro	Metre	ok
 Sistema internazionale	Chilogrammo	Kilogram	Chilogrammo	Kilogram	ok
@@ -319,22 +352,35 @@ Sistema internazionale	Giga	Giga	Giga (prefisso)	Giga-	ok
 Sistema internazionale	Milli	Milli	Milli (prefisso)	Milli-	ok
 Sistema internazionale	Micro	Micro	Micro (prefisso)	Micro-	ok
 Sistema internazionale	Nano	Nano	Nano (prefisso)	Nano-	ok
+Sistema internazionale	Tera	Tera	Tera (prefisso)	Tera-	ok
+Sistema internazionale	Pico	Pico	Pico (prefisso)	Pico-	ok
 Sistema internazionale	Costanti che definiscono:	Defining constants			ok
 Sistema internazionale	Velocità della luce	Speed of light	Velocità della luce	Speed of light	ok
 Sistema internazionale	Costante di Planck	Planck constant	Costante di Planck	Planck constant	ok
 Sistema internazionale	Carica elementare	Elementary charge	Carica elementare	Elementary charge	ok
 Sistema internazionale	Costante di Boltzmann	Boltzmann constant	Costante di Boltzmann	Boltzmann constant	ok
 Sistema internazionale	Numero di Avogadro	Avogadro's number	Numero di Avogadro	Avogadro's number	ok
+Sistema internazionale	Frequenza del cesio	Caesium frequency		Caesium standard	ok
+Sistema internazionale	Efficacia luminosa	Luminous efficacy	Efficienza luminosa	Luminous efficacy	ok
 Sistema internazionale	Chi lo gestisce:	Who manages it			ok
-Sistema internazionale	Ufficio internazionale dei pesi e delle misure	Bureau of Weights and Measures	Bureau international des poids et mesures	International Bureau of Weights and Measures	ok
+Sistema internazionale	Ufficio dei pesi e delle misure	International Bureau of Weights and Measures	Bureau international des poids et mesures	International Bureau of Weights and Measures	ok
 Sistema internazionale	Conferenza generale	General Conference	Conférence générale des poids et mesures	General Conference on Weights and Measures	ok
 Sistema internazionale	Istituti metrologici nazionali	National metrology institutes	Metrologia	Metrology	ok
+Sistema internazionale	Metrologia legale	Legal metrology	Organizzazione internazionale di metrologia legale	International Organization of Legal Metrology	ok
+Sistema internazionale	INRIM	INRIM	Istituto nazionale di ricerca metrologica		ok
+Sistema internazionale	NIST	NIST	National Institute of Standards and Technology	National Institute of Standards and Technology	ok
 Sistema internazionale	Storia:	History			ok
 Sistema internazionale	Sistema metrico decimale	Decimal metric system		Metric system	ok
 Sistema internazionale	Convenzione del Metro	Metre Convention	Convention du Mètre	Metre Convention	ok
 Sistema internazionale	Nascita del SI nel 1960	Birth of the SI in 1960	Sistema internazionale di unità di misura	International System of Units	ok
 Sistema internazionale	Ridefinizione del 2019	2019 redefinition		2019 revision of the SI	ok
 Sistema internazionale	Sistema MKS	MKS system		MKS units	ok
+Sistema internazionale	Struttura:	Structure			ok
+Sistema internazionale	Unità fondamentali	SI base unit	Unità fondamentali del sistema internazionale	SI base unit	ok
+Sistema internazionale	Unità derivate	Derived units		SI derived unit	ok
+Sistema internazionale	Prefissi del SI	SI prefixes	Prefissi del Sistema internazionale di unità di misura	Metric prefix	ok
+Sistema internazionale	Coerenza delle unità	Coherence		Coherence (units of measurement)	ok
+Sistema internazionale	Unità non SI accettate	Accepted non-SI units		Non-SI units mentioned in the SI	ok
 Sistema imperiale	Lunghezza:	Length			ok
 Sistema imperiale	Pollice	Inch	Pollice (unità di misura)	Inch	ok
 Sistema imperiale	Piede	Foot	Piede (unità di misura)	Foot (unit)	ok
@@ -342,6 +388,8 @@ Sistema imperiale	Iarda	Yard	Iarda	Yard	ok
 Sistema imperiale	Miglio	Mile	Miglio (unità di misura)	Mile	ok
 Sistema imperiale	Braccio marino	Fathom		Fathom	ok
 Sistema imperiale	Furlong	Furlong	Furlong	Furlong	ok
+Sistema imperiale	Mano	Hand	Mano (unità di misura)	Hand (unit)	ok
+Sistema imperiale	Catena	Chain	Catena (unità di misura)	Chain (unit)	ok
 Sistema imperiale	Peso:	Weight			ok
 Sistema imperiale	Oncia	Ounce	Oncia (unità di misura)	Ounce	ok
 Sistema imperiale	Libbra	Pound	Libbra	Pound (mass)	ok
@@ -371,6 +419,18 @@ Sistema imperiale	Sistema piede-libbra-secondo	Foot–pound–second system		Foo
 Sistema imperiale	Errori famosi:	Famous mistakes			ok
 Sistema imperiale	Mars Climate Orbiter	Mars Climate Orbiter	Mars Climate Orbiter	Mars Climate Orbiter	ok
 Sistema imperiale	Volo Air Canada 143	Gimli Glider	Volo Air Canada 143	Gimli Glider	ok
+Sistema imperiale	Volo Korean Air Cargo 6316	Korean Air Cargo Flight 6316	Volo Korean Air Cargo 6316	Korean Air Cargo Flight 6316	ok
+Sistema imperiale	Altre unità di peso:	Other units of weight			ok
+Sistema imperiale	Tonnellata lunga	Long ton		Long ton	ok
+Sistema imperiale	Ton	Ton	Ton (unità di misura)	Ton	ok
+Sistema imperiale	Slug	Slug	Slug (unità di misura)	Slug (unit)	ok
+Sistema imperiale	Pennyweight	Pennyweight		Pennyweight	ok
+Sistema imperiale	Dramma	Dram	Dramma (unità di misura)	Dram (unit)	ok
+Sistema imperiale	Storia e varianti:	History and variants			ok
+Sistema imperiale	Unità di misura inglesi	English units of measurement		English units of measurement	ok
+Sistema imperiale	Misure di Winchester	Winchester measure		Winchester measure	ok
+Sistema imperiale	Sistema degli speziali	Apothecaries' system		Apothecaries' system	ok
+Sistema imperiale	Misure imperiali e statunitensi	Imperial and US customary measures		Imperial and US customary measurement systems	ok
 Sistema CGS	Unità di base:	Base units			ok
 Sistema CGS	Centimetro	Centimetre	Centimetro	Centimetre	ok
 Sistema CGS	Grammo	Gram	Grammo	Gram	ok
@@ -389,6 +449,7 @@ Sistema CGS	Unità di Heaviside-Lorentz	Heaviside–Lorentz units		Heaviside–L
 Sistema CGS	Dove resta:	Where it survives			ok
 Sistema CGS	Astrofisica	Astrophysics	Astrofisica	Astrophysics	ok
 Sistema CGS	Fisica teorica	Theoretical physics	Fisica teorica	Theoretical physics	ok
+Sistema CGS	Gravimetria	Gravimetry	Gravimetria	Gravimetry	ok
 Unità naturali	Unità di Planck:	Planck units			ok
 Unità naturali	Lunghezza di Planck	Planck length	Lunghezza di Planck	Planck length	ok
 Unità naturali	Tempo di Planck	Planck time	Tempo di Planck	Planck time	ok
@@ -435,13 +496,46 @@ Misure antiche	Standard antichi:	Ancient standards			ok
 Misure antiche	Cubito reale	Royal cubit	Cubito	Cubit	ok
 Misure antiche	Pesi di Harappa	Harappan weights	Civiltà della valle dell'Indo	Indus Valley Civilisation	ok
 Misure antiche	Unificazione di Qin	Qin unification	Guerre di unificazione dello stato di Qin	Qin's wars of unification	ok
-Misure antiche	Asia orientale:	East Asia			ok
-Misure antiche	Chi	Chi		Chi (unit)	ok
-Misure antiche	Cun	Cun	Cun (unità di misura)	Cun (unit)	ok
-Misure antiche	Shaku	Shaku	Shaku	Shaku (unit of length)	ok
-Misure antiche	Ken	Ken	Ken (unità di misura)	Ken (unit)	ok
-Misure antiche	Jin	Jin	Jin (unità di misura)	Jin (mass)	ok
-Misure antiche	Picul	Picul	Picul	Picul	ok
+Misure antiche	Bibbia e Talmud:	Bible and Talmud			ok
+Misure antiche	Misure bibliche e talmudiche	Biblical and Talmudic units of measurement		Biblical and Talmudic units of measurement	ok
+Misure antiche	Miglio biblico	Biblical mile		Biblical mile	ok
+Misure antiche	Omer	Omer		Omer (unit)	ok
+Misure antiche	Cammino di un sabato	Sabbath limit		Biblical mile	ok
+Misure tradizionali del mondo	Cina:	China			ok
+Misure tradizionali del mondo	Unità di misura cinesi	Chinese units of measurement	Unità di misura cinesi	Chinese units of measurement	ok
+Misure tradizionali del mondo	Chi	Chi		Chi (unit)	ok
+Misure tradizionali del mondo	Cun	Cun	Cun (unità di misura)	Cun (unit)	ok
+Misure tradizionali del mondo	Jin	Jin	Jin (unità di misura)	Jin (mass)	ok
+Misure tradizionali del mondo	Mu	Mu		Mu (land)	ok
+Misure tradizionali del mondo	Ge	Ge		Ge (unit)	ok
+Misure tradizionali del mondo	Tael	Tael	Tael	Liang (mass)	ok
+Misure tradizionali del mondo	Giappone e Corea:	Japan and Korea			ok
+Misure tradizionali del mondo	Unità di misura giapponesi	Japanese units of measurement	Unità di misura giapponesi	Japanese units of measurement	ok
+Misure tradizionali del mondo	Shaku	Shaku	Shaku	Shaku (unit of length)	ok
+Misure tradizionali del mondo	Ken	Ken	Ken (unità di misura)	Ken (unit)	ok
+Misure tradizionali del mondo	Koku	Koku	Koku	Koku	ok
+Misure tradizionali del mondo	Unità di misura coreane	Korean units of measurement		Korean units of measurement	ok
+Misure tradizionali del mondo	India e Sud-est asiatico:	India and Southeast Asia			ok
+Misure tradizionali del mondo	Yojana	Yojana	Yojana	Yojana	ok
+Misure tradizionali del mondo	Tola	Tola		Tola (unit)	ok
+Misure tradizionali del mondo	Seer	Seer		Seer (unit)	ok
+Misure tradizionali del mondo	Unità di misura thailandesi	Thai units of measurement		Thai units of measurement	ok
+Misure tradizionali del mondo	Catty	Catty	Jin (unità di misura)	Jin (mass)	ok
+Misure tradizionali del mondo	Picul	Picul	Picul	Picul	ok
+Misure tradizionali del mondo	Mondo islamico:	Islamic world			ok
+Misure tradizionali del mondo	Unità di misura arabe	Arabic units of measurement		Ancient Arabic units of measurement	ok
+Misure tradizionali del mondo	Unità di misura ottomane	Ottoman units of measurement	Unità di misura turche tradizionali	Ottoman units of measurement	ok
+Misure tradizionali del mondo	Feddan	Feddan	Feddan	Feddan	ok
+Misure tradizionali del mondo	Dunum	Dunam	Dunum	Dunam	ok
+Misure tradizionali del mondo	Oka	Oka	Occa	Oka (mass)	ok
+Misure tradizionali del mondo	Europa prima del metro:	Europe before the metre			ok
+Misure tradizionali del mondo	Unità di misura francesi	Traditional French units		Traditional French units of measurement	ok
+Misure tradizionali del mondo	Tesa	Toise	Tesa (unità di misura)	Toise	ok
+Misure tradizionali del mondo	Unità di misura italiane	Italian units of measurement		Italian units of measurement	ok
+Misure tradizionali del mondo	Unità di misura spagnole	Spanish units of measurement		Spanish units of measurement	ok
+Misure tradizionali del mondo	Unità di misura russe	Russian units of measurement	Unità di misura dell'Impero Russo	Historical Russian units of measurement	ok
+Misure tradizionali del mondo	Versta	Verst	Versta	Verst	ok
+Misure tradizionali del mondo	Pud	Pood	Pud	Pood	ok
 Lunghezza	Scale:	Scales			ok
 Lunghezza	Atomo	Atom	Atomo	Atom	ok
 Lunghezza	Virus	Virus	Virus (biologia)	Virus	ok
@@ -455,6 +549,7 @@ Lunghezza	Metro a nastro	Tape measure	Metro a nastro	Tape measure	ok
 Lunghezza	Calibro	Calipers	Calibro	Calipers	ok
 Lunghezza	Micrometro	Micrometer	Micrometro (strumento)	Micrometer (device)	ok
 Lunghezza	Telemetro laser	Laser rangefinder	Telemetro laser	Laser rangefinder	ok
+Lunghezza	Odometro	Odometer	Odometro (veicoli)	Odometer	ok
 Lunghezza	Tecniche:	Techniques			ok
 Lunghezza	Triangolazione	Triangulation	Triangolazione	Triangulation	ok
 Lunghezza	Interferometria	Interferometry	Interferometria	Interferometry	ok
@@ -489,6 +584,13 @@ Massa	Idee:	Ideas			ok
 Massa	Massa e peso	Mass and weight	Differenza tra massa e peso	Mass versus weight	ok
 Massa	Massa inerziale	Inertial mass	Massa (fisica)	Mass	ok
 Massa	Conservazione della massa	Conservation of mass	Legge della conservazione della massa (fisica)	Conservation of mass	ok
+Massa	Densità:	Density			ok
+Massa	Densità	Density	Densità	Density	ok
+Massa	Chilogrammo al metro cubo	Kilogram per cubic metre		Kilogram per cubic metre	ok
+Massa	Grammo al centimetro cubo	Gram per cubic centimetre		Gram per cubic centimetre	ok
+Massa	Peso specifico	Specific weight	Peso specifico	Specific weight	ok
+Massa	Densimetro	Hydrometer	Densimetro	Hydrometer	ok
+Massa	Scala Baumé	Baumé scale	Scala di Baumé	Baumé scale	ok
 Area e volume	Area:	Area			ok
 Area e volume	Metro quadrato	Square metre	Metro quadrato	Square metre	ok
 Area e volume	Ettaro	Hectare	Ettaro	Hectare	ok
@@ -502,6 +604,8 @@ Area e volume	Metro cubo	Cubic metre	Metro cubo	Cubic metre	ok
 Area e volume	Litro	Litre	Litro	Litre	ok
 Area e volume	Millilitro	Millilitre	Millilitro	Millilitre	ok
 Area e volume	Barile	Barrel	Barile (unità di misura)	Barrel (unit)	ok
+Area e volume	Piede acro	Acre-foot	Piede acro	Acre-foot	ok
+Area e volume	Misure per aridi	Dry measure		Dry measure	ok
 Area e volume	Misurare:	Measuring			ok
 Area e volume	Planimetro	Planimeter	Planimetro	Planimeter	ok
 Area e volume	Cilindro graduato	Graduated cylinder	Cilindro graduato	Graduated cylinder	ok
@@ -512,17 +616,29 @@ Area e volume	Area del cerchio	Area of a circle		Area of a circle	ok
 Area e volume	Volume della sfera	Volume of a sphere	Sfera	Sphere	ok
 Area e volume	Metodo di esaustione	Method of exhaustion	Metodo di esaustione	Method of exhaustion	ok
 Area e volume	Integrali	Integrals	Integrale	Integral	ok
+Area e volume	Portata:	Flow rate			ok
+Area e volume	Portata volumetrica	Volumetric flow rate	Portata volumetrica	Volumetric flow rate	ok
+Area e volume	Metro cubo al secondo	Cubic metre per second	Metro cubo al secondo	Cubic metre per second	ok
+Area e volume	Sverdrup	Sverdrup	Sverdrup (unità di misura)	Sverdrup	ok
+Area e volume	In cucina:	In the kitchen			ok
+Area e volume	Pesi e misure in cucina	Cooking weights and measures		Cooking weights and measures	ok
+Area e volume	Misure approssimate	Approximate measures		Approximate measures	ok
+Area e volume	Cucchiaino	Teaspoon		Teaspoon	ok
+Area e volume	Goccia	Drop		Drop (unit)	ok
 Velocità	Unità:	Units			ok
 Velocità	Metri al secondo	Metres per second	Metro al secondo	Metre per second	ok
 Velocità	Chilometri orari	Kilometres per hour	Chilometro orario	Kilometres per hour	ok
 Velocità	Nodo	Knot	Nodo (unità di misura)	Knot (unit)	ok
 Velocità	Mach	Mach	Numero di Mach	Mach number	ok
 Velocità	Miglia orarie	Miles per hour	Miglio orario	Miles per hour	ok
+Velocità	Metro al secondo quadrato	Metre per second squared	Metro al secondo quadrato	Metre per second squared	ok
 Velocità	Strumenti:	Instruments			ok
 Velocità	Tachimetro	Speedometer	Tachimetro	Speedometer	ok
 Velocità	Autovelox	Speed camera	Sorpassometro	Traffic enforcement camera	ok
 Velocità	Tubo di Pitot	Pitot tube	Tubo di Pitot	Pitot tube	ok
 Velocità	Solcometro	Chip log	Solcometro	Chip log	ok
+Velocità	Anemometro	Anemometer	Anemometro	Anemometer	ok
+Velocità	Accelerometro	Accelerometer	Accelerometro	Accelerometer	ok
 Velocità	Velocità note:	Notable speeds			ok
 Velocità	Luce	Light	Luce	Light	ok
 Velocità	Suono	Sound	Suono	Sound	ok
@@ -582,6 +698,7 @@ Analisi dimensionale	Conversione di unità	Unit conversion	Conversione delle uni
 Analisi dimensionale	Grandezza fisica	Physical quantity	Grandezza fisica	Physical quantity	ok
 Analisi dimensionale	Costante fisica	Physical constant	Costante fisica	Physical constant	ok
 Analisi dimensionale	Sistema internazionale delle grandezze	International System of Quantities		International System of Quantities	ok
+Analisi dimensionale	Sistema di unità di misura	System of units of measurement	Sistemi di misurazione	System of units of measurement	ok
 Analisi dimensionale	Strumenti:	Tools			ok
 Analisi dimensionale	Teorema di Buckingham	Buckingham pi theorem	Teorema di Buckingham	Buckingham pi theorem	ok
 Analisi dimensionale	Leggi di scala	Scaling laws	Legge di potenza	Power law	ok
@@ -599,6 +716,32 @@ Analisi dimensionale	Errore di misura	Measurement error	Errore di misurazione	Ob
 Analisi dimensionale	Cifre significative	Significant figures	Cifra significativa	Significant figures	ok
 Analisi dimensionale	Precisione e accuratezza	Accuracy and precision		Accuracy and precision	ok
 Analisi dimensionale	Taratura	Calibration	Taratura	Calibration	ok
+Analisi dimensionale	Incertezza di misura	Measurement uncertainty	Incertezza di misura	Measurement uncertainty	ok
+Analisi dimensionale	Propagazione degli errori	Propagation of uncertainty	Propagazione degli errori	Propagation of uncertainty	ok
+Quantità di informazione	Unità:	Units			ok
+Quantità di informazione	Bit	Bit	Bit	Bit	ok
+Quantità di informazione	Byte	Byte	Byte	Byte	ok
+Quantità di informazione	Nibble	Nibble	Nibble	Nibble	ok
+Quantità di informazione	Qubit	Qubit	Qubit	Qubit	ok
+Quantità di informazione	Shannon	Shannon		Shannon (unit)	ok
+Quantità di informazione	Nat	Nat	Nat (unità di misura)	Nat (unit)	ok
+Quantità di informazione	Hartley	Hartley		Hartley (unit)	ok
+Quantità di informazione	Multipli:	Multiples			ok
+Quantità di informazione	Kilobyte	Kilobyte	Chilobyte	Kilobyte	ok
+Quantità di informazione	Megabyte	Megabyte	Megabyte	Megabyte	ok
+Quantità di informazione	Gigabyte	Gigabyte	Gigabyte	Gigabyte	ok
+Quantità di informazione	Terabyte	Terabyte	Terabyte	Terabyte	ok
+Quantità di informazione	Petabyte	Petabyte	Petabyte	Petabyte	ok
+Quantità di informazione	Prefissi binari	Binary prefixes	Prefissi per multipli binari	Binary prefix	ok
+Quantità di informazione	Velocità e calcolo:	Speed and computing			ok
+Quantità di informazione	Bit al secondo	Bits per second		Data-rate units	ok
+Quantità di informazione	Baud	Baud	Baud	Baud	ok
+Quantità di informazione	FLOPS	FLOPS	FLOPS	Floating point operations per second	ok
+Quantità di informazione	Immagini:	Images			ok
+Quantità di informazione	Punti per pollice	Dots per inch	Punti per pollice	Dots per inch	ok
+Quantità di informazione	Densità di pixel	Pixel density		Pixel density	ok
+Quantità di informazione	Risoluzione dello schermo	Display resolution	Risoluzione dello schermo	Display resolution	ok
+Quantità di informazione	Linee per pollice	Lines per inch		Lines per inch	ok
 Meridiana	Parti:	Parts			ok
 Meridiana	Gnomone	Gnomon	Gnomone	Gnomon	ok
 Meridiana	Quadrante	Dial	Meridiana	Sundial	ok
@@ -663,6 +806,7 @@ Orologio meccanico	Orologio a pendolo	Pendulum clock	Orologio a pendolo	Pendulum
 Orologio meccanico	Orologio da tasca	Pocket watch	Orologio da tasca	Pocket watch	ok
 Orologio meccanico	Orologio da polso	Wristwatch	Orologio da polso	Wristwatch	ok
 Orologio meccanico	Cronometro marino	Marine chronometer		Marine chronometer	ok
+Orologio meccanico	Sveglia	Alarm clock	Sveglia	Alarm clock	ok
 Orologio meccanico	Complicazioni:	Complications			ok
 Orologio meccanico	Calendario perpetuo	Perpetual calendar	Calendario perpetuo	Perpetual calendar	ok
 Orologio meccanico	Fasi lunari	Lunar phase	Fasi lunari	Lunar phase	ok
@@ -725,6 +869,9 @@ Calendario gregoriano	Avanti Cristo	Before Christ	Anno Domini	Anno Domini	ok
 Calendario gregoriano	Dopo Cristo	Anno Domini	Anno Domini	Anno Domini	ok
 Calendario gregoriano	Anno zero mancante	Missing year zero	Anno zero	Year zero	ok
 Calendario gregoriano	ISO 8601	ISO 8601	ISO 8601	ISO 8601	ok
+Calendario gregoriano	Era volgare	Common Era	Era volgare	Common Era	ok
+Calendario gregoriano	Numerazione astronomica degli anni	Astronomical year numbering		Astronomical year numbering	ok
+Calendario gregoriano	Epoca di un calendario	Epoch	Epoca (calendario)	Epoch	ok
 Calendario giuliano	Struttura:	Structure			ok
 Calendario giuliano	Anno di 365 giorni e un quarto	Year of 365 and a quarter days	Anno giuliano	Julian year (astronomy)	ok
 Calendario giuliano	Bisestile ogni quattro anni	Leap year every four years	Anno bisestile	Leap year	ok
@@ -793,13 +940,14 @@ Calendario cinese	Calendario lunisolare	Lunisolar calendar	Calendario lunisolare
 Calendario cinese	24 termini solari	24 solar terms		Solar term	ok
 Calendario cinese	Mese intercalare	Intercalary month	Intercalazione (cronologia)	Intercalation (timekeeping)	ok
 Calendario cinese	Ciclo sessantennale	Sixty-year cycle	Ganzhi	Sexagenary cycle	ok
-Calendario cinese	Zodiaco:	Zodiac			ok
+Calendario cinese	Primi segni dello zodiaco:	First zodiac signs			ok
 Calendario cinese	Topo	Rat	Topo (zodiaco cinese)	Rat (zodiac)	ok
 Calendario cinese	Bue	Ox	Bufalo (zodiaco cinese)	Ox (zodiac)	ok
 Calendario cinese	Tigre	Tiger	Tigre (zodiaco cinese)	Tiger (zodiac)	ok
 Calendario cinese	Coniglio	Rabbit	Coniglio (zodiaco cinese)	Rabbit (zodiac)	ok
 Calendario cinese	Drago	Dragon	Drago (zodiaco cinese)	Dragon (zodiac)	ok
 Calendario cinese	Serpente	Snake	Serpente (zodiaco cinese)	Snake (zodiac)	ok
+Calendario cinese	Ultimi segni dello zodiaco:	Last zodiac signs			ok
 Calendario cinese	Cavallo	Horse	Cavallo (zodiaco cinese)	Horse (zodiac)	ok
 Calendario cinese	Capra	Goat	Capra (zodiaco cinese)	Goat (zodiac)	ok
 Calendario cinese	Scimmia	Monkey	Scimmia (zodiaco cinese)	Monkey (zodiac)	ok
@@ -851,11 +999,77 @@ Anno bisestile	Usanze e problemi:	Customs and problems			ok
 Anno bisestile	29 febbraio	February 29	29 febbraio	February 29	ok
 Anno bisestile	Compleanni	Birthdays	Anno bisestile	Leap year	ok
 Anno bisestile	Errori nei programmi	Software bugs		Leap year problem	ok
+Calendari del mondo	India e Tibet:	India and Tibet			ok
+Calendari del mondo	Calendario induista	Hindu calendar	Calendario induista	Hindu calendar	ok
+Calendari del mondo	Calendario nazionale indiano	Indian national calendar	Calendario nazionale indiano	Indian national calendar	ok
+Calendari del mondo	Vikram Samvat	Vikram Samvat	Vikram Samvat	Vikram Samvat	ok
+Calendari del mondo	Era Shaka	Shaka era		Shaka era	ok
+Calendari del mondo	Panchangam	Panchangam		Panchangam	ok
+Calendari del mondo	Calendario tibetano	Tibetan calendar		Tibetan calendar	ok
+Calendari del mondo	Sud-est asiatico:	Southeast Asia			ok
+Calendari del mondo	Calendario buddista	Buddhist calendar	Calendario buddista	Buddhist calendar	ok
+Calendari del mondo	Calendario birmano	Burmese calendar	Calendario birmano	Burmese calendar	ok
+Calendari del mondo	Calendario lunare thailandese	Thai lunar calendar		Thai lunar calendar	ok
+Calendari del mondo	Calendario giavanese	Javanese calendar		Javanese calendar	ok
+Calendari del mondo	Calendario pawukon	Pawukon calendar	Calendario balinese Pawukon	Pawukon calendar	ok
+Calendari del mondo	Asia orientale:	East Asia			ok
+Calendari del mondo	Calendario giapponese	Japanese calendar	Calendario giapponese	Japanese calendar	ok
+Calendari del mondo	Calendario coreano	Korean calendar		Korean calendar	ok
+Calendari del mondo	Calendario vietnamita	Vietnamese calendar		Vietnamese calendar	ok
+Calendari del mondo	Iran e Caucaso:	Iran and the Caucasus			ok
+Calendari del mondo	Calendario zoroastriano	Zoroastrian calendar	Calendario zoroastriano	Zoroastrian calendar	ok
+Calendari del mondo	Calendario armeno	Armenian calendar	Calendario armeno	Armenian calendar	ok
+Calendari del mondo	Calendario bahai	Baháʼí calendar	Calendario bahá'í	Baháʼí calendar	ok
+Calendari del mondo	Africa:	Africa			ok
+Calendari del mondo	Calendario etiope	Ethiopian calendar	Calendario etiopico	Ethiopian calendar	ok
+Calendari del mondo	Calendario copto	Coptic calendar	Calendario copto	Coptic calendar	ok
+Calendari del mondo	Calendario igbo	Igbo calendar		Igbo calendar	ok
+Calendari del mondo	Calendario akan	Akan calendar		Akan calendar	ok
+Calendari del mondo	Antichi e aztechi:	Ancient and Aztec			ok
+Calendari del mondo	Calendario egizio	Egyptian calendar	Calendario egizio	Ancient Egyptian calendar	ok
+Calendari del mondo	Calendario babilonese	Babylonian calendar	Calendario babilonese	Babylonian calendar	ok
+Calendari del mondo	Calendario attico	Attic calendar	Calendario attico	Attic calendar	ok
+Calendari del mondo	Calendario celtico	Celtic calendar	Calendario celtico	Celtic calendar	ok
+Calendari del mondo	Calendario azteco	Aztec calendar	Calendario azteco	Aztec calendar	ok
+Calendari del mondo	Riforme moderne:	Modern reforms			ok
+Calendari del mondo	Calendario rivoluzionario francese	French Republican calendar	Calendario rivoluzionario francese	French Republican calendar	ok
+Calendari del mondo	Calendario sovietico	Soviet calendar	Calendario rivoluzionario sovietico	Soviet calendar	ok
+Calendari del mondo	Calendario fisso internazionale	International Fixed Calendar	Calendario Cotsworth	International Fixed Calendar	ok
+Calendari del mondo	Calendario mondiale	World Calendar	Calendario mondiale	World Calendar	ok
+Mesi e settimana	Da gennaio a giugno:	January to June			ok
+Mesi e settimana	Gennaio	January	Gennaio	January	ok
+Mesi e settimana	Febbraio	February	Febbraio	February	ok
+Mesi e settimana	Marzo	March	Marzo	March	ok
+Mesi e settimana	Aprile	April	Aprile	April	ok
+Mesi e settimana	Maggio	May	Maggio	May	ok
+Mesi e settimana	Giugno	June	Giugno	June	ok
+Mesi e settimana	Da luglio a dicembre:	July to December			ok
+Mesi e settimana	Luglio	July	Luglio	July	ok
+Mesi e settimana	Agosto	August	Agosto	August	ok
+Mesi e settimana	Settembre	September	Settembre	September	ok
+Mesi e settimana	Ottobre	October	Ottobre	October	ok
+Mesi e settimana	Novembre	November	Novembre	November	ok
+Mesi e settimana	Dicembre	December	Dicembre	December	ok
+Mesi e settimana	Giorni della settimana:	Days of the week			ok
+Mesi e settimana	Lunedì	Monday	Lunedì	Monday	ok
+Mesi e settimana	Martedì	Tuesday	Martedì	Tuesday	ok
+Mesi e settimana	Mercoledì	Wednesday	Mercoledì	Wednesday	ok
+Mesi e settimana	Giovedì	Thursday	Giovedì	Thursday	ok
+Mesi e settimana	Venerdì	Friday	Venerdì	Friday	ok
+Mesi e settimana	Sabato	Saturday	Sabato	Saturday	ok
+Mesi e settimana	Domenica	Sunday	Domenica	Sunday	ok
+Mesi e settimana	Origine dei nomi dei giorni	Names of the days	Nomi dei giorni della settimana	Names of the days of the week	ok
+Mesi e settimana	Dividere l'anno:	Dividing the year			ok
+Mesi e settimana	Mese lunare	Lunar month		Lunar month	ok
+Mesi e settimana	Settimana	Week	Settimana	Week	ok
+Mesi e settimana	Fine settimana	Weekend	Settimana lavorativa	Workweek and weekend	ok
+Mesi e settimana	Anno fiscale	Fiscal year	Anno fiscale	Fiscal year	ok
 Fusi orari	Struttura:	Structure			ok
 Fusi orari	Ventiquattro fusi	Twenty-four time zones	Fuso orario	Time zone	ok
 Fusi orari	Meridiano di Greenwich	Greenwich meridian	Meridiano di Greenwich	Prime meridian (Greenwich)	ok
 Fusi orari	Quindici gradi di longitudine	Fifteen degrees of longitude	Longitudine	Longitude	ok
 Fusi orari	Fusi di mezz'ora	Half-hour zones	UTC+5:30	UTC+05:30	ok
+Fusi orari	Ora standard	Standard time	Tempo standard	Standard time	ok
 Fusi orari	Storia:	History			ok
 Fusi orari	Ora locale	Local time		Local mean time	ok
 Fusi orari	Orari ferroviari	Railway timetables		Railway time	ok
@@ -870,6 +1084,12 @@ Fusi orari	Effetti:	Effects			ok
 Fusi orari	Jet lag	Jet lag	Jet lag	Jet lag	ok
 Fusi orari	Borse mondiali	Stock exchanges	Borsa valori	Stock exchange	ok
 Fusi orari	Lavoro a distanza	Remote work	Telelavoro	Remote work	ok
+Fusi orari	Leggere l'ora:	Telling the time			ok
+Fusi orari	Sistema orario a 12 ore	12-hour clock		12-hour clock	ok
+Fusi orari	Sistema orario a 24 ore	24-hour clock	Sistema orario a 24 ore	24-hour clock	ok
+Fusi orari	Mezzogiorno	Noon	Mezzogiorno (parte del giorno)	Noon	ok
+Fusi orari	Mezzanotte	Midnight	Mezzanotte	Midnight	ok
+Fusi orari	Ora decimale	Decimal time	Tempo decimale	Decimal time	ok
 Tempo coordinato universale	Scale di tempo:	Time scales			ok
 Tempo coordinato universale	UTC	UTC	Tempo coordinato universale	Coordinated Universal Time	ok
 Tempo coordinato universale	Tempo atomico internazionale	International Atomic Time	Tempo atomico internazionale	International Atomic Time	ok
@@ -916,6 +1136,7 @@ Linea del cambiamento di data	Kiribati 1995	Kiribati 1995		Time in Kiribati	ok
 Linea del cambiamento di data	Filippine 1844	Philippines 1844		Philippine Standard Time	ok
 Linea del cambiamento di data	Storia:	History			ok
 Linea del cambiamento di data	Diario di Pigafetta	Pigafetta's journal	Antonio Pigafetta	Antonio Pigafetta	ok
+Linea del cambiamento di data	Acquisto dell'Alaska	Alaska Purchase	Acquisto dell'Alaska	Alaska Purchase	ok
 Linea del cambiamento di data	Il giro del mondo in 80 giorni	Around the World in Eighty Days	Il giro del mondo in 80 giorni	Around the World in Eighty Days	ok
 Bilancia	Tipi:	Types			ok
 Bilancia	Bilancia a due piatti	Two-pan balance	Bilancia	Weighing scale	ok
@@ -995,6 +1216,7 @@ Cronometro	Precisione:	Precision			ok
 Cronometro	Tempo di reazione	Reaction time		Mental chronometry	ok
 Cronometro	Centesimo di secondo	Hundredth of a second	Ordini di grandezza (tempo)	Orders of magnitude (time)	ok
 Cronometro	Certificazione COSC	COSC certification	COSC	COSC	ok
+Cronometro	Cronometria	Chronometry		Chronometry	ok
 Spettrometro	Tipi:	Types			ok
 Spettrometro	Spettrometro ottico	Optical spectrometer	Spettroscopio	Optical spectrometer	ok
 Spettrometro	Spettrometro di massa	Mass spectrometer	Spettrometro di massa	Mass spectrometer	ok

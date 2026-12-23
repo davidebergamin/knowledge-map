@@ -52,7 +52,7 @@ Usi: Interruttore elettronico, Amplificazione, Porte logiche, Radio a transistor
 Tipi: Circuiti digitali, Circuiti analogici, Circuiti a segnale misto, Microprocessore, Memorie a semiconduttore, ASIC, System-on-a-chip, Circuito integrato a microonde
 Famiglie logiche: RTL, TTL, ECL, NMOS, CMOS
 Produzione: Wafer, Processo Czochralski, Processo planare, Fotolitografia, Impiantazione ionica, Deposizione chimica da vapore, Camera bianca, Fonderia di semiconduttori
-Progettazione: VLSI, Automazione della progettazione, Linguaggi di descrizione hardware, SPICE, Layout, Proprietà intellettuale dei core
+Progettazione: VLSI, Automazione della progettazione, Linguaggi di descrizione hardware, SPICE, Layout, Proprietà intellettuale dei core, Network on a chip
 Montaggio: Package, Dual in-line package, Ball grid array, Flip chip, Chiplet, Circuito stampato, Montaggio superficiale
 Miniaturizzazione: Legge di Moore, Scala di Dennard, Nodo tecnologico, Densità di transistor, Circuito integrato tridimensionale
 
@@ -123,7 +123,7 @@ Controllo: Variatore di frequenza, Controllo a orientamento di campo, Avviamento
 Principi e modelli storici: Forza di Lorentz, Coppia motrice, Ruota di Barlow, Anello di Pacinotti, Dinamo di Gramme, Motore omopolare
 
 ## Rete elettrica
-Livelli: Trasmissione, Distribuzione, Cabina elettrica, Alta tensione, Bassa tensione, Rete sincrona
+Livelli: Trasmissione, Distribuzione, Cabina elettrica, Alta tensione, Bassa tensione, Rete sincrona, Sistema elettrico di potenza, Rete sincrona dell'Europa continentale
 Linee: Elettrodotto, Traliccio, Cavo sottomarino, Corrente continua ad alta tensione, Isolatore, Effetto corona, Cavo interrato, Linea aerea
 Equilibrio: Regolazione della frequenza, Dispacciamento, Carico di base, Carico di punta, Riserva operativa, Inerzia della rete, Flusso di potenza, Interconnessione elettrica
 Protezione: Interruttore di potenza, Relè di protezione, Sezionatore, Scaricatore di sovratensione, Esafluoruro di zolfo, Parafulmine, Interruttore per arco elettrico
@@ -156,7 +156,7 @@ Analogici: Filtro passivo, Filtro attivo, Filtro RC, Filtro LC, Cella di Sallen-
 Digitali: Filtro FIR, Filtro IIR, Media mobile, Filtro adattativo, Filtro mediano, Filtro di Kalman, Filtro adattato
 Approssimazioni: Filtro di Butterworth, Filtro di Čebyšëv, Filtro ellittico, Filtro di Bessel, Filtro gaussiano
 Caratteristiche: Frequenza di taglio, Ordine del filtro, Poli e zeri, Ritardo di gruppo, Ondulazione, Attenuazione
-Tecnologie: Filtro a quarzo, Filtro ceramico, Filtro a onde acustiche, Filtro a cavità, Crossover audio, Filtro EMI
+Tecnologie: Filtro a quarzo, Filtro ceramico, Filtro a onde acustiche, Filtro a cavità, Crossover audio, Filtro EMI, Filtro meccanico
 
 ## Rumore
 Tipi fisici: Rumore termico, Rumore granulare, Rumore flicker, Rumore burst, Rumore di quantizzazione, Rumore di fase
@@ -170,7 +170,7 @@ Grandezze meccaniche: Accelerometro, Giroscopio, Sensore di pressione, Cella di 
 Temperatura e umidità: Termocoppia, Termoresistenza, Termistore, Pirometro, Igrometro
 Luce e immagini: Fotodiodo, Fotoresistenza, Fotomoltiplicatore, CCD, Sensore CMOS, Sensore a infrarossi passivo, Lidar
 Prossimità e magnetismo: Sensore di prossimità, Sensore a effetto Hall, Magnetometro, Sensore a ultrasuoni, Sensore capacitivo, Interruttore reed
-Chimica e biologia: Sensore di gas, Sonda lambda, Biosensore, Elettrodo a vetro, Naso elettronico, Glucometro
+Chimica e biologia: Sensore di gas, Sonda lambda, Biosensore, Elettrodo a vetro, Naso elettronico, Glucometro, Sensore elettrochimico
 Principi e tecnologie: Trasduttore, Piezoelettricità, Effetto Seebeck, MEMS, Rete di sensori wireless, Fusione dei dati, Microfono
 
 ## Oscilloscopio
@@ -193,3 +193,79 @@ Strumenti da laboratorio: Generatore di funzioni, Alimentatore da banco, Analizz
 Metodi: Ponte di Wheatstone, Misura a quattro fili, Metodo di zero, Voltamperometria, Condizionamento del segnale, Amplificatore lock-in
 Acquisizione dati: Scheda di acquisizione, Data logger, LabVIEW, GPIB, Strumento virtuale, Telemetria
 Strumentazione industriale: Anello di corrente 4-20 mA, Trasmettitore, Regolatore PID, SCADA, Schema P&ID, Fieldbus
+
+## Interruttori e connettori
+Interruttori: Interruttore, Pulsante, Commutatore rotativo, DIP switch, Microinterruttore, Interruttore reed, Interruttore a membrana, Relè
+Connettori: Connettore elettrico, Morsetto a vite, Connettore a banana, Pinza a coccodrillo, Connettore BNC, Connettore jack, Connettore RCA, Connettore D-sub
+Cavi: Cavo elettrico, Cavo coassiale, Cavo piatto, Cablaggio, Sezione AWG, Guaina termorestringente
+Contatti: Resistenza di contatto, Rimbalzo dei contatti, Arco elettrico
+
+## Progettazione dei circuiti
+Componenti: Circuito elettronico, Componente elettronico, Dispositivo a semiconduttore, Componente passivo, Circuito equivalente, Scheda tecnica
+Schema e simulazione: Schema elettrico, Simboli elettronici, Netlist, SPICE, Progettazione elettronica automatica, KiCad
+Circuito stampato: Circuito stampato, FR-4, Via, Piano di massa, File Gerber, Solder mask, Breadboard, Elettronica flessibile
+Assemblaggio: Montaggio superficiale, Montaggio a foro passante, Saldatura a rifusione, Saldatura a onda, Direttiva RoHS, Baffi metallici
+
+## Oscillatori
+Sinusoidali: Oscillatore Colpitts, Oscillatore Hartley, Oscillatore Clapp, Oscillatore a ponte di Wien, Oscillatore a quarzo, Oscillatore controllato in tensione, Oscillatore a frequenza variabile
+A rilassamento: Oscillatore a rilassamento, Multivibratore, Timer 555, Oscillatore ad anello, Circuito di Chua
+Sincronismo: Generatore di clock, Anello ad aggancio di fase, Sintetizzatore di frequenza, Sintesi digitale diretta, Divisore di frequenza
+Caratteristiche: Criterio di Barkhausen, Rumore di fase, Fattore di merito, Deriva di frequenza
+
+## Tubi elettronici
+Valvole: Effetto termoionico, Triodo, Tetrodo, Pentodo, Nuvistor
+Per microonde: Magnetron, Klystron, Tubo a onda viaggiante, Girotrone
+Luce e immagini: Fototubo, Fotomoltiplicatore, Tubo a raggi catodici, Intensificatore d'immagine, Tubo da ripresa, Nixie
+A gas e raggi X: Thyratron, Ignitron, Tubo a raggi X, Tubo Geiger, Lampada al neon
+
+## Optoelettronica
+Rivelatori: Fotodiodo, Fotodiodo a valanga, Rivelatore SPAD, Sensore CCD, Sensore CMOS, Microbolometro, Cella solare
+Emettitori: Diodo laser, VCSEL, Laser a cascata quantica, LED, OLED
+Schermi: Schermo a cristalli liquidi, Schermo al plasma, Schermo a microLED, Schermo a punti quantici, Carta elettronica
+Fotonica integrata: Accoppiatore ottico, Fotonica del silicio, Circuito fotonico integrato, Modulatore elettro-ottico
+
+## Logica digitale
+Porte: Porta NAND, Porta NOR, Porta XOR, Porta XNOR, Buffer digitale, Logica a tre stati, Collettore aperto
+Circuiti aritmetici: Sommatore, Sottrattore, Moltiplicatore binario, Comparatore digitale, Unità aritmetico-logica, Barrel shifter
+Circuiti combinatori: Multiplexer, Decodificatore, Mappa di Karnaugh, Algebra di Boole, Serie 7400
+Tempo e sincronismo: Circuito sincrono, Circuito asincrono, Flip-flop, Registro a scorrimento, Contatore, Clock skew, Corsa critica
+
+## Memorie a semiconduttore
+Volatili: DRAM, SRAM, SDRAM, DDR SDRAM, HBM, GDDR
+Non volatili: ROM, PROM, EPROM, EEPROM, Memoria flash, Cella multilivello
+Nuove tecnologie: MRAM, FeRAM, ReRAM, Memoria a cambiamento di fase, Memristore
+Affidabilità: Refresh della memoria, Memoria ECC, Livellamento dell'usura, Row hammer
+
+## Elettronica di consumo
+Audio: Giradischi, Registratore a cassette, Walkman, Lettore CD, Lettore multimediale portatile, Cuffie, Altoparlante intelligente
+Video: Televisore, Videoregistratore, Lettore DVD, Decoder, Videoproiettore, Videocamera
+Personali: Smartphone, Tablet, Smartwatch, Calcolatrice, Console, Lettore di libri elettronici, Visore di realtà virtuale
+Alimentazione e comando: Alimentatore esterno, Caricabatterie, USB-C, Telecomando, Consumo in standby
+
+## Impianti elettrici
+Distribuzione: Cavo di potenza, Quadro di distribuzione, Tubo protettivo, Passerella portacavi, Barra di distribuzione, Sistemi di messa a terra
+Prese e spine: Prese e spine nel mondo, Schuko, Presa industriale, Prolunga, Ciabatta elettrica
+Calcolo dei carichi: Fattore di domanda, Fattore di carico, Fattore di contemporaneità, Portata dei cavi, Caduta di tensione, Controalimentazione
+Norme e mestiere: Grado di protezione IP, Apparecchi antideflagranti, National Electrical Code, BS 7671, Elettricista
+
+## Protezioni elettriche
+Interruzione: Interruttore automatico, Fusibile, Interruttore differenziale, Interruttore di dispersione a terra, Interruttore di richiusura, Sezionatore, Contattore
+Relè: Relè di protezione, Relè numerico, Relè Buchholz, Codici ANSI dei dispositivi
+Sovratensioni: Limitatore di sovratensione, Scaricatore, Parafulmine, Varistore, Spinterometro
+Guasti: Cortocircuito, Guasto elettrico, Sovracorrente, Corrente di cortocircuito presunta, Arc flash
+
+## Elettronica di potenza
+Dispositivi: Raddrizzatore controllato al silicio, Tiristore GTO, Tiristore IGCT, IGBT, MOSFET di potenza, Carburo di silicio, Nitruro di gallio
+Convertitori: Convertitore DC-DC, Convertitore buck, Convertitore boost, Convertitore buck-boost, Convertitore flyback, Convertitore Ćuk, Convertitore SEPIC, Convertitore forward
+Pilotaggio: Gate driver, Modulazione di larghezza d'impulso, Snubber, Raddrizzamento sincrono, Dissipatore di calore
+Impieghi: Alimentatore a commutazione, Regolatore lineare, Stazione di conversione HVDC, Sistemi FACTS, Compensatore statico, Azionamento elettrico
+
+## Linee di trasmissione
+Mezzi: Mezzo trasmissivo, Guida d'onda, Cavo coassiale, Doppino intrecciato, Microstriscia, Stripline, Guida d'onda coplanare
+Propagazione: Impedenza caratteristica, Riflessione del segnale, Rapporto d'onda stazionaria, Equazioni dei telegrafisti, Carta di Smith, Parametri S
+Componenti: Adattamento d'impedenza, Stub, Balun, Circolatore, Accoppiatore direzionale, Cavità a microonde
+
+## Compatibilità elettromagnetica
+Disturbi: Interferenza elettromagnetica, Disturbi condotti, Diafonia, Scarica elettrostatica, Impulso elettromagnetico, Anello di massa
+Rimedi: Schermatura elettromagnetica, Gabbia di Faraday, Perlina di ferrite, Condensatore di disaccoppiamento, Induttore di modo comune
+Prove e norme: Camera anecoica, Cella GTEM, CISPR, Marcatura CE

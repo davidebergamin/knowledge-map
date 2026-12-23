@@ -37,10 +37,9 @@ Rischi per specie: Tossicità del paracetamolo, Tossicità della permetrina, Mut
 Malattie infettive: Cimurro, Parvovirosi canina, Epatite infettiva canina, Tosse dei canili, Leptospirosi, Rabbia
 Parassiti: Filariosi cardiopolmonare, Leishmaniosi canina, Pulci, Zecche, Toxocara canis, Rogna sarcoptica
 Ossa e articolazioni: Displasia dell'anca, Lussazione della rotula, Displasia del gomito, Ernia del disco, Osteosarcoma
-Organi: Dilatazione e torsione gastrica, Valvulopatia mitralica, Sindrome di Cushing, Piometra, Mastocitoma
-Razze e selezione: Razza canina, Sindrome brachicefalica, Atrofia progressiva della retina, Allevamento canino, Cane meticcio
+Organi: Dilatazione e torsione gastrica, Valvulopatia mitralica, Sindrome di Cushing, Piometra, Mastocitoma, Diabete canino
+Razze e selezione: Razza canina, Sindrome brachicefalica, Atrofia progressiva della retina, Allevamento canino, Cane meticcio, Incrocio di razze canine
 Cura quotidiana: Alimentazione del cane, Vaccinazione del cane, Sterilizzazione, Toelettatura, Microchip, Educazione cinofila
-Razze note: Pastore tedesco, Labrador retriever, Golden retriever, Barboncino, Bulldog, Beagle, Levriero, Chihuahua
 
 ## Medicina del gatto
 Malattie virali: Panleucopenia felina, FIV, Leucemia felina, Peritonite infettiva felina, Calicivirus felino, Rinotracheite virale felina
@@ -49,13 +48,12 @@ Bocca e pelle: Stomatite felina, Riassorbimento dentale, Acne felina, Dermatite 
 Parassiti: Toxoplasma gondii, Pulce del gatto, Acari dell'orecchio, Toxocara cati
 Comportamento: Fusa, Marcatura, Affilatura delle unghie, Erba gatta, Lettiera, Socializzazione del gattino
 Cura quotidiana: Alimentazione del gatto, Taurina, Sterilizzazione, Vaccinazione del gatto, Colonia felina, Programma TNR
-Razze: Persiano, Maine Coon, Sphynx, Ragdoll, Sacro di Birmania, Blu di Russia, Abissino, Soriano
 
 ## Animali esotici
 Piccoli mammiferi: Coniglio domestico, Porcellino d'India, Criceto, Furetto, Cincillà, Gerbillo, Riccio africano
-Uccelli: Canarino, Pappagallino ondulato, Pappagallo cenerino, Calopsitta, Ara
-Rettili e anfibi: Testuggini, Pogona, Geco leopardino, Serpente del grano, Iguana verde, Axolotl
-Pesci e invertebrati: Pesce rosso, Pesce combattente, Carpa koi, Tarantole, Insetti stecco
+Uccelli: Canarino, Pappagallino ondulato, Pappagallo cenerino, Calopsitta, Ara, Padda, Diamante di Gould, Gracula religiosa
+Rettili e anfibi: Testuggini, Pogona, Geco leopardino, Serpente del grano, Iguana verde, Axolotl, Scinchi dalla lingua blu, Camaleonte di Jackson
+Pesci e invertebrati: Pesce rosso, Pesce combattente, Carpa koi, Tarantole, Insetti stecco, Scorpione imperatore, Brachypelma hamorii, Scimmie di mare
 Malattie: Malattia ossea metabolica, Psittacosi, Malattia del becco e delle penne, Malattia emorragica del coniglio, Malattia dei puntini bianchi, Muta difficile
 Allevamento in casa: Terrario, Acquario, Lampade UVB, Gabbia, Arricchimento ambientale
 Leggi e commercio: CITES, Commercio di animali selvatici, Specie invasive, Detenzione di animali pericolosi
@@ -69,13 +67,12 @@ Segnali del corpo: Espressioni facciali, Scodinzolare, Flehmen, Feromoni, Fuga o
 Discipline: Etologia, Medicina comportamentale, Addestramento, Etogramma, Cognizione animale
 
 ## Bovini
-Specie e razze: Uro, Zebù, Yak, Frisona, Chianina, Angus, Bufalo d'acqua
+Specie: Uro, Zebù, Yak, Bufalo d'acqua, Gaur, Gayal, Banteng
 Allevamento: Bovini da latte, Bovini da carne, Vitello, Vacca nutrice, Transumanza, Mungitura, Mungitura automatica
 Alimentazione: Pascolo, Fieno, Insilato, Unifeed, Mangimi
 Malattie infettive: Afta epizootica, Tubercolosi bovina, Brucellosi, Peste bovina, Encefalopatia spongiforme bovina, Paratubercolosi, Dermatite nodulare contagiosa
 Altre patologie: Mastite, Zoppia, Chetosi, Collasso puerperale, Meteorismo ruminale, Acidosi ruminale
 Riproduzione: Inseminazione artificiale, Trasferimento di embrioni, Parto distocico, Vitellone, Toro
-Razze nel mondo: Charolaise, Limousine, Hereford, Simmental, Jersey, Highland, Brahman, Toro da combattimento
 
 ## Suini
 Specie e razze: Cinghiale, Large White, Landrace, Cinta senese, Mora romagnola, Maiale iberico, Meishan, Berkshire
@@ -84,6 +81,7 @@ Virus: Peste suina africana, Peste suina classica, PRRS, Malattia di Aujeszky, I
 Batteri e parassiti: Mal rossino, Salmonellosi, Streptococcus suis, Trichinella, Ascaridiosi suina, Taenia solium
 Benessere: Taglio della coda, Castrazione dei suinetti, Morsicatura della coda, Sindrome da stress suino, Arricchimento ambientale
 Prodotti e usi: Carne di maiale, Prosciutto, Eparina, Xenotrapianto, Deiezioni suine
+Altre razze: Maialino vietnamita, Duroc, Hampshire, Piétrain, Mangalica, Göttingen minipig
 
 ## Pollame
 Specie: Gallina, Tacchino, Anatra domestica, Oca domestica, Faraona, Quaglia giapponese, Piccione domestico
@@ -92,18 +90,19 @@ Allevamento: Pollo da carne, Ovaiole, Gabbie in batteria, Allevamento a terra, A
 Virus: Influenza aviaria, Malattia di Newcastle, Malattia di Marek, Bronchite infettiva aviaria, Malattia di Gumboro, Vaiolo aviario
 Batteri e parassiti: Salmonella enterica, Colera aviario, Campylobacter, Coccidiosi, Acaro rosso, Micoplasmosi aviaria
 Benessere: Taglio del becco, Muta forzata, Uccisione dei pulcini maschi, Gavage, Becchettatura
+Razze di piccioni: Piccione ornamentale, Piccione viaggiatore, Piccione pavoncello, Piccione gozzuto inglese
 
 ## Cavalli
-Tipi e razze: Purosangue inglese, Cavallo arabo, Cavallo da tiro, Pony, Maremmano, Lipizzano, Cavallo di Przewalski
+Tipi: Cavallo da tiro, Pony, Cavallo di Przewalski, Purosangue, Mezzosangue, Cavallo inselvatichito
 Zoccoli e zampe: Mascalcia, Ferro di cavallo, Laminite, Sindrome navicolare, Zoppia, Tendinite
 Malattie: Colica equina, Influenza equina, Anemia infettiva equina, Adenite equina, Morva, Sindrome di Cushing equina, Bolsaggine
 Riproduzione: Stallone, Giumenta, Puledro, Castrone, Mulo, Monta
 Cura: Scuderia, Fieno, Strigliatura, Mantelli, Odontoiatria equina, Età dai denti
 Movimento e lavoro: Andature, Equitazione, Ippica, Doma, Ippoterapia, Medicina sportiva equina
-Altre razze: Andaluso, Frisone, Clydesdale, Appaloosa, Mustang, Pony Shetland, Cavallo miniatura
+Asini: Asino domestico, Asino del Poitou, Asino dell'Amiata, Asino miniatura mediterraneo, Latte d'asina
 
 ## Api
-Specie: Apis mellifera, Apis cerana, Ape ligustica, Ape carnica, Bombi, Api senza pungiglione, Api solitarie
+Specie: Apis mellifera, Apis cerana, Ape ligustica, Ape carnica, Bombi, Api senza pungiglione, Api solitarie, Ape nera europea
 Colonia: Ape regina, Ape operaia, Fuco, Sciamatura, Danza delle api, Favo
 Apicoltura: Arnia, Arnia Langstroth, Affumicatore, Smielatore, Nomadismo apistico, Allevamento di regine
 Malattie e nemici: Varroa destructor, Nosemiasi, Peste americana, Peste europea, Calabrone asiatico, Aethina tumida, Virus delle ali deformi
@@ -126,7 +125,7 @@ Tecnica: Asepsi, Sutura, Elettrobisturi, Laparoscopia, Chirurgia laser, Collare 
 Interventi discussi: Taglio delle orecchie, Taglio della coda, Deungulazione, Rimozione delle corde vocali
 
 ## Parassiti degli animali
-Insetti: Pulci, Pidocchi, Zanzare, Flebotomi, Tafani, Miasi, Mosca tse-tse
+Insetti: Pulci, Pidocchi, Zanzare, Flebotomi, Tafani, Miasi, Mosca tse-tse, Pulce del cane
 Zecche e acari: Zecche, Rogna, Demodex, Acari dell'orecchio, Acaro rosso, Varroa destructor
 Vermi tondi: Ascaridi, Anchilostomi, Dirofilaria immitis, Haemonchus contortus, Strongili, Trichinella, Tricocefali
 Vermi piatti: Fasciola epatica, Echinococco, Dipylidium caninum, Taenia, Moniezia
@@ -196,3 +195,80 @@ Metodi: Teleanestesia, Radiotracciamento, Inanellamento, Fototrappola, Censiment
 Minacce: Bracconaggio, Perdita di habitat, Avvelenamento da piombo, Bocconi avvelenati, Commercio di animali selvatici, Specie invasive
 Tutela: Area protetta, Lista rossa IUCN, CITES, Convenzione di Berna, Direttiva Habitat, Corridoio ecologico
 Convivenza con l'uomo: Conflitto uomo-fauna, Gestione faunistica, Caccia, Cane da guardiania, Fauna urbana, Attacchi di animali
+
+## Pecore e capre
+Razze di pecore: Jacob, Leicester Longwool, Rambouillet americana, Romney, Merino, Suffolk, Karakul, Awassi
+Razze di capre: Capra d'Angora, Capra alpina americana, Capra cashmere, Capra nana nigeriana, Saanen, Boera, Anglo-nubiana, Girgentana
+Allevamento: Pastorizia, Tosatura, Agnello, Montone, Cane da pastore
+Malattie: Scrapie, Febbre catarrale degli ovini, Peste dei piccoli ruminanti, Pedaina, Visna-maedi, Ectima contagioso
+Prodotti: Lana, Cashmere, Mohair, Latte di pecora, Latte di capra
+
+## Conigli
+Razze: Coniglio d'Angora, Coniglio cincillà, Coniglio nano, Gigante di Fiandra, Rex, Ariete, Bianco di Nuova Zelanda
+Malattie: Mixomatosi, Malattia emorragica virale, Stasi gastrointestinale, Malocclusione dentale, Encefalitozoonosi
+Allevamento e cura: Cunicoltura, Conigliera, Ciecotrofia, Kaninhop
+
+## Camelidi
+Specie: Dromedario, Cammello della Battriana, Cammello selvatico, Lama, Alpaca, Guanaco, Vigogna
+Uso: Latte di cammella, Fibra di alpaca, Corse di cammelli, Carovana di cammelli
+Malattie: Vaiolo dei cammelli, MERS, Surra
+
+## Pesci d'allevamento
+Specie: Salmone atlantico, Trota iridea, Carpa comune, Tilapia, Orata, Branzino, Pangasio, Storione
+Malattie e parassiti: Pidocchio di mare, Anemia infettiva del salmone, Setticemia emorragica virale, Malattia del torneo, Saprolegnosi, Foruncolosi
+Benessere e cura: Acquacoltura a ricircolo, Anestesia dei pesci, Dolore nei pesci
+
+## Specialità veterinarie
+Specialità cliniche: Odontoiatria veterinaria, Oncologia veterinaria, Anestesia veterinaria, Cardiologia veterinaria, Dermatologia veterinaria, Oculistica veterinaria, Neurologia veterinaria
+Discipline di laboratorio: Patologia veterinaria, Parassitologia veterinaria, Virologia veterinaria
+Per gruppi di animali: Medicina degli animali da zoo, Medicina dei rifugi, Medicina della conservazione
+Cure tradizionali e complementari: Etnoveterinaria, Agopuntura veterinaria, Fisioterapia veterinaria, Chiropratica veterinaria
+Testi antichi: Hippiatrica, Shalihotra Samhita, Digesta artis mulomedicinae
+
+## Emergenze veterinarie
+Avvelenamenti: Avvelenamento da cioccolato, Avvelenamento da xilitolo, Avvelenamento da antigelo, Avvelenamento da gigli, Avvelenamento da rodenticidi
+Urgenze: Dilatazione e torsione gastrica, Colpo di calore, Colica equina, Ostruzione urinaria del gatto, Crisi epilettiche, Distocia
+Interventi: Fluidoterapia, Trasfusione di sangue, Rianimazione cardiopolmonare, Ossigenoterapia, Triage
+
+## Razze di cani
+Cani da pastore: Pastore tedesco, Collie, Border collie, Pastore australiano, Pastore belga, Pastore maremmano abruzzese, Welsh corgi, Puli
+Molossi e cani da guardia: Mastino, Bulldog, Bulldog francese, Alano, Rottweiler, Boxer, San Bernardo, Dobermann
+Terrier e bassotti: Bull terrier, Fox terrier, Jack Russell terrier, Yorkshire terrier, Airedale terrier, West Highland white terrier, Pit bull, Bassotto
+Spitz e cani primitivi: Spitz, Chow chow, Husky, Laika, Basenji, Cane pariah, Akita, Shiba
+Segugi e levrieri: Cane da seguita, Basset hound, Bloodhound, Coonhound, Foxhound, Beagle, Levriero, Greyhound
+Cani da caccia: Cane da penna, Cane da ferma, Cane da riporto, Setter, Spaniel, Cane d'acqua, Labrador retriever, Golden retriever
+Cani da compagnia: Cane toy, Bichon, Barboncino, Chihuahua, Carlino, Maltese, Pechinese
+
+## Razze di gatti
+Persiani e affini: Persiano, Himalayano, Exotic shorthair, Ragdoll, Ragamuffin, Sacro di Birmania
+A pelo semilungo: Maine Coon, Norvegese delle foreste, Siberiano, Angora turco, Turco Van, Somalo
+A pelo corto: Blu di Russia, American shorthair, British Shorthair, Certosino, Abissino, Bombay, Korat, Mau egiziano
+Orientali: Siamese, Balinese, Burmese, Oriental Shorthair, Tonchinese
+Rex e gatti nudi: Cornish Rex, Devon rex, Selkirk Rex, Sphynx, Donskoy, Peterbald
+Da incroci e mutazioni: Bengala, Savannah, Scottish Fold, Munchkin, Manx, Bobtail giapponese
+Gatti comuni e mantelli: Gatto senza pedigree, Soriano, Calico, Squama di tartaruga, Gatto nero, Point
+
+## Razze di bovini
+Da latte: Frisona, Jersey, Guernsey, Ayrshire, Bruna, Rossa norvegese
+Da carne: Angus, Charolaise, Limousine, Hereford, Chianina, Piemontese, Blu belga, Wagyu
+Rustiche e a duplice attitudine: Simmental, Highland, Maremmana, Texas Longhorn, Toro da combattimento, Shorthorn
+Zebuine e africane: Brahman, Nellore, Gir, Sahiwal, Boran, Ankole-Watusi, N'Dama
+In miniatura: Lowline australiana, Dexter, Vechur
+
+## Razze di cavalli
+Da sella: Purosangue inglese, Cavallo arabo, Andaluso, Lusitano, Lipizzano, Hannover, Akhal-Teke, Trottatore americano
+Da tiro: Frisone, Clydesdale, Shire, Percheron, Belga da tiro, Ardennese, Noriker
+Pony e piccoli cavalli: Pony Shetland, Cavallo miniatura, Islandese, Connemara, Fjord, Haflinger, Welsh, Falabella
+Americane: Appaloosa, Mustang, Quarter Horse, Paint Horse, Morgan, Criollo, Paso Fino
+Italiane: Maremmano, Murgese, Bardigiano, Tolfetano
+Asiatiche e africane: Cavallo mongolo, Marwari, Berbero, Cavallo del Don, Caspico
+Mantelli: Palomino, Baio, Sauro, Morello, Grigio, Roano, Pezzato, Leopardo
+
+## Ibridi animali
+Equidi: Mulo, Bardotto, Zebroide
+Bovidi: Ibrido tra pecora e capra, Beefalo, Dzo, Żubroń
+Felini: Ligre, Tigone, Leopone, Pumapardo
+Canidi: Cane lupo ibrido, Coydog, Coywolf
+Orsi e camelidi: Ibridi di orso, Ibrido tra grizzly e orso polare, Cama
+Uccelli e cetacei: Anatra mulard, Ibridi di uccelli, Wolphin
+Genetica: Vigore ibrido, Regola di Haldane, Introgressione, Isolamento riproduttivo

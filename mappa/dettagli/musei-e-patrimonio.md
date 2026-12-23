@@ -131,6 +131,45 @@ Tutela: Corporazioni, Apprendistato, Museo della civiltà contadina, Arts and Cr
 Carnevali: Carnevale di Venezia, Carnevale di Rio, Carnevale di Oruro, Carnevale di Ivrea, Mardi Gras, Mamuthones, Commedia dell'arte
 Feste religiose: Festa patronale, Settimana santa di Siviglia, Festa di Santa Rosalia, Festa di Sant'Agata, Diwali, Holi, Eid al-fitr, Kumbh Mela
 Feste delle stagioni: Capodanno cinese, Nawrūz, Hanami, Calendimaggio, Notte di san Giovanni, Festa di metà autunno, Inti Raymi
-Feste dei morti: Giorno dei morti, Halloween, Obon, Festa di Qingming, Festa dei fantasmi, Famadihana
+Feste dei morti: Giorno dei morti, Halloween, Obon, Festa di Qingming, Festa dei fantasmi, Famadihana, Jack-o'-lantern
 Gare e rievocazioni: Palio di Siena, Festa di San Firmino, Regata storica, Quintana, Corsa dei Ceri, Highland games, Festa delle barche drago
 Elementi della festa: Maschere, Falò, Fuochi d'artificio, Processione, Banda musicale, Sagra, Tarantella, Albero della cuccagna
+
+## Pubblico dei musei
+Educazione: Educazione museale, Guida volontaria, Museo dei bambini, Gita scolastica, Strategie di pensiero visivo
+Conoscere i visitatori: Studi sui visitatori, Fatica museale, Sindrome di Stendhal
+Giornate e iniziative: Giornata internazionale dei musei, Notte dei musei, Google Arts and Culture
+Accesso per tutti: Accessibilità, Immagini tattili, Audiodescrizione
+
+## Restauro di sculture e oggetti
+Pietra e ceramica: Restauro delle opere all'aperto, Restauro della ceramica, Restauro del vetro, Kintsugi, Pulitura laser
+Metalli: Restauro dei metalli, Corrosione, Patina, Cancro del bronzo
+Legno e tessuti: Restauro degli arredi in legno, Restauro dei reperti di naufragi, Glicole polietilenico, Restauro dei tessuti
+Fotografia film e nuovi media: Restauro delle fotografie, Conservazione dei film, Pellicola al nitrato, Sindrome dell'aceto, Conservazione delle opere multimediali
+Casi celebri: Bronzi di Riace, Vasa, Mary Rose, Esercito di terracotta, Vaso Portland, Pietà di Michelangelo
+
+## Conservazione preventiva
+Agenti di degrado: Umidità relativa, Fotodegradazione, Inquinanti, Muffa, Vandalismo sulle opere
+Misure: Carta priva di acidi, Lotta agli insetti, Test di Oddy, Gel di silice
+Organizzazione: Gestione delle collezioni, Deposito visitabile, Piano di emergenza, Istituto canadese di conservazione
+
+## Siti del patrimonio mondiale
+Europa: Acropoli di Atene, Pompei, Alhambra, Stonehenge, Mont Saint-Michel, Miniere di sale di Wieliczka, Cinque Terre, Dolomiti
+Africa: Grande Zimbabwe, Chiese rupestri di Lalibela, Isola di Gorée, Djenné, Serengeti, Cascate Vittoria, Kilwa Kisiwani
+Mondo arabo e Persia: Petra, Leptis Magna, Persepoli, Casba di Algeri, Città vecchia di Sana'a, Gerusalemme vecchia
+Asia: Taj Mahal, Borobudur, Bagan, Hampi, Grotte di Mogao, Baia di Ha Long, Terrazze di riso delle Cordigliere, Himeji
+Americhe: Chichén Itzá, Teotihuacan, Linee di Nazca, Cartagena de Indias, L'Avana vecchia, Mesa Verde, Yellowstone
+Oceania: Grande barriera corallina, Parco nazionale Kakadu, Nan Madol, Rapa Nui, Te Wahipounamu
+
+## Patrimonio digitale
+Rilevare e ricostruire: Fotogrammetria, Scansione 3D, Archeologia virtuale, Imaging con luce mobile, Stampa 3D
+Collezioni in rete: Europeana, OpenGLAM, Wikimedia Commons, Digital Public Library of America
+Progetti e principi: CyArk, Factum Arte, Carta di Londra, Colonialismo digitale
+
+## Patrimonio immateriale nel mondo
+Africa: Gelede, Musica gnawa, Makishi, Mbira, Tessitura del kente, Sistema Gadaa, Jollof
+Asia orientale: Teatro nō, Opera di Pechino, Pansori, Agopuntura, Khöömii, Tè cinese, Pescatrici haenyeo, Washi
+Asia meridionale e Sud-est asiatico: Kutiyattam, Ramlila, Durga Puja, Wayang, Batik, Khon, Canti baul
+Mondo arabo e Asia centrale: Hakawati, Calligrafia araba, Henné, Palma da datteri, Maqam iracheno, Yurta, Shashmaqam
+Europa: Canto a più voci georgiano, Castells, Cultura della sauna finlandese, Baguette, Boršč, Opera lirica italiana
+Americhe e Oceania: Voladores, Mariachi, Candombe, Samba de roda, Reggae, Ceviche, Disegni sulla sabbia di Vanuatu, Lakalaka

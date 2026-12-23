@@ -15,6 +15,10 @@ Eclissi: Sole, Luna
 Maree: Luna
 Calendari: Luna, Stagioni ed equinozi
 Via Lattea: Sole
+Costellazioni australi
+Stelle famose: Costellazioni
+Storia dell'astronomia
+Pianeti giganti: Pianeti
 
 ## Intermedio
 Sfera celeste: Costellazioni, Stagioni ed equinozi

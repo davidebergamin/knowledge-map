@@ -2,11 +2,14 @@
 	Ebraismo:	Judaism			ok
 	Bibbia ebraica	Hebrew Bible	Bibbia ebraica	Hebrew Bible	ok
 	Talmud	Talmud	Talmud	Talmud	ok
+	Vita ebraica	Jewish life	Ebraismo	Judaism	ok
 	Shabbat	Shabbat	Shabbat	Shabbat	ok
 	Cabala	Kabbalah	Cabala ebraica	Kabbalah	ok
 	Cristianesimo:	Christianity			ok
 	Gesù	Jesus	Gesù	Jesus	ok
 	Vangeli	Gospels	Vangelo	Gospel	ok
+	Bibbia cristiana	Christian Bible	Bibbia	Bible	ok
+	Teologia cristiana	Christian theology	Teologia cristiana	Christian theology	ok
 	Cattolicesimo	Catholicism	Cattolicesimo	Catholicism	ok
 	Ortodossia	Orthodoxy	Ortodossia	Orthodoxy	ok
 	Protestantesimo	Protestantism	Protestantesimo	Protestantism	ok
@@ -79,11 +82,16 @@ Bibbia ebraica	Ketuvim:	Ketuvim			ok
 Bibbia ebraica	Salmi	Psalms	Salmi	Psalms	ok
 Bibbia ebraica	Proverbi	Proverbs	Libro dei Proverbi	Book of Proverbs	ok
 Bibbia ebraica	Giobbe	Job	Libro di Giobbe	Book of Job	ok
+Bibbia ebraica	Daniele	Daniel	Libro di Daniele	Book of Daniel	ok
+Bibbia ebraica	Cronache	Chronicles	Libri delle Cronache	Books of Chronicles	ok
+Bibbia ebraica	Esdra	Book of Ezra	Libro di Esdra	Book of Ezra	ok
+Bibbia ebraica	Neemia	Book of Nehemiah	Libro di Neemia	Book of Nehemiah	ok
+Bibbia ebraica	Cinque Meghillot:	Five Megillot			ok
 Bibbia ebraica	Cantico dei cantici	Song of Songs	Cantico dei cantici	Song of Songs	ok
 Bibbia ebraica	Qohelet	Ecclesiastes	Qoelet	Ecclesiastes	ok
 Bibbia ebraica	Ester	Esther	Libro di Ester	Book of Esther	ok
-Bibbia ebraica	Daniele	Daniel	Libro di Daniele	Book of Daniel	ok
-Bibbia ebraica	Cronache	Chronicles	Libri delle Cronache	Books of Chronicles	ok
+Bibbia ebraica	Rut	Book of Ruth	Libro di Rut	Book of Ruth	ok
+Bibbia ebraica	Lamentazioni	Book of Lamentations	Libro delle Lamentazioni	Book of Lamentations	ok
 Bibbia ebraica	Figure e racconti:	Figures and stories			ok
 Bibbia ebraica	Abramo	Abraham	Abramo	Abraham	ok
 Bibbia ebraica	Mosè	Moses	Mosè	Moses	ok
@@ -91,6 +99,7 @@ Bibbia ebraica	Davide	David	Davide	David	ok
 Bibbia ebraica	Salomone	Solomon	Salomone	Solomon	ok
 Bibbia ebraica	Dieci comandamenti	Ten Commandments	Dieci comandamenti	Ten Commandments	ok
 Bibbia ebraica	Arca dell'Alleanza	Ark of the Covenant	Arca dell'Alleanza	Ark of the Covenant	ok
+Bibbia ebraica	Alleanza	Covenant	Alleanza (Bibbia)	Covenant (biblical)	ok
 Bibbia ebraica	Testo e versioni:	Text and versions			ok
 Bibbia ebraica	Testo masoretico	Masoretic Text	Testo masoretico	Masoretic Text	ok
 Bibbia ebraica	Septuaginta	Septuagint	Septuaginta	Septuagint	ok
@@ -216,6 +225,11 @@ Cabala	Sabbatianesimo	Sabbateans		Sabbateans	ok
 Cabala	Chassidismo	Hasidic Judaism	Chassidismo	Hasidic Judaism	ok
 Cabala	Cabala cristiana	Christian Kabbalah	Cabala cristiana	Christian Kabbalah	ok
 Cabala	Cabala ermetica	Hermetic Qabalah	Cabala (esoterismo)	Hermetic Qabalah	ok
+Cabala	Mondi e forze:	Worlds and forces			ok
+Cabala	Adam Qadmon	Adam Kadmon	Adam Qadmon	Adam Kadmon	ok
+Cabala	Qelippot	Qlippoth	Qelipot	Qlippoth	ok
+Cabala	Partzufim	Partzufim		Partzufim	ok
+Cabala	Ohr	Ohr	Ohr (ebraismo)	Ohr	ok
 Gesù	Nascita e infanzia:	Birth and childhood			ok
 Gesù	Annunciazione	Annunciation	Annunciazione	Annunciation	ok
 Gesù	Natività	Nativity	Nascita di Gesù	Nativity of Jesus	ok
@@ -236,6 +250,7 @@ Gesù	Parabole	Parables	Parabole di Gesù	Parables of Jesus	ok
 Gesù	Regno di Dio	Kingdom of God		Kingdom of God (Christianity)	ok
 Gesù	Padre nostro	Lord's Prayer	Padre nostro	Lord's Prayer	ok
 Gesù	Grande comandamento	Great Commandment	Comandamento dell'amore	Great Commandment	ok
+Gesù	Parabola del figliol prodigo	Parable of the Prodigal Son	Parabola del figlio prodigo	Parable of the Prodigal Son	ok
 Gesù	Passione:	Passion			ok
 Gesù	Ingresso a Gerusalemme	Entry into Jerusalem	Ingresso a Gerusalemme	Triumphal entry into Jerusalem	ok
 Gesù	Ultima Cena	Last Supper	Ultima Cena	Last Supper	ok
@@ -329,6 +344,7 @@ Cattolicesimo	Gesuiti	Jesuits	Compagnia di Gesù	Jesuits	ok
 Cattolicesimo	Carmelitani	Carmelites	Ordine della Beata Vergine del Monte Carmelo	Carmelites	ok
 Cattolicesimo	Cistercensi	Cistercians	Ordine cistercense	Cistercians	ok
 Cattolicesimo	Clarisse	Poor Clares	Monache clarisse	Poor Clares	ok
+Cattolicesimo	Agostiniani	Order of Saint Augustine	Ordine di Sant'Agostino	Order of Saint Augustine	ok
 Cattolicesimo	Culto:	Worship			ok
 Cattolicesimo	Messa	Mass	Messa	Mass in the Catholic Church	ok
 Cattolicesimo	Rosario	Rosary	Rosario	Rosary	ok
@@ -342,6 +358,16 @@ Cattolicesimo	Controriforma	Counter-Reformation	Controriforma	Counter-Reformatio
 Cattolicesimo	Inquisizione	Inquisition	Inquisizione	Inquisition	ok
 Cattolicesimo	Teologia della liberazione	Liberation theology	Teologia della liberazione	Liberation theology	ok
 Cattolicesimo	Chiese orientali cattoliche	Eastern Catholic Churches	Chiese cattoliche di rito orientale	Eastern Catholic Churches	ok
+Cattolicesimo	Cristianesimo celtico	Celtic Christianity	Cristianesimo celtico	Celtic Christianity	ok
+Cattolicesimo	Abusi sessuali nella Chiesa cattolica	Catholic Church sexual abuse cases	Pedofilia e Chiesa cattolica nel XXI secolo	Catholic Church sexual abuse cases	ok
+Cattolicesimo	Correnti e movimenti:	Currents and movements			ok
+Cattolicesimo	Vetero-cattolicesimo	Old Catholic Church	Vetero-cattolicesimo	Old Catholic Church	ok
+Cattolicesimo	Cattolicesimo tradizionalista	Traditionalist Catholicism	Cattolici tradizionalisti	Traditionalist Catholicism	ok
+Cattolicesimo	Sedevacantismo	Sedevacantism	Sedevacantismo	Sedevacantism	ok
+Cattolicesimo	Giansenismo	Jansenism	Giansenismo	Jansenism	ok
+Cattolicesimo	Modernismo cattolico	Modernism in the Catholic Church	Modernismo teologico	Modernism in the Catholic Church	ok
+Cattolicesimo	Rinnovamento carismatico	Catholic charismatic renewal	Rinnovamento carismatico cattolico	Catholic Charismatic Renewal	ok
+Cattolicesimo	Opus Dei	Opus Dei	Prelatura della Santa Croce e Opus Dei	Opus Dei	ok
 Ortodossia	Chiese:	Churches			ok
 Ortodossia	Patriarcato di Costantinopoli	Patriarchate of Constantinople	Patriarcato ecumenico di Costantinopoli	Ecumenical Patriarchate of Constantinople	ok
 Ortodossia	Chiesa ortodossa russa	Russian Orthodox Church	Chiesa ortodossa russa	Russian Orthodox Church	ok
@@ -349,12 +375,14 @@ Ortodossia	Chiesa ortodossa serba	Serbian Orthodox Church	Chiesa ortodossa serba
 Ortodossia	Chiesa di Grecia	Church of Greece	Chiesa di Grecia	Church of Greece	ok
 Ortodossia	Chiesa ortodossa rumena	Romanian Orthodox Church	Chiesa ortodossa rumena	Romanian Orthodox Church	ok
 Ortodossia	Chiesa ortodossa georgiana	Georgian Orthodox Church	Chiesa ortodossa georgiana	Georgian Orthodox Church	ok
+Ortodossia	Chiesa greco-ortodossa	Greek Orthodox Church	Chiesa greco-ortodossa	Greek Orthodox Church	ok
 Ortodossia	Chiese ortodosse orientali:	Oriental Orthodox Churches			ok
 Ortodossia	Chiesa copta	Coptic Church	Chiesa ortodossa copta	Coptic Orthodox Church	ok
 Ortodossia	Chiesa apostolica armena	Armenian Apostolic Church	Chiesa apostolica armena	Armenian Apostolic Church	ok
 Ortodossia	Chiesa ortodossa etiope	Ethiopian Orthodox Church	Chiesa ortodossa etiope	Ethiopian Orthodox Tewahedo Church	ok
 Ortodossia	Chiesa ortodossa siriaca	Syriac Orthodox Church	Chiesa ortodossa siriaca	Syriac Orthodox Church	ok
 Ortodossia	Miafisismo	Miaphysitism	Miafisismo	Miaphysitism	ok
+Ortodossia	Cristianesimo orientale	Eastern Christianity	Oriente cristiano	Eastern Christianity	ok
 Ortodossia	Dottrina:	Doctrine			ok
 Ortodossia	Sette concili ecumenici	Seven ecumenical councils	Primi sette concili ecumenici	First seven ecumenical councils	ok
 Ortodossia	Theosis	Theosis	Theosis	Theosis (Eastern Christian theology)	ok
@@ -378,6 +406,8 @@ Ortodossia	Autocefalia	Autocephaly	Autocefalia	Autocephaly	ok
 Ortodossia	Patriarca	Patriarch	Patriarca (cristianesimo)	Patriarch	ok
 Ortodossia	Archimandrita	Archimandrite	Archimandrita	Archimandrite	ok
 Ortodossia	Scisma d'Oriente	East–West Schism	Grande Scisma	The Great Schism (1054)	ok
+Ortodossia	Patriarca ecumenico	Ecumenical Patriarch of Constantinople		Ecumenical Patriarch of Constantinople	ok
+Ortodossia	Chiesa nazionale	National church		National church	ok
 Protestantesimo	Principi:	Principles			ok
 Protestantesimo	Sola scriptura	Sola scriptura	Sola scriptura	Sola scriptura	ok
 Protestantesimo	Sola fide	Sola fide	Sola fide	Sola fide	ok
@@ -392,6 +422,8 @@ Protestantesimo	Confessione augustana	Augsburg Confession	Confessione augustana	
 Protestantesimo	Riforma svizzera	Swiss Reformation		Reformation in Switzerland	ok
 Protestantesimo	Riforma inglese	English Reformation	Scisma anglicano	English Reformation	ok
 Protestantesimo	Pace di Augusta	Peace of Augsburg	Pace di Augusta	Peace of Augsburg	ok
+Protestantesimo	Chiesa d'Inghilterra	Church of England	Chiesa anglicana	Church of England	ok
+Protestantesimo	Chiese riformate	Continental Reformed Protestantism	Chiese riformate	Continental Reformed Protestantism	ok
 Protestantesimo	Chiese storiche:	Historic churches			ok
 Protestantesimo	Luteranesimo	Lutheranism	Luteranesimo	Lutheranism	ok
 Protestantesimo	Calvinismo	Calvinism	Calvinismo	Reformed Christianity	ok
@@ -400,6 +432,7 @@ Protestantesimo	Presbiterianesimo	Presbyterianism	Presbiterianesimo	Presbyterian
 Protestantesimo	Valdesi	Waldensians	Valdismo	Waldensians	ok
 Protestantesimo	Ugonotti	Huguenots	Ugonotti	Huguenots	ok
 Protestantesimo	Anabattismo	Anabaptism	Anabattismo	Anabaptism	ok
+Protestantesimo	Moraviani	Moravian Church	Moraviani	Moravian Church	ok
 Protestantesimo	Chiese libere e risvegli:	Free churches and revivals			ok
 Protestantesimo	Battismo	Baptists	Battismo	Baptists	ok
 Protestantesimo	Metodismo	Methodism	Metodismo	Methodism	ok
@@ -408,18 +441,31 @@ Protestantesimo	Avventismo	Adventism	Avventismo	Adventism	ok
 Protestantesimo	Pentecostalismo	Pentecostalism	Pentecostalismo	Pentecostalism	ok
 Protestantesimo	Esercito della Salvezza	Salvation Army	Esercito della Salvezza	Salvation Army	ok
 Protestantesimo	Evangelicalismo	Evangelicalism	Evangelicalismo	Evangelicalism	ok
+Protestantesimo	Congregazionalismo	Congregationalism		Congregationalism	ok
 Protestantesimo	Vita delle chiese:	Church life			ok
 Protestantesimo	Pastore	Pastor	Pastore (religione)	Pastor	ok
 Protestantesimo	Predicazione	Preaching		Sermon	ok
 Protestantesimo	Corale luterano	Lutheran chorale		Lutheran chorale	ok
 Protestantesimo	Ordinazione delle donne	Ordination of women	Sacerdozio femminile	Ordination of women	ok
 Protestantesimo	Studio biblico	Bible study		Bible study (Christianity)	ok
+Protestantesimo	Ministro di culto	Minister		Minister (Christianity)	ok
+Protestantesimo	Arcivescovo di Canterbury	Archbishop of Canterbury	Arcivescovo di Canterbury	Archbishop of Canterbury	ok
 Protestantesimo	Teologia moderna:	Modern theology			ok
 Protestantesimo	Pietismo	Pietism	Pietismo	Pietism	ok
 Protestantesimo	Teologia liberale	Liberal theology	Cristianesimo liberale	Liberal Christianity	ok
 Protestantesimo	Teologia dialettica	Dialectical theology	Teologia dialettica	Neo-orthodoxy	ok
 Protestantesimo	Fondamentalismo cristiano	Christian fundamentalism	Fondamentalismo cristiano	Christian fundamentalism	ok
 Protestantesimo	Ecumenismo	Ecumenism	Ecumenismo	Ecumenism	ok
+Protestantesimo	Movimento carismatico	Charismatic Christianity		Charismatic Christianity	ok
+Protestantesimo	Chiese degli Stati Uniti:	Churches of the United States			ok
+Protestantesimo	Southern Baptist Convention	Southern Baptist Convention	Southern Baptist Convention	Southern Baptist Convention	ok
+Protestantesimo	Battisti del libero arbitrio	Free Will Baptist		Free Will Baptist	ok
+Protestantesimo	Protestantesimo storico	Mainline Protestant		Mainline Protestant	ok
+Protestantesimo	Chiesa metodista unita	United Methodist Church		United Methodist Church	ok
+Protestantesimo	Chiesa episcopale metodista africana	African Methodist Episcopal Church	Chiesa episcopale metodista africana	African Methodist Episcopal Church	ok
+Protestantesimo	Black church	Black church	Black church	Black church	ok
+Protestantesimo	Shakers	Shakers	Shakers	Shakers	ok
+Protestantesimo	Unitariani universalisti	Unitarian Universalism	Unitariani universalisti	Unitarian Universalism	ok
 Santi	Come si diventa santi:	How saints are made			ok
 Santi	Servo di Dio	Servant of God	Servo di Dio	Servant of God	ok
 Santi	Venerabile	Venerable	Venerabile	The Venerable	ok
@@ -442,6 +488,7 @@ Santi	Martirologio	Martyrology	Martirologio	Martyrology	ok
 Santi	Ex voto	Ex-voto	Ex voto	Ex-voto	ok
 Santi	Comunione dei santi	Communion of saints	Comunione dei santi	Communion of saints	ok
 Santi	Processione	Procession	Processione	Procession	ok
+Santi	Venerazione	Veneration	Venerazione	Veneration	ok
 Santi	Iconografia:	Iconography			ok
 Santi	Aureola	Halo		Halo (religious iconography)	ok
 Santi	Attributi dei santi	Saints' attributes	Attributi dei santi	Saint symbolism	ok
@@ -464,6 +511,7 @@ Sacramenti	Battesimo	Baptism	Battesimo	Baptism	ok
 Sacramenti	Cresima	Confirmation		Confirmation	ok
 Sacramenti	Eucaristia	Eucharist	Eucaristia	Eucharist	ok
 Sacramenti	Catecumenato	Catechumenate	Catecumeno	Catechumen	ok
+Sacramenti	Cristiano	Christians	Cristiano (religione)	Christians	ok
 Sacramenti	Guarigione:	Healing			ok
 Sacramenti	Confessione	Confession	Confessione (pratica religiosa)	Confession (religion)	ok
 Sacramenti	Assoluzione	Absolution	Assoluzione (religione)	Absolution	ok
@@ -526,6 +574,7 @@ Maometto	Isnad	Isnad	Isnad	Isnad	ok
 Maometto	Sunna	Sunnah	Sunna	Sunnah	ok
 Maometto	Sahih al-Bukhari	Sahih al-Bukhari	Sahih al-Bukhari	Sahih al-Bukhari	ok
 Maometto	Sahih Muslim	Sahih Muslim	Sahih Muslim	Sahih Muslim	ok
+Maometto	Sei libri	Kutub al-Sittah	Sei libri	Kutub al-Sittah	ok
 Maometto	Ruolo nella fede:	Role in the faith			ok
 Maometto	Sigillo dei profeti	Seal of the Prophets		Seal of the Prophets	ok
 Maometto	Rasul	Messenger		Apostle	ok
@@ -571,6 +620,8 @@ Corano	Giorno del giudizio	Judgement Day	Giorno del giudizio (islam)	Judgement D
 Corano	Jinn	Jinn	Jinn	Jinn	ok
 Corano	Racconti dei profeti	Stories of the prophets		Qisas al-Anbiya	ok
 Corano	Shari'a	Sharia	Shari'a	Sharia	ok
+Corano	Escatologia islamica	Islamic eschatology	Escatologia islamica	Islamic eschatology	ok
+Corano	Akhira	Akhirah		Akhirah	ok
 Corano	Libro e lingua:	Book and language			ok
 Corano	Arabo coranico	Quranic Arabic		Classical Arabic	ok
 Corano	Calligrafia islamica	Islamic calligraphy		Islamic calligraphy	ok
@@ -580,6 +631,9 @@ Cinque pilastri	Shahada:	Shahada			ok
 Cinque pilastri	Professione di fede	Profession of faith	Shahādah	Shahada	ok
 Cinque pilastri	Unicità di Dio	Oneness of God	Tawḥīd	Tawhid	ok
 Cinque pilastri	Iman	Iman	Sei articoli di fede	Iman (Islam)	ok
+Cinque pilastri	Musulmano	Muslims	Musulmano	Muslims	ok
+Cinque pilastri	Aqida	Aqidah	ʿAqīda	Aqidah	ok
+Cinque pilastri	Qadar	Predestination in Islam		Predestination in Islam	ok
 Cinque pilastri	Salat:	Salah			ok
 Cinque pilastri	Abluzione	Ablution	Wuḍūʾ	Wudu	ok
 Cinque pilastri	Qibla	Qibla	Qibla	Qibla	ok
@@ -606,6 +660,7 @@ Cinque pilastri	Monte Arafat	Mount Arafat	Monte Arafat	Mount Arafat	ok
 Cinque pilastri	Lapidazione del diavolo	Stoning of the Devil	Lapidazione del diavolo	Stoning of the Devil	ok
 Cinque pilastri	Eid al-Adha	Eid al-Adha	ʿīd al-aḍḥā	Eid al-Adha	ok
 Cinque pilastri	Umra	Umrah	ʿUmra	Umrah	ok
+Cinque pilastri	Pietra Nera	Black Stone	Pietra Nera	Black Stone	ok
 Cinque pilastri	Luoghi e guide:	Places and leaders			ok
 Cinque pilastri	Moschea	Mosque	Moschea	Mosque	ok
 Cinque pilastri	Masjid al-Haram	Masjid al-Haram	Al-Masjid al-Ḥarām	Masjid al-Haram	ok
@@ -617,6 +672,8 @@ Cinque pilastri	Haram	Haram	Ḥarām	Haram	ok
 Cinque pilastri	Fard	Fard	Farḍ	Fard	ok
 Cinque pilastri	Fiqh	Fiqh	Fiqh	Fiqh	ok
 Cinque pilastri	Jihad	Jihad	Jihād	Jihad	ok
+Cinque pilastri	Ibada	Ibadah		Ibadah	ok
+Cinque pilastri	Mujaheddin	Mujahideen	Mujaheddin	Mujahideen	ok
 Sunniti e sciiti	Origine della divisione:	Origin of the split			ok
 Sunniti e sciiti	Successione a Maometto	Succession to Muhammad		Succession to Muhammad	ok
 Sunniti e sciiti	Saqifa	Saqifa	Saqifa dei Banu Sa'ida	Saqifa	ok
@@ -637,6 +694,7 @@ Sunniti e sciiti	Zaiditi	Zaydis	Zaydismo	Zaydism	ok
 Sunniti e sciiti	Nizariti	Nizaris	Nizariti	Nizari Isma'ilism	ok
 Sunniti e sciiti	Alauiti	Alawites	Alauiti	Alawites	ok
 Sunniti e sciiti	Giafarismo	Ja'fari school	Jafarismo	Ja'fari school	ok
+Sunniti e sciiti	Alevismo	Alevism	Alevismo	Alevism	ok
 Sunniti e sciiti	Dottrina sciita:	Shia doctrine			ok
 Sunniti e sciiti	Imamato	Imamate	Imam sciiti	Imamate in Shia Islam	ok
 Sunniti e sciiti	Mahdi	Mahdi	Mahdi	Mahdi	ok
@@ -644,6 +702,7 @@ Sunniti e sciiti	Occultamento	Occultation	Ghayba	Occultation (Islam)	ok
 Sunniti e sciiti	Taqiyya	Taqiyya	Taqiyya	Taqiyya	ok
 Sunniti e sciiti	Ayatollah	Ayatollah	Ayatollah	Ayatollah	ok
 Sunniti e sciiti	Velayat-e faqih	Guardianship of the jurist	Velayat-e faqih	Guardianship of the Islamic Jurist	ok
+Sunniti e sciiti	Dodici imam	Twelve Imams		Twelve Imams	ok
 Sunniti e sciiti	Riti e luoghi:	Rites and places			ok
 Sunniti e sciiti	Ashura	Ashura	Ashura	Ashura	ok
 Sunniti e sciiti	Arba'in	Arbaeen		Arba'in	ok
@@ -658,6 +717,16 @@ Sunniti e sciiti	Ash'arismo	Ash'arism	Ashariti	Ash'arism	ok
 Sunniti e sciiti	Salafismo	Salafism	Salafismo	Salafi movement	ok
 Sunniti e sciiti	Wahhabismo	Wahhabism	Wahhabismo	Wahhabism	ok
 Sunniti e sciiti	Ahmadiyya	Ahmadiyya	Ahmadiyya	Ahmadiyya	ok
+Sunniti e sciiti	Atharismo	Atharism		Atharism	ok
+Sunniti e sciiti	Diritto islamico:	Islamic law			ok
+Sunniti e sciiti	Usul al-fiqh	Principles of Islamic jurisprudence	Usul al-fiqh	Principles of Islamic jurisprudence	ok
+Sunniti e sciiti	Fonti della shari'a	Sources of Sharia		Sources of Sharia	ok
+Sunniti e sciiti	Hukm	Ahkam	Ḥukm	Ahkam	ok
+Sunniti e sciiti	Taqlid	Taqlid	Taqlid	Taqlid	ok
+Sunniti e sciiti	Istihsan	Istihsan	Istihsan	Istihsan	ok
+Sunniti e sciiti	Ijtihad	Ijtihad	Ijtihad	Ijtihad	ok
+Sunniti e sciiti	Qiyas	Qiyas	Qiyas	Qiyas	ok
+Sunniti e sciiti	Ijma	Ijma	Ijma'	Ijma	ok
 Sufismo	Concetti:	Concepts			ok
 Sufismo	Tariqa	Tariqa	Confraternite islamiche	Tariqa	ok
 Sufismo	Fana	Fana	Fana (sufismo)	Fana (Sufism)	ok
@@ -672,15 +741,19 @@ Sufismo	Muraqaba	Muraqaba	Muraqaba	Muraqabah	ok
 Sufismo	Dervisci rotanti	Whirling dervishes	Derviscio rotante	Sufi whirling	ok
 Sufismo	Ziyara	Ziyarat	Ziyāra	Ziyarat	ok
 Sufismo	Khalwa	Khalwa	Khalwa	Khalwa (Sufism)	ok
-Sufismo	Confraternite:	Orders			ok
+Sufismo	Confraternite arabe e africane:	Arab and African orders			ok
 Sufismo	Qadiriyya	Qadiriyya	Qadiriyya	Qadiri Order	ok
+Sufismo	Shadhiliyya	Shadhili	Shadhiliyya	Shadhili	ok
+Sufismo	Tijaniyya	Tijaniyya		Tijaniyyah	ok
+Sufismo	Muridiyya	Mouride Brotherhood	Muridiyya	Mouride Order	ok
+Sufismo	Senussiyya	Senussi	Senussi	Sanusiyya	ok
+Sufismo	Confraternite turche e asiatiche:	Turkish and Asian orders			ok
 Sufismo	Naqshbandiyya	Naqshbandi	Naqshbandiyya	Naqshbandi Order	ok
 Sufismo	Mevleviyya	Mevlevi Order	Mawlawiyya	Mevlevi Order	ok
 Sufismo	Chishtiyya	Chishti Order	Cishtiyya	Chishti Order	ok
-Sufismo	Tijaniyya	Tijaniyya		Tijaniyyah	ok
 Sufismo	Bektashiyya	Bektashi Order	Bektashi	Bektashism	ok
-Sufismo	Shadhiliyya	Shadhili	Shadhiliyya	Shadhili	ok
-Sufismo	Muridiyya	Mouride Brotherhood	Muridiyya	Mouride Order	ok
+Sufismo	Suhrawardiyya	Suhrawardiyya		Suhrawardiyya	ok
+Sufismo	Kubrawiyya	Kubrawiya	Kubrawiyya	Kubrawiya	ok
 Sufismo	Maestri e luoghi:	Masters and places			ok
 Sufismo	Shaykh	Shaykh		Sheikh (Sufism)	ok
 Sufismo	Murid	Murid	Murid	Murid	ok
@@ -700,12 +773,16 @@ Induismo	Atman	Atman	Ātman	Ātman (Hinduism)	ok
 Induismo	Moksha	Moksha	Mokṣa	Moksha	ok
 Induismo	Maya	Maya	Māyā (dottrina)	Maya (religion)	ok
 Induismo	Purushartha	Purushartha	Puruṣārtha	Puruṣārtha	ok
+Induismo	Ishvara	Ishvara	Īśvara	Ishvara	ok
 Induismo	Correnti:	Traditions			ok
 Induismo	Vaishnavismo	Vaishnavism	Visnuismo	Vaishnavism	ok
 Induismo	Shivaismo	Shaivism	Scivaismo	Shaivism	ok
 Induismo	Shaktismo	Shaktism	Śaktismo	Shaktism	ok
 Induismo	Smartismo	Smarta tradition	Smārta	Smarta tradition	ok
 Induismo	Tantrismo	Tantra	Tantra	Tantra	ok
+Induismo	Ayyavazhi	Ayyavazhi	Ayyavazhi	Ayyavazhi	ok
+Induismo	Brahmo Samaj	Brahmo Samaj		Brahmo Samaj	ok
+Induismo	Ganapatya	Ganapatya		Ganapatya	ok
 Induismo	Scuole di pensiero:	Schools of thought			ok
 Induismo	Vedanta	Vedanta	Vedānta	Vedanta	ok
 Induismo	Advaita Vedanta	Advaita Vedanta	Advaita Vedānta	Advaita Vedanta	ok
@@ -722,6 +799,7 @@ Induismo	Bhakti	Bhakti	Bhaktī	Bhakti	ok
 Induismo	Tempio induista	Hindu temple	Mandir	Hindu temple	ok
 Induismo	Darshan	Darshan	Darśana	Darshan (Indian religions)	ok
 Induismo	Bagno nel Gange	Bathing in the Ganges	Gange	Ganges	ok
+Induismo	Bhajan	Bhajan	Bhajana	Bhajan	ok
 Induismo	Società e vita:	Society and life			ok
 Induismo	Varna	Varna	Varṇa	Varna (Hinduism)	ok
 Induismo	Casta	Caste	Sistema delle caste in India	Caste system in India	ok
@@ -730,6 +808,7 @@ Induismo	Samskara	Samskara	Samskara	Samskara (rite of passage)	ok
 Induismo	Guru	Guru	Guru	Guru	ok
 Induismo	Ahimsa	Ahimsa	Ahiṃsā	Ahimsa	ok
 Induismo	Vacca sacra	Sacred cow		Cattle slaughter in India	ok
+Induismo	Hindu	Hindus		Hindus	ok
 Induismo	Testi:	Texts			ok
 Induismo	Mahabharata	Mahabharata	Mahābhārata	Mahabharata	ok
 Induismo	Ramayana	Ramayana	Rāmāyaṇa	Ramayana	ok
@@ -756,6 +835,7 @@ Giainismo	Rishabhanatha	Rishabhanatha	Rishabha	Rishabhanatha	ok
 Giainismo	Parshvanatha	Parshvanatha		Pārśvanātha	ok
 Giainismo	Neminatha	Neminatha		Neminatha	ok
 Giainismo	Acharya	Acharya		Acharya (Jainism)	ok
+Giainismo	Bahubali	Bahubali		Bahubali	ok
 Giainismo	Comunità:	Communities			ok
 Giainismo	Digambara	Digambara	Digambara	Digambara	ok
 Giainismo	Svetambara	Śvetāmbara	Svetambara	Śvetāmbara	ok
@@ -847,6 +927,7 @@ Veda	Soma	Soma		Soma (deity)	ok
 Veda	Ushas	Ushas	Uṣás	Ushas	ok
 Veda	Rudra	Rudra	Rudra	Rudra	ok
 Veda	Mitra	Mitra		Mitra (Hindu god)	ok
+Veda	Vayu	Vayu	Vāyu	Vayu	ok
 Veda	Rito:	Ritual			ok
 Veda	Yajna	Yajna	Yajña	Yajna	ok
 Veda	Ashvamedha	Ashvamedha	Aśvamedha	Ashvamedha	ok
@@ -860,11 +941,13 @@ Veda	Canto vedico	Vedic chant		Vedic chant	ok
 Veda	Sanscrito vedico	Vedic Sanskrit	Sanscrito vedico	Vedic Sanskrit	ok
 Veda	Vedanga	Vedanga	Vedāṅga	Vedanga	ok
 Veda	Shakha	Shakha		Shakha	ok
+Veda	Sutra	Sutra	Sutra	Sutra	ok
 Veda	Contesto storico:	Historical setting			ok
 Veda	Periodo vedico	Vedic period	Civiltà vedica	Vedic period	ok
 Veda	Religione vedica	Vedic religion	Vedismo	Historical Vedic religion	ok
 Veda	Inno alla creazione	Hymn of Creation	Nāsadīya sūkta	Nasadiya Sukta	ok
 Veda	Purusha Sukta	Purusha Sukta		Purusha Sukta	ok
+Veda	Religioni indiane	Indian religions	Religioni indiane	Indian religions	ok
 Karma e rinascita	Karma:	Karma			ok
 Karma e rinascita	Karma nell'induismo	Karma in Hinduism		Karma in Hinduism	ok
 Karma e rinascita	Karma nel buddhismo	Karma in Buddhism		Karma in Buddhism	ok
@@ -915,6 +998,7 @@ Divinità induiste	Parvati	Parvati	Parvati	Parvati	ok
 Divinità induiste	Durga	Durga	Durgā	Durga	ok
 Divinità induiste	Kali	Kali	Kālī	Kali	ok
 Divinità induiste	Ganga	Ganga	Gaṅgā	Ganga (goddess)	ok
+Divinità induiste	Navadurga	Navadurga		Navadurga	ok
 Divinità induiste	Dèi:	Gods			ok
 Divinità induiste	Ganesha	Ganesha	Gaṇeśa	Ganesha	ok
 Divinità induiste	Hanuman	Hanuman	Hanuman	Hanuman	ok
@@ -958,6 +1042,8 @@ Buddha	Bhikkhu	Bhikkhu	Monaco buddista	Bhikkhu	ok
 Buddha	Bhikkhuni	Bhikkhuni		Bhikkhunī	ok
 Buddha	Tre gioielli	Three Jewels		Refuge in Buddhism	ok
 Buddha	Vinaya	Vinaya	Vinaya	Vinaya	ok
+Buddha	Shramana	Śramaṇa		Śramaṇa	ok
+Buddha	Monachesimo buddhista	Buddhist monasticism		Buddhist monasticism	ok
 Buddha	Discepoli e parenti:	Disciples and family			ok
 Buddha	Ananda	Ānanda	Ānanda (monaco)	Ānanda	ok
 Buddha	Sariputta	Śāriputra	Śāriputra	Śāriputra	ok
@@ -971,6 +1057,7 @@ Buddha	Amitabha	Amitābha	Amitabha Buddha	Amitābha	ok
 Buddha	Dipankara	Dīpankara Buddha	Dipamkara Buddha	Dipankara	ok
 Buddha	Vairocana	Vairocana	Vairocana	Vairocana	ok
 Buddha	Adibuddha	Adi-Buddha	Ādibuddha	Adi-Buddha	ok
+Buddha	Buddhità	Buddhahood		Buddhahood	ok
 Buddha	Racconti e immagini:	Stories and images			ok
 Buddha	Jataka	Jataka tales	Jātaka	Jataka tales	ok
 Buddha	Buddhacarita	Buddhacarita	Buddhacarita	Buddhacharita	ok
@@ -1010,6 +1097,12 @@ Quattro nobili verità	Anatta	Anattā	Anātman	Anattā	ok
 Quattro nobili verità	Origine dipendente	Dependent origination	Pratītyasamutpāda	Pratītyasamutpāda	ok
 Quattro nobili verità	Cinque aggregati	Five aggregates	Skandha	Skandha	ok
 Quattro nobili verità	Tre marchi dell'esistenza	Three marks of existence	Tre Segni dell'Esistenza	Three marks of existence	ok
+Quattro nobili verità	I cinque aggregati:	The five aggregates			ok
+Quattro nobili verità	Rupa	Rūpa	Rūpa	Rūpa	ok
+Quattro nobili verità	Vedana	Vedanā		Vedanā	ok
+Quattro nobili verità	Samjna	Saṃjñā		Saṃjñā	ok
+Quattro nobili verità	Samskara	Saṅkhāra		Saṅkhāra	ok
+Quattro nobili verità	Vijnana	Vijñāna	Vijnana	Vijñāna	ok
 Theravada	Testi:	Texts			ok
 Theravada	Canone pali	Pali Canon	Canone pāli	Pali Canon	ok
 Theravada	Sutta Pitaka	Sutta Pitaka	Sutta Piṭaka	Sutta Piṭaka	ok
@@ -1017,18 +1110,23 @@ Theravada	Vinaya Pitaka	Vinaya Pitaka		Vinaya Piṭaka	ok
 Theravada	Abhidhamma Pitaka	Abhidhamma Pitaka	Abhidhamma Piṭaka	Abhidhamma Piṭaka	ok
 Theravada	Dhammapada	Dhammapada	Dhammapada	Dhammapada	ok
 Theravada	Visuddhimagga	Visuddhimagga	Visuddhimagga	Visuddhimagga	ok
+Theravada	Mahavamsa	Mahāvaṃsa	Mahavamsa	Mahāvaṃsa	ok
 Theravada	Dottrina:	Doctrine			ok
 Theravada	Arahant	Arahant	Arhat	Arhat	ok
 Theravada	Bodhipakkhiyadhamma	Factors of awakening	Bodhipakkhika Dhamma	Bodhipakkhiyādhammā	ok
 Theravada	Vipassana	Vipassana	Zhǐguān	Samatha-vipassanā	ok
 Theravada	Samatha	Samatha	Zhǐguān	Samatha-vipassanā	ok
 Theravada	Metta	Metta	Mettā	Maitrī	ok
+Theravada	Brahmavihara	Brahmavihara	Brahmavihāra	Brahmavihara	ok
+Theravada	Mudita	Mudita	Muditā	Mudita	ok
+Theravada	Upekkha	Upekṣā		Upekṣā	ok
 Theravada	Diffusione:	Where it is practised			ok
 Theravada	Buddhismo in Sri Lanka	Buddhism in Sri Lanka	Buddismo nello Sri Lanka	Buddhism in Sri Lanka	ok
 Theravada	Buddhismo in Thailandia	Buddhism in Thailand	Buddismo in Thailandia	Buddhism in Thailand	ok
 Theravada	Buddhismo in Birmania	Buddhism in Myanmar	Buddismo in Birmania	Buddhism in Myanmar	ok
 Theravada	Buddhismo in Cambogia	Buddhism in Cambodia	Buddismo in Cambogia	Buddhism in Cambodia	ok
 Theravada	Buddhismo in Laos	Buddhism in Laos	Buddismo in Laos	Buddhism in Laos	ok
+Theravada	Buddhismo in Occidente	Buddhism in the West	Storia del buddismo in Occidente	Buddhism in the West	ok
 Theravada	Vita monastica:	Monastic life			ok
 Theravada	Patimokkha	Pātimokkha		Pāṭimokkha	ok
 Theravada	Tradizione della foresta	Forest tradition	Monaci della foresta	Thai Forest Tradition	ok
@@ -1042,6 +1140,8 @@ Theravada	Sthavira nikaya	Sthavira nikāya	Sthaviravāda	Sthavira Nikāya	ok
 Theravada	Mahavihara	Mahavihara		Mahavihara	ok
 Theravada	Modernismo buddhista	Buddhist modernism	Modernismo buddista	Buddhist modernism	ok
 Theravada	Movimento vipassana	Vipassana movement		Vipassana movement	ok
+Theravada	Hinayana	Hinayana	Hīnayāna	Hinayana	ok
+Theravada	Veicoli buddhisti	Yana		Yana (Buddhism)	ok
 Theravada	Luoghi:	Places			ok
 Theravada	Anuradhapura	Anuradhapura	Anurādhapura	Anuradhapura	ok
 Theravada	Shwedagon	Shwedagon Pagoda	Pagoda Shwedagon	Shwedagon Pagoda	ok
@@ -1055,6 +1155,7 @@ Mahayana	Natura di Buddha	Buddha-nature	Natura di Buddha	Buddha-nature	ok
 Mahayana	Trikaya	Trikaya	Trikāya	Trikaya	ok
 Mahayana	Sei perfezioni	Six perfections	Pāramitā	Pāramitā	ok
 Mahayana	Upaya	Upaya	Upāya	Upaya	ok
+Mahayana	Karuna	Karuṇā	Compassione (buddismo)	Karuṇā	ok
 Mahayana	Testi:	Texts			ok
 Mahayana	Sutra del Loto	Lotus Sutra	Sutra del Loto	Lotus Sutra	ok
 Mahayana	Sutra del Cuore	Heart Sutra	Sutra del Cuore	Heart Sutra	ok
@@ -1062,11 +1163,16 @@ Mahayana	Sutra del Diamante	Diamond Sutra	Sutra del Diamante	Diamond Sutra	ok
 Mahayana	Sutra della Ghirlanda	Avatamsaka Sutra	Avataṃsakasūtra	Buddhāvataṃsaka Sūtra	ok
 Mahayana	Sutra di Vimalakirti	Vimalakirti Sutra	Vimalakīrti Nirdeśa Sūtra	Vimalakirti Sutra	ok
 Mahayana	Sutra del Lankavatara	Lankavatara Sutra	Laṅkāvatārasūtra	Laṅkāvatāra Sūtra	ok
+Mahayana	Strofe della via di mezzo	Mūlamadhyamakakārikā		Mūlamadhyamakakārikā	ok
+Mahayana	Prajnaparamita	Prajnaparamita		Prajnaparamita	ok
 Mahayana	Scuole indiane:	Indian schools			ok
 Mahayana	Madhyamaka	Madhyamaka	Madhyamaka	Madhyamaka	ok
 Mahayana	Yogacara	Yogacara	Vijnanavada	Yogachara	ok
 Mahayana	Tathagatagarbha	Tathagatagarbha		Tathāgatagarbha sūtras	ok
 Mahayana	Nalanda	Nalanda	Nālandā	Nalanda mahavihara	ok
+Mahayana	Svabhava	Svabhava		Svabhava	ok
+Mahayana	Svasamvedana	Svasaṃvedana		Svasaṃvedana	ok
+Mahayana	Tathata	Tathātā	Tathātā	Tathātā	ok
 Mahayana	Scuole dell'Asia orientale:	East Asian schools			ok
 Mahayana	Tiantai	Tiantai	Buddismo Tiāntái	Tiantai	ok
 Mahayana	Huayan	Huayan		Huayan	ok
@@ -1080,32 +1186,44 @@ Mahayana	Guanyin	Guanyin	Guanyin	Guanyin	ok
 Mahayana	Manjusri	Manjushri	Mañjuśrī	Manjushri	ok
 Mahayana	Ksitigarbha	Kṣitigarbha	Kṣitigarbha	Kṣitigarbha	ok
 Mahayana	Samantabhadra	Samantabhadra	Samantabhadra	Samantabhadra (Bodhisattva)	ok
-Vajrayana	Scuole tibetane:	Tibetan schools			ok
+Mahayana	I tre corpi di Buddha:	The three bodies of the Buddha			ok
+Mahayana	Dharmakaya	Dharmakāya	Dharmakāya	Dharmakāya	ok
+Mahayana	Sambhogakaya	Saṃbhogakāya		Saṃbhogakāya	ok
+Mahayana	Nirmanakaya	Nirmāṇakāya		Nirmāṇakāya	ok
+Vajrayana	Scuole:	Schools			ok
 Vajrayana	Nyingma	Nyingma	Nyingma	Nyingma	ok
 Vajrayana	Kagyu	Kagyu	Kagyu	Kagyu	ok
 Vajrayana	Sakya	Sakya	Sakya	Sakya	ok
 Vajrayana	Gelug	Gelug	Gelug	Gelug	ok
 Vajrayana	Bön	Bon	Bön	Bon	ok
-Vajrayana	Fuori dal Tibet:	Outside Tibet			ok
 Vajrayana	Shingon	Shingon Buddhism	Buddismo Shingon	Shingon Buddhism	ok
-Vajrayana	Buddhismo newar	Newar Buddhism		Newar Buddhism	ok
-Vajrayana	Buddhismo in Bhutan	Buddhism in Bhutan	Buddismo in Bhutan	Buddhism in Bhutan	ok
-Vajrayana	Buddhismo in Mongolia	Buddhism in Mongolia	Buddismo in Mongolia	Buddhism in Mongolia	ok
-Vajrayana	Pratiche:	Practices			ok
+Vajrayana	Buddhismo tibetano	Tibetan Buddhism	Buddismo tibetano	Tibetan Buddhism	ok
+Vajrayana	Kadam	Kadam	Kadam	Kadam (Tibetan Buddhism)	ok
+Vajrayana	Pratiche tantriche:	Tantric practices			ok
 Vajrayana	Mantra	Mantra	Mantra	Mantra	ok
 Vajrayana	Mandala	Mandala	Mandala	Mandala	ok
 Vajrayana	Mudra	Mudra	Mudra	Mudra	ok
 Vajrayana	Yoga della divinità	Deity yoga		Deity yoga	ok
-Vajrayana	Mahamudra	Mahamudra	Mahāmudrā	Mahamudra	ok
-Vajrayana	Dzogchen	Dzogchen	Dzogchen	Dzogchen	ok
 Vajrayana	Sei yoga di Naropa	Six Dharmas of Naropa		Six Dharmas of Naropa	ok
 Vajrayana	Abhisheka	Empowerment		Empowerment (Vajrayana)	ok
+Vajrayana	Phowa	Phowa		Phowa	ok
+Vajrayana	Ganachakra	Ganachakra		Ganachakra	ok
+Vajrayana	Dzogchen e Mahamudra:	Dzogchen and Mahamudra			ok
+Vajrayana	Dzogchen	Dzogchen	Dzogchen	Dzogchen	ok
+Vajrayana	Mahamudra	Mahamudra	Mahāmudrā	Mahamudra	ok
+Vajrayana	Base	Ground		Ground (Dzogchen)	ok
+Vajrayana	Rigpa	Rigpa		Rigpa	ok
+Vajrayana	Corpo d'arcobaleno	Rainbow body		Rainbow body	ok
+Vajrayana	Ritiro al buio	Dark retreat		Dark retreat	ok
+Vajrayana	Trul khor	Trul khor		Trul khor	ok
+Vajrayana	Ngondro	Ngöndro	Ngöndro	Ngöndro	ok
 Vajrayana	Oggetti rituali:	Ritual objects			ok
 Vajrayana	Vajra	Vajra	Vajra	Vajra	ok
 Vajrayana	Thangka	Thangka	Thangka	Thangka	ok
 Vajrayana	Mulino da preghiera	Prayer wheel	Ruota della preghiera	Prayer wheel	ok
 Vajrayana	Bandiere di preghiera	Prayer flags	Bandiere di preghiera tibetane	Prayer flag	ok
 Vajrayana	Phurba	Phurba	Phurba	Phurba	ok
+Vajrayana	Yab-yum	Yab-Yum	Yab-yum	Yab-Yum	ok
 Vajrayana	Maestri:	Teachers			ok
 Vajrayana	Lama	Lama	Lama (buddismo)	Lama	ok
 Vajrayana	Tulku	Tulku	Trülku	Tulku	ok
@@ -1118,9 +1236,16 @@ Vajrayana	Tantra buddhisti	Buddhist tantras		Buddhist tantric literature	ok
 Vajrayana	Kangyur	Kangyur	Canone buddista tibetano	Tibetan Buddhist canon	ok
 Vajrayana	Bardo Thodol	Bardo Thodol	Libro tibetano dei morti	Bardo Thodol	ok
 Vajrayana	Kalachakra	Kalachakra	Kalachakra	Kalachakra	ok
+Vajrayana	Terma	Terma	Terma	Terma (religion)	ok
+Vajrayana	Diciassette tantra	Seventeen tantras		Seventeen tantras	ok
+Vajrayana	Lamrim	Lamrim	Lam Rim	Lamrim	ok
+Vajrayana	Lojong	Lojong		Lojong	ok
 Vajrayana	Luoghi e figure:	Places and figures			ok
 Vajrayana	Potala	Potala Palace	Palazzo del Potala	Potala Palace	ok
 Vajrayana	Samye	Samye	Samye	Samye	ok
+Vajrayana	Buddhismo newar	Newar Buddhism		Newar Buddhism	ok
+Vajrayana	Buddhismo in Bhutan	Buddhism in Bhutan	Buddismo in Bhutan	Buddhism in Bhutan	ok
+Vajrayana	Buddhismo in Mongolia	Buddhism in Mongolia	Buddismo in Mongolia	Buddhism in Mongolia	ok
 Vajrayana	Tara	Tara	Tārā (buddismo)	Tara (Buddhism)	ok
 Vajrayana	Mahakala	Mahakala	Mahakala	Mahakala	ok
 Vajrayana	Dakini	Dakini	Ḍākinī	Dakini	ok
@@ -1199,6 +1324,7 @@ Shintoismo	Sacerdoti:	Clergy			ok
 Shintoismo	Kannushi	Kannushi	Kannushi	Shinto priest	ok
 Shintoismo	Miko	Miko	Miko	Miko	ok
 Shintoismo	Gūji	Gūji	Shintoismo	Shinto	ok
+Shintoismo	Jinja Honcho	Association of Shinto Shrines	Associazione dei santuari shintoisti	Association of Shinto Shrines	ok
 Shintoismo	Correnti e storia:	Currents and history			ok
 Shintoismo	Kojiki	Kojiki	Kojiki	Kojiki	ok
 Shintoismo	Nihon Shoki	Nihon Shoki	Nihon shoki	Nihon Shoki	ok
@@ -1213,6 +1339,7 @@ Taoismo religioso	Qi	Qi	Ki (filosofia)	Qi	ok
 Taoismo religioso	Tre tesori	Three Treasures		Three Treasures (Taoism)	ok
 Taoismo religioso	Immortalità taoista	Taoist immortality	Xian	Xian (Taoism)	ok
 Taoismo religioso	Wu wei	Wu wei	Wu wei	Wu wei	ok
+Taoismo religioso	Bagua	Bagua	Bagua	Bagua	ok
 Taoismo religioso	Divinità:	Deities			ok
 Taoismo religioso	Tre Puri	Three Pure Ones	Tre Puri	Three Pure Ones	ok
 Taoismo religioso	Imperatore di Giada	Jade Emperor	Imperatore di Giada	Jade Emperor	ok
@@ -1220,6 +1347,7 @@ Taoismo religioso	Otto Immortali	Eight Immortals	Otto Immortali	Eight Immortals	
 Taoismo religioso	Regina Madre d'Occidente	Queen Mother of the West		Queen Mother of the West	ok
 Taoismo religioso	Laozi	Laozi	Laozi	Laozi	ok
 Taoismo religioso	Zhenwu	Zhenwu	Xuanwu (divinità)	Xuanwu (god)	ok
+Taoismo religioso	Tudigong	Tudigong		Tudigong	ok
 Taoismo religioso	Scuole:	Schools			ok
 Taoismo religioso	Maestri celesti	Celestial Masters	Via dei Maestri Celestiali	Way of the Celestial Masters	ok
 Taoismo religioso	Zhengyi	Zhengyi	Taoismo Zhengyi	Zhengyi Dao	ok
@@ -1234,6 +1362,7 @@ Taoismo religioso	Zuowang	Zuowang		Zuowang	ok
 Taoismo religioso	Daoyin	Daoyin	Daoyin	Daoyin	ok
 Taoismo religioso	Rito jiao	Jiao ritual	Taoismo	Taoism	ok
 Taoismo religioso	Feng shui	Feng shui	Feng shui	Feng shui	ok
+Taoismo religioso	Dieta taoista	Taoist diet		Taoist diet	ok
 Taoismo religioso	Testi:	Texts			ok
 Taoismo religioso	Tao Te Ching	Tao Te Ching	Daodejing	Tao Te Ching	ok
 Taoismo religioso	Zhuangzi	Zhuangzi	Zhuāngzǐ (libro)	Zhuangzi (book)	ok
@@ -1254,6 +1383,7 @@ Culto degli antenati	Festa dei fantasmi	Ghost Festival	Ullambana	Ghost Festival	
 Culto degli antenati	Denaro votivo	Joss paper		Joss paper	ok
 Culto degli antenati	Pietà filiale	Filial piety		Filial piety	ok
 Culto degli antenati	Ossa oracolari	Oracle bones	Ossi oracolari	Oracle bone	ok
+Culto degli antenati	Sutra di Yulanpen	Yulanpen Sutra		Yulanpen Sutra	ok
 Culto degli antenati	Giappone e Corea:	Japan and Korea			ok
 Culto degli antenati	Butsudan	Butsudan		Butsudan	ok
 Culto degli antenati	Obon	Bon Festival	Bon Festival	Obon	ok
@@ -1411,6 +1541,7 @@ Religioni indigene	Wakan Tanka	Wakan Tanka		Wakan Tanka	ok
 Religioni indigene	Danza degli spiriti	Ghost Dance	Danza degli spiriti	Ghost Dance	ok
 Religioni indigene	Chiesa nativa americana	Native American Church	Chiesa nativa americana	Native American Church	ok
 Religioni indigene	Kachina	Kachina		Kachina	ok
+Religioni indigene	Religioni dei nativi americani	Native American religions		Native American religions	ok
 Religioni indigene	America centrale e meridionale:	Central and South America			ok
 Religioni indigene	Pachamama	Pachamama	Pachamama	Pachamama	ok
 Religioni indigene	Inti	Inti	Inti	Inti	ok
@@ -1449,6 +1580,8 @@ Nuovi movimenti religiosi	Scienza cristiana	Christian Science	Scienza Cristiana	
 Nuovi movimenti religiosi	Chiesa dell'unificazione	Unification Church	Chiesa dell'unificazione	Unification Church	ok
 Nuovi movimenti religiosi	Kimbanguismo	Kimbanguism	Kimbanguismo	Kimbanguism	ok
 Nuovi movimenti religiosi	Iglesia ni Cristo	Iglesia ni Cristo		Iglesia ni Cristo	ok
+Nuovi movimenti religiosi	Restaurazionismo	Restorationism	Restaurazionismo	Restorationism	ok
+Nuovi movimenti religiosi	Chiesa dei santi degli ultimi giorni	The Church of Jesus Christ of Latter-day Saints	Chiesa di Gesù Cristo dei santi degli ultimi giorni	The Church of Jesus Christ of Latter-day Saints	ok
 Nuovi movimenti religiosi	Asia orientale:	East Asia			ok
 Nuovi movimenti religiosi	Soka Gakkai	Soka Gakkai	Soka Gakkai	Soka Gakkai	ok
 Nuovi movimenti religiosi	Tenrikyo	Tenrikyo	Tenrikyō	Tenrikyo	ok
@@ -1456,6 +1589,7 @@ Nuovi movimenti religiosi	Caodaismo	Caodaism	Caodaismo	Caodaism	ok
 Nuovi movimenti religiosi	Falun Gong	Falun Gong	Falun Gong	Falun Gong	ok
 Nuovi movimenti religiosi	Cheondoismo	Cheondoism	Ceondoismo	Cheondoism	ok
 Nuovi movimenti religiosi	Oomoto	Oomoto		Oomoto	ok
+Nuovi movimenti religiosi	Aum Shinrikyo	Aum Shinrikyo	Aum Shinrikyō	Aum Shinrikyo	ok
 Nuovi movimenti religiosi	Di origine indiana:	Of Indian origin			ok
 Nuovi movimenti religiosi	Hare Krishna	Hare Krishna	Associazione internazionale per la coscienza di Krishna	ISKCON	ok
 Nuovi movimenti religiosi	Meditazione trascendentale	Transcendental Meditation	Meditazione trascendentale	Transcendental Meditation	ok
@@ -1467,6 +1601,8 @@ Nuovi movimenti religiosi	Bahá'í	Baháʼí Faith	Bahá'í	Baháʼí Faith	ok
 Nuovi movimenti religiosi	Babismo	Bábism	Babismo	Bábism	ok
 Nuovi movimenti religiosi	Yarsanismo	Yarsanism	Ahl-e Haqq	Yarsanism	ok
 Nuovi movimenti religiosi	Yazidismo	Yazidism	Yazidismo	Yazidism	ok
+Nuovi movimenti religiosi	Mandeismo	Mandaeism		Mandaeism	ok
+Nuovi movimenti religiosi	Drusi	Druze	Drusi	Druze	ok
 Nuovi movimenti religiosi	Esoterismo e neopaganesimo:	Esotericism and neopaganism			ok
 Nuovi movimenti religiosi	Wicca	Wicca	Wicca	Wicca	ok
 Nuovi movimenti religiosi	Neodruidismo	Modern Druidry	Druidismo	Druidry (modern)	ok
@@ -1475,17 +1611,22 @@ Nuovi movimenti religiosi	Thelema	Thelema	Thelema	Thelema	ok
 Nuovi movimenti religiosi	New Age	New Age	New Age	New Age	ok
 Nuovi movimenti religiosi	Heathenry	Heathenry	Etenismo	Heathenry (new religious movement)	ok
 Nuovi movimenti religiosi	Spiritismo	Spiritism	Spiritismo	Kardecist spiritism	ok
+Nuovi movimenti religiosi	Spiritualismo moderno	Spiritualism		Spiritualism (movement)	ok
 Nuovi movimenti religiosi	Movimenti del Novecento:	Twentieth-century movements			ok
 Nuovi movimenti religiosi	Scientology	Scientology	Scientology	Scientology	ok
 Nuovi movimenti religiosi	Raelismo	Raëlism	Movimento raeliano	Raëlism	ok
 Nuovi movimenti religiosi	Rastafarianesimo	Rastafari	Rastafarianesimo	Rastafari	ok
 Nuovi movimenti religiosi	Nazione dell'islam	Nation of Islam	Nation of Islam	Nation of Islam	ok
 Nuovi movimenti religiosi	Pastafarianesimo	Pastafarianism	Prodigioso spaghetto volante	Flying Spaghetti Monster	ok
+Nuovi movimenti religiosi	Satanismo	Satanism	Satanismo	Satanism	ok
+Nuovi movimenti religiosi	Religioni ufologiche	UFO religion	Religione ufologica	UFO religion	ok
+Nuovi movimenti religiosi	Religioni parodistiche	Parody religion		Parody religion	ok
 Nuovi movimenti religiosi	Studio:	Study			ok
 Nuovi movimenti religiosi	Setta	Sect		Sect	ok
 Nuovi movimenti religiosi	Denominazione	Denomination	Confessione religiosa	Religious denomination	ok
 Nuovi movimenti religiosi	Leader carismatico	Charismatic leader	Autorità carismatica	Charismatic authority	ok
 Nuovi movimenti religiosi	Sincretismo	Syncretism	Sincretismo	Syncretism	ok
+Nuovi movimenti religiosi	Jonestown	Jonestown	Jonestown (Guyana)	Jonestown	ok
 Animismo	Concetti:	Concepts			ok
 Animismo	Anima	Soul	Anima	Soul	ok
 Animismo	Spirito	Spirit	Entità spirituale	Spirit (supernatural entity)	ok
@@ -1494,6 +1635,7 @@ Animismo	Totemismo	Totem	Totem	Totem	ok
 Animismo	Feticismo	Fetishism	Feticismo	Fetishism	ok
 Animismo	Prospettivismo amerindio	Amerindian perspectivism	Prospettivismo	Perspectivism	ok
 Animismo	Mana	Mana	Mana	Mana (Oceanic cultures)	ok
+Animismo	Culto della natura	Nature worship		Nature worship	ok
 Animismo	Spiriti della natura:	Nature spirits			ok
 Animismo	Alberi sacri	Sacred trees	Culto degli alberi	Tree worship	ok
 Animismo	Montagne sacre	Sacred mountains		Sacred mountains	ok
@@ -1526,14 +1668,22 @@ Politeismo	Monolatria	Monolatry		Monolatry	ok
 Politeismo	Panteismo	Pantheism	Panteismo	Pantheism	ok
 Politeismo	Divinità principale	Chief god		King of the gods	ok
 Politeismo	Sincretismo	Syncretism	Sincretismo	Syncretism	ok
-Politeismo	Religioni antiche:	Ancient religions			ok
+Politeismo	Paganesimo	Paganism	Paganesimo	Paganism	ok
+Politeismo	Mediterraneo e Vicino Oriente antichi:	Ancient Mediterranean and Near East			ok
 Politeismo	Religione greca	Greek religion	Religione dell'antica Grecia	Ancient Greek religion	ok
 Politeismo	Religione romana	Roman religion	Religione romana	Religion in ancient Rome	ok
 Politeismo	Religione egizia	Egyptian religion	Religione egizia	Ancient Egyptian religion	ok
 Politeismo	Religione mesopotamica	Mesopotamian religion	Religioni della Mesopotamia	Ancient Mesopotamian religion	ok
 Politeismo	Religione cananea	Canaanite religion	Religione cananea	Canaanite religion	ok
+Politeismo	Antica religione semitica	Ancient Semitic religion	Antica religione semitica	Ancient Semitic religion	ok
+Politeismo	Festività romane	Roman festivals	Festività romane	Roman festivals	ok
+Politeismo	Europa e Americhe antiche:	Ancient Europe and the Americas			ok
 Politeismo	Religione celtica	Celtic religion	Antica religione celtica	Ancient Celtic religion	ok
 Politeismo	Religione norrena	Norse religion	Religione norrena	Old Norse religion	ok
+Politeismo	Religione dei Goti	Gothic paganism		Gothic paganism	ok
+Politeismo	Religione slava	Slavic paganism		Slavic paganism	ok
+Politeismo	Religione azteca	Aztec religion	Religione azteca	Aztec religion	ok
+Politeismo	Religione maya	Maya religion	Religione maya	Maya religion	ok
 Politeismo	Tipi di divinità:	Types of deity			ok
 Politeismo	Dio del cielo	Sky god		Sky deity	ok
 Politeismo	Dea madre	Mother goddess	Grande Madre	Mother goddess	ok
@@ -1548,11 +1698,22 @@ Politeismo	Oracolo	Oracle	Oracolo	Oracle	ok
 Politeismo	Aruspicina	Haruspicy	Aruspicina	Haruspex	ok
 Politeismo	Culti misterici	Mystery cults	Religioni misteriche	Greco-Roman mysteries	ok
 Politeismo	Culto imperiale	Imperial cult		Imperial cult	ok
+Politeismo	Sacerdote	Priest	Sacerdote	Priest	ok
+Politeismo	Rito di fertilità	Fertility rite	Rito di fertilità	Fertility rite	ok
+Politeismo	Misteri eleusini	Eleusinian Mysteries	Misteri eleusini	Eleusinian Mysteries	ok
 Politeismo	Forme viventi:	Living forms			ok
 Politeismo	Neopaganesimo	Modern paganism	Neopaganesimo	Modern paganism	ok
 Politeismo	Ellenismo	Hellenism	Ellenismo (religione moderna)	Hellenism (modern religion)	ok
 Politeismo	Religione popolare cinese	Chinese folk religion	Religione tradizionale cinese	Chinese folk religion	ok
 Politeismo	Kemetismo	Kemetism	Kemetismo	Kemetism	ok
+Politeismo	Ricostruzionismo politeista	Polytheistic reconstructionism		Polytheistic reconstructionism	ok
+Politeismo	Esseri divini:	Divine beings			ok
+Politeismo	Divinità	Deity		Deity	ok
+Politeismo	Dea	Goddess	Dea	Goddess	ok
+Politeismo	Divinità creatrice	Creator deity	Divinità della creazione	Creator deity	ok
+Politeismo	Semidio	Demigod	Semidio	Demigod	ok
+Politeismo	Apoteosi	Apotheosis	Apoteosi	Apotheosis	ok
+Politeismo	Teonimo	Theonym	Teonimia	Theonym	ok
 Teologia	Discipline:	Branches			ok
 Teologia	Teologia sistematica	Systematic theology	Teologia sistematica	Systematic theology	ok
 Teologia	Teologia morale	Moral theology		Christian ethics	ok
@@ -1567,6 +1728,8 @@ Teologia	Teologia negativa	Negative theology	Teologia negativa	Apophatic theolog
 Teologia	Teologia rivelata	Revealed theology	Rivelazione	Revelation	ok
 Teologia	Apologetica	Apologetics	Apologetica	Apologetics	ok
 Teologia	Esegesi	Exegesis	Esegesi	Exegesis	ok
+Teologia	Il cristianesimo così com'è	Mere Christianity		Mere Christianity	ok
+Teologia	Ortodossia di Chesterton	Chesterton's Orthodoxy	Ortodossia (saggio)	Orthodoxy (book)	ok
 Teologia	Questioni:	Questions			ok
 Teologia	Trinità	Trinity	Trinità	Trinity	ok
 Teologia	Grazia	Grace		Divine grace	ok
@@ -1574,6 +1737,7 @@ Teologia	Peccato originale	Original sin	Peccato originale	Original sin	ok
 Teologia	Teodicea	Theodicy	Teodicea	Theodicy	ok
 Teologia	Provvidenza	Providence	Provvidenza	Divine providence	ok
 Teologia	Salvezza	Salvation	Salvezza (religione)	Salvation	ok
+Teologia	Morale e religione	Morality and religion		Morality and religion	ok
 Teologia	Teologie nel mondo:	Theologies around the world			ok
 Teologia	Kalam	Kalam	Kalām	Kalam	ok
 Teologia	Filosofia ebraica	Jewish philosophy	Filosofia ebraica	Jewish philosophy	ok
@@ -1589,6 +1753,7 @@ Teologia	Pelagianesimo	Pelagianism	Pelagianesimo	Pelagianism	ok
 Teologia	Nestorianesimo	Nestorianism	Nestorianesimo	Nestorianism	ok
 Teologia	Eresia	Heresy	Eresia	Heresy	ok
 Teologia	Dogma	Dogma	Dogma	Dogma	ok
+Teologia	Dottrina	Doctrine		Doctrine	ok
 Storia delle religioni	Discipline:	Disciplines			ok
 Storia delle religioni	Scienze religiose	Religious studies	Scienza delle religioni	Religious studies	ok
 Storia delle religioni	Sociologia della religione	Sociology of religion	Sociologia della religione	Sociology of religion	ok
@@ -1596,6 +1761,8 @@ Storia delle religioni	Antropologia della religione	Anthropology of religion	Ant
 Storia delle religioni	Psicologia della religione	Psychology of religion	Psicologia della religione	Psychology of religion	ok
 Storia delle religioni	Fenomenologia della religione	Phenomenology of religion	Fenomenologia della religione	Phenomenology of religion	ok
 Storia delle religioni	Religione comparata	Comparative religion	Religione comparata	Comparative religion	ok
+Storia delle religioni	Varie forme dell'esperienza religiosa	The Varieties of Religious Experience	Le varie forme dell'esperienza religiosa. Uno studio sulla natura umana	The Varieties of Religious Experience	ok
+Storia delle religioni	Islamistica	Islamic studies	Islamistica	Islamic studies	ok
 Storia delle religioni	Concetti:	Concepts			ok
 Storia delle religioni	Sacro e profano	Sacred and profane	Profano	Profane (religion)	ok
 Storia delle religioni	Numinoso	Numinous		Numinous	ok
@@ -1603,6 +1770,8 @@ Storia delle religioni	Ierofania	Hierophany	Ierofania	Hierophany	ok
 Storia delle religioni	Rito di passaggio	Rite of passage	Rito di passaggio	Rite of passage	ok
 Storia delle religioni	Tabù	Taboo	Tabù	Taboo	ok
 Storia delle religioni	Religione civile	Civil religion	Religione civile	Civil religion	ok
+Storia delle religioni	Religione popolare	Folk religion		Folk religion	ok
+Storia delle religioni	Liturgia	Liturgy	Liturgia	Liturgy	ok
 Storia delle religioni	Religioni preistoriche:	Prehistoric religions			ok
 Storia delle religioni	Religione preistorica	Prehistoric religion		Prehistoric religion	ok
 Storia delle religioni	Sepoltura paleolitica	Paleolithic burial		Paleolithic religion	ok
@@ -1623,11 +1792,20 @@ Storia delle religioni	Diffusione del buddhismo	Spread of Buddhism		Silk Road tr
 Storia delle religioni	Cristianizzazione	Christianization	Cristianizzazione	Christianization	ok
 Storia delle religioni	Diffusione dell'islam	Spread of Islam		Spread of Islam	ok
 Storia delle religioni	Secolarizzazione	Secularization	Secolarizzazione	Secularization	ok
+Storia delle religioni	Conversione religiosa	Religious conversion	Conversione religiosa	Religious conversion	ok
+Storia delle religioni	Proselitismo	Proselytism	Proselitismo	Proselytism	ok
 Storia delle religioni	Teorie:	Theories			ok
 Storia delle religioni	Evoluzionismo religioso	Religious evolutionism		Evolutionary origin of religion	ok
 Storia delle religioni	Funzionalismo	Functionalism		Structural functionalism	ok
 Storia delle religioni	Scienza cognitiva della religione	Cognitive science of religion		Cognitive science of religion	ok
 Storia delle religioni	Religione come oppio dei popoli	Opium of the people	La religione è l'oppio dei popoli	Opium of the people	ok
+Storia delle religioni	Conflitti tra fedi:	Conflicts between faiths			ok
+Storia delle religioni	Persecuzione religiosa	Religious persecution	Persecuzione religiosa	Religious persecution	ok
+Storia delle religioni	Violenza religiosa	Religious violence	Violenza interreligiosa	Religious violence	ok
+Storia delle religioni	Violenza religiosa in India	Religious violence in India		Religious violence in India	ok
+Storia delle religioni	Scisma	Schism	Scisma	Schism	ok
+Storia delle religioni	Guerra di religione	Religious war		Religious war	ok
+Storia delle religioni	Islamofobia	Islamophobia	Islamofobia	Islamophobia	ok
 Ateismo	Forme:	Forms			ok
 Ateismo	Ateismo negativo e positivo	Negative and positive atheism		Negative and positive atheism	ok
 Ateismo	Ateismo implicito ed esplicito	Implicit and explicit atheism		Implicit and explicit atheism	ok
@@ -1635,6 +1813,7 @@ Ateismo	Antiteismo	Antitheism	Antiteismo	Antitheism	ok
 Ateismo	Irreligione	Irreligion	Irreligiosità	Irreligion	ok
 Ateismo	Apateismo	Apatheism	Apateismo	Apatheism	ok
 Ateismo	Nuovo ateismo	New Atheism	Nuovo ateismo	New Atheism	ok
+Ateismo	Religioni nonteistiche	Nontheistic religion	Religioni nonteistiche	Nontheistic religion	ok
 Ateismo	Argomenti:	Arguments			ok
 Ateismo	Problema del male	Problem of evil	Problema del male	Problem of evil	ok
 Ateismo	Paradosso dell'onnipotenza	Omnipotence paradox	Paradosso dell'onnipotenza	Omnipotence paradox	ok
@@ -1642,6 +1821,7 @@ Ateismo	Argomento della non credenza	Argument from nonbelief		Argument from nonb
 Ateismo	Teiera di Russell	Russell's teapot	Teiera di Russell	Russell's teapot	ok
 Ateismo	Rivelazioni incompatibili	Inconsistent revelations		Argument from inconsistent revelations	ok
 Ateismo	Boeing 747 definitivo	Ultimate Boeing 747 gambit		Ultimate Boeing 747 gambit	ok
+Ateismo	Critiche alla religione	Criticism of religion	Critiche alla religione	Criticism of religion	ok
 Ateismo	Correnti di pensiero:	Schools of thought			ok
 Ateismo	Materialismo	Materialism	Materialismo	Materialism	ok
 Ateismo	Naturalismo	Naturalism	Naturalismo (filosofia)	Naturalism (philosophy)	ok
@@ -1656,12 +1836,15 @@ Ateismo	Libertinismo erudito	Learned libertinism		Libertine	ok
 Ateismo	Culto della Ragione	Cult of Reason	Culto della Ragione	Cult of Reason	ok
 Ateismo	Ateismo di Stato	State atheism	Ateismo di Stato	State atheism	ok
 Ateismo	Morte di Dio	Death of God	Dio è morto	God is dead	ok
+Ateismo	Sistema della natura	The System of Nature	Sistema della natura	The System of Nature	ok
 Ateismo	Società:	Society			ok
 Ateismo	Discriminazione degli atei	Discrimination against atheists	Discriminazione verso gli atei	Discrimination against atheists	ok
 Ateismo	Apostasia	Apostasy	Apostasia	Apostasy	ok
 Ateismo	Blasfemia	Blasphemy	Bestemmia	Blasphemy	ok
 Ateismo	Demografia dell'ateismo	Demographics of atheism	Demografia dell'ateismo	Demographics of atheism	ok
 Ateismo	Matrimonio civile	Civil marriage		Civil marriage	ok
+Ateismo	Critiche al cristianesimo	Criticism of Christianity	Critiche al cristianesimo	Criticism of Christianity	ok
+Ateismo	Critiche all'islam	Criticism of Islam	Antislamismo	Criticism of Islam	ok
 Agnosticismo	Forme:	Forms			ok
 Agnosticismo	Agnosticismo forte	Strong agnosticism	Agnosticismo	Agnosticism	ok
 Agnosticismo	Agnosticismo debole	Weak agnosticism	Agnosticismo	Agnosticism	ok
@@ -1726,6 +1909,7 @@ Dio	Teismo	Theism	Teismo	Theism	ok
 Dio	Panteismo	Pantheism	Panteismo	Pantheism	ok
 Dio	Panenteismo	Panentheism	Panenteismo	Panentheism	ok
 Dio	Teismo aperto	Open theism		Open theism	ok
+Dio	Pandeismo	Pandeism	Pandeismo	Pandeism	ok
 Dio	Attributi:	Attributes			ok
 Dio	Onnipotenza	Omnipotence	Onnipotenza	Omnipotence	ok
 Dio	Onniscienza	Omniscience	Onniscienza	Omniscience	ok
@@ -1742,6 +1926,7 @@ Dio	Novantanove nomi di Allah	Ninety-nine names of Allah	Nomi di Dio nell'islam	
 Dio	Waheguru	Waheguru	Vahiguru	Waheguru	ok
 Dio	Bhagavan	Bhagavan	Bhagavat	Bhagavan	ok
 Dio	Trinità	Trinity	Trinità	Trinity	ok
+Dio	Geova	Jehovah	Geova	Jehovah	ok
 Dio	Prove dell'esistenza:	Arguments for existence			ok
 Dio	Prova ontologica	Ontological argument	Prova ontologica	Ontological argument	ok
 Dio	Argomento cosmologico	Cosmological argument	Argomento cosmologico	Cosmological argument	ok
@@ -1760,6 +1945,13 @@ Dio	Aniconismo	Aniconism	Aniconismo	Aniconism	ok
 Dio	Antropomorfismo	Anthropomorphism	Antropomorfismo	Anthropomorphism	ok
 Dio	Genere di Dio	Gender of God	Genere di Dio	Gender of God	ok
 Dio	Occhio della Provvidenza	Eye of Providence	Occhio della Provvidenza	Eye of Providence	ok
+Dio	Dio nelle religioni:	God in the religions			ok
+Dio	Dio nell'ebraismo	God in Judaism	Dio (ebraismo)	God in Judaism	ok
+Dio	Dio nel cristianesimo	God in Christianity	Dio (cristianesimo)	God in Christianity	ok
+Dio	Dio nell'islam	God in Islam	Dio (islam)	God in Islam	ok
+Dio	Dio nell'induismo	God in Hinduism		God in Hinduism	ok
+Dio	Dio nel sikhismo	God in Sikhism		God in Sikhism	ok
+Dio	Hayyi Rabbi	Hayyi Rabbi		Hayyi Rabbi	ok
 Mistica	Esperienze:	Experiences			ok
 Mistica	Esperienza mistica	Mystical experience		Religious experience	ok
 Mistica	Estasi	Ecstasy	Transverberazione	Religious ecstasy	ok
@@ -1774,6 +1966,7 @@ Mistica	Beghine	Beguines	Beghine e begardi	Beguines and Beghards	ok
 Mistica	Quietismo	Quietism	Quietismo	Quietism (Christian contemplation)	ok
 Mistica	Via negativa	Apophatic way	Teologia negativa	Apophatic theology	ok
 Mistica	Esicasmo	Hesychasm	Esicasmo	Hesychasm	ok
+Mistica	Spiritualità ignaziana	Ignatian spirituality		Ignatian spirituality	ok
 Mistica	Mistica ebraica e islamica:	Jewish and Islamic mysticism			ok
 Mistica	Cabala	Kabbalah	Cabala ebraica	Kabbalah	ok
 Mistica	Devekut	Devekut	Deveikuth	Devekut	ok
@@ -1792,6 +1985,21 @@ Mistica	La nube della non conoscenza	The Cloud of Unknowing	La nube della non-co
 Mistica	Specchio delle anime semplici	The Mirror of Simple Souls		The Mirror of Simple Souls	ok
 Mistica	Rivelazioni dell'amore divino	Revelations of Divine Love		Revelations of Divine Love	ok
 Mistica	Filosofia perenne	Perennial philosophy	Perennialismo	Perennial philosophy	ok
+Mistica	Imitazione di Cristo	The Imitation of Christ	Imitazione di Cristo	The Imitation of Christ	ok
+Mistica	Scivias	Scivias	Scivias	Scivias	ok
+Mistica	Ascesi:	Asceticism			ok
+Mistica	Ascetismo	Asceticism	Ascetismo	Asceticism	ok
+Mistica	Celibato	Celibacy	Celibato	Celibacy	ok
+Mistica	Monaco	Monk		Monk	ok
+Mistica	Eremita	Hermit	Eremita	Hermit	ok
+Mistica	Sadhu	Sadhu	Sādhu	Sadhu	ok
+Mistica	Disciplina spirituale	Spiritual practice	Disciplina spirituale	Spiritual practice	ok
+Mistica	Profezia e guarigione:	Prophecy and healing			ok
+Mistica	Profezia	Prophecy	Profezia	Prophecy	ok
+Mistica	Falso profeta	False prophet	Falso profeta	False prophet	ok
+Mistica	Taumaturgia	Thaumaturgy	Taumaturgia	Thaumaturgy	ok
+Mistica	Guarigione per fede	Faith healing		Faith healing	ok
+Mistica	Glossolalia	Glossolalia	Glossolalia	Speaking in tongues	ok
 Preghiera	Forme:	Forms			ok
 Preghiera	Lode	Praise		Worship	ok
 Preghiera	Ringraziamento	Thanksgiving	Giorno del ringraziamento	Thanksgiving	ok
@@ -1800,12 +2008,15 @@ Preghiera	Litania	Litany	Litania	Litany	ok
 Preghiera	Preghiera contemplativa	Contemplative prayer	Misticismo cristiano	Christian mysticism	ok
 Preghiera	Benedizione	Blessing	Benedizione	Blessing	ok
 Preghiera	Invocazione	Invocation	Invocazione	Invocation	ok
+Preghiera	Adorazione	Adoration	Adorazione	Adoration	ok
 Preghiera	Preghiere cristiane:	Christian prayers			ok
 Preghiera	Padre nostro	Lord's Prayer	Padre nostro	Lord's Prayer	ok
 Preghiera	Ave Maria	Hail Mary	Ave Maria	Hail Mary	ok
 Preghiera	Kyrie eleison	Kyrie	Kyrie eleison	Kyrie	ok
 Preghiera	Credo	Creed	Credo religioso	Creed	ok
 Preghiera	Cantico delle creature	Canticle of the Sun	Cantico delle creature	Canticle of the Sun	ok
+Preghiera	Libro della preghiera comune	Book of Common Prayer	Libro della preghiera comune	Book of Common Prayer	ok
+Preghiera	Amen	Amen	Amen	Amen	ok
 Preghiera	Preghiere ebraiche:	Jewish prayers			ok
 Preghiera	Shemà	Shema	Shemà	Shema	ok
 Preghiera	Amidah	Amidah	Amidah	Amidah	ok
@@ -1893,6 +2104,7 @@ Pellegrinaggio	Char Dham	Char Dham		Char Dham	ok
 Pellegrinaggio	Tirtha	Tirtha	Tirtha	Tirtha (Hinduism)	ok
 Pellegrinaggio	Tirupati	Tirupati	Tempio di Venkateswara	Venkateswara Temple, Tirumala	ok
 Pellegrinaggio	Amritsar	Amritsar	Amritsar	Amritsar	ok
+Pellegrinaggio	Vaishno Devi	Vaishno Devi		Vaishno Devi	ok
 Pellegrinaggio	Buddhismo e shintoismo:	Buddhism and Shinto			ok
 Pellegrinaggio	Bodh Gaya	Bodh Gaya	Bodh Gaya	Bodh Gaya	ok
 Pellegrinaggio	Otto luoghi santi	Eight great places	Pellegrinaggio buddista	Buddhist pilgrimage sites	ok
@@ -1919,6 +2131,7 @@ Sacrificio	Libagione	Libation	Libagione	Libation	ok
 Sacrificio	Offerta votiva	Votive offering	Offerta votiva	Votive offering	ok
 Sacrificio	Primizie	First fruits		First Fruits	ok
 Sacrificio	Olocausto	Burnt offering	Olocausto (sacrificio)	Holocaust (sacrifice)	ok
+Sacrificio	Autoimmolazione	Self-immolation	Autoimmolazione	Self-immolation	ok
 Sacrificio	Mondo antico:	Ancient world			ok
 Sacrificio	Ecatombe	Hecatomb	Ecatombe	Hecatomb	ok
 Sacrificio	Suovetaurilia	Suovetaurilia	Suovetaurilia	Suovetaurilia	ok
@@ -1958,12 +2171,15 @@ Testi sacri	Talmud	Talmud	Talmud	Talmud	ok
 Testi sacri	Bibbia	Bible	Bibbia	Bible	ok
 Testi sacri	Nuovo Testamento	New Testament	Nuovo Testamento	New Testament	ok
 Testi sacri	Apocrifi	Apocrypha	Apocrifo	Apocrypha	ok
+Testi sacri	New International Version	New International Version	New International Version	New International Version	ok
 Testi sacri	Islam e religioni vicine:	Islam and related religions			ok
 Testi sacri	Corano	Quran	Corano	Quran	ok
 Testi sacri	Hadith	Hadith	Ḥadīth	Hadith	ok
 Testi sacri	Kitáb-i-Aqdas	Kitáb-i-Aqdas	Kitáb-i-Aqdas	Kitáb-i-Aqdas	ok
 Testi sacri	Epistole della saggezza druse	Druze Epistles of Wisdom		Epistles of Wisdom	ok
 Testi sacri	Ginza Rba	Ginza Rba		Ginza Rabba	ok
+Testi sacri	Libro di Giovanni mandeo	Mandaean Book of John		Mandaean Book of John	ok
+Testi sacri	Qulasta	Qulasta		Qulasta	ok
 Testi sacri	India:	India			ok
 Testi sacri	Veda	Vedas	Veda	Vedas	ok
 Testi sacri	Bhagavadgita	Bhagavad Gita	Bhagavadgītā	Bhagavad Gita	ok
@@ -2083,6 +2299,7 @@ Luoghi di culto	Vihara	Vihara		Vihāra	ok
 Luoghi di culto	Santuario shintoista	Shinto shrine	Jinja	Shinto shrine	ok
 Luoghi di culto	Tempio taoista	Taoist temple	Tempio taoista	Taoist temple	ok
 Luoghi di culto	Grotte di Mogao	Mogao Caves	Grotte di Mogao	Mogao Caves	ok
+Luoghi di culto	Tempio buddhista	Buddhist temple	Tempio buddista	Buddhist temple	ok
 Luoghi di culto	Antichi:	Ancient			ok
 Luoghi di culto	Tempio greco	Greek temple	Tempio greco	Ancient Greek temple	ok
 Luoghi di culto	Tempio egizio	Egyptian temple	Tempio egizio	Egyptian temple	ok
@@ -2095,3 +2312,153 @@ Luoghi di culto	Santuario	Sanctuary		Sacred space	ok
 Luoghi di culto	Campanile	Bell tower	Campanile	Bell tower	ok
 Luoghi di culto	Cripta	Crypt	Cripta	Crypt	ok
 Luoghi di culto	Orientamento	Orientation	Orientamento delle chiese	Orientation of churches	ok
+Vita ebraica	Correnti:	Movements			ok
+Vita ebraica	Ebraismo rabbinico	Rabbinic Judaism	Ebraismo rabbinico	Rabbinic Judaism	ok
+Vita ebraica	Ebraismo ortodosso	Orthodox Judaism	Ebraismo ortodosso	Orthodox Judaism	ok
+Vita ebraica	Haredim	Haredi Judaism	Charedì	Haredi Judaism	ok
+Vita ebraica	Ebraismo conservatore	Conservative Judaism	Ebraismo conservatore	Conservative Judaism	ok
+Vita ebraica	Ebraismo riformato	Reform Judaism	Ebraismo riformato	Reform Judaism	ok
+Vita ebraica	Ebraismo ricostruzionista	Reconstructionist Judaism	Ebraismo ricostruzionista	Reconstructionist Judaism	ok
+Vita ebraica	Caraismo	Karaite Judaism	Caraismo	Karaite Judaism	ok
+Vita ebraica	Chassidismo	Hasidic Judaism	Chassidismo	Hasidic Judaism	ok
+Vita ebraica	Precetti:	Commandments			ok
+Vita ebraica	Mitzvah	Mitzvah	Mitzvah	Mitzvah	ok
+Vita ebraica	613 precetti	613 commandments	613 Mitzvot	613 commandments	ok
+Vita ebraica	Casherut	Kashrut	Casherut	Kashrut	ok
+Vita ebraica	Tzedakah	Tzedakah	Zedaqah	Tzedakah	ok
+Vita ebraica	Niddah	Niddah	Niddah	Niddah	ok
+Vita ebraica	Teshuvah	Repentance in Judaism	Teshuvà	Repentance in Judaism	ok
+Vita ebraica	Leggi di Noè	Seven Laws of Noah	Sette leggi di Noè	Seven Laws of Noah	ok
+Vita ebraica	Momenti della vita:	Life events			ok
+Vita ebraica	Brit milà	Brit milah	Brit milà	Brit milah	ok
+Vita ebraica	Pidyon haben	Pidyon haben	Pidyon HaBen	Pidyon haben	ok
+Vita ebraica	Bar e bat mitzvah	Bar and bat mitzvah	Bar mitzvah	Bar and bat mitzvah	ok
+Vita ebraica	Matrimonio ebraico	Jewish wedding	Matrimonio ebraico	Jewish wedding	ok
+Vita ebraica	Ketubah	Ketubah	Ketubah	Ketubah	ok
+Vita ebraica	Shivah	Shiva	Shiva (ebraismo)	Shiva (Judaism)	ok
+Vita ebraica	Conversione all'ebraismo	Conversion to Judaism	Ghiur	Conversion to Judaism	ok
+Vita ebraica	Simboli e oggetti:	Symbols and objects			ok
+Vita ebraica	Simbolismo ebraico	Jewish symbolism	Simbolismo ebraico	Jewish symbolism	ok
+Vita ebraica	Menorah	Temple menorah	Menorah	Temple menorah	ok
+Vita ebraica	Stella di David	Star of David	Stella di David	Star of David	ok
+Vita ebraica	Kippah	Kippah	Kippah	Kippah	ok
+Vita ebraica	Mezuzah	Mezuzah	Mezuzah	Mezuzah	ok
+Vita ebraica	Shofar	Shofar	Shofar	Shofar	ok
+Vita ebraica	Chai	Chai	Chai (ebraismo)	Chai (symbol)	ok
+Vita ebraica	Figure:	Roles			ok
+Vita ebraica	Rabbino	Rabbi	Rabbino	Rabbi	ok
+Vita ebraica	Kohen	Kohen	Sacerdote (ebraismo)	Kohen	ok
+Vita ebraica	Leviti	Levite	Leviti	Levite	ok
+Vita ebraica	Hazzan	Hazzan	Chazzan	Hazzan	ok
+Vita ebraica	Mohel	Mohel	Mohel	Mohel	ok
+Vita ebraica	Sinedrio	Sanhedrin	Sinedrio	Sanhedrin	ok
+Vita ebraica	Idee:	Ideas			ok
+Vita ebraica	Popolo eletto	Jews as the chosen people	Popolo eletto	Jews as the chosen people	ok
+Vita ebraica	Messia nell'ebraismo	Messiah in Judaism	Messia nell'ebraismo	Messiah in Judaism	ok
+Vita ebraica	Principi di fede ebraici	Jewish principles of faith	Principi di fede ebraica	Jewish principles of faith	ok
+Vita ebraica	Etica ebraica	Jewish ethics	Etica ebraica	Jewish ethics	ok
+Vita ebraica	Movimento del Musar	Musar movement	Mussar	Musar movement	ok
+Bibbia cristiana	Insieme e lettura:	Structure and reading			ok
+Bibbia cristiana	Antico Testamento	Old Testament	Antico Testamento	Old Testament	ok
+Bibbia cristiana	Nuovo Testamento	New Testament	Nuovo Testamento	New Testament	ok
+Bibbia cristiana	Canone della Bibbia	Biblical canon	Canone della Bibbia	Biblical canon	ok
+Bibbia cristiana	Ermeneutica biblica	Biblical hermeneutics	Ermeneutica biblica	Biblical hermeneutics	ok
+Bibbia cristiana	Capitoli e versetti	Chapters and verses of the Bible	Capitoli e versetti della Bibbia	Chapters and verses of the Bible	ok
+Bibbia cristiana	Bibbia di re Giacomo	King James Version	Bibbia di re Giacomo	King James Version	ok
+Bibbia cristiana	Vetus Latina	Vetus Latina	Vetus latina	Vetus Latina	ok
+Bibbia cristiana	Deuterocanonici:	Deuterocanon			ok
+Bibbia cristiana	Tobia	Book of Tobit	Libro di Tobia	Book of Tobit	ok
+Bibbia cristiana	Giuditta	Book of Judith	Libro di Giuditta	Book of Judith	ok
+Bibbia cristiana	Primo libro dei Maccabei	1 Maccabees	Primo libro dei Maccabei	1 Maccabees	ok
+Bibbia cristiana	Secondo libro dei Maccabei	2 Maccabees	Secondo libro dei Maccabei	2 Maccabees	ok
+Bibbia cristiana	Sapienza	Book of Wisdom	Libro della Sapienza	Book of Wisdom	ok
+Bibbia cristiana	Siracide	Book of Sirach	Siracide	Book of Sirach	ok
+Bibbia cristiana	Baruc	Book of Baruch	Libro di Baruc	Book of Baruch	ok
+Bibbia cristiana	Lettere alle comunità:	Letters to the communities			ok
+Bibbia cristiana	Lettera ai Romani	Epistle to the Romans	Lettera ai Romani	Epistle to the Romans	ok
+Bibbia cristiana	Prima lettera ai Corinzi	First Epistle to the Corinthians	Prima lettera ai Corinzi	First Epistle to the Corinthians	ok
+Bibbia cristiana	Seconda lettera ai Corinzi	Second Epistle to the Corinthians	Seconda lettera ai Corinzi	Second Epistle to the Corinthians	ok
+Bibbia cristiana	Lettera ai Galati	Epistle to the Galatians	Lettera ai Galati	Epistle to the Galatians	ok
+Bibbia cristiana	Prima lettera ai Tessalonicesi	First Epistle to the Thessalonians	Prima lettera ai Tessalonicesi	First Epistle to the Thessalonians	ok
+Bibbia cristiana	Seconda lettera ai Tessalonicesi	Second Epistle to the Thessalonians	Seconda lettera ai Tessalonicesi	Second Epistle to the Thessalonians	ok
+Bibbia cristiana	Lettera agli Ebrei	Epistle to the Hebrews	Lettera agli Ebrei	Epistle to the Hebrews	ok
+Bibbia cristiana	Lettere dalla prigionia:	Prison epistles			ok
+Bibbia cristiana	Lettera agli Efesini	Epistle to the Ephesians	Lettera agli Efesini	Epistle to the Ephesians	ok
+Bibbia cristiana	Lettera ai Filippesi	Epistle to the Philippians	Lettera ai Filippesi	Epistle to the Philippians	ok
+Bibbia cristiana	Lettera ai Colossesi	Epistle to the Colossians	Lettera ai Colossesi	Epistle to the Colossians	ok
+Bibbia cristiana	Lettera a Filemone	Epistle to Philemon	Lettera a Filemone	Epistle to Philemon	ok
+Bibbia cristiana	Lettere pastorali:	Pastoral epistles			ok
+Bibbia cristiana	Prima lettera a Timoteo	First Epistle to Timothy	Prima lettera a Timoteo	First Epistle to Timothy	ok
+Bibbia cristiana	Seconda lettera a Timoteo	Second Epistle to Timothy	Seconda lettera a Timoteo	Second Epistle to Timothy	ok
+Bibbia cristiana	Lettera a Tito	Epistle to Titus	Lettera a Tito	Epistle to Titus	ok
+Bibbia cristiana	Lettere cattoliche:	Catholic epistles			ok
+Bibbia cristiana	Lettera di Giacomo	Epistle of James	Lettera di Giacomo	Epistle of James	ok
+Bibbia cristiana	Prima lettera di Pietro	First Epistle of Peter	Prima lettera di Pietro	First Epistle of Peter	ok
+Bibbia cristiana	Seconda lettera di Pietro	Second Epistle of Peter	Seconda lettera di Pietro	Second Epistle of Peter	ok
+Bibbia cristiana	Prima lettera di Giovanni	First Epistle of John	Prima lettera di Giovanni	First Epistle of John	ok
+Bibbia cristiana	Seconda lettera di Giovanni	Second Epistle of John	Seconda lettera di Giovanni	Second Epistle of John	ok
+Bibbia cristiana	Terza lettera di Giovanni	Third Epistle of John	Terza lettera di Giovanni	Third Epistle of John	ok
+Bibbia cristiana	Lettera di Giuda	Epistle of Jude	Lettera di Giuda	Epistle of Jude	ok
+Bibbia cristiana	Scritti fuori dal canone:	Writings outside the canon			ok
+Bibbia cristiana	Apocrifi del Nuovo Testamento	New Testament apocrypha	Apocrifi del Nuovo Testamento	New Testament apocrypha	ok
+Bibbia cristiana	Pastore di Erma	The Shepherd of Hermas	Pastore di Erma	The Shepherd of Hermas	ok
+Bibbia cristiana	Didaché	Didache	Didaché	Didache	ok
+Bibbia cristiana	Atti di Paolo e Tecla	Acts of Paul and Thecla	Atti di Paolo e Tecla	Acts of Paul and Thecla	ok
+Bibbia cristiana	Apocalisse di Pietro	Apocalypse of Peter	Apocalisse di Pietro (greca)	Apocalypse of Peter	ok
+Bibbia cristiana	Libro di Enoch	Book of Enoch	Libro di Enoch	Book of Enoch	ok
+Bibbia cristiana	Libro dei Giubilei	Book of Jubilees	Libro dei Giubilei	Book of Jubilees	ok
+Teologia cristiana	Persone divine:	Divine persons			ok
+Teologia cristiana	Dio Padre	God the Father	Dio Padre	God the Father	ok
+Teologia cristiana	Dio Figlio	God the Son	Dio Figlio	God the Son	ok
+Teologia cristiana	Spirito Santo	Holy Spirit in Christianity	Spirito Santo nel cristianesimo	Holy Spirit in Christianity	ok
+Teologia cristiana	Trinità	Trinity	Trinità	Trinity	ok
+Teologia cristiana	Antitrinitarismo	Nontrinitarianism	Antitrinitarismo	Nontrinitarianism	ok
+Teologia cristiana	Socinianesimo	Socinianism	Socinianesimo	Socinianism	ok
+Teologia cristiana	Unitarianismo	Unitarianism	Unitarianismo	Unitarianism	ok
+Teologia cristiana	Peccato:	Sin			ok
+Teologia cristiana	Caduta dell'uomo	Fall of man	Caduta dell'uomo	Fall of man	ok
+Teologia cristiana	Peccato originale	Original sin	Peccato originale	Original sin	ok
+Teologia cristiana	Peccato mortale	Mortal sin	Peccato mortale	Mortal sin	ok
+Teologia cristiana	Peccato veniale	Venial sin		Venial sin	ok
+Teologia cristiana	Contrizione	Contrition		Contrition	ok
+Teologia cristiana	Pentimento	Repentance	Ravvedimento	Repentance	ok
+Teologia cristiana	Salvezza:	Salvation			ok
+Teologia cristiana	Grazia	Grace in Christianity	Grazia (teologia)	Grace in Christianity	ok
+Teologia cristiana	Giustificazione	Justification	Giustificazione (teologia)	Justification (theology)	ok
+Teologia cristiana	Buona novella	The gospel		The gospel	ok
+Teologia cristiana	Buone opere	Good works		Good works	ok
+Teologia cristiana	Nuova nascita	Born again	Rinascita (religione)	Born again	ok
+Teologia cristiana	Preghiera del peccatore	Sinner's prayer		Sinner's prayer	ok
+Teologia cristiana	Carismi	Spiritual gift		Spiritual gift	ok
+Teologia cristiana	Arminianesimo	Arminianism	Arminianesimo	Arminianism	ok
+Teologia cristiana	Ultime cose:	Last things			ok
+Teologia cristiana	Escatologia cristiana	Christian eschatology	Escatologia (cristianesimo)	Christian eschatology	ok
+Teologia cristiana	Seconda venuta	Second Coming	Seconda venuta	Second Coming	ok
+Teologia cristiana	Grande Tribolazione	Great Tribulation	Grande Tribolazione	Great Tribulation	ok
+Teologia cristiana	Nuova Terra	New Earth		New Earth (Christianity)	ok
+Teologia cristiana	Inferno nel cristianesimo	Hell in Christianity		Hell in Christianity	ok
+Teologia cristiana	Paradiso nel cristianesimo	Heaven in Christianity		Heaven in Christianity	ok
+Teologia cristiana	Chiesa e missione:	Church and mission			ok
+Teologia cristiana	Cattolicità	Catholicity	Cattolicità	Catholicity	ok
+Teologia cristiana	Cristianità	Christendom	Cristianità	Christendom	ok
+Teologia cristiana	Congregazione	Church	Congregazione	Church (congregation)	ok
+Teologia cristiana	Grande Missione	Great Commission	Grande Missione	Great Commission	ok
+Teologia cristiana	Evangelizzazione	Evangelism	Evangelizzazione	Evangelism	ok
+Teologia cristiana	Missionario	Missionary	Missionario	Missionary	ok
+Teologia cristiana	Telepredicazione	Televangelism	Telepredicazione	Televangelism	ok
+Teologia cristiana	Credo e simboli:	Creeds and symbols			ok
+Teologia cristiana	Simbolo degli apostoli	Apostles' Creed	Simbolo degli apostoli	Apostles' Creed	ok
+Teologia cristiana	Simbolo niceno	Nicene Creed		Nicene Creed	ok
+Teologia cristiana	Simbolismo cristiano	Christian symbolism		Christian symbolism	ok
+Teologia cristiana	Croce cristiana	Christian cross	Croce cristiana	Christian cross	ok
+Teologia cristiana	Alfa e Omega	Alpha and Omega	Alfa e Omega	Alpha and Omega	ok
+Teologia cristiana	Ichthys	Ichthys	Ichthys	Ichthys	ok
+Teologia cristiana	Chi Rho	Chi Rho	Monogramma di Cristo	Chi Rho	ok
+Teologia cristiana	Cristogramma	Christogram	Cristogramma	Christogram	ok
+Teologia cristiana	Culto e cultura:	Worship and culture			ok
+Teologia cristiana	Liturgia cristiana	Christian liturgy	Storia della liturgia cristiana	Christian liturgy	ok
+Teologia cristiana	Funzione religiosa	Church service		Church service	ok
+Teologia cristiana	Musica sacra	Church music		Church music	ok
+Teologia cristiana	Cultura cristiana	Christian culture		Christian culture	ok
+Teologia cristiana	Monachesimo cristiano	Christian monasticism	Monachesimo cristiano	Christian monasticism	ok
+Teologia cristiana	Custodia del creato	Stewardship		Stewardship (theology)	ok

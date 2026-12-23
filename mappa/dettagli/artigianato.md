@@ -59,7 +59,7 @@ Tradizioni: Oreficeria etrusca, Oro degli Sciti, Oreficeria precolombiana, Oro d
 Mestiere: Orafo, Argentiere, Punzone, Oreficeria di Valenza, Ponte Vecchio
 
 ## Coltelleria
-Tipi di coltelli: Coltello a serramanico, Coltellino svizzero, Coltello da caccia, Coltello da cucina, Bowie, Forbici, Rasoio a mano libera
+Tipi di coltelli: Coltello a serramanico, Coltellino svizzero, Coltello da caccia, Coltello da cucina, Bowie, Forbici, Rasoio a mano libera, Taglierino
 Parti: Lama, Codolo, Manico, Bisello, Molatura della lama, Fodero, Guardia
 Acciai: Acciaio al carbonio, Acciaio inossidabile, Acciaio damasco, Acciaio VG-10, Lama in ceramica, Durezza Rockwell
 Fabbricazione: Forgiatura, Asportazione di materiale, Tempra, Tempra differenziale, Affilatura, Coramella
@@ -228,3 +228,114 @@ Costruzione dei circuiti: Saldatura a stagno, Circuito stampato, Schema elettric
 Radio: Radioamatore, Radio a galena, Codice Morse, Antenna, Radio definita dal software, QSL, Banda cittadina
 Progetti: Robot, Domotica, Sintetizzatore autocostruito, Circuit bending, Stazione meteorologica, Amplificatore per chitarra, Nixie
 Storia e comunità: Homebrew Computer Club, Altair 8800, Heathkit, Popular Electronics, Make, Adafruit, Hackaday
+
+## Cesteria
+Materiali: Vimini, Rattan, Bambù, Giunco, Rafia, Salice da vimini, Paglia, Foglie di palma
+Tecniche: Intreccio, Cesteria a spirale, Intreccio della paglia, Impagliatura delle sedie, Bambola di grano
+Oggetti: Cesto, Stuoia, Gerla, Nassa, Setaccio, Canestro da picnic, Culla di vimini
+Tradizioni: Cesti dei nativi americani, Cesti zulu, Cesti sweetgrass, Cesteria giapponese di bambù, Stuoia fine samoana
+
+## Botti barche e carri
+Botti: Bottaio, Botte, Doga, Barrique, Tino
+Barche: Maestro d'ascia, Fasciame a clinker, Fasciame a paro, Calafataggio, Gondola, Dhow, Canoa di corteccia, Piroga
+Carri e ruote: Carradore, Ruota a raggi, Carrozza, Carretto siciliano, Slitta, Troika
+Altri oggetti di legno: Sci di legno, Arco, Boomerang, Mazza da cricket, Zoccoli, Pipa
+
+## Fonderia artistica
+Metodi: Fusione a cera persa, Fusione in sabbia, Fusione a conchiglia, Fusione in osso di seppia, Colata, Patina
+Materiali: Bronzo, Ottone, Ghisa, Peltro, Crogiolo, Lega
+Campane: Campana, Fonditore di campane, Carillon, Batacchio, Bronzo da campane, Bonshō, Marinelli
+Tradizioni: Bronzi del Benin, Bronzi di Chola, Dhokra, Bronzi rituali cinesi, Bronzi di Igbo-Ukwu, Bronzi di Riace
+
+## Rame ottone e stagno
+Lavorazione della lastra: Lamiera, Battitura, Sbalzo e cesello, Imbutitura, Tornitura in lastra, Brasatura dolce, Rivetto
+Decorazione: Ageminatura, Acquaforte su metallo, Champlevé, Bidri, Koftgari, Placcatura in argento, Incisione su metallo
+Mestieri: Calderaio, Lattoniere, Peltraio, Arrotino, Incisore
+Oggetti e centri: Paiolo, Alambicco, Lanterna, Ottone di Moradabad, Thatheras di Jandiala Guru, Latta messicana
+
+## Stoffe
+Cotone e lino: Tela, Denim, Chino, Mussola, Popeline, Percalle, Seersucker, Gingham
+Lana: Flanella, Tweed, Loden, Gabardine, Feltro, Harris Tweed, Lana cotta, Bouclé
+Seta e stoffe leggere: Chiffon, Organza, Taffetà, Tulle, Crêpe, Shantung, Georgette
+Stoffe a pelo: Velluto, Velluto a coste, Ciniglia, Spugna, Velveteen, Peluche
+Stoffe del mondo: Songket, Broccato di Banaras, Kente, Tapa, Barkcloth dell'Uganda, Pashmina, Aso oke, Jamdani
+Motivi: Tartan, Paisley, Pied-de-poule, Gessato, Spina di pesce, Pois, Argyle
+
+## Merletto
+Tipi: Merletto a tombolo, Merletto ad ago, Chiacchierino, Macramè, Merletto a uncinetto, Merletto meccanico, Filet
+Attrezzi e tecnica: Fuselli, Tombolo, Reticella
+Centri: Merletto di Burano, Merletto di Bruxelles, Merletto di Chantilly, Merletto di Alençon, Merletto di Pago, Merletto di Honiton, Merletto di Lefkara, Merletto di Idrija
+Tradizioni nel mondo: Ñandutí, Oya, Renda di Peniche, Merletto di Vologda
+
+## Feltro e cappelleria
+Feltro: Infeltrimento a umido, Feltro ad ago, Follatura, Gualchiera, Shyrdak
+Cappelli: Modista, Cappellaio, Cappello Panama, Forma da cappello, Borsalino, Fascinator, Avvelenamento dei cappellai
+Pellicce e piume: Pellicciaio, Pelliccia, Visone, Arte plumaria, Tassidermia, Commercio di pellicce, Pelliccia sintetica
+Tappezzeria: Tappezziere, Crine, Capitonné, Molle, Materassaio
+
+## Lavorazione della pietra
+Mestieri: Scalpellino, Marmista, Tagliatore di pietre, Spaccapietre, Scultore
+Tecniche: Bugnato, Bocciardatura, Scheggiatura, Incisione di lapidi, Muro a secco
+Pietre: Marmo di Carrara, Granito, Travertino, Ardesia, Alabastro, Pietra ollare, Ossidiana, Porfido
+Pietre dure e intarsio: Commesso fiorentino, Parchin kari, Lapislazzuli, Malachite, Giada, Cosmatesco, Scagliola
+Stucco e gesso: Stucco, Gesso, Stuccatore, Calco in gesso, Pargeting, Tadelakt, Muqarnas
+Tradizioni: Khachkar, Scultura shona, Macina, Metate
+
+## Carta fatta a mano
+Materie prime: Cellulosa, Stracci, Gelso da carta, Papiro, Pergamena, Canapa
+Lavorazione: Fabbricazione della carta, Polpa di carta, Telaio per carta, Vergatura, Collatura, Filigrana
+Carte del mondo: Washi, Hanji, Xuan, Lokta, Amate, Carta di Samarcanda, Carta di Fabriano
+Lavori con la carta: Marmorizzazione, Ebru, Quilling, Papel picado, Jianzhi, Wycinanki, Pop-up, Decoupage
+Oggetti: Lanterna di carta, Aquilone, Ombrello di carta, Ventaglio, Busta, Carta da parati
+
+## Stampa artigianale
+Stampa a rilievo: Xilografia, Linoleografia, Ukiyo-e, Timbro, Xilografia di testa, Stampa tipografica, Nianhua
+Incisione su lastra: Acquaforte, Bulino, Puntasecca, Acquatinta, Mezzatinta, Calcografia
+Stampa in piano e a schermo: Litografia, Serigrafia, Risografia, Monotipo, Cianotipia, Stencil
+Bottega tipografica: Caratteri mobili, Compositore, Torchio, Inchiostro da stampa, Compositoio, Clicherie, Punzonista
+Insegne e decorazione: Pittore di insegne, Doratura su vetro, Fileteado, Pinstriping, Truck art, Ex libris
+
+## Cartapesta e maschere
+Cartapesta: Cartapesta, Cartapesta del Kashmir, Cartapesta leccese, Alebrije, Piñata, Falla di Valencia
+Maschere: Maschera, Maschere veneziane, Maschera nō, Maschera di Barong, Maschere hahoe, Topeng, Maschera dell'Opera di Pechino
+Burattini e bambole: Marionetta, Burattino, Wayang, Opera dei pupi, Bambola di stoffa, Bambola di porcellana, Daruma, Bambole kachina
+Carri e figure di festa: Carro allegorico, Giganti processionali, Presepe napoletano, Presepe, Santon, Lanterne di Zigong
+
+## Candele saponi e incensi
+Candele: Candela, Fabbricazione delle candele, Stoppino, Cera d'api, Paraffina, Candela profumata
+Cera: Ceroplastica, Museo delle cere, Ceralacca, Cera carnauba, Pysanka
+Sapone: Saponificazione, Sapone a freddo, Soda caustica, Sapone di Marsiglia, Sapone di Aleppo, Sapone di Nablus, Sapone nero africano, Sapone di Castiglia
+Incenso: Incenso, Incensiere, Mirra, Olibano, Bastoncini d'incenso, Kōdō, Oud, Copale
+Fuochi d'artificio: Fuochi d'artificio, Pirotecnico, Petardo, Lanterna volante, Stellina
+
+## Lacca
+Materie: Lacca, Albero della lacca, Urushiolo, Gommalacca
+Tecniche: Maki-e, Raden, Lacca intagliata, Laccatura europea, Coromandel, Kintsugi, Madreperla
+Scuole: Lacca di Wajima, Lacca birmana, Lacca di Fuzhou, Miniatura di Palekh, Lacca najeonchilgi, Pittura laccata vietnamita, Chochloma
+
+## Perline
+Tipi di perline: Perlina, Perline di vetro, Conterie, Perline commerciali, Wampum, Cauri, Occhio di Allah
+Tecniche: Infilatura, Punto peyote, Punto mattone, Telaio per perline, Ricamo di perline, Wire wrapping
+Tradizioni: Perline masai, Perline zulu, Perline yoruba, Arte huichol, Perline dei nativi americani, Perline peranakan
+Fili e nodi: Braccialetto dell'amicizia, Kumihimo, Nodo cinese, Maedeup, Scoubidou, Passamaneria, Nappa, Quillwork
+
+## Botteghe e corporazioni
+Imparare il mestiere: Artigiano, Apprendistato, Garzone, Maestro artigiano, Capolavoro, Compagnonnage, Anni di vagabondaggio, Istruzione professionale
+Corporazioni: Corporazione, Arti di Firenze, Livery company, Za, Hansa, Akhiyya, Scuole grandi di Venezia
+Luoghi: Bottega, Atelier, Souk, Manifattura, Industria a domicilio, Distretto artigiano, Fiera dell'artigianato
+Proteggere i saperi: Patrimonio immateriale, Tesoro nazionale vivente, Mingei, Arts and Crafts, Marchio di fabbrica, Punzone, Indicazione geografica
+Lavorare in proprio: Lavoro autonomo, Su commissione, Etsy, Cooperativa artigiana, Commercio equo
+
+## Mestieri dell'edilizia
+Struttura: Muratore, Carpentiere, Ferraiolo, Ponteggiatore, Gruista, Saldatore
+Finiture: Piastrellista, Intonacatore, Imbianchino, Vetraio, Parquettista
+Impianti: Idraulico, Elettricista, Termotecnico, Lattoniere, Ascensorista, Antennista
+Tetti e altezze: Copritetto, Impagliatore di tetti, Spazzacamino, Lavoro su fune, Steeplejack, Pulitore di finestre
+Terra e acqua: Scavatore di pozzi, Palombaro, Minatore, Brillamento mine, Selciatore
+
+## Mestieri di strada
+Vendere: Venditore ambulante, Bancarella, Merciaio ambulante, Strillone, Fioraio, Pescivendolo
+Riparare e servire: Lustrascarpe, Arrotino, Stagnino, Scrivano pubblico, Materassaio
+Trasportare: Facchino, Portatore d'acqua, Risciò, Vetturino, Corriere in bicicletta, Rider, Mulattiere, Portantina
+Pulire e raccogliere: Netturbino, Spazzino, Raccoglitore di rifiuti, Straccivendolo, Becchino
+Mestieri scomparsi: Lampionaio, Svegliatore, Lavandaia, Carbonaio, Venditore di ghiaccio, Banditore

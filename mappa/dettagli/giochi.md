@@ -3,7 +3,7 @@
 ## Scacchi
 Pezzi: Re, Donna, Torre, Alfiere, Cavallo, Pedone
 Regole: Scacco matto, Arrocco, En passant, Promozione, Stallo, Notazione algebrica, Orologio da scacchi
-Aperture: Partita spagnola, Partita italiana, Difesa siciliana, Gambetto di donna, Difesa francese, Difesa indiana di re
+Aperture: Partita spagnola, Partita italiana, Difesa siciliana, Gambetto di donna, Difesa francese, Difesa indiana di re, Teoria degli scacchi
 Tattica e strategia: Inchiodatura, Forchetta, Attacco di scoperta, Sacrificio, Struttura pedonale, Mediogioco, Finale, Zugzwang
 Competizioni: Campionato del mondo, Olimpiadi degli scacchi, Elo, Grande maestro, FIDE, Scacchi lampo
 Computer e problemi: Motore scacchistico, Deep Blue, Stockfish, AlphaZero, Problema di scacchi, Giro del cavallo
@@ -32,7 +32,7 @@ Origini e parenti: Senet, Gioco reale di Ur, Ludus duodecim scriptorum, Tavola r
 Tornei e computer: Campionato mondiale di Montecarlo, TD-Gammon, GNU Backgammon, BKG 9.8
 
 ## Giochi da tavolo moderni
-Classici di famiglia: Monopoly, Cluedo, Risiko!, Scarabeo, Trivial Pursuit, Forza 4, Pictionary
+Classici di famiglia: Monopoly, Cluedo, Risiko!, Scarabeo, Trivial Pursuit, Forza 4, Pictionary, Stratego
 Giochi d'autore: Catan, Carcassonne, Ticket to Ride, Agricola, Puerto Rico, Pandemic, Azul, Wingspan
 Meccaniche: Piazzamento lavoratori, Piazzamento tessere, Costruzione del mazzo, Draft, Controllo territorio, Aste, Tiro di dadi
 Generi: Gioco alla tedesca, Ameritrash, Gioco cooperativo, Party game, Gioco legacy, Gioco astratto, Gioco di deduzione sociale
@@ -73,6 +73,7 @@ Puntate: Buio, Rilancio, Check, All-in, Piatto, No limit
 Strategia: Bluff, Tell, Pot odds, Posizione, Semi-bluff, Gioco ottimale, Tilt
 Tornei e online: World Series of Poker, World Poker Tour, Poker online, Torneo di poker, Boom del poker
 Computer e rischi: Libratus, Pluribus, Cepheus, Gioco d'azzardo patologico, Collusione
+Famiglie di poker: Community card poker, Draw poker, Stud poker, Lowball, Video poker, Strip poker
 
 ## Bridge
 Licita: Dichiarazione, Contro, Surcontro, Senza atout, Cartellini di licita, Punti onori
@@ -107,7 +108,7 @@ Forme: Live action, Larp nordico, Live da camera, Live boffer, Gioco pervasivo, 
 Mettere in scena: Costume, Oggetti di scena, Arma in lattice, Trucco scenico, Location
 Al gioco: Organizzatori, Personaggio, Fuori gioco, Improvvisazione, Immersione, Sicurezza emotiva, Bleed
 Eventi e gruppi: Drachenfest, ConQuest of Mythodea, Knutepunkt, Mind's Eye Theatre, Dagorhir, College of Wizardry
-Attività vicine: Rievocazione storica, Cosplay, Murder party, Escape room, Quidditch, Softair
+Attività vicine: Rievocazione storica, Cosplay, Murder party, Escape room, Quidditch, Softair, Paintball
 
 ## Wargame
 Forme: Wargame da tavolo, Wargame tridimensionale, Wargame militare, Videogioco di guerra, Gioco di strategia
@@ -150,7 +151,7 @@ Rompicapi affini: Cubo 2x2x2, Cubo 4x4x4, Pyraminx, Megaminx, Skewb, Square-1, R
 Puzzle a incastro: Puzzle, Mappa dissezionata, Puzzle tridimensionale, Campionato mondiale
 Scomposizioni: Tangram, Stomachion, Pentamino, Cubo soma, Puzzle eternity, T puzzle
 Rompicapi meccanici: Rompicapo meccanico, Nodo di Lu Ban, Scatola segreta giapponese, Rompicapo di filo metallico, Anelli cinesi, Torre di Hanoi
-Movimento e percorsi: Gioco del 15, Klotski, Rush Hour, Labirinto a biglia, Sokoban, Tetris
+Movimento e percorsi: Gioco del 15, Klotski, Rush Hour, Labirinto a biglia, Sokoban, Tetris, Puzzle a scorrimento
 Costruire e risolvere: Traforo, Fustellatura, Ordinare per bordi, Ravensburger
 
 ## Gioco simbolico
@@ -167,6 +168,7 @@ Lanciare e mirare: Biglie, Cinque sassi, Trottola, Lippa, Birilli, Piñata, Fion
 Mani voce e fortuna: Morra, Morra cinese, Girotondo, Conta, Telefono senza fili, Testa o croce, Batti le mani
 Con carta e segni: Tris, Impiccato, Battaglia navale, Nomi cose città, Filetto, Punti e linee
 Giochi del mondo: Mancala, Gilli-danda, Yut nori, Ampe, Kagome Kagome, Pallone col bracciale, Pok-ta-pok
+Movimento e squadre: Duck duck goose, Il pavimento è lava, Red Rover, Kho kho, Marco Polo, Sedie musicali, Simon dice, Caccia al tesoro
 
 ## Costruzioni
 Mattoncini: LEGO, Duplo, Blocchi di legno, Lincoln Logs, Tente, Anker, Kapla
@@ -193,19 +195,20 @@ Case e accessori: Casa delle bambole, Vestiti per bambole, Carrozzina per bambol
 Collezionismo e cultura: Bambola snodata, Bambola reborn, Action figure, Bambola voodoo, Test delle bambole, Valle perturbante
 
 ## Parchi di divertimento
-Giostre: Montagne russe, Ruota panoramica, Giostra dei cavalli, Autoscontro, Torre di caduta, Barca pirata, Tronchi
+Giostre: Montagne russe, Ruota panoramica, Giostra dei cavalli, Autoscontro, Torre di caduta, Barca pirata, Tronchi, Acquascivolo
 Attrazioni al chiuso: Casa stregata, Dark ride, Tunnel dell'amore, Labirinto degli specchi, Simulatore, Animatronica
-Tipi di parco: Parco a tema, Parco acquatico, Luna park, Parco in miniatura, Parco avventura, Parco giochi
+Tipi di parco: Parco a tema, Parco acquatico, Luna park, Parco in miniatura, Parco avventura, Parco giochi, Centro di divertimento per famiglie, Parco di mammiferi marini
 Parchi famosi: Disneyland, Walt Disney World, Tivoli, Dyrehavsbakken, Coney Island, Gardaland, Europa-Park, Prater
 Ingegneria: Giro della morte, Forza g, Montagne russe lanciate, Montagne russe in legno, Sistema di blocco, Sicurezza delle giostre
 Gestione e storia: Coda, Fiera, Parata, Montagne russe di ghiaccio, Imagineering, Giardini di piacere
+Altri parchi e catene: Cedar Point, Efteling, SeaWorld, Six Flags, Parchi Universal, Everland, Ocean Park Hong Kong, PortAventura
 
 ## Filatelia
 Francobolli: Francobollo, Penny Black, Francobollo commemorativo, Francobollo ordinario, Foglietto, Posta aerea, Francobollo autoadesivo
 Caratteristiche: Dentellatura, Filigrana, Gomma, Valore facciale, Sovrastampa, Linguella
 Rarità: Inverted Jenny, Treskilling giallo, British Guiana 1 centesimo magenta, Post Office di Mauritius, Gronchi rosa, Errore di stampa
 Collezionare: Album, Catalogo, Pinzette, Collezione tematica, Perizia, Falso filatelico
-Storia postale: Annullo, Busta primo giorno, Cartolina, Lettera prefilatelica, Intero postale, Marcofilia
+Storia postale: Annullo, Busta primo giorno, Cartolina, Lettera prefilatelica, Intero postale, Marcofilia, Busta
 Istituzioni: Unione postale universale, Esposizione filatelica, Società filatelica, Museo postale
 
 ## Collezionismo di monete
@@ -231,3 +234,112 @@ Ascolto: Giradischi, Puntina, Testina, Braccio, Preamplificatore phono, Stereofo
 Conservazione: Copertina, Busta interna, Pulizia dei dischi, Imbarcamento, Scala Goldmine
 Mercato: Prima stampa, Bootleg, Negozio di dischi, Discogs, Record Store Day, Ritorno del vinile, Crate digging
 Cultura: Disc jockey, Scratching, Turntablism, Jukebox, Cilindro fonografico, Sound system giamaicano, Dischi sui raggi X
+
+## Giochi di percorso
+Classici: Ludo, Non t'arrabbiare, Scale e serpenti, Gioco di percorso, Candy Land, Il gioco della vita
+Nel mondo: Parchís, Parcheesi, Petits chevaux, Aeroplane chess
+Antichi: Mehen, Patolli, Liubo, Cani e sciacalli
+
+## Giochi astratti
+Classici: Othello, Mastermind, Abalone, Hex, Quarto, Blokus, Quoridor, Hive
+Tradizioni: Tafl, Oware, Bao, Bagh-Chal, Surakarta, Ludus latrunculorum, Volpe e oche
+Teoria: Informazione perfetta, Teoria combinatoria dei giochi, Nim, Gioco risolto
+
+## Ramino
+Varianti: Gin rummy, Canasta, Rummikub, Conquián, Burraco, Scala quaranta, Machiavelli, Ramino indiano
+Combinazioni: Combinazione, Jolly, Mazzo francese
+Giochi di scarto e memoria: Otto americano, Memory, Cribbage, Guerra, Uomo nero, Presidente, Go fish
+
+## Giochi di carte nel mondo
+Europa: Durak, Mariage, Schnapsen, Belote, Jass, Piquet, Mus, Doppelkopf
+Asia e Americhe: Karuta, Koi-koi, Ganjifa, Dou dizhu, Tien len, Truco, Spades
+Carte e mazzi: Gioco di carte, Carte da gioco, Semi, Carte spagnole, Carte tedesche, Mescolare le carte, Castello di carte
+
+## Carte collezionabili
+Giochi: Gioco di carte collezionabili, Pokémon, Yu-Gi-Oh!, Magic, Legend of the Five Rings, Flesh and Blood, Disney Lorcana
+Carte e tornei: Bustina, Black Lotus, Metagioco, Mondiali Pokémon
+Digitali e affini: Gioco di carte digitale, Magic Online, Gioco di carte vivente, Gioco di miniature collezionabili
+
+## Giochi da casinò
+Al tavolo: Roulette, Blackjack, Baccarà, Craps, Sic bo, Fan-tan, Faraone, Trente et quarante
+Macchine: Slot machine, Pachinko, Videolottery
+Banco e probabilità: Casinò, Croupier, Vantaggio del banco, Gettone, Conteggio delle carte, Martingala, Rovina del giocatore
+Luoghi: Las Vegas Strip, Macao, Casinò di Montecarlo, Casinò di Venezia
+
+## Lotterie e scommesse
+Lotterie: Lotteria, Mega Millions, Powerball, Lotto, Gratta e vinci, Lotteria di Natale, EuroMillions
+Bingo e affini: Bingo americano, Bingo britannico, Lotería, Tombola, Keno
+Scommesse: Scommessa sportiva, Scommesse ippiche, Quota, Allibratore, Totalizzatore, Totocalcio, Mercato predittivo, Fantasport
+Rischi e truffe: Gioco delle tre campanelle, Roulette russa, Gioco d'azzardo, Gioco online, Fallacia dello scommettitore, Giocatori anonimi
+
+## Giochi di dadi
+Giochi: Yahtzee, Perudo, Farkle, Zara, Chō-han, Bầu cua cá cọp, Boggle
+Dadi: Dado, Astragali, Dadi non transitivi
+Caso e calcolo: Probabilità, Problema dei punti, Cleromanzia
+
+## Biliardo
+Biliardo a buche: Biliardo americano, Palla 8, Palla 9, Blackball, Straight pool, One-pocket
+Snooker e affini: Snooker, Biliardo inglese, Campionato mondiale di snooker, World Snooker Tour, Break massimo, Biliardo russo
+Carambola e birilli: Carambola, Tre sponde, Cinque birilli, Goriziana
+Attrezzi e tecnica: Palla da biliardo, Stecca da biliardo, Trick shot, Tavolo da biliardo, Panno
+
+## Bocce e birilli
+Bocce: Bowls, Bocce, Pétanque, Jeu provençal, Carpet bowls, Lyonnaise, Stock sport
+Birilli: Bowling, Birilli da nove, Candlepin, Mölkky, Kubb
+Giochi da prato: Giochi da prato, Cornhole, Lancio del ferro di cavallo, Croquet, Lawn darts, Lancio degli anelli, Tejo
+
+## Giochi da sala
+Al tavolo: Calcio-balilla, Hockey da tavolo, Carrom, Subbuteo, Shuffleboard da tavolo, Crokinole, Novuss
+Macchine a gettone: Gioco arcade, Flipper, Gru a pinza, Skee-ball, Whac-A-Mole
+Freccette: Professional Darts Corporation, Freccette, Campionato mondiale PDC, Chiusura in nove freccette
+
+## Giochi di destrezza
+Da tavolo: Jenga, Gioco delle pulci, Shanghai, L'allegro chirurgo
+Con il corpo: Twister, Footbag, Guerra dei pollici, Bilboquet, Sport stacking, Lancio delle carte
+Giocoleria da tasca: Yo-yo, Pen spinning, Contact juggling, Astrojax
+
+## Parco giochi
+Attrezzi: Struttura per arrampicarsi, Giostra girevole, Scivolo, Sabbiera, Altalena basculante, Altalena, Tappeto elastico, Percorso a ostacoli
+Idee e progetti: Parco avventura per bambini, Playscape, Splash pad
+A scuola e in città: Ricreazione, Ludoteca, Scuola nel bosco
+
+## Giocattoli celebri
+Personaggi: G.I. Joe, Masters of the Universe, My Little Pony, Troll, Mr. Potato, Playmobil, Big Jim, Sylvanian Families
+Invenzioni curiose: Magic 8 ball, Silly Putty, Dolce Forno, Gashapon, Pupazzo a molla, Sevivon, Spirograph, View-Master
+Aria e acqua: Pallone da spiaggia, Paperella di gomma, Palloncino, Pistola ad acqua, Pogo stick, Boomerang, Pallina rimbalzante
+Modellini e armi finte: Modellino pressofuso, Trenino giocattolo, Pista elettrica, Arma giocattolo, Nerf, Matchbox, Cerbottana
+
+## Giochi con la palla
+Antichi: Episkyros, Harpastum, Kemari, Marn grook, Knattleikr
+Tradizionali: Lapta, Pallapugno, Chinlone, Calcio medievale, Oină
+Da cortile: Four square, Tetherball, Palla asino, Wiffle ball, Palla al muro
+
+## Tipi di giochi
+Per abilità o fortuna: Giochi di sorte, Giochi di abilità, Gioco educativo, Gioco di strategia, Gioco a somma zero
+Per luogo e materiale: Giochi da tavolo, Giochi di strada, Giochi di mani, Gioco con carta e matita, Gioco per posta, Gioco di parole
+Studiare il gioco: Gioco, I giochi e gli uomini, Homo ludens, Studi sul gioco, Regole della casa
+
+## Tempo libero
+Idee: Intrattenimento, Hobby, Svago, Vacanza, Teoria della classe agiata
+Passatempi: Fai da te, Modellismo, Aeromodellismo, Radioamatori, Trainspotting, Libri da colorare
+Raduni e appassionati: Convention di appassionati, Convention di fantascienza, Fan club, Burning Man
+
+## Quiz
+Forme: Gioco a quiz, Quiz bowl, Trivia, Quiz da pub, Spelling bee, Rompicapo
+Alla televisione: Quiz televisivo, Chi vuol essere milionario?, Jeopardy!, Lascia o raddoppia?
+Domande e risposte: Cultura generale, Scelta multipla, Venti domande
+
+## Feste e giochi di gruppo
+Giochi da festa: Obbligo o verità, Limbo, Karaoke, Ballo in maschera, Mimo a squadre, Gioco della bottiglia, Attacca la coda all'asino
+Giochi di bevute: Gioco di bevute, Beer pong, Non ho mai, Flip cup, Kottabos, Passatella
+Feste: Compleanno, Rompighiaccio, Pigiama party
+
+## Concorsi e sfide
+Bellezza: Concorso di bellezza, Miss Universo, Miss Mondo, Miss Italia, Miss America
+Sfide curiose: Gara di cibo, Rotolamento del formaggio, Trasporto della moglie, Air guitar, Gara di sguardi
+Mente e primati: Campionato mondiale di memoria, Olimpiadi internazionali della scienza, Guinness dei primati, Mind Sports Olympiad
+
+## Libri e figurine
+Figurine e carte: Figurina, Figurine del baseball, Album Panini, Honus Wagner T206, Figurine Liebig, Schede telefoniche
+Libri e fumetti: Bibliofilia, Prima edizione, Incunabolo, Ex libris, Collezionismo di fumetti
+Oggetti: Cartoline, Antiquariato, Autografi, Spille olimpiche, Memorabilia sportivi, Scatole di fiammiferi, Conchiglie

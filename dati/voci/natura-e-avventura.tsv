@@ -9,17 +9,25 @@
 	Trovare acqua	Finding water	Tecniche di sopravvivenza	Survival skills	ok
 	Costruire un riparo	Building a shelter	Bivacco	Bivouac shelter	ok
 	Segnali di soccorso	Distress signals	Chiamata di emergenza	Distress signal	ok
+	Bushcraft	Bushcraft	Bushcraft	Bushcraft	ok
+	Ambienti estremi	Extreme environments	Sopravvivenza	Survival skills	ok
 	Attività all'aperto:	Outdoor activities			ok
 	Campeggio	Camping	Campeggio	Camping	ok
 	Trekking	Trekking		Backpacking (hiking)	ok
 	Speleologia	Speleology	Speleologia	Speleology	ok
 	Pesca sportiva	Recreational fishing	Pesca sportiva	Recreational fishing	ok
 	Caccia	Hunting	Caccia	Hunting	ok
+	Torrentismo	Canyoning	Torrentismo	Canyoning	ok
+	Sport estremi	Extreme sports	Sport estremo	Extreme sport	ok
+	Sport con gli animali	Animal sports		Animals in sport	ok
 	Osservare:	Observing			ok
 	Birdwatching	Birdwatching	Osservazione degli uccelli	Birdwatching	ok
 	Raccolta di funghi	Mushroom picking		Mushroom hunting	ok
 	Raccolta di erbe	Herb gathering	Foraggiamento	Foraging	ok
 	Astronomia amatoriale	Amateur astronomy	Astronomia amatoriale	Amateur astronomy	ok
+	Osservare gli animali	Wildlife watching		Wildlife observation	ok
+	Cercare minerali e reperti	Rockhounding and finds		Amateur geology	ok
+	Zoo e acquari	Zoos and aquariums	Giardino zoologico	Zoo	ok
 	Mare e cielo:	Sea and sky			ok
 	Patente nautica	Boating licence		Pleasure craft	ok
 	Volo sportivo	Sport flying	Sport dell'aria	Air sports	ok
@@ -500,6 +508,7 @@ Pesca sportiva	Surfcasting	Surfcasting	Surfcasting	Surf fishing	ok
 Pesca sportiva	Traina	Trolling	Traina	Trolling (fishing)	ok
 Pesca sportiva	Carpfishing	Carp fishing	Carpfishing	Carp fishing	ok
 Pesca sportiva	Pesca nel ghiaccio	Ice fishing		Ice fishing	ok
+Pesca sportiva	Lancio	Casting		Casting (fishing)	ok
 Pesca sportiva	Attrezzatura:	Tackle			ok
 Pesca sportiva	Canna da pesca	Fishing rod	Canna da pesca	Fishing rod	ok
 Pesca sportiva	Mulinello	Fishing reel	Mulinello (pesca)	Fishing reel	ok
@@ -524,6 +533,7 @@ Pesca sportiva	Persico trota	Largemouth bass	Micropterus salmoides	Largemouth ba
 Pesca sportiva	Spigola	Sea bass	Dicentrarchus labrax	European seabass	ok
 Pesca sportiva	Marlin	Marlin		Marlin	ok
 Pesca sportiva	Salmone	Salmon	Salmone	Salmon	ok
+Pesca sportiva	Tarpon	Tarpon		Tarpon	ok
 Pesca sportiva	Regole ed etica:	Rules and ethics			ok
 Pesca sportiva	Licenza di pesca	Fishing licence		Fishing license	ok
 Pesca sportiva	Cattura e rilascio	Catch and release	Catch & release	Catch and release	ok
@@ -537,6 +547,8 @@ Pesca sportiva	Tenkara	Tenkara	Tenkara	Tenkara fishing	ok
 Pesca sportiva	Pesca con il cormorano	Cormorant fishing	Pesca con il cormorano	Cormorant fishing	ok
 Pesca sportiva	Pesca a mani nude	Noodling		Noodling	ok
 Pesca sportiva	Pesca dalla barca	Boat fishing		Recreational boat fishing	ok
+Pesca sportiva	Pesca con la canna	Angling	Pesca con canna fissa	Angling	ok
+Pesca sportiva	Bass fishing	Bass fishing	Bassfishing	Bass fishing	ok
 Caccia	Metodi:	Methods			ok
 Caccia	Caccia alla cerca	Stalking		Deer stalking	ok
 Caccia	Appostamento	Stand hunting		Tree stand	ok
@@ -553,6 +565,7 @@ Caccia	Lepre	Hare	Lepus	Hare	ok
 Caccia	Fagiano	Pheasant	Phasianus colchicus	Common pheasant	ok
 Caccia	Beccaccia	Woodcock	Scolopax	Woodcock	ok
 Caccia	Anatre	Ducks		Waterfowl hunting	ok
+Caccia	Pernici	Partridges	Pernice	Partridge	ok
 Caccia	Mezzi e tracce:	Gear and tracking			ok
 Caccia	Fucile da caccia	Hunting shotgun	Fucile a canna liscia	Shotgun	ok
 Caccia	Carabina	Rifle	Fucile	Rifle	ok
@@ -854,6 +867,7 @@ Volo sportivo	Volo a motore umano	Human-powered aircraft		Human-powered aircraft
 Volo sportivo	Zaino a razzo	Jet pack	Jet pack	Jet pack	ok
 Volo sportivo	Aquilone	Kite	Aquilone	Kite	ok
 Volo sportivo	Drone da corsa	Drone racing	Drone FPV	Drone racing	ok
+Volo sportivo	Paracadutismo ascensionale	Parasailing		Parasailing	ok
 Parapendio	Attrezzatura:	Equipment			ok
 Parapendio	Vela	Canopy	Parapendio	Paragliding	ok
 Parapendio	Imbrago	Harness	Parapendio	Paragliding	ok
@@ -930,3 +944,165 @@ Paracadutismo	Malfunzionamento	Malfunction		Malfunction (parachuting)	ok
 Paracadutismo	Bungee jumping	Bungee jumping	Bungee jumping	Bungee jumping	ok
 Paracadutismo	Tuffi dalle torri di Pentecoste	Land diving		Land diving	ok
 Paracadutismo	Rope jumping	Rope jumping		Rope jumping	ok
+Torrentismo	Discipline:	Activities			ok
+Torrentismo	Discesa in forra	Canyoning	Torrentismo	Canyoning	ok
+Torrentismo	Coasteering	Coasteering	Coasteering	Coasteering	ok
+Torrentismo	Kayak in acque bianche	Whitewater kayaking		Whitewater kayaking	ok
+Torrentismo	Hydrospeed	Riverboarding	Hydrospeed	Riverboarding	ok
+Torrentismo	Tecnica e attrezzi:	Technique and gear			ok
+Torrentismo	Discesa in corda doppia	Abseiling	Discesa in corda doppia	Abseiling	ok
+Torrentismo	Muta	Wetsuit	Muta umida	Wetsuit	ok
+Torrentismo	Discensore a otto	Figure 8	Discensore	Descender (rappelling equipment)	ok
+Torrentismo	Sacca stagna	Dry bag		Dry bag	ok
+Torrentismo	Ambiente e rischi:	Setting and risks			ok
+Torrentismo	Forra	Gorge	Gola (geografia)	Canyon	ok
+Torrentismo	Piena improvvisa	Flash flood	Alluvione lampo	Flash flood	ok
+Torrentismo	Marmitta dei giganti	Giant's kettle	Marmitte dei giganti	Giant's kettle	ok
+Torrentismo	Slot canyon	Slot canyon	Slot canyon	Slot canyon	ok
+Sport estremi	In equilibrio e in quota:	Balance and heights			ok
+Sport estremi	Slackline	Slacklining	Slackline	Slacklining	ok
+Sport estremi	Bungee jumping	Bungee jumping	Bungee jumping	Bungee jumping	ok
+Sport estremi	BASE jumping	BASE jumping	Base jumping	BASE jumping	ok
+Sport estremi	Zip line	Zip line	Teleferica (gioco)	Zip line	ok
+Sport estremi	Buildering	Buildering	Buildering	Buildering	ok
+Sport estremi	Acqua neve e terra:	Water snow and land			ok
+Sport estremi	Cliff diving	Cliff jumping		Cliff jumping	ok
+Sport estremi	Sci estremo	Extreme skiing	Sci estremo	Extreme skiing	ok
+Sport estremi	Ice swimming	Ice swimming	Nuoto invernale	Winter swimming	ok
+Sport estremi	Mountainboard	Mountainboarding	Mountainboard	Mountainboarding	ok
+Sport estremi	Gare e cultura:	Events and culture			ok
+Sport estremi	Sport estremo	Extreme sport	Sport estremo	Extreme sport	ok
+Sport estremi	X Games	X Games	X Games	X Games	ok
+Sport estremi	Raid di avventura	Adventure racing	Raid (sport)	Adventure racing	ok
+Sport estremi	Corsa a ostacoli in natura	Obstacle course racing	Obstacle course race	Obstacle course racing	ok
+Sport estremi	Ricerca di sensazioni	Sensation seeking		Sensation seeking	ok
+Sport con gli animali	Cani da slitta e corsa:	Sled dogs and running			ok
+Sport con gli animali	Corsa con i cani da slitta	Sled dog racing	Corsa con i cani da slitta	Sled dog racing	ok
+Sport con gli animali	Corse di levrieri	Greyhound racing	Corse di levrieri	Greyhound racing	ok
+Sport con gli animali	Mushing	Mushing	Musher	Mushing	ok
+Sport con gli animali	Iditarod	Iditarod Trail Sled Dog Race	Iditarod	Iditarod Trail Sled Dog Race	ok
+Sport con gli animali	Skijoring	Skijoring	Skijöring	Skijoring	ok
+Sport con gli animali	Canicross	Canicross	Canicross	Canicross	ok
+Sport con gli animali	Lure coursing	Lure coursing	Coursing	Lure coursing	ok
+Sport con gli animali	Abilità del cane:	Dog skills			ok
+Sport con gli animali	Agility dog	Dog agility	Agility dog	Dog agility	ok
+Sport con gli animali	Dock jumping	Dock jumping		Dock jumping	ok
+Sport con gli animali	Obedience	Obedience training	Obedience	Obedience trial	ok
+Sport con gli animali	Flyball	Flyball	Flyball	Flyball	ok
+Sport con gli animali	Disc dog	Disc dog	Disc dog	Disc dog	ok
+Sport con gli animali	Gara per cani da pastore	Sheepdog trial	Sheepdog	Sheepdog trial	ok
+Sport con gli animali	Altre corse di animali:	Other animal races			ok
+Sport con gli animali	Corse di cammelli	Camel racing		Camel racing	ok
+Sport con gli animali	Corse di colombi viaggiatori	Pigeon racing		Pigeon racing	ok
+Sport con gli animali	Kambala	Kambala	Kambala	Kambala	ok
+Sport con gli animali	Corse di lumache	Snail racing		Snail racing	ok
+Sport con gli animali	Sport cruenti:	Blood sports			ok
+Sport con gli animali	Sport cruenti	Blood sport		Blood sport	ok
+Sport con gli animali	Combattimento di galli	Cockfighting	Combattimento di galli	Cockfighting	ok
+Sport con gli animali	Corrida	Bullfighting	Corrida	Bullfighting	ok
+Sport con gli animali	Combattimento tra cani	Dog fighting	Combattimento di cani	Dog fighting	ok
+Sport con gli animali	Combattimento con l'orso	Bear-baiting	Bear-baiting	Bear-baiting	ok
+Bushcraft	Lavorare il legno:	Woodworking			ok
+Bushcraft	Intaglio con il coltello	Whittling		Whittling	ok
+Bushcraft	Accetta	Hatchet	Accetta	Hatchet	ok
+Bushcraft	Spaccare la legna	Wood splitting		Wood splitting	ok
+Bushcraft	Kuksa	Kuksa		Guksi	ok
+Bushcraft	Fibre pelli e corde:	Fibres hides and cords			ok
+Bushcraft	Concia delle pelli	Tanning	Concia	Tanning (leather)	ok
+Bushcraft	Intreccio di cesti	Basket weaving	Cesteria	Basket weaving	ok
+Bushcraft	Fibre liberiane	Bast fibre		Bast fibre	ok
+Bushcraft	Colla di betulla	Birch tar		Birch bark tar	ok
+Bushcraft	Cibo selvatico:	Wild food			ok
+Bushcraft	Raccolta di cibo selvatico	Wildcrafting		Wildcrafting	ok
+Bushcraft	Pemmican	Pemmican	Pemmican	Pemmican	ok
+Bushcraft	Entomofagia	Entomophagy	Entomofagia	Entomophagy in humans	ok
+Bushcraft	Essiccazione della carne	Jerky	Carne secca	Jerky	ok
+Bushcraft	Trappola a laccio	Snare	Trappolaggio	Trapping	ok
+Bushcraft	Scuole e saperi:	Schools and knowledge			ok
+Bushcraft	Arte della sopravvivenza	Survival skills	Sopravvivenza	Survival skills	ok
+Bushcraft	Seguire le tracce	Tracking		Tracking (hunting)	ok
+Bushcraft	Survivalismo	Survivalism	Survivalismo	Survivalism	ok
+Bushcraft	Kit di sopravvivenza	Survival kit	Kit di sopravvivenza	Survival kit	ok
+Ambienti estremi	Freddo:	Cold			ok
+Ambienti estremi	Ipotermia	Hypothermia	Ipotermia	Hypothermia	ok
+Ambienti estremi	Congelamento	Frostbite	Congelamento (medicina)	Frostbite	ok
+Ambienti estremi	Cecità da neve	Snow blindness		Photokeratitis	ok
+Ambienti estremi	White-out	Whiteout	Whiteout (meteorologia)	Whiteout (weather)	ok
+Ambienti estremi	Caldo e deserto:	Heat and desert			ok
+Ambienti estremi	Colpo di calore	Heat stroke	Ipertermia	Heat stroke	ok
+Ambienti estremi	Miraggio	Mirage	Miraggio	Mirage	ok
+Ambienti estremi	Tempesta di sabbia	Dust storm	Tempesta di sabbia	Dust storm	ok
+Ambienti estremi	Mare e giungla:	Sea and jungle			ok
+Ambienti estremi	Naufragio	Shipwreck	Naufragio	Shipwrecking	ok
+Ambienti estremi	Scialuppa di salvataggio	Lifeboat	Lancia di salvataggio	Lifeboat (shipboard)	ok
+Ambienti estremi	Malaria	Malaria	Malaria	Malaria	ok
+Ambienti estremi	Sabbie mobili	Quicksand	Sabbie mobili	Quicksand	ok
+Ambienti estremi	Primo soccorso:	First aid			ok
+Ambienti estremi	Primo soccorso in natura	Wilderness first aid		Wilderness medical emergency	ok
+Ambienti estremi	Morso di serpente	Snakebite		Snakebite	ok
+Ambienti estremi	Laccio emostatico	Tourniquet	Laccio emostatico	Tourniquet	ok
+Ambienti estremi	Steccatura	Splint		Splint (medicine)	ok
+Ambienti estremi	Storie celebri:	Famous stories			ok
+Ambienti estremi	Spedizione Endurance	Imperial Trans-Antarctic Expedition	Spedizione Endurance	Imperial Trans-Antarctic Expedition	ok
+Ambienti estremi	Disastro aereo delle Ande	Andes flight disaster	Disastro aereo delle Ande	Uruguayan Air Force Flight 571	ok
+Ambienti estremi	Apollo 13	Apollo 13	Apollo 13	Apollo 13	ok
+Osservare gli animali	Dove e cosa:	Where and what			ok
+Osservare gli animali	Safari	Safari	Safari	Safari	ok
+Osservare gli animali	Osservazione dei cetacei	Whale watching	Osservazione dei cetacei	Whale watching	ok
+Osservare gli animali	Big Five	Big five	Big Five (fauna africana)	Big Five game	ok
+Osservare gli animali	Lucciole	Firefly watching	Lampyridae	Firefly	ok
+Osservare gli animali	Pozze di marea	Tide pooling	Pozza di marea	Tide pool	ok
+Osservare gli animali	Tracce:	Signs			ok
+Osservare gli animali	Impronte	Animal tracks		Animal track	ok
+Osservare gli animali	Tana	Burrow	Tana	Burrow	ok
+Osservare gli animali	Escrementi	Feces	Feci	Feces	ok
+Osservare gli animali	Bolo	Pellet	Borra (biologia)	Pellet (ornithology)	ok
+Osservare gli animali	Metodi:	Methods			ok
+Osservare gli animali	Fototrappola	Camera trap	Fototrappolaggio	Camera trap	ok
+Osservare gli animali	Bat detector	Bat detector	Rilevatore di pipistrelli	Bat detector	ok
+Osservare gli animali	iNaturalist	iNaturalist	INaturalist	INaturalist	ok
+Osservare gli animali	BioBlitz	BioBlitz		BioBlitz	ok
+Osservare gli animali	Macrofotografia	Macro photography	Macrofotografia	Macro photography	ok
+Cercare minerali e reperti	Cosa si cerca:	What to look for			ok
+Cercare minerali e reperti	Minerali	Mineral collecting		Mineral collecting	ok
+Cercare minerali e reperti	Fossili	Fossil collecting		Fossil collecting	ok
+Cercare minerali e reperti	Meteoriti	Meteorite hunting	Meteorite	Meteorite	ok
+Cercare minerali e reperti	Oro nei fiumi	Gold panning	Bateia	Gold panning	ok
+Cercare minerali e reperti	Ambra	Amber	Ambra (resina)	Amber	ok
+Cercare minerali e reperti	Geodi	Geodes	Geode	Geode	ok
+Cercare minerali e reperti	Come si cerca:	How to search			ok
+Cercare minerali e reperti	Ricerca con il metal detector	Metal detecting	Metal detector	Metal detector	ok
+Cercare minerali e reperti	Martello da geologo	Geologist's hammer		Geologist's hammer	ok
+Cercare minerali e reperti	Passeggiata sulla battigia	Beachcombing		Beachcombing	ok
+Cercare minerali e reperti	Mudlarking	Mudlarking		Mudlark	ok
+Cercare minerali e reperti	Pesca con il magnete	Magnet fishing		Magnet fishing	ok
+Cercare minerali e reperti	Riconoscere e conservare:	Identify and preserve			ok
+Cercare minerali e reperti	Scala di Mohs	Mohs scale	Scala di Mohs	Mohs scale	ok
+Cercare minerali e reperti	Lente da orafo	Loupe		Loupe	ok
+Cercare minerali e reperti	Burattatura	Tumble finishing	Burattatura	Tumble finishing	ok
+Zoo e acquari	Tipi:	Types			ok
+Zoo e acquari	Acquario	Public aquarium	Acquario (museo vivente)	Public aquarium	ok
+Zoo e acquari	Giardino zoologico	Zoo	Giardino zoologico	Zoo	ok
+Zoo e acquari	Parco safari	Safari park	Zoo safari	Safari park	ok
+Zoo e acquari	Zoo didattico	Petting zoo		Petting zoo	ok
+Zoo e acquari	Voliera	Aviary	Voliera	Aviary	ok
+Zoo e acquari	Delfinario	Dolphinarium	Delfinario	Dolphinarium	ok
+Zoo e acquari	Insettario	Insectarium	Insettario	Insectarium	ok
+Zoo e acquari	Zoo celebri:	Famous zoos			ok
+Zoo e acquari	Zoo di Berlino	Berlin Zoo	Zoologischer Garten Berlin	Berlin Zoo	ok
+Zoo e acquari	Zoo del Bronx	Bronx Zoo	Zoo del Bronx	Bronx Zoo	ok
+Zoo e acquari	Zoo di Londra	London Zoo	Zoo di Londra	London Zoo	ok
+Zoo e acquari	Zoo di San Diego	San Diego Zoo	Zoo di San Diego	San Diego Zoo	ok
+Zoo e acquari	Zoo di Schönbrunn	Schönbrunn Zoo	Tiergarten Schönbrunn	Schönbrunn Zoo	ok
+Zoo e acquari	Zoo di Singapore	Singapore Zoo	Zoo di Singapore	Singapore Zoo	ok
+Zoo e acquari	Tierpark Hagenbeck	Tierpark Hagenbeck	Tierpark Hagenbeck	Tierpark Hagenbeck	ok
+Zoo e acquari	Acquari celebri:	Famous aquariums			ok
+Zoo e acquari	Acquario di Genova	Aquarium of Genoa	Acquario di Genova	Aquarium of Genoa	ok
+Zoo e acquari	Acquario di Monterey	Monterey Bay Aquarium	Monterey Bay Aquarium	Monterey Bay Aquarium	ok
+Zoo e acquari	Acquario Churaumi di Okinawa	Okinawa Churaumi Aquarium	Acquario Churaumi	Okinawa Churaumi Aquarium	ok
+Zoo e acquari	Georgia Aquarium	Georgia Aquarium	Acquario della Georgia	Georgia Aquarium	ok
+Zoo e acquari	Storia e cura:	History and care			ok
+Zoo e acquari	Serraglio	Menagerie	Serraglio (recinto)	Menagerie	ok
+Zoo e acquari	Guardiano dello zoo	Zookeeper		Zookeeper	ok
+Zoo e acquari	Riproduzione in cattività	Captive breeding	Riproduzione in cattività	Captive breeding	ok
+Zoo e acquari	Arricchimento ambientale	Behavioral enrichment	Arricchimento comportamentale	Behavioral enrichment	ok

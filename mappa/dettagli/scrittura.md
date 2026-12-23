@@ -133,3 +133,74 @@ Supporti: Papiro, Pergamena, Carta, Ostrakon, Foglie di palma, Lavagna, Quaderno
 Accessori: Gomma per cancellare, Temperamatite, Carta assorbente, Carta carbone, Correttore liquido, Righello
 Macchine: Macchina per scrivere, Macchina per scrivere cinese, Tastiera QWERTY, Telescrivente, Mimeografo, Olivetti Lettera 22
 Digitali: Programma di videoscrittura, Editor di testo, Pennino digitale, Carta elettronica, Tastiera virtuale, Assistente di scrittura
+
+## Processo di scrittura
+Trovare le idee: Preparazione alla scrittura, Brainstorming, Mappa mentale, Mappa concettuale, Scrittura libera, Zibaldone di appunti
+Organizzare: Scaletta, Presa di appunti, Zettelkasten, Schede, Metodo Cornell, Frase tematica
+Stendere: Bozza, Capoverso, Introduzione, Conclusione, Tecnica del pomodoro, Blocco dello scrittore
+Scrivere insieme: Scrittura collaborativa, Circolo di scrittura, Editor collaborativo, Controllo di versione, Scrittore fantasma
+Con l'intelligenza artificiale: Generazione di testo, Prompt, Riconoscere i testi generati, Riformulazione automatica, Completamento automatico
+
+## Tipi di testo
+Grandi tipi: Testo narrativo, Testo descrittivo, Testo espositivo, Testo argomentativo, Testo persuasivo
+Riscrivere un testo: Riassunto, Parafrasi, Commento, Trascrizione, Traduzione
+A scuola: Tema, Saggio in cinque paragrafi, Relazione su un libro, Analisi del testo, Tesina
+Di tutti i giorni: Elenco, Lista della spesa, Ricetta, Biglietto d'auguri, Cartello, Annuncio
+Di consultazione: Voce di enciclopedia, Manuale, Guida pratica, Almanacco, Glossario, Indice analitico
+
+## Insegnare a scrivere
+Primi passi: Alfabetizzazione emergente, Ortografia inventata, Bella scrittura, Quaderno di calligrafia, Disgrafia
+Esercizi: Dettato, Progimnasmi, Diagramma della frase, Combinare frasi, Imitazione dei modelli
+Corsi e luoghi: Scrittura creativa, Laboratorio di scrittura, Centro di scrittura, Iowa Writers' Workshop, Residenza per scrittori, Scrittura nelle discipline
+Valutare: Valutazione della scrittura, Griglia di valutazione, Correzione automatica dei temi, Revisione tra compagni
+Studi: Studi sulla composizione, Teoria del processo, Retorica contrastiva, Comunità di discorso, Studi sui generi testuali
+
+## Scrittura autobiografica
+Forme: Autobiografia, Memoir, Diario, Autofiction, Racconto di viaggio, Racconto personale, Diario di bordo
+Scrivere per sé: Scrittura terapeutica, Diario terapeutico, Diario dei sogni, Diario della gratitudine, Bullet journal
+Materiali: Memoria autobiografica, Storia orale, Storia di famiglia, Album fotografico, Scrapbook, Intervista
+Verità e pubblico: False autobiografie, Riservatezza, Letteratura di testimonianza, Diario in rete
+
+## Scrittura umoristica
+Forme: Barzelletta, Freddura, Satira, Parodia, Sketch, Monologo comico, Epigramma, Poesia nonsense
+Tecniche: Battuta finale, Tempo comico, Gioco di parole, Regola del tre, Tormentone, Doppio senso, Iperbole, Spalla comica
+Toni: Umorismo nero, Umorismo surreale, Autoironia, Deadpan, Sarcasmo, Umorismo ebraico, Umorismo britannico
+Teorie: Teorie dell'umorismo, Umorismo, Il riso di Bergson, Studi sull'umorismo
+
+## Scrittura di canzoni
+Parti: Strofa e ritornello, Ritornello, Bridge, Hook, Forma in 32 battute, Strofe con la stessa musica
+Parole: Testo, Schema delle rime, Rima interna, Prosodia musicale, Flusso nel rap
+Tipi: Canzone d'amore, Canzone di protesta, Jingle, Ninna nanna, Inno, Ballata, Canzone di Natale
+Mestiere: Autore di canzoni, Paroliere, Librettista, Contrafactum, Provino, Editoria musicale
+
+## Corrispondenza
+Tipi di lettera: Lettera commerciale, Lettera d'amore, Lettera aperta, Lettera di raccomandazione, Lettera di condoglianze, Lettera al direttore, Catena di sant'Antonio
+Parti: Saluto iniziale, Formula di chiusura, Post scriptum, Carta intestata, Firma, Data
+Carta e posta: Busta, Cartolina, Carta da lettere, Biglietto da visita, Telegramma, Aerogramma, Ceralacca, Amico di penna
+Storia: Ars dictaminis, Epistolografia, Lettere di Amarna, Lettere di Vindolanda, Repubblica delle lettere, Romanzo epistolare
+In digitale: Posta elettronica, Netiquette, Blocco firma, Copia per conoscenza, Messaggi di testo, Messaggistica istantanea, Emoji
+
+## Scrittura d'ufficio
+Documenti interni: Relazione, Promemoria, Verbale, Ordine del giorno, Sintesi per la direzione, Mansionario
+Documenti per clienti e partner: Offerta commerciale, Piano aziendale, Richiesta di offerta, Capitolato dei lavori, White paper, Studio di caso, Comunicato stampa
+Cercare lavoro: Curriculum vitae, Lettera di presentazione, Europass, Portfolio
+Pubblica amministrazione: Modulo, Avviso pubblico, Petizione
+Principi e strumenti: Conclusione all'inizio, Linguaggio semplice, Modello di documento, Testo standard, Stampa unione
+
+## Scrittura giuridica
+Atti privati: Contratto, Testamento, Procura, Condizioni d'uso, Informativa sulla privacy, Accordo di riservatezza
+Atti del processo: Atto di citazione, Memoria difensiva, Sentenza, Dichiarazione giurata, Parere legale, Ricorso
+Scrivere le leggi: Legge, Disegno di legge, Preambolo, Emendamento, Testo unico, Codificazione, Regolamento
+Linguaggio: Inglese giuridico, Latino giuridico, Termini tecnici, Definizioni, Interpretazione della legge
+Citazioni: Citazione giuridica, Bluebook, Citazione della giurisprudenza, Identificatore ECLI, Identificatore ELI
+
+## Bandi e progetti
+Proposta: Quadro logico, Teoria del cambiamento, Obiettivi SMART, Diagramma di Gantt, Scomposizione del lavoro, Budget
+Chi finanzia: Sovvenzione, Fondazione, Horizon Europe, Consiglio europeo della ricerca, Raccolta fondi, Crowdfunding
+Dal bando al progetto: Bando, Lettera di intenti, Revisione tra pari, Responsabile scientifico, Valutazione d'impatto
+
+## Scrittura medica
+Ricerca clinica: Protocollo clinico, Consenso informato, Dossier dello sperimentatore, Rapporto dello studio clinico, Caso clinico, Revisione sistematica
+Linee guida editoriali: CONSORT, PRISMA, STROBE, Raccomandazioni ICMJE, Rete EQUATOR
+In corsia: Cartella clinica, Anamnesi, Nota SOAP, Prescrizione, Piano assistenziale, Trascrizione medica
+Per i pazienti: Foglietto illustrativo, Educazione del paziente, Alfabetizzazione sanitaria, Linguaggio semplice

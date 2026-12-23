@@ -24,7 +24,7 @@ Studi: Transizione epidemiologica, Paradosso francese, Studio sui centenari di O
 ## Fecondità
 Misure: Tasso di fecondità totale, Livello di sostituzione, Tasso netto di riproduzione, Tasso lordo di riproduzione, Fecondità di coorte, Ordine di nascita
 Biologia: Fertilità, Menarca, Menopausa, Allattamento, Fecondabilità, Infertilità, Intervallo tra le nascite
-Determinanti: Determinanti prossime, Contraccezione, Aborto, Età al matrimonio, Fecondità naturale, Senza figli per scelta
+Determinanti: Determinanti prossime, Contraccezione, Aborto, Età al matrimonio, Fecondità naturale, Senza figli per scelta, Gravidanza indesiderata, Assenza di figli
 Teorie: Transizione della fecondità, Teoria dei flussi di ricchezza, Scambio tra quantità e qualità, Ipotesi di Easterlin, Paradosso tra reddito e fecondità
 Popolazioni studiate: Hutteriti, Amish, Fecondità in Niger, Fecondità in Giappone, Kerala
 
@@ -121,3 +121,26 @@ Servizi: Asilo nido, Scuola dell'infanzia, Consultorio familiare, Pianificazione
 Diritto di famiglia: Matrimonio, Divorzio, Unione civile, Convivenza, Adozione, Affidamento dei figli
 Esperienze nazionali: Politica del figlio unico, Politica dei tre figli, Politica familiare in Ungheria, Politica familiare in Svezia, Politica familiare in Francia, Decreto 770, Bolsa Família
 Orientamenti: Natalismo, Antinatalismo, Familismo, Defamilizzazione, Diritti riproduttivi
+
+## Popolazione mondiale
+Misure: Popolazione, Tasso di crescita, Orologio demografico, Crescita esponenziale
+Per continente: Popolazione dell'Africa, Popolazione dell'Asia, Popolazione dell'Europa, Popolazione del Nord America, Popolazione del Sud America, Popolazione dell'Oceania
+Grandi paesi: Popolazione dell'India, Popolazione della Cina, Popolazione degli Stati Uniti, Popolazione dell'Indonesia, Popolazione della Nigeria, Popolazione dell'Italia
+Istituzioni e giornate: UNFPA, Giornata mondiale della popolazione, Conferenza del Cairo del 1994, INED
+
+## Distribuzione della popolazione
+Densità: Densità di popolazione, Densità fisiologica, Carta dasimetrica, Centro della popolazione, Sovraffollamento
+Città e campagna: Popolazione urbana, Popolazione rurale, Conurbazione, Area metropolitana, Legge di Zipf, Città in contrazione
+Luoghi estremi: Ecumene, Linea Heihe-Tengchong, Diagonale del vuoto, Paese fantasma, Città fantasma cinesi
+Composizione: Composizione etnica, Composizione religiosa, Demografia linguistica
+
+## Nuzialità e famiglie
+Misure: Tasso di nuzialità, Tasso di divorzio, Età al matrimonio, Celibato definitivo
+Famiglie: Famiglia anagrafica, Dimensione media della famiglia, Famiglia unipersonale, Capofamiglia, Nido vuoto, Famiglia multigenerazionale
+Modelli: Modello europeo di matrimonio, Matrimonio precoce, Squilibrio matrimoniale, Convivenza
+
+## Demografia storica
+Fonti: Registro parrocchiale, Status animarum, Focatico, Ricostruzione delle famiglie, Catasto
+Popolazioni del passato: Demografia dell'Impero romano, Demografia medievale, Popolazione precolombiana, Storia demografica della Cina, Paleodemografia, Collo di bottiglia di Toba
+Grandi crolli: Peste di Giustiniano, Peste nera, Epidemie nelle Americhe, Guerra dei trent'anni, Grande carestia cinese, Carestia del Bengala
+Scuole e studi: Gruppo di Cambridge, Scuola delle Annales, Cliodinamica, Demografia antropologica

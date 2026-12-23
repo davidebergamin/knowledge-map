@@ -5,29 +5,53 @@
 	Impianto elettrico di casa	Home wiring	Impianto elettrico	Electrical wiring	ok
 	Imbiancatura	Painting walls		House painter and decorator	ok
 	Pavimenti	Floors		Flooring	ok
+	Ristrutturazione	Home improvement		Home improvement	ok
+	Porte e finestre	Doors and windows	Finestra	Window	ok
+	Riscaldamento e clima	Heating and cooling	HVAC	Heating, ventilation, and air conditioning	ok
+	Abitare:	Living spaces			ok
+	Abitazioni	Dwellings	Casa	House	ok
+	Stanze e spazi	Rooms and spaces	Stanza (architettura)	Room	ok
+	Arredamento	Furnishing	Design d'interni	Interior design	ok
+	Mobili	Furniture	Mobile (arredamento)	Furniture	ok
+	Tessili per la casa	Home textiles	Biancheria per la casa	Linens	ok
+	Elettrodomestici	Appliances	Elettrodomestico	Home appliance	ok
 	Tenere la casa:	Housekeeping			ok
 	Pulizia	Cleaning		Cleaning	ok
 	Bucato	Laundry		Laundry	ok
 	Organizzazione degli spazi	Organising space	Decluttering	Professional organizing	ok
-	Arredamento	Furnishing	Design d'interni	Interior design	ok
-	Elettrodomestici	Appliances	Elettrodomestico	Home appliance	ok
-	Mobili	Furniture	Mobile (arredamento)	Furniture	ok
 	Stoviglie	Tableware	Stoviglia	Tableware	ok
+	Utensili da cucina	Kitchen utensils	Attrezzo da cucina	Kitchen utensil	ok
+	Igiene in cucina	Kitchen hygiene		Food safety	ok
+	Parassiti in casa	Household pests		Pest (organism)	ok
+	Abbigliamento:	Clothing			ok
+	Abiti	Suits and dresses	Abbigliamento	Clothing	ok
+	Capi di tutti i giorni	Everyday clothes	Casual	Casual wear	ok
+	Biancheria intima	Underwear	Biancheria intima	Underwear	ok
+	Cappelli e veli	Hats and veils		Headgear	ok
+	Accessori	Accessories	Accessorio	Fashion accessory	ok
+	Acconciature e trucco	Hairstyles and make-up	Acconciatura	Hairstyle	ok
 	Famiglia:	Family			ok
 	Cura dei bambini	Childcare		Child care	ok
 	Cura degli anziani	Elder care		Elderly care	ok
 	Animali domestici	Pets	Animale da compagnia	Pet	ok
 	Economia domestica	Home economics	Economia domestica	Home economics	ok
+	Feste in casa	Parties at home	Festa (raduno)	Party	ok
 	Soldi:	Money			ok
 	Bilancio familiare	Household budget		Personal budget	ok
 	Risparmio	Saving	Risparmio	Saving	ok
 	Bollette	Utility bills		Public utility	ok
 	Acquisto della casa	Buying a home		Mortgage	ok
+	Tasse e assicurazioni	Taxes and insurance		Personal finance	ok
+	Acquisti	Shopping	Shopping	Shopping	ok
 	Burocrazia:	Paperwork			ok
 	Documenti personali	Personal documents	Documento di identità	Identity document	ok
 	Contratto di affitto	Rental agreement		Rental agreement	ok
 	Pensione	Pension	Pensione (diritto)	Pension	ok
 	Testamento	Will	Testamento	Will and testament	ok
+	Sicurezza:	Safety			ok
+	Sicurezza in casa	Home safety		Home safety	ok
+	Emergenze	Emergencies	Gestione delle emergenze	Emergency management	ok
+	Sicurezza digitale	Digital safety		Internet safety	ok
 	Muoversi:	Getting around			ok
 	Guida dell'auto	Driving a car		Driving	ok
 	Guida della moto	Riding a motorcycle		Motorcycling	ok
@@ -93,6 +117,7 @@ Idraulica domestica	Vasca da bagno	Bathtub	Vasca da bagno	Bathtub	ok
 Idraulica domestica	Bidet	Bidet	Bidet	Bidet	ok
 Idraulica domestica	Sciacquone	Flush toilet	Water	Flush toilet	ok
 Idraulica domestica	Washlet	Washlet	Toilette in Giappone	Toilets in Japan	ok
+Idraulica domestica	Tavoletta del water	Toilet seat	Tavoletta del water	Toilet seat	ok
 Idraulica domestica	Scarichi:	Drains			ok
 Idraulica domestica	Sifone	Trap	Sifone (elemento idraulico)	Trap (plumbing)	ok
 Idraulica domestica	Tubo di scarico	Drainpipe		Drain-waste-vent system	ok
@@ -313,6 +338,9 @@ Pulizia	Addetto alle pulizie	Cleaner		Cleaner	ok
 Pulizia	Impresa di pulizie	Commercial cleaning		Commercial cleaning	ok
 Pulizia	Ōsōji	Ōsōji		Spring cleaning	ok
 Pulizia	Divisione dei lavori di casa	Sharing housework		Homemaking	ok
+Pulizia	Governante	Housekeeper		Housekeeper (domestic worker)	ok
+Pulizia	Maggiordomo	Butler		Butler	ok
+Pulizia	Custode	Janitor	Amministratore di condominio	Janitor	ok
 Bucato	Lavaggio:	Washing			ok
 Bucato	Lavatrice	Washing machine	Lavatrice	Washing machine	ok
 Bucato	Lavaggio a mano	Hand washing clothes		Laundry	ok
@@ -370,9 +398,9 @@ Organizzazione degli spazi	Cabina armadio	Walk-in closet		Closet	ok
 Organizzazione degli spazi	Scaffale	Shelf		Shelf (storage)	ok
 Organizzazione degli spazi	Cassetto	Drawer	Cassetto	Drawer	ok
 Organizzazione degli spazi	Scatola	Box	Scatola	Box	ok
-Organizzazione degli spazi	Appendiabiti	Clothes hanger	Gruccia	Clothes hanger	ok
 Organizzazione degli spazi	Ripostiglio	Storage room		Storage room	ok
 Organizzazione degli spazi	Dispensa	Pantry	Dispensa (architettura)	Pantry	ok
+Organizzazione degli spazi	Appendiabiti	Clothes hanger	Gruccia	Clothes hanger	ok
 Organizzazione degli spazi	Stanze:	Rooms			ok
 Organizzazione degli spazi	Cucina	Kitchen	Cucina (architettura)	Kitchen	ok
 Organizzazione degli spazi	Bagno	Bathroom	Stanza da bagno	Bathroom	ok
@@ -465,6 +493,7 @@ Elettrodomestici	Condizionatore	Air conditioner		Air conditioning	ok
 Elettrodomestici	Ventilatore	Fan	Ventilatore	Fan (machine)	ok
 Elettrodomestici	Ghiacciaia	Icebox		Icebox	ok
 Elettrodomestici	Refrigeratore ad argilla	Pot-in-pot refrigerator	Frigorifero di terracotta	Pot-in-pot refrigerator	ok
+Elettrodomestici	Erogatore d'acqua	Water dispenser		Water dispenser	ok
 Elettrodomestici	Cottura:	Cooking			ok
 Elettrodomestici	Forno	Oven	Forno	Oven	ok
 Elettrodomestici	Forno a microonde	Microwave oven	Forno a microonde	Microwave oven	ok
@@ -528,14 +557,16 @@ Mobili	Comodino	Nightstand		Nightstand	ok
 Mobili	Tavolino	Coffee table		Coffee table	ok
 Mobili	Consolle	Console table		Pier table	ok
 Mobili	Kotatsu	Kotatsu	Kotatsu	Kotatsu	ok
+Mobili	Toeletta	Dressing table		Dressing table	ok
 Mobili	Contenere:	Storage			ok
 Mobili	Armadio	Wardrobe	Armadio	Wardrobe	ok
 Mobili	Libreria	Bookcase		Bookcase	ok
 Mobili	Cassettone	Chest of drawers		Chest of drawers	ok
-Mobili	Credenza	Sideboard		Sideboard	ok
+Mobili	Credenza	Cupboard	Credenza (arredamento)	Cupboard	ok
 Mobili	Baule	Chest	Baule	Chest (furniture)	ok
 Mobili	Vetrina	Display cabinet	Vetrina (mobile)	Display case	ok
 Mobili	Tansu	Tansu		Tansu	ok
+Mobili	Schedario	Filing cabinet		Filing cabinet	ok
 Mobili	Materiali e montaggio:	Materials and assembly			ok
 Mobili	Legno massello	Solid wood	Legno massello	Solid wood	ok
 Mobili	Truciolato	Particle board	Truciolato	Particle board	ok
@@ -552,6 +583,7 @@ Mobili	Eames Lounge Chair	Eames Lounge Chair	Eames Lounge Chair	Eames Lounge Cha
 Mobili	Superleggera	Superleggera	Gio Ponti	Gio Ponti	ok
 Mobili	Panton Chair	Panton Chair	Sedia Panton	Panton Chair	ok
 Mobili	Sacco	Bean bag chair	Poltrona Sacco	Bean bag chair	ok
+Mobili	Poltrona reclinabile	Recliner		Recliner	ok
 Stoviglie	Piatti e ciotole:	Plates and bowls			ok
 Stoviglie	Piatto	Plate	Piatto (stoviglia)	Plate (dishware)	ok
 Stoviglie	Ciotola	Bowl	Ciotola	Bowl	ok
@@ -577,6 +609,7 @@ Stoviglie	Bacchette	Chopsticks	Bacchette (gastronomia)	Chopsticks	ok
 Stoviglie	Cucchiaino	Teaspoon		Teaspoon	ok
 Stoviglie	Posate d'argento	Silverware	Argenteria	Household silver	ok
 Stoviglie	Spork	Spork	Forchiaio	Spork	ok
+Stoviglie	Forchetta da dolce	Pastry fork	Forchetta da dolce	Pastry fork	ok
 Stoviglie	Pentole:	Cookware			ok
 Stoviglie	Pentola	Cooking pot		Cookware and bakeware	ok
 Stoviglie	Padella	Frying pan	Padella	Frying pan	ok
@@ -602,6 +635,13 @@ Stoviglie	Tovaglietta	Placemat	Tovaglietta	Placemat	ok
 Stoviglie	Centrotavola	Centrepiece	Trionfo da tavola	Centrepiece	ok
 Stoviglie	Saliera e pepiera	Salt and pepper shakers		Salt and pepper shakers	ok
 Stoviglie	Sottobicchiere	Drink coaster	Sottobicchiere	Drink coaster	ok
+Stoviglie	Bicchieri e tazze:	Glasses and cups			ok
+Stoviglie	Bicchiere da birra	Beer glassware	Bicchiere da birra	Beer glassware	ok
+Stoviglie	Tazzina da caffè	Coffee cup		Coffee cup	ok
+Stoviglie	Bicchiere di carta	Paper cup		Paper cup	ok
+Stoviglie	Cannuccia	Drinking straw	Cannuccia	Drinking straw	ok
+Stoviglie	Flûte	Champagne glass	Flûte	Champagne glass	ok
+Stoviglie	Bicchierino	Shot glass	Cicchetto	Shot glass	ok
 Cura dei bambini	Cure quotidiane:	Daily care			ok
 Cura dei bambini	Pannolino	Diaper	Pannolino	Diaper	ok
 Cura dei bambini	Bagnetto	Baby bath		Infant bathing	ok
@@ -1203,6 +1243,7 @@ Guida dell'auto	Foglio rosa	Learner's permit		Learner's permit	ok
 Guida dell'auto	Esame di guida	Driving test		Driving test	ok
 Guida dell'auto	Guida difensiva	Defensive driving	Guida difensiva	Defensive driving	ok
 Guida dell'auto	Simulatore di guida	Driving simulator		Driving simulator	ok
+Guida dell'auto	Istruttore di guida	Driving instructor		Driving instructor	ok
 Guida dell'auto	Sicurezza:	Safety			ok
 Guida dell'auto	Cintura di sicurezza	Seat belt	Cintura di sicurezza	Seat belt	ok
 Guida dell'auto	Airbag	Airbag	Airbag	Airbag	ok
@@ -1381,3 +1422,919 @@ Manutenzione della bicicletta	Lucchetto	Bicycle lock		Bicycle lock	ok
 Manutenzione della bicicletta	Parafango	Mudguard	Parafango	Fender (vehicle)	ok
 Manutenzione della bicicletta	Batteria della bici elettrica	E-bike battery		E-bike	ok
 Manutenzione della bicicletta	Portapacchi	Luggage carrier		Luggage carrier	ok
+Igiene in cucina	Contaminanti:	Contaminants			ok
+Igiene in cucina	Salmonella	Salmonella	Salmonella	Salmonella	ok
+Igiene in cucina	Escherichia coli	Escherichia coli	Escherichia coli	Escherichia coli	ok
+Igiene in cucina	Listeria monocytogenes	Listeria	Listeria monocytogenes	Listeria monocytogenes	ok
+Igiene in cucina	Campylobacter	Campylobacter	Campylobacter	Campylobacter	ok
+Igiene in cucina	Norovirus	Norovirus	Norovirus	Norovirus	ok
+Igiene in cucina	Clostridium botulinum	Clostridium botulinum	Clostridium botulinum	Clostridium botulinum	ok
+Igiene in cucina	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	ok
+Igiene in cucina	Bacillus cereus	Bacillus cereus	Bacillus cereus	Bacillus cereus	ok
+Igiene in cucina	Malattie:	Illnesses			ok
+Igiene in cucina	Intossicazione alimentare	Foodborne illness	Intossicazione alimentare	Foodborne illness	ok
+Igiene in cucina	Salmonellosi	Salmonellosis	Salmonellosi	Salmonellosis	ok
+Igiene in cucina	Botulismo	Botulism	Botulismo	Botulism	ok
+Igiene in cucina	Listeriosi	Listeriosis	Listeriosi	Listeriosis	ok
+Igiene in cucina	Toxoplasmosi	Toxoplasmosis	Toxoplasmosi	Toxoplasmosis	ok
+Igiene in cucina	Epatite A	Hepatitis A	Epatite A	Hepatitis A	ok
+Igiene in cucina	Pratiche:	Practices			ok
+Igiene in cucina	Lavaggio delle mani	Hand washing	Lavaggio delle mani	Hand washing	ok
+Igiene in cucina	Contaminazione crociata	Cross-contamination		Contamination	ok
+Igiene in cucina	Lavaggio dei piatti	Dishwashing		Dishwashing	ok
+Igiene in cucina	Sanificazione	Sanitation		Sanitation	ok
+Igiene in cucina	Taglieri separati	Separate cutting boards	Tagliere	Cutting board	ok
+Igiene in cucina	Disinfezione	Disinfection		Disinfectant	ok
+Igiene in cucina	Cuffia per capelli	Hairnet		Hairnet	ok
+Igiene in cucina	Temperature:	Temperatures			ok
+Igiene in cucina	Zona di pericolo	Danger zone		Danger zone (food safety)	ok
+Igiene in cucina	Catena del freddo	Cold chain	Catena del freddo	Cold chain	ok
+Igiene in cucina	Refrigerazione	Refrigeration	Refrigerazione	Refrigeration	ok
+Igiene in cucina	Scongelamento	Thawing	Fusione (fisica)	Melting	ok
+Igiene in cucina	Termometro da carne	Meat thermometer		Meat thermometer	ok
+Igiene in cucina	Pastorizzazione	Pasteurization	Pastorizzazione	Pasteurization	ok
+Igiene in cucina	Frigorifero	Refrigerator	Frigorifero	Refrigerator	ok
+Igiene in cucina	Conservazione:	Storage			ok
+Igiene in cucina	Data di scadenza	Expiration date		Shelf life	ok
+Igiene in cucina	FIFO	First in first out		FIFO and LIFO accounting	ok
+Igiene in cucina	Contenitori per alimenti	Food storage container		Food storage container	ok
+Igiene in cucina	Pellicola alimentare	Plastic wrap	Pellicola alimentare	Plastic wrap	ok
+Igiene in cucina	Dispensa	Pantry	Dispensa (architettura)	Pantry	ok
+Igiene in cucina	Deterioramento degli alimenti	Food spoilage		Food spoilage	ok
+Igiene in cucina	Stoccaggio degli alimenti	Food storage		Food storage	ok
+Igiene in cucina	Regole:	Rules			ok
+Igiene in cucina	HACCP	HACCP	HACCP	Hazard Analysis Critical Control Point	ok
+Igiene in cucina	Codex Alimentarius	Codex Alimentarius	Codex Alimentarius	Codex Alimentarius	ok
+Igiene in cucina	Allergeni	Allergens	Allergia alimentare	Food allergy	ok
+Igiene in cucina	Etichetta alimentare	Food labelling	Etichetta nutrizionale	Nutrition facts label	ok
+Igiene in cucina	Tracciabilità	Traceability	Tracciabilità	Traceability	ok
+Igiene in cucina	Ispezione sanitaria	Health inspection		Food safety	ok
+Igiene in cucina	ISO 22000	ISO 22000	ISO 22000	ISO 22000	ok
+Ristrutturazione	Interventi:	Works			ok
+Ristrutturazione	Ristrutturazione	Home improvement		Home improvement	ok
+Ristrutturazione	Ampliamento	Home extension		Home improvement	ok
+Ristrutturazione	Recupero del sottotetto	Loft conversion		Loft conversions in the United Kingdom	ok
+Ristrutturazione	Retrofit energetico	Deep energy retrofit		Deep energy retrofit	ok
+Ristrutturazione	Manutenzione della casa	Home repair		Home repair	ok
+Ristrutturazione	Tetto:	Roof			ok
+Ristrutturazione	Tetto	Roof	Tetto	Roof	ok
+Ristrutturazione	Grondaia	Rain gutter	Grondaia	Rain gutter	ok
+Ristrutturazione	Tegola	Roof tiles	Tegola	Roof tiles	ok
+Ristrutturazione	Lucernario	Skylight	Lucernario	Skylight	ok
+Ristrutturazione	Infiltrazione d'acqua	Water damage		Water damage	ok
+Ristrutturazione	Membrana bituminosa	Bituminous waterproofing	Cartone catramato	Bituminous waterproofing	ok
+Ristrutturazione	Isolamento:	Insulation			ok
+Ristrutturazione	Isolamento termico	Building insulation	Isolante termico in edilizia	Building insulation	ok
+Ristrutturazione	Cappotto termico	Exterior insulation finishing system	Isolamento a cappotto	Exterior insulation finishing system	ok
+Ristrutturazione	Lana di vetro	Glass wool	Lana di vetro	Glass wool	ok
+Ristrutturazione	Lana di roccia	Mineral wool		Mineral wool	ok
+Ristrutturazione	Polistirene espanso	Polystyrene	Polistirene	Polystyrene	ok
+Ristrutturazione	Ponte termico	Thermal bridge	Ponte termico	Thermal bridge	ok
+Ristrutturazione	Isolamento acustico	Soundproofing	Isolamento acustico	Soundproofing	ok
+Ristrutturazione	Barriera al vapore	Vapor barrier		Vapor barrier	ok
+Ristrutturazione	Attrezzi:	Tools			ok
+Ristrutturazione	Trapano	Drill	Trapano	Drill	ok
+Ristrutturazione	Martello	Hammer	Martello	Hammer	ok
+Ristrutturazione	Cacciavite	Screwdriver	Cacciavite	Screwdriver	ok
+Ristrutturazione	Metro a nastro	Tape measure	Metro a nastro	Tape measure	ok
+Ristrutturazione	Livella laser	Laser level		Laser level	ok
+Ristrutturazione	Tassello	Wall plug	Tassello	Wall plug	ok
+Ristrutturazione	Vite	Screw	Vite (meccanica)	Screw	ok
+Ristrutturazione	Chiodo	Nail	Chiodo	Nail (fastener)	ok
+Ristrutturazione	Chi ci lavora:	Who does the work			ok
+Ristrutturazione	Impresa edile	General contractor	Contraente generale	General contractor	ok
+Ristrutturazione	Muratore	Bricklayer	Muratore	Bricklayer	ok
+Ristrutturazione	Idraulico	Plumber	Idraulico	Plumber	ok
+Ristrutturazione	Imbianchino	House painter and decorator		House painter and decorator	ok
+Ristrutturazione	Tuttofare	Handyman		Handyman	ok
+Ristrutturazione	Architetto	Architect	Architetto	Architect	ok
+Ristrutturazione	Regole e materiali pericolosi:	Rules and hazardous materials			ok
+Ristrutturazione	Permesso di costruire	Planning permission	Permesso di costruire	Planning permission	ok
+Ristrutturazione	Regolamento edilizio	Building code		Building code	ok
+Ristrutturazione	Preventivo	Quote		Sales quote	ok
+Ristrutturazione	Amianto	Asbestos	Amianto	Asbestos	ok
+Ristrutturazione	Radon	Radon	Radon	Radon	ok
+Ristrutturazione	Barriere architettoniche	Architectural barriers	Accessibilità (design)	Accessibility	ok
+Porte e finestre	Porte:	Doors			ok
+Porte e finestre	Porta	Door	Porta	Door	ok
+Porte e finestre	Porta scorrevole	Sliding door		Sliding door	ok
+Porte e finestre	Porta blindata	Security door	Porta blindata	Door security	ok
+Porte e finestre	Maniglia	Door handle	Maniglia	Door handle	ok
+Porte e finestre	Cerniera	Hinge	Cerniera (meccanica)	Hinge	ok
+Porte e finestre	Stipite	Door frame		Door frame	ok
+Porte e finestre	Spioncino	Peephole		Peephole	ok
+Porte e finestre	Zerbino	Doormat	Zerbino	Mat	ok
+Porte e finestre	Finestre:	Windows			ok
+Porte e finestre	Finestra	Window	Finestra	Window	ok
+Porte e finestre	Finestra a ghigliottina	Sash window	Finestra a ghigliottina	Sash window	ok
+Porte e finestre	Doppi vetri	Insulated glazing	Vetro camera	Insulated glazing	ok
+Porte e finestre	Infisso	Window frame		Window frame	ok
+Porte e finestre	Davanzale	Window sill	Davanzale	Windowsill	ok
+Porte e finestre	Bovindo	Bay window	Bay window	Bay window	ok
+Porte e finestre	Portafinestra	French window		French window	ok
+Porte e finestre	Vasistas	Transom		Transom (architecture)	ok
+Porte e finestre	Oscurare e schermare:	Shading and screening			ok
+Porte e finestre	Veneziana	Window blind		Window blind	ok
+Porte e finestre	Tapparella	Roller shutter	Serranda	Roller shutter	ok
+Porte e finestre	Persiana	Window shutter	Imposta (schermo)	Window shutter	ok
+Porte e finestre	Zanzariera	Window screen		Window screen	ok
+Porte e finestre	Tenda da sole	Awning		Awning	ok
+Porte e finestre	Shoji	Shoji	Shōji (arredamento)	Shoji	ok
+Porte e finestre	Mashrabiya	Mashrabiya	Musciarabia	Mashrabiya	ok
+Porte e finestre	Serrature:	Locks			ok
+Porte e finestre	Serratura	Lock and key	Serratura	Lock and key	ok
+Porte e finestre	Chiave	Key	Chiave (serratura)	Key (lock)	ok
+Porte e finestre	Serratura a cilindro	Pin tumbler lock		Pin tumbler lock	ok
+Porte e finestre	Catenaccio	Latch	Chiavistello	Latch	ok
+Porte e finestre	Lucchetto	Padlock	Lucchetto	Padlock	ok
+Porte e finestre	Serratura elettronica	Electronic lock		Electronic lock	ok
+Porte e finestre	Fabbro ferraio	Locksmith		Locksmithing	ok
+Porte e finestre	Vetro e tenuta:	Glass and seals			ok
+Porte e finestre	Vetraio	Glazier		Glazier	ok
+Porte e finestre	Mastice	Putty	Mastice	Putty	ok
+Porte e finestre	Guarnizione adesiva	Weatherstripping		Weatherstripping	ok
+Porte e finestre	Vetro temperato	Tempered glass	Vetro temprato	Tempered glass	ok
+Porte e finestre	Vetro stratificato	Laminated glass	Vetro stratificato	Laminated glass	ok
+Riscaldamento e clima	Fuoco in casa:	Fire at home			ok
+Riscaldamento e clima	Camino	Fireplace	Camino (edilizia)	Fireplace	ok
+Riscaldamento e clima	Stufa a legna	Wood-burning stove	Stufa a legna	Wood-burning stove	ok
+Riscaldamento e clima	Stufa a pellet	Pellet stove	Stufa a pellet	Pellet stove	ok
+Riscaldamento e clima	Stufa in maiolica	Masonry heater	Stufa in maiolica	Masonry heater	ok
+Riscaldamento e clima	Braciere	Brazier		Brazier	ok
+Riscaldamento e clima	Canna fumaria	Chimney	Ciminiera	Chimney	ok
+Riscaldamento e clima	Spazzacamino	Chimney sweep	Spazzacamino	Chimney sweep	ok
+Riscaldamento e clima	Impianti di riscaldamento:	Heating systems			ok
+Riscaldamento e clima	Riscaldamento centralizzato	Central heating		Central heating	ok
+Riscaldamento e clima	Caldaia a condensazione	Condensing boiler	Caldaia a condensazione	Condensing boiler	ok
+Riscaldamento e clima	Termosifone	Radiator	Calorifero	Radiator (heating)	ok
+Riscaldamento e clima	Valvola termostatica	Thermostatic radiator valve	Valvola termostatica	Thermostatic radiator valve	ok
+Riscaldamento e clima	Pompa di calore	Heat pump	Pompa di calore	Heat pump	ok
+Riscaldamento e clima	Riscaldamento a pavimento	Underfloor heating	Pannelli radianti	Underfloor heating	ok
+Riscaldamento e clima	Ondol	Ondol	Ondol	Ondol	ok
+Riscaldamento e clima	Combustibili:	Fuels			ok
+Riscaldamento e clima	Legna da ardere	Firewood	Legna da ardere	Firewood	ok
+Riscaldamento e clima	Pellet	Pellet fuel	Pellet (combustibile)	Pellet fuel	ok
+Riscaldamento e clima	Gas naturale	Natural gas	Gas naturale	Natural gas	ok
+Riscaldamento e clima	Gpl	LPG	Gas di petrolio liquefatti	Liquefied petroleum gas	ok
+Riscaldamento e clima	Gasolio da riscaldamento	Heating oil		Heating oil	ok
+Riscaldamento e clima	Carbone	Coal	Carbone	Coal	ok
+Riscaldamento e clima	Fresco e aria:	Cooling and air			ok
+Riscaldamento e clima	Condizionatore	Air conditioner	Condizionatore d'aria	Air conditioner	ok
+Riscaldamento e clima	Ventilatore da soffitto	Ceiling fan	Ventilatore a soffitto	Ceiling fan	ok
+Riscaldamento e clima	Ventilazione meccanica	Ventilation	Aerazione	Ventilation (architecture)	ok
+Riscaldamento e clima	Raffrescamento evaporativo	Evaporative cooler	Refrigeratore evaporativo	Evaporative cooler	ok
+Riscaldamento e clima	Torre del vento	Windcatcher	Torre del vento	Windcatcher	ok
+Riscaldamento e clima	Punkah	Punkah	Punkah	Punkah	ok
+Riscaldamento e clima	Benessere e rischi:	Comfort and risks			ok
+Riscaldamento e clima	Comfort termico	Thermal comfort		Thermal comfort	ok
+Riscaldamento e clima	Umidità relativa	Relative humidity	Umidità relativa	Relative humidity	ok
+Riscaldamento e clima	Condensa	Condensation	Condensazione	Condensation	ok
+Riscaldamento e clima	Monossido di carbonio	Carbon monoxide poisoning	Intossicazione da monossido di carbonio	Carbon monoxide poisoning	ok
+Riscaldamento e clima	Rilevatore di monossido	Carbon monoxide detector		Carbon monoxide detector	ok
+Riscaldamento e clima	Fuga di gas	Gas leak		Gas leak	ok
+Abitazioni	Case singole:	Detached houses			ok
+Abitazioni	Casa unifamiliare	Single-family detached home	Casa unifamiliare	Single-family detached home	ok
+Abitazioni	Cottage	Cottage	Cottage	Cottage	ok
+Abitazioni	Villa padronale	Mansion	Magione (architettura)	Mansion	ok
+Abitazioni	Villa	Villa	Villa	Villa	ok
+Abitazioni	Bungalow	Bungalow	Bungalow	Bungalow	ok
+Abitazioni	Casa colonica	Farmhouse		Farmhouse	ok
+Abitazioni	Chalet	Chalet	Chalet	Chalet	ok
+Abitazioni	Case in città:	Town houses			ok
+Abitazioni	Appartamento	Apartment	Appartamento	Apartment	ok
+Abitazioni	Casa a schiera signorile	Townhouse	Townhouse	Townhouse	ok
+Abitazioni	Casa a schiera	Terraced house	Casa a schiera	Terraced house	ok
+Abitazioni	Bifamiliare	Semi-detached		Semi-detached	ok
+Abitazioni	Condominio	Condominium	Condominio	Condominium	ok
+Abitazioni	Attico	Penthouse apartment	Attico (abitazione)	Penthouse apartment	ok
+Abitazioni	Loft	Loft		Loft	ok
+Abitazioni	Monolocale	Studio apartment	Monolocale	Studio apartment	ok
+Abitazioni	Case condivise:	Shared homes			ok
+Abitazioni	Casa-famiglia	Group home	Casa-famiglia	Group home	ok
+Abitazioni	Studentato	Dormitory	Dormitorio	Dormitory	ok
+Abitazioni	Cohousing	Cohousing	Coresidenza	Cohousing	ok
+Abitazioni	Pensione	Boarding house	Pensione (alloggio)	Boarding house	ok
+Abitazioni	Kommunalka	Communal apartment	Kommunalka	Communal apartment	ok
+Abitazioni	Casa di riposo	Nursing home	Casa di riposo	Nursing home	ok
+Abitazioni	Kibbutz	Kibbutz	Kibbutz	Kibbutz	ok
+Abitazioni	Case mobili:	Mobile homes			ok
+Abitazioni	Casa galleggiante	Houseboat	Casa galleggiante	Houseboat	ok
+Abitazioni	Roulotte	Caravan	Roulotte	Caravan (trailer)	ok
+Abitazioni	Camper	Campervan		Campervan	ok
+Abitazioni	Casa mobile	Mobile home	Casa mobile	Mobile home	ok
+Abitazioni	Iurta	Yurt	Iurta	Yurt	ok
+Abitazioni	Tenda	Tent	Tenda (abitazione)	Tent	ok
+Abitazioni	Modi di abitare:	Forms of tenure			ok
+Abitazioni	Titolo di godimento	Housing tenure		Housing tenure	ok
+Abitazioni	Proprietà della casa	Owner-occupancy		Owner-occupancy	ok
+Abitazioni	Affitto	Renting	Locazione	Renting	ok
+Abitazioni	Casa vacanze	Vacation rental	Casa per vacanza	Vacation rental	ok
+Abitazioni	Seconda casa	Vacation home		Holiday cottage	ok
+Abitazioni	Occupazione	Squatting	Occupazione di terreni o edifici	Squatting	ok
+Abitazioni	Vita fuori dalla rete	Off-the-grid	Off-the-grid	Off-the-grid	ok
+Abitazioni	Senza una casa:	Without a home			ok
+Abitazioni	Senzatetto	Homelessness	Senzatetto	Homelessness	ok
+Abitazioni	Baraccopoli	Shanty town	Baraccopoli	Slum	ok
+Abitazioni	Dormitorio pubblico	Homeless shelter		Homeless shelter	ok
+Abitazioni	Housing first	Housing first	Housing First	Housing First	ok
+Abitazioni	Diritto alla casa	Right to housing	Diritto all'abitazione	Right to housing	ok
+Abitazioni	Sovraffollamento	Overcrowding		Overcrowding	ok
+Stanze e spazi	Zona giorno:	Living areas			ok
+Stanze e spazi	Soggiorno	Living room	Soggiorno	Living room	ok
+Stanze e spazi	Sala da pranzo	Dining room	Sala da pranzo	Dining room	ok
+Stanze e spazi	Salone	Hall	Sala (architettura)	Hall	ok
+Stanze e spazi	Studio	Study	Studio (spazio abitativo)	Study (room)	ok
+Stanze e spazi	Cucina	Kitchen	Cucina (architettura)	Kitchen	ok
+Stanze e spazi	Biblioteca di casa	Private library		Private library	ok
+Stanze e spazi	Sala giochi	Recreation room		Recreation room	ok
+Stanze e spazi	Zona notte:	Sleeping areas			ok
+Stanze e spazi	Camera da letto	Bedroom	Camera da letto	Bedroom	ok
+Stanze e spazi	Cameretta	Nursery		Nursery (room)	ok
+Stanze e spazi	Camera degli ospiti	Guest room		Bedroom	ok
+Stanze e spazi	Cabina armadio	Closet		Closet	ok
+Stanze e spazi	Boudoir	Boudoir	Boudoir	Boudoir	ok
+Stanze e spazi	Alcova	Alcove	Alcova	Alcove (architecture)	ok
+Stanze e spazi	Bagni:	Bathrooms			ok
+Stanze e spazi	Stanza da bagno	Bathroom	Stanza da bagno	Bathroom	ok
+Stanze e spazi	Gabinetto	Toilet		Toilet (room)	ok
+Stanze e spazi	Latrina	Outhouse		Outhouse	ok
+Stanze e spazi	Toilette pubblica	Public toilet	Bagno pubblico	Public toilet	ok
+Stanze e spazi	Bagni pubblici	Public bathing		Public bathing	ok
+Stanze e spazi	Turca	Squat toilet	Toilette alla turca	Squat toilet	ok
+Stanze e spazi	Toilette compostante	Composting toilet	Toilette compostante	Composting toilet	ok
+Stanze e spazi	Vaso da notte	Chamber pot	Vaso da notte	Chamber pot	ok
+Stanze e spazi	Ingressi e passaggi:	Entrances and passages			ok
+Stanze e spazi	Portico	Porch		Porch	ok
+Stanze e spazi	Ingresso	Vestibule	Vestibolo (architettura)	Vestibule (architecture)	ok
+Stanze e spazi	Corridoio	Hallway	Corridoio	Hallway	ok
+Stanze e spazi	Scala	Stairs	Scala (architettura)	Stairs	ok
+Stanze e spazi	Pianerottolo	Landing		Stairs	ok
+Stanze e spazi	Balcone	Balcony	Balcone	Balcony	ok
+Stanze e spazi	Veranda	Veranda	Veranda	Veranda	ok
+Stanze e spazi	Genkan	Genkan	Genkan	Genkan	ok
+Stanze e spazi	Spazi di servizio:	Service rooms			ok
+Stanze e spazi	Cantina	Basement	Seminterrato	Basement	ok
+Stanze e spazi	Soffitta	Attic	Soffitta	Attic	ok
+Stanze e spazi	Dispensa	Pantry	Dispensa (architettura)	Pantry	ok
+Stanze e spazi	Lavanderia	Laundry room	Lavanderia	Laundry room	ok
+Stanze e spazi	Garage	Garage	Autorimessa	Garage (residential)	ok
+Stanze e spazi	Ripostiglio	Storage room	Stanza (architettura)	Room	ok
+Stanze e spazi	Stanza sicura	Safe room	Panic room	Safe room	ok
+Stanze e spazi	Fuori casa:	Outdoors			ok
+Stanze e spazi	Cortile	Yard		Yard (land)	ok
+Stanze e spazi	Recinzione	Fence	Recinto	Fence	ok
+Stanze e spazi	Cancello	Gate	Cancello	Gate	ok
+Stanze e spazi	Giardino	Garden	Giardino	Garden	ok
+Stanze e spazi	Patio	Patio	Patio	Patio	ok
+Stanze e spazi	Terrazza	Terrace	Terrazza	Terrace (building)	ok
+Stanze e spazi	Vialetto d'accesso	Driveway	Passo carrabile	Driveway	ok
+Stanze e spazi	Cassetta delle lettere	Letter box		Letter box	ok
+Tessili per la casa	Letto:	Bed			ok
+Tessili per la casa	Lenzuolo	Bed sheet	Lenzuolo	Bed sheet	ok
+Tessili per la casa	Coperta	Blanket	Coperta (biancheria)	Blanket	ok
+Tessili per la casa	Piumone	Duvet	Piumino (biancheria)	Duvet	ok
+Tessili per la casa	Federa	Pillowcase	Cuscino	Pillow	ok
+Tessili per la casa	Trapunta	Quilt		Quilt	ok
+Tessili per la casa	Coprimaterasso	Mattress protector		Mattress protector	ok
+Tessili per la casa	Coperta elettrica	Electric blanket	Coperta elettrica	Electric blanket	ok
+Tessili per la casa	Coperta ponderata	Weighted blanket	Coperta ponderata	Weighted blanket	ok
+Tessili per la casa	Cuscini:	Pillows			ok
+Tessili per la casa	Guanciale	Pillow	Cuscino	Pillow	ok
+Tessili per la casa	Cuscino decorativo	Throw pillow		Throw pillow	ok
+Tessili per la casa	Cuscino cilindrico	Bolster		Bolster	ok
+Tessili per la casa	Dakimakura	Dakimakura	Dakimakura	Dakimakura	ok
+Tessili per la casa	Zafu	Zafu	Zafu	Zafu	ok
+Tessili per la casa	Bagno e cucina:	Bath and kitchen			ok
+Tessili per la casa	Asciugamano	Towel	Asciugamano	Towel	ok
+Tessili per la casa	Strofinaccio	Tea towel	Strofinaccio	Tea towel	ok
+Tessili per la casa	Presina	Pot-holder		Potholder	ok
+Tessili per la casa	Tovaglia	Tablecloth	Tovaglia	Tablecloth	ok
+Tessili per la casa	Tenda da doccia	Shower curtain	Tenda (arredamento)	Curtain	ok
+Tessili per la casa	Furoshiki	Furoshiki	Furoshiki	Furoshiki	ok
+Tessili per la casa	Tende e tappeti:	Curtains and rugs			ok
+Tessili per la casa	Tenda	Curtain	Tenda (arredamento)	Curtain	ok
+Tessili per la casa	Mantovana	Pelmet		Pelmet	ok
+Tessili per la casa	Bastone per tende	Curtain rod		Curtain rod	ok
+Tessili per la casa	Tappeto	Carpet	Tappeto	Carpet	ok
+Tessili per la casa	Zerbino	Mat	Zerbino	Mat	ok
+Tessili per la casa	Tappeto intrecciato	Braided rug		Braided rug	ok
+Tessili per la casa	Tenda di perline	Beaded curtain		Curtain	ok
+Tessili per la casa	Qualità e cura:	Quality and care			ok
+Tessili per la casa	Densità dei fili	Thread count		Units of textile measurement	ok
+Tessili per la casa	Percalle	Percale	Percalle	Percale	ok
+Tessili per la casa	Spugna di cotone	Terrycloth	Spugna (tessile)	Terrycloth	ok
+Tessili per la casa	Imbottitura in piuma	Down feather	Piumino (zoologia)	Down feather	ok
+Tessili per la casa	Corredo nuziale	Hope chest		Hope chest	ok
+Tessili per la casa	Rifare il letto	Bed-making		Bed-making	ok
+Utensili da cucina	Attrezzi a mano:	Hand tools			ok
+Utensili da cucina	Utensile da cucina	Kitchen utensil	Attrezzo da cucina	Kitchen utensil	ok
+Utensili da cucina	Mestolo	Ladle	Mestolo	Ladle (spoon)	ok
+Utensili da cucina	Schiumarola	Skimmer	Schiumarola	Skimmer (utensil)	ok
+Utensili da cucina	Spatola	Spatula		Spatula	ok
+Utensili da cucina	Cucchiaio di legno	Wooden spoon	Cucchiaio di legno	Wooden spoon	ok
+Utensili da cucina	Pinza da cucina	Tongs		Tongs	ok
+Utensili da cucina	Schiacciapatate	Potato masher		Potato masher	ok
+Utensili da cucina	Spremiaglio	Garlic press		Garlic press	ok
+Utensili da cucina	Pentole e piastre:	Pans and griddles			ok
+Utensili da cucina	Piastra	Griddle	Piastra (cucina)	Griddle	ok
+Utensili da cucina	Spiedino	Skewer		Skewer	ok
+Utensili da cucina	Colapasta	Colander	Scolapasta	Colander	ok
+Utensili da cucina	Coperchio	Lid		Lid	ok
+Utensili da cucina	Casseruola	Saucepan	Casseruola	Saucepan	ok
+Utensili da cucina	Teglia	Sheet pan	Placca da forno	Sheet pan	ok
+Utensili da cucina	Karahi	Karahi	Karahi	Karahi	ok
+Utensili da cucina	Tawa	Tawa	Tava (pentola)	Tava	ok
+Utensili da cucina	Per i dolci:	For baking			ok
+Utensili da cucina	Sac à poche	Pastry bag	Sac à poche	Pastry bag	ok
+Utensili da cucina	Frusta	Whisk	Frusta da cucina	Whisk	ok
+Utensili da cucina	Mattarello	Rolling pin	Matterello	Rolling pin	ok
+Utensili da cucina	Stampo per torte	Cake tin	Stampo (cucina)	Mold (cooking implement)	ok
+Utensili da cucina	Tagliabiscotti	Cookie cutter	Tagliabiscotti	Cookie cutter	ok
+Utensili da cucina	Setaccio	Sieve	Setaccio	Sieve	ok
+Utensili da cucina	Carta da forno	Parchment paper	Carta da forno	Parchment paper	ok
+Utensili da cucina	Pennello da cucina	Pastry brush		Pastry brush	ok
+Utensili da cucina	Misurare:	Measuring			ok
+Utensili da cucina	Bilancia da cucina	Kitchen scale	Bilancia	Weighing scale	ok
+Utensili da cucina	Misurino	Measuring cup		Measuring cup	ok
+Utensili da cucina	Cucchiaio dosatore	Measuring spoon		Measuring spoon	ok
+Utensili da cucina	Timer da cucina	Kitchen timer	Temporizzatore	Timer	ok
+Utensili da cucina	Termometro da cucina	Meat thermometer		Meat thermometer	ok
+Utensili da cucina	Aprire e servire:	Opening and serving			ok
+Utensili da cucina	Apriscatole	Can opener	Apriscatole	Can opener	ok
+Utensili da cucina	Cavatappi	Corkscrew	Cavatappi	Corkscrew	ok
+Utensili da cucina	Apribottiglie	Bottle opener	Levacapsule	Bottle opener	ok
+Utensili da cucina	Coltello da burro	Butter knife	Coltello da burro	Butter knife	ok
+Utensili da cucina	Pelapatate	Peeler		Peeler	ok
+Utensili da cucina	Schiaccianoci	Nutcracker	Schiaccianoci	Nutcracker	ok
+Utensili da cucina	Imbuto	Funnel	Imbuto	Funnel	ok
+Utensili da cucina	Nel mondo:	Around the world			ok
+Utensili da cucina	Molcajete	Molcajete	Molcajete	Molcajete	ok
+Utensili da cucina	Suribachi	Suribachi		Suribachi	ok
+Utensili da cucina	Makisu	Makisu	Makisu	Makisu	ok
+Utensili da cucina	Mortaio di pietra	Mortar and pestle	Mortaio (utensile)	Mortar and pestle	ok
+Utensili da cucina	Batán	Batan		Batan (stone)	ok
+Utensili da cucina	Molinillo	Molinillo		Molinillo (whisk)	ok
+Parassiti in casa	Insetti:	Insects			ok
+Parassiti in casa	Scarafaggio	Cockroach		Cockroach	ok
+Parassiti in casa	Formica	Ant	Formicidae	Ant	ok
+Parassiti in casa	Cimice dei letti	Bed bug	Infestazione da cimice dei letti	Bed bug	ok
+Parassiti in casa	Zanzara	Mosquito	Culicidae	Mosquito	ok
+Parassiti in casa	Mosca domestica	Housefly	Musca domestica	Housefly	ok
+Parassiti in casa	Pesciolino d'argento	Silverfish	Lepisma saccharina	Silverfish	ok
+Parassiti in casa	Pulce	Flea	Siphonaptera	Flea	ok
+Parassiti in casa	Vespa	Wasp		Wasp	ok
+Parassiti in casa	Chi mangia legno e stoffe:	Wood and fabric eaters			ok
+Parassiti in casa	Termite	Termite	Isoptera	Termite	ok
+Parassiti in casa	Tarlo	Woodworm		Woodworm	ok
+Parassiti in casa	Tarma dei vestiti	Clothes moth		Tineola bisselliella	ok
+Parassiti in casa	Tarma alimentare	Indianmeal moth	Plodia interpunctella	Indianmeal moth	ok
+Parassiti in casa	Punteruolo del grano	Wheat weevil	Sitophilus granarius	Wheat weevil	ok
+Parassiti in casa	Antreno	Carpet beetle	Anthrenus verbasci	Varied carpet beetle	ok
+Parassiti in casa	Topi e altri animali:	Mice and other animals			ok
+Parassiti in casa	Topo domestico	House mouse	Mus musculus	House mouse	ok
+Parassiti in casa	Ratto	Rat		Rat	ok
+Parassiti in casa	Piccione	Feral pigeon		Feral pigeon	ok
+Parassiti in casa	Geco	Gecko		Gecko	ok
+Parassiti in casa	Ragno domestico	Tegenaria domestica	Tegenaria domestica	Tegenaria domestica	ok
+Parassiti in casa	Difendersi:	Control			ok
+Parassiti in casa	Disinfestazione	Pest control	Disinfestazione	Pest control	ok
+Parassiti in casa	Trappola per topi	Mousetrap	Trappola per topi	Mousetrap	ok
+Parassiti in casa	Insetticida	Insecticide	Insetticida	Insecticide	ok
+Parassiti in casa	Rodenticida	Rodenticide	Rodenticida	Rodenticide	ok
+Parassiti in casa	Naftalina	Mothball		Mothball	ok
+Parassiti in casa	Carta moschicida	Flypaper	Carta moschicida	Flypaper	ok
+Parassiti in casa	Zanzariera	Mosquito net	Zanzariera	Mosquito net	ok
+Parassiti in casa	Citronella	Citronella oil	Olio di citronella	Citronella oil	ok
+Parassiti in casa	Danni e rischi:	Harm and risks			ok
+Parassiti in casa	Leptospirosi	Leptospirosis	Leptospirosi	Leptospirosis	ok
+Parassiti in casa	Dengue	Dengue fever	Dengue	Dengue fever	ok
+Parassiti in casa	Avvelenamento da pesticidi	Pesticide poisoning		Pesticide poisoning	ok
+Parassiti in casa	Fumigazione	Fumigation	Fumigazione	Fumigation	ok
+Parassiti in casa	Resistenza agli insetticidi	Pesticide resistance		Pesticide resistance	ok
+Abiti	Abiti eleganti da donna:	Women's formal dresses			ok
+Abiti	Abito da sera	Evening gown	Abito da sera	Evening gown	ok
+Abiti	Abito da ballo	Ball gown		Ball gown	ok
+Abiti	Abito da cocktail	Cocktail dress	Abito da cocktail	Cocktail dress	ok
+Abiti	Abito lungo	Gown		Gown	ok
+Abiti	Abito senza spalline	Strapless dress		Strapless dress	ok
+Abiti	Tubino nero	Little black dress	Tubino	Little black dress	ok
+Abiti	Abito da sposa	Wedding dress	Abito nuziale	Wedding dress	ok
+Abiti	Prendisole	Sundress		Sundress	ok
+Abiti	Abiti eleganti da uomo:	Men's formal wear			ok
+Abiti	Completo	Suit	Abito completo da uomo	Suit	ok
+Abiti	Smoking	Tuxedo	Smoking	Black tie	ok
+Abiti	Frac	Tailcoat		Tailcoat	ok
+Abiti	Tight	Morning dress	Tight	Morning dress	ok
+Abiti	Blazer	Blazer	Blazer	Blazer	ok
+Abiti	Panciotto	Waistcoat	Panciotto	Waistcoat	ok
+Abiti	Redingote	Frock coat	Redingote	Frock coat	ok
+Abiti	Camicia elegante	Dress shirt	Camicia	Dress shirt	ok
+Abiti	Come vestirsi:	Dress codes			ok
+Abiti	Codice di abbigliamento	Dress code	Codice di abbigliamento	Dress code	ok
+Abiti	Abbigliamento formale	Formal wear		Formal wear	ok
+Abiti	Casual	Casual wear	Casual	Casual wear	ok
+Abiti	Business casual	Business casual		Business casual	ok
+Abiti	Black tie	Black tie	Smoking	Black tie	ok
+Abiti	White tie	White tie	Frac	White tie	ok
+Abiti	Abbigliamento sportivo	Sportswear	Abbigliamento sportivo	Sportswear	ok
+Abiti	Abito da lutto	Mourning	Lutto	Mourning	ok
+Abiti	Vestiti da lavoro:	Workwear			ok
+Abiti	Grembiule	Apron	Grembiule	Apron	ok
+Abiti	Tuta da lavoro	Boilersuit		Boilersuit	ok
+Abiti	Camice bianco	White coat	Camice bianco	White coat	ok
+Abiti	Divisa da cuoco	Chef's uniform		Chef's uniform	ok
+Abiti	Uniforme	Uniform	Uniforme	Uniform	ok
+Abiti	Uniforme scolastica	School uniform	Uniforme scolastica	School uniform	ok
+Abiti	Gilet ad alta visibilità	High-visibility clothing	Abbigliamento ad alta visibilità	High-visibility clothing	ok
+Abiti	Salopette	Overalls	Salopette	Overalls	ok
+Abiti	Abiti nel mondo:	Clothing around the world			ok
+Abiti	Sarong	Sarong	Sarong	Sarong	ok
+Abiti	Tunica	Tunic	Tunica (abbigliamento)	Tunic	ok
+Abiti	Kimono	Kimono	Kimono	Kimono	ok
+Abiti	Sari	Sari	Sari (indumento)	Sari	ok
+Abiti	Thawb	Thawb	Dishdasha	Thawb	ok
+Abiti	Dirndl	Dirndl	Dirndl	Dirndl	ok
+Abiti	Boubou	Boubou		Boubou (clothing)	ok
+Abiti	Salwar kameez	Shalwar kameez	Salwar kamiz	Shalwar kameez	ok
+Abiti	Vestiti e società:	Clothing and society			ok
+Abiti	Crossdressing	Cross-dressing	Crossdressing	Cross-dressing	ok
+Abiti	Naturismo	Naturism	Naturismo	Naturism	ok
+Abiti	Topless	Toplessness	Topless	Toplessness	ok
+Abiti	Moda unisex	Unisex clothing		Unisex clothing	ok
+Abiti	Costume in maschera	Costume	Costume (abito)	Costume	ok
+Abiti	Drag	Drag	Arte drag	Drag (entertainment)	ok
+Abiti	Vestiti usati	Second-hand clothes	Seconda mano	Used good	ok
+Capi di tutti i giorni	Maglie e camicie:	Tops and shirts			ok
+Capi di tutti i giorni	Top	Top	Top (indumento)	Top (clothing)	ok
+Capi di tutti i giorni	Blusa	Blouse	Blusa	Blouse	ok
+Capi di tutti i giorni	Canottiera	Sleeveless shirt	Canottiera	Sleeveless shirt	ok
+Capi di tutti i giorni	Top a fascia	Tube top		Tube top	ok
+Capi di tutti i giorni	Maglietta	T-shirt	Maglietta	T-shirt	ok
+Capi di tutti i giorni	Polo	Polo shirt	Polo (indumento)	Polo shirt	ok
+Capi di tutti i giorni	Camicia	Shirt		Shirt	ok
+Capi di tutti i giorni	Dolcevita	Polo neck	Dolcevita	Polo neck	ok
+Capi di tutti i giorni	Maglioni e felpe:	Jumpers and sweatshirts			ok
+Capi di tutti i giorni	Felpa	Sweatshirt	Felpa	Sweatshirt	ok
+Capi di tutti i giorni	Felpa con cappuccio	Hoodie		Hoodie	ok
+Capi di tutti i giorni	Maglione	Sweater	Maglione	Sweater	ok
+Capi di tutti i giorni	Cardigan	Cardigan	Cardigan	Cardigan (sweater)	ok
+Capi di tutti i giorni	Gilet di lana	Sweater vest		Sweater vest	ok
+Capi di tutti i giorni	Pile	Polar fleece	Pile	Polar fleece	ok
+Capi di tutti i giorni	Pantaloni e gonne:	Trousers and skirts			ok
+Capi di tutti i giorni	Pantaloncini	Shorts	Pantaloncini	Shorts	ok
+Capi di tutti i giorni	Leggings	Leggings	Leggings	Leggings	ok
+Capi di tutti i giorni	Tuta intera	Jumpsuit		Jumpsuit	ok
+Capi di tutti i giorni	Chino	Chino cloth	Chino (tessuto)	Chino cloth	ok
+Capi di tutti i giorni	Jeans	Jeans	Jeans	Jeans	ok
+Capi di tutti i giorni	Pantaloni cargo	Cargo pants	Pantaloni cargo	Cargo pants	ok
+Capi di tutti i giorni	Gonna	Skirt	Gonna	Skirt	ok
+Capi di tutti i giorni	Minigonna	Miniskirt	Minigonna	Miniskirt	ok
+Capi di tutti i giorni	Giacche:	Jackets			ok
+Capi di tutti i giorni	Giubbotto	Jacket	Giubbotto	Jacket	ok
+Capi di tutti i giorni	Piumino	Down jacket	Piumino (indumento)	Down jacket	ok
+Capi di tutti i giorni	Bomber	Flight jacket	Bomber (indumento)	Flight jacket	ok
+Capi di tutti i giorni	Giacca di jeans	Jean jacket		Jean jacket	ok
+Capi di tutti i giorni	Giacca di pelle	Leather jacket	Chiodo (indumento)	Leather jacket	ok
+Capi di tutti i giorni	Giacca a vento	Windbreaker	Giacca a vento	Windbreaker	ok
+Capi di tutti i giorni	Parka	Parka	Parka	Parka	ok
+Capi di tutti i giorni	Blazer	Blazer	Blazer	Blazer	ok
+Capi di tutti i giorni	Cappotti e mantelli:	Coats and cloaks			ok
+Capi di tutti i giorni	Cappotto	Overcoat		Overcoat	ok
+Capi di tutti i giorni	Impermeabile	Raincoat	Impermeabile (indumento)	Raincoat	ok
+Capi di tutti i giorni	Mantello	Cloak	Mantello (indumento)	Cloak	ok
+Capi di tutti i giorni	Cappa	Cape	Cappa (indumento)	Cape	ok
+Capi di tutti i giorni	Pelliccia	Fur clothing	Pelliccia (indumento)	Fur clothing	ok
+Capi di tutti i giorni	Trench	Trench coat	Trench	Trench coat	ok
+Capi di tutti i giorni	Montgomery	Duffel coat	Montgomery (indumento)	Duffel coat	ok
+Capi di tutti i giorni	Poncho	Poncho	Poncho	Poncho	ok
+Capi di tutti i giorni	Per dormire:	For sleeping			ok
+Capi di tutti i giorni	Indumenti da notte	Nightwear		Nightwear	ok
+Capi di tutti i giorni	Pigiama	Pajamas	Pigiama	Pajamas	ok
+Capi di tutti i giorni	Camicia da notte	Nightgown		Nightgown	ok
+Capi di tutti i giorni	Vestaglia	Dressing gown	Vestaglia	Dressing gown	ok
+Capi di tutti i giorni	Accappatoio	Bathrobe	Accappatoio	Bathrobe	ok
+Capi di tutti i giorni	Pantofole	Slipper	Pantofola	Slipper	ok
+Capi di tutti i giorni	Costumi da bagno:	Swimwear			ok
+Capi di tutti i giorni	Costume intero	One-piece swimsuit	Costume intero	One-piece swimsuit	ok
+Capi di tutti i giorni	Slip	Swim briefs	Slip (costume da bagno)	Swim briefs	ok
+Capi di tutti i giorni	Bikini	Bikini	Bikini	Bikini	ok
+Capi di tutti i giorni	Burkini	Burkini	Burqini	Burkini	ok
+Capi di tutti i giorni	Pantaloncini da mare	Boardshorts	Boxer (costume da bagno)	Boardshorts	ok
+Capi di tutti i giorni	Muta	Wetsuit	Muta umida	Wetsuit	ok
+Biancheria intima	Da donna:	For women			ok
+Biancheria intima	Lingerie	Lingerie		Lingerie	ok
+Biancheria intima	Reggiseno	Bra	Reggiseno	Bra	ok
+Biancheria intima	Reggiseno sportivo	Sports bra		Sports bra	ok
+Biancheria intima	Mutande	Panties	Mutande	Panties	ok
+Biancheria intima	Perizoma	G-string		G-string	ok
+Biancheria intima	Canotta con spalline	Camisole		Camisole	ok
+Biancheria intima	Sottogonna	Petticoat	Sottogonna	Petticoat	ok
+Biancheria intima	Body	Bodysuit	Body	Bodysuit	ok
+Biancheria intima	Da uomo:	For men			ok
+Biancheria intima	Slip	Briefs	Slip (biancheria intima)	Briefs	ok
+Biancheria intima	Boxer	Boxer shorts	Boxer (biancheria intima)	Boxer shorts	ok
+Biancheria intima	Maglietta intima	Undershirt		Undershirt	ok
+Biancheria intima	Boxer aderenti	Boxer briefs		Boxer briefs	ok
+Biancheria intima	Mutandoni	Long underwear		Long underwear	ok
+Biancheria intima	Sospensorio	Jockstrap	Sospensorio	Jockstrap	ok
+Biancheria intima	Calze:	Hosiery			ok
+Biancheria intima	Calzetteria	Hosiery	Calzetteria	Hosiery	ok
+Biancheria intima	Calze	Stocking	Calze	Stocking	ok
+Biancheria intima	Collant	Pantyhose	Collant	Pantyhose	ok
+Biancheria intima	Calzini	Sock	Calzino	Sock	ok
+Biancheria intima	Autoreggenti	Hold-ups	Autoreggenti	Hold-ups	ok
+Biancheria intima	Reggicalze	Garter belt	Giarrettiera	Garter	ok
+Biancheria intima	Scaldamuscoli	Leg warmer	Scaldamuscoli	Leg warmer	ok
+Biancheria intima	Calze a compressione	Compression stockings	Calze a compressione graduata	Compression stockings	ok
+Biancheria intima	Dare forma al corpo:	Shaping the body			ok
+Biancheria intima	Corsetto	Corset	Corsetto	Corset	ok
+Biancheria intima	Guaina contenitiva	Foundation garment		Foundation garment	ok
+Biancheria intima	Bustier	Bustier	Bustier	Bustier	ok
+Biancheria intima	Crinolina	Crinoline	Crinolina	Crinoline	ok
+Biancheria intima	Nel passato e nel mondo:	Past and world			ok
+Biancheria intima	Fundoshi	Fundoshi	Fundoshi	Fundoshi	ok
+Biancheria intima	Strophium	Strophium	Storia del reggiseno	History of bras	ok
+Biancheria intima	Braghe	Braies		Braies	ok
+Biancheria intima	Perizoma antico	Loincloth		Loincloth	ok
+Biancheria intima	Dudou	Dudou		Dudou	ok
+Biancheria intima	Chemise	Chemise		Chemise	ok
+Cappelli e veli	Cappelli con la tesa:	Brimmed hats			ok
+Cappelli e veli	Cappello di paglia	Straw hat	Cappello di paglia	Straw hat	ok
+Cappelli e veli	Cappello da cowboy	Cowboy hat	Cappello da cowboy	Cowboy hat	ok
+Cappelli e veli	Bombetta	Bowler hat	Bombetta	Bowler hat	ok
+Cappelli e veli	Cilindro	Top hat	Cilindro (copricapo)	Top hat	ok
+Cappelli e veli	Tricorno	Tricorne	Tricorno (copricapo)	Tricorne	ok
+Cappelli e veli	Fedora	Fedora		Fedora	ok
+Cappelli e veli	Panama	Panama hat	Panama (copricapo)	Panama hat	ok
+Cappelli e veli	Sombrero	Sombrero	Sombrero	Sombrero	ok
+Cappelli e veli	Berretti:	Caps			ok
+Cappelli e veli	Berretto da baseball	Baseball cap	Berretto da baseball	Baseball cap	ok
+Cappelli e veli	Berretto di maglia	Knit cap	Berretto di maglia	Knit cap	ok
+Cappelli e veli	Zuccotto	Beanie		Beanie (seamed cap)	ok
+Cappelli e veli	Berretto frigio	Phrygian cap	Berretto frigio	Phrygian cap	ok
+Cappelli e veli	Colbacco	Ushanka	Colbacco	Ushanka	ok
+Cappelli e veli	Basco	Beret	Basco (copricapo)	Beret	ok
+Cappelli e veli	Coppola	Flat cap		Flat cap	ok
+Cappelli e veli	Berretto con visiera	Peaked cap		Peaked cap	ok
+Cappelli e veli	Veli e scialli:	Veils and shawls			ok
+Cappelli e veli	Fazzoletto da testa	Kerchief		Kerchief	ok
+Cappelli e veli	Scialle	Shawl	Scialle	Shawl	ok
+Cappelli e veli	Burqa	Burqa	Burqa	Burqa	ok
+Cappelli e veli	Niqab	Niqab	Niqab	Niqab	ok
+Cappelli e veli	Hijab	Hijab	Hijab	Hijab	ok
+Cappelli e veli	Chador	Chador	Chador	Chador	ok
+Cappelli e veli	Velo da sposa	Bridal veil	Velo	Veil	ok
+Cappelli e veli	Bandana	Bandana		Kerchief	ok
+Cappelli e veli	Cappelli dal mondo:	Hats of the world			ok
+Cappelli e veli	Cappello a cono di paglia	Asian conical hat	Cappello a cono di paglia	Asian conical hat	ok
+Cappelli e veli	Turbante	Turban	Turbante	Turban	ok
+Cappelli e veli	Fez	Fez	Fez (copricapo)	Fez (hat)	ok
+Cappelli e veli	Kippah	Kippah	Kippah	Kippah	ok
+Cappelli e veli	Kefiah	Keffiyeh	Kefiah	Keffiyeh	ok
+Cappelli e veli	Chullo	Chullo	Chullo	Chullo	ok
+Cappelli e veli	Gat	Gat		Gat (hat)	ok
+Cappelli e veli	Gele	Head tie	Involucro (abbigliamento)	Head tie	ok
+Cappelli e veli	Proteggere la testa:	Protecting the head			ok
+Cappelli e veli	Casco	Helmet		Helmet	ok
+Cappelli e veli	Elmetto da cantiere	Hard hat	Casco di protezione	Hard hat	ok
+Cappelli e veli	Cappello da sole	Sun hat		Sun hat	ok
+Cappelli e veli	Cuffia da bagno	Swim cap		Swim cap	ok
+Cappelli e veli	Passamontagna	Balaclava	Passamontagna	Balaclava (clothing)	ok
+Cappelli e veli	Paraorecchie	Earmuffs	Paraorecchie	Earmuffs	ok
+Cappelli e veli	Copricapi solenni:	Ceremonial headgear			ok
+Cappelli e veli	Copricapo	Headgear		Headgear	ok
+Cappelli e veli	Corona	Crown	Corona (copricapo)	Crown	ok
+Cappelli e veli	Diadema	Diadem	Diadema	Diadem	ok
+Cappelli e veli	Mitra	Mitre	Mitra (copricapo)	Mitre	ok
+Cappelli e veli	Tocco accademico	Square academic cap	Tocco (copricapo)	Square academic cap	ok
+Cappelli e veli	Tiara papale	Papal tiara	Tiara	Papal tiara	ok
+Cappelli e veli	Tiara	Tiara	Tiara (copricapo)	Tiara	ok
+Accessori	Collo e polsi:	Neck and wrists			ok
+Accessori	Cravatta	Necktie	Cravatta	Necktie	ok
+Accessori	Papillon	Bow tie	Cravatta a farfalla	Bow tie	ok
+Accessori	Plastron	Ascot tie	Plastron	Ascot tie	ok
+Accessori	Cravatta di cuoio	Bolo tie	Cravatta di cuoio	Bolo tie	ok
+Accessori	Gemelli	Cufflink	Gemelli (ornamento)	Cufflink	ok
+Accessori	Fermacravatta	Tie clip		Tie clip	ok
+Accessori	Nodo Windsor	Windsor knot	Nodo Windsor	Windsor knot	ok
+Accessori	Sciarpa	Scarf	Sciarpa	Scarf	ok
+Accessori	Borse:	Bags			ok
+Accessori	Borsetta	Handbag	Borsa (accessorio)	Handbag	ok
+Accessori	Valigetta	Briefcase		Briefcase	ok
+Accessori	Borsa a tracolla	Messenger bag		Messenger bag	ok
+Accessori	Zaino	Backpack	Zaino	Backpack	ok
+Accessori	Marsupio	Fanny pack	Marsupio (borsa)	Fanny pack	ok
+Accessori	Borsa di tela	Tote bag		Tote bag	ok
+Accessori	Borsone	Duffel bag		Duffel bag	ok
+Accessori	Portafoglio	Wallet	Portafoglio (contenitore)	Wallet	ok
+Accessori	In vita e sulle mani:	Waist and hands			ok
+Accessori	Cintura	Belt	Cintura	Belt (clothing)	ok
+Accessori	Cordone in vita	Girdle		Girdle	ok
+Accessori	Obi	Obi	Obi (accessorio)	Obi (sash)	ok
+Accessori	Bretelle	Suspenders	Bretelle	Suspenders	ok
+Accessori	Guanti	Glove	Guanto	Glove	ok
+Accessori	Muffole	Mitten	Muffola (guanto)	Mitten	ok
+Accessori	Manicotto	Muff	Manicotto (abbigliamento)	Muff (handwarmer)	ok
+Accessori	Da portare addosso:	Worn on the body			ok
+Accessori	Cavigliera	Anklet	Cavigliera	Anklet	ok
+Accessori	Orologio da polso	Watch		Watch	ok
+Accessori	Occhiali da sole	Sunglasses	Occhiali da sole	Sunglasses	ok
+Accessori	Occhiali da vista	Glasses	Occhiale	Glasses	ok
+Accessori	Fazzoletto	Handkerchief	Fazzoletto	Handkerchief	ok
+Accessori	Spilla	Brooch	Spilla	Brooch	ok
+Accessori	Fede nuziale	Wedding ring	Fede nuziale	Wedding ring	ok
+Accessori	Scarpe:	Shoes			ok
+Accessori	Scarpa elegante	Dress shoe		Dress shoe	ok
+Accessori	Stivale di gomma	Wellington boot	Stivale Wellington	Wellington boot	ok
+Accessori	Scarpa da calcio	Football boot		Football boot	ok
+Accessori	Scarpa da ginnastica	Sneakers		Sneakers	ok
+Accessori	Scarponi da trekking	Hiking boot	Scarpa da escursionismo	Hiking boot	ok
+Accessori	Infradito	Flip-flops	Infradito	Flip-flops	ok
+Accessori	Mocassino	Loafer		Slip-on shoe	ok
+Accessori	Zoccoli	Clog	Zoccolo (calzatura)	Clog	ok
+Accessori	Premi e distintivi:	Awards and badges			ok
+Accessori	Onorificenza	Award	Onorificenza	Award	ok
+Accessori	Distintivo	Badge	Distintivo	Badge	ok
+Accessori	Trofeo	Trophy	Trofeo	Trophy	ok
+Accessori	Medaglia	Medal	Medaglia	Medal	ok
+Accessori	Coccarda	Cockade	Coccarda	Cockade	ok
+Accessori	Spilletta	Pin-back button	Spilla a bottone	Pin-back button	ok
+Accessori	Nastrino	Service ribbon	Nastrino (decorazione)	Medal ribbon	ok
+Acconciature e trucco	Tagli:	Cuts			ok
+Acconciature e trucco	Caschetto	Bob cut	Caschetto (acconciatura)	Bob cut	ok
+Acconciature e trucco	Frangia	Bangs	Frangia (acconciatura)	Bangs (hair)	ok
+Acconciature e trucco	Rasatura a macchinetta	Buzz cut		Buzz cut	ok
+Acconciature e trucco	Capelli a spazzola	Crew cut	Capelli a spazzola	Crew cut	ok
+Acconciature e trucco	Flattop	Flattop		Flattop	ok
+Acconciature e trucco	Capelli lunghi	Long hair	Capelli lunghi	Long hair	ok
+Acconciature e trucco	Pixie cut	Pixie cut		Pixie cut	ok
+Acconciature e trucco	Mullet	Mullet	Mullet (acconciatura)	Mullet (haircut)	ok
+Acconciature e trucco	Trecce e raccolti:	Braids and updos			ok
+Acconciature e trucco	Treccia	Braid	Treccia (acconciatura)	Braid (hairstyle)	ok
+Acconciature e trucco	Cornrows	Cornrows		Cornrows	ok
+Acconciature e trucco	Codini	Pigtails		Bunches	ok
+Acconciature e trucco	Coda di cavallo	Ponytail	Coda di cavallo (acconciatura)	Ponytail	ok
+Acconciature e trucco	Chignon	Chignon	Chignon	Chignon (hairstyle)	ok
+Acconciature e trucco	Dreadlock	Dreadlocks	Dreadlocks	Dreadlocks	ok
+Acconciature e trucco	Treccia alla francese	French braid		French braid	ok
+Acconciature e trucco	Stili celebri:	Famous styles			ok
+Acconciature e trucco	Afro	Afro	Afro (acconciatura)	Afro	ok
+Acconciature e trucco	Mohawk	Mohawk hairstyle	Mohawk (acconciatura)	Mohawk hairstyle	ok
+Acconciature e trucco	Pompadour	Pompadour	Pompadour (pettinatura)	Pompadour (hairstyle)	ok
+Acconciature e trucco	Riporto	Comb over		Comb over	ok
+Acconciature e trucco	Tonsura	Tonsure	Tonsura	Tonsure	ok
+Acconciature e trucco	Eton crop	Eton crop		Eton crop	ok
+Acconciature e trucco	Codino mancese	Queue	Coda (acconciatura)	Queue (hairstyle)	ok
+Acconciature e trucco	Chonmage	Chonmage	Chonmage	Chonmage	ok
+Acconciature e trucco	Barba e baffi:	Beard and moustache			ok
+Acconciature e trucco	Peli del viso	Facial hair		Facial hair	ok
+Acconciature e trucco	Barba	Beard	Barba	Beard	ok
+Acconciature e trucco	Pizzetto	Goatee	Pizzetto	Goatee	ok
+Acconciature e trucco	Baffi	Moustache	Baffi	Moustache	ok
+Acconciature e trucco	Basette	Sideburns	Basette	Sideburns	ok
+Acconciature e trucco	Barba di pochi giorni	Designer stubble	Barba di tre giorni	Designer stubble	ok
+Acconciature e trucco	Mosca	Soul patch	Mosca (barba)	Soul patch	ok
+Acconciature e trucco	Capelli finti:	False hair			ok
+Acconciature e trucco	Extension	Artificial hair integrations	Extension (capelli)	Artificial hair integrations	ok
+Acconciature e trucco	Toupet	Toupée		Toupée	ok
+Acconciature e trucco	Parrucca	Wig	Parrucca	Wig	ok
+Acconciature e trucco	Parrucchino da tribunale	Court wig		Court dress	ok
+Acconciature e trucco	Mestieri e attrezzi:	Trades and tools			ok
+Acconciature e trucco	Barbiere	Barber	Barbiere	Barber	ok
+Acconciature e trucco	Parrucchiere	Hairdresser	Parrucchiere	Hairdresser	ok
+Acconciature e trucco	Fermaglio	Hairpin	Fermaglio	Hairpin	ok
+Acconciature e trucco	Prodotti per lo styling	Hairstyling products		Hairstyling product	ok
+Acconciature e trucco	Pettine	Comb	Pettine	Comb	ok
+Acconciature e trucco	Spazzola	Hairbrush	Spazzola (utensile)	Hairbrush	ok
+Acconciature e trucco	Bigodini	Hair roller	Bigodino	Hair roller	ok
+Acconciature e trucco	Macchinetta tagliacapelli	Hair clipper	Tagliacapelli	Hair clipper	ok
+Acconciature e trucco	Trucco:	Make-up			ok
+Acconciature e trucco	Correttore	Concealer	Correttore	Concealer	ok
+Acconciature e trucco	Pennello da trucco	Makeup brush		Makeup brush	ok
+Acconciature e trucco	Cosmetica maschile	Male cosmetics		Male cosmetics	ok
+Acconciature e trucco	Truccatore	Make-up artist	Truccatore	Make-up artist	ok
+Acconciature e trucco	Ciglia finte	False eyelashes	Ciglia finte	False eyelashes	ok
+Acconciature e trucco	Trucco teatrale	Theatrical makeup		Theatrical makeup	ok
+Feste in casa	Occasioni:	Occasions			ok
+Feste in casa	Compleanno	Birthday	Compleanno	Birthday	ok
+Feste in casa	Festa a sorpresa	Surprise party	Festa (raduno)	Party	ok
+Feste in casa	Baby shower	Baby shower	Baby shower	Baby shower	ok
+Feste in casa	Cena tra amici	Dinner party		Party	ok
+Feste in casa	Inaugurazione della casa	Housewarming party		Housewarming party	ok
+Feste in casa	Quinceañera	Quinceañera	Quinceañera	Quinceañera	ok
+Feste in casa	Anniversario di matrimonio	Wedding anniversary	Anniversario di matrimonio	Wedding anniversary	ok
+Feste in casa	Addobbi:	Decorations			ok
+Feste in casa	Palloncino	Balloon		Balloon	ok
+Feste in casa	Festone	Festoon	Festone (arte)	Festoon	ok
+Feste in casa	Coriandoli	Confetti	Coriandoli	Confetti	ok
+Feste in casa	Stelle filanti	Serpentine streamer	Stelle filanti	Serpentine streamer	ok
+Feste in casa	Albero di Natale	Christmas tree	Albero di Natale	Christmas tree	ok
+Feste in casa	Presepe	Nativity scene	Presepe	Nativity scene	ok
+Feste in casa	Luminarie	Christmas lights	Luci natalizie	Christmas lights	ok
+Feste in casa	Doni e auguri:	Gifts and wishes			ok
+Feste in casa	Regalo	Gift	Dono	Gift	ok
+Feste in casa	Carta da regalo	Gift wrapping		Gift wrapping	ok
+Feste in casa	Biglietto d'auguri	Greeting card	Biglietto di auguri	Greeting card	ok
+Feste in casa	Invito	Invitation		Wedding invitation	ok
+Feste in casa	Lista nozze	Bridal registry	Lista nozze	Wedding registry	ok
+Feste in casa	Bomboniera	Favour		Party favor	ok
+Feste in casa	Hóngbāo	Red envelope		Red envelope	ok
+Feste in casa	Mangiare insieme:	Eating together			ok
+Feste in casa	Buffet	Buffet	Buffet	Buffet	ok
+Feste in casa	Potluck	Potluck	Potluck (pasto)	Potluck	ok
+Feste in casa	Grigliata	Barbecue	Barbecue	Barbecue	ok
+Feste in casa	Torta di compleanno	Birthday cake	Torta di compleanno	Birthday cake	ok
+Feste in casa	Brindisi	Toast	Brindisi (saluto)	Toast (salutation)	ok
+Feste in casa	Buona ospitalità:	Good hosting			ok
+Feste in casa	Ospitalità	Hospitality	Ospitalità	Hospitality	ok
+Feste in casa	Disposizione dei posti	Seating plan		Seating plan	ok
+Feste in casa	Segnaposto	Place card		Place card	ok
+Feste in casa	Intrattenimento per bambini	Children's party		Children's party	ok
+Tasse e assicurazioni	Tasse sulle persone:	Taxes on people			ok
+Tasse e assicurazioni	Imposta sul reddito	Income tax	Imposta sul reddito	Income tax	ok
+Tasse e assicurazioni	Dichiarazione dei redditi	Tax return	Dichiarazione dei redditi	Tax return	ok
+Tasse e assicurazioni	Codice fiscale	Tax ID		Taxpayer Identification Number	ok
+Tasse e assicurazioni	Scaglioni di reddito	Tax bracket		Tax bracket	ok
+Tasse e assicurazioni	Detrazione fiscale	Tax deduction	Deduzione fiscale	Tax deduction	ok
+Tasse e assicurazioni	Credito d'imposta	Tax credit	Detrazione fiscale	Tax credit	ok
+Tasse e assicurazioni	Ritenuta alla fonte	Withholding	Ritenute fiscali alla fonte	Tax withholding	ok
+Tasse e assicurazioni	Tasse su casa e consumi:	Taxes on home and purchases			ok
+Tasse e assicurazioni	Imposta sugli immobili	Property tax		Property tax	ok
+Tasse e assicurazioni	IVA	Value-added tax	Imposta sul valore aggiunto	Value-added tax	ok
+Tasse e assicurazioni	Accisa	Excise	Accisa	Excise	ok
+Tasse e assicurazioni	Bollo auto	Road tax		Road tax	ok
+Tasse e assicurazioni	Tassa sui rifiuti	Pay as you throw		Pay as you throw	ok
+Tasse e assicurazioni	Canone televisivo	Television licence	Canone televisivo	Television licence	ok
+Tasse e assicurazioni	Assicurare le cose:	Insuring property			ok
+Tasse e assicurazioni	Assicurazione auto	Vehicle insurance		Vehicle insurance	ok
+Tasse e assicurazioni	Assicurazione sulla casa	Home insurance		Home insurance	ok
+Tasse e assicurazioni	Assicurazione sul mutuo	Mortgage insurance		Mortgage insurance	ok
+Tasse e assicurazioni	Assicurazione di viaggio	Travel insurance		Travel insurance	ok
+Tasse e assicurazioni	Assicurazione per animali	Pet insurance		Pet insurance	ok
+Tasse e assicurazioni	Assicurare le persone:	Insuring people			ok
+Tasse e assicurazioni	Assicurazione sanitaria	Health insurance		Health insurance	ok
+Tasse e assicurazioni	Assicurazione sulla vita	Life insurance		Life insurance	ok
+Tasse e assicurazioni	Assicurazione contro gli infortuni	Accident insurance		Accident insurance	ok
+Tasse e assicurazioni	Assicurazione di invalidità	Disability insurance		Disability insurance	ok
+Tasse e assicurazioni	Long term care	Long-term care insurance		Long-term care insurance	ok
+Tasse e assicurazioni	Come funziona una polizza:	How a policy works			ok
+Tasse e assicurazioni	Polizza	Insurance policy	Polizza	Insurance policy	ok
+Tasse e assicurazioni	Premio assicurativo	Insurance premium	Premio assicurativo		ok
+Tasse e assicurazioni	Franchigia	Deductible	Franchigia (assicurazione)	Deductible	ok
+Tasse e assicurazioni	Massimale	Policy limit	Assicurazione	Insurance	ok
+Tasse e assicurazioni	Bonus malus	Bonus–malus	Bonus malus	Bonus–malus	ok
+Tasse e assicurazioni	Denuncia di sinistro	Claim		Claims adjuster	ok
+Tasse e assicurazioni	Broker assicurativo	Insurance broker	Intermediario assicurativo	Insurance broker	ok
+Tasse e assicurazioni	Responsabilità civile	Liability insurance		Liability insurance	ok
+Tasse e assicurazioni	Controlli e aiuti:	Checks and help			ok
+Tasse e assicurazioni	Commercialista	Accountant	Ragioniere commercialista	Accountant	ok
+Tasse e assicurazioni	Evasione fiscale	Tax evasion	Evasione fiscale	Tax evasion	ok
+Tasse e assicurazioni	Accertamento fiscale	Tax audit		Income tax audit	ok
+Tasse e assicurazioni	Agenzia fiscale	Revenue service		Revenue service	ok
+Tasse e assicurazioni	Condono fiscale	Tax amnesty	Condono	Tax amnesty	ok
+Acquisti	Dove comprare:	Where to buy			ok
+Acquisti	Negozio	Shop	Vendita al dettaglio	Retail	ok
+Acquisti	Centro commerciale	Shopping mall		Shopping mall	ok
+Acquisti	Grande magazzino	Department store	Grande magazzino	Department store	ok
+Acquisti	Commercio elettronico	Online shopping	Negozio online	Online shopping	ok
+Acquisti	Vendita per corrispondenza	Mail order	Vendita per corrispondenza	Mail order	ok
+Acquisti	Outlet	Outlet store	Outlet	Outlet store	ok
+Acquisti	Mercatino dell'usato	Charity shop		Charity shop	ok
+Acquisti	Pagare:	Paying			ok
+Acquisti	Contanti	Cash	Contante	Cash	ok
+Acquisti	Carta di credito	Credit card	Carta di credito	Credit card	ok
+Acquisti	Carta contactless	Contactless payment	Pagamento contactless	Contactless payment	ok
+Acquisti	Pagamento mobile	Mobile payment	Mobile payment	Mobile payment	ok
+Acquisti	Pagamento a rate	Instalments		Installment loan	ok
+Acquisti	Carta regalo	Gift card	Buono regalo	Gift card	ok
+Acquisti	Scontrino	Receipt	Quietanza	Receipt	ok
+Acquisti	Prezzi e offerte:	Prices and deals			ok
+Acquisti	Saldi	Sales	Sconto (commercio)	Discounts and allowances	ok
+Acquisti	Black Friday	Black Friday	Black Friday	Black Friday (shopping)	ok
+Acquisti	Contrattazione	Bargaining		Bargaining	ok
+Acquisti	Comparatore di prezzi	Comparison shopping website	Comparatore di prezzi	Comparison shopping website	ok
+Acquisti	Programma fedeltà	Loyalty program	Carta di fedeltà	Loyalty program	ok
+Acquisti	Prezzo psicologico	Psychological pricing		Psychological pricing	ok
+Acquisti	Diritti del consumatore:	Consumer rights			ok
+Acquisti	Tutela del consumatore	Consumer protection	Tutela del consumatore	Consumer protection	ok
+Acquisti	Garanzia	Warranty	Garanzia	Warranty	ok
+Acquisti	Diritto di recesso	Cooling-off period		Cooling-off period (consumer rights)	ok
+Acquisti	Reso	Product return		Product return	ok
+Acquisti	Richiamo del prodotto	Product recall		Product recall	ok
+Acquisti	Associazione dei consumatori	Consumer organization		Consumer organization	ok
+Acquisti	Class action	Class action	Azione collettiva	Class action	ok
+Acquisti	Comprare bene:	Buying well			ok
+Acquisti	Recensione dei clienti	Customer review		Customer review	ok
+Acquisti	Consumo critico	Ethical consumerism	Consumo critico	Ethical consumerism	ok
+Acquisti	Acquisto d'impulso	Impulse purchase	Acquisto d'impulso	Impulse purchase	ok
+Acquisti	Shopping compulsivo	Compulsive buying disorder	Sindrome da acquisto compulsivo	Compulsive buying disorder	ok
+Acquisti	Seconda mano	Used good	Seconda mano	Used good	ok
+Acquisti	Contraffazione	Counterfeit consumer good		Counterfeit consumer good	ok
+Acquisti	Costo totale di possesso	Total cost of ownership	Total cost of ownership	Total cost of ownership	ok
+Sicurezza in casa	Contro i furti:	Against burglary			ok
+Sicurezza in casa	Furto in casa	Burglary		Burglary	ok
+Sicurezza in casa	Antifurto	Security alarm	Antifurto	Security alarm	ok
+Sicurezza in casa	Videosorveglianza	Closed-circuit television	Televisione a circuito chiuso	Closed-circuit television	ok
+Sicurezza in casa	Cassaforte	Safe	Cassaforte	Safe	ok
+Sicurezza in casa	Videocitofono	Video door-phone	Videocitofono	Video door-phone	ok
+Sicurezza in casa	Sorveglianza di quartiere	Neighborhood watch	Controllo di vicinato	Neighborhood watch	ok
+Sicurezza in casa	Cane da guardia	Guard dog		Guard dog	ok
+Sicurezza in casa	Citofono	Intercom		Intercom	ok
+Sicurezza in casa	Contro il fuoco:	Against fire			ok
+Sicurezza in casa	Rilevatore di fumo	Smoke detector	Impianto di rivelamento incendi	Smoke detector	ok
+Sicurezza in casa	Estintore	Fire extinguisher	Estintore	Fire extinguisher	ok
+Sicurezza in casa	Coperta antifiamma	Fire blanket	Coperta antincendio	Fire blanket	ok
+Sicurezza in casa	Via di fuga	Emergency exit	Uscita di sicurezza	Emergency exit	ok
+Sicurezza in casa	Incendio domestico	House fire		Structure fire	ok
+Sicurezza in casa	Vigili del fuoco	Firefighter	Vigile del fuoco	Firefighter	ok
+Sicurezza in casa	Incidenti domestici:	Home accidents			ok
+Sicurezza in casa	Caduta	Falling	Caduta (incidente)	Falling (accident)	ok
+Sicurezza in casa	Ustione	Burn	Ustione	Burn	ok
+Sicurezza in casa	Avvelenamento	Poisoning	Intossicazione	Poisoning	ok
+Sicurezza in casa	Folgorazione	Electrical injury	Folgorazione	Electrical injury	ok
+Sicurezza in casa	Soffocamento	Choking		Choking	ok
+Sicurezza in casa	Annegamento	Drowning	Annegamento	Drowning	ok
+Sicurezza in casa	Tagli e ferite	Wound	Ferita	Wound	ok
+Sicurezza in casa	Proteggere i bambini:	Protecting children			ok
+Sicurezza in casa	Casa a prova di bambino	Childproofing		Childproofing	ok
+Sicurezza in casa	Cancelletto	Baby gate		Baby gate	ok
+Sicurezza in casa	Chiusura di sicurezza	Child-resistant packaging		Child-resistant packaging	ok
+Sicurezza in casa	Copripresa	Socket cover	Spina elettrica	AC power plugs and sockets	ok
+Sicurezza in casa	Baby monitor	Baby monitor		Baby monitor	ok
+Sicurezza in casa	Lavorare in sicurezza:	Working safely			ok
+Sicurezza in casa	Guanti di gomma	Rubber glove	Guanto di gomma	Rubber glove	ok
+Sicurezza in casa	Occhiali protettivi	Goggles		Goggles	ok
+Sicurezza in casa	Mascherina	Dust mask	Maschera antipolvere	Dust mask	ok
+Sicurezza in casa	Scala a pioli	Ladder	Scala (attrezzatura)	Ladder	ok
+Sicurezza in casa	Pittogrammi di pericolo	Hazard pictograms		GHS hazard pictograms	ok
+Sicurezza in casa	Cassetta di pronto soccorso	First aid kit	Kit di pronto soccorso	First aid kit	ok
+Emergenze	Chiedere aiuto:	Calling for help			ok
+Emergenze	Numero di emergenza	Emergency telephone number	Numero telefonico di emergenza	Emergency telephone number	ok
+Emergenze	Numero unico 112	112	112 (numero di emergenza)	112 (emergency telephone number)	ok
+Emergenze	Ambulanza	Ambulance	Ambulanza	Ambulance	ok
+Emergenze	Pronto soccorso	Emergency department	Pronto soccorso	Emergency department	ok
+Emergenze	Polizia	Police	Polizia	Police	ok
+Emergenze	Centro antiveleni	Poison control center	Centro antiveleni	Poison control center	ok
+Emergenze	Protezione civile	Civil defense	Difesa civile	Civil defense	ok
+Emergenze	Prepararsi:	Being prepared			ok
+Emergenze	Kit di emergenza	Survival kit	Kit di sopravvivenza	Survival kit	ok
+Emergenze	Piano di evacuazione	Emergency evacuation		Emergency evacuation	ok
+Emergenze	Torcia elettrica	Flashlight	Torcia elettrica	Flashlight	ok
+Emergenze	Gruppo elettrogeno	Engine-generator	Gruppo elettrogeno	Engine–generator	ok
+Emergenze	Prepper	Survivalism	Survivalismo	Survivalism	ok
+Emergenze	Zaino d'emergenza	Bug-out bag	Zaino di salvataggio	Bug-out bag	ok
+Emergenze	Calamità:	Disasters			ok
+Emergenze	Terremoto	Earthquake	Terremoto	Earthquake	ok
+Emergenze	Alluvione	Flood	Inondazione	Flood	ok
+Emergenze	Blackout	Power outage	Black out	Power outage	ok
+Emergenze	Ondata di calore	Heat wave	Ondata di caldo	Heat wave	ok
+Emergenze	Uragano	Hurricane	Ciclone tropicale	Tropical cyclone	ok
+Emergenze	Incendio boschivo	Wildfire	Incendio boschivo	Wildfire	ok
+Emergenze	Frana	Landslide	Frana	Landslide	ok
+Emergenze	Che cosa fare:	What to do			ok
+Emergenze	Evacuazione	Emergency evacuation		Emergency evacuation	ok
+Emergenze	Confinamento in casa	Shelter in place		Shelter-in-place	ok
+Emergenze	Potabilizzare l'acqua	Portable water purification	Sistemi portatili per la potabilizzazione dell'acqua	Portable water purification	ok
+Emergenze	Sacchi di sabbia	Sandbag	Sacco di sabbia	Sandbag	ok
+Emergenze	Avvisi e rifugi:	Alerts and shelters			ok
+Emergenze	Allerta pubblica	Emergency population warning		Emergency population warning	ok
+Emergenze	Sirena	Civil defense siren		Civil defense siren	ok
+Emergenze	IT-alert	Public warning message	Cell broadcast	Cell Broadcast	ok
+Emergenze	Rifugio antiaereo	Air raid shelter	Rifugio antiaereo	Air raid shelter	ok
+Emergenze	Rifugio antitornado	Storm cellar		Storm cellar	ok
+Emergenze	Tendopoli	Tent camp	Campo per rifugiati	Refugee camp	ok
+Sicurezza digitale	Accessi:	Access			ok
+Sicurezza digitale	Password	Password	Password	Password	ok
+Sicurezza digitale	Gestore di password	Password manager	Gestore di password	Password manager	ok
+Sicurezza digitale	Passkey	Passkey		WebAuthn	ok
+Sicurezza digitale	Autenticazione a due fattori	Multi-factor authentication	Autenticazione a più fattori	Multi-factor authentication	ok
+Sicurezza digitale	Codice PIN	Personal identification number	Codice PIN	Personal identification number	ok
+Sicurezza digitale	Riconoscimento facciale	Facial recognition system		Facial recognition system	ok
+Sicurezza digitale	Truffe:	Scams			ok
+Sicurezza digitale	Phishing	Phishing	Phishing	Phishing	ok
+Sicurezza digitale	Truffa telefonica	Voice phishing	Vishing	Voice phishing	ok
+Sicurezza digitale	SMS truffa	SMS phishing	Smishing	SMS phishing	ok
+Sicurezza digitale	Truffa romantica	Romance scam		Romance scam	ok
+Sicurezza digitale	Truffa alla nigeriana	Advance-fee scam	Truffa alla nigeriana	Advance-fee scam	ok
+Sicurezza digitale	Deepfake	Deepfake	Deepfake	Deepfake	ok
+Sicurezza digitale	Furto d'identità	Identity theft	Furto d'identità	Identity theft	ok
+Sicurezza digitale	Dispositivi:	Devices			ok
+Sicurezza digitale	Antivirus	Antivirus software	Antivirus	Antivirus software	ok
+Sicurezza digitale	Aggiornamento del software	Software update	Patch	Patch (computing)	ok
+Sicurezza digitale	Backup	Backup	Backup	Backup	ok
+Sicurezza digitale	Rete Wi-Fi di casa	Home network	Rete domestica	Home network	ok
+Sicurezza digitale	Router	Residential gateway	Home Access Gateway	Residential gateway	ok
+Sicurezza digitale	Ransomware	Ransomware	Ransomware	Ransomware	ok
+Sicurezza digitale	Privacy:	Privacy			ok
+Sicurezza digitale	Privacy su internet	Internet privacy		Internet privacy	ok
+Sicurezza digitale	Cookie	HTTP cookie	Cookie	HTTP cookie	ok
+Sicurezza digitale	Eredità digitale	Digital inheritance		Digital inheritance	ok
+Sicurezza digitale	Impronta digitale in rete	Digital footprint	Ombra digitale	Digital footprint	ok
+Sicurezza digitale	Spam	Email spam	Email spam	Email spam	ok
+Sicurezza digitale	Crittografia da punto a punto	End-to-end encryption	Crittografia end-to-end	End-to-end encryption	ok
+Sicurezza digitale	Bambini e rete:	Children online			ok
+Sicurezza digitale	Filtro famiglia	Parental controls	Filtro famiglia	Parental controls	ok
+Sicurezza digitale	Cyberbullismo	Cyberbullying	Cyberbullismo	Cyberbullying	ok
+Sicurezza digitale	Adescamento online	Child grooming		Sexual grooming	ok
+Sicurezza digitale	Tempo davanti allo schermo	Screen time	Tempo schermo	Screen time	ok
+Sicurezza digitale	Classificazione per età	Age rating	Sistemi di classificazione dei film	Motion picture content rating system	ok

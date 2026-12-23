@@ -72,8 +72,8 @@ Squilibri: Aumento di peso, Dimagrimento, Set point del peso, Effetto yo-yo, Cac
 ## Idratazione
 Acqua nel corpo: Acqua corporea, Liquido intracellulare, Liquido extracellulare, Plasma sanguigno, Osmosi, Acquaporine
 Elettroliti: Sodio, Potassio, Cloruro, Osmolalità plasmatica
-Regolazione: Sete, Reni, Vasopressina, Aldosterone, Sudorazione, Urina
-Bevande: Acqua potabile, Acqua minerale, Tè, Tisana, Acqua di cocco, Bevande isotoniche
+Regolazione: Sete, Reni, Vasopressina, Aldosterone, Sudorazione, Urina, Bere
+Bevande: Acqua potabile, Acqua minerale, Tè, Tisana, Acqua di cocco, Bevande isotoniche, Bevanda
 Squilibri: Disidratazione, Intossicazione da acqua, Iponatriemia, Ipernatriemia, Edema, Colpo di calore
 Reidratazione: Terapia di reidratazione orale, Terapia endovenosa, Soluzione fisiologica
 
@@ -90,7 +90,7 @@ Varianti: Latto-ovo-vegetarismo, Latto-vegetarismo, Ovo-vegetarismo, Pescetarism
 Alimenti: Legumi, Cereali, Tofu, Paneer, Uova, Formaggio, Frutta secca, Sostituti della carne
 Nutrienti da curare: Ferro, Vitamina B12, Zinco, Omega-3, Complementazione proteica
 Religioni e filosofie: Induismo, Giainismo, Buddhismo, Ahimsa, Pitagorismo, Rastafarianesimo, Avventismo
-Cucine: Cucina vegetariana indiana, Cucina buddhista, Shojin ryori, Falafel, Dal
+Cucine: Cucina vegetariana indiana, Cucina buddhista, Shojin ryori, Falafel, Dal, Cucina vegetariana
 Ragioni: Etica animale, Impatto ambientale della carne, Salute cardiovascolare, Vegetarian Society, Economia del vegetarismo
 
 ## Dieta vegana
@@ -118,7 +118,7 @@ Effetti sul bambino: Difetti del tubo neurale, Basso peso alla nascita, Sindrome
 Prima e dopo: Aumento di peso in gravidanza, Preconcepimento, Alimentazione in allattamento
 
 ## Alimentazione dei bambini
-Primi mesi: Allattamento al seno, Latte materno, Colostro, Latte artificiale, Banca del latte, Biberon
+Primi mesi: Allattamento al seno, Latte materno, Colostro, Latte artificiale, Banca del latte, Biberon, Allattamento tra uomo e animali
 Svezzamento: Alimentazione complementare, Autosvezzamento, Omogeneizzati, Allergeni precoci
 Crescita: Curve di crescita, Percentile, Arresto della crescita, Deperimento, Primi mille giorni
 Abitudini: Prima colazione, Mensa scolastica, Merenda, Neofobia alimentare, Educazione alimentare, Pubblicità di cibo ai bambini
@@ -156,7 +156,7 @@ Terapie: Dieta ipocalorica, Esercizio fisico, Chirurgia bariatrica, Bypass gastr
 Prevenzione: Obesità infantile, Tassa sulle bevande zuccherate, Educazione alimentare, Etichette nutrizionali
 
 ## Diabete
-Tipi: Diabete di tipo 1, Diabete di tipo 2, Diabete gestazionale, Prediabete, Diabete MODY, Diabete LADA
+Tipi: Diabete di tipo 1, Diabete di tipo 2, Diabete gestazionale, Prediabete, Diabete MODY, Diabete LADA, Diabete di tipo 3c
 Meccanismi: Pancreas, Isole di Langerhans, Cellule beta, Insulina, Insulino-resistenza, Autoimmunità
 Segni e diagnosi: Iperglicemia, Poliuria, Polidipsia, Glicosuria, Emoglobina glicata, Curva da carico di glucosio
 Complicanze: Chetoacidosi diabetica, Ipoglicemia, Retinopatia diabetica, Nefropatia diabetica, Neuropatia diabetica, Piede diabetico
@@ -213,3 +213,60 @@ Verdura e frutta: Crauti, Kimchi, Olive da tavola, Vino, Sidro, Aceto, Cioccolat
 Carne e pesce: Salame, Salsa di pesce, Garum, Surströmming, Hákarl, Narezushi
 Microrganismi: Saccharomyces cerevisiae, Lattobacilli, Aspergillus oryzae, Batteri acetici, Penicillium roqueforti, Bacillus subtilis
 Processi e salute: Fermentazione lattica, Fermentazione alcolica, Fermentazione acetica, Probiotici, Colture starter, Tè kombucha
+
+## Composti bioattivi
+Polifenoli: Flavonoidi, Antociani, Catechine, Isoflavoni, Quercetina, Resveratrolo, Curcumina, Tannini
+Carotenoidi: Beta-carotene, Licopene, Luteina, Zeaxantina, Astaxantina
+Composti solforati: Glucosinolati, Sulforafano, Allicina
+Steroli e sostanze affini alle vitamine: Fitosteroli, Colina, Carnitina, Taurina, Coenzima Q10, Inositolo
+Antinutrienti: Acido fitico, Lectine, Acido ossalico, Gozzigeni, Inibitori della tripsina
+
+## Digestione e assorbimento
+Tappe: Masticazione, Deglutizione, Svuotamento gastrico, Chimo, Peristalsi, Defecazione
+Enzimi e succhi: Saliva, Amilasi, Pepsina, Lipasi, Lattasi, Bile, Succo gastrico, Succo pancreatico
+Assorbimento: Villi intestinali, Chilomicroni, Vena porta, Fattore intrinseco
+Flora intestinale: Microbiota intestinale, Probiotici, Prebiotici, Simbiotici, Postbiotici, Asse intestino-cervello
+Disturbi: Dispepsia, Reflusso gastroesofageo, Malassorbimento, Sindrome dell'intestino corto, Sovracrescita batterica intestinale
+
+## Diete dimagranti
+Pochi carboidrati: Dieta chetogenica, Dieta Atkins, Dieta Dukan, Dieta a zona, Paleodieta, Dieta South Beach, Dieta carnivora
+Metodi e prodotti: Dieta ipocalorica estrema, Sostituti del pasto, WeightWatchers, Anoressizzanti
+Mode e critiche: Diete alla moda, Dieta detox, Dieta del gruppo sanguigno, Dieta alcalina, Dieta del cavolo, Cultura della dieta
+Rapporto con il cibo: Alimentazione intuitiva, Alimentazione emotiva, Ortoressia, Effetto yo-yo
+
+## Diete terapeutiche
+Cuore e reni: Dieta DASH, Dieta iposodica, Dieta ipoproteica, Dieta ipolipidica, Portfolio diet
+Intestino: Dieta senza glutine, Dieta a basso contenuto di FODMAP, Dieta a basso residuo, Dieta ad alto contenuto di fibre, Dieta liquida
+Nutrizione artificiale: Nutrizione parenterale, Sondino nasogastrico, Gastrostomia endoscopica, Alimenti a fini medici speciali
+
+## Alimentazione nel mondo
+Alimenti di base: Riso, Mais, Frumento, Sorgo, Miglio, Manioca, Igname, Taro
+Diete tradizionali: Dieta inuit, Dieta di Okinawa, Dieta nordica, Dieta sattvica, Dietetica cinese, Dieta occidentale
+Pratiche: Nixtamalizzazione, Entomofagia, Geofagia
+Regole religiose: Kasherut, Halal, Alimentazione giainista, Tabù alimentari
+
+## Trasformazione degli alimenti
+Gradi di trasformazione: Classificazione NOVA, Alimenti ultra-processati, Alimenti integrali, Cibo spazzatura, Fast food, Piatti pronti
+Tecniche: Macinazione, Estrusione degli alimenti, Omogeneizzazione, Germinazione, Reazione di Maillard
+Alimenti arricchiti e speciali: Alimenti funzionali, Alimenti fortificati, Integratori alimentari, Alimenti geneticamente modificati, Superfood, Nutraceutica
+
+## Scienza della nutrizione
+Discipline e professioni: Nutrizione umana, Dietetica, Nutrizione clinica, Nutrigenomica, Epidemiologia nutrizionale, Scienza degli alimenti, Dietista, Nutrizionista
+Metodi: Diario alimentare, Questionario di frequenza alimentare, Acqua doppiamente marcata, Bilancio azotato
+Studi storici: Minnesota Starvation Experiment, Seven Countries Study, Women's Health Initiative, Studio PREDIMED
+
+## Linee guida alimentari
+Riferimenti: Livelli di assunzione di riferimento, Livello massimo tollerabile, Dose giornaliera di riferimento, Nutriente essenziale
+Guide visive: Piramide alimentare, MyPlate, Eatwell Guide, Guida alimentare canadese
+Raccomandazioni: Dieta sana, Cinque al giorno, Gruppi alimentari, Porzione, Dieta della salute planetaria
+
+## Valutazione nutrizionale
+Misure del corpo: Antropometria, Indice di massa corporea, Circonferenza della vita, Rapporto vita-altezza, Forza di presa
+Composizione corporea: Percentuale di grasso corporeo, Massa magra, Bioimpedenziometria, Densitometria DEXA, Pesata idrostatica
+Esami del sangue: Albumina sierica, Prealbumina, Transferrina, Ferritina, Emoglobina glicata
+
+## Sostenibilità alimentare
+Impronta del cibo: Chilometri alimentari, Acqua virtuale, Impatto ambientale della carne, Spreco alimentare, Impronta di carbonio
+Nuove fonti: Carne coltivata, Novel food, Insetti come cibo, Fermentazione di precisione, Alternative alla carne
+Accesso al cibo: Sicurezza alimentare, Sovranità alimentare, Diritto al cibo, Banco alimentare, Deserti alimentari
+Modelli alternativi: Slow Food, Filiera corta, Agroecologia, Chilometro zero

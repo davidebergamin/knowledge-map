@@ -1,19 +1,30 @@
 	Scrittura	Writing	Scrittura	Writing	ok
 	Basi:	Basics			ok
 	Grammatica in pratica	Practical grammar	Grammatica inglese	English grammar	ok
+	Processo di scrittura	Writing process		Writing process	ok
+	Tipi di testo	Text types	Tipologia testuale	Text types	ok
 	Stile	Style	Stile	Writing style	ok
 	Chiarezza	Clarity	Chiarezza	Plain language	ok
 	Revisione dei testi	Copy editing		Copy editing	ok
+	Insegnare a scrivere	Teaching writing		Composition studies	ok
 	Creativa:	Creative			ok
 	Scrittura narrativa	Fiction writing		Fiction writing	ok
 	Scrittura poetica	Poetry writing	Poesia	Poetry	ok
 	Sceneggiatura	Screenplay	Sceneggiatura	Screenplay	ok
 	Drammaturgia	Dramaturgy	Drammaturgia	Dramaturgy	ok
+	Scrittura autobiografica	Life writing		Life writing	ok
+	Scrittura umoristica	Humor writing		Humorist	ok
+	Scrittura di canzoni	Songwriting		Songwriter	ok
 	Professionale:	Professional			ok
 	Scrittura giornalistica	News writing	Stile giornalistico	News style	ok
 	Scrittura tecnica	Technical writing	Scrittura tecnica	Technical writing	ok
 	Scrittura accademica	Academic writing		Academic writing	ok
 	Scrittura per il web	Web writing		Web content	ok
+	Corrispondenza	Letter writing	Lettera (messaggio)	Letter (message)	ok
+	Scrittura d'ufficio	Business writing		Business communication	ok
+	Scrittura giuridica	Legal writing		Legal writing	ok
+	Scrittura medica	Medical writing		Medical writing	ok
+	Bandi e progetti	Grant writing		Grant writing	ok
 	A mano:	By hand			ok
 	Calligrafia	Calligraphy	Calligrafia	Calligraphy	ok
 	Stenografia	Shorthand	Stenografia	Shorthand	ok
@@ -739,3 +750,331 @@ Strumenti per scrivere	Pennino digitale	Digital pen	Stilo (informatica)	Stylus (
 Strumenti per scrivere	Carta elettronica	Electronic paper	Carta elettronica	Electronic paper	ok
 Strumenti per scrivere	Tastiera virtuale	Virtual keyboard	Tastiera virtuale	Virtual keyboard	ok
 Strumenti per scrivere	Assistente di scrittura	Writing assistant		Grammar checker	ok
+Processo di scrittura	Trovare le idee:	Finding ideas			ok
+Processo di scrittura	Preparazione alla scrittura	Prewriting		Prewriting	ok
+Processo di scrittura	Brainstorming	Brainstorming	Brainstorming	Brainstorming	ok
+Processo di scrittura	Mappa mentale	Mind map	Mappa mentale	Mind map	ok
+Processo di scrittura	Mappa concettuale	Concept map	Mappa concettuale	Concept map	ok
+Processo di scrittura	Scrittura libera	Free writing		Free writing	ok
+Processo di scrittura	Zibaldone di appunti	Commonplace book	Commonplace book	Commonplace book	ok
+Processo di scrittura	Organizzare:	Organizing			ok
+Processo di scrittura	Scaletta	Outline		Outline (list)	ok
+Processo di scrittura	Presa di appunti	Note-taking	Appunto	Note-taking	ok
+Processo di scrittura	Zettelkasten	Zettelkasten		Zettelkasten	ok
+Processo di scrittura	Schede	Index card		Index card	ok
+Processo di scrittura	Metodo Cornell	Cornell Notes		Cornell Notes	ok
+Processo di scrittura	Frase tematica	Topic sentence		Topic sentence	ok
+Processo di scrittura	Stendere:	Drafting			ok
+Processo di scrittura	Bozza	Draft document		Drafting (writing)	ok
+Processo di scrittura	Capoverso	Paragraph	Paragrafo	Paragraph	ok
+Processo di scrittura	Introduzione	Introduction		Introduction (writing)	ok
+Processo di scrittura	Conclusione	Conclusion		Conclusion (book)	ok
+Processo di scrittura	Tecnica del pomodoro	Pomodoro Technique	Tecnica del pomodoro	Pomodoro Technique	ok
+Processo di scrittura	Blocco dello scrittore	Writer's block	Blocco dello scrittore	Writer's block	ok
+Processo di scrittura	Scrivere insieme:	Writing together			ok
+Processo di scrittura	Scrittura collaborativa	Collaborative writing		Collaborative writing	ok
+Processo di scrittura	Circolo di scrittura	Writing circle		Writing circle	ok
+Processo di scrittura	Editor collaborativo	Collaborative real-time editor		Collaborative real-time editor	ok
+Processo di scrittura	Controllo di versione	Version control	Controllo versione	Version control	ok
+Processo di scrittura	Scrittore fantasma	Ghostwriter	Ghostwriter	Ghostwriter	ok
+Processo di scrittura	Con l'intelligenza artificiale:	With artificial intelligence			ok
+Processo di scrittura	Generazione di testo	Natural language generation		Natural language generation	ok
+Processo di scrittura	Prompt	Prompt engineering	Prompt engineering	Prompt engineering	ok
+Processo di scrittura	Riconoscere i testi generati	Artificial intelligence content detection		Artificial intelligence content detection	ok
+Processo di scrittura	Riformulazione automatica	Paraphrasing		Paraphrasing (computational linguistics)	ok
+Processo di scrittura	Completamento automatico	Autocomplete	Autocompletamento	Autocomplete	ok
+Tipi di testo	Grandi tipi:	Main types			ok
+Tipi di testo	Testo narrativo	Narrative text	Narrativa	Narration	ok
+Tipi di testo	Testo descrittivo	Descriptive text		Description	ok
+Tipi di testo	Testo espositivo	Expository text		Modes of discourse	ok
+Tipi di testo	Testo argomentativo	Argumentative text	Argomentazione	Argumentation theory	ok
+Tipi di testo	Testo persuasivo	Persuasive text		Persuasive writing	ok
+Tipi di testo	Riscrivere un testo:	Reworking a text			ok
+Tipi di testo	Riassunto	Summary		Abridgement	ok
+Tipi di testo	Parafrasi	Paraphrase	Parafrasi	Paraphrase	ok
+Tipi di testo	Commento	Commentary		Commentary (philology)	ok
+Tipi di testo	Trascrizione	Transcription	Trascrizione	Transcription (linguistics)	ok
+Tipi di testo	Traduzione	Translation	Traduzione	Translation	ok
+Tipi di testo	A scuola:	At school			ok
+Tipi di testo	Tema	Essay	Saggio	Essay	ok
+Tipi di testo	Saggio in cinque paragrafi	Five-paragraph essay		Five-paragraph essay	ok
+Tipi di testo	Relazione su un libro	Book report		Book report	ok
+Tipi di testo	Analisi del testo	Close reading	Close reading	Close reading	ok
+Tipi di testo	Tesina	Term paper		Term paper	ok
+Tipi di testo	Di tutti i giorni:	Everyday texts			ok
+Tipi di testo	Elenco	List		List	ok
+Tipi di testo	Lista della spesa	Shopping list		Shopping list	ok
+Tipi di testo	Ricetta	Recipe	Ricetta (cucina)	Recipe	ok
+Tipi di testo	Biglietto d'auguri	Greeting card	Biglietto di auguri	Greeting card	ok
+Tipi di testo	Cartello	Signage		Signage	ok
+Tipi di testo	Annuncio	Classified advertising	Piccoli annunci	Classified advertising	ok
+Tipi di testo	Di consultazione:	Reference texts			ok
+Tipi di testo	Voce di enciclopedia	Encyclopedia entry	Enciclopedia	Encyclopedia	ok
+Tipi di testo	Manuale	Textbook	Libro di testo	Textbook	ok
+Tipi di testo	Guida pratica	How-to guide		User guide	ok
+Tipi di testo	Almanacco	Almanac	Almanacco	Almanac	ok
+Tipi di testo	Glossario	Glossary	Glossario	Glossary	ok
+Tipi di testo	Indice analitico	Index	Indice analitico	Index (publishing)	ok
+Insegnare a scrivere	Primi passi:	First steps			ok
+Insegnare a scrivere	Alfabetizzazione emergente	Emergent literacy		Emergent literacies	ok
+Insegnare a scrivere	Ortografia inventata	Invented spelling		Whole language	ok
+Insegnare a scrivere	Bella scrittura	Penmanship		Penmanship	ok
+Insegnare a scrivere	Quaderno di calligrafia	Copybook		Copybook (education)	ok
+Insegnare a scrivere	Disgrafia	Dysgraphia	Disgrafia	Dysgraphia	ok
+Insegnare a scrivere	Esercizi:	Exercises			ok
+Insegnare a scrivere	Dettato	Dictation	Dettato	Dictation (exercise)	ok
+Insegnare a scrivere	Progimnasmi	Progymnasmata	Progymnasmata	Progymnasmata	ok
+Insegnare a scrivere	Diagramma della frase	Sentence diagram		Reed–Kellogg sentence diagram	ok
+Insegnare a scrivere	Combinare frasi	Sentence combining		Sentence (linguistics)	ok
+Insegnare a scrivere	Imitazione dei modelli	Dionysian imitatio		Dionysian imitatio	ok
+Insegnare a scrivere	Corsi e luoghi:	Courses and places			ok
+Insegnare a scrivere	Scrittura creativa	Creative writing	Scrittura creativa	Creative writing	ok
+Insegnare a scrivere	Laboratorio di scrittura	Writers workshop		Writers workshop (activity)	ok
+Insegnare a scrivere	Centro di scrittura	Writing center		Writing center	ok
+Insegnare a scrivere	Iowa Writers' Workshop	Iowa Writers' Workshop	Iowa Writers' Workshop	Iowa Writers' Workshop	ok
+Insegnare a scrivere	Residenza per scrittori	Artist-in-residence	Residenza artistica	Artist-in-residence	ok
+Insegnare a scrivere	Scrittura nelle discipline	Writing across the curriculum		Writing across the curriculum	ok
+Insegnare a scrivere	Valutare:	Assessing			ok
+Insegnare a scrivere	Valutazione della scrittura	Writing assessment		Writing assessment	ok
+Insegnare a scrivere	Griglia di valutazione	Rubric		Rubric (academic)	ok
+Insegnare a scrivere	Correzione automatica dei temi	Automated essay scoring		Automated essay scoring	ok
+Insegnare a scrivere	Revisione tra compagni	Peer feedback		Peer feedback	ok
+Insegnare a scrivere	Studi:	Research			ok
+Insegnare a scrivere	Studi sulla composizione	Composition studies		Composition studies	ok
+Insegnare a scrivere	Teoria del processo	Process theory of composition		Process theory of composition	ok
+Insegnare a scrivere	Retorica contrastiva	Contrastive rhetoric		Contrastive rhetoric	ok
+Insegnare a scrivere	Comunità di discorso	Discourse community		Discourse community	ok
+Insegnare a scrivere	Studi sui generi testuali	Genre studies		Genre studies	ok
+Scrittura autobiografica	Forme:	Forms			ok
+Scrittura autobiografica	Autobiografia	Autobiography	Autobiografia	Autobiography	ok
+Scrittura autobiografica	Memoir	Memoir	Memorie (genere letterario)	Memoir	ok
+Scrittura autobiografica	Diario	Diary	Diario	Diary	ok
+Scrittura autobiografica	Autofiction	Autofiction		Autofiction	ok
+Scrittura autobiografica	Racconto di viaggio	Travel literature	Letteratura di viaggio	Travel literature	ok
+Scrittura autobiografica	Racconto personale	Personal narrative		Personal narrative	ok
+Scrittura autobiografica	Diario di bordo	Logbook	Diario di bordo	Logbook (nautical)	ok
+Scrittura autobiografica	Scrivere per sé:	Writing for oneself			ok
+Scrittura autobiografica	Scrittura terapeutica	Writing therapy		Writing therapy	ok
+Scrittura autobiografica	Diario terapeutico	Journal therapy		Journal therapy	ok
+Scrittura autobiografica	Diario dei sogni	Dream diary		Dream diary	ok
+Scrittura autobiografica	Diario della gratitudine	Gratitude journal		Gratitude journal	ok
+Scrittura autobiografica	Bullet journal	Bullet journal		Bullet journal	ok
+Scrittura autobiografica	Materiali:	Materials			ok
+Scrittura autobiografica	Memoria autobiografica	Autobiographical memory		Autobiographical memory	ok
+Scrittura autobiografica	Storia orale	Oral history	Storia orale	Oral history	ok
+Scrittura autobiografica	Storia di famiglia	Family history	Genealogia	Genealogy	ok
+Scrittura autobiografica	Album fotografico	Photo album		Photo album	ok
+Scrittura autobiografica	Scrapbook	Scrapbooking	Scrapbooking	Scrapbooking	ok
+Scrittura autobiografica	Intervista	Interview		Interview	ok
+Scrittura autobiografica	Verità e pubblico:	Truth and readers			ok
+Scrittura autobiografica	False autobiografie	Fake memoir		Fake memoir	ok
+Scrittura autobiografica	Riservatezza	Privacy	Privacy	Privacy	ok
+Scrittura autobiografica	Letteratura di testimonianza	Testimonio		Testimonio	ok
+Scrittura autobiografica	Diario in rete	Online diary		Online diary	ok
+Scrittura umoristica	Forme:	Forms			ok
+Scrittura umoristica	Barzelletta	Joke	Barzelletta	Joke	ok
+Scrittura umoristica	Freddura	One-liner joke		One-line joke	ok
+Scrittura umoristica	Satira	Satire	Satira	Satire	ok
+Scrittura umoristica	Parodia	Parody	Parodia	Parody	ok
+Scrittura umoristica	Sketch	Sketch comedy		Sketch comedy	ok
+Scrittura umoristica	Monologo comico	Stand-up comedy	Stand-up comedy	Stand-up comedy	ok
+Scrittura umoristica	Epigramma	Epigram	Epigramma	Epigram	ok
+Scrittura umoristica	Poesia nonsense	Nonsense verse		Nonsense verse	ok
+Scrittura umoristica	Tecniche:	Techniques			ok
+Scrittura umoristica	Battuta finale	Punch line		Punch line	ok
+Scrittura umoristica	Tempo comico	Comic timing		Comic timing	ok
+Scrittura umoristica	Gioco di parole	Pun	Calembour	Pun	ok
+Scrittura umoristica	Regola del tre	Rule of three		Rule of three (writing)	ok
+Scrittura umoristica	Tormentone	Running gag		Running gag	ok
+Scrittura umoristica	Doppio senso	Double entendre	Doppio senso (linguistica)	Double entendre	ok
+Scrittura umoristica	Iperbole	Hyperbole	Iperbole (figura retorica)	Hyperbole	ok
+Scrittura umoristica	Spalla comica	Double act	Duo comico	Double act	ok
+Scrittura umoristica	Toni:	Tones			ok
+Scrittura umoristica	Umorismo nero	Black comedy	Umorismo nero	Dark humor	ok
+Scrittura umoristica	Umorismo surreale	Surreal humour	Umorismo surreale	Surreal humour	ok
+Scrittura umoristica	Autoironia	Self-deprecation		Self-deprecation	ok
+Scrittura umoristica	Deadpan	Deadpan	Deadpan	Deadpan	ok
+Scrittura umoristica	Sarcasmo	Sarcasm	Sarcasmo	Sarcasm	ok
+Scrittura umoristica	Umorismo ebraico	Jewish humor	Storiella ebraica	Jewish humor	ok
+Scrittura umoristica	Umorismo britannico	British humour	Umorismo britannico	British humour	ok
+Scrittura umoristica	Teorie:	Theories			ok
+Scrittura umoristica	Teorie dell'umorismo	Theories of humor		Theories of humor	ok
+Scrittura umoristica	Umorismo	Humour	Umorismo	Humour	ok
+Scrittura umoristica	Il riso di Bergson	Laughter	Il riso	Laughter (book)	ok
+Scrittura umoristica	Studi sull'umorismo	Humor research		Humor research	ok
+Scrittura di canzoni	Parti:	Parts			ok
+Scrittura di canzoni	Strofa e ritornello	Verse–chorus form		Verse–chorus form	ok
+Scrittura di canzoni	Ritornello	Refrain	Ritornello	Refrain	ok
+Scrittura di canzoni	Bridge	Bridge	Bridge (musica)	Bridge (music)	ok
+Scrittura di canzoni	Hook	Hook	Hook (musica)	Hook (music)	ok
+Scrittura di canzoni	Forma in 32 battute	Thirty-two-bar form		Thirty-two bar form	ok
+Scrittura di canzoni	Strofe con la stessa musica	Strophic form	Forma strofica	Strophic form	ok
+Scrittura di canzoni	Parole:	Words			ok
+Scrittura di canzoni	Testo	Lyrics	Lirica musicale	Lyrics	ok
+Scrittura di canzoni	Schema delle rime	Rhyme scheme	Schema rimico	Rhyme scheme	ok
+Scrittura di canzoni	Rima interna	Internal rhyme	Rima interna	Internal rhyme	ok
+Scrittura di canzoni	Prosodia musicale	Prosody		Prosody (music)	ok
+Scrittura di canzoni	Flusso nel rap	Rapping	Rapping	Rapping	ok
+Scrittura di canzoni	Tipi:	Types			ok
+Scrittura di canzoni	Canzone d'amore	Love song	Canzone d'amore	Love song	ok
+Scrittura di canzoni	Canzone di protesta	Protest song	Canzone di protesta	Protest song	ok
+Scrittura di canzoni	Jingle	Jingle	Jingle	Jingle	ok
+Scrittura di canzoni	Ninna nanna	Lullaby	Ninna nanna	Lullaby	ok
+Scrittura di canzoni	Inno	Hymn	Inno	Hymn	ok
+Scrittura di canzoni	Ballata	Ballad	Ballata (musica tradizionale)	Ballad	ok
+Scrittura di canzoni	Canzone di Natale	Christmas music	Musica natalizia	Christmas music	ok
+Scrittura di canzoni	Mestiere:	Craft			ok
+Scrittura di canzoni	Autore di canzoni	Songwriter		Songwriter	ok
+Scrittura di canzoni	Paroliere	Lyricist	Paroliere	Lyricist	ok
+Scrittura di canzoni	Librettista	Libretto	Libretto (musica)	Libretto	ok
+Scrittura di canzoni	Contrafactum	Contrafactum	Contrafactum	Contrafactum	ok
+Scrittura di canzoni	Provino	Demo		Demo (music)	ok
+Scrittura di canzoni	Editoria musicale	Music publisher	Edizioni musicali	Music publisher	ok
+Corrispondenza	Tipi di lettera:	Kinds of letter			ok
+Corrispondenza	Lettera commerciale	Business letter		Business letter	ok
+Corrispondenza	Lettera d'amore	Love letter	Lettera d'amore	Love letter	ok
+Corrispondenza	Lettera aperta	Open letter	Lettera aperta	Open letter	ok
+Corrispondenza	Lettera di raccomandazione	Letter of recommendation		Letter of recommendation	ok
+Corrispondenza	Lettera di condoglianze	Condolences		Condolences	ok
+Corrispondenza	Lettera al direttore	Letter to the editor		Letter to the editor	ok
+Corrispondenza	Catena di sant'Antonio	Chain letter	Catena di sant'Antonio	Chain letter	ok
+Corrispondenza	Parti:	Parts			ok
+Corrispondenza	Saluto iniziale	Salutation		Salutation	ok
+Corrispondenza	Formula di chiusura	Valediction		Valediction	ok
+Corrispondenza	Post scriptum	Postscript	Post scriptum	Postscript	ok
+Corrispondenza	Carta intestata	Letterhead		Letterhead	ok
+Corrispondenza	Firma	Signature	Firma	Signature	ok
+Corrispondenza	Data	Calendar date	Data	Calendar date	ok
+Corrispondenza	Carta e posta:	Paper and post			ok
+Corrispondenza	Busta	Envelope	Busta	Envelope	ok
+Corrispondenza	Cartolina	Postcard	Cartolina postale	Postcard	ok
+Corrispondenza	Carta da lettere	Stationery	Cancelleria (merceologia)	Stationery	ok
+Corrispondenza	Biglietto da visita	Visiting card	Biglietto da visita	Visiting card	ok
+Corrispondenza	Telegramma	Telegraphy		Telegraphy	ok
+Corrispondenza	Aerogramma	Aerogram	Aerogramma	Aerogram	ok
+Corrispondenza	Ceralacca	Sealing wax	Ceralacca	Sealing wax	ok
+Corrispondenza	Amico di penna	Pen pal	Amico di penna	Pen pal	ok
+Corrispondenza	Storia:	History			ok
+Corrispondenza	Ars dictaminis	Ars dictaminis	Ars dictandi	Ars dictaminis	ok
+Corrispondenza	Epistolografia	Epistolography		Epistolography	ok
+Corrispondenza	Lettere di Amarna	Amarna letters	Lettere di Amarna	Amarna letters	ok
+Corrispondenza	Lettere di Vindolanda	Vindolanda tablets	Tavolette di Vindolanda	Vindolanda tablets	ok
+Corrispondenza	Repubblica delle lettere	Republic of Letters	Repubblica delle lettere	Republic of Letters	ok
+Corrispondenza	Romanzo epistolare	Epistolary novel	Romanzo epistolare	Epistolary novel	ok
+Corrispondenza	In digitale:	Digital			ok
+Corrispondenza	Posta elettronica	Email	Posta elettronica	Email	ok
+Corrispondenza	Netiquette	Etiquette in technology	Netiquette	Etiquette in technology	ok
+Corrispondenza	Blocco firma	Signature block		Signature block	ok
+Corrispondenza	Copia per conoscenza	Carbon copy		Carbon copy	ok
+Corrispondenza	Messaggi di testo	Text messaging		Text messaging	ok
+Corrispondenza	Messaggistica istantanea	Instant messaging	Messaggistica istantanea	Instant messaging	ok
+Corrispondenza	Emoji	Emoji	Emoji	Emoji	ok
+Scrittura d'ufficio	Documenti interni:	Internal documents			ok
+Scrittura d'ufficio	Relazione	Report	Relazione (testo)	Report	ok
+Scrittura d'ufficio	Promemoria	Memorandum	Memorandum	Memorandum	ok
+Scrittura d'ufficio	Verbale	Minutes	Verbale (testo)	Minutes	ok
+Scrittura d'ufficio	Ordine del giorno	Agenda		Agenda (meeting)	ok
+Scrittura d'ufficio	Sintesi per la direzione	Executive summary		Executive summary	ok
+Scrittura d'ufficio	Mansionario	Job description	Descrizione di posizione	Job description	ok
+Scrittura d'ufficio	Documenti per clienti e partner:	Documents for clients and partners			ok
+Scrittura d'ufficio	Offerta commerciale	Proposal		Proposal (business)	ok
+Scrittura d'ufficio	Piano aziendale	Business plan	Business plan	Business plan	ok
+Scrittura d'ufficio	Richiesta di offerta	Request for proposal		Request for proposal	ok
+Scrittura d'ufficio	Capitolato dei lavori	Statement of work		Statement of work	ok
+Scrittura d'ufficio	White paper	White paper	Libro bianco	White paper	ok
+Scrittura d'ufficio	Studio di caso	Case study	Caso di studio	Case study	ok
+Scrittura d'ufficio	Comunicato stampa	Press release	Comunicato stampa	Press release	ok
+Scrittura d'ufficio	Cercare lavoro:	Job seeking			ok
+Scrittura d'ufficio	Curriculum vitae	Curriculum vitae	Curriculum vitae	Curriculum vitae	ok
+Scrittura d'ufficio	Lettera di presentazione	Cover letter	Lettera di candidatura	Cover letter	ok
+Scrittura d'ufficio	Europass	Europass	Europass	Europass	ok
+Scrittura d'ufficio	Portfolio	Career portfolio	Portfolio	Career portfolio	ok
+Scrittura d'ufficio	Pubblica amministrazione:	Public administration			ok
+Scrittura d'ufficio	Modulo	Form		Form (document)	ok
+Scrittura d'ufficio	Avviso pubblico	Public notice		Public notice	ok
+Scrittura d'ufficio	Petizione	Petition	Petizione	Petition	ok
+Scrittura d'ufficio	Principi e strumenti:	Principles and tools			ok
+Scrittura d'ufficio	Conclusione all'inizio	BLUF		BLUF (communication)	ok
+Scrittura d'ufficio	Linguaggio semplice	Plain		Plain language	ok
+Scrittura d'ufficio	Modello di documento	Template		Template (file format)	ok
+Scrittura d'ufficio	Testo standard	Boilerplate text		Boilerplate text	ok
+Scrittura d'ufficio	Stampa unione	Mail merge	Stampa unione	Mail merge	ok
+Scrittura giuridica	Atti privati:	Private acts			ok
+Scrittura giuridica	Contratto	Contract	Contratto	Contract	ok
+Scrittura giuridica	Testamento	Will and testament	Testamento	Will and testament	ok
+Scrittura giuridica	Procura	Power of attorney	Mandato	Power of attorney	ok
+Scrittura giuridica	Condizioni d'uso	Terms of service	Termini di servizio	Terms of service	ok
+Scrittura giuridica	Informativa sulla privacy	Privacy policy	Privacy policy	Privacy policy	ok
+Scrittura giuridica	Accordo di riservatezza	Non-disclosure agreement	Accordo di non divulgazione	Non-disclosure agreement	ok
+Scrittura giuridica	Atti del processo:	Court documents			ok
+Scrittura giuridica	Atto di citazione	Complaint	Querela	Complaint	ok
+Scrittura giuridica	Memoria difensiva	Brief		Brief (law)	ok
+Scrittura giuridica	Sentenza	Judgment	Giudizio (diritto)	Judgment (law)	ok
+Scrittura giuridica	Dichiarazione giurata	Affidavit	Affidavit	Affidavit	ok
+Scrittura giuridica	Parere legale	Legal opinion		Legal opinion	ok
+Scrittura giuridica	Ricorso	Appeal	Appello (diritto)	Appeal	ok
+Scrittura giuridica	Scrivere le leggi:	Drafting laws			ok
+Scrittura giuridica	Legge	Statute	Legge (diritto)	Statute	ok
+Scrittura giuridica	Disegno di legge	Bill	Disegno di legge	Bill (law)	ok
+Scrittura giuridica	Preambolo	Preamble		Preamble	ok
+Scrittura giuridica	Emendamento	Amendment	Emendamento	Amendment	ok
+Scrittura giuridica	Testo unico	Consolidation bill		Consolidation (law)	ok
+Scrittura giuridica	Codificazione	Codification	Codificazione	Codification (law)	ok
+Scrittura giuridica	Regolamento	Regulation		Regulation	ok
+Scrittura giuridica	Linguaggio:	Language			ok
+Scrittura giuridica	Inglese giuridico	Legal English		Legal English	ok
+Scrittura giuridica	Latino giuridico	List of Latin legal terms	Terminologia latina del diritto	List of Latin legal terms	ok
+Scrittura giuridica	Termini tecnici	Jargon	Gergo	Jargon	ok
+Scrittura giuridica	Definizioni	Definition	Definizione	Definition	ok
+Scrittura giuridica	Interpretazione della legge	Statutory interpretation		Statutory interpretation	ok
+Scrittura giuridica	Citazioni:	Citations			ok
+Scrittura giuridica	Citazione giuridica	Legal citation		Legal citation	ok
+Scrittura giuridica	Bluebook	Bluebook		Bluebook	ok
+Scrittura giuridica	Citazione della giurisprudenza	Case citation		Case citation	ok
+Scrittura giuridica	Identificatore ECLI	European Case Law Identifier		European Case Law Identifier	ok
+Scrittura giuridica	Identificatore ELI	European Legislation Identifier		European Legislation Identifier	ok
+Bandi e progetti	Proposta:	Proposal			ok
+Bandi e progetti	Quadro logico	Logical framework approach	Quadro logico	Logical Framework Approach	ok
+Bandi e progetti	Teoria del cambiamento	Theory of change		Theory of change	ok
+Bandi e progetti	Obiettivi SMART	SMART criteria		SMART criteria	ok
+Bandi e progetti	Diagramma di Gantt	Gantt chart	Diagramma di Gantt	Gantt chart	ok
+Bandi e progetti	Scomposizione del lavoro	Work breakdown structure	Work breakdown structure	Work breakdown structure	ok
+Bandi e progetti	Budget	Budget	Budget	Budget	ok
+Bandi e progetti	Chi finanzia:	Funders			ok
+Bandi e progetti	Sovvenzione	Grant		Grant (money)	ok
+Bandi e progetti	Fondazione	Foundation	Fondazione (ente)	Foundation (nonprofit)	ok
+Bandi e progetti	Horizon Europe	Horizon Europe	Horizon Europe	Horizon Europe	ok
+Bandi e progetti	Consiglio europeo della ricerca	European Research Council	Consiglio europeo della ricerca	European Research Council	ok
+Bandi e progetti	Raccolta fondi	Fundraising	Raccolta di fondi	Fundraising	ok
+Bandi e progetti	Crowdfunding	Crowdfunding	Crowdfunding	Crowdfunding	ok
+Bandi e progetti	Dal bando al progetto:	From call to project			ok
+Bandi e progetti	Bando	Call for bids	Evidenza pubblica	Invitation to tender	ok
+Bandi e progetti	Lettera di intenti	Letter of intent	Lettera di intenti	Letter of intent	ok
+Bandi e progetti	Revisione tra pari	Peer review	Revisione paritaria	Peer review	ok
+Bandi e progetti	Responsabile scientifico	Principal investigator		Principal investigator	ok
+Bandi e progetti	Valutazione d'impatto	Impact assessment		Impact assessment	ok
+Scrittura medica	Ricerca clinica:	Clinical research			ok
+Scrittura medica	Protocollo clinico	Protocol		Scientific protocol	ok
+Scrittura medica	Consenso informato	Informed consent	Consenso informato	Informed consent	ok
+Scrittura medica	Dossier dello sperimentatore	Investigator's brochure		Investigator's brochure	ok
+Scrittura medica	Rapporto dello studio clinico	Clinical study report		Clinical study report	ok
+Scrittura medica	Caso clinico	Case report	Case Report	Case report	ok
+Scrittura medica	Revisione sistematica	Systematic review	Revisione sistematica	Systematic review	ok
+Scrittura medica	Linee guida editoriali:	Reporting guidelines			ok
+Scrittura medica	CONSORT	Consolidated Standards of Reporting Trials		Consolidated Standards of Reporting Trials	ok
+Scrittura medica	PRISMA	Preferred Reporting Items for Systematic Reviews and Meta-Analyses		Preferred Reporting Items for Systematic Reviews and Meta-Analyses	ok
+Scrittura medica	STROBE	Strengthening the reporting of observational studies in epidemiology		Strengthening the reporting of observational studies in epidemiology	ok
+Scrittura medica	Raccomandazioni ICMJE	ICMJE recommendations	Raccomandazioni dell'ICMJE	ICMJE recommendations	ok
+Scrittura medica	Rete EQUATOR	EQUATOR Network		EQUATOR Network	ok
+Scrittura medica	In corsia:	On the ward			ok
+Scrittura medica	Cartella clinica	Medical record	Cartella clinica	Medical record	ok
+Scrittura medica	Anamnesi	Medical history	Anamnesi (medicina)	Medical history	ok
+Scrittura medica	Nota SOAP	SOAP note		SOAP note	ok
+Scrittura medica	Prescrizione	Medical prescription	Ricetta (medicina)	Medical prescription	ok
+Scrittura medica	Piano assistenziale	Nursing care plan		Nursing care plan	ok
+Scrittura medica	Trascrizione medica	Medical transcription		Medical transcription	ok
+Scrittura medica	Per i pazienti:	For patients			ok
+Scrittura medica	Foglietto illustrativo	Medication package insert	Foglietto illustrativo	Medication package insert	ok
+Scrittura medica	Educazione del paziente	Patient education	Educazione terapeutica del paziente	Patient education	ok
+Scrittura medica	Alfabetizzazione sanitaria	Health literacy		Health literacy	ok
+Scrittura medica	Linguaggio semplice	Plain		Plain language	ok

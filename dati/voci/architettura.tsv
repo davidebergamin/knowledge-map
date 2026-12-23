@@ -5,24 +5,38 @@
 	Volta e cupola	Vault and dome	Volta (architettura)	Vault (architecture)	ok
 	Colonne	Columns	Colonna	Column	ok
 	Facciata	Façade	Facciata	Façade	ok
+	Tetti e scale	Roofs and stairs			ok
 	Spazio	Space		Space (architecture)	ok
 	Tipi:	Types			ok
 	Case	Houses	Casa	House	ok
+	Architettura vernacolare	Vernacular architecture	Architettura spontanea	Vernacular architecture	ok
 	Templi e chiese	Temples and churches	Edificio di culto	Place of worship	ok
+	Moschee	Mosques	Moschea	Mosque	ok
 	Castelli	Castles	Castello	Castle	ok
 	Palazzi	Palaces	Palazzo	Palace	ok
 	Grattacieli	Skyscrapers	Grattacielo	Skyscraper	ok
 	Torri e fari	Towers and lighthouses	Torre	Tower	ok
-	Moschee	Mosques	Moschea	Mosque	ok
-	Storia:	History			ok
+	Edifici pubblici:	Public buildings			ok
+	Musei d'arte	Art museums	Museo d'arte	Art museum	ok
+	Musei di storia e scienza	History and science museums			ok
+	Teatri e stadi	Theatres and stadiums			ok
+	Monumenti	Monuments	Monumento	Monument	ok
+	Scuole e ospedali	Schools and hospitals			ok
+	Stazioni e fabbriche	Stations and factories			ok
+	Antichità:	Antiquity			ok
+	Architettura mesopotamica	Mesopotamian architecture	Architettura mesopotamica	Architecture of Mesopotamia	ok
 	Architettura egizia	Ancient Egyptian architecture	Architettura egizia	Ancient Egyptian architecture	ok
 	Architettura greca	Ancient Greek architecture	Architettura greca	Ancient Greek architecture	ok
 	Architettura romana	Ancient Roman architecture	Architettura romana	Ancient Roman architecture	ok
+	Dal Medioevo all'Ottocento:	Middle Ages to the 19th century			ok
+	Architettura bizantina	Byzantine architecture	Architettura bizantina	Byzantine architecture	ok
 	Architettura romanica	Romanesque architecture	Architettura romanica	Romanesque architecture	ok
 	Architettura gotica	Gothic architecture	Architettura gotica	Gothic architecture	ok
 	Architettura rinascimentale	Renaissance architecture	Architettura rinascimentale	Renaissance architecture	ok
 	Architettura barocca	Baroque architecture	Architettura barocca	Baroque architecture	ok
 	Architettura neoclassica	Neoclassical architecture	Architettura neoclassica	Neoclassical architecture	ok
+	Architettura dell'Ottocento	19th-century architecture			ok
+	Architettura coloniale	Colonial architecture	Architettura coloniale	Colonial architecture	ok
 	Novecento:	20th century			ok
 	Bauhaus	Bauhaus	Bauhaus	Bauhaus	ok
 	Architettura moderna	Modern architecture	Movimento Moderno	Modern architecture	ok
@@ -41,11 +55,14 @@
 	Architettura bioclimatica	Bioclimatic architecture	Architettura bioclimatica	Passive solar building design	ok
 	Nel mondo:	Around the world			ok
 	Architettura islamica	Islamic architecture	Architettura islamica	Islamic architecture	ok
-	Architettura cinese	Chinese architecture	Architettura cinese	Chinese architecture	ok
-	Architettura giapponese	Japanese architecture	Architettura giapponese	Japanese architecture	ok
-	Architettura vernacolare	Vernacular architecture	Architettura spontanea	Vernacular architecture	ok
 	Architettura indiana	Architecture of India	Architettura indiana	Architecture of India	ok
+	Architettura cinese	Chinese architecture	Architettura cinese	Chinese architecture	ok
+	Architettura coreana	Korean architecture	Architettura coreana	Korean architecture	ok
+	Architettura giapponese	Japanese architecture	Architettura giapponese	Japanese architecture	ok
+	Architettura del Sud-est asiatico	Southeast Asian architecture			ok
+	Architettura africana	African architecture	Architettura africana	Architecture of Africa	ok
 	Architettura precolombiana	Pre-Columbian architecture	Architettura mesoamericana	Mesoamerican architecture	ok
+	Architetture nazionali	National architectures			ok
 Pianta e sezione	Disegni:	Drawings			ok
 Pianta e sezione	Pianta	Floor plan	Pianta (architettura)	Floor plan	ok
 Pianta e sezione	Sezione	Section	Sezione (geometria descrittiva)	Cross section (geometry)	ok
@@ -79,6 +96,12 @@ Pianta e sezione	Sezione aurea	Golden ratio	Sezione aurea	Golden ratio	ok
 Pianta e sezione	Modulor	Modulor	Modulor	Modulor	ok
 Pianta e sezione	Tatami	Tatami	Tatami	Tatami	ok
 Pianta e sezione	Simmetria	Symmetry	Simmetria	Symmetry	ok
+Pianta e sezione	Progetto e professione:	Design and profession			ok
+Pianta e sezione	Architetto	Architect	Architetto	Architect	ok
+Pianta e sezione	Concorso di architettura	Architectural design competition	Concorso di architettura	Architectural design competition	ok
+Pianta e sezione	Schizzo	Sketch	Schizzo (architettura)	Sketch (drawing)	ok
+Pianta e sezione	Storia dell'architettura	History of architecture	Storia dell'architettura	History of architecture	ok
+Pianta e sezione	Critica architettonica	Architecture criticism		Architecture criticism	ok
 Arco	Parti:	Parts			ok
 Arco	Concio	Voussoir	Cuneo (architettura)	Voussoir	ok
 Arco	Chiave di volta	Keystone	Chiave di volta	Keystone (architecture)	ok
@@ -229,6 +252,55 @@ Facciata	Palazzo dei Venti	Hawa Mahal	Hawa Mahal	Hawa Mahal	ok
 Facciata	Casa Batlló	Casa Batlló	Casa Batlló	Casa Batlló	ok
 Facciata	Palazzo Rucellai	Palazzo Rucellai	Palazzo Rucellai	Palazzo Rucellai	ok
 Facciata	Institut du Monde Arabe	Arab World Institute	Istituto del mondo arabo	Institut du monde arabe	ok
+Facciata	Ornamenti:	Ornaments			ok
+Facciata	Ornato	Ornament	Ornato	Ornament (art)	ok
+Facciata	Modanatura	Molding	Modanatura	Molding (decorative)	ok
+Facciata	Bassorilievo	Relief	Rilievo (scultura)	Relief	ok
+Facciata	Nicchia	Niche	Nicchia	Niche (architecture)	ok
+Facciata	Medaglione	Medallion	Medaglione (architettura)	Medallion (architecture)	ok
+Facciata	Motivi ornamentali:	Ornamental motifs			ok
+Facciata	Foglia d'acanto	Acanthus	Acanto (ornamento)	Acanthus (ornament)	ok
+Facciata	Meandro	Meander	Greca (architettura)	Meander (art)	ok
+Facciata	Palmetta	Palmette	Palmetta (decorazione)	Palmette	ok
+Facciata	Festone	Festoon	Festone (arte)	Festoon	ok
+Facciata	Voluta	Volute	Voluta	Volute	ok
+Facciata	Ovolo	Egg-and-dart	Kyma ionico	Egg-and-dart	ok
+Facciata	Rosetta	Rosette	Rosetta (decorazione)	Rosette (design)	ok
+Tetti e scale	Forme del tetto:	Roof shapes			ok
+Tetti e scale	Tetto a due falde	Gable roof		Gable roof	ok
+Tetti e scale	Tetto a padiglione	Hip roof		Hip roof	ok
+Tetti e scale	Mansarda	Mansard roof		Mansard roof	ok
+Tetti e scale	Tetto piano	Flat roof		Flat roof	ok
+Tetti e scale	Tetto a shed	Saw-tooth roof		Saw-tooth roof	ok
+Tetti e scale	Parti del tetto:	Roof parts			ok
+Tetti e scale	Capriata	Timber roof truss	Capriata	Timber roof truss	ok
+Tetti e scale	Abbaino	Dormer	Abbaino	Dormer	ok
+Tetti e scale	Lucernario	Skylight	Lucernario	Skylight	ok
+Tetti e scale	Camino	Chimney	Ciminiera	Chimney	ok
+Tetti e scale	Grondaia	Rain gutter	Grondaia	Rain gutter	ok
+Tetti e scale	Manti di copertura:	Roof coverings			ok
+Tetti e scale	Tegola	Roof tiles	Tegola	Roof tiles	ok
+Tetti e scale	Ardesia	Slate	Ardesia	Slate	ok
+Tetti e scale	Scandola	Wood shingle		Wood shingle	ok
+Tetti e scale	Paglia	Thatching	Tetto di paglia	Thatching	ok
+Tetti e scale	Terrazze e affacci:	Terraces and lookouts			ok
+Tetti e scale	Terrazza	Terrace	Terrazza	Terrace (building)	ok
+Tetti e scale	Loggia	Loggia	Loggia	Loggia	ok
+Tetti e scale	Balaustra	Baluster	Colonnina	Baluster	ok
+Tetti e scale	Parapetto	Parapet	Parapetto	Parapet	ok
+Tetti e scale	Belvedere	Belvedere	Belvedere (architettura)	Belvedere (structure)	ok
+Tetti e scale	Giardino pensile	Roof garden	Verde pensile	Roof garden	ok
+Tetti e scale	Scale:	Stairs			ok
+Tetti e scale	Scala	Stairs	Scala (architettura)	Stairs	ok
+Tetti e scale	Corrimano	Handrail		Handrail	ok
+Tetti e scale	Scala antincendio	Fire escape	Scala antincendio	Fire escape	ok
+Tetti e scale	Montascale	Stairlift	Montascale	Stair lift	ok
+Tetti e scale	Scale celebri:	Famous stairs			ok
+Tetti e scale	Scala del Bramante	Bramante Staircase		Bramante Staircase	ok
+Tetti e scale	Scalinata di Trinità dei Monti	Spanish Steps	Scalinata di Trinità dei Monti	Spanish Steps	ok
+Tetti e scale	Scalinata di Potëmkin	Potemkin Stairs	Scalinata Potëmkin	Potemkin Stairs	ok
+Tetti e scale	Scalinata Selarón	Escadaria Selarón	Scalinata Selarón	Escadaria Selarón	ok
+Tetti e scale	Vessel	Vessel	Vessel (struttura)	Vessel (structure)	ok
 Spazio	Ambienti:	Rooms and areas			ok
 Spazio	Stanza	Room	Stanza (architettura)	Room	ok
 Spazio	Corridoio	Hallway	Corridoio	Hallway	ok
@@ -264,6 +336,7 @@ Spazio	Rampa	Ramp	Piano inclinato	Inclined plane	ok
 Spazio	Ascensore	Elevator	Ascensore	Elevator	ok
 Spazio	Scala mobile	Escalator	Scala mobile	Escalator	ok
 Spazio	Wayfinding	Wayfinding		Wayfinding	ok
+Spazio	Progettazione universale	Universal design	Universal design	Universal design	ok
 Case	Tipi di casa:	House types			ok
 Case	Villa	Villa	Villa	Villa	ok
 Case	Casa a schiera	Terraced house	Casa a schiera	Terraced house	ok
@@ -309,6 +382,61 @@ Case	Karl-Marx-Hof	Karl-Marx-Hof	Karl-Marx-Hof	Karl-Marx-Hof	ok
 Case	Casa Farnsworth	Farnsworth House	Casa Farnsworth	Farnsworth House	ok
 Case	Casa Malaparte	Casa Malaparte	Villa Malaparte	Casa Malaparte	ok
 Case	Habitat 67	Habitat 67	Habitat 67	Habitat 67	ok
+Case	Case piccole e mobili:	Small and mobile homes			ok
+Case	Microcasa	Tiny house		Tiny-house movement	ok
+Case	Casa mobile	Mobile home	Casa mobile	Mobile home	ok
+Case	Casa prefabbricata	Prefabricated home		Prefabricated home	ok
+Case	Casa container	Shipping container architecture		Shipping container architecture	ok
+Case	Casa sull'albero	Tree house	Casa sull'albero	Tree house	ok
+Architettura vernacolare	Ripari mobili:	Portable shelters			ok
+Architettura vernacolare	Tenda	Tent	Tenda (abitazione)	Tent	ok
+Architettura vernacolare	Iurta	Yurt	Iurta	Yurt	ok
+Architettura vernacolare	Tipi	Tipi	Tipì	Tipi	ok
+Architettura vernacolare	Tenda beduina	Bedouin tent	Tenda (abitazione)	Tent	ok
+Architettura vernacolare	Lavvu	Lavvu	Lavvu	Lavvu	ok
+Architettura vernacolare	Casa galleggiante	Houseboat	Casa galleggiante	Houseboat	ok
+Architettura vernacolare	Case di terra e pietra:	Earth and stone houses			ok
+Architettura vernacolare	Trullo	Trullo	Trullo	Trullo	ok
+Architettura vernacolare	Igloo	Igloo	Iglù	Igloo	ok
+Architettura vernacolare	Pueblo	Pueblo		Pueblo architecture	ok
+Architettura vernacolare	Casa di Tamberma	Tammari house	Koutammakou	Koutammakou	ok
+Architettura vernacolare	Casa ad alveare	Beehive house	Casa ad alveare	Beehive house	ok
+Architettura vernacolare	Architettura nuragica	Nuraghe	Nuraghe	Nuraghe	ok
+Architettura vernacolare	Dammuso	Dammuso	Dammuso	Dammuso	ok
+Architettura vernacolare	Case di legno e paglia:	Timber and thatched houses			ok
+Architettura vernacolare	Palafitta	Stilt house	Palafitta	Stilt house	ok
+Architettura vernacolare	Capanna	Hut	Capanna	Hut	ok
+Architettura vernacolare	Casa a graticcio	Half-timbered house	Costruzione a graticcio	Timber framing	ok
+Architettura vernacolare	Casa di tronchi	Log house	Blockhaus	Log house	ok
+Architettura vernacolare	Rumah gadang	Rumah gadang		Rumah Gadang	ok
+Architettura vernacolare	Tongkonan	Tongkonan		Tongkonan	ok
+Architettura vernacolare	Rondavel	Rondavel		Rondavel	ok
+Architettura vernacolare	Maloca	Maloca		Maloca	ok
+Architettura vernacolare	Materiali:	Materials			ok
+Architettura vernacolare	Adobe	Adobe	Adobe (mattone)	Adobe	ok
+Architettura vernacolare	Pisé	Rammed earth	Pisé	Rammed earth	ok
+Architettura vernacolare	Muro a secco	Dry stone	Muro a secco	Dry stone	ok
+Architettura vernacolare	Tetto di paglia	Thatching	Tetto di paglia	Thatching	ok
+Architettura vernacolare	Torba	Turf		Icelandic turf house	ok
+Architettura vernacolare	Canniccio	Wattle and daub	Torchis	Wattle and daub	ok
+Architettura vernacolare	Abitare scavato:	Dug-out dwellings			ok
+Architettura vernacolare	Casa scavata nella roccia	Cave house		Underground living	ok
+Architettura vernacolare	Sassi di Matera	Sassi di Matera	Sassi di Matera	Sassi di Matera	ok
+Architettura vernacolare	Casa sotterranea di Matmata	Matmata	Matmata	Matmata, Tunisia	ok
+Architettura vernacolare	Cappadocia	Cappadocia	Cappadocia	Cappadocia	ok
+Architettura vernacolare	Yaodong	Yaodong	Yaodong	Yaodong	ok
+Architettura vernacolare	Architettura rupestre	Rock-cut architecture		Rock-cut architecture	ok
+Architettura vernacolare	Studio:	Study			ok
+Architettura vernacolare	Architettura senza architetti	Architecture Without Architects		Architecture Without Architects	ok
+Architettura vernacolare	Antropologia dell'abitare	Anthropology of dwelling	Abitazione	Dwelling	ok
+Architettura vernacolare	Regionalismo critico	Critical regionalism	Regionalismo critico	Critical regionalism	ok
+Architettura vernacolare	Autocostruzione	Self-build	Autocostruzione (architettura)	Self-build	ok
+Architettura vernacolare	Oceania:	Oceania			ok
+Architettura vernacolare	Marae	Marae	Marae	Marae	ok
+Architettura vernacolare	Wharenui	Wharenui		Wharenui	ok
+Architettura vernacolare	Architettura samoana	Architecture of Samoa		Architecture of Samoa	ok
+Architettura vernacolare	Haus Tambaran	Haus Tambaran		Haus Tambaran	ok
+Architettura vernacolare	Nan Madol	Nan Madol	Nan Madol	Nan Madol	ok
 Templi e chiese	Templi antichi:	Ancient temples			ok
 Templi e chiese	Tempio egizio	Egyptian temple	Tempio egizio	Egyptian temple	ok
 Templi e chiese	Tempio greco	Ancient Greek temple	Tempio greco	Ancient Greek temple	ok
@@ -330,6 +458,8 @@ Templi e chiese	Coro	Choir	Coro (architettura)	Choir (architecture)	ok
 Templi e chiese	Cripta	Crypt	Cripta	Crypt	ok
 Templi e chiese	Campanile	Bell tower	Campanile	Bell tower	ok
 Templi e chiese	Iconostasi	Iconostasis	Iconostasi	Iconostasis	ok
+Templi e chiese	Cella campanaria	Belfry	Torre civica	Belfry	ok
+Templi e chiese	Campanile a guglia	Steeple		Steeple	ok
 Templi e chiese	Edifici di altre religioni:	Buildings of other religions			ok
 Templi e chiese	Sinagoga	Synagogue	Sinagoga	Synagogue	ok
 Templi e chiese	Tempio induista	Hindu temple	Mandir	Hindu temple	ok
@@ -352,155 +482,12 @@ Templi e chiese	Monte del Tempio	Temple Mount	Monte del Tempio	Temple Mount	ok
 Templi e chiese	Shwedagon	Shwedagon Pagoda	Pagoda Shwedagon	Shwedagon Pagoda	ok
 Templi e chiese	Tempio del Cielo	Temple of Heaven	Tempio del Cielo	Temple of Heaven	ok
 Templi e chiese	Santuario di Ise	Ise Shrine	Santuario di Ise	Ise Shrine	ok
-Castelli	Parti:	Parts			ok
-Castelli	Mastio	Keep	Dongione	Keep	ok
-Castelli	Fossato	Moat	Fossato	Moat	ok
-Castelli	Ponte levatoio	Drawbridge	Ponte levatoio	Drawbridge	ok
-Castelli	Merlatura	Battlement		Battlement	ok
-Castelli	Feritoia	Arrowslit	Feritoia	Embrasure	ok
-Castelli	Saracinesca	Portcullis	Saracinesca	Portcullis	ok
-Castelli	Barbacane	Barbican	Barbacane	Barbican	ok
-Castelli	Caditoia	Machicolation	Piombatoia	Machicolation	ok
-Castelli	Tipi:	Types			ok
-Castelli	Motta castrale	Motte-and-bailey castle	Motta castrale	Motte-and-bailey castle	ok
-Castelli	Castello concentrico	Concentric castle	Castello concentrico	Concentric castle	ok
-Castelli	Rocca	Hilltop castle		Hilltop castle	ok
-Castelli	Castello d'acqua	Water castle		Water castle	ok
-Castelli	Castello giapponese	Japanese castle	Castello giapponese	Japanese castle	ok
-Castelli	Kremlin	Kremlin	Cremlino (fortezza)	Kremlin (fortification)	ok
-Castelli	Fortificazioni:	Fortifications			ok
-Castelli	Mura cittadine	City walls	Mura (fortificazione)	Defensive wall	ok
-Castelli	Fortezza alla moderna	Bastion fort	Fortificazione alla moderna	Bastion fort	ok
-Castelli	Bastione	Bastion	Baluardo	Bastion	ok
-Castelli	Cittadella	Citadel	Cittadella (fortezza)	Citadel	ok
-Castelli	Torre di avvistamento	Watchtower	Torre d'avvistamento	Watchtower	ok
-Castelli	Ksar	Ksar	Ksar	Ksar	ok
-Castelli	Castelli d'Europa:	Castles of Europe			ok
-Castelli	Castel del Monte	Castel del Monte	Castel del Monte	Castel del Monte, Apulia	ok
-Castelli	Torre di Londra	Tower of London	Torre di Londra	Tower of London	ok
-Castelli	Castello di Malbork	Malbork Castle	Castello di Malbork	Malbork Castle	ok
-Castelli	Castello di Neuschwanstein	Neuschwanstein Castle	Castello di Neuschwanstein	Neuschwanstein Castle	ok
-Castelli	Castelli della Loira	Châteaux of the Loire Valley	Castelli della Valle della Loira	Châteaux of the Loire Valley	ok
-Castelli	Castello di Praga	Prague Castle	Castello di Praga	Prague Castle	ok
-Castelli	Castelli e fortezze nel mondo:	Castles and forts of the world			ok
-Castelli	Krak dei Cavalieri	Krak des Chevaliers	Krak dei Cavalieri	Krak des Chevaliers	ok
-Castelli	Castello di Himeji	Himeji Castle	Castello di Himeji	Himeji Castle	ok
-Castelli	Forte rosso	Red Fort	Forte rosso	Red Fort	ok
-Castelli	Grande muraglia cinese	Great Wall of China	Grande muraglia cinese	Great Wall of China	ok
-Castelli	Grande Zimbabwe	Great Zimbabwe	Grande Zimbabwe	Great Zimbabwe	ok
-Castelli	Cittadella di Aleppo	Citadel of Aleppo	Cittadella di Aleppo	Citadel of Aleppo	ok
-Castelli	Cremlino di Mosca	Moscow Kremlin	Cremlino	Kremlin	ok
-Castelli	Forte di Mehrangarh	Mehrangarh	Forte Mehrangarh	Mehrangarh	ok
-Palazzi	Residenze reali:	Royal residences			ok
-Palazzi	Reggia di Versailles	Palace of Versailles	Reggia di Versailles	Palace of Versailles	ok
-Palazzi	Reggia di Caserta	Royal Palace of Caserta	Reggia di Caserta	Royal Palace of Caserta	ok
-Palazzi	Buckingham Palace	Buckingham Palace	Buckingham Palace	Buckingham Palace	ok
-Palazzi	Palazzo d'Inverno	Winter Palace	Palazzo d'Inverno	Winter Palace	ok
-Palazzi	Castello di Schönbrunn	Schönbrunn Palace	Castello di Schönbrunn	Schönbrunn Palace	ok
-Palazzi	Escorial	El Escorial	Monastero dell'Escorial	El Escorial	ok
-Palazzi	Palazzi d'Asia e Africa:	Palaces of Asia and Africa			ok
-Palazzi	Città Proibita	Forbidden City	Città Proibita	Forbidden City	ok
-Palazzi	Alhambra	Alhambra	Alhambra	Alhambra	ok
-Palazzi	Topkapı	Topkapı Palace	Palazzo di Topkapı	Topkapı Palace	ok
-Palazzi	Palazzo del Potala	Potala Palace	Palazzo del Potala	Potala Palace	ok
-Palazzi	Palazzo Gyeongbokgung	Gyeongbokgung Palace	Gyeongbokgung	Gyeongbokgung	ok
-Palazzi	Palazzi reali di Abomey	Royal Palaces of Abomey	Palazzi reali di Abomey	Royal Palaces of Abomey	ok
-Palazzi	Palazzo Golestan	Golestan Palace	Palazzo del Golestan	Golestan Palace	ok
-Palazzi	Palazzi antichi:	Ancient palaces			ok
-Palazzi	Palazzo di Cnosso	Palace of Knossos	Cnosso	Knossos	ok
-Palazzi	Persepoli	Persepolis	Persepoli	Persepolis	ok
-Palazzi	Domus Aurea	Domus Aurea	Domus Aurea	Domus Aurea	ok
-Palazzi	Palazzo di Diocleziano	Diocletian's Palace	Palazzo di Diocleziano	Diocletian's Palace	ok
-Palazzi	Palazzo di Mari	Royal Palace of Mari		Royal Palace of Mari	ok
-Palazzi	Palazzi italiani:	Italian palazzi			ok
-Palazzi	Palazzo Ducale di Venezia	Doge's Palace	Palazzo Ducale (Venezia)	Doge's Palace	ok
-Palazzi	Palazzo Pitti	Palazzo Pitti	Palazzo Pitti	Palazzo Pitti	ok
-Palazzi	Palazzo Farnese	Palazzo Farnese	Palazzo Farnese (Roma)	Palazzo Farnese	ok
-Palazzi	Palazzo Medici Riccardi	Palazzo Medici Riccardi	Palazzo Medici Riccardi	Palazzo Medici Riccardi	ok
-Palazzi	Palazzo Te	Palazzo del Te	Palazzo Te	Palazzo del Te	ok
-Palazzi	Palazzi pubblici:	Public buildings			ok
-Palazzi	Municipio	City hall		Seat of government	ok
-Palazzi	Parlamento	Parliament building		List of legislative buildings	ok
-Palazzi	Tribunale	Courthouse		Courthouse	ok
-Palazzi	Palazzo di Westminster	Palace of Westminster	Palazzo di Westminster	Palace of Westminster	ok
-Palazzi	Campidoglio di Washington	United States Capitol	Campidoglio (Washington)	United States Capitol	ok
-Palazzi	Casa Bianca	White House	Casa Bianca	White House	ok
-Palazzi	Parti:	Parts			ok
-Palazzi	Cortile d'onore	Cour d'honneur	Corte d'onore (architettura)	Court of honor (architecture)	ok
-Palazzi	Piano nobile	Piano nobile	Piano nobile	Piano nobile	ok
-Palazzi	Scalone	Grand staircase		Imperial staircase	ok
-Palazzi	Enfilade	Enfilade	Enfilade	Enfilade (architecture)	ok
-Palazzi	Sala del trono	Throne room	Sala del trono	Throne room	ok
-Palazzi	Galleria	Long gallery		Long gallery	ok
-Grattacieli	Struttura:	Structure			ok
-Grattacieli	Telaio in acciaio	Steel frame		Steel frame	ok
-Grattacieli	Struttura tubolare	Tube structure		Tube (structure)	ok
-Grattacieli	Nucleo di irrigidimento	Structural core		Core (architecture)	ok
-Grattacieli	Facciata continua	Curtain wall	Facciata continua	Curtain wall (architecture)	ok
-Grattacieli	Fondazioni profonde	Deep foundation	Fondazioni profonde	Deep foundation	ok
-Grattacieli	Smorzatore a massa accordata	Tuned mass damper	Mass damper	Tuned mass damper	ok
-Grattacieli	Impianti:	Building systems			ok
-Grattacieli	Ascensore	Elevator	Ascensore	Elevator	ok
-Grattacieli	Sky lobby	Sky lobby		Sky lobby	ok
-Grattacieli	Condizionamento dell'aria	Air conditioning		Air conditioning	ok
-Grattacieli	Scale di emergenza	Fire escape	Scala antincendio	Fire escape	ok
-Grattacieli	Eliporto	Helipad	Elisuperficie	Helipad	ok
-Grattacieli	Storia:	History			ok
-Grattacieli	Scuola di Chicago	Chicago school	Scuola di Chicago (architettura)	Chicago school (architecture)	ok
-Grattacieli	Home Insurance Building	Home Insurance Building	Home Insurance Building	Home Insurance Building	ok
-Grattacieli	Legge di zonizzazione del 1916	1916 Zoning Resolution		1916 Zoning Resolution	ok
-Grattacieli	Stile internazionale	International Style		International Style	ok
-Grattacieli	Grattacieli supersottili	Pencil towers		Pencil tower	ok
-Grattacieli	Grattacieli americani:	American skyscrapers			ok
-Grattacieli	Empire State Building	Empire State Building	Empire State Building	Empire State Building	ok
-Grattacieli	Chrysler Building	Chrysler Building	Chrysler Building	Chrysler Building	ok
-Grattacieli	Willis Tower	Willis Tower	Willis Tower	Willis Tower	ok
-Grattacieli	World Trade Center	World Trade Center	World Trade Center	World Trade Center (1973–2001)	ok
-Grattacieli	Seagram Building	Seagram Building	Seagram Building	Seagram Building	ok
-Grattacieli	Flatiron Building	Flatiron Building	Flatiron Building	Flatiron Building	ok
-Grattacieli	Grattacieli nel mondo:	Skyscrapers around the world			ok
-Grattacieli	Burj Khalifa	Burj Khalifa	Burj Khalifa	Burj Khalifa	ok
-Grattacieli	Petronas Towers	Petronas Towers	Torri Petronas	Petronas Towers	ok
-Grattacieli	Taipei 101	Taipei 101	Taipei 101	Taipei 101	ok
-Grattacieli	Shanghai Tower	Shanghai Tower	Shanghai Tower	Shanghai Tower	ok
-Grattacieli	The Shard	The Shard	The Shard	The Shard	ok
-Grattacieli	Grattacielo Pirelli	Pirelli Tower	Grattacielo Pirelli	Pirelli Tower	ok
-Grattacieli	Bosco Verticale	Bosco Verticale	Bosco Verticale	Bosco Verticale	ok
-Torri e fari	Torri per funzione:	Towers by purpose			ok
-Torri e fari	Campanile	Bell tower	Campanile	Bell tower	ok
-Torri e fari	Minareto	Minaret	Minareto	Minaret	ok
-Torri e fari	Torre dell'orologio	Clock tower	Torre dell'orologio	Clock tower	ok
-Torri e fari	Torre piezometrica	Water tower	Torre idrica	Water tower	ok
-Torri e fari	Torre di avvistamento	Watchtower	Torre d'avvistamento	Watchtower	ok
-Torri e fari	Torre di telecomunicazioni	Telecommunications tower	Torre di trasmissione	Radio masts and towers	ok
-Torri e fari	Torre panoramica	Observation tower		Observation tower	ok
-Torri e fari	Torri storiche:	Historic towers			ok
-Torri e fari	Torre di Pisa	Leaning Tower of Pisa	Torre di Pisa	Leaning Tower of Pisa	ok
-Torri e fari	Torri di Bologna	Towers of Bologna	Torri di Bologna	Towers of Bologna	ok
-Torri e fari	Big Ben	Big Ben	Big Ben	Big Ben	ok
-Torri e fari	Giralda	Giralda	Giralda	Giralda	ok
-Torri e fari	Qutb Minar	Qutb Minar	Qutb Minar	Qutb Minar	ok
-Torri e fari	Torre dei Venti	Tower of the Winds	Torre dei venti (Atene)	Tower of the Winds	ok
-Torri e fari	Torri moderne:	Modern towers			ok
-Torri e fari	Torre Eiffel	Eiffel Tower	Torre Eiffel	Eiffel Tower	ok
-Torri e fari	CN Tower	CN Tower	CN Tower	CN Tower	ok
-Torri e fari	Tokyo Skytree	Tokyo Skytree	Tokyo Skytree	Tokyo Skytree	ok
-Torri e fari	Canton Tower	Canton Tower	Canton Tower	Canton Tower	ok
-Torri e fari	Torre della televisione di Berlino	Berlin TV Tower	Torre della televisione di Berlino	Fernsehturm Berlin	ok
-Torri e fari	Torre di Šuchov	Shukhov Tower	Torre Šuchov	Shukhov Tower	ok
-Torri e fari	Parti del faro:	Parts of a lighthouse			ok
-Torri e fari	Lente di Fresnel	Fresnel lens	Lente di Fresnel	Fresnel lens	ok
-Torri e fari	Lanterna	Lantern room	Faro	Lighthouse	ok
-Torri e fari	Guardiano del faro	Lighthouse keeper		Lighthouse keeper	ok
-Torri e fari	Corno da nebbia	Foghorn	Nautofono	Foghorn	ok
-Torri e fari	Battello faro	Lightvessel	Nave-faro	Lightship	ok
-Torri e fari	Fari celebri:	Famous lighthouses			ok
-Torri e fari	Faro di Alessandria	Lighthouse of Alexandria	Faro di Alessandria	Lighthouse of Alexandria	ok
-Torri e fari	Lanterna di Genova	Lighthouse of Genoa	Lanterna di Genova	Lighthouse of Genoa	ok
-Torri e fari	Torre di Ercole	Tower of Hercules	Torre di Ercole	Tower of Hercules	ok
-Torri e fari	Faro di Eddystone	Eddystone Lighthouse	Faro di Eddystone	Eddystone Lighthouse	ok
-Torri e fari	Faro di Cordouan	Cordouan Lighthouse	Faro di Cordouan	Cordouan Lighthouse	ok
-Torri e fari	Faro di Bell Rock	Bell Rock Lighthouse	Faro di Bell Rock	Bell Rock Lighthouse	ok
+Templi e chiese	Tradizioni religiose:	Religious traditions			ok
+Templi e chiese	Architettura religiosa	Religious architecture		Religious architecture	ok
+Templi e chiese	Architettura ecclesiastica	Church architecture		Church architecture	ok
+Templi e chiese	Architettura buddhista	Buddhist architecture		Buddhist architecture	ok
+Templi e chiese	Architettura sikh	Sikh architecture	Architettura sikh	Sikh architecture	ok
+Templi e chiese	Architettura delle sinagoghe	Synagogue architecture		Synagogue architecture	ok
 Moschee	Parti:	Parts			ok
 Moschee	Minareto	Minaret	Minareto	Minaret	ok
 Moschee	Mihrab	Mihrab	Miḥrāb	Mihrab	ok
@@ -538,6 +525,500 @@ Moschee	Grande moschea di Djenné	Great Mosque of Djenné	Grande moschea di Djen
 Moschee	Grande moschea di Samarra	Great Mosque of Samarra	Grande moschea del Venerdì	Great Mosque of Samarra	ok
 Moschee	Jama Masjid di Delhi	Jama Masjid of Delhi	Jama Masjid	Jama Masjid, Delhi	ok
 Moschee	Moschea Hassan II	Hassan II Mosque	Moschea di Hassan II	Hassan II Mosque	ok
+Castelli	Parti:	Parts			ok
+Castelli	Mastio	Keep	Dongione	Keep	ok
+Castelli	Fossato	Moat	Fossato	Moat	ok
+Castelli	Ponte levatoio	Drawbridge	Ponte levatoio	Drawbridge	ok
+Castelli	Merlatura	Battlement		Battlement	ok
+Castelli	Feritoia	Arrowslit	Feritoia	Embrasure	ok
+Castelli	Saracinesca	Portcullis	Saracinesca	Portcullis	ok
+Castelli	Barbacane	Barbican	Barbacane	Barbican	ok
+Castelli	Caditoia	Machicolation	Piombatoia	Machicolation	ok
+Castelli	Tipi:	Types			ok
+Castelli	Motta castrale	Motte-and-bailey castle	Motta castrale	Motte-and-bailey castle	ok
+Castelli	Castello concentrico	Concentric castle	Castello concentrico	Concentric castle	ok
+Castelli	Rocca	Hilltop castle		Hilltop castle	ok
+Castelli	Castello d'acqua	Water castle		Water castle	ok
+Castelli	Castello giapponese	Japanese castle	Castello giapponese	Japanese castle	ok
+Castelli	Kremlin	Kremlin	Cremlino (fortezza)	Kremlin (fortification)	ok
+Castelli	Fortificazioni:	Fortifications			ok
+Castelli	Mura cittadine	City walls	Mura (fortificazione)	Defensive wall	ok
+Castelli	Fortezza alla moderna	Bastion fort	Fortificazione alla moderna	Bastion fort	ok
+Castelli	Bastione	Bastion	Baluardo	Bastion	ok
+Castelli	Cittadella	Citadel	Cittadella (fortezza)	Citadel	ok
+Castelli	Torre di avvistamento	Watchtower	Torre d'avvistamento	Watchtower	ok
+Castelli	Ksar	Ksar	Ksar	Ksar	ok
+Castelli	Castelli d'Europa:	Castles of Europe			ok
+Castelli	Castel del Monte	Castel del Monte	Castel del Monte	Castel del Monte, Apulia	ok
+Castelli	Torre di Londra	Tower of London	Torre di Londra	Tower of London	ok
+Castelli	Castello di Malbork	Malbork Castle	Castello di Malbork	Malbork Castle	ok
+Castelli	Castello di Neuschwanstein	Neuschwanstein Castle	Castello di Neuschwanstein	Neuschwanstein Castle	ok
+Castelli	Castelli della Loira	Châteaux of the Loire Valley	Castelli della Valle della Loira	Châteaux of the Loire Valley	ok
+Castelli	Castello di Praga	Prague Castle	Castello di Praga	Prague Castle	ok
+Castelli	Cremlino di Mosca	Moscow Kremlin	Cremlino	Kremlin	ok
+Castelli	Castello di Windsor	Windsor Castle	Castello di Windsor	Windsor Castle	ok
+Castelli	Fortezze d'Asia:	Fortresses in Asia			ok
+Castelli	Krak dei Cavalieri	Krak des Chevaliers	Krak dei Cavalieri	Krak des Chevaliers	ok
+Castelli	Cittadella di Aleppo	Citadel of Aleppo	Cittadella di Aleppo	Citadel of Aleppo	ok
+Castelli	Castello di Himeji	Himeji Castle	Castello di Himeji	Himeji Castle	ok
+Castelli	Grande muraglia cinese	Great Wall of China	Grande muraglia cinese	Great Wall of China	ok
+Castelli	Forte rosso	Red Fort	Forte rosso	Red Fort	ok
+Castelli	Forte di Mehrangarh	Mehrangarh	Forte Mehrangarh	Mehrangarh	ok
+Castelli	Forte di Jaisalmer	Jaisalmer Fort	Forte di Jaisalmer	Jaisalmer Fort	ok
+Castelli	Arg-e Bam	Arg-e Bam	Arg-e Bam	Arg-e Bam	ok
+Castelli	Fortezze d'Africa e delle Americhe:	Fortresses in Africa and the Americas			ok
+Castelli	Grande Zimbabwe	Great Zimbabwe	Grande Zimbabwe	Great Zimbabwe	ok
+Castelli	Fasil Ghebbi	Fasil Ghebbi	Fasil Ghebbi	Fasil Ghebbi	ok
+Castelli	Castello di Elmina	Elmina Castle	Castello di Elmina	Elmina Castle	ok
+Castelli	Cittadella del Cairo	Cairo Citadel	Cittadella del Cairo	Cairo Citadel	ok
+Castelli	Citadelle Laferrière	Citadelle Laferrière	Citadelle Laferrière	Citadelle Laferrière	ok
+Castelli	Castello di San Felipe de Barajas	Castillo San Felipe de Barajas		Castillo San Felipe de Barajas	ok
+Palazzi	Residenze reali:	Royal residences			ok
+Palazzi	Reggia di Versailles	Palace of Versailles	Reggia di Versailles	Palace of Versailles	ok
+Palazzi	Reggia di Caserta	Royal Palace of Caserta	Reggia di Caserta	Royal Palace of Caserta	ok
+Palazzi	Buckingham Palace	Buckingham Palace	Buckingham Palace	Buckingham Palace	ok
+Palazzi	Palazzo d'Inverno	Winter Palace	Palazzo d'Inverno	Winter Palace	ok
+Palazzi	Castello di Schönbrunn	Schönbrunn Palace	Castello di Schönbrunn	Schönbrunn Palace	ok
+Palazzi	Escorial	El Escorial	Monastero dell'Escorial	El Escorial	ok
+Palazzi	Castello del Belvedere	Belvedere, Vienna	Castello del Belvedere	Belvedere, Vienna	ok
+Palazzi	Castello di Buda	Buda Castle	Castello di Buda	Buda Castle	ok
+Palazzi	Palazzi d'Asia e Africa:	Palaces of Asia and Africa			ok
+Palazzi	Città Proibita	Forbidden City	Città Proibita	Forbidden City	ok
+Palazzi	Alhambra	Alhambra	Alhambra	Alhambra	ok
+Palazzi	Topkapı	Topkapı Palace	Palazzo di Topkapı	Topkapı Palace	ok
+Palazzi	Palazzo del Potala	Potala Palace	Palazzo del Potala	Potala Palace	ok
+Palazzi	Palazzo Gyeongbokgung	Gyeongbokgung Palace	Gyeongbokgung	Gyeongbokgung	ok
+Palazzi	Palazzi reali di Abomey	Royal Palaces of Abomey	Palazzi reali di Abomey	Royal Palaces of Abomey	ok
+Palazzi	Palazzo Golestan	Golestan Palace	Palazzo del Golestan	Golestan Palace	ok
+Palazzi	Palazzi antichi:	Ancient palaces			ok
+Palazzi	Palazzo di Cnosso	Palace of Knossos	Cnosso	Knossos	ok
+Palazzi	Persepoli	Persepolis	Persepoli	Persepolis	ok
+Palazzi	Domus Aurea	Domus Aurea	Domus Aurea	Domus Aurea	ok
+Palazzi	Palazzo di Diocleziano	Diocletian's Palace	Palazzo di Diocleziano	Diocletian's Palace	ok
+Palazzi	Palazzo di Mari	Royal Palace of Mari		Royal Palace of Mari	ok
+Palazzi	Palazzi italiani:	Italian palazzi			ok
+Palazzi	Palazzo Ducale di Venezia	Doge's Palace	Palazzo Ducale (Venezia)	Doge's Palace	ok
+Palazzi	Palazzo Pitti	Palazzo Pitti	Palazzo Pitti	Palazzo Pitti	ok
+Palazzi	Palazzo Farnese	Palazzo Farnese	Palazzo Farnese (Roma)	Palazzo Farnese	ok
+Palazzi	Palazzo Medici Riccardi	Palazzo Medici Riccardi	Palazzo Medici Riccardi	Palazzo Medici Riccardi	ok
+Palazzi	Palazzo Te	Palazzo del Te	Palazzo Te	Palazzo del Te	ok
+Palazzi	Palazzi pubblici:	Public buildings			ok
+Palazzi	Municipio	City hall		Seat of government	ok
+Palazzi	Parlamento	Parliament building		List of legislative buildings	ok
+Palazzi	Tribunale	Courthouse		Courthouse	ok
+Palazzi	Casa Bianca	White House	Casa Bianca	White House	ok
+Palazzi	Palazzo dell'Eliseo	Élysée Palace	Palazzo dell'Eliseo	Élysée Palace	ok
+Palazzi	Palazzo del Quirinale	Quirinal Palace	Palazzo del Quirinale	Quirinal Palace	ok
+Palazzi	Parlamenti:	Parliament buildings			ok
+Palazzi	Palazzo di Westminster	Palace of Westminster	Palazzo di Westminster	Palace of Westminster	ok
+Palazzi	Campidoglio di Washington	United States Capitol	Campidoglio (Washington)	United States Capitol	ok
+Palazzi	Collina del Parlamento	Parliament Hill	Collina del Parlamento	Parliament Hill	ok
+Palazzi	Palazzo del Reichstag	Reichstag building	Palazzo del Reichstag	Reichstag building	ok
+Palazzi	Parlamento di Budapest	Hungarian Parliament Building	Palazzo del Parlamento (Budapest)	Hungarian Parliament Building	ok
+Palazzi	Parlamento di Canberra	Parliament House, Canberra	Palazzo del Parlamento (Canberra)	Parliament House, Canberra	ok
+Palazzi	Palazzo del Parlamento di Bucarest	Palace of the Parliament	Palazzo del Parlamento (Bucarest)	Palace of the Parliament	ok
+Palazzi	Palazzo Montecitorio	Palazzo Montecitorio	Palazzo Montecitorio	Palazzo Montecitorio	ok
+Palazzi	Parti:	Parts			ok
+Palazzi	Cortile d'onore	Cour d'honneur	Corte d'onore (architettura)	Court of honor (architecture)	ok
+Palazzi	Piano nobile	Piano nobile	Piano nobile	Piano nobile	ok
+Palazzi	Scalone	Grand staircase		Imperial staircase	ok
+Palazzi	Enfilade	Enfilade	Enfilade	Enfilade (architecture)	ok
+Palazzi	Sala del trono	Throne room	Sala del trono	Throne room	ok
+Palazzi	Galleria	Long gallery		Long gallery	ok
+Grattacieli	Struttura:	Structure			ok
+Grattacieli	Telaio in acciaio	Steel frame		Steel frame	ok
+Grattacieli	Struttura tubolare	Tube structure		Tube (structure)	ok
+Grattacieli	Nucleo di irrigidimento	Structural core		Core (architecture)	ok
+Grattacieli	Facciata continua	Curtain wall	Facciata continua	Curtain wall (architecture)	ok
+Grattacieli	Fondazioni profonde	Deep foundation	Fondazioni profonde	Deep foundation	ok
+Grattacieli	Smorzatore a massa accordata	Tuned mass damper	Mass damper	Tuned mass damper	ok
+Grattacieli	Impianti:	Building systems			ok
+Grattacieli	Ascensore	Elevator	Ascensore	Elevator	ok
+Grattacieli	Sky lobby	Sky lobby		Sky lobby	ok
+Grattacieli	Condizionamento dell'aria	Air conditioning		Air conditioning	ok
+Grattacieli	Scale di emergenza	Fire escape	Scala antincendio	Fire escape	ok
+Grattacieli	Eliporto	Helipad	Elisuperficie	Helipad	ok
+Grattacieli	Storia:	History			ok
+Grattacieli	Scuola di Chicago	Chicago school	Scuola di Chicago (architettura)	Chicago school (architecture)	ok
+Grattacieli	Home Insurance Building	Home Insurance Building	Home Insurance Building	Home Insurance Building	ok
+Grattacieli	Legge di zonizzazione del 1916	1916 Zoning Resolution		1916 Zoning Resolution	ok
+Grattacieli	Stile internazionale	International Style		International Style	ok
+Grattacieli	Grattacieli supersottili	Pencil towers		Pencil tower	ok
+Grattacieli	Grattacieli americani:	American skyscrapers			ok
+Grattacieli	Empire State Building	Empire State Building	Empire State Building	Empire State Building	ok
+Grattacieli	Chrysler Building	Chrysler Building	Chrysler Building	Chrysler Building	ok
+Grattacieli	Willis Tower	Willis Tower	Willis Tower	Willis Tower	ok
+Grattacieli	World Trade Center	World Trade Center	World Trade Center	World Trade Center (1973–2001)	ok
+Grattacieli	Seagram Building	Seagram Building	Seagram Building	Seagram Building	ok
+Grattacieli	Flatiron Building	Flatiron Building	Flatiron Building	Flatiron Building	ok
+Grattacieli	Woolworth Building	Woolworth Building	Woolworth Building	Woolworth Building	ok
+Grattacieli	Grattacieli d'Asia:	Skyscrapers in Asia			ok
+Grattacieli	Burj Khalifa	Burj Khalifa	Burj Khalifa	Burj Khalifa	ok
+Grattacieli	Petronas Towers	Petronas Towers	Torri Petronas	Petronas Towers	ok
+Grattacieli	Taipei 101	Taipei 101	Taipei 101	Taipei 101	ok
+Grattacieli	Shanghai Tower	Shanghai Tower	Shanghai Tower	Shanghai Tower	ok
+Grattacieli	Burj al-Arab	Burj Al Arab	Burj al-Arab	Burj Al Arab	ok
+Grattacieli	Abraj Al Bait	The Clock Towers	Abraj Al Bait	The Clock Towers	ok
+Grattacieli	Merdeka 118	Merdeka 118	Merdeka 118	Merdeka 118	ok
+Grattacieli	Kingdom Centre	Kingdom Centre	Kingdom Centre	Kingdom Centre	ok
+Grattacieli	Grattacieli in Europa:	Skyscrapers in Europe			ok
+Grattacieli	The Shard	The Shard	The Shard	The Shard	ok
+Grattacieli	Grattacielo Pirelli	Pirelli Tower	Grattacielo Pirelli	Pirelli Tower	ok
+Grattacieli	Bosco Verticale	Bosco Verticale	Bosco Verticale	Bosco Verticale	ok
+Grattacieli	30 St Mary Axe	30 St Mary Axe	30 St Mary Axe	The Gherkin	ok
+Grattacieli	Turning Torso	Turning Torso	Turning Torso	Turning Torso	ok
+Grattacieli	Commerzbank Tower	Commerzbank Tower	Commerzbank Tower	Commerzbank Tower	ok
+Grattacieli	Tour Montparnasse	Tour Montparnasse	Tour Montparnasse	Tour Montparnasse	ok
+Torri e fari	Torri per funzione:	Towers by purpose			ok
+Torri e fari	Campanile	Bell tower	Campanile	Bell tower	ok
+Torri e fari	Minareto	Minaret	Minareto	Minaret	ok
+Torri e fari	Torre dell'orologio	Clock tower	Torre dell'orologio	Clock tower	ok
+Torri e fari	Torre piezometrica	Water tower	Torre idrica	Water tower	ok
+Torri e fari	Torre di avvistamento	Watchtower	Torre d'avvistamento	Watchtower	ok
+Torri e fari	Torre di telecomunicazioni	Telecommunications tower	Torre di trasmissione	Radio masts and towers	ok
+Torri e fari	Torre panoramica	Observation tower		Observation tower	ok
+Torri e fari	Torri storiche:	Historic towers			ok
+Torri e fari	Torre di Pisa	Leaning Tower of Pisa	Torre di Pisa	Leaning Tower of Pisa	ok
+Torri e fari	Torri di Bologna	Towers of Bologna	Torri di Bologna	Towers of Bologna	ok
+Torri e fari	Big Ben	Big Ben	Big Ben	Big Ben	ok
+Torri e fari	Giralda	Giralda	Giralda	Giralda	ok
+Torri e fari	Qutb Minar	Qutb Minar	Qutb Minar	Qutb Minar	ok
+Torri e fari	Torre dei Venti	Tower of the Winds	Torre dei venti (Atene)	Tower of the Winds	ok
+Torri e fari	Torre di Galata	Galata Tower	Torre di Galata	Galata Tower	ok
+Torri e fari	Torre di Leandro	Maiden's Tower	Torre di Leandro	Maiden's Tower	ok
+Torri e fari	Torri moderne:	Modern towers			ok
+Torri e fari	Torre Eiffel	Eiffel Tower	Torre Eiffel	Eiffel Tower	ok
+Torri e fari	Torre di Šuchov	Shukhov Tower	Torre Šuchov	Shukhov Tower	ok
+Torri e fari	Torre Azadi	Azadi Tower	Torre Azadi	Azadi Tower	ok
+Torri e fari	Torre Einstein	Einstein Tower	Torre Einstein	Einstein Tower	ok
+Torri e fari	Torri televisive e panoramiche:	TV and observation towers			ok
+Torri e fari	CN Tower	CN Tower	CN Tower	CN Tower	ok
+Torri e fari	Tokyo Skytree	Tokyo Skytree	Tokyo Skytree	Tokyo Skytree	ok
+Torri e fari	Canton Tower	Canton Tower	Canton Tower	Canton Tower	ok
+Torri e fari	Torre della televisione di Berlino	Berlin TV Tower	Torre della televisione di Berlino	Fernsehturm Berlin	ok
+Torri e fari	Torre di Tokyo	Tokyo Tower	Torre di Tokyo	Tokyo Tower	ok
+Torri e fari	Space Needle	Space Needle	Space Needle	Space Needle	ok
+Torri e fari	Sky Tower di Auckland	Sky Tower	Sky Tower (Auckland)	Sky Tower (Auckland)	ok
+Torri e fari	Torre di Ostankino	Ostankino Tower	Torre di Ostankino	Ostankino Tower	ok
+Torri e fari	Parti del faro:	Parts of a lighthouse			ok
+Torri e fari	Lente di Fresnel	Fresnel lens	Lente di Fresnel	Fresnel lens	ok
+Torri e fari	Lanterna	Lantern room	Faro	Lighthouse	ok
+Torri e fari	Guardiano del faro	Lighthouse keeper		Lighthouse keeper	ok
+Torri e fari	Corno da nebbia	Foghorn	Nautofono	Foghorn	ok
+Torri e fari	Battello faro	Lightvessel	Nave-faro	Lightship	ok
+Torri e fari	Fari celebri:	Famous lighthouses			ok
+Torri e fari	Faro di Alessandria	Lighthouse of Alexandria	Faro di Alessandria	Lighthouse of Alexandria	ok
+Torri e fari	Lanterna di Genova	Lighthouse of Genoa	Lanterna di Genova	Lighthouse of Genoa	ok
+Torri e fari	Torre di Ercole	Tower of Hercules	Torre di Ercole	Tower of Hercules	ok
+Torri e fari	Faro di Eddystone	Eddystone Lighthouse	Faro di Eddystone	Eddystone Lighthouse	ok
+Torri e fari	Faro di Cordouan	Cordouan Lighthouse	Faro di Cordouan	Cordouan Lighthouse	ok
+Torri e fari	Faro di Bell Rock	Bell Rock Lighthouse	Faro di Bell Rock	Bell Rock Lighthouse	ok
+Musei d'arte	Gran Bretagna e Paesi Bassi:	Great Britain and the Netherlands			ok
+Musei d'arte	National Gallery	National Gallery	National Gallery (Londra)	National Gallery	ok
+Musei d'arte	Victoria and Albert Museum	Victoria and Albert Museum	Victoria and Albert Museum	Victoria and Albert Museum	ok
+Musei d'arte	Rijksmuseum	Rijksmuseum	Rijksmuseum (Amsterdam)	Rijksmuseum	ok
+Musei d'arte	Van Gogh Museum	Van Gogh Museum	Van Gogh Museum	Van Gogh Museum	ok
+Musei d'arte	Mauritshuis	Mauritshuis	Mauritshuis	Mauritshuis	ok
+Musei d'arte	National Portrait Gallery	National Portrait Gallery	National Portrait Gallery (Londra)	National Portrait Gallery, London	ok
+Musei d'arte	Francia ed Europa meridionale:	France and Southern Europe			ok
+Musei d'arte	Museo d'Orsay	Musée d'Orsay	Museo d'Orsay	Musée d'Orsay	ok
+Musei d'arte	Musée national d'art moderne	Musée National d'Art Moderne	Musée national d'art moderne	Musée National d'Art Moderne	ok
+Musei d'arte	Museo Calouste Gulbenkian	Calouste Gulbenkian Museum	Museo Calouste Gulbenkian	Calouste Gulbenkian Museum	ok
+Musei d'arte	Museo Reina Sofía	Museo Reina Sofía	Museo Nacional Centro de Arte Reina Sofía	Museo Nacional Centro de Arte Reina Sofía	ok
+Musei d'arte	Museo Thyssen-Bornemisza	Thyssen-Bornemisza Museum	Museo Thyssen-Bornemisza	Thyssen-Bornemisza Museum	ok
+Musei d'arte	Museo Picasso di Barcellona	Museu Picasso	Museo Picasso (Barcellona)	Museu Picasso	ok
+Musei d'arte	Pinacoteca di Brera	Pinacoteca di Brera	Pinacoteca di Brera	Pinacoteca di Brera	ok
+Musei d'arte	Europa centrale e Russia:	Central Europe and Russia			ok
+Musei d'arte	Gemäldegalerie di Berlino	Gemäldegalerie, Berlin	Gemäldegalerie (Berlino)	Gemäldegalerie, Berlin	ok
+Musei d'arte	Kunsthistorisches Museum	Kunsthistorisches Museum	Kunsthistorisches Museum	Kunsthistorisches Museum	ok
+Musei d'arte	Museo di belle arti di Budapest	Museum of Fine Arts	Museo di belle arti di Budapest	Museum of Fine Arts (Budapest)	ok
+Musei d'arte	Museo nazionale di Varsavia	National Museum in Warsaw	Museo nazionale di Varsavia	National Museum in Warsaw	ok
+Musei d'arte	Galleria Tret'jakov	Tretyakov Gallery	Galleria Tret'jakov	Tretyakov Gallery	ok
+Musei d'arte	Museo russo	Russian Museum	Museo russo	Russian Museum	ok
+Musei d'arte	Alte Pinakothek	Alte Pinakothek	Alte Pinakothek	Alte Pinakothek	ok
+Musei d'arte	Albertina	Albertina	Albertina (Vienna)	Albertina	ok
+Musei d'arte	America del Nord:	North America			ok
+Musei d'arte	Art Institute of Chicago	Art Institute of Chicago	Art Institute of Chicago	Art Institute of Chicago	ok
+Musei d'arte	Museum of Fine Arts di Boston	Museum of Fine Arts, Boston	Museum of Fine Arts (Boston)	Museum of Fine Arts, Boston	ok
+Musei d'arte	National Gallery of Art	National Gallery of Art	National Gallery of Art	National Gallery of Art	ok
+Musei d'arte	Philadelphia Art Museum	Philadelphia Museum of Art	Philadelphia Art Museum	Philadelphia Museum of Art	ok
+Musei d'arte	Smithsonian American Art Museum	Smithsonian American Art Museum	Smithsonian American Art Museum	Smithsonian American Art Museum	ok
+Musei d'arte	De Young Memorial Museum	De Young Museum	De Young Memorial Museum	De Young Museum	ok
+Musei d'arte	Museo delle belle arti di Montréal	Montreal Museum of Fine Arts	Museo delle belle arti di Montréal	Montreal Museum of Fine Arts	ok
+Musei d'arte	Getty Center	Getty Center		Getty Center	ok
+Musei d'arte	America Latina:	Latin America			ok
+Musei d'arte	Museo di belle arti di Santiago	Chilean National Museum of Fine Arts	Museo nazionale delle belle arti (Cile)	Chilean National Museum of Fine Arts	ok
+Musei d'arte	Museo di belle arti di Buenos Aires	Museo Nacional de Bellas Artes	Museo nazionale delle belle arti (Argentina)	Museo Nacional de Bellas Artes (Buenos Aires)	ok
+Musei d'arte	Museo Soumaya	Museo Soumaya	Museo Soumaya	Museo Soumaya	ok
+Musei d'arte	MASP	São Paulo Museum of Art	Museo d'arte di San Paolo	São Paulo Museum of Art	ok
+Musei d'arte	Museo Frida Kahlo	Frida Kahlo Museum	Museo Frida Kahlo	Frida Kahlo Museum	ok
+Musei d'arte	Museo Larco	Larco Museum	Museo Larco	Larco Museum	ok
+Musei d'arte	Inhotim	Inhotim		Inhotim	ok
+Musei d'arte	Asia Africa e Oceania:	Asia, Africa and Oceania			ok
+Musei d'arte	Museo nazionale del palazzo di Taipei	National Palace Museum	National Palace Museum	National Palace Museum	ok
+Musei d'arte	Museo di Shanghai	Shanghai Museum	Museo di Shanghai	Shanghai Museum	ok
+Musei d'arte	Museo d'arte islamica di Doha	Museum of Islamic Art, Doha	Museo d'arte islamica (Doha)	Museum of Islamic Art, Doha	ok
+Musei d'arte	Louvre Abu Dhabi	Louvre Abu Dhabi	Louvre Abu Dhabi	Louvre Abu Dhabi	ok
+Musei d'arte	Zeitz MOCAA	Zeitz MOCAA		Zeitz Museum of Contemporary Art Africa	ok
+Musei d'arte	National Gallery of Victoria	National Gallery of Victoria	National Gallery of Victoria	National Gallery of Victoria	ok
+Musei di storia e scienza	Tipi:	Types			ok
+Musei di storia e scienza	Museo vivente	Living museum		Living museum	ok
+Musei di storia e scienza	Museo marittimo	Maritime museum		Maritime museum	ok
+Musei di storia e scienza	Museo dei bambini	Children's museum	Museo dei bambini	Children's museum	ok
+Musei di storia e scienza	Museo militare	Military museum		List of military museums	ok
+Musei di storia e scienza	Museo dei trasporti	Transport museum		Transport museum	ok
+Musei di storia e scienza	Europa:	Europe			ok
+Musei di storia e scienza	Palazzo dell'Armeria	Kremlin Armoury	Palazzo dell'Armeria	Kremlin Armoury	ok
+Musei di storia e scienza	Museo statale di storia di Mosca	State Historical Museum	Museo statale di storia	State Historical Museum	ok
+Musei di storia e scienza	Museo nazionale di Praga	National Museum	Museo nazionale di Praga	National Museum (Prague)	ok
+Musei di storia e scienza	National Museum of Scotland	National Museum of Scotland	National Museum of Scotland	National Museum of Scotland	ok
+Musei di storia e scienza	Imperial War Museum	Imperial War Museum	Imperial War Museum	Imperial War Museum	ok
+Musei di storia e scienza	National Maritime Museum	National Maritime Museum	National Maritime Museum	National Maritime Museum	ok
+Musei di storia e scienza	Museo dell'Acropoli	Acropolis Museum	Museo dell'Acropoli di Atene	Acropolis Museum	ok
+Musei di storia e scienza	Africa e Medio Oriente:	Africa and the Middle East			ok
+Musei di storia e scienza	Museo nazionale del Bardo	Bardo National Museum	Museo nazionale del Bardo	Bardo National Museum (Tunis)	ok
+Musei di storia e scienza	Museo nazionale dell'Etiopia	National Museum of Ethiopia	Museo nazionale dell'Etiopia	National Museum of Ethiopia	ok
+Musei di storia e scienza	Museo d'Israele	Israel Museum	Museo d'Israele	Israel Museum	ok
+Musei di storia e scienza	Museo nazionale dell'Iran	National Museum of Iran	Museo nazionale dell'Iran	National Museum of Iran	ok
+Musei di storia e scienza	Musei archeologici di Istanbul	Istanbul Archaeology Museums	Musei archeologici di Istanbul	Istanbul Archaeology Museums	ok
+Musei di storia e scienza	Museo nazionale iracheno	Iraq Museum	Museo nazionale iracheno	Iraq Museum	ok
+Musei di storia e scienza	Museo delle civiltà nere	Museum of Black Civilisations	Museo delle civiltà nere	Museum of Black Civilisations	ok
+Musei di storia e scienza	Asia e Oceania:	Asia and Oceania			ok
+Musei di storia e scienza	Museo nazionale della Cina	National Museum of China	Museo nazionale della Cina	National Museum of China	ok
+Musei di storia e scienza	Museo nazionale della Corea	National Museum of Korea	Museo nazionale della Corea	National Museum of Korea	ok
+Musei di storia e scienza	Museo nazionale dell'India	National Museum of India	National Museum of India	National Museum of India	ok
+Musei di storia e scienza	Museo nazionale dell'Indonesia	National Museum of Indonesia	Museo nazionale dell'Indonesia	National Museum of Indonesia	ok
+Musei di storia e scienza	Museo Nazionale di Singapore	National Museum of Singapore	Museo Nazionale di Singapore	National Museum of Singapore	ok
+Musei di storia e scienza	Museo nazionale delle Filippine	National Museum of the Philippines	Museo nazionale delle Filippine	National Museum of the Philippines	ok
+Musei di storia e scienza	Museo nazionale dell'Australia	National Museum of Australia		National Museum of Australia	ok
+Musei di storia e scienza	Te Papa	Te Papa	Museo della Nuova Zelanda Te Papa Tongarewa	Te Papa	ok
+Musei di storia e scienza	Americhe:	The Americas			ok
+Musei di storia e scienza	Smithsonian Institution	Smithsonian Institution	Smithsonian Institution	Smithsonian Institution	ok
+Musei di storia e scienza	National Museum of American History	National Museum of American History	National Museum of American History	National Museum of American History	ok
+Musei di storia e scienza	Museo canadese della storia	Canadian Museum of History	Museo canadese della storia	Canadian Museum of History	ok
+Musei di storia e scienza	Royal Ontario Museum	Royal Ontario Museum	Royal Ontario Museum	Royal Ontario Museum	ok
+Musei di storia e scienza	Museo della Città del Messico	Museum of Mexico City	Museo della Città del Messico	Museum of Mexico City	ok
+Musei di storia e scienza	Rock and Roll Hall of Fame	Rock and Roll Hall of Fame	Rock and Roll Hall of Fame	Rock and Roll Hall of Fame	ok
+Musei di storia e scienza	Museo dell'oro di Bogotá	Gold Museum	Museo dell'oro del Banco della Repubblica di Colombia	Gold Museum, Bogotá	ok
+Musei di storia e scienza	Museo della storia afroamericana	Museum of African American History	Museo nazionale di storia e cultura afroamericana	National Museum of African American History and Culture	ok
+Musei di storia e scienza	Scienza e tecnica:	Science and technology			ok
+Musei di storia e scienza	Deutsches Museum	Deutsches Museum	Deutsches Museum	Deutsches Museum	ok
+Musei di storia e scienza	Musée des arts et métiers	Musée des Arts et Métiers	Musée des arts et métiers	Musée des Arts et Métiers	ok
+Musei di storia e scienza	Science Museum di Londra	Science Museum	Museo della scienza (Londra)	Science Museum, London	ok
+Musei di storia e scienza	Museum of Science and Industry	Museum of Science and Industry	Museo della scienza e dell'industria	Museum of Science and Industry (Chicago)	ok
+Musei di storia e scienza	Museo dei bambini di Indianapolis	Children's Museum of Indianapolis	Museo dei bambini di Indianapolis	The Children's Museum of Indianapolis	ok
+Musei di storia e scienza	Museo della scienza di Milano	Museo Leonardo da Vinci	Museo nazionale della scienza e della tecnologia Leonardo da Vinci	Museo Nazionale Scienza e Tecnologia Leonardo da Vinci	ok
+Musei di storia e scienza	Cité des sciences et de l'industrie	Cité des Sciences et de l'Industrie	Cité des sciences et de l'industrie	Cité des Sciences et de l'Industrie	ok
+Musei di storia e scienza	Exploratorium	Exploratorium	Exploratorium	Exploratorium	ok
+Musei di storia e scienza	Storia naturale:	Natural history			ok
+Musei di storia e scienza	Museo di storia naturale di Londra	Natural History Museum	Museo di storia naturale (Londra)	Natural History Museum, London	ok
+Musei di storia e scienza	American Museum of Natural History	American Museum of Natural History	American Museum of Natural History	American Museum of Natural History	ok
+Musei di storia e scienza	Field Museum	Field Museum of Natural History	Field Museum	Field Museum of Natural History	ok
+Musei di storia e scienza	Royal Tyrrell Museum	Royal Tyrrell Museum of Palaeontology	Royal Tyrrell Museum	Royal Tyrrell Museum of Palaeontology	ok
+Musei di storia e scienza	National Museum of Natural History	National Museum of Natural History	National Museum of Natural History	National Museum of Natural History	ok
+Musei di storia e scienza	Museo di storia naturale di Berlino	Natural History Museum, Berlin	Museum für Naturkunde	Museum für Naturkunde Berlin	ok
+Musei di storia e scienza	Museo di storia naturale di Parigi	French Natural History Museum	Museo nazionale di storia naturale di Francia	National Museum of Natural History, France	ok
+Teatri e stadi	Luoghi dello spettacolo:	Performance venues			ok
+Teatri e stadi	Teatro d'opera	Opera house	Teatro d'opera	Opera house	ok
+Teatri e stadi	Auditorium	Auditorium		Auditorium	ok
+Teatri e stadi	Sala da concerto	Concert hall	Sala da concerto	Concert hall	ok
+Teatri e stadi	Locale di musica dal vivo	Music venue		Music venue	ok
+Teatri e stadi	Night club	Nightclub	Night club	Nightclub	ok
+Teatri e stadi	Cinema	Movie theater	Cinema (architettura)	Movie theater	ok
+Teatri e stadi	Parti del teatro:	Parts of a theatre			ok
+Teatri e stadi	Palcoscenico	Stage	Palcoscenico	Stage (theatre)	ok
+Teatri e stadi	Proscenio	Proscenium		Proscenium	ok
+Teatri e stadi	Buca dell'orchestra	Orchestra pit	Golfo mistico	Orchestra pit	ok
+Teatri e stadi	Palco	Box	Palco (teatro)	Box (theatre)	ok
+Teatri e stadi	Torre scenica	Fly system		Fly system	ok
+Teatri e stadi	Teatri d'opera in Europa:	Opera houses in Europe			ok
+Teatri e stadi	Teatro Bol'šoj	Bolshoi Theatre	Teatro Bol'šoj	Bolshoi Theatre	ok
+Teatri e stadi	Royal Opera House	Royal Opera House	Royal Opera House	Royal Opera House	ok
+Teatri e stadi	Opéra di Parigi	Paris Opera	Opéra national de Paris	Paris Opera	ok
+Teatri e stadi	Teatro Real	Teatro Real	Teatro Real	Teatro Real	ok
+Teatri e stadi	Opéra Garnier	Palais Garnier	Opéra Garnier	Palais Garnier	ok
+Teatri e stadi	Semperoper	Semperoper	Semperoper	Semperoper	ok
+Teatri e stadi	Teatro San Carlo	Teatro di San Carlo	Teatro di San Carlo	Teatro di San Carlo	ok
+Teatri e stadi	La Fenice	La Fenice	Gran Teatro La Fenice	La Fenice	ok
+Teatri e stadi	Teatri d'opera nel mondo:	Opera houses worldwide			ok
+Teatri e stadi	Palacio de bellas artes	Palacio de Bellas Artes	Palacio de bellas artes	Palacio de Bellas Artes	ok
+Teatri e stadi	Teatro Colón	Teatro Colón	Teatro Colón	Teatro Colón	ok
+Teatri e stadi	Teatro Amazonas	Amazon Theatre	Teatro Amazonas	Amazon Theatre	ok
+Teatri e stadi	Opera di Sydney	Sydney Opera House	Teatro dell'Opera di Sydney	Sydney Opera House	ok
+Teatri e stadi	Teatro dell'opera di Canton	Guangzhou Opera House	Teatro dell'Opera di Canton	Guangzhou Opera House	ok
+Teatri e stadi	Sale da concerto celebri:	Famous concert halls			ok
+Teatri e stadi	Carnegie Hall	Carnegie Hall	Carnegie Hall	Carnegie Hall	ok
+Teatri e stadi	Concertgebouw	Concertgebouw, Amsterdam	Concertgebouw	Concertgebouw, Amsterdam	ok
+Teatri e stadi	Konzerthaus Berlin	Konzerthaus Berlin	Konzerthaus Berlin	Konzerthaus Berlin	ok
+Teatri e stadi	Symphony Hall di Boston	Symphony Hall	Symphony Hall	Symphony Hall (Boston)	ok
+Teatri e stadi	Musikverein	Musikverein	Musikverein	Musikverein	ok
+Teatri e stadi	Berliner Philharmonie	Berliner Philharmonie	Philharmonie Berlin	Berliner Philharmonie	ok
+Teatri e stadi	Elbphilharmonie	Elbphilharmonie	Elbphilharmonie	Elbphilharmonie	ok
+Teatri e stadi	Royal Albert Hall	Royal Albert Hall	Royal Albert Hall	Royal Albert Hall	ok
+Teatri e stadi	Impianti sportivi:	Sports venues			ok
+Teatri e stadi	Stadio	Stadium	Stadio	Stadium	ok
+Teatri e stadi	Arena coperta	Arena	Arena (edificio)	Arena	ok
+Teatri e stadi	Velodromo	Velodrome	Velodromo	Velodrome	ok
+Teatri e stadi	Ippodromo	Horse racing venue	Circuito (sport)	Race track	ok
+Teatri e stadi	Stadi celebri:	Famous stadiums			ok
+Teatri e stadi	Maracanã	Maracanã Stadium	Stadio Maracanã	Maracanã Stadium	ok
+Teatri e stadi	Stadio olimpico di Monaco	Olympiastadion	Stadio Olimpico (Monaco di Baviera)	Olympiastadion (Munich)	ok
+Teatri e stadi	Allianz Arena	Allianz Arena	Allianz Arena	Allianz Arena	ok
+Teatri e stadi	Stadio di Wembley	Wembley Stadium	Stadio di Wembley (2007)	Wembley Stadium	ok
+Teatri e stadi	Palazzetto dello sport di Roma	Palazzetto dello Sport	Palazzetto dello Sport (Roma)	Palazzetto dello Sport	ok
+Teatri e stadi	Stadio Olimpico di Roma	Stadio Olimpico	Stadio Olimpico (Roma)	Stadio Olimpico	ok
+Monumenti	Tipi:	Types			ok
+Monumenti	Obelisco	Obelisk	Obelisco	Obelisk	ok
+Monumenti	Arco trionfale	Triumphal arch	Arco trionfale	Triumphal arch	ok
+Monumenti	Statua equestre	Equestrian statue	Statua equestre	Equestrian statue	ok
+Monumenti	Memoriale di guerra	War memorial	Monumento ai caduti	War memorial	ok
+Monumenti	Cenotafio	Cenotaph	Cenotafio	Cenotaph	ok
+Monumenti	Tomba del Milite Ignoto	Tomb of the Unknown Soldier	Milite Ignoto	Tomb of the Unknown Soldier	ok
+Monumenti	Stati Uniti:	United States			ok
+Monumenti	Lincoln Memorial	Lincoln Memorial	Lincoln Memorial	Lincoln Memorial	ok
+Monumenti	Monumento a Washington	Washington Monument	Monumento a Washington	Washington Monument	ok
+Monumenti	Statua della Libertà	Statue of Liberty	Statua della Libertà	Statue of Liberty	ok
+Monumenti	Monte Rushmore	Mount Rushmore	Monte Rushmore	Mount Rushmore	ok
+Monumenti	Jefferson Memorial	Jefferson Memorial	Jefferson Memorial	Jefferson Memorial	ok
+Monumenti	Vietnam Veterans Memorial	Vietnam Veterans Memorial	Vietnam Veterans Memorial	Vietnam Veterans Memorial	ok
+Monumenti	Memoriale dell'11 settembre	9/11 Memorial	National September 11 Memorial & Museum	National September 11 Memorial & Museum	ok
+Monumenti	Liberty Bell	Liberty Bell	Liberty Bell	Liberty Bell	ok
+Monumenti	Europa:	Europe			ok
+Monumenti	Altare della Patria	Victor Emmanuel II Monument	Vittoriano	Victor Emmanuel II Monument	ok
+Monumenti	Colonna di Nelson	Nelson's Column	Colonna di Nelson	Nelson's Column	ok
+Monumenti	Albert Memorial	Albert Memorial	Albert Memorial	Albert Memorial	ok
+Monumenti	Monumento alla battaglia delle nazioni	Monument to the Battle of the Nations	Völkerschlachtdenkmal	Monument to the Battle of the Nations	ok
+Monumenti	Atomium	Atomium	Atomium	Atomium	ok
+Monumenti	La Madre Patria chiama	The Motherland Calls	La Madre Patria chiama!	The Motherland Calls	ok
+Monumenti	Resto del mondo:	Rest of the world			ok
+Monumenti	Sfere di pietra della Costa Rica	Stone spheres of Costa Rica	Sfere di pietra della Costa Rica	Stone spheres of Costa Rica	ok
+Monumenti	Moai	Moai	Moai	Moai	ok
+Monumenti	Cristo Redentore	Christ the Redeemer	Cristo Redentore	Christ the Redeemer (statue)	ok
+Monumenti	Statua dell'Unità	Statue of Unity	Statua dell'Unità	Statue of Unity	ok
+Monumenti	Monumento della rinascita africana	African Renaissance Monument	Monumento al Rinascimento africano	African Renaissance Monument	ok
+Monumenti	Angelo dell'Indipendenza	Angel of Independence	Colonna dell'indipendenza	Angel of Independence	ok
+Monumenti	Mausolei moderni:	Modern mausoleums			ok
+Monumenti	Mausoleo di Lenin	Lenin's Mausoleum	Mausoleo di Lenin	Lenin's Mausoleum	ok
+Monumenti	Anıtkabir	Anıtkabir	Anıtkabir	Anıtkabir	ok
+Monumenti	Mausoleo di Ho Chi Minh	Ho Chi Minh Mausoleum	Mausoleo di Ho Chi Minh	Ho Chi Minh Mausoleum	ok
+Monumenti	Mazar-e Quaid	Mazar-e-Quaid	Mazar-e-Quaid	Mazar-e-Quaid	ok
+Monumenti	Luoghi della memoria:	Memorial sites			ok
+Monumenti	Museo dell'Olocausto di Washington	US Holocaust Memorial Museum	United States Holocaust Memorial Museum	United States Holocaust Memorial Museum	ok
+Monumenti	Museo del genocidio di Tuol Sleng	Tuol Sleng Genocide Museum	Museo del genocidio di Tuol Sleng	Tuol Sleng Genocide Museum	ok
+Monumenti	Maison des Esclaves	House of Slaves	Maison des Esclaves	House of Slaves	ok
+Monumenti	Yad Vashem	Yad Vashem	Yad Vashem	Yad Vashem	ok
+Monumenti	Museo di Auschwitz-Birkenau	Auschwitz-Birkenau State Museum	Museo statale di Auschwitz-Birkenau	Auschwitz-Birkenau State Museum	ok
+Monumenti	Museo dell'apartheid	Apartheid Museum		Apartheid Museum	ok
+Monumenti	Memoriale della pace di Hiroshima	Hiroshima Peace Memorial	Memoriale della pace di Hiroshima	Hiroshima Peace Memorial	ok
+Monumenti	Memoriale dell'Olocausto di Berlino	Berlin Holocaust Memorial	Memoriale per gli ebrei assassinati d'Europa	Memorial to the Murdered Jews of Europe	ok
+Scuole e ospedali	Edifici per l'istruzione:	Educational buildings			ok
+Scuole e ospedali	Scuola	School	Scuola	School	ok
+Scuole e ospedali	Campus	Campus	Campus	Campus	ok
+Scuole e ospedali	Aula	Classroom	Aula	Classroom	ok
+Scuole e ospedali	Aula magna	Lecture hall		Lecture hall	ok
+Scuole e ospedali	Residenza universitaria	Dormitory	Dormitorio	Dormitory	ok
+Scuole e ospedali	Biblioteche:	Libraries			ok
+Scuole e ospedali	Sala di lettura	Reading room	Biblioteca	Library	ok
+Scuole e ospedali	Bibliotheca Alexandrina	Bibliotheca Alexandrina	Bibliotheca Alexandrina	Bibliotheca Alexandrina	ok
+Scuole e ospedali	Biblioteca abbaziale di San Gallo	Abbey Library of Saint Gall	Biblioteca dell'Abbazia di San Gallo	Abbey library of Saint Gall	ok
+Scuole e ospedali	Biblioteca pubblica di New York	New York Public Library		New York Public Library Main Branch	ok
+Scuole e ospedali	Beinecke Library	Beinecke Library	Beinecke Rare Book and Manuscript Library	Beinecke Rare Book and Manuscript Library	ok
+Scuole e ospedali	Radcliffe Camera	Radcliffe Camera		Radcliffe Camera	ok
+Scuole e ospedali	Edifici per la cura:	Healthcare buildings			ok
+Scuole e ospedali	Ospedale	Hospital	Ospedale	Hospital	ok
+Scuole e ospedali	Lazzaretto	Lazaretto	Lazzaretto	Lazaretto	ok
+Scuole e ospedali	Sanatorio	Sanatorium	Sanatorio	Sanatorium	ok
+Scuole e ospedali	Ospedale psichiatrico	Psychiatric hospital	Ospedale psichiatrico	Psychiatric hospital	ok
+Scuole e ospedali	Bimaristan	Bimaristan	Bimaristan	Bimaristan	ok
+Scuole e ospedali	Ospedali storici:	Historic hospitals			ok
+Scuole e ospedali	Hospices de Beaune	Hospices de Beaune	Hôtel-Dieu (Beaune)	Hospices de Beaune	ok
+Scuole e ospedali	Ospedale di Sant Pau	Hospital de Sant Pau	Hospital de la Santa Creu i Sant Pau	Hospital de Sant Pau	ok
+Scuole e ospedali	Les Invalides	Les Invalides	Hôtel des Invalides	Les Invalides	ok
+Scuole e ospedali	Ospedale di Greenwich	Greenwich Hospital		Greenwich Hospital, London	ok
+Scuole e ospedali	Carceri:	Prisons			ok
+Scuole e ospedali	Carcere	Prison	Prigione	Prison	ok
+Scuole e ospedali	Panopticon	Panopticon	Panopticon	Panopticon	ok
+Scuole e ospedali	Eastern State Penitentiary	Eastern State Penitentiary		Eastern State Penitentiary	ok
+Scuole e ospedali	Bastiglia	Bastille	Bastiglia	Bastille	ok
+Scuole e ospedali	Alcatraz	Alcatraz	Prigione di Alcatraz	Alcatraz Federal Penitentiary	ok
+Scuole e ospedali	Edifici per la scienza:	Buildings for science			ok
+Scuole e ospedali	Osservatorio astronomico	Observatory		Observatory	ok
+Scuole e ospedali	Osservatorio di Greenwich	Royal Observatory, Greenwich	Osservatorio di Greenwich	Royal Observatory, Greenwich	ok
+Scuole e ospedali	Planetario	Planetarium	Planetario	Planetarium	ok
+Scuole e ospedali	Acquario pubblico	Public aquarium	Acquario (museo vivente)	Public aquarium	ok
+Scuole e ospedali	Laboratorio	Laboratory	Laboratorio	Laboratory	ok
+Stazioni e fabbriche	Edifici per i viaggi:	Buildings for travel			ok
+Stazioni e fabbriche	Stazione ferroviaria	Train station	Stazione ferroviaria	Train station	ok
+Stazioni e fabbriche	Stazione della metropolitana	Metro station	Stazione metropolitana	Metro station	ok
+Stazioni e fabbriche	Autostazione	Bus station	Autostazione	Bus station	ok
+Stazioni e fabbriche	Terminal aeroportuale	Airport terminal	Terminal aeroportuale	Airport terminal	ok
+Stazioni e fabbriche	Tettoia ferroviaria	Train shed		Train shed	ok
+Stazioni e fabbriche	Stazioni celebri:	Famous stations			ok
+Stazioni e fabbriche	Grand Central Terminal	Grand Central Terminal	Grand Central Terminal	Grand Central Terminal	ok
+Stazioni e fabbriche	Stazione di St Pancras	St Pancras railway station	Stazione di Londra Saint Pancras	St Pancras railway station	ok
+Stazioni e fabbriche	Stazione di Milano Centrale	Milano Centrale railway station	Stazione di Milano Centrale	Milano Centrale railway station	ok
+Stazioni e fabbriche	Stazione centrale di Helsinki	Helsinki Central Station	Stazione centrale di Helsinki	Helsinki Central Station	ok
+Stazioni e fabbriche	Chhatrapati Shivaji Terminus	Chhatrapati Shivaji Terminus	Stazione di Mumbai Chhatrapati Shivaji	Chhatrapati Shivaji Terminus	ok
+Stazioni e fabbriche	Metropolitana di Mosca	Moscow Metro	Metropolitana di Mosca	Moscow Metro	ok
+Stazioni e fabbriche	Edifici industriali:	Industrial buildings			ok
+Stazioni e fabbriche	Fabbrica	Factory	Fabbrica	Factory	ok
+Stazioni e fabbriche	Cotonificio	Cotton mill		Cotton mill	ok
+Stazioni e fabbriche	Centrale elettrica	Power station	Centrale elettrica	Power station	ok
+Stazioni e fabbriche	Mulino a vento	Windmill	Mulino a vento	Windmill	ok
+Stazioni e fabbriche	Fabbriche celebri:	Famous factories			ok
+Stazioni e fabbriche	Fabbrica di turbine AEG	AEG turbine factory	Fabbrica di turbine AEG	AEG turbine factory	ok
+Stazioni e fabbriche	Officine Fagus	Fagus Factory	Officine Fagus	Fagus Factory	ok
+Stazioni e fabbriche	Fabbrica Van Nelle	Van Nelle Factory	Fabbrica Van Nelle	Van Nelle Factory	ok
+Stazioni e fabbriche	Battersea Power Station	Battersea Power Station	Battersea Power Station	Battersea Power Station	ok
+Stazioni e fabbriche	Magazzini:	Storage buildings			ok
+Stazioni e fabbriche	Magazzino	Warehouse	Magazzino	Warehouse	ok
+Stazioni e fabbriche	Granaio	Granary	Granaio	Granary	ok
+Stazioni e fabbriche	Silo	Silo	Silo	Silo	ok
+Stazioni e fabbriche	Hórreo	Hórreo	Hórreo	Hórreo	ok
+Stazioni e fabbriche	Fienile	Barn	Fienile	Barn	ok
+Stazioni e fabbriche	Speicherstadt	Speicherstadt	Speicherstadt (Amburgo)	Speicherstadt	ok
+Stazioni e fabbriche	Uffici e negozi:	Offices and shops			ok
+Stazioni e fabbriche	Edificio per uffici	Office	Ufficio (locale)	Office	ok
+Stazioni e fabbriche	Grande magazzino	Department store	Grande magazzino	Department store	ok
+Stazioni e fabbriche	Centro commerciale	Shopping mall		Shopping mall	ok
+Stazioni e fabbriche	Mercato coperto	Market hall	Mercato coperto	Market hall	ok
+Stazioni e fabbriche	Johnson Wax Building	Johnson Wax Headquarters	Uffici S.C. Johnson	Johnson Wax Headquarters	ok
+Stazioni e fabbriche	Data center	Data center	Centro elaborazione dati	Data center	ok
+Stazioni e fabbriche	Alberghi:	Hotels			ok
+Stazioni e fabbriche	Hotel	Hotel	Albergo	Hotel	ok
+Stazioni e fabbriche	Motel	Motel	Motel	Motel	ok
+Stazioni e fabbriche	Locanda	Inn	Locanda	Inn	ok
+Stazioni e fabbriche	Raffles Hotel	Raffles Hotel		Raffles Hotel	ok
+Architettura mesopotamica	Prima delle città:	Before cities			ok
+Architettura mesopotamica	Architettura neolitica	Neolithic architecture		Neolithic architecture	ok
+Architettura mesopotamica	Göbekli Tepe	Göbekli Tepe	Göbekli Tepe	Göbekli Tepe	ok
+Architettura mesopotamica	Çatalhöyük	Çatalhöyük	Çatalhöyük	Çatalhöyük	ok
+Architettura mesopotamica	Torre di Gerico	Tower of Jericho	Torre di Gerico	Tower of Jericho	ok
+Architettura mesopotamica	Materiali e tecniche:	Materials and techniques			ok
+Architettura mesopotamica	Mattone crudo	Mudbrick	Mattone di fango	Mudbrick	ok
+Architettura mesopotamica	Bitume	Bitumen	Bitume	Bitumen	ok
+Architettura mesopotamica	Mudhif	Mudhif		Mudhif	ok
+Architettura mesopotamica	Lamassu	Lamassu	Lamassu	Lamassu	ok
+Architettura mesopotamica	Templi e ziggurat:	Temples and ziggurats			ok
+Architettura mesopotamica	Ziggurat di Ur	Ziggurat of Ur	Ziggurat di Ur	Ziggurat of Ur	ok
+Architettura mesopotamica	Choqa Zanbil	Chogha Zanbil	Choqa Zanbil	Chogha Zanbil	ok
+Architettura mesopotamica	Etemenanki	Etemenanki	Etemenanki	Etemenanki	ok
+Architettura mesopotamica	Esagila	Esagila	Esagila	Esagila	ok
+Architettura mesopotamica	Eanna	Eanna	Eanna	Eanna	ok
+Architettura mesopotamica	Città e palazzi:	Cities and palaces			ok
+Architettura mesopotamica	Uruk	Uruk	Uruk	Uruk	ok
+Architettura mesopotamica	Babilonia	Babylon	Babilonia (città antica)	Babylon	ok
+Architettura mesopotamica	Porta di Ishtar	Ishtar Gate	Porta di Ištar	Ishtar Gate	ok
+Architettura mesopotamica	Palazzo di Mari	Royal Palace of Mari		Royal Palace of Mari	ok
+Architettura mesopotamica	Dur-Sharrukin	Dur-Sharrukin	Dur-Šarrukin	Dur-Sharrukin	ok
+Architettura mesopotamica	Ninive	Nineveh	Ninive	Nineveh	ok
+Architettura mesopotamica	Persia antica:	Ancient Persia			ok
+Architettura mesopotamica	Architettura achemenide	Achaemenid architecture	Architettura achemenide	Achaemenid architecture	ok
+Architettura mesopotamica	Persepoli	Persepolis	Persepoli	Persepolis	ok
+Architettura mesopotamica	Pasargadae	Pasargadae	Pasargade	Pasargadae	ok
+Architettura mesopotamica	Tomba di Ciro	Tomb of Cyrus	Tomba di Ciro	Tomb of Cyrus the Great	ok
+Architettura mesopotamica	Apadana	Apadana	Apadana	Apadana	ok
+Architettura mesopotamica	Taq-e Kisra	Taq Kasra	Taq-i Kisra	Taq Kasra	ok
 Architettura egizia	Tombe:	Tombs			ok
 Architettura egizia	Mastaba	Mastaba	Mastaba	Mastaba	ok
 Architettura egizia	Piramide a gradoni	Step pyramid	Piramide a gradoni	Step pyramid	ok
@@ -614,9 +1095,13 @@ Architettura greca	Acropoli di Atene	Acropolis of Athens	Acropoli di Atene	Acrop
 Architettura greca	Eretteo	Erechtheion	Eretteo	Erechtheion	ok
 Architettura greca	Propilei	Propylaea	Propilei	Propylaea (Acropolis of Athens)	ok
 Architettura greca	Teatro di Epidauro	Theatre of Epidaurus	Teatro antico di Epidauro	Ancient Theatre of Epidaurus	ok
-Architettura greca	Tempio di Artemide	Temple of Artemis	Tempio di Artemide (Efeso)	Temple of Artemis	ok
 Architettura greca	Paestum	Paestum	Paestum	Paestum	ok
 Architettura greca	Valle dei Templi	Valley of the Temples	Valle dei Templi	Valle dei Templi	ok
+Architettura greca	Asia Minore:	Asia Minor			ok
+Architettura greca	Tempio di Artemide	Temple of Artemis	Tempio di Artemide (Efeso)	Temple of Artemis	ok
+Architettura greca	Mausoleo di Alicarnasso	Mausoleum at Halicarnassus	Mausoleo di Alicarnasso	Mausoleum at Halicarnassus	ok
+Architettura greca	Altare di Pergamo	Pergamon Altar	Altare di Zeus	Pergamon Altar	ok
+Architettura greca	Tempio di Apollo a Didima	Temple of Apollo at Didyma	Didima	Didyma	ok
 Architettura romana	Tecniche:	Techniques			ok
 Architettura romana	Calcestruzzo romano	Roman concrete	Opera cementizia	Roman concrete	ok
 Architettura romana	Opus reticulatum	Opus reticulatum	Opera reticolata	Opus reticulatum	ok
@@ -651,6 +1136,7 @@ Architettura romana	Terme di Caracalla	Baths of Caracalla	Terme di Caracalla	Bat
 Architettura romana	Fori imperiali	Imperial fora	Fori Imperiali	Imperial fora	ok
 Architettura romana	Circo Massimo	Circus Maximus	Circo Massimo	Circus Maximus	ok
 Architettura romana	Castel Sant'Angelo	Castel Sant'Angelo	Castel Sant'Angelo	Castel Sant'Angelo	ok
+Architettura romana	Campidoglio	Capitoline Hill	Campidoglio	Capitoline Hill	ok
 Architettura romana	Monumenti nell'impero:	Monuments across the empire			ok
 Architettura romana	Pompei	Pompeii	Pompei (città antica)	Pompeii	ok
 Architettura romana	Villa Adriana	Hadrian's Villa	Villa Adriana	Hadrian's Villa	ok
@@ -660,6 +1146,53 @@ Architettura romana	Baalbek	Baalbek	Baalbek	Baalbek	ok
 Architettura romana	Palmira	Palmyra	Palmira	Palmyra	ok
 Architettura romana	Acquedotto di Segovia	Aqueduct of Segovia	Acquedotto di Segovia	Aqueduct of Segovia	ok
 Architettura romana	Leptis Magna	Leptis Magna	Leptis Magna	Leptis Magna	ok
+Architettura bizantina	Chiese paleocristiane:	Early Christian churches			ok
+Architettura bizantina	Basilica di San Giovanni in Laterano	Archbasilica of Saint John Lateran	Basilica di San Giovanni in Laterano	Archbasilica of Saint John Lateran	ok
+Architettura bizantina	Basilica della Natività	Church of the Nativity	Basilica della Natività	Church of the Nativity	ok
+Architettura bizantina	Basilica del Santo Sepolcro	Church of the Holy Sepulchre	Basilica del Santo Sepolcro	Church of the Holy Sepulchre	ok
+Architettura bizantina	Santa Maria Maggiore	Santa Maria Maggiore	Basilica di Santa Maria Maggiore	Santa Maria Maggiore	ok
+Architettura bizantina	Santa Sabina	Santa Sabina	Basilica di Santa Sabina	Santa Sabina	ok
+Architettura bizantina	San Paolo fuori le mura	Saint Paul Outside the Walls	Basilica di San Paolo fuori le mura	Basilica of Saint Paul Outside the Walls	ok
+Architettura bizantina	Elementi:	Elements			ok
+Architettura bizantina	Croce greca inscritta	Cross-in-square	Croce inscritta	Cross-in-square	ok
+Architettura bizantina	Pennacchio	Pendentive	Pennacchio (architettura)	Pendentive	ok
+Architettura bizantina	Pulvino	Dosseret		Glossary of architecture	ok
+Architettura bizantina	Nartece	Narthex	Nartece	Narthex	ok
+Architettura bizantina	Iconostasi	Iconostasis	Iconostasi	Iconostasis	ok
+Architettura bizantina	Costantinopoli:	Constantinople			ok
+Architettura bizantina	Santa Sofia	Hagia Sophia	Santa Sofia (Istanbul)	Hagia Sophia	ok
+Architettura bizantina	Santa Irene	Hagia Irene	Chiesa di Santa Irene	Hagia Irene	ok
+Architettura bizantina	Santi Sergio e Bacco	Little Hagia Sophia	Piccola Santa Sofia	Little Hagia Sophia	ok
+Architettura bizantina	San Salvatore in Chora	Chora Church	Chiesa di San Salvatore in Chora	The Chora	ok
+Architettura bizantina	Cisterna basilica	Basilica Cistern	Cisterna Basilica	Basilica Cistern	ok
+Architettura bizantina	Mura di Costantinopoli	Walls of Constantinople	Mura di Costantinopoli	Walls of Constantinople	ok
+Architettura bizantina	Italia e Grecia:	Italy and Greece			ok
+Architettura bizantina	Basilica di San Vitale	Basilica of San Vitale	Basilica di San Vitale (Ravenna)	Basilica of San Vitale	ok
+Architettura bizantina	Basilica di San Marco	St Mark's Basilica	Basilica di San Marco	St Mark's Basilica	ok
+Architettura bizantina	Mausoleo di Teodorico	Mausoleum of Theodoric	Mausoleo di Teodorico	Mausoleum of Theodoric	ok
+Architettura bizantina	Monte Athos	Mount Athos	Monte Athos (rilievo)	Mount Athos	ok
+Architettura bizantina	Meteore	Meteora	Meteora (Grecia)	Meteora	ok
+Architettura bizantina	Mistra	Mystras	Mistra	Mystras	ok
+Architettura bizantina	Armenia e Georgia:	Armenia and Georgia			ok
+Architettura bizantina	Architettura armena	Armenian architecture	Architettura armena	Architecture of Armenia	ok
+Architettura bizantina	Cattedrale di Echmiadzin	Etchmiadzin Cathedral	Cattedrale di Echmiadzin	Etchmiadzin Cathedral	ok
+Architettura bizantina	Monastero di Geghard	Geghard	Geghard	Geghard	ok
+Architettura bizantina	Cattedrale di Svetitskhoveli	Svetitskhoveli Cathedral	Cattedrale di Svetitskhoveli	Svetitskhoveli Cathedral	ok
+Architettura bizantina	Monastero di Gelati	Gelati Monastery	Monastero di Gelati	Gelati Monastery	ok
+Architettura bizantina	Ani	Ani	Ani (città)	Ani	ok
+Architettura bizantina	Rus' e Russia:	Rus' and Russia			ok
+Architettura bizantina	Cattedrale di Santa Sofia a Kiev	Saint Sophia Cathedral, Kyiv	Cattedrale di Santa Sofia (Kiev)	Saint Sophia Cathedral, Kyiv	ok
+Architettura bizantina	Cattedrale di San Basilio	Saint Basil's Cathedral	Cattedrale di San Basilio	Saint Basil's Cathedral	ok
+Architettura bizantina	Monastero di Novodevičij	Novodevichy Convent	Monastero di Novodevičij	Novodevichy Convent	ok
+Architettura bizantina	Chiesa a tenda	Tented roof		Tented roof	ok
+Architettura bizantina	Kiži	Kizhi Pogost	Pogost di Kiži	Kizhi Pogost	ok
+Architettura bizantina	Monastero della Trinità di San Sergio	Trinity Lavra of St. Sergius	Monastero della Trinità di San Sergio	Trinity Lavra of St. Sergius	ok
+Architettura bizantina	Neobizantino:	Byzantine Revival			ok
+Architettura bizantina	Architettura neobizantina	Byzantine Revival architecture	Architettura neobizantina	Neo-Byzantine architecture	ok
+Architettura bizantina	Cattedrale di Aleksandr Nevskij	Saint Alexander Nevsky Cathedral, Sofia	Cattedrale di Aleksandr Nevskij (Sofia)	Saint Alexander Nevsky Cathedral, Sofia	ok
+Architettura bizantina	Tempio di San Sava	Church of Saint Sava	Tempio di San Sava	Church of Saint Sava	ok
+Architettura bizantina	Cattedrale di Cristo Salvatore	Cathedral of Christ the Saviour	Cattedrale di Cristo Salvatore (Mosca)	Cathedral of Christ the Saviour	ok
+Architettura bizantina	Cattedrale di Westminster	Westminster Cathedral	Cattedrale di Westminster	Westminster Cathedral	ok
 Architettura romanica	Elementi:	Elements			ok
 Architettura romanica	Arco a tutto sesto	Round arch	Arco a tutto sesto	Semicircular arch	ok
 Architettura romanica	Volta a botte	Barrel vault	Volta a botte	Barrel vault	ok
@@ -676,11 +1209,17 @@ Architettura romanica	Chiostro	Cloister	Chiostro	Cloister	ok
 Architettura romanica	Nartece	Narthex	Nartece	Narthex	ok
 Architettura romanica	Westwerk	Westwork	Westwerk	Westwork	ok
 Architettura romanica	Cappelle radiali	Radiating chapels	Abside	Apse	ok
+Architettura romanica	Alto Medioevo:	Early Middle Ages			ok
+Architettura romanica	Architettura ottoniana	Ottonian architecture	Architettura ottoniana	Ottonian architecture	ok
+Architettura romanica	Architettura medievale	Medieval architecture	Architettura medievale	Medieval architecture	ok
+Architettura romanica	Architettura carolingia	Carolingian architecture	Architettura carolingia	Carolingian architecture	ok
+Architettura romanica	Cattedrale di Aquisgrana	Aachen Cathedral	Cattedrale di Aquisgrana	Aachen Cathedral	ok
+Architettura romanica	Abbazia di Corvey	Princely Abbey of Corvey	Abbazia di Corvey	Princely Abbey of Corvey	ok
+Architettura romanica	Architettura preromanica	Pre-Romanesque	Arte altomedievale	Pre-Romanesque art and architecture	ok
 Architettura romanica	Scuole regionali:	Regional schools			ok
 Architettura romanica	Romanico lombardo	Lombard Romanesque	Romanico lombardo	First Romanesque	ok
 Architettura romanica	Romanico pisano	Pisan Romanesque	Romanico pisano	Pisan Romanesque style	ok
 Architettura romanica	Architettura normanna	Norman architecture	Architettura normanna	Norman architecture	ok
-Architettura romanica	Architettura ottoniana	Ottonian architecture	Architettura ottoniana	Ottonian architecture	ok
 Architettura romanica	Primo romanico	First Romanesque	Romanico lombardo	First Romanesque	ok
 Architettura romanica	Architettura arabo-normanna	Norman-Arab architecture	Architettura arabo-normanna	Norman–Arab–Byzantine culture	ok
 Architettura romanica	Chi costruiva:	Who built			ok
@@ -737,6 +1276,7 @@ Architettura gotica	Cattedrale di Chartres	Chartres Cathedral	Cattedrale di Char
 Architettura gotica	Cattedrale di Reims	Reims Cathedral	Cattedrale di Reims	Reims Cathedral	ok
 Architettura gotica	Cattedrale di Amiens	Amiens Cathedral	Cattedrale di Amiens	Amiens Cathedral	ok
 Architettura gotica	Sainte-Chapelle	Sainte-Chapelle	Sainte-Chapelle	Sainte-Chapelle	ok
+Architettura gotica	Cattedrale di Rouen	Rouen Cathedral	Cattedrale di Notre-Dame (Rouen)	Rouen Cathedral	ok
 Architettura gotica	Altre opere d'Europa:	Other works in Europe			ok
 Architettura gotica	Duomo di Milano	Milan Cathedral	Duomo di Milano	Milan Cathedral	ok
 Architettura gotica	Duomo di Colonia	Cologne Cathedral	Duomo di Colonia	Cologne Cathedral	ok
@@ -745,6 +1285,13 @@ Architettura gotica	Abbazia di Westminster	Westminster Abbey	Abbazia di Westmins
 Architettura gotica	Basilica di Assisi	Basilica of Assisi	Basilica di San Francesco	Basilica of Saint Francis of Assisi	ok
 Architettura gotica	Cattedrale di San Vito	St. Vitus Cathedral	Cattedrale di San Vito (Praga)	St. Vitus Cathedral	ok
 Architettura gotica	Santa Croce	Santa Croce	Basilica di Santa Croce	Santa Croce, Florence	ok
+Architettura gotica	Opere in Inghilterra:	Works in England			ok
+Architettura gotica	Cappella del King's College	King's College Chapel, Cambridge	Cappella del King's College	King's College Chapel, Cambridge	ok
+Architettura gotica	Cattedrale di Canterbury	Canterbury Cathedral	Cattedrale di Canterbury	Canterbury Cathedral	ok
+Architettura gotica	York Minster	York Minster	Cattedrale di York	York Minster	ok
+Architettura gotica	Cattedrale di Salisbury	Salisbury Cathedral	Cattedrale di Salisbury	Salisbury Cathedral	ok
+Architettura gotica	Cattedrale di Lincoln	Lincoln Cathedral	Cattedrale di Lincoln	Lincoln Cathedral	ok
+Architettura gotica	Cattedrale di Wells	Wells Cathedral	Cattedrale di Wells	Wells Cathedral	ok
 Architettura rinascimentale	Principi:	Principles			ok
 Architettura rinascimentale	Ordini classici	Classical orders	Ordine architettonico	Classical order	ok
 Architettura rinascimentale	Pianta centrale	Centralized plan	Rotonda (architettura)	Rotunda	ok
@@ -779,11 +1326,18 @@ Architettura rinascimentale	Villa Farnesina	Villa Farnesina	Villa Farnesina	Vill
 Architettura rinascimentale	Palazzo Ducale di Urbino	Ducal Palace of Urbino	Palazzo Ducale (Urbino)	Ducal Palace, Urbino	ok
 Architettura rinascimentale	Fuori d'Italia:	Outside Italy			ok
 Architettura rinascimentale	Castello di Chambord	Château de Chambord	Castello di Chambord	Château de Chambord	ok
-Architettura rinascimentale	Escorial	El Escorial	Monastero dell'Escorial	El Escorial	ok
-Architettura rinascimentale	Stile plateresco	Plateresque	Plateresco	Plateresque	ok
 Architettura rinascimentale	Architettura elisabettiana	Elizabethan architecture	Architettura elisabettiana	Elizabethan architecture	ok
 Architettura rinascimentale	Castello del Wawel	Wawel Castle	Castello del Wawel	Wawel Castle	ok
 Architettura rinascimentale	Palladianesimo	Palladianism	Palladianesimo	Palladian architecture	ok
+Architettura rinascimentale	Rinascimento francese	French Renaissance architecture		French Renaissance architecture	ok
+Architettura rinascimentale	Castello di Fontainebleau	Palace of Fontainebleau	Castello di Fontainebleau	Palace of Fontainebleau	ok
+Architettura rinascimentale	Spagna e Portogallo:	Spain and Portugal			ok
+Architettura rinascimentale	Escorial	El Escorial	Monastero dell'Escorial	El Escorial	ok
+Architettura rinascimentale	Stile plateresco	Plateresque	Plateresco	Plateresque	ok
+Architettura rinascimentale	Stile manuelino	Manueline	Stile manuelino	Manueline	ok
+Architettura rinascimentale	Torre di Belém	Belém Tower	Torre di Belém	Belém Tower	ok
+Architettura rinascimentale	Monastero dos Jerónimos	Jerónimos Monastery	Monastero dos Jerónimos	Jerónimos Monastery	ok
+Architettura rinascimentale	Stile herreriano	Herrerian style	Stile herreriano	Herrerian style	ok
 Architettura barocca	Elementi:	Elements			ok
 Architettura barocca	Colonna solomonica	Solomonic column	Colonna tortile	Solomonic column	ok
 Architettura barocca	Frontone spezzato	Broken pediment	Frontone	Pediment	ok
@@ -813,7 +1367,13 @@ Architettura barocca	Karlskirche	Karlskirche	Chiesa di San Carlo Borromeo (Vienn
 Architettura barocca	Residenza di Würzburg	Würzburg Residence	Residenza di Würzburg	Würzburg Residence	ok
 Architettura barocca	Zwinger	Zwinger	Zwinger (Dresda)	Zwinger (Dresden)	ok
 Architettura barocca	Barocco petrino	Petrine Baroque	Barocco petrino	Petrine Baroque	ok
+Architettura barocca	Reggia di Peterhof	Peterhof Palace	Reggia di Peterhof	Peterhof Palace	ok
+Architettura barocca	Barocco in Spagna e Portogallo:	Baroque in Spain and Portugal			ok
 Architettura barocca	Stile churrigueresco	Churrigueresque	Churrigueresco	Churrigueresque	ok
+Architettura barocca	Basilica del Pilar	Basilica of Our Lady of the Pillar	Basilica di Nostra Signora del Pilar	Cathedral-Basilica of Our Lady of the Pillar	ok
+Architettura barocca	Palazzo reale di Madrid	Royal Palace of Madrid	Palazzo reale di Madrid	Royal Palace of Madrid	ok
+Architettura barocca	Palazzo nazionale di Mafra	Palace of Mafra	Palazzo Nazionale di Mafra	Palace of Mafra	ok
+Architettura barocca	Plaza Mayor di Salamanca	Plaza Mayor, Salamanca	Plaza Mayor (Salamanca)	Plaza Mayor, Salamanca	ok
 Architettura barocca	Barocco nelle Americhe e in Asia:	Baroque in the Americas and Asia			ok
 Architettura barocca	Barocco andino	Andean Baroque		Andean Baroque	ok
 Architettura barocca	Barocco coloniale spagnolo	Spanish American Baroque		Spanish colonial architecture	ok
@@ -833,6 +1393,7 @@ Architettura neoclassica	Scavi di Pompei	Excavations of Pompeii	Pompei (città a
 Architettura neoclassica	Grand Tour	Grand Tour	Grand Tour	Grand Tour	ok
 Architettura neoclassica	Capanna primitiva	Primitive hut		The Primitive Hut	ok
 Architettura neoclassica	Vedute di Roma	Views of Rome	Giovanni Battista Piranesi	Giovanni Battista Piranesi	ok
+Architettura neoclassica	Architettura classica	Classical architecture		Classical architecture	ok
 Architettura neoclassica	Correnti:	Currents			ok
 Architettura neoclassica	Palladianesimo	Palladianism	Palladianesimo	Palladian architecture	ok
 Architettura neoclassica	Stile Adam	Adam style	Stile Adam	Adam style	ok
@@ -841,6 +1402,7 @@ Architettura neoclassica	Stile Impero	Empire style	Stile Impero	Empire style	ok
 Architettura neoclassica	Stile federale	Federal architecture	Stile Federale	Federal architecture	ok
 Architettura neoclassica	Architettura visionaria	Visionary architecture		Visionary architecture	ok
 Architettura neoclassica	Beaux-Arts	Beaux-Arts	Architettura Beaux-Arts	Beaux-Arts architecture	ok
+Architettura neoclassica	Architettura georgiana	Georgian architecture	Architettura georgiana	Georgian architecture	ok
 Architettura neoclassica	Opere in Francia e Gran Bretagna:	Works in France and Britain			ok
 Architettura neoclassica	Panthéon di Parigi	Panthéon	Pantheon (Parigi)	Panthéon	ok
 Architettura neoclassica	Petit Trianon	Petit Trianon	Petit Trianon	Petit Trianon	ok
@@ -861,6 +1423,71 @@ Architettura neoclassica	Campidoglio di Washington	United States Capitol	Campido
 Architettura neoclassica	Monticello	Monticello	Monticello (casa)	Monticello	ok
 Architettura neoclassica	Cattedrale di Kazan'	Kazan Cathedral	Cattedrale di Kazan' (San Pietroburgo)	Kazan Cathedral, Saint Petersburg	ok
 Architettura neoclassica	Walhalla	Walhalla	Walhalla (tempio)	Walhalla (memorial)	ok
+Architettura dell'Ottocento	Idee:	Ideas			ok
+Architettura dell'Ottocento	Stile architettonico	Architectural style	Stile architettonico	Architectural style	ok
+Architettura dell'Ottocento	Architettura revivalista	Revivalism	Architettura revivalista	Revivalism (architecture)	ok
+Architettura dell'Ottocento	Eclettismo	Eclecticism		Eclecticism in architecture	ok
+Architettura dell'Ottocento	Architettura del ferro	Cast-iron architecture	Architettura del ferro	Cast-iron architecture	ok
+Architettura dell'Ottocento	Ritorni al passato:	Revival styles			ok
+Architettura dell'Ottocento	Architettura neorinascimentale	Renaissance Revival architecture	Architettura neorinascimentale	Renaissance Revival architecture	ok
+Architettura dell'Ottocento	Architettura neogotica	Gothic Revival architecture	Architettura neogotica	Gothic Revival architecture	ok
+Architettura dell'Ottocento	Architettura neoromanica	Romanesque Revival architecture	Architettura neoromanica	Romanesque Revival architecture	ok
+Architettura dell'Ottocento	Architettura neobarocca	Baroque Revival architecture	Architettura neobarocca	Baroque Revival architecture	ok
+Architettura dell'Ottocento	Architettura neoegizia	Egyptian Revival architecture	Architettura neoegizia	Egyptian Revival architecture	ok
+Architettura dell'Ottocento	Architettura neomoresca	Moorish Revival architecture	Architettura neomoresca	Moorish Revival architecture	ok
+Architettura dell'Ottocento	Stili nazionali:	National styles			ok
+Architettura dell'Ottocento	Architettura vittoriana	Victorian architecture	Architettura vittoriana	Victorian architecture	ok
+Architettura dell'Ottocento	Stile Secondo Impero	Second Empire architecture	Napoleone III (stile)	Second Empire style	ok
+Architettura dell'Ottocento	Rundbogenstil	Rundbogenstil		Rundbogenstil	ok
+Architettura dell'Ottocento	Stile Queen Anne	Queen Anne style	Stile Regina Anna	Queen Anne style architecture	ok
+Architettura dell'Ottocento	Architettura neorussa	Russian Revival architecture	Architettura neorussa	Russian Revival architecture	ok
+Architettura dell'Ottocento	Opere neogotiche:	Gothic Revival works			ok
+Architettura dell'Ottocento	Cattedrale di San Patrizio a New York	St. Patrick's Cathedral	Cattedrale di San Patrizio (New York)	St. Patrick's Cathedral (New York City)	ok
+Architettura dell'Ottocento	Cattedrale nazionale di Washington	Washington National Cathedral	Cattedrale dei Santi Pietro e Paolo (Washington)	Washington National Cathedral	ok
+Architettura dell'Ottocento	Strawberry Hill	Strawberry Hill House	Strawberry Hill House	Strawberry Hill House	ok
+Architettura dell'Ottocento	Votivkirche	Votivkirche, Vienna	Votivkirche	Votivkirche, Vienna	ok
+Architettura dell'Ottocento	Opere eclettiche:	Eclectic works			ok
+Architettura dell'Ottocento	Opéra Garnier	Palais Garnier	Opéra Garnier	Palais Garnier	ok
+Architettura dell'Ottocento	Sacré-Cœur	Sacré-Cœur	Basilica del Sacro Cuore	Sacré-Cœur, Paris	ok
+Architettura dell'Ottocento	Mole Antonelliana	Mole Antonelliana	Mole Antonelliana	Mole Antonelliana	ok
+Architettura dell'Ottocento	Palazzo di giustizia di Bruxelles	Palace of Justice, Brussels	Palazzo di Giustizia (Bruxelles)	Palace of Justice, Brussels	ok
+Architettura dell'Ottocento	Ferro e vetro:	Iron and glass			ok
+Architettura dell'Ottocento	Crystal Palace	The Crystal Palace	Crystal Palace (palazzo)	The Crystal Palace	ok
+Architettura dell'Ottocento	Galleria Vittorio Emanuele II	Galleria Vittorio Emanuele II	Galleria Vittorio Emanuele II	Galleria Vittorio Emanuele II	ok
+Architettura dell'Ottocento	Les Halles	Les Halles	Les Halles	Les Halles	ok
+Architettura dell'Ottocento	Grand Palais	Grand Palais	Grand Palais	Grand Palais	ok
+Architettura dell'Ottocento	Biblioteca di Sainte-Geneviève	Sainte-Geneviève Library	Biblioteca Sainte-Geneviève	Sainte-Geneviève Library	ok
+Architettura coloniale	Stili:	Styles			ok
+Architettura coloniale	Architettura coloniale spagnola	Spanish Colonial architecture		Spanish colonial architecture	ok
+Architettura coloniale	Architettura coloniale portoghese	Portuguese colonial architecture		Portuguese colonial architecture	ok
+Architettura coloniale	Architettura coloniale americana	American colonial architecture	Architettura coloniale statunitense	American colonial architecture	ok
+Architettura coloniale	Architettura coloniale francese	French colonial architecture		French colonial architecture	ok
+Architettura coloniale	Cape Dutch	Cape Dutch architecture	Architettura coloniale olandese del Capo	Cape Dutch architecture	ok
+Architettura coloniale	Ritorni al coloniale:	Colonial revivals			ok
+Architettura coloniale	Colonial Revival	Colonial Revival architecture	Stile revival coloniale britannico	Colonial Revival architecture	ok
+Architettura coloniale	Mission Revival	Mission Revival architecture	Mission (stile)	Mission Revival architecture	ok
+Architettura coloniale	Spanish Colonial Revival	Spanish Colonial Revival architecture	Stile revival coloniale spagnolo	Spanish Colonial Revival architecture	ok
+Architettura coloniale	Dutch Colonial Revival	Dutch Colonial Revival architecture	Architettura coloniale olandese	Dutch Colonial Revival architecture	ok
+Architettura coloniale	America Latina:	Latin America			ok
+Architettura coloniale	Castello di Chapultepec	Chapultepec Castle	Castello di Chapultepec	Chapultepec Castle	ok
+Architettura coloniale	Palazzo nazionale del Messico	National Palace	Palazzo Nazionale (Messico)	National Palace (Mexico)	ok
+Architettura coloniale	Ouro Preto	Ouro Preto	Ouro Preto	Ouro Preto	ok
+Architettura coloniale	Missioni gesuitiche dei Chiquitos	Jesuit Missions of Chiquitos	Missioni gesuite dei Chiquitos	Jesuit Missions of Chiquitos	ok
+Architettura coloniale	L'Avana Vecchia	Old Havana	La Habana Vieja	Old Havana	ok
+Architettura coloniale	America del Nord:	North America			ok
+Architettura coloniale	Independence Hall	Independence Hall	Independence Hall	Independence Hall	ok
+Architettura coloniale	Colonial Williamsburg	Colonial Williamsburg	Colonial Williamsburg	Colonial Williamsburg	ok
+Architettura coloniale	Quartiere francese di New Orleans	French Quarter	Quartiere francese	French Quarter	ok
+Architettura coloniale	Missioni spagnole in California	Spanish missions in California	Missioni spagnole in California	Spanish missions in California	ok
+Architettura coloniale	Mount Vernon	Mount Vernon	Mount Vernon (piantagione)	Mount Vernon	ok
+Architettura coloniale	Asia e Pacifico:	Asia and the Pacific			ok
+Architettura coloniale	Bund di Shanghai	The Bund	Bund (Shanghai)	The Bund	ok
+Architettura coloniale	Victoria Memorial di Calcutta	Victoria Memorial	Victoria Memorial (Calcutta)	Victoria Memorial, Kolkata	ok
+Architettura coloniale	Chiese e conventi di Goa	Churches and convents of Goa	Chiese e conventi di Goa	Churches and convents of Goa	ok
+Architettura coloniale	Rovine di San Paolo a Macao	Ruins of Saint Paul's	Rovine della cattedrale di San Paolo	Ruins of Saint Paul's	ok
+Architettura coloniale	Forte di Galle	Galle Fort		Galle Fort	ok
+Architettura coloniale	Intramuros	Intramuros	Intramuros	Intramuros	ok
+Architettura coloniale	Queenslander	Queenslander		Queenslander (architecture)	ok
 Bauhaus	Sedi:	Locations			ok
 Bauhaus	Bauhaus di Weimar	Weimar Bauhaus	Bauhaus e suoi siti a Weimar, Dessau e Bernau	Bauhaus and its Sites in Weimar, Dessau and Bernau	ok
 Bauhaus	Bauhaus di Dessau	Bauhaus Dessau	Bauhaus Dessau	Bauhaus Dessau	ok
@@ -935,6 +1562,12 @@ Architettura moderna	Salk Institute	Salk Institute	Salk Institute for Biological
 Architettura moderna	Congresso nazionale del Brasile	National Congress of Brazil		National Congress Palace	ok
 Architettura moderna	TWA Flight Center	TWA Flight Center		TWA Flight Center	ok
 Architettura moderna	MASP	MASP	Museo d'arte di San Paolo	São Paulo Museum of Art	ok
+Architettura moderna	Premi:	Awards			ok
+Architettura moderna	Premio Pritzker	Pritzker Architecture Prize	Premio Pritzker	Pritzker Architecture Prize	ok
+Architettura moderna	Royal Gold Medal	Royal Gold Medal	Royal Gold Medal	Royal Gold Medal	ok
+Architettura moderna	Premio Stirling	Stirling Prize	Premio Stirling	Stirling Prize	ok
+Architettura moderna	Premio Aga Khan per l'architettura	Aga Khan Award for Architecture		Aga Khan Award for Architecture	ok
+Architettura moderna	Biennale di architettura di Venezia	Venice Biennale of Architecture	Mostra internazionale di architettura di Venezia	Venice Biennale of Architecture	ok
 Brutalismo	Caratteri:	Features			ok
 Brutalismo	Béton brut	Béton brut	Cemento a vista	Béton brut	ok
 Brutalismo	Cemento a vista	Exposed concrete	Cemento a vista	Béton brut	ok
@@ -1011,6 +1644,7 @@ Decostruttivismo	CATIA	CATIA	CATIA	CATIA	ok
 Decostruttivismo	Modellazione 3D	3D modelling	Modellazione 3D	3D modeling	ok
 Decostruttivismo	NURBS	NURBS	NURBS	Non-uniform rational B-spline	ok
 Decostruttivismo	Fabbricazione digitale	Digital fabrication	Fabbricazione digitale	Digital modeling and fabrication	ok
+Decostruttivismo	Stampa 3D in edilizia	Construction 3D printing		Construction 3D printing	ok
 Decostruttivismo	Opere in Europa:	Works in Europe			ok
 Decostruttivismo	Museo Guggenheim di Bilbao	Guggenheim Museum Bilbao	Guggenheim Museum Bilbao	Guggenheim Museum Bilbao	ok
 Decostruttivismo	Museo ebraico di Berlino	Jewish Museum Berlin	Museo ebraico di Berlino	Jewish Museum Berlin	ok
@@ -1042,6 +1676,7 @@ Urbanistica	Città compatta	Compact city		Compact city	ok
 Urbanistica	Città dei 15 minuti	15-minute city	Città di 15 minuti	15-minute city	ok
 Urbanistica	Unità di vicinato	Neighbourhood unit		Neighbourhood unit	ok
 Urbanistica	Transit-oriented development	Transit-oriented development	Transit-oriented development	Transit-oriented development	ok
+Urbanistica	Echistica	Ekistics		Ekistics	ok
 Urbanistica	Problemi:	Problems			ok
 Urbanistica	Dispersione urbana	Urban sprawl	Città diffusa	Urban sprawl	ok
 Urbanistica	Segregazione urbana	Residential segregation		Residential segregation	ok
@@ -1136,15 +1771,30 @@ Spazi pubblici	Placemaking	Placemaking		Placemaking	ok
 Spazi pubblici	Architettura ostile	Hostile architecture	Architettura ostile	Hostile architecture	ok
 Spazi pubblici	Terzo luogo	Third place	Terzo luogo	Third place	ok
 Spazi pubblici	Spazio privato a uso pubblico	Privately owned public space		Privately owned public space	ok
-Spazi pubblici	Piazze e luoghi celebri:	Famous squares and places			ok
+Spazi pubblici	Piazze d'Europa:	Squares in Europe			ok
 Spazi pubblici	Piazza del Campo	Piazza del Campo	Piazza del Campo	Piazza del Campo	ok
 Spazi pubblici	Piazza San Marco	Piazza San Marco	Piazza San Marco	Piazza San Marco	ok
+Spazi pubblici	Alexanderplatz	Alexanderplatz	Alexanderplatz	Alexanderplatz	ok
+Spazi pubblici	Piccadilly Circus	Piccadilly Circus	Piccadilly Circus	Piccadilly Circus	ok
+Spazi pubblici	Piazza Rossa	Red Square	Piazza Rossa	Red Square	ok
+Spazi pubblici	Trafalgar Square	Trafalgar Square	Trafalgar Square	Trafalgar Square	ok
+Spazi pubblici	Place des Vosges	Place des Vosges	Place des Vosges	Place des Vosges	ok
+Spazi pubblici	Plaza Mayor di Madrid	Plaza Mayor, Madrid	Plaza Mayor (Madrid)	Plaza Mayor, Madrid	ok
+Spazi pubblici	Piazze nel mondo:	Squares worldwide			ok
 Spazi pubblici	Piazza Naqsh-e jahan	Naqsh-e Jahan Square	Piazza Naqsh-e jahàn	Naqsh-e Jahan Square	ok
 Spazi pubblici	Jamaa el Fna	Jemaa el-Fnaa	Jamaa el Fna	Jemaa el-Fnaa	ok
 Spazi pubblici	Zócalo	Zócalo	Piazza della Costituzione	Zócalo	ok
 Spazi pubblici	Times Square	Times Square	Times Square	Times Square	ok
 Spazi pubblici	Piazza Tienanmen	Tiananmen Square	Piazza Tienanmen	Tiananmen Square	ok
+Spazi pubblici	Piazza Taksim	Taksim Square	Piazza Taksim	Taksim Square	ok
+Spazi pubblici	Luoghi simbolo delle città:	City landmarks			ok
 Spazi pubblici	High Line	High Line	High Line	High Line	ok
+Spazi pubblici	Scritta Hollywood	Hollywood Sign	Scritta Hollywood	Hollywood Sign	ok
+Spazi pubblici	London Eye	London Eye	London Eye	London Eye	ok
+Spazi pubblici	Hollywood Walk of Fame	Hollywood Walk of Fame	Hollywood Walk of Fame	Hollywood Walk of Fame	ok
+Spazi pubblici	Champs-Élysées	Champs-Élysées	Avenue des Champs-Élysées	Champs-Élysées	ok
+Spazi pubblici	La Rambla	La Rambla	La Rambla	La Rambla, Barcelona	ok
+Spazi pubblici	Las Vegas Strip	Las Vegas Strip	Las Vegas Strip	Las Vegas Strip	ok
 Rigenerazione urbana	Interventi:	Interventions			ok
 Rigenerazione urbana	Riuso adattivo	Adaptive reuse		Adaptive reuse	ok
 Rigenerazione urbana	Area dismessa	Brownfield land		Brownfield land	ok
@@ -1159,6 +1809,7 @@ Rigenerazione urbana	Città che si restringono	Shrinking cities		Shrinking city	
 Rigenerazione urbana	Sgombero	Eviction	Sfratto	Eviction	ok
 Rigenerazione urbana	Turistificazione	Touristification	Iperturismo	Overtourism	ok
 Rigenerazione urbana	Effetto Bilbao	Bilbao effect	Guggenheim Museum Bilbao	Guggenheim Museum Bilbao	ok
+Rigenerazione urbana	Casa chiodo	Holdout		Holdout (real estate)	ok
 Rigenerazione urbana	Strumenti:	Instruments			ok
 Rigenerazione urbana	Partenariato pubblico-privato	Public–private partnership	Partenariato pubblico-privato	Public–private partnership	ok
 Rigenerazione urbana	Bilancio partecipativo	Participatory budgeting	Bilancio partecipativo	Participatory budgeting	ok
@@ -1336,6 +1987,12 @@ Architettura bioclimatica	BedZED	BedZED	BedZED	BedZED	ok
 Architettura bioclimatica	Eastgate Centre di Harare	Eastgate Centre		Eastgate Centre, Harare	ok
 Architettura bioclimatica	Vauban di Friburgo	Vauban		Vauban, Freiburg	ok
 Architettura bioclimatica	California Academy of Sciences	California Academy of Sciences	California Academy of Sciences	California Academy of Sciences	ok
+Architettura bioclimatica	Progetto sostenibile:	Sustainable design			ok
+Architettura bioclimatica	Architettura sostenibile	Sustainable architecture	Bioarchitettura	Sustainable architecture	ok
+Architettura bioclimatica	Progettazione biofilica	Biophilic design		Biophilic design	ok
+Architettura bioclimatica	Dalla culla alla culla	Cradle-to-cradle design	Cradle to Cradle	Cradle-to-cradle design	ok
+Architettura bioclimatica	Valutazione del ciclo di vita	Life-cycle assessment	Analisi del ciclo di vita	Life-cycle assessment	ok
+Architettura bioclimatica	Energia incorporata	Embodied energy	Energia grigia	Embodied energy	ok
 Architettura islamica	Elementi:	Elements			ok
 Architettura islamica	Iwan	Iwan	Iwan (architettura)	Iwan	ok
 Architettura islamica	Muqarnas	Muqarnas	Muqarnaṣ	Muqarnas	ok
@@ -1382,132 +2039,7 @@ Architettura islamica	Moschea Selimiye	Selimiye Mosque	Moschea Selimiye	Selimiye
 Architettura islamica	Piazza Naqsh-e jahan	Naqsh-e Jahan Square	Piazza Naqsh-e jahàn	Naqsh-e Jahan Square	ok
 Architettura islamica	Tomba di Humayun	Humayun's Tomb	Tomba di Humayun	Humayun's tomb	ok
 Architettura islamica	Mausoleo dei Samanidi	Samanid Mausoleum	Mausoleo di Ismail Samani	Samanid Mausoleum	ok
-Architettura cinese	Struttura:	Structure			ok
-Architettura cinese	Dougong	Dougong		Dougong	ok
-Architettura cinese	Struttura a travi e pilastri	Timber framing	Architettura cinese	Chinese architecture	ok
-Architettura cinese	Tetto a padiglione cinese	East Asian hip-and-gable roof		East Asian hip-and-gable roof	ok
-Architettura cinese	Tegola vetrata	Glazed tile		Chinese glazed roof tile	ok
-Architettura cinese	Hangtu	Rammed earth	Pisé	Rammed earth	ok
-Architettura cinese	Edifici:	Buildings			ok
-Architettura cinese	Pagoda cinese	Chinese pagoda		Chinese pagoda	ok
-Architettura cinese	Siheyuan	Siheyuan	Siheyuan	Siheyuan	ok
-Architettura cinese	Paifang	Paifang	Paifang	Paifang	ok
-Architettura cinese	Tulou	Tulou	Yuan lou	Fujian tulou	ok
-Architettura cinese	Ting	Chinese pavilion	Padiglione cinese	Chinese pavilion	ok
-Architettura cinese	Yaodong	Yaodong	Yaodong	Yaodong	ok
-Architettura cinese	Tempio cinese	Chinese temple	Tempio cinese	Chinese temple	ok
-Architettura cinese	Principi:	Principles			ok
-Architettura cinese	Feng shui	Feng shui	Feng shui	Feng shui	ok
-Architettura cinese	Asse centrale	Central axis		Beijing Central Axis	ok
-Architettura cinese	Yingzao Fashi	Yingzao Fashi		Yingzao Fashi	ok
-Architettura cinese	Decorazione dei tetti imperiali	Imperial roof decoration		Imperial roof decoration	ok
-Architettura cinese	Drago cinese	Chinese dragon	Drago cinese	Chinese dragon	ok
-Architettura cinese	Opere imperiali:	Imperial works			ok
-Architettura cinese	Città Proibita	Forbidden City	Città Proibita	Forbidden City	ok
-Architettura cinese	Grande muraglia cinese	Great Wall of China	Grande muraglia cinese	Great Wall of China	ok
-Architettura cinese	Tempio del Cielo	Temple of Heaven	Tempio del Cielo	Temple of Heaven	ok
-Architettura cinese	Palazzo d'Estate	Summer Palace	Palazzo d'Estate (Pechino)	Summer Palace	ok
-Architettura cinese	Mausoleo di Qin Shi Huang	Mausoleum of the First Qin Emperor	Mausoleo di Qin Shi Huang	Mausoleum of Qin Shi Huang	ok
-Architettura cinese	Tombe Ming	Ming tombs	Tombe della dinastia Ming	Ming tombs	ok
-Architettura cinese	Templi e pagode:	Temples and pagodas			ok
-Architettura cinese	Pagoda di Yingxian	Pagoda of Fogong Temple		Pagoda of Fogong Temple	ok
-Architettura cinese	Tempio Foguang	Foguang Temple	Tempio Foguang	Foguang Temple	ok
-Architettura cinese	Grande pagoda dell'oca selvatica	Giant Wild Goose Pagoda	Pagoda della Grande Oca Selvatica	Giant Wild Goose Pagoda	ok
-Architettura cinese	Tempio Sospeso	Hanging Temple	Tempio sospeso	Hanging Temple	ok
-Architettura cinese	Tempio di Confucio di Qufu	Temple of Confucius	Tempio di Confucio (Qufu)	Temple of Confucius, Qufu	ok
-Architettura cinese	Architettura contemporanea:	Contemporary architecture			ok
-Architettura cinese	Stadio nazionale di Pechino	Beijing National Stadium	Stadio nazionale di Pechino	Beijing National Stadium	ok
-Architettura cinese	Museo di Suzhou	Suzhou Museum	Museo di Suzhou	Suzhou Museum	ok
-Architettura cinese	Museo di Ningbo	Ningbo Museum	Museo di Ningbo	Ningbo Museum	ok
-Architettura cinese	Banca di Cina di Hong Kong	Bank of China Tower	Bank of China Tower (Hong Kong)	Bank of China Tower (Hong Kong)	ok
-Architettura cinese	Shanghai Tower	Shanghai Tower	Shanghai Tower	Shanghai Tower	ok
-Architettura giapponese	Elementi:	Elements			ok
-Architettura giapponese	Tatami	Tatami	Tatami	Tatami	ok
-Architettura giapponese	Shōji	Shoji	Shōji (arredamento)	Shoji	ok
-Architettura giapponese	Fusuma	Fusuma	Fusuma	Fusuma	ok
-Architettura giapponese	Engawa	Engawa		Engawa	ok
-Architettura giapponese	Tokonoma	Tokonoma	Tokonoma	Tokonoma	ok
-Architettura giapponese	Genkan	Genkan	Genkan	Genkan	ok
-Architettura giapponese	Irimoya	Hip-and-gable roof		East Asian hip-and-gable roof	ok
-Architettura giapponese	Tokyō	Japanese brackets		Tokyō (architecture)	ok
-Architettura giapponese	Edifici:	Buildings			ok
-Architettura giapponese	Santuario shintoista	Shinto shrine	Jinja	Shinto shrine	ok
-Architettura giapponese	Tempio buddhista giapponese	Japanese Buddhist temple	Templi buddisti in Giappone	Buddhist temples in Japan	ok
-Architettura giapponese	Torii	Torii	Torii	Torii	ok
-Architettura giapponese	Chashitsu	Chashitsu	Chashitsu	Chashitsu	ok
-Architettura giapponese	Machiya	Machiya	Machiya	Machiya	ok
-Architettura giapponese	Minka	Minka	Minka (architettura)	Minka	ok
-Architettura giapponese	Castello giapponese	Japanese castle	Castello giapponese	Japanese castle	ok
-Architettura giapponese	Ryokan	Ryokan	Ryokan	Ryokan	ok
-Architettura giapponese	Stili:	Styles			ok
-Architettura giapponese	Shinmei-zukuri	Shinmei-zukuri		Shinmei-zukuri	ok
-Architettura giapponese	Shinden-zukuri	Shinden-zukuri	Shinden-zukuri	Shinden-zukuri	ok
-Architettura giapponese	Shoin-zukuri	Shoin-zukuri		Shoin-zukuri	ok
-Architettura giapponese	Sukiya-zukuri	Sukiya-zukuri		Sukiya-zukuri	ok
-Architettura giapponese	Zenshūyō	Zenshūyō		Zenshūyō	ok
-Architettura giapponese	Architettura Giyōfū	Giyōfū architecture	Architettura giyōfū	Giyōfū architecture	ok
-Architettura giapponese	Opere storiche:	Historic works			ok
-Architettura giapponese	Hōryū-ji	Hōryū-ji	Hōryū-ji	Hōryū-ji	ok
-Architettura giapponese	Tōdai-ji	Tōdai-ji	Tōdai-ji	Tōdai-ji	ok
-Architettura giapponese	Kinkaku-ji	Kinkaku-ji	Kinkaku-ji	Kinkaku-ji	ok
-Architettura giapponese	Villa imperiale di Katsura	Katsura Imperial Villa	Villa imperiale di Katsura	Katsura Imperial Villa	ok
-Architettura giapponese	Santuario di Ise	Ise Shrine	Santuario di Ise	Ise Shrine	ok
-Architettura giapponese	Byōdō-in	Byōdō-in	Byōdō-in	Byōdō-in	ok
-Architettura giapponese	Castello di Himeji	Himeji Castle	Castello di Himeji	Himeji Castle	ok
-Architettura giapponese	Shirakawa-gō	Shirakawa-gō	Villaggi storici di Shirakawa-go e Gokayama	Historic Villages of Shirakawa-gō and Gokayama	ok
-Architettura giapponese	Movimenti moderni:	Modern movements			ok
-Architettura giapponese	Metabolismo	Metabolism	Movimento metabolista	Metabolism (architecture)	ok
-Architettura giapponese	Nakagin Capsule Tower	Nakagin Capsule Tower	Nakagin Capsule Tower	Nakagin Capsule Tower	ok
-Architettura giapponese	Albergo a capsule	Capsule hotel	Hotel a capsule	Capsule hotel	ok
-Architettura giapponese	Architettura antisismica	Seismic architecture	Ingegneria sismica	Earthquake engineering	ok
-Architettura giapponese	Opere contemporanee:	Contemporary works			ok
-Architettura giapponese	Yoyogi National Gymnasium	Yoyogi National Gymnasium	Yoyogi National Gymnasium	Yoyogi National Stadium	ok
-Architettura giapponese	Chiesa della Luce	Church of the Light	Chiesa della Luce	Church of the Light	ok
-Architettura giapponese	Sendai Mediatheque	Sendai Mediatheque	Mediateca di Sendai	Sendai Mediatheque	ok
-Architettura giapponese	Museo del XXI secolo di Kanazawa	21st Century Museum	Museo d'arte contemporanea del XXI secolo	21st Century Museum of Contemporary Art, Kanazawa	ok
-Architettura giapponese	Cattedrale di cartone	Cardboard Cathedral		Cardboard Cathedral	ok
-Architettura vernacolare	Ripari mobili:	Portable shelters			ok
-Architettura vernacolare	Tenda	Tent	Tenda (abitazione)	Tent	ok
-Architettura vernacolare	Iurta	Yurt	Iurta	Yurt	ok
-Architettura vernacolare	Tipi	Tipi	Tipì	Tipi	ok
-Architettura vernacolare	Tenda beduina	Bedouin tent	Tenda (abitazione)	Tent	ok
-Architettura vernacolare	Lavvu	Lavvu	Lavvu	Lavvu	ok
-Architettura vernacolare	Casa galleggiante	Houseboat	Casa galleggiante	Houseboat	ok
-Architettura vernacolare	Case di terra e pietra:	Earth and stone houses			ok
-Architettura vernacolare	Trullo	Trullo	Trullo	Trullo	ok
-Architettura vernacolare	Igloo	Igloo	Iglù	Igloo	ok
-Architettura vernacolare	Pueblo	Pueblo		Pueblo architecture	ok
-Architettura vernacolare	Casa di Tamberma	Tammari house	Koutammakou	Koutammakou	ok
-Architettura vernacolare	Casa ad alveare	Beehive house	Casa ad alveare	Beehive house	ok
-Architettura vernacolare	Architettura nuragica	Nuraghe	Nuraghe	Nuraghe	ok
-Architettura vernacolare	Dammuso	Dammuso	Dammuso	Dammuso	ok
-Architettura vernacolare	Case di legno e paglia:	Timber and thatched houses			ok
-Architettura vernacolare	Palafitta	Stilt house	Palafitta	Stilt house	ok
-Architettura vernacolare	Capanna	Hut	Capanna	Hut	ok
-Architettura vernacolare	Casa a graticcio	Half-timbered house	Costruzione a graticcio	Timber framing	ok
-Architettura vernacolare	Casa di tronchi	Log house	Blockhaus	Log house	ok
-Architettura vernacolare	Rumah gadang	Rumah gadang		Rumah Gadang	ok
-Architettura vernacolare	Tongkonan	Tongkonan		Tongkonan	ok
-Architettura vernacolare	Rondavel	Rondavel		Rondavel	ok
-Architettura vernacolare	Maloca	Maloca		Maloca	ok
-Architettura vernacolare	Materiali:	Materials			ok
-Architettura vernacolare	Adobe	Adobe	Adobe (mattone)	Adobe	ok
-Architettura vernacolare	Pisé	Rammed earth	Pisé	Rammed earth	ok
-Architettura vernacolare	Muro a secco	Dry stone	Muro a secco	Dry stone	ok
-Architettura vernacolare	Tetto di paglia	Thatching	Tetto di paglia	Thatching	ok
-Architettura vernacolare	Torba	Turf		Icelandic turf house	ok
-Architettura vernacolare	Canniccio	Wattle and daub	Torchis	Wattle and daub	ok
-Architettura vernacolare	Abitare scavato:	Dug-out dwellings			ok
-Architettura vernacolare	Casa scavata nella roccia	Cave house		Underground living	ok
-Architettura vernacolare	Sassi di Matera	Sassi di Matera	Sassi di Matera	Sassi di Matera	ok
-Architettura vernacolare	Casa sotterranea di Matmata	Matmata	Matmata	Matmata, Tunisia	ok
-Architettura vernacolare	Cappadocia	Cappadocia	Cappadocia	Cappadocia	ok
-Architettura vernacolare	Yaodong	Yaodong	Yaodong	Yaodong	ok
-Architettura vernacolare	Studio:	Study			ok
-Architettura vernacolare	Architettura senza architetti	Architecture Without Architects		Architecture Without Architects	ok
-Architettura vernacolare	Antropologia dell'abitare	Anthropology of dwelling	Abitazione	Dwelling	ok
-Architettura vernacolare	Regionalismo critico	Critical regionalism	Regionalismo critico	Critical regionalism	ok
-Architettura vernacolare	Autocostruzione	Self-build	Autocostruzione (architettura)	Self-build	ok
+Architettura islamica	Moschea Badshahi	Badshahi Mosque	Moschea Imperiale	Badshahi Mosque	ok
 Architettura indiana	Origini:	Origins			ok
 Architettura indiana	Architettura della valle dell'Indo	Indus Valley architecture	Civiltà della valle dell'Indo	Indus Valley Civilisation	ok
 Architettura indiana	Mohenjo-daro	Mohenjo-daro	Mohenjo-daro	Mohenjo-daro	ok
@@ -1536,15 +2068,22 @@ Architettura indiana	Haveli	Haveli	Haveli	Haveli	ok
 Architettura indiana	Chhatri	Chhatri	Chhatri	Chhatri	ok
 Architettura indiana	Forti di collina del Rajasthan	Hill forts of Rajasthan	Fortezze collinari del Rajasthan	Hill Forts of Rajasthan	ok
 Architettura indiana	Jantar Mantar	Jantar Mantar		Jantar Mantar	ok
-Architettura indiana	Opere antiche e medievali:	Ancient and medieval works			ok
+Architettura indiana	Luoghi buddhisti:	Buddhist sites			ok
 Architettura indiana	Grande stupa di Sanchi	Great Stupa at Sanchi	Monumenti buddisti presso Sanchi	Sanchi Stupa	ok
 Architettura indiana	Grotte di Ajanta	Ajanta Caves	Grotte di Ajanta	Ajanta Caves	ok
+Architettura indiana	Tempio di Mahabodhi	Mahabodhi Temple	Tempio di Mahabodhi	Mahabodhi Temple	ok
+Architettura indiana	Somapura Mahavihara	Somapura Mahavihara	Somapura Mahavihara	Somapura Mahavihara	ok
+Architettura indiana	Chaitya	Chaitya	Chaitya	Chaitya	ok
+Architettura indiana	Nalanda	Nalanda	Nālandā	Nalanda mahavihara	ok
+Architettura indiana	Boudhanath	Boudhanath	Boudhanath	Boudha Stupa	ok
+Architettura indiana	Opere antiche e medievali:	Ancient and medieval works			ok
 Architettura indiana	Grotte di Ellora	Ellora Caves	Grotte di Ellora	Ellora Caves	ok
 Architettura indiana	Tempio di Brihadisvara	Brihadisvara Temple		Brihadisvara Temple	ok
 Architettura indiana	Templi di Khajuraho	Khajuraho temples	Gruppo di monumenti di Khajuraho	Khajuraho Group of Monuments	ok
 Architettura indiana	Tempio del Sole di Konark	Konark Sun Temple	Tempio del Sole di Konarak	Konark Sun Temple	ok
 Architettura indiana	Tempio di Minakshi	Meenakshi Temple	Tempio di Meenakshi	Meenakshi Temple	ok
 Architettura indiana	Hampi	Hampi	Hampi	Hampi	ok
+Architettura indiana	Templi di Mahabalipuram	Monuments at Mahabalipuram	Gruppo di monumenti presso Mahabalipuram	Group of Monuments at Mahabalipuram	ok
 Architettura indiana	Opere moghul e moderne:	Mughal and modern works			ok
 Architettura indiana	Taj Mahal	Taj Mahal	Taj Mahal	Taj Mahal	ok
 Architettura indiana	Fatehpur Sikri	Fatehpur Sikri	Fatehpur Sikri	Fatehpur Sikri	ok
@@ -1553,6 +2092,205 @@ Architettura indiana	Rashtrapati Bhavan	Rashtrapati Bhavan	Rashtrapati Bhavan	Ra
 Architettura indiana	Chandigarh	Chandigarh	Chandigarh	Chandigarh	ok
 Architettura indiana	Tempio del Loto	Lotus Temple	Tempio del Loto	Lotus Temple	ok
 Architettura indiana	IIM di Ahmedabad	IIM Ahmedabad		Indian Institute of Management Ahmedabad	ok
+Architettura cinese	Struttura:	Structure			ok
+Architettura cinese	Dougong	Dougong		Dougong	ok
+Architettura cinese	Struttura a travi e pilastri	Timber framing	Architettura cinese	Chinese architecture	ok
+Architettura cinese	Tetto a padiglione cinese	East Asian hip-and-gable roof		East Asian hip-and-gable roof	ok
+Architettura cinese	Tegola vetrata	Glazed tile		Chinese glazed roof tile	ok
+Architettura cinese	Hangtu	Rammed earth	Pisé	Rammed earth	ok
+Architettura cinese	Edifici:	Buildings			ok
+Architettura cinese	Pagoda cinese	Chinese pagoda		Chinese pagoda	ok
+Architettura cinese	Siheyuan	Siheyuan	Siheyuan	Siheyuan	ok
+Architettura cinese	Paifang	Paifang	Paifang	Paifang	ok
+Architettura cinese	Tulou	Tulou	Yuan lou	Fujian tulou	ok
+Architettura cinese	Ting	Chinese pavilion	Padiglione cinese	Chinese pavilion	ok
+Architettura cinese	Yaodong	Yaodong	Yaodong	Yaodong	ok
+Architettura cinese	Tempio cinese	Chinese temple	Tempio cinese	Chinese temple	ok
+Architettura cinese	Principi:	Principles			ok
+Architettura cinese	Feng shui	Feng shui	Feng shui	Feng shui	ok
+Architettura cinese	Asse centrale	Central axis		Beijing Central Axis	ok
+Architettura cinese	Yingzao Fashi	Yingzao Fashi		Yingzao Fashi	ok
+Architettura cinese	Decorazione dei tetti imperiali	Imperial roof decoration		Imperial roof decoration	ok
+Architettura cinese	Drago cinese	Chinese dragon	Drago cinese	Chinese dragon	ok
+Architettura cinese	Opere imperiali:	Imperial works			ok
+Architettura cinese	Città Proibita	Forbidden City	Città Proibita	Forbidden City	ok
+Architettura cinese	Grande muraglia cinese	Great Wall of China	Grande muraglia cinese	Great Wall of China	ok
+Architettura cinese	Tempio del Cielo	Temple of Heaven	Tempio del Cielo	Temple of Heaven	ok
+Architettura cinese	Palazzo d'Estate	Summer Palace	Palazzo d'Estate (Pechino)	Summer Palace	ok
+Architettura cinese	Mausoleo di Qin Shi Huang	Mausoleum of the First Qin Emperor	Mausoleo di Qin Shi Huang	Mausoleum of Qin Shi Huang	ok
+Architettura cinese	Tombe Ming	Ming tombs	Tombe della dinastia Ming	Ming tombs	ok
+Architettura cinese	Zhongnanhai	Zhongnanhai	Zhongnanhai	Zhongnanhai	ok
+Architettura cinese	Templi e pagode:	Temples and pagodas			ok
+Architettura cinese	Pagoda di Yingxian	Pagoda of Fogong Temple		Pagoda of Fogong Temple	ok
+Architettura cinese	Tempio Foguang	Foguang Temple	Tempio Foguang	Foguang Temple	ok
+Architettura cinese	Grande pagoda dell'oca selvatica	Giant Wild Goose Pagoda	Pagoda della Grande Oca Selvatica	Giant Wild Goose Pagoda	ok
+Architettura cinese	Tempio Sospeso	Hanging Temple	Tempio sospeso	Hanging Temple	ok
+Architettura cinese	Tempio di Confucio di Qufu	Temple of Confucius	Tempio di Confucio (Qufu)	Temple of Confucius, Qufu	ok
+Architettura cinese	Architettura contemporanea:	Contemporary architecture			ok
+Architettura cinese	Stadio nazionale di Pechino	Beijing National Stadium	Stadio nazionale di Pechino	Beijing National Stadium	ok
+Architettura cinese	Museo di Suzhou	Suzhou Museum	Museo di Suzhou	Suzhou Museum	ok
+Architettura cinese	Museo di Ningbo	Ningbo Museum	Museo di Ningbo	Ningbo Museum	ok
+Architettura cinese	Banca di Cina di Hong Kong	Bank of China Tower	Bank of China Tower (Hong Kong)	Bank of China Tower (Hong Kong)	ok
+Architettura cinese	Shanghai Tower	Shanghai Tower	Shanghai Tower	Shanghai Tower	ok
+Architettura cinese	Stili storici e regionali:	Historical and regional styles			ok
+Architettura cinese	Architettura della dinastia Song	Architecture of the Song dynasty	Architettura cinese (dinastia Song)	Architecture of the Song dynasty	ok
+Architettura cinese	Architettura Lingnan	Lingnan architecture		Lingnan architecture	ok
+Architettura cinese	Shikumen	Shikumen		Shikumen	ok
+Architettura cinese	Diaolou	Diaolou	Diaolou	Diaolou	ok
+Architettura cinese	Hutong	Hutong	Hutong	Hutong	ok
+Architettura coreana	Elementi:	Elements			ok
+Architettura coreana	Ondol	Ondol	Ondol	Ondol	ok
+Architettura coreana	Dancheong	Dancheong	Dancheong	Dancheong	ok
+Architettura coreana	Giwa	Giwa	Giwa	Giwa	ok
+Architettura coreana	Edifici:	Buildings			ok
+Architettura coreana	Hanok	Hanok	Hanok	Hanok	ok
+Architettura coreana	Seowon	Seowon	Seowon	Seowon	ok
+Architettura coreana	Hyanggyo	Hyanggyo		Hyanggyo	ok
+Architettura coreana	Pagoda coreana	Korean pagoda		Korean pagoda	ok
+Architettura coreana	Palazzi reali:	Royal palaces			ok
+Architettura coreana	Palazzo Gyeongbokgung	Gyeongbokgung	Gyeongbokgung	Gyeongbokgung	ok
+Architettura coreana	Changdeokgung	Changdeokgung	Changdeokgung	Changdeokgung	ok
+Architettura coreana	Deoksugung	Deoksugung	Deoksugung	Deoksugung	ok
+Architettura coreana	Changgyeonggung	Changgyeonggung	Changgyeonggung	Changgyeonggung	ok
+Architettura coreana	Templi e santuari:	Temples and shrines			ok
+Architettura coreana	Bulguksa	Bulguksa	Bulguksa	Bulguksa	ok
+Architettura coreana	Seokguram	Seokguram	Tempio sotterraneo di Seokguram	Seokguram	ok
+Architettura coreana	Haeinsa	Haeinsa	Haeinsa	Haeinsa	ok
+Architettura coreana	Jongmyo	Jongmyo	Jongmyo	Jongmyo	ok
+Architettura coreana	Fortezze e villaggi:	Fortresses and villages			ok
+Architettura coreana	Fortezza di Hwaseong	Hwaseong Fortress	Fortezza di Hwaseong	Hwaseong Fortress	ok
+Architettura coreana	Namhansanseong	Namhansanseong	Namhansanseong	Namhansanseong	ok
+Architettura coreana	Namdaemun	Namdaemun	Namdaemun	Namdaemun	ok
+Architettura coreana	Villaggio di Hahoe	Hahoe Folk Village	Hahoe	Hahoe Folk Village	ok
+Architettura coreana	Opere moderne:	Modern works			ok
+Architettura coreana	Dongdaemun Design Plaza	Dongdaemun Design Plaza	Dongdaemun Design Plaza	Dongdaemun Design Plaza	ok
+Architettura coreana	Lotte World Tower	Lotte World Tower	Lotte World Tower	Lotte World Tower	ok
+Architettura coreana	N Seoul Tower	N Seoul Tower	Seoul Tower	Namsan Seoul Tower	ok
+Architettura coreana	Ryugyong Hotel	Ryugyong Hotel	Ryugyong Hotel	Ryugyong Hotel	ok
+Architettura giapponese	Elementi:	Elements			ok
+Architettura giapponese	Tatami	Tatami	Tatami	Tatami	ok
+Architettura giapponese	Shōji	Shoji	Shōji (arredamento)	Shoji	ok
+Architettura giapponese	Fusuma	Fusuma	Fusuma	Fusuma	ok
+Architettura giapponese	Engawa	Engawa		Engawa	ok
+Architettura giapponese	Tokonoma	Tokonoma	Tokonoma	Tokonoma	ok
+Architettura giapponese	Genkan	Genkan	Genkan	Genkan	ok
+Architettura giapponese	Irimoya	Hip-and-gable roof		East Asian hip-and-gable roof	ok
+Architettura giapponese	Tokyō	Japanese brackets		Tokyō (architecture)	ok
+Architettura giapponese	Edifici:	Buildings			ok
+Architettura giapponese	Santuario shintoista	Shinto shrine	Jinja	Shinto shrine	ok
+Architettura giapponese	Tempio buddhista giapponese	Japanese Buddhist temple	Templi buddisti in Giappone	Buddhist temples in Japan	ok
+Architettura giapponese	Torii	Torii	Torii	Torii	ok
+Architettura giapponese	Chashitsu	Chashitsu	Chashitsu	Chashitsu	ok
+Architettura giapponese	Machiya	Machiya	Machiya	Machiya	ok
+Architettura giapponese	Minka	Minka	Minka (architettura)	Minka	ok
+Architettura giapponese	Castello giapponese	Japanese castle	Castello giapponese	Japanese castle	ok
+Architettura giapponese	Ryokan	Ryokan	Ryokan	Ryokan	ok
+Architettura giapponese	Stili:	Styles			ok
+Architettura giapponese	Shinmei-zukuri	Shinmei-zukuri		Shinmei-zukuri	ok
+Architettura giapponese	Shinden-zukuri	Shinden-zukuri	Shinden-zukuri	Shinden-zukuri	ok
+Architettura giapponese	Shoin-zukuri	Shoin-zukuri		Shoin-zukuri	ok
+Architettura giapponese	Sukiya-zukuri	Sukiya-zukuri		Sukiya-zukuri	ok
+Architettura giapponese	Zenshūyō	Zenshūyō		Zenshūyō	ok
+Architettura giapponese	Architettura Giyōfū	Giyōfū architecture	Architettura giyōfū	Giyōfū architecture	ok
+Architettura giapponese	Templi e santuari:	Temples and shrines			ok
+Architettura giapponese	Hōryū-ji	Hōryū-ji	Hōryū-ji	Hōryū-ji	ok
+Architettura giapponese	Tōdai-ji	Tōdai-ji	Tōdai-ji	Tōdai-ji	ok
+Architettura giapponese	Byōdō-in	Byōdō-in	Byōdō-in	Byōdō-in	ok
+Architettura giapponese	Santuario di Ise	Ise Shrine	Santuario di Ise	Ise Shrine	ok
+Architettura giapponese	Santuario di Itsukushima	Itsukushima Shrine	Santuario di Itsukushima	Itsukushima Shrine	ok
+Architettura giapponese	Kiyomizu-dera	Kiyomizu-dera	Kiyomizu-dera	Kiyomizu-dera	ok
+Architettura giapponese	Santuario Meiji	Meiji Shrine	Santuario Meiji	Meiji Shrine	ok
+Architettura giapponese	Sensō-ji	Sensō-ji	Sensō-ji	Sensō-ji	ok
+Architettura giapponese	Opere storiche:	Historic works			ok
+Architettura giapponese	Kinkaku-ji	Kinkaku-ji	Kinkaku-ji	Kinkaku-ji	ok
+Architettura giapponese	Villa imperiale di Katsura	Katsura Imperial Villa	Villa imperiale di Katsura	Katsura Imperial Villa	ok
+Architettura giapponese	Castello di Himeji	Himeji Castle	Castello di Himeji	Himeji Castle	ok
+Architettura giapponese	Shirakawa-gō	Shirakawa-gō	Villaggi storici di Shirakawa-go e Gokayama	Historic Villages of Shirakawa-gō and Gokayama	ok
+Architettura giapponese	Castello di Nijō	Nijō Castle	Castello Nijō	Nijō Castle	ok
+Architettura giapponese	Movimenti moderni:	Modern movements			ok
+Architettura giapponese	Metabolismo	Metabolism	Movimento metabolista	Metabolism (architecture)	ok
+Architettura giapponese	Nakagin Capsule Tower	Nakagin Capsule Tower	Nakagin Capsule Tower	Nakagin Capsule Tower	ok
+Architettura giapponese	Albergo a capsule	Capsule hotel	Hotel a capsule	Capsule hotel	ok
+Architettura giapponese	Architettura antisismica	Seismic architecture	Ingegneria sismica	Earthquake engineering	ok
+Architettura giapponese	Opere contemporanee:	Contemporary works			ok
+Architettura giapponese	Yoyogi National Gymnasium	Yoyogi National Gymnasium	Yoyogi National Gymnasium	Yoyogi National Stadium	ok
+Architettura giapponese	Chiesa della Luce	Church of the Light	Chiesa della Luce	Church of the Light	ok
+Architettura giapponese	Sendai Mediatheque	Sendai Mediatheque	Mediateca di Sendai	Sendai Mediatheque	ok
+Architettura giapponese	Museo del XXI secolo di Kanazawa	21st Century Museum	Museo d'arte contemporanea del XXI secolo	21st Century Museum of Contemporary Art, Kanazawa	ok
+Architettura giapponese	Cattedrale di cartone	Cardboard Cathedral		Cardboard Cathedral	ok
+Architettura del Sud-est asiatico	Cambogia e Laos:	Cambodia and Laos			ok
+Architettura del Sud-est asiatico	Architettura khmer	Khmer architecture	Architettura della Cambogia	Khmer architecture	ok
+Architettura del Sud-est asiatico	Angkor Wat	Angkor Wat	Angkor Wat	Angkor Wat	ok
+Architettura del Sud-est asiatico	Bayon	Bayon	Bayon (Angkor)	Bayon	ok
+Architettura del Sud-est asiatico	Tempio di Preah Vihear	Preah Vihear Temple	Tempio Preah Vihear	Preah Vihear	ok
+Architettura del Sud-est asiatico	Pha That Luang	Pha That Luang	Pha That Luang	Pha That Luang	ok
+Architettura del Sud-est asiatico	Vat Phou	Vat Phou	Vat Phou	Vat Phou	ok
+Architettura del Sud-est asiatico	Thailandia:	Thailand			ok
+Architettura del Sud-est asiatico	Grande palazzo reale di Bangkok	Grand Palace	Grande palazzo reale	Grand Palace	ok
+Architettura del Sud-est asiatico	Wat Phra Kaew	Wat Phra Kaew	Wat Phra Kaew	Wat Phra Kaew	ok
+Architettura del Sud-est asiatico	Wat Arun	Wat Arun	Wat Arun	Wat Arun	ok
+Architettura del Sud-est asiatico	Wat Pho	Wat Pho	Wat Pho	Wat Pho	ok
+Architettura del Sud-est asiatico	Ayutthaya	Ayutthaya Historical Park	Parco storico di Ayutthaya	Ayutthaya Historical Park	ok
+Architettura del Sud-est asiatico	Sukhothai	Sukhothai Historical Park	Parco storico di Sukhothai	Sukhothai Historical Park	ok
+Architettura del Sud-est asiatico	Birmania:	Myanmar			ok
+Architettura del Sud-est asiatico	Shwedagon	Shwedagon Pagoda	Pagoda Shwedagon	Shwedagon Pagoda	ok
+Architettura del Sud-est asiatico	Bagan	Bagan	Bagan	Bagan	ok
+Architettura del Sud-est asiatico	Tempio di Ananda	Ananda Temple	Tempio di Ananda	Ananda Temple	ok
+Architettura del Sud-est asiatico	Palazzo di Mandalay	Mandalay Palace		Mandalay Palace	ok
+Architettura del Sud-est asiatico	Vietnam:	Vietnam			ok
+Architettura del Sud-est asiatico	Monumenti di Huế	Complex of Huế Monuments	Complesso dei monumenti di Huế	Complex of Huế Monuments	ok
+Architettura del Sud-est asiatico	Città imperiale di Thăng Long	Imperial Citadel of Thăng Long	Città imperiale di Thang Long	Imperial Citadel of Thăng Long	ok
+Architettura del Sud-est asiatico	Santuario di Mỹ Sơn	Mỹ Sơn		Mỹ Sơn	ok
+Architettura del Sud-est asiatico	Tempio della Letteratura di Hanoi	Temple of Literature, Hanoi	Tempio della Letteratura	Temple of Literature, Hanoi	ok
+Architettura del Sud-est asiatico	Hội An	Hội An	Città antica di Hoi An	Hội An Ancient Town	ok
+Architettura del Sud-est asiatico	Indonesia:	Indonesia			ok
+Architettura del Sud-est asiatico	Borobudur	Borobudur	Borobudur	Borobudur	ok
+Architettura del Sud-est asiatico	Prambanan	Prambanan	Prambanan	Prambanan	ok
+Architettura del Sud-est asiatico	Candi	Candi of Indonesia		Candi of Indonesia	ok
+Architettura del Sud-est asiatico	Tempio balinese	Balinese temple		Balinese temple	ok
+Architettura del Sud-est asiatico	Rumah adat	Rumah adat		Rumah adat	ok
+Architettura del Sud-est asiatico	Joglo	Joglo		Joglo	ok
+Architettura del Sud-est asiatico	Malaysia Singapore e Filippine:	Malaysia, Singapore and the Philippines			ok
+Architettura del Sud-est asiatico	Casa malese	Malay house		Malay house	ok
+Architettura del Sud-est asiatico	Shophouse	Shophouse		Shophouse	ok
+Architettura del Sud-est asiatico	Bahay kubo	Bahay kubo		Bahay kubo	ok
+Architettura del Sud-est asiatico	Bahay na bato	Bahay na bato		Bahay na bato	ok
+Architettura del Sud-est asiatico	Marina Bay Sands	Marina Bay Sands	Marina Bay Sands	Marina Bay Sands	ok
+Architettura del Sud-est asiatico	Petronas Towers	Petronas Towers	Torri Petronas	Petronas Towers	ok
+Architettura africana	Nubia ed Etiopia:	Nubia and Ethiopia			ok
+Architettura africana	Piramidi nubiane	Nubian pyramids	Piramidi nubiane	Nubian pyramids	ok
+Architettura africana	Obelisco di Axum	Obelisk of Axum	Stele di Axum	Obelisk of Axum	ok
+Architettura africana	Chiese rupestri di Lalibela	Rock-Hewn Churches, Lalibela	Chiese rupestri di Lalibela	Rock-Hewn Churches, Lalibela	ok
+Architettura africana	Debre Damo	Debre Damo	Debre Damo	Debre Dammo	ok
+Architettura africana	Fasil Ghebbi	Fasil Ghebbi	Fasil Ghebbi	Fasil Ghebbi	ok
+Architettura africana	Sahel:	Sahel			ok
+Architettura africana	Architettura sudano-saheliana	Sudano-Sahelian architecture	Architettura del Sahel	Sudano-Sahelian architecture	ok
+Architettura africana	Grande moschea di Djenné	Great Mosque of Djenné	Grande moschea di Djenné	Great Mosque of Djenné	ok
+Architettura africana	Moschea di Djinguereber	Djinguereber Mosque	Moschea Djinguereber	Djinguereber Mosque	ok
+Architettura africana	Tomba degli Askia	Tomb of Askia	Tomba di Askia	Tomb of Askia	ok
+Architettura africana	Moschea di Larabanga	Larabanga Mosque	Moschea di Larabanga	Larabanga Mosque	ok
+Architettura africana	Regni dell'Africa occidentale:	West African kingdoms			ok
+Architettura africana	Palazzi reali di Abomey	Royal Palaces of Abomey	Palazzi reali di Abomey	Royal Palaces of Abomey	ok
+Architettura africana	Edifici tradizionali ashanti	Asante Traditional Buildings	Edifici tradizionali Ashanti	Asante Traditional Buildings	ok
+Architettura africana	Mura del Benin	Walls of Benin		Benin Moat	ok
+Architettura africana	Africa orientale e australe:	East and Southern Africa			ok
+Architettura africana	Architettura swahili	Swahili architecture		Swahili architecture	ok
+Architettura africana	Stone Town	Stone Town	Stone Town	Stone Town	ok
+Architettura africana	Kilwa Kisiwani	Kilwa Kisiwani	Kilwa Kisiwani	Kilwa Kisiwani	ok
+Architettura africana	Grande Zimbabwe	Great Zimbabwe	Grande Zimbabwe	Great Zimbabwe	ok
+Architettura africana	Rovine di Khami	Khami	Khami	Khami	ok
+Architettura africana	Tombe di Kasubi	Kasubi Tombs	Tombe di Kasubi	Kasubi Tombs	ok
+Architettura africana	Case e villaggi:	Houses and villages			ok
+Architettura africana	Rondavel	Rondavel		Rondavel	ok
+Architettura africana	Kraal	Kraal	Kraal	Kraal	ok
+Architettura africana	Aït Benhaddou	Aït Benhaddou	Ait-Ben-Haddou	Aït Benhaddou	ok
+Architettura africana	Tiébélé	Tiébélé	Tiébélé	Tiébélé Department	ok
+Architettura africana	Pittura delle case ndebele	Ndebele house painting	Pittura murale Ndebele	Ndebele house painting	ok
+Architettura africana	Opere moderne:	Modern works			ok
+Architettura africana	Basilica di Yamoussoukro	Basilica of Our Lady of Peace	Basilica di Nostra Signora della Pace	Basilica of Our Lady of Peace	ok
+Architettura africana	Bibliotheca Alexandrina	Bibliotheca Alexandrina	Bibliotheca Alexandrina	Bibliotheca Alexandrina	ok
+Architettura africana	Eastgate Centre di Harare	Eastgate Centre, Harare		Eastgate Centre, Harare	ok
+Architettura africana	Grande moschea di Algeri	Djamaa el Djazaïr	Grande moschea di Algeri	Djamaa el Djazaïr	ok
 Architettura precolombiana	Elementi:	Elements			ok
 Architettura precolombiana	Talud-tablero	Talud-tablero	Talud-tablero	Talud-tablero	ok
 Architettura precolombiana	Falsa volta maya	Maya vault	Arco a mensola	Corbel arch	ok
@@ -1597,3 +2335,40 @@ Architettura precolombiana	Porta del Sole	Gate of the Sun		Gate of the Sun	ok
 Architettura precolombiana	Caral	Caral	Caral	Caral	ok
 Architettura precolombiana	Mesa Verde	Mesa Verde	Parco nazionale di Mesa Verde	Mesa Verde National Park	ok
 Architettura precolombiana	Cahokia	Cahokia	Cahokia	Cahokia	ok
+Architetture nazionali	Europa mediterranea:	Mediterranean Europe			ok
+Architetture nazionali	Architettura italiana	Italian architecture	Architettura italiana	Italian architecture	ok
+Architetture nazionali	Architettura spagnola	Spanish architecture	Architettura spagnola	Spanish architecture	ok
+Architetture nazionali	Architettura portoghese	Portuguese architecture		Portuguese architecture	ok
+Architetture nazionali	Architettura albanese	Architecture of Albania		Architecture of Albania	ok
+Architetture nazionali	Architettura croata	Architecture of Croatia		Architecture of Croatia	ok
+Architetture nazionali	Europa occidentale e centrale:	Western and Central Europe			ok
+Architetture nazionali	Architettura francese	French architecture	Architettura francese	French architecture	ok
+Architetture nazionali	Architettura tedesca	Architecture of Germany		Architecture of Germany	ok
+Architetture nazionali	Architettura olandese	Architecture of the Netherlands		Architecture of the Netherlands	ok
+Architetture nazionali	Architettura belga	Architecture of Belgium		Culture of Belgium	ok
+Architetture nazionali	Architettura svizzera	Architecture of Switzerland	Architettura svizzera	Architecture of Switzerland	ok
+Architetture nazionali	Isole britanniche e Nord Europa:	British Isles and Northern Europe			ok
+Architetture nazionali	Architettura britannica	Architecture of the United Kingdom	Architettura britannica	Architecture of the United Kingdom	ok
+Architetture nazionali	Architettura scozzese	Architecture of Scotland		Architecture of Scotland	ok
+Architetture nazionali	Architettura irlandese	Architecture of Ireland		Architecture of Ireland	ok
+Architetture nazionali	Architettura danese	Architecture of Denmark		Architecture of Denmark	ok
+Architetture nazionali	Architettura svedese	Architecture of Sweden		Architecture of Sweden	ok
+Architetture nazionali	Architettura finlandese	Architecture of Finland		Architecture of Finland	ok
+Architetture nazionali	Architettura norvegese	Architecture of Norway		Architecture of Norway	ok
+Architetture nazionali	Europa orientale:	Eastern Europe			ok
+Architetture nazionali	Architettura russa	Architecture of Russia		Architecture of Russia	ok
+Architetture nazionali	Architettura polacca	Architecture of Poland		Architecture of Poland	ok
+Architetture nazionali	Architettura ungherese	Architecture of Hungary		Architecture of Hungary	ok
+Architetture nazionali	Architettura bulgara	Architecture of Bulgaria		Culture of Bulgaria	ok
+Architetture nazionali	Medio Oriente:	Middle East			ok
+Architetture nazionali	Architettura turca	Architecture of Turkey		Architecture of Turkey	ok
+Architetture nazionali	Architettura israeliana	Architecture of Israel		Architecture of Israel	ok
+Architetture nazionali	Architettura palestinese	Architecture of Palestine		Architecture of Palestine	ok
+Architetture nazionali	Architettura libanese	Architecture of Lebanon		Architecture of Lebanon	ok
+Architetture nazionali	Americhe e Oceania:	The Americas and Oceania			ok
+Architetture nazionali	Architettura statunitense	Architecture in the United States	Architettura statunitense	Architecture in the United States	ok
+Architetture nazionali	Architettura canadese	Architecture of Canada		Architecture of Canada	ok
+Architetture nazionali	Architettura messicana	Architecture of Mexico		Architecture of Mexico	ok
+Architetture nazionali	Architettura brasiliana	Architecture of Brazil		Architecture of Brazil	ok
+Architetture nazionali	Architettura australiana	Architecture of Australia		Architecture of Australia	ok
+Architetture nazionali	Architettura neozelandese	Architecture of New Zealand		Architecture of New Zealand	ok

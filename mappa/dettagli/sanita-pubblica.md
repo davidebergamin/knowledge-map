@@ -12,7 +12,7 @@ Dinamica: Numero di riproduzione di base, Curva epidemica, Modello SIR, Immunit�
 Trasmissione: Trasmissione aerea, Trasmissione oro-fecale, Vettori, Zoonosi, Portatore asintomatico, Periodo di incubazione
 Indagine sul campo: Focolaio, Paziente zero, Tracciamento dei contatti, Mappa del colera di Snow, Epidemiologia genomica
 Contenimento: Quarantena, Isolamento, Cordone sanitario, Lazzaretto, Vaccinazione ad anello
-Epidemie storiche: Peste di Atene, Vaiolo nelle Americhe, Febbre gialla di Filadelfia, Poliomielite, Ebola in Africa occidentale, SARS
+Epidemie storiche: Peste di Atene, Vaiolo nelle Americhe, Febbre gialla di Filadelfia, Poliomielite, Ebola in Africa occidentale, SARS, Epidemia di Zika del 2015-2016
 
 ## Pandemie
 Peste: Peste di Giustiniano, Peste nera, Terza pandemia di peste, Yersinia pestis
@@ -20,7 +20,7 @@ Influenza: Influenza spagnola, Influenza asiatica, Influenza di Hong Kong, Influ
 Colera e AIDS: Pandemie di colera, Pandemia di AIDS, UNAIDS, Terapia antiretrovirale
 COVID-19: SARS-CoV-2, Confinamento, Vaccini a mRNA, Varianti, Long COVID
 Origine: Salto di specie, Deriva e spostamento antigenico, Malattie emergenti, Mercati di animali vivi
-Preparazione e risposta: Piano pandemico, Emergenza sanitaria internazionale, Distanziamento sociale, Mascherine, COVAX, Infodemia
+Preparazione e risposta: Piano pandemico, Emergenza sanitaria internazionale, Distanziamento sociale, Mascherine, COVAX, Infodemia, CEPI
 
 ## Fattori di rischio
 Comportamenti: Fumo di tabacco, Consumo di alcol, Sedentarietà, Alimentazione scorretta, Sesso non protetto
@@ -52,8 +52,8 @@ Limiti: Criteri di Wilson e Jungner, Sovradiagnosi, Anticipazione diagnostica, B
 
 ## Igiene
 Igiene personale: Lavaggio delle mani, Sapone, Bagno, Igiene mestruale, Igiene orale, Rasatura, Asciugamano, Igiene anale
-Risanamento: Fognatura, Latrina, Gabinetto, Gestione dei rifiuti, Defecazione all'aperto
-Disinfezione: Antisettici, Sterilizzazione, Autoclave, Candeggina, Disinfettante per mani, Pastorizzazione
+Risanamento: Fognatura, Latrina, Gabinetto, Gestione dei rifiuti, Defecazione all'aperto, WASH
+Disinfezione: Antisettici, Sterilizzazione, Autoclave, Candeggina, Disinfettante per mani, Pastorizzazione, Cloruro di benzalconio
 Teorie: Teoria miasmatica, Teoria dei germi, Ipotesi dell'igiene, Movimento igienista
 Igiene nella storia: Terme romane, Hammam, Puzza di Londra, Fogne di Londra, Purificazione rituale
 Controllo dei vettori: Disinfestazione, Derattizzazione, Zanzariere, Bonifica delle paludi
@@ -68,7 +68,7 @@ Nella comunità: Agenti sanitari di comunità, Medici scalzi, Educazione tra par
 
 ## Medicina del lavoro
 Malattie professionali: Silicosi, Asbestosi, Saturnismo, Mesotelioma, Ipoacusia da rumore, Dermatite da contatto, Pneumoconiosi dei carbonai
-Rischi: Rischio chimico, Rischio biologico, Rischio fisico, Rischio psicosociale, Stress da calore
+Rischi: Rischio chimico, Rischio biologico, Rischio fisico, Rischio psicosociale, Stress da calore, Lavoro notturno, Amianto
 Ergonomia: Movimentazione dei carichi, Sindrome del tunnel carpale, Lavoro al videoterminale, Movimenti ripetitivi, Vibrazioni
 Prevenzione: Dispositivi di protezione individuale, Valutazione dei rischi, Gerarchia dei controlli, Valori limite di esposizione, Sorveglianza sanitaria
 Tutele: Infortunio sul lavoro, Assicurazione contro gli infortuni, Medico competente, ILO
@@ -130,7 +130,7 @@ Dati clinici: Cartella clinica elettronica, Prescrizione elettronica, Interopera
 Standard: HL7, FHIR, DICOM, SNOMED CT, LOINC, ICD
 Sistemi ospedalieri: PACS, Sistema informativo ospedaliero, Sistema informativo di laboratorio, Centro unico di prenotazione
 Supporto alle decisioni: Sistemi di supporto clinico, MYCIN, Intelligenza artificiale in medicina, Diagnosi assistita dal computer, Medicina basata sulle evidenze
-Salute digitale: Telemedicina, App per la salute, Dispositivi indossabili, Telemonitoraggio, Terapie digitali
+Salute digitale: Telemedicina, App per la salute, Dispositivi indossabili, Telemonitoraggio, Terapie digitali, Protezione dei dati sanitari, Realtà virtuale in medicina
 Ricerca: PubMed, MeSH, Bioinformatica, Big data sanitari, Cochrane Library
 
 ## Organizzazione mondiale della sanità
@@ -144,7 +144,7 @@ Emergenze: Emergenza sanitaria internazionale, Rete GOARN, Accordo pandemico, Eb
 Da protozoi: Malaria, Malattia del sonno, Malattia di Chagas, Leishmaniosi, Amebiasi
 Da vermi: Schistosomiasi, Filariosi linfatica, Oncocercosi, Dracunculiasi, Anchilostomiasi
 Da virus: Dengue, Febbre gialla, Ebola, Zika, Chikungunya, Febbre di Lassa, Encefalite giapponese, Febbre della Rift Valley
-Da batteri e veleni: Lebbra, Tracoma, Ulcera di Buruli, Colera, Morso di serpente
+Da batteri e veleni: Lebbra, Tracoma, Ulcera di Buruli, Colera, Morso di serpente, Framboesia, Micetoma
 Vettori: Anopheles, Aedes aegypti, Mosca tse-tse, Triatomine, Flebotomi, Chiocciole d'acqua dolce
 Cura e controllo: Chinino, Artemisinina, Ivermectina, Zanzariere, DDT, Malattie tropicali neglette, Vaccino antimalarico
 
@@ -189,5 +189,55 @@ Tipi: Aborto spontaneo, Interruzione volontaria di gravidanza, Aborto terapeutic
 Metodi: Aborto farmacologico, Mifepristone, Misoprostolo, Aspirazione, Dilatazione e raschiamento
 Etica: Statuto morale dell'embrione, Inizio della vita, Autodeterminazione della donna, Argomento del violinista, Obiezione di coscienza
 Leggi: Legge 194 del 1978, Roe contro Wade, Dobbs contro Jackson, Legge Veil, Abortion Act del 1967, Diritti riproduttivi
-Posizioni: Movimento per la scelta, Movimento per la vita, Aborto e religione, Marea verde argentina
+Posizioni: Movimento per la scelta, Movimento per la vita, Aborto e religione, Marea verde argentina, Dibattito sull'aborto
 Prevenzione e assistenza: Contraccezione, Contraccezione d'emergenza, Educazione sessuale, Consultorio familiare, Assistenza dopo l'aborto
+
+## Sorveglianza epidemiologica
+Tipi: Malattia a notifica obbligatoria, Sorveglianza sindromica, Sorveglianza delle acque reflue, Sieroprevalenza, Biosorveglianza
+Metodi: Definizione di caso, Modelli matematici delle epidemie, Epidemiologia molecolare, Epidemiologia spaziale, Tracciamento digitale dei contatti
+Strumenti digitali: ProMED-mail, HealthMap, Google Flu Trends, GISAID, Nextstrain
+Istituzioni: Istituto superiore di sanità, ECDC, CDC, Africa CDC, Istituto Robert Koch
+
+## Malattie non trasmissibili
+Malattie: Malattie cardiovascolari, Tumori, Diabete mellito, Broncopneumopatia cronica, Malattia renale cronica, Disturbi mentali
+Prevenzione: Medicina dello stile di vita, Attività fisica, Dieta sana, Tassa sulle bevande zuccherate, Prevenzione primaria e secondaria
+Quadro mondiale: Transizione epidemiologica, Global Burden of Disease, Malattie del benessere, Sindemia
+
+## Politiche sulle dipendenze
+Tabacco: Controllo del tabacco, Divieto di fumo, Smettere di fumare, Pacchetto neutro, Industria del tabacco, Pubblicità del tabacco
+Alcol: Unità alcolica, Età minima per l'alcol, Binge drinking, Proibizionismo, Movimento per la temperanza
+Droghe: Riduzione del danno, Scambio di siringhe, Stanze del consumo, Analisi delle sostanze, Depenalizzazione delle droghe, Legalizzazione della cannabis
+Gioco d'azzardo e schermi: Gioco d'azzardo patologico, Gioco responsabile, Dipendenza da videogiochi, Dipendenza da internet
+
+## Prevenzione degli incidenti
+Strada: Tasso alcolemico, Guida in stato di ebbrezza, Cintura di sicurezza, Casco da motociclista, Vision Zero
+Casa e tempo libero: Cadute degli anziani, Annegamento, Soffocamento, Ustioni, Folgorazione, Rilevatore di fumo
+Violenza: Violenza domestica, Maltrattamento sui minori, Maltrattamento degli anziani, Violenza armata, Prevenzione del suicidio
+
+## Ambiente e salute
+Caldo e clima: Cambiamento climatico e salute, Ondata di calore, Isola di calore urbana, Temperatura di bulbo umido, Migranti climatici, Ecoansia
+Rumore luce e radiazioni: Inquinamento acustico, Inquinamento luminoso, Radiazioni ionizzanti, Elettrosmog
+Sostanze nell'ambiente: Interferenti endocrini, Inquinanti organici persistenti, Microplastiche, Esposizione al piombo, Biomonitoraggio
+Valutazione: Esposoma, Valutazione d'impatto sulla salute, Epidemiologia ambientale, Giustizia ambientale
+
+## Economia e politica sanitaria
+Valutazione economica: Analisi costo-efficacia, Analisi costo-utilità, ICER, NICE
+Scelte pubbliche: Politica sanitaria, Riforma sanitaria, Salute in tutte le politiche, Carenza di medici, Razionamento delle cure
+Mercato della salute: Industria farmaceutica, Sanità privata, Turismo sanitario, Medicina difensiva, Medicalizzazione
+
+## Salute riproduttiva
+Contraccezione: Pianificazione familiare, Preservativo, Preservativo femminile, Dispositivo intrauterino, Diaframma, Metodi naturali, Vasectomia, Legatura delle tube
+Infezioni sessuali: Sesso sicuro, Sifilide, Gonorrea, Clamidia, Herpes genitale, Tricomoniasi
+Maternità: Assistenza prenatale, Emorragia post partum, Fistola ostetrica, Violenza ostetrica, Levatrice tradizionale
+Diritti: Conferenza del Cairo del 1994, UNFPA, Mutilazioni genitali femminili, Matrimonio infantile, Povertà mestruale, Sterilizzazione forzata
+
+## Emergenze sanitarie
+Crisi: Crisi umanitaria, Campo profughi, Carestia, Disastro naturale, Incidente nucleare
+Risposta: Medicina delle catastrofi, Contromisure mediche, Ospedale da campo, Croce Rossa e Mezzaluna Rossa, Aiuto umanitario
+Biosicurezza: Livelli di biosicurezza, Bioterrorismo, Guerra biologica, Convenzione sulle armi biologiche, Ricerca sul guadagno di funzione
+
+## Genetica e bioetica
+Embrione e nascita: Diagnosi preimpianto, Ricerca sulle staminali embrionali, Maternità surrogata, Bambini su misura, Clonazione umana
+Intervenire sul genoma: Editing della linea germinale, Caso He Jiankui, Eugenetica, Doping genetico
+Informazione genetica: Privacy genetica, Discriminazione genetica, Consulenza genetica, Brevetti sui geni
+Limiti del corpo: Potenziamento umano, Transumanesimo, Neuroetica, Traffico di organi, Xenotrapianto

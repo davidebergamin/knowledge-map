@@ -1,7 +1,7 @@
 # Preistoria
 
 ## Paleolitico
-Fasi: Paleolitico inferiore, Paleolitico medio, Paleolitico superiore, Middle Stone Age africana, Later Stone Age africana
+Fasi: Paleolitico inferiore, Paleolitico medio, Paleolitico superiore, Middle Stone Age africana, Later Stone Age africana, Età della pietra
 Culture antiche: Olduvaiano, Acheuleano, Clactoniano, Musteriano, Ateriano, Castelperroniano
 Culture recenti: Aurignaziano, Gravettiano, Solutreano, Maddaleniano, Epigravettiano
 Umani: Homo habilis, Homo erectus, Homo heidelbergensis, Neanderthal, Denisova, Homo sapiens
@@ -17,7 +17,7 @@ Modi di vita: Chiocciolai, Pesca, Raccolta di molluschi, Sedentarietà, Domestic
 Siti: Lepenski Vir, Star Carr, Doggerland, Mondeval de Sora, Skateholm, Grotta dell'Uzzo
 
 ## Neolitico
-Fasi: Neolitico preceramico A, Neolitico preceramico B, Neolitico ceramico, Neolitico europeo
+Fasi: Neolitico preceramico A, Neolitico preceramico B, Neolitico ceramico, Neolitico europeo, Neolitico preceramico
 Tecniche: Pietra levigata, Ceramica, Tessitura, Ascia levigata, Macina a sella, Falcetto in selce
 Economia: Agricoltura, Allevamento, Agricoltura taglia e brucia, Miniere di selce, Commercio dell'ossidiana
 Culture europee: Cultura di Sesklo, Ceramica cardiale, Ceramica lineare, Cultura di Vinča, Cultura del vaso imbutiforme, Cultura dei vasi a bocca quadrata
@@ -52,7 +52,7 @@ Insediamenti e riti: Oppidum, Castelliere, Tombe a carro, Druidi, Mummie di palu
 Armi: Lancia, Propulsore, Arco e frecce, Boomerang, Cerbottana, Bolas, Arpione
 Tecniche di caccia: Caccia per sfinimento, Buffalo jump, Trappole, Veleni per frecce, Desert kite
 Raccolta: Piante selvatiche, Tuberi, Miele selvatico, Frutta secca, Cereali selvatici, Bastone da scavo
-Prede: Mammut, Renna, Bisonte, Uro, Cavallo selvatico
+Prede: Mammut, Renna, Bisonte, Uro, Cavallo selvatico, Bisonte delle steppe, Tarpan
 Società: Banda, Nomadismo, Divisione del lavoro, Condivisione del cibo, Egualitarismo, Società dell'abbondanza
 Popoli: San, Hadza, Pigmei, Inuit, Aborigeni australiani, Aché
 
@@ -67,7 +67,7 @@ Miti: Prometeo, Agni, Suiren, Corvo ladro del fuoco, Maui e il fuoco
 ## Strumenti di pietra
 Materie prime: Selce, Ossidiana, Quarzite, Diaspro, Basalto, Giadeite
 Lavorazione: Scheggiatura, Percussione diretta, Percussore tenero, Scheggiatura a pressione, Tecnica Levallois, Levigatura, Immanicatura
-Prodotti: Nucleo, Scheggia, Lama, Débitage, Ritocco, Bulbo di percussione
+Prodotti: Nucleo, Scheggia, Lama, Débitage, Ritocco, Bulbo di percussione, Lama prismatica
 Utensili: Chopper, Bifacciale, Raschiatoio, Grattatoio, Bulino, Punta di freccia, Microlite
 Industrie: Lomekwiano, Modo 1, Modo 2, Modo 3, Linea di Movius, Cultura Clovis
 Studio: Analisi litica, Tracce d'uso, Rimontaggio, Catena operativa, Tipologia litica
@@ -78,7 +78,7 @@ Case: Capanna, Case in mattoni crudi, Casa lunga, Casa a pozzetto, Case di ossa 
 Parti del villaggio: Silo, Focolare, Fossato e palizzata, Pozzo, Recinto per animali, Tell
 Villaggi europei: Skara Brae, Passo di Corvo, Dimini, Biskupin, Barumini, Talianki
 Villaggi del mondo: Banpo, Jiahu, Mehrgarh, Sannai-Maruyama, Merimde Beni Salama, Huaca Prieta
-Verso la città: Crescita demografica, Magazzini collettivi, Chiefdom, Protocittà, Rivoluzione urbana
+Verso la città: Crescita demografica, Magazzini collettivi, Chiefdom, Protocittà, Rivoluzione urbana, Culla della civiltà
 
 ## Rivoluzione neolitica
 Dove: Mezzaluna fertile, Valle del Fiume Azzurro, Valle del Fiume Giallo, Mesoamerica, Ande, Nuova Guinea, Sahel
@@ -89,7 +89,7 @@ Conseguenze: Sedentarietà, Surplus agricolo, Proprietà, Specializzazione del l
 
 ## Domesticazione
 Animali: Cane, Pecora, Capra, Bovini, Maiale, Gallina, Cavallo, Gatto
-Animali di altre regioni: Lama, Alpaca, Porcellino d'India, Tacchino, Dromedario, Bufalo d'acqua, Baco da seta
+Animali di altre regioni: Lama, Alpaca, Porcellino d'India, Tacchino, Dromedario, Bufalo d'acqua, Baco da seta, Cammelli
 Piante: Frumento, Riso, Mais, Patata, Sorgo, Manioca, Zucca
 Antenati selvatici: Lupo, Uro, Teosinte, Muflone asiatico, Gallo rosso della giungla, Cinghiale
 Cambiamenti: Selezione artificiale, Sindrome da domesticazione, Rachide non fragile, Mansuetudine, Neotenia, Persistenza della lattasi
@@ -129,7 +129,7 @@ Altre figure: Uomo leone, Venere di Berekhat Ram, Venere di Tan-Tan, Cavallino d
 
 ## Megaliti
 Forme: Menhir, Dolmen, Cromlech, Allineamento, Tomba a corridoio, Trilite, Tumulo
-Europa atlantica: Stonehenge, Allineamenti di Carnac, Newgrange, Avebury, Cerchio di Brodgar, Dolmen di Menga, Cromlech di Almendres
+Europa atlantica: Stonehenge, Allineamenti di Carnac, Newgrange, Avebury, Cerchio di Brodgar, Dolmen di Menga, Cromlech di Almendres, Pietre di Callanish
 Mediterraneo: Templi megalitici di Malta, Tombe dei giganti, Talayot, Dolmen di Bisceglie, Statue stele della Lunigiana
 Africa e Asia: Göbekli Tepe, Nabta Playa, Cerchi di pietre del Senegambia, Dolmen di Ganghwa, Piana delle Giare, Gunung Padang, Rujm el-Hiri
 Costruzione: Cave di pietra, Trasporto su slitte, Rampe di terra, Leva, Bluestone, Lavoro collettivo
@@ -185,9 +185,76 @@ Prove: Topo polinesiano, Patata dolce, Kon-Tiki, Ceramica lapita, DNA antico
 
 ## Popolamento delle Americhe
 Vie: Beringia, Corridoio libero dai ghiacci, Via costiera del Pacifico, Beringian standstill, Ipotesi solutreana
-Culture: Cultura Clovis, Tradizione Folsom, Cultura pre-Clovis, Paleoindiani, Punte a coda di pesce, Periodo arcaico
+Culture: Cultura Clovis, Tradizione Folsom, Cultura pre-Clovis, Paleoindiani, Punte a coda di pesce, Periodo arcaico, Punta di Clovis
 Siti del Nord: Impronte di White Sands, Meadowcroft, Grotte di Bluefish, Grotte di Paisley, Cooper's Ferry, Upward Sun River
 Siti del Sud: Monte Verde, Pedra Furada, Lagoa Santa, Grotta Fell, Santa Elina, Piedra Museo
 Resti umani: Uomo di Kennewick, Anzick-1, Luzia, Naia, Uomo della grotta dello Spirito
 Genetica e lingue: Antichi eurasiatici del nord, Antichi beringiani, Popolazione Y, Lingue amerinde, Lingue na-dene
 Estinzione della megafauna: Mammut columbiano, Mastodonte, Bradipi giganti, Smilodon, Ipotesi overkill
+
+## Vesti e ornamenti
+Materiali: Pelle, Pelliccia, Lino, Fibre liberiane, Lana
+Tecniche: Concia, Cucitura, Filatura, Cesteria, Nålebinding, Corda
+Attrezzi: Ago da cucito, Punteruolo, Fusaiola, Telaio a pesi
+Ornamenti: Collana, Bracciale, Pendente, Torque, Ambra, Spondilo
+Corpo: Tatuaggio, Pittura corporale, Scarificazione, Deformazione del cranio
+Ritrovamenti: Fanciulla di Egtved, Donna di Skrydstrup, Donna di Huldremose, Vestito di Tarkhan, Scarpa di Areni
+
+## Indoeuropei
+Origine: Urheimat protoindoeuropea, Ipotesi kurganica, Ipotesi anatolica, Ipotesi armena, Teoria della continuità paleolitica
+Migrazioni: Migrazioni indoeuropee, Pastori delle steppe occidentali, Migrazioni indoarie, Indoiranici
+Culture: Cultura di Chvalynsk, Cultura di Srednij Stog, Cultura di Jamna, Cultura di Majkop, Cultura di Afanas'evo, Ceramica cordata, Cultura di Sintashta, Cultura di Andronovo
+Lingua: Protoindoeuropeo, Radice protoindoeuropea, Lingue indoeuropee, Linguistica comparativa
+Società e religione: Società protoindoeuropea, Religione protoindoeuropea, Ipotesi trifunzionale, Kóryos, Domesticazione del cavallo
+
+## Preistoria dell'Africa
+Umani: Bambino di Taung, Lucy, Ardi, Ragazzo del Turkana, Cranio di Kabwe, Homo naledi
+Epoche e clima: Middle Stone Age, Later Stone Age, Periodo umido africano, Neolitico pastorale
+Culture: Sangoano, Lupembano, Stillbay, Howiesons Poort, Iberomaurusiano, Capsiano, Wilton, Complesso Kintampo
+Siti: Olorgesailie, Pinnacle Point, Grotta di Sibudu, Grotta di Border, Enkapune ya Muto, Gobero, Osso di Ishango
+Arte rupestre: Tassili n'Ajjer, Tadrart Acacus, Grotta dei Nuotatori, Giraffe di Dabous, Laas Geel, Tsodilo, Grotta Apollo 11
+Colture e bestiame: Miglio perlato, Sorgo, Riso africano, Teff, Igname, Bovini Sanga
+
+## Egitto predinastico
+Culture del nord: Cultura Faiyum A, Cultura Merimde, Buto
+Culture del sud: Cultura tasiana, Cultura di Badari, Cultura di Naqada, Naqada I, Naqada II, Naqada III
+Siti: Nabta Playa, Hierakonpolis, Abido, Umm el-Qa'ab
+Oggetti: Tavolozza cosmetica, Tavolozza dei cacciatori, Tavoletta di Narmer, Testa di mazza dello Scorpione, Coltello di Gebel el-Arak, Mummie di Gebelein
+Verso i faraoni: Thinis, Serekh, Corona bianca, Corona rossa
+
+## Preistoria dell'Asia
+Asia occidentale: Zarziano, Natufiano, Cultura di Hassuna, Cultura di Samarra, Cultura di Shulaveri-Shomu, Cultura Kura-Araxes
+Asia centrale e Siberia: Grotta di Denisova, Cultura di Mal'ta-Buret', Cultura di Jeitun, Cultura di Kelteminar, Cultura di Botai, Cultura di Okunev, Cultura di Karasuk
+Asia meridionale: Soaniano, Cultura Madrasiana, Bhimbetka, Uomo di Balangoda, Bhirrana
+Cina: Uomo di Pechino, Cultura di Peiligang, Cultura di Hongshan, Cultura di Dawenkou, Cultura di Majiabang, Cultura di Daxi, Cultura di Qujialing, Cultura di Shijiahe
+Corea e Giappone: Paleolitico giapponese, Periodo Jōmon, Periodo Jeulmun, Periodo Mumun, Cultura di Okhotsk
+Sud-est asiatico: Uomo di Giava, Homo floresiensis, Grotte di Tabon, Cultura Hoabinhiana, Cultura di Phùng Nguyên, Ban Chiang
+
+## Preistoria dell'Europa
+Paleolitico: Abbevilliano, Szeletiano, Uluzziano, Amburghiano, Ahrensburghiano, Swideriano
+Neolitico: Cultura di Starčevo, Cultura di Karanovo, Cultura di Rössen, Cultura di Michelsberg, Cultura di Chassey, Cultura di Cortaillod, Cultura di Windmill Hill
+Età del rame e del bronzo: Cultura di Hamangia, Cultura di Baden, Cultura delle anfore globulari, Cultura di Vučedol, Cultura di Ezero, Cultura di Trzciniec, Cultura lusaziana, Bronzo atlantico
+Età del ferro: Cultura di Hallstatt, Cultura dei castros, Cultura pomeranica, Cultura di Przeworsk, Cultura di Zarubincy, Cultura di Wielbark, Cultura di Černjachov
+Simboli e isole: Europa antica di Gimbutas, Simboli di Vinča, Tavolette di Tărtăria, Civiltà cicladica, Civiltà torreana
+Siti: Dolní Věstonice, Grotta di Vogelherd, Solnitsata, Cerchio di Goseck, Ness of Brodgar, Must Farm, Flag Fen, Tomba di Hochdorf
+
+## Preistoria d'Italia
+Paleolitico: Uomo di Altamura, Balzi Rossi, Grotta Paglicci, Grotta dell'Addaura
+Neolitico: Cultura di Stentinello, Cultura di Ozieri, Cultura di Arzachena, Cultura della Lagozza
+Età del rame: Cultura di Remedello, Cultura di Rinaldone, Cultura del Gaudo, Cultura di Abealzu-Filigosa, Cultura di Monte Claro, Monte d'Accoddi
+Età del bronzo: Cultura di Bonnanaro, Cultura dei castellieri, Terramare, Cultura di Canegrate, Thapsos, Pantalica, Su Nuraxi, Cultura protovillanoviana
+Età del ferro: Cultura laziale, Cultura villanoviana, Cultura di Golasecca, Cultura atestina, Cultura di Fritzens-Sanzeno, Guerriero di Capestrano, Giganti di Mont'e Prama
+
+## Preistoria delle Americhe
+Periodi: Stadio litico, Paleoindiani, Periodo arcaico, Stadio formativo
+America del Nord: Cultura Plano, Tradizione Dalton, Tradizione Cochise, Watson Brake, Cultura di Poverty Point, Cultura Adena, Tradizione Hopewell
+Artico: Cultura Saqqaq, Cultura Independence I, Tradizione Norton, Cultura Dorset
+Dal Messico alle Ande: Grotta di Guilá Naquitz, Grotta di Coxcatlán, Grotta del Guitarrero, Cultura Paiján, Cultura Las Vegas, Cultura Chinchorro, Cultura Valdivia
+Colture e animali: Teosinte, Mais, Zucca, Quinoa, Complesso agricolo orientale, Lama
+
+## Preistoria dell'Oceania
+Australia: Devil's Lair, Gola di Juukan, Murujuga, Pitture Gwion Gwion, Trappole per pesci di Brewarrina, Wurdi Youang
+Melanesia: Palude di Kuk, Grotta di Kilu, Cultura Lapita, Teouma
+Tecniche: Boomerang, Woomera, Agricoltura del fuoco, Churinga
+Animali: Megafauna australiana, Diprotodon, Moa, Dingo, Ratto polinesiano
+Popoli: Aborigeni australiani, Tasmaniani, Isolani dello stretto di Torres, Melanesiani, Micronesiani, Polinesiani

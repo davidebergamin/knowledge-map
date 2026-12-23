@@ -16,6 +16,8 @@ Alluvioni: Precipitazioni
 Siccità: Precipitazioni
 Fasce climatiche: Precipitazioni, Stagioni
 Stazioni meteorologiche: Pressione atmosferica, Precipitazioni
+Effetti del cambiamento climatico: Riscaldamento globale
+Cambiamento climatico nel mondo: Effetti del cambiamento climatico, Fasce climatiche
 
 ## Intermedio
 Ozono: Strati dell'atmosfera
@@ -32,6 +34,10 @@ Tornado: Temporali, Venti
 Cicloni tropicali: Temporali, Cicloni e anticicloni
 Circolazione atmosferica: Venti
 Monsoni: Circolazione atmosferica, Stagioni
+Scienze dell'atmosfera: Nuvole, Venti
+Specie e varietà di nubi: Nuvole
+Ondate di freddo: Cicloni e anticicloni
+Carte meteorologiche: Fronti, Stazioni meteorologiche
 
 ## Avanzato
 El Niño: Circolazione atmosferica, Oceanografia/Correnti oceaniche

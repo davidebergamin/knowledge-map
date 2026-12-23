@@ -1,5 +1,6 @@
 	Gestione d'impresa	Business management	Amministrazione aziendale	Business administration	ok
 	Strategia:	Strategy			ok
+	Tipi di società	Types of companies	Società (diritto)	Company	ok
 	Modello di business	Business model	Modello di business	Business model	ok
 	Vantaggio competitivo	Competitive advantage	Vantaggio competitivo	Competitive advantage	ok
 	Analisi SWOT	SWOT analysis	Analisi SWOT	SWOT analysis	ok
@@ -10,28 +11,41 @@
 	Cultura aziendale	Corporate culture	Cultura organizzativa	Organizational culture	ok
 	Governo societario	Corporate governance	Governo d'impresa	Corporate governance	ok
 	Delega	Delegation	Delegazione	Delegation	ok
+	Teorie del management	Management theories	Management	Management	ok
+	Lavoro d'ufficio	Office work	Ufficio (locale)	Office	ok
 	Risorse umane:	Human resources			ok
 	Leadership	Leadership	Leadership	Leadership	ok
 	Selezione del personale	Recruitment	Selezione del personale	Recruitment	ok
 	Formazione	Training		Training and development	ok
 	Retribuzione	Remuneration	Retribuzione	Remuneration	ok
 	Relazioni sindacali	Labour relations	Relazioni industriali	Industrial relations	ok
+	Forme di lavoro	Forms of employment	Impiego	Employment	ok
+	Professioni	Occupations	Professione	Profession	ok
 	Operazioni:	Operations			ok
 	Gestione dei progetti	Project management	Project management	Project management	ok
 	Processi aziendali	Business processes	Processo aziendale	Business process	ok
 	Acquisti	Procurement	Approvvigionamento	Procurement	ok
 	Qualità	Quality	Gestione della qualità	Quality management	ok
 	Catena di fornitura	Supply chain	Catena di approvvigionamento	Supply chain	ok
+	Gestione della produzione	Production management	Gestione aziendale	Operations management	ok
+	Sistemi informativi aziendali	Business information systems	Management information system	Management information system	ok
+	Gestione del rischio	Risk management	Gestione del rischio	Risk management	ok
 	Innovazione:	Innovation			ok
 	Startup	Startup company	Startup	Startup company	ok
 	Ricerca e sviluppo	Research and development	Ricerca e sviluppo	Research and development	ok
 	Innovazione dirompente	Disruptive innovation	Innovazione distruttiva	Disruptive innovation	ok
 	Trasferimento tecnologico	Technology transfer	Trasferimento tecnologico	Technology transfer	ok
+	Imprenditorialità	Entrepreneurship		Entrepreneurship	ok
 	Responsabilità:	Responsibility			ok
 	Etica d'impresa	Business ethics		Business ethics	ok
 	Responsabilità sociale	Social responsibility	Responsabilità sociale d'impresa	Corporate social responsibility	ok
 	Imprese sociali	Social enterprises	Impresa sociale	Social enterprise	ok
 	Cooperative	Cooperatives	Società cooperativa	Cooperative	ok
+	Piccole imprese:	Small businesses			ok
+	Piccole e medie imprese	Small and medium enterprises	Piccole e medie imprese	Small and medium enterprises	ok
+	Impresa artigiana	Craft business	Artigiano	Artisan	ok
+	Impresa familiare	Family business	Impresa familiare	Family business	ok
+	Lavoro autonomo	Self-employment	Lavoro autonomo	Self-employment	ok
 Modello di business	Componenti:	Components			ok
 Modello di business	Proposta di valore	Value proposition	Proposta di valore	Value proposition	ok
 Modello di business	Segmenti di clientela	Customer segments	Segmentazione (marketing)	Market segmentation	ok
@@ -66,6 +80,15 @@ Modello di business	Business Model Canvas	Business Model Canvas		Business model 
 Modello di business	Business plan	Business plan	Business plan	Business plan	ok
 Modello di business	Catena del valore	Value chain	Catena del valore	Value chain	ok
 Modello di business	Costi unitari	Unit economics	Modello di business	Business model	ok
+Modello di business	Casi classici:	Classic cases			ok
+Modello di business	McDonald's	McDonald's	McDonald's	McDonald's	ok
+Modello di business	Walmart	Walmart	Walmart	Walmart	ok
+Modello di business	Southwest Airlines	Southwest Airlines	Southwest Airlines	Southwest Airlines	ok
+Modello di business	Costco	Costco	Costco	Costco	ok
+Modello di business	Uber	Uber	Uber	Uber	ok
+Modello di business	IKEA	IKEA	IKEA	IKEA	ok
+Modello di business	Zara	Zara	Zara (azienda)	Zara (retailer)	ok
+Modello di business	Netflix	Netflix	Netflix	Netflix	ok
 Vantaggio competitivo	Strategie di base:	Generic strategies			ok
 Vantaggio competitivo	Leadership di costo	Cost leadership		Cost leadership	ok
 Vantaggio competitivo	Differenziazione	Differentiation		Product differentiation	ok
@@ -347,6 +370,7 @@ Leadership	Fasi di Tuckman	Tuckman's stages		Tuckman's stages of group developme
 Leadership	Coesione di gruppo	Group cohesiveness	Coesione sociale	Group cohesiveness	ok
 Leadership	Coaching	Coaching	Coaching	Coaching	ok
 Leadership	Ruoli di Belbin	Belbin team roles		Team Role Inventories	ok
+Leadership	Squadra	Team		Team	ok
 Leadership	Potere:	Power			ok
 Leadership	Basi del potere	Bases of power		French and Raven's bases of power	ok
 Leadership	Autorità carismatica	Charismatic authority	Autorità carismatica	Charismatic authority	ok
@@ -495,6 +519,21 @@ Relazioni sindacali	Arbitrato	Arbitration	Arbitrato	Arbitration	ok
 Relazioni sindacali	Cassa integrazione	Short-time work		Kurzarbeit	ok
 Relazioni sindacali	Licenziamento collettivo	Collective redundancy		Layoff	ok
 Relazioni sindacali	Contratto di solidarietà	Work sharing	Relazioni industriali	Industrial relations	ok
+Relazioni sindacali	Sindacati nel mondo:	Trade unions around the world			ok
+Relazioni sindacali	AFL-CIO	AFL-CIO	AFL-CIO	AFL-CIO	ok
+Relazioni sindacali	RENGO	RENGO	RENGO	RENGO	ok
+Relazioni sindacali	Screen Actors Guild	Screen Actors Guild	Screen Actors Guild	Screen Actors Guild	ok
+Relazioni sindacali	Trades Union Congress	Trades Union Congress	Trades Union Congress	Trades Union Congress	ok
+Relazioni sindacali	CGIL	CGIL	Confederazione Generale Italiana del Lavoro	Italian General Confederation of Labour	ok
+Relazioni sindacali	Solidarność	Solidarity	Solidarność	Solidarity (Polish trade union)	ok
+Relazioni sindacali	IG Metall	IG Metall	IG Metall	IG Metall	ok
+Relazioni sindacali	COSATU	COSATU	Congress of South African Trade Unions	Congress of South African Trade Unions	ok
+Relazioni sindacali	Forme di sindacalismo:	Forms of unionism			ok
+Relazioni sindacali	Sindacalismo industriale	Industrial unionism		Industrial unionism	ok
+Relazioni sindacali	Sindacalismo di mestiere	Craft unionism		Craft unionism	ok
+Relazioni sindacali	Sindacato generale	General union		General union	ok
+Relazioni sindacali	Sindacato giallo	Company union	Sindacalismo giallo	Company union	ok
+Relazioni sindacali	Closed shop	Closed shop		Closed shop	ok
 Gestione dei progetti	Vincoli e ruoli:	Constraints and roles			ok
 Gestione dei progetti	Triangolo dei vincoli	Project management triangle		Project management triangle	ok
 Gestione dei progetti	Responsabile di progetto	Project manager	Project manager	Project manager	ok
@@ -929,3 +968,297 @@ Cooperative	Socialismo utopistico	Utopian socialism	Socialismo utopico	Utopian s
 Cooperative	Beni comuni	Commons		Commons	ok
 Cooperative	Cooperativa di piattaforma	Platform cooperative	Piattaforma cooperativa	Platform cooperative	ok
 Cooperative	Impresa a proprietà dei lavoratori	Employee ownership	Impresa rigenerata	Employee stock ownership	ok
+Tipi di società	Forme giuridiche:	Legal forms			ok
+Tipi di società	Società	Company	Società (diritto)	Company	ok
+Tipi di società	Public limited company	Public limited company	Public limited company	Public limited company	ok
+Tipi di società	Ditta individuale	Sole proprietorship		Sole proprietorship	ok
+Tipi di società	Società in nome collettivo	General partnership	Società in nome collettivo	General partnership	ok
+Tipi di società	Società in accomandita semplice	Limited partnership	Limited partnership	Limited partnership	ok
+Tipi di società	Società a responsabilità limitata	Limited liability company	Limited liability company	Limited liability company	ok
+Tipi di società	Società per azioni	Joint-stock company	Società per azioni	Joint-stock company	ok
+Tipi di società	Società europea	Societas Europaea	Società europea	Societas Europaea	ok
+Tipi di società	Proprietà:	Ownership			ok
+Tipi di società	Società ad azionariato diffuso	Public company	Società ad azionariato diffuso	Public company	ok
+Tipi di società	Società a capitale privato	Privately held company	Azienda privata	Privately held company	ok
+Tipi di società	Impresa statale	State-owned enterprise	Azienda pubblica	State-owned enterprise	ok
+Tipi di società	Società cooperativa	Cooperative	Società cooperativa	Cooperative	ok
+Tipi di società	Gruppi e veicoli:	Groups and vehicles			ok
+Tipi di società	Società madre	Parent company	Società madre	Parent company	ok
+Tipi di società	Società figlia	Subsidiary	Società controllata	Subsidiary	ok
+Tipi di società	Holding	Holding company	Holding	Holding company	ok
+Tipi di società	Conglomerato	Conglomerate	Conglomerato (finanza)	Conglomerate (company)	ok
+Tipi di società	Società veicolo	Special-purpose entity	Società di progetto	Special-purpose entity	ok
+Tipi di società	Società di comodo	Shell corporation	Società di comodo	Shell corporation	ok
+Tipi di società	Forme nel mondo:	Forms around the world			ok
+Tipi di società	Kabushiki gaisha	Kabushiki gaisha	Kabushiki-gaisha	Kabushiki gaisha	ok
+Tipi di società	Keiretsu	Keiretsu	Keiretsu	Keiretsu	ok
+Tipi di società	Chaebol	Chaebol	Chaebol	Chaebol	ok
+Tipi di società	GmbH	GmbH	Gesellschaft mit beschränkter Haftung	GmbH	ok
+Tipi di società	Mittelstand	Mittelstand	Mittelstand	Mittelstand	ok
+Tipi di società	Imprese di villaggio cinesi	Township and Village Enterprises		Township and Village Enterprises	ok
+Teorie del management	Concetti:	Concepts			ok
+Teorie del management	Management	Management	Management	Management	ok
+Teorie del management	Alta dirigenza	Senior management		Senior management	ok
+Teorie del management	Quadri intermedi	Middle management		Middle management	ok
+Teorie del management	Controllo direzionale	Management control		Control (management)	ok
+Teorie del management	Processo decisionale	Decision-making	Processo decisionale	Decision-making	ok
+Teorie del management	Scuole:	Schools			ok
+Teorie del management	Organizzazione scientifica del lavoro	Scientific management	Taylorismo	Scientific management	ok
+Teorie del management	Fayolismo	Fayolism	Fayolismo	Fayolism	ok
+Teorie del management	Fordismo	Fordism	Fordismo	Fordism	ok
+Teorie del management	Toyotismo	Toyotism		The Toyota Way	ok
+Teorie del management	Scuola delle relazioni umane	Human relations movement	Human Relations Movement	Human relations movement	ok
+Teorie del management	Sistema sociotecnico	Sociotechnical system		Sociotechnical system	ok
+Teorie del management	Scienza della gestione	Management science	Gestione	Management science	ok
+Teorie del management	Studi sulla motivazione:	Studies on motivation			ok
+Teorie del management	Effetto Hawthorne	Hawthorne effect	Effetto Hawthorne	Hawthorne effect	ok
+Teorie del management	Teoria dei due fattori	Two-factor theory		Two-factor theory	ok
+Teorie del management	Teoria dell'aspettativa	Expectancy theory		Expectancy theory	ok
+Teorie del management	Formazione e consulenza:	Education and consulting			ok
+Teorie del management	Scuola di business	Business school	Business school	Business school	ok
+Teorie del management	Master in business administration	Master of Business Administration	Master in Business Administration	Master of Business Administration	ok
+Teorie del management	Metodo dei casi	Case method	Case method	Case method	ok
+Teorie del management	Consulenza direzionale	Management consulting		Management consulting	ok
+Teorie del management	Moda manageriale	Management fad		Management fad	ok
+Lavoro d'ufficio	Riunioni:	Meetings			ok
+Lavoro d'ufficio	Riunione	Meeting	Riunione	Meeting	ok
+Lavoro d'ufficio	Ordine del giorno	Agenda		Agenda (meeting)	ok
+Lavoro d'ufficio	Verbale	Minutes	Verbale (testo)	Minutes	ok
+Lavoro d'ufficio	Videoconferenza	Videoconferencing	Videotelefonia	Videotelephony	ok
+Lavoro d'ufficio	Stand-up meeting	Stand-up meeting		Stand-up meeting	ok
+Lavoro d'ufficio	Spazi:	Spaces			ok
+Lavoro d'ufficio	Ufficio	Office	Ufficio (locale)	Office	ok
+Lavoro d'ufficio	Ufficio a pianta aperta	Open plan office		Open plan	ok
+Lavoro d'ufficio	Cubicolo	Cubicle		Cubicle	ok
+Lavoro d'ufficio	Scrivania condivisa	Hot desking		Hot desking	ok
+Lavoro d'ufficio	Spazio di lavoro condiviso	Coworking	Coworking	Coworking	ok
+Lavoro d'ufficio	Documenti e strumenti:	Documents and tools			ok
+Lavoro d'ufficio	Promemoria	Memorandum	Memorandum	Memorandum	ok
+Lavoro d'ufficio	Lettera commerciale	Business letter		Business letter	ok
+Lavoro d'ufficio	Software di produttività	Productivity software	Software di produttività personale	Productivity software	ok
+Lavoro d'ufficio	Biglietto da visita	Business card		Business card	ok
+Lavoro d'ufficio	Fotocopiatrice	Photocopier	Fotocopiatrice	Photocopier	ok
+Forme di lavoro	Categorie:	Categories			ok
+Forme di lavoro	Colletto blu	Blue-collar worker		Blue-collar worker	ok
+Forme di lavoro	Colletto bianco	White-collar worker	Colletto bianco	White-collar worker	ok
+Forme di lavoro	Colletto rosa	Pink-collar worker		Pink-collar worker	ok
+Forme di lavoro	Lavoro manuale	Manual labour	Lavoro manuale	Manual labour	ok
+Forme di lavoro	Lavoratore della conoscenza	Knowledge worker	Lavoratore della conoscenza	Knowledge worker	ok
+Forme di lavoro	Contratti:	Contracts			ok
+Forme di lavoro	Lavoro atipico	Contingent work		Contingent work	ok
+Forme di lavoro	Lavoro a tempo pieno	Full-time job		Full-time job	ok
+Forme di lavoro	Lavoro a tempo parziale	Part-time job	Contratto di lavoro a tempo parziale	Part-time job	ok
+Forme di lavoro	Contratto a tempo determinato	Fixed-term employment contract	Contratto di lavoro a tempo determinato	Fixed-term employment contract	ok
+Forme di lavoro	Lavoro temporaneo	Temporary work	Lavoro temporaneo	Temporary work	ok
+Forme di lavoro	Contratto a zero ore	Zero-hour contract		Zero-hour contract	ok
+Forme di lavoro	Orari e luoghi:	Hours and places			ok
+Forme di lavoro	Lavoro a distanza	Remote work	Telelavoro	Remote work	ok
+Forme di lavoro	Lavoro a turni	Shift work		Shift work	ok
+Forme di lavoro	Orario flessibile	Flextime		Flextime	ok
+Forme di lavoro	Settimana di quattro giorni	Four-day workweek		Four-day workweek	ok
+Forme di lavoro	Condivisione del posto di lavoro	Job sharing	Contratto di lavoro ripartito	Job sharing	ok
+Forme di lavoro	Pendolarismo	Commuting	Pendolarismo	Commuting	ok
+Forme di lavoro	Lavorare all'estero:	Working abroad			ok
+Forme di lavoro	Espatriato	Expatriate		Expatriate	ok
+Forme di lavoro	Lavoratore migrante	Migrant worker		Migrant worker	ok
+Forme di lavoro	Gastarbeiter	Gastarbeiter	Gastarbeiter	Gastarbeiter	ok
+Forme di lavoro	Trasferta di lavoro	Business travel		Business travel	ok
+Forme di lavoro	Critiche:	Criticism			ok
+Forme di lavoro	Schiavitù del salario	Wage slavery		Wage slavery	ok
+Forme di lavoro	Precariato	Precariat	Precariato	Precariat	ok
+Forme di lavoro	Sweatshop	Sweatshop	Sweatshop	Sweatshop	ok
+Forme di lavoro	Karoshi	Karoshi	Karoshi	Karoshi	ok
+Forme di lavoro	Orario 996	996 working hour system		996 working hour system	ok
+Forme di lavoro	Bullshit Jobs	Bullshit Jobs	Bullshit Jobs	Bullshit Jobs	ok
+Forme di lavoro	Quiet quitting	Quiet quitting	Quiet quitting	Quiet quitting	ok
+Forme di lavoro	Presenzialismo	Presenteeism		Presenteeism	ok
+Professioni	Professioni intellettuali:	Learned professions			ok
+Professioni	Ingegnere	Engineer	Ingegnere	Engineer	ok
+Professioni	Architetto	Architect	Architetto	Architect	ok
+Professioni	Avvocato	Lawyer	Avvocato	Lawyer	ok
+Professioni	Notaio	Civil law notary	Notaio (Italia)	Civil-law notary	ok
+Professioni	Medico	Physician	Medico	Medical doctor	ok
+Professioni	Insegnante	Teacher	Docente	Teacher	ok
+Professioni	Giornalista	Journalist	Giornalista	Journalist	ok
+Professioni	Scienziato	Scientist	Scienziato	Scientist	ok
+Professioni	Lavori d'ufficio:	Office jobs			ok
+Professioni	Impiegato	Clerk	Impiegato	Clerk	ok
+Professioni	Cassiere di banca	Bank teller		Bank teller	ok
+Professioni	Segretario	Secretary	Segretario (ufficio)	Secretary	ok
+Professioni	Addetto alla reception	Receptionist		Receptionist	ok
+Professioni	Programmatore	Programmer	Programmatore	Programmer	ok
+Professioni	Bibliotecario	Librarian	Bibliotecario	Librarian	ok
+Professioni	Commercio:	Trade			ok
+Professioni	Mercante	Merchant	Mercante	Merchant	ok
+Professioni	Uomo d'affari	Businessperson	Uomo d'affari	Businessperson	ok
+Professioni	Cassiere	Cashier		Cashier	ok
+Professioni	Commesso	Sales assistant		Retail clerk	ok
+Professioni	Agente immobiliare	Real estate agent	Agente immobiliare	Real estate agent	ok
+Professioni	Mestieri manuali:	Manual trades			ok
+Professioni	Operaio	Laborer	Operaio	Laborer	ok
+Professioni	Operaio edile	Construction worker		Construction worker	ok
+Professioni	Idraulico	Plumber	Idraulico	Plumber	ok
+Professioni	Elettricista	Electrician	Elettricista	Electrician	ok
+Professioni	Falegname	Carpenter	Carpenteria	Carpentry	ok
+Professioni	Fabbro	Blacksmith	Fabbro	Blacksmith	ok
+Professioni	Meccanico	Mechanic	Meccanico	Mechanic	ok
+Professioni	Saldatore	Welder		Welder	ok
+Professioni	Servizi alla persona:	Personal services			ok
+Professioni	Cuoco	Cook	Cuoco	Cook (profession)	ok
+Professioni	Governante	Housekeeper		Housekeeper (domestic worker)	ok
+Professioni	Cameriere	Waiter	Cameriere	Waiting staff	ok
+Professioni	Barbiere	Barber	Barbiere	Barber	ok
+Professioni	Parrucchiere	Hairdresser	Parrucchiere	Hairdresser	ok
+Professioni	Badante	Caregiver	Assistente familiare	Caregiver	ok
+Professioni	Bambinaia	Nanny		Nanny	ok
+Professioni	Autista	Chauffeur	Chauffeur	Chauffeur	ok
+Professioni	Sicurezza e istituzioni:	Safety and institutions			ok
+Professioni	Agente di polizia	Police officer		Police officer	ok
+Professioni	Soccorritore	First responder		First responder	ok
+Professioni	Guardia giurata	Security guard	Guardia particolare giurata	Security guard	ok
+Professioni	Politico	Politician	Politico	Politician	ok
+Professioni	Vigile del fuoco	Firefighter	Vigile del fuoco	Firefighter	ok
+Professioni	Militare	Soldier	Soldato	Soldier	ok
+Professioni	Diplomatico	Diplomat	Agente diplomatico	Diplomat	ok
+Professioni	Postino	Mail carrier		Mail carrier	ok
+Professioni	Regole:	Rules			ok
+Professioni	Ordine professionale	Professional association		Professional association	ok
+Professioni	Abilitazione professionale	Occupational licensing		Occupational licensing	ok
+Professioni	Classificazione ISCO	ISCO		International Standard Classification of Occupations	ok
+Professioni	Deontologia professionale	Professional ethics		Professional ethics	ok
+Gestione della produzione	Sistemi:	Systems			ok
+Gestione della produzione	Produzione di massa	Mass production	Produzione di massa	Mass production	ok
+Gestione della produzione	Produzione a lotti	Batch production	Processo batch	Batch production	ok
+Gestione della produzione	Produzione su commessa	Job production		Job production	ok
+Gestione della produzione	Produzione a flusso continuo	Continuous production		Continuous production	ok
+Gestione della produzione	Catena di montaggio	Assembly line	Catena di montaggio	Assembly line	ok
+Gestione della produzione	Produzione a celle	Cellular manufacturing		Cellular manufacturing	ok
+Gestione della produzione	Materiali e risultati:	Materials and outputs			ok
+Gestione della produzione	Sottoprodotto	By-product	Sottoprodotto	By-product	ok
+Gestione della produzione	Materia prima	Raw material	Materie prime	Raw material	ok
+Gestione della produzione	Semilavorato	Work in process	Work in process	Work in process	ok
+Gestione della produzione	Prodotto finito	Finished good		Finished goods	ok
+Gestione della produzione	Distinta base	Bill of materials	Distinta base	Bill of materials	ok
+Gestione della produzione	Utilizzo della capacità produttiva	Capacity utilization		Capacity utilization	ok
+Gestione della produzione	Metodo Toyota:	Toyota method			ok
+Gestione della produzione	Toyota Production System	Toyota Production System	Toyota Production System	Toyota Production System	ok
+Gestione della produzione	Jidoka	Autonomation	Autonomazione	Autonomation	ok
+Gestione della produzione	Heijunka	Production leveling		Production leveling	ok
+Gestione della produzione	SMED	SMED	SMED	Single-minute exchange of die	ok
+Gestione della produzione	Muda	Muda	Muda (termine giapponese)	Muda (Japanese term)	ok
+Gestione della produzione	Gemba	Gemba		Gemba	ok
+Gestione della produzione	Impianti:	Facilities			ok
+Gestione della produzione	Manutenzione	Maintenance	Manutenzione	Maintenance	ok
+Gestione della produzione	Manutenzione produttiva totale	Total productive maintenance	Total Productive Maintenance	Total productive maintenance	ok
+Gestione della produzione	Facility management	Facility management	Facility management	Facility management	ok
+Sistemi informativi aziendali	Applicazioni:	Applications			ok
+Sistemi informativi aziendali	Sistema ERP	ERP system	Enterprise resource planning	Enterprise resource planning	ok
+Sistemi informativi aziendali	Business intelligence	Business intelligence	Intelligence economica	Business intelligence	ok
+Sistemi informativi aziendali	Data warehouse	Data warehouse	Data warehouse	Data warehouse	ok
+Sistemi informativi aziendali	Software collaborativo	Collaborative software	Groupware	Collaborative software	ok
+Sistemi informativi aziendali	Sistema di gestione del personale	HR management system	Sistema di gestione delle risorse umane	Human resource management system	ok
+Sistemi informativi aziendali	Sistema di supporto alle decisioni	Decision support system	Decision support system	Decision support system	ok
+Sistemi informativi aziendali	Governo dell'informatica:	IT governance			ok
+Sistemi informativi aziendali	ITIL	ITIL	Information Technology Infrastructure Library	ITIL	ok
+Sistemi informativi aziendali	COBIT	COBIT	COBIT	COBIT	ok
+Sistemi informativi aziendali	Architettura aziendale	Enterprise architecture	Enterprise architecture	Enterprise architecture	ok
+Sistemi informativi aziendali	Direttore informatico	Chief information officer	Direttore informatico	Chief information officer	ok
+Sistemi informativi aziendali	Accordo sul livello di servizio	Service-level agreement	Service level agreement	Service-level agreement	ok
+Sistemi informativi aziendali	Trasformazione:	Transformation			ok
+Sistemi informativi aziendali	Trasformazione digitale	Digital transformation	Trasformazione digitale	Digital transformation	ok
+Sistemi informativi aziendali	Cloud computing	Cloud computing	Cloud computing	Cloud computing	ok
+Sistemi informativi aziendali	Intelligenza artificiale generativa	Generative AI	Intelligenza artificiale generativa	Generative AI	ok
+Sistemi informativi aziendali	Sistema legacy	Legacy system	Sistema legacy	Legacy system	ok
+Sistemi informativi aziendali	Shadow IT	Shadow IT	Shadow IT	Shadow IT	ok
+Gestione del rischio	Processo:	Process			ok
+Gestione del rischio	Valutazione del rischio	Risk assessment	Valutazione del rischio	Risk assessment	ok
+Gestione del rischio	Matrice dei rischi	Risk matrix		Risk matrix	ok
+Gestione del rischio	Propensione al rischio	Risk appetite		Risk appetite	ok
+Gestione del rischio	Registro dei rischi	Risk register		Risk register	ok
+Gestione del rischio	Tipi di rischio:	Types of risk			ok
+Gestione del rischio	Rischio operativo	Operational risk		Operational risk	ok
+Gestione del rischio	Rischio strategico	Strategic risk		Strategic risk	ok
+Gestione del rischio	Rischio finanziario	Financial risk	Rischio finanziario	Financial risk	ok
+Gestione del rischio	Rischio legale	Legal risk		Legal risk	ok
+Gestione del rischio	Rischio paese	Country risk		Country risk	ok
+Gestione del rischio	Crisi e continuità:	Crisis and continuity			ok
+Gestione del rischio	Gestione della crisi	Crisis management		Crisis management	ok
+Gestione del rischio	Continuità operativa	Business continuity planning	Piano di continuità operativa	Business continuity planning	ok
+Gestione del rischio	Ripristino dopo un disastro	Disaster recovery	Disaster recovery	IT disaster recovery	ok
+Gestione del rischio	Norme e modelli:	Standards and models			ok
+Gestione del rischio	ISO 31000	ISO 31000	ISO 31000	ISO 31000	ok
+Gestione del rischio	Gestione integrata dei rischi	Enterprise risk management	Enterprise Risk Management	Enterprise risk management	ok
+Gestione del rischio	Modello COSO	COSO		Committee of Sponsoring Organizations of the Treadway Commission	ok
+Imprenditorialità	Forme:	Forms			ok
+Imprenditorialità	Imprenditoria femminile	Female entrepreneurs		Female entrepreneurs	ok
+Imprenditorialità	Imprenditoria sociale	Social entrepreneurship		Social entrepreneurship	ok
+Imprenditorialità	Intraimprenditorialità	Intrapreneurship		Intrapreneurship	ok
+Imprenditorialità	Imprenditoria giovanile	Youth entrepreneurship		Entrepreneurship	ok
+Imprenditorialità	Teorie:	Theories			ok
+Imprenditorialità	Distruzione creatrice	Creative destruction	Distruzione creativa	Creative destruction	ok
+Imprenditorialità	Incertezza knightiana	Knightian uncertainty		Knightian uncertainty	ok
+Imprenditorialità	Effectuation	Effectuation	Effettuazione	Effectuation	ok
+Imprenditorialità	Ecosistema imprenditoriale	Entrepreneurship ecosystem		Entrepreneurship ecosystem	ok
+Imprenditorialità	Reti e strumenti:	Networks and tools			ok
+Imprenditorialità	Networking professionale	Business networking		Business networking	ok
+Imprenditorialità	Piano d'impresa	Business plan	Business plan	Business plan	ok
+Imprenditorialità	Discorso dell'ascensore	Elevator pitch	Elevator pitch	Elevator pitch	ok
+Imprenditorialità	Hackathon	Hackathon	Hackathon	Hackathon	ok
+Piccole e medie imprese	Dimensioni:	Sizes			ok
+Piccole e medie imprese	Microimpresa	Micro-enterprise	Microimpresa	Micro-enterprise	ok
+Piccole e medie imprese	Piccola impresa	Small business		Small business	ok
+Piccole e medie imprese	Impresa a domicilio	Home business		Home business	ok
+Piccole e medie imprese	Strategie:	Strategies			ok
+Piccole e medie imprese	Nicchia di mercato	Niche market	Nicchia di mercato	Niche market	ok
+Piccole e medie imprese	Campioni nascosti	Hidden champions		Hidden champions	ok
+Piccole e medie imprese	Subfornitura	Subcontracting	Contratto di subfornitura	Subcontractor	ok
+Piccole e medie imprese	Distretto industriale	Industrial district	Distretto industriale	Industrial district	ok
+Piccole e medie imprese	Sostegno:	Support			ok
+Piccole e medie imprese	Camera di commercio	Chamber of commerce	Camera di commercio	Chamber of commerce	ok
+Piccole e medie imprese	Incubatore d'impresa	Business incubator	Incubatore aziendale	Business incubator	ok
+Piccole e medie imprese	Microcredito	Microcredit	Microcredito	Microcredit	ok
+Piccole e medie imprese	Small Business Administration	Small Business Administration	Agenzia per le piccole imprese	Small Business Administration	ok
+Impresa artigiana	Bottega:	Workshop			ok
+Impresa artigiana	Artigiano	Artisan	Artigiano	Artisan	ok
+Impresa artigiana	Laboratorio artigiano	Workshop	Officina meccanica	Workshop	ok
+Impresa artigiana	Maestro artigiano	Master craftsman		Master craftsman	ok
+Impresa artigiana	Produzione su misura	Bespoke		Bespoke	ok
+Impresa artigiana	Tradizioni:	Traditions			ok
+Impresa artigiana	Corporazioni delle arti e mestieri	Guilds	Gilda (corporazione)	Guild	ok
+Impresa artigiana	Compagnonnage	Compagnonnage		Compagnons du Devoir	ok
+Impresa artigiana	Wanderjahre	Journeyman years		Wandering journeyman	ok
+Impresa artigiana	Apprendistato	Apprenticeship	Apprendistato	Apprenticeship	ok
+Impresa artigiana	Lavoro a domicilio	Putting-out system	Verlagssystem	Putting-out system	ok
+Impresa artigiana	Tutela e marchi:	Protection and marks			ok
+Impresa artigiana	Indicazione geografica	Geographical indication	Indicazione geografica	Geographical indication	ok
+Impresa artigiana	Marchio collettivo	Collective trade mark		Collective trade mark	ok
+Impresa artigiana	Made in Italy	Made in Italy	Made in Italy	Made in Italy	ok
+Impresa artigiana	Tesoro nazionale vivente	Living National Treasure	Tesoro nazionale vivente	Living national treasure (Japan)	ok
+Impresa familiare	Passaggio tra generazioni:	Succession between generations			ok
+Impresa familiare	Piano di successione	Succession planning		Succession planning	ok
+Impresa familiare	Primogenitura	Primogeniture	Primogenitura	Primogeniture	ok
+Impresa familiare	Nepotismo	Nepotism	Nepotismo	Nepotism	ok
+Impresa familiare	Family office	Family office	Family office	Family office	ok
+Impresa familiare	Forme:	Forms			ok
+Impresa familiare	Negozio a conduzione familiare	Family-run shop		Small business	ok
+Impresa familiare	Azienda agricola familiare	Family farm		Family farm	ok
+Impresa familiare	Zaibatsu	Zaibatsu	Zaibatsu	Zaibatsu	ok
+Impresa familiare	Imprese secolari:	Centuries-old firms			ok
+Impresa familiare	Kongō Gumi	Kongō Gumi	Kongō Gumi	Kongō Gumi	ok
+Impresa familiare	Hōshi Ryokan	Hōshi Ryokan		Hōshi Ryokan	ok
+Impresa familiare	Beretta	Beretta	Fabbrica d'Armi Pietro Beretta	Beretta	ok
+Impresa familiare	Les Hénokiens	The Henokiens	Henokiens	Henokiens	ok
+Lavoro autonomo	Figure:	Roles			ok
+Lavoro autonomo	Libero professionista	Freelancer	Freelance	Freelancer	ok
+Lavoro autonomo	Consulente	Consultant		Consultant	ok
+Lavoro autonomo	Appaltatore indipendente	Independent contractor	Impiego	Employment	ok
+Lavoro autonomo	Nomade digitale	Digital nomad	Nomadismo digitale	Digital nomad	ok
+Lavoro autonomo	Venditore ambulante	Hawker	Venditore ambulante	Hawker (trade)	ok
+Lavoro autonomo	Farsi pagare:	Getting paid			ok
+Lavoro autonomo	Fattura	Invoice	Fattura	Invoice	ok
+Lavoro autonomo	Ore fatturabili	Billable hours		Billable hours	ok
+Lavoro autonomo	Anticipo sul compenso	Retainer		Retainer agreement	ok
+Lavoro autonomo	Questioni aperte:	Open issues			ok
+Lavoro autonomo	Falso lavoro autonomo	Bogus self-employment		Independent contractor-employee distinction in the United States	ok
+Lavoro autonomo	Gig economy	Gig economy	Gig economy	Gig economy	ok
+Lavoro autonomo	Equilibrio tra vita e lavoro	Work–life balance	Work-life balance	Work–life balance	ok

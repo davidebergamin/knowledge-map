@@ -5,21 +5,27 @@
 	Collezioni	Collections		Collection (museum)	ok
 	Mostre	Exhibitions	Mostra	Exhibition	ok
 	Curatela	Curatorship	Curatore d'arte	Curator	ok
+	Pubblico dei musei	Museum audiences	Educazione museale	Museum education	ok
 	Restauro:	Restoration			ok
 	Restauro dei dipinti	Restoration of paintings		Conservation and restoration of paintings	ok
 	Restauro architettonico	Architectural conservation	Restauro architettonico	Conservation and restoration of immovable cultural property	ok
 	Restauro della carta	Paper conservation	Restauro del libro	Conservation and restoration of books, manuscripts, documents and ephemera	ok
 	Diagnostica dei beni culturali	Heritage science		Conservation science (cultural property)	ok
+	Restauro di sculture e oggetti	Conservation of sculpture and objects	Conservazione dei beni culturali	Conservation and restoration of cultural property	ok
+	Conservazione preventiva	Preventive conservation		Disaster preparedness (cultural property)	ok
 	Tutela:	Protection			ok
 	Patrimonio mondiale	World Heritage	Patrimonio dell'umanità	World Heritage Site	ok
 	Beni culturali	Cultural property	Beni culturali	Cultural property	ok
 	Traffico di opere d'arte	Art trafficking	Furto di opere d'arte	Art theft	ok
 	Restituzione delle opere	Repatriation of artworks	Rimpatrio dei beni culturali	Repatriation (cultural property)	ok
+	Siti del patrimonio mondiale	World Heritage Sites	Patrimonio dell'umanità	World Heritage Site	ok
+	Patrimonio digitale	Digital heritage		Digital heritage	ok
 	Patrimonio vivo:	Living heritage			ok
 	Patrimonio immateriale	Intangible heritage	Patrimonio culturale immateriale	Intangible cultural heritage	ok
 	Tradizioni orali	Oral traditions	Tradizione orale	Oral tradition	ok
 	Antichi mestieri	Old crafts		Craft	ok
 	Feste popolari	Popular festivals		List of folk festivals	ok
+	Patrimonio immateriale nel mondo	Intangible heritage worldwide	Patrimoni orali e immateriali dell'umanità	Lists of Intangible Cultural Heritage elements	ok
 Museologia	Storia:	History			ok
 Museologia	Museion di Alessandria	Mouseion of Alexandria	Museo (Alessandria)	Mouseion	ok
 Museologia	Wunderkammer	Cabinets of curiosities	Wunderkammer	Cabinet of curiosities	ok
@@ -721,6 +727,7 @@ Feste popolari	Obon	Bon Festival	Bon Festival	Obon	ok
 Feste popolari	Festa di Qingming	Qingming Festival	Festa di Qingming	Qingming Festival	ok
 Feste popolari	Festa dei fantasmi	Ghost Festival	Ullambana	Ghost Festival	ok
 Feste popolari	Famadihana	Famadihana		Famadihana	ok
+Feste popolari	Jack-o'-lantern	Jack-o'-lantern	Jack-o'-lantern	Jack-o'-lantern	ok
 Feste popolari	Gare e rievocazioni:	Contests and re-enactments			ok
 Feste popolari	Palio di Siena	Palio di Siena	Palio di Siena	Palio di Siena	ok
 Feste popolari	Festa di San Firmino	San Fermín festival	Festa di san Firmino	Festival of San Fermín	ok
@@ -738,3 +745,178 @@ Feste popolari	Banda musicale	Marching band	Marching band	Marching band	ok
 Feste popolari	Sagra	Sagra	Sagra (festa)	Sagra (festival)	ok
 Feste popolari	Tarantella	Tarantella	Tarantella	Tarantella	ok
 Feste popolari	Albero della cuccagna	Greasy pole	Albero della cuccagna	Greasy pole	ok
+Pubblico dei musei	Educazione:	Education			ok
+Pubblico dei musei	Educazione museale	Museum education	Educazione museale	Museum education	ok
+Pubblico dei musei	Guida volontaria	Docent	Professore a contratto	Docent	ok
+Pubblico dei musei	Museo dei bambini	Children's museum	Museo dei bambini	Children's museum	ok
+Pubblico dei musei	Gita scolastica	Field trip		Field trip	ok
+Pubblico dei musei	Strategie di pensiero visivo	Visual Thinking Strategies		Visual thinking	ok
+Pubblico dei musei	Conoscere i visitatori:	Knowing the visitors			ok
+Pubblico dei musei	Studi sui visitatori	Visitor studies	Educazione museale	Museum education	ok
+Pubblico dei musei	Fatica museale	Museum fatigue		Museum fatigue	ok
+Pubblico dei musei	Sindrome di Stendhal	Stendhal syndrome	Sindrome di Stendhal	Stendhal syndrome	ok
+Pubblico dei musei	Giornate e iniziative:	Days and events			ok
+Pubblico dei musei	Giornata internazionale dei musei	International Museum Day	Giornata internazionale dei musei	International Museum Day	ok
+Pubblico dei musei	Notte dei musei	Long Night of Museums	Notte europea dei musei	Long Night of Museums	ok
+Pubblico dei musei	Google Arts and Culture	Google Arts & Culture	Google Arts & Culture	Google Arts & Culture	ok
+Pubblico dei musei	Accesso per tutti:	Access for all			ok
+Pubblico dei musei	Accessibilità	Accessibility	Accessibilità (design)	Accessibility	ok
+Pubblico dei musei	Immagini tattili	Tactile graphics		Tactile graphic	ok
+Pubblico dei musei	Audiodescrizione	Audio description		Audio description	ok
+Restauro di sculture e oggetti	Pietra e ceramica:	Stone and ceramics			ok
+Restauro di sculture e oggetti	Restauro delle opere all'aperto	Conservation of outdoor artworks		Conservation and restoration of outdoor artworks	ok
+Restauro di sculture e oggetti	Restauro della ceramica	Conservation of ceramics	Conservazione e restauro di oggetti in ceramica	Conservation and restoration of ceramic objects	ok
+Restauro di sculture e oggetti	Restauro del vetro	Conservation of glass	Conservazione e restauro di oggetti in vetro	Conservation and restoration of glass objects	ok
+Restauro di sculture e oggetti	Kintsugi	Kintsugi	Kintsugi	Kintsugi	ok
+Restauro di sculture e oggetti	Pulitura laser	Laser cleaning	Ablazione laser	Laser ablation	ok
+Restauro di sculture e oggetti	Metalli:	Metals			ok
+Restauro di sculture e oggetti	Restauro dei metalli	Conservation of metals	Conservazione e restauro dei metalli	Conservation and restoration of metals	ok
+Restauro di sculture e oggetti	Corrosione	Corrosion	Corrosione	Corrosion	ok
+Restauro di sculture e oggetti	Patina	Patina	Patina	Patina	ok
+Restauro di sculture e oggetti	Cancro del bronzo	Bronze disease		Bronze disease	ok
+Restauro di sculture e oggetti	Legno e tessuti:	Wood and textiles			ok
+Restauro di sculture e oggetti	Restauro degli arredi in legno	Conservation of wooden furniture	Conservazione e restauro di mobili in legno	Conservation and restoration of wooden furniture	ok
+Restauro di sculture e oggetti	Restauro dei reperti di naufragi	Conservation of shipwreck artifacts	Conservazione e restauro dei reperti culturali recuperati da relitti	Conservation and restoration of shipwreck artifacts	ok
+Restauro di sculture e oggetti	Glicole polietilenico	Polyethylene glycol	Glicole polietilenico	Polyethylene glycol	ok
+Restauro di sculture e oggetti	Restauro dei tessuti	Conservation of textiles	Conservazione e restauro dei tessuti	Conservation and restoration of textiles	ok
+Restauro di sculture e oggetti	Fotografia film e nuovi media:	Photography, film and new media			ok
+Restauro di sculture e oggetti	Restauro delle fotografie	Conservation of photographs		Conservation and restoration of photographs	ok
+Restauro di sculture e oggetti	Conservazione dei film	Film preservation	Restauro cinematografico	Film preservation	ok
+Restauro di sculture e oggetti	Pellicola al nitrato	Nitrate film	Nitrocellulosa	Nitrocellulose	ok
+Restauro di sculture e oggetti	Sindrome dell'aceto	Vinegar syndrome		Cellulose acetate film	ok
+Restauro di sculture e oggetti	Conservazione delle opere multimediali	Conservation of new media art		Conservation and restoration of new media art	ok
+Restauro di sculture e oggetti	Casi celebri:	Famous cases			ok
+Restauro di sculture e oggetti	Bronzi di Riace	Riace bronzes	Bronzi di Riace	Riace bronzes	ok
+Restauro di sculture e oggetti	Vasa	Vasa	Vasa (galeone)	Vasa (ship)	ok
+Restauro di sculture e oggetti	Mary Rose	Mary Rose	Mary Rose	Mary Rose	ok
+Restauro di sculture e oggetti	Esercito di terracotta	Terracotta Army	Esercito di terracotta	Terracotta Army	ok
+Restauro di sculture e oggetti	Vaso Portland	Portland Vase	Vaso Portland	Portland Vase	ok
+Restauro di sculture e oggetti	Pietà di Michelangelo	Michelangelo's Pietà	Pietà vaticana	Pietà (Michelangelo)	ok
+Conservazione preventiva	Agenti di degrado:	Agents of deterioration			ok
+Conservazione preventiva	Umidità relativa	Relative humidity	Umidità	Humidity	ok
+Conservazione preventiva	Fotodegradazione	Photodegradation	Fotodegradazione	Photodegradation	ok
+Conservazione preventiva	Inquinanti	Pollutants	Inquinamento atmosferico	Air pollution	ok
+Conservazione preventiva	Muffa	Mold	Muffa	Mold	ok
+Conservazione preventiva	Vandalismo sulle opere	Art vandalism		Vandalism of art	ok
+Conservazione preventiva	Misure:	Measures			ok
+Conservazione preventiva	Carta priva di acidi	Acid-free paper	Carta da archivio	Acid-free paper	ok
+Conservazione preventiva	Lotta agli insetti	Museum pest management	Lotta integrata (beni culturali)	Integrated pest management (cultural property)	ok
+Conservazione preventiva	Test di Oddy	Oddy test		Oddy test	ok
+Conservazione preventiva	Gel di silice	Silica gel	Gel di silice	Silica gel	ok
+Conservazione preventiva	Organizzazione:	Organization			ok
+Conservazione preventiva	Gestione delle collezioni	Collections management	Gestione delle collezioni	Collections management	ok
+Conservazione preventiva	Deposito visitabile	Visible storage		Visible storage	ok
+Conservazione preventiva	Piano di emergenza	Emergency plan		Disaster preparedness (cultural property)	ok
+Conservazione preventiva	Istituto canadese di conservazione	Canadian Conservation Institute		Canadian Conservation Institute	ok
+Siti del patrimonio mondiale	Europa:	Europe			ok
+Siti del patrimonio mondiale	Acropoli di Atene	Acropolis of Athens	Acropoli di Atene	Acropolis of Athens	ok
+Siti del patrimonio mondiale	Pompei	Pompeii	Pompei (città antica)	Pompeii	ok
+Siti del patrimonio mondiale	Alhambra	Alhambra	Alhambra	Alhambra	ok
+Siti del patrimonio mondiale	Stonehenge	Stonehenge	Stonehenge	Stonehenge	ok
+Siti del patrimonio mondiale	Mont Saint-Michel	Mont-Saint-Michel	Le Mont-Saint-Michel	Mont-Saint-Michel	ok
+Siti del patrimonio mondiale	Miniere di sale di Wieliczka	Wieliczka Salt Mine	Miniera di sale di Wieliczka	Wieliczka Salt Mine	ok
+Siti del patrimonio mondiale	Cinque Terre	Cinque Terre	Cinque Terre	Cinque Terre	ok
+Siti del patrimonio mondiale	Dolomiti	Dolomites	Dolomiti	Dolomites	ok
+Siti del patrimonio mondiale	Africa:	Africa			ok
+Siti del patrimonio mondiale	Grande Zimbabwe	Great Zimbabwe	Grande Zimbabwe	Great Zimbabwe	ok
+Siti del patrimonio mondiale	Chiese rupestri di Lalibela	Rock-hewn churches of Lalibela	Chiese rupestri di Lalibela	Rock-Hewn Churches, Lalibela	ok
+Siti del patrimonio mondiale	Isola di Gorée	Gorée	Gorée	Gorée	ok
+Siti del patrimonio mondiale	Djenné	Djenné	Djenné	Djenné	ok
+Siti del patrimonio mondiale	Serengeti	Serengeti National Park	Parco nazionale del Serengeti	Serengeti National Park	ok
+Siti del patrimonio mondiale	Cascate Vittoria	Victoria Falls	Cascate Vittoria	Victoria Falls	ok
+Siti del patrimonio mondiale	Kilwa Kisiwani	Kilwa Kisiwani	Kilwa Kisiwani	Kilwa Kisiwani	ok
+Siti del patrimonio mondiale	Mondo arabo e Persia:	Arab world and Persia			ok
+Siti del patrimonio mondiale	Petra	Petra	Petra (Giordania)	Petra	ok
+Siti del patrimonio mondiale	Leptis Magna	Leptis Magna	Leptis Magna	Leptis Magna	ok
+Siti del patrimonio mondiale	Persepoli	Persepolis	Persepoli	Persepolis	ok
+Siti del patrimonio mondiale	Casba di Algeri	Casbah of Algiers	Casba di Algeri	Casbah of Algiers	ok
+Siti del patrimonio mondiale	Città vecchia di Sana'a	Old City of Sanaa		Old City of Sanaa	ok
+Siti del patrimonio mondiale	Gerusalemme vecchia	Old City of Jerusalem	Città Vecchia di Gerusalemme	Old City of Jerusalem	ok
+Siti del patrimonio mondiale	Asia:	Asia			ok
+Siti del patrimonio mondiale	Taj Mahal	Taj Mahal	Taj Mahal	Taj Mahal	ok
+Siti del patrimonio mondiale	Borobudur	Borobudur	Borobudur	Borobudur	ok
+Siti del patrimonio mondiale	Bagan	Bagan	Bagan	Bagan	ok
+Siti del patrimonio mondiale	Hampi	Hampi	Hampi	Hampi	ok
+Siti del patrimonio mondiale	Grotte di Mogao	Mogao Caves	Grotte di Mogao	Mogao Caves	ok
+Siti del patrimonio mondiale	Baia di Ha Long	Hạ Long Bay	Baia di Ha Long	Hạ Long Bay	ok
+Siti del patrimonio mondiale	Terrazze di riso delle Cordigliere	Rice Terraces of the Cordilleras	Risaie a terrazzamenti delle cordigliere delle Filippine	Rice Terraces of the Philippine Cordilleras	ok
+Siti del patrimonio mondiale	Himeji	Himeji Castle	Castello di Himeji	Himeji Castle	ok
+Siti del patrimonio mondiale	Americhe:	Americas			ok
+Siti del patrimonio mondiale	Chichén Itzá	Chichen Itza	Chichén Itzá	Chichen Itza	ok
+Siti del patrimonio mondiale	Teotihuacan	Teotihuacan	Teotihuacan	Teotihuacan	ok
+Siti del patrimonio mondiale	Linee di Nazca	Nazca Lines	Linee di Nazca	Nazca lines	ok
+Siti del patrimonio mondiale	Cartagena de Indias	Cartagena	Cartagena de Indias	Cartagena, Colombia	ok
+Siti del patrimonio mondiale	L'Avana vecchia	Old Havana	La Habana Vieja	Old Havana	ok
+Siti del patrimonio mondiale	Mesa Verde	Mesa Verde National Park	Parco nazionale di Mesa Verde	Mesa Verde National Park	ok
+Siti del patrimonio mondiale	Yellowstone	Yellowstone National Park	Parco nazionale di Yellowstone	Yellowstone National Park	ok
+Siti del patrimonio mondiale	Oceania:	Oceania			ok
+Siti del patrimonio mondiale	Grande barriera corallina	Great Barrier Reef	Grande barriera corallina	Great Barrier Reef	ok
+Siti del patrimonio mondiale	Parco nazionale Kakadu	Kakadu National Park	Parco nazionale Kakadu	Kakadu National Park	ok
+Siti del patrimonio mondiale	Nan Madol	Nan Madol	Nan Madol	Nan Madol	ok
+Siti del patrimonio mondiale	Rapa Nui	Rapa Nui National Park	Parco nazionale di Rapa Nui	Rapa Nui National Park	ok
+Siti del patrimonio mondiale	Te Wahipounamu	Te Wahipounamu	Te Wahipounamu	Te Wahipounamu	ok
+Patrimonio digitale	Rilevare e ricostruire:	Recording and reconstructing			ok
+Patrimonio digitale	Fotogrammetria	Photogrammetry	Fotogrammetria	Photogrammetry	ok
+Patrimonio digitale	Scansione 3D	3D scanning		3D scanning	ok
+Patrimonio digitale	Archeologia virtuale	Virtual archaeology	Archeologia virtuale	Virtual archaeology	ok
+Patrimonio digitale	Imaging con luce mobile	Polynomial texture mapping		Polynomial texture mapping	ok
+Patrimonio digitale	Stampa 3D	3D printing	Stampa 3D	3D printing	ok
+Patrimonio digitale	Collezioni in rete:	Online collections			ok
+Patrimonio digitale	Europeana	Europeana	Europeana	Europeana	ok
+Patrimonio digitale	OpenGLAM	OpenGLAM		OpenGLAM	ok
+Patrimonio digitale	Wikimedia Commons	Wikimedia Commons	Wikimedia Commons	Wikimedia Commons	ok
+Patrimonio digitale	Digital Public Library of America	Digital Public Library of America	Digital Public Library of America	Digital Public Library of America	ok
+Patrimonio digitale	Progetti e principi:	Projects and principles			ok
+Patrimonio digitale	CyArk	CyArk		CyArk	ok
+Patrimonio digitale	Factum Arte	Factum Arte		Factum Arte	ok
+Patrimonio digitale	Carta di Londra	London Charter	Processo di Norimberga	Nuremberg trials	ok
+Patrimonio digitale	Colonialismo digitale	Digital colonialism		Electronic colonialism	ok
+Patrimonio immateriale nel mondo	Africa:	Africa			ok
+Patrimonio immateriale nel mondo	Gelede	Gelede		Gẹlẹdẹ	ok
+Patrimonio immateriale nel mondo	Musica gnawa	Gnawa music	Musica gnawa	Gnawa music	ok
+Patrimonio immateriale nel mondo	Makishi	Makishi	Maschere tradizionali africane	Traditional African masks	ok
+Patrimonio immateriale nel mondo	Mbira	Mbira	M'bira	Mbira	ok
+Patrimonio immateriale nel mondo	Tessitura del kente	Kente cloth	Kente	Kente cloth	ok
+Patrimonio immateriale nel mondo	Sistema Gadaa	Gadaa	Gadaa	Gadaa	ok
+Patrimonio immateriale nel mondo	Jollof	Jollof rice	Riso jollof	Jollof rice	ok
+Patrimonio immateriale nel mondo	Asia orientale:	East Asia			ok
+Patrimonio immateriale nel mondo	Teatro nō	Noh	Nō	Noh	ok
+Patrimonio immateriale nel mondo	Opera di Pechino	Peking opera	Opera di Pechino	Peking opera	ok
+Patrimonio immateriale nel mondo	Pansori	Pansori	Pansori	Pansori	ok
+Patrimonio immateriale nel mondo	Agopuntura	Acupuncture	Agopuntura	Acupuncture	ok
+Patrimonio immateriale nel mondo	Khöömii	Mongolian throat singing	Xöömej	Tuvan throat singing	ok
+Patrimonio immateriale nel mondo	Tè cinese	Chinese tea culture		Chinese tea culture	ok
+Patrimonio immateriale nel mondo	Pescatrici haenyeo	Haenyeo	Haenyeo	Haenyeo	ok
+Patrimonio immateriale nel mondo	Washi	Washi	Washi	Washi	ok
+Patrimonio immateriale nel mondo	Asia meridionale e Sud-est asiatico:	South and Southeast Asia			ok
+Patrimonio immateriale nel mondo	Kutiyattam	Kutiyattam	Kutiyattam	Koodiyattam	ok
+Patrimonio immateriale nel mondo	Ramlila	Ramlila		Ramlila	ok
+Patrimonio immateriale nel mondo	Durga Puja	Durga Puja	Durgā Pūjā	Durga Puja	ok
+Patrimonio immateriale nel mondo	Wayang	Wayang		Wayang	ok
+Patrimonio immateriale nel mondo	Batik	Batik	Batik	Batik	ok
+Patrimonio immateriale nel mondo	Khon	Khon		Khon	ok
+Patrimonio immateriale nel mondo	Canti baul	Baul		Baul	ok
+Patrimonio immateriale nel mondo	Mondo arabo e Asia centrale:	Arab world and Central Asia			ok
+Patrimonio immateriale nel mondo	Hakawati	Hakawati		Oral storytelling	ok
+Patrimonio immateriale nel mondo	Calligrafia araba	Arabic calligraphy	Calligrafia araba	Arabic calligraphy	ok
+Patrimonio immateriale nel mondo	Henné	Henna		Henna	ok
+Patrimonio immateriale nel mondo	Palma da datteri	Date palm	Phoenix dactylifera	Date palm	ok
+Patrimonio immateriale nel mondo	Maqam iracheno	Iraqi maqam		Iraqi maqam	ok
+Patrimonio immateriale nel mondo	Yurta	Yurt	Iurta	Yurt	ok
+Patrimonio immateriale nel mondo	Shashmaqam	Shashmaqam	Shashmaqam	Shashmaqam	ok
+Patrimonio immateriale nel mondo	Europa:	Europe			ok
+Patrimonio immateriale nel mondo	Canto a più voci georgiano	Georgian polyphonic singing		Music of Georgia (country)	ok
+Patrimonio immateriale nel mondo	Castells	Castells	Castell	Castell	ok
+Patrimonio immateriale nel mondo	Cultura della sauna finlandese	Finnish sauna		Finnish sauna	ok
+Patrimonio immateriale nel mondo	Baguette	Baguette	Baguette	Baguette	ok
+Patrimonio immateriale nel mondo	Boršč	Borscht	Boršč	Borscht	ok
+Patrimonio immateriale nel mondo	Opera lirica italiana	Italian opera	Opera italiana	Italian opera	ok
+Patrimonio immateriale nel mondo	Americhe e Oceania:	Americas and Oceania			ok
+Patrimonio immateriale nel mondo	Voladores	Danza de los Voladores		Danza de los Voladores	ok
+Patrimonio immateriale nel mondo	Mariachi	Mariachi	Mariachi	Mariachi	ok
+Patrimonio immateriale nel mondo	Candombe	Candombe		Candombe	ok
+Patrimonio immateriale nel mondo	Samba de roda	Samba de roda		Samba (Brazilian dance)	ok
+Patrimonio immateriale nel mondo	Reggae	Reggae	Reggae	Reggae	ok
+Patrimonio immateriale nel mondo	Ceviche	Ceviche	Ceviche	Ceviche	ok
+Patrimonio immateriale nel mondo	Disegni sulla sabbia di Vanuatu	Vanuatu sand drawing	Disegno con la sabbia	Sand drawing	ok
+Patrimonio immateriale nel mondo	Lakalaka	Lakalaka		Lakalaka	ok

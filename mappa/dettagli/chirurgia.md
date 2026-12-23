@@ -10,7 +10,7 @@ Imparare: Dissezione del cadavere, Variazioni anatomiche, Modelli tridimensional
 ## Asepsi
 Principi: Asepsi, Antisepsi, Campo sterile, Teoria dei germi, Contaminazione, Flora cutanea
 Preparare le persone: Lavaggio chirurgico delle mani, Guanti chirurgici, Mascherina chirurgica, Camice chirurgico, Cuffia chirurgica
-Preparare il paziente: Iodopovidone, Clorexidina, Tricotomia, Teli chirurgici, Profilassi antibiotica
+Preparare il paziente: Iodopovidone, Clorexidina, Tricotomia, Teli chirurgici, Profilassi antibiotica, Tintura di iodio, Merbromina
 Sterilizzare: Autoclave, Ossido di etilene, Raggi gamma, Perossido di idrogeno, Disinfezione, Indicatore biologico
 Sala operatoria: Flusso laminare, Pressione positiva, Filtro HEPA, Percorsi puliti e sporchi
 Storia: Febbre puerperale, Acido fenico, Pus lodevole, Guanti di gomma
@@ -28,7 +28,7 @@ Taglio: Bisturi, Forbici chirurgiche, Forbici di Metzenbaum, Elettrobisturi, Bis
 Presa: Pinza chirurgica, Pinza di Kocher, Pinza emostatica, Porta-aghi, Pinza di Allis
 Esposizione: Divaricatore, Divaricatore di Farabeuf, Divaricatore sternale, Speculum
 Aspirare e sondare: Aspiratore chirurgico, Drenaggio chirurgico, Catetere, Trocar, Sonda chirurgica
-Sala operatoria: Tavolo operatorio, Lampada scialitica, Microscopio operatorio, Conta delle garze, Strumentista
+Sala operatoria: Tavolo operatorio, Lampada scialitica, Microscopio operatorio, Conta delle garze, Strumentista, Chirurgo
 Osso: Trapano chirurgico, Osteotomo, Chiodo di Küntscher, Placche e viti, Fissatore esterno
 
 ## Anestesia generale
@@ -63,52 +63,53 @@ Temperatura e liquidi: Temperatura corporea, Ipotermia perioperatoria, Diuresi, 
 Sicurezza: Checklist chirurgica, Cartella anestesiologica, Allarmi, Sicurezza del paziente, Sala risveglio
 
 ## Chirurgia generale
-Addome: Appendicectomia, Colecistectomia, Gastrectomia, Colectomia, Splenectomia, Epatectomia, Duodenocefalopancreasectomia
-Parete addominale: Ernia inguinale, Ernia ombelicale, Laparocele, Intervento di Lichtenstein, Rete chirurgica
-Intestino basso: Emorroidectomia, Fistola anale, Ragade anale, Colostomia, Ileostomia, Intervento di Hartmann
+Addome: Appendicectomia, Colecistectomia, Gastrectomia, Colectomia, Splenectomia, Epatectomia, Duodenocefalopancreasectomia, Pancreatectomia
+Parete addominale: Ernia inguinale, Ernia ombelicale, Laparocele, Intervento di Lichtenstein, Rete chirurgica, Ernia, Ernia femorale
+Intestino basso: Emorroidectomia, Fistola anale, Ragade anale, Colostomia, Ileostomia, Intervento di Hartmann, Proctocolectomia
 Ghiandole e mammella: Tiroidectomia, Paratiroidectomia, Surrenectomia, Mastectomia, Quadrantectomia, Linfoadenectomia
 Obesità: Chirurgia bariatrica, Bypass gastrico, Gastrectomia verticale, Bendaggio gastrico
 Piccoli interventi: Drenaggio di ascesso, Asportazione di lipoma, Cisti pilonidale, Unghia incarnita, Debridement
+Nei bambini: Chirurgia pediatrica, Stenosi pilorica, Ernia diaframmatica congenita, Atresia esofagea, Malattia di Hirschsprung, Gastroschisi, Chirurgia fetale
 
 ## Neurochirurgia
 Aprire il cranio: Craniotomia, Trapanazione del cranio, Craniectomia decompressiva, Chirurgia transfenoidale, Chirurgia da sveglio
-Tumori: Glioma, Meningioma, Adenoma ipofisario, Neurinoma acustico, Metastasi cerebrali
+Tumori: Glioma, Meningioma, Adenoma ipofisario, Neurinoma acustico, Metastasi cerebrali, Craniofaringioma, Ependimoma
 Vasi e traumi: Aneurisma cerebrale, Clippaggio, Embolizzazione, Ematoma subdurale, Ematoma epidurale, Malformazione artero-venosa
-Colonna vertebrale: Discectomia, Laminectomia, Artrodesi vertebrale, Stenosi spinale, Lesione del midollo spinale, Spina bifida
+Colonna vertebrale: Discectomia, Laminectomia, Artrodesi vertebrale, Stenosi spinale, Lesione del midollo spinale, Spina bifida, Sindrome della cauda equina, Vertebroplastica
 Chirurgia funzionale: Stimolazione cerebrale profonda, Chirurgia dell'epilessia, Callosotomia, Lobotomia, Talamotomia
-Tecniche: Stereotassi, Gamma Knife, Neuronavigazione, Derivazione ventricolo-peritoneale, Microscopio operatorio
+Tecniche: Stereotassi, Gamma Knife, Neuronavigazione, Derivazione ventricolo-peritoneale, Microscopio operatorio, Rizotomia, Ventricolostomia, Monitoraggio della pressione cranica
 
 ## Cardiochirurgia
 Preparazione: Sternotomia mediana, Circolazione extracorporea, Macchina cuore-polmone, Cardioplegia, Ipotermia profonda, Eparina
 Coronarie: Bypass coronarico, Chirurgia a cuore battente, Arteria mammaria interna, Vena safena
 Valvole: Sostituzione valvolare aortica, Riparazione della valvola mitrale, Valvola cardiaca artificiale, TAVI, Commissurotomia
-Cardiopatie congenite: Intervento di Blalock-Taussig, Intervento di Fontan, Intervento di Norwood, Chiusura del difetto interatriale, Coartazione aortica
+Cardiopatie congenite: Intervento di Blalock-Taussig, Intervento di Fontan, Intervento di Norwood, Chiusura del difetto interatriale, Coartazione aortica, Trasposizione delle grandi arterie, Intervento di Ross
 Grandi vasi: Aneurisma dell'aorta toracica, Dissezione aortica, Intervento di Bentall, Endoprotesi aortica
-Cuore che cede: Trapianto di cuore, Cuore artificiale, Dispositivo di assistenza ventricolare, Contropulsatore aortico, Tamponamento cardiaco
+Cuore che cede: Trapianto di cuore, Cuore artificiale, Dispositivo di assistenza ventricolare, Contropulsatore aortico, Tamponamento cardiaco, Pericardiocentesi
 
 ## Ortopedia
 Fratture: Frattura esposta, Riduzione, Gesso, Osteosintesi, Chiodo endomidollare, Fissazione esterna, Pseudoartrosi
-Anca e ginocchio: Protesi d'anca, Protesi di ginocchio, Legamento crociato anteriore, Lesione del menisco, Displasia dell'anca
-Spalla e mano: Lussazione della spalla, Cuffia dei rotatori, Tunnel carpale, Dito a scatto, Malattia di Dupuytren, Frattura di Colles
-Piede e gamba: Alluce valgo, Piede torto, Piede piatto, Tendine d'Achille, Distorsione della caviglia
+Anca e ginocchio: Protesi d'anca, Protesi di ginocchio, Legamento crociato anteriore, Lesione del menisco, Displasia dell'anca, Artroprotesi, Conflitto femoro-acetabolare, Necrosi avascolare
+Spalla e mano: Lussazione della spalla, Cuffia dei rotatori, Tunnel carpale, Dito a scatto, Malattia di Dupuytren, Frattura di Colles, Sindrome da conflitto della spalla
+Piede e gamba: Alluce valgo, Piede torto, Piede piatto, Tendine d'Achille, Distorsione della caviglia, Neuroma di Morton, Dito a martello
 Colonna: Scoliosi, Ernia del disco, Cifosi, Spondilolistesi, Corsetto ortopedico
-Tecniche: Artroscopia, Osteotomia, Innesto osseo, Metodo di Ilizarov, Amputazione, Trazione
+Tecniche: Artroscopia, Osteotomia, Innesto osseo, Metodo di Ilizarov, Amputazione, Trazione, Allungamento degli arti, Artrodesi
 
 ## Urologia
 Vie urinarie: Reni, Ureteri, Vescica, Uretra, Sfintere uretrale
 Prostata: Iperplasia prostatica benigna, Tumore della prostata, Prostatite, Prostatectomia, Resezione transuretrale, Antigene prostatico specifico
 Calcoli: Calcolosi renale, Colica renale, Litotrissia, Ureteroscopia, Nefrolitotomia percutanea, Litotomia
-Vescica e uretra: Tumore della vescica, Cistectomia, Neovescica, Incontinenza urinaria, Ritenzione urinaria, Stenosi uretrale
-Rene: Nefrectomia, Carcinoma renale, Idronefrosi, Pieloplastica
-Esami e strumenti: Cistoscopia, Urografia, Esame urodinamico, Catetere vescicale, Stent ureterale
+Vescica e uretra: Tumore della vescica, Cistectomia, Neovescica, Incontinenza urinaria, Ritenzione urinaria, Stenosi uretrale, Vescica iperattiva, Uretroplastica
+Rene: Nefrectomia, Carcinoma renale, Idronefrosi, Pieloplastica, Tumore di Wilms, Reflusso vescico-ureterale
+Esami e strumenti: Cistoscopia, Urografia, Esame urodinamico, Catetere vescicale, Stent ureterale, Uroflussometria
 
 ## Chirurgia plastica
 Innesti e lembi: Innesto cutaneo, Lembo, Lembo libero, Lembo indiano, Z-plastica, Espansore tissutale
 Ricostruzione: Ricostruzione mammaria, Chirurgia delle ustioni, Chirurgia maxillo-facciale, Chirurgia della mano, Trapianto di faccia
 Malformazioni: Labiopalatoschisi, Sindattilia, Craniosinostosi, Microtia, Ipospadia
 Estetica del viso: Rinoplastica, Lifting, Blefaroplastica, Otoplastica, Tossina botulinica, Filler
-Estetica del corpo: Mastoplastica additiva, Mastoplastica riduttiva, Liposuzione, Addominoplastica, Trapianto di capelli
-Affermazione di genere: Vaginoplastica, Falloplastica, Mastectomia mascolinizzante, Femminilizzazione del viso
+Estetica del corpo: Mastoplastica additiva, Mastoplastica riduttiva, Liposuzione, Addominoplastica, Trapianto di capelli, Gluteoplastica
+Affermazione di genere: Vaginoplastica, Falloplastica, Mastectomia mascolinizzante, Femminilizzazione del viso, Metoidioplastica
 
 ## Laparoscopia
 Strumenti: Laparoscopio, Trocar, Ago di Veress, Insufflatore, Lenti di Hopkins, Sorgente a fibre ottiche
@@ -129,6 +130,8 @@ Strumenti: Microscopio operatorio, Occhiali ingrandenti, Pinze da orologiaio, Fi
 Tecniche: Anastomosi microvascolare, Sutura nervosa, Lembo libero, Innesto nervoso, Supermicrochirurgia
 Reimpianti: Reimpianto, Trasferimento dell'alluce alla mano, Trapianto di mano, Ischemia fredda
 Campi d'uso: Neurochirurgia, Chirurgia dell'orecchio, Chirurgia oculare, Vaso-vasostomia, Anastomosi linfovenosa
+Occhio: Facoemulsificazione, Vitrectomia, Trabeculectomia, Trapianto di cornea, Cerchiaggio sclerale
+Orecchio: Stapedectomia, Timpanoplastica, Mastoidectomia, Impianto cocleare
 
 ## Chirurgia laser
 Tipi di laser: Laser ad anidride carbonica, Laser Nd-YAG, Laser a eccimeri, Laser ad argon, Laser a femtosecondi, Laser a olmio
@@ -199,3 +202,28 @@ Fermare l'emorragia: Compressione diretta, Laccio emostatico, Packing, Trasfusio
 Interventi salvavita: Laparotomia esplorativa, Toracotomia d'urgenza, Cricotiroidotomia, Drenaggio toracico, Fasciotomia, Taglio cesareo d'urgenza
 Strategie: Chirurgia di controllo del danno, Triade letale, ATLS, Centro traumatologico, Triage
 Guerra: Chirurgia di guerra, Ospedale da campo, Ospedale MASH, Ferita da arma da fuoco, Ferita da esplosione, Amputazione
+
+## Chirurgia vascolare
+Aorta: Aneurisma dell'aorta addominale, Riparazione endovascolare, Dissezione aortica, Rottura traumatica dell'aorta
+Arterie: Endoarteriectomia carotidea, Bypass vascolare, Embolectomia, Arteriopatia periferica, Ischemia acuta degli arti
+Vene: Stripping venoso, Flebectomia ambulatoriale, Scleroterapia, Ablazione laser endovenosa, Filtro cavale
+Via endovascolare: Tecnica di Seldinger, Angioplastica, Stent, Trombectomia, Embolizzazione
+Accessi e materiali: Fistola per dialisi, Catetere venoso centrale, Port-a-cath, Protesi vascolare
+
+## Chirurgia toracica
+Vie d'accesso: Toracotomia, Sternotomia mediana, Videotoracoscopia
+Polmone: Lobectomia polmonare, Pneumonectomia, Resezione a cuneo, Riduzione del volume polmonare, Trapianto di polmone
+Pleura: Drenaggio toracico, Toracentesi, Pleurodesi, Empiema pleurico
+Mediastino ed esofago: Mediastinoscopia, Timectomia, Esofagectomia, Miotomia di Heller, Simpaticectomia toracica
+Parete del torace: Petto escavato, Petto carenato, Intervento di Nuss, Lembo costale mobile, Sindrome dello stretto toracico
+
+## Chirurgia maxillo-facciale
+Fratture del viso: Trauma facciale, Fratture di Le Fort, Frattura della mandibola, Frattura dell'orbita, Frattura del naso
+Mascelle: Chirurgia ortognatica, Distrazione osteogenetica, Mentoplastica, Disturbi temporo-mandibolari, Osteonecrosi della mandibola
+Malformazioni: Labiopalatoschisi, Craniosinostosi, Micrognazia, Sequenza di Pierre Robin
+Bocca e ghiandole salivari: Tumore della bocca, Glossectomia, Parotidectomia, Ameloblastoma, Calcoli salivari
+
+## Storia della chirurgia
+Antichità: Trapanazione del cranio, Papiro Edwin Smith, Sushruta Samhita, Cataplasma
+Medioevo ed età moderna: Al-Tasrif, Barbiere chirurgo, Cauterizzazione, Salasso, Litotomia
+Svolte moderne: Anestesia con etere, Antisepsi, Trasfusione di sangue, Teatro operatorio

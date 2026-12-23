@@ -28,24 +28,31 @@
 	Musica medievale e rinascimentale	Medieval and Renaissance music	Musica antica	Early music	ok
 	Sinfonia	Symphony	Sinfonia	Symphony	ok
 	Musica da camera	Chamber music	Musica da camera	Chamber music	ok
-	Musica popolare:	Popular music			ok
+	Musica afroamericana:	African-American music			ok
 	Blues	Blues	Blues	Blues	ok
 	Jazz	Jazz	Jazz	Jazz	ok
+	Soul e R&B	Soul and R&B	Rhythm and blues	Rhythm and blues	ok
+	Hip hop	Hip hop	Hip hop (genere musicale)	Hip-hop	ok
+	Musica popolare:	Popular music			ok
 	Rock	Rock music	Rock	Rock music	ok
 	Pop	Pop	Musica pop	Pop music	ok
-	Hip hop	Hip hop	Hip hop (genere musicale)	Hip-hop	ok
 	Musica elettronica	Electronic music	Musica elettronica	Electronic music	ok
 	Reggae	Reggae	Reggae	Reggae	ok
 	Country	Country	Musica country	Country music	ok
-	Soul e R&B	Soul and R&B	Rhythm and blues	Rhythm and blues	ok
 	Canzone d'autore	Singer-songwriters	Cantautore	Singer-songwriter	ok
 	Metal	Metal	Heavy metal	Heavy metal music	ok
+	Punk e rock alternativo	Punk and alternative rock	Rock alternativo	Alternative rock	ok
+	Musica latinoamericana	Latin American music	Musica latina	Music of Latin America	ok
 	Tradizioni del mondo:	World traditions			ok
 	Raga indiano	Indian raga	Raga	Raga	ok
 	Gamelan	Gamelan	Gamelan	Gamelan	ok
 	Flamenco	Flamenco	Flamenco	Flamenco	ok
 	Musica africana	African music	Musica africana	Music of Africa	ok
 	Canto a tenore	Cantu a tenore	Canto a tenore	Cantu a tenore	ok
+	Musica sacra	Religious music	Musica sacra	Religious music	ok
+	Canti popolari e inni	Folk songs and anthems	Musica tradizionale	Folk music	ok
+	Musica dell'Asia orientale	East Asian music		Music of Asia	ok
+	Musica araba e mediorientale	Arabic and Middle Eastern music		Middle Eastern music	ok
 	Suono:	Sound			ok
 	Registrazione	Recording	Registrazione e riproduzione sonora	Sound recording and reproduction	ok
 	Missaggio	Audio mixing	Missaggio	Audio mixing	ok
@@ -143,6 +150,7 @@ Armonia	Circolo delle quinte	Circle of fifths	Circolo delle quinte	Circle of fif
 Armonia	Tonalità relative	Relative keys		Relative key	ok
 Armonia	Modulazione	Modulation	Modulazione (musica)	Modulation (music)	ok
 Armonia	Cromatismo	Chromaticism		Chromaticism	ok
+Armonia	Maggiore e minore	Major and minor		Major and minor	ok
 Armonia	Funzioni:	Functions			ok
 Armonia	Tonica	Tonic	Tonica (musica)	Tonic (music)	ok
 Armonia	Sottodominante	Subdominant	Sottodominante	Subdominant	ok
@@ -164,6 +172,7 @@ Armonia	Progressione ii-V-I	ii–V–I progression	Progressione II-V-I	Ii–V–
 Armonia	Giro anni Cinquanta	'50s progression		'50s progression	ok
 Armonia	Cadenza andalusa	Andalusian cadence		Andalusian cadence	ok
 Armonia	Romanesca	Romanesca	Romanesca (musica)	Romanesca	ok
+Armonia	Follia	Folia	Follia (tema musicale)	Folia	ok
 Armonia	Oltre la tonalità:	Beyond tonality			ok
 Armonia	Armonia modale	Modal harmony	Modo (musica)	Mode (music)	ok
 Armonia	Politonalità	Polytonality	Politonalità	Polytonality	ok
@@ -171,6 +180,7 @@ Armonia	Atonalità	Atonality	Atonalità	Atonality	ok
 Armonia	Armonia quartale	Quartal harmony	Armonia quartale e quintale	Quartal and quintal harmony	ok
 Armonia	Accordo del Tristano	Tristan chord	Accordo di Tristano	Tristan chord	ok
 Armonia	Accordo mistico	Mystic chord		Mystic chord	ok
+Armonia	Tritono	Tritone	Tritono	Tritone	ok
 Armonia	Analisi:	Analysis			ok
 Armonia	Basso continuo	Figured bass		Figured bass	ok
 Armonia	Analisi con i numeri romani	Roman numeral analysis		Roman numeral analysis	ok
@@ -185,6 +195,7 @@ Timbro	Spettro sonoro	Sound spectrum	Spettro di potenza	Spectral density	ok
 Timbro	Formante	Formant	Formante (acustica)	Formant	ok
 Timbro	Inviluppo sonoro	Envelope	ADSR	Envelope (music)	ok
 Timbro	Suono puro	Pure tone	Tono puro	Pure tone	ok
+Timbro	Bassi	Bass	Basso (suono)	Bass (sound)	ok
 Timbro	Colori della voce:	Voice colours			ok
 Timbro	Voce di petto	Chest voice	Voce di petto	Chest voice	ok
 Timbro	Voce di testa	Head voice		Head voice	ok
@@ -233,6 +244,7 @@ Forma musicale	Tema con variazioni	Theme and variations	Variazione (musica)	Vari
 Forma musicale	Ciaccona	Chaconne	Ciaccona	Chaconne	ok
 Forma musicale	Passacaglia	Passacaglia	Passacaglia	Passacaglia	ok
 Forma musicale	Forma ciclica	Cyclic form	Forma ciclica	Cyclic form	ok
+Forma musicale	Fantasia	Fantasia	Fantasia (musica)	Fantasia (musical form)	ok
 Forma musicale	Forme polifoniche:	Polyphonic forms			ok
 Forma musicale	Fuga	Fugue	Fuga (musica)	Fugue	ok
 Forma musicale	Canone	Canon	Canone (musica)	Canon (music)	ok
@@ -247,6 +259,7 @@ Forma musicale	Polacca	Polonaise	Polonaise	Polonaise	ok
 Forma musicale	Sarabanda	Sarabande	Sarabanda (danza)	Sarabande	ok
 Forma musicale	Giga	Gigue	Giga (forma musicale)	Gigue	ok
 Forma musicale	Bolero	Bolero	Bolero latino americano	Bolero	ok
+Forma musicale	Danze ungheresi	Hungarian Dances	Danze ungheresi	Hungarian Dances (Brahms)	ok
 Forma musicale	Composizioni in più parti:	Works in several parts			ok
 Forma musicale	Suite	Suite	Suite (musica)	Suite (music)	ok
 Forma musicale	Sonata	Sonata	Sonata	Sonata	ok
@@ -254,6 +267,14 @@ Forma musicale	Concerto	Concerto	Concerto (composizione musicale)	Concerto	ok
 Forma musicale	Messa	Mass	Messa (musica)	Mass (music)	ok
 Forma musicale	Oratorio	Oratorio	Oratorio (musica)	Oratorio	ok
 Forma musicale	Cantata	Cantata	Cantata	Cantata	ok
+Forma musicale	Marce:	Marches			ok
+Forma musicale	Marcia	March	Marcia (musica)	March (music)	ok
+Forma musicale	Marcia nuziale di Mendelssohn	Wedding March		Wedding March (Mendelssohn)	ok
+Forma musicale	Marcia funebre	Funeral march	Marcia funebre	Funeral march	ok
+Forma musicale	Marcia di Radetzky	Radetzky March	Marcia di Radetzky	Radetzky March	ok
+Forma musicale	The Stars and Stripes Forever	The Stars and Stripes Forever	Stars and Stripes Forever	The Stars and Stripes Forever	ok
+Forma musicale	Marcia dei gladiatori	Entrance of the Gladiators	Marcia dei gladiatori	Entrance of the Gladiators	ok
+Forma musicale	Pomp and Circumstance	Pomp and Circumstance Marches	Pomp and Circumstance	Pomp and Circumstance Marches	ok
 Notazione musicale	Pentagramma:	Staff			ok
 Notazione musicale	Rigo musicale	Musical staff	Pentagramma	Staff (music)	ok
 Notazione musicale	Chiave musicale	Clef	Chiave (musica)	Clef	ok
@@ -281,6 +302,7 @@ Notazione musicale	Legato	Legato	Legato (musica)	Legato	ok
 Notazione musicale	Staccato	Staccato	Staccato	Staccato	ok
 Notazione musicale	Corona	Fermata	Corona (musica)	Fermata	ok
 Notazione musicale	Indicazioni agogiche	Tempo markings	Tempo (musica)	Tempo	ok
+Notazione musicale	Articolazione	Articulation	Articolazione (musica)	Articulation (music)	ok
 Notazione musicale	Notazioni antiche:	Early notations			ok
 Notazione musicale	Neumi	Neumes	Neuma	Neume	ok
 Notazione musicale	Notazione mensurale	Mensural notation	Notazione mensurale	Mensural notation	ok
@@ -442,6 +464,7 @@ Orchestrazione	Trascrizione	Transcription	Trascrizione (musica)	Transcription (m
 Orchestrazione	Riduzione per pianoforte	Piano reduction		Reduction (music)	ok
 Orchestrazione	Particella	Short score	Partitura	Sheet music	ok
 Orchestrazione	Orchestrazione virtuale	Virtual orchestration		MIDI mockup	ok
+Orchestrazione	Composizione musicale	Musical composition	Composizione (musica)	Musical composition	ok
 Orchestrazione	Altri organici:	Other ensembles			ok
 Orchestrazione	Banda musicale	Concert band		Concert band	ok
 Orchestrazione	Big band	Big band	Big band	Big band	ok
@@ -456,10 +479,20 @@ Orchestrazione	Shahrazād	Scheherazade	Shahrazād (Rimskij-Korsakov)	Scheherazad
 Orchestrazione	Boléro	Boléro	Boléro (Ravel)	Boléro	ok
 Orchestrazione	Guida del giovane all'orchestra	The Young Person's Guide to the Orchestra	The Young Person's Guide to the Orchestra	The Young Person's Guide to the Orchestra	ok
 Orchestrazione	I pianeti	The Planets	I pianeti	The Planets	ok
+Orchestrazione	Il carnevale degli animali	The Carnival of the Animals	Il carnevale degli animali	The Carnival of the Animals	ok
+Orchestrazione	Così parlò Zarathustra	Also sprach Zarathustra	Così parlò Zarathustra (Strauss)	Also sprach Zarathustra	ok
 Orchestrazione	Trattati:	Treatises			ok
 Orchestrazione	Trattato di Berlioz	Berlioz's treatise		Treatise on Instrumentation	ok
 Orchestrazione	Principi di Rimskij-Korsakov	Rimsky-Korsakov's principles	Orchestrazione	Orchestration	ok
 Orchestrazione	Trattato di Piston	Piston's treatise	Walter Piston	Walter Piston	ok
+Orchestrazione	Musica leggera e d'uso:	Light and functional music			ok
+Orchestrazione	Light music	Light music		Light music	ok
+Orchestrazione	Musiche di scena	Incidental music	Musiche di scena	Incidental music	ok
+Orchestrazione	Easy listening	Easy listening	Easy listening	Easy listening	ok
+Orchestrazione	Lounge	Lounge music	Lounge (genere musicale)	Lounge music	ok
+Orchestrazione	Pop tradizionale	Traditional pop		Traditional pop	ok
+Orchestrazione	Musica di sottofondo	Background music	Musica di sottofondo	Background music	ok
+Orchestrazione	Musica da film	Film score	Colonna sonora	Film score	ok
 Archi	Famiglia del violino:	Violin family			ok
 Archi	Violino	Violin	Violino	Violin	ok
 Archi	Viola	Viola	Viola (strumento musicale)	Viola	ok
@@ -482,15 +515,17 @@ Archi	Liuto	Lute	Liuto	Lute	ok
 Archi	Mandolino	Mandolin	Mandolino	Mandolin	ok
 Archi	Banjo	Banjo	Banjo	Banjo	ok
 Archi	Ukulele	Ukulele	Ukulele	Ukulele	ok
+Archi	Cetra da tavolo	Zither	Cetra da tavolo	Zither	ok
+Archi	Steel guitar	Steel guitar	Steel guitar	Steel guitar	ok
 Archi	Pizzicate nel mondo:	Plucked strings of the world			ok
 Archi	Sitar	Sitar	Sitar	Sitar	ok
 Archi	Oud	Oud	Oud	Oud	ok
 Archi	Kora	Kora	Kora	Kora (instrument)	ok
 Archi	Koto	Koto	Koto (strumento musicale)	Koto (instrument)	ok
 Archi	Shamisen	Shamisen	Shamisen	Shamisen	ok
-Archi	Pipa	Pipa	Pipa (strumento musicale)	Pipa	ok
-Archi	Guqin	Guqin	Guqin	Guqin	ok
 Archi	Balalaica	Balalaika	Balalaica	Balalaika	ok
+Archi	Bouzouki	Bouzouki	Bouzouki	Bouzouki	ok
+Archi	Lira	Lyre	Lira (strumento musicale)	Lyre	ok
 Archi	Parti e accessori:	Parts and accessories			ok
 Archi	Archetto	Bow	Arco (musica)	Bow (music)	ok
 Archi	Ponticello	Bridge	Ponte (cordofoni)	Bridge (instrument)	ok
@@ -520,6 +555,7 @@ Fiati	Clarinetto	Clarinet	Clarinetto	Clarinet	ok
 Fiati	Fagotto	Bassoon	Fagotto	Bassoon	ok
 Fiati	Sassofono	Saxophone	Sassofono	Saxophone	ok
 Fiati	Ottavino	Piccolo	Ottavino	Piccolo	ok
+Fiati	Corno inglese	Cor anglais	Corno inglese	Cor anglais	ok
 Fiati	Ottoni:	Brass			ok
 Fiati	Tromba	Trumpet	Tromba	Trumpet	ok
 Fiati	Trombone	Trombone	Trombone	Trombone	ok
@@ -528,6 +564,7 @@ Fiati	Tuba	Tuba	Tuba (strumento musicale)	Tuba	ok
 Fiati	Flicorno	Flugelhorn	Flicorno soprano	Flugelhorn	ok
 Fiati	Bombardino	Euphonium	Eufonio	Euphonium	ok
 Fiati	Cornetta	Cornet	Cornetta	Cornet	ok
+Fiati	Sousafono	Sousaphone	Sousafono	Sousaphone	ok
 Fiati	Fiati nel mondo:	Winds of the world			ok
 Fiati	Shakuhachi	Shakuhachi	Shakuhachi	Shakuhachi	ok
 Fiati	Bansuri	Bansuri	Flauto indiano	Bansuri	ok
@@ -558,6 +595,16 @@ Fiati	Serpentone	Serpent	Serpentone (strumento musicale)	Serpent (instrument)	ok
 Fiati	Bombarda	Shawm	Ciaramella	Shawm	ok
 Fiati	Shofar	Shofar	Shofar	Shofar	ok
 Fiati	Flauto paleolitico	Palaeolithic flute		Paleolithic flute	ok
+Fiati	Ocarina	Ocarina	Ocarina	Ocarina	ok
+Fiati	Famiglie e varianti:	Families and variants			ok
+Fiati	Flauti	Flutes	Flauti	Flute	ok
+Fiati	Corni	Horns		Horn (instrument)	ok
+Fiati	Bugle	Bugle	Bugle	Bugle	ok
+Fiati	Sassofono contralto	Alto saxophone	Sassofono contralto	Alto saxophone	ok
+Fiati	Sassofono tenore	Tenor saxophone	Sassofono tenore	Tenor saxophone	ok
+Fiati	Clarinetto basso	Bass clarinet	Clarinetto basso	Bass clarinet	ok
+Fiati	Corno di bassetto	Basset horn	Corno di bassetto	Basset horn	ok
+Fiati	Controfagotto	Contrabassoon	Controfagotto	Contrabassoon	ok
 Percussioni	Membranofoni:	Drums with skins			ok
 Percussioni	Timpani	Timpani	Timpano (strumento musicale)	Timpani	ok
 Percussioni	Tamburo rullante	Snare drum	Rullante	Snare drum	ok
@@ -565,6 +612,7 @@ Percussioni	Grancassa	Bass drum	Grancassa	Bass drum	ok
 Percussioni	Conga	Conga	Conga	Conga	ok
 Percussioni	Bongo	Bongos	Bongo	Bongo drum	ok
 Percussioni	Tamburello	Tambourine	Tamburello (strumento musicale)	Tambourine	ok
+Percussioni	Kazoo	Kazoo	Kazoo	Kazoo	ok
 Percussioni	Idiofoni:	Idiophones			ok
 Percussioni	Piatti	Cymbals	Piatto (strumento musicale)	Cymbal	ok
 Percussioni	Triangolo	Triangle	Triangolo (strumento musicale)	Triangle (musical instrument)	ok
@@ -573,6 +621,7 @@ Percussioni	Campane	Bells	Campana	Bell	ok
 Percussioni	Nacchere	Castanets	Nacchere	Castanets	ok
 Percussioni	Maracas	Maracas	Maracas	Maraca	ok
 Percussioni	Cajón	Cajón	Cajón	Cajón	ok
+Percussioni	Campanaccio	Cowbell	Campanaccio	Cowbell (instrument)	ok
 Percussioni	Percussioni intonate:	Tuned percussion			ok
 Percussioni	Xilofono	Xylophone	Xilofono	Xylophone	ok
 Percussioni	Marimba	Marimba	Marimba	Marimba	ok
@@ -581,6 +630,7 @@ Percussioni	Glockenspiel	Glockenspiel	Glockenspiel	Glockenspiel	ok
 Percussioni	Celesta	Celesta	Celesta	Celesta	ok
 Percussioni	Campane tubolari	Tubular bells	Campane tubolari	Tubular bells	ok
 Percussioni	Steelpan	Steelpan	Steel pan	Steelpan	ok
+Percussioni	Carillon	Carillon	Carillon (batteria di campane)	Carillon	ok
 Percussioni	Percussioni nel mondo:	Percussion of the world			ok
 Percussioni	Tabla	Tabla	Tabla	Tabla	ok
 Percussioni	Djembe	Djembe	Djembe	Djembe	ok
@@ -603,6 +653,15 @@ Percussioni	Rimshot	Rimshot		Rimshot	ok
 Percussioni	Ghost note	Ghost note	Nota fantasma	Ghost note	ok
 Percussioni	Assolo di batteria	Drum solo		Drum solo	ok
 Percussioni	Body percussion	Body percussion		Body percussion	ok
+Percussioni	Percussioni latinoamericane:	Latin American percussion			ok
+Percussioni	Timbales	Timbales	Timbales	Timbales	ok
+Percussioni	Claves	Claves	Legnetti	Claves	ok
+Percussioni	Güiro	Güiro	Güiro	Güiro	ok
+Percussioni	Cabasa	Cabasa	Cabasa	Cabasa	ok
+Percussioni	Agogô	Agogô	Agogô	Agogô	ok
+Percussioni	Surdo	Surdo	Surdo		ok
+Percussioni	Pandeiro	Pandeiro	Pandeiro	Pandeiro	ok
+Percussioni	Cuíca	Cuíca	Cuíca	Cuíca	ok
 Tastiere	Pianoforte:	Piano			ok
 Tastiere	Pianoforte a coda	Grand piano	Pianoforte	Piano	ok
 Tastiere	Pianoforte verticale	Upright piano	Pianoforte	Piano	ok
@@ -644,6 +703,17 @@ Tastiere	Studi di Chopin	Chopin's études	Études (Chopin)	Études (Chopin)	ok
 Tastiere	Children's Corner	Children's Corner	Children's Corner	Children's Corner	ok
 Tastiere	Sonate di Domenico Scarlatti	Scarlatti's keyboard sonatas	Sonate per tastiera di Domenico Scarlatti	List of solo keyboard sonatas by Domenico Scarlatti	ok
 Tastiere	Gymnopédies	Gymnopédies	Gymnopédies	Gymnopédies	ok
+Tastiere	Suite bergamasque	Suite bergamasque	Suite bergamasque	Suite bergamasque	ok
+Tastiere	Preludio in do diesis minore	Prelude in C-sharp minor	Preludio in do diesis minore	Prelude in C-sharp minor (Rachmaninoff)	ok
+Tastiere	Concerti per pianoforte:	Piano concertos			ok
+Tastiere	Concerto Imperatore	Emperor Concerto	Concerto per pianoforte e orchestra n. 5 (Beethoven)	Piano Concerto No. 5 (Beethoven)	ok
+Tastiere	Concerto n. 1 di Chopin	Chopin's Piano Concerto No. 1	Concerto per pianoforte e orchestra n. 1 (Chopin)	Piano Concerto No. 1 (Chopin)	ok
+Tastiere	Concerto di Grieg	Grieg's Piano Concerto	Concerto per pianoforte e orchestra (Grieg)	Piano Concerto (Grieg)	ok
+Tastiere	Concerto n. 1 di Čajkovskij	Tchaikovsky's Piano Concerto No. 1	Concerto per pianoforte e orchestra n. 1 (Čajkovskij)	Piano Concerto No. 1 (Tchaikovsky)	ok
+Tastiere	Concerto n. 2 di Rachmaninov	Rachmaninoff's Piano Concerto No. 2	Concerto per pianoforte e orchestra n. 2 (Rachmaninov)	Piano Concerto No. 2 (Rachmaninoff)	ok
+Tastiere	Concerto n. 3 di Rachmaninov	Rachmaninoff's Piano Concerto No. 3	Concerto per pianoforte e orchestra n. 3 (Rachmaninov)	Piano Concerto No. 3 (Rachmaninoff)	ok
+Tastiere	Rapsodia in blu	Rhapsody in Blue	Rapsodia in blu	Rhapsody in Blue	ok
+Tastiere	Rapsodia su un tema di Paganini	Rhapsody on a Theme of Paganini	Rapsodia su un tema di Paganini	Rhapsody on a Theme of Paganini	ok
 Strumenti elettronici	Pionieri:	Pioneers			ok
 Strumenti elettronici	Telharmonium	Telharmonium	Telharmonium	Telharmonium	ok
 Strumenti elettronici	Theremin	Theremin	Theremin	Theremin	ok
@@ -669,6 +739,7 @@ Strumenti elettronici	Fairlight CMI	Fairlight CMI	Fairlight CMI	Fairlight CMI	ok
 Strumenti elettronici	Akai MPC	Akai MPC	Akai MPC	Akai MPC	ok
 Strumenti elettronici	Giradischi	Turntable	Fonografo	Phonograph	ok
 Strumenti elettronici	Loop station	Looper		Live looping	ok
+Strumenti elettronici	Vocaloid	Vocaloid	Vocaloid	Vocaloid	ok
 Strumenti elettronici	Amplificati:	Amplified			ok
 Strumenti elettronici	Chitarra elettrica	Electric guitar	Chitarra elettrica	Electric guitar	ok
 Strumenti elettronici	Basso elettrico	Bass guitar		Bass guitar	ok
@@ -683,12 +754,15 @@ Strumenti elettronici	Workstation audio digitale	Digital audio workstation	Works
 Strumenti elettronici	Virtual Studio Technology	Virtual Studio Technology	Virtual Studio Technology	Virtual Studio Technology	ok
 Strumenti elettronici	EWI	EWI	Electronic Wind Instrument	Electronic wind instrument	ok
 Strumenti elettronici	Interfacce tangibili	Tangible interfaces	ReacTable	Reactable	ok
+Strumenti elettronici	Musica e intelligenza artificiale	Music and artificial intelligence	Musica e intelligenza artificiale	Artificial intelligence in music	ok
 Voce	Corpo:	Body			ok
 Voce	Corde vocali	Vocal cords	Corde vocali	Vocal cords	ok
 Voce	Laringe	Larynx	Laringe	Larynx	ok
 Voce	Diaframma	Diaphragm	Muscolo diaframma	Thoracic diaphragm	ok
 Voce	Risuonatori	Resonators		Vocal resonation	ok
 Voce	Respirazione nel canto	Breathing in singing	Canto	Singing	ok
+Voce	Estensione vocale	Vocal range	Estensione vocale	Vocal range	ok
+Voce	Classificazione delle voci	Voice types		Voice type	ok
 Voce	Voci femminili e acute:	High voices			ok
 Voce	Soprano	Soprano	Soprano	Soprano	ok
 Voce	Mezzosoprano	Mezzo-soprano	Mezzosoprano	Mezzo-soprano	ok
@@ -717,6 +791,7 @@ Voce	Canto a tenore	Cantu a tenore	Canto a tenore	Cantu a tenore	ok
 Voce	Barbershop	Barbershop	Barbershop music	Barbershop music	ok
 Voce	Polifonia corale	Choral polyphony	Polifonia	Polyphony	ok
 Voce	Gospel	Gospel	Gospel	Gospel music	ok
+Voce	Armonia vocale	Vocal harmony		Vocal harmony	ok
 Voce	Voci nel mondo:	Voices of the world			ok
 Voce	Canto difonico	Overtone singing	Canto armonico	Overtone singing	ok
 Voce	Yodel	Yodeling	Jodel	Yodeling	ok
@@ -725,6 +800,14 @@ Voce	Joik	Joik	Joik	Joik	ok
 Voce	Keening	Keening		Keening	ok
 Voce	Qawwali	Qawwali	Qawwali	Qawwali	ok
 Voce	Beatboxing	Beatboxing	Beatboxing	Beatboxing	ok
+Voce	Canto rituale	Chant		Chant	ok
+Voce	Repertorio:	Repertoire			ok
+Voce	Erlkönig	Erlkönig	Erlkönig (Lied)	Erlkönig (Schubert)	ok
+Voce	Winterreise	Winterreise	Winterreise	Winterreise	ok
+Voce	Dichterliebe	Dichterliebe	Dichterliebe	Dichterliebe	ok
+Voce	Ninna nanna di Brahms	Brahms's Lullaby	Ninna nanna (Brahms)	Wiegenlied (Brahms)	ok
+Voce	Vocalise	Vocalise	Vocalise (Rachmaninov)	Vocalise (Rachmaninoff)	ok
+Voce	Vier letzte Lieder	Four Last Songs	Vier letzte Lieder	Four Last Songs	ok
 Canto gregoriano	Caratteri:	Features			ok
 Canto gregoriano	Monodia	Monody	Monofonia (musica)	Monophony	ok
 Canto gregoriano	Canto piano	Plainsong	Canto piano	Plainsong	ok
@@ -796,12 +879,12 @@ Musica barocca	Tragédie lyrique	Tragédie en musique	Tragédie lyrique	Tragédi
 Musica barocca	Opere principali:	Major works			ok
 Musica barocca	L'Orfeo	L'Orfeo	L'Orfeo	L'Orfeo	ok
 Musica barocca	Le quattro stagioni	The Four Seasons	Le quattro stagioni	The Four Seasons (Vivaldi)	ok
-Musica barocca	Concerti brandeburghesi	Brandenburg Concertos	Concerti brandeburghesi	Brandenburg Concertos	ok
-Musica barocca	Passione secondo Matteo	St Matthew Passion	Passione secondo Matteo	St Matthew Passion	ok
 Musica barocca	Messiah	Messiah	Messiah	Messiah (Handel)	ok
 Musica barocca	Musica sull'acqua	Water Music	Musica sull'acqua	Water Music	ok
 Musica barocca	Didone ed Enea	Dido and Aeneas	Didone ed Enea	Dido and Aeneas	ok
 Musica barocca	Vespro della Beata Vergine	Vespro della Beata Vergine	Vespro della Beata Vergine (Monteverdi)	Vespro della Beata Vergine	ok
+Musica barocca	Canone di Pachelbel	Pachelbel's Canon	Canone di Pachelbel	Pachelbel's Canon	ok
+Musica barocca	Stabat Mater di Pergolesi	Pergolesi's Stabat Mater	Stabat Mater (Pergolesi)	Stabat Mater (Pergolesi)	ok
 Musica barocca	Luoghi e scuole:	Places and schools			ok
 Musica barocca	Camerata de' Bardi	Florentine Camerata	Camerata de' Bardi	Florentine Camerata	ok
 Musica barocca	Scuola veneziana	Venetian School	Scuola veneziana	Venetian School (music)	ok
@@ -814,6 +897,15 @@ Musica barocca	Diapason barocco	Baroque pitch		Concert pitch	ok
 Musica barocca	Clavicembalo	Harpsichord	Clavicembalo	Harpsichord	ok
 Musica barocca	Tiorba	Theorbo	Tiorba	Theorbo	ok
 Musica barocca	Violino barocco	Baroque violin	Violino barocco	Baroque violin	ok
+Musica barocca	Opere di Bach:	Works by Bach			ok
+Musica barocca	Passacaglia e fuga in do minore	Passacaglia and Fugue in C minor	Passacaglia e tema fugato in do minore	Passacaglia and Fugue in C minor, BWV 582	ok
+Musica barocca	Toccata e fuga in re minore	Toccata and Fugue in D minor	Toccata e fuga in Re minore	Toccata and Fugue in D minor, BWV 565	ok
+Musica barocca	Partita n. 2 per violino	Violin Partita No. 2		Partita for Violin No. 2 (Bach)	ok
+Musica barocca	Suites per violoncello solo	Cello Suites	Sei suites per violoncello solo	Cello Suites (Bach)	ok
+Musica barocca	Concerti brandeburghesi	Brandenburg Concertos	Concerti brandeburghesi	Brandenburg Concertos	ok
+Musica barocca	Passione secondo Matteo	St Matthew Passion	Passione secondo Matteo	St Matthew Passion	ok
+Musica barocca	Concerto per due violini	Concerto for Two Violins	Concerto per due violini (Bach)	Concerto for Two Violins (Bach)	ok
+Musica barocca	Messa in si minore	Mass in B minor	Messa in Si minore	Mass in B minor	ok
 Classicismo	Stile:	Style			ok
 Classicismo	Stile galante	Galant music	Stile galante	Galant music	ok
 Classicismo	Empfindsamer Stil	Sensitive style	Empfindsamer Stil	Empfindsamkeit (music)	ok
@@ -846,12 +938,20 @@ Classicismo	Sinfonia n. 40	Symphony No. 40	Sinfonia n. 40 (Mozart)	Symphony No. 
 Classicismo	Sinfonia Jupiter	Jupiter Symphony	Sinfonia n. 41 (Mozart)	Symphony No. 41 (Mozart)	ok
 Classicismo	Eine kleine Nachtmusik	Eine kleine Nachtmusik	Eine kleine Nachtmusik	Eine kleine Nachtmusik	ok
 Classicismo	Il flauto magico	The Magic Flute	Il flauto magico	The Magic Flute	ok
-Classicismo	Opere di Haydn e Beethoven:	Works by Haydn and Beethoven			ok
-Classicismo	La creazione	The Creation	La Creazione	The Creation (Haydn)	ok
-Classicismo	Sinfonie londinesi	London symphonies	Sinfonie londinesi	London symphonies	ok
+Classicismo	Sonata n. 11 Alla turca	Piano Sonata No. 11	Sonata per pianoforte n. 11 (Mozart)	Piano Sonata No. 11 (Mozart)	ok
+Classicismo	Concerto per clarinetto	Clarinet Concerto	Concerto per clarinetto e orchestra (Mozart)	Clarinet Concerto (Mozart)	ok
+Classicismo	Opere di Haydn:	Works by Haydn			ok
 Classicismo	Sinfonia degli addii	Farewell Symphony	Sinfonia n. 45 (Haydn)	Symphony No. 45 (Haydn)	ok
+Classicismo	Sinfonie londinesi	London symphonies	Sinfonie londinesi	London symphonies	ok
+Classicismo	Concerto per tromba di Haydn	Haydn's Trumpet Concerto	Concerto per tromba (Haydn)	Trumpet Concerto (Haydn)	ok
+Classicismo	La creazione	The Creation	La Creazione	The Creation (Haydn)	ok
+Classicismo	Opere di Beethoven:	Works by Beethoven			ok
+Classicismo	Sonate per pianoforte di Beethoven	Beethoven's Piano Sonatas	Sonate per pianoforte (Beethoven)	Piano sonatas (Beethoven)	ok
 Classicismo	Sonata Patetica	Pathétique Sonata	Sonata per pianoforte n. 8 (Beethoven)	Piano Sonata No. 8 (Beethoven)	ok
 Classicismo	Sinfonia Eroica	Eroica Symphony	Sinfonia n. 3 (Beethoven)	Symphony No. 3 (Beethoven)	ok
+Classicismo	Concerto per violino di Beethoven	Beethoven's Violin Concerto	Concerto per violino e orchestra (Beethoven)	Violin Concerto (Beethoven)	ok
+Classicismo	Per Elisa	Für Elise	Für Elise	Für Elise	ok
+Classicismo	Inno alla gioia	Ode to Joy	Inno alla gioia (Friedrich Schiller)	Ode to Joy	ok
 Romanticismo musicale	Ideali:	Ideals			ok
 Romanticismo musicale	Musica a programma	Program music	Musica a programma	Program music	ok
 Romanticismo musicale	Musica assoluta	Absolute music	Musica assoluta	Absolute music	ok
@@ -880,22 +980,35 @@ Romanticismo musicale	Scuola boema	Czech school	Musica della Repubblica Ceca	Mus
 Romanticismo musicale	Scuola spagnola	Spanish school	Musica spagnola	Music of Spain	ok
 Romanticismo musicale	Scuola nordica	Nordic school	Edvard Grieg	Edvard Grieg	ok
 Romanticismo musicale	Rapsodie ungheresi	Hungarian Rhapsodies	Rapsodie ungheresi	Hungarian Rhapsodies	ok
-Romanticismo musicale	Opere per pianoforte e Lieder:	Piano works and Lieder			ok
-Romanticismo musicale	Winterreise	Winterreise	Winterreise	Winterreise	ok
-Romanticismo musicale	Erlkönig	Erlkönig	Erlkönig (Lied)	Erlkönig (Schubert)	ok
-Romanticismo musicale	Notturni di Chopin	Chopin's nocturnes	Notturni (Chopin)	Nocturnes (Chopin)	ok
-Romanticismo musicale	Carnaval	Carnaval	Carnaval (Schumann)	Carnaval (Schumann)	ok
-Romanticismo musicale	Sogno d'amore	Liebestraum	Sogno d'amore (Liszt)	Liebesträume	ok
-Romanticismo musicale	Kinderszenen	Kinderszenen	Scene infantili	Kinderszenen	ok
 Romanticismo musicale	Opere per orchestra:	Orchestral works			ok
-Romanticismo musicale	Sinfonia n. 9 di Beethoven	Beethoven's Ninth	Sinfonia n. 9 (Beethoven)	Symphony No. 9 (Beethoven)	ok
-Romanticismo musicale	Sinfonia dal Nuovo Mondo	New World Symphony	Sinfonia n. 9 (Dvořák)	Symphony No. 9 (Dvořák)	ok
 Romanticismo musicale	La Moldava	The Moldau	Má vlast	Má vlast	ok
 Romanticismo musicale	Peer Gynt	Peer Gynt	Peer Gynt (Grieg)	Peer Gynt (Grieg)	ok
-Romanticismo musicale	Il lago dei cigni	Swan Lake	Il lago dei cigni	Swan Lake	ok
 Romanticismo musicale	Un requiem tedesco	A German Requiem	Ein deutsches Requiem	A German Requiem (Brahms)	ok
 Romanticismo musicale	Ouverture 1812	1812 Overture	Ouverture 1812	1812 Overture	ok
+Romanticismo musicale	Concerto per violino di Mendelssohn	Mendelssohn's Violin Concerto	Concerto per violino e orchestra op. 64 (Mendelssohn)	Violin Concerto (Mendelssohn)	ok
+Romanticismo musicale	Una notte sul Monte Calvo	Night on Bald Mountain	Una notte sul Monte Calvo	Night on Bald Mountain	ok
+Romanticismo musicale	Concerto per violino di Čajkovskij	Tchaikovsky's Violin Concerto	Concerto per violino e orchestra (Čajkovskij)	Violin Concerto (Tchaikovsky)	ok
+Romanticismo musicale	Variazioni Enigma	Enigma Variations	Variazioni Enigma	Enigma Variations	ok
+Romanticismo musicale	Opere per pianoforte:	Piano works			ok
+Romanticismo musicale	Improvvisi di Schubert	Schubert's Impromptus		Impromptus (Schubert)	ok
+Romanticismo musicale	Notturni di Chopin	Chopin's nocturnes	Notturni (Chopin)	Nocturnes (Chopin)	ok
+Romanticismo musicale	Carnaval	Carnaval	Carnaval (Schumann)	Carnaval (Schumann)	ok
+Romanticismo musicale	Ballate di Chopin	Chopin's Ballades		Ballades (Chopin)	ok
+Romanticismo musicale	Kinderszenen	Kinderszenen	Scene infantili	Kinderszenen	ok
+Romanticismo musicale	Sonata n. 2 di Chopin	Chopin's Piano Sonata No. 2	Sonata per pianoforte n. 2 (Chopin)	Piano Sonata No. 2 (Chopin)	ok
+Romanticismo musicale	Sogno d'amore	Liebestraum	Sogno d'amore (Liszt)	Liebesträume	ok
+Romanticismo musicale	Sonata in si minore di Liszt	Liszt's Piano Sonata in B minor	Sonata in si minore (Liszt)	Piano Sonata in B minor (Liszt)	ok
+Romanticismo musicale	Opera romantica:	Romantic opera			ok
+Romanticismo musicale	Guglielmo Tell	William Tell	Guglielmo Tell (opera)	William Tell (opera)	ok
+Romanticismo musicale	Norma	Norma	Norma (opera)	Norma (opera)	ok
+Romanticismo musicale	Nabucco	Nabucco	Nabucco	Nabucco	ok
+Romanticismo musicale	Lohengrin	Lohengrin	Lohengrin (opera)	Lohengrin (opera)	ok
+Romanticismo musicale	Il trovatore	Il trovatore	Il trovatore	Il trovatore	ok
+Romanticismo musicale	I maestri cantori di Norimberga	Die Meistersinger von Nürnberg	I maestri cantori di Norimberga	Die Meistersinger von Nürnberg	ok
+Romanticismo musicale	I racconti di Hoffmann	The Tales of Hoffmann	I racconti di Hoffmann	The Tales of Hoffmann	ok
+Romanticismo musicale	Cavalleria rusticana	Cavalleria rusticana	Cavalleria rusticana (opera)	Cavalleria rusticana	ok
 Musica contemporanea	Primo Novecento:	Early twentieth century			ok
+Musica contemporanea	Modernismo musicale	Musical modernism	Musica moderna	Modernism (music)	ok
 Musica contemporanea	Impressionismo musicale	Impressionism in music	Impressionismo musicale	Impressionism in music	ok
 Musica contemporanea	Espressionismo musicale	Expressionist music	Musica espressionista	Expressionist music	ok
 Musica contemporanea	Neoclassicismo musicale	Neoclassical music	Neoclassicismo (musica)	Neoclassicism (music)	ok
@@ -909,6 +1022,7 @@ Musica contemporanea	Musica aleatoria	Aleatoric music	Musica aleatoria	Aleatoric
 Musica contemporanea	Musica stocastica	Stochastic music	Stocastica	Stochastic	ok
 Musica contemporanea	Micropolifonia	Micropolyphony	Micropolifonia	Micropolyphony	ok
 Musica contemporanea	Musica spettrale	Spectral music	Musica spettrale	Spectral music	ok
+Musica contemporanea	Musica sperimentale	Experimental music	Musica sperimentale	Experimental music	ok
 Musica contemporanea	Minimalismo e dopo:	Minimalism and after			ok
 Musica contemporanea	Minimalismo musicale	Minimal music	Musica minimalista	Minimal music	ok
 Musica contemporanea	Phasing	Phasing		Phase music	ok
@@ -916,6 +1030,8 @@ Musica contemporanea	Postminimalismo	Postminimalism	Postminimalismo	Postminimali
 Musica contemporanea	Nuova semplicità	New Simplicity		New Simplicity	ok
 Musica contemporanea	Minimalismo sacro	Holy minimalism		Holy minimalism	ok
 Musica contemporanea	New Complexity	New Complexity		New Complexity	ok
+Musica contemporanea	Musica postmoderna	Postmodern music	Musica postmoderna	Postmodern music	ok
+Musica contemporanea	Nixon in China	Nixon in China	Nixon in China	Nixon in China	ok
 Musica contemporanea	Suono ed elettronica:	Sound and electronics			ok
 Musica contemporanea	Musica concreta	Musique concrète	Musica concreta	Musique concrète	ok
 Musica contemporanea	Musica elettroacustica	Electroacoustic music	Musica elettroacustica	Electroacoustic music	ok
@@ -924,6 +1040,7 @@ Musica contemporanea	Teatro musicale contemporaneo	Contemporary music theatre		M
 Musica contemporanea	Paesaggio sonoro	Soundscape	Paesaggio sonoro	Soundscape	ok
 Musica contemporanea	IRCAM	IRCAM	Institut de Recherche et Coordination Acoustique/Musique	IRCAM	ok
 Musica contemporanea	Opere fino al 1950:	Works up to 1950			ok
+Musica contemporanea	Prélude à l'après-midi d'un faune	Prélude à l'après-midi d'un faune	Prélude à l'après-midi d'un faune	Prélude à l'après-midi d'un faune	ok
 Musica contemporanea	La sagra della primavera	The Rite of Spring	La sagra della primavera	The Rite of Spring	ok
 Musica contemporanea	Pierrot lunaire	Pierrot lunaire	Pierrot Lunaire	Pierrot lunaire	ok
 Musica contemporanea	La mer	La mer	La Mer	La mer (Debussy)	ok
@@ -940,6 +1057,14 @@ Musica contemporanea	Sinfonia di Berio	Berio's Sinfonia	Sinfonia (Berio)	Sinfoni
 Musica contemporanea	Music for 18 Musicians	Music for 18 Musicians	Music for 18 Musicians	Music for 18 Musicians	ok
 Musica contemporanea	Einstein on the Beach	Einstein on the Beach	Einstein on the Beach	Einstein on the Beach	ok
 Musica contemporanea	Für Alina	Für Alina		Für Alina	ok
+Musica contemporanea	Concerti e pezzi per orchestra:	Concertos and orchestral pieces			ok
+Musica contemporanea	Concerto per violino di Sibelius	Sibelius's Violin Concerto	Concerto per violino e orchestra (Sibelius)	Violin Concerto (Sibelius)	ok
+Musica contemporanea	Fantasia su un tema di Thomas Tallis	Fantasia on a Theme by Thomas Tallis	Fantasia su un tema di Thomas Tallis	Fantasia on a Theme by Thomas Tallis	ok
+Musica contemporanea	Concerto per violoncello di Elgar	Elgar's Cello Concerto	Concerto per violoncello e orchestra (Elgar)	Cello Concerto (Elgar)	ok
+Musica contemporanea	Concerto in sol di Ravel	Ravel's Piano Concerto in G	Concerto per pianoforte e orchestra in sol maggiore (Ravel)	Piano Concerto in G major (Ravel)	ok
+Musica contemporanea	Adagio per archi	Adagio for Strings	Adagio per archi	Adagio for Strings	ok
+Musica contemporanea	Concerto d'Aranjuez	Concierto de Aranjuez	Concerto d'Aranjuez	Concierto de Aranjuez	ok
+Musica contemporanea	Adagio in sol minore	Adagio in G minor	Adagio in Sol minore	Adagio in G minor	ok
 Opera	Parti:	Parts			ok
 Opera	Libretto	Libretto	Libretto (musica)	Libretto	ok
 Opera	Ouverture	Overture	Ouverture	Overture	ok
@@ -960,12 +1085,12 @@ Opera	Singspiel	Singspiel	Singspiel	Singspiel	ok
 Opera	Musikdrama	Music drama	Musikdrama	Musikdrama	ok
 Opera	Opera italiana:	Italian opera			ok
 Opera	Il barbiere di Siviglia	The Barber of Seville	Il barbiere di Siviglia (Rossini)	The Barber of Seville	ok
-Opera	Norma	Norma	Norma (opera)	Norma (opera)	ok
 Opera	Rigoletto	Rigoletto	Rigoletto	Rigoletto	ok
 Opera	La traviata	La traviata	La traviata	La traviata	ok
 Opera	Aida	Aida	Aida	Aida	ok
 Opera	La bohème	La bohème	La bohème	La bohème	ok
 Opera	Tosca	Tosca	Tosca (opera)	Tosca	ok
+Opera	Madama Butterfly	Madama Butterfly	Madama Butterfly	Madama Butterfly	ok
 Opera	Turandot	Turandot	Turandot	Turandot	ok
 Opera	Opera tedesca e austriaca:	German and Austrian opera			ok
 Opera	Don Giovanni	Don Giovanni	Don Giovanni (opera)	Don Giovanni	ok
@@ -1072,15 +1197,14 @@ Sinfonia	Sinfonia Italiana	Italian Symphony	Sinfonia n. 4 (Mendelssohn)	Symphony
 Sinfonia	Sinfonia fantastica	Symphonie fantastique	Sinfonia fantastica	Symphonie fantastique	ok
 Sinfonia	Sinfonia n. 4 di Brahms	Brahms's Fourth	Sinfonia n. 4 (Brahms)	Symphony No. 4 (Brahms)	ok
 Sinfonia	Sinfonia Patetica	Pathétique Symphony	Sinfonia n. 6 (Čajkovskij)	Symphony No. 6 (Tchaikovsky)	ok
-Sinfonia	Sinfonia n. 7 di Bruckner	Bruckner's Seventh	Sinfonia n. 7 (Bruckner)	Symphony No. 7 (Bruckner)	ok
+Sinfonia	Sinfonia n. 3 di Saint-Saëns	Saint-Saëns's Organ Symphony	Sinfonia n. 3 (Saint-Saëns)	Symphony No. 3 (Saint-Saëns)	ok
 Sinfonia	Novecento:	Twentieth century			ok
-Sinfonia	Sinfonia n. 5 di Mahler	Mahler's Fifth	Sinfonia n. 5 (Mahler)	Symphony No. 5 (Mahler)	ok
 Sinfonia	Sinfonia Classica	Classical Symphony	Sinfonia n. 1 (Prokof'ev)	Symphony No. 1 (Prokofiev)	ok
 Sinfonia	Sinfonia Leningrado	Leningrad Symphony	Sinfonia n. 7 (Šostakovič)	Symphony No. 7 (Shostakovich)	ok
 Sinfonia	Sinfonia di salmi	Symphony of Psalms	Sinfonia di Salmi	Symphony of Psalms	ok
-Sinfonia	Sinfonia n. 5 di Sibelius	Sibelius's Fifth	Sinfonia n. 5 (Sibelius)	Symphony No. 5 (Sibelius)	ok
 Sinfonia	Turangalîla-Symphonie	Turangalîla-Symphonie	Sinfonia Turangalîla	Turangalîla-Symphonie	ok
 Sinfonia	Sinfonia dei canti lamentosi	Symphony of Sorrowful Songs		Symphony No. 3 (Górecki)	ok
+Sinfonia	Sinfonia n. 5 di Šostakovič	Shostakovich's Symphony No. 5	Sinfonia n. 5 (Šostakovič)	Symphony No. 5 (Shostakovich)	ok
 Sinfonia	Orchestre:	Orchestras			ok
 Sinfonia	Berliner Philharmoniker	Berlin Philharmonic	Berliner Philharmoniker	Berlin Philharmonic	ok
 Sinfonia	Wiener Philharmoniker	Vienna Philharmonic	Wiener Philharmoniker	Vienna Philharmonic	ok
@@ -1088,6 +1212,15 @@ Sinfonia	Concertgebouworkest	Concertgebouw Orchestra	Orchestra reale del Concert
 Sinfonia	New York Philharmonic	New York Philharmonic	New York Philharmonic	New York Philharmonic	ok
 Sinfonia	Orchestra Simón Bolívar	Simón Bolívar Symphony Orchestra	Orquesta Sinfónica Simón Bolívar	Simón Bolívar Symphony Orchestra	ok
 Sinfonia	NHK Symphony Orchestra	NHK Symphony Orchestra	NHK Symphony Orchestra	NHK Symphony Orchestra	ok
+Sinfonia	Tra Otto e Novecento:	Turn of the 20th century			ok
+Sinfonia	Sinfonia n. 7 di Bruckner	Bruckner's Seventh	Sinfonia n. 7 (Bruckner)	Symphony No. 7 (Bruckner)	ok
+Sinfonia	Sinfonia dal Nuovo Mondo	New World Symphony	Sinfonia n. 9 (Dvořák)	Symphony No. 9 (Dvořák)	ok
+Sinfonia	Sinfonia n. 2 di Mahler	Mahler's Symphony No. 2	Sinfonia n. 2 (Mahler)	Symphony No. 2 (Mahler)	ok
+Sinfonia	Sinfonia n. 2 di Sibelius	Sibelius's Symphony No. 2	Sinfonia n. 2 (Sibelius)	Symphony No. 2 (Sibelius)	ok
+Sinfonia	Sinfonia n. 5 di Mahler	Mahler's Fifth	Sinfonia n. 5 (Mahler)	Symphony No. 5 (Mahler)	ok
+Sinfonia	Sinfonia n. 2 di Rachmaninov	Rachmaninoff's Symphony No. 2	Sinfonia n. 2 (Rachmaninov)	Symphony No. 2 (Rachmaninoff)	ok
+Sinfonia	Sinfonia n. 8 di Mahler	Mahler's Symphony No. 8	Sinfonia n. 8 (Mahler)	Symphony No. 8 (Mahler)	ok
+Sinfonia	Sinfonia n. 5 di Sibelius	Sibelius's Fifth	Sinfonia n. 5 (Sibelius)	Symphony No. 5 (Sibelius)	ok
 Musica da camera	Archi:	Strings			ok
 Musica da camera	Quartetto d'archi	String quartet	Quartetto d'archi	String quartet	ok
 Musica da camera	Trio d'archi	String trio	Trio d'archi	String trio	ok
@@ -1111,20 +1244,27 @@ Musica da camera	Suonare insieme:	Playing together			ok
 Musica da camera	Hausmusik	Hausmusik	Musica da camera	Chamber music	ok
 Musica da camera	Prova	Rehearsal	Prova (spettacolo)	Rehearsal	ok
 Musica da camera	Parti staccate	Parts	Voce (musica)	Part (music)	ok
-Musica da camera	Opere:	Works			ok
-Musica da camera	Quintetto La trota	Trout Quintet	Quintetto della trota	Trout Quintet	ok
-Musica da camera	Quartetto L'imperatore	Emperor Quartet		String Quartets, Op. 76 (Haydn)	ok
-Musica da camera	Grande fuga	Große Fuge	Grande fuga	Grosse Fuge	ok
-Musica da camera	La morte e la fanciulla	Death and the Maiden	Quartetto per archi n. 14 (Schubert)	String Quartet No. 14 (Schubert)	ok
-Musica da camera	Ottetto di Mendelssohn	Mendelssohn's Octet		Octet (Mendelssohn)	ok
-Musica da camera	Quartetto Americano	American Quartet		String Quartet No. 12 (Dvořák)	ok
-Musica da camera	Quartetti di Bartók	Bartók's quartets		List of compositions by Béla Bartók	ok
 Musica da camera	Complessi:	Ensembles			ok
 Musica da camera	Quartetto Italiano	Quartetto Italiano	Quartetto Italiano	Quartetto Italiano	ok
 Musica da camera	Quartetto Amadeus	Amadeus Quartet	Quartetto Amadeus	Amadeus Quartet	ok
 Musica da camera	Beaux Arts Trio	Beaux Arts Trio	Beaux Arts Trio	Beaux Arts Trio	ok
 Musica da camera	Quartetto Alban Berg	Alban Berg Quartett	Quartetto Alban Berg	Alban Berg Quartett	ok
 Musica da camera	Kronos Quartet	Kronos Quartet	Kronos Quartet	Kronos Quartet	ok
+Musica da camera	Quartetti celebri:	Famous quartets			ok
+Musica da camera	Quartetti op. 33 di Haydn	Haydn's Op. 33 Quartets		String Quartets, Op. 33 (Haydn)	ok
+Musica da camera	Quartetto L'imperatore	Emperor Quartet		String Quartets, Op. 76 (Haydn)	ok
+Musica da camera	La morte e la fanciulla	Death and the Maiden	Quartetto per archi n. 14 (Schubert)	String Quartet No. 14 (Schubert)	ok
+Musica da camera	Ultimi quartetti di Beethoven	Beethoven's late quartets	Ultimi quartetti per archi	Late string quartets (Beethoven)	ok
+Musica da camera	Grande fuga	Große Fuge	Grande fuga	Grosse Fuge	ok
+Musica da camera	Quartetto Americano	American Quartet		String Quartet No. 12 (Dvořák)	ok
+Musica da camera	Quartetti di Bartók	Bartók's quartets		List of compositions by Béla Bartók	ok
+Musica da camera	Quintetti e ottetti:	Quintets and octets			ok
+Musica da camera	Quintetto di Boccherini	Boccherini's String Quintet	Quintetto per archi op. 11 n. 5 (Boccherini)	String Quintet No. 5 (Boccherini)	ok
+Musica da camera	Quintetto con clarinetto di Mozart	Mozart's Clarinet Quintet	Quintetto per clarinetto K 581	Clarinet Quintet (Mozart)	ok
+Musica da camera	Quintetto La trota	Trout Quintet	Quintetto della trota	Trout Quintet	ok
+Musica da camera	Ottetto di Mendelssohn	Mendelssohn's Octet		Octet (Mendelssohn)	ok
+Musica da camera	Quintetto per archi di Schubert	Schubert's String Quintet	Quintetto per archi (Schubert)	String Quintet (Schubert)	ok
+Musica da camera	Quintetto con clarinetto di Brahms	Brahms's Clarinet Quintet	Quintetto per clarinetto e archi (Brahms)	Clarinet Quintet (Brahms)	ok
 Blues	Origini:	Origins			ok
 Blues	Spiritual	Spirituals	Spiritual	Spirituals	ok
 Blues	Work song	Work songs	Canto di lavoro	Work song	ok
@@ -1163,6 +1303,7 @@ Blues	The Thrill Is Gone	The Thrill Is Gone	The Thrill Is Gone	The Thrill Is Gon
 Blues	Smokestack Lightning	Smokestack Lightning	Smokestack Lightning/You Can't Be Beat	Smokestack Lightning	ok
 Blues	Boom Boom	Boom Boom	Boom Boom (singolo John Lee Hooker)	Boom Boom (John Lee Hooker song)	ok
 Blues	Stormy Monday	Stormy Monday	Call It Stormy Monday (But Tuesday Is Just as Bad)	Call It Stormy Monday (But Tuesday Is Just as Bad)	ok
+Blues	Hound Dog	Hound Dog	Hound Dog (brano musicale)	Hound Dog (song)	ok
 Blues	Diffusione:	Spread			ok
 Blues	Race records	Race records	Race record	Race record	ok
 Blues	Chess Records	Chess Records	Chess Records	Chess Records	ok
@@ -1175,6 +1316,9 @@ Jazz	Ragtime	Ragtime	Ragtime	Ragtime	ok
 Jazz	Dixieland	Dixieland	Dixieland (musica)	Dixieland jazz	ok
 Jazz	Congo Square	Congo Square		Congo Square	ok
 Jazz	Brass band di New Orleans	New Orleans brass bands	Banda di ottoni	Brass band	ok
+Jazz	Maple Leaf Rag	Maple Leaf Rag	Maple Leaf Rag	Maple Leaf Rag	ok
+Jazz	The Entertainer	The Entertainer	The Entertainer	The Entertainer	ok
+Jazz	When the Saints Go Marching In	When the Saints Go Marching In	When the Saints Go Marching In	When the Saints Go Marching In	ok
 Jazz	Stili fino al 1950:	Styles up to 1950			ok
 Jazz	Swing	Swing music	Swing	Swing music	ok
 Jazz	Bebop	Bebop	Bebop	Bebop	ok
@@ -1202,19 +1346,30 @@ Jazz	Rhythm changes	Rhythm changes	Anatole	Rhythm changes	ok
 Jazz	Jam session	Jam session	Jam session	Jam session	ok
 Jazz	Dischi:	Albums			ok
 Jazz	Kind of Blue	Kind of Blue	Kind of Blue	Kind of Blue	ok
+Jazz	Getz/Gilberto	Getz/Gilberto	Getz/Gilberto	Getz/Gilberto	ok
 Jazz	A Love Supreme	A Love Supreme	A Love Supreme	A Love Supreme	ok
 Jazz	Time Out	Time Out	Time Out (The Dave Brubeck Quartet)	Time Out (Dave Brubeck Quartet album)	ok
 Jazz	Mingus Ah Um	Mingus Ah Um	Mingus Ah Um	Mingus Ah Um	ok
 Jazz	The Köln Concert	The Köln Concert	The Köln Concert	The Köln Concert	ok
 Jazz	Bitches Brew	Bitches Brew	Bitches Brew	Bitches Brew	ok
 Jazz	Head Hunters	Head Hunters	Head Hunters	Head Hunters	ok
-Jazz	Brani e luoghi:	Tunes and places			ok
-Jazz	Take Five	Take Five	Take Five	Take Five	ok
-Jazz	'Round Midnight	'Round Midnight	'Round Midnight	'Round Midnight (song)	ok
+Jazz	Brani:	Tunes			ok
+Jazz	Body and Soul	Body and Soul	Body and Soul (brano musicale)	Body and Soul (1930 song)	ok
+Jazz	Stardust	Stardust	Stardust (brano musicale)	Stardust (1927 song)	ok
 Jazz	Strange Fruit	Strange Fruit	Strange Fruit (brano musicale)	Strange Fruit	ok
+Jazz	Caravan	Caravan	Caravan (brano musicale)	Caravan (Juan Tizol and Duke Ellington song)	ok
+Jazz	In the Mood	In the Mood	In the Mood	In the Mood	ok
+Jazz	Take the 'A' Train	Take the "A" Train	Take the A Train	Take the "A" Train	ok
+Jazz	'Round Midnight	'Round Midnight	'Round Midnight	'Round Midnight (song)	ok
+Jazz	Take Five	Take Five	Take Five	Take Five	ok
+Jazz	Luoghi ed etichette:	Venues and labels			ok
 Jazz	Cotton Club	Cotton Club	Cotton Club	Cotton Club	ok
-Jazz	Blue Note Records	Blue Note Records	Blue Note Records	Blue Note Records	ok
+Jazz	Savoy Ballroom	Savoy Ballroom	Savoy Ballroom	Savoy Ballroom	ok
+Jazz	Birdland	Birdland		Birdland (New York jazz club)	ok
 Jazz	Village Vanguard	Village Vanguard	Village Vanguard	Village Vanguard	ok
+Jazz	Blue Note Records	Blue Note Records	Blue Note Records	Blue Note Records	ok
+Jazz	ECM Records	ECM Records	ECM Records	ECM Records	ok
+Jazz	Montreux Jazz Festival	Montreux Jazz Festival	Montreux Jazz Festival	Montreux Jazz Festival	ok
 Jazz	Umbria Jazz	Umbria Jazz	Umbria Jazz	Umbria Jazz Festival	ok
 Rock	Origini:	Origins			ok
 Rock	Rock and roll	Rock and roll	Rock and roll	Rock and roll	ok
@@ -1223,23 +1378,17 @@ Rock	British Invasion	British Invasion	British invasion	British Invasion	ok
 Rock	Surf music	Surf music	Surf music	Surf music	ok
 Rock	Beat	Beat music	Musica beat	Beat music	ok
 Rock	Garage rock	Garage rock	Garage rock	Garage rock	ok
-Rock	Stili fino agli anni Settanta:	Styles up to the 1970s			ok
 Rock	Folk rock	Folk rock	Folk rock	Folk rock	ok
+Rock	Musica psichedelica	Psychedelic music	Musica psichedelica	Psychedelic music	ok
+Rock	Stili fino agli anni Settanta:	Styles up to the 1970s			ok
 Rock	Rock psichedelico	Psychedelic rock	Rock psichedelico	Psychedelic rock	ok
 Rock	Hard rock	Hard rock	Hard rock	Hard rock	ok
 Rock	Rock progressivo	Progressive rock	Rock progressivo	Progressive rock	ok
 Rock	Glam rock	Glam rock	Glam rock	Glam rock	ok
-Rock	Punk rock	Punk rock	Punk rock	Punk rock	ok
 Rock	Southern rock	Southern rock	Southern rock	Southern rock	ok
 Rock	Krautrock	Krautrock	Krautrock	Krautrock	ok
-Rock	Stili dagli anni Ottanta:	Styles from the 1980s			ok
-Rock	New wave	New wave	New wave (genere musicale)	New wave music	ok
-Rock	Post-punk	Post-punk	Post-punk	Post-punk	ok
-Rock	Rock alternativo	Alternative rock	Rock alternativo	Alternative rock	ok
-Rock	Grunge	Grunge	Grunge	Grunge	ok
-Rock	Britpop	Britpop	Britpop	Britpop	ok
-Rock	Indie rock	Indie rock	Indie rock	Indie rock	ok
-Rock	Post-rock	Post-rock	Post-rock	Post-rock	ok
+Rock	Art rock	Art rock	Art rock	Art rock	ok
+Rock	Rock progressivo italiano	Italian progressive rock	Rock progressivo italiano	Italian progressive rock	ok
 Rock	Strumenti e forma:	Instruments and form			ok
 Rock	Gruppo rock	Rock band	Ensemble (musica)	Musical ensemble	ok
 Rock	Chitarra elettrica	Electric guitar	Chitarra elettrica	Electric guitar	ok
@@ -1247,14 +1396,6 @@ Rock	Riff di chitarra	Guitar riff	Riff	Riff	ok
 Rock	Assolo di chitarra	Guitar solo		Guitar solo	ok
 Rock	Backbeat	Backbeat		Beat (music)	ok
 Rock	Concept album	Concept album	Concept album	Concept album	ok
-Rock	Dischi:	Albums			ok
-Rock	Sgt. Pepper's Lonely Hearts Club Band	Sgt. Pepper's Lonely Hearts Club Band	Sgt. Pepper's Lonely Hearts Club Band	Sgt. Pepper's Lonely Hearts Club Band	ok
-Rock	Pet Sounds	Pet Sounds	Pet Sounds	Pet Sounds	ok
-Rock	The Dark Side of the Moon	The Dark Side of the Moon	The Dark Side of the Moon	The Dark Side of the Moon	ok
-Rock	Led Zeppelin IV	Led Zeppelin IV	Led Zeppelin IV	Led Zeppelin IV	ok
-Rock	London Calling	London Calling	London Calling	London Calling	ok
-Rock	Nevermind	Nevermind	Nevermind	Nevermind	ok
-Rock	OK Computer	OK Computer	OK Computer	OK Computer	ok
 Rock	Concerti:	Concerts			ok
 Rock	Festival di Woodstock	Woodstock	Festival di Woodstock	Woodstock	ok
 Rock	Festival dell'Isola di Wight	Isle of Wight Festival	Festival dell'Isola di Wight	Isle of Wight Festival	ok
@@ -1262,14 +1403,33 @@ Rock	Live Aid	Live Aid	Live Aid	Live Aid	ok
 Rock	Glastonbury Festival	Glastonbury Festival	Festival di Glastonbury	Glastonbury Festival	ok
 Rock	Rock in Rio	Rock in Rio	Rock in Rio	Rock in Rio	ok
 Rock	Altamont	Altamont Free Concert	Altamont Free Concert	Altamont Free Concert	ok
-Rock	Rock nel mondo:	Rock around the world			ok
-Rock	Rock progressivo italiano	Italian progressive rock	Rock progressivo italiano	Italian progressive rock	ok
-Rock	Rock en español	Rock en español		Rock en español	ok
-Rock	Rock anatolico	Anatolian rock	Musica rock turca	Anatolian rock	ok
-Rock	J-rock	Japanese rock	Musica rock giapponese	Japanese rock	ok
-Rock	Rock cinese	Chinese rock		Chinese rock	ok
-Rock	Tropicália	Tropicália	Tropicalismo	Tropicália	ok
-Rock	Tishoumaren	Tuareg rock	Musica berbera	Berber music	ok
+Rock	Brani:	Songs			ok
+Rock	Rock Around the Clock	Rock Around the Clock	Rock Around the Clock	Rock Around the Clock	ok
+Rock	Heartbreak Hotel	Heartbreak Hotel	Heartbreak Hotel (Elvis Presley)	Heartbreak Hotel	ok
+Rock	Johnny B. Goode	Johnny B. Goode	Johnny B. Goode	Johnny B. Goode	ok
+Rock	Satisfaction	Satisfaction	(I Can't Get No) Satisfaction	(I Can't Get No) Satisfaction	ok
+Rock	Like a Rolling Stone	Like a Rolling Stone	Like a Rolling Stone	Like a Rolling Stone	ok
+Rock	Hey Jude	Hey Jude	Hey Jude	Hey Jude	ok
+Rock	Stairway to Heaven	Stairway to Heaven	Stairway to Heaven	Stairway to Heaven	ok
+Rock	Imagine	Imagine	Imagine (singolo John Lennon)	Imagine (song)	ok
+Rock	Dischi degli anni Sessanta:	Albums of the 1960s			ok
+Rock	Highway 61 Revisited	Highway 61 Revisited	Highway 61 Revisited	Highway 61 Revisited	ok
+Rock	Pet Sounds	Pet Sounds	Pet Sounds	Pet Sounds	ok
+Rock	Revolver	Revolver	Revolver (The Beatles)	Revolver (Beatles album)	ok
+Rock	Are You Experienced	Are You Experienced	Are You Experienced	Are You Experienced	ok
+Rock	Sgt. Pepper's Lonely Hearts Club Band	Sgt. Pepper's Lonely Hearts Club Band	Sgt. Pepper's Lonely Hearts Club Band	Sgt. Pepper's Lonely Hearts Club Band	ok
+Rock	White Album	The White Album	The Beatles (album)	The Beatles (album)	ok
+Rock	Abbey Road	Abbey Road	Abbey Road	Abbey Road	ok
+Rock	In the Court of the Crimson King	In the Court of the Crimson King	In the Court of the Crimson King	In the Court of the Crimson King	ok
+Rock	Dischi dal 1970:	Albums since 1970			ok
+Rock	Led Zeppelin IV	Led Zeppelin IV	Led Zeppelin IV	Led Zeppelin IV	ok
+Rock	Exile on Main St.	Exile on Main St.	Exile on Main St.	Exile on Main St.	ok
+Rock	Ziggy Stardust	Ziggy Stardust	The Rise and Fall of Ziggy Stardust and the Spiders from Mars	The Rise and Fall of Ziggy Stardust and the Spiders from Mars	ok
+Rock	The Dark Side of the Moon	The Dark Side of the Moon	The Dark Side of the Moon	The Dark Side of the Moon	ok
+Rock	Born to Run	Born to Run	Born to Run (album)	Born to Run	ok
+Rock	Rumours	Rumours	Rumours	Rumours (album)	ok
+Rock	The Wall	The Wall	The Wall	The Wall	ok
+Rock	Back in Black	Back in Black	Back in Black (album AC/DC)	Back in Black	ok
 Pop	Mestiere:	Craft			ok
 Pop	Hook	Hook	Hook (musica)	Hook (music)	ok
 Pop	Forma strofa-ritornello	Verse–chorus form		Verse–chorus form	ok
@@ -1277,6 +1437,8 @@ Pop	Canzone	Song	Canzone	Song	ok
 Pop	Singolo	Single	Singolo (musica)	Single (music)	ok
 Pop	Album	Album	Album discografico	Album	ok
 Pop	Produttore discografico	Record producer	Produttore discografico	Record producer	ok
+Pop	Cover	Cover version	Cover	Cover version	ok
+Pop	Ballata pop	Sentimental ballad	Ballata (popular music)	Sentimental ballad	ok
 Pop	Stili:	Styles			ok
 Pop	Dance pop	Dance-pop	Dance pop	Dance-pop	ok
 Pop	Synth pop	Synth-pop	Synth pop	Synth-pop	ok
@@ -1285,6 +1447,7 @@ Pop	Pop rock	Pop rock	Pop rock	Pop rock	ok
 Pop	Dream pop	Dream pop	Dream pop	Dream pop	ok
 Pop	Electropop	Electropop	Elettropop	Electropop	ok
 Pop	Hyperpop	Hyperpop	Hyperpop	Hyperpop	ok
+Pop	Indie pop	Indie pop	Indie pop	Indie pop	ok
 Pop	Pop nel mondo:	Pop around the world			ok
 Pop	K-pop	K-pop	K-pop	K-pop	ok
 Pop	J-pop	J-pop	J-pop	J-pop	ok
@@ -1301,14 +1464,8 @@ Pop	Motown	Motown	Motown	Motown	ok
 Pop	Wall of Sound	Wall of Sound	Wall of Sound	Wall of Sound	ok
 Pop	Cheiron Studios	Cheiron Studios		Cheiron Studios	ok
 Pop	Idol coreano	Korean idol	Idol (Corea del Sud)	Korean idol	ok
-Pop	Dischi e canzoni:	Albums and songs			ok
-Pop	Thriller	Thriller	Thriller (album Michael Jackson)	Thriller (album)	ok
-Pop	Like a Prayer	Like a Prayer	Like a Prayer (album)	Like a Prayer (album)	ok
-Pop	ABBA Gold	ABBA Gold	ABBA Gold: Greatest Hits	ABBA Gold	ok
-Pop	Yesterday	Yesterday	Yesterday	Yesterday (song)	ok
-Pop	Dancing Queen	Dancing Queen	Dancing Queen	Dancing Queen	ok
-Pop	Gangnam Style	Gangnam Style	Gangnam Style	Gangnam Style	ok
-Pop	Nel blu dipinto di blu	Nel blu dipinto di blu	Nel blu, dipinto di blu	Nel blu, dipinto di blu	ok
+Pop	Girl group	Girl group	Girl group	Girl group	ok
+Pop	Boy band	Boy band	Boy band	Boy band	ok
 Pop	Pubblico e mercato:	Audience and market			ok
 Pop	Classifica musicale	Record chart	Classifica musicale	Record chart	ok
 Pop	Billboard Hot 100	Billboard Hot 100	Billboard Hot 100	Billboard Hot 100	ok
@@ -1317,7 +1474,25 @@ Pop	Streaming musicale	Music streaming		Music streaming service	ok
 Pop	Festival di Sanremo	Sanremo Music Festival	Festival di Sanremo	Sanremo Music Festival	ok
 Pop	Eurovision Song Contest	Eurovision Song Contest	Eurovision Song Contest	Eurovision Song Contest	ok
 Pop	Grammy Awards	Grammy Awards	Grammy Award	Grammy Awards	ok
-Pop	Boy band	Boy band	Boy band	Boy band	ok
+Pop	Adult contemporary	Adult contemporary music	Adult contemporary music	Adult contemporary music	ok
+Pop	Dischi:	Albums			ok
+Pop	Histoire de Melody Nelson	Histoire de Melody Nelson	Histoire de Melody Nelson	Histoire de Melody Nelson	ok
+Pop	Tapestry	Tapestry	Tapestry (Carole King)	Tapestry (Carole King album)	ok
+Pop	Off the Wall	Off the Wall	Off the Wall (album Michael Jackson)	Off the Wall	ok
+Pop	Thriller	Thriller	Thriller (album Michael Jackson)	Thriller (album)	ok
+Pop	Bad	Bad	Bad (album Michael Jackson)	Bad (album)	ok
+Pop	Like a Prayer	Like a Prayer	Like a Prayer (album)	Like a Prayer (album)	ok
+Pop	ABBA Gold	ABBA Gold	ABBA Gold: Greatest Hits	ABBA Gold	ok
+Pop	21	21	21 (Adele)	21 (Adele album)	ok
+Pop	Canzoni celebri:	Famous songs			ok
+Pop	Over the Rainbow	Over the Rainbow	Over the Rainbow	Over the Rainbow	ok
+Pop	Nel blu dipinto di blu	Nel blu dipinto di blu	Nel blu, dipinto di blu	Nel blu, dipinto di blu	ok
+Pop	Yesterday	Yesterday	Yesterday	Yesterday (song)	ok
+Pop	My Way	My Way	My Way	My Way	ok
+Pop	Dancing Queen	Dancing Queen	Dancing Queen	Dancing Queen	ok
+Pop	Billie Jean	Billie Jean	Billie Jean	Billie Jean	ok
+Pop	Baby One More Time	Baby One More Time	...Baby One More Time (singolo)	...Baby One More Time	ok
+Pop	Gangnam Style	Gangnam Style	Gangnam Style	Gangnam Style	ok
 Hip hop	Quattro discipline:	Four elements			ok
 Hip hop	Rap	Rapping	Rapping	Rapping	ok
 Hip hop	DJing	Disc jockey	Disc jockey	Disc jockey	ok
@@ -1340,6 +1515,7 @@ Hip hop	G-funk	G-funk	G-funk	G-funk	ok
 Hip hop	Trap	Trap	Trap	Trap music	ok
 Hip hop	Drill	Drill	Drill	Drill music	ok
 Hip hop	Lo-fi hip hop	Lo-fi hip hop	Lofi hip hop	Lofi hip-hop	ok
+Hip hop	Grime	Grime music	Grime	Grime music	ok
 Hip hop	Scene:	Scenes			ok
 Hip hop	Bronx	Bronx	The Bronx	The Bronx	ok
 Hip hop	East Coast hip hop	East Coast hip hop	East Coast hip hop	East Coast hip-hop	ok
@@ -1348,14 +1524,6 @@ Hip hop	Southern hip hop	Southern hip hop	Southern hip hop	Southern hip-hop	ok
 Hip hop	Hip hop francese	French hip hop	Hip hop francese	French hip-hop	ok
 Hip hop	Hip hop italiano	Italian hip hop	Hip hop italiano	Italian hip-hop	ok
 Hip hop	Hip hop senegalese	Senegalese hip hop		Senegalese hip-hop	ok
-Hip hop	Dischi e brani:	Albums and tracks			ok
-Hip hop	Rapper's Delight	Rapper's Delight	Rapper's Delight	Rapper's Delight	ok
-Hip hop	The Message	The Message	The Message (singolo Grandmaster Flash and The Furious Five)	The Message (Grandmaster Flash and the Furious Five song)	ok
-Hip hop	Illmatic	Illmatic	Illmatic	Illmatic	ok
-Hip hop	The Chronic	The Chronic	The Chronic	The Chronic	ok
-Hip hop	Enter the Wu-Tang	Enter the Wu-Tang	Enter the Wu-Tang (36 Chambers)	Enter the Wu-Tang (36 Chambers)	ok
-Hip hop	The Miseducation of Lauryn Hill	The Miseducation of Lauryn Hill	The Miseducation of Lauryn Hill	The Miseducation of Lauryn Hill	ok
-Hip hop	To Pimp a Butterfly	To Pimp a Butterfly	To Pimp a Butterfly	To Pimp a Butterfly	ok
 Hip hop	Cultura:	Culture			ok
 Hip hop	Block party	Block party	Block party (hip hop)	Block party	ok
 Hip hop	Mixtape	Mixtape	Mixtape	Mixtape	ok
@@ -1363,12 +1531,31 @@ Hip hop	Battle rap	Battle rap		Battle rap	ok
 Hip hop	Def Jam	Def Jam	Def Jam Recordings	Def Jam Recordings	ok
 Hip hop	Moda hip hop	Hip-hop fashion	Moda hip hop	Hip-hop fashion	ok
 Hip hop	Universal Zulu Nation	Universal Zulu Nation	Zulu Nation	Universal Zulu Nation	ok
+Hip hop	Dissing	Diss track	Dissing	Diss track	ok
+Hip hop	Dischi e brani fino al 1989:	Albums and songs up to 1989			ok
+Hip hop	Rapper's Delight	Rapper's Delight	Rapper's Delight	Rapper's Delight	ok
+Hip hop	The Message	The Message	The Message (singolo Grandmaster Flash and The Furious Five)	The Message (Grandmaster Flash and the Furious Five song)	ok
+Hip hop	It Takes a Nation of Millions	It Takes a Nation of Millions	It Takes a Nation of Millions to Hold Us Back	It Takes a Nation of Millions to Hold Us Back	ok
+Hip hop	Straight Outta Compton	Straight Outta Compton	Straight Outta Compton (album)	Straight Outta Compton	ok
+Hip hop	Fuck tha Police	Fuck tha Police	Fuck tha Police	Fuck tha Police	ok
+Hip hop	Paul's Boutique	Paul's Boutique	Paul's Boutique	Paul's Boutique	ok
+Hip hop	Dischi dal 1990:	Albums since 1990			ok
+Hip hop	The Chronic	The Chronic	The Chronic	The Chronic	ok
+Hip hop	Enter the Wu-Tang	Enter the Wu-Tang	Enter the Wu-Tang (36 Chambers)	Enter the Wu-Tang (36 Chambers)	ok
+Hip hop	Illmatic	Illmatic	Illmatic	Illmatic	ok
+Hip hop	Ready to Die	Ready to Die	Ready to Die	Ready to Die	ok
+Hip hop	The Miseducation of Lauryn Hill	The Miseducation of Lauryn Hill	The Miseducation of Lauryn Hill	The Miseducation of Lauryn Hill	ok
+Hip hop	The Marshall Mathers LP	The Marshall Mathers LP	The Marshall Mathers LP	The Marshall Mathers LP	ok
+Hip hop	My Beautiful Dark Twisted Fantasy	My Beautiful Dark Twisted Fantasy	My Beautiful Dark Twisted Fantasy	My Beautiful Dark Twisted Fantasy	ok
+Hip hop	To Pimp a Butterfly	To Pimp a Butterfly	To Pimp a Butterfly	To Pimp a Butterfly	ok
 Musica elettronica	Avanguardia:	Avant-garde			ok
 Musica elettronica	Musica concreta	Musique concrète	Musica concreta	Musique concrète	ok
 Musica elettronica	Studio di Colonia	Cologne studio		Studio for Electronic Music (WDR)	ok
 Musica elettronica	Studio di fonologia della Rai	Studio di fonologia musicale di Radio Milano	Studio di fonologia musicale Rai di Milano	Studio di fonologia musicale di Radio Milano	ok
 Musica elettronica	BBC Radiophonic Workshop	BBC Radiophonic Workshop	BBC Radiophonic Workshop	BBC Radiophonic Workshop	ok
 Musica elettronica	Computer music	Computer music	Computer music	Computer music	ok
+Musica elettronica	Noise	Noise music	Rumorismo	Noise music	ok
+Musica elettronica	Industrial	Industrial music	Musica industriale	Industrial music	ok
 Musica elettronica	Musica da ballo:	Dance music			ok
 Musica elettronica	House	House music	Musica house	House music	ok
 Musica elettronica	Techno	Techno	Techno	Techno	ok
@@ -1377,7 +1564,7 @@ Musica elettronica	Drum and bass	Drum and bass	Drum and bass	Drum and bass	ok
 Musica elettronica	Dubstep	Dubstep	Dubstep	Dubstep	ok
 Musica elettronica	UK garage	UK garage	UK garage	UK garage	ok
 Musica elettronica	Hardcore techno	Hardcore	Techno hardcore	Hardcore (electronic dance music genre)	ok
-Musica elettronica	Disco music	Disco	Disco music	Disco	ok
+Musica elettronica	Jungle	Jungle music	Jungle (genere musicale)	Jungle music	ok
 Musica elettronica	Ascolto:	Listening			ok
 Musica elettronica	Ambient	Ambient music	Musica d'ambiente	Ambient music	ok
 Musica elettronica	Downtempo	Downtempo	Downtempo	Downtempo	ok
@@ -1385,8 +1572,8 @@ Musica elettronica	IDM	IDM	Intelligent dance music	Intelligent dance music	ok
 Musica elettronica	Trip hop	Trip hop	Trip hop	Trip hop	ok
 Musica elettronica	Glitch	Glitch	Glitch (musica)	Glitch (music)	ok
 Musica elettronica	Synthwave	Synthwave	Synthwave	Synthwave	ok
-Musica elettronica	Industrial	Industrial music	Musica industriale	Industrial music	ok
-Musica elettronica	Noise	Noise music	Rumorismo	Noise music	ok
+Musica elettronica	New age	New-age music	New age (genere musicale)	New-age music	ok
+Musica elettronica	Vaporwave	Vaporwave	Vaporwave	Vaporwave	ok
 Musica elettronica	Tecniche:	Techniques			ok
 Musica elettronica	Loop	Loop	Loop (musica)	Loop (music)	ok
 Musica elettronica	Sequencer	Sequencer	Sequencer	Music sequencer	ok
@@ -1395,6 +1582,7 @@ Musica elettronica	Beatmatching	Beatmatching		Beatmatching	ok
 Musica elettronica	Remix	Remix	Remix	Remix	ok
 Musica elettronica	Drop	Drop		Drop (music)	ok
 Musica elettronica	Live coding	Live coding	Live coding	Live coding	ok
+Musica elettronica	Chiptune	Chiptune	Chiptune	Chiptune	ok
 Musica elettronica	Scene:	Scenes			ok
 Musica elettronica	Detroit techno	Detroit techno	Detroit techno	Detroit techno	ok
 Musica elettronica	Chicago house	Chicago house	Chicago house	Chicago house	ok
@@ -1406,12 +1594,22 @@ Musica elettronica	Amapiano	Amapiano	Amapiano	Amapiano	ok
 Musica elettronica	Love Parade	Love Parade	LoveParade	Love Parade	ok
 Musica elettronica	Dischi e opere:	Albums and works			ok
 Musica elettronica	Autobahn	Autobahn	Autobahn (album)	Autobahn (album)	ok
+Musica elettronica	Trans Europa Express	Trans-Europe Express	Trans Europa Express	Trans-Europe Express (album)	ok
 Musica elettronica	Oxygène	Oxygène	Oxygène (album)	Oxygène	ok
 Musica elettronica	Music for Airports	Music for Airports	Ambient 1: Music for Airports	Ambient 1: Music for Airports	ok
-Musica elettronica	I Feel Love	I Feel Love	I Feel Love	I Feel Love	ok
 Musica elettronica	Selected Ambient Works 85-92	Selected Ambient Works 85-92	Selected Ambient Works 85-92	Selected Ambient Works 85–92	ok
 Musica elettronica	Discovery	Discovery	Discovery (Daft Punk)	Discovery (Daft Punk album)	ok
 Musica elettronica	Switched-On Bach	Switched-On Bach	Switched-On Bach	Switched-On Bach	ok
+Musica elettronica	Blue Monday	Blue Monday	Blue Monday (New Order)	Blue Monday (New Order song)	ok
+Musica elettronica	Disco music:	Disco			ok
+Musica elettronica	Disco music	Disco	Disco music	Disco	ok
+Musica elettronica	Italo disco	Italo disco	Italo disco	Italo disco	ok
+Musica elettronica	Studio 54	Studio 54	Studio 54	Studio 54	ok
+Musica elettronica	I Feel Love	I Feel Love	I Feel Love	I Feel Love	ok
+Musica elettronica	Stayin' Alive	Stayin' Alive	Stayin' Alive	Stayin' Alive	ok
+Musica elettronica	Saturday Night Fever	Saturday Night Fever	Saturday Night Fever (colonna sonora)	Saturday Night Fever (soundtrack)	ok
+Musica elettronica	I Will Survive	I Will Survive	I Will Survive	I Will Survive	ok
+Musica elettronica	YMCA	Y.M.C.A.	YMCA (singolo)	Y.M.C.A. (song)	ok
 Reggae	Radici:	Roots			ok
 Reggae	Mento	Mento	Mento (genere musicale)	Mento	ok
 Reggae	Ska	Ska	Ska	Ska	ok
@@ -1485,14 +1683,20 @@ Country	Line dance	Line dance	Line dance	Line dance	ok
 Country	Square dance	Square dance		Square dance	ok
 Country	Two-step	Two-step		Country-western two-step	ok
 Country	Clogging	Clogging		Clogging	ok
-Country	Brani e dischi:	Songs and albums			ok
-Country	I Walk the Line	I Walk the Line	I Walk the Line (singolo Johnny Cash)	I Walk the Line	ok
-Country	Jolene	Jolene	Jolene (singolo Dolly Parton)	Jolene	ok
+Country	Brani:	Songs			ok
+Country	Blue Moon of Kentucky	Blue Moon of Kentucky	Blue Moon of Kentucky	Blue Moon of Kentucky	ok
+Country	I'm So Lonesome I Could Cry	I'm So Lonesome I Could Cry	I'm So Lonesome I Could Cry	I'm So Lonesome I Could Cry	ok
 Country	Your Cheatin' Heart	Your Cheatin' Heart	Your Cheatin' Heart	Your Cheatin' Heart	ok
+Country	I Walk the Line	I Walk the Line	I Walk the Line (singolo Johnny Cash)	I Walk the Line	ok
 Country	Crazy	Crazy	Crazy (Willie Nelson)	Crazy (Willie Nelson song)	ok
+Country	Stand by Your Man	Stand by Your Man	Stand by Your Man (Tammy Wynette)	Stand by Your Man	ok
+Country	Take Me Home Country Roads	Take Me Home, Country Roads	Take Me Home, Country Roads	Take Me Home, Country Roads	ok
+Country	Jolene	Jolene	Jolene (singolo Dolly Parton)	Jolene	ok
+Country	Dischi:	Albums			ok
 Country	At Folsom Prison	At Folsom Prison	At Folsom Prison	At Folsom Prison	ok
 Country	Red Headed Stranger	Red Headed Stranger	Red Headed Stranger	Red Headed Stranger	ok
-Country	Blue Moon of Kentucky	Blue Moon of Kentucky	Blue Moon of Kentucky	Blue Moon of Kentucky	ok
+Country	Wanted! The Outlaws	Wanted! The Outlaws	Wanted! The Outlaws	Wanted! The Outlaws	ok
+Country	Come On Over	Come On Over	Come on Over (album Shania Twain)	Come On Over	ok
 Soul e R&B	Radici:	Roots			ok
 Soul e R&B	Gospel	Gospel	Gospel	Gospel music	ok
 Soul e R&B	Rhythm and blues	Rhythm and blues	Rhythm and blues	Rhythm and blues	ok
@@ -1521,37 +1725,51 @@ Soul e R&B	Slap	Slap	Slapping	Slapping (music)	ok
 Soul e R&B	Melisma	Melisma	Melisma	Melisma	ok
 Soul e R&B	Falsetto	Falsetto	Falsetto	Falsetto	ok
 Soul e R&B	Groove	Groove	Groove	Groove (music)	ok
-Soul e R&B	Dischi e brani:	Albums and songs			ok
-Soul e R&B	What's Going On	What's Going On	What's Going On (album Marvin Gaye)	What's Going On (album)	ok
-Soul e R&B	Respect	Respect	Respect	Respect (song)	ok
-Soul e R&B	I Never Loved a Man the Way I Love You	I Never Loved a Man the Way I Love You	I Never Loved a Man the Way I Love You	I Never Loved a Man the Way I Love You	ok
-Soul e R&B	Songs in the Key of Life	Songs in the Key of Life	Songs in the Key of Life	Songs in the Key of Life	ok
-Soul e R&B	A Change Is Gonna Come	A Change Is Gonna Come	A Change Is Gonna Come	A Change Is Gonna Come	ok
-Soul e R&B	Lady Soul	Lady Soul	Lady Soul	Lady Soul	ok
-Soul e R&B	Voodoo	Voodoo	Voodoo (D'Angelo)	Voodoo (D'Angelo album)	ok
 Soul e R&B	Società:	Society			ok
 Soul e R&B	Movimento per i diritti civili	Civil rights movement	Movimento per i diritti civili degli afroamericani	Civil rights movement	ok
 Soul e R&B	Soul Train	Soul Train	Soul Train	Soul Train	ok
 Soul e R&B	Apollo Theater	Apollo Theater	Apollo Theater	Apollo Theater	ok
 Soul e R&B	Black is beautiful	Black is beautiful		Black is beautiful	ok
 Soul e R&B	Wattstax	Wattstax	Wattstax	Wattstax	ok
+Soul e R&B	Brani:	Songs			ok
+Soul e R&B	Tutti Frutti	Tutti Frutti	Tutti Frutti (brano musicale)	Tutti Frutti (song)	ok
+Soul e R&B	What'd I Say	What'd I Say	What'd I Say	What'd I Say	ok
+Soul e R&B	Stand by Me	Stand by Me	Stand by Me (Ben E. King)	Stand by Me (Ben E. King song)	ok
+Soul e R&B	A Change Is Gonna Come	A Change Is Gonna Come	A Change Is Gonna Come	A Change Is Gonna Come	ok
+Soul e R&B	Respect	Respect	Respect	Respect (song)	ok
+Soul e R&B	The Dock of the Bay	The Dock of the Bay	(Sittin' on) the Dock of the Bay	(Sittin' On) The Dock of the Bay	ok
+Soul e R&B	I Heard It Through the Grapevine	I Heard It Through the Grapevine	I Heard It Through the Grapevine	I Heard It Through the Grapevine	ok
+Soul e R&B	I Want You Back	I Want You Back	I Want You Back (The Jackson 5)	I Want You Back	ok
+Soul e R&B	Dischi:	Albums			ok
+Soul e R&B	I Never Loved a Man the Way I Love You	I Never Loved a Man the Way I Love You	I Never Loved a Man the Way I Love You	I Never Loved a Man the Way I Love You	ok
+Soul e R&B	Lady Soul	Lady Soul	Lady Soul	Lady Soul	ok
+Soul e R&B	What's Going On	What's Going On	What's Going On (album Marvin Gaye)	What's Going On (album)	ok
+Soul e R&B	Songs in the Key of Life	Songs in the Key of Life	Songs in the Key of Life	Songs in the Key of Life	ok
+Soul e R&B	Purple Rain	Purple Rain	Purple Rain (album)	Purple Rain (album)	ok
+Soul e R&B	Voodoo	Voodoo	Voodoo (D'Angelo)	Voodoo (D'Angelo album)	ok
 Canzone d'autore	Mestiere:	Craft			ok
 Canzone d'autore	Cantautore	Singer-songwriter	Cantautore	Singer-songwriter	ok
 Canzone d'autore	Testo musicale	Lyrics	Lirica musicale	Lyrics	ok
 Canzone d'autore	Protest song	Protest song	Canzone di protesta	Protest song	ok
 Canzone d'autore	Canzone narrativa	Story song	Ballata (musica tradizionale)	Ballad	ok
 Canzone d'autore	Paroliere	Lyricist	Paroliere	Lyricist	ok
+Canzone d'autore	Parodia musicale	Parody music	Parodia (musica)	Parody music	ok
+Canzone d'autore	Novelty song	Novelty song	Novelty song	Novelty song	ok
 Canzone d'autore	Italia:	Italy			ok
 Canzone d'autore	Scuola genovese	Genoese school	Musica italiana	Music of Italy	ok
 Canzone d'autore	Scuola romana	Roman school		Music in Rome	ok
 Canzone d'autore	Club Tenco	Club Tenco	Club Tenco	Club Tenco	ok
 Canzone d'autore	Canzone napoletana	Neapolitan song	Canzone napoletana	Canzone napoletana	ok
 Canzone d'autore	Teatro canzone	Theatre song	Giorgio Gaber	Giorgio Gaber	ok
+Canzone d'autore	Santa Lucia	Santa Lucia	Santa Lucia (brano musicale)	Santa Lucia (song)	ok
+Canzone d'autore	'O sole mio	'O sole mio	'O sole mio	'O sole mio	ok
 Canzone d'autore	Francia e Spagna:	France and Spain			ok
 Canzone d'autore	Chanson francese	French chanson		Chanson	ok
 Canzone d'autore	Chansonnier	Chansonnier	Canzoniere	Chansonnier	ok
 Canzone d'autore	Nova Cançó	Nova Cançó		Nova Cançó	ok
 Canzone d'autore	Rive gauche	Rive gauche	Rive gauche	Rive Gauche	ok
+Canzone d'autore	La Vie en rose	La Vie en rose	La Vie en rose	La Vie en rose	ok
+Canzone d'autore	Non je ne regrette rien	Non, je ne regrette rien	Non, je ne regrette rien	Non, je ne regrette rien	ok
 Canzone d'autore	America Latina:	Latin America			ok
 Canzone d'autore	Nueva canción	Nueva canción	Nueva canción	Nueva canción	ok
 Canzone d'autore	Nueva trova	Nueva trova	Nueva trova cubana	Nueva trova	ok
@@ -1565,6 +1783,8 @@ Canzone d'autore	Greenwich Village	Greenwich Village	Greenwich Village	Greenwich
 Canzone d'autore	Newport Folk Festival	Newport Folk Festival	Newport Folk Festival	Newport Folk Festival	ok
 Canzone d'autore	Indie folk	Indie folk	Indie folk	Indie folk	ok
 Canzone d'autore	Laurel Canyon	Laurel Canyon	Laurel Canyon	Laurel Canyon, Los Angeles	ok
+Canzone d'autore	Folk contemporaneo	Contemporary folk	Folk	Contemporary folk music	ok
+Canzone d'autore	Astral Weeks	Astral Weeks	Astral Weeks	Astral Weeks	ok
 Canzone d'autore	Altri paesi:	Other countries			ok
 Canzone d'autore	Bardi russi	Russian bards		Bard (Soviet Union)	ok
 Canzone d'autore	Fado	Fado	Fado	Fado	ok
@@ -1617,6 +1837,8 @@ Metal	The Number of the Beast	The Number of the Beast	The Number of the Beast (a
 Metal	Master of Puppets	Master of Puppets	Master of Puppets	Master of Puppets	ok
 Metal	Reign in Blood	Reign in Blood	Reign in Blood	Reign in Blood	ok
 Metal	Roots	Roots	Roots (Sepultura)	Roots (Sepultura album)	ok
+Metal	Appetite for Destruction	Appetite for Destruction	Appetite for Destruction	Appetite for Destruction	ok
+Metal	Metallica	Metallica	Metallica (album)	Metallica (album)	ok
 Metal	Cultura:	Culture			ok
 Metal	Headbanging	Headbanging	Headbanging	Headbanging	ok
 Metal	Mosh	Moshing	Mosh	Moshing	ok
@@ -1646,12 +1868,6 @@ Raga indiano	Malkauns	Malkauns		Malkauns	ok
 Raga indiano	Darbari Kanada	Darbari Kanada		Darbari Kanada	ok
 Raga indiano	Bhupali	Bhupali		Bhoopali	ok
 Raga indiano	Todi	Todi		Todi (raga)	ok
-Raga indiano	Due tradizioni:	Two traditions			ok
-Raga indiano	Musica indostana	Hindustani classical music	Musica indostana	Hindustani classical music	ok
-Raga indiano	Musica carnatica	Carnatic music	Musica carnatica	Carnatic music	ok
-Raga indiano	Melakarta	Melakarta		Melakarta	ok
-Raga indiano	Thaat	Thaat		Thaat	ok
-Raga indiano	Gharana	Gharana		Gharana	ok
 Raga indiano	Forme:	Forms			ok
 Raga indiano	Alap	Alap		Alap	ok
 Raga indiano	Khyal	Khyal		Khyal	ok
@@ -1674,6 +1890,15 @@ Raga indiano	Natya Shastra	Natya Shastra	Nātyaśāstra	Natya Shastra	ok
 Raga indiano	Sangita Ratnakara	Sangita Ratnakara		Sangita Ratnakara	ok
 Raga indiano	Brihaddeshi	Brihaddeshi		Brihaddeshi	ok
 Raga indiano	Samaveda	Samaveda	Sāmaveda	Samaveda	ok
+Raga indiano	Tradizioni e scuole:	Traditions and schools			ok
+Raga indiano	Musica indiana	Music of India		Music of India	ok
+Raga indiano	Musica classica indiana	Indian classical music	Musica classica indiana	Indian classical music	ok
+Raga indiano	Musica indostana	Hindustani classical music	Musica indostana	Hindustani classical music	ok
+Raga indiano	Musica carnatica	Carnatic music	Musica carnatica	Carnatic music	ok
+Raga indiano	Melakarta	Melakarta		Melakarta	ok
+Raga indiano	Thaat	Thaat		Thaat	ok
+Raga indiano	Gharana	Gharana		Gharana	ok
+Raga indiano	Musica dei film indiani	Filmi		Indian film music	ok
 Gamelan	Strumenti:	Instruments			ok
 Gamelan	Gong ageng	Gong ageng		Gong ageng	ok
 Gamelan	Kempul	Kempul		Kempul	ok
@@ -1816,6 +2041,14 @@ Musica africana	Mbube	Mbube	The Lion Sleeps Tonight	The Lion Sleeps Tonight	ok
 Musica africana	Talking Timbuktu	Talking Timbuktu	Talking Timbuktu	Talking Timbuktu	ok
 Musica africana	Cesária	Cesária		Cesária	ok
 Musica africana	Nkosi Sikelel' iAfrika	Nkosi Sikelel' iAfrika	Nkosi sikelel' iAfrika	Nkosi Sikelel' iAfrika	ok
+Musica africana	Musica per paese:	Music by country			ok
+Musica africana	Musica dell'Africa subsahariana	Sub-Saharan African music traditions		Sub-Saharan African music traditions	ok
+Musica africana	Musica nigeriana	Music of Nigeria	Musica della Nigeria	Music of Nigeria	ok
+Musica africana	Musica congolese	Music of the Democratic Republic of the Congo		Music of the Democratic Republic of the Congo	ok
+Musica africana	Musica sudafricana	Music of South Africa		Music of South Africa	ok
+Musica africana	Musica sudanese	Music of Sudan		Music of Sudan	ok
+Musica africana	Musica del Mali	Music of Mali		Music of Mali	ok
+Musica africana	Tishoumaren	Tuareg rock	Musica berbera	Berber music	ok
 Canto a tenore	Le quattro voci:	The four voices			ok
 Canto a tenore	Boghe	Boghe	Canto a tenore	Cantu a tenore	ok
 Canto a tenore	Mesu boghe	Mesu boghe	Canto a tenore	Cantu a tenore	ok
@@ -1879,6 +2112,7 @@ Registrazione	Sovraincisione	Overdubbing	Sovraincisione	Overdubbing	ok
 Registrazione	Punch in	Punch in / out		Punch in/out	ok
 Registrazione	Registrazione dal vivo	Live recording	Album dal vivo	Live album	ok
 Registrazione	Registrazione binaurale	Binaural recording	Registrazione binaurale	Binaural recording	ok
+Registrazione	Lo-fi	Lo-fi music	Bassa fedeltà (musica)	Lo-fi music	ok
 Registrazione	Studio:	Studio			ok
 Registrazione	Studio di registrazione	Recording studio	Studio di registrazione	Recording studio	ok
 Registrazione	Sala di ripresa	Live room	Studio di registrazione	Recording studio	ok
@@ -1901,6 +2135,15 @@ Registrazione	Disco in vinile	Vinyl record	Disco fonografico	Phonograph record	o
 Registrazione	Musicassetta	Cassette tape	Audiocassetta	Cassette tape	ok
 Registrazione	Compact disc	Compact disc	Compact disc	Compact disc	ok
 Registrazione	Streaming	Music streaming		Music streaming service	ok
+Registrazione	Industria musicale:	Music industry			ok
+Registrazione	Industria musicale	Music industry	Industria musicale	Music industry	ok
+Registrazione	Musicista	Musician	Musicista	Musician	ok
+Registrazione	Etichetta discografica	Record label	Etichetta discografica	Record label	ok
+Registrazione	Editoria musicale	Music publishing	Editoria musicale	Music publisher	ok
+Registrazione	Compilation	Compilation album	Compilation	Compilation album	ok
+Registrazione	Tournée	Concert tour	Tournée	Concert tour	ok
+Registrazione	Tribute band	Tribute act	Tribute band	Tribute act	ok
+Registrazione	Disco d'oro	Music recording certification	Disco d'oro	Music recording certification	ok
 Missaggio	Bilanciamento:	Balance			ok
 Missaggio	Fader	Fader	Cross-fader	Fade (audio engineering)	ok
 Missaggio	Panoramica	Panning	Panning (audio)	Panning (audio)	ok
@@ -2028,12 +2271,15 @@ Musicologia	Teoria musicale	Music theory	Teoria musicale	Music theory	ok
 Musicologia	Estetica musicale	Aesthetics of music		Aesthetics of music	ok
 Musicologia	Nuova musicologia	New musicology		New musicology	ok
 Musicologia	Musicologia cognitiva	Cognitive musicology		Cognitive musicology	ok
+Musicologia	Recupero dell'informazione musicale	Music information retrieval		Music information retrieval	ok
 Musicologia	Analisi:	Analysis			ok
 Musicologia	Analisi musicale	Musical analysis	Analisi musicale	Musical analysis	ok
 Musicologia	Analisi schenkeriana	Schenkerian analysis	Analisi schenkeriana	Schenkerian analysis	ok
 Musicologia	Teoria degli insiemi	Set theory		Set theory (music)	ok
 Musicologia	Semiologia musicale	Music semiology		Music semiology	ok
 Musicologia	Teoria generativa della musica tonale	Generative theory of tonal music		Generative theory of tonal music	ok
+Musicologia	Genere musicale	Music genre	Genere musicale	Music genre	ok
+Musicologia	Musica strumentale	Instrumental	Musica strumentale	Instrumental	ok
 Musicologia	Fonti:	Sources			ok
 Musicologia	Edizione critica	Critical edition	Critica testuale	Textual criticism	ok
 Musicologia	Urtext	Urtext	Edizione Urtext	Urtext edition	ok
@@ -2057,6 +2303,15 @@ Musicologia	Sociologia della musica	Sociology of music	Sociologia della musica	S
 Musicologia	Popular music	Popular music	Popular music	Popular music	ok
 Musicologia	Filosofia della musica	Philosophy of music	Filosofia della musica	Philosophy of music	ok
 Musicologia	Musica e politica	Music and politics		Music and politics	ok
+Musicologia	Periodi storici:	Historical periods			ok
+Musicologia	Musica preistorica	Prehistoric music	Musica preistorica	Prehistoric music	ok
+Musicologia	Musica dell'antichità	Ancient music	Musica dell'antichità	Ancient music	ok
+Musicologia	Musica dell'antica Grecia	Music of ancient Greece	Musica nell'antica Grecia	Music of ancient Greece	ok
+Musicologia	Musica medievale	Medieval music	Musica medievale	Medieval music	ok
+Musicologia	Musica rinascimentale	Renaissance music	Musica rinascimentale	Renaissance music	ok
+Musicologia	Musica classica	Classical music	Musica classica	Classical music	ok
+Musicologia	Periodo della pratica comune	Common practice period	Periodo della pratica comune	Common practice period	ok
+Musicologia	Musica colta del Novecento	20th-century classical music	Musica classica del XX secolo	20th-century classical music	ok
 Etnomusicologia	Metodo:	Method			ok
 Etnomusicologia	Ricerca sul campo	Field research	Ricerca sul campo	Field research	ok
 Etnomusicologia	Registrazione sul campo	Field recording	Field recording	Field recording	ok
@@ -2064,12 +2319,7 @@ Etnomusicologia	Osservazione partecipante	Participant observation	Osservazione p
 Etnomusicologia	Trascrizione musicale	Musical transcription	Trascrizione (musica)	Transcription (music)	ok
 Etnomusicologia	Bimusicalità	Bi-musicality		Mantle Hood	ok
 Etnomusicologia	Emico ed etico	Emic and etic	Emico ed etico	Emic and etic	ok
-Etnomusicologia	Storia:	History			ok
-Etnomusicologia	Musicologia comparata	Comparative musicology	Etnomusicologia	Ethnomusicology	ok
-Etnomusicologia	Archivio fonografico di Berlino	Berlin Phonogram Archive		Berliner Phonogramm-Archiv	ok
 Etnomusicologia	Cantometrics	Cantometrics		Cantometrics	ok
-Etnomusicologia	Folklore musicale	Folk music		Folk music	ok
-Etnomusicologia	Society for Ethnomusicology	Society for Ethnomusicology		Society for Ethnomusicology	ok
 Etnomusicologia	Classificare:	Classifying			ok
 Etnomusicologia	Classificazione Hornbostel-Sachs	Hornbostel–Sachs classification	Classificazione Hornbostel-Sachs	Hornbostel–Sachs	ok
 Etnomusicologia	Idiofoni	Idiophones	Idiofoni	Idiophone	ok
@@ -2085,6 +2335,8 @@ Etnomusicologia	Musica rituale	Ritual music	Musica sacra	Religious music	ok
 Etnomusicologia	Trance rituale	Ritual trance	Trance	Trance	ok
 Etnomusicologia	World music	World music	World music	World music	ok
 Etnomusicologia	Musica e identità	Music and identity	Etnomusicologia	Ethnomusicology	ok
+Etnomusicologia	Folklore musicale	Folk music		Folk music	ok
+Etnomusicologia	Patrimonio culturale immateriale	Intangible cultural heritage	Patrimonio culturale immateriale	Intangible cultural heritage	ok
 Etnomusicologia	Tradizioni italiane:	Italian traditions			ok
 Etnomusicologia	Pizzica	Pizzica	Pizzica	Pizzica	ok
 Etnomusicologia	Tarantella	Tarantella	Tarantella	Tarantella	ok
@@ -2094,19 +2346,31 @@ Etnomusicologia	Canti di lavoro	Work songs	Canto di lavoro	Work song	ok
 Etnomusicologia	Launeddas	Launeddas	Launeddas	Launeddas	ok
 Etnomusicologia	Zampogna	Zampogna	Zampogna	Zampogna	ok
 Etnomusicologia	Tradizioni nel mondo:	Traditions of the world			ok
-Etnomusicologia	Gagaku	Gagaku	Gagaku	Gagaku	ok
-Etnomusicologia	Pansori	Pansori	Pansori	Pansori	ok
-Etnomusicologia	Mugham	Mugham	Mugham	Mugham	ok
 Etnomusicologia	Fado	Fado	Fado	Fado	ok
 Etnomusicologia	Klezmer	Klezmer	Klezmer	Klezmer	ok
-Etnomusicologia	Tuvan throat singing	Tuvan throat singing	Xöömej	Tuvan throat singing	ok
 Etnomusicologia	Musica andina	Andean music	Musica andina	Andean music	ok
-Etnomusicologia	Archivi:	Archives			ok
+Etnomusicologia	Musica statunitense	Music of the United States	Musica degli Stati Uniti d'America	Music of the United States	ok
+Etnomusicologia	Musica canadese	Music of Canada		Music of Canada	ok
+Etnomusicologia	Musica australiana	Music of Australia		Music of Australia	ok
+Etnomusicologia	Musica polinesiana	Music of Polynesia		Music of Polynesia	ok
+Etnomusicologia	Musica hawaiana	Music of Hawaii		Music of Hawaii	ok
+Etnomusicologia	Storia e archivi:	History and archives			ok
+Etnomusicologia	Musicologia comparata	Comparative musicology	Etnomusicologia	Ethnomusicology	ok
+Etnomusicologia	Archivio fonografico di Berlino	Berlin Phonogram Archive		Berliner Phonogramm-Archiv	ok
+Etnomusicologia	Society for Ethnomusicology	Society for Ethnomusicology		Society for Ethnomusicology	ok
 Etnomusicologia	Smithsonian Folkways	Smithsonian Folkways	Smithsonian Folkways Recordings	Smithsonian Folkways	ok
 Etnomusicologia	Association for Cultural Equity	Association for Cultural Equity	Alan Lomax	Alan Lomax	ok
 Etnomusicologia	Archives of Traditional Music	Archives of Traditional Music		Archives of Traditional Music	ok
 Etnomusicologia	British Library Sound Archive	British Library Sound Archive		British Library Sound Archive	ok
-Etnomusicologia	Patrimonio culturale immateriale	Intangible cultural heritage	Patrimonio culturale immateriale	Intangible cultural heritage	ok
+Etnomusicologia	Musiche d'Europa:	Music of Europe			ok
+Etnomusicologia	Musica austriaca	Music of Austria		Music of Austria	ok
+Etnomusicologia	Musica tedesca	Music of Germany	Musica tedesca	Music of Germany	ok
+Etnomusicologia	Musica francese	Music of France		Music of France	ok
+Etnomusicologia	Musica britannica	Music of the United Kingdom		Music of the United Kingdom	ok
+Etnomusicologia	Musica celtica	Celtic music	Musica celtica	Celtic music	ok
+Etnomusicologia	Musica polacca	Music of Poland		Music of Poland	ok
+Etnomusicologia	Musica russa	Music of Russia		Music of Russia	ok
+Etnomusicologia	Musica balcanica	Balkan music	Musica balcanica	Balkan music	ok
 Educazione musicale	Metodi:	Methods			ok
 Educazione musicale	Metodo Kodály	Kodály method		Kodály method	ok
 Educazione musicale	Orff-Schulwerk	Orff-Schulwerk	Orff-Schulwerk	Orff Schulwerk	ok
@@ -2146,6 +2410,12 @@ Educazione musicale	Flauto dolce	Recorder	Flauto dolce	Recorder (musical instrum
 Educazione musicale	Pierino e il lupo	Peter and the Wolf	Pierino e il lupo	Peter and the Wolf	ok
 Educazione musicale	Studi	Études	Studio (musica)	Étude	ok
 Educazione musicale	Tonic sol-fa	Tonic sol-fa	Tonic sol-fa	Tonic sol-fa	ok
+Educazione musicale	Concorsi:	Competitions			ok
+Educazione musicale	Concorso Chopin	International Chopin Piano Competition	Concorso pianistico internazionale Fryderyk Chopin	International Chopin Piano Competition	ok
+Educazione musicale	Concorso Čajkovskij	International Tchaikovsky Competition	Concorso internazionale Čajkovskij	International Tchaikovsky Competition	ok
+Educazione musicale	Concorso Regina Elisabetta	Queen Elisabeth Competition	Concorso Regina Elisabetta	Queen Elisabeth Competition	ok
+Educazione musicale	Concorso Busoni	Ferruccio Busoni International Piano Competition	Concorso pianistico internazionale Ferruccio Busoni	Ferruccio Busoni International Piano Competition	ok
+Educazione musicale	Premio Paganini	Paganini Competition	Premio Paganini	Paganini Competition	ok
 Musicoterapia	Approcci:	Approaches			ok
 Musicoterapia	Musicoterapia attiva	Active music therapy	Musicoterapia	Music therapy	ok
 Musicoterapia	Musicoterapia recettiva	Receptive music therapy	Musicoterapia	Music therapy	ok
@@ -2179,3 +2449,314 @@ Musicoterapia	Arteterapia	Art therapy	Arteterapia	Art therapy	ok
 Musicoterapia	Tarantismo	Tarantism	Tarantismo	Tarantism	ok
 Musicoterapia	Terapia vibroacustica	Vibroacoustic therapy		Vibroacoustic therapy	ok
 Musicoterapia	Musica nell'antica medicina	Music in ancient medicine	Musicoterapia	Music therapy	ok
+Punk e rock alternativo	Punk:	Punk			ok
+Punk e rock alternativo	Punk rock	Punk rock	Punk rock	Punk rock	ok
+Punk e rock alternativo	Hardcore punk	Hardcore punk	Hardcore punk	Hardcore punk	ok
+Punk e rock alternativo	Oi!	Oi!	Street punk	Oi!	ok
+Punk e rock alternativo	Riot grrrl	Riot grrrl	Riot grrrl	Riot grrrl	ok
+Punk e rock alternativo	Pop punk	Pop-punk	Pop punk	Pop-punk	ok
+Punk e rock alternativo	Emo	Emo	Emo (genere musicale)	Emo	ok
+Punk e rock alternativo	Post-hardcore	Post-hardcore	Post-hardcore	Post-hardcore	ok
+Punk e rock alternativo	Ska punk	Ska punk	Ska punk	Ska punk	ok
+Punk e rock alternativo	New wave e post-punk:	New wave and post-punk			ok
+Punk e rock alternativo	New wave	New wave	New wave (genere musicale)	New wave music	ok
+Punk e rock alternativo	Post-punk	Post-punk	Post-punk	Post-punk	ok
+Punk e rock alternativo	Gothic rock	Gothic rock	Rock gotico	Gothic rock	ok
+Punk e rock alternativo	No wave	No wave	No wave	No wave	ok
+Punk e rock alternativo	Dark wave	Dark wave	Darkwave	Dark wave	ok
+Punk e rock alternativo	Rock alternativo:	Alternative rock			ok
+Punk e rock alternativo	Rock alternativo	Alternative rock	Rock alternativo	Alternative rock	ok
+Punk e rock alternativo	Indie rock	Indie rock	Indie rock	Indie rock	ok
+Punk e rock alternativo	Shoegaze	Shoegaze	Shoegaze	Shoegaze	ok
+Punk e rock alternativo	Grunge	Grunge	Grunge	Grunge	ok
+Punk e rock alternativo	Britpop	Britpop	Britpop	Britpop	ok
+Punk e rock alternativo	Post-rock	Post-rock	Post-rock	Post-rock	ok
+Punk e rock alternativo	Noise rock	Noise rock	Noise rock	Noise rock	ok
+Punk e rock alternativo	Math rock	Math rock	Math rock	Math rock	ok
+Punk e rock alternativo	Dischi fino al 1989:	Albums up to 1989			ok
+Punk e rock alternativo	The Velvet Underground & Nico	The Velvet Underground & Nico	The Velvet Underground & Nico	The Velvet Underground & Nico	ok
+Punk e rock alternativo	Horses	Horses	Horses	Horses (album)	ok
+Punk e rock alternativo	Ramones	Ramones	Ramones (album)	Ramones (album)	ok
+Punk e rock alternativo	Never Mind the Bollocks	Never Mind the Bollocks	Never Mind the Bollocks, Here's the Sex Pistols	Never Mind the Bollocks, Here's the Sex Pistols	ok
+Punk e rock alternativo	Unknown Pleasures	Unknown Pleasures	Unknown Pleasures	Unknown Pleasures	ok
+Punk e rock alternativo	London Calling	London Calling	London Calling	London Calling	ok
+Punk e rock alternativo	The Queen Is Dead	The Queen Is Dead	The Queen Is Dead	The Queen Is Dead	ok
+Punk e rock alternativo	Dischi e brani dal 1990:	Albums and songs since 1990			ok
+Punk e rock alternativo	Nevermind	Nevermind	Nevermind	Nevermind	ok
+Punk e rock alternativo	Loveless	Loveless	Loveless (My Bloody Valentine)	Loveless (album)	ok
+Punk e rock alternativo	OK Computer	OK Computer	OK Computer	OK Computer	ok
+Punk e rock alternativo	Seven Nation Army	Seven Nation Army	Seven Nation Army	Seven Nation Army	ok
+Punk e rock alternativo	American Idiot	American Idiot	American Idiot	American Idiot	ok
+Punk e rock alternativo	The Black Parade	The Black Parade	The Black Parade	The Black Parade	ok
+Punk e rock alternativo	Cultura:	Culture			ok
+Punk e rock alternativo	Sottocultura punk	Punk subculture	Punk (subcultura)	Punk subculture	ok
+Punk e rock alternativo	Etica DIY	DIY ethic	Fai da te	Do it yourself	ok
+Punk e rock alternativo	Fanzine punk	Punk zine		Punk zine	ok
+Punk e rock alternativo	CBGB	CBGB	CBGB	CBGB	ok
+Punk e rock alternativo	Musica indipendente	Indie music	Musica indipendente	Indie music	ok
+Punk e rock alternativo	Etichetta indipendente	Independent record label	Etichetta discografica indipendente	Independent record label	ok
+Punk e rock alternativo	Lollapalooza	Lollapalooza	Lollapalooza	Lollapalooza	ok
+Musica latinoamericana	Cuba:	Cuba			ok
+Musica latinoamericana	Musica cubana	Music of Cuba	Musica tradizionale cubana	Music of Cuba	ok
+Musica latinoamericana	Son cubano	Son cubano	Son cubano	Son cubano	ok
+Musica latinoamericana	Rumba cubana	Cuban rumba	Rumba cubana	Cuban rumba	ok
+Musica latinoamericana	Danzón	Danzón	Danzón	Danzón	ok
+Musica latinoamericana	Bolero cubano	Bolero	Bolero latino americano	Bolero	ok
+Musica latinoamericana	Guaracha	Guaracha	Guaracha	Guaracha	ok
+Musica latinoamericana	Mambo	Mambo	Mambo (musica)	Mambo (music)	ok
+Musica latinoamericana	Cha cha cha	Cha-cha-chá		Cha-cha-chá (music)	ok
+Musica latinoamericana	Caraibi:	Caribbean			ok
+Musica latinoamericana	Salsa	Salsa music	Salsa (genere musicale)	Salsa music	ok
+Musica latinoamericana	Merengue	Merengue	Merengue	Merengue music	ok
+Musica latinoamericana	Bachata	Bachata	Bachata	Bachata (music)	ok
+Musica latinoamericana	Bomba	Bomba	Bomba (musica)	Bomba (Puerto Rico)	ok
+Musica latinoamericana	Plena	Plena	Plena	Plena	ok
+Musica latinoamericana	Soca	Soca	Soca (genere musicale)	Soca music	ok
+Musica latinoamericana	Zouk	Zouk	Zouk	Zouk	ok
+Musica latinoamericana	Kompa	Kompa		Compas	ok
+Musica latinoamericana	Brasile:	Brazil			ok
+Musica latinoamericana	Musica brasiliana	Music of Brazil		Music of Brazil	ok
+Musica latinoamericana	Choro	Choro	Choro	Choro	ok
+Musica latinoamericana	Samba	Samba	Samba	Samba	ok
+Musica latinoamericana	Baião	Baião	Bajon	Baião (music)	ok
+Musica latinoamericana	Forró	Forró	Forró	Forró	ok
+Musica latinoamericana	Tropicália	Tropicália	Tropicalismo	Tropicália	ok
+Musica latinoamericana	Axé	Axé	Axé (genere musicale)	Axé	ok
+Musica latinoamericana	Funk carioca	Funk carioca	Funk carioca	Funk carioca	ok
+Musica latinoamericana	Messico:	Mexico			ok
+Musica latinoamericana	Musica messicana	Music of Mexico	Musica del Messico	Music of Mexico	ok
+Musica latinoamericana	Son jarocho	Son jarocho	Son jarocho	Son jarocho	ok
+Musica latinoamericana	Mariachi	Mariachi	Mariachi	Mariachi	ok
+Musica latinoamericana	Ranchera	Ranchera	Ranchera	Ranchera	ok
+Musica latinoamericana	Corrido	Corrido	Corrido	Corrido	ok
+Musica latinoamericana	Norteño	Norteño	Norteño	Norteño (music)	ok
+Musica latinoamericana	Tejano	Tejano music		Tejano music	ok
+Musica latinoamericana	Rock en español	Rock en español		Rock en español	ok
+Musica latinoamericana	Ande e Río de la Plata:	Andes and Río de la Plata			ok
+Musica latinoamericana	Musica argentina	Music of Argentina		Music of Argentina	ok
+Musica latinoamericana	Tango	Tango music		Tango music	ok
+Musica latinoamericana	Chamamé	Chamamé	Chamamé	Chamamé	ok
+Musica latinoamericana	Chacarera	Chacarera	Chacarera	Chacarera	ok
+Musica latinoamericana	Huayno	Huayno	Huayno	Huayno	ok
+Musica latinoamericana	Cumbia	Cumbia	Cumbia	Cumbia (Colombia)	ok
+Musica latinoamericana	Vallenato	Vallenato	Vallenato	Vallenato	ok
+Musica latinoamericana	Joropo	Joropo	Joropo	Joropo	ok
+Musica latinoamericana	Strumenti:	Instruments			ok
+Musica latinoamericana	Charango	Charango	Charango	Charango	ok
+Musica latinoamericana	Cavaquinho	Cavaquinho	Cavaquinho	Cavaquinho	ok
+Musica latinoamericana	Berimbau	Berimbau	Berimbau	Berimbau	ok
+Musica latinoamericana	Tres cubano	Tres	Tres (strumento musicale)	Tres (instrument)	ok
+Musica latinoamericana	Cuatro	Cuatro	Cuatro (strumento musicale)	Cuatro (instrument)	ok
+Musica latinoamericana	Guitarrón	Guitarrón		Guitarrón mexicano	ok
+Musica latinoamericana	Canzoni:	Songs			ok
+Musica latinoamericana	La cucaracha	La Cucaracha	La cucaracha	La Cucaracha	ok
+Musica latinoamericana	El cóndor pasa	El cóndor pasa	El cóndor pasa	El Cóndor Pasa (song)	ok
+Musica latinoamericana	Guantanamera	Guantanamera	Guantanamera	Guantanamera	ok
+Musica latinoamericana	La bamba	La Bamba	La Bamba (brano musicale)	La Bamba (song)	ok
+Musica latinoamericana	Garota de Ipanema	The Girl from Ipanema	Garota de Ipanema	The Girl from Ipanema	ok
+Musica latinoamericana	Mas que nada	Mas que nada	Mas que nada	Mas que nada	ok
+Musica latinoamericana	Despacito	Despacito	Despacito	Despacito	ok
+Musica sacra	Musica cristiana:	Christian music			ok
+Musica sacra	Musica cristiana	Christian music	Musica di ispirazione cristiana	Christian music	ok
+Musica sacra	Inno cristiano	Hymn	Inno	Hymn	ok
+Musica sacra	Spiritual	Spirituals	Spiritual	Spirituals	ok
+Musica sacra	Gospel	Gospel music	Gospel	Gospel music	ok
+Musica sacra	Sacred Harp	Sacred Harp		Sacred Harp	ok
+Musica sacra	Musica cristiana contemporanea	Contemporary Christian music	Musica cristiana contemporanea	Contemporary Christian music	ok
+Musica sacra	Inni e spiritual:	Hymns and spirituals			ok
+Musica sacra	Forte rocca è il nostro Dio	A Mighty Fortress Is Our God	Forte rocca è il nostro Dio	A Mighty Fortress Is Our God	ok
+Musica sacra	Amazing Grace	Amazing Grace	Amazing Grace	Amazing Grace	ok
+Musica sacra	Swing Low Sweet Chariot	Swing Low, Sweet Chariot	Swing Low, Sweet Chariot	Swing Low, Sweet Chariot	ok
+Musica sacra	Kumbaya	Kumbaya	Kumbaya	Kumbaya	ok
+Musica sacra	Nearer My God to Thee	Nearer, My God, to Thee	Più presso a te, Signor	Nearer, My God, to Thee	ok
+Musica sacra	Abide with Me	Abide with Me		Abide with Me	ok
+Musica sacra	Composizioni sacre:	Sacred works			ok
+Musica sacra	Miserere di Allegri	Allegri's Miserere	Miserere (Allegri)	Miserere (Allegri)	ok
+Musica sacra	Magnificat di Bach	Bach's Magnificat	Magnificat (Bach)	Magnificat (Bach)	ok
+Musica sacra	Ave verum corpus di Mozart	Mozart's Ave verum corpus	Ave Verum Corpus (Mozart)	Ave verum corpus (Mozart)	ok
+Musica sacra	Missa solemnis di Beethoven	Beethoven's Missa solemnis	Missa solemnis (Beethoven)	Missa solemnis (Beethoven)	ok
+Musica sacra	Ave Maria di Schubert	Schubert's Ave Maria	Ellens dritter Gesang	Ave Maria (Schubert)	ok
+Musica sacra	Ave Maria di Bach e Gounod	Bach/Gounod's Ave Maria	Ave Maria (Bach-Gounod)	Ave Maria (Bach/Gounod)	ok
+Musica sacra	Requiem di Verdi	Verdi's Requiem	Requiem (Verdi)	Requiem (Verdi)	ok
+Musica sacra	Requiem di Fauré	Fauré's Requiem	Requiem (Fauré)	Requiem (Fauré)	ok
+Musica sacra	Canti di Natale:	Christmas carols			ok
+Musica sacra	Carola natalizia	Christmas carol	Carola natalizia	Christmas carol	ok
+Musica sacra	Adeste fideles	O Come, All Ye Faithful	Adeste fideles	O Come, All Ye Faithful	ok
+Musica sacra	Joy to the World	Joy to the World	Joy to the World	Joy to the World	ok
+Musica sacra	Tu scendi dalle stelle	Tu scendi dalle stelle	Tu scendi dalle stelle	Tu scendi dalle stelle	ok
+Musica sacra	Deck the Halls	Deck the Halls	Deck the Halls	Deck the Halls	ok
+Musica sacra	Stille Nacht	Silent Night	Stille Nacht, heilige Nacht	Silent Night	ok
+Musica sacra	O Tannenbaum	O Tannenbaum	O Tannenbaum	O Tannenbaum	ok
+Musica sacra	We Wish You a Merry Christmas	We Wish You a Merry Christmas	We Wish You a Merry Christmas	We Wish You a Merry Christmas	ok
+Musica sacra	Musica natalizia moderna:	Modern Christmas music			ok
+Musica sacra	Musica natalizia	Christmas music	Musica natalizia	Christmas music	ok
+Musica sacra	Jingle Bells	Jingle Bells	Jingle Bells	Jingle Bells	ok
+Musica sacra	Away in a Manger	Away in a Manger	Away in a Manger	Away in a Manger	ok
+Musica sacra	Carol of the Bells	Carol of the Bells	Carol of the Bells	Carol of the Bells	ok
+Musica sacra	White Christmas	White Christmas	White Christmas (brano musicale)	White Christmas (song)	ok
+Musica sacra	All I Want for Christmas Is You	All I Want for Christmas Is You	All I Want for Christmas Is You	All I Want for Christmas Is You	ok
+Musica sacra	Ebraismo e Islam:	Judaism and Islam			ok
+Musica sacra	Musica ebraica	Jewish music		Jewish music	ok
+Musica sacra	Cantillazione ebraica	Hebrew cantillation		Hebrew cantillation	ok
+Musica sacra	Piyyut	Piyyut	Piyyut	Piyyut	ok
+Musica sacra	Nigun	Nigun	Nigun	Nigun	ok
+Musica sacra	Musica islamica	Islamic music		Islamic music	ok
+Musica sacra	Nashid	Nasheed	Nashīd	Nasheed	ok
+Musica sacra	Musica sufi	Sufi music		Sufi music	ok
+Musica sacra	Qawwali	Qawwali	Qawwali	Qawwali	ok
+Musica sacra	Religioni dell'Asia:	Religions of Asia			ok
+Musica sacra	Musica buddista	Buddhist music		Buddhist music	ok
+Musica sacra	Shōmyō	Shōmyō	Shōmyō	Shōmyō	ok
+Musica sacra	Honkyoku	Honkyoku		Honkyoku	ok
+Musica sacra	Musica spirituale induista	Hindu spiritual music		Hindu spiritual music	ok
+Musica sacra	Bhajan	Bhajan	Bhajana	Bhajan	ok
+Musica sacra	Kirtan	Kirtan	Kirtan	Kirtan	ok
+Musica sacra	Musica sikh	Sikh music		Sikh music	ok
+Canti popolari e inni	Mondo anglofono:	English-speaking world			ok
+Canti popolari e inni	Greensleeves	Greensleeves	Greensleeves	Greensleeves	ok
+Canti popolari e inni	Scarborough Fair	Scarborough Fair	Scarborough Fair (brano musicale)	Scarborough Fair (ballad)	ok
+Canti popolari e inni	Auld Lang Syne	Auld Lang Syne	Auld Lang Syne	Auld Lang Syne	ok
+Canti popolari e inni	Canto marinaresco	Sea shanty	Canto marinaresco	Sea shanty	ok
+Canti popolari e inni	Oh! Susanna	Oh! Susanna	Oh! Susanna	Oh! Susanna	ok
+Canti popolari e inni	The House of the Rising Sun	The House of the Rising Sun	The House of the Rising Sun	The House of the Rising Sun	ok
+Canti popolari e inni	Waltzing Matilda	Waltzing Matilda	Waltzing Matilda	Waltzing Matilda	ok
+Canti popolari e inni	Canti dal mondo:	Songs of the world			ok
+Canti popolari e inni	Arirang	Arirang	Arirang	Arirang	ok
+Canti popolari e inni	Mo Li Hua	Mo Li Hua	Mo Li Hua	Mo Li Hua	ok
+Canti popolari e inni	Sakura Sakura	Sakura Sakura	Sakura Sakura	Sakura Sakura	ok
+Canti popolari e inni	Canto dei battellieri del Volga	The Song of the Volga Boatmen	Canto dei battellieri del Volga	The Song of the Volga Boatmen	ok
+Canti popolari e inni	Ščedryk	Shchedryk	Ščedryk	Shchedryk (song)	ok
+Canti popolari e inni	Katjuša	Katyusha	Katjuša (brano musicale)	Katyusha (song)	ok
+Canti popolari e inni	Hava Nagila	Hava Nagila	Hāvā Nāgīlā	Hava Nagila	ok
+Canti popolari e inni	Aloha ʻOe	Aloha ʻOe		Aloha ʻOe	ok
+Canti popolari e inni	Canzoni per bambini:	Children's songs			ok
+Canti popolari e inni	Musica per bambini	Children's music	Musica per bambini	Children's music	ok
+Canti popolari e inni	Filastrocca	Nursery rhyme	Filastrocca	Nursery rhyme	ok
+Canti popolari e inni	Ninna nanna	Lullaby	Ninna nanna	Lullaby	ok
+Canti popolari e inni	Fra Martino	Frère Jacques	Fra Martino	Frère Jacques	ok
+Canti popolari e inni	Twinkle Twinkle Little Star	Twinkle, Twinkle, Little Star	Twinkle, Twinkle, Little Star	Twinkle, Twinkle, Little Star	ok
+Canti popolari e inni	Old MacDonald Had a Farm	Old MacDonald Had a Farm	Old MacDonald Had a Farm	Old MacDonald Had a Farm	ok
+Canti popolari e inni	Tanti auguri a te	Happy Birthday to You	Tanti auguri a te	Happy Birthday to You	ok
+Canti popolari e inni	Inni nazionali europei:	European national anthems			ok
+Canti popolari e inni	Inno nazionale	National anthem	Inno nazionale	National anthem	ok
+Canti popolari e inni	God Save the King	God Save the King	God Save the King	God Save the King	ok
+Canti popolari e inni	La Marsigliese	La Marseillaise	La Marsigliese	La Marseillaise	ok
+Canti popolari e inni	Il Canto degli Italiani	Il Canto degli Italiani	Il Canto degli Italiani	Canto degli italiani	ok
+Canti popolari e inni	Deutschlandlied	Deutschlandlied	Das Lied der Deutschen	Deutschlandlied	ok
+Canti popolari e inni	Marcha Real	Marcha Real	Marcha Real	Marcha Real	ok
+Canti popolari e inni	Inno nazionale russo	National anthem of Russia	Inno della Federazione Russa	National anthem of Russia	ok
+Canti popolari e inni	Inno europeo	Anthem of Europe	Inno europeo	Anthem of Europe	ok
+Canti popolari e inni	Inni nazionali nel mondo:	National anthems of the world			ok
+Canti popolari e inni	The Star-Spangled Banner	The Star-Spangled Banner	The Star-Spangled Banner	The Star-Spangled Banner	ok
+Canti popolari e inni	Inno nazionale brasiliano	Brazilian National Anthem	Inno nazionale del Brasile	Brazilian National Anthem	ok
+Canti popolari e inni	Inno nazionale messicano	Himno Nacional Mexicano	Inno nazionale del Messico	Himno Nacional Mexicano	ok
+Canti popolari e inni	O Canada	O Canada	O Canada	O Canada	ok
+Canti popolari e inni	Jana Gaṇa Mana	Jana Gana Mana	Jana Gaṇa Mana	Jana Gana Mana	ok
+Canti popolari e inni	Kimigayo	Kimigayo	Kimi ga yo	Kimigayo	ok
+Canti popolari e inni	Marcia dei volontari	March of the Volunteers	Marcia dei volontari	March of the Volunteers	ok
+Canti popolari e inni	Ee Mungu nguvu yetu	Ee Mungu Nguvu Yetu	Ee Mungu nguvu yetu	Ee Mungu Nguvu Yetu	ok
+Canti popolari e inni	Canti patriottici:	Patriotic songs			ok
+Canti popolari e inni	Rule Britannia!	Rule, Britannia!	Rule, Britannia!	Rule, Britannia!	ok
+Canti popolari e inni	Yankee Doodle	Yankee Doodle	Yankee Doodle	Yankee Doodle	ok
+Canti popolari e inni	Dixie	Dixie	Dixie's Land	Dixie (song)	ok
+Canti popolari e inni	Battle Hymn of the Republic	Battle Hymn of the Republic	The Battle Hymn of the Republic	Battle Hymn of the Republic	ok
+Canti popolari e inni	God Bless America	God Bless America	God Bless America (brano musicale)	God Bless America	ok
+Canti popolari e inni	Advance Australia Fair	Advance Australia Fair	Advance Australia Fair	Advance Australia Fair	ok
+Canti popolari e inni	Lupang Hinirang	Lupang Hinirang	Lupang Hinirang	Lupang Hinirang	ok
+Canti popolari e inni	Inno sportivo	Fight song		Fight song	ok
+Canti popolari e inni	Canti di lotta:	Protest and labour songs			ok
+Canti popolari e inni	L'Internazionale	The Internationale	L'Internazionale	The Internationale	ok
+Canti popolari e inni	Bella ciao	Bella ciao	Bella ciao	Bella ciao	ok
+Canti popolari e inni	This Land Is Your Land	This Land Is Your Land	This Land Is Your Land	This Land Is Your Land	ok
+Canti popolari e inni	We Shall Overcome	We Shall Overcome	We Shall Overcome	We Shall Overcome	ok
+Canti popolari e inni	El pueblo unido jamás será vencido	El pueblo unido jamás será vencido	El pueblo unido jamás será vencido	El pueblo unido jamás será vencido	ok
+Canti popolari e inni	Le Temps des cerises	Le Temps des cerises		Le Temps des cerises	ok
+Musica dell'Asia orientale	Cina:	China			ok
+Musica dell'Asia orientale	Musica cinese	Music of China	Musica cinese	Music of China	ok
+Musica dell'Asia orientale	Yayue	Yayue	Yayue	Yayue	ok
+Musica dell'Asia orientale	Kunqu	Kunqu	Kūnqǔ	Kunqu	ok
+Musica dell'Asia orientale	Nanguan	Nanguan music		Nanguan music	ok
+Musica dell'Asia orientale	Jiangnan sizhu	Jiangnan sizhu		Jiangnan sizhu	ok
+Musica dell'Asia orientale	Opera cantonese	Cantonese opera	Opera cantonese	Cantonese opera	ok
+Musica dell'Asia orientale	Giappone:	Japan			ok
+Musica dell'Asia orientale	Musica giapponese	Music of Japan	Musica giapponese	Music of Japan	ok
+Musica dell'Asia orientale	Gagaku	Gagaku	Gagaku	Gagaku	ok
+Musica dell'Asia orientale	Heikyoku	Heikyoku		Biwa hōshi	ok
+Musica dell'Asia orientale	Jōruri	Jōruri	Jōruri	Jōruri (music)	ok
+Musica dell'Asia orientale	Nagauta	Nagauta	Nagauta	Nagauta	ok
+Musica dell'Asia orientale	Min'yō	Min'yō		Min'yō	ok
+Musica dell'Asia orientale	Corea:	Korea			ok
+Musica dell'Asia orientale	Musica tradizionale coreana	Traditional music of Korea		Traditional music of Korea	ok
+Musica dell'Asia orientale	Musica di corte coreana	Korean court music	Musica di corte coreana	Korean court music	ok
+Musica dell'Asia orientale	Pansori	Pansori	Pansori	Pansori	ok
+Musica dell'Asia orientale	Sanjo	Sanjo		Sanjo (music)	ok
+Musica dell'Asia orientale	Pungmul	Pungmul		Pungmul	ok
+Musica dell'Asia orientale	Samul nori	Samul nori	Samul nori	Samul nori	ok
+Musica dell'Asia orientale	Vietnam e Sud-est asiatico:	Vietnam and Southeast Asia			ok
+Musica dell'Asia orientale	Musica vietnamita	Music of Vietnam	Musica vietnamita	Music of Vietnam	ok
+Musica dell'Asia orientale	Nhã nhạc	Nhã nhạc		Nhã nhạc	ok
+Musica dell'Asia orientale	Ca trù	Ca trù	Ca trù	Ca trù	ok
+Musica dell'Asia orientale	Quan họ	Quan họ		Quan họ	ok
+Musica dell'Asia orientale	Musica thailandese	Music of Thailand		Music of Thailand	ok
+Musica dell'Asia orientale	Mor lam	Mor lam		Mor lam	ok
+Musica dell'Asia orientale	Musica indonesiana	Music of Indonesia		Music of Indonesia	ok
+Musica dell'Asia orientale	Dangdut	Dangdut		Dangdut	ok
+Musica dell'Asia orientale	Strumenti:	Instruments			ok
+Musica dell'Asia orientale	Guzheng	Guzheng	Guzheng	Guzheng	ok
+Musica dell'Asia orientale	Guqin	Guqin	Guqin	Guqin	ok
+Musica dell'Asia orientale	Pipa	Pipa	Pipa (strumento musicale)	Pipa	ok
+Musica dell'Asia orientale	Dizi	Dizi	Dizi	Dizi (instrument)	ok
+Musica dell'Asia orientale	Bianzhong	Bianzhong		Bianzhong	ok
+Musica dell'Asia orientale	Gayageum	Gayageum	Kayagŭm	Gayageum	ok
+Musica dell'Asia orientale	Biwa	Biwa	Biwa (strumento musicale)	Biwa	ok
+Musica dell'Asia orientale	Đàn bầu	Đàn bầu		Đàn bầu	ok
+Musica dell'Asia orientale	Musica popolare moderna:	Modern popular music			ok
+Musica dell'Asia orientale	Shidaiqu	Shidaiqu	Shidaiqu	Shidaiqu	ok
+Musica dell'Asia orientale	Trot	Trot	Trot	Trot (music)	ok
+Musica dell'Asia orientale	Enka	Enka	Enka	Enka	ok
+Musica dell'Asia orientale	C-pop	C-pop		C-pop	ok
+Musica dell'Asia orientale	J-rock	Japanese rock	Musica rock giapponese	Japanese rock	ok
+Musica dell'Asia orientale	Rock cinese	Chinese rock		Chinese rock	ok
+Musica dell'Asia orientale	Ue o muite arukō	Sukiyaki	Ue o muite arukō	Sukiyaki (song)	ok
+Musica dell'Asia orientale	The Moon Represents My Heart	The Moon Represents My Heart		The Moon Represents My Heart	ok
+Musica araba e mediorientale	Mondo arabo:	Arab world			ok
+Musica araba e mediorientale	Musica araba	Arabic music	Musica araba	Arabic music	ok
+Musica araba e mediorientale	Musica egiziana	Music of Egypt	Musica dell'Egitto	Music of Egypt	ok
+Musica araba e mediorientale	Muwashshah	Muwashshah	Muwashshah	Muwashshah	ok
+Musica araba e mediorientale	Musica arabo-andalusa	Andalusi classical music	Musica arabo-andalusa	Andalusi classical music	ok
+Musica araba e mediorientale	Malouf	Ma'luf	Ma'luf	Ma'luf	ok
+Musica araba e mediorientale	Maqam iracheno	Iraqi maqam		Iraqi maqam	ok
+Musica araba e mediorientale	Taqsim	Taqsim	Taqsim	Taqsim	ok
+Musica araba e mediorientale	Iran:	Iran			ok
+Musica araba e mediorientale	Musica iraniana	Music of Iran	Musica dell'Iran	Music of Iran	ok
+Musica araba e mediorientale	Musica tradizionale persiana	Persian traditional music	Musica tradizionale persiana	Persian traditional music	ok
+Musica araba e mediorientale	Radif	Radif	Radif	Radif (music)	ok
+Musica araba e mediorientale	Dastgah	Dastgah	Dastgah	Dastgah	ok
+Musica araba e mediorientale	Tasnif	Tasnif	Tasnif	Tasnif	ok
+Musica araba e mediorientale	Turchia:	Turkey			ok
+Musica araba e mediorientale	Musica turca	Music of Turkey		Music of Turkey	ok
+Musica araba e mediorientale	Musica classica ottomana	Ottoman classical music	Musica classica ottomana	Ottoman music	ok
+Musica araba e mediorientale	Mehter	Ottoman military band	Mehterhâne	Ottoman military band	ok
+Musica araba e mediorientale	Türkü	Türkü	Türkü	Türkü	ok
+Musica araba e mediorientale	Arabesque	Arabesque	Arabesk	Arabesque (Turkish music)	ok
+Musica araba e mediorientale	Rock anatolico	Anatolian rock	Musica rock turca	Anatolian rock	ok
+Musica araba e mediorientale	Caucaso e Asia centrale:	Caucasus and Central Asia			ok
+Musica araba e mediorientale	Mugham	Mugham	Mugham	Mugham	ok
+Musica araba e mediorientale	Shashmaqam	Shashmaqam	Shashmaqam	Shashmaqam	ok
+Musica araba e mediorientale	Ashik	Ashik	Aşık	Ashik	ok
+Musica araba e mediorientale	Musica armena	Music of Armenia		Music of Armenia	ok
+Musica araba e mediorientale	Strumenti:	Instruments			ok
+Musica araba e mediorientale	Oud	Oud	Oud	Oud	ok
+Musica araba e mediorientale	Qanun	Qanun	Qanun	Qanun (instrument)	ok
+Musica araba e mediorientale	Santur	Santur	Santur	Santur	ok
+Musica araba e mediorientale	Tar	Tar	Tribunale amministrativo regionale	Tar (string instrument)	ok
+Musica araba e mediorientale	Setar	Setar	Setar	Setar	ok
+Musica araba e mediorientale	Saz	Bağlama	Saz (strumento musicale)	Bağlama	ok
+Musica araba e mediorientale	Riq	Riq	Riqq	Riq	ok
+Musica araba e mediorientale	Zurna	Zurna	Zurna	Zurna	ok
+Musica araba e mediorientale	Musica popolare moderna:	Modern popular music			ok
+Musica araba e mediorientale	Pop arabo	Arabic pop music	Musica pop araba	Arabic pop	ok
+Musica araba e mediorientale	Shaabi	Shaabi	Shaabi	Shaabi	ok
+Musica araba e mediorientale	Mahraganat	Mahraganat		Mahraganat	ok
+Musica araba e mediorientale	Raï	Raï	Raï	Raï	ok
+Musica araba e mediorientale	Khaliji	Khaliji		Khaliji (music)	ok
