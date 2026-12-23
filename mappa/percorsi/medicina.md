@@ -7,6 +7,8 @@ Apparato locomotore: Anatomia umana
 Apparato digerente: Anatomia umana
 Apparato respiratorio: Anatomia umana
 Apparato circolatorio: Anatomia umana
+Parti del corpo
+Specialità mediche
 
 ## Intermedio
 Istologia: Anatomia umana, Biologia generale/Organelli
@@ -55,3 +57,6 @@ Ictus: Neurologia, Angiologia
 Malattia di Alzheimer: Neurologia
 Epilessia: Neurologia
 AIDS: Malattie infettive, Immunologia, Microbiologia/Retrovirus
+Genetica medica: Patologia, Genetica/Mutazioni
+Infezioni virali: Malattie infettive
+Infezioni batteriche: Malattie infettive

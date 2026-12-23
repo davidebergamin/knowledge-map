@@ -2,42 +2,42 @@
 
 ## Depressione
 Sintomi: Umore depresso, Anedonia, Apatia, Rallentamento psicomotorio, Senso di colpa, Ideazione suicidaria
-Forme: Disturbo depressivo maggiore, Distimia, Melancolia, Depressione post partum, Disturbo affettivo stagionale, Depressione resistente, Disturbo disforico premestruale
+Forme: Disturbo depressivo maggiore, Distimia, Melancolia, Depressione post partum, Disturbo affettivo stagionale, Depressione resistente, Disturbo disforico premestruale, Disturbo depressivo misto ansioso
 Spiegazioni: Ipotesi monoaminergica, Triade cognitiva, Impotenza appresa, Ruminazione, Asse ipotalamo-ipofisi-surrene
 Cure: Antidepressivi, Attivazione comportamentale, Terapia interpersonale, Terapia elettroconvulsivante, Stimolazione magnetica transcranica, Terapia della luce, Esketamina
 Scale di valutazione: Scala di Hamilton, Inventario di depressione di Beck, PHQ-9, Scala di Edimburgo
 
 ## Disturbi d'ansia
 Forme: Disturbo d'ansia generalizzata, Disturbo di panico, Agorafobia, Ansia sociale, Ansia da separazione, Mutismo selettivo
-Fobie specifiche: Acrofobia, Claustrofobia, Aracnofobia, Emofobia, Aviofobia, Fobia scolare
+Fobie specifiche: Acrofobia, Claustrofobia, Aracnofobia, Emofobia, Aviofobia, Fobia scolare, Fobia
 Segni: Attacco di panico, Preoccupazione, Iperventilazione, Palpitazioni, Evitamento, Ansia anticipatoria
 Meccanismi: Reazione di attacco o fuga, Amigdala, Condizionamento della paura, Sensibilità all'ansia, Ansia di tratto e di stato
 Cure: Terapia dell'esposizione, Desensibilizzazione sistematica, Ansiolitici, Benzodiazepine, Rilassamento muscolare progressivo, Realtà virtuale terapeutica
 
 ## Disturbo bipolare
 Episodi: Mania, Ipomania, Episodio depressivo maggiore, Stato misto, Eutimia
-Forme: Bipolare di tipo I, Bipolare di tipo II, Ciclotimia, Cicli rapidi, Spettro bipolare
+Forme: Bipolare di tipo I, Bipolare di tipo II, Ciclotimia, Cicli rapidi, Spettro bipolare, Disturbi dell'umore
 Sintomi maniacali: Grandiosità, Fuga delle idee, Logorrea, Disinibizione, Ridotto bisogno di sonno, Irritabilità
 Cure: Stabilizzatori dell'umore, Litio, Acido valproico, Lamotrigina, Psicoeducazione, Terapia dei ritmi sociali
 Origini: Ereditabilità, Ipotesi del kindling, Ritmi circadiani, Eventi di vita
 
 ## Schizofrenia
-Sintomi positivi: Allucinazioni, Allucinazioni uditive, Deliri, Pensiero disorganizzato, Catatonia, Sintomi di primo rango
+Sintomi positivi: Allucinazioni, Allucinazioni uditive, Deliri, Pensiero disorganizzato, Catatonia, Sintomi di primo rango, Sindrome di Capgras, Sindrome di Cotard
 Sintomi negativi: Appiattimento affettivo, Alogia, Abulia, Asocialità, Anedonia
-Spettro psicotico: Psicosi, Disturbo schizoaffettivo, Disturbo schizofreniforme, Disturbo delirante, Disturbo psicotico breve, Paranoia
+Spettro psicotico: Psicosi, Disturbo schizoaffettivo, Disturbo schizofreniforme, Disturbo delirante, Disturbo psicotico breve, Paranoia, Psicosi post partum, Psicosi da sostanze
 Spiegazioni: Ipotesi dopaminergica, Ipotesi glutammatergica, Modello diatesi-stress, Neurosviluppo, Emotività espressa
 Decorso: Fase prodromica, Primo episodio psicotico, Ricaduta, Guarigione personale
 Cure: Antipsicotici, Clozapina, Intervento precoce, Riabilitazione psichiatrica, Dialogo aperto, Uditori di voci
 
 ## Disturbi alimentari
-Forme: Anoressia nervosa, Bulimia nervosa, Alimentazione incontrollata, ARFID, Pica, Ruminazione alimentare, Ortoressia
+Forme: Anoressia nervosa, Bulimia nervosa, Alimentazione incontrollata, ARFID, Pica, Ruminazione alimentare, Ortoressia, Sindrome da alimentazione notturna
 Comportamenti: Restrizione alimentare, Abbuffata, Condotte di eliminazione, Vomito autoindotto, Esercizio fisico compulsivo
-Corpo: Immagine corporea, Indice di massa corporea, Amenorrea, Osteoporosi, Ipokaliemia, Sindrome da rialimentazione
+Corpo: Immagine corporea, Indice di massa corporea, Amenorrea, Osteoporosi, Ipokaliemia, Sindrome da rialimentazione, Disturbo dell'immagine corporea
 Fattori: Perfezionismo, Ideale di magrezza, Movimento pro-ana, Autostima, Alessitimia
 Cure: Terapia familiare, Metodo Maudsley, CBT potenziata, Riabilitazione nutrizionale, Équipe multidisciplinare
 
 ## Dipendenze
-Da sostanze: Alcolismo, Tabagismo, Dipendenza da oppioidi, Dipendenza da cocaina, Dipendenza da cannabis, Dipendenza da farmaci, Disturbo da uso di sostanze
+Da sostanze: Alcolismo, Tabagismo, Dipendenza da oppioidi, Dipendenza da cocaina, Dipendenza da cannabis, Dipendenza da farmaci, Disturbo da uso di sostanze, Disturbo da uso di stimolanti
 Comportamentali: Gioco d'azzardo patologico, Dipendenza da internet, Dipendenza da videogiochi, Shopping compulsivo, Dipendenza sessuale, Cleptomania, Piromania
 Meccanismi: Sistema di ricompensa, Dopamina, Tolleranza, Sindrome da astinenza, Craving, Rinforzo, Delirium tremens
 Cambiamento: Modello transteorico, Colloquio motivazionale, Prevenzione delle ricadute, Codipendenza, Doppia diagnosi
@@ -58,6 +58,7 @@ Gruppo C: Disturbo evitante, Disturbo dipendente, Disturbo ossessivo di personal
 Tratti: Instabilità emotiva, Paura dell'abbandono, Autolesionismo, Impulsività, Psicopatia, Scissione
 Modelli: Organizzazione di personalità, Teoria dell'attaccamento, Cinque grandi tratti, Modello dimensionale
 Cure: Terapia dialettico-comportamentale, Terapia basata sulla mentalizzazione, Schema therapy, Terapia focalizzata sul transfert
+Diagnosi discusse: Disturbo depressivo di personalità, Passivo-aggressivo di personalità, Sadico di personalità, Narcisismo maligno
 
 ## Autismo
 Caratteristiche: Comunicazione sociale, Interessi ristretti, Stereotipie, Ecolalia, Ipersensibilità sensoriale, Bisogno di routine
@@ -103,7 +104,8 @@ DSM: DSM-III, DSM-IV, DSM-5, Sistema multiassiale, American Psychiatric Associat
 ICD: ICD-10, ICD-11, Organizzazione mondiale della sanità, ICF
 Altri sistemi: PDM, CCMD, RDoC, HiTOP, Guida latinoamericana
 Concetti: Nosografia, Criteri diagnostici, Sindrome, Comorbilità, Diagnosi differenziale, Affidabilità tra valutatori
-Discussioni: Esperimento Rosenhan, Medicalizzazione, Omosessualità e DSM, Sindromi culturali, Modello categoriale e dimensionale
+Discussioni: Esperimento Rosenhan, Medicalizzazione, Omosessualità e DSM, Sindromi culturali, Modello categoriale e dimensionale, Disforia di genere
+Sindromi legate alla cultura: Koro, Dhat, Hwabyeong, Susto, Taijin kyofusho, Ataque de nervios, Amok, Latah
 
 ## Test psicologici
 Personalità: MMPI, Inventario di Millon, NEO PI-R, 16PF
@@ -114,8 +116,8 @@ Psicometria: Validità, Attendibilità, Standardizzazione, Norme, Punteggio sogl
 
 ## Psichiatria
 Nascita: Manicomio, Trattamento morale, Bimaristan, Bethlem Royal Hospital, Ospedale della Salpêtrière
-Correnti: Psicopatologia, Psichiatria biologica, Psichiatria sociale, Psichiatria fenomenologica, Antipsichiatria, Modello biopsicosociale
-Specialità: Neuropsichiatria infantile, Psicogeriatria, Psichiatria forense, Psichiatria di consultazione, Etnopsichiatria
+Correnti: Psicopatologia, Psichiatria biologica, Psichiatria sociale, Psichiatria fenomenologica, Antipsichiatria, Modello biopsicosociale, Psichiatria computazionale
+Specialità: Neuropsichiatria infantile, Psicogeriatria, Psichiatria forense, Psichiatria di consultazione, Etnopsichiatria, Psichiatria perinatale, Psico-oncologia
 Servizi: Reparto psichiatrico, Centro di salute mentale, Trattamento sanitario obbligatorio, Comunità psichiatrica
 Pratiche abbandonate: Lobotomia, Coma insulinico, Malarioterapia, Camicia di forza, Isteria
 Altri disturbi: Disturbi dissociativi, Disturbo di conversione, Disturbo da sintomi somatici, Delirium, Demenza, Parafilie, Disturbi del neurosviluppo, Depersonalizzazione
@@ -123,7 +125,7 @@ Altri disturbi: Disturbi dissociativi, Disturbo di conversione, Disturbo da sint
 ## Psicoterapia
 Orientamenti: Terapia psicodinamica, Terapia umanistica, Terapia centrata sul cliente, Terapia della Gestalt, Analisi transazionale, Logoterapia, Terapia narrativa
 Terapie sistemiche: Terapia familiare, Terapia di coppia, Scuola di Palo Alto, Scuola di Milano, Terapia strategica breve, Doppio legame
-Terapie espressive: Arteterapia, Musicoterapia, Danzaterapia, Drammaterapia, Terapia del gioco
+Terapie espressive: Arteterapia, Musicoterapia, Danzaterapia, Drammaterapia, Terapia del gioco, Biblioterapia, Terapia assistita con animali, Terapia nella natura
 Corpo e suggestione: Ipnoterapia, Training autogeno, Bioenergetica, Biofeedback, Terapia Morita
 Fattori comuni: Alleanza terapeutica, Empatia, Teoria dei fattori comuni, Verdetto del dodo, Supervisione
 Professione: Psicologo clinico, Psicoterapeuta, Consulenza psicologica, Terapia online, Codice deontologico
@@ -133,7 +135,7 @@ Basi: Comportamentismo, Condizionamento classico, Condizionamento operante, Mode
 Pensieri: Pensieri automatici, Distorsioni cognitive, Catastrofizzazione, Credenze di base, Pensiero dicotomico
 Tecniche: Ristrutturazione cognitiva, Terapia dell'esposizione, Attivazione comportamentale, Esperimenti comportamentali, Compiti a casa, Addestramento alle abilità sociali
 Terza ondata: Terapia dell'accettazione e impegno, Terapia dialettico-comportamentale, MBCT, Terapia metacognitiva, Terapia centrata sulla compassione
-Campi d'uso: CBT per l'insonnia, CBT centrata sul trauma, CBT via internet, CBT per la psicosi
+Campi d'uso: CBT per l'insonnia, CBT centrata sul trauma, CBT via internet, CBT per la psicosi, Terapia razionale emotiva
 
 ## Psicoanalisi
 Struttura della psiche: Inconscio, Preconscio, Es, Io, Super-io
@@ -147,7 +149,7 @@ Jung: Inconscio collettivo, Archetipi, Individuazione, Sincronicità, Ombra
 Antidepressivi: SSRI, SNRI, Triciclici, Inibitori delle monoamino ossidasi, Fluoxetina, Imipramina
 Antipsicotici: Clorpromazina, Aloperidolo, Clozapina, Antipsicotici atipici, Antipsicotici depot, Flufenazina
 Ansiolitici e ipnotici: Benzodiazepine, Diazepam, Buspirone, Barbiturici, Farmaci Z, Clonazepam, Sedativi
-Stabilizzatori e stimolanti: Litio, Acido valproico, Carbamazepina, Metilfenidato
+Stabilizzatori e stimolanti: Litio, Acido valproico, Carbamazepina, Metilfenidato, Lamotrigina
 Rischi: Sindrome da sospensione, Sindrome serotoninergica, Discinesia tardiva, Sindrome neurolettica maligna, Sindrome metabolica, Acatisia
 Terapie psichedeliche: Psilocibina, MDMA, Ketamina, LSD, Microdosaggio
 
@@ -202,7 +204,7 @@ Riforme nel mondo: Psichiatria di settore, Community Mental Health Act, Riforma 
 
 ## Prevenzione
 Livelli: Prevenzione primaria, Prevenzione secondaria, Prevenzione terziaria, Promozione della salute mentale
-Suicidio: Prevenzione del suicidio, Linee telefoniche di aiuto, Limitazione dei mezzi, Effetto Werther, Effetto Papageno, Crisi suicidaria
+Suicidio: Prevenzione del suicidio, Linee telefoniche di aiuto, Limitazione dei mezzi, Effetto Werther, Effetto Papageno, Crisi suicidaria, Intervento sul rischio di suicidio
 Infanzia e adolescenza: Bullismo, Cyberbullismo, Apprendimento socio-emotivo, Visite domiciliari ai neogenitori, Psicologo scolastico
 Fattori di rischio: Solitudine, Povertà, Esperienze infantili avverse, Abuso di sostanze, Uso dei social media
 Interventi: Primo soccorso per la salute mentale, Intervento sulla crisi, Panchina dell'amicizia, Attività fisica, Programma mhGAP
@@ -210,6 +212,52 @@ Interventi: Primo soccorso per la salute mentale, Intervento sulla crisi, Panchi
 ## Salute mentale sul lavoro
 Rischi: Stress lavorativo, Burnout, Mobbing, Molestie sul lavoro, Lavoro a turni, Precarietà, Superlavoro
 Modelli: Modello domanda-controllo, Squilibrio sforzo-ricompensa, Domande e risorse lavorative, Maslach Burnout Inventory
-Fenomeni: Karoshi, Presenzialismo, Assenteismo, Stacanovismo, Lavoro emotivo, Tecnostress
+Fenomeni: Karoshi, Presenzialismo, Assenteismo, Stacanovismo, Lavoro emotivo, Tecnostress, Dimissioni silenziose
 Tutele: Valutazione dello stress da lavoro, Diritto alla disconnessione, Accomodamento ragionevole, Congedo per malattia
 Benessere: Sicurezza psicologica, Equilibrio vita-lavoro, Soddisfazione lavorativa, Sportello psicologico aziendale, Inserimento lavorativo assistito
+
+## Disturbi del sonno
+Insonnia e sonnolenza: Insonnia, Ipersonnia, Narcolessia, Cataplessia, Sindrome di Kleine-Levin, Privazione del sonno
+Parasonnie: Sonnambulismo, Terrore notturno, Incubo, Paralisi nel sonno, Sonniloquio, Enuresi notturna, Disturbo del sonno REM
+Respiro e movimento: Apnee ostruttive del sonno, Apnea centrale del sonno, Russamento, Sindrome delle gambe senza riposo, Movimenti periodici degli arti, Bruxismo
+Ritmo sonno-veglia: Jet lag, Fase del sonno ritardata, Fase del sonno anticipata, Disturbo da lavoro a turni, Sonno-veglia non di 24 ore
+Esami e cure: Polisonnografia, Actigrafia, Scala di Epworth, CBT per l'insonnia, Igiene del sonno, Melatonina
+
+## Disturbi sessuali
+Desiderio ed eccitazione: Desiderio sessuale ipoattivo, Disturbo dell'eccitazione sessuale, Disfunzione erettile, Avversione sessuale, Ipersessualità
+Orgasmo e dolore: Anorgasmia, Eiaculazione precoce, Eiaculazione ritardata, Vaginismo, Dispareunia
+Parafilie: Parafilia, Pedofilia, Esibizionismo, Voyeurismo, Frotteurismo, Feticismo sessuale, Sadismo sessuale
+Cure: Sessuologia, Terapia sessuale, Focalizzazione sensoriale
+
+## Disturbi somatici
+Sintomi nel corpo: Somatizzazione, Disturbo di conversione, Ipocondria, Crisi psicogene non epilettiche, Gravidanza isterica, Sintomi senza spiegazione medica
+Malattie simulate: Disturbo fittizio, Sindrome di Münchhausen, Sindrome di Münchhausen per procura, Simulazione di malattia
+Mente e malattia: Disturbi psicosomatici, Effetto nocebo, Malattia psicogena di massa, Cybercondria
+Diagnosi storiche: Isteria, Nevrastenia, Nevrosi
+
+## Disturbi neurocognitivi
+Demenze: Demenza, Malattia di Alzheimer, Demenza vascolare, Demenza a corpi di Lewy, Demenza frontotemporale, Demenza da alcol
+Memoria e confusione: Delirium, Amnesia, Sindrome di Korsakoff, Decadimento cognitivo lieve, Sindrome post-commotiva
+Sintomi del comportamento: Agitazione psicomotoria, Vagabondaggio, Sindrome del tramonto, Confabulazione
+Assistenza: Terapia della reminiscenza, Terapia di validazione, Villaggio per persone con demenza, Caregiver
+
+## Disturbi del controllo degli impulsi
+Forme: Cleptomania, Piromania, Disturbo esplosivo intermittente, Tricotillomania, Shopping compulsivo
+Bambini e ragazzi: Disturbo della condotta, Disturbo oppositivo provocatorio, Disregolazione dell'umore dirompente
+Meccanismi: Impulsività, Autocontrollo, Controllo inibitorio, Disinibizione
+Cure: Terapia multisistemica, Parent training, Gestione della rabbia
+
+## Disturbi motori
+Tic: Tic, Sindrome di Tourette, Coprolalia, Palilalia, Ecoprassia
+Movimento e coordinazione: Disprassia, Disgrafia, Disturbo da movimenti stereotipati
+Cure: Inversione dell'abitudine, Aripiprazolo, Psicomotricità
+
+## Disturbi della comunicazione
+Forme: Disturbo del linguaggio, Disturbo fonologico, Balbuzie, Tumultus sermonis, Disturbo della comunicazione sociale, Mutismo selettivo
+Segni: Ritardo della parola, Ritardo del linguaggio, Ecolalia
+Sostegni: Logopedia, Comunicazione aumentativa, PECS, Makaton
+
+## Disturbi dissociativi
+Forme: Disturbo dissociativo dell'identità, Amnesia dissociativa, Fuga dissociativa, Disturbo di depersonalizzazione, Trance
+Sintomi: Dissociazione, Depersonalizzazione, Derealizzazione, Assorbimento mentale
+Discussioni: Ricordi rimossi, Falsi ricordi, Panico satanico
