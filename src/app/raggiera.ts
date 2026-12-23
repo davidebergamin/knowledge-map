@@ -24,8 +24,10 @@ export function traccia(P: Pick<Posa, 'scritte' | 'fili' | 'x0' | 'y0'>, c: Corp
   const fini = new Map<string, string[]>(), medi = new Map<string, string[]>();
   let vene = '', html = '';
   const primo = P.scritte.some((s) => s.l === 1) ? 1 : 2, maxq = Math.max(...X.f.map((b) => b.q));
+  // Sul telefono ci si avvicina molto: un ramo troppo grosso riempirebbe lo schermo.
+  const forte = Math.min(c[primo === 1 ? 'd1' : 'd2'], c.tel ? 68 : Infinity);
   for (const q of P.fili) {
-    if (q.l === primo) vene += `<path fill="${q.k}" d="${vena(q, c[primo === 1 ? 'd1' : 'd2'] * (0.1 + 0.24 * Math.sqrt(q.q / maxq)), c[primo === 1 ? 'd1' : 'd2'] * 0.07)}"/>`;
+    if (q.l === primo) vene += `<path fill="${q.k}" d="${vena(q, forte * (0.1 + 0.24 * Math.sqrt(q.q / maxq)), forte * 0.07)}"/>`;
     else if (q.l === 2) vene += `<path fill="${q.k}" fill-opacity=".62" d="${vena(q, c.d2 * 0.13, c.d2 * 0.055)}"/>`;
     else { const m = q.l === 3 ? medi : fini, p = q.p.map(n1); (m.get(q.k) ?? m.set(q.k, []).get(q.k)!).push(`M${p[0]} ${p[1]}C${p.slice(2).join(' ')}`); }
   }
@@ -48,7 +50,7 @@ export function raggiera(scena: HTMLElement, R: Nodo, op: { centro?: Nodo; fino?
   const apri = () => {
     const X = centro, fino = X.d ? 9 : op.fino ?? 9;
     tingi(X);
-    F = mondo(scena, 'raggiera', ({ f, W, H, tel }): Disegno => {
+    F = mondo(scena, 'raggiera', ({ f, W, H }): Disegno => {
       const forma = tra(W / H, 0.5, 2.3);
       const chi = `${chiave(X)} ${W}x${H}`, c = corpi(X, W, H, fino), P = fatte.get(chi) ?? posa(X, c, forma, fino);
       fatte.set(chi, P);
@@ -56,7 +58,7 @@ export function raggiera(scena: HTMLElement, R: Nodo, op: { centro?: Nodo; fino?
       f.innerHTML = `<svg class="fili" width="${n1(w)}" height="${n1(h)}" viewBox="${n1(x0)} ${n1(y0)} ${n1(w)} ${n1(h)}" aria-hidden="true"><g class="fini">${fini}</g><g class="medi">${medi}</g>${vene}</svg>${html}`;
       for (const [x, [a, b, e, g]] of P.gruppi) posti.set(x, { q: [a - x0, b - y0, e, g], s: x.d === 2 ? 1 : undefined });
       if (segnato) f.querySelector(`[data-n="${CSS.escape(chiave(segnato))}"]`)?.classList.add('segnato');
-      return { w, h, posti, massimo: 1.45, avvio: tel ? [-x0, -y0] : undefined };
+      return { w, h, posti, massimo: 1.45 };
     }, (n) => op.quando(n ?? X));
   };
   apri();

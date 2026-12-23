@@ -1,9 +1,10 @@
 // Dove va ogni nome di una mappa concettuale: il nodo aperto al centro, i rami tutto intorno, e ogni ramo che si dirama fino ai concetti.
 // Regola: un nome non copre mai un altro nome e un filo non passa mai sopra a un nome.
-import { misura } from './mondo';
+import { misura, piccolo } from './mondo';
 import type { Nodo } from './nodi';
 
-export interface Corpi { d1: number; d2: number; rm: number; v: number }
+/** `tel`: si disegna per lo schermo di un telefono. */
+export interface Corpi { d1: number; d2: number; rm: number; v: number; tel?: boolean }
 /** Un nome sulla carta: centro, misure, da che lato si apre. `l`: 0 centro, 1 ramo, 2 argomento, 3 ramo minore, 4 concetto. */
 export interface Scritta { x: Nodo; l: 0 | 1 | 2 | 3 | 4; cx: number; cy: number; w: number; h: number; righe: string[]; lato: 1 | -1 }
 export interface Filo { l: 1 | 2 | 3 | 4; k: string; q: number; p: number[] }
@@ -80,15 +81,17 @@ export function corpi(R: Nodo, W: number, H: number, fino = 9): Corpi {
   let area = 0;
   const g = (x: Nodo) => { const F = x.d < fino ? x.f : []; if (F.length && !F.some((y) => y.d < fino && y.f.length)) area += (Math.max(...F.map((v) => misura(v.n, 13, 500))) + misura(x.n, 17, 700) + 60) * (F.length * 17 + 22); else F.forEach(g); };
   g(R);
-  const k = Math.min(1, Math.sqrt((W * H * PIENO) / area)), m = W < 700 ? 0.72 : 1, tra = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
-  return { v: 13, rm: tra((9 * m) / k, 16, 24), d2: tra((12.5 * m) / k, 21, 62), d1: tra((18 * m) / k, 30, 104) };
+  const k = Math.min(1, Math.sqrt((W * H * PIENO) / area)), tra = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
+  // Sul telefono rami e argomenti occupano più carta: sono quelli che si leggono da lontano. Dove gli argomenti stanno su un livello loro, i rami minori restano piccoli.
+  if (piccolo(W, H)) { const rm = R.d ? tra(8 / k, 16, 60) : fino > 3 ? 20 : tra(12 / k, 16, 75); return { tel: true, v: 13, rm, d2: Math.max(rm * 1.2, tra(9 / k, 21, 80)), d1: tra(14 / k, 30, 150) }; }
+  return { v: 13, rm: tra(9 / k, 16, 24), d2: tra(12.5 / k, 21, 62), d1: tra(18 / k, 30, 104) };
 }
 const PIENO = 0.2;
 
 /** Compone un nome con tutto quello che contiene intorno. `forma`: larghezza diviso altezza dello schermo; `fino`: l'ultimo livello che si disegna. */
 export function officina(R: Nodo, c: Corpi, forma: number, fino = 9) {
   const figli = (x: Nodo) => (x.d < fino ? x.f : []), altezza = (x: Nodo): number => { const F = figli(x); return F.length ? 1 + Math.max(...F.map(altezza)) : 0; };
-  const alta = altezza(R), fatti = new Map<string, Fiore>(), ventagli = new Map<Nodo, [Ventaglio, Ventaglio]>();
+  const alta = altezza(R), fatti = new Map<Nodo, Fiore[]>(), ventagli = new Map<Nodo, [Ventaglio, Ventaglio]>();
   const stretto = alta < 3 && forma < 0.9, corpo = [0, c.d1, c.d2, c.rm, c.v];
   const raggio = (() => { const r = dividi(R.n, 3), k = alta > 3 ? c.d1 * 1.15 : alta > 2 ? c.d2 * 1.5 : c.d2 * 1.15; return Math.max(larga(r, k) / 1.62, r.length * k * 0.95, k * 2.1); })();
   const nome = (x: Nodo, l: 1 | 2): Scritta => { const k = corpo[l], righe = dividi(x.n, 2, l === 1 ? 14 : 18); return { x, l, cx: 0, cy: 0, w: larga(righe, k) + k * (x.ic ? 2.75 : 1.3), h: k * (righe.length > 1 ? 2.75 : 1.85), righe, lato: 1 }; };
@@ -99,7 +102,8 @@ export function officina(R: Nodo, c: Corpi, forma: number, fino = 9) {
     const F = figli(titolo.x), n = F.length, io: R4 = [-titolo.w / 2, -titolo.h / 2, titolo.w, titolo.h], sotto = n ? altezza(titolo.x) : 0;
     if (!n) return { scritte: [titolo], fili: [], rett: [io], box: io, gruppi: [] };
     const ultimi = sotto < 3, varco = entra === undefined ? 0 : ultimi ? 0.7 : 0.5, giro = GIRO - varco, aria = c.v * (ultimi ? 0.95 : 1.5), filo = ultimi ? c.v * 0.35 : c.v * 0.75;
-    const f = entra === undefined ? forma : 1.4;
+    // Sul telefono il giro è più allungato dello schermo, perché i nomi lo riallargano.
+    const f = entra === undefined ? forma * (c.tel && forma < 1 ? (ultimi ? 0.4 : 0.7) : 1) : c.tel ? 1 : 1.4;
     // I figli grandi sono già pronti in un certo numero di versi: si sceglie uno di quelli.
     const dritto = (t: number) => (ultimi ? t : (Math.round((t / GIRO) * VERSI) / VERSI) * GIRO);
     // Chi contiene di più ha più posto intorno.
@@ -109,11 +113,13 @@ export function officina(R: Nodo, c: Corpi, forma: number, fino = 9) {
     };
     const S = F.map((_, i) => Math.sqrt(figlio(i, 0).box[2] * figlio(i, 0).box[3])), media = S.reduce((a, b) => a + b, 0) / n, P = S.map((s) => s + media * 0.6), tot = P.reduce((a, b) => a + b, 0);
     const grandi = F.map((_, i) => i).sort((a, b) => S[b] - S[a]), pari = [...F.keys()].filter((i) => !(i % 2)).concat([...F.keys()].filter((i) => i % 2));
+    // Quanto conta che il centro stia in mezzo: sul telefono conta di più riempire lo schermo.
+    const largo = c.tel ? 1 : 1.6;
     type Messo = { i: number; t: number; x: number; y: number; rett: R4[]; box: R4 };
     let meglio: { voto: number; messi: Messo[] } | undefined;
     const prove = entra !== undefined ? (ultimi ? 3 : 2) : ultimi ? 12 : 6, corridoi = [entra, esce].filter((a) => a !== undefined).map((a) => [Math.cos(a) * 1e5, Math.sin(a) * 1e5]);
     // Con `riserva` nessuno si mette sulla strada di chi deve ancora arrivare: così c'è sempre posto per tutti.
-    for (const riserva of [false, true]) for (let p = 0; p < prove; p++) for (const ordine of [grandi, pari]) {
+    for (const riserva of c.tel && !ultimi ? [true] : [false, true]) for (let p = 0; p < prove; p++) for (const ordine of [grandi, pari]) {
       if (meglio && riserva && ultimi) break;
       let a = entra === undefined ? -Math.PI / 2 - ((P[0] / tot) * giro) / 2 + ((p / prove) * GIRO) / n : entra + varco / 2 + ((p - (prove - 1) / 2) / prove) * 0.3;
       const T = P.map((q) => { const l = (q / tot) * giro, t = a + l / 2; a += l; return dritto(entra === undefined ? Math.atan2(Math.sin(t), Math.cos(t) * f ** 0.8) : t); }), messi: Messo[] = [];
@@ -151,7 +157,7 @@ export function officina(R: Nodo, c: Corpi, forma: number, fino = 9) {
       }
       if (messi.length < n) continue;
       const [x0, y0, w, h] = intorno([io, ...messi.map((m) => m.box)]);
-      const voto = entra === undefined ? Math.max(Math.max(w, 1.6 * Math.max(-x0, x0 + w)) / f, Math.max(h, 1.6 * Math.max(-y0, y0 + h))) : Math.sqrt(w * h) + Math.max(w / f, h) * 0.5;
+      const voto = entra === undefined ? Math.max(Math.max(w, largo * Math.max(-x0, x0 + w)) / forma, Math.max(h, largo * Math.max(-y0, y0 + h))) : Math.sqrt(w * h) + Math.max(w / f, h) * 0.5;
       if (!meglio || voto < meglio.voto) meglio = { voto, messi };
     }
     if (!meglio) throw new Error(`Senza posto: ${titolo.x.n}`);
@@ -175,8 +181,8 @@ export function officina(R: Nodo, c: Corpi, forma: number, fino = 9) {
   }
   /** Un figlio che ha a sua volta dei rami, girato verso il centro: arriva da `t`, quindi il ramo entra dall'altra parte. */
   function figlioGrande(x: Nodo, t: number): Fiore {
-    const v = ((Math.round(((t + Math.PI) / GIRO) * VERSI) % VERSI) + VERSI) % VERSI, k = `${x.d}-${x.id}-${v}`;
-    return fatti.get(k) ?? fatti.set(k, fiore(nome(x, altezza(x) > 2 ? 1 : 2), (v / VERSI) * GIRO)).get(k)!;
+    const v = ((Math.round(((t + Math.PI) / GIRO) * VERSI) % VERSI) + VERSI) % VERSI, suoi = fatti.get(x) ?? fatti.set(x, []).get(x)!;
+    return (suoi[v] ??= fiore(nome(x, altezza(x) > 2 ? 1 : 2), (v / VERSI) * GIRO));
   }
 
   return { fiore, nome, raggio, alta, righe: dividi(R.n, 3) };

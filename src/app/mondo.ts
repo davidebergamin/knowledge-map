@@ -9,7 +9,7 @@ export interface Disegno {
   w: number; h: number;
   /** Dove sta ogni cosa a cui ci si può avvicinare, e quanto è rimpicciolito quello che contiene. */
   posti: Map<Nodo, Posto>;
-  /** Da dove si comincia sul telefono, dove tutto intero sarebbe illeggibile: dall'inizio, o da un punto. */
+  /** Non serve più: ogni disegno si apre intero. Resta finché lo scrive `strada.ts`. */
   avvio?: number | [number, number];
   /** Quanto si può ingrandire un disegno piccolo per riempire lo schermo. */
   massimo?: number;
@@ -37,18 +37,83 @@ export const crea = <K extends keyof HTMLElementTagNameMap>(tag: K, classe = '',
   su?.append(e);
   return e;
 };
+/** Lo schermo di un telefono, dritto o girato. */
+export const piccolo = (W: number, H: number) => W < 700 || H < 430;
 export const tra = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
 
 /** Il corpo dei nomi più piccoli, prima di ingrandire o rimpicciolire. */
 const CORPO = 13;
 
+// ——— I nomi grandi, sul telefono ———
+/** Un nome che da lontano si allarga quel tanto che serve per leggerlo, e da vicino non diventa enorme. */
+interface Elastico { e: HTMLElement; x: number; y: number; w: number; h: number; tipo: number; corpo: number; meta: number; tetto: number; minimo: number; massimo: number; dx: number; dy: number; ora: number }
+const grande = (q: Elastico, k: number) => Math.min(q.massimo, Math.max(q.minimo, q.meta / k, Math.min(q.corpo, q.tetto / k)) / q.corpo);
+/** Quanto si può allargare ogni nome, visto tutto intero, senza toccarne un altro: al più si scosta di poco. Copre solo i suoi concetti, che da lì sono puntini. */
+function allarga(f: HTMLElement, D: Disegno, k: number): Elastico[] {
+  const n = (v: string) => parseFloat(v) || 0, rm = n(f.querySelector<HTMLElement>('.rm')?.style.fontSize ?? '') || CORPO, aria = 2.5 / k;
+  const V = [...f.querySelectorAll<HTMLElement>('.radice, .nodo, .livello')].map((e): Elastico => {
+    const s = e.style, w = n(s.width), h = n(s.height), corpo = n(s.fontSize), tipo = ['radice', 'livello', 'l1', 'l2'].findIndex((c) => e.classList.contains(c)), angolo = tipo === 1;
+    const [meta, tetto, minimo] = [[0, (Math.min(D.w, D.h) * k * 0.45 * corpo) / w, 0], [14, 24, 0], [11.5, 25, rm * 1.15], [8, 20, rm * 1.15]][tipo];
+    return { e, x: n(s.left) + (angolo ? w / 2 : 0), y: n(s.top) + (angolo ? h / 2 : 0), w, h, tipo, corpo, meta, tetto, minimo, massimo: 1, dx: 0, dy: 0, ora: 1 };
+  });
+  // Di quanto si toccano due nomi, in largo e in alto.
+  const largo = (a: Elastico, b: Elastico) => (a.w * a.massimo + b.w * b.massimo) / 2 + aria - Math.abs(a.x + a.dx - b.x - b.dx), alto = (a: Elastico, b: Elastico) => (a.h * a.massimo + b.h * b.massimo) / 2 + aria - Math.abs(a.y + a.dy - b.y - b.dy);
+  const urta = (a: Elastico, B: Elastico[]) => Math.abs(a.x - D.w / 2) + (a.w * a.massimo) / 2 > D.w / 2 || Math.abs(a.y - D.h / 2) + (a.h * a.massimo) / 2 > D.h / 2 || B.some((b) => b !== a && largo(a, b) > 0 && alto(a, b) > 0);
+  const cresci = (A: Elastico[], B: Elastico[]) => {
+    for (let vivi = A; vivi.length; ) vivi = vivi.filter((a) => {
+      const prima = a.massimo;
+      if (a.corpo * prima * k >= a.meta) return false;
+      a.massimo = prima * 1.04;
+      if (!urta(a, B)) return true;
+      a.massimo = prima;
+      return false;
+    });
+  };
+  const capi = V.filter((v) => v.tipo < 3), altri = V.filter((v) => v.tipo === 3);
+  if (rm * k >= 4) {
+    // Qui si leggono anche i rami minori: niente li può coprire.
+    const minori = [...f.querySelectorAll<HTMLElement>('.rm')].map((e): Elastico => ({ ...V[0], e, x: n(e.style.left), y: n(e.style.top), w: e.offsetWidth, h: e.offsetHeight, massimo: 1 }));
+    cresci(capi.filter((a) => a.tipo), [...V, ...minori]);
+    return V;
+  }
+  cresci(capi, V);
+  // Gli argomenti partono tutti alla stessa misura e si fanno posto spingendosi; chi non ce la fa rimpicciolisce.
+  for (const a of altri) a.massimo = Math.max(1, a.meta / k / a.corpo);
+  for (let giro = 0; giro < 260; giro++) {
+    let ok = true;
+    for (const a of altri) {
+      a.dx *= 0.98; a.dy *= 0.98;
+      for (const b of V) {
+        if (a === b) continue;
+        const l = largo(a, b), h = alto(a, b);
+        if (l <= 0 || h <= 0) continue;
+        ok = false;
+        const q = b.tipo < 3 ? 1 : 0.5, sx = a.x + a.dx < b.x + b.dx ? -1 : 1, sy = a.y + a.dy < b.y + b.dy ? -1 : 1;
+        if (l < h) { a.dx += sx * l * q; if (q < 1) b.dx -= sx * l * q; } else { a.dy += sy * h * q; if (q < 1) b.dy -= sy * h * q; }
+        if (giro > 60 && giro % 10 === 0) for (const c of q < 1 ? [a, b] : [a]) c.massimo = Math.max(1, c.massimo * 0.97);
+      }
+      // Il filo deve arrivare sempre sotto al nome, e il nome deve restare nel disegno.
+      const mx = (a.w * a.massimo) / 2, my = (a.h * a.massimo) / 2;
+      a.dx = tra(tra(a.dx, -mx * 0.8, mx * 0.8), mx - a.x, D.w - mx - a.x); a.dy = tra(tra(a.dy, -my * 0.9, my * 0.9), my - a.y, D.h - my - a.y);
+    }
+    if (ok) return V;
+  }
+  // Chi si tocca ancora torna al suo posto, dove c'è spazio di sicuro, e cresce quanto può.
+  const incerti = altri.filter((a) => V.some((b) => b !== a && largo(a, b) > 0 && alto(a, b) > 0));
+  for (const a of incerti) { a.massimo = 1; a.dx = a.dy = 0; }
+  for (const a of altri) if (!incerti.includes(a) && V.some((b) => b !== a && largo(a, b) > 0 && alto(a, b) > 0)) { a.massimo = 1; a.dx = a.dy = 0; incerti.push(a); }
+  cresci(incerti, V);
+  return V;
+}
+
 // ——— La camera ———
+let aperto = 0;
 const quieto = matchMedia('(prefers-reduced-motion: reduce)');
 export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) => Disegno, quando: (n: Nodo | undefined) => void): Vista {
   scena.querySelectorAll('.mondo').forEach((e) => e.remove());
   const f = crea('div', `mondo ${classe}`, '', scena);
   let W = 0, H = 0, tel = false, D!: Disegno, k = 1, x = 0, y = 0, k0 = 1, kMin = 1, kMax = 8, leggo = 4;
-  let fuoco: Nodo | undefined, giro = 0, attesa = 0;
+  let fuoco: Nodo | undefined, giro = 0, attesa = 0, elastici: Elastico[] = [], kFili = 1e-9;
 
   function limita() {
     k = tra(k, kMin, kMax);
@@ -59,15 +124,29 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   function mostra() {
     limita();
     f.style.transform = `translate(${x}px,${y}px) scale(${k})`;
-    f.style.setProperty('--f', String(Math.min(1, (k0 / k) ** 0.75)));
+    // Sul telefono i fili cambiano spessore a scatti, come i nomi: ridisegnarli a ogni fotogramma sarebbe lento.
+    if (!tel || Math.max(k / kFili, kFili / k) > 1.15) sfila();
+    if (elastici.length) stira(1.15);
     f.classList.toggle('vicino', k >= leggo * 0.55);
     for (const q of D.fermi ?? []) q.e.style.transform = `translateY(${tra(q.su - y / k - q.da, 0, Math.max(0, q.a))}px)`;
+  }
+  const sfila = () => { kFili = k; f.style.setProperty('--f', String(Math.min(1, (k0 / k) ** 0.75))); };
+  /** I nomi grandi seguono lo zoom: a scatti mentre ci si muove, giusti quando ci si ferma. */
+  function stira(scatto = 1) {
+    for (const q of elastici) {
+      const v = grande(q, k);
+      if (Math.max(v / q.ora, q.ora / v) <= scatto) continue;
+      q.e.style.scale = (q.ora = v).toFixed(3);
+      if (q.dx || q.dy) { const t = q.massimo > 1 ? tra((v - 1) / (q.massimo - 1), 0, 1) : 0; q.e.style.translate = `calc(-50% + ${(q.dx * t).toFixed(1)}px) calc(-50% + ${(q.dy * t).toFixed(1)}px)`; }
+    }
   }
   const muove = () => { f.classList.add('moto'); clearTimeout(attesa); attesa = window.setTimeout(posa, 170); };
   /** Il movimento è finito: il disegno torna nitido e si dice su che ramo siamo. */
   function posa() {
     f.classList.remove('moto');
-    if (giro) return muove();
+    if (giro || dita.size) return muove();
+    stira();
+    if (tel && kFili !== k) sfila();
     const n = qui();
     if (n !== fuoco && libera) { fuoco = n; quando(n); }
   }
@@ -88,18 +167,18 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   function inquadra(n?: Nodo): [number, number, number] {
     const p = n && D.posti.get(n);
     if (D.lungo) return [k0, 0, p ? 62 - p.q[1] * k0 : 0];
-    if (!p && Array.isArray(D.avvio)) { const c = Math.max(k0, tra(k0 * 1.9, 0, 0.62)); return [c, W / 2 - D.avvio[0] * c, H / 2 - D.avvio[1] * c]; }
-    if (!p) return D.avvio !== undefined && tel ? [1, Math.min(0, W - D.w), 0] : [k0, (W - D.w * k0) / 2, tel ? 0 : (H - D.h * k0) / 2];
+    // Quello che si apre si vede sempre tutto intero, al centro.
+    if (!p) return [k0, (W - D.w * k0) / 2, (H - D.h * k0) / 2];
     const [a, b, w, h] = p.q, c = tra(Math.min((W * 0.94) / w, (H * 0.92) / h, p.s ? 15.5 / (CORPO * p.s) : Infinity, D.tetto ?? Infinity), kMin, kMax);
-    // Sul telefono conta leggere: se non ci sta in larghezza si parte dall'inizio.
-    const l = tel && p.s ? tra(12 / (CORPO * p.s), c, kMax) : c;
-    return [l, w * l > W ? 14 - a * l : W / 2 - (a + w / 2) * l, H / 2 - (b + h / 2) * l];
+    return [c, W / 2 - (a + w / 2) * c, H / 2 - (b + h / 2) * c];
   }
   function vai(n: Nodo | undefined, subito = false) {
-    cancelAnimationFrame(giro); giro = 0; resta = 0; vx = vy = 0; libera = false;
+    cancelAnimationFrame(giro); giro = 0; resta = 0; vx = vy = vk = 0; libera = false;
     fuoco = n;
-    const [c, a, b] = inquadra(n);
-    if (subito || quieto.matches) { k = c; x = a; y = b; mostra(); f.classList.remove('moto'); return; }
+    vola(inquadra(n), subito);
+  }
+  function vola([c, a, b]: [number, number, number], subito = false) {
+    if (subito || quieto.matches) { k = c; x = a; y = b; mostra(); stira(); f.classList.remove('moto'); return; }
     // Si vola tenendo fermo il punto comune alle due viste.
     const k1 = k, x1 = x, y1 = y, t0 = performance.now(), dura = tra(320 + Math.abs(Math.log(c / k1)) * 170, 320, 720);
     const passo = (ora: number) => {
@@ -119,8 +198,8 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   }
 
   // ——— Rotella, dita, trascinamento ———
-  let resta = 0, rx = 0, ry = 0, vx = 0, vy = 0;
-  const ferma = () => { cancelAnimationFrame(giro); giro = 0; resta = 0; vx = vy = 0; libera = true; };
+  let resta = 0, rx = 0, ry = 0, vx = 0, vy = 0, vk = 0;
+  const ferma = () => { cancelAnimationFrame(giro); giro = 0; resta = 0; vx = vy = vk = 0; libera = true; };
   const rotella = (e: WheelEvent) => {
     e.preventDefault();
     const box = scena.getBoundingClientRect(), d = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode ? H : 1);
@@ -134,34 +213,85 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
     if (!giro) giro = requestAnimationFrame(passo);
   };
   const dita = new Map<number, [number, number]>();
-  let mosso = 0, distanza = 0, ultimo = 0;
-  const giu = (e: PointerEvent) => { if (e.button) return; ferma(); if (!dita.size) mosso = 0; dita.set(e.pointerId, [e.clientX, e.clientY]); distanza = 0; };
+  let mosso = 0, soglia = 5, dito = false, parte = [0, 0], fermato = false, presa: [number, number, number] | undefined, quadro = 0, ultimo = 0, stacco = 0;
+  /** Il punto in mezzo alle dita e quanto sono lontane. */
+  const mano = (): [number, number, number] => { const [a, b] = [...dita.values()]; return b ? [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, Math.hypot(a[0] - b[0], a[1] - b[1])] : [a[0], a[1], 0]; };
+  const giu = (e: PointerEvent) => {
+    if (e.button) return;
+    const andava = !!giro;
+    ferma();
+    // Il primo tocco su una mappa che scorre la ferma e basta.
+    if (!dita.size) { mosso = 0; dito = e.pointerType !== 'mouse'; soglia = dito ? 9 : 5; parte = [e.clientX, e.clientY]; fermato = dito && andava; } else mosso = soglia;
+    dita.set(e.pointerId, [e.clientX, e.clientY]); presa = mano(); ultimo = e.timeStamp;
+  };
+  /** Una volta per fotogramma la carta va dove sono andate le dita. */
+  const segue = () => {
+    quadro = 0;
+    if (!dita.size || !presa) return;
+    const [mx, my, d] = mano(), [px, py, pd] = presa, ora = performance.now(), q = Math.max(4, ora - ultimo), box = scena.getBoundingClientRect(), m = Math.min(1, q / 40);
+    presa = [mx, my, d]; ultimo = ora;
+    x += mx - px; y += my - py;
+    vx += ((mx - px) / q - vx) * m; vy += ((my - py) / q - vy) * m;
+    if (d && pd) { vk += (Math.log(d / pd) / q - vk) * m; rx = mx - box.left; ry = my - box.top; zoom(d / pd, rx, ry); } else { mostra(); muove(); }
+  };
   const sposta = (e: PointerEvent) => {
     const p = dita.get(e.pointerId);
     if (!p) return;
-    const dx = e.clientX - p[0], dy = e.clientY - p[1];
+    mosso = dito ? Math.max(mosso, Math.hypot(e.clientX - parte[0], e.clientY - parte[1])) : mosso + Math.hypot(e.clientX - p[0], e.clientY - p[1]);
     dita.set(e.pointerId, [e.clientX, e.clientY]);
-    mosso += Math.hypot(dx, dy);
-    if (mosso < 5) return;
-    x += dx / dita.size; y += dy / dita.size;
-    if (dita.size === 2) {
-      const [a, b] = [...dita.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]), box = scena.getBoundingClientRect();
-      if (distanza) zoom(d / distanza, (a[0] + b[0]) / 2 - box.left, (a[1] + b[1]) / 2 - box.top);
-      distanza = d; vx = vy = 0;
-    } else { const q = Math.max(8, e.timeStamp - ultimo); vx = vx * 0.4 + (dx / q) * 9.6; vy = vy * 0.4 + (dy / q) * 9.6; }
-    ultimo = e.timeStamp;
-    mostra(); muove();
+    if (mosso < soglia) { presa = mano(); return; }
+    quadro ||= requestAnimationFrame(segue);
   };
   const su = (e: PointerEvent) => {
-    if (!dita.delete(e.pointerId)) return;
-    distanza = 0;
-    if (dita.size || e.pointerType === 'mouse' || quieto.matches || e.timeStamp - ultimo > 60 || Math.hypot(vx, vy) < 2) return;
-    const passo = () => { x += vx; y += vy; vx *= 0.95; vy *= 0.95; mostra(); muove(); giro = Math.hypot(vx, vy) > 0.3 ? requestAnimationFrame(passo) : 0; };
+    if (!dita.has(e.pointerId)) return;
+    if (quadro) { cancelAnimationFrame(quadro); segue(); }
+    dita.delete(e.pointerId);
+    const ora = performance.now();
+    if (dita.size) { presa = mano(); stacco = ora; vx = vy = 0; return; }
+    // Lo zoom va avanti da solo solo se le due dita si sono alzate insieme.
+    if (ora - stacco > 90) vk = 0;
+    if (!dito || quieto.matches || mosso < soglia || ora - ultimo > 70 || (Math.hypot(vx, vy) < 0.12 && Math.abs(vk) < 0.0006)) { vx = vy = vk = 0; return; }
+    let prima = ora;
+    const passo = (t: number) => {
+      const q = tra(t - prima, 0, 40), giu_ = Math.exp(-q / 320), fine = Math.exp(-q / 140);
+      prima = t; x += vx * q; y += vy * q; vx *= giu_; vy *= giu_;
+      if (vk) { zoom(Math.exp(vk * q), rx, ry); vk = Math.abs(vk) > 0.0002 ? vk * fine : 0; } else { mostra(); muove(); }
+      giro = Math.hypot(vx, vy) > 0.02 || vk ? requestAnimationFrame(passo) : 0;
+    };
     giro = requestAnimationFrame(passo);
   };
   const clic = (e: MouseEvent) => {
-    if (mosso >= 5 && e.detail) { e.preventDefault(); e.stopPropagation(); }
+    if (!e.detail) return;
+    if (mosso >= soglia || fermato) { e.preventDefault(); e.stopPropagation(); } else if (dito) tocco(e);
   };
+  /** Un dito è largo 44 pixel: apre il nome più vicino, anche se non lo prende in pieno. Due tocchi dove non c'è un nome avvicinano. */
+  let sospeso = 0, dove = [0, 0];
+  const apri = (e?: HTMLElement | null) => { if (e) { e.click(); aperto = performance.now(); } };
+  function tocco(e: MouseEvent) {
+    e.preventDefault(); e.stopPropagation();
+    // Il secondo tocco di chi ne fa due su un nome non deve aprire qualcosa anche nel disegno nuovo.
+    if (performance.now() - aperto < 350) return;
+    const box = scena.getBoundingClientRect(), px = e.clientX, py = e.clientY, leggibile = CORPO * k >= 5;
+    if (sospeso && Math.hypot(px - dove[0], py - dove[1]) < 40) {
+      clearTimeout(sospeso); sospeso = 0;
+      const c = k > kMax * 0.8 ? k0 : Math.min(kMax, k * 2.6), r = c / k, a = px - box.left, b = py - box.top;
+      libera = true;
+      return vola(c === k0 ? inquadra() : [c, a - (a - x) * r, b - (b - y) * r]);
+    }
+    clearTimeout(sospeso); sospeso = 0;
+    let meglio: HTMLElement | undefined, vicino = 22;
+    for (const n of f.querySelectorAll<HTMLElement>(leggibile ? 'a.nodo, a.rm, a.v, .passo .rm' : 'a.nodo, a.rm')) {
+      const r = n.getBoundingClientRect(), d = Math.hypot(Math.max(r.left - px, 0, px - r.right), Math.max(r.top - py, 0, py - r.bottom));
+      if (d < vicino) { vicino = d; meglio = n; }
+    }
+    if (meglio) return apri(meglio);
+    // Tra i concetti ancora illeggibili: si apre l'argomento a cui appartengono, se non arriva un secondo tocco.
+    const cx = (px - box.left - x) / k, cy = (py - box.top - y) / k;
+    let suo: Nodo | undefined, area = Infinity;
+    if (CORPO * k < 7) for (const [n, { q: [a, b, w, h] }] of D.posti) if (cx > a && cx < a + w && cy > b && cy < b + h && w * h < area) { area = w * h; suo = n; }
+    dove = [px, py];
+    sospeso = window.setTimeout(() => { sospeso = 0; if (suo) apri(f.querySelector<HTMLElement>(`.nodo[data-n="${CSS.escape(`${suo.d}-${suo.id}`)}"]`)); }, 270);
+  }
   // Con la tastiera la mappa segue il nome su cui si è.
   const segui = (e: FocusEvent) => {
     const el = e.target as HTMLElement;
@@ -176,23 +306,38 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   scena.addEventListener('focusin', segui); scena.addEventListener('scroll', fermo); scena.addEventListener('dragstart', niente);
   addEventListener('pointermove', sposta); addEventListener('pointerup', su); addEventListener('pointercancel', su);
 
+  /** Quanto è piccolo il disegno quando si vede intero. */
+  function misure() {
+    const m = tel ? 12 : 0;
+    kMin = Math.min(D.massimo ?? 1, (W - m) / D.w, (H - m) / D.h); k0 = D.lungo ? 1 : kMin;
+  }
   function rifai() {
-    W = scena.clientWidth; H = scena.clientHeight; tel = W < 700;
+    W = scena.clientWidth; H = scena.clientHeight; tel = piccolo(W, H);
     f.replaceChildren();
     D = disegna({ f, W, H, tel });
     f.style.width = `${D.w}px`; f.style.height = `${D.h}px`;
-    kMin = Math.min(D.massimo ?? 1, W / D.w, H / D.h); k0 = D.lungo ? 1 : tel && !D.massimo ? Math.min(1, W / D.w) : kMin;
+    misure();
+    elastici = tel ? allarga(f, D, k0) : [];
     const S = [...D.posti.values()].flatMap((p) => p.s ?? []).sort((a, b) => a - b);
     leggo = S.length ? 14 / (CORPO * S[S.length >> 1]) : D.massimo ? 1 : 1.5;
     kMax = S.length ? Math.max(leggo * 1.5, 17 / (CORPO * S[0])) : 3;
     vai(fuoco, true);
   }
-  const occhio = new ResizeObserver(() => { if (scena.clientWidth !== W || scena.clientHeight !== H) rifai(); });
+  /** Se è solo la barra del browser che va e viene, il disegno resta quello e si riadatta. */
+  function cambia() {
+    const w = scena.clientWidth, h = scena.clientHeight;
+    if (w === W && h === H) return;
+    if (!tel || w !== W || Math.abs(h - H) > 130 || !piccolo(w, h)) return rifai();
+    const intero = Math.abs(k / k0 - 1) < 0.02;
+    y += (h - H) / 2; H = h; misure();
+    if (intero && !dita.size) vai(fuoco, true); else mostra();
+  }
+  const occhio = new ResizeObserver(cambia);
   rifai(); occhio.observe(scena);
   return {
     vai, ingrandisci: (q) => { ferma(); zoom(q); }, scorri(dx, dy) { ferma(); x -= dx * W; y -= dy * H; mostra(); muove(); },
     ferma() {
-      cancelAnimationFrame(giro); clearTimeout(attesa); occhio.disconnect();
+      cancelAnimationFrame(giro); cancelAnimationFrame(quadro); clearTimeout(attesa); clearTimeout(sospeso); occhio.disconnect();
       scena.removeEventListener('wheel', rotella); scena.removeEventListener('pointerdown', giu); scena.removeEventListener('click', clic, true);
       scena.removeEventListener('focusin', segui); scena.removeEventListener('scroll', fermo); scena.removeEventListener('dragstart', niente);
       removeEventListener('pointermove', sposta); removeEventListener('pointerup', su); removeEventListener('pointercancel', su);

@@ -72,7 +72,10 @@ const lente = icone.disegni["magnifying-glass"];
     if (e.key === 'Escape') { campo.value = ''; chiudi(); campo.blur(); }
   });
   lista.addEventListener('click', (e) => { if ((e.target as HTMLElement).closest('a')) { campo.value = ''; chiudi(); campo.blur(); } });
-  document.addEventListener('pointerdown', (e) => { if (!(e.target as HTMLElement).closest('.cerca')) chiudi(); });
+  document.addEventListener('pointerdown', (e) => { if (!(e.target as HTMLElement).closest('.cerca')) { chiudi(); campo.blur(); } });
+  // Con la tastiera aperta i risultati stanno nella parte di schermo che resta.
+  const occhio = window.visualViewport, misura = () => document.documentElement.style.setProperty('--visibile', `${Math.round(occhio!.height)}px`);
+  if (occhio) { misura(); occhio.addEventListener('resize', misura); }
   addEventListener('keydown', (e) => {
     if (e.key === '/' && !e.metaKey && !e.ctrlKey && e.target !== campo) { e.preventDefault(); campo.focus(); }
   });

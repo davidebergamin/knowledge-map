@@ -1,7 +1,7 @@
 // Mette insieme le viste di una pagina: legge l'indirizzo, disegna, e tiene in pari testata e indirizzo.
 import type { DatoDisciplina, DatoInizio } from '../lib/dati';
 import { TAPPE, TESTI, numero } from '../lib/lingua';
-import { crea, type Vista } from './mondo';
+import { crea, piccolo, type Vista } from './mondo';
 import { LINGUA, antenati, daDisciplina, daInizio, quanti, via, wiki, type Nodo } from './nodi';
 import { raggiera } from './raggiera';
 import { legami, strada, type Legami } from './strada';
@@ -110,7 +110,14 @@ function paginaDisciplina(D: DatoDisciplina) {
   }
   function vaiA(h: string) {
     if (h !== location.pathname + location.hash) history.pushState(null, '', h);
-    const cambia = leggi().v !== vista;
+    const { v } = leggi(), cambia = v !== vista;
+    // Sul telefono disegnare l'altra vista può durare un momento: il pulsante risponde subito, poi si disegna.
+    if (cambia && piccolo(scena.clientWidth, scena.clientHeight)) {
+      viste?.querySelectorAll('a').forEach((a) => (a.dataset.v === v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
+      scena.classList.add('attesa');
+      requestAnimationFrame(() => setTimeout(() => { tutto(); scena.classList.remove('attesa'); }));
+      return;
+    }
     if (cambia && 'startViewTransition' in document && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(() => tutto());
     else tutto();
   }
