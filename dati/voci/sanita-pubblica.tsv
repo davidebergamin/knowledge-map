@@ -31,3 +31,857 @@
 	Fine vita	End of life		End-of-life care	ok
 	Sperimentazione umana	Human subject research	Sperimentazione umana	Human subject research	ok
 	Aborto	Abortion	Interruzione di gravidanza	Abortion	ok
+Incidenza e prevalenza	Misure di frequenza:	Frequency measures			ok
+Incidenza e prevalenza	Incidenza	Incidence	Incidenza (epidemiologia)	Incidence (epidemiology)	ok
+Incidenza e prevalenza	Prevalenza	Prevalence	Prevalenza (epidemiologia)	Prevalence	ok
+Incidenza e prevalenza	Incidenza cumulativa	Cumulative incidence		Cumulative incidence	ok
+Incidenza e prevalenza	Tempo-persona	Person-time	Incidenza (epidemiologia)	Incidence (epidemiology)	ok
+Incidenza e prevalenza	Tasso di attacco	Attack rate	Tasso d'attacco	Attack rate	ok
+Incidenza e prevalenza	Mortalità:	Mortality			ok
+Incidenza e prevalenza	Tasso di mortalità	Mortality rate	Tasso di mortalità	Mortality rate	ok
+Incidenza e prevalenza	Letalità	Case fatality rate	Tasso di letalità	Case fatality rate	ok
+Incidenza e prevalenza	Mortalità infantile	Infant mortality	Tasso di mortalità infantile	Infant mortality	ok
+Incidenza e prevalenza	Eccesso di mortalità	Excess mortality	Eccesso di mortalità	Excess mortality	ok
+Incidenza e prevalenza	Causa di morte	Cause of death	Causa di morte	Cause of death	ok
+Incidenza e prevalenza	Carico di malattia:	Disease burden			ok
+Incidenza e prevalenza	DALY	DALY	Disability-adjusted life year	Disability-adjusted life year	ok
+Incidenza e prevalenza	QALY	QALY	QALY	Quality-adjusted life year	ok
+Incidenza e prevalenza	Anni di vita persi	Years of life lost		Years of potential life lost	ok
+Incidenza e prevalenza	Speranza di vita	Life expectancy	Speranza di vita	Life expectancy	ok
+Incidenza e prevalenza	Speranza di vita in buona salute	Healthy life expectancy		Healthy Life Years	ok
+Incidenza e prevalenza	Confronti:	Comparisons			ok
+Incidenza e prevalenza	Standardizzazione per età	Age standardization		Age adjustment	ok
+Incidenza e prevalenza	Rapporto standardizzato di mortalità	Standardized mortality ratio		Standardized mortality ratio	ok
+Incidenza e prevalenza	Piramide dell'età	Age pyramid	Piramide delle età	Population pyramid	ok
+Incidenza e prevalenza	Morbilità	Morbidity	Malattia	Disease	ok
+Incidenza e prevalenza	Fonti dei dati:	Data sources			ok
+Incidenza e prevalenza	Registro tumori	Cancer registry		Cancer registry	ok
+Incidenza e prevalenza	Certificato di morte	Death certificate	Atto di morte	Death certificate	ok
+Incidenza e prevalenza	Notifica obbligatoria	Mandatory notification		Notifiable disease	ok
+Incidenza e prevalenza	Sorveglianza epidemiologica	Disease surveillance		Disease surveillance	ok
+Incidenza e prevalenza	Indagine a campione	Sample survey		Survey sampling	ok
+Incidenza e prevalenza	Censimento	Census	Censimento	Census	ok
+Epidemie	Dinamica:	Dynamics			ok
+Epidemie	Numero di riproduzione di base	Basic reproduction number	Numero di riproduzione di base	Basic reproduction number	ok
+Epidemie	Curva epidemica	Epidemic curve	Curva epidemiologica	Epidemic curve	ok
+Epidemie	Modello SIR	SIR model		Compartmental models (epidemiology)	ok
+Epidemie	Immunità di gregge	Herd immunity	Immunità di gregge	Herd immunity	ok
+Epidemie	Superdiffusore	Superspreader		Superspreading event	ok
+Epidemie	Endemia	Endemic	Endemia	Endemic (epidemiology)	ok
+Epidemie	Trasmissione:	Transmission			ok
+Epidemie	Trasmissione aerea	Airborne transmission		Airborne transmission	ok
+Epidemie	Trasmissione oro-fecale	Fecal-oral route	Trasmissione oro-fecale	Fecal–oral route	ok
+Epidemie	Vettori	Vectors		Disease vector	ok
+Epidemie	Zoonosi	Zoonosis	Zoonosi	Zoonosis	ok
+Epidemie	Portatore asintomatico	Asymptomatic carrier	Portatore sano	Asymptomatic carrier	ok
+Epidemie	Periodo di incubazione	Incubation period	Periodo di incubazione	Incubation period	ok
+Epidemie	Indagine sul campo:	Field investigation			ok
+Epidemie	Focolaio	Outbreak	Focolaio (epidemiologia)	Disease outbreak	ok
+Epidemie	Paziente zero	Index case	Paziente zero	Index case	ok
+Epidemie	Tracciamento dei contatti	Contact tracing	Tracciamento dei contatti	Contact tracing	ok
+Epidemie	Mappa del colera di Snow	Snow's cholera map	Epidemia di colera a Broad Street del 1854	1854 Broad Street cholera outbreak	ok
+Epidemie	Epidemiologia genomica	Genomic epidemiology		Molecular epidemiology	ok
+Epidemie	Contenimento:	Containment			ok
+Epidemie	Quarantena	Quarantine	Quarantena	Quarantine	ok
+Epidemie	Isolamento	Isolation		Isolation (health care)	ok
+Epidemie	Cordone sanitario	Cordon sanitaire		Cordon sanitaire (medicine)	ok
+Epidemie	Lazzaretto	Lazaretto	Lazzaretto	Lazaretto	ok
+Epidemie	Vaccinazione ad anello	Ring vaccination	Vaccinazione ad anello	Ring vaccination	ok
+Epidemie	Epidemie storiche:	Historical epidemics			ok
+Epidemie	Peste di Atene	Plague of Athens	Peste di Atene	Plague of Athens	ok
+Epidemie	Vaiolo nelle Americhe	Smallpox in the Americas		Native American disease and epidemics	ok
+Epidemie	Febbre gialla di Filadelfia	Philadelphia yellow fever		1793 Philadelphia yellow fever epidemic	ok
+Epidemie	Poliomielite	Polio	Poliomielite	Polio	ok
+Epidemie	Ebola in Africa occidentale	West African Ebola epidemic	Epidemia di febbre emorragica di Ebola in Africa occidentale del 2014-2016	Western African Ebola epidemic	ok
+Epidemie	SARS	SARS	Epidemia di SARS del 2002-2004	2002–2004 SARS outbreak	ok
+Pandemie	Peste:	Plague			ok
+Pandemie	Peste di Giustiniano	Plague of Justinian	Peste di Giustiniano	Plague of Justinian	ok
+Pandemie	Peste nera	Black Death	Peste nera	Black Death	ok
+Pandemie	Terza pandemia di peste	Third plague pandemic	Peste in Indocina	Third plague pandemic	ok
+Pandemie	Yersinia pestis	Yersinia pestis	Yersinia pestis	Yersinia pestis	ok
+Pandemie	Influenza:	Influenza			ok
+Pandemie	Influenza spagnola	Spanish flu	Influenza spagnola	Spanish flu	ok
+Pandemie	Influenza asiatica	Asian flu	Influenza asiatica	1957–1958 influenza pandemic	ok
+Pandemie	Influenza di Hong Kong	Hong Kong flu	Influenza di Hong Kong	Hong Kong flu	ok
+Pandemie	Influenza suina del 2009	2009 swine flu	Pandemia influenzale del 2009-2010	2009 swine flu pandemic	ok
+Pandemie	Influenza aviaria	Avian flu	Influenza aviaria	Avian influenza	ok
+Pandemie	Colera e AIDS:	Cholera and AIDS			ok
+Pandemie	Pandemie di colera	Cholera pandemics	Pandemie di colera	History of cholera	ok
+Pandemie	Pandemia di AIDS	AIDS pandemic		Epidemiology of HIV/AIDS	ok
+Pandemie	UNAIDS	UNAIDS	Programma delle Nazioni Unite per l'HIV/AIDS	Joint United Nations Programme on HIV/AIDS	ok
+Pandemie	Terapia antiretrovirale	Antiretroviral therapy		Management of HIV/AIDS	ok
+Pandemie	COVID-19:	COVID-19			ok
+Pandemie	SARS-CoV-2	SARS-CoV-2	SARS-CoV-2	SARS-CoV-2	ok
+Pandemie	Confinamento	Lockdown	Misure di confinamento nel mondo dovute alla pandemia di COVID-19	COVID-19 lockdowns	ok
+Pandemie	Vaccini a mRNA	mRNA vaccines	Vaccino a RNA	MRNA vaccine	ok
+Pandemie	Varianti	Variants	Varianti del SARS-CoV-2	Variants of SARS-CoV-2	ok
+Pandemie	Long COVID	Long COVID	Sindrome post-COVID-19	Long COVID	ok
+Pandemie	Origine:	Origins			ok
+Pandemie	Salto di specie	Spillover	Salto di specie	Spillover infection	ok
+Pandemie	Deriva e spostamento antigenico	Antigenic drift and shift		Antigenic shift	ok
+Pandemie	Malattie emergenti	Emerging diseases		Emerging infectious disease	ok
+Pandemie	Mercati di animali vivi	Live animal markets	Mercato umido	Wet market	ok
+Pandemie	Preparazione e risposta:	Preparedness and response			ok
+Pandemie	Piano pandemico	Pandemic plan		Pandemic prevention	ok
+Pandemie	Emergenza sanitaria internazionale	Global health emergency	Emergenza sanitaria pubblica di portata internazionale	Public health emergency of international concern	ok
+Pandemie	Distanziamento sociale	Social distancing	Distanziamento sociale	Social distancing	ok
+Pandemie	Mascherine	Face masks		Face masks during the COVID-19 pandemic	ok
+Pandemie	COVAX	COVAX	COVAX	COVAX	ok
+Pandemie	Infodemia	Infodemic	Infodemia	Infodemic	ok
+Fattori di rischio	Comportamenti:	Behaviors			ok
+Fattori di rischio	Fumo di tabacco	Tobacco smoking		Tobacco smoking	ok
+Fattori di rischio	Consumo di alcol	Alcohol consumption		Alcohol (drug)	ok
+Fattori di rischio	Sedentarietà	Sedentary lifestyle	Stile di vita sedentario	Sedentary lifestyle	ok
+Fattori di rischio	Alimentazione scorretta	Unhealthy diet		Healthy diet	ok
+Fattori di rischio	Sesso non protetto	Unprotected sex	Sesso sicuro	Safe sex	ok
+Fattori di rischio	Condizioni:	Conditions			ok
+Fattori di rischio	Ipertensione	Hypertension	Ipertensione arteriosa	Hypertension	ok
+Fattori di rischio	Obesità	Obesity	Obesità	Obesity	ok
+Fattori di rischio	Ipercolesterolemia	Hypercholesterolemia	Ipercolesterolemia	High cholesterol	ok
+Fattori di rischio	Iperglicemia	Hyperglycemia	Iperglicemia	Hyperglycemia	ok
+Fattori di rischio	Predisposizione genetica	Genetic predisposition		Genetic predisposition	ok
+Fattori di rischio	Ambiente:	Environment			ok
+Fattori di rischio	Inquinamento atmosferico	Air pollution	Inquinamento atmosferico	Air pollution	ok
+Fattori di rischio	Fumo passivo	Passive smoking	Fumo passivo	Passive smoking	ok
+Fattori di rischio	Amianto	Asbestos	Amianto	Asbestos	ok
+Fattori di rischio	Radiazione ultravioletta	Ultraviolet radiation	Radiazione ultravioletta	Ultraviolet	ok
+Fattori di rischio	Radon	Radon		Health effects of radon	ok
+Fattori di rischio	Cancerogeni	Carcinogens	Carcinogeno	Carcinogen	ok
+Fattori di rischio	Misure del rischio:	Risk measures			ok
+Fattori di rischio	Rischio relativo	Relative risk	Rischio relativo	Relative risk	ok
+Fattori di rischio	Odds ratio	Odds ratio	Odds ratio	Odds ratio	ok
+Fattori di rischio	Rischio attribuibile	Attributable risk		Attributable fraction among the exposed	ok
+Fattori di rischio	Riduzione assoluta del rischio	Absolute risk reduction	Differenza di rischio	Risk difference	ok
+Fattori di rischio	Numero necessario da trattare	Number needed to treat	Numero necessario da trattare	Number needed to treat	ok
+Fattori di rischio	Causalità:	Causality			ok
+Fattori di rischio	Criteri di Bradford Hill	Bradford Hill criteria		Bradford Hill criteria	ok
+Fattori di rischio	Fattore di confondimento	Confounder	Confondente	Confounding	ok
+Fattori di rischio	Relazione dose-risposta	Dose-response relationship		Dose–response relationship	ok
+Fattori di rischio	Correlazione e causalità	Correlation and causation		Correlation does not imply causation	ok
+Fattori di rischio	Paradosso della prevenzione	Prevention paradox		Prevention paradox	ok
+Studi di coorte	Disegni di studio:	Study designs			ok
+Studi di coorte	Studio di coorte	Cohort study	Studio di coorte	Cohort study	ok
+Studi di coorte	Studio caso-controllo	Case-control study		Case–control study	ok
+Studi di coorte	Studio trasversale	Cross-sectional study	Cross section (statistica)	Cross-sectional study	ok
+Studi di coorte	Studio ecologico	Ecological study		Ecological study	ok
+Studi di coorte	Studio randomizzato controllato	Randomized controlled trial	Studio controllato randomizzato	Randomized controlled trial	ok
+Studi di coorte	Studio longitudinale	Longitudinal study		Longitudinal study	ok
+Studi di coorte	Coorti:	Cohorts			ok
+Studi di coorte	Coorte prospettica	Prospective cohort		Prospective cohort study	ok
+Studi di coorte	Coorte retrospettiva	Retrospective cohort		Retrospective cohort study	ok
+Studi di coorte	Coorte di nascita	Birth cohort	Coorte (statistica)	Cohort (statistics)	ok
+Studi di coorte	Biobanca	Biobank	Biobanca	Biobank	ok
+Studi di coorte	Studi famosi:	Famous studies			ok
+Studi di coorte	Framingham Heart Study	Framingham Heart Study	Framingham Heart Study	Framingham Heart Study	ok
+Studi di coorte	British Doctors Study	British Doctors Study	British Doctors Study	British Doctors Study	ok
+Studi di coorte	Nurses' Health Study	Nurses' Health Study		Nurses' Health Study	ok
+Studi di coorte	Seven Countries Study	Seven Countries Study		Seven Countries Study	ok
+Studi di coorte	Studi Whitehall	Whitehall studies		Whitehall Study	ok
+Studi di coorte	Studio Dunedin	Dunedin study		Dunedin Multidisciplinary Health and Development Study	ok
+Studi di coorte	UK Biobank	UK Biobank		UK Biobank	ok
+Studi di coorte	Errori sistematici:	Biases			ok
+Studi di coorte	Bias di selezione	Selection bias	Effetto di selezione	Selection bias	ok
+Studi di coorte	Bias di ricordo	Recall bias		Recall bias	ok
+Studi di coorte	Perdita al follow-up	Loss to follow-up		Lost to follow-up	ok
+Studi di coorte	Effetto del lavoratore sano	Healthy worker effect		Healthy user bias	ok
+Studi di coorte	Fallacia ecologica	Ecological fallacy		Ecological fallacy	ok
+Studi di coorte	Analisi:	Analysis			ok
+Studi di coorte	Analisi di sopravvivenza	Survival analysis	Analisi di sopravvivenza	Survival analysis	ok
+Studi di coorte	Curva di Kaplan-Meier	Kaplan-Meier curve	Stimatore di Kaplan-Meier	Kaplan–Meier estimator	ok
+Studi di coorte	Modello di Cox	Cox model		Proportional hazards model	ok
+Studi di coorte	Hazard ratio	Hazard ratio	Rapporto di rischio	Hazard ratio	ok
+Studi di coorte	Metanalisi	Meta-analysis	Meta-analisi	Meta-analysis	ok
+Vaccinazione	Storia:	History			ok
+Vaccinazione	Variolizzazione	Variolation	Variolizzazione	Variolation	ok
+Vaccinazione	Vaccino contro il vaiolo	Smallpox vaccine	Vaccino anti-vaiolo	Smallpox vaccine	ok
+Vaccinazione	Vaccino antirabbico	Rabies vaccine	Vaccino antirabbico	Rabies vaccine	ok
+Vaccinazione	Vaccino antipolio	Polio vaccine	Vaccino anti-poliomielite	Polio vaccine	ok
+Vaccinazione	Eradicazione del vaiolo	Smallpox eradication	Vaiolo	Smallpox	ok
+Vaccinazione	Tipi di vaccino:	Vaccine types			ok
+Vaccinazione	Vaccino vivo attenuato	Live attenuated vaccine		Attenuated vaccine	ok
+Vaccinazione	Vaccino inattivato	Inactivated vaccine		Inactivated vaccine	ok
+Vaccinazione	Vaccino coniugato	Conjugate vaccine		Conjugate vaccine	ok
+Vaccinazione	Anatossina	Toxoid	Anatossina	Toxoid	ok
+Vaccinazione	Vaccino a mRNA	mRNA vaccine	Vaccino a RNA	MRNA vaccine	ok
+Vaccinazione	Vaccino a vettore virale	Viral vector vaccine		Viral vector vaccine	ok
+Vaccinazione	Malattie prevenute:	Preventable diseases			ok
+Vaccinazione	Morbillo	Measles	Morbillo	Measles	ok
+Vaccinazione	Tetano	Tetanus	Tetano	Tetanus	ok
+Vaccinazione	Difterite	Diphtheria	Difterite	Diphtheria	ok
+Vaccinazione	Pertosse	Whooping cough	Pertosse	Whooping cough	ok
+Vaccinazione	Epatite B	Hepatitis B	Epatite B	Hepatitis B	ok
+Vaccinazione	Papillomavirus umano	Human papillomavirus	Virus del papilloma umano	Human papillomavirus infection	ok
+Vaccinazione	Programmi:	Programs			ok
+Vaccinazione	Calendario vaccinale	Vaccination schedule		Vaccination schedule	ok
+Vaccinazione	Dose di richiamo	Booster dose	Richiamo vaccinale	Booster dose	ok
+Vaccinazione	Obbligo vaccinale	Vaccine mandate		Vaccination policy	ok
+Vaccinazione	Copertura vaccinale	Vaccination coverage	Vaccinazione	Vaccination	ok
+Vaccinazione	Catena del freddo	Cold chain	Catena del freddo	Cold chain	ok
+Vaccinazione	GAVI	GAVI	GAVI Alliance	GAVI	ok
+Vaccinazione	Fiducia e sicurezza:	Trust and safety			ok
+Vaccinazione	Esitazione vaccinale	Vaccine hesitancy	Antivaccinismo	Vaccine hesitancy	ok
+Vaccinazione	Bufala su vaccini e autismo	Vaccine-autism hoax	Presunta correlazione tra vaccini e autismo	Vaccines and autism	ok
+Vaccinazione	Reazione avversa al vaccino	Vaccine adverse event		Vaccine adverse event	ok
+Vaccinazione	Immunità di gregge	Herd immunity	Immunità di gregge	Herd immunity	ok
+Vaccinazione	Adiuvanti	Adjuvants	Adiuvante (immunologia)	Immunologic adjuvant	ok
+Screening	Tumori:	Cancers			ok
+Screening	Mammografia	Mammography	Mammografia	Mammography	ok
+Screening	Pap test	Pap test	Test di Papanicolaou	Pap test	ok
+Screening	Test HPV	HPV test		Cervical screening	ok
+Screening	Sangue occulto nelle feci	Fecal occult blood	Sangue occulto	Fecal occult blood	ok
+Screening	Colonscopia	Colonoscopy	Colonscopia	Colonoscopy	ok
+Screening	TAC a basse dosi del polmone	Low-dose lung CT		Lung cancer screening	ok
+Screening	Gravidanza e neonati:	Pregnancy and newborns			ok
+Screening	Screening neonatale	Newborn screening	Screening neonatale	Newborn screening	ok
+Screening	Test prenatali	Prenatal testing	Diagnostica prenatale	Prenatal testing	ok
+Screening	Screening uditivo neonatale	Newborn hearing screening		Universal neonatal hearing screening	ok
+Screening	Test di Guthrie	Guthrie test		Neonatal heel prick	ok
+Screening	Altre malattie:	Other diseases			ok
+Screening	Misurazione della pressione	Blood pressure measurement		Blood pressure measurement	ok
+Screening	Test della glicemia	Blood glucose test		Glucose test	ok
+Screening	Test HIV	HIV test	Test HIV	Diagnosis of HIV/AIDS	ok
+Screening	Profilo lipidico	Lipid profile	Lipidogramma	Lipid profile	ok
+Screening	Densitometria ossea	Bone densitometry	Osteodensitometria	Dual-energy X-ray absorptiometry	ok
+Screening	Accuratezza:	Accuracy			ok
+Screening	Sensibilità e specificità	Sensitivity and specificity	Specificità	Sensitivity and specificity	ok
+Screening	Valori predittivi	Predictive values		Positive and negative predictive values	ok
+Screening	Falsi positivi	False positives	Falso positivo e falso negativo	False positives and false negatives	ok
+Screening	Curva ROC	ROC curve	Receiver operating characteristic	Receiver operating characteristic	ok
+Screening	Limiti:	Limits			ok
+Screening	Criteri di Wilson e Jungner	Wilson and Jungner criteria	Screening	Screening (medicine)	ok
+Screening	Sovradiagnosi	Overdiagnosis		Overdiagnosis	ok
+Screening	Anticipazione diagnostica	Lead time bias		Lead time bias	ok
+Screening	Bias di durata	Length bias		Length time bias	ok
+Screening	Incidentaloma	Incidentaloma	Incidentaloma	Incidental imaging finding	ok
+Igiene	Igiene personale:	Personal hygiene			ok
+Igiene	Lavaggio delle mani	Hand washing	Lavaggio delle mani	Hand washing	ok
+Igiene	Sapone	Soap	Sapone	Soap	ok
+Igiene	Bagno	Bathing	Bagno (immersione del corpo)	Bathing	ok
+Igiene	Igiene mestruale	Menstrual hygiene		Menstrual hygiene management	ok
+Igiene	Igiene orale	Oral hygiene	Igiene orale	Oral hygiene	ok
+Igiene	Risanamento:	Sanitation			ok
+Igiene	Fognatura	Sewerage	Fognatura	Sewerage	ok
+Igiene	Latrina	Latrine	Gabinetto (igiene)	Latrine	ok
+Igiene	Gabinetto	Toilet		Toilet	ok
+Igiene	Gestione dei rifiuti	Waste management	Gestione dei rifiuti	Waste management	ok
+Igiene	Defecazione all'aperto	Open defecation		Open defecation	ok
+Igiene	Disinfezione:	Disinfection			ok
+Igiene	Antisettici	Antiseptics	Antisettico	Antiseptic	ok
+Igiene	Sterilizzazione	Sterilization	Sterilizzazione (igiene)	Sterilization (microbiology)	ok
+Igiene	Autoclave	Autoclave	Autoclave	Autoclave	ok
+Igiene	Candeggina	Bleach	Decolorante	Bleach	ok
+Igiene	Disinfettante per mani	Hand sanitizer	Igienizzante per mani	Hand sanitizer	ok
+Igiene	Pastorizzazione	Pasteurization	Pastorizzazione	Pasteurization	ok
+Igiene	Teorie:	Theories			ok
+Igiene	Teoria miasmatica	Miasma theory	Dottrina miasmatico-umorale	Miasma theory	ok
+Igiene	Teoria dei germi	Germ theory		Germ theory of disease	ok
+Igiene	Ipotesi dell'igiene	Hygiene hypothesis		Hygiene hypothesis	ok
+Igiene	Movimento igienista	Sanitary movement	Igienismo	Social hygiene movement	ok
+Igiene	Igiene nella storia:	Hygiene in history			ok
+Igiene	Terme romane	Roman baths	Terme romane	Thermae	ok
+Igiene	Hammam	Hammam	Hammam	Hammam	ok
+Igiene	Puzza di Londra	Great Stink	Grande puzza	Great Stink	ok
+Igiene	Fogne di Londra	London sewers		London sewer system	ok
+Igiene	Purificazione rituale	Ritual purification	Purità rituale	Ritual purification	ok
+Igiene	Controllo dei vettori:	Vector control			ok
+Igiene	Disinfestazione	Pest control	Disinfestazione	Pest control	ok
+Igiene	Derattizzazione	Rodent control	Disinfestazione	Pest control	ok
+Igiene	Zanzariere	Mosquito nets	Zanzariera	Mosquito net	ok
+Igiene	Bonifica delle paludi	Marsh drainage	Terra sottratta al mare	Land reclamation	ok
+Educazione sanitaria	Modelli di comportamento:	Behavior models			ok
+Educazione sanitaria	Modello delle credenze sulla salute	Health belief model		Health belief model	ok
+Educazione sanitaria	Modello transteorico	Transtheoretical model		Transtheoretical model	ok
+Educazione sanitaria	Teoria del comportamento pianificato	Theory of planned behavior	Teoria del comportamento pianificato	Theory of planned behavior	ok
+Educazione sanitaria	Teoria sociale cognitiva	Social cognitive theory	Teoria sociale cognitiva	Social cognitive theory	ok
+Educazione sanitaria	Spinta gentile	Nudge	Teoria dei nudge	Nudge theory	ok
+Educazione sanitaria	Promozione della salute:	Health promotion			ok
+Educazione sanitaria	Carta di Ottawa	Ottawa Charter	Carta di Ottawa per la promozione della salute	Ottawa Charter for Health Promotion	ok
+Educazione sanitaria	Alfabetizzazione sanitaria	Health literacy		Health literacy	ok
+Educazione sanitaria	Emancipazione del paziente	Patient empowerment		Patient participation	ok
+Educazione sanitaria	Città sane	Healthy cities		Healthy city	ok
+Educazione sanitaria	Politiche per la salute	Healthy public policy		Health policy	ok
+Educazione sanitaria	Campagne:	Campaigns			ok
+Educazione sanitaria	Marketing sociale	Social marketing	Marketing sociale	Social marketing	ok
+Educazione sanitaria	Campagne antifumo	Anti-smoking campaigns	Lotta al tabagismo	Tobacco control	ok
+Educazione sanitaria	Avvertenze sui pacchetti	Tobacco warnings		Tobacco packaging warning messages	ok
+Educazione sanitaria	Giornata mondiale della salute	World Health Day		World Health Day	ok
+Educazione sanitaria	Comunicazione del rischio	Risk communication		Risk communication	ok
+Educazione sanitaria	A scuola:	At school			ok
+Educazione sanitaria	Educazione sessuale	Sex education	Educazione sessuale	Sex education	ok
+Educazione sanitaria	Educazione alimentare	Nutrition education		Nutrition education	ok
+Educazione sanitaria	Educazione alle droghe	Drug education		Drug education	ok
+Educazione sanitaria	Educazione fisica	Physical education	Educazione fisica	Physical education	ok
+Educazione sanitaria	Scuola che promuove salute	Health promoting school		Health education	ok
+Educazione sanitaria	Nella comunità:	In the community			ok
+Educazione sanitaria	Agenti sanitari di comunità	Community health workers		Community health worker	ok
+Educazione sanitaria	Medici scalzi	Barefoot doctors	Medico scalzo	Barefoot doctor	ok
+Educazione sanitaria	Educazione tra pari	Peer education	Peer education	Peer education	ok
+Educazione sanitaria	Educazione del paziente	Patient education	Educazione terapeutica del paziente	Patient education	ok
+Educazione sanitaria	Consultorio familiare	Family counseling center	Pianificazione familiare	Family planning	ok
+Medicina del lavoro	Malattie professionali:	Occupational diseases			ok
+Medicina del lavoro	Silicosi	Silicosis	Silicosi	Silicosis	ok
+Medicina del lavoro	Asbestosi	Asbestosis	Asbestosi	Asbestosis	ok
+Medicina del lavoro	Saturnismo	Lead poisoning	Saturnismo	Lead poisoning	ok
+Medicina del lavoro	Mesotelioma	Mesothelioma	Mesotelioma	Mesothelioma	ok
+Medicina del lavoro	Ipoacusia da rumore	Noise-induced hearing loss		Noise-induced hearing loss	ok
+Medicina del lavoro	Dermatite da contatto	Contact dermatitis		Contact dermatitis	ok
+Medicina del lavoro	Pneumoconiosi dei carbonai	Coal workers' lung	Antracosi	Black lung disease	ok
+Medicina del lavoro	Rischi:	Hazards			ok
+Medicina del lavoro	Rischio chimico	Chemical hazard		Chemical hazard	ok
+Medicina del lavoro	Rischio biologico	Biological hazard	Biorischio	Biological hazard	ok
+Medicina del lavoro	Rischio fisico	Physical hazard		Physical hazard	ok
+Medicina del lavoro	Rischio psicosociale	Psychosocial hazard		Psychosocial hazard	ok
+Medicina del lavoro	Stress da calore	Heat stress		Heat illness	ok
+Medicina del lavoro	Ergonomia:	Ergonomics			ok
+Medicina del lavoro	Movimentazione dei carichi	Manual handling	Movimentazione manuale dei carichi	Manual handling of loads	ok
+Medicina del lavoro	Sindrome del tunnel carpale	Carpal tunnel syndrome	Sindrome del tunnel carpale	Carpal tunnel syndrome	ok
+Medicina del lavoro	Lavoro al videoterminale	Display screen work	Sindrome da visione al computer	Computer vision syndrome	ok
+Medicina del lavoro	Movimenti ripetitivi	Repetitive movements	Disturbo degli arti superiori da lavoro	Repetitive strain injury	ok
+Medicina del lavoro	Vibrazioni	Vibration		Hand arm vibrations	ok
+Medicina del lavoro	Prevenzione:	Prevention			ok
+Medicina del lavoro	Dispositivi di protezione individuale	Personal protective equipment	Dispositivi di protezione individuale	Personal protective equipment	ok
+Medicina del lavoro	Valutazione dei rischi	Risk assessment	Valutazione del rischio per la salute e la sicurezza nei luoghi di lavoro	Occupational risk assessment	ok
+Medicina del lavoro	Gerarchia dei controlli	Hierarchy of controls	Gerarchia dei controlli del rischio	Hierarchy of hazard controls	ok
+Medicina del lavoro	Valori limite di esposizione	Exposure limits		Occupational exposure limit	ok
+Medicina del lavoro	Sorveglianza sanitaria	Medical surveillance		Medical surveillance	ok
+Medicina del lavoro	Tutele:	Protections			ok
+Medicina del lavoro	Infortunio sul lavoro	Work accident	Infortunio sul lavoro	Work accident	ok
+Medicina del lavoro	Assicurazione contro gli infortuni	Workers' compensation		Workers' compensation	ok
+Medicina del lavoro	Medico competente	Occupational physician	Medicina del lavoro	Occupational medicine	ok
+Medicina del lavoro	ILO	ILO	Organizzazione internazionale del lavoro	International Labour Organization	ok
+Qualità dell'aria	Inquinanti:	Pollutants			ok
+Qualità dell'aria	Particolato	Particulate matter	Particolato	Particulate matter	ok
+Qualità dell'aria	Ozono troposferico	Ground-level ozone		Ground-level ozone	ok
+Qualità dell'aria	Biossido di azoto	Nitrogen dioxide	Diossido di azoto	Nitrogen dioxide	ok
+Qualità dell'aria	Biossido di zolfo	Sulfur dioxide	Anidride solforosa	Sulfur dioxide	ok
+Qualità dell'aria	Monossido di carbonio	Carbon monoxide	Monossido di carbonio	Carbon monoxide	ok
+Qualità dell'aria	Benzene	Benzene	Benzene	Benzene	ok
+Qualità dell'aria	Fonti:	Sources			ok
+Qualità dell'aria	Gas di scarico	Exhaust gas		Exhaust gas	ok
+Qualità dell'aria	Riscaldamento domestico	Home heating		Central heating	ok
+Qualità dell'aria	Centrali a carbone	Coal power plants	Centrale a carbone	Coal-fired power station	ok
+Qualità dell'aria	Incendi boschivi	Wildfires	Incendio boschivo	Wildfire	ok
+Qualità dell'aria	Ammoniaca agricola	Agricultural ammonia	Ammoniaca	Ammonia	ok
+Qualità dell'aria	Polvere del deserto	Desert dust		Mineral dust	ok
+Qualità dell'aria	Aria interna:	Indoor air			ok
+Qualità dell'aria	Fumo passivo	Passive smoking	Fumo passivo	Passive smoking	ok
+Qualità dell'aria	Radon	Radon	Radon	Radon	ok
+Qualità dell'aria	Formaldeide	Formaldehyde	Formaldeide	Formaldehyde	ok
+Qualità dell'aria	Muffe	Mold	Muffa	Mold	ok
+Qualità dell'aria	Fornelli a biomassa	Biomass stoves	Qualità dell'aria interna	Indoor air quality	ok
+Qualità dell'aria	Sindrome dell'edificio malato	Sick building syndrome	Sick building syndrome	Sick building syndrome	ok
+Qualità dell'aria	Effetti sulla salute:	Health effects			ok
+Qualità dell'aria	Asma	Asthma	Asma	Asthma	ok
+Qualità dell'aria	Broncopneumopatia cronica ostruttiva	COPD	Broncopneumopatia cronica ostruttiva	Chronic obstructive pulmonary disease	ok
+Qualità dell'aria	Tumore del polmone	Lung cancer	Carcinoma del polmone	Lung cancer	ok
+Qualità dell'aria	Malattie cardiovascolari	Cardiovascular disease	Malattie cardiovascolari	Cardiovascular disease	ok
+Qualità dell'aria	Misura e regole:	Measurement and rules			ok
+Qualità dell'aria	Indice di qualità dell'aria	Air quality index		Air quality index	ok
+Qualità dell'aria	Centralina di monitoraggio	Monitoring station		Air pollution measurement	ok
+Qualità dell'aria	Linee guida OMS sull'aria	WHO air guidelines		Air quality guideline	ok
+Qualità dell'aria	Zona a basse emissioni	Low-emission zone		Low-emission zone	ok
+Qualità dell'aria	Clean Air Act	Clean Air Act		Clean Air Act (United States)	ok
+Qualità dell'aria	Episodi storici:	Historical episodes			ok
+Qualità dell'aria	Grande smog di Londra	Great Smog of London	Grande smog	Great Smog of London	ok
+Qualità dell'aria	Disastro della valle della Mosa	Meuse Valley disaster		1930 Meuse Valley fog	ok
+Qualità dell'aria	Smog di Donora	Donora smog	Disastro ambientale di Donora	1948 Donora smog	ok
+Qualità dell'aria	Foschia del Sud-est asiatico	Southeast Asian haze		Southeast Asian haze	ok
+Acqua potabile	Fonti:	Sources			ok
+Acqua potabile	Falda acquifera	Aquifer	Falda acquifera	Aquifer	ok
+Acqua potabile	Sorgente	Spring	Sorgente	Spring (hydrology)	ok
+Acqua potabile	Pozzo	Well	Pozzo	Well	ok
+Acqua potabile	Acqua piovana	Rainwater		Rainwater harvesting	ok
+Acqua potabile	Dissalazione	Desalination	Dissalazione	Desalination	ok
+Acqua potabile	Acqua in bottiglia	Bottled water		Bottled water	ok
+Acqua potabile	Trattamento:	Treatment			ok
+Acqua potabile	Filtrazione a sabbia	Sand filtration		Slow sand filter	ok
+Acqua potabile	Clorazione	Chlorination		Water chlorination	ok
+Acqua potabile	Ozonizzazione	Ozonation	Ozono	Ozone	ok
+Acqua potabile	Flocculazione	Flocculation	Flocculazione	Flocculation	ok
+Acqua potabile	Disinfezione solare	Solar disinfection	SODIS	Solar water disinfection	ok
+Acqua potabile	Fluorizzazione	Fluoridation	Fluorizzazione dell'acqua	Water fluoridation	ok
+Acqua potabile	Malattie dall'acqua:	Waterborne diseases			ok
+Acqua potabile	Colera	Cholera	Colera	Cholera	ok
+Acqua potabile	Tifo addominale	Typhoid fever	Febbre tifoide	Typhoid fever	ok
+Acqua potabile	Dissenteria	Dysentery	Dissenteria	Dysentery	ok
+Acqua potabile	Giardiasi	Giardiasis	Giardiasi	Giardiasis	ok
+Acqua potabile	Legionellosi	Legionnaires' disease	Legionellosi	Legionnaires' disease	ok
+Acqua potabile	Epatite A	Hepatitis A	Epatite A	Hepatitis A	ok
+Acqua potabile	Contaminanti:	Contaminants			ok
+Acqua potabile	Arsenico	Arsenic		Arsenic contamination of groundwater	ok
+Acqua potabile	Piombo	Lead	Saturnismo	Lead poisoning	ok
+Acqua potabile	Nitrati	Nitrates	Nitrato	Nitrate	ok
+Acqua potabile	PFAS	PFAS	PFAS	PFAS	ok
+Acqua potabile	Escherichia coli	Escherichia coli	Escherichia coli	Escherichia coli	ok
+Acqua potabile	Pesticidi	Pesticides	Pesticida	Pesticide	ok
+Acqua potabile	Distribuzione:	Distribution			ok
+Acqua potabile	Acquedotto	Aqueduct	Acquedotto	Aqueduct (water supply)	ok
+Acqua potabile	Rete idrica	Water network		Water distribution system	ok
+Acqua potabile	Torre piezometrica	Water tower	Torre idrica	Water tower	ok
+Acqua potabile	Fontanella	Drinking fountain	Fontanella (ingegneria)	Drinking fountain	ok
+Acqua potabile	Analisi dell'acqua	Water testing		Water quality	ok
+Acqua potabile	Diritto all'acqua:	Right to water			ok
+Acqua potabile	Diritto umano all'acqua	Human right to water	Diritto all'acqua	Human right to water and sanitation	ok
+Acqua potabile	Scarsità d'acqua	Water scarcity		Water scarcity	ok
+Acqua potabile	Obiettivo di sviluppo sostenibile 6	Sustainable Development Goal 6		Sustainable Development Goal 6	ok
+Acqua potabile	Crisi idrica di Flint	Flint water crisis	Crisi dell'acqua di Flint	Flint water crisis	ok
+Sicurezza alimentare	Contaminazioni biologiche:	Biological contamination			ok
+Sicurezza alimentare	Salmonella	Salmonella	Salmonella	Salmonella	ok
+Sicurezza alimentare	Listeria	Listeria	Listeria monocytogenes	Listeria monocytogenes	ok
+Sicurezza alimentare	Botulismo	Botulism	Botulismo	Botulism	ok
+Sicurezza alimentare	Campylobacter	Campylobacter	Campylobacter	Campylobacter	ok
+Sicurezza alimentare	Norovirus	Norovirus	Norovirus	Norovirus	ok
+Sicurezza alimentare	Escherichia coli O157	E. coli O157	Escherichia coli O157: H7	Escherichia coli O157:H7	ok
+Sicurezza alimentare	Contaminazioni chimiche:	Chemical contamination			ok
+Sicurezza alimentare	Micotossine	Mycotoxins	Micotossine	Mycotoxin	ok
+Sicurezza alimentare	Residui di pesticidi	Pesticide residues		Pesticide residue	ok
+Sicurezza alimentare	Mercurio nel pesce	Mercury in fish	Mercurio nei pesci	Mercury in fish	ok
+Sicurezza alimentare	Diossine	Dioxins	Diossine	Dioxins and dioxin-like compounds	ok
+Sicurezza alimentare	Allergeni	Allergens	Allergia alimentare	Food allergy	ok
+Sicurezza alimentare	Melamina	Melamine	Melammina	Melamine	ok
+Sicurezza alimentare	Igiene degli alimenti:	Food hygiene			ok
+Sicurezza alimentare	Catena del freddo	Cold chain	Catena del freddo	Cold chain	ok
+Sicurezza alimentare	Pastorizzazione	Pasteurization	Pastorizzazione	Pasteurization	ok
+Sicurezza alimentare	Contaminazione crociata	Cross-contamination		Contamination	ok
+Sicurezza alimentare	Temperatura di cottura	Cooking temperature	Grado di cottura	Doneness	ok
+Sicurezza alimentare	Data di scadenza	Expiration date		Shelf life	ok
+Sicurezza alimentare	Controlli:	Controls			ok
+Sicurezza alimentare	HACCP	HACCP	HACCP	Hazard Analysis Critical Control Point	ok
+Sicurezza alimentare	Tracciabilità	Traceability	Tracciabilità	Traceability	ok
+Sicurezza alimentare	Richiamo di un prodotto	Product recall		Product recall	ok
+Sicurezza alimentare	Ispezione delle carni	Meat inspection		Meat inspection	ok
+Sicurezza alimentare	Analisi microbiologica	Microbiological testing	Microbiologia alimentare	Food microbiology	ok
+Sicurezza alimentare	Istituzioni e norme:	Institutions and rules			ok
+Sicurezza alimentare	Codex Alimentarius	Codex Alimentarius	Codex Alimentarius	Codex Alimentarius	ok
+Sicurezza alimentare	EFSA	EFSA	Autorità europea per la sicurezza alimentare	European Food Safety Authority	ok
+Sicurezza alimentare	Food and Drug Administration	Food and Drug Administration	Food and Drug Administration	Food and Drug Administration	ok
+Sicurezza alimentare	Principio di precauzione	Precautionary principle	Principio di precauzione	Precautionary principle	ok
+Sicurezza alimentare	ISO 22000	ISO 22000	ISO 22000	ISO 22000	ok
+Sicurezza alimentare	Frodi e scandali:	Frauds and scandals			ok
+Sicurezza alimentare	Adulterazione	Adulteration	Adulteranti e sofisticanti	Adulterant	ok
+Sicurezza alimentare	Vino al metanolo	Methanol wine	Avvelenamento da metanolo	Methanol toxicity	ok
+Sicurezza alimentare	Latte alla melamina	Melamine milk		2008 Chinese milk scandal	ok
+Sicurezza alimentare	Morbo della mucca pazza	Mad cow disease	Encefalopatia spongiforme bovina	Bovine spongiform encephalopathy	ok
+Sicurezza alimentare	Olio di colza spagnolo	Spanish rapeseed oil	Sindrome tossica dell'olio di colza	Toxic oil syndrome	ok
+Servizio sanitario nazionale	Principi:	Principles			ok
+Servizio sanitario nazionale	Universalità	Universality	Assistenza sanitaria universale	Universal health care	ok
+Servizio sanitario nazionale	Uguaglianza	Equality		Health equity	ok
+Servizio sanitario nazionale	Equità	Equity		Health equity	ok
+Servizio sanitario nazionale	Diritto alla salute	Right to health		Right to health	ok
+Servizio sanitario nazionale	Modelli:	Models			ok
+Servizio sanitario nazionale	Modello Beveridge	Beveridge model	Rapporto Beveridge	Beveridge Report	ok
+Servizio sanitario nazionale	Modello Bismarck	Bismarck model		Health insurance	ok
+Servizio sanitario nazionale	Assicurazione nazionale	National health insurance	Sistema della mutua nazionale	National health insurance	ok
+Servizio sanitario nazionale	Modello Semashko	Semashko model		Healthcare in Russia	ok
+Servizio sanitario nazionale	In Italia:	In Italy			ok
+Servizio sanitario nazionale	Legge 833 del 1978	Law 833 of 1978	Assistenza sanitaria in Italia	Healthcare in Italy	ok
+Servizio sanitario nazionale	Azienda sanitaria locale	Local health authority	Assistenza sanitaria in Italia	Healthcare in Italy	ok
+Servizio sanitario nazionale	Livelli essenziali di assistenza	Essential levels of care	Assistenza sanitaria in Italia	Healthcare in Italy	ok
+Servizio sanitario nazionale	Medico di famiglia	Family doctor	Medico di medicina generale	General practitioner	ok
+Servizio sanitario nazionale	Fascicolo sanitario elettronico	Electronic health record	Cartella clinica elettronica	Electronic health record	ok
+Servizio sanitario nazionale	Tessera sanitaria	Health card	Tessera sanitaria	Italian health insurance card	ok
+Servizio sanitario nazionale	Nel mondo:	Worldwide			ok
+Servizio sanitario nazionale	NHS britannico	British NHS	National Health Service	National Health Service	ok
+Servizio sanitario nazionale	Medicare canadese	Canadian Medicare		Medicare (Canada)	ok
+Servizio sanitario nazionale	Sanità cubana	Cuban healthcare		Healthcare in Cuba	ok
+Servizio sanitario nazionale	SUS brasiliano	Brazilian SUS		Unified Health System	ok
+Servizio sanitario nazionale	Sanità giapponese	Japanese healthcare	Sistema sanitario del Giappone	Health care system in Japan	ok
+Servizio sanitario nazionale	Funzionamento:	Operation			ok
+Servizio sanitario nazionale	Ticket sanitario	Copayment		Copayment	ok
+Servizio sanitario nazionale	Liste d'attesa	Waiting lists		Health care rationing	ok
+Servizio sanitario nazionale	Spesa sanitaria	Health expenditure		Health economics	ok
+Servizio sanitario nazionale	Prontuario farmaceutico	Drug formulary		Formulary (pharmacy)	ok
+Servizio sanitario nazionale	Valutazione delle tecnologie sanitarie	Health technology assessment		Health technology assessment	ok
+Assicurazione sanitaria	Tipi:	Types			ok
+Assicurazione sanitaria	Assicurazione sociale	Social insurance	Assicurazioni sociali	Social insurance	ok
+Assicurazione sanitaria	Assicurazione privata	Private insurance		Health insurance	ok
+Assicurazione sanitaria	Mutua	Mutual society	Società di mutuo soccorso	Benefit society	ok
+Assicurazione sanitaria	Assicurazione aziendale	Employer coverage		Health insurance in the United States	ok
+Assicurazione sanitaria	Microassicurazione	Microinsurance	Micro assicurazione	Microinsurance	ok
+Assicurazione sanitaria	Contratto:	Policy			ok
+Assicurazione sanitaria	Premio	Premium	Assicurazione	Insurance	ok
+Assicurazione sanitaria	Franchigia	Deductible	Franchigia (assicurazione)	Deductible	ok
+Assicurazione sanitaria	Compartecipazione alla spesa	Cost sharing		Cost sharing	ok
+Assicurazione sanitaria	Massimale	Coverage limit	Polizza	Insurance policy	ok
+Assicurazione sanitaria	Condizioni preesistenti	Pre-existing conditions		Pre-existing condition	ok
+Assicurazione sanitaria	Rimborso	Reimbursement		Reimbursement	ok
+Assicurazione sanitaria	Economia:	Economics			ok
+Assicurazione sanitaria	Selezione avversa	Adverse selection	Selezione avversa	Adverse selection	ok
+Assicurazione sanitaria	Azzardo morale	Moral hazard	Rischio morale	Moral hazard	ok
+Assicurazione sanitaria	Asimmetria informativa	Information asymmetry	Asimmetria informativa	Information asymmetry	ok
+Assicurazione sanitaria	Condivisione del rischio	Risk pooling	Risk pooling	Risk pool	ok
+Assicurazione sanitaria	Spese sanitarie catastrofiche	Catastrophic health costs		Medical debt	ok
+Assicurazione sanitaria	Pagamento delle cure:	Paying for care			ok
+Assicurazione sanitaria	Pagamento a prestazione	Fee-for-service		Fee-for-service	ok
+Assicurazione sanitaria	Quota capitaria	Capitation		Capitation (healthcare)	ok
+Assicurazione sanitaria	DRG	DRG	Raggruppamento omogeneo di diagnosi	Diagnosis-related group	ok
+Assicurazione sanitaria	Pagamento per risultati	Pay for performance		Pay for performance (healthcare)	ok
+Assicurazione sanitaria	Sistemi nel mondo:	Systems worldwide			ok
+Assicurazione sanitaria	Medicare	Medicare	Medicare	Medicare (United States)	ok
+Assicurazione sanitaria	Medicaid	Medicaid	Medicaid	Medicaid	ok
+Assicurazione sanitaria	Obamacare	Obamacare	Affordable Care Act	Affordable Care Act	ok
+Assicurazione sanitaria	Assicurazione sanitaria tedesca	German health insurance	Sistema sanitario della Germania	Healthcare in Germany	ok
+Assicurazione sanitaria	Ayushman Bharat	Ayushman Bharat		Ayushman Bharat Yojana	ok
+Assicurazione sanitaria	Tessera europea di malattia	European health card	Tessera europea di assicurazione malattia	European Health Insurance Card	ok
+Ospedali	Tipi:	Types			ok
+Ospedali	Policlinico universitario	University hospital	Ospedale universitario	Teaching hospital	ok
+Ospedali	Ospedale pediatrico	Children's hospital	Ospedale pediatrico	Children's hospital	ok
+Ospedali	Ospedale psichiatrico	Psychiatric hospital	Ospedale psichiatrico	Psychiatric hospital	ok
+Ospedali	Ospedale da campo	Field hospital	Ospedale da campo	Field hospital	ok
+Ospedali	Hospice	Hospice		Hospice	ok
+Ospedali	Day hospital	Day hospital		Day hospital	ok
+Ospedali	Reparti:	Departments			ok
+Ospedali	Pronto soccorso	Emergency department	Pronto soccorso	Emergency department	ok
+Ospedali	Terapia intensiva	Intensive care unit	Terapia intensiva	Intensive care unit	ok
+Ospedali	Sala operatoria	Operating theater	Sala operatoria	Operating theater	ok
+Ospedali	Reparto maternità	Maternity ward		Maternity hospital	ok
+Ospedali	Ambulatorio	Outpatient clinic		Outpatient department	ok
+Ospedali	Farmacia ospedaliera	Hospital pharmacy		Hospital pharmacy	ok
+Ospedali	Storia:	History			ok
+Ospedali	Asclepiei	Asclepieia	Asclepeion	Asclepieion	ok
+Ospedali	Valetudinarium	Valetudinarium	Ospedale	Hospital	ok
+Ospedali	Bimaristan	Bimaristan	Bimaristan	Bimaristan	ok
+Ospedali	Hôtel-Dieu	Hôtel-Dieu	Hôtel-Dieu (Parigi)	Hôtel-Dieu de Paris	ok
+Ospedali	Ca' Granda	Ca' Granda	Policlinico di Milano	Policlinico of Milan	ok
+Ospedali	Ospedale a padiglioni	Pavilion hospital		Nightingale ward	ok
+Ospedali	Gestione:	Management			ok
+Ospedali	Cartella clinica	Medical record	Cartella clinica	Medical record	ok
+Ospedali	Ricovero	Admission		Inpatient care	ok
+Ospedali	Dimissione	Discharge		Inpatient care	ok
+Ospedali	Posti letto	Hospital beds		Hospital bed	ok
+Ospedali	Direzione sanitaria	Medical administration	Amministrazione sanitaria	Health administration	ok
+Ospedali	Qualità e sicurezza:	Quality and safety			ok
+Ospedali	Infezioni ospedaliere	Hospital-acquired infections	Infezioni correlate all'assistenza	Hospital-acquired infection	ok
+Ospedali	Rischio clinico	Patient safety		Patient safety	ok
+Ospedali	Lista di controllo chirurgica	Surgical checklist		WHO Surgical Safety Checklist	ok
+Ospedali	Accreditamento	Accreditation		Hospital accreditation	ok
+Ospedali	Errore medico	Medical error		Medical error	ok
+Medicina territoriale	Cure primarie:	Primary care			ok
+Medicina territoriale	Medico di famiglia	Family doctor	Medico di medicina generale	General practitioner	ok
+Medicina territoriale	Pediatra di libera scelta	Family pediatrician	Pediatria	Pediatrics	ok
+Medicina territoriale	Dichiarazione di Alma-Ata	Alma-Ata Declaration	Dichiarazione di Alma Ata	Declaration of Alma-Ata	ok
+Medicina territoriale	Continuità assistenziale	Out-of-hours care	Guardia medica	Out-of-hours service	ok
+Medicina territoriale	Strutture:	Facilities			ok
+Medicina territoriale	Casa della comunità	Community health center		Community health center	ok
+Medicina territoriale	Ospedale di comunità	Community hospital		Cottage hospital	ok
+Medicina territoriale	Consultorio familiare	Family counseling center	Pianificazione familiare	Family planning	ok
+Medicina territoriale	Farmacia dei servizi	Community pharmacy	Farmacia	Pharmacy	ok
+Medicina territoriale	Residenza sanitaria assistenziale	Nursing home	Casa di riposo	Nursing home	ok
+Medicina territoriale	Cure a casa:	Care at home			ok
+Medicina territoriale	Assistenza domiciliare	Home care		Home care	ok
+Medicina territoriale	Infermiere di comunità	Community nurse	Assistenza primaria	Primary care	ok
+Medicina territoriale	Telemedicina	Telemedicine	Telemedicina	Telehealth	ok
+Medicina territoriale	Cure palliative domiciliari	Home palliative care	Cure palliative	Palliative care	ok
+Medicina territoriale	Visita domiciliare	House call		House call	ok
+Medicina territoriale	Cronicità:	Chronic care			ok
+Medicina territoriale	Modello di cura della cronicità	Chronic care model	Assistenza primaria	Primary care	ok
+Medicina territoriale	Diabete	Diabetes	Diabete mellito	Diabetes	ok
+Medicina territoriale	Scompenso cardiaco	Heart failure	Insufficienza cardiaca	Heart failure	ok
+Medicina territoriale	Fragilità dell'anziano	Frailty		Frailty syndrome	ok
+Medicina territoriale	Piano di cura	Care plan		Nursing care plan	ok
+Medicina territoriale	Multimorbilità	Multimorbidity		Multimorbidity	ok
+Medicina territoriale	Territori difficili:	Hard-to-reach areas			ok
+Medicina territoriale	Medicina rurale	Rural health		Rural health	ok
+Medicina territoriale	Clinica mobile	Mobile clinic	Clinica (struttura)	Clinic	ok
+Medicina territoriale	Medici volanti	Flying doctors	Royal Flying Doctor Service	Royal Flying Doctor Service	ok
+Medicina territoriale	Agenti sanitari di comunità	Community health workers		Community health worker	ok
+Medicina territoriale	Unità di strada	Street medicine		Street Medicine Institute	ok
+Informatica medica	Dati clinici:	Clinical data			ok
+Informatica medica	Cartella clinica elettronica	Electronic health record	Cartella clinica elettronica	Electronic health record	ok
+Informatica medica	Prescrizione elettronica	Electronic prescribing	Ricetta elettronica	Electronic prescribing	ok
+Informatica medica	Interoperabilità	Interoperability	Interoperabilità	Interoperability	ok
+Informatica medica	Anonimizzazione	Anonymization		De-identification	ok
+Informatica medica	Standard:	Standards			ok
+Informatica medica	HL7	HL7	Health Level 7	HL7	ok
+Informatica medica	FHIR	FHIR	Fast Healthcare Interoperability Resources	Fast Healthcare Interoperability Resources	ok
+Informatica medica	DICOM	DICOM	DICOM	DICOM	ok
+Informatica medica	SNOMED CT	SNOMED CT		SNOMED CT	ok
+Informatica medica	LOINC	LOINC		LOINC	ok
+Informatica medica	ICD	ICD	Classificazione ICD	International Classification of Diseases	ok
+Informatica medica	Sistemi ospedalieri:	Hospital systems			ok
+Informatica medica	PACS	PACS	Picture archiving and communication system	Picture archiving and communication system	ok
+Informatica medica	Sistema informativo ospedaliero	Hospital information system	Hospital Information System	Hospital information system	ok
+Informatica medica	Sistema informativo di laboratorio	Laboratory information system	LIMS	Laboratory information management system	ok
+Informatica medica	Centro unico di prenotazione	Booking system		Appointment scheduling software	ok
+Informatica medica	Supporto alle decisioni:	Decision support			ok
+Informatica medica	Sistemi di supporto clinico	Clinical decision support		Clinical decision support system	ok
+Informatica medica	MYCIN	MYCIN		Mycin	ok
+Informatica medica	Intelligenza artificiale in medicina	AI in medicine	Intelligenza artificiale nel settore sanitario	Artificial intelligence in healthcare	ok
+Informatica medica	Diagnosi assistita dal computer	Computer-aided diagnosis	Diagnosi automatizzata	Computer-aided diagnosis	ok
+Informatica medica	Medicina basata sulle evidenze	Evidence-based medicine	Medicina basata sulle evidenze	Evidence-based medicine	ok
+Informatica medica	Salute digitale:	Digital health			ok
+Informatica medica	Telemedicina	Telemedicine	Telemedicina	Telehealth	ok
+Informatica medica	App per la salute	Health apps	Salute mobile	MHealth	ok
+Informatica medica	Dispositivi indossabili	Wearable devices	Dispositivo indossabile	Wearable technology	ok
+Informatica medica	Telemonitoraggio	Remote monitoring		Remote patient monitoring	ok
+Informatica medica	Terapie digitali	Digital therapeutics		Digital therapeutics	ok
+Informatica medica	Ricerca:	Research			ok
+Informatica medica	PubMed	PubMed	PubMed	PubMed	ok
+Informatica medica	MeSH	MeSH	Medical Subject Headings	Medical Subject Headings	ok
+Informatica medica	Bioinformatica	Bioinformatics	Bioinformatica	Bioinformatics	ok
+Informatica medica	Big data sanitari	Health big data		Health data	ok
+Informatica medica	Cochrane Library	Cochrane Library		Cochrane Library	ok
+Organizzazione mondiale della sanità	Origini:	Origins			ok
+Organizzazione mondiale della sanità	Conferenze sanitarie internazionali	International sanitary conferences		International Sanitary Conferences	ok
+Organizzazione mondiale della sanità	Organizzazione d'igiene della SdN	League of Nations Health Organization	Organizzazione mondiale della sanità	World Health Organization	ok
+Organizzazione mondiale della sanità	Costituzione dell'OMS	WHO constitution	Organizzazione mondiale della sanità	World Health Organization	ok
+Organizzazione mondiale della sanità	Giornata mondiale della salute	World Health Day		World Health Day	ok
+Organizzazione mondiale della sanità	Organi:	Bodies			ok
+Organizzazione mondiale della sanità	Assemblea mondiale della sanità	World Health Assembly	Assemblea mondiale della sanità	World Health Assembly	ok
+Organizzazione mondiale della sanità	Comitato esecutivo	Executive Board	Organizzazione mondiale della sanità	World Health Organization	ok
+Organizzazione mondiale della sanità	Direttore generale	Director-General		Director-General of the World Health Organization	ok
+Organizzazione mondiale della sanità	OPS	PAHO		Pan American Health Organization	ok
+Organizzazione mondiale della sanità	IARC	IARC	Agenzia internazionale per la ricerca sul cancro	International Agency for Research on Cancer	ok
+Organizzazione mondiale della sanità	Campagne:	Campaigns			ok
+Organizzazione mondiale della sanità	Eradicazione del vaiolo	Smallpox eradication	Vaiolo	Smallpox	ok
+Organizzazione mondiale della sanità	Eradicazione della polio	Polio eradication		Polio eradication	ok
+Organizzazione mondiale della sanità	Lotta alla malaria	Malaria eradication	Malaria	Malaria	ok
+Organizzazione mondiale della sanità	Programma esteso di vaccinazione	Expanded Programme on Immunization		Expanded Program on Immunization	ok
+Organizzazione mondiale della sanità	Lotta alla tubercolosi	Tuberculosis control		Management of tuberculosis	ok
+Organizzazione mondiale della sanità	Norme:	Rules			ok
+Organizzazione mondiale della sanità	Regolamento sanitario internazionale	International Health Regulations		International Health Regulations	ok
+Organizzazione mondiale della sanità	Convenzione sul tabacco	Tobacco convention	Convenzione quadro dell'OMS per la lotta al tabagismo	WHO Framework Convention on Tobacco Control	ok
+Organizzazione mondiale della sanità	Farmaci essenziali	Essential medicines	Lista dei farmaci essenziali	WHO Model List of Essential Medicines	ok
+Organizzazione mondiale della sanità	Classificazione delle malattie	Classification of diseases	Classificazione ICD	International Classification of Diseases	ok
+Organizzazione mondiale della sanità	Prequalificazione dei farmaci	Prequalification	Organizzazione mondiale della sanità	World Health Organization	ok
+Organizzazione mondiale della sanità	Emergenze:	Emergencies			ok
+Organizzazione mondiale della sanità	Emergenza sanitaria internazionale	Global health emergency	Emergenza sanitaria pubblica di portata internazionale	Public health emergency of international concern	ok
+Organizzazione mondiale della sanità	Rete GOARN	GOARN		Global Outbreak Alert and Response Network	ok
+Organizzazione mondiale della sanità	Accordo pandemico	Pandemic agreement		WHO Pandemic Agreement	ok
+Organizzazione mondiale della sanità	Ebola	Ebola	Malattia da virus Ebola	Ebola	ok
+Organizzazione mondiale della sanità	COVID-19	COVID-19	COVID-19	COVID-19	ok
+Malattie tropicali	Da protozoi:	Protozoan			ok
+Malattie tropicali	Malaria	Malaria	Malaria	Malaria	ok
+Malattie tropicali	Malattia del sonno	Sleeping sickness	Tripanosomiasi africana umana	African trypanosomiasis	ok
+Malattie tropicali	Malattia di Chagas	Chagas disease	Malattia di Chagas	Chagas disease	ok
+Malattie tropicali	Leishmaniosi	Leishmaniasis	Leishmaniosi umana	Leishmaniasis	ok
+Malattie tropicali	Amebiasi	Amoebiasis	Amebiasi	Amoebiasis	ok
+Malattie tropicali	Da vermi:	Worm-borne			ok
+Malattie tropicali	Schistosomiasi	Schistosomiasis	Schistosomiasi	Schistosomiasis	ok
+Malattie tropicali	Filariosi linfatica	Lymphatic filariasis	Filariasi linfatica	Lymphatic filariasis	ok
+Malattie tropicali	Oncocercosi	River blindness	Oncocercosi	Onchocerciasis	ok
+Malattie tropicali	Dracunculiasi	Guinea worm disease	Dracunculiasi	Dracunculiasis	ok
+Malattie tropicali	Anchilostomiasi	Hookworm		Hookworm infection	ok
+Malattie tropicali	Da virus:	Viral			ok
+Malattie tropicali	Dengue	Dengue	Dengue	Dengue fever	ok
+Malattie tropicali	Febbre gialla	Yellow fever	Febbre gialla	Yellow fever	ok
+Malattie tropicali	Ebola	Ebola	Malattia da virus Ebola	Ebola	ok
+Malattie tropicali	Zika	Zika fever	Malattia da virus Zika	Zika fever	ok
+Malattie tropicali	Chikungunya	Chikungunya	Chikungunya	Chikungunya	ok
+Malattie tropicali	Febbre di Lassa	Lassa fever	Febbre di Lassa	Lassa fever	ok
+Malattie tropicali	Da batteri e veleni:	Bacterial and venomous			ok
+Malattie tropicali	Lebbra	Leprosy	Lebbra	Leprosy	ok
+Malattie tropicali	Tracoma	Trachoma	Tracoma	Trachoma	ok
+Malattie tropicali	Ulcera di Buruli	Buruli ulcer	Ulcera del Buruli	Buruli ulcer	ok
+Malattie tropicali	Colera	Cholera	Colera	Cholera	ok
+Malattie tropicali	Morso di serpente	Snakebite		Snakebite	ok
+Malattie tropicali	Vettori:	Vectors			ok
+Malattie tropicali	Anopheles	Anopheles	Anopheles	Anopheles	ok
+Malattie tropicali	Aedes aegypti	Aedes aegypti	Aedes aegypti	Aedes aegypti	ok
+Malattie tropicali	Mosca tse-tse	Tsetse fly	Glossina	Tsetse fly	ok
+Malattie tropicali	Triatomine	Kissing bugs	Triatominae	Triatominae	ok
+Malattie tropicali	Flebotomi	Sandflies		Phlebotominae	ok
+Malattie tropicali	Chiocciole d'acqua dolce	Freshwater snails		Freshwater snail	ok
+Malattie tropicali	Cura e controllo:	Treatment and control			ok
+Malattie tropicali	Chinino	Quinine	Chinino	Quinine	ok
+Malattie tropicali	Artemisinina	Artemisinin	Artemisinina	Artemisinin	ok
+Malattie tropicali	Ivermectina	Ivermectin	Ivermectina	Ivermectin	ok
+Malattie tropicali	Zanzariere	Mosquito nets	Zanzariera	Mosquito net	ok
+Malattie tropicali	DDT	DDT	DDT (insetticida)	DDT	ok
+Malattie tropicali	Malattie tropicali neglette	Neglected tropical diseases	Malattie tropicali neglette	Neglected tropical diseases	ok
+Malattie tropicali	Vaccino antimalarico	Malaria vaccine	Vaccino anti-malaria	Malaria vaccine	ok
+Mortalità infantile	Misure:	Measures			ok
+Mortalità infantile	Mortalità neonatale	Neonatal mortality	Morte perinatale	Perinatal mortality	ok
+Mortalità infantile	Mortalità sotto i cinque anni	Under-five mortality		Child mortality	ok
+Mortalità infantile	Natimortalità	Stillbirth	Morte endouterina fetale	Stillbirth	ok
+Mortalità infantile	Mortalità materna	Maternal mortality	Mortalità materna	Maternal death	ok
+Mortalità infantile	Cause:	Causes			ok
+Mortalità infantile	Parto prematuro	Preterm birth	Parto pretermine	Preterm birth	ok
+Mortalità infantile	Polmonite	Pneumonia	Polmonite	Pneumonia	ok
+Mortalità infantile	Diarrea	Diarrhea	Diarrea	Diarrhea	ok
+Mortalità infantile	Malaria	Malaria	Malaria	Malaria	ok
+Mortalità infantile	Asfissia perinatale	Perinatal asphyxia		Perinatal asphyxia	ok
+Mortalità infantile	Sepsi neonatale	Neonatal sepsis		Neonatal sepsis	ok
+Mortalità infantile	Morte in culla	Sudden infant death syndrome	Sindrome della morte improvvisa del lattante	SIDS	ok
+Mortalità infantile	Fattori:	Factors			ok
+Mortalità infantile	Malnutrizione infantile	Child malnutrition	Malnutrizione	Malnutrition	ok
+Mortalità infantile	Istruzione delle donne	Female education	Istruzione femminile	Female education	ok
+Mortalità infantile	Povertà	Poverty	Povertà	Poverty	ok
+Mortalità infantile	Gravidanza precoce	Teenage pregnancy	Gravidanza in età adolescenziale	Teenage pregnancy	ok
+Mortalità infantile	Basso peso alla nascita	Low birth weight		Low birth weight	ok
+Mortalità infantile	Interventi:	Interventions			ok
+Mortalità infantile	Reidratazione orale	Oral rehydration therapy	Terapia di reidratazione orale	Oral rehydration therapy	ok
+Mortalità infantile	Allattamento al seno	Breastfeeding	Allattamento	Breastfeeding	ok
+Mortalità infantile	Vaccinazioni	Vaccinations	Vaccinazione	Vaccination	ok
+Mortalità infantile	Metodo canguro	Kangaroo care		Kangaroo care	ok
+Mortalità infantile	Incubatrice	Incubator	Terapia intensiva neonatale	Neonatal intensive care unit	ok
+Mortalità infantile	Integrazione di vitamina A	Vitamin A supplementation		Vitamin A deficiency	ok
+Mortalità infantile	Levatrici formate	Skilled birth attendants		Birth attendant	ok
+Mortalità infantile	Programmi mondiali:	Global programs			ok
+Mortalità infantile	UNICEF	UNICEF	UNICEF	UNICEF	ok
+Mortalità infantile	GOBI	GOBI	James Grant (funzionario)	James P. Grant	ok
+Mortalità infantile	Obiettivi del millennio	Millennium Goals	Obiettivi di sviluppo del Millennio	Millennium Development Goals	ok
+Mortalità infantile	Transizione demografica	Demographic transition	Transizione demografica	Demographic transition	ok
+Disuguaglianze di salute	Determinanti sociali:	Social determinants			ok
+Disuguaglianze di salute	Reddito	Income	Reddito	Income	ok
+Disuguaglianze di salute	Istruzione	Education	Educazione	Education	ok
+Disuguaglianze di salute	Abitazione	Housing		Housing	ok
+Disuguaglianze di salute	Lavoro	Work	Impiego	Employment	ok
+Disuguaglianze di salute	Gradiente sociale	Social gradient		Social determinants of health	ok
+Disuguaglianze di salute	Quartiere	Neighborhood	Effetto vicinato	Neighbourhood effect	ok
+Disuguaglianze di salute	Gruppi:	Groups			ok
+Disuguaglianze di salute	Migranti	Migrants	Medicina delle migrazioni	Refugee health	ok
+Disuguaglianze di salute	Popoli indigeni	Indigenous peoples		Indigenous health in Australia	ok
+Disuguaglianze di salute	Persone senza dimora	Homeless people		Homelessness and mental health	ok
+Disuguaglianze di salute	Salute delle donne	Women's health		Women's health	ok
+Disuguaglianze di salute	Razza e salute	Race and health		Race and health	ok
+Disuguaglianze di salute	Salute LGBT	LGBTQ health		LGBTQ health	ok
+Disuguaglianze di salute	Concetti:	Concepts			ok
+Disuguaglianze di salute	Equità nella salute	Health equity		Health equity	ok
+Disuguaglianze di salute	Legge dell'assistenza inversa	Inverse care law		Inverse care law	ok
+Disuguaglianze di salute	Paradosso epidemiologico	Epidemiological paradox		Hispanic paradox	ok
+Disuguaglianze di salute	Intersezionalità	Intersectionality	Intersezionalità	Intersectionality	ok
+Disuguaglianze di salute	Violenza strutturale	Structural violence		Structural violence	ok
+Disuguaglianze di salute	Studi e rapporti:	Studies and reports			ok
+Disuguaglianze di salute	Studi Whitehall	Whitehall studies		Whitehall Study	ok
+Disuguaglianze di salute	Rapporto Black	Black Report		Black Report	ok
+Disuguaglianze di salute	Commissione sui determinanti sociali	Commission on Social Determinants		Social determinants of health	ok
+Disuguaglianze di salute	Curva di Preston	Preston curve		Preston curve	ok
+Disuguaglianze di salute	Accesso alle cure:	Access to care			ok
+Disuguaglianze di salute	Copertura sanitaria universale	Universal health coverage	Assistenza sanitaria universale	Universal health care	ok
+Disuguaglianze di salute	Povertà sanitaria	Medical poverty		Medical debt	ok
+Disuguaglianze di salute	Deserti sanitari	Medical deserts		Medical desert	ok
+Disuguaglianze di salute	Accesso ai farmaci	Access to medicines		Essential medicines	ok
+Disuguaglianze di salute	Fuga dei cervelli medici	Medical brain drain	Fuga di cervelli	Human capital flight	ok
+Disuguaglianze di salute	Organizzazioni:	Organizations			ok
+Disuguaglianze di salute	Medici senza frontiere	Doctors Without Borders	Medici senza frontiere	Médecins Sans Frontières	ok
+Disuguaglianze di salute	Emergency	Emergency	Emergency	Emergency (organization)	ok
+Disuguaglianze di salute	Partners In Health	Partners In Health		Partners In Health	ok
+Disuguaglianze di salute	Fondo globale	Global Fund	Fondo globale per la lotta all'Aids, la tubercolosi e la malaria	The Global Fund to Fight AIDS, Tuberculosis and Malaria	ok
+Disuguaglianze di salute	Amref	Amref	AMREF	Amref Health Africa	ok
+Consenso informato	Elementi:	Elements			ok
+Consenso informato	Informazione al paziente	Patient information	Consenso informato	Informed consent	ok
+Consenso informato	Capacità di decidere	Decision-making capacity	Capacità giuridica	Capacity (law)	ok
+Consenso informato	Volontarietà	Voluntariness		Voluntariness	ok
+Consenso informato	Comprensione	Understanding	Comprensione	Understanding	ok
+Consenso informato	Revoca	Withdrawal of consent		Consent	ok
+Consenso informato	Principi:	Principles			ok
+Consenso informato	Autonomia	Autonomy		Autonomy	ok
+Consenso informato	Beneficenza	Beneficence		Beneficence (ethics)	ok
+Consenso informato	Non maleficenza	Non-maleficence	Primum non nocere	Primum non nocere	ok
+Consenso informato	Giustizia	Justice		Justice (research)	ok
+Consenso informato	Paternalismo medico	Medical paternalism	Paternalismo	Paternalism	ok
+Consenso informato	Casi particolari:	Special cases			ok
+Consenso informato	Minori	Minors	Minore (diritto)	Minor (law)	ok
+Consenso informato	Emergenza	Emergency		Implied consent	ok
+Consenso informato	Interdizione	Guardianship	Tutore (diritto)	Legal guardian	ok
+Consenso informato	Rifiuto delle cure	Refusal of treatment		Informed refusal	ok
+Consenso informato	Trasfusione e testimoni di Geova	Transfusion and Jehovah's Witnesses		Jehovah's Witnesses and blood transfusions	ok
+Consenso informato	Relazione medico-paziente:	Doctor-patient relationship			ok
+Consenso informato	Giuramento di Ippocrate	Hippocratic Oath	Giuramento di Ippocrate	Hippocratic Oath	ok
+Consenso informato	Segreto professionale	Medical confidentiality		Physician–patient privilege	ok
+Consenso informato	Decisione condivisa	Shared decision-making		Shared decision-making in medicine	ok
+Consenso informato	Verità al malato	Truth-telling	Principi di bioetica	Medical ethics	ok
+Consenso informato	Norme e casi:	Laws and cases			ok
+Consenso informato	Codice di Norimberga	Nuremberg Code	Codice di Norimberga	Nuremberg Code	ok
+Consenso informato	Convenzione di Oviedo	Oviedo Convention	Convenzione sui diritti umani e la biomedicina	Convention for the Protection of Human Rights and Dignity of the Human Being with regard to the Application of Biology and Medicine	ok
+Consenso informato	Legge 219 del 2017	Law 219 of 2017	Testamento biologico	Advance healthcare directive	ok
+Consenso informato	Caso Schloendorff	Schloendorff case		Schloendorff v. Society of New York Hospital	ok
+Consenso informato	Cellule HeLa	HeLa cells	HeLa	HeLa	ok
+Fine vita	Scelte:	Choices			ok
+Fine vita	Testamento biologico	Living will	Testamento biologico	Advance healthcare directive	ok
+Fine vita	Sospensione delle cure	Withdrawal of treatment		End-of-life care	ok
+Fine vita	Ordine di non rianimare	Do not resuscitate		Do not resuscitate	ok
+Fine vita	Accanimento terapeutico	Futile medical care	Accanimento terapeutico	Futile medical care	ok
+Fine vita	Pianificazione condivisa delle cure	Advance care planning		Advance care planning	ok
+Fine vita	Accompagnamento:	End-of-life care			ok
+Fine vita	Cure palliative	Palliative care	Cure palliative	Palliative care	ok
+Fine vita	Hospice	Hospice		Hospice	ok
+Fine vita	Sedazione palliativa	Palliative sedation		Palliative sedation	ok
+Fine vita	Dolore totale	Total pain	Cicely Saunders	Cicely Saunders	ok
+Fine vita	Assistenza spirituale	Spiritual care		Healthcare chaplaincy	ok
+Fine vita	Aiuto a morire:	Assisted dying			ok
+Fine vita	Eutanasia	Euthanasia	Eutanasia	Euthanasia	ok
+Fine vita	Suicidio assistito	Assisted suicide	Suicidio assistito	Assisted suicide	ok
+Fine vita	Doppio effetto	Double effect	Principio del duplice effetto	Principle of double effect	ok
+Fine vita	Dignità umana	Human dignity	Dignità	Dignity	ok
+Fine vita	Sacralità della vita	Sanctity of life		Sanctity of life	ok
+Fine vita	Definire la morte:	Defining death			ok
+Fine vita	Morte cerebrale	Brain death	Morte cerebrale	Brain death	ok
+Fine vita	Stato vegetativo	Vegetative state	Stato vegetativo	Vegetative state	ok
+Fine vita	Coma	Coma	Coma	Coma	ok
+Fine vita	Criteri di Harvard	Harvard criteria	Morte cerebrale	Brain death	ok
+Fine vita	Donazione di organi	Organ donation	Donazione di organi	Organ donation	ok
+Fine vita	Leggi e sentenze:	Laws and rulings			ok
+Fine vita	Legge olandese sull'eutanasia	Dutch euthanasia law		Euthanasia and assisted suicide in the Netherlands	ok
+Fine vita	Death with Dignity Act	Death with Dignity Act		1994 Oregon Ballot Measure 16	ok
+Fine vita	Sentenza Cappato	Cappato ruling	Suicidio assistito	Assisted suicide	ok
+Fine vita	Legge 38 del 2010	Law 38 of 2010	Cure palliative	Palliative care	ok
+Sperimentazione umana	Regole:	Rules			ok
+Sperimentazione umana	Codice di Norimberga	Nuremberg Code	Codice di Norimberga	Nuremberg Code	ok
+Sperimentazione umana	Dichiarazione di Helsinki	Declaration of Helsinki	Dichiarazione di Helsinki	Declaration of Helsinki	ok
+Sperimentazione umana	Rapporto Belmont	Belmont Report	Rapporto Belmont	Belmont Report	ok
+Sperimentazione umana	Buona pratica clinica	Good clinical practice	Buona pratica clinica	Good clinical practice	ok
+Sperimentazione umana	Linee guida CIOMS	CIOMS guidelines	Council for International Organizations of Medical Sciences	Council for International Organizations of Medical Sciences	ok
+Sperimentazione umana	Tutela dei partecipanti:	Participant protection			ok
+Sperimentazione umana	Comitato etico	Ethics committee		Institutional review board	ok
+Sperimentazione umana	Consenso informato	Informed consent	Consenso informato	Informed consent	ok
+Sperimentazione umana	Rapporto rischi-benefici	Risk-benefit ratio		Risk–benefit ratio	ok
+Sperimentazione umana	Popolazioni vulnerabili	Vulnerable populations		Vulnerable adult	ok
+Sperimentazione umana	Interruzione anticipata	Early stopping		Data monitoring committee	ok
+Sperimentazione umana	Abusi:	Abuses			ok
+Sperimentazione umana	Esperimenti nazisti	Nazi experiments	Esperimenti nazisti su esseri umani	Nazi human experimentation	ok
+Sperimentazione umana	Unità 731	Unit 731	Unità 731	Unit 731	ok
+Sperimentazione umana	Studio di Tuskegee	Tuskegee study	Studio sulla sifilide di Tuskegee	Tuskegee Syphilis Study	ok
+Sperimentazione umana	Test sulla sifilide in Guatemala	Guatemala syphilis experiments	Esperimenti sulla sifilide in Guatemala	Guatemala syphilis experiments	ok
+Sperimentazione umana	Willowbrook	Willowbrook		Willowbrook State School	ok
+Sperimentazione umana	MKULTRA	MKUltra	Progetto MKULTRA	MKUltra	ok
+Sperimentazione umana	Metodo:	Method			ok
+Sperimentazione umana	Studio clinico	Clinical trial	Studio clinico	Clinical trial	ok
+Sperimentazione umana	Gruppo di controllo	Control group		Treatment and control groups	ok
+Sperimentazione umana	Placebo	Placebo	Placebo	Placebo	ok
+Sperimentazione umana	Doppio cieco	Double-blind	Esperimento in cieco	Blinded experiment	ok
+Sperimentazione umana	Equipoise clinico	Clinical equipoise		Clinical equipoise	ok
+Sperimentazione umana	Studi di fase	Trial phases	Fasi della sperimentazione clinica	Phases of clinical research	ok
+Sperimentazione umana	Questioni aperte:	Open questions			ok
+Sperimentazione umana	Autosperimentazione	Self-experimentation		Self-experimentation in medicine	ok
+Sperimentazione umana	Infezione volontaria	Human challenge trial		Human challenge study	ok
+Sperimentazione umana	Editing del genoma umano	Human genome editing		Human germline engineering	ok
+Sperimentazione umana	Sperimentazione nei Paesi poveri	Trials in poor countries		Clinical trials in India	ok
+Sperimentazione umana	Compenso dei volontari	Volunteer payment	Sperimentazione umana	Human subject research	ok
+Aborto	Tipi:	Types			ok
+Aborto	Aborto spontaneo	Miscarriage	Aborto spontaneo	Miscarriage	ok
+Aborto	Interruzione volontaria di gravidanza	Induced abortion	Interruzione di gravidanza	Abortion	ok
+Aborto	Aborto terapeutico	Therapeutic abortion	Interruzione di gravidanza	Abortion	ok
+Aborto	Aborto non sicuro	Unsafe abortion		Unsafe abortion	ok
+Aborto	Aborto selettivo per sesso	Sex-selective abortion		Sex-selective abortion	ok
+Aborto	Metodi:	Methods			ok
+Aborto	Aborto farmacologico	Medical abortion		Medical abortion	ok
+Aborto	Mifepristone	Mifepristone	Mifepristone	Mifepristone	ok
+Aborto	Misoprostolo	Misoprostol	Misoprostolo	Misoprostol	ok
+Aborto	Aspirazione	Vacuum aspiration		Vacuum aspiration	ok
+Aborto	Dilatazione e raschiamento	Dilation and curettage		Dilation and curettage	ok
+Aborto	Etica:	Ethics			ok
+Aborto	Statuto morale dell'embrione	Moral status of the embryo		Beginning of human personhood	ok
+Aborto	Inizio della vita	Beginning of life		Beginning of human personhood	ok
+Aborto	Autodeterminazione della donna	Bodily autonomy		Bodily integrity	ok
+Aborto	Argomento del violinista	Violinist argument		A Defense of Abortion	ok
+Aborto	Obiezione di coscienza	Conscientious objection	Obiezione di coscienza sull'interruzione di gravidanza	Conscientious objection to abortion	ok
+Aborto	Leggi:	Laws			ok
+Aborto	Legge 194 del 1978	Law 194 of 1978		Abortion in Italy	ok
+Aborto	Roe contro Wade	Roe v. Wade	Roe contro Wade	Roe v. Wade	ok
+Aborto	Dobbs contro Jackson	Dobbs v. Jackson	Dobbs contro Jackson Women's Health Organization	Dobbs v. Jackson Women's Health Organization	ok
+Aborto	Legge Veil	Veil Act	Legge Veil	Veil Act	ok
+Aborto	Abortion Act del 1967	Abortion Act 1967		Abortion Act 1967	ok
+Aborto	Diritti riproduttivi	Reproductive rights	Diritti riproduttivi	Reproductive rights	ok
+Aborto	Posizioni:	Positions			ok
+Aborto	Movimento per la scelta	Pro-choice movement		Abortion-rights movement	ok
+Aborto	Movimento per la vita	Pro-life movement	Movimento antiabortista	Anti-abortion movements	ok
+Aborto	Aborto e religione	Abortion and religion	Interruzione di gravidanza e religioni	Religion and abortion	ok
+Aborto	Marea verde argentina	Argentine green wave		Abortion in Argentina	ok
+Aborto	Prevenzione e assistenza:	Prevention and care			ok
+Aborto	Contraccezione	Contraception	Contraccezione	Birth control	ok
+Aborto	Contraccezione d'emergenza	Emergency contraception	Contraccezione post-coitale	Emergency contraception	ok
+Aborto	Educazione sessuale	Sex education	Educazione sessuale	Sex education	ok
+Aborto	Consultorio familiare	Family counseling center	Pianificazione familiare	Family planning	ok
+Aborto	Assistenza dopo l'aborto	Post-abortion care		Post-abortion care	ok

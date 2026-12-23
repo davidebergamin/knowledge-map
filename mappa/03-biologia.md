@@ -42,14 +42,16 @@ Cellule e tessuti: Cellula vegetale, Cloroplasti, Parete cellulare, Xilema e flo
 Funzioni: Fotosintesi, Traspirazione, Ormoni vegetali, Tropismi, Impollinazione
 Gruppi: Alghe, Muschi, Felci, Conifere, Piante a fiore, Orchidee, Graminacee, Palme, Leguminose, Rosacee
 Ambienti: Foreste, Praterie, Piante del deserto, Piante acquatiche, Flora alpina, Piante carnivore
+Piante comuni: Alberi, Piante da frutto, Ortaggi, Erbe aromatiche e spezie, Piante ornamentali, Fiori di campo
 Piante e persone: Piante medicinali, Piante alimentari, Etnobotanica, Orti botanici, Erbari
 
 ## Zoologia
 Invertebrati: Spugne, Meduse e coralli, Molluschi, Echinodermi, Anellidi, Platelminti, Nematodi
-Artropodi: Insetti, Aracnidi, Crostacei, Miriapodi, Api e formiche, Farfalle, Coleotteri
-Pesci e anfibi: Pesci ossei, Rane, Salamandre, Squali e razze
-Rettili e uccelli: Serpenti, Lucertole, Tartarughe, Coccodrilli, Uccelli, Rapaci, Pinguini, Pappagalli
-Mammiferi: Monotremi, Marsupiali, Carnivori, Primati, Cetacei, Roditori, Felini, Canidi, Orsi, Elefanti, Ungulati, Pipistrelli
+Artropodi: Insetti, Aracnidi, Crostacei, Miriapodi, Api e formiche, Farfalle, Coleotteri, Mosche e cavallette
+Pesci e anfibi: Pesci senza mascelle, Pesci ossei, Pesci di mare e di fiume, Rane, Salamandre, Squali e razze
+Rettili: Serpenti, Lucertole, Tartarughe, Coccodrilli
+Uccelli: Uccelli, Uccelli canori, Uccelli acquatici, Uccelli terrestri, Rapaci, Pinguini, Pappagalli
+Mammiferi: Monotremi, Marsupiali, Insettivori e sdentati, Carnivori, Primati, Cetacei, Roditori, Felini, Canidi, Orsi, Elefanti, Ungulati, Pipistrelli
 Comportamento: Etologia, Migrazione animale, Comunicazione animale, Società animali, Uso di strumenti negli animali
 Corpo: Anatomia comparata, Scheletro, Volo, Mimetismo, Ibernazione
 

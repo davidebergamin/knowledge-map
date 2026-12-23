@@ -24,3 +24,629 @@
 	Revisione contabile	Financial audit	Revisione contabile	Financial audit	ok
 	Frodi contabili	Accounting fraud	Falso in bilancio	Accounting scandal	ok
 	Controlli interni	Internal controls	Sistema di controllo interno	Internal control	ok
+Partita doppia	Regole:	Rules			ok
+Partita doppia	Dare e avere	Debits and credits		Debits and credits	ok
+Partita doppia	Conto	Account	Conto	Account (bookkeeping)	ok
+Partita doppia	Equazione contabile	Accounting equation		Accounting equation	ok
+Partita doppia	Piano dei conti	Chart of accounts	Piano dei conti	Chart of accounts	ok
+Partita doppia	Conto a T	T-account		Debits and credits	ok
+Partita doppia	Registri:	Books			ok
+Partita doppia	Libro mastro	Ledger		Ledger	ok
+Partita doppia	Libro giornale	General journal	Libro giornale	General journal	ok
+Partita doppia	Bilancio di verifica	Trial balance		Trial balance	ok
+Partita doppia	Prima nota	Daybook		Bookkeeping	ok
+Partita doppia	Libro mastro generale	General ledger	Libro mastro	General ledger	ok
+Partita doppia	Tipi di conti:	Types of accounts			ok
+Partita doppia	Attività	Assets	Cespite	Asset	ok
+Partita doppia	Passività	Liabilities	Indebitamento	Liability (accounting)	ok
+Partita doppia	Patrimonio netto	Equity	Capitale proprio	Equity (finance)	ok
+Partita doppia	Ricavi	Revenue	Fatturato	Revenue	ok
+Partita doppia	Costi	Expenses		Expense	ok
+Partita doppia	Operazioni di chiusura:	Closing operations			ok
+Partita doppia	Ratei e risconti	Accruals and deferrals	Risconto	Deferral	ok
+Partita doppia	Scritture di assestamento	Adjusting entries		Adjusting entries	ok
+Partita doppia	Ammortamento	Depreciation	Ammortamento	Depreciation	ok
+Partita doppia	Chiusura dei conti	Closing entries		Closing entries	ok
+Partita doppia	Accantonamenti	Provisions	Accantonamento (contabilità)	Provision (accounting)	ok
+Partita doppia	Origini:	Origins			ok
+Partita doppia	Metodo veneziano	Venetian method	Summa de arithmetica	Summa de arithmetica	ok
+Partita doppia	Summa di Luca Pacioli	Pacioli's Summa	Summa de arithmetica	Summa de arithmetica	ok
+Partita doppia	Contabilità dei Medici	Medici accounts	Banco dei Medici	Medici Bank	ok
+Partita doppia	Contabilità a quattro colonne cinese	Chinese four-column accounting			ok
+Partita doppia	Contabilità dei mercanti di Kaesong	Kaesong merchant bookkeeping	Kaesŏng	Kaesong	ok
+Partita doppia	Altri sistemi:	Other systems			ok
+Partita doppia	Partita semplice	Single-entry bookkeeping		Single-entry bookkeeping	ok
+Partita doppia	Contabilità per cassa	Cash accounting	Analisi dei flussi di cassa	Cash method of accounting	ok
+Partita doppia	Contabilità per competenza	Accrual accounting		Basis of accounting	ok
+Partita doppia	Contabilità a tripla entrata	Triple-entry accounting		Momentum accounting and triple-entry bookkeeping	ok
+Libro giornale	Contenuto:	Contents			ok
+Libro giornale	Registrazione contabile	Journal entry		Journal entry	ok
+Libro giornale	Data dell'operazione	Transaction date		Financial transaction	ok
+Libro giornale	Descrizione dell'operazione	Transaction description		Journal entry	ok
+Libro giornale	Conti movimentati	Accounts affected		Debits and credits	ok
+Libro giornale	Importo in dare e in avere	Debit and credit amounts		Debits and credits	ok
+Libro giornale	Giornali speciali:	Special journals			ok
+Libro giornale	Giornale delle vendite	Sales journal		Sales journal	ok
+Libro giornale	Giornale degli acquisti	Purchases journal		Purchase journal	ok
+Libro giornale	Libro di cassa	Cash book		Bookkeeping	ok
+Libro giornale	Registri IVA	VAT ledgers	Imposta sul valore aggiunto	Value-added tax	ok
+Libro giornale	Giornali specializzati	Special journals		Special journals	ok
+Libro giornale	Documenti di origine:	Source documents			ok
+Libro giornale	Fattura	Invoice	Fattura	Invoice	ok
+Libro giornale	Ricevuta	Receipt	Quietanza	Receipt	ok
+Libro giornale	Estratto conto	Bank statement		Bank statement	ok
+Libro giornale	Nota di credito	Credit note		Credit note	ok
+Libro giornale	Documento di trasporto	Delivery note	Documento di trasporto	Waybill	ok
+Libro giornale	Obblighi di tenuta:	Record-keeping duties			ok
+Libro giornale	Scritture contabili	Accounting records		Accounting records	ok
+Libro giornale	Conservazione digitale	Digital preservation	Preservazione digitale	Digital preservation	ok
+Libro giornale	Libri sociali	Company books	Verbale (testo)	Minutes	ok
+Libro giornale	Numerazione progressiva	Sequential numbering		Audit trail	ok
+Libro giornale	Dal registro al software:	From ledgers to software			ok
+Libro giornale	Tavolette contabili sumere	Sumerian accounting tablets		Proto-cuneiform	ok
+Libro giornale	Quipu	Quipu	Quipu	Quipu	ok
+Libro giornale	Software di contabilità	Accounting software		Accounting software	ok
+Libro giornale	Sistema ERP	ERP system	Enterprise resource planning	Enterprise resource planning	ok
+Libro giornale	Foglio elettronico	Spreadsheet	Foglio elettronico	Spreadsheet	ok
+Libro giornale	Riconciliazione bancaria	Bank reconciliation		Bank reconciliation	ok
+Fatturazione	Documenti:	Documents			ok
+Fatturazione	Fattura	Invoice	Fattura	Invoice	ok
+Fatturazione	Fattura proforma	Pro forma invoice	Pro forma	Pro forma	ok
+Fatturazione	Nota di credito	Credit note		Credit note	ok
+Fatturazione	Nota di debito	Debit note		Debit note	ok
+Fatturazione	Ricevuta fiscale	Tax receipt	Quietanza	Receipt	ok
+Fatturazione	Scontrino	Till receipt	Quietanza	Receipt	ok
+Fatturazione	Ordine di acquisto	Purchase order		Purchase order	ok
+Fatturazione	Contenuto:	Contents			ok
+Fatturazione	Partita IVA	VAT number	Partita IVA	VAT identification number	ok
+Fatturazione	Base imponibile	Taxable amount	Imposta	Tax	ok
+Fatturazione	Aliquota IVA	VAT rate	Imposta sul valore aggiunto	Value-added tax	ok
+Fatturazione	Numero di fattura	Invoice number	Fattura	Invoice	ok
+Fatturazione	Ritenuta d'acconto	Withholding tax	Ritenute fiscali alla fonte	Tax withholding	ok
+Fatturazione	Marca da bollo	Revenue stamp	Marca da bollo	Revenue stamp	ok
+Fatturazione	Fattura elettronica:	Electronic invoicing			ok
+Fatturazione	Sistema di interscambio	Exchange system	Fattura elettronica	Electronic invoicing	ok
+Fatturazione	Formato XML	XML format	XML	XML	ok
+Fatturazione	Firma digitale	Digital signature	Firma digitale	Digital signature	ok
+Fatturazione	Peppol	Peppol	PEPPOL	PEPPOL	ok
+Fatturazione	EDI	EDI	Electronic Data Interchange	Electronic data interchange	ok
+Fatturazione	Comprobante fiscal digital messicano	Mexican digital tax receipt	Fattura elettronica	Electronic invoicing	ok
+Fatturazione	Pagamento:	Payment			ok
+Fatturazione	Termini di pagamento	Payment terms		Net D	ok
+Fatturazione	Scadenza della fattura	Due date		Net D	ok
+Fatturazione	Sollecito di pagamento	Payment reminder		Dunning (process)	ok
+Fatturazione	Interessi di mora	Late payment interest		Late fee	ok
+Fatturazione	Sconto cassa	Cash discount	Sconto (commercio)	Discounts and allowances	ok
+Fatturazione	Anticipo fatture	Invoice discounting		Invoice discounting	ok
+Fatturazione	Regole IVA:	VAT rules			ok
+Fatturazione	Inversione contabile	Reverse charge	Imposta sul valore aggiunto	Value-added tax	ok
+Fatturazione	Scissione dei pagamenti	Split payment	Imposta sul valore aggiunto	Value-added tax	ok
+Fatturazione	Operazioni esenti	Exempt transactions		Tax exemption	ok
+Fatturazione	Operazioni intracomunitarie	Intra-EU transactions		European Union value added tax	ok
+Inventario	Tipi di scorte:	Types of stock			ok
+Inventario	Rimanenze	Closing stock		Ending inventory	ok
+Inventario	Semilavorati	Work in process	Work in process	Work in process	ok
+Inventario	Prodotti finiti	Finished goods		Finished goods	ok
+Inventario	Materie prime	Raw materials	Materie prime	Raw material	ok
+Inventario	Scorta di sicurezza	Safety stock	Scorte di sicurezza	Safety stock	ok
+Inventario	Valutazione:	Valuation			ok
+Inventario	FIFO	FIFO		FIFO and LIFO accounting	ok
+Inventario	LIFO	LIFO		FIFO and LIFO accounting	ok
+Inventario	Costo medio ponderato	Weighted average cost		Average cost method	ok
+Inventario	Minore tra costo e mercato	Lower of cost or market		Lower of cost or market	ok
+Inventario	Costo del venduto	Cost of goods sold		Cost of goods sold	ok
+Inventario	Valore netto di realizzo	Net realizable value		Net realizable value	ok
+Inventario	Conteggio:	Counting			ok
+Inventario	Inventario fisico	Physical inventory		Physical inventory	ok
+Inventario	Inventario permanente	Perpetual inventory		Perpetual inventory	ok
+Inventario	Inventario periodico	Periodic inventory		Periodic inventory	ok
+Inventario	Conteggio ciclico	Cycle count		Cycle count	ok
+Inventario	Differenze inventariali	Shrinkage		Shrinkage (accounting)	ok
+Inventario	Gestione del magazzino:	Stock management			ok
+Inventario	Quantità economica di ordine	Economic order quantity	Lotto economico	Economic order quantity	ok
+Inventario	Just in time	Just-in-time	Just-in-time (produzione)	Just-in-time manufacturing	ok
+Inventario	Analisi ABC	ABC analysis	Analisi ABC	ABC analysis	ok
+Inventario	Punto di riordino	Reorder point	Reorder point	Reorder point	ok
+Inventario	Indice di rotazione	Inventory turnover		Inventory turnover	ok
+Inventario	Kanban	Kanban	Kanban	Kanban	ok
+Inventario	Identificazione:	Identification			ok
+Inventario	Codice a barre	Barcode	Codice a barre	Barcode	ok
+Inventario	RFID	RFID	Identificazione a radiofrequenza	Radio-frequency identification	ok
+Inventario	Codice articolo	Stock keeping unit		Stock keeping unit	ok
+Inventario	Numero di lotto	Lot number		Lot number	ok
+Inventario	Sistema di gestione del magazzino	Warehouse management system	Gestione del magazzino	Warehouse management system	ok
+Inventario	Libro degli inventari:	Inventory book			ok
+Inventario	Inventario dei beni	Inventory of assets	Cespite	Asset	ok
+Inventario	Registro dei beni ammortizzabili	Fixed asset register		Fixed asset register	ok
+Inventario	Beni strumentali	Capital goods		Capital good	ok
+Stato patrimoniale	Attivo:	Assets			ok
+Stato patrimoniale	Immobilizzazioni	Fixed assets		Fixed asset	ok
+Stato patrimoniale	Immobilizzazioni immateriali	Intangible assets		Intangible asset	ok
+Stato patrimoniale	Attivo circolante	Current assets		Current asset	ok
+Stato patrimoniale	Crediti	Receivables		Accounts receivable	ok
+Stato patrimoniale	Disponibilità liquide	Cash and cash equivalents		Cash and cash equivalents	ok
+Stato patrimoniale	Avviamento	Goodwill	Avviamento d'azienda	Goodwill (accounting)	ok
+Stato patrimoniale	Passivo:	Liabilities			ok
+Stato patrimoniale	Debiti a breve termine	Current liabilities		Current liability	ok
+Stato patrimoniale	Debiti a lungo termine	Long-term liabilities		Long-term liabilities	ok
+Stato patrimoniale	Fondi per rischi e oneri	Provisions	Accantonamento (contabilità)	Provision (accounting)	ok
+Stato patrimoniale	Trattamento di fine rapporto	Severance pay	Trattamento di fine rapporto	Severance package	ok
+Stato patrimoniale	Debiti verso fornitori	Accounts payable		Accounts payable	ok
+Stato patrimoniale	Patrimonio netto:	Equity			ok
+Stato patrimoniale	Capitale sociale	Share capital	Capitale sociale (economia)	Share capital	ok
+Stato patrimoniale	Riserve	Reserves		Reserve (accounting)	ok
+Stato patrimoniale	Utili non distribuiti	Retained earnings		Retained earnings	ok
+Stato patrimoniale	Sovrapprezzo delle azioni	Share premium		Capital surplus	ok
+Stato patrimoniale	Azioni proprie	Treasury stock	Buy-back	Treasury stock	ok
+Stato patrimoniale	Valutazione:	Valuation			ok
+Stato patrimoniale	Costo storico	Historical cost		Historical cost	ok
+Stato patrimoniale	Valore equo	Fair value	Fair value	Fair value	ok
+Stato patrimoniale	Valore contabile	Book value		Book value	ok
+Stato patrimoniale	Ammortamento	Depreciation	Ammortamento	Depreciation	ok
+Stato patrimoniale	Svalutazione delle attività	Impairment		Revaluation of fixed assets	ok
+Stato patrimoniale	Indici:	Ratios			ok
+Stato patrimoniale	Rapporto di indebitamento	Debt-to-equity ratio		Debt-to-equity ratio	ok
+Stato patrimoniale	Indice di liquidità corrente	Current ratio	Current ratio	Current ratio	ok
+Stato patrimoniale	Indice di liquidità immediata	Quick ratio		Quick ratio	ok
+Stato patrimoniale	Capitale circolante	Working capital	Capitale circolante netto	Working capital	ok
+Stato patrimoniale	Posizione finanziaria netta	Net debt	Debito	Debt	ok
+Conto economico	Ricavi e costi:	Revenue and expenses			ok
+Conto economico	Fatturato	Sales revenue	Fatturato	Revenue	ok
+Conto economico	Costo del venduto	Cost of goods sold		Cost of goods sold	ok
+Conto economico	Costi del personale	Personnel costs		Direct labor cost	ok
+Conto economico	Ammortamento	Depreciation	Ammortamento	Depreciation	ok
+Conto economico	Oneri finanziari	Interest expense		Interest expense	ok
+Conto economico	Imposte dell'esercizio	Income tax expense		Corporate tax	ok
+Conto economico	Risultati intermedi:	Intermediate results			ok
+Conto economico	Margine lordo	Gross margin	Margine commerciale	Gross margin	ok
+Conto economico	Valore della produzione	Value of production		Gross output	ok
+Conto economico	Valore aggiunto	Value added	Valore aggiunto	Value added	ok
+Conto economico	EBITDA	EBITDA	Margine operativo lordo	Earnings before interest, taxes, depreciation and amortization	ok
+Conto economico	EBIT	EBIT	Risultato ante oneri finanziari	Earnings before interest and taxes	ok
+Conto economico	Utile netto	Net income		Net income	ok
+Conto economico	Schemi:	Formats			ok
+Conto economico	Conto economico scalare	Multi-step income statement	Conto economico	Income statement	ok
+Conto economico	Conto economico a costo del venduto	Income statement by function	Conto economico	Income statement	ok
+Conto economico	Conto economico riclassificato	Reclassified income statement	Conto economico	Income statement	ok
+Conto economico	Conto economico complessivo	Comprehensive income		Comprehensive income	ok
+Conto economico	Principi di rilevazione:	Recognition principles			ok
+Conto economico	Competenza economica	Accrual principle	Rateo	Accrual	ok
+Conto economico	Correlazione tra costi e ricavi	Matching principle		Matching principle	ok
+Conto economico	Riconoscimento dei ricavi	Revenue recognition		Revenue recognition	ok
+Conto economico	Poste straordinarie	Extraordinary items	Conto economico	Income statement	ok
+Conto economico	Redditività:	Profitability			ok
+Conto economico	ROE	ROE	Return on equity	Return on equity	ok
+Conto economico	ROI	ROI	Return on investment	Return on investment	ok
+Conto economico	ROS	ROS	Return on Sales	Operating margin	ok
+Conto economico	Margine operativo	Operating margin	Return on Sales	Operating margin	ok
+Conto economico	Utile per azione	Earnings per share	Utili per azione	Earnings per share	ok
+Conto economico	Margine di profitto	Profit margin		Profit margin	ok
+Rendiconto finanziario	Aree:	Sections			ok
+Rendiconto finanziario	Attività operativa	Operating activities	Flusso di cassa operativo	Operating cash flow	ok
+Rendiconto finanziario	Attività di investimento	Investing activities	Rendiconto finanziario	Cash flow statement	ok
+Rendiconto finanziario	Attività di finanziamento	Financing activities	Rendiconto finanziario	Cash flow statement	ok
+Rendiconto finanziario	Variazione delle disponibilità liquide	Net change in cash		Cash and cash equivalents	ok
+Rendiconto finanziario	Metodi:	Methods			ok
+Rendiconto finanziario	Metodo diretto	Direct method	Rendiconto finanziario	Cash flow statement	ok
+Rendiconto finanziario	Metodo indiretto	Indirect method	Rendiconto finanziario	Cash flow statement	ok
+Rendiconto finanziario	Costi non monetari	Non-cash items	Rendiconto finanziario	Cash flow statement	ok
+Rendiconto finanziario	Variazione del capitale circolante	Change in working capital	Capitale circolante netto	Working capital	ok
+Rendiconto finanziario	Risultati:	Outputs			ok
+Rendiconto finanziario	Flusso di cassa operativo	Operating cash flow	Flusso di cassa operativo	Operating cash flow	ok
+Rendiconto finanziario	Flusso di cassa libero	Free cash flow		Free cash flow	ok
+Rendiconto finanziario	Spese in conto capitale	Capital expenditure	Capex	Capital expenditure	ok
+Rendiconto finanziario	Dividendi pagati	Dividends paid	Dividendo (economia)	Dividend	ok
+Rendiconto finanziario	Rimborso di prestiti	Loan repayments	Prestito (finanza)	Loan	ok
+Rendiconto finanziario	Norme e forme:	Standards and forms			ok
+Rendiconto finanziario	IAS 7	IAS 7		IAS 7	ok
+Rendiconto finanziario	OIC 10	OIC 10	Rendiconto finanziario	Cash flow statement	ok
+Rendiconto finanziario	Prospetto fonti e impieghi	Sources and uses of funds	Rendiconto finanziario	Cash flow statement	ok
+Rendiconto finanziario	Equivalenti di cassa	Cash equivalents		Cash and cash equivalents	ok
+Rendiconto finanziario	Lettura:	Reading			ok
+Rendiconto finanziario	Qualità degli utili	Earnings quality		Earnings quality	ok
+Rendiconto finanziario	Utile e cassa a confronto	Profit versus cash	Flusso di cassa	Cash flow	ok
+Rendiconto finanziario	Tasso di consumo della cassa	Burn rate		Burn rate	ok
+Rendiconto finanziario	Indice di copertura degli interessi	Times interest earned		Times interest earned	ok
+Nota integrativa	Contenuti:	Contents			ok
+Nota integrativa	Criteri di valutazione	Measurement policies		Basis of accounting	ok
+Nota integrativa	Dettaglio delle immobilizzazioni	Fixed asset details		Fixed asset	ok
+Nota integrativa	Passività potenziali	Contingent liabilities		Contingent liability	ok
+Nota integrativa	Impegni e garanzie	Commitments and guarantees	Debito fuori bilancio	Off-balance-sheet	ok
+Nota integrativa	Parti correlate	Related parties		Related-party transaction	ok
+Nota integrativa	Eventi successivi	Subsequent events	Bilancio d'esercizio	Financial statement	ok
+Nota integrativa	Informazioni aggiuntive:	Additional disclosures			ok
+Nota integrativa	Informativa di settore	Segment reporting	Bilancio d'esercizio	Financial statement	ok
+Nota integrativa	Leasing	Leases		Finance lease	ok
+Nota integrativa	Strumenti finanziari	Financial instruments	Strumento finanziario	Financial instrument	ok
+Nota integrativa	Numero dei dipendenti	Number of employees	Manodopera	Workforce	ok
+Nota integrativa	Compensi agli amministratori	Directors' remuneration		Executive compensation	ok
+Nota integrativa	Documenti vicini:	Related documents			ok
+Nota integrativa	Relazione sulla gestione	Management report	Bilancio d'esercizio	Financial statement	ok
+Nota integrativa	Bilancio consolidato	Consolidated financial statements	Bilancio consolidato	Consolidated financial statement	ok
+Nota integrativa	Relazione annuale	Annual report	Relazione sulla gestione	Annual report	ok
+Nota integrativa	Bilancio abbreviato	Abridged accounts	Bilancio d'esercizio	Financial statement	ok
+Nota integrativa	Trasparenza:	Transparency			ok
+Nota integrativa	Continuità aziendale	Going concern		Going concern	ok
+Nota integrativa	Rilevanza	Materiality		Materiality (auditing)	ok
+Nota integrativa	Informativa societaria	Corporate disclosure	Bilancio d'esercizio	Financial statement	ok
+Nota integrativa	Operazioni fuori bilancio	Off-balance-sheet items	Debito fuori bilancio	Off-balance-sheet	ok
+Nota integrativa	Sostenibilità:	Sustainability			ok
+Nota integrativa	Bilancio di sostenibilità	Sustainability reporting		Sustainability reporting	ok
+Nota integrativa	Direttiva CSRD	CSRD		Sustainability reporting	ok
+Nota integrativa	Global Reporting Initiative	Global Reporting Initiative	Global Reporting Initiative	Global Reporting Initiative	ok
+Nota integrativa	Bilancio sociale	Social accounting	Accountability (governance)	Social accounting	ok
+Nota integrativa	Triple bottom line	Triple bottom line		Triple bottom line	ok
+Principi contabili	Organismi:	Bodies			ok
+Principi contabili	IASB	IASB	International Accounting Standards Board	International Accounting Standards Board	ok
+Principi contabili	FASB	FASB		Financial Accounting Standards Board	ok
+Principi contabili	Organismo italiano di contabilità	Italian accounting body		Accounting standard	ok
+Principi contabili	Fondazione IFRS	IFRS Foundation		IFRS Foundation	ok
+Principi contabili	EFRAG	EFRAG	European Financial Reporting Advisory Group	European Financial Reporting Advisory Group	ok
+Principi contabili	Insiemi di norme:	Sets of standards			ok
+Principi contabili	IFRS	IFRS	International Accounting Standards	International Financial Reporting Standards	ok
+Principi contabili	US GAAP	US GAAP		Generally Accepted Accounting Principles (United States)	ok
+Principi contabili	Principi contabili cinesi	Chinese accounting standards		Chinese accounting standards	ok
+Principi contabili	Principi contabili indiani	Indian Accounting Standards		Indian Accounting Standards	ok
+Principi contabili	Principi per il settore pubblico	Public sector standards		International Public Sector Accounting Standards	ok
+Principi contabili	Principi generali:	General principles			ok
+Principi contabili	Prudenza	Conservatism	Contabilità	Accounting	ok
+Principi contabili	Competenza economica	Accrual principle	Rateo	Accrual	ok
+Principi contabili	Continuità aziendale	Going concern		Going concern	ok
+Principi contabili	Costanza dei criteri	Consistency	Contabilità	Accounting	ok
+Principi contabili	Rilevanza	Materiality		Materiality (auditing)	ok
+Principi contabili	Prevalenza della sostanza sulla forma	Substance over form		Substance over form	ok
+Principi contabili	Rappresentazione veritiera e corretta	True and fair view	Bilancio d'esercizio	Financial statement	ok
+Principi contabili	Norme importanti:	Key standards			ok
+Principi contabili	IFRS 9	IFRS 9		IFRS 9	ok
+Principi contabili	IFRS 15	IFRS 15		IFRS 15	ok
+Principi contabili	IFRS 16	IFRS 16		IFRS 16	ok
+Principi contabili	IFRS 17	IFRS 17		IFRS 17	ok
+Principi contabili	IAS 16	IAS 16	Ias 16	IAS 16	ok
+Principi contabili	IAS 36	IAS 36		International Accounting Standards	ok
+Principi contabili	Teorie e tradizioni:	Theories and traditions			ok
+Principi contabili	Costo storico	Historical cost		Historical cost	ok
+Principi contabili	Valore equo	Fair value	Fair value	Fair value	ok
+Principi contabili	Economia aziendale	Business economics	Economia aziendale	Business economics	ok
+Principi contabili	Contabilità finanziaria islamica	Islamic accounting	Contabilità	Accounting	ok
+Principi contabili	Contabilità inflazionistica	Inflation accounting		Inflation accounting	ok
+Budget	Tipi:	Types			ok
+Budget	Budget operativo	Operating budget		Operating budget	ok
+Budget	Budget degli investimenti	Capital budget		Capital budgeting	ok
+Budget	Budget di cassa	Cash budget	Budget	Budget	ok
+Budget	Budget delle vendite	Sales budget	Budget	Budget	ok
+Budget	Budget di produzione	Production budget		Production budget	ok
+Budget	Budget generale	Master budget	Budget	Budget	ok
+Budget	Metodi:	Methods			ok
+Budget	Budget a base zero	Zero-based budgeting		Zero-based budgeting	ok
+Budget	Budget incrementale	Incremental budgeting	Budget	Budget	ok
+Budget	Budget flessibile	Flexible budget	Budget	Budget	ok
+Budget	Budget partecipativo	Participative budgeting	Budget	Budget	ok
+Budget	Budget per attività	Activity-based budgeting	Activity-based costing	Activity-based costing	ok
+Budget	Beyond budgeting	Beyond budgeting	Budget	Budget	ok
+Budget	Controllo:	Control			ok
+Budget	Analisi degli scostamenti	Variance analysis		Variance (accounting)	ok
+Budget	Consuntivo	Actuals		Variance (accounting)	ok
+Budget	Previsione aggiornata	Rolling forecast		Financial forecast	ok
+Budget	Centro di costo	Cost centre	Centro di costo	Cost centre	ok
+Budget	Centro di profitto	Profit center	Centro di profitto	Profit center	ok
+Budget	Centri di responsabilità	Responsibility centres		Responsibility center	ok
+Budget	Pianificazione:	Planning			ok
+Budget	Piano industriale	Business plan	Business plan	Business plan	ok
+Budget	Pianificazione strategica	Strategic planning	Pianificazione strategica	Strategic planning	ok
+Budget	Pianificazione finanziaria	Financial planning		Financial plan	ok
+Budget	Analisi di sensibilità	Sensitivity analysis		Sensitivity analysis	ok
+Budget	Analisi degli scenari	Scenario analysis		Scenario planning	ok
+Budget	Bilancio familiare:	Household budget			ok
+Budget	Budget personale	Personal budget		Personal budget	ok
+Budget	Metodo delle buste	Envelope system		Envelope system	ok
+Budget	Kakeibo	Kakeibo		Kakeibo	ok
+Budget	Fondo di emergenza	Emergency fund		Rainy day fund	ok
+Costi fissi e variabili	Classificazione:	Classification			ok
+Costi fissi e variabili	Costi fissi	Fixed costs	Costo fisso	Fixed cost	ok
+Costi fissi e variabili	Costi variabili	Variable costs	Costo variabile	Variable cost	ok
+Costi fissi e variabili	Costi semivariabili	Semi-variable costs		Semi-variable cost	ok
+Costi fissi e variabili	Costi diretti	Direct costs		Direct costs	ok
+Costi fissi e variabili	Costi indiretti	Indirect costs		Indirect costs	ok
+Costi fissi e variabili	Costi comuni	Overheads		Overhead (business)	ok
+Costi fissi e variabili	Metodi di calcolo:	Costing methods			ok
+Costi fissi e variabili	Costo pieno	Absorption costing		Total absorption costing	ok
+Costi fissi e variabili	Costo variabile	Variable costing	Costo variabile	Variable cost	ok
+Costi fissi e variabili	Costi standard	Standard costs	Costo standard	Standard cost accounting	ok
+Costi fissi e variabili	Activity-based costing	Activity-based costing	Activity-based costing	Activity-based costing	ok
+Costi fissi e variabili	Costo obiettivo	Target costing		Target costing	ok
+Costi fissi e variabili	Costo per commessa	Job costing		Job costing	ok
+Costi fissi e variabili	Per decidere:	For decisions			ok
+Costi fissi e variabili	Costo marginale	Marginal cost	Costo marginale	Marginal cost	ok
+Costi fissi e variabili	Costo opportunità	Opportunity cost	Costo opportunità	Opportunity cost	ok
+Costi fissi e variabili	Costi irrecuperabili	Sunk costs	Costo irrecuperabile	Sunk cost	ok
+Costi fissi e variabili	Costi rilevanti	Relevant costs		Relevant cost	ok
+Costi fissi e variabili	Produrre o comprare	Make or buy	Esternalizzazione	Outsourcing	ok
+Costi fissi e variabili	Costo del ciclo di vita	Life-cycle costing	Costo del ciclo di vita	Whole-life cost	ok
+Costi fissi e variabili	Comportamento dei costi:	Cost behaviour			ok
+Costi fissi e variabili	Economie di scala	Economies of scale	Economie di scala	Economies of scale	ok
+Costi fissi e variabili	Leva operativa	Operating leverage	Leva operativa	Operating leverage	ok
+Costi fissi e variabili	Curva di esperienza	Experience curve	Curva di esperienza	Experience curve effect	ok
+Costi fissi e variabili	Costo medio unitario	Unit cost		Unit cost	ok
+Costi fissi e variabili	Induttore di costo	Cost driver	Cost driver	Cost driver	ok
+Costi fissi e variabili	Riduzione:	Reduction			ok
+Costi fissi e variabili	Contabilità snella	Lean accounting	Ragioneria	Management accounting	ok
+Costi fissi e variabili	Kaizen costing	Kaizen costing	Kaizen	Kaizen	ok
+Costi fissi e variabili	Analisi del valore	Value engineering		Value engineering	ok
+Costi fissi e variabili	Contabilità del flusso produttivo	Throughput accounting		Throughput accounting	ok
+Punto di pareggio	Elementi:	Elements			ok
+Punto di pareggio	Costi fissi totali	Total fixed costs	Costo fisso	Fixed cost	ok
+Punto di pareggio	Costo variabile unitario	Unit variable cost	Costo variabile	Variable cost	ok
+Punto di pareggio	Prezzo di vendita	Selling price	Prezzo	Price	ok
+Punto di pareggio	Volume di vendita	Sales volume	Punto di pareggio	Break-even point	ok
+Punto di pareggio	Ricavo totale	Total revenue		Total revenue	ok
+Punto di pareggio	Calcolo:	Calculation			ok
+Punto di pareggio	Margine di contribuzione	Contribution margin	Margine di contribuzione	Contribution margin	ok
+Punto di pareggio	Quantità di pareggio	Break-even quantity	Punto di pareggio	Break-even point	ok
+Punto di pareggio	Fatturato di pareggio	Break-even revenue	Punto di pareggio	Break-even point	ok
+Punto di pareggio	Diagramma di redditività	Break-even chart		Cost–volume–profit analysis	ok
+Punto di pareggio	Analisi:	Analysis			ok
+Punto di pareggio	Analisi costi-volumi-risultati	Cost–volume–profit analysis		Cost–volume–profit analysis	ok
+Punto di pareggio	Margine di sicurezza	Margin of safety	Punto di pareggio	Break-even point	ok
+Punto di pareggio	Leva operativa	Operating leverage	Leva operativa	Operating leverage	ok
+Punto di pareggio	Analisi di sensibilità	Sensitivity analysis		Sensitivity analysis	ok
+Punto di pareggio	Mix di prodotti	Product mix		Product lining	ok
+Punto di pareggio	Usi:	Uses			ok
+Punto di pareggio	Decisioni di prezzo	Pricing decisions		Pricing	ok
+Punto di pareggio	Lancio di un prodotto	Product launch		New product development	ok
+Punto di pareggio	Tempo di recupero	Payback period		Payback period	ok
+Punto di pareggio	Punto di pareggio finanziario	Cash break-even	Punto di pareggio	Break-even point	ok
+Punto di pareggio	Obiettivo di utile	Target profit		Cost–volume–profit analysis	ok
+Indicatori di prestazione	Redditività:	Profitability			ok
+Indicatori di prestazione	ROI	ROI	Return on investment	Return on investment	ok
+Indicatori di prestazione	ROE	ROE	Return on equity	Return on equity	ok
+Indicatori di prestazione	ROA	ROA	Return on assets	Return on assets	ok
+Indicatori di prestazione	EBITDA	EBITDA	Margine operativo lordo	Earnings before interest, taxes, depreciation and amortization	ok
+Indicatori di prestazione	Valore economico aggiunto	Economic value added	Valore economico aggiunto	Economic value added	ok
+Indicatori di prestazione	Analisi DuPont	DuPont analysis		DuPont analysis	ok
+Indicatori di prestazione	Liquidità e solidità:	Liquidity and solvency			ok
+Indicatori di prestazione	Indice di liquidità corrente	Current ratio	Current ratio	Current ratio	ok
+Indicatori di prestazione	Rapporto di indebitamento	Debt-to-equity ratio		Debt-to-equity ratio	ok
+Indicatori di prestazione	Copertura degli interessi	Interest coverage		Times interest earned	ok
+Indicatori di prestazione	Altman Z-score	Altman Z-score	Z-score (economia)	Altman Z-score	ok
+Indicatori di prestazione	Giorni medi di incasso	Days sales outstanding		Days sales outstanding	ok
+Indicatori di prestazione	Clienti e vendite:	Customers and sales			ok
+Indicatori di prestazione	Costo di acquisizione del cliente	Customer acquisition cost		Customer acquisition cost	ok
+Indicatori di prestazione	Valore del ciclo di vita del cliente	Customer lifetime value	Lifetime value	Customer lifetime value	ok
+Indicatori di prestazione	Tasso di abbandono	Churn rate		Churn rate	ok
+Indicatori di prestazione	Net promoter score	Net promoter score	Net Promoter	Net promoter score	ok
+Indicatori di prestazione	Tasso di conversione	Conversion rate		Conversion marketing	ok
+Indicatori di prestazione	Operazioni:	Operations			ok
+Indicatori di prestazione	Efficienza complessiva degli impianti	Overall equipment effectiveness	Overall Equipment Effectiveness	Overall equipment effectiveness	ok
+Indicatori di prestazione	Rotazione del magazzino	Inventory turnover		Inventory turnover	ok
+Indicatori di prestazione	Produttività del lavoro	Labour productivity		Workforce productivity	ok
+Indicatori di prestazione	Tasso di difettosità	Defect rate		Defects per million opportunities	ok
+Indicatori di prestazione	Tempo di attraversamento	Lead time	Lead time	Lead time	ok
+Indicatori di prestazione	Sistemi di misura:	Measurement systems			ok
+Indicatori di prestazione	Scheda di valutazione bilanciata	Balanced scorecard	Scheda di valutazione bilanciata	Balanced scorecard	ok
+Indicatori di prestazione	Cruscotto aziendale	Dashboard		Dashboard (computing)	ok
+Indicatori di prestazione	Tableau de bord	Tableau de bord		Performance management	ok
+Indicatori di prestazione	OKR	OKRs	Objectives and key results	Objectives and key results	ok
+Indicatori di prestazione	Obiettivi SMART	SMART goals		SMART criteria	ok
+Indicatori di prestazione	Confronto con i migliori	Benchmarking		Benchmarking	ok
+IVA	Funzionamento:	How it works			ok
+IVA	IVA a debito	Output VAT	Imposta sul valore aggiunto	Value-added tax	ok
+IVA	IVA a credito	Input VAT	Imposta sul valore aggiunto	Value-added tax	ok
+IVA	Detrazione dell'IVA	VAT deduction	Imposta sul valore aggiunto	Value-added tax	ok
+IVA	Liquidazione periodica	Periodic settlement	Imposta sul valore aggiunto	Value-added tax	ok
+IVA	Rimborso dell'IVA	VAT refund		Tax refund	ok
+IVA	Valore aggiunto	Value added	Valore aggiunto	Value added	ok
+IVA	Aliquote:	Rates			ok
+IVA	Aliquota ordinaria	Standard rate	Imposta sul valore aggiunto	Value-added tax	ok
+IVA	Aliquota ridotta	Reduced rate	Imposta sul valore aggiunto	Value-added tax	ok
+IVA	Aliquota zero	Zero-rated supply		Zero-rated supply	ok
+IVA	Operazioni esenti	Exempt supplies		Tax exemption	ok
+IVA	Commercio con l'estero:	Cross-border trade			ok
+IVA	IVA nell'Unione europea	European Union VAT		European Union value added tax	ok
+IVA	Inversione contabile	Reverse charge		European Union value added tax	ok
+IVA	Sportello unico IVA	VAT One Stop Shop		European Union value added tax	ok
+IVA	Partita IVA	VAT number	Partita IVA	VAT identification number	ok
+IVA	Importazioni ed esportazioni	Imports and exports	Commercio internazionale	International trade	ok
+IVA	Imposte simili:	Similar taxes			ok
+IVA	Goods and Services Tax	Goods and Services Tax	Imposta sul valore aggiunto	Value-added tax	ok
+IVA	Imposta sulle vendite	Sales tax		Sales tax	ok
+IVA	Imposta generale sull'entrata	Turnover tax		Turnover tax	ok
+IVA	GST indiana	Indian GST		Goods and Services Tax (India)	ok
+IVA	Accise	Excise	Accisa	Excise	ok
+IVA	Frodi e controlli:	Fraud and controls			ok
+IVA	Frode carosello	Carousel fraud		Missing trader fraud	ok
+IVA	Divario IVA	VAT gap		Tax noncompliance	ok
+IVA	Fattura elettronica	Electronic invoice	Fattura elettronica	Electronic invoicing	ok
+IVA	Fatture false	False invoices	Frode	Fraud	ok
+Imposte sul reddito	Sulle persone:	On individuals			ok
+Imposte sul reddito	IRPEF	IRPEF	Sistema tributario italiano	Taxation in Italy	ok
+Imposte sul reddito	Scaglioni di reddito	Tax brackets		Tax bracket	ok
+Imposte sul reddito	Imposta progressiva	Progressive tax	Imposta progressiva	Progressive tax	ok
+Imposte sul reddito	Deduzioni	Deductions	Deduzione fiscale	Tax deduction	ok
+Imposte sul reddito	Detrazioni	Tax credits	Detrazione fiscale	Tax credit	ok
+Imposte sul reddito	Soglia di esenzione	Tax-free allowance		Personal allowance	ok
+Imposte sul reddito	Sulle imprese:	On companies			ok
+Imposte sul reddito	IRES	IRES	Sistema tributario italiano	Taxation in Italy	ok
+Imposte sul reddito	IRAP	IRAP	Sistema tributario italiano	Taxation in Italy	ok
+Imposte sul reddito	Imposta sulle società	Corporate tax		Corporate tax	ok
+Imposte sul reddito	Reddito d'impresa	Business income	Imposta sul reddito	Income tax	ok
+Imposte sul reddito	Perdite fiscali riportabili	Tax loss carryforward	Imposta sul reddito	Income tax	ok
+Imposte sul reddito	Ammortamento fiscale	Tax depreciation		Tax amortization benefit	ok
+Imposte sul reddito	Tipi di reddito:	Types of income			ok
+Imposte sul reddito	Reddito da lavoro	Earned income		Earned income tax credit	ok
+Imposte sul reddito	Redditi di capitale	Capital income	Imposta sul reddito	Income tax	ok
+Imposte sul reddito	Plusvalenze	Capital gains	Imposta sui redditi da capitale	Capital gains tax	ok
+Imposte sul reddito	Redditi fondiari	Property income		Property income	ok
+Imposte sul reddito	Reddito lordo e netto	Gross and net income		Net income	ok
+Imposte sul reddito	Riscossione:	Collection			ok
+Imposte sul reddito	Ritenuta d'acconto	Withholding tax	Ritenute fiscali alla fonte	Tax withholding	ok
+Imposte sul reddito	Sostituto d'imposta	Withholding agent	Ritenute fiscali alla fonte	Tax withholding	ok
+Imposte sul reddito	Acconto e saldo	Advance and balance payments	Imposta sul reddito	Income tax	ok
+Imposte sul reddito	Modello F24	F24 form	Sistema tributario italiano	Taxation in Italy	ok
+Imposte sul reddito	Questioni internazionali:	International issues			ok
+Imposte sul reddito	Doppia imposizione	Double taxation		Double taxation	ok
+Imposte sul reddito	Residenza fiscale	Tax residence	Domicilio fiscale	Tax residence	ok
+Imposte sul reddito	Prezzi di trasferimento	Transfer pricing	Transfer pricing	Transfer pricing	ok
+Imposte sul reddito	Convenzioni fiscali	Tax treaties	Convenzione per evitare la doppia imposizione	Tax treaty	ok
+Imposte sul reddito	Erosione della base imponibile	Base erosion and profit shifting	Base Erosion and Profit Shifting	Base erosion and profit shifting	ok
+Imposte sul reddito	Stabile organizzazione	Permanent establishment	Stabile organizzazione	Permanent establishment	ok
+Dichiarazione dei redditi	In Italia:	In Italy			ok
+Dichiarazione dei redditi	Modello 730	Form 730	Sistema tributario italiano	Taxation in Italy	ok
+Dichiarazione dei redditi	Modello Redditi	Redditi form	Sistema tributario italiano	Taxation in Italy	ok
+Dichiarazione dei redditi	Certificazione unica	Certified income statement	Sistema tributario italiano	Taxation in Italy	ok
+Dichiarazione dei redditi	Dichiarazione precompilata	Pre-filled tax return	Dichiarazione dei redditi	Tax return	ok
+Dichiarazione dei redditi	Agenzia delle entrate	Italian Revenue Agency	Agenzia delle entrate	Agenzia delle Entrate	ok
+Dichiarazione dei redditi	Centri di assistenza fiscale	Tax assistance centres		Tax preparation in the United States	ok
+Dichiarazione dei redditi	Altrove:	Elsewhere			ok
+Dichiarazione dei redditi	Form 1040	Form 1040		Form 1040	ok
+Dichiarazione dei redditi	Internal Revenue Service	Internal Revenue Service	Internal Revenue Service	Internal Revenue Service	ok
+Dichiarazione dei redditi	HM Revenue and Customs	HMRC	HM Revenue and Customs	HM Revenue and Customs	ok
+Dichiarazione dei redditi	Self Assessment	Self Assessment		Self-assessment	ok
+Dichiarazione dei redditi	Dichiarazione blu giapponese	Japanese blue return	Dichiarazione dei redditi	Tax return	ok
+Dichiarazione dei redditi	Calcolo:	Calculation			ok
+Dichiarazione dei redditi	Reddito imponibile	Taxable income		Taxable income	ok
+Dichiarazione dei redditi	Spese deducibili	Deductible expenses	Deduzione fiscale	Tax deduction	ok
+Dichiarazione dei redditi	Spese detraibili	Creditable expenses	Detrazione fiscale	Tax credit	ok
+Dichiarazione dei redditi	Quoziente familiare	Family quotient		Income splitting	ok
+Dichiarazione dei redditi	Rimborso fiscale	Tax refund		Tax refund	ok
+Dichiarazione dei redditi	Errori e controlli:	Errors and checks			ok
+Dichiarazione dei redditi	Accertamento fiscale	Tax assessment		Tax assessment	ok
+Dichiarazione dei redditi	Verifica fiscale	Tax audit		Income tax audit	ok
+Dichiarazione dei redditi	Ravvedimento operoso	Voluntary correction	Voluntary disclosure	Voluntary disclosure	ok
+Dichiarazione dei redditi	Sanzioni tributarie	Tax penalties		Tax noncompliance	ok
+Dichiarazione dei redditi	Contenzioso tributario	Tax litigation		Tax court	ok
+Dichiarazione dei redditi	Omessa dichiarazione	Failure to file	Evasione fiscale	Tax evasion	ok
+Dichiarazione dei redditi	Chi aiuta:	Who helps			ok
+Dichiarazione dei redditi	Dottore commercialista	Chartered accountant		Chartered accountant	ok
+Dichiarazione dei redditi	Consulente fiscale	Tax advisor	Commercialista	Tax advisor	ok
+Dichiarazione dei redditi	Software fiscale	Tax software		Tax preparation in the United States	ok
+Dichiarazione dei redditi	Identità digitale	Digital identity	Identità digitale	Digital identity	ok
+Regimi fiscali	Per le piccole attività:	For small businesses			ok
+Regimi fiscali	Regime forfettario	Flat-rate scheme	Imposta	Tax	ok
+Regimi fiscali	Contabilità semplificata	Simplified accounting		Single-entry bookkeeping	ok
+Regimi fiscali	Contabilità ordinaria	Ordinary accounting	Partita doppia	Double-entry bookkeeping	ok
+Regimi fiscali	Auto-entrepreneur francese	French auto-entrepreneur	Lavoro autonomo	Self-employment	ok
+Regimi fiscali	Simples Nacional	Simples Nacional		Taxation in Brazil	ok
+Regimi fiscali	Per le imprese:	For companies			ok
+Regimi fiscali	Trasparenza fiscale	Pass-through taxation		Flow-through entity	ok
+Regimi fiscali	Consolidato fiscale	Tax consolidation		Tax consolidation	ok
+Regimi fiscali	Patent box	Patent box		Patent box	ok
+Regimi fiscali	Imposta minima globale	Global minimum tax		Global minimum corporate tax rate	ok
+Regimi fiscali	Credito d'imposta per la ricerca	Research tax credit		Research & Experimentation Tax Credit	ok
+Regimi fiscali	Agevolazioni:	Incentives			ok
+Regimi fiscali	Esenzione fiscale	Tax exemption		Tax exemption	ok
+Regimi fiscali	Zona franca	Free economic zone		Free economic zone	ok
+Regimi fiscali	Zone economiche speciali	Special economic zones	Zona economica speciale	Special economic zone	ok
+Regimi fiscali	Cedolare secca	Flat tax on rents	Flat tax	Flat tax	ok
+Regimi fiscali	Esenzione temporanea	Tax holiday		Tax holiday	ok
+Regimi fiscali	Regime degli enti non profit	Non-profit tax regime		501(c) organization	ok
+Regimi fiscali	Sistemi di imposizione:	Taxation systems			ok
+Regimi fiscali	Imposizione territoriale	Territorial taxation		International taxation	ok
+Regimi fiscali	Imposizione mondiale	Worldwide taxation		International taxation	ok
+Regimi fiscali	Flat tax	Flat tax	Flat tax	Flat tax	ok
+Regimi fiscali	Tassazione separata	Separate taxation	Imposta sul reddito	Income tax	ok
+Regimi fiscali	Regime degli impatriati	Inbound workers regime	Domicilio fiscale	Tax residence	ok
+Regimi fiscali	Paradisi e concorrenza:	Havens and competition			ok
+Regimi fiscali	Paradiso fiscale	Tax haven	Paradiso fiscale	Tax haven	ok
+Regimi fiscali	Concorrenza fiscale	Tax competition	Concorrenza fiscale	Tax competition	ok
+Regimi fiscali	Società di comodo	Shell companies	Società di comodo	Shell corporation	ok
+Regimi fiscali	Double Irish	Double Irish	Accordo Double Irish	Double Irish arrangement	ok
+Regimi fiscali	Scambio automatico di informazioni	Common Reporting Standard		Common Reporting Standard	ok
+Revisione contabile	Fasi:	Stages			ok
+Revisione contabile	Pianificazione della revisione	Audit planning		Audit plan	ok
+Revisione contabile	Valutazione del rischio	Audit risk		Audit risk	ok
+Revisione contabile	Raccolta delle prove	Audit evidence		Audit evidence	ok
+Revisione contabile	Campionamento di revisione	Audit sampling	Audit	Audit	ok
+Revisione contabile	Giudizio di revisione	Auditor's report		Auditor's report	ok
+Revisione contabile	Carte di lavoro	Working papers		Audit working papers	ok
+Revisione contabile	Tipi:	Types			ok
+Revisione contabile	Revisione interna	Internal audit	Audit interno	Internal audit	ok
+Revisione contabile	Revisione esterna	External audit		External auditor	ok
+Revisione contabile	Revisione legale dei conti	Statutory audit	Revisore legale	Statutory auditor	ok
+Revisione contabile	Revisione forense	Forensic audit		Forensic accounting	ok
+Revisione contabile	Revisione del settore pubblico	Public sector audit		Supreme audit institution	ok
+Revisione contabile	Revisione dei sistemi informativi	Information systems audit	IS auditing	Information technology audit	ok
+Revisione contabile	Principi:	Principles			ok
+Revisione contabile	Principi di revisione internazionali	International Standards on Auditing		International Standards on Auditing	ok
+Revisione contabile	Indipendenza del revisore	Auditor independence		Auditor independence	ok
+Revisione contabile	Scetticismo professionale	Professional skepticism	Audit	Audit	ok
+Revisione contabile	Rilevanza	Materiality		Materiality (auditing)	ok
+Revisione contabile	Ragionevole sicurezza	Reasonable assurance		Assurance services	ok
+Revisione contabile	Giudizi:	Opinions			ok
+Revisione contabile	Giudizio senza rilievi	Unqualified opinion		Auditor's report	ok
+Revisione contabile	Giudizio con rilievi	Qualified opinion		Auditor's report	ok
+Revisione contabile	Giudizio negativo	Adverse opinion		Auditor's report	ok
+Revisione contabile	Impossibilità di giudizio	Disclaimer of opinion		Auditor's report	ok
+Revisione contabile	Attori:	Actors			ok
+Revisione contabile	Quattro grandi	Big Four	Big Four (società di revisione)	Big Four accounting firms	ok
+Revisione contabile	Collegio sindacale	Board of statutory auditors		Supervisory board	ok
+Revisione contabile	Corte dei conti	Court of audit	Corte dei conti (Italia)	Court of Audit (Italy)	ok
+Revisione contabile	PCAOB	PCAOB		Public Company Accounting Oversight Board	ok
+Revisione contabile	Istituto dei revisori interni	Institute of Internal Auditors		Institute of Internal Auditors	ok
+Revisione contabile	Comitato di controllo	Audit committee	Collegio sindacale	Audit committee	ok
+Frodi contabili	Tecniche:	Techniques			ok
+Frodi contabili	Contabilità creativa	Creative accounting	Contabilità creativa	Creative accounting	ok
+Frodi contabili	Ricavi fittizi	Fictitious revenue		Revenue recognition	ok
+Frodi contabili	Manipolazione degli utili	Earnings management		Earnings management	ok
+Frodi contabili	Società veicolo	Special-purpose entities	Società di progetto	Special-purpose entity	ok
+Frodi contabili	Fondi neri	Slush funds	Fondo nero	Slush fund	ok
+Frodi contabili	Doppia contabilità	Two sets of books	Falso in bilancio	Accounting scandal	ok
+Frodi contabili	Riserve occulte	Cookie jar accounting		Cookie jar accounting	ok
+Frodi contabili	Casi celebri:	Famous cases			ok
+Frodi contabili	Scandalo Enron	Enron scandal	Scandalo Enron	Enron scandal	ok
+Frodi contabili	WorldCom	WorldCom		WorldCom scandal	ok
+Frodi contabili	Crac Parmalat	Parmalat bankruptcy timeline	Crac Parmalat	Parmalat bankruptcy timeline	ok
+Frodi contabili	Scandalo Wirecard	Wirecard scandal	Scandalo Wirecard	Wirecard scandal	ok
+Frodi contabili	Scandalo Satyam	Satyam scandal		Satyam scandal	ok
+Frodi contabili	Scandalo Olympus	Olympus scandal		Olympus scandal	ok
+Frodi contabili	Banco Ambrosiano	Banco Ambrosiano	Banco Ambrosiano	Banco Ambrosiano	ok
+Frodi contabili	Luckin Coffee	Luckin Coffee	Luckin Coffee	Luckin Coffee	ok
+Frodi contabili	Reati collegati:	Related crimes			ok
+Frodi contabili	Falso in bilancio	False accounting		False accounting	ok
+Frodi contabili	Appropriazione indebita	Embezzlement	Appropriazione indebita	Embezzlement	ok
+Frodi contabili	Bancarotta fraudolenta	Fraudulent bankruptcy	Bancarotta	Bankruptcy	ok
+Frodi contabili	Evasione fiscale	Tax evasion	Evasione fiscale	Tax evasion	ok
+Frodi contabili	Riciclaggio di denaro	Money laundering	Riciclaggio di denaro	Money laundering	ok
+Frodi contabili	Corruzione	Bribery	Subornazione	Bribery	ok
+Frodi contabili	Scoprire le frodi:	Detecting fraud			ok
+Frodi contabili	Contabilità forense	Forensic accounting		Forensic accounting	ok
+Frodi contabili	Legge di Benford	Benford's law	Legge di Benford	Benford's law	ok
+Frodi contabili	Segnalatori di illeciti	Whistleblowers		Whistleblowing	ok
+Frodi contabili	Triangolo della frode	Fraud triangle	Prevenzione delle frodi aziendali	Fraud deterrence	ok
+Frodi contabili	Modello di Beneish	Beneish M-score		Beneish M-score	ok
+Frodi contabili	Risposte:	Responses			ok
+Frodi contabili	Sarbanes-Oxley Act	Sarbanes–Oxley Act	Sarbanes-Oxley Act	Sarbanes–Oxley Act	ok
+Frodi contabili	Responsabilità degli enti	Corporate liability	Responsabilità penale degli enti (ordinamento italiano)	Corporate liability	ok
+Frodi contabili	Class action	Class actions	Azione collettiva	Class action	ok
+Frodi contabili	Direttiva sui segnalatori	Whistleblower directive	Whistleblower	Whistleblower	ok
+Controlli interni	Modelli:	Frameworks			ok
+Controlli interni	COSO	COSO		Committee of Sponsoring Organizations of the Treadway Commission	ok
+Controlli interni	COBIT	COBIT	COBIT	COBIT	ok
+Controlli interni	Modello delle tre linee	Three lines model	Audit interno	Internal audit	ok
+Controlli interni	ISO 31000	ISO 31000	ISO 31000	ISO 31000	ok
+Controlli interni	Modello 231	Model 231	Responsabilità penale degli enti (ordinamento italiano)	Corporate liability	ok
+Controlli interni	Componenti:	Components			ok
+Controlli interni	Ambiente di controllo	Control environment		Control environment	ok
+Controlli interni	Valutazione dei rischi	Risk assessment	Valutazione del rischio	Risk assessment	ok
+Controlli interni	Attività di controllo	Control activities	Sistema di controllo interno	Internal control	ok
+Controlli interni	Informazione e comunicazione	Information and communication	Management information system	Management information system	ok
+Controlli interni	Monitoraggio	Monitoring		Continuous monitoring	ok
+Controlli interni	Tecniche:	Techniques			ok
+Controlli interni	Separazione dei compiti	Separation of duties		Separation of duties	ok
+Controlli interni	Doppia firma	Two-person rule		Two-person rule	ok
+Controlli interni	Riconciliazione	Reconciliation		Reconciliation (accounting)	ok
+Controlli interni	Traccia di controllo	Audit trail		Audit trail	ok
+Controlli interni	Limiti di autorizzazione	Authorization limits	Autorizzazione (informatica)	Authorization	ok
+Controlli interni	Controllo degli accessi	Access control	Controllo accessi	Access control	ok
+Controlli interni	Funzioni aziendali:	Company functions			ok
+Controlli interni	Revisione interna	Internal audit	Audit interno	Internal audit	ok
+Controlli interni	Conformità alle norme	Compliance	Compliance normativa	Regulatory compliance	ok
+Controlli interni	Gestione del rischio	Risk management	Gestione del rischio	Risk management	ok
+Controlli interni	Comitato di controllo	Audit committee	Collegio sindacale	Audit committee	ok
+Controlli interni	Organismo di vigilanza	Supervisory body	Responsabilità penale degli enti (ordinamento italiano)	Corporate liability	ok
+Controlli interni	Verifiche:	Checks			ok
+Controlli interni	Controlli preventivi	Preventive controls	Sistema di controllo interno	Internal control	ok
+Controlli interni	Controlli successivi	Detective controls	Sistema di controllo interno	Internal control	ok
+Controlli interni	Test di conformità	Compliance tests		Conformance testing	ok
+Controlli interni	Test di sostanza	Substantive tests		Audit substantive test	ok
+Controlli interni	Controllo continuo	Continuous auditing		Continuous auditing	ok
+Controlli interni	Fondo cassa	Petty cash		Petty cash	ok

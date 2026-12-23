@@ -33,3 +33,1351 @@
 	Guida della moto	Riding a motorcycle		Motorcycling	ok
 	Manutenzione dell'auto	Car maintenance		Automobile repair shop	ok
 	Manutenzione della bicicletta	Bicycle maintenance		Bicycle tools	ok
+Muratura	Materiali:	Materials			ok
+Muratura	Mattone	Brick	Mattone	Brick	ok
+Muratura	Blocco di calcestruzzo	Concrete block		Concrete block	ok
+Muratura	Pietra da costruzione	Building stone		Dimension stone	ok
+Muratura	Malta	Mortar	Malta (materiale)	Mortar (masonry)	ok
+Muratura	Cemento	Cement	Cemento	Cement	ok
+Muratura	Calce	Lime	Calce	Lime (material)	ok
+Muratura	Gesso	Plaster	Gesso (materiale)	Plaster	ok
+Muratura	Mattone crudo	Mudbrick	Mattone di fango	Mudbrick	ok
+Muratura	Attrezzi:	Tools			ok
+Muratura	Cazzuola	Masonry trowel	Cazzuola	Masonry trowel	ok
+Muratura	Livella	Spirit level	Livella	Spirit level	ok
+Muratura	Filo a piombo	Plumb bob	Filo a piombo	Plumb bob	ok
+Muratura	Betoniera	Concrete mixer	Betoniera	Concrete mixer	ok
+Muratura	Frattazzo	Float	Frattazzo	Concrete float	ok
+Muratura	Ponteggio	Scaffolding	Ponteggio	Scaffolding	ok
+Muratura	Carriola	Wheelbarrow	Carriola	Wheelbarrow	ok
+Muratura	Elementi:	Elements			ok
+Muratura	Muro portante	Load-bearing wall	Muro portante	Load-bearing wall	ok
+Muratura	Tramezzo	Partition wall	Tramezzo	Partition wall	ok
+Muratura	Architrave	Lintel		Lintel	ok
+Muratura	Arco	Arch	Arco (architettura)	Arch	ok
+Muratura	Fondazione	Foundation	Fondazione (edilizia)	Foundation (engineering)	ok
+Muratura	Camino	Fireplace	Camino (edilizia)	Fireplace	ok
+Muratura	Lavori:	Jobs			ok
+Muratura	Posa dei mattoni	Bricklaying	Apparecchiatura muraria	Brickwork	ok
+Muratura	Intonacatura	Plastering		Plasterwork	ok
+Muratura	Stuccatura dei giunti	Repointing		Repointing	ok
+Muratura	Demolizione	Demolition	Demolizione	Demolition	ok
+Muratura	Muro a secco	Dry stone	Muro a secco	Dry stone	ok
+Muratura	Cartongesso	Drywall	Cartongesso	Drywall	ok
+Muratura	Problemi:	Problems			ok
+Muratura	Umidità di risalita	Rising damp		Damp (structural)	ok
+Muratura	Crepe	Cracks	Frattura (meccanica)	Fracture	ok
+Muratura	Efflorescenza	Efflorescence	Efflorescenza	Efflorescence	ok
+Muratura	Muffa	Indoor mold		Indoor mold	ok
+Muratura	Isolamento termico	Thermal insulation	Isolante termico in edilizia	Building insulation	ok
+Muratura	Tradizioni:	Traditions			ok
+Muratura	Opus caementicium	Roman concrete	Opera cementizia	Roman concrete	ok
+Muratura	Trullo	Trullo	Trullo	Trullo	ok
+Muratura	Muratura inca	Inca masonry	Architettura inca	Inca architecture	ok
+Muratura	Tadelakt	Tadelakt	Tadelakt	Tadelakt	ok
+Muratura	Terra battuta	Rammed earth	Pisé	Rammed earth	ok
+Muratura	Muratori massoni	Masons' lodges	Loggia massonica	Masonic lodge	ok
+Idraulica domestica	Impianto idrico:	Water supply			ok
+Idraulica domestica	Tubo	Pipe	Tubo	Pipe (fluid conveyance)	ok
+Idraulica domestica	Rubinetto	Tap	Rubinetto	Tap (valve)	ok
+Idraulica domestica	Valvola di chiusura	Shut-off valve	Valvola (idraulica)	Valve	ok
+Idraulica domestica	Contatore dell'acqua	Water meter	Contatore dell'acqua	Water metering	ok
+Idraulica domestica	Autoclave	Booster pump		Booster pump	ok
+Idraulica domestica	Pressione dell'acqua	Water pressure	Pressione	Pressure	ok
+Idraulica domestica	Raccordo	Fitting	Raccorderia	Piping and plumbing fitting	ok
+Idraulica domestica	Sanitari:	Fixtures			ok
+Idraulica domestica	Gabinetto	Toilet		Toilet	ok
+Idraulica domestica	Lavandino	Sink	Lavabo	Sink	ok
+Idraulica domestica	Doccia	Shower	Doccia	Shower	ok
+Idraulica domestica	Vasca da bagno	Bathtub	Vasca da bagno	Bathtub	ok
+Idraulica domestica	Bidet	Bidet	Bidet	Bidet	ok
+Idraulica domestica	Sciacquone	Flush toilet	Water	Flush toilet	ok
+Idraulica domestica	Washlet	Washlet	Toilette in Giappone	Toilets in Japan	ok
+Idraulica domestica	Scarichi:	Drains			ok
+Idraulica domestica	Sifone	Trap	Sifone (elemento idraulico)	Trap (plumbing)	ok
+Idraulica domestica	Tubo di scarico	Drainpipe		Drain-waste-vent system	ok
+Idraulica domestica	Fognatura	Sewerage	Fognatura	Sewerage	ok
+Idraulica domestica	Fossa biologica	Septic tank	Fossa biologica	Septic tank	ok
+Idraulica domestica	Pozzetto	Drain	Scarico (ingegneria idraulica)	Drain (plumbing)	ok
+Idraulica domestica	Acqua calda e calore:	Hot water and heating			ok
+Idraulica domestica	Scaldabagno	Water heater		Water heating	ok
+Idraulica domestica	Caldaia	Boiler	Caldaia (riscaldamento)	Boiler	ok
+Idraulica domestica	Radiatore	Radiator	Calorifero	Radiator (heating)	ok
+Idraulica domestica	Riscaldamento a pavimento	Underfloor heating	Pannelli radianti	Underfloor heating	ok
+Idraulica domestica	Pompa di calore	Heat pump	Pompa di calore	Heat pump	ok
+Idraulica domestica	Pannello solare termico	Solar thermal collector	Pannello solare termico	Solar thermal collector	ok
+Idraulica domestica	Termostato	Thermostat	Termostato	Thermostat	ok
+Idraulica domestica	Riparazioni:	Repairs			ok
+Idraulica domestica	Sturalavandini	Plunger	Sturalavandino	Plunger	ok
+Idraulica domestica	Chiave a pappagallo	Pipe wrench	Chiave giratubi	Pipe wrench	ok
+Idraulica domestica	Nastro in PTFE	Thread seal tape		Thread seal tape	ok
+Idraulica domestica	Perdita d'acqua	Water leak		Leak	ok
+Idraulica domestica	Guarnizione	Gasket	Guarnizione	Gasket	ok
+Idraulica domestica	Intasamento	Clogged drain		Drain cleaner	ok
+Idraulica domestica	Tubo gelato	Burst pipe		Frost damage (construction)	ok
+Idraulica domestica	Qualità e risparmio:	Quality and saving			ok
+Idraulica domestica	Durezza dell'acqua	Water hardness		Hard water	ok
+Idraulica domestica	Addolcitore	Water softening	Addolcimento	Water softening	ok
+Idraulica domestica	Filtro dell'acqua	Water filter		Water filter	ok
+Idraulica domestica	Riuso delle acque grigie	Greywater		Greywater	ok
+Idraulica domestica	Raccolta dell'acqua piovana	Rainwater harvesting		Rainwater harvesting	ok
+Idraulica domestica	Rompigetto	Faucet aerator	Rompigetto	Faucet aerator	ok
+Idraulica domestica	Legionella	Legionella	Legionella	Legionella	ok
+Impianto elettrico di casa	Grandezze:	Quantities			ok
+Impianto elettrico di casa	Tensione elettrica	Voltage	Tensione elettrica	Voltage	ok
+Impianto elettrico di casa	Corrente elettrica	Electric current	Corrente elettrica	Electric current	ok
+Impianto elettrico di casa	Potenza elettrica	Electric power	Potenza elettrica	Electric power	ok
+Impianto elettrico di casa	Chilowattora	Kilowatt-hour		Kilowatt-hour	ok
+Impianto elettrico di casa	Corrente alternata	Alternating current	Corrente alternata	Alternating current	ok
+Impianto elettrico di casa	Componenti:	Components			ok
+Impianto elettrico di casa	Presa elettrica	Socket	Spina elettrica	AC power plugs and sockets	ok
+Impianto elettrico di casa	Interruttore	Light switch		Light switch	ok
+Impianto elettrico di casa	Cavo elettrico	Electrical cable	Cavo elettrico	Electrical cable	ok
+Impianto elettrico di casa	Quadro elettrico	Distribution board	Quadro elettrico	Distribution board	ok
+Impianto elettrico di casa	Contatore elettrico	Electricity meter	Contatore elettrico	Electricity meter	ok
+Impianto elettrico di casa	Scatola di derivazione	Junction box	Scatola di derivazione	Junction box	ok
+Impianto elettrico di casa	Prolunga	Extension cord	Prolunga	Extension cord	ok
+Impianto elettrico di casa	Protezioni:	Protection			ok
+Impianto elettrico di casa	Interruttore magnetotermico	Circuit breaker	Interruttore automatico	Circuit breaker	ok
+Impianto elettrico di casa	Salvavita	Residual-current device	Interruttore differenziale	Residual-current device	ok
+Impianto elettrico di casa	Messa a terra	Earthing		Ground (electricity)	ok
+Impianto elettrico di casa	Fusibile	Fuse	Fusibile elettrico	Fuse (electrical)	ok
+Impianto elettrico di casa	Scaricatore di sovratensione	Surge protector	Scaricatore (elettrotecnica)	Surge protector	ok
+Impianto elettrico di casa	Doppio isolamento	Double insulation	Classi di isolamento	Appliance classes	ok
+Impianto elettrico di casa	Illuminazione:	Lighting			ok
+Impianto elettrico di casa	Lampada LED	LED lamp	Lampada a LED	LED lamp	ok
+Impianto elettrico di casa	Lampadina a incandescenza	Incandescent light bulb	Lampada a incandescenza	Incandescent light bulb	ok
+Impianto elettrico di casa	Lampada fluorescente	Fluorescent lamp	Lampada fluorescente	Fluorescent lamp	ok
+Impianto elettrico di casa	Dimmer	Dimmer	Dimmer	Dimmer	ok
+Impianto elettrico di casa	Attacco Edison	Edison screw	Standard Edison	Edison screw	ok
+Impianto elettrico di casa	Temperatura di colore	Colour temperature	Temperatura di colore	Color temperature	ok
+Impianto elettrico di casa	Energia in casa:	Energy at home			ok
+Impianto elettrico di casa	Impianto fotovoltaico	Rooftop solar		Rooftop solar power	ok
+Impianto elettrico di casa	Batteria domestica	Home battery		Home energy storage	ok
+Impianto elettrico di casa	Gruppo di continuità	Backup power supply	Gruppo di continuità	Uninterruptible power supply	ok
+Impianto elettrico di casa	Domotica	Home automation	Domotica	Home automation	ok
+Impianto elettrico di casa	Ricarica dell'auto elettrica	EV charging	Stazione di ricarica per veicoli elettrici	Charging station	ok
+Impianto elettrico di casa	Consumo in standby	Standby power		Standby power	ok
+Impianto elettrico di casa	Rischi e lavoro:	Risks and work			ok
+Impianto elettrico di casa	Folgorazione	Electric shock	Folgorazione	Electrical injury	ok
+Impianto elettrico di casa	Cortocircuito	Short circuit	Cortocircuito	Short circuit	ok
+Impianto elettrico di casa	Sovraccarico	Overload	Sovracorrente	Overcurrent	ok
+Impianto elettrico di casa	Incendio elettrico	Electrical fire		Electrical fault	ok
+Impianto elettrico di casa	Cercafase	Test light	Cercafase	Test light	ok
+Impianto elettrico di casa	Elettricista	Electrician	Elettricista	Electrician	ok
+Impianto elettrico di casa	Blackout	Power outage	Black out	Power outage	ok
+Imbiancatura	Pitture:	Paints			ok
+Imbiancatura	Pittura	Paint	Vernice	Paint	ok
+Imbiancatura	Pittura acrilica	Acrylic paint	Acrilico (vernice)	Acrylic paint	ok
+Imbiancatura	Pittura a olio	Oil paint		Oil paint	ok
+Imbiancatura	Latte di calce	Whitewash		Whitewash	ok
+Imbiancatura	Idropittura	Emulsion paint	Vernice	Paint	ok
+Imbiancatura	Smalto	Enamel paint	Smaltatura ad aerografo	Enamel paint	ok
+Imbiancatura	Pittura a base di latte	Milk paint		Milk paint	ok
+Imbiancatura	Antimuffa	Mould-resistant paint	Fungicida	Fungicide	ok
+Imbiancatura	Componenti:	Components			ok
+Imbiancatura	Pigmento	Pigment	Pigmento	Pigment	ok
+Imbiancatura	Legante	Binder	Legante (materiale)	Binder (material)	ok
+Imbiancatura	Solvente	Solvent	Solvente	Solvent	ok
+Imbiancatura	Biossido di titanio	Titanium dioxide	Biossido di titanio	Titanium dioxide	ok
+Imbiancatura	Composti organici volatili	Volatile organic compounds	Composti organici volatili	Volatile organic compound	ok
+Imbiancatura	Attrezzi:	Tools			ok
+Imbiancatura	Pennello	Paintbrush	Pennello	Paintbrush	ok
+Imbiancatura	Rullo	Paint roller		Paint roller	ok
+Imbiancatura	Pistola a spruzzo	Spray gun	Pittura a spruzzo	Spray painting	ok
+Imbiancatura	Spatola	Putty knife	Spatola (attrezzo)	Putty knife	ok
+Imbiancatura	Nastro da imbianchino	Masking tape		Masking tape	ok
+Imbiancatura	Scala	Ladder	Scala (attrezzatura)	Ladder	ok
+Imbiancatura	Telo di protezione	Drop cloth		House painter and decorator	ok
+Imbiancatura	Fasi:	Steps			ok
+Imbiancatura	Stuccatura	Filling		Spackling paste	ok
+Imbiancatura	Carteggiatura	Sanding	Carta abrasiva	Sandpaper	ok
+Imbiancatura	Primer	Primer		Primer (paint)	ok
+Imbiancatura	Prima mano	Undercoat	Vernice	Paint	ok
+Imbiancatura	Ritocco	Touch-up	Vernice	Paint	ok
+Imbiancatura	Sverniciatura	Paint stripping	Sverniciatore	Paint stripper	ok
+Imbiancatura	Effetti:	Effects			ok
+Imbiancatura	Spugnato	Sponge painting		Faux painting	ok
+Imbiancatura	Finto marmo	Faux marble		Marbleizing	ok
+Imbiancatura	Trompe-l'œil	Trompe-l'œil	Trompe-l'œil	Trompe-l'œil	ok
+Imbiancatura	Stencil	Stencil	Stencil	Stencil	ok
+Imbiancatura	Marmorino	Marmorino	Marmorino	Marmorino	ok
+Imbiancatura	Velatura	Glaze	Velatura	Glaze (painting technique)	ok
+Imbiancatura	Carta da parati	Wallpaper	Carta da parati	Wallpaper	ok
+Imbiancatura	Colore:	Colour			ok
+Imbiancatura	Teoria del colore	Color theory	Teoria del colore	Color theory	ok
+Imbiancatura	Ruota dei colori	Colour wheel	Cerchio cromatico	Color wheel	ok
+Imbiancatura	Colori caldi e freddi	Warm and cool colours	Temperatura di colore	Color temperature	ok
+Imbiancatura	RAL	RAL	RAL (scala di colori)	RAL colour standard	ok
+Imbiancatura	Bianco	White	Bianco	White	ok
+Imbiancatura	Finitura opaca	Matte finish		Paint sheen	ok
+Imbiancatura	Rischi:	Hazards			ok
+Imbiancatura	Vernice al piombo	Lead paint		Lead paint	ok
+Imbiancatura	Arsenico nella carta da parati	Arsenic wallpaper	Verde di Scheele	Scheele's green	ok
+Imbiancatura	Sostanze tossiche	Toxic fumes	Composti organici volatili	Volatile organic compound	ok
+Imbiancatura	Caduta dalla scala	Ladder falls	Caduta (incidente)	Falling (accident)	ok
+Pavimenti	Legno:	Wood			ok
+Pavimenti	Parquet	Parquetry	Parquet	Parquet	ok
+Pavimenti	Pavimento in legno	Wood flooring		Wood flooring	ok
+Pavimenti	Laminato	Laminate flooring	Pavimento in laminato	Laminate flooring	ok
+Pavimenti	Bambù	Bamboo flooring		Bamboo floor	ok
+Pavimenti	Sughero	Cork flooring	Sughero	Cork (material)	ok
+Pavimenti	Battiscopa	Skirting board	Battiscopa	Baseboard	ok
+Pavimenti	Piastrelle e pietra:	Tiles and stone			ok
+Pavimenti	Piastrella	Tile	Piastrella	Tile	ok
+Pavimenti	Gres porcellanato	Porcelain tile		Porcelain tile	ok
+Pavimenti	Cotto	Terracotta tiles		Quarry tile	ok
+Pavimenti	Marmo	Marble	Marmo	Marble	ok
+Pavimenti	Terrazzo	Terrazzo	Terrazzo alla veneziana	Terrazzo	ok
+Pavimenti	Cementine	Cement tiles	Cementine	Cement tile	ok
+Pavimenti	Azulejo	Azulejo	Azulejo	Azulejo	ok
+Pavimenti	Granito	Granite	Granito	Granite	ok
+Pavimenti	Resilienti e tessili:	Resilient and textile			ok
+Pavimenti	Linoleum	Linoleum	Linoleum	Linoleum	ok
+Pavimenti	Vinile	Vinyl flooring		Vinyl composition tile	ok
+Pavimenti	Pavimento in gomma	Rubber flooring		Flooring	ok
+Pavimenti	Moquette	Fitted carpet		Fitted carpet	ok
+Pavimenti	Tappeto	Rug	Tappeto	Carpet	ok
+Pavimenti	Tatami	Tatami	Tatami	Tatami	ok
+Pavimenti	Continui:	Seamless			ok
+Pavimenti	Resina epossidica	Epoxy flooring	Resina epossidica	Epoxy	ok
+Pavimenti	Cemento lucidato	Polished concrete		Polished concrete	ok
+Pavimenti	Terra battuta	Earthen floor		Earthen floor	ok
+Pavimenti	Microcemento	Microcement		Decorative concrete	ok
+Pavimenti	Posa:	Installation			ok
+Pavimenti	Massetto	Screed	Massetto	Screed	ok
+Pavimenti	Fuga	Grout	Boiacca	Grout	ok
+Pavimenti	Colla per piastrelle	Tile adhesive		Thinset	ok
+Pavimenti	Posa a spina di pesce	Herringbone pattern		Herringbone pattern	ok
+Pavimenti	Posa flottante	Floating floor		Floating floor	ok
+Pavimenti	Tagliapiastrelle	Tile cutter		Ceramic tile cutter	ok
+Pavimenti	Livellamento	Levelling		Self-leveling concrete	ok
+Pavimenti	Cura:	Care			ok
+Pavimenti	Levigatura del parquet	Floor sanding		Floor sanding	ok
+Pavimenti	Lucidatrice	Floor buffer	Lavasciuga pavimenti	Floor scrubber	ok
+Pavimenti	Cera per pavimenti	Floor wax	Cera	Wax	ok
+Pavimenti	Mocio	Mop	Mocio	Mop	ok
+Pavimenti	Scivolosità	Slipperiness		Floor slip resistance testing	ok
+Pavimenti	Riscaldamento a pavimento	Underfloor heating	Pannelli radianti	Underfloor heating	ok
+Pavimenti	Ipocausto	Hypocaust	Ipocausto	Hypocaust	ok
+Pulizia	Prodotti:	Products			ok
+Pulizia	Sapone	Soap	Sapone	Soap	ok
+Pulizia	Detersivo	Detergent	Detergente	Detergent	ok
+Pulizia	Candeggina	Bleach	Decolorante	Bleach	ok
+Pulizia	Ammoniaca	Ammonia	Ammoniaca	Ammonia	ok
+Pulizia	Aceto	Vinegar	Aceto	Vinegar	ok
+Pulizia	Bicarbonato di sodio	Baking soda	Bicarbonato di sodio	Sodium bicarbonate	ok
+Pulizia	Acido citrico	Citric acid	Acido citrico	Citric acid	ok
+Pulizia	Alcol denaturato	Denatured alcohol	Alcol denaturato	Denatured alcohol	ok
+Pulizia	Attrezzi:	Tools			ok
+Pulizia	Scopa	Broom	Scopa (strumento)	Broom	ok
+Pulizia	Aspirapolvere	Vacuum cleaner	Aspirapolvere	Vacuum cleaner	ok
+Pulizia	Mocio	Mop	Mocio	Mop	ok
+Pulizia	Spugna	Sponge	Spugna (oggetto)	Sponge (tool)	ok
+Pulizia	Piumino	Feather duster		Feather duster	ok
+Pulizia	Panno in microfibra	Microfibre cloth	Microfibra	Microfiber	ok
+Pulizia	Robot aspirapolvere	Robotic vacuum cleaner		Robotic vacuum cleaner	ok
+Pulizia	Tergivetro	Squeegee	Tergivetro	Squeegee	ok
+Pulizia	Nemici:	Targets			ok
+Pulizia	Polvere	Dust	Polvere	Dust	ok
+Pulizia	Calcare	Limescale	Incrostazione calcarea	Limescale	ok
+Pulizia	Muffa	Mould	Muffa	Mold	ok
+Pulizia	Macchia	Stain		Stain	ok
+Pulizia	Acaro della polvere	House dust mite		House dust mite	ok
+Pulizia	Grasso	Grease	Olio vegetale di scarto	Yellow grease	ok
+Pulizia	Ruggine	Rust	Ruggine	Rust	ok
+Pulizia	Ragnatela	Cobweb	Ragnatela	Spider web	ok
+Pulizia	Come funziona:	How it works			ok
+Pulizia	Tensioattivi	Surfactants	Tensioattivo	Surfactant	ok
+Pulizia	Disinfezione	Disinfection		Disinfectant	ok
+Pulizia	Solventi	Solvents	Solvente	Solvent	ok
+Pulizia	Micelle	Micelles	Micella	Micelle	ok
+Pulizia	Enzimi	Enzymes	Enzima	Enzyme	ok
+Pulizia	Pulizia a vapore	Steam cleaning		Steam cleaning	ok
+Pulizia	Lavori:	Jobs			ok
+Pulizia	Pulizia dei vetri	Window cleaning		Window cleaner	ok
+Pulizia	Pulizia del bagno	Bathroom cleaning		Toilet cleaner	ok
+Pulizia	Pulizie di primavera	Spring cleaning		Spring cleaning	ok
+Pulizia	Lavaggio dei piatti	Dishwashing		Dishwashing	ok
+Pulizia	Pulizia dei tappeti	Carpet cleaning		Carpet cleaning	ok
+Pulizia	Spolveratura	Dusting	Polvere	Dust	ok
+Pulizia	Pericoli e ambiente:	Dangers and environment			ok
+Pulizia	Miscele di candeggina	Mixing bleach	Clorammine	Monochloramine	ok
+Pulizia	Avvelenamento domestico	Household poisoning	Veleno	Poison	ok
+Pulizia	Detergenti ecologici	Green cleaning		Green cleaning	ok
+Pulizia	Fosfati nei detersivi	Phosphates in detergent		Phosphates in detergent	ok
+Pulizia	Inquinamento indoor	Indoor air pollution	Qualità dell'aria interna	Indoor air quality	ok
+Pulizia	Chi pulisce:	Who cleans			ok
+Pulizia	Lavoro domestico	Domestic work	Lavoro domestico	Domestic worker	ok
+Pulizia	Addetto alle pulizie	Cleaner		Cleaner	ok
+Pulizia	Impresa di pulizie	Commercial cleaning		Commercial cleaning	ok
+Pulizia	Ōsōji	Ōsōji		Spring cleaning	ok
+Pulizia	Divisione dei lavori di casa	Sharing housework		Homemaking	ok
+Bucato	Lavaggio:	Washing			ok
+Bucato	Lavatrice	Washing machine	Lavatrice	Washing machine	ok
+Bucato	Lavaggio a mano	Hand washing clothes		Laundry	ok
+Bucato	Asse da lavare	Washboard		Washboard (laundry)	ok
+Bucato	Centrifuga	Spin cycle	Lavatrice	Washing machine	ok
+Bucato	Lavatoio	Public laundry	Lavatoio	Lavoir	ok
+Bucato	Ammollo	Soaking		Laundry	ok
+Bucato	Prodotti:	Products			ok
+Bucato	Detersivo per il bucato	Laundry detergent		Laundry detergent	ok
+Bucato	Ammorbidente	Fabric softener	Ammorbidente	Fabric softener	ok
+Bucato	Sapone di Marsiglia	Marseille soap	Sapone di Marsiglia	Marseille soap	ok
+Bucato	Smacchiatore	Stain remover		Stain removal	ok
+Bucato	Percarbonato di sodio	Sodium percarbonate	Percarbonato di sodio	Sodium percarbonate	ok
+Bucato	Azzurrante	Bluing		Bluing (fabric)	ok
+Bucato	Amido	Laundry starch		Laundry starch	ok
+Bucato	Noci del sapone	Soap nuts	Sapindus	Sapindus	ok
+Bucato	Asciugatura:	Drying			ok
+Bucato	Asciugatrice	Clothes dryer	Asciugatrice	Clothes dryer	ok
+Bucato	Filo per stendere	Clothes line		Clothes line	ok
+Bucato	Molletta	Clothespin	Molletta da bucato	Clothespin	ok
+Bucato	Stendino	Clothes horse		Clothes horse	ok
+Bucato	Essiccatore a pompa di calore	Heat pump dryer	Asciugatrice	Clothes dryer	ok
+Bucato	Stiratura:	Ironing			ok
+Bucato	Ferro da stiro	Clothes iron	Ferro da stiro	Clothes iron	ok
+Bucato	Asse da stiro	Ironing board		Ironing	ok
+Bucato	Piega	Crease		Ironing	ok
+Bucato	Mangano	Mangle	Mangano (tessile)	Mangle (machine)	ok
+Bucato	Ferro a vapore	Steam iron	Ferro da stiro	Clothes iron	ok
+Bucato	Tessuti non stiro	Wrinkle-resistant fabrics		Wrinkle-resistant fabric	ok
+Bucato	Tessuti e simboli:	Fabrics and symbols			ok
+Bucato	Simboli di lavaggio	Laundry symbols	Etichettatura di manutenzione	Laundry symbol	ok
+Bucato	Etichetta	Care label	Etichettatura di manutenzione	Laundry symbol	ok
+Bucato	Restringimento	Shrinkage		Dimensional stability (fabric)	ok
+Bucato	Lavaggio a secco	Dry cleaning	Lavaggio a secco	Dry cleaning	ok
+Bucato	Cotone	Cotton	Cotone (fibra)	Cotton	ok
+Bucato	Lana	Wool	Lana	Wool	ok
+Bucato	Microplastiche tessili	Microfibre pollution	Microplastica	Microplastics	ok
+Bucato	Luoghi e lavoro:	Places and work			ok
+Bucato	Lavanderia a gettoni	Self-service laundry	Lavanderia self-service	Self-service laundry	ok
+Bucato	Lavandaia	Washerwoman		Washerwoman	ok
+Bucato	Dhobi	Dhobi		Dhobi	ok
+Bucato	Dhobi Ghat	Dhobi Ghat		Dhobi ghat	ok
+Bucato	Lavanderie cinesi	Chinese laundries		Laundry	ok
+Bucato	Lavanderia	Laundry room	Lavanderia	Laundry room	ok
+Organizzazione degli spazi	Riordino:	Tidying			ok
+Organizzazione degli spazi	Decluttering	Decluttering	Decluttering	Professional organizing	ok
+Organizzazione degli spazi	Metodo KonMari	KonMari method	Marie Kondō	Marie Kondo	ok
+Organizzazione degli spazi	Danshari	Danshari	Minimalismo	Minimalism	ok
+Organizzazione degli spazi	Döstädning	Swedish death cleaning		Swedish death cleaning	ok
+Organizzazione degli spazi	Metodo 5S	5S method	5S (metodologia)	5S (methodology)	ok
+Organizzazione degli spazi	Organizzatore professionale	Professional organizer	Decluttering	Professional organizing	ok
+Organizzazione degli spazi	Contenere:	Storing			ok
+Organizzazione degli spazi	Armadio	Wardrobe	Armadio	Wardrobe	ok
+Organizzazione degli spazi	Cabina armadio	Walk-in closet		Closet	ok
+Organizzazione degli spazi	Scaffale	Shelf		Shelf (storage)	ok
+Organizzazione degli spazi	Cassetto	Drawer	Cassetto	Drawer	ok
+Organizzazione degli spazi	Scatola	Box	Scatola	Box	ok
+Organizzazione degli spazi	Appendiabiti	Clothes hanger	Gruccia	Clothes hanger	ok
+Organizzazione degli spazi	Ripostiglio	Storage room		Storage room	ok
+Organizzazione degli spazi	Dispensa	Pantry	Dispensa (architettura)	Pantry	ok
+Organizzazione degli spazi	Stanze:	Rooms			ok
+Organizzazione degli spazi	Cucina	Kitchen	Cucina (architettura)	Kitchen	ok
+Organizzazione degli spazi	Bagno	Bathroom	Stanza da bagno	Bathroom	ok
+Organizzazione degli spazi	Camera da letto	Bedroom	Camera da letto	Bedroom	ok
+Organizzazione degli spazi	Soggiorno	Living room	Soggiorno	Living room	ok
+Organizzazione degli spazi	Ingresso	Entryway		Entryway	ok
+Organizzazione degli spazi	Garage	Garage	Autorimessa	Garage (residential)	ok
+Organizzazione degli spazi	Soffitta	Attic	Soffitta	Attic	ok
+Organizzazione degli spazi	Cantina	Cellar	Seminterrato	Basement	ok
+Organizzazione degli spazi	Progettare la cucina:	Planning the kitchen			ok
+Organizzazione degli spazi	Triangolo di lavoro	Kitchen work triangle		Kitchen work triangle	ok
+Organizzazione degli spazi	Cucina di Francoforte	Frankfurt kitchen		Frankfurt kitchen	ok
+Organizzazione degli spazi	Cucina componibile	Fitted kitchen	Cucina componibile	Kitchen cabinet	ok
+Organizzazione degli spazi	Isola	Kitchen island	Cucina (architettura)	Kitchen	ok
+Organizzazione degli spazi	Ergonomia	Ergonomics	Ergonomia	Ergonomics	ok
+Organizzazione degli spazi	Piccoli spazi:	Small spaces			ok
+Organizzazione degli spazi	Monolocale	Studio apartment	Monolocale	Studio apartment	ok
+Organizzazione degli spazi	Micro appartamento	Microapartment	Micro-appartamento	Microapartment	ok
+Organizzazione degli spazi	Letto a scomparsa	Murphy bed	Letto ribaltabile	Murphy bed	ok
+Organizzazione degli spazi	Letto a soppalco	Loft bed	Letto a castello	Bunk bed	ok
+Organizzazione degli spazi	Open space	Open plan		Open plan	ok
+Organizzazione degli spazi	Coabitazione	Cohousing	Coresidenza	Cohousing	ok
+Organizzazione degli spazi	Problemi e idee:	Problems and ideas			ok
+Organizzazione degli spazi	Disposofobia	Hoarding disorder	Disturbo da accumulo	Hoarding disorder	ok
+Organizzazione degli spazi	Minimalismo	Simple living	Semplicità volontaria	Simple living	ok
+Organizzazione degli spazi	Consumismo	Consumerism	Consumismo	Consumerism	ok
+Organizzazione degli spazi	Accessibilità della casa	Home accessibility		Home modifications	ok
+Organizzazione degli spazi	Feng shui	Feng shui	Feng shui	Feng shui	ok
+Organizzazione degli spazi	Trasloco	Moving house	Trasferimento (antropologia)	Relocation (personal)	ok
+Organizzazione degli spazi	Self storage	Self storage		Self storage	ok
+Arredamento	Stili:	Styles			ok
+Arredamento	Minimalismo	Minimalism	Minimalismo	Minimalism	ok
+Arredamento	Stile scandinavo	Scandinavian design		Scandinavian design	ok
+Arredamento	Mid-century modern	Mid-century modern		Mid-century modern	ok
+Arredamento	Art déco	Art Deco	Art déco	Art Deco	ok
+Arredamento	Stile industriale	Industrial style		Industrial style	ok
+Arredamento	Bohémien	Bohemian style		Bohemian style	ok
+Arredamento	Shabby chic	Shabby chic	Shabby chic	Shabby chic	ok
+Arredamento	Stile giapponese	Japanese style	Estetica giapponese	Japanese aesthetics	ok
+Arredamento	Elementi:	Elements			ok
+Arredamento	Colore	Colour	Colore	Color	ok
+Arredamento	Luce	Light	Luce	Light	ok
+Arredamento	Texture	Texture	Texture (grafica)	Texture (visual arts)	ok
+Arredamento	Proporzioni	Proportion	Proporzione (architettura)	Proportion (architecture)	ok
+Arredamento	Simmetria	Symmetry	Simmetria	Symmetry	ok
+Arredamento	Punto focale	Focal point	Design d'interni	Interior design	ok
+Arredamento	Tessili:	Textiles			ok
+Arredamento	Tenda	Curtain	Tenda (arredamento)	Curtain	ok
+Arredamento	Tappeto	Carpet	Tappeto	Carpet	ok
+Arredamento	Cuscino	Cushion		Cushion	ok
+Arredamento	Tappezzeria	Upholstery	Tappezzeria	Upholstery	ok
+Arredamento	Arazzo	Tapestry	Arazzo	Tapestry	ok
+Arredamento	Copriletto	Bedspread		Bedding	ok
+Arredamento	Futon	Futon	Futon	Futon	ok
+Arredamento	Luce:	Lighting			ok
+Arredamento	Lampadario	Chandelier	Lampadario	Chandelier	ok
+Arredamento	Lampada da tavolo	Table lamp	Lampada	Light fixture	ok
+Arredamento	Lampada da terra	Floor lamp		Torchère	ok
+Arredamento	Candela	Candle	Candela (illuminazione)	Candle	ok
+Arredamento	Abat-jour	Lampshade	Abat-jour	Lampshade	ok
+Arredamento	Lanterna di carta	Paper lantern	Lanterna di carta	Paper lantern	ok
+Arredamento	Decorazioni:	Decorations			ok
+Arredamento	Quadro	Painting	Pittura	Painting	ok
+Arredamento	Specchio	Mirror	Specchio	Mirror	ok
+Arredamento	Vaso	Vase	Vaso	Vase	ok
+Arredamento	Cornice	Picture frame	Cornice (arte)	Picture frame	ok
+Arredamento	Pianta da interno	Houseplant	Pianta da appartamento	Houseplant	ok
+Arredamento	Carta da parati	Wallpaper	Carta da parati	Wallpaper	ok
+Arredamento	Orologio da parete	Wall clock	Orologio	Clock	ok
+Arredamento	Tradizioni:	Traditions			ok
+Arredamento	Feng shui	Feng shui	Feng shui	Feng shui	ok
+Arredamento	Vastu shastra	Vastu shastra	Vastu	Vastu shastra	ok
+Arredamento	Wabi-sabi	Wabi-sabi	Wabi-sabi	Wabi-sabi	ok
+Arredamento	Tokonoma	Tokonoma	Tokonoma	Tokonoma	ok
+Arredamento	Hygge	Hygge	Hygge	Hygge	ok
+Arredamento	Majlis	Majlis	Majlis	Majlis	ok
+Arredamento	Riad	Riad	Riad (Marocco)	Riad (architecture)	ok
+Arredamento	Mestieri e luoghi:	Trades and places			ok
+Arredamento	Arredatore	Interior designer	Design d'interni	Interior design	ok
+Arredamento	Home staging	Home staging	Home staging	Home staging	ok
+Arredamento	Showroom	Showroom	Sala mostra	Showroom	ok
+Arredamento	IKEA	IKEA	IKEA	IKEA	ok
+Arredamento	Salone del Mobile	Milan Furniture Fair	Salone Internazionale del Mobile	Salone del Mobile	ok
+Arredamento	Antiquariato	Antiques	Antiquariato	Antique	ok
+Arredamento	Mercato delle pulci	Flea market	Mercato delle pulci	Flea market	ok
+Elettrodomestici	Freddo:	Cooling			ok
+Elettrodomestici	Frigorifero	Refrigerator	Frigorifero	Refrigerator	ok
+Elettrodomestici	Congelatore	Freezer	Frigorifero	Refrigerator	ok
+Elettrodomestici	Condizionatore	Air conditioner		Air conditioning	ok
+Elettrodomestici	Ventilatore	Fan	Ventilatore	Fan (machine)	ok
+Elettrodomestici	Ghiacciaia	Icebox		Icebox	ok
+Elettrodomestici	Refrigeratore ad argilla	Pot-in-pot refrigerator	Frigorifero di terracotta	Pot-in-pot refrigerator	ok
+Elettrodomestici	Cottura:	Cooking			ok
+Elettrodomestici	Forno	Oven	Forno	Oven	ok
+Elettrodomestici	Forno a microonde	Microwave oven	Forno a microonde	Microwave oven	ok
+Elettrodomestici	Piano cottura a induzione	Induction cooktop	Fornello a induzione	Induction cooking	ok
+Elettrodomestici	Fornello a gas	Gas stove	Fornello a gas	Gas stove	ok
+Elettrodomestici	Tostapane	Toaster	Tostapane	Toaster	ok
+Elettrodomestici	Cuociriso	Rice cooker	Risottiera	Rice cooker	ok
+Elettrodomestici	Bollitore elettrico	Electric kettle	Bollitore	Kettle	ok
+Elettrodomestici	Friggitrice ad aria	Air fryer	Friggitrice ad aria	Air fryer	ok
+Elettrodomestici	Preparazione:	Food preparation			ok
+Elettrodomestici	Frullatore	Blender	Elettrodomestico	Home appliance	ok
+Elettrodomestici	Robot da cucina	Food processor	Robot da cucina	Food processor	ok
+Elettrodomestici	Sbattitore	Hand mixer	Sbattitore	Mixer (appliance)	ok
+Elettrodomestici	Macchina per il caffè	Coffeemaker	Macchina da caffè	Coffeemaker	ok
+Elettrodomestici	Spremiagrumi	Juicer	Estrattore di succo	Juicer	ok
+Elettrodomestici	Macinacaffè	Coffee grinder		Burr mill	ok
+Elettrodomestici	Lavare e pulire:	Washing and cleaning			ok
+Elettrodomestici	Lavatrice	Washing machine	Lavatrice	Washing machine	ok
+Elettrodomestici	Asciugatrice	Clothes dryer	Asciugatrice	Clothes dryer	ok
+Elettrodomestici	Lavastoviglie	Dishwasher	Lavastoviglie	Dishwasher	ok
+Elettrodomestici	Aspirapolvere	Vacuum cleaner	Aspirapolvere	Vacuum cleaner	ok
+Elettrodomestici	Ferro da stiro	Clothes iron	Ferro da stiro	Clothes iron	ok
+Elettrodomestici	Robot aspirapolvere	Robotic vacuum cleaner		Robotic vacuum cleaner	ok
+Elettrodomestici	Aria e corpo:	Air and body			ok
+Elettrodomestici	Asciugacapelli	Hair dryer	Asciugacapelli	Hair dryer	ok
+Elettrodomestici	Deumidificatore	Dehumidifier	Deumidificatore	Dehumidifier	ok
+Elettrodomestici	Umidificatore	Humidifier	Umidificatore	Humidifier	ok
+Elettrodomestici	Purificatore d'aria	Air purifier	Purificatore d'aria	Air purifier	ok
+Elettrodomestici	Stufa elettrica	Electric heater	Stufa elettrica	Electric heating	ok
+Elettrodomestici	Rasoio elettrico	Electric shaver	Rasoio elettrico	Electric shaver	ok
+Elettrodomestici	Cappa aspirante	Kitchen hood	Cappa (cucina)	Kitchen hood	ok
+Elettrodomestici	Consumi e vita:	Use and lifespan			ok
+Elettrodomestici	Etichetta energetica	Energy label	Classi di efficienza energetica dell'Unione Europea	European Union energy label	ok
+Elettrodomestici	Classe di efficienza	Energy efficiency	Classi di efficienza energetica dell'Unione Europea	European Union energy label	ok
+Elettrodomestici	Obsolescenza programmata	Planned obsolescence	Obsolescenza programmata	Planned obsolescence	ok
+Elettrodomestici	Diritto alla riparazione	Right to repair		Right to repair	ok
+Elettrodomestici	Rifiuti elettronici	Electronic waste	Rifiuti di apparecchiature elettriche ed elettroniche	Electronic waste	ok
+Elettrodomestici	Casa intelligente	Smart home	Domotica	Home automation	ok
+Mobili	Sedersi:	Seating			ok
+Mobili	Sedia	Chair	Sedia	Chair	ok
+Mobili	Poltrona	Armchair		Club chair	ok
+Mobili	Divano	Couch	Divano	Couch	ok
+Mobili	Sgabello	Stool		Stool (seat)	ok
+Mobili	Panca	Bench	Panchina	Bench (furniture)	ok
+Mobili	Sedia a dondolo	Rocking chair	Sedia a dondolo	Rocking chair	ok
+Mobili	Pouf	Ottoman	Pouf	Ottoman (furniture)	ok
+Mobili	Amaca	Hammock	Amaca	Hammock	ok
+Mobili	Dormire:	Sleeping			ok
+Mobili	Letto	Bed	Letto	Bed	ok
+Mobili	Materasso	Mattress	Materasso	Mattress	ok
+Mobili	Letto a castello	Bunk bed	Letto a castello	Bunk bed	ok
+Mobili	Culla	Cradle	Culla (mobile)	Cradle (bed)	ok
+Mobili	Letto a baldacchino	Canopy bed		Canopy bed	ok
+Mobili	Divano letto	Sofa bed		Sofa bed	ok
+Mobili	Futon	Futon	Futon	Futon	ok
+Mobili	Charpai	Charpai		Charpai	ok
+Mobili	Appoggiare:	Surfaces			ok
+Mobili	Tavolo	Table	Tavolo	Table (furniture)	ok
+Mobili	Scrivania	Desk	Scrivania	Desk	ok
+Mobili	Comodino	Nightstand		Nightstand	ok
+Mobili	Tavolino	Coffee table		Coffee table	ok
+Mobili	Consolle	Console table		Pier table	ok
+Mobili	Kotatsu	Kotatsu	Kotatsu	Kotatsu	ok
+Mobili	Contenere:	Storage			ok
+Mobili	Armadio	Wardrobe	Armadio	Wardrobe	ok
+Mobili	Libreria	Bookcase		Bookcase	ok
+Mobili	Cassettone	Chest of drawers		Chest of drawers	ok
+Mobili	Credenza	Sideboard		Sideboard	ok
+Mobili	Baule	Chest	Baule	Chest (furniture)	ok
+Mobili	Vetrina	Display cabinet	Vetrina (mobile)	Display case	ok
+Mobili	Tansu	Tansu		Tansu	ok
+Mobili	Materiali e montaggio:	Materials and assembly			ok
+Mobili	Legno massello	Solid wood	Legno massello	Solid wood	ok
+Mobili	Truciolato	Particle board	Truciolato	Particle board	ok
+Mobili	Rattan	Rattan	Rattan	Rattan	ok
+Mobili	Mobile in kit	Ready-to-assemble furniture		Ready-to-assemble furniture	ok
+Mobili	Tappezzeria	Upholstery	Tappezzeria	Upholstery	ok
+Mobili	Brugola	Hex key	Chiave esagonale	Hex key	ok
+Mobili	Sicurezza antiribaltamento	Tip-over prevention	Mobile (arredamento)	Furniture	ok
+Mobili	Icone del design:	Design icons			ok
+Mobili	Sedia Thonet n. 14	Thonet No. 14 chair	Sedia n. 14	No. 14 chair	ok
+Mobili	Wassily	Wassily Chair	Sedia Wassily	Wassily chair	ok
+Mobili	Poltrona Barcelona	Barcelona chair	Poltrona Barcelona	Barcelona chair	ok
+Mobili	Eames Lounge Chair	Eames Lounge Chair	Eames Lounge Chair	Eames Lounge Chair	ok
+Mobili	Superleggera	Superleggera	Gio Ponti	Gio Ponti	ok
+Mobili	Panton Chair	Panton Chair	Sedia Panton	Panton Chair	ok
+Mobili	Sacco	Bean bag chair	Poltrona Sacco	Bean bag chair	ok
+Stoviglie	Piatti e ciotole:	Plates and bowls			ok
+Stoviglie	Piatto	Plate	Piatto (stoviglia)	Plate (dishware)	ok
+Stoviglie	Ciotola	Bowl	Ciotola	Bowl	ok
+Stoviglie	Zuppiera	Tureen	Zuppiera	Tureen	ok
+Stoviglie	Vassoio	Tray	Vassoio	Tray	ok
+Stoviglie	Bento	Bento	Bentō	Bento	ok
+Stoviglie	Thali	Thali		Thali	ok
+Stoviglie	Piatto monouso	Disposable plate		Disposable tableware	ok
+Stoviglie	Bere:	Drinking			ok
+Stoviglie	Bicchiere	Glass	Tumbler	Tumbler (glass)	ok
+Stoviglie	Calice	Wine glass		Wine glass	ok
+Stoviglie	Tazza	Mug	Mug	Mug	ok
+Stoviglie	Tazza da tè	Teacup	Tazza da tè	Teacup	ok
+Stoviglie	Caraffa	Carafe	Caraffa	Carafe	ok
+Stoviglie	Brocca	Pitcher	Brocca	Pitcher (container)	ok
+Stoviglie	Thermos	Vacuum flask		Vacuum flask	ok
+Stoviglie	Boccale	Beer stein	Boccale	Beer stein	ok
+Stoviglie	Posate:	Cutlery			ok
+Stoviglie	Forchetta	Fork	Forchetta	Fork	ok
+Stoviglie	Coltello da tavola	Table knife	Coltello da tavola	Table knife	ok
+Stoviglie	Cucchiaio	Spoon	Cucchiaio	Spoon	ok
+Stoviglie	Bacchette	Chopsticks	Bacchette (gastronomia)	Chopsticks	ok
+Stoviglie	Cucchiaino	Teaspoon		Teaspoon	ok
+Stoviglie	Posate d'argento	Silverware	Argenteria	Household silver	ok
+Stoviglie	Spork	Spork	Forchiaio	Spork	ok
+Stoviglie	Pentole:	Cookware			ok
+Stoviglie	Pentola	Cooking pot		Cookware and bakeware	ok
+Stoviglie	Padella	Frying pan	Padella	Frying pan	ok
+Stoviglie	Wok	Wok	Wok	Wok	ok
+Stoviglie	Casseruola	Saucepan		Cookware and bakeware	ok
+Stoviglie	Pentola di ghisa	Cast-iron cookware		Cast-iron cookware	ok
+Stoviglie	Pentola antiaderente	Non-stick pan		Non-stick surface	ok
+Stoviglie	Teglia	Baking tray	Placca da forno	Sheet pan	ok
+Stoviglie	Materiali:	Materials			ok
+Stoviglie	Porcellana	Porcelain	Porcellana	Porcelain	ok
+Stoviglie	Bone china	Bone china		Bone china	ok
+Stoviglie	Vetro	Glassware		List of glassware	ok
+Stoviglie	Acciaio inossidabile	Stainless steel	Acciaio inossidabile	Stainless steel	ok
+Stoviglie	Melammina	Melamine	Resina melamminica	Melamine resin	ok
+Stoviglie	Peltro	Pewter	Peltro	Pewter	ok
+Stoviglie	Lacca giapponese	Japanese lacquerware		Japanese lacquerware	ok
+Stoviglie	Pyrex	Pyrex	Pyrex	Pyrex	ok
+Stoviglie	Tavola:	Table			ok
+Stoviglie	Apparecchiatura	Table setting	Coperto	Table setting	ok
+Stoviglie	Tovaglia	Tablecloth	Tovaglia	Tablecloth	ok
+Stoviglie	Tovagliolo	Napkin	Tovagliolo	Napkin	ok
+Stoviglie	Tovaglietta	Placemat	Tovaglietta	Placemat	ok
+Stoviglie	Centrotavola	Centrepiece	Trionfo da tavola	Centrepiece	ok
+Stoviglie	Saliera e pepiera	Salt and pepper shakers		Salt and pepper shakers	ok
+Stoviglie	Sottobicchiere	Drink coaster	Sottobicchiere	Drink coaster	ok
+Cura dei bambini	Cure quotidiane:	Daily care			ok
+Cura dei bambini	Pannolino	Diaper	Pannolino	Diaper	ok
+Cura dei bambini	Bagnetto	Baby bath		Infant bathing	ok
+Cura dei bambini	Allattamento al seno	Breastfeeding	Allattamento	Breastfeeding	ok
+Cura dei bambini	Biberon	Baby bottle	Biberon	Baby bottle	ok
+Cura dei bambini	Svezzamento	Weaning	Svezzamento	Weaning	ok
+Cura dei bambini	Sonno del neonato	Infant sleep		Infant sleep	ok
+Cura dei bambini	Ninna nanna	Lullaby	Ninna nanna	Lullaby	ok
+Cura dei bambini	Ciuccio	Pacifier	Succhietto	Pacifier	ok
+Cura dei bambini	Sviluppo:	Development			ok
+Cura dei bambini	Tappe dello sviluppo	Developmental milestones		Child development stages	ok
+Cura dei bambini	Gattonare	Crawling		Crawling (human)	ok
+Cura dei bambini	Primi passi	First steps	Deambulazione	Walking	ok
+Cura dei bambini	Lallazione	Babbling	Lallazione	Babbling	ok
+Cura dei bambini	Dentizione	Teething		Teething	ok
+Cura dei bambini	Controllo degli sfinteri	Toilet training	Toilet training	Toilet training	ok
+Cura dei bambini	Attaccamento	Attachment	Attaccamento	Attachment theory	ok
+Cura dei bambini	Salute e sicurezza:	Health and safety			ok
+Cura dei bambini	Pediatra	Paediatrician	Pediatria	Pediatrics	ok
+Cura dei bambini	Vaccinazioni infantili	Childhood vaccines		Vaccination schedule	ok
+Cura dei bambini	Coliche	Colic	Colica infantile	Baby colic	ok
+Cura dei bambini	Febbre	Fever	Febbre	Fever	ok
+Cura dei bambini	SIDS	SIDS	Sindrome della morte improvvisa del lattante	SIDS	ok
+Cura dei bambini	Seggiolino auto	Child safety seat	Sistema di ritenuta per bambini	Child safety seat	ok
+Cura dei bambini	Casa a prova di bambino	Childproofing		Childproofing	ok
+Cura dei bambini	Soffocamento	Choking		Choking	ok
+Cura dei bambini	Educazione:	Upbringing			ok
+Cura dei bambini	Stili genitoriali	Parenting styles		Parenting styles	ok
+Cura dei bambini	Gioco	Play	Gioco	Play (activity)	ok
+Cura dei bambini	Fiabe della buonanotte	Bedtime stories		Bedtime story	ok
+Cura dei bambini	Capricci	Tantrums	Capriccio (psicologia)	Tantrum	ok
+Cura dei bambini	Disciplina	Child discipline	Punizione (pedagogia)	Child discipline	ok
+Cura dei bambini	Metodo Montessori	Montessori method	Metodo Montessori	Montessori education	ok
+Cura dei bambini	Tempo di schermo	Screen time	Tempo schermo	Screen time	ok
+Cura dei bambini	Chi se ne occupa:	Who cares			ok
+Cura dei bambini	Genitori	Parents	Genitore	Parent	ok
+Cura dei bambini	Nonni	Grandparents	Nonno	Grandparent	ok
+Cura dei bambini	Babysitter	Babysitter		Babysitting	ok
+Cura dei bambini	Asilo nido	Nursery	Asilo nido	Day care	ok
+Cura dei bambini	Ragazza alla pari	Au pair	Ragazza alla pari	Au pair	ok
+Cura dei bambini	Congedo parentale	Parental leave	Congedo parentale	Parental leave	ok
+Cura dei bambini	Affido	Foster care	Affido familiare	Foster care	ok
+Cura dei bambini	Allocure	Alloparental care	Allogenitorialità	Alloparenting	ok
+Cura dei bambini	Oggetti:	Objects			ok
+Cura dei bambini	Passeggino	Pushchair		Baby transport	ok
+Cura dei bambini	Marsupio	Baby carrier	Contenimento del neonato	Babywearing	ok
+Cura dei bambini	Culla	Cradle	Culla (mobile)	Cradle (bed)	ok
+Cura dei bambini	Seggiolone	High chair	Seggiolone	High chair	ok
+Cura dei bambini	Sonaglio	Rattle	Sonaglio	Rattle (percussion instrument)	ok
+Cura dei bambini	Baby monitor	Baby monitor		Baby monitor	ok
+Cura dei bambini	Kanga	Kanga	Kanga (indumento)	Kanga (garment)	ok
+Cura degli anziani	Autonomia:	Independence			ok
+Cura degli anziani	Attività della vita quotidiana	Activities of daily living	Attività della vita quotidiana	Activities of daily living	ok
+Cura degli anziani	Non autosufficienza	Dependency		Long-term care	ok
+Cura degli anziani	Ausili per la mobilità	Mobility aids		Mobility aid	ok
+Cura degli anziani	Bastone	Walking stick		Assistive cane	ok
+Cura degli anziani	Deambulatore	Walker	Deambulatore	Walker (mobility)	ok
+Cura degli anziani	Sedia a rotelle	Wheelchair	Sedia a rotelle	Wheelchair	ok
+Cura degli anziani	Montascale	Stairlift	Montascale	Stair lift	ok
+Cura degli anziani	Telesoccorso	Medical alarm		Medical alarm	ok
+Cura degli anziani	Salute:	Health			ok
+Cura degli anziani	Geriatria	Geriatrics	Geriatria	Geriatrics	ok
+Cura degli anziani	Demenza	Dementia	Demenza	Dementia	ok
+Cura degli anziani	Malattia di Alzheimer	Alzheimer's disease	Malattia di Alzheimer	Alzheimer's disease	ok
+Cura degli anziani	Cadute	Falls in older adults		Falls in older adults	ok
+Cura degli anziani	Fragilità	Frailty		Frailty syndrome	ok
+Cura degli anziani	Piaghe da decubito	Pressure ulcers	Lesione da pressione	Pressure ulcer	ok
+Cura degli anziani	Incontinenza	Incontinence	Incontinenza urinaria	Urinary incontinence	ok
+Cura degli anziani	Politerapia	Polypharmacy		Polypharmacy	ok
+Cura degli anziani	Assistenza:	Care			ok
+Cura degli anziani	Badante	Caregiver	Assistente familiare	Caregiver	ok
+Cura degli anziani	Caregiver familiare	Family caregiver		Family caregivers	ok
+Cura degli anziani	Assistenza domiciliare	Home care		Home care	ok
+Cura degli anziani	Assistenza infermieristica	Nursing care	Assistenza infermieristica	Nursing	ok
+Cura degli anziani	Pasti a domicilio	Meals on Wheels		Meals on Wheels	ok
+Cura degli anziani	Cure palliative	Palliative care	Cure palliative	Palliative care	ok
+Cura degli anziani	Hospice	Hospice		Hospice	ok
+Cura degli anziani	Luoghi:	Places			ok
+Cura degli anziani	Casa di riposo	Nursing home	Casa di riposo	Nursing home	ok
+Cura degli anziani	Residenza assistita	Assisted living		Assisted living	ok
+Cura degli anziani	Centro diurno	Adult day centre		Adult daycare center	ok
+Cura degli anziani	Villaggio per la demenza	Dementia village		Hogeweyk	ok
+Cura degli anziani	Invecchiare a casa	Ageing in place		Aging in place	ok
+Cura degli anziani	Vita sociale:	Social life			ok
+Cura degli anziani	Solitudine	Loneliness		Loneliness	ok
+Cura degli anziani	Università della terza età	University of the Third Age		University of the Third Age	ok
+Cura degli anziani	Invecchiamento attivo	Active ageing		Active ageing	ok
+Cura degli anziani	Pet therapy	Animal-assisted therapy	Pet therapy	Animal-assisted therapy	ok
+Cura degli anziani	Terapia della reminiscenza	Reminiscence therapy		Reminiscence therapy	ok
+Cura degli anziani	Solidarietà tra generazioni	Intergenerational ties		Intergenerationality	ok
+Cura degli anziani	Diritti e rischi:	Rights and risks			ok
+Cura degli anziani	Abuso sugli anziani	Elder abuse	Abuso senile	Elder abuse	ok
+Cura degli anziani	Ageismo	Ageism	Ageismo	Ageism	ok
+Cura degli anziani	Truffe agli anziani	Fraud against older people		Elder financial abuse	ok
+Cura degli anziani	Tutela legale	Guardianship	Tutore (diritto)	Legal guardian	ok
+Cura degli anziani	Testamento biologico	Living will	Testamento biologico	Advance healthcare directive	ok
+Cura degli anziani	Pietà filiale	Filial piety		Filial piety	ok
+Cura degli anziani	Burnout del caregiver	Caregiver burnout		Caregiver stress	ok
+Animali domestici	Cane:	Dog			ok
+Animali domestici	Cane	Dog	Canis lupus familiaris	Dog	ok
+Animali domestici	Razze canine	Dog breeds		Dog breed	ok
+Animali domestici	Addestramento del cane	Dog training		Dog training	ok
+Animali domestici	Guinzaglio	Leash	Guinzaglio	Leash	ok
+Animali domestici	Passeggiata	Dog walking		Dog walking	ok
+Animali domestici	Socializzazione del cucciolo	Puppy socialization		Socialization of animals	ok
+Animali domestici	Cuccia	Doghouse	Cuccia	Doghouse	ok
+Animali domestici	Gatto:	Cat			ok
+Animali domestici	Gatto	Cat	Felis silvestris catus	Cat	ok
+Animali domestici	Razze feline	Cat breeds		List of cat breeds	ok
+Animali domestici	Lettiera	Litter box		Litter box	ok
+Animali domestici	Tiragraffi	Scratching post		Scratching post	ok
+Animali domestici	Fusa	Purr	Fusa	Purr	ok
+Animali domestici	Gattaiola	Pet door	Gattaiola (porta)	Pet door	ok
+Animali domestici	Erba gatta	Catnip	Nepeta cataria	Catnip	ok
+Animali domestici	Piccoli mammiferi:	Small mammals			ok
+Animali domestici	Coniglio	Rabbit	Oryctolagus cuniculus domesticus	Domestic rabbit	ok
+Animali domestici	Criceto	Hamster	Cricetinae	Hamster	ok
+Animali domestici	Porcellino d'India	Guinea pig	Cavia porcellus	Guinea pig	ok
+Animali domestici	Furetto	Ferret	Mustela furo	Ferret	ok
+Animali domestici	Cincillà	Chinchilla	Chinchilla	Chinchilla	ok
+Animali domestici	Gerbillo	Gerbil	Meriones unguiculatus	Mongolian gerbil	ok
+Animali domestici	Uccelli pesci e rettili:	Birds fish and reptiles			ok
+Animali domestici	Canarino	Canary	Canarino domestico	Domestic canary	ok
+Animali domestici	Pappagallo	Parrot	Psittaciformes	Parrot	ok
+Animali domestici	Cocorita	Budgerigar	Melopsittacus undulatus	Budgerigar	ok
+Animali domestici	Pesce rosso	Goldfish	Carassius auratus	Goldfish	ok
+Animali domestici	Acquario	Aquarium	Acquario (contenitore)	Aquarium	ok
+Animali domestici	Tartaruga	Turtle	Testudines	Turtle	ok
+Animali domestici	Terrario	Terrarium		Vivarium	ok
+Animali domestici	Geco leopardino	Leopard gecko	Eublepharis macularius	Leopard gecko	ok
+Animali domestici	Salute:	Health			ok
+Animali domestici	Veterinario	Veterinarian		Veterinarian	ok
+Animali domestici	Vaccinazione degli animali	Pet vaccination		Vaccination of dogs	ok
+Animali domestici	Sterilizzazione	Neutering		Neutering	ok
+Animali domestici	Pulce	Flea	Siphonaptera	Flea	ok
+Animali domestici	Zecca	Tick	Ixodida	Tick	ok
+Animali domestici	Rabbia	Rabies	Rabbia (malattia)	Rabies	ok
+Animali domestici	Allergia ai gatti	Cat allergy		Allergy to cats	ok
+Animali domestici	Zoonosi	Zoonosis	Zoonosi	Zoonosis	ok
+Animali domestici	Cibo e cura:	Food and care			ok
+Animali domestici	Cibo per cani	Dog food	Cibo per cani	Dog food	ok
+Animali domestici	Cibo per gatti	Cat food		Cat food	ok
+Animali domestici	Toelettatura	Grooming	Toelettatura	Dog grooming	ok
+Animali domestici	Gabbia	Cage	Gabbia (allevamento)	Cage	ok
+Animali domestici	Pet sitter	Pet sitter	Dog sitting	Pet sitting	ok
+Animali domestici	Pensione per animali	Boarding kennel	Canile	Kennel	ok
+Animali domestici	Responsabilità:	Responsibility			ok
+Animali domestici	Adozione	Pet adoption		Pet adoption	ok
+Animali domestici	Canile	Animal shelter	Rifugio per animali	Animal shelter	ok
+Animali domestici	Microchip	Microchip	Microchip (identificazione animali)	Microchip implant (animal)	ok
+Animali domestici	Randagismo	Stray animals		Free-ranging dog	ok
+Animali domestici	Benessere animale	Animal welfare		Animal welfare	ok
+Animali domestici	Commercio di animali esotici	Exotic pet trade		Wildlife trade	ok
+Animali domestici	Lutto per un animale	Pet loss		Animal loss	ok
+Economia domestica	Gestione della casa:	Running a home			ok
+Economia domestica	Lista della spesa	Shopping list		Shopping list	ok
+Economia domestica	Pianificazione dei pasti	Meal planning		Meal preparation	ok
+Economia domestica	Pulizia	Cleaning		Cleaning	ok
+Economia domestica	Bucato	Laundry		Laundry	ok
+Economia domestica	Manutenzione della casa	Home maintenance		Home repair	ok
+Economia domestica	Calendario familiare	Family calendar	Calendario	Calendar	ok
+Economia domestica	Spesa:	Shopping			ok
+Economia domestica	Supermercato	Supermarket	Supermercato	Supermarket	ok
+Economia domestica	Mercato	Market		Marketplace	ok
+Economia domestica	Prezzo unitario	Unit price		Unit price	ok
+Economia domestica	Buono sconto	Coupon	Buono acquisto	Coupon	ok
+Economia domestica	Etichetta alimentare	Food label	Etichetta nutrizionale	Nutrition facts label	ok
+Economia domestica	Gruppo di acquisto	Buying club	Cooperativa di consumo	Consumers' co-operative	ok
+Economia domestica	Acquisto all'ingrosso	Bulk purchasing		Bulk purchasing	ok
+Economia domestica	Ridurre gli sprechi:	Cutting waste			ok
+Economia domestica	Spreco alimentare	Food waste	Spreco alimentare	Food loss and waste	ok
+Economia domestica	Avanzi	Leftovers	Avanzi (alimentazione)	Leftovers	ok
+Economia domestica	Data di scadenza	Expiration date		Shelf life	ok
+Economia domestica	Compostaggio domestico	Home composting		Home composting	ok
+Economia domestica	Raccolta differenziata	Waste sorting	Raccolta differenziata	Waste sorting	ok
+Economia domestica	Riuso	Reuse	Riutilizzo	Reuse	ok
+Economia domestica	Risparmio energetico	Energy conservation	Risparmio energetico	Energy conservation	ok
+Economia domestica	Zero waste	Zero waste	Rifiuti Zero	Zero waste	ok
+Economia domestica	Lavoro in casa:	Work in the home			ok
+Economia domestica	Lavoro domestico non pagato	Unpaid housework		Unpaid work	ok
+Economia domestica	Casalinga	Housewife	Casalinga	Housewife	ok
+Economia domestica	Casalingo	Stay-at-home father		Stay-at-home dad	ok
+Economia domestica	Doppio turno	Double shift		Double burden	ok
+Economia domestica	Collaboratore domestico	Domestic worker	Lavoro domestico	Domestic worker	ok
+Economia domestica	Salario al lavoro domestico	Wages for housework	Campagna internazionale per il salario al lavoro domestico	Wages for Housework	ok
+Economia domestica	Scuola e storia:	School and history			ok
+Economia domestica	Scuola di economia domestica	Domestic science school	Economia domestica	Home economics	ok
+Economia domestica	Movimento 4-H	4-H	4-H	4-H	ok
+Economia domestica	Ménagier di Parigi	Le Ménagier de Paris	Ménagier de Paris	Le Ménagier de Paris	ok
+Economia domestica	Economico di Senofonte	Xenophon's Oeconomicus	Economico (Senofonte)	Oeconomicus	ok
+Economia domestica	Mrs Beeton's Book	Mrs Beeton's Book of Household Management	Mrs Beeton's Book of Household Management	Mrs. Beeton's Book of Household Management	ok
+Economia domestica	Movimento per l'economia domestica	Home economics movement	Economia domestica	Home economics	ok
+Economia domestica	Kakeibo	Kakeibo		Kakeibo	ok
+Economia domestica	Economia della famiglia:	Family economics			ok
+Economia domestica	Reddito familiare	Household income		Household income	ok
+Economia domestica	Consumo	Consumption	Consumo	Consumption (economics)	ok
+Economia domestica	Legge di Engel	Engel's law	Legge di Engel	Engel's law	ok
+Economia domestica	Autoproduzione	Household production		Household production function	ok
+Economia domestica	Paniere dei prezzi	Market basket	Paniere	Market basket	ok
+Bilancio familiare	Entrate:	Income			ok
+Bilancio familiare	Stipendio	Salary	Salario	Salary	ok
+Bilancio familiare	Reddito disponibile	Disposable income		Disposable income	ok
+Bilancio familiare	Assegno unico	Child benefit		Child benefit	ok
+Bilancio familiare	Pensione	Pension	Pensione (diritto)	Pension	ok
+Bilancio familiare	Busta paga	Payslip	Busta paga	Paycheck	ok
+Bilancio familiare	Tredicesima	Thirteenth salary	Tredicesima mensilità	Thirteenth salary	ok
+Bilancio familiare	Uscite:	Expenses			ok
+Bilancio familiare	Spese fisse	Fixed costs	Costo fisso	Fixed cost	ok
+Bilancio familiare	Spese variabili	Variable costs	Costo variabile	Variable cost	ok
+Bilancio familiare	Spesa alimentare	Grocery bill		Grocery store	ok
+Bilancio familiare	Affitto	Rent	Locazione	Renting	ok
+Bilancio familiare	Imposte	Taxes	Imposta	Tax	ok
+Bilancio familiare	Costo della vita	Cost of living		Cost of living	ok
+Bilancio familiare	Abbonamenti	Subscriptions	Abbonamento	Subscription business model	ok
+Bilancio familiare	Metodi:	Methods			ok
+Bilancio familiare	Bilancio personale	Personal budget		Personal budget	ok
+Bilancio familiare	Sistema delle buste	Envelope system		Envelope system	ok
+Bilancio familiare	Bilancio a base zero	Zero-based budgeting		Zero-based budgeting	ok
+Bilancio familiare	Kakeibo	Kakeibo		Kakeibo	ok
+Bilancio familiare	Regola 50/30/20	50/30/20 rule		Personal budget	ok
+Bilancio familiare	Foglio di calcolo	Spreadsheet	Foglio elettronico	Spreadsheet	ok
+Bilancio familiare	Strumenti:	Tools			ok
+Bilancio familiare	Conto corrente	Current account	Conto corrente	Transaction account	ok
+Bilancio familiare	Carta di debito	Debit card	Carta di debito	Debit card	ok
+Bilancio familiare	Carta di credito	Credit card	Carta di credito	Credit card	ok
+Bilancio familiare	Bonifico	Bank transfer	Bonifico	Wire transfer	ok
+Bilancio familiare	Addebito diretto	Direct debit	Addebito diretto	Direct debit	ok
+Bilancio familiare	Estratto conto	Bank statement		Bank statement	ok
+Bilancio familiare	App di finanza personale	Budgeting apps		Personal finance	ok
+Bilancio familiare	Portamonete elettronico	Digital wallet		Digital wallet	ok
+Bilancio familiare	Debiti:	Debts			ok
+Bilancio familiare	Prestito personale	Personal loan		Unsecured debt	ok
+Bilancio familiare	Tasso di interesse	Interest rate	Tasso d'interesse	Interest rate	ok
+Bilancio familiare	TAEG	Annual percentage rate	Indice sintetico di costo	Annual percentage rate	ok
+Bilancio familiare	Credito al consumo	Consumer credit	Debito al consumo	Consumer debt	ok
+Bilancio familiare	Sovraindebitamento	Over-indebtedness	Debito al consumo	Consumer debt	ok
+Bilancio familiare	Metodo valanga	Avalanche method		Debt snowball method	ok
+Bilancio familiare	Buy now pay later	Buy now pay later		Buy now, pay later	ok
+Bilancio familiare	Decidere insieme:	Deciding together			ok
+Bilancio familiare	Alfabetizzazione finanziaria	Financial literacy	Educazione finanziaria	Financial literacy	ok
+Bilancio familiare	Paghetta	Allowance		Allowance (money)	ok
+Bilancio familiare	Conto cointestato	Joint account		Joint account	ok
+Bilancio familiare	Pianificazione finanziaria	Financial planning		Financial plan	ok
+Bilancio familiare	Comunione dei beni	Community property	Comunione dei beni	Community property	ok
+Bilancio familiare	Spese impreviste	Unexpected expenses		Emergency fund	ok
+Risparmio	Perché:	Why			ok
+Risparmio	Fondo di emergenza	Emergency fund		Emergency fund	ok
+Risparmio	Pensione integrativa	Private pension		Private pension	ok
+Risparmio	Propensione al risparmio	Propensity to save	Propensione marginale al risparmio	Marginal propensity to save	ok
+Risparmio	Risparmio precauzionale	Precautionary savings		Precautionary savings	ok
+Risparmio	Ciclo vitale	Life cycle		Life-cycle hypothesis	ok
+Risparmio	Frugalità	Frugality	Frugalità	Frugality	ok
+Risparmio	Dove:	Where			ok
+Risparmio	Libretto di risparmio	Passbook	Libretto di risparmio	Passbook	ok
+Risparmio	Conto deposito	Savings account	Deposito a risparmio	Savings account	ok
+Risparmio	Buoni fruttiferi	Savings bonds		Savings bond	ok
+Risparmio	Titoli di Stato	Government bonds	Titolo di Stato	Government bond	ok
+Risparmio	Fondi comuni	Mutual funds		Mutual fund	ok
+Risparmio	Salvadanaio	Piggy bank	Salvadanaio	Piggy bank	ok
+Risparmio	Risparmio comunitario:	Community saving			ok
+Risparmio	Tontina africana	African tontine	Rotating Savings and Credit Association	Rotating savings and credit association	ok
+Risparmio	Chit fund	Chit fund		Chit fund	ok
+Risparmio	Cooperativa di credito	Credit union	Credito cooperativo	Credit union	ok
+Risparmio	Microcredito	Microcredit	Microcredito	Microcredit	ok
+Risparmio	Cassa di risparmio	Savings bank	Cassa di risparmio	Savings bank	ok
+Risparmio	Risparmio postale	Postal savings system		Postal savings system	ok
+Risparmio	Hui	Hui	Rotating Savings and Credit Association	Rotating savings and credit association	ok
+Risparmio	Come cresce:	How it grows			ok
+Risparmio	Interesse composto	Compound interest	Interesse (matematica finanziaria)	Compound interest	ok
+Risparmio	Regola del 72	Rule of 72	Regola del 72	Rule of 72	ok
+Risparmio	Inflazione	Inflation	Inflazione	Inflation	ok
+Risparmio	Diversificazione	Diversification	Diversificazione (finanza)	Diversification (finance)	ok
+Risparmio	Rischio e rendimento	Risk and return		Risk–return spectrum	ok
+Risparmio	Piano di accumulo	Dollar cost averaging	Piano d'accumulo del capitale	Dollar-cost averaging	ok
+Risparmio	Protezione:	Protection			ok
+Risparmio	Garanzia dei depositi	Deposit insurance	Fondo di garanzia dei depositanti	Deposit insurance	ok
+Risparmio	Assicurazione	Insurance	Assicurazione	Insurance	ok
+Risparmio	Schema Ponzi	Ponzi scheme	Schema Ponzi	Ponzi scheme	ok
+Risparmio	Truffa	Fraud		Securities fraud	ok
+Risparmio	Corsa agli sportelli	Bank run	Panico bancario	Bank run	ok
+Risparmio	Psicologia:	Psychology			ok
+Risparmio	Gratificazione differita	Delayed gratification	Gratificazione ritardata	Delayed gratification	ok
+Risparmio	Contabilità mentale	Mental accounting	Mental accounting	Mental accounting	ok
+Risparmio	Sconto iperbolico	Hyperbolic discounting		Hyperbolic discounting	ok
+Risparmio	Avversione alle perdite	Loss aversion		Loss aversion	ok
+Risparmio	Save More Tomorrow	Save More Tomorrow	Teoria dei nudge	Nudge theory	ok
+Risparmio	Paradosso della parsimonia	Paradox of thrift	Paradosso della parsimonia	Paradox of thrift	ok
+Risparmio	FIRE	FIRE movement	Movimento FIRE	FIRE movement	ok
+Bollette	Servizi:	Services			ok
+Bollette	Energia elettrica	Electricity	Elettricità	Electricity	ok
+Bollette	Gas naturale	Natural gas	Gas naturale	Natural gas	ok
+Bollette	Acqua	Tap water		Tap water	ok
+Bollette	Rifiuti	Waste collection		Waste collection	ok
+Bollette	Internet	Internet access		Internet access	ok
+Bollette	Telefono	Telephone	Telefono	Telephone	ok
+Bollette	Riscaldamento	Heating		Central heating	ok
+Bollette	Teleriscaldamento	District heating	Teleriscaldamento	District heating	ok
+Bollette	Leggere la bolletta:	Reading the bill			ok
+Bollette	Contatore elettrico	Electricity meter	Contatore elettrico	Electricity meter	ok
+Bollette	Contatore del gas	Gas meter	Contatore del gas	Gas meter	ok
+Bollette	Contatore dell'acqua	Water meter	Contatore dell'acqua	Water metering	ok
+Bollette	Chilowattora	Kilowatt-hour		Kilowatt-hour	ok
+Bollette	Metro cubo	Cubic metre	Metro cubo	Cubic metre	ok
+Bollette	Oneri di sistema	System charges		Electricity pricing	ok
+Bollette	Accisa	Excise	Accisa	Excise	ok
+Bollette	IVA	VAT	Imposta sul valore aggiunto	Value-added tax	ok
+Bollette	Tariffe:	Rates			ok
+Bollette	Prezzo dell'elettricità	Electricity pricing		Electricity pricing	ok
+Bollette	Tariffa a fasce orarie	Time-of-use pricing		Time-based pricing	ok
+Bollette	Prezzo fisso	Fixed price	Contratto a corpo	Fixed price	ok
+Bollette	Mercato libero dell'energia	Free energy market	Mercato elettrico	Electricity market	ok
+Bollette	Borsa elettrica	Power exchange	Borsa elettrica	Energy exchange	ok
+Bollette	Tariffa progressiva	Progressive tariff		Electricity pricing	ok
+Bollette	Fornitori:	Suppliers			ok
+Bollette	Servizio pubblico	Public utility		Public utility	ok
+Bollette	Monopolio naturale	Natural monopoly	Monopolio naturale	Natural monopoly	ok
+Bollette	Autorità di regolazione	Regulatory agency		Regulatory agency	ok
+Bollette	Contratto di fornitura	Supply contract	Contratto	Contract	ok
+Bollette	Cambio di fornitore	Switching supplier		Energy market	ok
+Bollette	Reclamo	Complaint		Consumer complaint	ok
+Bollette	Consumare meno:	Using less			ok
+Bollette	Risparmio energetico	Energy conservation	Risparmio energetico	Energy conservation	ok
+Bollette	Isolamento termico	Thermal insulation	Isolante termico in edilizia	Building insulation	ok
+Bollette	Lampada LED	LED lamp	Lampada a LED	LED lamp	ok
+Bollette	Certificato energetico	Energy performance certificate	Certificazione energetica degli edifici	Energy performance certificate	ok
+Bollette	Pompa di calore	Heat pump	Pompa di calore	Heat pump	ok
+Bollette	Impianto fotovoltaico	Rooftop solar		Rooftop solar power	ok
+Bollette	Contatore intelligente	Smart meter	Contatore intelligente	Smart meter	ok
+Bollette	Comunità energetica	Energy community		Energy community	ok
+Bollette	Non poter pagare:	Not being able to pay			ok
+Bollette	Povertà energetica	Energy poverty	Povertà energetica	Energy poverty	ok
+Bollette	Bonus sociale	Social tariff	Sussidi energetici	Energy subsidy	ok
+Bollette	Distacco della fornitura	Disconnection		Public utility	ok
+Bollette	Contatore prepagato	Prepaid meter	Contatore elettrico	Electricity meter	ok
+Bollette	Mora	Late fee		Late fee	ok
+Bollette	Rateizzazione	Payment plan		Public utility	ok
+Acquisto della casa	Cercare:	Searching			ok
+Acquisto della casa	Agente immobiliare	Estate agent	Agente immobiliare	Real estate agent	ok
+Acquisto della casa	Annuncio immobiliare	Property listing	Multiple Listing Service	Multiple listing service	ok
+Acquisto della casa	Mercato immobiliare	Real estate market		Real estate economics	ok
+Acquisto della casa	Planimetria	Floor plan	Pianta (architettura)	Floor plan	ok
+Acquisto della casa	Superficie commerciale	Floor area		Floor area	ok
+Acquisto della casa	Condominio	Condominium	Condominio	Condominium	ok
+Acquisto della casa	Prima casa	First-time buyer		First-time buyer	ok
+Acquisto della casa	Valutare:	Assessing			ok
+Acquisto della casa	Perizia immobiliare	Property appraisal	Valore di stima immobiliare	Real estate appraisal	ok
+Acquisto della casa	Catasto	Cadastre	Catasto	Cadastre	ok
+Acquisto della casa	Certificato energetico	Energy performance certificate	Certificazione energetica degli edifici	Energy performance certificate	ok
+Acquisto della casa	Ispezione della casa	Home inspection		Home inspection	ok
+Acquisto della casa	Abuso edilizio	Illegal building	Abuso edilizio	Illegal construction	ok
+Acquisto della casa	Rapporto prezzo affitto	Price-to-rent ratio		Real estate economics	ok
+Acquisto della casa	Mutuo:	Mortgage			ok
+Acquisto della casa	Mutuo	Mortgage loan		Mortgage	ok
+Acquisto della casa	Tasso fisso	Fixed-rate mortgage		Fixed-rate mortgage	ok
+Acquisto della casa	Tasso variabile	Adjustable-rate mortgage		Adjustable-rate mortgage	ok
+Acquisto della casa	Ipoteca	Lien		Mortgage law	ok
+Acquisto della casa	Piano di ammortamento	Amortization schedule	Piano di ammortamento	Amortization schedule	ok
+Acquisto della casa	Anticipo	Down payment		Down payment	ok
+Acquisto della casa	Rapporto tra mutuo e valore	Loan-to-value ratio		Loan-to-value ratio	ok
+Acquisto della casa	Surroga	Refinancing		Refinancing	ok
+Acquisto della casa	Contratto:	Contract			ok
+Acquisto della casa	Proposta di acquisto	Purchase offer		Offer and acceptance	ok
+Acquisto della casa	Contratto preliminare	Preliminary contract	Contratto	Contract	ok
+Acquisto della casa	Caparra	Earnest money	Caparra	Earnest payment	ok
+Acquisto della casa	Rogito	Deed	Deed	Deed	ok
+Acquisto della casa	Notaio	Notary	Notaio (Italia)	Civil-law notary	ok
+Acquisto della casa	Imposta di registro	Registration tax	Imposta di bollo	Stamp duty	ok
+Acquisto della casa	Visura ipotecaria	Title search		Title search	ok
+Acquisto della casa	Forme di proprietà:	Forms of ownership			ok
+Acquisto della casa	Piena proprietà	Freehold		Freehold (law)	ok
+Acquisto della casa	Comproprietà	Co-ownership	Comunione (diritto)	Concurrent estate	ok
+Acquisto della casa	Nuda proprietà	Bare ownership	Usufrutto	Usufruct	ok
+Acquisto della casa	Usufrutto	Usufruct	Usufrutto	Usufruct	ok
+Acquisto della casa	Leasehold	Leasehold	Diritto di superficie	Leasehold estate	ok
+Acquisto della casa	Cooperativa edilizia	Housing cooperative		Housing cooperative	ok
+Acquisto della casa	Multiproprietà	Timeshare	Multiproprietà	Timeshare	ok
+Acquisto della casa	Community land trust	Community land trust	Community land trust	Community land trust	ok
+Acquisto della casa	Rischi e politiche:	Risks and policy			ok
+Acquisto della casa	Bolla immobiliare	Real estate bubble	Bolla immobiliare	Real-estate bubble	ok
+Acquisto della casa	Pignoramento	Foreclosure	Processo di esecuzione	Foreclosure	ok
+Acquisto della casa	Crisi dei subprime	Subprime crisis	Crisi dei subprime	Subprime mortgage crisis	ok
+Acquisto della casa	Redlining	Redlining		Redlining	ok
+Acquisto della casa	Accessibilità economica della casa	Housing affordability	Affordable housing	Affordable housing	ok
+Acquisto della casa	Finanza islamica per la casa	Islamic home finance		Islamic banking and finance	ok
+Acquisto della casa	Social housing	Social housing	Edilizia residenziale pubblica	Public housing	ok
+Documenti personali	Identità:	Identity			ok
+Documenti personali	Carta d'identità	Identity card	Documento di identità	Identity document	ok
+Documenti personali	Passaporto	Passport	Passaporto	Passport	ok
+Documenti personali	Patente di guida	Driving licence	Patente di guida	Driver's license	ok
+Documenti personali	Codice fiscale	Tax number	Codice fiscale	Italian fiscal code	ok
+Documenti personali	Tessera sanitaria	Health insurance card	Tessera europea di assicurazione malattia	European Health Insurance Card	ok
+Documenti personali	Fototessera	Passport photo		Photo identification	ok
+Documenti personali	Permesso di soggiorno	Residence permit	Permesso di soggiorno	Residence permit	ok
+Documenti personali	Stato civile:	Civil status			ok
+Documenti personali	Atto di nascita	Birth certificate	Atto di nascita	Birth certificate	ok
+Documenti personali	Certificato di matrimonio	Marriage certificate	Atto di matrimonio	Marriage certificate	ok
+Documenti personali	Certificato di morte	Death certificate	Atto di morte	Death certificate	ok
+Documenti personali	Stato di famiglia	Family register	Libretto di famiglia	Family register	ok
+Documenti personali	Anagrafe	Civil registration	Registro dello stato civile	Civil registration	ok
+Documenti personali	Libretto di famiglia	Family book	Status Animarum	Parish family book	ok
+Documenti personali	Koseki	Koseki	Koseki	Koseki	ok
+Documenti personali	Hukou	Hukou	Hukou	Hukou	ok
+Documenti personali	Viaggiare:	Travelling			ok
+Documenti personali	Visto	Visa	Visto d'ingresso	Travel visa	ok
+Documenti personali	Passaporto biometrico	Biometric passport	Passaporto biometrico	Biometric passport	ok
+Documenti personali	Zona leggibile a macchina	Machine-readable zone	Documento di identità macchina-leggibile	Machine-readable passport	ok
+Documenti personali	Passaporto Nansen	Nansen passport	Passaporto Nansen	Nansen passport	ok
+Documenti personali	Documento per rifugiati	Refugee travel document		Refugee travel document	ok
+Documenti personali	Patente internazionale	International driving permit	Permesso internazionale di guida	International Driving Permit	ok
+Documenti personali	Identità digitale:	Digital identity			ok
+Documenti personali	SPID	SPID		Service Profile Identifier	ok
+Documenti personali	Carta d'identità elettronica	Electronic identity card	Carta d'identità elettronica	Electronic identification	ok
+Documenti personali	Firma digitale	Digital signature	Firma digitale	Digital signature	ok
+Documenti personali	PEC	Certified email	Posta elettronica certificata	Certified email	ok
+Documenti personali	Aadhaar	Aadhaar	Aadhaar	Aadhaar	ok
+Documenti personali	e-Residency	E-residency	E-residency estone	E-Residency of Estonia	ok
+Documenti personali	Autenticazione a due fattori	Two-factor authentication	Autenticazione a più fattori	Multi-factor authentication	ok
+Documenti personali	Certificare:	Certifying			ok
+Documenti personali	Autocertificazione	Self-certification		Certification	ok
+Documenti personali	Marca da bollo	Revenue stamp	Marca da bollo	Revenue stamp	ok
+Documenti personali	Apostille	Apostille	Convenzione dell'Aia (1961)	Apostille Convention	ok
+Documenti personali	Traduzione giurata	Certified translation		Certified translation	ok
+Documenti personali	Notaio	Notary	Notaio (Italia)	Civil-law notary	ok
+Documenti personali	Impronta digitale	Fingerprint	Impronta digitale	Fingerprint	ok
+Documenti personali	Firma	Signature	Firma	Signature	ok
+Documenti personali	Diritti e rischi:	Rights and risks			ok
+Documenti personali	Cittadinanza	Citizenship	Cittadinanza	Citizenship	ok
+Documenti personali	Apolidia	Statelessness	Apolidia	Statelessness	ok
+Documenti personali	Diritto al nome	Right to a name	Antroponimo	Personal name	ok
+Documenti personali	Furto d'identità	Identity theft	Furto d'identità	Identity theft	ok
+Documenti personali	Documento falso	Forged document		Identity document forgery	ok
+Documenti personali	Protezione dei dati	Data protection	Trattamento dei dati personali	Information privacy	ok
+Documenti personali	Persone senza documenti	Undocumented people	Immigrazione illegale	Illegal immigration	ok
+Contratto di affitto	Parti:	Parties			ok
+Contratto di affitto	Locatore	Landlord	Locatore	Landlord	ok
+Contratto di affitto	Inquilino	Tenant	Diritto di superficie	Leasehold estate	ok
+Contratto di affitto	Coinquilino	Roommate		Roommate	ok
+Contratto di affitto	Garante	Guarantor	Fideiussione	Surety	ok
+Contratto di affitto	Agenzia immobiliare	Letting agent		Letting agent	ok
+Contratto di affitto	Condominio	Condominium	Condominio	Condominium	ok
+Contratto di affitto	Clausole:	Terms			ok
+Contratto di affitto	Canone	Rent	Locazione	Renting	ok
+Contratto di affitto	Deposito cauzionale	Security deposit		Damage deposit	ok
+Contratto di affitto	Durata	Lease term	Leasing	Lease	ok
+Contratto di affitto	Preavviso	Notice		Notice period	ok
+Contratto di affitto	Subaffitto	Sublease		Sublease	ok
+Contratto di affitto	Spese condominiali	Service charge	Tassa	Fee	ok
+Contratto di affitto	Rinnovo	Renewal	Leasing	Lease	ok
+Contratto di affitto	Animali in affitto	Pets clause	Animale da compagnia	Pet	ok
+Contratto di affitto	Tipi:	Kinds			ok
+Contratto di affitto	Affitto a lungo termine	Long-term rental	Leasing	Lease	ok
+Contratto di affitto	Affitto breve	Short-term rental		Short-term rental	ok
+Contratto di affitto	Affitto per studenti	Student accommodation	Dormitorio	Dormitory	ok
+Contratto di affitto	Affitto con riscatto	Rent-to-own	Affitto a riscatto	Rent-to-own	ok
+Contratto di affitto	Casa popolare	Public housing	Edilizia residenziale pubblica	Public housing	ok
+Contratto di affitto	Affitto ammobiliato	Furnished rental	Locazione	Renting	ok
+Contratto di affitto	Jeonse	Jeonse		Jeonse	ok
+Contratto di affitto	Coliving	Co-living		Co-living	ok
+Contratto di affitto	Durante l'affitto:	During the tenancy			ok
+Contratto di affitto	Verbale di consegna	Inventory report	Diritto di superficie	Leasehold estate	ok
+Contratto di affitto	Registrazione del contratto	Lease registration	Leasing	Lease	ok
+Contratto di affitto	Manutenzione ordinaria	Routine maintenance		Property maintenance	ok
+Contratto di affitto	Assicurazione dell'inquilino	Renters' insurance		Renters' insurance	ok
+Contratto di affitto	Usura normale	Normal wear and tear		Wear and tear	ok
+Contratto di affitto	Cedolare secca	Flat rental tax	Flat tax	Flat tax	ok
+Contratto di affitto	Conflitti:	Conflicts			ok
+Contratto di affitto	Sfratto	Eviction	Sfratto	Eviction	ok
+Contratto di affitto	Morosità	Rent arrears		Arrears	ok
+Contratto di affitto	Equo canone	Rent control	Equo canone	Rent control	ok
+Contratto di affitto	Sciopero degli affitti	Rent strike		Rent strike	ok
+Contratto di affitto	Sindacato degli inquilini	Tenants union		Tenants union	ok
+Contratto di affitto	Discriminazione nella casa	Housing discrimination		Housing discrimination	ok
+Contratto di affitto	Occupazione abusiva	Squatting	Occupazione di terreni o edifici	Squatting	ok
+Contratto di affitto	Diritti:	Rights			ok
+Contratto di affitto	Diritto alla casa	Right to housing	Diritto all'abitazione	Right to housing	ok
+Contratto di affitto	Diritto locatario	Landlord–tenant law		Landlord–tenant law	ok
+Contratto di affitto	Godimento pacifico	Quiet enjoyment		Nuisance	ok
+Contratto di affitto	Abitabilità	Habitability		Implied warranty	ok
+Contratto di affitto	Mediazione	Mediation	Mediazione	Mediation	ok
+Pensione	Tipi:	Kinds			ok
+Pensione	Pensione di vecchiaia	Old-age pension	Pensione (diritto)	Pension	ok
+Pensione	Pensione anticipata	Early retirement		Retirement	ok
+Pensione	Pensione di invalidità	Disability pension		Disability pension	ok
+Pensione	Pensione ai superstiti	Survivors' pension		Widow's pension	ok
+Pensione	Pensione sociale	Social pension		Social pension	ok
+Pensione	Pensione integrativa	Private pension		Private pension	ok
+Pensione	Sistemi:	Systems			ok
+Pensione	Sistema a ripartizione	Pay-as-you-go system		Pay-as-you-go pension plan	ok
+Pensione	Sistema a capitalizzazione	Funded system	Fondo pensione	Pension fund	ok
+Pensione	Metodo contributivo	Notional defined contribution		Notional defined contribution	ok
+Pensione	Metodo retributivo	Defined benefit plan		Defined benefit pension plan	ok
+Pensione	Tre pilastri	Three pillars	Pensione (diritto)	Pension	ok
+Pensione	Previdenza sociale	Social security	Sicurezza sociale	Social security	ok
+Pensione	Fondo pensione	Pension fund	Fondo pensione	Pension fund	ok
+Pensione	Calcolo:	Calculation			ok
+Pensione	Contributi previdenziali	Social security contributions	Contributi sociali	Payroll tax	ok
+Pensione	Età pensionabile	Retirement age	Età per il pensionamento di vecchiaia	Retirement age	ok
+Pensione	Speranza di vita	Life expectancy	Speranza di vita	Life expectancy	ok
+Pensione	Rendita vitalizia	Life annuity	Variable annuity	Life annuity	ok
+Pensione	Tasso di sostituzione	Replacement rate	Tasso di fecondità totale	Total fertility rate	ok
+Pensione	Indicizzazione	Indexation		Indexation	ok
+Pensione	Trattamento di fine rapporto	Severance pay	Trattamento di fine rapporto	Severance package	ok
+Pensione	Nel mondo:	Around the world			ok
+Pensione	Social Security statunitense	US Social Security		Social Security (United States)	ok
+Pensione	INPS	INPS	Istituto Nazionale della Previdenza Sociale	National Institute for Social Security (Italy)	ok
+Pensione	Superannuation australiana	Australian superannuation		Superannuation in Australia	ok
+Pensione	Fondo pensione norvegese	Norwegian pension fund		Government Pension Fund of Norway	ok
+Pensione	Pensioni cilene	Chilean pensions		Pensions in Chile	ok
+Pensione	Central Provident Fund	Central Provident Fund		Central Provident Fund	ok
+Pensione	Problemi:	Problems			ok
+Pensione	Invecchiamento della popolazione	Population ageing	Invecchiamento della popolazione	Population ageing	ok
+Pensione	Indice di dipendenza	Dependency ratio	Indice di dipendenza	Dependency ratio	ok
+Pensione	Crisi pensionistica	Pensions crisis	Default dei sistemi pensionistici pubblici	Pensions crisis	ok
+Pensione	Riforma delle pensioni	Pension reform		Welfare reform	ok
+Pensione	Divario pensionistico di genere	Gender pension gap		Gender pension gap	ok
+Pensione	Rischio di longevità	Longevity risk	Rischio di longevità	Longevity risk	ok
+Pensione	Vivere la pensione:	Life in retirement			ok
+Pensione	Pensionamento	Retirement		Retirement	ok
+Pensione	Pensionamento graduale	Phased retirement		Retirement	ok
+Pensione	Volontariato	Volunteering	Volontariato	Volunteering	ok
+Pensione	Università della terza età	University of the Third Age		University of the Third Age	ok
+Pensione	Trasferirsi all'estero	Retiring abroad		Retirement	ok
+Testamento	Tipi:	Kinds			ok
+Testamento	Testamento olografo	Holographic will	Testamento olografo	Holographic will	ok
+Testamento	Testamento pubblico	Notarial will	Testamento	Will and testament	ok
+Testamento	Testamento segreto	Secret will	Testamento	Will and testament	ok
+Testamento	Testamento congiunto	Joint will		Joint wills and mutual wills	ok
+Testamento	Testamento orale	Oral will		Oral will	ok
+Testamento	Testamento biologico	Living will	Testamento biologico	Advance healthcare directive	ok
+Testamento	Testamento digitale	Digital will		Digital inheritance	ok
+Testamento	Contenuto:	Contents			ok
+Testamento	Eredità	Inheritance	Eredità	Inheritance	ok
+Testamento	Erede	Heir	Eredità	Inheritance	ok
+Testamento	Legato	Bequest	Legato (diritto)	Devise and bequeath	ok
+Testamento	Esecutore testamentario	Executor	Esecutore testamentario	Executor	ok
+Testamento	Codicillo	Codicil	Codicillo	Codicil (will)	ok
+Testamento	Diseredazione	Disinheritance	Eredità	Inheritance	ok
+Testamento	Testatore	Testator		Testator	ok
+Testamento	Lascito solidale	Charitable bequest	Legato (diritto)	Devise and bequeath	ok
+Testamento	Regole:	Rules			ok
+Testamento	Legittima	Forced share	Legittimario	Forced heirship	ok
+Testamento	Successione legittima	Intestacy		Intestacy	ok
+Testamento	Capacità di testare	Testamentary capacity		Testamentary capacity	ok
+Testamento	Testimoni	Witnesses	Testimone (diritto)	Witness	ok
+Testamento	Revoca del testamento	Revocation of a will	Testamento	Will and testament	ok
+Testamento	Rappresentazione	Per stirpes		Per stirpes	ok
+Testamento	Primogenitura	Primogeniture	Primogenitura	Primogeniture	ok
+Testamento	Dopo la morte:	After death			ok
+Testamento	Apertura della successione	Probate		Probate	ok
+Testamento	Accettazione dell'eredità	Acceptance of inheritance	Eredità	Inheritance	ok
+Testamento	Beneficio d'inventario	Benefit of inventory		Beneficium inventarii	ok
+Testamento	Rinuncia all'eredità	Disclaimer of inheritance	Rinunzia all'eredità	Disclaimer of interest	ok
+Testamento	Imposta di successione	Inheritance tax	Imposta di successione	Inheritance tax	ok
+Testamento	Divisione ereditaria	Division of the estate	Patrimonio	Estate (law)	ok
+Testamento	Eredità giacente	Vacant estate	Eredità	Inheritance	ok
+Testamento	Strumenti vicini:	Related tools			ok
+Testamento	Donazione	Gift	Donazione (diritto)	Gift (law)	ok
+Testamento	Trust	Trust	Trust	Trust (law)	ok
+Testamento	Assicurazione sulla vita	Life insurance		Life insurance	ok
+Testamento	Patto di famiglia	Family business succession		Succession planning	ok
+Testamento	Usufrutto	Usufruct	Usufrutto	Usufruct	ok
+Testamento	Pianificazione successoria	Estate planning		Estate planning	ok
+Testamento	Tradizioni:	Traditions			ok
+Testamento	Diritto romano	Roman law	Diritto romano	Roman law	ok
+Testamento	Diritto ereditario islamico	Islamic inheritance law		Islamic inheritance jurisprudence	ok
+Testamento	Diritto ereditario indù	Hindu succession law		Hindu Succession Act, 1956	ok
+Testamento	Testamento etico	Ethical will		Ethical will	ok
+Testamento	Successione matrilineare	Matrilineal succession	Matrilinearità	Matrilineality	ok
+Testamento	Maggiorascato	Entail		Fee tail	ok
+Guida dell'auto	Comandi:	Controls			ok
+Guida dell'auto	Volante	Steering wheel	Volante	Steering wheel	ok
+Guida dell'auto	Frizione	Clutch	Frizione (meccanica)	Clutch	ok
+Guida dell'auto	Freno	Brake pedal		Car controls	ok
+Guida dell'auto	Acceleratore	Accelerator		Car controls	ok
+Guida dell'auto	Cambio manuale	Manual transmission		Manual transmission	ok
+Guida dell'auto	Cambio automatico	Automatic transmission	Cambio automatico	Automatic transmission	ok
+Guida dell'auto	Cruscotto	Dashboard	Cruscotto	Dashboard	ok
+Guida dell'auto	Freno a mano	Handbrake	Freno di stazionamento	Parking brake	ok
+Guida dell'auto	Manovre:	Manoeuvres			ok
+Guida dell'auto	Parcheggio parallelo	Parallel parking		Parallel parking	ok
+Guida dell'auto	Partenza in salita	Hill start	Hill holder	Hill-holder	ok
+Guida dell'auto	Sorpasso	Overtaking	Sorpasso (manovra)	Overtaking	ok
+Guida dell'auto	Inversione a U	U-turn		U-turn	ok
+Guida dell'auto	Retromarcia	Reverse gear		Manual transmission	ok
+Guida dell'auto	Punta-tacco	Heel-and-toe shifting		Heel-and-toe shifting	ok
+Guida dell'auto	Controsterzo	Opposite lock	Controsterzo	Opposite lock	ok
+Guida dell'auto	Regole:	Rules			ok
+Guida dell'auto	Codice della strada	Traffic code	Codice della strada	Traffic code	ok
+Guida dell'auto	Segnale stradale	Traffic sign	Segnale stradale	Traffic sign	ok
+Guida dell'auto	Semaforo	Traffic light	Semaforo	Traffic light	ok
+Guida dell'auto	Limite di velocità	Speed limit	Limiti massimi di velocità	Speed limit	ok
+Guida dell'auto	Precedenza	Right of way	Priorità a destra	Priority to the right	ok
+Guida dell'auto	Rotatoria	Roundabout	Rotatoria	Roundabout	ok
+Guida dell'auto	Guida a destra e a sinistra	Left- and right-hand traffic	Mano da tenere	Left- and right-hand traffic	ok
+Guida dell'auto	Imparare:	Learning			ok
+Guida dell'auto	Patente di guida	Driving licence	Patente di guida	Driver's license	ok
+Guida dell'auto	Scuola guida	Driving school	Autoscuola	Driver's education	ok
+Guida dell'auto	Foglio rosa	Learner's permit		Learner's permit	ok
+Guida dell'auto	Esame di guida	Driving test		Driving test	ok
+Guida dell'auto	Guida difensiva	Defensive driving	Guida difensiva	Defensive driving	ok
+Guida dell'auto	Simulatore di guida	Driving simulator		Driving simulator	ok
+Guida dell'auto	Sicurezza:	Safety			ok
+Guida dell'auto	Cintura di sicurezza	Seat belt	Cintura di sicurezza	Seat belt	ok
+Guida dell'auto	Airbag	Airbag	Airbag	Airbag	ok
+Guida dell'auto	ABS	Anti-lock braking system	Sistema anti bloccaggio	Anti-lock braking system	ok
+Guida dell'auto	Distanza di sicurezza	Safe following distance		Two-second rule	ok
+Guida dell'auto	Spazio di frenata	Braking distance		Braking distance	ok
+Guida dell'auto	Angolo cieco	Blind spot		Vehicle blind spot	ok
+Guida dell'auto	Aquaplaning	Aquaplaning	Aquaplaning	Aquaplaning	ok
+Guida dell'auto	Pericoli:	Hazards			ok
+Guida dell'auto	Guida in stato di ebbrezza	Drunk driving	Guida in stato di ebbrezza	Drunk driving	ok
+Guida dell'auto	Colpo di sonno	Drowsy driving		Drowsy driving	ok
+Guida dell'auto	Telefono alla guida	Phone use while driving	Telefono cellulare e sicurezza durante la guida	Mobile phones and driving safety	ok
+Guida dell'auto	Incidente stradale	Traffic collision	Incidente stradale	Traffic collision	ok
+Guida dell'auto	Nebbia	Fog	Nebbia	Fog	ok
+Guida dell'auto	Ghiaccio nero	Black ice	Ghiaccio nero (meteorologia)	Black ice	ok
+Guida dell'auto	Aggressività al volante	Road rage		Road rage	ok
+Guida dell'auto	Tecnologia e ambiente:	Technology and environment			ok
+Guida dell'auto	Navigatore satellitare	Satnav	Navigatore satellitare	Automotive navigation system	ok
+Guida dell'auto	Cruise control	Cruise control	Cruise control	Cruise control	ok
+Guida dell'auto	Guida autonoma	Self-driving car	Autovettura autonoma	Self-driving car	ok
+Guida dell'auto	Auto elettrica	Electric car	Auto elettrica	Electric car	ok
+Guida dell'auto	Guida ecologica	Eco-driving		Energy-efficient driving	ok
+Guida dell'auto	Car sharing	Car sharing	Car sharing	Carsharing	ok
+Guida dell'auto	Assistenza alla guida	Driver assistance	Sistemi avanzati di assistenza alla guida	Advanced driver-assistance system	ok
+Guida della moto	Comandi:	Controls			ok
+Guida della moto	Manubrio	Motorcycle handlebar		Motorcycle handlebar	ok
+Guida della moto	Manopola del gas	Twist grip throttle		Twistgrip	ok
+Guida della moto	Leva della frizione	Clutch lever	Frizione (meccanica)	Clutch	ok
+Guida della moto	Pedale del cambio	Gear lever		Motorcycle transmission	ok
+Guida della moto	Freno anteriore	Front brake		Motorcycle braking systems	ok
+Guida della moto	Cavalletto	Kickstand	Cavalletto (meccanica)	Kickstand	ok
+Guida della moto	Tecnica:	Technique			ok
+Guida della moto	Controsterzo	Countersteering		Countersteering	ok
+Guida della moto	Piega	Leaning		Bicycle and motorcycle dynamics	ok
+Guida della moto	Frenata integrale	Combined braking		Combined braking system	ok
+Guida della moto	Equilibrio	Balance		Bicycle and motorcycle dynamics	ok
+Guida della moto	Traiettoria	Racing line		Racing line	ok
+Guida della moto	Impennata	Wheelie	Impennata	Wheelie	ok
+Guida della moto	Passeggero	Pillion		Pillion	ok
+Guida della moto	Protezione:	Protective gear			ok
+Guida della moto	Casco	Motorcycle helmet	Casco (motociclismo)	Motorcycle helmet	ok
+Guida della moto	Giacca protettiva	Motorcycle jacket	Equipaggiamento protettivo individuale per motociclisti	Motorcycle personal protective equipment	ok
+Guida della moto	Guanti da moto	Motorcycle gloves	Equipaggiamento protettivo individuale per motociclisti	Motorcycle personal protective equipment	ok
+Guida della moto	Stivali da moto	Motorcycle boots		Motorcycle boot	ok
+Guida della moto	Airbag per motociclisti	Motorcycle airbag vest		Air bag vest	ok
+Guida della moto	Tuta in pelle	Racing suit	Equipaggiamento protettivo individuale per motociclisti	Motorcycle personal protective equipment	ok
+Guida della moto	Tipi di moto:	Types of motorcycle			ok
+Guida della moto	Scooter	Scooter	Scooter	Scooter (motorcycle)	ok
+Guida della moto	Moto sportiva	Sport bike		Sport bike	ok
+Guida della moto	Moto da turismo	Touring motorcycle	Moto da turismo	Touring motorcycle	ok
+Guida della moto	Cruiser	Cruiser		Cruiser (motorcycle)	ok
+Guida della moto	Motocross	Motocross	Motocross	Motocross	ok
+Guida della moto	Enduro	Enduro motorcycle		Dual-sport motorcycle	ok
+Guida della moto	Ciclomotore	Moped	Ciclomotore	Moped	ok
+Guida della moto	Moto elettrica	Electric motorcycle	Motoveicolo elettrico	Electric motorcycles and scooters	ok
+Guida della moto	Sicurezza:	Safety			ok
+Guida della moto	Sicurezza dei motociclisti	Motorcycle safety		Motorcycle safety	ok
+Guida della moto	Filtrare nel traffico	Lane splitting		Lane splitting	ok
+Guida della moto	Rapporto Hurt	Hurt Report		Hurt Report	ok
+Guida della moto	Highside	Highside	Disarcionamento	Highsider	ok
+Guida della moto	Lowside	Lowside		Lowsider	ok
+Guida della moto	Visibilità	Conspicuity	Abbigliamento ad alta visibilità	High-visibility clothing	ok
+Guida della moto	Aquaplaning	Aquaplaning	Aquaplaning	Aquaplaning	ok
+Guida della moto	Viaggi e cultura:	Travel and culture			ok
+Guida della moto	Mototurismo	Motorcycle touring		Motorcycle touring	ok
+Guida della moto	Moto club	Motorcycle club	Club di motociclisti	Motorcycle club	ok
+Guida della moto	Vespa	Vespa	Piaggio Vespa	Vespa	ok
+Guida della moto	Mototaxi	Motorcycle taxi		Motorcycle taxi	ok
+Guida della moto	Boda-boda	Boda boda		Boda boda	ok
+Guida della moto	Route 66	U.S. Route 66	U.S. Route 66	U.S. Route 66	ok
+Guida della moto	Raduno di Sturgis	Sturgis Rally		Sturgis Motorcycle Rally	ok
+Manutenzione dell'auto	Fluidi:	Fluids			ok
+Manutenzione dell'auto	Olio motore	Motor oil	Olio lubrificante	Motor oil	ok
+Manutenzione dell'auto	Liquido di raffreddamento	Coolant	Antigelo	Antifreeze	ok
+Manutenzione dell'auto	Liquido dei freni	Brake fluid	Fluido freni	Brake fluid	ok
+Manutenzione dell'auto	Liquido lavavetri	Windscreen washer fluid		Windshield washer fluid	ok
+Manutenzione dell'auto	Astina dell'olio	Dipstick	Olio lubrificante	Motor oil	ok
+Manutenzione dell'auto	Olio del cambio	Gear oil		Gear oil	ok
+Manutenzione dell'auto	Ruote:	Wheels			ok
+Manutenzione dell'auto	Pneumatico	Tire	Pneumatico	Tire	ok
+Manutenzione dell'auto	Pressione delle gomme	Tyre pressure		Cold inflation pressure	ok
+Manutenzione dell'auto	Foratura	Flat tire		Flat tire	ok
+Manutenzione dell'auto	Ruota di scorta	Spare tire	Ruota di scorta	Spare tire	ok
+Manutenzione dell'auto	Convergenza	Wheel alignment	Assetto ruote	Wheel alignment	ok
+Manutenzione dell'auto	Equilibratura	Wheel balancing		Tire balance	ok
+Manutenzione dell'auto	Pneumatici invernali	Winter tyres	Pneumatico invernale	Snow tire	ok
+Manutenzione dell'auto	Cric	Jack	Cric	Jack (device)	ok
+Manutenzione dell'auto	Motore:	Engine			ok
+Manutenzione dell'auto	Candela di accensione	Spark plug	Candela di accensione	Spark plug	ok
+Manutenzione dell'auto	Filtro dell'olio	Oil filter	Filtro dell'olio	Oil filter	ok
+Manutenzione dell'auto	Filtro dell'aria	Air filter	Filtro dell'aria	Air filter	ok
+Manutenzione dell'auto	Cinghia di distribuzione	Timing belt		Timing belt (camshaft)	ok
+Manutenzione dell'auto	Radiatore	Radiator		Radiator (engine cooling)	ok
+Manutenzione dell'auto	Marmitta catalitica	Catalytic converter	Convertitore catalitico	Catalytic converter	ok
+Manutenzione dell'auto	Guarnizione della testata	Head gasket		Head gasket	ok
+Manutenzione dell'auto	Impianto elettrico:	Electrical system			ok
+Manutenzione dell'auto	Batteria dell'auto	Car battery		Automotive battery	ok
+Manutenzione dell'auto	Alternatore	Alternator		Alternator (automotive)	ok
+Manutenzione dell'auto	Cavi di avviamento	Jumper cables		Jump start (vehicle)	ok
+Manutenzione dell'auto	Fusibili	Fuses		Automotive fuse	ok
+Manutenzione dell'auto	Fari	Headlamps	Fanale (veicoli stradali)	Headlamp	ok
+Manutenzione dell'auto	Motorino di avviamento	Starter motor	Motorino di avviamento	Starter (engine)	ok
+Manutenzione dell'auto	Freni e sospensioni:	Brakes and suspension			ok
+Manutenzione dell'auto	Pastiglie dei freni	Brake pads	Pastiglie freno	Brake pad	ok
+Manutenzione dell'auto	Freno a disco	Disc brake	Freno a disco	Disc brake	ok
+Manutenzione dell'auto	Freno a tamburo	Drum brake	Freno a tamburo	Drum brake	ok
+Manutenzione dell'auto	Ammortizzatore	Shock absorber	Ammortizzatore	Shock absorber	ok
+Manutenzione dell'auto	Sospensioni	Suspension	Sospensione (meccanica)	Car suspension	ok
+Manutenzione dell'auto	Carrozzeria:	Bodywork			ok
+Manutenzione dell'auto	Autolavaggio	Car wash	Autolavaggio	Car wash	ok
+Manutenzione dell'auto	Ruggine	Rust	Ruggine	Rust	ok
+Manutenzione dell'auto	Tergicristallo	Windscreen wiper	Tergicristallo	Windscreen wiper	ok
+Manutenzione dell'auto	Parabrezza	Windshield	Parabrezza	Windshield	ok
+Manutenzione dell'auto	Verniciatura	Automotive paint		Automotive paint	ok
+Manutenzione dell'auto	Cera per auto	Car wax	Auto detailing	Auto detailing	ok
+Manutenzione dell'auto	Controlli:	Checks			ok
+Manutenzione dell'auto	Revisione	Vehicle inspection	Revisione (trasporti)	Vehicle inspection	ok
+Manutenzione dell'auto	Tagliando	Service	Tagliando (trasporti)	Service (motor vehicle)	ok
+Manutenzione dell'auto	Diagnosi OBD	On-board diagnostics	Diagnostica a bordo	On-board diagnostics	ok
+Manutenzione dell'auto	Officina	Repair shop		Automobile repair shop	ok
+Manutenzione dell'auto	Meccanico	Auto mechanic		Auto mechanic	ok
+Manutenzione dell'auto	Soccorso stradale	Roadside assistance		Roadside assistance	ok
+Manutenzione dell'auto	Manuale d'uso	Owner's manual		Owner's manual	ok
+Manutenzione della bicicletta	Trasmissione:	Drivetrain			ok
+Manutenzione della bicicletta	Catena	Bicycle chain	Catena di trasmissione (bicicletta)	Bicycle chain	ok
+Manutenzione della bicicletta	Corona	Chainring	Guarnitura	Crankset	ok
+Manutenzione della bicicletta	Pacco pignoni	Cassette	Pacco pignoni	Cogset	ok
+Manutenzione della bicicletta	Deragliatore	Derailleur	Deragliatore	Derailleur	ok
+Manutenzione della bicicletta	Guarnitura	Crankset	Guarnitura	Crankset	ok
+Manutenzione della bicicletta	Movimento centrale	Bottom bracket	Movimento centrale	Bottom bracket	ok
+Manutenzione della bicicletta	Cambio nel mozzo	Hub gear		Hub gear	ok
+Manutenzione della bicicletta	Pedale	Bicycle pedal		Bicycle pedal	ok
+Manutenzione della bicicletta	Ruote:	Wheels			ok
+Manutenzione della bicicletta	Ruota	Bicycle wheel	Ruota (bicicletta)	Bicycle wheel	ok
+Manutenzione della bicicletta	Camera d'aria	Inner tube		Bicycle tire	ok
+Manutenzione della bicicletta	Copertone	Bicycle tyre		Bicycle tire	ok
+Manutenzione della bicicletta	Tubeless	Tubeless	Pneumatico tubeless	Tubeless tire	ok
+Manutenzione della bicicletta	Raggio	Spoke	Raggio (ruota)	Spoke	ok
+Manutenzione della bicicletta	Centratura	Wheel truing		Wheel truing stand	ok
+Manutenzione della bicicletta	Mozzo	Hub	Ruota (bicicletta)	Bicycle wheel	ok
+Manutenzione della bicicletta	Sgancio rapido	Quick release skewer		Quick release skewer	ok
+Manutenzione della bicicletta	Freni:	Brakes			ok
+Manutenzione della bicicletta	Freno a pinza	Caliper brake	Freno (bicicletta)	Bicycle brake	ok
+Manutenzione della bicicletta	Freno a disco	Disc brake	Freno a disco	Disc brake	ok
+Manutenzione della bicicletta	Freno a contropedale	Coaster brake	Freno (bicicletta)	Bicycle brake	ok
+Manutenzione della bicicletta	Cavo Bowden	Bowden cable	Guaina (meccanica)	Bowden cable	ok
+Manutenzione della bicicletta	Pattini dei freni	Brake pads	Pastiglie freno	Brake pad	ok
+Manutenzione della bicicletta	Leva del freno	Brake lever	Freno (bicicletta)	Bicycle brake	ok
+Manutenzione della bicicletta	Telaio e assetto:	Frame and fit			ok
+Manutenzione della bicicletta	Telaio	Bicycle frame	Telaio (bicicletta)	Bicycle frame	ok
+Manutenzione della bicicletta	Forcella	Bicycle fork	Forcella (bicicletta)	Bicycle fork	ok
+Manutenzione della bicicletta	Manubrio	Bicycle handlebar	Manubrio	Bicycle handlebar	ok
+Manutenzione della bicicletta	Sella	Bicycle saddle	Sella (bicicletta)	Bicycle saddle	ok
+Manutenzione della bicicletta	Serie sterzo	Headset	Serie sterzo	Headset (bicycle part)	ok
+Manutenzione della bicicletta	Altezza della sella	Saddle height	Reggisella	Seatpost	ok
+Manutenzione della bicicletta	Sospensione	Bicycle suspension		Bicycle suspension	ok
+Manutenzione della bicicletta	Attrezzi:	Tools			ok
+Manutenzione della bicicletta	Pompa	Bicycle pump	Pompa per bicicletta	Bicycle pump	ok
+Manutenzione della bicicletta	Chiave a brugola	Hex key	Chiave esagonale	Hex key	ok
+Manutenzione della bicicletta	Smagliacatena	Chain tool	Smagliacatene	Chain tool	ok
+Manutenzione della bicicletta	Leve per copertoni	Tyre levers		Tire iron	ok
+Manutenzione della bicicletta	Kit per forature	Puncture repair kit		Bicycle tools	ok
+Manutenzione della bicicletta	Cavalletto da lavoro	Repair stand		Bicycle tools	ok
+Manutenzione della bicicletta	Multiattrezzo	Multi-tool		Multi-tool	ok
+Manutenzione della bicicletta	Lavori:	Jobs			ok
+Manutenzione della bicicletta	Lubrificazione della catena	Chain lubrication	Catena di trasmissione (bicicletta)	Bicycle chain	ok
+Manutenzione della bicicletta	Riparazione di una foratura	Puncture repair		Flat tire	ok
+Manutenzione della bicicletta	Regolazione del cambio	Gear adjustment	Deragliatore	Derailleur	ok
+Manutenzione della bicicletta	Usura della catena	Chain wear	Catena di trasmissione (bicicletta)	Bicycle chain	ok
+Manutenzione della bicicletta	Pulizia	Cleaning		Cleaning	ok
+Manutenzione della bicicletta	Montaggio della ruota	Wheelbuilding		Wheelbuilding	ok
+Manutenzione della bicicletta	Luoghi e accessori:	Places and accessories			ok
+Manutenzione della bicicletta	Ciclofficina popolare	Bicycle cooperative	Ciclofficina	Bicycle cooperative	ok
+Manutenzione della bicicletta	Luci	Bicycle lighting		Bicycle lighting	ok
+Manutenzione della bicicletta	Lucchetto	Bicycle lock		Bicycle lock	ok
+Manutenzione della bicicletta	Parafango	Mudguard	Parafango	Fender (vehicle)	ok
+Manutenzione della bicicletta	Batteria della bici elettrica	E-bike battery		E-bike	ok
+Manutenzione della bicicletta	Portapacchi	Luggage carrier		Luggage carrier	ok

@@ -19,3 +19,585 @@
 	Fiere	Trade fairs	Fiera	Trade show	ok
 	Congressi	Conferences	Congresso scientifico	Academic conference	ok
 	Festival	Festival	Festival	Festival	ok
+Itinerari	Modi di viaggiare:	Ways of travelling			ok
+Itinerari	Viaggio organizzato	Package tour		Package tour	ok
+Itinerari	Viaggio con zaino	Backpacking	Backpacking	Backpacking (travel)	ok
+Itinerari	Viaggio su strada	Road trip		Road trip	ok
+Itinerari	Crociera	Cruise	Nave da crociera	Cruise ship	ok
+Itinerari	Cicloturismo	Bicycle touring	Cicloturismo	Bicycle touring	ok
+Itinerari	Viaggio in solitaria	Solo travel		Travel itinerary	ok
+Itinerari	Viaggio in treno	Rail travel	Trasporto ferroviario	Rail transport	ok
+Itinerari	Rotte storiche:	Historic routes			ok
+Itinerari	Via della seta	Silk Road	Via della seta	Silk Road	ok
+Itinerari	Via Francigena	Via Francigena	Via Francigena	Via Francigena	ok
+Itinerari	Gran Tour	Grand Tour	Grand Tour	Grand Tour	ok
+Itinerari	Hippie trail	Hippie trail	Hippie trail	Hippie trail	ok
+Itinerari	Route 66	Route 66	U.S. Route 66	U.S. Route 66	ok
+Itinerari	Orient Express	Orient Express	Orient Express	Orient Express	ok
+Itinerari	Tōkaidō	Tōkaidō	Tōkaidō (strada)	Tōkaidō (road)	ok
+Itinerari	Pellegrinaggi:	Pilgrimages			ok
+Itinerari	Cammino di Santiago	Camino de Santiago	Cammino di Santiago di Compostela	Camino de Santiago	ok
+Itinerari	Pellegrinaggio alla Mecca	Hajj	Ḥajj	Hajj	ok
+Itinerari	Kumbh Mela	Kumbh Mela	Kumbha Melā	Kumbh Mela	ok
+Itinerari	Pellegrinaggio di Shikoku	Shikoku Pilgrimage	Pellegrinaggio di Shikoku	Shikoku Pilgrimage	ok
+Itinerari	Giubileo	Jubilee	Giubileo universale della Chiesa cattolica	Jubilee in the Catholic Church	ok
+Itinerari	Arba'in	Arba'in pilgrimage		Arba'in pilgrimage	ok
+Itinerari	Preparare il viaggio:	Planning the trip			ok
+Itinerari	Guida turistica	Guide book	Guida turistica (editoria)	Guidebook	ok
+Itinerari	Carta stradale	Road map	Carta stradale	Road map	ok
+Itinerari	Bagaglio	Baggage		Baggage	ok
+Itinerari	Assicurazione di viaggio	Travel insurance		Travel insurance	ok
+Itinerari	Stagionalità	Seasonality		Seasonality	ok
+Itinerari	Bilancio di viaggio	Travel budget		Budget travel	ok
+Itinerari	Documenti e salute:	Documents and health			ok
+Itinerari	Passaporto	Passport	Passaporto	Passport	ok
+Itinerari	Visto	Visa	Visto d'ingresso	Travel visa	ok
+Itinerari	Dogana	Customs	Dogana	Customs	ok
+Itinerari	Vaccinazioni di viaggio	Travel vaccinations		Travel medicine	ok
+Itinerari	Disritmia da fuso orario	Jet lag	Jet lag	Jet lag	ok
+Itinerari	Diarrea del viaggiatore	Traveler's diarrhea		Travelers' diarrhea	ok
+Itinerari	Intermediari:	Intermediaries			ok
+Itinerari	Agenzia di viaggi	Travel agency	Agenzia turistica	Travel agency	ok
+Itinerari	Operatore turistico	Tour operator	Operatore turistico	Tour operator	ok
+Itinerari	Accompagnatore turistico	Tour leader	Guida turistica (professione)	Tour guide	ok
+Itinerari	Compagnia aerea a basso costo	Low-cost airline	Compagnia aerea a basso costo	Low-cost carrier	ok
+Turismo culturale	Città e arte:	Cities and art			ok
+Turismo culturale	Città d'arte	Art city	Turismo culturale	Cultural tourism	ok
+Turismo culturale	Turismo urbano	Urban tourism		Urban tourism	ok
+Turismo culturale	Turismo museale	Museum tourism	Museo	Museum	ok
+Turismo culturale	Turismo architettonico	Architecture tourism	Turismo culturale	Cultural tourism	ok
+Turismo culturale	Visita guidata	Guided tour	Guida turistica (professione)	Tour guide	ok
+Turismo culturale	Storia:	History			ok
+Turismo culturale	Turismo del patrimonio	Heritage tourism		Heritage tourism	ok
+Turismo culturale	Turismo archeologico	Archaeological tourism		Archaeological tourism	ok
+Turismo culturale	Turismo della memoria	Dark tourism	Turismo nero	Dark tourism	ok
+Turismo culturale	Turismo militare	Militarism heritage tourism		Heritage tourism	ok
+Turismo culturale	Turismo genealogico	Genealogy tourism	Turismo genealogico	Genealogy tourism	ok
+Turismo culturale	Turismo industriale	Industrial tourism		Industrial heritage	ok
+Turismo culturale	Fede e tradizioni:	Faith and traditions			ok
+Turismo culturale	Turismo religioso	Religious tourism	Turismo religioso	Religious tourism	ok
+Turismo culturale	Pellegrinaggio	Pilgrimage	Pellegrinaggio	Pilgrimage	ok
+Turismo culturale	Folclore	Folklore	Folclore	Folklore	ok
+Turismo culturale	Festa patronale	Patron saint festival	Festa del santo patrono	Patronal festival	ok
+Turismo culturale	Turismo etnico	Ethnic tourism	Turismo culturale	Cultural tourism	ok
+Turismo culturale	Gusto:	Food and wine			ok
+Turismo culturale	Turismo gastronomico	Culinary tourism	Turismo enogastronomico	Culinary tourism	ok
+Turismo culturale	Enoturismo	Wine tourism		Wine tourism	ok
+Turismo culturale	Strada del vino	Wine route	Strada del vino	Wine route	ok
+Turismo culturale	Turismo della birra	Beer tourism	Birra trappista	Trappist beer	ok
+Turismo culturale	Mercati alimentari	Food markets		Marketplace	ok
+Turismo culturale	Opere e luoghi:	Works and places			ok
+Turismo culturale	Turismo letterario	Literary tourism		Literary tourism	ok
+Turismo culturale	Cineturismo	Film tourism	Cineturismo	Film tourism	ok
+Turismo culturale	Turismo musicale	Music tourism		Music tourism	ok
+Turismo culturale	Parco letterario	Literary park		Literary tourism	ok
+Turismo culturale	Turismo linguistico	Language travel		Study abroad	ok
+Turismo culturale	Capitale europea della cultura	European Capital of Culture	Capitale europea della cultura	European Capital of Culture	ok
+Turismo naturalistico	Attività:	Activities			ok
+Turismo naturalistico	Escursionismo	Hiking	Escursionismo	Hiking	ok
+Turismo naturalistico	Osservazione degli uccelli	Birdwatching	Osservazione degli uccelli	Birdwatching	ok
+Turismo naturalistico	Osservazione dei cetacei	Whale watching	Osservazione dei cetacei	Whale watching	ok
+Turismo naturalistico	Safari	Safari	Safari	Safari	ok
+Turismo naturalistico	Immersione subacquea	Scuba diving	Immersione subacquea	Scuba diving	ok
+Turismo naturalistico	Speleologia	Caving		Caving	ok
+Turismo naturalistico	Osservazione del cielo	Astrotourism	Astronomia amatoriale	Amateur astronomy	ok
+Turismo naturalistico	Forme:	Forms			ok
+Turismo naturalistico	Ecoturismo	Ecotourism	Ecoturismo	Ecotourism	ok
+Turismo naturalistico	Turismo faunistico	Wildlife tourism		Wildlife tourism	ok
+Turismo naturalistico	Turismo d'avventura	Adventure travel	Viaggio avventura	Adventure travel	ok
+Turismo naturalistico	Turismo montano	Mountain tourism	Alpinismo	Mountaineering	ok
+Turismo naturalistico	Turismo balneare	Seaside tourism	Stabilimento balneare	Seaside resort	ok
+Turismo naturalistico	Turismo geologico	Geotourism		Geotourism	ok
+Turismo naturalistico	Turismo polare	Polar tourism	Turismo in Antartide	Tourism in Antarctica	ok
+Turismo naturalistico	Luoghi:	Places			ok
+Turismo naturalistico	Parco nazionale	National park	Parco nazionale	National park	ok
+Turismo naturalistico	Riserva naturale	Nature reserve	Area naturale protetta	Nature reserve	ok
+Turismo naturalistico	Area marina protetta	Marine protected area	Area marina protetta	Marine protected area	ok
+Turismo naturalistico	Geoparco	Geopark	Geoparco	Geopark	ok
+Turismo naturalistico	Sentiero	Trail	Sentiero	Trail	ok
+Turismo naturalistico	Rifugio alpino	Mountain hut	Rifugio alpino	Mountain hut	ok
+Turismo naturalistico	Campagna e acqua:	Countryside and water			ok
+Turismo naturalistico	Agriturismo	Agritourism	Agriturismo	Agritourism	ok
+Turismo naturalistico	Turismo rurale	Rural tourism		Rural tourism	ok
+Turismo naturalistico	Campeggio	Camping	Campeggio	Camping	ok
+Turismo naturalistico	Campeggio di lusso	Glamping	Glamping	Glamping	ok
+Turismo naturalistico	Turismo nautico	Nautical tourism		Nautical tourism	ok
+Turismo naturalistico	Turismo termale	Spa tourism		Destination spa	ok
+Turismo naturalistico	Regole:	Rules			ok
+Turismo naturalistico	Codice del buon visitatore	Leave No Trace		Leave No Trace	ok
+Turismo naturalistico	Capacità di carico	Carrying capacity		Tourism carrying capacity	ok
+Turismo naturalistico	Guida alpina	Mountain guide	Guida alpina	Mountain guide	ok
+Turismo naturalistico	Guardaparco	Park ranger	Guardaparco	Park ranger	ok
+Turismo naturalistico	Sicurezza in montagna	Mountain safety	Soccorso alpino	Mountain rescue	ok
+Turismo sostenibile	Approcci:	Approaches			ok
+Turismo sostenibile	Turismo responsabile	Responsible tourism	Turismo responsabile	Sustainable tourism	ok
+Turismo sostenibile	Ecoturismo	Ecotourism	Ecoturismo	Ecotourism	ok
+Turismo sostenibile	Turismo lento	Slow tourism	Movimento Slow	Slow movement (culture)	ok
+Turismo sostenibile	Turismo comunitario	Community-based tourism	Turismo responsabile	Sustainable tourism	ok
+Turismo sostenibile	Volontariato turistico	Volunteer tourism		International volunteering	ok
+Turismo sostenibile	Turismo accessibile	Accessible tourism		Accessible tourism	ok
+Turismo sostenibile	Trasporti e clima:	Transport and climate			ok
+Turismo sostenibile	Vergogna di volare	Flight shame	Flight shame	Flight shame	ok
+Turismo sostenibile	Viaggio in treno	Rail travel	Trasporto ferroviario	Rail transport	ok
+Turismo sostenibile	Impatto climatico dell'aviazione	Climate impact of aviation		Environmental impact of aviation	ok
+Turismo sostenibile	Compensazione delle emissioni	Carbon offset		Carbon offsets and credits	ok
+Turismo sostenibile	Mobilità dolce	Active mobility	Viaggio attivo	Active mobility	ok
+Turismo sostenibile	Gestione dei flussi:	Managing flows			ok
+Turismo sostenibile	Sovraffollamento turistico	Overtourism	Iperturismo	Overtourism	ok
+Turismo sostenibile	Capacità di carico	Carrying capacity		Tourism carrying capacity	ok
+Turismo sostenibile	Destagionalizzazione	Seasonal balancing		Seasonality	ok
+Turismo sostenibile	Numero chiuso	Visitor cap		Tourism carrying capacity	ok
+Turismo sostenibile	Tassa di soggiorno	Tourist tax		Tourist tax	ok
+Turismo sostenibile	Certificazioni e accordi:	Certifications and agreements			ok
+Turismo sostenibile	Bandiera Blu	Blue Flag	Bandiera blu	Blue Flag award	ok
+Turismo sostenibile	Marchio Green Key	Green Key		Green Key International	ok
+Turismo sostenibile	Turismo e Agenda 2030	Tourism and the 2030 Agenda	Obiettivi di sviluppo sostenibile	Sustainable Development Goals	ok
+Turismo sostenibile	Codice etico del turismo	Tourism ethics code	Organizzazione mondiale del turismo	United Nations World Tourism Organization	ok
+Turismo sostenibile	Ecologismo di facciata	Greenwashing	Greenwashing	Greenwashing	ok
+Turismo sostenibile	Strutture verdi:	Green facilities			ok
+Turismo sostenibile	Albergo ecologico	Eco hotel		Eco hotel	ok
+Turismo sostenibile	Albergo diffuso	Scattered hotel	Albergo diffuso	Albergo Diffuso	ok
+Turismo sostenibile	Edilizia sostenibile	Green building	Edificio ecosostenibile	Green building	ok
+Turismo sostenibile	Risparmio idrico	Water conservation		Water conservation	ok
+Turismo sostenibile	Cibo locale	Local food		Local food	ok
+Turismo sostenibile	Riduzione dei rifiuti	Waste minimisation		Waste minimisation	ok
+Gestione alberghiera	Strutture ricettive:	Types of accommodation			ok
+Gestione alberghiera	Albergo	Hotel	Albergo	Hotel	ok
+Gestione alberghiera	Motel	Motel	Motel	Motel	ok
+Gestione alberghiera	Ostello	Hostel	Ostello	Hostel	ok
+Gestione alberghiera	Camera e colazione	Bed and breakfast	Bed and breakfast	Bed and breakfast	ok
+Gestione alberghiera	Villaggio turistico	Resort	Villaggio turistico	Resort	ok
+Gestione alberghiera	Casa vacanze	Holiday home	Casa per vacanza	Vacation rental	ok
+Gestione alberghiera	Pensione	Guest house	Guest house	Guest house	ok
+Gestione alberghiera	Tradizioni dell'ospitalità:	Hospitality traditions			ok
+Gestione alberghiera	Ryokan	Ryokan	Ryokan	Ryokan	ok
+Gestione alberghiera	Caravanserraglio	Caravanserai	Caravanserraglio	Caravanserai	ok
+Gestione alberghiera	Locanda	Inn	Locanda	Inn	ok
+Gestione alberghiera	Riad	Riad	Riad (Marocco)	Riad (architecture)	ok
+Gestione alberghiera	Parador	Parador		Parador	ok
+Gestione alberghiera	Albergo a capsule	Capsule hotel	Hotel a capsule	Capsule hotel	ok
+Gestione alberghiera	Xenia	Xenia	Xenia (antica Grecia)	Xenia (Greek)	ok
+Gestione alberghiera	Reparti:	Departments			ok
+Gestione alberghiera	Ricevimento	Front office		Receptionist	ok
+Gestione alberghiera	Governo della casa	Housekeeping		Housekeeping	ok
+Gestione alberghiera	Portineria d'albergo	Concierge		Concierge	ok
+Gestione alberghiera	Servizio in camera	Room service		Room service	ok
+Gestione alberghiera	Portabagagli	Bellhop		Bellhop	ok
+Gestione alberghiera	Portiere notturno	Night auditor		Night auditor	ok
+Gestione alberghiera	Lavanderia	Laundry		Laundry	ok
+Gestione alberghiera	Ricavi:	Revenue			ok
+Gestione alberghiera	Gestione dei ricavi	Yield management	Gestione dei ricavi	Yield management	ok
+Gestione alberghiera	Tasso di occupazione	Occupancy rate		Occupancy	ok
+Gestione alberghiera	Ricavo per camera disponibile	RevPAR	RevPAR	RevPAR	ok
+Gestione alberghiera	Tariffa media giornaliera	Average daily rate		Average daily rate	ok
+Gestione alberghiera	Pensione completa	Full board	Albergo	Hotel	ok
+Gestione alberghiera	Organizzazione:	Organization			ok
+Gestione alberghiera	Catena alberghiera	Hotel chain	Albergo	Hotel	ok
+Gestione alberghiera	Direttore d'albergo	Hotel manager	Direttore d'albergo	Hotel manager	ok
+Gestione alberghiera	Classificazione alberghiera	Hotel rating		Hotel rating	ok
+Gestione alberghiera	Sistema gestionale alberghiero	Property management system	Property Management System	Property management system	ok
+Gestione alberghiera	Ora di arrivo e partenza	Check-in and check-out	Check-in	Check-in	ok
+Gestione alberghiera	Scuola alberghiera	Hotel school		Hospitality management studies	ok
+Ristorazione	Locali:	Venues			ok
+Ristorazione	Ristorante	Restaurant	Ristorante	Restaurant	ok
+Ristorazione	Trattoria	Trattoria	Trattoria	Trattoria	ok
+Ristorazione	Pizzeria	Pizzeria	Pizzeria	Pizzeria	ok
+Ristorazione	Bistrot	Bistro	Bistrot	Bistro	ok
+Ristorazione	Caffè	Coffeehouse	Caffè (pubblico esercizio)	Coffeehouse	ok
+Ristorazione	Pub	Pub	Pub	Pub	ok
+Ristorazione	Izakaya	Izakaya	Izakaya	Izakaya	ok
+Ristorazione	Formule:	Formats			ok
+Ristorazione	Cibo veloce	Fast food	Fast food	Fast food	ok
+Ristorazione	Cibo di strada	Street food	Cibo di strada	Street food	ok
+Ristorazione	Autoristorante	Diner	Diner (ristorante)	Diner	ok
+Ristorazione	Mensa	Cafeteria	Mensa (pubblico esercizio)	Cafeteria	ok
+Ristorazione	Catering	Catering	Catering	Catering	ok
+Ristorazione	Furgone gastronomico	Food truck	Food truck	Food truck	ok
+Ristorazione	Cucina fantasma	Ghost kitchen		Virtual restaurant	ok
+Ristorazione	Cucina professionale:	Professional kitchen			ok
+Ristorazione	Brigata di cucina	Kitchen brigade	Brigata di cucina	Kitchen brigade	ok
+Ristorazione	Capocuoco	Chef	Chef	Chef	ok
+Ristorazione	Vice capocuoco	Sous-chef		Sous-chef	ok
+Ristorazione	Pasticciere	Pastry chef		Pastry chef	ok
+Ristorazione	Preparazione della linea	Mise en place	Mise en place	Mise en place	ok
+Ristorazione	Lavapiatti	Dishwasher		Dishwasher (occupation)	ok
+Ristorazione	Menu:	Menu			ok
+Ristorazione	Carta	À la carte menu	À la carte	À la carte	ok
+Ristorazione	Menu fisso	Set menu		Table d'hôte	ok
+Ristorazione	Menu degustazione	Tasting menu		Tasting menu	ok
+Ristorazione	Ingegneria del menu	Menu engineering		Menu engineering	ok
+Ristorazione	Costo degli ingredienti	Food cost		Cost of goods sold	ok
+Ristorazione	Piatto del giorno	Dish of the day	Ristorazione	Food service	ok
+Ristorazione	Igiene:	Hygiene			ok
+Ristorazione	Metodo HACCP	HACCP	HACCP	Hazard Analysis Critical Control Point	ok
+Ristorazione	Sicurezza alimentare	Food safety		Food safety	ok
+Ristorazione	Allergeni	Food allergens	Allergia alimentare	Food allergy	ok
+Ristorazione	Catena del freddo	Cold chain	Catena del freddo	Cold chain	ok
+Ristorazione	Spreco alimentare	Food waste	Spreco alimentare	Food loss and waste	ok
+Ristorazione	Critica e riconoscimenti:	Criticism and awards			ok
+Ristorazione	Guida Michelin	Michelin Guide	Guida Michelin	Michelin Guide	ok
+Ristorazione	Critico gastronomico	Food critic		Food critic	ok
+Ristorazione	Gault e Millau	Gault&Millau		Restaurant rating	ok
+Ristorazione	Slow Food	Slow Food	Slow Food	Slow Food	ok
+Ristorazione	Alta cucina	Haute cuisine	Haute cuisine	Haute cuisine	ok
+Servizio di sala	Ruoli:	Roles			ok
+Servizio di sala	Cameriere	Waiter	Cameriere	Waiting staff	ok
+Servizio di sala	Direttore di sala	Maître d'hôtel	Maître	Maître d'hôtel	ok
+Servizio di sala	Sommelier	Sommelier	Sommelier	Sommelier	ok
+Servizio di sala	Barista	Barista		Barista	ok
+Servizio di sala	Barman	Bartender	Barista	Bartender	ok
+Servizio di sala	Aiuto cameriere	Busser		Busser	ok
+Servizio di sala	Stili di servizio:	Service styles			ok
+Servizio di sala	Servizio alla francese	French service		Service à la française	ok
+Servizio di sala	Servizio alla russa	Russian service		Service à la russe	ok
+Servizio di sala	Servizio al piatto	Plate service	Ristorazione	Food service	ok
+Servizio di sala	Servizio a buffet	Buffet	Buffet	Buffet	ok
+Servizio di sala	Servizio al carrello	Gueridon service		Gueridon service	ok
+Servizio di sala	Cottura alla fiamma	Flambé	Flambé	Flambé	ok
+Servizio di sala	Apparecchiare:	Table setting			ok
+Servizio di sala	Coperto	Place setting	Coperto	Table setting	ok
+Servizio di sala	Tovaglia	Tablecloth	Tovaglia	Tablecloth	ok
+Servizio di sala	Tovagliolo	Napkin	Tovagliolo	Napkin	ok
+Servizio di sala	Posate	Cutlery	Posata	Cutlery	ok
+Servizio di sala	Bicchieri	Drinking glasses		List of glassware	ok
+Servizio di sala	Bacchette	Chopsticks	Bacchette (gastronomia)	Chopsticks	ok
+Servizio di sala	Bevande:	Drinks			ok
+Servizio di sala	Servizio del vino	Wine service	Degustazione del vino	Wine tasting	ok
+Servizio di sala	Decantazione	Decanting	Decanter	Decanter	ok
+Servizio di sala	Abbinamento cibo e vino	Food and wine pairing		Wine and food pairing	ok
+Servizio di sala	Carta dei vini	Wine list		Wine list	ok
+Servizio di sala	Cocktail	Cocktail	Cocktail	Cocktail	ok
+Servizio di sala	Cerimonia del tè	Tea ceremony	Cerimonia del tè	East Asian tea ceremony	ok
+Servizio di sala	Usi e cortesia:	Customs and courtesy			ok
+Servizio di sala	Galateo	Etiquette	Galateo (costume)	Etiquette	ok
+Servizio di sala	Buone maniere a tavola	Table manners		Table manners	ok
+Servizio di sala	Mancia	Tipping	Mancia	Gratuity	ok
+Servizio di sala	Coperto a pagamento	Cover charge		Cover charge	ok
+Servizio di sala	Comanda	Table order	Cameriere	Waiting staff	ok
+Servizio di sala	Protocollo	Protocol	Protocollo diplomatico	Protocol (diplomacy)	ok
+Prenotazioni	Sistemi:	Systems			ok
+Prenotazioni	Sistema di prenotazione	Computer reservation system	Global Distribution System	Computer reservation system	ok
+Prenotazioni	Sistema di distribuzione globale	Global distribution system		Global distribution system	ok
+Prenotazioni	Gestore dei canali	Channel manager		Hotel reservation system	ok
+Prenotazioni	Motore di prenotazione	Booking engine		Internet booking engine	ok
+Prenotazioni	Amadeus	Amadeus	Amadeus IT Group	Amadeus IT Group	ok
+Prenotazioni	Sabre	Sabre	Sabre (sistema di distribuzione globale)	Sabre (travel reservation system)	ok
+Prenotazioni	Canali:	Channels			ok
+Prenotazioni	Agenzia di viaggi online	Online travel agency	Agenzia turistica	Travel agency	ok
+Prenotazioni	Prenotazione diretta	Direct booking		Hotel reservation system	ok
+Prenotazioni	Metamotore di ricerca	Metasearch engine	Metamotore	Metasearch engine	ok
+Prenotazioni	Affitti brevi	Short-term rental		Short-term rental	ok
+Prenotazioni	Scambio di casa	Home exchange		Home exchange	ok
+Prenotazioni	Ospitalità gratuita	Hospitality exchange		Homestay	ok
+Prenotazioni	Regole:	Rules			ok
+Prenotazioni	Caparra	Deposit	Caparra	Earnest payment	ok
+Prenotazioni	Politica di cancellazione	Cancellation policy		Hotel reservation system	ok
+Prenotazioni	Mancata presentazione	No-show	Global Distribution System	Computer reservation system	ok
+Prenotazioni	Sovraprenotazione	Overbooking	Overbooking	Overselling	ok
+Prenotazioni	Lista d'attesa	Waiting list	Coda (antropologia)	Queue area	ok
+Prenotazioni	Tariffe:	Rates			ok
+Prenotazioni	Gestione dei ricavi	Yield management	Gestione dei ricavi	Yield management	ok
+Prenotazioni	Prezzo dinamico	Dynamic pricing		Dynamic pricing	ok
+Prenotazioni	Tariffa piena	Rack rate		List price	ok
+Prenotazioni	Parità tariffaria	Rate parity	Global Distribution System	Computer reservation system	ok
+Prenotazioni	Offerta dell'ultimo minuto	Last-minute deal	Sconto (commercio)	Discounts and allowances	ok
+Prenotazioni	Titoli di viaggio:	Travel documents			ok
+Prenotazioni	Biglietto aereo	Airline ticket		Airline ticket	ok
+Prenotazioni	Biglietto elettronico	Electronic ticket	Biglietto elettronico	Electronic ticket	ok
+Prenotazioni	Carta d'imbarco	Boarding pass	Carta d'imbarco	Boarding pass	ok
+Prenotazioni	Codice di prenotazione	Booking reference		Record locator	ok
+Prenotazioni	Buono di viaggio	Travel voucher	Voucher	Voucher	ok
+Prenotazioni	Piattaforme:	Platforms			ok
+Prenotazioni	Booking.com	Booking.com	Booking.com	Booking.com	ok
+Prenotazioni	Airbnb	Airbnb	Airbnb	Airbnb	ok
+Prenotazioni	Expedia	Expedia	Expedia	Expedia	ok
+Prenotazioni	Trip.com	Trip.com		Trip.com Group	ok
+Prenotazioni	Tripadvisor	Tripadvisor	Tripadvisor	Tripadvisor	ok
+Prenotazioni	Skyscanner	Skyscanner	Skyscanner	Skyscanner	ok
+Destinazioni	Tipi:	Types			ok
+Destinazioni	Località balneare	Seaside resort	Stabilimento balneare	Seaside resort	ok
+Destinazioni	Stazione sciistica	Ski resort	Stazione sciistica	Ski resort	ok
+Destinazioni	Città termale	Spa town		Spa town	ok
+Destinazioni	Parco divertimenti	Amusement park	Parco di divertimento	Amusement park	ok
+Destinazioni	Isola tropicale	Tropical island	Isola	Island	ok
+Destinazioni	Villaggio storico	Historic village	Villaggio	Village	ok
+Destinazioni	Gestione:	Management			ok
+Destinazioni	Ente del turismo	Tourist board	Convention bureau	Destination marketing organization	ok
+Destinazioni	Ufficio informazioni turistiche	Tourist information centre		Visitor center	ok
+Destinazioni	Politica del turismo	Tourism policy	Turismo	Tourism	ok
+Destinazioni	Turismo delle Nazioni Unite	UN Tourism	Organizzazione mondiale del turismo	United Nations World Tourism Organization	ok
+Destinazioni	Statistica del turismo	Tourism statistics		Tourism geography	ok
+Destinazioni	Conto satellite del turismo	Tourism satellite account	Destinazione turistica	Tourist destination	ok
+Destinazioni	Promozione:	Promotion			ok
+Destinazioni	Marketing territoriale	Place branding	Place branding	Place branding	ok
+Destinazioni	Marchio del paese	Nation branding	Nation Branding	Nation branding	ok
+Destinazioni	Prodotto tipico	Local speciality	Indicazione geografica	Geographical indication	ok
+Destinazioni	Cartolina	Postcard	Cartolina postale	Postcard	ok
+Destinazioni	Ricordo di viaggio	Souvenir	Souvenir	Souvenir	ok
+Destinazioni	Attrattive:	Attractions			ok
+Destinazioni	Attrazione turistica	Tourist attraction	Attrazione turistica	Tourist attraction	ok
+Destinazioni	Paesaggio	Landscape	Paesaggio	Landscape	ok
+Destinazioni	Sette meraviglie del mondo	Seven Wonders	Sette meraviglie del mondo	Seven Wonders of the Ancient World	ok
+Destinazioni	Clima	Climate	Clima	Climate	ok
+Destinazioni	Punto panoramico	Scenic viewpoint		Scenic viewpoint	ok
+Destinazioni	Modelli:	Models			ok
+Destinazioni	Ciclo di vita della destinazione	Tourism area life cycle		Tourism geography	ok
+Destinazioni	Sguardo del turista	Tourist gaze	Destinazione turistica	Tourist destination	ok
+Destinazioni	Geografia del turismo	Tourism geography		Tourism geography	ok
+Destinazioni	Domanda turistica	Tourism demand	Turismo	Tourism	ok
+Destinazioni	Accessibilità	Accessibility		Accessibility (transport)	ok
+Destinazioni	Turismo per motivo:	Tourism by purpose			ok
+Destinazioni	Turismo d'affari	Business tourism	Turismo d'affari	Business tourism	ok
+Destinazioni	Turismo medico	Medical tourism	Turismo medico	Medical tourism	ok
+Destinazioni	Turismo sportivo	Sports tourism		Sports tourism	ok
+Destinazioni	Turismo di massa	Mass tourism	Turismo	Tourism	ok
+Destinazioni	Turismo spaziale	Space tourism	Turismo spaziale	Space tourism	ok
+Destinazioni	Turismo domestico	Domestic tourism		Domestic tourism	ok
+Guide turistiche	Professioni:	Professions			ok
+Guide turistiche	Guida turistica abilitata	Licensed tour guide	Guida turistica (professione)	Tour guide	ok
+Guide turistiche	Accompagnatore turistico	Tour leader	Guida turistica (professione)	Tour guide	ok
+Guide turistiche	Guida museale	Museum guide	Professore a contratto	Docent	ok
+Guide turistiche	Guida naturalistica	Nature guide	Naturalista	Naturalist	ok
+Guide turistiche	Guida alpina	Mountain guide	Guida alpina	Mountain guide	ok
+Guide turistiche	Cicerone	Cicerone	Cicerone (guida)	Cicerone	ok
+Guide turistiche	Tecniche:	Techniques			ok
+Guide turistiche	Interpretazione del patrimonio	Heritage interpretation		Heritage interpretation	ok
+Guide turistiche	Narrazione	Storytelling	Storytelling	Storytelling	ok
+Guide turistiche	Parlare in pubblico	Public speaking	Oratoria	Public speaking	ok
+Guide turistiche	Gestione del gruppo	Group management	Psicologia dei gruppi	Group dynamics	ok
+Guide turistiche	Lingue straniere	Foreign languages		Foreign language	ok
+Guide turistiche	Primo soccorso	First aid	Primo soccorso	First aid	ok
+Guide turistiche	Forme di visita:	Types of tour			ok
+Guide turistiche	Visita a piedi	Walking tour		Walking tour	ok
+Guide turistiche	Visita gratuita	Free walking tour	Guida turistica (professione)	Tour guide	ok
+Guide turistiche	Autobus panoramico	Sightseeing bus		Tour bus service	ok
+Guide turistiche	Audioguida	Audio tour	Audioguida	Audio tour	ok
+Guide turistiche	Visita virtuale	Virtual tour	Visita virtuale	Virtual tour	ok
+Guide turistiche	Visita teatralizzata	Living history tour		Living history	ok
+Guide turistiche	Guide stampate:	Printed guides			ok
+Guide turistiche	Guida di viaggio	Guide book	Guida turistica (editoria)	Guidebook	ok
+Guide turistiche	Baedeker	Baedeker	Baedeker (azienda)	Baedeker	ok
+Guide turistiche	Guide Rosse del Touring	Touring Club guides	Touring Club Italiano	Touring Club Italiano	ok
+Guide turistiche	Lonely Planet	Lonely Planet	Lonely Planet	Lonely Planet	ok
+Guide turistiche	Guida Michelin verde	Michelin Green Guide	Guida Michelin	Michelin Guide	ok
+Guide turistiche	Periegesi	Periegesis	Periegesi della Grecia	Description of Greece	ok
+Guide turistiche	Codice Callistino	Codex Calixtinus	Codex calixtinus	Codex Calixtinus	ok
+Musei e siti	Luoghi da visitare:	Places to visit			ok
+Musei e siti	Museo	Museum	Museo	Museum	ok
+Musei e siti	Sito archeologico	Archaeological site	Sito archeologico	Archaeological site	ok
+Musei e siti	Palazzo storico	Historic house	Casa museo	Historic house museum	ok
+Musei e siti	Castello	Castle	Castello	Castle	ok
+Musei e siti	Luogo di culto	Place of worship	Edificio di culto	Place of worship	ok
+Musei e siti	Giardino storico	Historic garden		Garden tourism	ok
+Musei e siti	Monumento	Monument	Monumento	Monument	ok
+Musei e siti	Tutela:	Protection			ok
+Musei e siti	Patrimonio dell'umanità	World Heritage Site	Patrimonio dell'umanità	World Heritage Site	ok
+Musei e siti	Patrimonio immateriale	Intangible heritage	Patrimonio culturale immateriale	Intangible cultural heritage	ok
+Musei e siti	UNESCO	UNESCO	UNESCO	UNESCO	ok
+Musei e siti	Patrimonio in pericolo	Heritage in danger	Patrimoni dell'umanità in pericolo	List of World Heritage in Danger	ok
+Musei e siti	Restauro	Conservation and restoration	Conservazione dei beni culturali	Conservation and restoration of cultural property	ok
+Musei e siti	Accogliere i visitatori:	Welcoming visitors			ok
+Musei e siti	Centro visitatori	Visitor center		Visitor center	ok
+Musei e siti	Biglietteria	Ticket office	Botteghino	Box office	ok
+Musei e siti	Pannello illustrativo	Interpretive sign		Interpretation centre	ok
+Musei e siti	Audioguida	Audio tour	Audioguida	Audio tour	ok
+Musei e siti	Negozio del museo	Museum shop		Gift shop	ok
+Musei e siti	Accessibilità	Accessibility	Accessibilità (design)	Accessibility	ok
+Musei e siti	Forme di esposizione:	Types of display			ok
+Musei e siti	Museo all'aperto	Open-air museum	Museo all'aperto	Open-air museum	ok
+Musei e siti	Ecomuseo	Ecomuseum	Ecomuseo	Ecomuseum	ok
+Musei e siti	Museo interattivo	Interactive museum		Science center	ok
+Musei e siti	Parco archeologico	Archaeological park		Archaeological open-air museum	ok
+Musei e siti	Mostra temporanea	Temporary exhibition		Art exhibition	ok
+Musei e siti	Suoni e luci	Sound and light show	Son et lumière	Son et lumière (show)	ok
+Musei e siti	Siti celebri:	Famous sites			ok
+Musei e siti	Colosseo	Colosseum	Colosseo	Colosseum	ok
+Musei e siti	Piramidi di Giza	Pyramids of Giza		Giza pyramid complex	ok
+Musei e siti	Machu Picchu	Machu Picchu	Machu Picchu	Machu Picchu	ok
+Musei e siti	Taj Mahal	Taj Mahal	Taj Mahal	Taj Mahal	ok
+Musei e siti	Angkor Wat	Angkor Wat	Angkor Wat	Angkor Wat	ok
+Musei e siti	Città Proibita	Forbidden City	Città Proibita	Forbidden City	ok
+Musei e siti	Grande Zimbabwe	Great Zimbabwe	Grande Zimbabwe	Great Zimbabwe	ok
+Impatto del turismo	Economico:	Economic			ok
+Impatto del turismo	Effetto moltiplicatore	Multiplier effect	Moltiplicatore keynesiano	Multiplier (economics)	ok
+Impatto del turismo	Occupazione turistica	Tourism employment	Industria dell'ospitalità	Hospitality industry	ok
+Impatto del turismo	Fuga di ricavi	Tourism leakage		Leakage effect	ok
+Impatto del turismo	Economia stagionale	Seasonal economy		Seasonal industry	ok
+Impatto del turismo	Rincaro degli affitti	Rising rents	Affordable housing	Affordable housing	ok
+Impatto del turismo	Bilancia turistica	Tourism balance	Bilancia dei pagamenti	Balance of payments	ok
+Impatto del turismo	Sociale:	Social			ok
+Impatto del turismo	Sovraffollamento turistico	Overtourism	Iperturismo	Overtourism	ok
+Impatto del turismo	Gentrificazione turistica	Tourism gentrification	Gentrificazione	Gentrification	ok
+Impatto del turismo	Ostilità verso i turisti	Tourismphobia		Tourismphobia	ok
+Impatto del turismo	Effetto dimostrativo	Demonstration effect		Demonstration effect	ok
+Impatto del turismo	Turismo sessuale	Sex tourism	Turismo sessuale	Sex tourism	ok
+Impatto del turismo	Spopolamento dei centri storici	Depopulation of old towns		Population decline	ok
+Impatto del turismo	Culturale:	Cultural			ok
+Impatto del turismo	Autenticità inscenata	Staged authenticity		Impacts of tourism	ok
+Impatto del turismo	Mercificazione della cultura	Commodification of culture	Mercificazione	Commodification	ok
+Impatto del turismo	Scambio culturale	Cultural exchange	Comunicazione interculturale	Intercultural communication	ok
+Impatto del turismo	Trasformazione in museo	Museumification		Impacts of tourism	ok
+Impatto del turismo	Omologazione culturale	Cultural homogenization		Cultural homogenization	ok
+Impatto del turismo	Ambientale:	Environmental			ok
+Impatto del turismo	Consumo di suolo	Land consumption	Consumo di suolo	Land consumption	ok
+Impatto del turismo	Inquinamento marino	Marine pollution		Marine pollution	ok
+Impatto del turismo	Erosione dei sentieri	Trail erosion		Soil erosion	ok
+Impatto del turismo	Sbiancamento dei coralli	Coral bleaching	Sbiancamento dei coralli	Coral bleaching	ok
+Impatto del turismo	Disturbo alla fauna	Wildlife disturbance		Wildlife tourism	ok
+Impatto del turismo	Emissioni dei trasporti	Transport emissions		Health and environmental effects of transport	ok
+Impatto del turismo	Misurare:	Measuring			ok
+Impatto del turismo	Capacità di carico	Carrying capacity		Tourism carrying capacity	ok
+Impatto del turismo	Impronta ecologica	Ecological footprint	Impronta ecologica	Ecological footprint	ok
+Impatto del turismo	Valutazione d'impatto ambientale	Environmental impact assessment	Valutazione di impatto ambientale	Environmental impact assessment	ok
+Impatto del turismo	Indice di Doxey	Doxey's irridex		Impacts of tourism	ok
+Impatto del turismo	Presenze turistiche	Overnight stays	Classifiche mondiali del turismo	World Tourism rankings	ok
+Impatto del turismo	Shock:	Shocks			ok
+Impatto del turismo	Pandemia di COVID-19	COVID-19 pandemic		Impact of the COVID-19 pandemic on tourism	ok
+Impatto del turismo	Terrorismo	Terrorism	Terrorismo	Terrorism	ok
+Impatto del turismo	Disastro naturale	Natural disaster	Disastro naturale	Natural disaster	ok
+Impatto del turismo	Sconsiglio di viaggio	Travel advisory		Travel warning	ok
+Organizzazione di eventi	Tipi:	Types			ok
+Organizzazione di eventi	Matrimonio	Wedding	Nozze	Wedding	ok
+Organizzazione di eventi	Concerto	Concert	Concerto	Concert	ok
+Organizzazione di eventi	Evento sportivo	Sporting event	Sport	Sport	ok
+Organizzazione di eventi	Evento aziendale	Corporate event		Event management	ok
+Organizzazione di eventi	Cerimonia	Ceremony	Cerimonia	Ceremony	ok
+Organizzazione di eventi	Festa	Party	Festa (raduno)	Party	ok
+Organizzazione di eventi	Grande evento	Mega-event		Event management	ok
+Organizzazione di eventi	Mestieri:	Jobs			ok
+Organizzazione di eventi	Organizzatore di eventi	Event planner		Event management	ok
+Organizzazione di eventi	Organizzatore di matrimoni	Wedding planner	Wedding planner	Wedding planner	ok
+Organizzazione di eventi	Direttore di scena	Stage manager		Stage management	ok
+Organizzazione di eventi	Presentatore	Master of ceremonies	Maestro di cerimonie	Master of ceremonies	ok
+Organizzazione di eventi	Tecnico del suono	Sound engineer		Audio engineer	ok
+Organizzazione di eventi	Impresario	Impresario	Impresario teatrale	Impresario	ok
+Organizzazione di eventi	Preparazione:	Preparation			ok
+Organizzazione di eventi	Scelta del luogo	Venue selection		Event management	ok
+Organizzazione di eventi	Scaletta	Running order		Schedule	ok
+Organizzazione di eventi	Budget	Budget	Budget	Budget	ok
+Organizzazione di eventi	Invito	Invitation	Galateo (costume)	Etiquette	ok
+Organizzazione di eventi	Biglietteria	Ticketing	Biglietto	Ticket (admission)	ok
+Organizzazione di eventi	Catering	Catering	Catering	Catering	ok
+Organizzazione di eventi	Contratto con gli artisti	Performer contract		Rider (theater)	ok
+Organizzazione di eventi	Allestimento:	Set-up			ok
+Organizzazione di eventi	Palcoscenico	Stage	Palcoscenico	Stage (theatre)	ok
+Organizzazione di eventi	Impianto audio	Sound system		Sound reinforcement system	ok
+Organizzazione di eventi	Illuminazione scenica	Stage lighting		Stage lighting	ok
+Organizzazione di eventi	Tensostruttura	Marquee	Tensostruttura	Tensile structure	ok
+Organizzazione di eventi	Decorazione floreale	Floral decoration	Design floreale	Floral design	ok
+Organizzazione di eventi	Fuochi d'artificio	Fireworks	Fuochi d'artificio	Fireworks	ok
+Organizzazione di eventi	Sicurezza:	Safety			ok
+Organizzazione di eventi	Controllo della folla	Crowd control	Controllo della folla	Crowd control	ok
+Organizzazione di eventi	Calca	Crowd crush		Crowd collapses and crushes	ok
+Organizzazione di eventi	Piano di emergenza	Emergency plan	Gestione delle emergenze	Emergency management	ok
+Organizzazione di eventi	Capienza	Capacity		Seating capacity	ok
+Organizzazione di eventi	Uscita di emergenza	Emergency exit	Uscita di sicurezza	Emergency exit	ok
+Organizzazione di eventi	Agibilità	Certificate of occupancy		Certificate of occupancy	ok
+Fiere	Tipi:	Types			ok
+Fiere	Fiera campionaria	Trade fair	Fiera	Trade show	ok
+Fiere	Esposizione universale	World's fair	Esposizione universale	World's fair	ok
+Fiere	Fiera di paese	Country fair		Fair	ok
+Fiere	Fiera agricola	Agricultural show		Agricultural show	ok
+Fiere	Fiera del libro	Book fair		Book fair	ok
+Fiere	Fiera d'arte	Art fair		Art exhibition	ok
+Fiere	Salone dell'automobile	Auto show	Salone dell'automobile	Auto show	ok
+Fiere	Storia:	History			ok
+Fiere	Fiere della Champagne	Champagne fairs	Fiere della Champagne	Champagne fairs	ok
+Fiere	Fiera di Lipsia	Leipzig Trade Fair	Fiera di Lipsia	Leipzig Trade Fair	ok
+Fiere	Fiera di Francoforte	Frankfurt fair		Messe Frankfurt	ok
+Fiere	Grande esposizione di Londra	Great Exhibition	Grande Esposizione di Londra del 1851	Great Exhibition	ok
+Fiere	Esposizione di Parigi del 1889	1889 Paris Exposition	Esposizione universale di Parigi (1889)	Exposition Universelle (1889)	ok
+Fiere	Fiera di Nižnij Novgorod	Nizhny Novgorod Fair	Fiera di Nižnij Novgorod	Nizhny Novgorod Fair	ok
+Fiere	Fiere nel mondo:	Fairs worldwide			ok
+Fiere	Fiera di Canton	Canton Fair		Canton Fair	ok
+Fiere	Fiera di Hannover	Hannover Messe	Hannover Messe	Hannover Messe	ok
+Fiere	Salone del Mobile di Milano	Milan Furniture Fair	Salone Internazionale del Mobile	Salone del Mobile	ok
+Fiere	Fiera di Pushkar	Pushkar Fair		Pushkar Fair	ok
+Fiere	CES di Las Vegas	CES	Consumer Electronics Show	Consumer Electronics Show	ok
+Fiere	Fiera di Siviglia	Seville Fair	Feria de Abril	Seville Fair	ok
+Fiere	Organizzazione:	Organization			ok
+Fiere	Quartiere fieristico	Fairground		Convention center	ok
+Fiere	Espositore	Exhibitor	Fiera	Trade show	ok
+Fiere	Allestimento degli stand	Stand design		Trade show display	ok
+Fiere	Padiglione	Pavilion	Padiglione (architettura)	Pavilion	ok
+Fiere	Calendario fieristico	Fair calendar	Fiera	Trade show	ok
+Fiere	Bureau International des Expositions	BIE	Bureau international des Expositions	Bureau International des Expositions	ok
+Fiere	Eredità:	Legacy			ok
+Fiere	Torre Eiffel	Eiffel Tower	Torre Eiffel	Eiffel Tower	ok
+Fiere	Crystal Palace	The Crystal Palace	Crystal Palace (palazzo)	The Crystal Palace	ok
+Fiere	Atomium	Atomium	Atomium	Atomium	ok
+Fiere	Ruota panoramica	Ferris wheel	Ruota panoramica	Ferris wheel	ok
+Fiere	Riuso delle aree	Site reuse		Adaptive reuse	ok
+Congressi	Tipi:	Types			ok
+Congressi	Convegno	Convention	Convegno	Convention (meeting)	ok
+Congressi	Conferenza scientifica	Academic conference	Congresso scientifico	Academic conference	ok
+Congressi	Simposio	Symposium	Congresso scientifico	Academic conference	ok
+Congressi	Seminario	Seminar	Seminario (istruzione)	Seminar	ok
+Congressi	Tavola rotonda	Round table		Round table (discussion)	ok
+Congressi	Laboratorio	Workshop	Officina meccanica	Workshop	ok
+Congressi	Videoconferenza	Web conferencing		Web conferencing	ok
+Congressi	Programma:	Programme			ok
+Congressi	Relazione di apertura	Keynote		Keynote	ok
+Congressi	Sessione poster	Poster session		Poster session	ok
+Congressi	Dibattito	Panel discussion		Panel discussion	ok
+Congressi	Atti del convegno	Conference proceedings	Atti di convegno	Conference proceedings	ok
+Congressi	Richiesta di contributi	Call for papers		Call for papers	ok
+Congressi	Ordine del giorno	Agenda		Agenda (meeting)	ok
+Congressi	Organizzazione:	Organization			ok
+Congressi	Centro congressi	Convention center		Convention center	ok
+Congressi	Turismo congressuale	MICE		MICE tourism	ok
+Congressi	Ufficio congressi	Convention bureau	Convention bureau	Destination marketing organization	ok
+Congressi	Viaggio incentivo	Incentive travel	Sistema incentivante	Incentive program	ok
+Congressi	Iscrizione	Registration		Event management	ok
+Congressi	Interpretazione simultanea	Simultaneous interpretation	Interpretazione (linguistica)	Language interpretation	ok
+Congressi	Formati partecipati:	Participatory formats			ok
+Congressi	Non conferenza	Unconference	Non conferenza	Unconference	ok
+Congressi	Spazio aperto	Open space	Open Space Technology	Open space technology	ok
+Congressi	BarCamp	BarCamp	BarCamp	BarCamp	ok
+Congressi	Caffè della conversazione	World café		World café (conversation)	ok
+Congressi	Maratona di programmazione	Hackathon	Hackathon	Hackathon	ok
+Congressi	Presentazioni lampo	Lightning talks		Lightning talk	ok
+Congressi	Congressi celebri:	Famous conferences			ok
+Congressi	Congresso di Vienna	Congress of Vienna	Congresso di Vienna	Congress of Vienna	ok
+Congressi	Conferenze Solvay	Solvay Conferences	Congressi Solvay	Solvay Conference	ok
+Congressi	Conferenze Pugwash	Pugwash conferences	Pugwash Conferences on Science and World Affairs	Pugwash Conferences on Science and World Affairs	ok
+Congressi	Forum di Davos	Davos forum	Forum economico mondiale	World Economic Forum	ok
+Congressi	TED	TED	TED (conferenza)	TED (conference)	ok
+Congressi	Conferenza di Bandung	Bandung Conference	Conferenza di Bandung	Bandung Conference	ok
+Festival	Tipi:	Types			ok
+Festival	Festival musicale	Music festival	Festival musicale	Music festival	ok
+Festival	Festival cinematografico	Film festival	Festival cinematografico	Film festival	ok
+Festival	Festival teatrale	Theatre festival		List of theatre festivals	ok
+Festival	Festival letterario	Literary festival		Literary festival	ok
+Festival	Festival gastronomico	Food festival		Food festival	ok
+Festival	Festival della scienza	Science festival		Science festival	ok
+Festival	Festival di strada	Street festival	Festival	Festival	ok
+Festival	Musica:	Music			ok
+Festival	Festival di Woodstock	Woodstock	Festival di Woodstock	Woodstock	ok
+Festival	Festival di Glastonbury	Glastonbury Festival	Festival di Glastonbury	Glastonbury Festival	ok
+Festival	Montreux Jazz Festival	Montreux Jazz Festival	Montreux Jazz Festival	Montreux Jazz Festival	ok
+Festival	Festival di Bayreuth	Bayreuth Festival	Festival di Bayreuth	Bayreuth Festival	ok
+Festival	Festival di Sanremo	Sanremo Festival	Festival di Sanremo	Sanremo Music Festival	ok
+Festival	Festival nel deserto	Festival in the Desert	Festival au désert	Festival au Désert	ok
+Festival	Cinema e scena:	Film and stage			ok
+Festival	Festival di Cannes	Cannes Film Festival	Festival di Cannes	Cannes Film Festival	ok
+Festival	Mostra del cinema di Venezia	Venice Film Festival	Mostra internazionale d'arte cinematografica	Venice Film Festival	ok
+Festival	Festival di Berlino	Berlin film festival	Festival internazionale del cinema di Berlino	Berlin International Film Festival	ok
+Festival	Festival di Avignone	Festival d'Avignon	Festival d'Avignone	Festival d'Avignon	ok
+Festival	Festival di Edimburgo	Edinburgh Festival Fringe	Edinburgh Fringe	Edinburgh Festival Fringe	ok
+Festival	FESPACO	FESPACO	Festival Panafricain du Cinéma de Ouagadougou	Panafrican Film and Television Festival of Ouagadougou	ok
+Festival	Feste popolari:	Popular festivals			ok
+Festival	Carnevale di Rio	Rio Carnival	Carnevale di Rio de Janeiro	Rio Carnival	ok
+Festival	Carnevale di Venezia	Carnival of Venice	Carnevale di Venezia	Carnival of Venice	ok
+Festival	Oktoberfest	Oktoberfest	Oktoberfest	Oktoberfest	ok
+Festival	Diwali	Diwali	Dīpāvalī	Diwali	ok
+Festival	Holi	Holi	Holi	Holi	ok
+Festival	Capodanno cinese	Chinese New Year	Capodanno cinese	Chinese New Year	ok
+Festival	Día de Muertos	Day of the Dead	Giorno dei morti (America)	Day of the Dead	ok
+Festival	Organizzare un festival:	Running a festival			ok
+Festival	Direttore artistico	Artistic director	Direttore artistico	Artistic director	ok
+Festival	Cartellone	Line-up	Concerto	Concert	ok
+Festival	Giuria	Jury	Festival cinematografico	Film festival	ok
+Festival	Volontariato	Volunteering	Volontariato	Volunteering	ok
+Festival	Campeggio	Camping	Campeggio	Camping	ok
+Festival	Finanziamento pubblico	Public funding		Arts council	ok

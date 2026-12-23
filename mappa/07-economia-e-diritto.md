@@ -29,7 +29,7 @@ Verifica: Revisione contabile, Frodi contabili, Controlli interni
 ## Gestione d'impresa
 Strategia: Modello di business, Vantaggio competitivo, Analisi SWOT, Internazionalizzazione, Fusioni e acquisizioni
 Organizzazione: Struttura organizzativa, Cultura aziendale, Governo societario, Delega
-Persone: Leadership, Selezione del personale, Formazione, Retribuzione, Relazioni sindacali
+Risorse umane: Leadership, Selezione del personale, Formazione, Retribuzione, Relazioni sindacali
 Operazioni: Gestione dei progetti, Processi aziendali, Acquisti, Qualità, Catena di fornitura
 Innovazione: Startup, Ricerca e sviluppo, Innovazione dirompente, Trasferimento tecnologico
 Responsabilità: Etica d'impresa, Responsabilità sociale, Imprese sociali, Cooperative

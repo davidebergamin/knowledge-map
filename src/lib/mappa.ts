@@ -57,7 +57,8 @@ function leggi(percorso: string, testo: string, dettaglio = false) {
       const nome = riga.slice(0, taglio);
       const nomi = riga.slice(taglio + 1).split(',').map((v) => v.trim());
       const casa = [slug(dettaglio ? titolo : blocco.nome), dettaglio ? blocco.nome : ''] as const;
-      const persone = nome === 'Persone';
+      const persone = dettaglio && nome === 'Persone';
+      if (persone && blocco.persone.length) errori.push(`${dove}: «${blocco.nome}» ha due righe «Persone:», una è un ramo e va chiamata in un altro modo`);
       const voci = nomi.map((v) => ({ nome: v, id: slug(v), ...(persone ? { en: '', wit: '', wen: '' } : estero(...casa, v)) }));
       const visti = persone ? new Set<string>() : id;
       for (const v of voci) {

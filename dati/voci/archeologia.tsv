@@ -27,3 +27,888 @@
 	Stonehenge	Stonehenge	Stonehenge	Stonehenge	ok
 	Göbekli Tepe	Göbekli Tepe	Göbekli Tepe	Göbekli Tepe	ok
 	Angkor	Angkor	Angkor	Angkor	ok
+Ricognizione	Sul terreno:	On the ground			ok
+Ricognizione	Ricognizione di superficie	Field walking	Ricognizione archeologica	Survey (archaeology)	ok
+Ricognizione	Transetto	Transect		Transect	ok
+Ricognizione	Campionamento	Sampling	Campionamento casuale	Sampling (statistics)	ok
+Ricognizione	Dispersione di reperti	Artefact scatter	Ricognizione archeologica	Survey (archaeology)	ok
+Ricognizione	Saggio di sondaggio	Test pit		Shovel test pit	ok
+Ricognizione	Dal cielo:	From the air			ok
+Ricognizione	Archeologia aerea	Aerial archaeology		Aerial archaeology	ok
+Ricognizione	Tracce nella vegetazione	Cropmarks	Cropmark	Cropmark	ok
+Ricognizione	Immagini satellitari	Satellite imagery	Immagine satellitare	Satellite imagery	ok
+Ricognizione	Lidar	Lidar	Lidar	Lidar	ok
+Ricognizione	Droni	Drones	Aeromobile a pilotaggio remoto	Unmanned aerial vehicle	ok
+Ricognizione	Fotogrammetria aerea	Aerial photogrammetry	Fotogrammetria	Photogrammetry	ok
+Ricognizione	Geofisica:	Geophysics			ok
+Ricognizione	Magnetometria	Magnetometry		Magnetic survey (archaeology)	ok
+Ricognizione	Georadar	Ground-penetrating radar	Georadar	Ground-penetrating radar	ok
+Ricognizione	Resistività elettrica	Electrical resistance survey		Electrical resistance survey	ok
+Ricognizione	Metal detector	Metal detector	Metal detector	Metal detector	ok
+Ricognizione	Tomografia elettrica	Electrical resistivity tomography		Electrical resistivity tomography	ok
+Ricognizione	Analisi del territorio:	Landscape analysis			ok
+Ricognizione	Archeologia del paesaggio	Landscape archaeology	Archeologia dei paesaggi	Landscape archaeology	ok
+Ricognizione	GIS	GIS		GIS in archaeology	ok
+Ricognizione	Modelli predittivi	Predictive modelling		Predictive modelling	ok
+Ricognizione	Topografia antica	Ancient topography	Topografia	Topography	ok
+Ricognizione	Centuriazione	Centuriation	Centuriazione	Centuriation	ok
+Ricognizione	Fosfati nel suolo	Soil phosphates	Archeometria	Archaeological science	ok
+Ricognizione	Documenti:	Records			ok
+Ricognizione	Carta archeologica	Archaeological map		Archaeological record	ok
+Ricognizione	Toponomastica	Toponymy	Toponomastica	Toponymy	ok
+Ricognizione	Mappe storiche	Historical maps	Prime mappe del mondo	Early world maps	ok
+Ricognizione	Archeologia preventiva	Rescue archaeology	Archeologia preventiva	Rescue archaeology	ok
+Ricognizione	Valutazione d'impatto archeologico	Archaeological impact assessment		Cultural resource management	ok
+Ricognizione	Scoperte dal cielo:	Finds from the air			ok
+Ricognizione	Caracol	Caracol	El Caracol	Caracol	ok
+Ricognizione	Città perdute dell'Amazzonia	Lost cities of the Amazon		Upano Valley sites	ok
+Ricognizione	Serpente di Serpent Mound	Serpent Mound	Great Serpent Mound	Serpent Mound	ok
+Ricognizione	Spina	Spina	Spina (città antica)	Spina	ok
+Scavo archeologico	Strategie:	Strategies			ok
+Scavo archeologico	Scavo stratigrafico	Stratigraphic excavation	Scavo (archeologia)	Archaeological excavation	ok
+Scavo archeologico	Metodo Wheeler	Wheeler method		Wheeler–Kenyon method	ok
+Scavo archeologico	Scavo in estensione	Open-area excavation	Scavo (archeologia)	Archaeological excavation	ok
+Scavo archeologico	Trincea	Trench		Trial trenching	ok
+Scavo archeologico	Scavo d'emergenza	Rescue excavation	Archeologia preventiva	Rescue archaeology	ok
+Scavo archeologico	Strumenti:	Tools			ok
+Scavo archeologico	Cazzuola	Trowel		Trowel	ok
+Scavo archeologico	Piccone	Pickaxe	Piccone	Pickaxe	ok
+Scavo archeologico	Pennello	Brush		Brush	ok
+Scavo archeologico	Setaccio	Sieve	Setaccio	Sieve	ok
+Scavo archeologico	Carriola	Wheelbarrow	Carriola	Wheelbarrow	ok
+Scavo archeologico	Stazione totale	Total station	Tacheometro	Total station	ok
+Scavo archeologico	Trattare i reperti:	Handling finds			ok
+Scavo archeologico	Flottazione	Flotation		Flotation (archaeology)	ok
+Scavo archeologico	Setacciatura a umido	Wet sieving	Setacciatura	Sieve analysis	ok
+Scavo archeologico	Lavaggio e siglatura	Washing and labelling		Post-excavation analysis	ok
+Scavo archeologico	Prelievo di campioni	Sampling	Archeologia ambientale	Environmental archaeology	ok
+Scavo archeologico	Consolidamento sul campo	Field consolidation	Conservazione dei beni culturali	Conservation and restoration of cultural property	ok
+Scavo archeologico	Registrazione:	Recording			ok
+Scavo archeologico	Quadrettatura	Grid	Ricognizione archeologica	Survey (archaeology)	ok
+Scavo archeologico	Scheda US	Context sheet		Single context recording	ok
+Scavo archeologico	Giornale di scavo	Site diary		Lab notebook	ok
+Scavo archeologico	Inventario dei reperti	Finds inventory		Small finds	ok
+Scavo archeologico	Contesto archeologico	Archaeological context		Glossary of archaeology	ok
+Scavo archeologico	Persone sul cantiere:	People on site			ok
+Scavo archeologico	Direttore di scavo	Site director	Archeologo	Archaeologist	ok
+Scavo archeologico	Volontari	Volunteers		Community archaeology	ok
+Scavo archeologico	Restauratore	Conservator	Conservatore-restauratore	Conservator-restorer	ok
+Scavo archeologico	Antropologo fisico	Physical anthropologist	Antropologia fisica	Biological anthropology	ok
+Scavo archeologico	Scuola di scavo	Field school		Field school	ok
+Scavo archeologico	Dopo lo scavo:	After excavation			ok
+Scavo archeologico	Rinterro	Backfilling		Cut and fill	ok
+Scavo archeologico	Pubblicazione	Publication		Publication	ok
+Scavo archeologico	Magazzino archeologico	Archaeological store		Disaster preparedness (cultural property)	ok
+Scavo archeologico	Museo in situ	Site museum	Museo all'aperto	Open-air museum	ok
+Scavo archeologico	Scavo clandestino	Looting		Archaeological looting	ok
+Stratigrafia archeologica	Principi:	Principles			ok
+Stratigrafia archeologica	Legge di sovrapposizione	Law of superposition	Legge della sovrapposizione	Law of superposition	ok
+Stratigrafia archeologica	Orizzontalità originaria	Original horizontality	Principio dell'orizzontalità originaria	Principle of original horizontality	ok
+Stratigrafia archeologica	Continuità originaria	Original continuity	Principio della continuità laterale	Principle of lateral continuity	ok
+Stratigrafia archeologica	Successione stratigrafica	Stratigraphic succession	Matrix (archeologia)	Harris matrix	ok
+Stratigrafia archeologica	Unità:	Units			ok
+Stratigrafia archeologica	Unità stratigrafica	Stratigraphic unit		Glossary of archaeology	ok
+Stratigrafia archeologica	Unità negativa	Cut	Taglio (archeologia)	Cut (archaeology)	ok
+Stratigrafia archeologica	Riempimento	Fill		Fill (archaeology)	ok
+Stratigrafia archeologica	Interfaccia	Interface		Relationship (archaeology)	ok
+Stratigrafia archeologica	Strato	Layer	Stratigrafia (archeologia)	Stratigraphy (archaeology)	ok
+Stratigrafia archeologica	Unità muraria	Masonry unit		Buildings archaeology	ok
+Stratigrafia archeologica	Rapporti:	Relationships			ok
+Stratigrafia archeologica	Copre	Covers		Relationship (archaeology)	ok
+Stratigrafia archeologica	Taglia	Cuts		Relationship (archaeology)	ok
+Stratigrafia archeologica	Riempie	Fills		Relationship (archaeology)	ok
+Stratigrafia archeologica	Si appoggia a	Abuts		Relationship (archaeology)	ok
+Stratigrafia archeologica	Uguale a	Equals		Relationship (archaeology)	ok
+Stratigrafia archeologica	Documentare:	Documenting			ok
+Stratigrafia archeologica	Matrix di Harris	Harris matrix	Matrix (archeologia)	Harris matrix	ok
+Stratigrafia archeologica	Sezione	Section		Section (archaeology)	ok
+Stratigrafia archeologica	Pianta di strato	Single context plan		Single context recording	ok
+Stratigrafia archeologica	Periodizzazione	Phasing		Phase (archaeology)	ok
+Stratigrafia archeologica	Diagramma stratigrafico	Stratigraphic diagram	Matrix (archeologia)	Harris matrix	ok
+Stratigrafia archeologica	Formazione dei depositi:	Site formation			ok
+Stratigrafia archeologica	Processi formativi	Site formation processes		Archaeological record	ok
+Stratigrafia archeologica	Bioturbazione	Bioturbation	Bioturbazione	Bioturbation	ok
+Stratigrafia archeologica	Residualità	Residuality	Stratigrafia (archeologia)	Stratigraphy (archaeology)	ok
+Stratigrafia archeologica	Intrusione	Intrusion	Stratigrafia (archeologia)	Stratigraphy (archaeology)	ok
+Stratigrafia archeologica	Micromorfologia del suolo	Soil micromorphology	Geoarcheologia	Geoarchaeology	ok
+Stratigrafia archeologica	Terra nera	Dark earth	Dark earth	Dark earth	ok
+Stratigrafia archeologica	Datare gli strati:	Dating layers			ok
+Stratigrafia archeologica	Terminus post quem	Terminus post quem	Terminus post quem	Terminus post quem	ok
+Stratigrafia archeologica	Terminus ante quem	Terminus ante quem	Terminus ante quem	Terminus ante quem	ok
+Stratigrafia archeologica	Datazione relativa	Relative dating	Cronologia relativa	Relative dating	ok
+Stratigrafia archeologica	Fossile guida	Index fossil	Biostratigrafia	Biostratigraphy	ok
+Stratigrafia archeologica	Tefrocronologia	Tephrochronology	Tefrocronologia	Tephrochronology	ok
+Rilievo	Metodi diretti:	Direct methods			ok
+Rilievo	Trilaterazione	Trilateration	Trilaterazione	Trilateration	ok
+Rilievo	Coordinate cartesiane	Cartesian coordinates	Sistema di riferimento cartesiano	Cartesian coordinate system	ok
+Rilievo	Filo a piombo	Plumb bob	Filo a piombo	Plumb bob	ok
+Rilievo	Metro a nastro	Tape measure	Metro a nastro	Tape measure	ok
+Rilievo	Livella	Spirit level	Livella	Spirit level	ok
+Rilievo	Strumenti ottici:	Optical instruments			ok
+Rilievo	Teodolite	Theodolite	Teodolite	Theodolite	ok
+Rilievo	Stazione totale	Total station	Tacheometro	Total station	ok
+Rilievo	Livello ottico	Optical level	Livello (strumento)	Level (optical instrument)	ok
+Rilievo	Tavoletta pretoriana	Plane table	Tavoletta pretoriana	Plane table	ok
+Rilievo	Groma	Groma	Groma	Groma (surveying)	ok
+Rilievo	Metodi digitali:	Digital methods			ok
+Rilievo	Fotogrammetria	Photogrammetry	Fotogrammetria	Photogrammetry	ok
+Rilievo	Laser scanner	Laser scanning	Laser scanner	Laser scanning	ok
+Rilievo	Structure from motion	Structure from motion	Structure from motion	Structure from motion	ok
+Rilievo	GPS differenziale	Differential GPS	GPS differenziale	Differential GNSS	ok
+Rilievo	Modello 3D	3D model	Modellazione 3D	3D modeling	ok
+Rilievo	Ortofoto	Orthophoto	Ortofotografia	Orthophoto	ok
+Rilievo	Elaborati:	Outputs			ok
+Rilievo	Pianta	Plan		Plan (archaeology)	ok
+Rilievo	Sezione	Section		Section (archaeology)	ok
+Rilievo	Prospetto	Elevation	Disegno architettonico	Architectural drawing	ok
+Rilievo	Curve di livello	Contour lines		Contour line	ok
+Rilievo	Disegno dei reperti	Finds drawing		Archaeological illustration	ok
+Rilievo	Scala di rappresentazione	Scale	Scala di rappresentazione	Scale (map)	ok
+Rilievo	Edifici e immagini:	Buildings and images			ok
+Rilievo	Archeologia dell'architettura	Buildings archaeology		Buildings archaeology	ok
+Rilievo	Frottage	Rubbing		Stone rubbing	ok
+Rilievo	Calco epigrafico	Squeeze	Calco epigrafico	Squeeze paper	ok
+Rilievo	Reflectance Transformation Imaging	Reflectance Transformation Imaging		Polynomial texture mapping	ok
+Rilievo	Ricostruzione virtuale	Virtual reconstruction	Archeologia virtuale	Virtual archaeology	ok
+Radiocarbonio	Principio:	Principle			ok
+Radiocarbonio	Carbonio-14	Carbon-14	Carbonio-14	Carbon-14	ok
+Radiocarbonio	Raggi cosmici	Cosmic rays	Raggi cosmici	Cosmic ray	ok
+Radiocarbonio	Decadimento radioattivo	Radioactive decay	Decadimento radioattivo	Radioactive decay	ok
+Radiocarbonio	Emivita	Half-life	Emivita (fisica)	Half-life	ok
+Radiocarbonio	Ciclo del carbonio	Carbon cycle	Ciclo del carbonio	Carbon cycle	ok
+Radiocarbonio	Campioni:	Samples			ok
+Radiocarbonio	Carbone	Charcoal	Carbone vegetale	Charcoal	ok
+Radiocarbonio	Collagene osseo	Bone collagen	Collagene	Collagen	ok
+Radiocarbonio	Semi	Seeds	Seme	Seed	ok
+Radiocarbonio	Conchiglie	Shells	Conchiglia	Seashell	ok
+Radiocarbonio	Tessuti	Textiles	Tessuto (materiale)	Textile	ok
+Radiocarbonio	Torba	Peat	Torba	Peat	ok
+Radiocarbonio	Misura:	Measurement			ok
+Radiocarbonio	Spettrometria di massa AMS	Accelerator mass spectrometry	Spettrometria di massa con acceleratore	Accelerator mass spectrometry	ok
+Radiocarbonio	Contatore proporzionale	Proportional counter	Contatore proporzionale	Proportional counter	ok
+Radiocarbonio	Scintillazione liquida	Liquid scintillation counting		Liquid scintillation counting	ok
+Radiocarbonio	Pretrattamento chimico	Chemical pretreatment		Radiocarbon dating samples	ok
+Radiocarbonio	Grafite	Graphite	Grafite	Graphite	ok
+Radiocarbonio	Calibrazione:	Calibration			ok
+Radiocarbonio	Curva di calibrazione	Calibration curve		Radiocarbon calibration	ok
+Radiocarbonio	IntCal	IntCal		Radiocarbon calibration	ok
+Radiocarbonio	Before Present	Before Present	Before Present	Before Present	ok
+Radiocarbonio	Modelli bayesiani	Bayesian modelling	Inferenza bayesiana	Bayesian inference	ok
+Radiocarbonio	Eventi di Miyake	Miyake events	Evento di Miyake	Miyake event	ok
+Radiocarbonio	Errori:	Errors			ok
+Radiocarbonio	Contaminazione	Contamination		Contamination	ok
+Radiocarbonio	Effetto serbatoio marino	Marine reservoir effect		Marine reservoir effect	ok
+Radiocarbonio	Effetto Suess	Suess effect		Suess effect	ok
+Radiocarbonio	Picco delle bombe	Bomb pulse		Bomb pulse	ok
+Radiocarbonio	Frazionamento isotopico	Isotope fractionation		Isotope fractionation	ok
+Radiocarbonio	Effetto del legno vecchio	Old wood effect		Reclaimed lumber	ok
+Radiocarbonio	Casi celebri:	Famous cases			ok
+Radiocarbonio	Sindone di Torino	Shroud of Turin	Esame del carbonio-14 sulla Sindone	Radiocarbon dating of the Shroud of Turin	ok
+Radiocarbonio	Rotoli del Mar Morto	Dead Sea Scrolls	Manoscritti del Mar Morto	Dead Sea Scrolls	ok
+Radiocarbonio	Ötzi	Ötzi	Mummia del Similaun	Ötzi	ok
+Radiocarbonio	Grotta Chauvet	Chauvet Cave	Grotta Chauvet	Chauvet Cave	ok
+Radiocarbonio	Papiro di Artemidoro	Artemidorus Papyrus	Artemidoro di Efeso	Artemidorus Ephesius	ok
+Radiocarbonio	Lago Suigetsu	Lake Suigetsu		Lake Suigetsu	ok
+Dendrocronologia	Il legno:	Wood			ok
+Dendrocronologia	Anelli di accrescimento	Growth rings	Anello di accrescimento	Tree ring	ok
+Dendrocronologia	Cambio	Cambium	Cambio cribro-vascolare	Vascular cambium	ok
+Dendrocronologia	Alburno	Sapwood	Alburno	Sapwood (wood)	ok
+Dendrocronologia	Durame	Heartwood	Durame	Heartwood	ok
+Dendrocronologia	Legno primaverile	Earlywood	Legno	Wood	ok
+Dendrocronologia	Anelli mancanti	Missing rings	Dendrocronologia	Dendrochronology	ok
+Dendrocronologia	Metodo:	Method			ok
+Dendrocronologia	Datazione incrociata	Cross-dating	Dendrocronologia	Dendrochronology	ok
+Dendrocronologia	Curva standard	Master chronology	Dendrocronologia	Dendrochronology	ok
+Dendrocronologia	Trivella di Pressler	Increment borer		Increment borer	ok
+Dendrocronologia	Cronologia fluttuante	Floating chronology	Dendrocronologia	Dendrochronology	ok
+Dendrocronologia	Wiggle matching	Wiggle matching		Wiggle matching	ok
+Dendrocronologia	Specie:	Species			ok
+Dendrocronologia	Quercia	Oak	Quercus	Oak	ok
+Dendrocronologia	Pino dai coni setolosi	Bristlecone pine	Balfourianae	Bristlecone pine	ok
+Dendrocronologia	Pino silvestre	Scots pine	Pinus sylvestris	Pinus sylvestris	ok
+Dendrocronologia	Larice	Larch	Larix	Larch	ok
+Dendrocronologia	Abete	Fir	Abies	Fir	ok
+Dendrocronologia	Kauri	Kauri	Agathis australis	Agathis australis	ok
+Dendrocronologia	Ginepro	Juniper	Juniperus	Juniper	ok
+Dendrocronologia	Applicazioni:	Applications			ok
+Dendrocronologia	Edifici storici	Historic buildings		List of heritage registers	ok
+Dendrocronologia	Navi vichinghe	Viking ships	Navi vichinghe	Viking ship	ok
+Dendrocronologia	Tavole dipinte	Panel paintings	Pittura su tavola	Panel painting	ok
+Dendrocronologia	Strumenti musicali	Musical instruments	Strumento musicale	Musical instrument	ok
+Dendrocronologia	Palafitte	Pile dwellings	Siti palafitticoli preistorici attorno alle Alpi	Prehistoric pile dwellings around the Alps	ok
+Dendrocronologia	Clima e ambiente:	Climate and environment			ok
+Dendrocronologia	Dendroclimatologia	Dendroclimatology	Dendroclimatologia	Dendroclimatology	ok
+Dendrocronologia	Storia degli incendi	Fire history		Fire regime	ok
+Dendrocronologia	Eruzioni vulcaniche	Volcanic eruptions	Anomalie climatiche del 535-536	Volcanic winter of 536	ok
+Dendrocronologia	Siccità passate	Past droughts		Megadrought	ok
+Dendrocronologia	Calibrazione del radiocarbonio	Radiocarbon calibration		Radiocarbon calibration	ok
+Dendrocronologia	Casi:	Cases			ok
+Dendrocronologia	Pueblo Bonito	Pueblo Bonito	Pueblo Bonito	Pueblo Bonito	ok
+Dendrocronologia	Mesa Verde	Mesa Verde	Parco nazionale di Mesa Verde	Mesa Verde National Park	ok
+Dendrocronologia	Sweet Track	Sweet Track	Sweet Track	Sweet Track	ok
+Dendrocronologia	Albero Matusalemme	Methuselah	Matusalemme (albero)	Methuselah (pine tree)	ok
+Dendrocronologia	Violino Messia	Messiah violin	Stradivari Messia	Messiah Stradivarius	ok
+Tipologia	Classificare:	Classifying			ok
+Tipologia	Tipo	Type		Typology (archaeology)	ok
+Tipologia	Forma	Shape		Shape	ok
+Tipologia	Decorazione	Decoration	Arti decorative	Decorative arts	ok
+Tipologia	Materiale	Material	Manufatto	Artifact (archaeology)	ok
+Tipologia	Funzione	Function	Funzione (ingegneria)	Function (engineering)	ok
+Tipologia	Attributi	Attributes	Seriazione cronologica	Seriation (archaeology)	ok
+Tipologia	Ordinare nel tempo:	Ordering in time			ok
+Tipologia	Seriazione	Seriation	Seriazione cronologica	Seriation (archaeology)	ok
+Tipologia	Serie tipologica	Typological series		Typology (archaeology)	ok
+Tipologia	Sistema delle tre età	Three-age system	Sistema delle tre età	Three-age system	ok
+Tipologia	Datazione per associazione	Cross-dating		Chronological dating	ok
+Tipologia	Cronologia relativa	Relative chronology	Cronologia relativa	Relative dating	ok
+Tipologia	Concetti:	Concepts			ok
+Tipologia	Cultura archeologica	Archaeological culture	Cultura archeologica	Archaeological culture	ok
+Tipologia	Orizzonte	Horizon	Orizzonte archeologico	Horizon (archaeology)	ok
+Tipologia	Tradizione	Tradition	Cultura archeologica	Archaeological culture	ok
+Tipologia	Facies	Facies	Cultura archeologica	Archaeological culture	ok
+Tipologia	Industria litica	Lithic industry	Industria litica	Industry (archaeology)	ok
+Tipologia	Scheuomorfo	Skeuomorph	Scheumorfismo	Skeuomorph	ok
+Tipologia	Oggetti classici:	Classic objects			ok
+Tipologia	Fibule	Fibulae	Fibula (spilla)	Fibula (brooch)	ok
+Tipologia	Asce	Axes	Paalstab	Palstave	ok
+Tipologia	Spade	Swords	Spade dell'età del bronzo	Bronze Age sword	ok
+Tipologia	Punte di freccia	Projectile points		Projectile point	ok
+Tipologia	Anfore	Amphorae	Anfora	Amphora	ok
+Tipologia	Monete	Coins	Numismatica	Numismatics	ok
+Tipologia	Dibattiti:	Debates			ok
+Tipologia	Tipi emici ed etici	Emic and etic types	Emico ed etico	Emic and etic	ok
+Tipologia	Disputa Ford-Spaulding	Ford–Spaulding debate		Albert Spaulding	ok
+Tipologia	Tassonomia numerica	Numerical taxonomy		Numerical taxonomy	ok
+Tipologia	Archeologia processuale	Processual archaeology	New Archaeology	Processual archaeology	ok
+Tipologia	Diffusionismo	Diffusionism	Diffusionismo	Cultural diffusion	ok
+Termoluminescenza	Fisica:	Physics			ok
+Termoluminescenza	Trappole di elettroni	Electron traps	Datazione a termoluminescenza	Thermoluminescence dating	ok
+Termoluminescenza	Radiazione naturale	Natural radiation	Fondo di radioattività naturale	Background radiation	ok
+Termoluminescenza	Azzeramento	Resetting		Luminescence dating	ok
+Termoluminescenza	Emissione di luce	Light emission	Luminescenza	Luminescence	ok
+Termoluminescenza	Curva di emissione	Glow curve	Termoluminescenza	Thermoluminescence	ok
+Termoluminescenza	Materiali:	Materials			ok
+Termoluminescenza	Ceramica	Pottery	Lavorazione della ceramica	Pottery	ok
+Termoluminescenza	Quarzo	Quartz	Quarzo	Quartz	ok
+Termoluminescenza	Feldspato	Feldspar	Feldspato	Feldspar	ok
+Termoluminescenza	Selce bruciata	Burnt flint	Selce	Flint	ok
+Termoluminescenza	Mattoni	Bricks	Mattone	Brick	ok
+Termoluminescenza	Terre di fusione	Casting cores		Core (manufacturing)	ok
+Termoluminescenza	Misura:	Measurement			ok
+Termoluminescenza	Dose accumulata	Accumulated dose	Dose assorbita	Absorbed dose	ok
+Termoluminescenza	Dose annua	Dose rate		Dose rate	ok
+Termoluminescenza	Fotomoltiplicatore	Photomultiplier tube	Fotomoltiplicatore	Photomultiplier tube	ok
+Termoluminescenza	Dosimetro	Dosimeter	Dosimetro	Dosimeter	ok
+Termoluminescenza	Curva di crescita	Growth curve		Growth curve (statistics)	ok
+Termoluminescenza	Metodi vicini:	Related methods			ok
+Termoluminescenza	Luminescenza stimolata otticamente	Optically stimulated luminescence		Optically stimulated luminescence	ok
+Termoluminescenza	Risonanza di spin elettronico	Electron spin resonance dating		Electron spin resonance dating	ok
+Termoluminescenza	Datazione uranio-torio	Uranium–thorium dating	Datazione uranio-torio	Uranium–thorium dating	ok
+Termoluminescenza	Tracce di fissione	Fission track dating		Fission track dating	ok
+Termoluminescenza	Archeomagnetismo	Archaeomagnetic dating	Archeomagnetismo	Archaeomagnetic dating	ok
+Termoluminescenza	Datazione a reidrossilazione	Rehydroxylation dating		Rehydroxylation dating	ok
+Termoluminescenza	Usi:	Uses			ok
+Termoluminescenza	Autenticazione delle ceramiche	Pottery authentication	Autenticazione	Authentication	ok
+Termoluminescenza	Datazione dei focolari	Hearth dating	Focolare	Hearth	ok
+Termoluminescenza	Datazione dei sedimenti	Sediment dating		Luminescence dating	ok
+Termoluminescenza	Scoperta dei falsi	Detecting forgeries		Archaeological forgery	ok
+Ceramica antica	Lavorazione:	Making			ok
+Ceramica antica	Argilla	Clay	Argilla	Clay	ok
+Ceramica antica	Colombino	Coiling		Coiling (pottery)	ok
+Ceramica antica	Tornio da vasaio	Potter's wheel	Tornio da vasaio	Potter's wheel	ok
+Ceramica antica	Ingobbio	Slip	Barbottina	Slip (ceramics)	ok
+Ceramica antica	Smagrante	Temper		Temper (pottery)	ok
+Ceramica antica	Fornace	Kiln		Kiln	ok
+Ceramica antica	Invetriatura	Glaze	Vetrina (ceramica)	Ceramic glaze	ok
+Ceramica antica	Grecia:	Greece			ok
+Ceramica antica	Ceramica geometrica	Geometric pottery	Arte geometrica	Geometric art	ok
+Ceramica antica	Ceramica corinzia	Corinthian pottery	Ceramica greca	Pottery of ancient Greece	ok
+Ceramica antica	Figure nere	Black-figure pottery	Ceramica a figure nere	Black-figure pottery	ok
+Ceramica antica	Figure rosse	Red-figure pottery	Ceramica a figure rosse	Red-figure pottery	ok
+Ceramica antica	Lekythos a fondo bianco	White-ground lekythos	Tecnica a fondo bianco	White-ground technique	ok
+Ceramica antica	Ceramica apula	Apulian pottery	Ceramica apula	Apulian vase painting	ok
+Ceramica antica	Roma ed Etruria:	Rome and Etruria			ok
+Ceramica antica	Bucchero	Bucchero	Bucchero	Bucchero	ok
+Ceramica antica	Terra sigillata	Terra sigillata	Ceramica sigillata	Terra sigillata	ok
+Ceramica antica	Ceramica a vernice nera	Black-glazed ware	Ceramica a vernice nera	Black-glazed Ware	ok
+Ceramica antica	Lucerna	Oil lamp	Lucerna (lampada)	Oil lamp	ok
+Ceramica antica	Sigillata africana	African red slip		African red slip ware	ok
+Ceramica antica	Ceramica a pareti sottili	Thin-walled ware		Ancient Roman pottery	ok
+Ceramica antica	Forme:	Shapes			ok
+Ceramica antica	Anfora	Amphora	Anfora	Amphora	ok
+Ceramica antica	Cratere	Krater	Cratere (vaso)	Krater	ok
+Ceramica antica	Kylix	Kylix	Kylix	Kylix	ok
+Ceramica antica	Hydria	Hydria	Hydria	Hydria	ok
+Ceramica antica	Oinochoe	Oinochoe	Oinochoe	Oenochoe	ok
+Ceramica antica	Lekythos	Lekythos	Lekythos	Lekythos	ok
+Ceramica antica	Pithos	Pithos	Pithos	Pithos	ok
+Ceramica antica	Resto del mondo:	Rest of the world			ok
+Ceramica antica	Ceramica Jōmon	Jōmon pottery		Jōmon pottery	ok
+Ceramica antica	Ceramica di Yangshao	Yangshao pottery	Cultura di Yangshao	Yangshao culture	ok
+Ceramica antica	Ceramica moche	Moche pottery		Moche portrait vessel	ok
+Ceramica antica	Ceramica maya	Maya pottery		Maya ceramics	ok
+Ceramica antica	Terrecotte Nok	Nok terracottas	Cultura di Nok	Nok culture	ok
+Ceramica antica	Ceramica nazca	Nazca pottery	Civiltà Nazca	Nazca culture	ok
+Ceramica antica	Studio:	Study			ok
+Ceramica antica	Ceramologia	Ceramic analysis	Archeometria	Archaeological science	ok
+Ceramica antica	Sezione sottile	Thin section	Sezione sottile	Thin section	ok
+Ceramica antica	Attribuzione ai pittori	Attribution to painters	John Beazley	John Beazley	ok
+Ceramica antica	Bolli	Stamps		Amphora stamp	ok
+Ceramica antica	Residui organici	Organic residues	Archeometria	Archaeological science	ok
+Ceramica antica	Monte Testaccio	Monte Testaccio	Monte Testaccio	Monte Testaccio	ok
+Utensili	Pietra:	Stone			ok
+Utensili	Bifacciale	Hand axe	Bifacciale	Hand axe	ok
+Utensili	Lama	Blade		Lithic blade	ok
+Utensili	Raschiatoio	Scraper	Raschiatoio	Scraper (archaeology)	ok
+Utensili	Ascia levigata	Polished axe		Celt (tool)	ok
+Utensili	Macina	Quern		Quern-stone	ok
+Utensili	Pestello e mortaio	Mortar and pestle	Mortaio (utensile)	Mortar and pestle	ok
+Utensili	Osso e legno:	Bone and wood			ok
+Utensili	Ago	Needle	Ago (cucito)	Sewing needle	ok
+Utensili	Arpione	Harpoon	Arpone	Harpoon	ok
+Utensili	Punteruolo	Awl	Lesina (attrezzo)	Stitching awl	ok
+Utensili	Pettine	Comb	Pettine	Comb	ok
+Utensili	Bastone forato	Perforated baton		Perforated baton	ok
+Utensili	Lance di Schöningen	Schöningen spears		Schöningen spears	ok
+Utensili	Metallo:	Metal			ok
+Utensili	Ascia di bronzo	Bronze axe	Paalstab	Palstave	ok
+Utensili	Scalpello	Chisel	Scalpello	Chisel	ok
+Utensili	Falce	Sickle	Falcetto	Sickle	ok
+Utensili	Coltello	Knife	Coltello	Knife	ok
+Utensili	Rasoio	Razor	Rasoio	Razor	ok
+Utensili	Zappa	Hoe	Zappa (attrezzo)	Hoe (tool)	ok
+Utensili	Vita domestica:	Domestic life			ok
+Utensili	Fusaiola	Spindle whorl		Spindle whorl	ok
+Utensili	Peso da telaio	Loom weights	Telaio a pesi	Warp-weighted loom	ok
+Utensili	Lucerna	Oil lamp	Lucerna (lampada)	Oil lamp	ok
+Utensili	Strigile	Strigil	Strigile	Strigil	ok
+Utensili	Specchio di bronzo	Bronze mirror		Bronze mirror	ok
+Utensili	Chiave	Key	Serratura	Lock and key	ok
+Utensili	Scrivere e misurare:	Writing and measuring			ok
+Utensili	Stilo	Stylus	Stilo (scrittura)	Stylus	ok
+Utensili	Tavoletta cerata	Wax tablet	Tavoletta cerata	Wax tablet	ok
+Utensili	Sigillo	Seal	Sigillo	Seal (emblem)	ok
+Utensili	Pesi	Weights		Ancient Mesopotamian units of measurement	ok
+Utensili	Abaco	Abacus	Abaco	Abacus	ok
+Utensili	Bilancia	Scales	Bilancia	Weighing scale	ok
+Utensili	Studio:	Study			ok
+Utensili	Tracce d'uso	Use-wear	Analisi delle tracce d'uso	Use-wear analysis	ok
+Utensili	Archeologia sperimentale	Experimental archaeology	Archeologia sperimentale	Experimental archaeology	ok
+Utensili	Etnoarcheologia	Ethnoarchaeology	Etnoarcheologia	Ethnoarchaeology	ok
+Utensili	Cultura materiale	Material culture		Material culture	ok
+Utensili	Catena operativa	Chaîne opératoire		Chaîne opératoire	ok
+Utensili	Biografia degli oggetti	Object biography		Material culture	ok
+Resti umani	Identificare:	Identifying			ok
+Resti umani	Determinazione del sesso	Sex determination	Bioarcheologia	Bioarchaeology	ok
+Resti umani	Età alla morte	Age at death	Antropologia forense	Forensic anthropology	ok
+Resti umani	Statura	Stature	Statura	Human height	ok
+Resti umani	Numero minimo di individui	Minimum number of individuals		Minimum number of individuals	ok
+Resti umani	Usura dei denti	Tooth wear		Tooth wear	ok
+Resti umani	Salute:	Health			ok
+Resti umani	Paleopatologia	Paleopathology	Paleopatologia	Paleopathology	ok
+Resti umani	Tubercolosi	Tuberculosis	Storia della tubercolosi	History of tuberculosis	ok
+Resti umani	Lebbra	Leprosy		History of leprosy	ok
+Resti umani	Traumi	Trauma	Frattura (medicina)	Bone fracture	ok
+Resti umani	Ipoplasia dello smalto	Enamel hypoplasia		Enamel hypoplasia	ok
+Resti umani	Linee di Harris	Harris lines		Growth arrest lines	ok
+Resti umani	Trapanazione	Trepanation	Trapanazione del cranio	Trepanning	ok
+Resti umani	Analisi:	Analysis			ok
+Resti umani	DNA antico	Ancient DNA	DNA antico	Ancient DNA	ok
+Resti umani	Isotopi stabili	Stable isotopes		Isotope analysis in archaeology	ok
+Resti umani	Isotopi dello stronzio	Strontium isotopes		Isotopes of strontium	ok
+Resti umani	Paleoproteomica	Paleoproteomics		Paleoproteomics	ok
+Resti umani	Tartaro dentale	Dental calculus	Tartaro (medicina)	Dental calculus	ok
+Resti umani	Tomografia computerizzata	CT scan	Tomografia computerizzata	CT scan	ok
+Resti umani	Corpi conservati:	Preserved bodies			ok
+Resti umani	Mummie egizie	Egyptian mummies	Mummia	Mummy	ok
+Resti umani	Mummie di palude	Bog bodies	Mummia di palude	Bog body	ok
+Resti umani	Ötzi	Ötzi	Mummia del Similaun	Ötzi	ok
+Resti umani	Fanciulla di Llullaillaco	Llullaillaco Maiden		Children of Llullaillaco	ok
+Resti umani	Signora di Dai	Lady Dai	Xin Zhui	Xin Zhui	ok
+Resti umani	Mummie del Tarim	Tarim mummies	Mummie del Tarim	Tarim mummies	ok
+Resti umani	Calchi di Pompei	Pompeii casts	Pompei (città antica)	Pompeii	ok
+Resti umani	Ritrovamenti:	Finds			ok
+Resti umani	Lucy	Lucy	Lucy (australopiteco)	Lucy (hominid)	ok
+Resti umani	Riccardo III	Richard III	Esumazione e sepoltura di Riccardo III d'Inghilterra	Exhumation and reburial of Richard III of England	ok
+Resti umani	Uomo di Tollund	Tollund Man	Uomo di Tollund	Tollund Man	ok
+Resti umani	Uomo di Lindow	Lindow Man	Uomo di Lindow	Lindow Man	ok
+Resti umani	Signore di Sipán	Lord of Sipán	Signore di Sipán	Lord of Sipán	ok
+Resti umani	Etica:	Ethics			ok
+Resti umani	Rimpatrio dei resti	Repatriation of remains		Repatriation and reburial of human remains	ok
+Resti umani	NAGPRA	NAGPRA		Native American Graves Protection and Repatriation Act	ok
+Resti umani	Bioarcheologia	Bioarchaeology	Bioarcheologia	Bioarchaeology	ok
+Resti umani	Esposizione dei corpi	Display of bodies	Scarnificazione	Excarnation	ok
+Resti umani	Collezioni osteologiche	Osteological collections	Osteologia	Osteology	ok
+Resti di piante e animali	Piante:	Plants			ok
+Resti di piante e animali	Semi carbonizzati	Charred seeds	Paletnobotanica	Paleoethnobotany	ok
+Resti di piante e animali	Polline	Pollen	Polline	Pollen	ok
+Resti di piante e animali	Fitoliti	Phytoliths	Fitoliti	Phytolith	ok
+Resti di piante e animali	Carboni	Wood charcoal	Antracologia	Anthracology	ok
+Resti di piante e animali	Granuli d'amido	Starch grains		Starch analysis	ok
+Resti di piante e animali	Fibre vegetali	Plant fibres		Fiber crop	ok
+Resti di piante e animali	Animali:	Animals			ok
+Resti di piante e animali	Ossa animali	Animal bones	Archeozoologia	Zooarchaeology	ok
+Resti di piante e animali	Denti	Teeth	Dente	Tooth	ok
+Resti di piante e animali	Conchiglie	Shells	Conchiglia	Seashell	ok
+Resti di piante e animali	Lische di pesce	Fish bones		Fish bone	ok
+Resti di piante e animali	Corna	Horn and antler	Palchi	Antler	ok
+Resti di piante e animali	Insetti	Insects	Evoluzione degli insetti	Evolution of insects	ok
+Resti di piante e animali	Discipline:	Disciplines			ok
+Resti di piante e animali	Archeobotanica	Archaeobotany	Paletnobotanica	Paleoethnobotany	ok
+Resti di piante e animali	Archeozoologia	Zooarchaeology	Archeozoologia	Zooarchaeology	ok
+Resti di piante e animali	Palinologia	Palynology	Palinologia	Palynology	ok
+Resti di piante e animali	Antracologia	Anthracology	Antracologia	Anthracology	ok
+Resti di piante e animali	Archeoentomologia	Archaeoentomology	Entomologia forense	Forensic entomology	ok
+Resti di piante e animali	Archeologia ambientale	Environmental archaeology	Archeologia ambientale	Environmental archaeology	ok
+Resti di piante e animali	Contare e leggere:	Counting and reading			ok
+Resti di piante e animali	Numero minimo di individui	Minimum number of individuals		Minimum number of individuals	ok
+Resti di piante e animali	Segni di macellazione	Cut marks		Butchery	ok
+Resti di piante e animali	Profilo di mortalità	Mortality profile	Tavola di mortalità	Life table	ok
+Resti di piante e animali	Tafonomia	Taphonomy	Tafonomia	Taphonomy	ok
+Resti di piante e animali	Stagionalità	Seasonality	Sclerocronologia	Sclerochronology	ok
+Resti di piante e animali	Che cosa raccontano:	What they reveal			ok
+Resti di piante e animali	Dieta antica	Ancient diet	Paleodieta	Paleolithic diet	ok
+Resti di piante e animali	Domesticazione	Domestication	Domesticazione	Domestication	ok
+Resti di piante e animali	Clima passato	Past climate	Paleoclimatologia	Paleoclimatology	ok
+Resti di piante e animali	Commercio di spezie	Spice trade		Spice trade	ok
+Resti di piante e animali	Pastorizia	Pastoralism	Pastorizia	Pastoralism	ok
+Resti di piante e animali	Coproliti	Coprolites	Coprolite	Coprolite	ok
+Resti di piante e animali	Contesti:	Contexts			ok
+Resti di piante e animali	Torbiere	Peat bogs	Torbiera	Bog	ok
+Resti di piante e animali	Latrine	Latrine	Gabinetto (igiene)	Latrine	ok
+Resti di piante e animali	Chiocciolai	Shell middens	Sambaquì	Midden	ok
+Resti di piante e animali	Grotte	Caves	Grotta	Cave	ok
+Resti di piante e animali	Relitti	Shipwrecks	Relitto	Shipwreck	ok
+Resti di piante e animali	Permafrost	Permafrost	Permafrost	Permafrost	ok
+Archeologia classica	Architettura greca:	Greek architecture			ok
+Archeologia classica	Tempio greco	Greek temples	Tempio greco	Ancient Greek temple	ok
+Archeologia classica	Ordini architettonici	Classical orders	Ordine architettonico	Classical order	ok
+Archeologia classica	Partenone	Parthenon	Partenone	Parthenon	ok
+Archeologia classica	Teatro greco	Greek theatre	Teatro greco	Theatre of ancient Greece	ok
+Archeologia classica	Stoà	Stoa	Stoà (architettura)	Stoa	ok
+Archeologia classica	Architettura romana:	Roman architecture			ok
+Archeologia classica	Foro	Forum	Foro (urbanistica)	Forum (Roman)	ok
+Archeologia classica	Anfiteatro	Amphitheatre	Anfiteatro romano	Roman amphitheatre	ok
+Archeologia classica	Terme	Baths	Terme romane	Thermae	ok
+Archeologia classica	Domus	Domus	Domus	Domus	ok
+Archeologia classica	Arco trionfale	Triumphal arch	Arco trionfale	Triumphal arch	ok
+Archeologia classica	Acquedotto	Aqueduct	Acquedotto romano	Roman aqueduct	ok
+Archeologia classica	Scultura e pittura:	Sculpture and painting			ok
+Archeologia classica	Kouros	Kouros	Kouros	Kouros	ok
+Archeologia classica	Scultura greca	Greek sculpture	Scultura greca	Ancient Greek sculpture	ok
+Archeologia classica	Copie romane	Roman copies	Scultura romana	Roman sculpture	ok
+Archeologia classica	Ritratto romano	Roman portraiture	Ritratto romano	Roman portraiture	ok
+Archeologia classica	Pittura romana	Roman painting	Arte romana	Roman art	ok
+Archeologia classica	Mosaico romano	Roman mosaics	Mosaico romano	Roman mosaic	ok
+Archeologia classica	Siti:	Sites			ok
+Archeologia classica	Olimpia	Olympia	Olimpia	Olympia, Greece	ok
+Archeologia classica	Delfi	Delphi	Delfi	Delphi	ok
+Archeologia classica	Agorà di Atene	Athenian Agora	Agorà di Atene	Ancient Agora of Athens	ok
+Archeologia classica	Ercolano	Herculaneum	Scavi archeologici di Ercolano	Herculaneum	ok
+Archeologia classica	Paestum	Paestum	Paestum	Paestum	ok
+Archeologia classica	Efeso	Ephesus	Efeso	Ephesus	ok
+Archeologia classica	Leptis Magna	Leptis Magna	Leptis Magna	Leptis Magna	ok
+Archeologia classica	Storia della disciplina:	History of the discipline			ok
+Archeologia classica	Antiquaria	Antiquarianism	Antiquario	Antiquarian	ok
+Archeologia classica	Grand Tour	Grand Tour	Grand Tour	Grand Tour	ok
+Archeologia classica	Marmi di Elgin	Elgin Marbles	Marmi di Elgin	Elgin Marbles	ok
+Archeologia classica	Neoclassicismo	Neoclassicism	Neoclassicismo	Neoclassicism	ok
+Archeologia classica	Istituto archeologico germanico	German Archaeological Institute	Istituto archeologico germanico	German Archaeological Institute	ok
+Archeologia classica	Fonti:	Sources			ok
+Archeologia classica	Epigrafia	Epigraphy	Epigrafia	Epigraphy	ok
+Archeologia classica	Numismatica	Numismatics	Numismatica	Numismatics	ok
+Archeologia classica	Periegesi di Pausania	Pausanias' Description of Greece	Periegesi della Grecia	Description of Greece	ok
+Archeologia classica	Vasi attici	Attic vases	Ceramica greca	Pottery of ancient Greece	ok
+Archeologia classica	Papiri di Ossirinco	Oxyrhynchus Papyri	Papiri di Ossirinco	Oxyrhynchus Papyri	ok
+Egittologia	Campo e lingua:	Field and language			ok
+Egittologia	Geroglifici	Hieroglyphs	Geroglifici egizi	Egyptian hieroglyphs	ok
+Egittologia	Stele di Rosetta	Rosetta Stone	Stele di Rosetta	Rosetta Stone	ok
+Egittologia	Cronologia egizia	Egyptian chronology	Cronologia dell'antico Egitto	Egyptian chronology	ok
+Egittologia	Papirologia	Papyrology	Papirologia	Papyrology	ok
+Egittologia	Lingua copta	Coptic language	Lingua copta	Coptic language	ok
+Egittologia	Siti:	Sites			ok
+Egittologia	Valle dei Re	Valley of the Kings	Valle dei Re	Valley of the Kings	ok
+Egittologia	Saqqara	Saqqara	Saqqara	Saqqara	ok
+Egittologia	Giza	Giza		Giza pyramid complex	ok
+Egittologia	Karnak	Karnak	Complesso templare di Karnak	Karnak	ok
+Egittologia	Amarna	Amarna	Amarna	Amarna	ok
+Egittologia	Abido	Abydos	Abido (Egitto)	Abydos, Egypt	ok
+Egittologia	Tanis	Tanis	Tani (Egitto)	Tanis	ok
+Egittologia	Scoperte:	Discoveries			ok
+Egittologia	Tomba di Tutankhamon	Tomb of Tutankhamun	Tomba di Tutankhamon	Tomb of Tutankhamun	ok
+Egittologia	Tomba di Kha	Tomb of Kha and Merit	Tomba di Kha e Merit	Tomb of Kha and Merit	ok
+Egittologia	Cachette di Deir el-Bahari	Royal Cache	DB320	Royal Cache	ok
+Egittologia	Busto di Nefertiti	Nefertiti Bust	Busto di Nefertiti	Nefertiti Bust	ok
+Egittologia	Tomba di Nefertari	Tomb of Nefertari	QV66	Tomb of Nefertari	ok
+Egittologia	Papiri di Wadi al-Jarf	Wadi al-Jarf papyri	Diario di Merer	Diary of Merer	ok
+Egittologia	Imprese:	Enterprises			ok
+Egittologia	Campagna d'Egitto di Napoleone	French campaign in Egypt	Campagna d'Egitto	French invasion of Egypt and Syria	ok
+Egittologia	Description de l'Égypte	Description de l'Égypte	Description de l'Égypte	Description de l'Égypte	ok
+Egittologia	Spedizione franco-toscana	Franco-Tuscan Expedition	Egittologia	Egyptology	ok
+Egittologia	Salvataggio dei templi della Nubia	Rescue of the Nubian temples		International Campaign to Save the Monuments of Nubia	ok
+Egittologia	Egypt Exploration Society	Egypt Exploration Society	Egypt Exploration Society	Egypt Exploration Society	ok
+Egittologia	Vita e cultura:	Life and culture			ok
+Egittologia	Religione egizia	Egyptian religion	Religione egizia	Ancient Egyptian religion	ok
+Egittologia	Mummificazione	Mummification	Mummia	Mummy	ok
+Egittologia	Arte egizia	Egyptian art	Arte egizia	Art of ancient Egypt	ok
+Egittologia	Letteratura egizia	Egyptian literature	Letteratura dell'antico Egitto	Ancient Egyptian literature	ok
+Egittologia	Medicina egizia	Egyptian medicine	Medicina egizia	Ancient Egyptian medicine	ok
+Egittologia	Musei:	Museums			ok
+Egittologia	Museo egizio del Cairo	Egyptian Museum in Cairo	Museo egizio (Il Cairo)	Egyptian Museum	ok
+Egittologia	Grande museo egizio	Grand Egyptian Museum	Grande museo egizio	Grand Egyptian Museum	ok
+Egittologia	Museo egizio di Torino	Egyptian Museum of Turin	Museo egizio (Torino)	Museo Egizio	ok
+Egittologia	Neues Museum	Neues Museum	Neues Museum	Neues Museum	ok
+Egittologia	British Museum	British Museum	British Museum	British Museum	ok
+Archeologia subacquea	Tecniche:	Techniques			ok
+Archeologia subacquea	Immersione subacquea	Scuba diving	Immersione subacquea	Scuba diving	ok
+Archeologia subacquea	Sorbona	Airlift		Airlift (dredging device)	ok
+Archeologia subacquea	Quadrettatura subacquea	Underwater grid	Archeologia subacquea	Underwater archaeology	ok
+Archeologia subacquea	Fotogrammetria	Photogrammetry	Fotogrammetria	Photogrammetry	ok
+Archeologia subacquea	Palloni di sollevamento	Lifting bags	Pallone di sollevamento	Lifting bag	ok
+Archeologia subacquea	Campana subacquea	Diving bell	Campana subacquea	Diving bell	ok
+Archeologia subacquea	Ricerca:	Search			ok
+Archeologia subacquea	Sonar a scansione laterale	Side-scan sonar	Sonar a scansione laterale	Side-scan sonar	ok
+Archeologia subacquea	Magnetometro	Magnetometer	Magnetometro	Magnetometer	ok
+Archeologia subacquea	ROV	ROV	Sottomarino a comando remoto	Remotely operated underwater vehicle	ok
+Archeologia subacquea	Ecoscandaglio multifascio	Multibeam echosounder		Multibeam echosounder	ok
+Archeologia subacquea	Archeologia d'alto mare	Deep-sea archaeology	Archeologia marittima	Maritime archaeology	ok
+Archeologia subacquea	Relitti antichi:	Ancient wrecks			ok
+Archeologia subacquea	Relitto di Uluburun	Uluburun shipwreck	Relitto di Uluburun	Uluburun shipwreck	ok
+Archeologia subacquea	Relitto di Capo Gelidonya	Cape Gelidonya shipwreck	Capo Gelidonya	Cape Gelidonya	ok
+Archeologia subacquea	Relitto di Anticitera	Antikythera wreck	Relitto di Anticitera	Antikythera wreck	ok
+Archeologia subacquea	Navi di Nemi	Nemi ships	Navi di Nemi	Nemi ships	ok
+Archeologia subacquea	Relitto di Mahdia	Mahdia shipwreck	Relitto di Mahdia	Mahdia shipwreck	ok
+Archeologia subacquea	Relitto di Kyrenia	Kyrenia ship	Nave di Kyrenia	The Kyrenia Ship	ok
+Archeologia subacquea	Relitti successivi:	Later wrecks			ok
+Archeologia subacquea	Vasa	Vasa	Vasa (galeone)	Vasa (ship)	ok
+Archeologia subacquea	Mary Rose	Mary Rose	Mary Rose	Mary Rose	ok
+Archeologia subacquea	Relitto di Belitung	Belitung shipwreck		Belitung shipwreck	ok
+Archeologia subacquea	Nanhai One	Nanhai One		Nanhai One	ok
+Archeologia subacquea	Batavia	Batavia	Batavia (nave)	Batavia (1628 ship)	ok
+Archeologia subacquea	Titanic	Titanic	Relitto del Titanic	Wreck of the Titanic	ok
+Archeologia subacquea	Endurance	Endurance	Endurance (nave)	Endurance (1912 ship)	ok
+Archeologia subacquea	Siti sommersi:	Submerged sites			ok
+Archeologia subacquea	Baia	Baiae	Baia (Bacoli)	Baiae	ok
+Archeologia subacquea	Thonis-Heracleion	Thonis-Heracleion	Heracleion	Heracleion	ok
+Archeologia subacquea	Pavlopetri	Pavlopetri	Pavlopetri	Pavlopetri	ok
+Archeologia subacquea	Port Royal	Port Royal	Port Royal (Giamaica)	Port Royal	ok
+Archeologia subacquea	Atlit Yam	Atlit Yam	Atlit Yam	Atlit Yam	ok
+Archeologia subacquea	Cenote sacro	Sacred Cenote	Cenote sacro	Sacred Cenote	ok
+Archeologia subacquea	Hoyo Negro	Hoyo Negro		Sistema Sac Actun	ok
+Archeologia subacquea	Conservazione e tutela:	Conservation and protection			ok
+Archeologia subacquea	Glicole polietilenico	Polyethylene glycol	Glicole polietilenico	Polyethylene glycol	ok
+Archeologia subacquea	Legno bagnato	Waterlogged wood		Conservation and restoration of waterlogged wood	ok
+Archeologia subacquea	Dissalazione	Desalination	Dissalazione	Desalination	ok
+Archeologia subacquea	Convenzione Unesco del 2001	2001 UNESCO Convention	Convenzione UNESCO 2001 sulla protezione del patrimonio culturale subacqueo	Convention on the Protection of the Underwater Cultural Heritage	ok
+Archeologia subacquea	Cacciatori di tesori	Treasure hunters		Treasure hunting	ok
+Archeologia subacquea	Bronzi di Riace	Riace bronzes	Bronzi di Riace	Riace bronzes	ok
+Archeologia industriale	Luoghi:	Places			ok
+Archeologia industriale	Fabbrica	Factories	Fabbrica	Factory	ok
+Archeologia industriale	Miniera	Mines	Estrazione mineraria	Mining	ok
+Archeologia industriale	Altoforo	Blast furnace	Altoforno	Blast furnace	ok
+Archeologia industriale	Filanda	Spinning mills	Filanda	Silk mill	ok
+Archeologia industriale	Villaggio operaio	Company towns	Città aziendale	Company town	ok
+Archeologia industriale	Gasometro	Gas holders	Gasometro	Gas holder	ok
+Archeologia industriale	Mulino	Mills	Mulino ad acqua	Watermill	ok
+Archeologia industriale	Trasporti:	Transport			ok
+Archeologia industriale	Ferrovie storiche	Heritage railways	Ferrovia turistica	Heritage railway	ok
+Archeologia industriale	Canali	Canals	Canale artificiale	Canal	ok
+Archeologia industriale	Ponti in ferro	Iron bridges	Architettura del ferro	Cast-iron architecture	ok
+Archeologia industriale	Porti	Docks	Darsena	Dock	ok
+Archeologia industriale	Stazioni ferroviarie	Railway stations	Stazione ferroviaria	Train station	ok
+Archeologia industriale	Macchine:	Machines			ok
+Archeologia industriale	Macchina a vapore	Steam engine	Motore a vapore	Steam engine	ok
+Archeologia industriale	Telaio meccanico	Power loom		Power loom	ok
+Archeologia industriale	Ruota idraulica	Water wheel	Ruota idraulica	Water wheel	ok
+Archeologia industriale	Filatoio meccanico	Spinning machine		Spinning frame	ok
+Archeologia industriale	Maglio	Trip hammer	Maglio	Trip hammer	ok
+Archeologia industriale	Siti mondiali:	World sites			ok
+Archeologia industriale	Ironbridge	Ironbridge	Gola di Ironbridge	Ironbridge Gorge	ok
+Archeologia industriale	Zollverein	Zollverein	Miniere di carbone dello Zollverein	Zollverein Coal Mine Industrial Complex	ok
+Archeologia industriale	Crespi d'Adda	Crespi d'Adda	Crespi d'Adda	Crespi d'Adda	ok
+Archeologia industriale	New Lanark	New Lanark	New Lanark	New Lanark	ok
+Archeologia industriale	Tomioka	Tomioka	Mulino da seta di Tomioka	Tomioka Silk Mill	ok
+Archeologia industriale	Humberstone	Humberstone	Raffinerie di salnitro di Humberstone e Santa Laura	Humberstone and Santa Laura Saltpeter Works	ok
+Archeologia industriale	Völklingen	Völklingen	Stabilimento siderurgico di Völklingen	Völklingen Ironworks	ok
+Archeologia industriale	Italia:	Italy			ok
+Archeologia industriale	Lingotto	Lingotto	Lingotto (comprensorio)	Lingotto	ok
+Archeologia industriale	Villaggio Leumann	Leumann Village	Città aziendale	Company town	ok
+Archeologia industriale	Saline di Trapani	Trapani salt pans	Trapani	Trapani	ok
+Archeologia industriale	Grande miniera di Serbariu	Serbariu coal mine	Carbonia	Carbonia, Sardinia	ok
+Archeologia industriale	Ivrea città industriale	Ivrea industrial city	Ivrea	Ivrea	ok
+Archeologia industriale	Centrale Montemartini	Centrale Montemartini	Musei Capitolini	Capitoline Museums	ok
+Archeologia industriale	Riuso e tutela:	Reuse and protection			ok
+Archeologia industriale	Riuso adattivo	Adaptive reuse		Adaptive reuse	ok
+Archeologia industriale	Museo d'impresa	Company museums	Museo	Museum	ok
+Archeologia industriale	TICCIH	TICCIH	The International Committee for the Conservation of the Industrial Heritage	The International Committee for the Conservation of the Industrial Heritage	ok
+Archeologia industriale	Carta di Nižnij Tagil	Nizhny Tagil Charter		Industrial heritage	ok
+Archeologia industriale	Itinerario europeo ERIH	European Route of Industrial Heritage	European Route of Industrial Heritage	European Route of Industrial Heritage	ok
+Archeologia industriale	Archivi d'impresa	Business archives	Archivio	Archive	ok
+Archeologia sperimentale	Tecniche riprodotte:	Recreated techniques			ok
+Archeologia sperimentale	Scheggiatura	Knapping		Knapping	ok
+Archeologia sperimentale	Accensione del fuoco	Fire making		Fire making	ok
+Archeologia sperimentale	Fusione dei metalli	Metal smelting		Smelting	ok
+Archeologia sperimentale	Tessitura al telaio a pesi	Warp-weighted loom	Telaio a pesi	Warp-weighted loom	ok
+Archeologia sperimentale	Cottura della ceramica	Pottery firing		Pit fired pottery	ok
+Archeologia sperimentale	Concia delle pelli	Hide tanning	Concia	Tanning (leather)	ok
+Archeologia sperimentale	Costruzioni:	Constructions			ok
+Archeologia sperimentale	Fattoria di Butser	Butser Ancient Farm		Butser Ancient Farm	ok
+Archeologia sperimentale	Castello di Guédelon	Guédelon Castle	Castello di Guédelon	Guédelon Castle	ok
+Archeologia sperimentale	Lejre	Lejre		Sagnlandet Lejre	ok
+Archeologia sperimentale	Overton Down	Overton Down		Overton Down	ok
+Archeologia sperimentale	Trasporto dei megaliti	Moving megaliths	Stonehenge	Stonehenge	ok
+Archeologia sperimentale	Navigazione:	Seafaring			ok
+Archeologia sperimentale	Kon-Tiki	Kon-Tiki		Kon-Tiki expedition	ok
+Archeologia sperimentale	Ra II	Ra II	Thor Heyerdahl	Thor Heyerdahl	ok
+Archeologia sperimentale	Hōkūle'a	Hōkūleʻa		Hōkūleʻa	ok
+Archeologia sperimentale	Trireme Olympias	Olympias	Olympias	Olympias (trireme)	ok
+Archeologia sperimentale	Brendan	Brendan	Tim Severin	Tim Severin	ok
+Archeologia sperimentale	Navi di Roskilde	Roskilde ships	Navi di Skuldelev	Skuldelev ships	ok
+Archeologia sperimentale	Cibo e vita:	Food and life			ok
+Archeologia sperimentale	Birra antica	Ancient beer	Storia della birra	History of beer	ok
+Archeologia sperimentale	Pane antico	Ancient bread		History of bread	ok
+Archeologia sperimentale	Garum	Garum	Garum	Garum	ok
+Archeologia sperimentale	Macinatura a mano	Hand grinding		Quern-stone	ok
+Archeologia sperimentale	Agricoltura preistorica	Prehistoric farming	Rivoluzione neolitica	Neolithic Revolution	ok
+Archeologia sperimentale	Metodo:	Method			ok
+Archeologia sperimentale	Ipotesi	Hypothesis	Ipotesi	Hypothesis	ok
+Archeologia sperimentale	Replica	Replication	Riproducibilità	Reproducibility	ok
+Archeologia sperimentale	Tracce d'uso	Use-wear	Analisi delle tracce d'uso	Use-wear analysis	ok
+Archeologia sperimentale	Etnoarcheologia	Ethnoarchaeology	Etnoarcheologia	Ethnoarchaeology	ok
+Archeologia sperimentale	Rievocazione storica	Historical reenactment	Rievocazione storica	Historical reenactment	ok
+Archeologia sperimentale	Musei all'aperto	Open-air museums	Museo all'aperto	Open-air museum	ok
+Pompei	Eruzione:	Eruption			ok
+Pompei	Vesuvio	Mount Vesuvius	Vesuvio	Mount Vesuvius	ok
+Pompei	Eruzione del 79 d.C.	Eruption of 79 AD	Eruzione del Vesuvio del 79	Eruption of Mount Vesuvius in 79 AD	ok
+Pompei	Eruzione pliniana	Plinian eruption	Eruzione di tipo pliniano	Plinian eruption	ok
+Pompei	Flusso piroclastico	Pyroclastic flow	Colata piroclastica	Pyroclastic flow	ok
+Pompei	Lapilli	Lapilli	Lapillo	Lapilli	ok
+Pompei	Terremoto del 62	Earthquake of 62	Terremoto di Pompei del 62	AD 62 Pompeii earthquake	ok
+Pompei	Case:	Houses			ok
+Pompei	Casa del Fauno	House of the Faun	Casa del Fauno	House of the Faun	ok
+Pompei	Casa dei Vettii	House of the Vettii	Casa dei Vettii	House of the Vettii	ok
+Pompei	Villa dei Misteri	Villa of the Mysteries	Villa dei Misteri	Villa of the Mysteries	ok
+Pompei	Casa del Poeta Tragico	House of the Tragic Poet	Casa del Poeta Tragico	House of the Tragic Poet	ok
+Pompei	Casa di Menandro	House of Menander	Casa del Menandro	House of Menander	ok
+Pompei	Casa del Chirurgo	House of the Surgeon	Casa del Chirurgo	House of the Surgeon	ok
+Pompei	Luoghi pubblici:	Public places			ok
+Pompei	Foro di Pompei	Forum of Pompeii	Pompei (città antica)	Pompeii	ok
+Pompei	Anfiteatro di Pompei	Amphitheatre of Pompeii	Anfiteatro romano di Pompei	Amphitheatre of Pompeii	ok
+Pompei	Terme Stabiane	Stabian Baths	Terme Stabiane	Stabian Baths	ok
+Pompei	Tempio di Iside	Temple of Isis	Tempio di Iside (Pompei)	Temple of Isis (Pompeii)	ok
+Pompei	Teatro Grande	Large Theatre		Theatre Area of Pompeii	ok
+Pompei	Lupanare	Lupanar	Lupanare	Lupanar	ok
+Pompei	Arte:	Art			ok
+Pompei	Stili pompeiani	Pompeian styles	Pittura pompeiana	Pompeian Styles	ok
+Pompei	Mosaico di Alessandro	Alexander Mosaic	Battaglia di Isso (mosaico)	Alexander Mosaic	ok
+Pompei	Cave canem	Cave canem	Cave canem	Cave canem	ok
+Pompei	Rosso pompeiano	Pompeian red	Rosso pompeiano	Pompeian red	ok
+Pompei	Arte erotica pompeiana	Erotic art of Pompeii	Arte erotica a Pompei e Ercolano	Erotic art in Pompeii and Herculaneum	ok
+Pompei	Vita quotidiana:	Daily life			ok
+Pompei	Graffiti di Pompei	Pompeian graffiti		Roman graffiti	ok
+Pompei	Termopolio	Thermopolium	Thermopolium	Thermopolium	ok
+Pompei	Panificio	Bakery	Panificio	Bakery	ok
+Pompei	Fullonica	Fullery	Fullo	Fullo	ok
+Pompei	Garum	Garum	Garum	Garum	ok
+Pompei	Giardini romani	Roman gardens	Horti	Roman gardens	ok
+Pompei	Scavi:	Excavations			ok
+Pompei	Calchi delle vittime	Victim casts	Pompei (città antica)	Pompeii	ok
+Pompei	Regiones di Pompei	Regions of Pompeii	Pompei (città antica)	Pompeii	ok
+Pompei	Ercolano	Herculaneum	Scavi archeologici di Ercolano	Herculaneum	ok
+Pompei	Oplontis	Oplontis	Oplontis	Oplontis	ok
+Pompei	Stabia	Stabiae	Stabia	Stabiae	ok
+Pompei	Museo archeologico di Napoli	National Archaeological Museum in Naples	Museo archeologico nazionale di Napoli	National Archaeological Museum, Naples	ok
+Troia	Città sovrapposte:	Superimposed cities			ok
+Troia	Troia I	Troy I	Troia	Troy	ok
+Troia	Troia II	Troy II	Troia	Troy	ok
+Troia	Troia VI	Troy VI	Troia	Troy	ok
+Troia	Troia VIIa	Troy VIIa	Troia	Troy	ok
+Troia	Ilio romana	Roman Ilium	Troia	Troy	ok
+Troia	Troia VIII	Troy VIII	Troia	Troy	ok
+Troia	Luogo:	Place			ok
+Troia	Hisarlık	Hisarlık		Hisarlik	ok
+Troia	Ellesponto	Hellespont	Dardanelli	Dardanelles	ok
+Troia	Fiume Scamandro	Scamander	Karamenderes	Karamenderes River	ok
+Troia	Monte Ida	Mount Ida	Monte Ida (Turchia)	Mount Ida (Turkey)	ok
+Troia	Troade	Troad	Troade	Troad	ok
+Troia	Ritrovamenti:	Finds			ok
+Troia	Tesoro di Priamo	Priam's Treasure	Tesoro di Priamo	Priam's Treasure	ok
+Troia	Mura di Troia	Walls of Troy		Troy Town	ok
+Troia	Porta Scea	Scaean Gate	Troia	Troy	ok
+Troia	Trincea di Schliemann	Schliemann's Trench	Heinrich Schliemann	Heinrich Schliemann	ok
+Troia	Sigillo luvio	Luwian seal	Lingua luvia	Luwian language	ok
+Troia	Mito:	Myth			ok
+Troia	Guerra di Troia	Trojan War	Guerra di Troia	Trojan War	ok
+Troia	Iliade	Iliad	Iliade	Iliad	ok
+Troia	Cavallo di Troia	Trojan Horse	Cavallo di Troia	Trojan Horse	ok
+Troia	Giudizio di Paride	Judgement of Paris	Giudizio di Paride	Judgement of Paris	ok
+Troia	Eneide	Aeneid	Eneide	Aeneid	ok
+Troia	Ciclo epico	Epic Cycle	Ciclo epico	Epic Cycle	ok
+Troia	Troia e gli Ittiti:	Troy and the Hittites			ok
+Troia	Wilusa	Wilusa	Wilusa	Wilusa	ok
+Troia	Trattato di Alaksandu	Alaksandu treaty	Alaksandu	Alaksandu	ok
+Troia	Ahhiyawa	Ahhiyawa		Achaeans (Homer)	ok
+Troia	Lettera di Tawagalawa	Tawagalawa letter	Lettera di Tawagalawa	Tawagalawa letter	ok
+Troia	Assuwa	Assuwa	Assuwa	Assuwa	ok
+Troia	Dibattito:	Debate			ok
+Troia	Storicità dell'Iliade	Historicity of the Iliad		Historicity of the Iliad	ok
+Troia	Questione omerica	Homeric Question	Questione omerica	Homeric Question	ok
+Troia	Città bassa di Troia	Lower city of Troy	Troia	Troy	ok
+Troia	Museo di Troia	Troy Museum	Museo di Troia	Troy Museum	ok
+Troia	Museo Puškin	Pushkin Museum	Museo Puškin delle belle arti	Pushkin Museum	ok
+Machu Picchu	Edifici:	Buildings			ok
+Machu Picchu	Intihuatana	Intihuatana		Intihuatana	ok
+Machu Picchu	Tempio del Sole	Temple of the Sun	Machu Picchu	Machu Picchu	ok
+Machu Picchu	Tempio delle Tre Finestre	Room of the Three Windows	Machu Picchu	Machu Picchu	ok
+Machu Picchu	Tempio del Condor	Temple of the Condor	Machu Picchu	Machu Picchu	ok
+Machu Picchu	Casa del Guardiano	Guardhouse	Machu Picchu	Machu Picchu	ok
+Machu Picchu	Tecnica:	Engineering			ok
+Machu Picchu	Terrazze agricole	Agricultural terraces	Terrazzamento	Terrace (earthworks)	ok
+Machu Picchu	Muratura inca	Inca masonry	Architettura inca	Inca architecture	ok
+Machu Picchu	Canali e fontane	Canals and fountains		Inca aqueducts	ok
+Machu Picchu	Granito	Granite	Granito	Granite	ok
+Machu Picchu	Drenaggio	Drainage	Drenaggio sottosuperficiale	Drainage	ok
+Machu Picchu	Territorio:	Setting			ok
+Machu Picchu	Huayna Picchu	Huayna Picchu	Huayna Picchu	Huayna Picchu	ok
+Machu Picchu	Fiume Urubamba	Urubamba River	Urubamba (fiume)	Urubamba River	ok
+Machu Picchu	Valle Sacra	Sacred Valley	Valle sacra degli Incas	Sacred Valley	ok
+Machu Picchu	Cammino Inca	Inca Trail		Inca Trail to Machu Picchu	ok
+Machu Picchu	Foresta nebulosa	Cloud forest	Foresta nebulosa	Cloud forest	ok
+Machu Picchu	Aguas Calientes	Aguas Calientes	Aguas Calientes (Perù)	Aguas Calientes, Peru	ok
+Machu Picchu	Mondo inca:	Inca world			ok
+Machu Picchu	Impero inca	Inca Empire	Impero inca	Inca Empire	ok
+Machu Picchu	Cusco	Cusco	Cusco	Cusco	ok
+Machu Picchu	Inti	Inti	Inti	Inti	ok
+Machu Picchu	Strade inca	Inca roads	Sistema stradale inca	Inca road system	ok
+Machu Picchu	Yanacona	Yanacona	Yanacona	Yanakuna	ok
+Machu Picchu	Quechua	Quechua	Quechua (popolo)	Quechua people	ok
+Machu Picchu	Siti vicini:	Nearby sites			ok
+Machu Picchu	Ollantaytambo	Ollantaytambo	Ollantaytambo	Ollantaytambo	ok
+Machu Picchu	Choquequirao	Choquequirao	Choquequirao	Choquequirao	ok
+Machu Picchu	Vilcabamba	Vilcabamba	Vilcabamba	Vilcabamba, Peru	ok
+Machu Picchu	Písac	Pisac	Písac	Písac	ok
+Machu Picchu	Sacsayhuamán	Sacsayhuamán	Sacsayhuamán	Sacsayhuamán	ok
+Machu Picchu	Wiñay Wayna	Wiñay Wayna	Wiñay Wayna	Wiñay Wayna	ok
+Machu Picchu	Scoperta e tutela:	Discovery and protection			ok
+Machu Picchu	Spedizione di Yale del 1911	Yale expedition of 1911	Hiram Bingham	Hiram Bingham III	ok
+Machu Picchu	Restituzione dei reperti di Yale	Return of the Yale artefacts	Rimpatrio dei beni culturali	Repatriation (cultural property)	ok
+Machu Picchu	Santuario storico	Historic sanctuary	Machu Picchu	Machu Picchu	ok
+Machu Picchu	Limiti ai visitatori	Visitor limits	Iperturismo	Overtourism	ok
+Machu Picchu	Nuove sette meraviglie	New Seven Wonders	Nuove sette meraviglie del mondo	New 7 Wonders of the World	ok
+Stonehenge	Pietre:	Stones			ok
+Stonehenge	Sarsen	Sarsen	Sarsen	Sarsen	ok
+Stonehenge	Bluestone	Bluestone		Bluestone	ok
+Stonehenge	Triliti	Trilithons	Sistema trilitico	Trilithon	ok
+Stonehenge	Heelstone	Heel Stone		Heel Stone	ok
+Stonehenge	Pietra dell'altare	Altar Stone		Altar Stone (Stonehenge)	ok
+Stonehenge	Pietra del sacrificio	Slaughter Stone	Stonehenge	Stonehenge	ok
+Stonehenge	Fasi:	Phases			ok
+Stonehenge	Fossato e terrapieno	Ditch and bank	Henge	Henge	ok
+Stonehenge	Buche di Aubrey	Aubrey holes		Aubrey holes	ok
+Stonehenge	Cerchio di sarsen	Sarsen circle	Stonehenge	Stonehenge	ok
+Stonehenge	Buche Y e Z	Y and Z holes		Y and Z Holes	ok
+Stonehenge	Paesaggio:	Landscape			ok
+Stonehenge	Durrington Walls	Durrington Walls		Durrington Walls	ok
+Stonehenge	Woodhenge	Woodhenge	Woodhenge	Woodhenge	ok
+Stonehenge	Avebury	Avebury	Avebury	Avebury	ok
+Stonehenge	Stonehenge Avenue	Stonehenge Avenue		Stonehenge Avenue	ok
+Stonehenge	Cursus di Stonehenge	Stonehenge Cursus		Stonehenge Cursus	ok
+Stonehenge	Silbury Hill	Silbury Hill	Silbury Hill	Silbury Hill	ok
+Stonehenge	Piana di Salisbury	Salisbury Plain		Salisbury Plain	ok
+Stonehenge	Origine delle pietre:	Source of the stones			ok
+Stonehenge	Colline Preseli	Preseli Hills	Preseli Hills	Preseli Mountains	ok
+Stonehenge	West Woods	West Woods		West Woods	ok
+Stonehenge	Waun Mawn	Waun Mawn		Waun Mawn	ok
+Stonehenge	Trasporto su slitte	Sledge transport	Slitta	Sled	ok
+Stonehenge	Teoria glaciale	Glacial transport theory	Masso erratico	Glacial erratic	ok
+Stonehenge	Interpretazioni:	Interpretations			ok
+Stonehenge	Solstizio d'estate	Summer solstice		Summer solstice	ok
+Stonehenge	Archeoastronomia	Archaeoastronomy	Archeoastronomia	Archaeoastronomy	ok
+Stonehenge	Luogo di sepoltura	Burial place	Cremazione	Cremation	ok
+Stonehenge	Luogo di guarigione	Healing place		Theories about Stonehenge	ok
+Stonehenge	Leggenda di Merlino	Merlin legend	Mago Merlino	Merlin	ok
+Stonehenge	Druidi	Druids	Druido	Druid	ok
+Stonehenge	Scoperte e tutela:	Finds and protection			ok
+Stonehenge	Arciere di Amesbury	Amesbury Archer	Arciere di Amesbury	Amesbury Archer	ok
+Stonehenge	Cultura del Wessex	Wessex culture	Cultura del Wessex	Wessex culture	ok
+Stonehenge	Cultura del vaso campaniforme	Bell Beaker culture	Cultura del vaso campaniforme	Bell Beaker culture	ok
+Stonehenge	English Heritage	English Heritage	English Heritage	English Heritage	ok
+Stonehenge	Tunnel di Stonehenge	Stonehenge road tunnel		Stonehenge road tunnel	ok
+Göbekli Tepe	Struttura:	Structure			ok
+Göbekli Tepe	Pilastri a T	T-shaped pillars	Göbekli Tepe	Göbekli Tepe	ok
+Göbekli Tepe	Recinti circolari	Circular enclosures	Göbekli Tepe	Göbekli Tepe	ok
+Göbekli Tepe	Pilastro 43	Pillar 43	Göbekli Tepe	Göbekli Tepe	ok
+Göbekli Tepe	Panche di pietra	Stone benches	Panchina	Bench (furniture)	ok
+Göbekli Tepe	Cisterne	Cisterns	Cisterna	Cistern	ok
+Göbekli Tepe	Rilievi:	Carvings			ok
+Göbekli Tepe	Volpe	Fox	Vulpini	Fox	ok
+Göbekli Tepe	Avvoltoio	Vulture	Avvoltoio	Vulture	ok
+Göbekli Tepe	Scorpione	Scorpion	Scorpiones	Scorpion	ok
+Göbekli Tepe	Serpente	Snake	Serpentes	Snake	ok
+Göbekli Tepe	Cinghiale	Wild boar	Sus scrofa	Wild boar	ok
+Göbekli Tepe	Leone	Lion	Panthera leo	Lion	ok
+Göbekli Tepe	Figure umane stilizzate	Stylized human figures	Antropomorfismo	Anthropomorphism	ok
+Göbekli Tepe	Epoca:	Period			ok
+Göbekli Tepe	Neolitico preceramico A	Pre-Pottery Neolithic A		Pre-Pottery Neolithic A	ok
+Göbekli Tepe	Neolitico preceramico B	Pre-Pottery Neolithic B		Pre-Pottery Neolithic B	ok
+Göbekli Tepe	Cacciatori-raccoglitori	Hunter-gatherers	Cacciatori-raccoglitori	Hunter-gatherer	ok
+Göbekli Tepe	Farro piccolo selvatico	Wild einkorn	Triticum monococcum	Einkorn	ok
+Göbekli Tepe	Dryas recente	Younger Dryas	Dryas recente	Younger Dryas	ok
+Göbekli Tepe	Siti vicini:	Nearby sites			ok
+Göbekli Tepe	Karahan Tepe	Karahan Tepe	Karahan Tepe	Karahan Tepe	ok
+Göbekli Tepe	Nevalı Çori	Nevalı Çori	Nevalı Çori	Nevalı Çori	ok
+Göbekli Tepe	Uomo di Urfa	Urfa Man		Urfa Man	ok
+Göbekli Tepe	Taş Tepeler	Taş Tepeler	Taş Tepeler	Taş Tepeler	ok
+Göbekli Tepe	Çayönü	Çayönü	Çayönü	Çayönü	ok
+Göbekli Tepe	Boncuklu Tarla	Boncuklu Tarla	Boncuklu Tarla	Boncuklu Tarla	ok
+Göbekli Tepe	Şanlıurfa	Şanlıurfa	Şanlıurfa	Urfa	ok
+Göbekli Tepe	Ipotesi:	Hypotheses			ok
+Göbekli Tepe	Santuario	Sanctuary	Tempio	Temple	ok
+Göbekli Tepe	Origine della religione	Origin of religion		Evolutionary origin of religion	ok
+Göbekli Tepe	Banchetti rituali	Ritual feasts	Banchetto	Banquet	ok
+Göbekli Tepe	Culto dei crani	Skull cult	Cacciatori di teste (antropologia)	Headhunting	ok
+Göbekli Tepe	Riempimento dei recinti	Backfilling of enclosures	Göbekli Tepe	Göbekli Tepe	ok
+Göbekli Tepe	Insediamento permanente	Permanent settlement		Sedentism	ok
+Angkor	Templi:	Temples			ok
+Angkor	Angkor Wat	Angkor Wat	Angkor Wat	Angkor Wat	ok
+Angkor	Bayon	Bayon	Bayon (Angkor)	Bayon	ok
+Angkor	Ta Prohm	Ta Prohm	Ta Prohm	Ta Prohm	ok
+Angkor	Banteay Srei	Banteay Srei	Banteay Srei	Banteay Srei	ok
+Angkor	Baphuon	Baphuon	Baphuon	Baphuon	ok
+Angkor	Preah Khan	Preah Khan	Preah Khan	Preah Khan	ok
+Angkor	Phnom Bakheng	Phnom Bakheng	Phnom Bakheng	Phnom Bakheng	ok
+Angkor	Koh Ker	Koh Ker	Koh Ker	Koh Ker	ok
+Angkor	Città:	City			ok
+Angkor	Angkor Thom	Angkor Thom	Angkor Thom	Angkor Thom	ok
+Angkor	Yasodharapura	Yasodharapura	Yasodharapura	Yaśodharapura	ok
+Angkor	Hariharalaya	Hariharalaya	Hariharalaya	Hariharalaya	ok
+Angkor	Mahendraparvata	Mahendraparvata		Mahendraparvata	ok
+Angkor	Lidar ad Angkor	Lidar at Angkor	Angkor	Angkor	ok
+Angkor	Acqua:	Water			ok
+Angkor	Baray	Baray	Baray	Baray	ok
+Angkor	Baray occidentale	West Baray	Baray occidentale	West Baray	ok
+Angkor	Baray orientale	East Baray	Baray orientale	East Baray	ok
+Angkor	Tonlé Sap	Tonlé Sap	Tonle Sap	Tonle Sap	ok
+Angkor	Kbal Spean	Kbal Spean	Kbal Spean	Kbal Spean	ok
+Angkor	Risaie	Rice paddies	Risaia	Paddy field	ok
+Angkor	Arte e religione:	Art and religion			ok
+Angkor	Tempio-montagna	Temple mountain	Architettura della Cambogia	Khmer architecture	ok
+Angkor	Apsara	Apsara	Apsara	Apsara	ok
+Angkor	Devaraja	Devaraja	Devaraja	Devaraja	ok
+Angkor	Zangolatura del mare di latte	Churning of the Ocean of Milk		Samudra Manthana	ok
+Angkor	Monte Meru	Mount Meru	Monte Meru (mitologia)	Mount Meru	ok
+Angkor	Buddhismo theravada	Theravada Buddhism	Buddismo Theravāda	Theravada	ok
+Angkor	Volti di Avalokiteśvara	Faces of Avalokiteśvara	Avalokiteśvara	Avalokiteśvara	ok
+Angkor	Storia:	History			ok
+Angkor	Impero Khmer	Khmer Empire	Impero Khmer	Khmer Empire	ok
+Angkor	Champa	Champa	Champa	Champa	ok
+Angkor	Sacco di Angkor	Sack of Angkor		Fall of Angkor	ok
+Angkor	Ospedali di Jayavarman VII	Jayavarman VII's hospitals	Jayavarman VII	Jayavarman VII	ok
+Angkor	Scrittura khmer	Khmer script	Alfabeto khmer	Khmer script	ok
+Angkor	Siccità e alluvioni	Droughts and floods		Megadrought	ok
+Angkor	Restauro e tutela:	Restoration and protection			ok
+Angkor	Scuola francese dell'Estremo Oriente	French School of the Far East	École française d'Extrême-Orient	French School of the Far East	ok
+Angkor	Anastilosi	Anastylosis	Anastilosi	Anastylosis	ok
+Angkor	Autorità APSARA	APSARA Authority		APSARA	ok
+Angkor	Saccheggio dei templi	Temple looting		Archaeological looting	ok
+Angkor	Radici degli alberi	Tree roots		Tetrameles	ok

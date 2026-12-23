@@ -33,3 +33,987 @@
 	Controllo del traffico aereo	Air traffic control	Controllo del traffico aereo	Air traffic control	ok
 	Navigazione aerea	Air navigation	Navigazione aerea	Air navigation	ok
 	Sicurezza del volo	Flight safety	Sicurezza aerea	Aviation safety	ok
+Aerodinamica	Forze sul velivolo:	Forces on the aircraft			ok
+Aerodinamica	Portanza	Lift	Portanza	Lift (force)	ok
+Aerodinamica	Resistenza aerodinamica	Drag	Resistenza fluidodinamica	Drag (physics)	ok
+Aerodinamica	Spinta	Thrust	Spinta	Thrust	ok
+Aerodinamica	Peso	Weight	Forza peso	Weight	ok
+Aerodinamica	Flusso:	Flow			ok
+Aerodinamica	Strato limite	Boundary layer	Strato limite di quantità di moto	Boundary layer	ok
+Aerodinamica	Flusso laminare	Laminar flow	Regime laminare	Laminar flow	ok
+Aerodinamica	Turbolenza	Turbulence	Regime turbolento	Turbulence	ok
+Aerodinamica	Numero di Reynolds	Reynolds number	Numero di Reynolds	Reynolds number	ok
+Aerodinamica	Separazione del flusso	Flow separation		Flow separation	ok
+Aerodinamica	Vortici di estremità	Wingtip vortices	Vortici d'estremità d'ala	Wingtip vortices	ok
+Aerodinamica	Tipi di resistenza:	Types of drag			ok
+Aerodinamica	Resistenza parassita	Parasitic drag		Parasitic drag	ok
+Aerodinamica	Resistenza indotta	Induced drag		Lift-induced drag	ok
+Aerodinamica	Resistenza d'onda	Wave drag		Wave drag	ok
+Aerodinamica	Coefficiente di resistenza	Drag coefficient	Coefficiente di resistenza aerodinamica	Drag coefficient	ok
+Aerodinamica	Alta velocità:	High speed			ok
+Aerodinamica	Numero di Mach	Mach number	Numero di Mach	Mach number	ok
+Aerodinamica	Volo transonico	Transonic flight	Regime transonico	Transonic	ok
+Aerodinamica	Volo supersonico	Supersonic flight	Regime supersonico	Supersonic speed	ok
+Aerodinamica	Volo ipersonico	Hypersonic flight		Hypersonic flight	ok
+Aerodinamica	Onda d'urto	Shock wave	Onda d'urto	Shock wave	ok
+Aerodinamica	Boom sonico	Sonic boom	Boom sonico	Sonic boom	ok
+Aerodinamica	Regola delle aree	Area rule	Regola delle aree	Area rule	ok
+Aerodinamica	Teorie:	Theories			ok
+Aerodinamica	Principio di Bernoulli	Bernoulli's principle	Equazione di Bernoulli	Bernoulli's principle	ok
+Aerodinamica	Equazioni di Navier-Stokes	Navier–Stokes equations	Equazioni di Navier-Stokes	Navier–Stokes equations	ok
+Aerodinamica	Teoria della linea portante	Lifting-line theory		Lifting-line theory	ok
+Aerodinamica	Flusso potenziale	Potential flow	Flusso potenziale	Potential flow	ok
+Aerodinamica	Strumenti di studio:	Methods of study			ok
+Aerodinamica	Galleria del vento	Wind tunnel	Galleria del vento	Wind tunnel	ok
+Aerodinamica	Fluidodinamica computazionale	Computational fluid dynamics	Fluidodinamica computazionale	Computational fluid dynamics	ok
+Aerodinamica	Modelli in scala	Scale models	Modello in scala	Scale model	ok
+Aerodinamica	Prove in volo	Flight testing	Prove di volo	Flight test	ok
+Portanza	Profilo alare:	Airfoil			ok
+Portanza	Bordo d'attacco	Leading edge		Leading edge	ok
+Portanza	Bordo d'uscita	Trailing edge		Trailing edge	ok
+Portanza	Corda alare	Chord	Corda alare	Chord (aeronautics)	ok
+Portanza	Curvatura del profilo	Camber	Camber alare	Camber (aerodynamics)	ok
+Portanza	Profili NACA	NACA airfoils	Profilo alare NACA	NACA airfoil	ok
+Portanza	Profilo supercritico	Supercritical airfoil	Profilo supercritico	Supercritical airfoil	ok
+Portanza	Origine:	Origin			ok
+Portanza	Circolazione	Circulation	Circolazione (fluidodinamica)	Circulation (physics)	ok
+Portanza	Teorema di Kutta-Joukowski	Kutta–Joukowski theorem	Teorema di Kutta-Žukovskij	Kutta–Joukowski theorem	ok
+Portanza	Condizione di Kutta	Kutta condition	Condizione di Kutta	Kutta condition	ok
+Portanza	Deflessione del flusso	Downwash		Downwash	ok
+Portanza	Differenza di pressione	Pressure coefficient	Coefficiente di pressione	Pressure coefficient	ok
+Portanza	Grandezze:	Quantities			ok
+Portanza	Angolo di attacco	Angle of attack	Angolo di incidenza (fluidodinamica)	Angle of attack	ok
+Portanza	Coefficiente di portanza	Lift coefficient		Lift coefficient	ok
+Portanza	Carico alare	Wing loading	Carico alare	Wing loading	ok
+Portanza	Efficienza aerodinamica	Lift-to-drag ratio	Efficienza aerodinamica	Lift-to-drag ratio	ok
+Portanza	Allungamento alare	Aspect ratio	Allungamento alare	Aspect ratio (aeronautics)	ok
+Portanza	Limiti:	Limits			ok
+Portanza	Stallo	Stall	Stallo aerodinamico	Stall (fluid dynamics)	ok
+Portanza	Velocità di stallo	Stall speed	Stallo aerodinamico	Stall (fluid dynamics)	ok
+Portanza	Vite	Spin	Vite (aeronautica)	Spin (aerodynamics)	ok
+Portanza	Dispositivi:	Devices			ok
+Portanza	Ipersostentatori	Flaps		Flap (aeronautics)	ok
+Portanza	Alette sul bordo d'attacco	Leading-edge slats		Leading-edge slat	ok
+Portanza	Alette d'estremità	Winglets	Aletta d'estremità	Wingtip device	ok
+Portanza	Diruttori	Spoilers	Deflettore (aeronautica)	Spoiler (aeronautics)	ok
+Portanza	Generatori di vortici	Vortex generators	Generatore di vortici	Vortex generator	ok
+Portanza	Altre portanze:	Other kinds of lift			ok
+Portanza	Effetto suolo	Ground effect	Effetto suolo (aeronautica)	Ground effect (aerodynamics)	ok
+Portanza	Effetto Magnus	Magnus effect	Effetto Magnus	Magnus effect	ok
+Portanza	Portanza vorticosa	Vortex lift		Vortex lift	ok
+Portanza	Corpo portante	Lifting body	Corpo portante	Lifting body	ok
+Stabilità del volo	Assi:	Axes			ok
+Stabilità del volo	Rollio	Roll	Rotazioni rpy	Aircraft principal axes	ok
+Stabilità del volo	Beccheggio	Pitch	Rotazioni rpy	Aircraft principal axes	ok
+Stabilità del volo	Imbardata	Yaw	Imbardata	Yaw (dynamics)	ok
+Stabilità del volo	Equilibrio:	Balance			ok
+Stabilità del volo	Baricentro	Centre of gravity	Weight and balance	Center of gravity of an aircraft	ok
+Stabilità del volo	Centro di pressione	Centre of pressure		Center of pressure (fluid mechanics)	ok
+Stabilità del volo	Centro aerodinamico	Aerodynamic centre		Aerodynamic center	ok
+Stabilità del volo	Stabilità longitudinale	Longitudinal stability	Stabilità statica longitudinale	Longitudinal stability	ok
+Stabilità del volo	Stabilità direzionale	Directional stability		Directional stability	ok
+Stabilità del volo	Forma del velivolo:	Aircraft shape			ok
+Stabilità del volo	Impennaggi	Empennage	Impennaggio	Empennage	ok
+Stabilità del volo	Stabilizzatore	Tailplane	Piano orizzontale (aeronautica)	Tailplane	ok
+Stabilità del volo	Deriva	Vertical stabilizer	Deriva (aeronautica)	Vertical stabilizer	ok
+Stabilità del volo	Diedro alare	Dihedral	Diedro (aeronautica)	Dihedral (aeronautics)	ok
+Stabilità del volo	Ala a freccia	Swept wing	Angolo di freccia	Swept wing	ok
+Stabilità del volo	Configurazione canard	Canard configuration	Alette canard	Canard (aeronautics)	ok
+Stabilità del volo	Superfici di comando:	Control surfaces			ok
+Stabilità del volo	Alettoni	Ailerons	Alettone (aeronautica)	Aileron	ok
+Stabilità del volo	Equilibratore	Elevator	Equilibratore (aeronautica)	Elevator (aeronautics)	ok
+Stabilità del volo	Timone	Rudder	Timone	Rudder	ok
+Stabilità del volo	Alette compensatrici	Trim tabs	Compensatore (aeronautica)	Trim tab	ok
+Stabilità del volo	Barra di comando	Control stick	Joystick	Joystick	ok
+Stabilità del volo	Moti oscillatori:	Oscillatory motions			ok
+Stabilità del volo	Fugoide	Phugoid	Modo di fugoide	Phugoid	ok
+Stabilità del volo	Corto periodo	Short period		Aircraft dynamic modes	ok
+Stabilità del volo	Rollio olandese	Dutch roll		Dutch roll	ok
+Stabilità del volo	Spirale	Spiral mode		Aircraft dynamic modes	ok
+Stabilità del volo	Controllo artificiale:	Artificial control			ok
+Stabilità del volo	Smorzatore di imbardata	Yaw damper	Smorzatore d'imbardata	Yaw damper	ok
+Stabilità del volo	Fly-by-wire	Fly-by-wire	Fly-by-wire	Fly-by-wire	ok
+Stabilità del volo	Stabilità rilassata	Relaxed stability		Relaxed stability	ok
+Stabilità del volo	Controllo d'assetto	Attitude control	Comandi di volo e sistemi di controllo del volo	Aircraft flight control system	ok
+Elicotteri	Rotore:	Rotor			ok
+Elicotteri	Rotore principale	Main rotor	Rotore (aeronautica)	Helicopter rotor	ok
+Elicotteri	Rotore di coda	Tail rotor	Rotore di coda	Tail rotor	ok
+Elicotteri	Pale	Blades		Blade element theory	ok
+Elicotteri	Piatto oscillante	Swashplate	Piatto oscillante	Swashplate (aeronautics)	ok
+Elicotteri	Mozzo del rotore	Rotor hub	Rotore (aeronautica)	Helicopter rotor	ok
+Elicotteri	Comandi:	Controls			ok
+Elicotteri	Passo collettivo	Collective pitch		Helicopter flight controls	ok
+Elicotteri	Passo ciclico	Cyclic pitch		Cyclic/collective pitch mixing	ok
+Elicotteri	Pedaliera	Anti-torque pedals		Helicopter flight controls	ok
+Elicotteri	Fenomeni del volo:	Flight phenomena			ok
+Elicotteri	Volo stazionario	Hovering		Helicopter flight controls	ok
+Elicotteri	Autorotazione	Autorotation	Autorotazione	Autorotation	ok
+Elicotteri	Coppia di reazione	Reaction torque	Momento meccanico	Torque	ok
+Elicotteri	Stallo della pala retrocedente	Retreating blade stall		Retreating blade stall	ok
+Elicotteri	Anello di vortici	Vortex ring state		Vortex ring state	ok
+Elicotteri	Dissimmetria di portanza	Dissymmetry of lift		Dissymmetry of lift	ok
+Elicotteri	Configurazioni:	Configurations			ok
+Elicotteri	Rotori coassiali	Coaxial rotors		Coaxial-rotor aircraft	ok
+Elicotteri	Rotori in tandem	Tandem rotors		Tandem-rotor aircraft	ok
+Elicotteri	Rotori intreccianti	Intermeshing rotors	Rotori controrotanti Flettner	Intermeshing-rotor helicopter	ok
+Elicotteri	Fenestron	Fenestron	Fenestron	Fenestron	ok
+Elicotteri	NOTAR	NOTAR	NOTAR	NOTAR	ok
+Elicotteri	Parenti dell'elicottero:	Relatives of the helicopter			ok
+Elicotteri	Autogiro	Autogyro	Autogiro	Autogyro	ok
+Elicotteri	Convertiplano	Tiltrotor		Tiltrotor	ok
+Elicotteri	Elicottero composto	Compound helicopter	Elicottero	Helicopter	ok
+Elicotteri	Vite aerea di Leonardo	Leonardo's aerial screw	Vite aerea	Leonardo's aerial screw	ok
+Elicotteri	Impieghi:	Uses			ok
+Elicotteri	Elisoccorso	Air ambulance	Aeroambulanza	Air ambulance	ok
+Elicotteri	Elicottero d'attacco	Attack helicopter	Elicottero d'attacco	Attack helicopter	ok
+Elicotteri	Antincendio aereo	Aerial firefighting	Lotta aerea antincendio	Aerial firefighting	ok
+Elicotteri	Eliporto	Heliport	Eliporto	Heliport	ok
+Alianti	Tipi:	Types			ok
+Alianti	Aliante veleggiatore	Sailplane		Glider (sailplane)	ok
+Alianti	Motoaliante	Motor glider	Motoaliante	Motor glider	ok
+Alianti	Deltaplano	Hang glider		Hang gliding	ok
+Alianti	Parapendio	Paraglider	Parapendio	Paragliding	ok
+Alianti	Aliante militare	Military glider		Military glider	ok
+Alianti	Tuta alare	Wingsuit	Tuta alare	Wingsuit flying	ok
+Alianti	Correnti ascendenti:	Rising air			ok
+Alianti	Termiche	Thermals	Corrente ascensionale	Thermal	ok
+Alianti	Vento di pendio	Ridge lift		Ridge lift	ok
+Alianti	Onda orografica	Mountain wave	Onda orografica	Lee waves	ok
+Alianti	Veleggiamento dinamico	Dynamic soaring		Dynamic soaring	ok
+Alianti	Prestazioni:	Performance			ok
+Alianti	Rapporto di planata	Glide ratio	Efficienza aerodinamica	Lift-to-drag ratio	ok
+Alianti	Velocità di discesa	Sink rate	Velocità variometrica	Rate of climb	ok
+Alianti	Curva polare	Polar curve		Drag curve	ok
+Alianti	Zavorra d'acqua	Water ballast		Glider (sailplane)	ok
+Alianti	Decollo:	Launch			ok
+Alianti	Traino aereo	Aerotowing	Volo a vela	Gliding	ok
+Alianti	Verricello	Winch launch	Volo a vela	Gliding	ok
+Alianti	Lancio con elastico	Bungee launch	Volo a vela	Gliding	ok
+Alianti	Volo a vela:	Gliding			ok
+Alianti	Variometro	Variometer	Variometro	Variometer	ok
+Alianti	Teoria di MacCready	MacCready theory		Speed to fly	ok
+Alianti	Gare di volo a vela	Gliding competitions		Gliding competition	ok
+Alianti	Atterraggio senza motore	Deadstick landing		Deadstick landing	ok
+Strutture aeronautiche	Parti dell'aereo:	Parts of the aircraft			ok
+Strutture aeronautiche	Fusoliera	Fuselage	Fusoliera	Fuselage	ok
+Strutture aeronautiche	Ala	Wing		Wing	ok
+Strutture aeronautiche	Impennaggi	Empennage	Impennaggio	Empennage	ok
+Strutture aeronautiche	Carrello d'atterraggio	Landing gear	Carrello d'atterraggio	Landing gear	ok
+Strutture aeronautiche	Gondola motore	Engine nacelle		Nacelle	ok
+Strutture aeronautiche	Elementi interni:	Internal elements			ok
+Strutture aeronautiche	Longheroni	Spars	Longherone (aeronautica)	Spar (aeronautics)	ok
+Strutture aeronautiche	Centine	Ribs	Centina (aeronautica)	Rib (aeronautics)	ok
+Strutture aeronautiche	Ordinate	Formers		Former	ok
+Strutture aeronautiche	Correntini	Stringers	Corrente (aeronautica)	Longeron	ok
+Strutture aeronautiche	Rivestimento lavorante	Stressed skin	Rivestimento lavorante	Stressed skin	ok
+Strutture aeronautiche	Tipi di struttura:	Types of structure			ok
+Strutture aeronautiche	Struttura reticolare	Truss structure	Travatura reticolare	Truss	ok
+Strutture aeronautiche	Monoscocca	Monocoque	Scocca	Monocoque	ok
+Strutture aeronautiche	Semimonoscocca	Semi-monocoque		Semi-monocoque	ok
+Strutture aeronautiche	Pannelli a nido d'ape	Honeycomb panels	Pannello a sandwich	Sandwich-structured composite	ok
+Strutture aeronautiche	Ala a sbalzo	Cantilever wing		Cantilever	ok
+Strutture aeronautiche	Materiali:	Materials			ok
+Strutture aeronautiche	Duralluminio	Duralumin	Duralluminio	Duralumin	ok
+Strutture aeronautiche	Leghe di titanio	Titanium alloys	Leghe di titanio	Titanium alloys	ok
+Strutture aeronautiche	Materiali compositi	Composite materials	Materiale composito	Composite material	ok
+Strutture aeronautiche	Tela e legno	Fabric and wood		Aircraft fabric covering	ok
+Strutture aeronautiche	Carichi:	Loads			ok
+Strutture aeronautiche	Fattore di carico	Load factor	Fattore di carico	Load factor (aeronautics)	ok
+Strutture aeronautiche	Pressurizzazione	Pressurisation	Pressurizzazione (aeronautica)	Cabin pressurization	ok
+Strutture aeronautiche	Aeroelasticità	Aeroelasticity	Aeroelasticità	Aeroelasticity	ok
+Strutture aeronautiche	Flutter	Flutter	Aeroelasticità	Aeroelasticity	ok
+Strutture aeronautiche	Fatica dei metalli	Metal fatigue	Fatica (scienza dei materiali)	Fatigue (material)	ok
+Strutture aeronautiche	Inviluppo di volo	Flight envelope		Flight envelope	ok
+Strutture aeronautiche	Verifica:	Checking			ok
+Strutture aeronautiche	Prove statiche	Static testing	Carico strutturale	Structural load	ok
+Strutture aeronautiche	Controlli non distruttivi	Non-destructive testing	Controllo non distruttivo	Nondestructive testing	ok
+Strutture aeronautiche	Aeronavigabilità	Airworthiness	Aeronavigabilità	Airworthiness	ok
+Strutture aeronautiche	Tolleranza al danno	Damage tolerance		Damage tolerance	ok
+Motori a reazione	Tipi:	Types			ok
+Motori a reazione	Turbogetto	Turbojet	Turbogetto	Turbojet	ok
+Motori a reazione	Turboventola	Turbofan	Turboventola	Turbofan	ok
+Motori a reazione	Turboelica	Turboprop	Turboelica	Turboprop	ok
+Motori a reazione	Turboalbero	Turboshaft	Turboalbero	Turboshaft	ok
+Motori a reazione	Statoreattore	Ramjet	Statoreattore	Ramjet	ok
+Motori a reazione	Scramjet	Scramjet	Scramjet	Scramjet	ok
+Motori a reazione	Pulsoreattore	Pulsejet	Pulsoreattore	Pulsejet	ok
+Motori a reazione	Parti:	Parts			ok
+Motori a reazione	Presa d'aria	Air intake	Presa d'aria	Intake	ok
+Motori a reazione	Compressore assiale	Axial compressor	Compressore assiale	Axial compressor	ok
+Motori a reazione	Camera di combustione	Combustor	Combustore	Combustor	ok
+Motori a reazione	Turbina a gas	Gas turbine	Turbina a gas	Gas-turbine engine	ok
+Motori a reazione	Ugello di scarico	Exhaust nozzle	Ugello di scarico	Propelling nozzle	ok
+Motori a reazione	Ventola	Fan	Turboventola	Turbofan	ok
+Motori a reazione	Principi:	Principles			ok
+Motori a reazione	Terza legge di Newton	Newton's third law	Principi della dinamica	Newton's laws of motion	ok
+Motori a reazione	Ciclo di Brayton	Brayton cycle	Ciclo di Brayton-Joule	Brayton cycle	ok
+Motori a reazione	Rapporto di compressione	Pressure ratio		Overall pressure ratio	ok
+Motori a reazione	Rapporto di diluizione	Bypass ratio	Rapporto di diluizione	Bypass ratio	ok
+Motori a reazione	Prestazioni:	Performance			ok
+Motori a reazione	Spinta	Thrust	Spinta	Thrust	ok
+Motori a reazione	Consumo specifico	Specific fuel consumption		Thrust-specific fuel consumption	ok
+Motori a reazione	Postbruciatore	Afterburner	Postbruciatore	Afterburner	ok
+Motori a reazione	Inversore di spinta	Thrust reverser	Inversori di spinta	Thrust reversal	ok
+Motori a reazione	Rendimento propulsivo	Propulsive efficiency		Propulsive efficiency	ok
+Motori a reazione	Problemi:	Problems			ok
+Motori a reazione	Stallo del compressore	Compressor stall		Compressor stall	ok
+Motori a reazione	Impatto con volatili	Bird strike	Impatto con volatili	Bird strike	ok
+Motori a reazione	Rumore aereo	Aircraft noise		Aircraft noise pollution	ok
+Motori a reazione	Raffreddamento delle pale	Blade cooling		Turbine blade	ok
+Motori a reazione	Spegnimento del motore	Flameout		Flameout	ok
+Motori a reazione	Carburanti:	Fuels			ok
+Motori a reazione	Cherosene	Kerosene	Cherosene	Kerosene	ok
+Motori a reazione	Carburante avio	Jet fuel	Carburante per aviogetti	Jet fuel	ok
+Motori a reazione	Carburante sostenibile per aviazione	Sustainable aviation fuel	Sustainable Aviation Fuel	Aviation biofuel	ok
+Motori a reazione	Aereo a idrogeno	Hydrogen aircraft		Hydrogen-powered aircraft	ok
+Avionica	Strumenti di volo:	Flight instruments			ok
+Avionica	Altimetro	Altimeter	Altimetro	Altimeter	ok
+Avionica	Anemometro	Airspeed indicator		Airspeed indicator	ok
+Avionica	Orizzonte artificiale	Attitude indicator	Orizzonte artificiale	Attitude indicator	ok
+Avionica	Indicatore di direzione	Heading indicator	Girodirezionale	Heading indicator	ok
+Avionica	Tubo di Pitot	Pitot tube	Tubo di Pitot	Pitot tube	ok
+Avionica	Variometro	Variometer	Variometro	Variometer	ok
+Avionica	Cabina di pilotaggio:	Cockpit			ok
+Avionica	Glass cockpit	Glass cockpit	Glass cockpit	Glass cockpit	ok
+Avionica	Visore a sovrimpressione	Head-up display	Head-up display	Head-up display	ok
+Avionica	Schermo primario di volo	Primary flight display	Primary Flight Display	Primary flight display	ok
+Avionica	Visore montato sul casco	Helmet-mounted display		Helmet-mounted display	ok
+Avionica	Automazione:	Automation			ok
+Avionica	Pilota automatico	Autopilot	Pilota automatico	Autopilot	ok
+Avionica	Sistema di gestione del volo	Flight management system	Flight Management System	Flight management system	ok
+Avionica	Automanetta	Autothrottle	Automanetta	Autothrottle	ok
+Avionica	Atterraggio automatico	Autoland	Autoland	Autoland	ok
+Avionica	Fly-by-wire	Fly-by-wire	Fly-by-wire	Fly-by-wire	ok
+Avionica	Sensori e allarmi:	Sensors and warnings			ok
+Avionica	Radar meteorologico	Weather radar	Radar meteorologico	Weather radar	ok
+Avionica	Sistema anticollisione	Collision avoidance system	Traffic Collision Avoidance System	Traffic collision avoidance system	ok
+Avionica	Allarme di prossimità al terreno	Ground proximity warning	Ground Proximity Warning System	Ground proximity warning system	ok
+Avionica	Avviso di stallo	Stall warning	Stick shaker	Stick shaker	ok
+Avionica	Comunicazione:	Communication			ok
+Avionica	Radio di bordo	Airband radio		Airband	ok
+Avionica	Trasponditore	Transponder	Transponder code	Transponder (aeronautics)	ok
+Avionica	ACARS	ACARS	ACARS	ACARS	ok
+Avionica	Collegamento dati	Data link		Controller–pilot data link communications	ok
+Avionica	Architettura:	Architecture			ok
+Avionica	ARINC 429	ARINC 429		ARINC 429	ok
+Avionica	Avionica modulare integrata	Integrated modular avionics		Integrated modular avionics	ok
+Avionica	Software critico	Safety-critical software	DO-178	DO-178C	ok
+Avionica	Registratore di volo	Flight recorder	Scatola nera	Flight recorder	ok
+Droni	Tipi:	Types			ok
+Droni	Multicottero	Multirotor		Multirotor	ok
+Droni	Quadricottero	Quadcopter	Quadrirotore	Quadcopter	ok
+Droni	Drone ad ala fissa	Fixed-wing drone	Aeromobile a pilotaggio remoto	Unmanned aerial vehicle	ok
+Droni	Microdrone	Micro air vehicle	Micro air vehicle	Micro air vehicle	ok
+Droni	Drone bersaglio	Target drone		Target drone	ok
+Droni	Munizione circuitante	Loitering munition	Munizione circuitante	Loitering munition	ok
+Droni	Componenti:	Components			ok
+Droni	Motore brushless	Brushless motor		Brushless DC electric motor	ok
+Droni	Regolatore di velocità	Electronic speed controller	Controllo elettronico della velocità	Electronic speed control	ok
+Droni	Centralina di volo	Flight controller	Controllore di volo	Flight controller	ok
+Droni	Unità inerziale	Inertial measurement unit	Unità di misura inerziale	Inertial measurement unit	ok
+Droni	Stabilizzatore a gimbal	Gimbal	Sospensione cardanica	Gimbal	ok
+Droni	Batteria ai polimeri di litio	Lithium polymer battery	Accumulatore litio-polimero	Lithium polymer battery	ok
+Droni	Pilotaggio:	Piloting			ok
+Droni	Radiocomando	Radio control	Radiocomando	Radio control	ok
+Droni	Volo in prima persona	First-person view	First Person View	First-person view (remote control)	ok
+Droni	Volo autonomo	Autonomous flight		Autonomous aircraft	ok
+Droni	Sciame di droni	Drone swarm	Robotica degli sciami	Swarm robotics	ok
+Droni	Volo oltre la linea di vista	Beyond visual line of sight	Aeromobile a pilotaggio remoto	Unmanned aerial vehicle	ok
+Droni	Impieghi:	Uses			ok
+Droni	Fotografia aerea	Aerial photography	Fotografia aerea	Aerial photography	ok
+Droni	Agricoltura di precisione	Precision agriculture	Agricoltura di precisione	Precision agriculture	ok
+Droni	Consegne con droni	Drone delivery		Delivery drone	ok
+Droni	Rilievo aereo	Aerial survey	Aerofotogrammetria	Aerial survey	ok
+Droni	Droni militari	Military drones		Unmanned combat aerial vehicle	ok
+Droni	Spettacoli di droni	Drone shows		Drone art	ok
+Droni	Corse di droni	Drone racing	Drone FPV	Drone racing	ok
+Droni	Regole:	Rules			ok
+Droni	Patentino	Remote pilot certificate		Regulation of unmanned aerial vehicles	ok
+Droni	Identificazione a distanza	Remote ID		Remote ID	ok
+Droni	Zone vietate al volo	No-fly zones	Zona d'interdizione al volo	No-fly zone	ok
+Droni	Difesa antidrone	Counter-drone systems	Aeromobile a pilotaggio remoto	Unmanned aerial vehicle	ok
+Propulsione a razzo	Principi:	Principles			ok
+Propulsione a razzo	Conservazione della quantità di moto	Conservation of momentum	Quantità di moto	Momentum	ok
+Propulsione a razzo	Equazione del razzo	Rocket equation	Equazione del razzo di Ciolkovskij	Tsiolkovsky rocket equation	ok
+Propulsione a razzo	Impulso specifico	Specific impulse	Impulso specifico	Specific impulse	ok
+Propulsione a razzo	Delta-v	Delta-v	Delta-v (astrodinamica)	Delta-v	ok
+Propulsione a razzo	Velocità di scarico	Exhaust velocity	Impulso specifico	Specific impulse	ok
+Propulsione a razzo	Motori chimici:	Chemical engines			ok
+Propulsione a razzo	Motore a propellente solido	Solid-propellant rocket	Razzo a propellente solido	Solid-propellant rocket	ok
+Propulsione a razzo	Motore a propellente liquido	Liquid-propellant rocket	Razzo a propellente liquido	Liquid-propellant rocket	ok
+Propulsione a razzo	Motore ibrido	Hybrid rocket	Razzo a propellenti ibridi	Hybrid-propellant rocket	ok
+Propulsione a razzo	Monopropellente	Monopropellant rocket		Monopropellant rocket	ok
+Propulsione a razzo	Parti del motore:	Engine parts			ok
+Propulsione a razzo	Camera di spinta	Thrust chamber		Rocket engine nozzle	ok
+Propulsione a razzo	Ugello de Laval	De Laval nozzle	Ugello de Laval	De Laval nozzle	ok
+Propulsione a razzo	Turbopompa	Turbopump	Turbopompa	Turbopump	ok
+Propulsione a razzo	Iniettore	Injector	Motore a razzo	Rocket engine	ok
+Propulsione a razzo	Raffreddamento rigenerativo	Regenerative cooling		Regenerative cooling (rocketry)	ok
+Propulsione a razzo	Ugello aerospike	Aerospike engine	Aerospike	Aerospike engine	ok
+Propulsione a razzo	Cicli:	Engine cycles			ok
+Propulsione a razzo	Alimentazione a pressione	Pressure-fed cycle		Pressure-fed engine	ok
+Propulsione a razzo	Ciclo a generatore di gas	Gas-generator cycle	Ciclo a generatore di gas	Gas-generator cycle	ok
+Propulsione a razzo	Combustione stadiata	Staged combustion	Ciclo a combustione stadiata	Staged combustion cycle	ok
+Propulsione a razzo	Ciclo a espansione	Expander cycle	Ciclo a espansione	Expander cycle	ok
+Propulsione a razzo	Propulsione elettrica:	Electric propulsion			ok
+Propulsione a razzo	Propulsore ionico	Ion thruster	Propulsore ionico	Ion thruster	ok
+Propulsione a razzo	Propulsore a effetto Hall	Hall-effect thruster	Propulsore a effetto Hall	Hall-effect thruster	ok
+Propulsione a razzo	Arcogetto	Arcjet		Arcjet rocket	ok
+Propulsione a razzo	Propulsore al plasma	Plasma thruster	Motore al plasma	Plasma propulsion engine	ok
+Propulsione a razzo	Oltre la chimica:	Beyond chemistry			ok
+Propulsione a razzo	Razzo nucleare termico	Nuclear thermal rocket	Razzo termico nucleare	Nuclear thermal rocket	ok
+Propulsione a razzo	Vela solare	Solar sail	Vela solare	Solar sail	ok
+Propulsione a razzo	Progetto Orione	Project Orion	Progetto Orione	Project Orion (nuclear propulsion)	ok
+Propulsione a razzo	Razzo ad antimateria	Antimatter rocket		Antimatter propulsion spacecraft	ok
+Propellenti	Combustibili liquidi:	Liquid fuels			ok
+Propellenti	Cherosene RP-1	RP-1	RP-1	RP-1	ok
+Propellenti	Idrogeno liquido	Liquid hydrogen		Liquid hydrogen	ok
+Propellenti	Metano liquido	Liquid methane	Propellente liquido	Liquid rocket propellant	ok
+Propellenti	Idrazina	Hydrazine	Idrazina	Hydrazine	ok
+Propellenti	Dimetilidrazina	Dimethylhydrazine	Dimetilidrazina asimmetrica	Unsymmetrical dimethylhydrazine	ok
+Propellenti	Etanolo	Ethanol	Etanolo	Ethanol	ok
+Propellenti	Ossidanti:	Oxidisers			ok
+Propellenti	Ossigeno liquido	Liquid oxygen	Ossigeno liquido	Liquid oxygen	ok
+Propellenti	Tetrossido di diazoto	Dinitrogen tetroxide	Tetrossido di diazoto	Dinitrogen tetroxide	ok
+Propellenti	Perossido di idrogeno	Hydrogen peroxide		High-test peroxide	ok
+Propellenti	Acido nitrico fumante	Fuming nitric acid	Acido nitrico fumante rosso inibito	Red fuming nitric acid	ok
+Propellenti	Perclorato d'ammonio	Ammonium perchlorate	Perclorato d'ammonio	Ammonium perchlorate	ok
+Propellenti	Propellenti solidi:	Solid propellants			ok
+Propellenti	Polvere nera	Black powder	Polvere da sparo	Gunpowder	ok
+Propellenti	Propellente composito	Composite propellant		Ammonium perchlorate composite propellant	ok
+Propellenti	Polibutadiene	Polybutadiene	Polibutadiene con radicali ossidrilici terminali	Hydroxyl-terminated polybutadiene	ok
+Propellenti	Balistite	Ballistite	Balistite	Ballistite	ok
+Propellenti	Forma del grano	Grain geometry	Razzo a propellente solido	Solid-propellant rocket	ok
+Propellenti	Famiglie:	Families			ok
+Propellenti	Propellenti criogenici	Cryogenic propellants		Cryogenic rocket engine	ok
+Propellenti	Propellenti ipergolici	Hypergolic propellants	Propellente ipergolico	Hypergolic propellant	ok
+Propellenti	Propellenti immagazzinabili	Storable propellants	Propellente liquido	Liquid rocket propellant	ok
+Propellenti	Gas per propulsori ionici	Ion thruster gases	Propulsore ionico	Ion thruster	ok
+Propellenti	Gestione:	Handling			ok
+Propellenti	Serbatoio criogenico	Cryogenic tank	Vaso di Dewar	Cryogenic storage dewar	ok
+Propellenti	Rapporto di miscela	Mixture ratio	Aria teorica di combustione	Air–fuel ratio	ok
+Propellenti	Rifornimento in orbita	Orbital refuelling		Orbital propellant depot	ok
+Propellenti	Produzione sul posto	In situ production		In situ resource utilization	ok
+Lanciatori	Architettura:	Architecture			ok
+Lanciatori	Stadi del razzo	Rocket stages	Razzo multistadio	Multistage rocket	ok
+Lanciatori	Booster	Boosters	Razzo ausiliario	Booster (rocketry)	ok
+Lanciatori	Carenatura	Payload fairing	Carenatura di carico utile	Payload fairing	ok
+Lanciatori	Carico utile	Payload	Carico utile	Payload	ok
+Lanciatori	Razzo a stadio singolo	Single-stage rocket	SSTO	Single-stage-to-orbit	ok
+Lanciatori	Lanciatori storici:	Historic launchers			ok
+Lanciatori	V2	V-2	V2 (Aggregat 4)	V-2 rocket	ok
+Lanciatori	R-7	R-7	Famiglia di lanciatori R-7	R-7 (rocket family)	ok
+Lanciatori	Saturn V	Saturn V	Saturn V	Saturn V	ok
+Lanciatori	Space Shuttle	Space Shuttle	Space Shuttle	Space Shuttle	ok
+Lanciatori	Energia	Energia	Energia (lanciatore)	Energia (rocket)	ok
+Lanciatori	Ariane 4	Ariane 4	Ariane 4	Ariane 4	ok
+Lanciatori	Lanciatori in uso:	Launchers in service			ok
+Lanciatori	Sojuz	Soyuz	Sojuz (lanciatore)	Soyuz (rocket family)	ok
+Lanciatori	Falcon 9	Falcon 9	Falcon 9	Falcon 9	ok
+Lanciatori	Ariane 6	Ariane 6	Ariane 6	Ariane 6	ok
+Lanciatori	Vega C	Vega C	Vega C	Vega C	ok
+Lanciatori	Lunga Marcia	Long March	Famiglia di lanciatori Lunga Marcia	Long March (rocket family)	ok
+Lanciatori	PSLV	PSLV	Polar Satellite Launch Vehicle	Polar Satellite Launch Vehicle	ok
+Lanciatori	H3	H3	H3 (lanciatore)	H3 (rocket)	ok
+Lanciatori	Starship	Starship	Starship (SpaceX)	SpaceX Starship	ok
+Lanciatori	Lancio:	Launch			ok
+Lanciatori	Rampa di lancio	Launch pad	Rampa di lancio	Launch pad	ok
+Lanciatori	Conto alla rovescia	Countdown	Conto alla rovescia	Countdown	ok
+Lanciatori	Finestra di lancio	Launch window	Finestra di lancio	Launch window	ok
+Lanciatori	Pressione dinamica massima	Maximum dynamic pressure	Massima pressione dinamica	Max q	ok
+Lanciatori	Separazione degli stadi	Stage separation	Razzo multistadio	Multistage rocket	ok
+Lanciatori	Sistema di fuga	Launch escape system	Launch Escape System	Launch escape system	ok
+Lanciatori	Riuso:	Reuse			ok
+Lanciatori	Lanciatore riutilizzabile	Reusable launch vehicle	Sistema di lancio riutilizzabile	Reusable launch vehicle	ok
+Lanciatori	Atterraggio verticale	Vertical landing	VTVL	VTVL	ok
+Lanciatori	Lancio aereo	Air launch		Air-launch-to-orbit	ok
+Lanciatori	Spazioplano	Spaceplane	Spazioplano	Spaceplane	ok
+Lanciatori	Basi spaziali:	Spaceports			ok
+Lanciatori	Cosmodromo di Bajkonur	Baikonur Cosmodrome	Cosmodromo di Bajkonur	Baikonur Cosmodrome	ok
+Lanciatori	Cape Canaveral	Cape Canaveral	Cape Canaveral Space Force Station	Cape Canaveral Space Force Station	ok
+Lanciatori	Centro spaziale di Kourou	Guiana Space Centre	Centro spaziale guyanese	Guiana Space Centre	ok
+Lanciatori	Jiuquan	Jiuquan	Centro spaziale di Jiuquan	Jiuquan Satellite Launch Center	ok
+Lanciatori	Centro spaziale Satish Dhawan	Satish Dhawan Space Centre	Centro spaziale Satish Dhawan	Satish Dhawan Space Centre	ok
+Lanciatori	Tanegashima	Tanegashima	Centro spaziale di Tanegashima	Tanegashima Space Center	ok
+Rientro atmosferico	Fisica:	Physics			ok
+Rientro atmosferico	Riscaldamento aerodinamico	Aerodynamic heating		Aerodynamic heating	ok
+Rientro atmosferico	Onda d'urto staccata	Bow shock		Bow shock (aerodynamics)	ok
+Rientro atmosferico	Plasma	Plasma	Plasma (fisica)	Plasma (physics)	ok
+Rientro atmosferico	Interruzione radio	Radio blackout		Communications blackout	ok
+Rientro atmosferico	Decelerazione	Deceleration	Accelerazione	Acceleration	ok
+Rientro atmosferico	Traiettorie:	Trajectories			ok
+Rientro atmosferico	Corridoio di rientro	Entry corridor	Rientro atmosferico	Atmospheric entry	ok
+Rientro atmosferico	Rientro balistico	Ballistic entry	Rientro atmosferico	Atmospheric entry	ok
+Rientro atmosferico	Rientro planato	Glide entry	Boost-glide	Boost-glide	ok
+Rientro atmosferico	Rientro con rimbalzo	Skip entry	Boost-glide	Boost-glide	ok
+Rientro atmosferico	Aerofrenaggio	Aerobraking	Aerofrenaggio	Aerobraking	ok
+Rientro atmosferico	Aerocattura	Aerocapture	Aerocattura	Aerocapture	ok
+Rientro atmosferico	Protezione termica:	Thermal protection			ok
+Rientro atmosferico	Scudo termico	Heat shield	Scudo termico	Heat shield	ok
+Rientro atmosferico	Materiali ablativi	Ablative materials	Ablazione	Ablation	ok
+Rientro atmosferico	Piastrelle ceramiche	Ceramic tiles	Sistema di protezione termica dello Space Shuttle	Space Shuttle thermal protection system	ok
+Rientro atmosferico	Carbonio rinforzato	Reinforced carbon–carbon		Reinforced carbon–carbon	ok
+Rientro atmosferico	Scudo gonfiabile	Inflatable heat shield	Low-Density Supersonic Decelerator	Low-Density Supersonic Decelerator	ok
+Rientro atmosferico	Forma:	Shape			ok
+Rientro atmosferico	Corpo tozzo	Blunt body	Rientro atmosferico	Atmospheric entry	ok
+Rientro atmosferico	Capsula spaziale	Space capsule		Space capsule	ok
+Rientro atmosferico	Corpo portante	Lifting body	Corpo portante	Lifting body	ok
+Rientro atmosferico	Spazioplano	Spaceplane	Spazioplano	Spaceplane	ok
+Rientro atmosferico	Discesa:	Descent			ok
+Rientro atmosferico	Paracadute	Parachute	Paracadute	Parachute	ok
+Rientro atmosferico	Retropropulsione	Retropropulsion	Retrorazzo	Retrorocket	ok
+Rientro atmosferico	Ammaraggio	Splashdown	Splashdown (astronautica)	Splashdown	ok
+Rientro atmosferico	Atterraggio morbido	Soft landing		Soft landing	ok
+Rientro atmosferico	Rientro dei relitti:	Debris re-entry			ok
+Rientro atmosferico	Rientro distruttivo	Destructive re-entry	Rientro atmosferico	Atmospheric entry	ok
+Rientro atmosferico	Rientro controllato	Controlled re-entry	Rientro atmosferico	Atmospheric entry	ok
+Rientro atmosferico	Cimitero delle astronavi	Spacecraft cemetery		Spacecraft cemetery	ok
+Rientro atmosferico	Disastro del Columbia	Columbia disaster	Disastro dello Space Shuttle Columbia	Space Shuttle Columbia disaster	ok
+Meccanica orbitale	Leggi:	Laws			ok
+Meccanica orbitale	Legge di gravitazione universale	Law of universal gravitation	Legge di gravitazione universale	Newton's law of universal gravitation	ok
+Meccanica orbitale	Leggi di Keplero	Kepler's laws	Leggi di Keplero	Kepler's laws of planetary motion	ok
+Meccanica orbitale	Problema dei due corpi	Two-body problem	Problema dei due corpi	Two-body problem	ok
+Meccanica orbitale	Problema dei tre corpi	Three-body problem	Problema dei tre corpi	Three-body problem	ok
+Meccanica orbitale	Equazione della vis viva	Vis-viva equation		Vis-viva equation	ok
+Meccanica orbitale	Parametri orbitali:	Orbital elements			ok
+Meccanica orbitale	Semiasse maggiore	Semi-major axis		Semi-major and semi-minor axes	ok
+Meccanica orbitale	Eccentricità	Eccentricity	Eccentricità orbitale	Orbital eccentricity	ok
+Meccanica orbitale	Inclinazione	Inclination	Inclinazione orbitale	Orbital inclination	ok
+Meccanica orbitale	Periodo orbitale	Orbital period	Periodo di rivoluzione	Orbital period	ok
+Meccanica orbitale	Apside	Apsis	Apside	Apsis	ok
+Meccanica orbitale	Anomalia vera	True anomaly	Anomalia vera	True anomaly	ok
+Meccanica orbitale	Tipi di orbita:	Types of orbit			ok
+Meccanica orbitale	Orbita terrestre bassa	Low Earth orbit	Orbita terrestre bassa	Low Earth orbit	ok
+Meccanica orbitale	Orbita geostazionaria	Geostationary orbit	Orbita geostazionaria	Geostationary orbit	ok
+Meccanica orbitale	Orbita polare	Polar orbit	Orbita polare	Polar orbit	ok
+Meccanica orbitale	Orbita eliosincrona	Sun-synchronous orbit	Orbita eliosincrona	Sun-synchronous orbit	ok
+Meccanica orbitale	Orbita Molnija	Molniya orbit	Orbita Molnija	Molniya orbit	ok
+Meccanica orbitale	Orbita di trasferimento	Transfer orbit		Transfer orbit	ok
+Meccanica orbitale	Orbita halo	Halo orbit	Orbita halo	Halo orbit	ok
+Meccanica orbitale	Velocità:	Speeds			ok
+Meccanica orbitale	Velocità orbitale	Orbital speed	Velocità orbitale	Orbital speed	ok
+Meccanica orbitale	Velocità di fuga	Escape velocity	Velocità di fuga	Escape velocity	ok
+Meccanica orbitale	Delta-v	Delta-v	Delta-v (astrodinamica)	Delta-v	ok
+Meccanica orbitale	Manovre:	Manoeuvres			ok
+Meccanica orbitale	Trasferimento di Hohmann	Hohmann transfer orbit	Trasferimento alla Hohmann	Hohmann transfer orbit	ok
+Meccanica orbitale	Cambio di piano	Plane change	Cambio di piano orbitale	Orbital inclination change	ok
+Meccanica orbitale	Fionda gravitazionale	Gravity assist	Fionda gravitazionale	Gravity assist	ok
+Meccanica orbitale	Rendezvous spaziale	Space rendezvous	Rendezvous	Space rendezvous	ok
+Meccanica orbitale	Effetto Oberth	Oberth effect	Effetto Oberth	Oberth effect	ok
+Meccanica orbitale	Attracco	Docking	Docking e berthing di un veicolo spaziale	Docking and berthing of spacecraft	ok
+Meccanica orbitale	Perturbazioni:	Perturbations			ok
+Meccanica orbitale	Perturbazione orbitale	Orbital perturbation	Perturbazione (astronomia)	Perturbation (astronomy)	ok
+Meccanica orbitale	Punti di Lagrange	Lagrange points	Punti di Lagrange	Lagrange point	ok
+Meccanica orbitale	Decadimento orbitale	Orbital decay	Decadimento orbitale	Orbital decay	ok
+Meccanica orbitale	Precessione nodale	Nodal precession		Nodal precession	ok
+Meccanica orbitale	Mantenimento orbitale	Station-keeping	Mantenimento orbitale	Orbital station-keeping	ok
+Satelliti artificiali	Usi:	Uses			ok
+Satelliti artificiali	Satellite per telecomunicazioni	Communications satellite	Telecomunicazioni satellitari	Communications satellite	ok
+Satelliti artificiali	Satellite meteorologico	Weather satellite	Satellite meteorologico	Weather satellite	ok
+Satelliti artificiali	Osservazione della Terra	Earth observation	Satellite per telerilevamento	Earth observation satellite	ok
+Satelliti artificiali	Satellite per navigazione	Navigation satellite	Sistema satellitare globale di navigazione	Satellite navigation	ok
+Satelliti artificiali	Satellite spia	Spy satellite	Satellite spia	Reconnaissance satellite	ok
+Satelliti artificiali	Satellite scientifico	Research satellite	Satellite artificiale	Satellite	ok
+Satelliti artificiali	Sottosistemi:	Subsystems			ok
+Satelliti artificiali	Pannelli solari	Solar panels		Solar panels on spacecraft	ok
+Satelliti artificiali	Controllo d'assetto	Attitude control	Controllo di assetto	Spacecraft attitude determination and control	ok
+Satelliti artificiali	Ruota di reazione	Reaction wheel	Ruota di reazione	Reaction wheel	ok
+Satelliti artificiali	Controllo termico	Thermal control	Controllo termico dei veicoli spaziali	Spacecraft thermal control	ok
+Satelliti artificiali	Telemetria	Telemetry	Telemetria	Telemetry	ok
+Satelliti artificiali	Bus satellitare	Satellite bus	Piattaforma satellitare	Satellite bus	ok
+Satelliti artificiali	Dimensioni:	Sizes			ok
+Satelliti artificiali	Piccoli satelliti	Small satellites	Satellite miniaturizzato	Small satellite	ok
+Satelliti artificiali	CubeSat	CubeSat	CubeSat	CubeSat	ok
+Satelliti artificiali	Costellazione satellitare	Satellite constellation	Costellazione satellitare	Satellite constellation	ok
+Satelliti artificiali	Volo in formazione	Formation flying		Satellite formation flying	ok
+Satelliti artificiali	Satelliti storici:	Historic satellites			ok
+Satelliti artificiali	Sputnik 1	Sputnik 1	Sputnik 1	Sputnik 1	ok
+Satelliti artificiali	Explorer 1	Explorer 1	Explorer 1	Explorer 1	ok
+Satelliti artificiali	San Marco 1	San Marco 1	San Marco 1	San Marco 1	ok
+Satelliti artificiali	Telstar	Telstar		Telstar	ok
+Satelliti artificiali	Aryabhata	Aryabhata	Aryabhata (satellite)	Aryabhata (satellite)	ok
+Satelliti artificiali	Dong Fang Hong 1	Dong Fang Hong 1	Dong Fang Hong 1	Dong Fang Hong 1	ok
+Satelliti artificiali	Programmi:	Programmes			ok
+Satelliti artificiali	Landsat	Landsat	Landsat	Landsat program	ok
+Satelliti artificiali	Copernicus	Copernicus	Global Monitoring for Environment and Security	Copernicus Programme	ok
+Satelliti artificiali	Meteosat	Meteosat	Meteosat	Meteosat	ok
+Satelliti artificiali	Galileo	Galileo	Sistema di posizionamento Galileo	Galileo (satellite navigation system)	ok
+Satelliti artificiali	GPS	GPS	GPS	Global Positioning System	ok
+Satelliti artificiali	Starlink	Starlink	Starlink	Starlink	ok
+Stazioni spaziali	Stazioni:	Stations			ok
+Stazioni spaziali	Saljut	Salyut	Programma Saljut	Salyut programme	ok
+Stazioni spaziali	Skylab	Skylab	Skylab	Skylab	ok
+Stazioni spaziali	Mir	Mir	Mir (stazione spaziale)	Mir	ok
+Stazioni spaziali	Stazione spaziale internazionale	International Space Station	Stazione spaziale internazionale	International Space Station	ok
+Stazioni spaziali	Tiangong	Tiangong	Stazione spaziale Tiangong	Tiangong space station	ok
+Stazioni spaziali	Lunar Gateway	Lunar Gateway	Lunar Gateway	Lunar Gateway	ok
+Stazioni spaziali	Moduli della ISS:	ISS modules			ok
+Stazioni spaziali	Zarja	Zarya	Zarja	Zarya (ISS module)	ok
+Stazioni spaziali	Zvezda	Zvezda	Zvezda (ISS)	Zvezda (ISS module)	ok
+Stazioni spaziali	Destiny	Destiny	Destiny (modulo)	Destiny (ISS module)	ok
+Stazioni spaziali	Columbus	Columbus	Columbus (modulo)	Columbus (ISS module)	ok
+Stazioni spaziali	Kibo	Kibō	Japanese Experiment Module	Kibō (ISS module)	ok
+Stazioni spaziali	Cupola	Cupola	Cupola (modulo)	Cupola (ISS module)	ok
+Stazioni spaziali	Vita a bordo:	Life on board			ok
+Stazioni spaziali	Sistema di supporto vitale	Life support system	Sistema di supporto vitale	Life-support system	ok
+Stazioni spaziali	Riciclo dell'acqua	Water recycling	ECLSS della ISS	ISS ECLSS	ok
+Stazioni spaziali	Cibo spaziale	Space food		Space food	ok
+Stazioni spaziali	Bagno spaziale	Space toilet	Toilette spaziale	Space toilet	ok
+Stazioni spaziali	Attività extraveicolare	Extravehicular activity	Attività extraveicolare	Extravehicular activity	ok
+Stazioni spaziali	Tuta spaziale	Space suit	Tuta spaziale	Space suit	ok
+Stazioni spaziali	Trasporto:	Transport			ok
+Stazioni spaziali	Sojuz	Soyuz	Sojuz (veicolo spaziale)	Soyuz (spacecraft)	ok
+Stazioni spaziali	Progress	Progress	Progress (veicolo spaziale)	Progress (spacecraft)	ok
+Stazioni spaziali	Dragon	Dragon	Dragon 2	SpaceX Dragon 2	ok
+Stazioni spaziali	Shenzhou	Shenzhou	Shenzhou	Shenzhou (spacecraft)	ok
+Stazioni spaziali	Automated Transfer Vehicle	Automated Transfer Vehicle	Automated Transfer Vehicle	Automated Transfer Vehicle	ok
+Stazioni spaziali	Camera di equilibrio	Airlock	Airlock	Airlock	ok
+Stazioni spaziali	Ricerca:	Research			ok
+Stazioni spaziali	Microgravità	Microgravity		Micro-g environment	ok
+Stazioni spaziali	Cristalli di proteine	Protein crystals	Cristallizzazione delle proteine	Protein crystallization	ok
+Stazioni spaziali	Fiamme in microgravità	Flames in microgravity	Fiamma	Flame	ok
+Stazioni spaziali	Spettrometro AMS	Alpha Magnetic Spectrometer	Alpha Magnetic Spectrometer	Alpha Magnetic Spectrometer	ok
+Stazioni spaziali	Idee:	Concepts			ok
+Stazioni spaziali	Gravità artificiale	Artificial gravity		Artificial gravity	ok
+Stazioni spaziali	Stazione a ruota	Wheel station		Rotating wheel space station	ok
+Stazioni spaziali	Cilindro di O'Neill	O'Neill cylinder	Cilindro di O'Neill	O'Neill cylinder	ok
+Stazioni spaziali	Stazione commerciale	Commercial station		Axiom Station	ok
+Detriti spaziali	Origine:	Origin			ok
+Detriti spaziali	Satelliti dismessi	Derelict satellites	Detrito spaziale	Space debris	ok
+Detriti spaziali	Stadi abbandonati	Spent stages	Detrito spaziale	Space debris	ok
+Detriti spaziali	Esplosioni in orbita	In-orbit explosions	Collisione satellitare	Satellite collision	ok
+Detriti spaziali	Collisione tra satelliti	Satellite collision	Collisione satellitare	Satellite collision	ok
+Detriti spaziali	Armi antisatellite	Anti-satellite weapons	Arma antisatellite	Anti-satellite weapon	ok
+Detriti spaziali	Rischi:	Risks			ok
+Detriti spaziali	Sindrome di Kessler	Kessler syndrome	Sindrome di Kessler	Kessler syndrome	ok
+Detriti spaziali	Impatto iperveloce	Hypervelocity impact		Hypervelocity	ok
+Detriti spaziali	Scudo Whipple	Whipple shield	Scudo di Whipple	Whipple shield	ok
+Detriti spaziali	Micrometeoroidi	Micrometeoroids		Micrometeoroid	ok
+Detriti spaziali	Sorveglianza:	Surveillance			ok
+Detriti spaziali	Rete di sorveglianza spaziale	Space Surveillance Network		United States Space Surveillance Network	ok
+Detriti spaziali	Catalogo dei satelliti	Satellite catalogue	Satellite Catalog Number	Satellite Catalog Number	ok
+Detriti spaziali	Radar di tracciamento	Tracking radar	Radar	Radar	ok
+Detriti spaziali	Sorveglianza dello spazio	Space situational awareness		Space domain awareness	ok
+Detriti spaziali	Prevenzione:	Prevention			ok
+Detriti spaziali	Orbita cimitero	Graveyard orbit	Orbita cimitero	Graveyard orbit	ok
+Detriti spaziali	Deorbitazione	Deorbiting	Rientro atmosferico	Atmospheric entry	ok
+Detriti spaziali	Passivazione	Passivation	Passivazione (veicolo spaziale)	Passivation (spacecraft)	ok
+Detriti spaziali	Manovra anticollisione	Collision avoidance manoeuvre		Collision avoidance (spacecraft)	ok
+Detriti spaziali	Rimozione:	Removal			ok
+Detriti spaziali	Rimozione attiva	Active debris removal	Detrito spaziale	Space debris	ok
+Detriti spaziali	Cattura con rete	Net capture		RemoveDEBRIS	ok
+Detriti spaziali	ClearSpace-1	ClearSpace-1	ClearSpace-1	ClearSpace-1	ok
+Detriti spaziali	Vela di trascinamento	Drag sail	Detrito spaziale	Space debris	ok
+Telescopi spaziali	Perché nello spazio:	Why in space			ok
+Telescopi spaziali	Assorbimento atmosferico	Atmospheric absorption	Assorbimento (ottica)	Absorption (electromagnetic radiation)	ok
+Telescopi spaziali	Turbolenza atmosferica	Atmospheric seeing	Seeing	Astronomical seeing	ok
+Telescopi spaziali	Punto lagrangiano L2	Lagrange point L2	Punti di Lagrange	Lagrange point	ok
+Telescopi spaziali	Luce visibile e infrarossa:	Visible and infrared light			ok
+Telescopi spaziali	Telescopio spaziale Hubble	Hubble Space Telescope	Telescopio spaziale Hubble	Hubble Space Telescope	ok
+Telescopi spaziali	Telescopio spaziale James Webb	James Webb Space Telescope	Telescopio spaziale James Webb	James Webb Space Telescope	ok
+Telescopi spaziali	Spitzer	Spitzer	Telescopio spaziale Spitzer	Spitzer Space Telescope	ok
+Telescopi spaziali	Herschel	Herschel	Herschel Space Observatory	Herschel Space Observatory	ok
+Telescopi spaziali	Euclid	Euclid	Euclid (telescopio spaziale)	Euclid (space telescope)	ok
+Telescopi spaziali	Telescopio spaziale Roman	Roman Space Telescope	Telescopio spaziale Nancy Grace Roman	Nancy Grace Roman Space Telescope	ok
+Telescopi spaziali	Alte energie:	High energies			ok
+Telescopi spaziali	Chandra	Chandra	Chandra X-ray Observatory	Chandra X-ray Observatory	ok
+Telescopi spaziali	XMM-Newton	XMM-Newton	XMM-Newton	XMM-Newton	ok
+Telescopi spaziali	Fermi	Fermi	Fermi Gamma-ray Space Telescope	Fermi Gamma-ray Space Telescope	ok
+Telescopi spaziali	INTEGRAL	INTEGRAL	INTEGRAL	INTEGRAL	ok
+Telescopi spaziali	Uhuru	Uhuru	Uhuru	Uhuru (satellite)	ok
+Telescopi spaziali	BeppoSAX	BeppoSAX	Beppo-SAX	BeppoSAX	ok
+Telescopi spaziali	IXPE	IXPE	Imaging X-ray Polarimetry Explorer	IXPE	ok
+Telescopi spaziali	Microonde:	Microwaves			ok
+Telescopi spaziali	COBE	COBE	Cosmic Background Explorer	Cosmic Background Explorer	ok
+Telescopi spaziali	WMAP	WMAP	Wilkinson Microwave Anisotropy Probe	Wilkinson Microwave Anisotropy Probe	ok
+Telescopi spaziali	Planck	Planck	Planck Surveyor	Planck (spacecraft)	ok
+Telescopi spaziali	Cacciatori di pianeti e stelle:	Planet and star hunters			ok
+Telescopi spaziali	Kepler	Kepler	Missione Kepler	Kepler space telescope	ok
+Telescopi spaziali	TESS	TESS	Transiting Exoplanet Survey Satellite	Transiting Exoplanet Survey Satellite	ok
+Telescopi spaziali	CHEOPS	CHEOPS	CHEOPS	CHEOPS	ok
+Telescopi spaziali	Gaia	Gaia	Gaia (satellite)	Gaia (spacecraft)	ok
+Telescopi spaziali	Hipparcos	Hipparcos	Hipparcos	Hipparcos	ok
+Telescopi spaziali	Tecnica:	Technology			ok
+Telescopi spaziali	Specchio segmentato	Segmented mirror		Segmented mirror	ok
+Telescopi spaziali	Schermo solare	Sunshield		James Webb Space Telescope sunshield	ok
+Telescopi spaziali	Raffreddamento criogenico	Cryogenic cooling		Cryocooler	ok
+Telescopi spaziali	Giroscopi	Gyroscopes	Giroscopio	Gyroscope	ok
+Telescopi spaziali	Manutenzione in orbita	In-orbit servicing		On-orbit satellite servicing	ok
+Missioni lunari	Sonde sovietiche:	Soviet probes			ok
+Missioni lunari	Luna 2	Luna 2	Luna 2	Luna 2	ok
+Missioni lunari	Luna 3	Luna 3	Luna 3	Luna 3	ok
+Missioni lunari	Luna 9	Luna 9	Luna 9	Luna 9	ok
+Missioni lunari	Luna 16	Luna 16	Luna 16	Luna 16	ok
+Missioni lunari	Lunochod 1	Lunokhod 1		Lunokhod 1	ok
+Missioni lunari	Zond 5	Zond 5	Zond 5	Zond 5	ok
+Missioni lunari	Preparazione americana:	American groundwork			ok
+Missioni lunari	Programma Ranger	Ranger program	Programma Ranger	Ranger program	ok
+Missioni lunari	Programma Surveyor	Surveyor program	Programma Surveyor	Surveyor program	ok
+Missioni lunari	Lunar Orbiter	Lunar Orbiter	Programma Lunar Orbiter	Lunar Orbiter program	ok
+Missioni lunari	Apollo 8	Apollo 8	Apollo 8	Apollo 8	ok
+Missioni lunari	Apollo 11	Apollo 11	Apollo 11	Apollo 11	ok
+Missioni lunari	Missioni recenti:	Recent missions			ok
+Missioni lunari	SMART-1	SMART-1	SMART-1	SMART-1	ok
+Missioni lunari	Lunar Reconnaissance Orbiter	Lunar Reconnaissance Orbiter	Lunar Reconnaissance Orbiter	Lunar Reconnaissance Orbiter	ok
+Missioni lunari	Chandrayaan-3	Chandrayaan-3	Chandrayaan-3	Chandrayaan-3	ok
+Missioni lunari	SLIM	SLIM	Smart Lander for Investigating Moon	Smart Lander for Investigating Moon	ok
+Missioni lunari	Chang'e 4	Chang'e 4	Chang'e 4	Chang'e 4	ok
+Missioni lunari	Chang'e 6	Chang'e 6	Chang'e 6	Chang'e 6	ok
+Missioni lunari	Programma Artemis:	Artemis program			ok
+Missioni lunari	Space Launch System	Space Launch System	Space Launch System	Space Launch System	ok
+Missioni lunari	Orion	Orion	Orion (veicolo spaziale)	Orion (spacecraft)	ok
+Missioni lunari	Artemis I	Artemis I	Artemis I	Artemis I	ok
+Missioni lunari	Artemis II	Artemis II	Artemis II	Artemis II	ok
+Missioni lunari	Accordi Artemis	Artemis Accords		Artemis Accords	ok
+Missioni lunari	Obiettivi scientifici:	Scientific goals			ok
+Missioni lunari	Rocce lunari	Moon rocks	Campioni lunari	Moon rock	ok
+Missioni lunari	Regolite lunare	Lunar regolith	Superficie della Luna	Lunar regolith	ok
+Missioni lunari	Ghiaccio lunare	Lunar ice	Acqua sulla Luna	Lunar water	ok
+Missioni lunari	Faccia nascosta della Luna	Far side of the Moon	Faccia nascosta della Luna	Far side of the Moon	ok
+Missioni lunari	Polo sud lunare	Lunar south pole	Polo sud lunare	Lunar south pole	ok
+Missioni lunari	Base lunare	Moonbase		Moonbase	ok
+Missioni lunari	Tecnica:	Technology			ok
+Missioni lunari	Allunaggio	Moon landing	Allunaggio	Moon landing	ok
+Missioni lunari	Orbita lunare	Lunar orbit	Orbita selenocentrica	Lunar orbit	ok
+Missioni lunari	Traiettoria di ritorno libero	Free-return trajectory	Traiettoria di ritorno libero	Free-return trajectory	ok
+Missioni lunari	Lander lunare	Lunar lander		Lunar lander	ok
+Missioni lunari	Retroriflettori lunari	Lunar retroreflectors		List of retroreflectors on the Moon	ok
+Sonde interplanetarie	Pianeti interni:	Inner planets			ok
+Sonde interplanetarie	Mariner 2	Mariner 2	Mariner 2	Mariner 2	ok
+Sonde interplanetarie	Programma Venera	Venera program	Programma Venera	Venera program	ok
+Sonde interplanetarie	Magellano	Magellan	Sonda Magellano	Magellan (spacecraft)	ok
+Sonde interplanetarie	MESSENGER	MESSENGER	MESSENGER	MESSENGER	ok
+Sonde interplanetarie	BepiColombo	BepiColombo	BepiColombo	BepiColombo	ok
+Sonde interplanetarie	Akatsuki	Akatsuki	Akatsuki (sonda spaziale)	Akatsuki (spacecraft)	ok
+Sonde interplanetarie	Pianeti esterni:	Outer planets			ok
+Sonde interplanetarie	Pioneer 10	Pioneer 10	Pioneer 10	Pioneer 10	ok
+Sonde interplanetarie	Voyager 1	Voyager 1	Voyager 1	Voyager 1	ok
+Sonde interplanetarie	Voyager 2	Voyager 2	Voyager 2	Voyager 2	ok
+Sonde interplanetarie	Galileo	Galileo		Galileo (spacecraft)	ok
+Sonde interplanetarie	Cassini-Huygens	Cassini–Huygens	Cassini-Huygens	Cassini–Huygens	ok
+Sonde interplanetarie	Juno	Juno	Juno (sonda spaziale)	Juno (spacecraft)	ok
+Sonde interplanetarie	New Horizons	New Horizons	New Horizons	New Horizons	ok
+Sonde interplanetarie	JUICE	JUICE	Jupiter Icy Moons Explorer	Jupiter Icy Moons Explorer	ok
+Sonde interplanetarie	Asteroidi e comete:	Asteroids and comets			ok
+Sonde interplanetarie	Giotto	Giotto	Missione Giotto	Giotto (spacecraft)	ok
+Sonde interplanetarie	Rosetta	Rosetta	Rosetta (sonda spaziale)	Rosetta (spacecraft)	ok
+Sonde interplanetarie	Hayabusa2	Hayabusa2	Hayabusa 2	Hayabusa2	ok
+Sonde interplanetarie	OSIRIS-REx	OSIRIS-REx	OSIRIS-REx	OSIRIS-REx	ok
+Sonde interplanetarie	Dawn	Dawn	Missione Dawn	Dawn (spacecraft)	ok
+Sonde interplanetarie	DART	DART	Double Asteroid Redirection Test	Double Asteroid Redirection Test	ok
+Sonde interplanetarie	Sole:	Sun			ok
+Sonde interplanetarie	Ulysses	Ulysses	Ulysses (sonda spaziale)	Ulysses (spacecraft)	ok
+Sonde interplanetarie	SOHO	SOHO	Solar and Heliospheric Observatory	Solar and Heliospheric Observatory	ok
+Sonde interplanetarie	Parker Solar Probe	Parker Solar Probe	Parker Solar Probe	Parker Solar Probe	ok
+Sonde interplanetarie	Solar Orbiter	Solar Orbiter	Solar Orbiter	Solar Orbiter	ok
+Sonde interplanetarie	Modi di esplorare:	Ways to explore			ok
+Sonde interplanetarie	Sorvolo ravvicinato	Flyby		Planetary flyby	ok
+Sonde interplanetarie	Orbiter	Orbiters	Orbiter	Orbiter	ok
+Sonde interplanetarie	Lander	Landers	Lander	Lander (spacecraft)	ok
+Sonde interplanetarie	Ritorno di campioni	Sample return	Missione di ritorno del campione	Sample-return mission	ok
+Sonde interplanetarie	Penetratore	Penetrator	Lander	Lander (spacecraft)	ok
+Sonde interplanetarie	Tecnica:	Technology			ok
+Sonde interplanetarie	Generatore a radioisotopi	Radioisotope generator	Generatore termoelettrico a radioisotopi	Radioisotope thermoelectric generator	ok
+Sonde interplanetarie	Deep Space Network	Deep Space Network	NASA Deep Space Network	NASA Deep Space Network	ok
+Sonde interplanetarie	Protezione planetaria	Planetary protection	Protezione planetaria	Planetary protection	ok
+Sonde interplanetarie	Fionda gravitazionale	Gravity assist	Fionda gravitazionale	Gravity assist	ok
+Sonde interplanetarie	Disco d'oro dei Voyager	Voyager Golden Record	Voyager Golden Record	Voyager Golden Record	ok
+Rover	Rover lunari:	Lunar rovers			ok
+Rover	Lunochod 1	Lunokhod 1		Lunokhod 1	ok
+Rover	Lunochod 2	Lunokhod 2		Lunokhod 2	ok
+Rover	Lunar Roving Vehicle	Lunar Roving Vehicle	Rover lunare	Lunar Roving Vehicle	ok
+Rover	Yutu	Yutu	Yutu	Yutu (rover)	ok
+Rover	Yutu-2	Yutu-2		Yutu-2	ok
+Rover	Pragyan	Pragyan		Pragyan (Chandrayaan-3)	ok
+Rover	Rover marziani:	Mars rovers			ok
+Rover	Sojourner	Sojourner	Sojourner	Sojourner (rover)	ok
+Rover	Spirit	Spirit	Spirit (rover)	Spirit (rover)	ok
+Rover	Opportunity	Opportunity	Opportunity	Opportunity (rover)	ok
+Rover	Curiosity	Curiosity		Curiosity (rover)	ok
+Rover	Perseverance	Perseverance	Perseverance (rover)	Perseverance (rover)	ok
+Rover	Zhurong	Zhurong	Zhurong	Zhurong (rover)	ok
+Rover	Rosalind Franklin	Rosalind Franklin	Rosalind Franklin (rover)	Rosalind Franklin (rover)	ok
+Rover	Mobilità:	Mobility			ok
+Rover	Sospensione rocker-bogie	Rocker-bogie suspension	Rocker-bogie	Rocker-bogie	ok
+Rover	Ruote per rover	Rover wheels	Ruota	Wheel	ok
+Rover	Navigazione autonoma	Autonomous navigation		Autonomous robot	ok
+Rover	Odometria visiva	Visual odometry		Visual odometry	ok
+Rover	Guida a distanza	Teleoperation	Teleoperazione	Teleoperation	ok
+Rover	Energia:	Power			ok
+Rover	Pannelli fotovoltaici	Photovoltaic panels	Pannello fotovoltaico	Solar panel	ok
+Rover	Generatore a radioisotopi	Radioisotope generator	Generatore termoelettrico a radioisotopi	Radioisotope thermoelectric generator	ok
+Rover	Riscaldatori a radioisotopi	Radioisotope heaters	Unità riscaldante a radioisotopi	Radioisotope heater unit	ok
+Rover	Strumenti scientifici:	Scientific instruments			ok
+Rover	Braccio robotico	Robotic arm		Robotic arm	ok
+Rover	Trapano	Drill	Trapano	Drill	ok
+Rover	Spettrometro a raggi X	X-ray spectrometer	Alpha Particle X-Ray Spectrometer	Alpha particle X-ray spectrometer	ok
+Rover	ChemCam	ChemCam		Chemistry and Camera complex	ok
+Rover	Camere panoramiche	Panoramic cameras		Pancam	ok
+Rover	Prelievo di campioni	Sample caching	Mars Sample Return	Mars sample-return mission	ok
+Rover	Arrivo:	Arrival			ok
+Rover	Airbag di atterraggio	Landing airbags	Airbag	Airbag	ok
+Rover	Gru volante	Sky crane		Sky crane (landing system)	ok
+Rover	Paracadute supersonico	Supersonic parachute	Paracadute	Parachute	ok
+Rover	Ingenuity	Ingenuity	Ingenuity (drone)	Ingenuity (helicopter)	ok
+Esplorazione di Marte	Prime sonde:	Early probes			ok
+Esplorazione di Marte	Mariner 4	Mariner 4	Mariner 4	Mariner 4	ok
+Esplorazione di Marte	Mariner 9	Mariner 9	Mariner 9	Mariner 9	ok
+Esplorazione di Marte	Mars 3	Mars 3	Mars 3	Mars 3	ok
+Esplorazione di Marte	Viking 1	Viking 1	Viking 1	Viking 1	ok
+Esplorazione di Marte	Viking 2	Viking 2	Viking 2	Viking 2	ok
+Esplorazione di Marte	Orbiter:	Orbiters			ok
+Esplorazione di Marte	Mars Global Surveyor	Mars Global Surveyor	Mars Global Surveyor	Mars Global Surveyor	ok
+Esplorazione di Marte	Mars Express	Mars Express	Mars Express	Mars Express	ok
+Esplorazione di Marte	Mars Reconnaissance Orbiter	Mars Reconnaissance Orbiter	Mars Reconnaissance Orbiter	Mars Reconnaissance Orbiter	ok
+Esplorazione di Marte	MAVEN	MAVEN	MAVEN	MAVEN	ok
+Esplorazione di Marte	Mars Orbiter Mission	Mars Orbiter Mission	Mars Orbiter Mission	Mars Orbiter Mission	ok
+Esplorazione di Marte	Emirates Mars Mission	Emirates Mars Mission	Emirates Mars Mission	Emirates Mars Mission	ok
+Esplorazione di Marte	Tianwen-1	Tianwen-1	Tianwen-1	Tianwen-1	ok
+Esplorazione di Marte	Sulla superficie:	On the surface			ok
+Esplorazione di Marte	Mars Pathfinder	Mars Pathfinder	Mars Pathfinder	Mars Pathfinder	ok
+Esplorazione di Marte	Phoenix	Phoenix	Phoenix Mars Lander	Phoenix (spacecraft)	ok
+Esplorazione di Marte	InSight	InSight	InSight	InSight	ok
+Esplorazione di Marte	Mars Exploration Rover	Mars Exploration Rover	Mars Exploration Rover	Mars Exploration Rover	ok
+Esplorazione di Marte	Mars Science Laboratory	Mars Science Laboratory	Mars Science Laboratory	Mars Science Laboratory	ok
+Esplorazione di Marte	Mars 2020	Mars 2020	Mars 2020	Mars 2020	ok
+Esplorazione di Marte	Domande scientifiche:	Scientific questions			ok
+Esplorazione di Marte	Acqua su Marte	Water on Mars		Water on Mars	ok
+Esplorazione di Marte	Vita su Marte	Life on Mars	Vita su Marte	Life on Mars	ok
+Esplorazione di Marte	Metano su Marte	Methane on Mars	Atmosfera di Marte	Atmosphere of Mars	ok
+Esplorazione di Marte	Clima di Marte	Climate of Mars	Clima di Marte	Climate of Mars	ok
+Esplorazione di Marte	Geologia di Marte	Geology of Mars	Geologia di Marte	Geology of Mars	ok
+Esplorazione di Marte	Terremoti marziani	Marsquakes		Marsquake	ok
+Esplorazione di Marte	Missioni umane:	Human missions			ok
+Esplorazione di Marte	Missione umana su Marte	Human mission to Mars	Missioni con equipaggio su Marte	Human mission to Mars	ok
+Esplorazione di Marte	Colonizzazione di Marte	Colonization of Mars	Colonizzazione di Marte	Colonization of Mars	ok
+Esplorazione di Marte	Mars Direct	Mars Direct	Mars Direct	Mars Direct	ok
+Esplorazione di Marte	Produzione di ossigeno	Oxygen production	MOXIE	Mars Oxygen ISRU Experiment	ok
+Esplorazione di Marte	Terraformazione di Marte	Terraforming of Mars	Terraformazione di Marte	Terraforming of Mars	ok
+Esplorazione di Marte	Radiazioni cosmiche	Cosmic radiation		Health threat from cosmic rays	ok
+Esplorazione di Marte	Mappe e luoghi:	Maps and places			ok
+Esplorazione di Marte	Olympus Mons	Olympus Mons	Olympus Mons	Olympus Mons	ok
+Esplorazione di Marte	Valles Marineris	Valles Marineris	Valles Marineris	Valles Marineris	ok
+Esplorazione di Marte	Cratere Gale	Gale crater	Cratere Gale	Gale (crater)	ok
+Esplorazione di Marte	Cratere Jezero	Jezero crater	Cratere Jezero	Jezero (crater)	ok
+Esplorazione di Marte	Canali di Marte	Martian canals	Canali di Marte	Martian canals	ok
+Medicina spaziale	Effetti dell'assenza di peso:	Effects of weightlessness			ok
+Medicina spaziale	Perdita di massa ossea	Bone loss		Spaceflight osteopenia	ok
+Medicina spaziale	Atrofia muscolare	Muscle atrophy	Atrofia muscolare	Muscle atrophy	ok
+Medicina spaziale	Spostamento dei liquidi	Fluid shift		Effect of spaceflight on the human body	ok
+Medicina spaziale	Mal di spazio	Space sickness	Sindrome da adattamento allo spazio	Space adaptation syndrome	ok
+Medicina spaziale	Disturbi della vista	Vision impairment		Spaceflight associated neuro-ocular syndrome	ok
+Medicina spaziale	Radiazioni:	Radiation			ok
+Medicina spaziale	Raggi cosmici	Cosmic rays	Raggi cosmici	Cosmic ray	ok
+Medicina spaziale	Tempeste solari	Solar storms		Solar particle event	ok
+Medicina spaziale	Fasce di Van Allen	Van Allen belts	Fasce di Van Allen	Van Allen radiation belt	ok
+Medicina spaziale	Dosimetria	Dosimetry	Dosimetria	Dosimetry	ok
+Medicina spaziale	Schermatura	Shielding	Radioprotezione	Radiation protection	ok
+Medicina spaziale	Accelerazione e pressione:	Acceleration and pressure			ok
+Medicina spaziale	Forza g	G-force		G-force	ok
+Medicina spaziale	Perdita di coscienza da accelerazione	G-induced loss of consciousness	Visione nera	G-LOC	ok
+Medicina spaziale	Tuta anti-g	G-suit	Tuta anti-G	G-suit	ok
+Medicina spaziale	Ipossia	Hypoxia	Ipossia	Hypoxia (medicine)	ok
+Medicina spaziale	Malattia da decompressione	Decompression sickness	Malattia da decompressione	Decompression sickness	ok
+Medicina spaziale	Limite di Armstrong	Armstrong limit	Limite di Armstrong	Armstrong limit	ok
+Medicina spaziale	Mente e ritmi:	Mind and rhythms			ok
+Medicina spaziale	Isolamento	Isolation		Psychological and sociological effects of spaceflight	ok
+Medicina spaziale	Sonno nello spazio	Sleep in space		Sleep in space	ok
+Medicina spaziale	Ritmo circadiano	Circadian rhythm	Ritmo circadiano	Circadian rhythm	ok
+Medicina spaziale	Effetto panoramica	Overview effect	Effetto della veduta d'insieme	Overview effect	ok
+Medicina spaziale	Contromisure:	Countermeasures			ok
+Medicina spaziale	Esercizio fisico in orbita	Exercise in orbit	ARED	Advanced Resistive Exercise Device	ok
+Medicina spaziale	Pressione negativa sulle gambe	Lower body negative pressure	Medicina spaziale	Space medicine	ok
+Medicina spaziale	Dieta degli astronauti	Astronaut diet		Space food	ok
+Medicina spaziale	Selezione degli astronauti	Astronaut selection	Astronauta	Astronaut	ok
+Medicina spaziale	Studi a terra:	Studies on Earth			ok
+Medicina spaziale	Centrifuga umana	Human centrifuge		High-g training	ok
+Medicina spaziale	Riposo a letto	Bed rest		Bed rest	ok
+Medicina spaziale	Volo parabolico	Parabolic flight		Reduced-gravity aircraft	ok
+Medicina spaziale	Studio sui gemelli	Twins Study		NASA Twins Study	ok
+Medicina spaziale	Mars-500	Mars-500	Mars-500	MARS-500	ok
+Programma Apollo	Preparazione:	Groundwork			ok
+Programma Apollo	Corsa allo spazio	Space Race	Corsa allo spazio	Space Race	ok
+Programma Apollo	Programma Mercury	Mercury program	Programma Mercury	Project Mercury	ok
+Programma Apollo	Programma Gemini	Gemini program	Programma Gemini	Project Gemini	ok
+Programma Apollo	Discorso di Kennedy	Kennedy's Moon speech	Scegliamo di andare sulla Luna	We choose to go to the Moon	ok
+Programma Apollo	Incontro in orbita lunare	Lunar orbit rendezvous	Lunar orbit rendezvous	Lunar orbit rendezvous	ok
+Programma Apollo	Mezzi:	Vehicles			ok
+Programma Apollo	Saturn V	Saturn V	Saturn V	Saturn V	ok
+Programma Apollo	Modulo di comando e servizio	Command and service module	Modulo di comando e servizio Apollo	Apollo command and service module	ok
+Programma Apollo	Modulo lunare	Lunar module	Modulo lunare Apollo	Apollo Lunar Module	ok
+Programma Apollo	Rover lunare	Lunar rover	Rover lunare	Lunar Roving Vehicle	ok
+Programma Apollo	Tuta Apollo	Apollo space suit	Apollo/Skylab A7L	Apollo/Skylab spacesuit	ok
+Programma Apollo	Computer di guida Apollo	Apollo Guidance Computer	Apollo Guidance Computer	Apollo Guidance Computer	ok
+Programma Apollo	Prime missioni:	First missions			ok
+Programma Apollo	Apollo 1	Apollo 1	Apollo 1	Apollo 1	ok
+Programma Apollo	Apollo 7	Apollo 7	Apollo 7	Apollo 7	ok
+Programma Apollo	Apollo 8	Apollo 8	Apollo 8	Apollo 8	ok
+Programma Apollo	Apollo 9	Apollo 9	Apollo 9	Apollo 9	ok
+Programma Apollo	Apollo 10	Apollo 10	Apollo 10	Apollo 10	ok
+Programma Apollo	Allunaggi:	Moon landings			ok
+Programma Apollo	Apollo 11	Apollo 11	Apollo 11	Apollo 11	ok
+Programma Apollo	Apollo 12	Apollo 12	Apollo 12	Apollo 12	ok
+Programma Apollo	Apollo 14	Apollo 14	Apollo 14	Apollo 14	ok
+Programma Apollo	Apollo 15	Apollo 15	Apollo 15	Apollo 15	ok
+Programma Apollo	Apollo 16	Apollo 16	Apollo 16	Apollo 16	ok
+Programma Apollo	Apollo 17	Apollo 17	Apollo 17	Apollo 17	ok
+Programma Apollo	Emergenza:	Emergency			ok
+Programma Apollo	Apollo 13	Apollo 13	Apollo 13	Apollo 13	ok
+Programma Apollo	Traiettoria di ritorno libero	Free-return trajectory	Traiettoria di ritorno libero	Free-return trajectory	ok
+Programma Apollo	Controllo missione	Mission control	Centro di controllo missione Christopher C. Kraft Jr.	Christopher C. Kraft Jr. Mission Control Center	ok
+Programma Apollo	Eredità:	Legacy			ok
+Programma Apollo	Campioni lunari	Lunar samples	Campioni lunari	Moon rock	ok
+Programma Apollo	Esperimenti ALSEP	ALSEP experiments	ALSEP	Apollo Lunar Surface Experiments Package	ok
+Programma Apollo	Sorgere della Terra	Earthrise	Sorgere della Terra	Earthrise	ok
+Programma Apollo	Apollo-Sojuz	Apollo–Soyuz	Programma test Apollo-Sojuz	Apollo–Soyuz	ok
+Programma Apollo	Teorie del complotto lunare	Moon landing conspiracy theories	Teoria del complotto lunare	Moon landing conspiracy theories	ok
+Agenzie spaziali	Americhe:	Americas			ok
+Agenzie spaziali	NASA	NASA	NASA	NASA	ok
+Agenzie spaziali	Agenzia spaziale canadese	Canadian Space Agency	Agenzia spaziale canadese	Canadian Space Agency	ok
+Agenzie spaziali	Agenzia spaziale brasiliana	Brazilian Space Agency	Agenzia spaziale brasiliana	Brazilian Space Agency	ok
+Agenzie spaziali	Jet Propulsion Laboratory	Jet Propulsion Laboratory	Jet Propulsion Laboratory	Jet Propulsion Laboratory	ok
+Agenzie spaziali	Europa:	Europe			ok
+Agenzie spaziali	Agenzia spaziale europea	European Space Agency	Agenzia spaziale europea	European Space Agency	ok
+Agenzie spaziali	Agenzia spaziale italiana	Italian Space Agency	Agenzia Spaziale Italiana	Italian Space Agency	ok
+Agenzie spaziali	CNES	CNES	Centre national d'études spatiales	CNES	ok
+Agenzie spaziali	DLR	DLR	Deutsches Zentrum für Luft- und Raumfahrt	German Aerospace Center	ok
+Agenzie spaziali	Roscosmos	Roscosmos	Roscosmos	Roscosmos	ok
+Agenzie spaziali	Asia e Africa:	Asia and Africa			ok
+Agenzie spaziali	ISRO	ISRO	Indian Space Research Organisation	ISRO	ok
+Agenzie spaziali	JAXA	JAXA	JAXA	JAXA	ok
+Agenzie spaziali	CNSA	CNSA	Agenzia spaziale cinese	China National Space Administration	ok
+Agenzie spaziali	Agenzia spaziale emiratina	UAE Space Agency	Agenzia spaziale degli Emirati Arabi Uniti	United Arab Emirates Space Agency	ok
+Agenzie spaziali	Agenzia spaziale israeliana	Israel Space Agency	Agenzia spaziale israeliana	Israel Space Agency	ok
+Agenzie spaziali	Agenzia spaziale africana	African Space Agency		African Space Agency	ok
+Agenzie spaziali	Aziende private:	Private companies			ok
+Agenzie spaziali	SpaceX	SpaceX	SpaceX	SpaceX	ok
+Agenzie spaziali	Blue Origin	Blue Origin	Blue Origin	Blue Origin	ok
+Agenzie spaziali	Rocket Lab	Rocket Lab	Rocket Lab	Rocket Lab	ok
+Agenzie spaziali	Arianespace	Arianespace	Arianespace	Arianespace	ok
+Agenzie spaziali	Virgin Galactic	Virgin Galactic	Virgin Galactic	Virgin Galactic	ok
+Agenzie spaziali	Diritto e cooperazione:	Law and cooperation			ok
+Agenzie spaziali	Trattato sullo spazio extratmosferico	Outer Space Treaty	Trattato sullo spazio extra-atmosferico	Outer Space Treaty	ok
+Agenzie spaziali	Trattato sulla Luna	Moon Treaty	Trattato sulla Luna	Moon Treaty	ok
+Agenzie spaziali	Convenzione sulla responsabilità	Liability Convention		Space Liability Convention	ok
+Agenzie spaziali	UNOOSA	UNOOSA	Ufficio delle Nazioni Unite per gli affari dello spazio extra-atmosferico	United Nations Office for Outer Space Affairs	ok
+Agenzie spaziali	Accordi Artemis	Artemis Accords		Artemis Accords	ok
+Agenzie spaziali	Astronauti:	Astronauts			ok
+Agenzie spaziali	Corpo astronauti europeo	European Astronaut Corps		European Astronaut Corps	ok
+Agenzie spaziali	Addestramento degli astronauti	Astronaut training	Addestramento astronautico	Astronaut training	ok
+Agenzie spaziali	Turismo spaziale	Space tourism	Turismo spaziale	Space tourism	ok
+Agenzie spaziali	Missioni con equipaggio	Crewed missions		Human spaceflight	ok
+Controllo del traffico aereo	Servizi:	Services			ok
+Controllo del traffico aereo	Torre di controllo	Control tower	Controllo del traffico aereo	Air traffic control	ok
+Controllo del traffico aereo	Controllo di avvicinamento	Approach control	Controllo del traffico aereo	Air traffic control	ok
+Controllo del traffico aereo	Centro di controllo d'area	Area control centre	Centro di controllo d'area	Area control center	ok
+Controllo del traffico aereo	Servizio informazioni volo	Flight information service		Flight information service	ok
+Controllo del traffico aereo	Controllo a terra	Ground control	Controllo del traffico aereo	Air traffic control	ok
+Controllo del traffico aereo	Spazio aereo:	Airspace			ok
+Controllo del traffico aereo	Classi di spazio aereo	Airspace classes	Classificazione dello spazio aereo	Airspace class	ok
+Controllo del traffico aereo	Regione informazioni volo	Flight information region	Regione di informazioni di volo	Flight information region	ok
+Controllo del traffico aereo	Zona di controllo	Control zone	Zona di controllo	Control zone	ok
+Controllo del traffico aereo	Aerovie	Airways	Aerovia	Airway (aviation)	ok
+Controllo del traffico aereo	Spazio aereo vietato	Prohibited airspace		Prohibited airspace	ok
+Controllo del traffico aereo	Sorveglianza:	Surveillance			ok
+Controllo del traffico aereo	Radar primario	Primary radar		Primary radar	ok
+Controllo del traffico aereo	Radar secondario	Secondary radar	Radar secondario di sorveglianza	Secondary surveillance radar	ok
+Controllo del traffico aereo	Trasponditore	Transponder	Transponder code	Transponder (aeronautics)	ok
+Controllo del traffico aereo	ADS-B	ADS-B	ADS-B	Automatic Dependent Surveillance–Broadcast	ok
+Controllo del traffico aereo	Multilaterazione	Multilateration	Trilaterazione	Trilateration	ok
+Controllo del traffico aereo	Separazione:	Separation			ok
+Controllo del traffico aereo	Separazione verticale	Vertical separation	Separazione ATC	Separation (aeronautics)	ok
+Controllo del traffico aereo	Livello di volo	Flight level	Livello di volo	Flight level	ok
+Controllo del traffico aereo	Turbolenza di scia	Wake turbulence	Turbolenza di scia	Wake turbulence	ok
+Controllo del traffico aereo	Circuito d'attesa	Holding pattern	Circuito di attesa	Holding (aeronautics)	ok
+Controllo del traffico aereo	Sequenza di atterraggio	Landing sequence	Controllo del traffico aereo	Air traffic control	ok
+Controllo del traffico aereo	Comunicazione:	Communication			ok
+Controllo del traffico aereo	Fraseologia aeronautica	Aviation phraseology		Aviation English	ok
+Controllo del traffico aereo	Alfabeto fonetico NATO	NATO phonetic alphabet	Alfabeto fonetico NATO	NATO phonetic alphabet	ok
+Controllo del traffico aereo	Nominativo radio	Call sign		Aviation call sign	ok
+Controllo del traffico aereo	Mayday	Mayday	Mayday	Mayday	ok
+Controllo del traffico aereo	Autorizzazione	Clearance	Controllo del traffico aereo	Air traffic control	ok
+Controllo del traffico aereo	Organizzazione:	Organisation			ok
+Controllo del traffico aereo	ICAO	ICAO	Organizzazione internazionale dell'aviazione civile	International Civil Aviation Organization	ok
+Controllo del traffico aereo	Eurocontrol	Eurocontrol	EUROCONTROL	Eurocontrol	ok
+Controllo del traffico aereo	ENAV	ENAV	ENAV	ENAV	ok
+Controllo del traffico aereo	Cielo unico europeo	Single European Sky	Cielo unico europeo	Single European Sky	ok
+Controllo del traffico aereo	Gestione dei flussi	Flow management	Gestione del flusso del traffico aereo	Air traffic flow management	ok
+Controllo del traffico aereo	Piano di volo	Flight plan	Piano di volo	Flight plan	ok
+Navigazione aerea	Metodi:	Methods			ok
+Navigazione aerea	Navigazione a vista	Visual navigation	Navigazione costiera	Piloting	ok
+Navigazione aerea	Navigazione stimata	Dead reckoning	Navigazione stimata	Dead reckoning	ok
+Navigazione aerea	Navigazione astronomica	Celestial navigation	Navigazione astronomica	Celestial navigation	ok
+Navigazione aerea	Navigazione inerziale	Inertial navigation	Sistema di navigazione inerziale	Inertial navigation system	ok
+Navigazione aerea	Navigazione d'area	Area navigation	Navigazione d'area	Area navigation	ok
+Navigazione aerea	Radioassistenze:	Radio aids			ok
+Navigazione aerea	VOR	VOR	VHF omnidirectional range	VHF omnidirectional range	ok
+Navigazione aerea	NDB	NDB	Non-directional beacon	Non-directional beacon	ok
+Navigazione aerea	DME	DME	Distance measuring equipment	Distance measuring equipment	ok
+Navigazione aerea	ILS	ILS	Sistema di atterraggio strumentale	Instrument landing system	ok
+Navigazione aerea	TACAN	TACAN	Tactical Air Navigation	Tactical air navigation system	ok
+Navigazione aerea	Navigazione satellitare:	Satellite navigation			ok
+Navigazione aerea	GPS	GPS	GPS	Global Positioning System	ok
+Navigazione aerea	EGNOS	EGNOS	EGNOS	European Geostationary Navigation Overlay Service	ok
+Navigazione aerea	WAAS	WAAS	Wide Area Augmentation System	Wide Area Augmentation System	ok
+Navigazione aerea	Avvicinamento satellitare	Satellite approach		Localizer performance with vertical guidance	ok
+Navigazione aerea	Regole:	Rules			ok
+Navigazione aerea	Regole del volo a vista	Visual flight rules	Regole del volo a vista	Visual flight rules	ok
+Navigazione aerea	Regole del volo strumentale	Instrument flight rules	Regole del volo strumentale	Instrument flight rules	ok
+Navigazione aerea	Condizioni meteorologiche	Weather conditions	Visual meteorological conditions	Visual meteorological conditions	ok
+Navigazione aerea	Carta aeronautica	Aeronautical chart		Aeronautical chart	ok
+Navigazione aerea	NOTAM	NOTAM	NOTAM	NOTAM	ok
+Navigazione aerea	Grandezze:	Quantities			ok
+Navigazione aerea	Rotta	Course		Course (navigation)	ok
+Navigazione aerea	Prua	Heading		Heading (navigation)	ok
+Navigazione aerea	Velocità vera	True airspeed	Velocità reale	True airspeed	ok
+Navigazione aerea	Velocità al suolo	Ground speed	Velocità al suolo	Ground speed	ok
+Navigazione aerea	Triangolo del vento	Wind triangle		Wind triangle	ok
+Navigazione aerea	Altitudine di pressione	Pressure altitude		Pressure altitude	ok
+Navigazione aerea	Ortodromia	Great-circle navigation		Great-circle navigation	ok
+Navigazione aerea	Fasi del volo:	Flight phases			ok
+Navigazione aerea	Decollo	Take-off	Decollo	Takeoff	ok
+Navigazione aerea	Salita	Climb	Cabrata	Climb (aeronautics)	ok
+Navigazione aerea	Crociera	Cruise	Velocità di crociera	Cruise (aeronautics)	ok
+Navigazione aerea	Avvicinamento	Approach	Procedura di avvicinamento strumentale	Instrument approach	ok
+Navigazione aerea	Atterraggio	Landing	Atterraggio	Landing	ok
+Navigazione aerea	Riattaccata	Go-around	Riattaccata	Go-around	ok
+Sicurezza del volo	Fattori umani:	Human factors			ok
+Sicurezza del volo	Errore del pilota	Pilot error	Errore del pilota	Pilot error	ok
+Sicurezza del volo	Gestione dell'equipaggio	Crew resource management		Crew resource management	ok
+Sicurezza del volo	Disorientamento spaziale	Spatial disorientation		Spatial disorientation	ok
+Sicurezza del volo	Fatica dell'equipaggio	Crew fatigue		Pilot fatigue	ok
+Sicurezza del volo	Lista di controllo	Checklist		Preflight checklist	ok
+Sicurezza del volo	Cabina sterile	Sterile cockpit		Sterile flight deck rule	ok
+Sicurezza del volo	Pericoli:	Hazards			ok
+Sicurezza del volo	Ghiaccio sulle ali	Icing		Icing (aeronautics)	ok
+Sicurezza del volo	Wind shear	Wind shear	Wind shear	Wind shear	ok
+Sicurezza del volo	Impatto con volatili	Bird strike	Impatto con volatili	Bird strike	ok
+Sicurezza del volo	Volo controllato contro il suolo	Controlled flight into terrain	Volo controllato contro il suolo	Controlled flight into terrain	ok
+Sicurezza del volo	Cenere vulcanica	Volcanic ash		Volcanic ash and aviation safety	ok
+Sicurezza del volo	Incursione di pista	Runway incursion	Incursione di pista	Runway incursion	ok
+Sicurezza del volo	Indagini:	Investigations			ok
+Sicurezza del volo	Scatola nera	Black box	Scatola nera	Flight recorder	ok
+Sicurezza del volo	Indagine sugli incidenti	Accident investigation		Aviation accident analysis	ok
+Sicurezza del volo	ANSV	ANSV	Agenzia nazionale per la sicurezza del volo	National Agency for the Safety of Flight	ok
+Sicurezza del volo	NTSB	NTSB	National Transportation Safety Board	National Transportation Safety Board	ok
+Sicurezza del volo	Modello del formaggio svizzero	Swiss cheese model		Swiss cheese model	ok
+Sicurezza del volo	Prevenzione:	Prevention			ok
+Sicurezza del volo	Certificazione aeronautica	Type certification	Certificato di tipo	Type certificate	ok
+Sicurezza del volo	Ispezione pre-volo	Pre-flight inspection		Preflight checklist	ok
+Sicurezza del volo	Manutenzione aeronautica	Aircraft maintenance		Aircraft maintenance	ok
+Sicurezza del volo	Simulatore di volo	Flight simulator	Simulatore di volo	Flight simulator	ok
+Sicurezza del volo	Segnalazione volontaria	Voluntary reporting		Aviation Safety Reporting System	ok
+Sicurezza del volo	Sistema di gestione della sicurezza	Safety management system	Safety Management System	Safety management system	ok
+Sicurezza del volo	Sopravvivenza:	Survival			ok
+Sicurezza del volo	Seggiolino eiettabile	Ejection seat	Seggiolino eiettabile	Ejection seat	ok
+Sicurezza del volo	Maschera a ossigeno	Oxygen mask	Maschera facciale per ossigeno	Oxygen mask	ok
+Sicurezza del volo	Uscita di emergenza	Emergency exit	Uscita di sicurezza	Emergency exit	ok
+Sicurezza del volo	Scivolo di evacuazione	Evacuation slide	Scivolo d'emergenza	Evacuation slide	ok
+Sicurezza del volo	Atterraggio di emergenza	Emergency landing		Emergency landing	ok
+Sicurezza del volo	Ammaraggio di emergenza	Ditching	Ammaraggio	Water landing	ok
+Sicurezza del volo	Incidenti che hanno cambiato le regole:	Accidents that changed the rules			ok
+Sicurezza del volo	Disastro di Tenerife	Tenerife disaster	Disastro aereo di Tenerife	Tenerife airport disaster	ok
+Sicurezza del volo	De Havilland Comet	De Havilland Comet	De Havilland DH.106 Comet	De Havilland Comet	ok
+Sicurezza del volo	Disastro di Linate	Linate disaster	Disastro aereo di Linate	2001 Linate Airport runway collision	ok
+Sicurezza del volo	Volo Air France 447	Air France Flight 447	Volo Air France 447	Air France Flight 447	ok
+Sicurezza del volo	Disastri del 737 MAX	737 MAX crashes	Interdizione al volo del Boeing 737 MAX	Boeing 737 MAX groundings	ok

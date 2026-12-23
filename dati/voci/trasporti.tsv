@@ -37,3 +37,1183 @@
 	Ingegneria del traffico	Traffic engineering	Ingegneria del traffico	Traffic engineering (transportation)	ok
 	Mobilità sostenibile	Sustainable transport	Mobilità sostenibile	Sustainable transport	ok
 	Micromobilità	Micromobility	Micromobilità	Micromobility	ok
+Automobile	Parti:	Parts			ok
+Automobile	Telaio	Chassis		Chassis	ok
+Automobile	Carrozzeria	Bodywork		Car body style	ok
+Automobile	Motore	Engine	Motore	Engine	ok
+Automobile	Cambio	Gearbox	Trasmissione (meccanica)	Transmission (mechanical device)	ok
+Automobile	Sospensioni	Suspension	Sospensione (meccanica)	Car suspension	ok
+Automobile	Sterzo	Steering	Sterzo	Steering	ok
+Automobile	Freni	Brakes	Freno	Brake	ok
+Automobile	Pneumatici	Tyres	Pneumatico	Tire	ok
+Automobile	Motorizzazione:	Powertrains			ok
+Automobile	Motore a benzina	Petrol engine		Petrol engine	ok
+Automobile	Motore Diesel	Diesel engine	Motore Diesel	Diesel engine	ok
+Automobile	Auto ibrida	Hybrid car	Veicolo ibrido	Hybrid vehicle	ok
+Automobile	Auto a GPL e metano	Gas-powered cars		Autogas	ok
+Automobile	Trazione anteriore	Front-wheel drive	Trazione anteriore	Front-wheel drive	ok
+Automobile	Trazione integrale	Four-wheel drive	Trazione integrale	Four-wheel drive	ok
+Automobile	Carrozzerie:	Body styles			ok
+Automobile	Berlina	Saloon	Berlina	Sedan (automobile)	ok
+Automobile	Familiare	Estate car	Familiare	Station wagon	ok
+Automobile	Coupé	Coupé	Coupé	Coupe	ok
+Automobile	Cabriolet	Convertible	Cabriolet	Convertible	ok
+Automobile	SUV	SUV	Sport utility vehicle	SUV	ok
+Automobile	Monovolume	Minivan	Monovolume	Minivan	ok
+Automobile	Pick-up	Pickup truck	Pick-up (veicolo)	Pickup truck	ok
+Automobile	Storia:	History			ok
+Automobile	Carro di Cugnot	Cugnot's steam wagon	Joseph Nicolas Cugnot	Nicolas-Joseph Cugnot	ok
+Automobile	Benz Patent-Motorwagen	Benz Patent-Motorwagen	Benz Patent Motorwagen	Benz Patent-Motorwagen	ok
+Automobile	Ford Model T	Ford Model T	Ford Model T	Ford Model T	ok
+Automobile	Volkswagen Maggiolino	Volkswagen Beetle	Volkswagen Maggiolino	Volkswagen Beetle	ok
+Automobile	Fiat 500	Fiat 500	Fiat Nuova 500	Fiat 500	ok
+Automobile	Vita dell'auto:	Car life cycle			ok
+Automobile	Industria automobilistica	Automotive industry	Industria automobilistica	Automotive industry	ok
+Automobile	Patente di guida	Driving licence	Patente di guida	Driver's license	ok
+Automobile	Revisione	Vehicle inspection	Revisione (trasporti)	Vehicle inspection	ok
+Automobile	Autofficina	Garage		Automobile repair shop	ok
+Automobile	Demolizione	Scrapping		Vehicle recycling	ok
+Automobile	Tuning	Tuning	Tuning (veicoli)	Car tuning	ok
+Automobile	Società e sport:	Society and sport			ok
+Automobile	Automobilismo	Motor racing		Auto racing	ok
+Automobile	Dipendenza dall'automobile	Car dependency		Car dependency	ok
+Automobile	Auto d'epoca	Classic car		Classic car	ok
+Automobile	Autonoleggio	Car rental	Noleggio auto	Car rental	ok
+Auto elettriche	Tipi:	Types			ok
+Auto elettriche	Auto a batteria	Battery electric vehicle		Battery electric vehicle	ok
+Auto elettriche	Ibrida plug-in	Plug-in hybrid	Veicolo elettrico ibrido plug-in	Plug-in hybrid	ok
+Auto elettriche	Auto a celle a combustibile	Fuel cell vehicle		Fuel cell vehicle	ok
+Auto elettriche	Autonomia estesa	Range extender		Range extender	ok
+Auto elettriche	Trazione:	Drivetrain			ok
+Auto elettriche	Motore sincrono a magneti permanenti	Permanent magnet synchronous motor	Motore sincrono	Synchronous motor	ok
+Auto elettriche	Motore asincrono	Induction motor	Motore asincrono	Induction motor	ok
+Auto elettriche	Inverter	Inverter	Inverter	Power inverter	ok
+Auto elettriche	Frenata rigenerativa	Regenerative braking	Freno rigenerativo	Regenerative braking	ok
+Auto elettriche	Motore nel mozzo	Wheel hub motor	Motore da ruota	Wheel hub motor	ok
+Auto elettriche	Batteria:	Battery			ok
+Auto elettriche	Batteria agli ioni di litio	Lithium-ion battery	Accumulatore agli ioni di litio	Lithium-ion battery	ok
+Auto elettriche	Batteria al litio-ferro-fosfato	Lithium iron phosphate battery	Accumulatore litio-ferro-fosfato	Lithium iron phosphate battery	ok
+Auto elettriche	Batteria allo stato solido	Solid-state battery	Accumulatore allo stato solido	Solid-state battery	ok
+Auto elettriche	Gestione della batteria	Battery management system	Battery management system	Battery management system	ok
+Auto elettriche	Riciclo delle batterie	Battery recycling		Battery recycling	ok
+Auto elettriche	Seconda vita delle batterie	Battery second life	Batteria per veicoli elettrici	Electric vehicle battery	ok
+Auto elettriche	Ricarica:	Charging			ok
+Auto elettriche	Stazione di ricarica	Charging station	Stazione di ricarica per veicoli elettrici	Charging station	ok
+Auto elettriche	Ricarica rapida	Fast charging	Stazione di ricarica per veicoli elettrici	Charging station	ok
+Auto elettriche	Connettore Tipo 2	Type 2 connector		Type 2 connector	ok
+Auto elettriche	CCS	CCS	Combined Charging System	Combined Charging System	ok
+Auto elettriche	Scambio della batteria	Battery swapping	Stazione di ricarica per veicoli elettrici	Charging station	ok
+Auto elettriche	Vehicle-to-grid	Vehicle-to-grid		Vehicle-to-grid	ok
+Auto elettriche	Uso:	Use			ok
+Auto elettriche	Autonomia	Range		All-electric range	ok
+Auto elettriche	Ansia da autonomia	Range anxiety		Range anxiety	ok
+Auto elettriche	Consumo energetico	Energy consumption		Energy efficiency in transport	ok
+Auto elettriche	Emissioni del ciclo di vita	Life-cycle emissions	Analisi del ciclo di vita	Life-cycle assessment	ok
+Auto elettriche	Modelli storici:	Historic models			ok
+Auto elettriche	La Jamais Contente	La Jamais Contente	La Jamais Contente	La Jamais Contente	ok
+Auto elettriche	Detroit Electric	Detroit Electric		Detroit Electric	ok
+Auto elettriche	General Motors EV1	General Motors EV1	General Motors EV1	General Motors EV1	ok
+Auto elettriche	Tesla Roadster	Tesla Roadster	Tesla Roadster	Tesla Roadster (first generation)	ok
+Auto elettriche	Nissan Leaf	Nissan Leaf	Nissan Leaf	Nissan Leaf	ok
+Biciclette	Parti:	Parts			ok
+Biciclette	Telaio	Frame	Telaio (bicicletta)	Bicycle frame	ok
+Biciclette	Forcella	Fork	Forcella (bicicletta)	Bicycle fork	ok
+Biciclette	Pedali	Pedals		Bicycle pedal	ok
+Biciclette	Catena	Chain	Catena di trasmissione (bicicletta)	Bicycle chain	ok
+Biciclette	Manubrio	Handlebar	Manubrio	Bicycle handlebar	ok
+Biciclette	Sella	Saddle	Sella (bicicletta)	Bicycle saddle	ok
+Biciclette	Ruota a raggi	Spoked wheel	Ruota (bicicletta)	Bicycle wheel	ok
+Biciclette	Trasmissione e freni:	Drivetrain and brakes			ok
+Biciclette	Cambio di velocità	Derailleur gears	Deragliatore	Derailleur	ok
+Biciclette	Ruota libera	Freewheel	Ruota libera	Freewheel	ok
+Biciclette	Scatto fisso	Fixed gear	Bicicletta a scatto fisso	Fixed-gear bicycle	ok
+Biciclette	Cambio nel mozzo	Hub gear		Hub gear	ok
+Biciclette	Freno a disco	Disc brake	Freno a disco	Disc brake	ok
+Biciclette	Freno a pattino	Rim brake	Freno (bicicletta)	Bicycle brake	ok
+Biciclette	Tipi:	Types			ok
+Biciclette	Bici da corsa	Road bicycle	Bicicletta da corsa	Racing bicycle	ok
+Biciclette	Mountain bike	Mountain bike	Mountain bike	Mountain bike	ok
+Biciclette	Bici da città	City bike		City bicycle	ok
+Biciclette	Bici elettrica	Electric bicycle		E-bike	ok
+Biciclette	Bici da carico	Cargo bike	Bicicletta da trasporto	Cargo bike	ok
+Biciclette	Tandem	Tandem	Tandem	Tandem bicycle	ok
+Biciclette	Bici pieghevole	Folding bicycle	Bicicletta pieghevole	Folding bicycle	ok
+Biciclette	Storia:	History			ok
+Biciclette	Draisina	Dandy horse	Draisina	Dandy horse	ok
+Biciclette	Michaudina	Velocipede	Velocipede	Velocipede	ok
+Biciclette	Biciclo	Penny-farthing	Biciclo	Penny-farthing	ok
+Biciclette	Bicicletta di sicurezza	Safety bicycle	Bicicletta di sicurezza	Safety bicycle	ok
+Biciclette	Pneumatico	Pneumatic tyre		Bicycle tire	ok
+Biciclette	Dinamica:	Dynamics			ok
+Biciclette	Equilibrio in bicicletta	Bicycle balance		Bicycle and motorcycle dynamics	ok
+Biciclette	Controsterzo	Countersteering		Countersteering	ok
+Biciclette	Resistenza al rotolamento	Rolling resistance		Rolling resistance	ok
+Biciclette	Rapporto di trasmissione	Gear ratio		Bicycle gearing	ok
+Biciclette	Muoversi in bici:	Getting around by bike			ok
+Biciclette	Pista ciclabile	Cycle path		Bike path	ok
+Biciclette	Bike sharing	Bike sharing	Bike sharing	Bicycle-sharing system	ok
+Biciclette	Cicloturismo	Bicycle touring	Cicloturismo	Bicycle touring	ok
+Biciclette	Casco da bicicletta	Bicycle helmet	Casco (ciclismo)	Bicycle helmet	ok
+Biciclette	Risciò	Cycle rickshaw		Cycle rickshaw	ok
+Guida autonoma	Livelli:	Levels			ok
+Guida autonoma	Livelli SAE	SAE levels	Autovettura autonoma	Self-driving car	ok
+Guida autonoma	Assistenza alla guida	Driver assistance	Sistemi avanzati di assistenza alla guida	Advanced driver-assistance system	ok
+Guida autonoma	Automazione parziale	Partial automation		Vehicular automation	ok
+Guida autonoma	Automazione completa	Full automation	Autovettura autonoma	Self-driving car	ok
+Guida autonoma	Sensori:	Sensors			ok
+Guida autonoma	Lidar	Lidar	Lidar	Lidar	ok
+Guida autonoma	Radar automobilistico	Automotive radar	Radar	Radar	ok
+Guida autonoma	Telecamere	Cameras	Visione artificiale	Computer vision	ok
+Guida autonoma	Sensore a ultrasuoni	Ultrasonic sensor		Ultrasonic transducer	ok
+Guida autonoma	Fusione dei sensori	Sensor fusion		Sensor fusion	ok
+Guida autonoma	Funzioni:	Functions			ok
+Guida autonoma	Cruise control adattivo	Adaptive cruise control	Cruise control adattivo	Adaptive cruise control	ok
+Guida autonoma	Mantenimento di corsia	Lane keeping		Lane centering	ok
+Guida autonoma	Frenata automatica	Automatic braking	Sistema anticollisione	Collision avoidance system	ok
+Guida autonoma	Parcheggio automatico	Automatic parking		Automatic parking	ok
+Guida autonoma	Software:	Software			ok
+Guida autonoma	Rilevamento di oggetti	Object detection	Rilevamento di oggetti	Object detection	ok
+Guida autonoma	Mappe ad alta definizione	High-definition maps		High-definition map	ok
+Guida autonoma	Previsione delle traiettorie	Trajectory prediction	Autovettura autonoma	Self-driving car	ok
+Guida autonoma	Pianificazione del moto	Motion planning		Motion planning	ok
+Guida autonoma	Guida end-to-end	End-to-end driving		End-to-end reinforcement learning	ok
+Guida autonoma	Veicoli e servizi:	Vehicles and services			ok
+Guida autonoma	Robotaxi	Robotaxi		Robotaxi	ok
+Guida autonoma	Camion autonomi	Self-driving trucks		Self-driving truck	ok
+Guida autonoma	Plotoni di camion	Truck platooning	Autostrade automatizzate	Platoon (automobile)	ok
+Guida autonoma	Comunicazione V2X	V2X communication	V2X	Vehicle-to-everything	ok
+Guida autonoma	Prove e responsabilità:	Testing and liability			ok
+Guida autonoma	DARPA Grand Challenge	DARPA Grand Challenge	DARPA Grand Challenge	DARPA Grand Challenge	ok
+Guida autonoma	Dilemma del carrello	Trolley problem	Problema del carrello ferroviario	Trolley problem	ok
+Guida autonoma	Responsabilità civile	Civil liability		Self-driving car liability	ok
+Guida autonoma	Convenzione di Vienna sul traffico	Vienna Convention on Road Traffic	Convenzione di Vienna sulla circolazione stradale	Vienna Convention on Road Traffic	ok
+Sicurezza stradale	Sicurezza attiva:	Active safety			ok
+Sicurezza stradale	ABS	ABS	Sistema anti bloccaggio	Anti-lock braking system	ok
+Sicurezza stradale	Controllo di stabilità	Electronic stability control	Controllo elettronico della stabilità	Electronic stability control	ok
+Sicurezza stradale	Controllo della trazione	Traction control	Controllo della trazione	Traction control system	ok
+Sicurezza stradale	Fari	Headlamps	Fanale (veicoli stradali)	Headlamp	ok
+Sicurezza stradale	Limitatore intelligente di velocità	Intelligent speed assistance	Sistema di adattamento intelligente della velocità	Intelligent speed assistance	ok
+Sicurezza stradale	Sicurezza passiva:	Passive safety			ok
+Sicurezza stradale	Cintura di sicurezza	Seat belt	Cintura di sicurezza	Seat belt	ok
+Sicurezza stradale	Airbag	Airbag	Airbag	Airbag	ok
+Sicurezza stradale	Zona a deformazione controllata	Crumple zone		Crumple zone	ok
+Sicurezza stradale	Seggiolino per bambini	Child safety seat	Sistema di ritenuta per bambini	Child safety seat	ok
+Sicurezza stradale	Poggiatesta	Head restraint	Poggiatesta	Head restraint	ok
+Sicurezza stradale	Casco da motociclista	Motorcycle helmet	Casco (motociclismo)	Motorcycle helmet	ok
+Sicurezza stradale	Comportamenti:	Behaviour			ok
+Sicurezza stradale	Limite di velocità	Speed limit	Limiti massimi di velocità	Speed limit	ok
+Sicurezza stradale	Guida in stato di ebbrezza	Drunk driving	Guida in stato di ebbrezza	Drunk driving	ok
+Sicurezza stradale	Uso del telefono alla guida	Phone use while driving	Telefono cellulare e sicurezza durante la guida	Mobile phones and driving safety	ok
+Sicurezza stradale	Sonnolenza alla guida	Drowsy driving		Drowsy driving	ok
+Sicurezza stradale	Distanza di sicurezza	Safe distance		Two-second rule	ok
+Sicurezza stradale	Strada:	Road			ok
+Sicurezza stradale	Segnaletica stradale	Road signs	Segnale stradale	Traffic sign	ok
+Sicurezza stradale	Guardrail	Guardrail		Guard rail	ok
+Sicurezza stradale	Attraversamento pedonale	Pedestrian crossing	Attraversamento pedonale	Pedestrian crossing	ok
+Sicurezza stradale	Dosso artificiale	Speed bump	Dosso stradale	Speed bump	ok
+Sicurezza stradale	Rotatoria	Roundabout	Rotatoria	Roundabout	ok
+Sicurezza stradale	Zona 30	30 km/h zone	Zona 30	30 km/h zone	ok
+Sicurezza stradale	Misura e politiche:	Measurement and policies			ok
+Sicurezza stradale	Incidente stradale	Traffic collision	Incidente stradale	Traffic collision	ok
+Sicurezza stradale	Crash test	Crash test	Crash test	Crash test	ok
+Sicurezza stradale	Manichino per crash test	Crash test dummy	Manichino da crash test	Crash test dummy	ok
+Sicurezza stradale	Euro NCAP	Euro NCAP	Euro NCAP	Euro NCAP	ok
+Sicurezza stradale	Vision Zero	Vision Zero	Vision Zero	Vision Zero	ok
+Sicurezza stradale	Autovelox	Speed camera	Sorpassometro	Traffic enforcement camera	ok
+Sicurezza stradale	Patente a punti	Points-based licence	Patente a punti	Point system (driving)	ok
+Motociclette	Tipi:	Types			ok
+Motociclette	Moto da strada	Street motorcycle		Types of motorcycles	ok
+Motociclette	Moto da fuoristrada	Off-road motorcycle		Types of motorcycles	ok
+Motociclette	Moto da turismo	Touring motorcycle	Moto da turismo	Touring motorcycle	ok
+Motociclette	Chopper	Chopper	Chopper (motocicletta)	Chopper (motorcycle)	ok
+Motociclette	Scooter	Scooter	Scooter	Scooter (motorcycle)	ok
+Motociclette	Ciclomotore	Moped	Ciclomotore	Moped	ok
+Motociclette	Sidecar	Sidecar	Motocarrozzetta	Sidecar	ok
+Motociclette	Motore:	Engine			ok
+Motociclette	Motore a due tempi	Two-stroke engine	Motore a due tempi	Two-stroke engine	ok
+Motociclette	Motore a quattro tempi	Four-stroke engine	Motore a quattro tempi	Four-stroke engine	ok
+Motociclette	Monocilindrico	Single-cylinder engine	Motore monocilindrico	Single-cylinder engine	ok
+Motociclette	Bicilindrico a V	V-twin engine	Motore V2	V-twin engine	ok
+Motociclette	Motore boxer	Flat engine	Motore a cilindri contrapposti	Flat engine	ok
+Motociclette	Moto elettrica	Electric motorcycle	Motoveicolo elettrico	Electric motorcycles and scooters	ok
+Motociclette	Ciclistica:	Chassis			ok
+Motociclette	Telaio	Frame		Motorcycle frame	ok
+Motociclette	Forcella	Fork	Forcella (moto)	Motorcycle fork	ok
+Motociclette	Forcellone	Swingarm	Forcellone	Swingarm	ok
+Motociclette	Avancorsa	Trail	Geometria della forcella	Bicycle and motorcycle geometry	ok
+Motociclette	Trasmissione a catena	Chain drive		Chain drive	ok
+Motociclette	Guida:	Riding			ok
+Motociclette	Controsterzo	Countersteering		Countersteering	ok
+Motociclette	Angolo di piega	Lean angle		Bicycle and motorcycle dynamics	ok
+Motociclette	Abbigliamento protettivo	Protective clothing	Equipaggiamento protettivo individuale per motociclisti	Motorcycle personal protective equipment	ok
+Motociclette	Casco	Helmet	Casco (motociclismo)	Motorcycle helmet	ok
+Motociclette	Moto celebri:	Famous motorcycles			ok
+Motociclette	Daimler Reitwagen	Daimler Reitwagen		Daimler Reitwagen	ok
+Motociclette	Vespa	Vespa	Piaggio Vespa	Vespa	ok
+Motociclette	Lambretta	Lambretta	Innocenti Lambretta	Lambretta	ok
+Motociclette	Honda Super Cub	Honda Super Cub	Honda Super Cub	Honda Super Cub	ok
+Motociclette	Moto Guzzi	Moto Guzzi	Moto Guzzi	Moto Guzzi	ok
+Motociclette	Harley-Davidson	Harley-Davidson	Harley-Davidson	Harley-Davidson	ok
+Motociclette	Sport e uso:	Sport and use			ok
+Motociclette	Motomondiale	Grand Prix motorcycle racing	Motomondiale	Grand Prix motorcycle racing	ok
+Motociclette	Motocross	Motocross	Motocross	Motocross	ok
+Motociclette	Trial	Trial	Trial	Motorcycle trials	ok
+Motociclette	Mototaxi	Motorcycle taxi		Motorcycle taxi	ok
+Motociclette	Autorisciò	Auto rickshaw	Tuk-tuk	Auto rickshaw	ok
+Autobus e camion	Autobus:	Buses			ok
+Autobus e camion	Autobus urbano	City bus		Transit bus	ok
+Autobus e camion	Autosnodato	Articulated bus	Autosnodato	Articulated bus	ok
+Autobus e camion	Autobus a due piani	Double-decker bus	Autobus a due piani	Double-decker bus	ok
+Autobus e camion	Pullman	Coach		Coach (bus)	ok
+Autobus e camion	Scuolabus	School bus	Scuolabus	School bus	ok
+Autobus e camion	Filobus	Trolleybus	Filobus	Trolleybus	ok
+Autobus e camion	Autobus elettrico	Electric bus		Battery electric bus	ok
+Autobus e camion	Camion:	Lorries			ok
+Autobus e camion	Autocarro	Truck	Autocarro	Truck	ok
+Autobus e camion	Autoarticolato	Articulated lorry	Autoarticolato	Semi-trailer truck	ok
+Autobus e camion	Semirimorchio	Semi-trailer	Semirimorchio	Semi-trailer	ok
+Autobus e camion	Furgone	Van	Furgone	Van	ok
+Autobus e camion	Autotreno stradale	Road train	Road train	Road train	ok
+Autobus e camion	Autocisterna	Tank truck		Tank truck	ok
+Autobus e camion	Autocarro ribaltabile	Dump truck	Autocarro con cassone ribaltabile	Dump truck	ok
+Autobus e camion	Tecnica:	Technology			ok
+Autobus e camion	Motore turbodiesel	Turbodiesel		Turbo-diesel	ok
+Autobus e camion	Freno ad aria compressa	Air brake	Freno pneumatico	Air brake (road vehicle)	ok
+Autobus e camion	Rallentatore	Retarder	Retarder	Retarder (mechanical engineering)	ok
+Autobus e camion	Ralla	Fifth wheel	Ralla	Fifth-wheel coupling	ok
+Autobus e camion	Pianale ribassato	Low floor		Low-floor bus	ok
+Autobus e camion	Filtro antiparticolato	Diesel particulate filter	Filtro antiparticolato	Diesel particulate filter	ok
+Autobus e camion	Lavoro e regole:	Work and rules			ok
+Autobus e camion	Autotrasporto	Road haulage	Trasporto su strada	Road transport	ok
+Autobus e camion	Autista	Driver	Autotrasportatore	Truck driver	ok
+Autobus e camion	Cronotachigrafo	Tachograph	Cronotachigrafo	Tachograph	ok
+Autobus e camion	Tempi di guida e riposo	Driving and rest times		Drivers' working hours	ok
+Autobus e camion	Pesi massimi	Weight limits		Axle load	ok
+Autobus e camion	Trasporto di merci pericolose	Dangerous goods transport	Accordo europeo relativo al trasporto internazionale su strada delle merci pericolose	ADR (treaty)	ok
+Autobus e camion	Storia e servizio:	History and service			ok
+Autobus e camion	Omnibus a cavalli	Horse-drawn omnibus		Horse-drawn omnibus	ok
+Autobus e camion	Corriera	Stagecoach	Diligenza (carrozza)	Stagecoach	ok
+Autobus e camion	Autobus a lunga percorrenza	Intercity bus		Intercity bus service	ok
+Autobus e camion	Matatu	Matatu	Matatu (trasporti)	Matatu	ok
+Autobus e camion	Jeepney	Jeepney	Jeepney	Jeepney	ok
+Treni	Binario:	Track			ok
+Treni	Rotaia	Rail		Rail profile	ok
+Treni	Scartamento	Track gauge	Scartamento ferroviario	Track gauge	ok
+Treni	Traversina	Sleeper	Traversa (ferrovia)	Railroad tie	ok
+Treni	Massicciata	Ballast	Ballast (ferrovia)	Track ballast	ok
+Treni	Scambio	Points	Deviatoio	Railroad switch	ok
+Treni	Cremagliera	Rack railway	Ferrovia a cremagliera	Rack railway	ok
+Treni	Trazione:	Traction			ok
+Treni	Locomotiva a vapore	Steam locomotive	Locomotiva a vapore	Steam locomotive	ok
+Treni	Locomotiva diesel	Diesel locomotive		Diesel locomotive	ok
+Treni	Locomotiva elettrica	Electric locomotive	Locomotiva elettrica	Electric locomotive	ok
+Treni	Linea aerea di contatto	Overhead line	Linea aerea di contatto	Overhead line	ok
+Treni	Pantografo	Pantograph	Pantografo (trasporti)	Pantograph (transport)	ok
+Treni	Terza rotaia	Third rail	Terza rotaia	Third rail	ok
+Treni	Treno a idrogeno	Hydrogen train	Treno a idrogeno	Hydrogen train	ok
+Treni	Veicoli:	Vehicles			ok
+Treni	Carrozza	Coach	Carrozza ferroviaria	Passenger railroad car	ok
+Treni	Carro merci	Goods wagon	Carro merci	Goods wagon	ok
+Treni	Elettrotreno	Electric multiple unit	Elettrotreno	Electric multiple unit	ok
+Treni	Automotrice	Railcar	Automotrice	Railcar	ok
+Treni	Carrello ferroviario	Bogie	Carrello (ferrovia)	Bogie	ok
+Treni	Vagone letto	Sleeping car	Carrozza letti	Sleeping car	ok
+Treni	Meccanica:	Mechanics			ok
+Treni	Contatto ruota-rotaia	Wheel–rail contact		Adhesion railway	ok
+Treni	Freno ad aria compressa	Railway air brake	Freno continuo automatico Westinghouse	Railway air brake	ok
+Treni	Gancio ferroviario	Railway coupling	Gancio di trazione	Railway coupling	ok
+Treni	Sala montata	Wheelset	Sala montata	Wheelset (rail transport)	ok
+Treni	Deragliamento	Derailment	Deragliamento	Derailment	ok
+Treni	Servizi:	Services			ok
+Treni	Treno merci	Freight train		Rail freight transport	ok
+Treni	Treno regionale	Regional train	Treno regionale	Regional rail	ok
+Treni	Treno suburbano	Commuter train	Servizio ferroviario suburbano	Commuter rail	ok
+Treni	Treno notturno	Night train	Carrozza letti	Sleeping car	ok
+Treni	Stazione ferroviaria	Railway station	Stazione ferroviaria	Train station	ok
+Treni	Scalo di smistamento	Marshalling yard	Stazione di smistamento	Classification yard	ok
+Treni	Linee storiche:	Historic lines			ok
+Treni	Ferrovia Stockton-Darlington	Stockton and Darlington Railway	Stockton & Darlington Railway	Stockton and Darlington Railway	ok
+Treni	Napoli-Portici	Naples–Portici railway	Ferrovia Napoli-Portici	Naples–Portici railway	ok
+Treni	Transiberiana	Trans-Siberian Railway	Ferrovia Transiberiana	Trans-Siberian Railway	ok
+Treni	Orient Express	Orient Express	Orient Express	Orient Express	ok
+Treni	Ferrovia del Qinghai-Tibet	Qinghai–Tibet railway	Ferrovia del Qingzang	Qinghai–Tibet railway	ok
+Treni	Ferrovia retica	Rhaetian Railway	Ferrovia Retica	Rhaetian Railway	ok
+Alta velocità	Linee:	Lines			ok
+Alta velocità	Linea ad alta velocità	High-speed line	Alta velocità ferroviaria	High-speed rail	ok
+Alta velocità	Raggio di curvatura	Curve radius		Minimum railway curve radius	ok
+Alta velocità	Binario senza massicciata	Ballastless track		Ballastless track	ok
+Alta velocità	Sopraelevazione	Cant	Sopraelevazione ferroviaria	Cant (road and rail)	ok
+Alta velocità	Saldatura delle rotaie	Continuous welded rail	Binario ferroviario	Railway track	ok
+Alta velocità	Treni e reti:	Trains and networks			ok
+Alta velocità	Shinkansen	Shinkansen	Shinkansen	Shinkansen	ok
+Alta velocità	TGV	TGV	TGV	TGV	ok
+Alta velocità	ICE	ICE	InterCityExpress	Intercity Express	ok
+Alta velocità	Frecciarossa	Frecciarossa	Frecciarossa	Frecciarossa	ok
+Alta velocità	AVE	AVE	Alta Velocidad Española	AVE	ok
+Alta velocità	China Railway High-speed	China Railway High-speed	China Railway High-speed	China Railway High-speed	ok
+Alta velocità	KTX	KTX	Korea Train Express	KTX	ok
+Alta velocità	Al Boraq	Al Boraq		Al Boraq	ok
+Alta velocità	Tecnica:	Technology			ok
+Alta velocità	Trazione distribuita	Distributed traction	Elettrotreno	Electric multiple unit	ok
+Alta velocità	Treno ad assetto variabile	Tilting train	Assetto variabile	Tilting train	ok
+Alta velocità	Pendolino	Pendolino	Pendolino	Pendolino	ok
+Alta velocità	Aerodinamica dei treni	Train aerodynamics	Aerodinamica	Aerodynamics	ok
+Alta velocità	Boato all'uscita dalla galleria	Tunnel boom		Tunnel boom	ok
+Alta velocità	ETCS	ETCS		European Train Control System	ok
+Alta velocità	Levitazione:	Levitation			ok
+Alta velocità	Treno a levitazione magnetica	Maglev	Treno a levitazione magnetica	Maglev	ok
+Alta velocità	Maglev di Shanghai	Shanghai maglev train	Transrapid di Shanghai	Shanghai maglev train	ok
+Alta velocità	SCMaglev	SCMaglev	JR-Maglev	SCMaglev	ok
+Alta velocità	Hyperloop	Hyperloop	Hyperloop	Hyperloop	ok
+Alta velocità	Aérotrain	Aérotrain	Aérotrain	Aérotrain	ok
+Alta velocità	Storia ed effetti:	History and effects			ok
+Alta velocità	Direttissima Firenze-Roma	Florence–Rome high-speed railway	Ferrovia Firenze-Roma (direttissima)	Florence–Rome high-speed railway	ok
+Alta velocità	Primato di velocità ferroviario	Rail speed record	Record di velocità su rotaia	List of speed records in rail transport	ok
+Alta velocità	Concorrenza con l'aereo	Competition with air travel	Alta velocità ferroviaria	High-speed rail	ok
+Alta velocità	Treno ad alta velocità notturno	High-speed sleeper train	Carrozza letti	Sleeping car	ok
+Metropolitane	Tipi:	Types			ok
+Metropolitane	Metropolitana pesante	Heavy rail metro	Metropolitana	Rapid transit	ok
+Metropolitane	Metropolitana leggera	Light metro	Metropolitana leggera	Light metro	ok
+Metropolitane	Premetro	Premetro		Premetro	ok
+Metropolitane	Metropolitana su gomma	Rubber-tyred metro	Metropolitana su gomma	Rubber-tyred metro	ok
+Metropolitane	Monorotaia	Monorail	Monorotaia	Monorail	ok
+Metropolitane	Metropolitana automatica	Driverless metro		Automated guideway transit	ok
+Metropolitane	Costruzione:	Construction			ok
+Metropolitane	Scavo a cielo aperto	Cut and cover	Galleria (ingegneria)	Tunnel	ok
+Metropolitane	Fresa meccanica	Tunnel boring machine	Fresa meccanica a piena sezione	Tunnel boring machine	ok
+Metropolitane	Linea sopraelevata	Elevated line	Ferrovia sopraelevata	Elevated railway	ok
+Metropolitane	Ventilazione	Ventilation		Piston effect	ok
+Metropolitane	Stazione:	Station			ok
+Metropolitane	Stazione della metropolitana	Metro station	Stazione metropolitana	Metro station	ok
+Metropolitane	Banchina	Platform	Banchina ferroviaria	Railway platform	ok
+Metropolitane	Porte di banchina	Platform screen doors	Porte di banchina	Platform screen doors	ok
+Metropolitane	Scala mobile	Escalator	Scala mobile	Escalator	ok
+Metropolitane	Tornello	Turnstile	Tornello	Turnstile	ok
+Metropolitane	Stazione di interscambio	Interchange station		Interchange station	ok
+Metropolitane	Esercizio:	Operation			ok
+Metropolitane	Frequenza delle corse	Headway		Headway	ok
+Metropolitane	Ora di punta	Rush hour		Rush hour	ok
+Metropolitane	Controllo automatico dei treni	Automatic train operation		Automatic train operation	ok
+Metropolitane	Bigliettazione elettronica	Electronic ticketing	Smart card contactless	Contactless smart card	ok
+Metropolitane	Mappa schematica	Schematic map		Transit map	ok
+Metropolitane	Reti celebri:	Famous networks			ok
+Metropolitane	Metropolitana di Londra	London Underground	Metropolitana di Londra	London Underground	ok
+Metropolitane	Metropolitana di Parigi	Paris Métro	Metropolitana di Parigi	Paris Metro	ok
+Metropolitane	Metropolitana di New York	New York City Subway	Metropolitana di New York	New York City Subway	ok
+Metropolitane	Metropolitana di Mosca	Moscow Metro	Metropolitana di Mosca	Moscow Metro	ok
+Metropolitane	Metropolitana di Tokyo	Tokyo subway	Metropolitana di Tokyo	Tokyo subway	ok
+Metropolitane	Metropolitana di Shanghai	Shanghai Metro	Metropolitana di Shanghai	Shanghai Metro	ok
+Metropolitane	Metropolitana di Città del Messico	Mexico City Metro	Metropolitana di Città del Messico	Mexico City Metro	ok
+Metropolitane	Metropolitana di Milano	Milan Metro	Metropolitana di Milano	Milan Metro	ok
+Segnalamento ferroviario	Segnali:	Signals			ok
+Segnalamento ferroviario	Segnale semaforico	Semaphore signal		Railway semaphore signal	ok
+Segnalamento ferroviario	Segnale luminoso	Colour light signal	Segnale ferroviario	Railway signal	ok
+Segnalamento ferroviario	Segnale di avviso	Distant signal	Segnale ferroviario	Railway signal	ok
+Segnalamento ferroviario	Segnale in cabina	Cab signalling		Cab signalling	ok
+Segnalamento ferroviario	Petardi ferroviari	Railway detonators		Detonator (railway)	ok
+Segnalamento ferroviario	Distanziamento:	Train spacing			ok
+Segnalamento ferroviario	Blocco telefonico	Telephone block	Blocco a bastone pilota	Token (railway signalling)	ok
+Segnalamento ferroviario	Blocco automatico	Automatic block signalling	Sezione di blocco	Automatic block signaling	ok
+Segnalamento ferroviario	Blocco mobile	Moving block		Moving block	ok
+Segnalamento ferroviario	Sezione di blocco	Block section	Blocco ferroviario	Signalling block system	ok
+Segnalamento ferroviario	Testimone	Token	Blocco a bastone pilota	Token (railway signalling)	ok
+Segnalamento ferroviario	Rilevamento dei treni:	Train detection			ok
+Segnalamento ferroviario	Circuito di binario	Track circuit	Circuito di binario	Track circuit	ok
+Segnalamento ferroviario	Conta-assi	Axle counter		Axle counter	ok
+Segnalamento ferroviario	Boa ferroviaria	Balise	Balise	Balise	ok
+Segnalamento ferroviario	Rilevatore boccole calde	Hot box detector		Defect detector	ok
+Segnalamento ferroviario	Apparati:	Interlocking			ok
+Segnalamento ferroviario	Apparato centrale	Interlocking plant	Apparato centrale	Interlocking	ok
+Segnalamento ferroviario	Cabina di manovra	Signal box	Posto di movimento	Signalling control	ok
+Segnalamento ferroviario	Itinerario	Route	Apparato centrale	Interlocking	ok
+Segnalamento ferroviario	Controllo centralizzato del traffico	Centralized traffic control	Controllo centralizzato del traffico	Centralized traffic control	ok
+Segnalamento ferroviario	Passaggio a livello	Level crossing	Passaggio a livello	Level crossing	ok
+Segnalamento ferroviario	Protezione della marcia:	Train protection			ok
+Segnalamento ferroviario	Arresto automatico	Automatic train stop		Automatic train stop	ok
+Segnalamento ferroviario	Protezione automatica	Automatic train protection	Automatic Train Protection	Automatic train protection	ok
+Segnalamento ferroviario	ETCS	ETCS		European Train Control System	ok
+Segnalamento ferroviario	ERTMS	ERTMS	ERTMS	European Rail Traffic Management System	ok
+Segnalamento ferroviario	CBTC	CBTC	Communication based train control	Communications-based train control	ok
+Segnalamento ferroviario	Dispositivo dell'uomo morto	Dead man's switch	Dispositivo vigilante	Dead man's switch	ok
+Segnalamento ferroviario	GSM-R	GSM-R	GSM-R	GSM-R	ok
+Architettura navale	Galleggiamento:	Buoyancy			ok
+Architettura navale	Principio di Archimede	Archimedes' principle	Principio di Archimede	Archimedes' principle	ok
+Architettura navale	Dislocamento	Displacement	Dislocamento	Displacement (ship)	ok
+Architettura navale	Linea di galleggiamento	Waterline	Linea di galleggiamento	Waterline	ok
+Architettura navale	Pescaggio	Draught	Pescaggio	Draft (hull)	ok
+Architettura navale	Bordo libero	Freeboard	Bordo libero	Freeboard (nautical)	ok
+Architettura navale	Marca di bordo libero	Load line		Load line (watercraft)	ok
+Architettura navale	Stabilità:	Stability			ok
+Architettura navale	Altezza metacentrica	Metacentric height		Metacentric height	ok
+Architettura navale	Centro di carena	Centre of buoyancy	Spinta idrostatica	Buoyancy	ok
+Architettura navale	Rollio	Roll	Moti nave	Ship motions	ok
+Architettura navale	Beccheggio	Pitch	Moti nave	Ship motions	ok
+Architettura navale	Alette stabilizzatrici	Stabiliser fins		Stabilizer (ship)	ok
+Architettura navale	Acqua libera nelle cisterne	Free surface effect		Free surface effect	ok
+Architettura navale	Scafo:	Hull			ok
+Architettura navale	Chiglia	Keel	Chiglia	Keel	ok
+Architettura navale	Prua	Bow	Prua	Bow (watercraft)	ok
+Architettura navale	Poppa	Stern	Poppa	Stern	ok
+Architettura navale	Bulbo di prora	Bulbous bow	Bulbo di prua	Bulbous bow	ok
+Architettura navale	Doppio scafo	Double hull	Doppio scafo	Double hull	ok
+Architettura navale	Paratia stagna	Watertight bulkhead	Paratia	Bulkhead (partition)	ok
+Architettura navale	Catamarano	Catamaran	Catamarano	Catamaran	ok
+Architettura navale	Resistenza e propulsione:	Resistance and propulsion			ok
+Architettura navale	Resistenza d'onda	Wave resistance		Wave-making resistance	ok
+Architettura navale	Numero di Froude	Froude number	Numero di Froude	Froude number	ok
+Architettura navale	Elica	Propeller	Elica	Propeller	ok
+Architettura navale	Cavitazione	Cavitation	Cavitazione	Cavitation	ok
+Architettura navale	Timone	Rudder	Timone	Rudder	ok
+Architettura navale	Idrogetto	Water jet	Idrogetto	Pump-jet	ok
+Architettura navale	Propulsore azimutale	Azimuth thruster	Propulsore azimutale	Azimuth thruster	ok
+Architettura navale	Progetto e cantiere:	Design and shipyard			ok
+Architettura navale	Piano di costruzione	Lines plan	Architettura navale	Naval architecture	ok
+Architettura navale	Vasca navale	Towing tank	Vasca navale	Ship model basin	ok
+Architettura navale	Cantiere navale	Shipyard	Cantiere navale	Shipyard	ok
+Architettura navale	Bacino di carenaggio	Dry dock	Bacino di carenaggio	Dry dock	ok
+Architettura navale	Varo	Ship launching	Varo (nautica)	Ceremonial ship launching	ok
+Architettura navale	Società di classificazione	Classification society	Ente di classificazione navale	Ship classification society	ok
+Navigazione	Metodi:	Methods			ok
+Navigazione	Navigazione costiera	Coastal navigation	Navigazione costiera	Piloting	ok
+Navigazione	Navigazione stimata	Dead reckoning	Navigazione stimata	Dead reckoning	ok
+Navigazione	Navigazione astronomica	Celestial navigation	Navigazione astronomica	Celestial navigation	ok
+Navigazione	Navigazione polinesiana	Polynesian navigation		Polynesian navigation	ok
+Navigazione	Navigazione satellitare	Satellite navigation	Sistema satellitare globale di navigazione	Satellite navigation	ok
+Navigazione	Navigazione inerziale	Inertial navigation	Sistema di navigazione inerziale	Inertial navigation system	ok
+Navigazione	Strumenti:	Instruments			ok
+Navigazione	Bussola	Compass	Bussola	Compass	ok
+Navigazione	Astrolabio nautico	Mariner's astrolabe		Mariner's astrolabe	ok
+Navigazione	Sestante	Sextant	Sestante	Sextant	ok
+Navigazione	Cronometro marino	Marine chronometer		Marine chronometer	ok
+Navigazione	Solcometro	Chip log	Solcometro	Chip log	ok
+Navigazione	Scandaglio	Sounding line		Depth sounding	ok
+Navigazione	Ecoscandaglio	Echo sounder	Ecoscandaglio	Echo sounding	ok
+Navigazione	Kamal	Kamal	Kamal (astronomia)	Kamal (navigation)	ok
+Navigazione	Carte e calcoli:	Charts and calculations			ok
+Navigazione	Carta nautica	Nautical chart	Carta nautica	Nautical chart	ok
+Navigazione	Portolano	Portolan chart	Portolano	Portolan chart	ok
+Navigazione	Proiezione di Mercatore	Mercator projection	Proiezione di Mercatore	Mercator projection	ok
+Navigazione	Latitudine e longitudine	Latitude and longitude	Coordinate geografiche	Geographic coordinate system	ok
+Navigazione	Lossodromia	Rhumb line	Lossodromia	Rhumb line	ok
+Navigazione	Ortodromia	Great-circle navigation		Great-circle navigation	ok
+Navigazione	Miglio nautico	Nautical mile	Miglio nautico	Nautical mile	ok
+Navigazione	Nodo	Knot	Nodo (unità di misura)	Knot (unit)	ok
+Navigazione	Segnali e aiuti:	Signals and aids			ok
+Navigazione	Faro	Lighthouse	Faro	Lighthouse	ok
+Navigazione	Boa	Buoy	Boa (nautica)	Buoy	ok
+Navigazione	Segnalamento marittimo IALA	IALA buoyage system	Associazione Internazionale delle Autorità per i Fari	International Organization for Marine Aids to Navigation	ok
+Navigazione	Radar nautico	Marine radar		Marine radar	ok
+Navigazione	AIS	AIS	Sistema di identificazione automatica	Automatic identification system	ok
+Navigazione	Codice internazionale dei segnali	International Code of Signals	Codice internazionale dei segnali	International Code of Signals	ok
+Navigazione	Regole e sicurezza:	Rules and safety			ok
+Navigazione	COLREG	COLREG	Regolamento internazionale per prevenire gli abbordi in mare	International Regulations for Preventing Collisions at Sea	ok
+Navigazione	SOLAS	SOLAS	Convenzione internazionale per la salvaguardia della vita umana in mare	SOLAS Convention	ok
+Navigazione	Pilotaggio marittimo	Maritime pilotage	Pilota (nautica)	Maritime pilot	ok
+Navigazione	SOS	SOS	SOS	SOS	ok
+Navigazione	Scialuppa di salvataggio	Lifeboat	Lancia di salvataggio	Lifeboat (shipboard)	ok
+Navigazione	Traffico marittimo	Vessel traffic service		Vessel traffic service	ok
+Navigazione	Grandi rotte:	Great routes			ok
+Navigazione	Rotta dei monsoni	Monsoon trade	Rete commerciale dell'Oceano Indiano	Indian Ocean trade	ok
+Navigazione	Passaggio a nord-ovest	Northwest Passage	Passaggio a nord-ovest	Northwest Passage	ok
+Navigazione	Rotta del mare del Nord	Northern Sea Route	Rotta artica	Northern Sea Route	ok
+Navigazione	Capo Horn	Cape Horn	Capo Horn	Cape Horn	ok
+Navigazione	Capo di Buona Speranza	Cape of Good Hope	Capo di Buona Speranza	Cape of Good Hope	ok
+Container	Contenitore:	The box			ok
+Container	Container ISO	ISO container	Container	Intermodal container	ok
+Container	TEU	TEU	Unità equivalente a venti piedi	Twenty-foot equivalent unit	ok
+Container	Container refrigerato	Refrigerated container		Refrigerated container	ok
+Container	Container cisterna	Tank container		Tank container	ok
+Container	Blocco d'angolo	Corner casting		Twistlock	ok
+Container	Twistlock	Twistlock		Twistlock	ok
+Container	Navi:	Ships			ok
+Container	Nave portacontainer	Container ship	Nave portacontainer	Container ship	ok
+Container	Classi di portacontainer	Container ship classes	Nave portacontainer	Container ship	ok
+Container	Ideal X	Ideal X		SS Ideal X	ok
+Container	Nave feeder	Feeder ship		Feeder ship	ok
+Container	Rizzaggio	Lashing		Lashing (ropework)	ok
+Container	Perdita di container in mare	Containers lost at sea	Container	Intermodal container	ok
+Container	Terminal:	Terminal			ok
+Container	Terminal container	Container terminal	Terminal container	Container port	ok
+Container	Gru a portale	Container crane		Container crane	ok
+Container	Carrello a cavaliere	Straddle carrier	Gru a cavaliere	Straddle carrier	ok
+Container	Reach stacker	Reach stacker		Reach stacker	ok
+Container	Piazzale	Container yard	Terminal container	Container port	ok
+Container	Porto automatizzato	Automated port	Terminal container	Container port	ok
+Container	Commercio:	Trade			ok
+Container	Polizza di carico	Bill of lading	Polizza di carico	Bill of lading	ok
+Container	Carico completo	Full container load	Containerizzazione	Containerization	ok
+Container	Groupage	Groupage	Containerizzazione	Containerization	ok
+Container	Incoterms	Incoterms	Incoterms	Incoterms	ok
+Container	Trasbordo	Transshipment	Trasbordo	Transshipment	ok
+Container	Noli marittimi	Freight rates		Freight rate	ok
+Container	Controllo doganale	Customs inspection	Dogana	Customs	ok
+Container	Grandi porti:	Major ports			ok
+Container	Porto di Shanghai	Port of Shanghai	Porto di Shanghai	Port of Shanghai	ok
+Container	Porto di Singapore	Port of Singapore	Porto di Singapore	Port of Singapore	ok
+Container	Porto di Rotterdam	Port of Rotterdam		Port of Rotterdam	ok
+Container	Porto di Gioia Tauro	Port of Gioia Tauro	Porto di Gioia Tauro	Port of Gioia Tauro	ok
+Container	Porto di Los Angeles	Port of Los Angeles		Port of Los Angeles	ok
+Container	Porto di Tanger Med	Tanger Med port	Tangeri Med	Tanger Med	ok
+Canali navigabili	Opere:	Works			ok
+Canali navigabili	Conca di navigazione	Lock	Chiusa (ingegneria)	Lock (water navigation)	ok
+Canali navigabili	Porte vinciane	Mitre gates	Chiusa (ingegneria)	Lock (water navigation)	ok
+Canali navigabili	Ascensore per barche	Boat lift		Boat lift	ok
+Canali navigabili	Piano inclinato navale	Canal inclined plane		Canal inclined plane	ok
+Canali navigabili	Ponte canale	Navigable aqueduct	Ponte canale	Navigable aqueduct	ok
+Canali navigabili	Alzaia	Towpath		Towpath	ok
+Canali navigabili	Dragaggio	Dredging	Dragaggio	Dredging	ok
+Canali navigabili	Canali marittimi:	Ship canals			ok
+Canali navigabili	Canale di Suez	Suez Canal	Canale di Suez	Suez Canal	ok
+Canali navigabili	Canale di Panama	Panama Canal	Canale di Panama	Panama Canal	ok
+Canali navigabili	Canale di Kiel	Kiel Canal	Canale di Kiel	Kiel Canal	ok
+Canali navigabili	Canale di Corinto	Corinth Canal	Canale di Corinto	Corinth Canal	ok
+Canali navigabili	Canale Volga-Don	Volga–Don Canal	Canale Volga-Don	Volga–Don Canal	ok
+Canali navigabili	Canale di Manchester	Manchester Ship Canal	Canale marittimo di Manchester	Manchester Ship Canal	ok
+Canali navigabili	Canali storici:	Historic canals			ok
+Canali navigabili	Gran Canale della Cina	Grand Canal of China	Gran Canale	Grand Canal (China)	ok
+Canali navigabili	Canal du Midi	Canal du Midi	Canal du Midi	Canal du Midi	ok
+Canali navigabili	Navigli milanesi	Milan canals	Navigli (Milano)	Navigli	ok
+Canali navigabili	Canale Erie	Erie Canal	Canale Erie	Erie Canal	ok
+Canali navigabili	Canale di Bridgewater	Bridgewater Canal	Canale di Bridgewater	Bridgewater Canal	ok
+Canali navigabili	Canale dei faraoni	Canal of the Pharaohs		Canal of the Pharaohs	ok
+Canali navigabili	Lingqu	Lingqu		Lingqu	ok
+Canali navigabili	Vie d'acqua interne:	Inland waterways			ok
+Canali navigabili	Via navigabile	Waterway	Via d'acqua	Waterway	ok
+Canali navigabili	Chiatta	Barge	Chiatta	Barge	ok
+Canali navigabili	Convoglio a spinta	Pusher convoy	Spintore	Pusher (boat)	ok
+Canali navigabili	Navigazione sul Reno	Rhine navigation	Reno	Rhine	ok
+Canali navigabili	Canale Reno-Meno-Danubio	Rhine–Main–Danube Canal	Canale Reno-Meno-Danubio	Rhine–Main–Danube Canal	ok
+Canali navigabili	Canale San Lorenzo	St Lawrence Seaway	Saint Lawrence Seaway	St. Lawrence Seaway	ok
+Canali navigabili	Vincoli e traffico:	Limits and traffic			ok
+Canali navigabili	Panamax	Panamax	Panamax	Panamax	ok
+Canali navigabili	Suezmax	Suezmax	Suezmax	Suezmax	ok
+Canali navigabili	Pedaggio	Toll	Canale di Suez	Suez Canal	ok
+Canali navigabili	Ostruzione di Suez del 2021	2021 Suez Canal obstruction	Ostruzione del Canale di Suez del 2021	2021 Suez Canal obstruction	ok
+Canali navigabili	Chokepoint marittimo	Maritime choke point		Choke point	ok
+Navi	Navi storiche:	Historic ships			ok
+Navi	Trireme	Trireme	Trireme	Trireme	ok
+Navi	Drakkar	Longship	Dreki	Longship	ok
+Navi	Giunca	Junk	Giunca	Junk (ship)	ok
+Navi	Caracca	Carrack	Caracca	Carrack	ok
+Navi	Caravella	Caravel	Caravella	Caravel	ok
+Navi	Galeone	Galleon	Galeone	Galleon	ok
+Navi	Clipper	Clipper	Clipper (nave)	Clipper	ok
+Navi	Dau	Dhow	Dau (imbarcazione)	Dhow	ok
+Navi	Navi mercantili:	Merchant ships			ok
+Navi	Petroliera	Oil tanker	Petroliera	Oil tanker	ok
+Navi	Nave gasiera	Gas carrier	Gassiera	Gas carrier	ok
+Navi	Portarinfuse	Bulk carrier	Portarinfuse	Bulk carrier	ok
+Navi	Nave portacontainer	Container ship	Nave portacontainer	Container ship	ok
+Navi	Nave Ro-Ro	Ro-ro ship	Roll-on/roll-off	Roll-on/roll-off	ok
+Navi	Nave frigorifera	Reefer ship	Nave frigorifera	Reefer ship	ok
+Navi	Navi passeggeri:	Passenger ships			ok
+Navi	Transatlantico	Ocean liner	Transatlantico	Ocean liner	ok
+Navi	Nave da crociera	Cruise ship	Nave da crociera	Cruise ship	ok
+Navi	Traghetto	Ferry	Traghetto	Ferry	ok
+Navi	Aliscafo	Hydrofoil	Aliscafo	Hydrofoil	ok
+Navi	Hovercraft	Hovercraft	Hovercraft	Hovercraft	ok
+Navi	Navi di servizio:	Service vessels			ok
+Navi	Rimorchiatore	Tugboat	Rimorchiatore	Tugboat	ok
+Navi	Rompighiaccio	Icebreaker	Rompighiaccio	Icebreaker	ok
+Navi	Nave posacavi	Cable layer	Nave posacavi	Cable layer	ok
+Navi	Draga	Dredger	Dragaggio	Dredging	ok
+Navi	Peschereccio	Fishing vessel		Fishing vessel	ok
+Navi	Nave oceanografica	Research vessel	Nave da ricerca	Research vessel	ok
+Navi	Nave ospedale	Hospital ship	Nave ospedale	Hospital ship	ok
+Navi	Navi da guerra:	Warships			ok
+Navi	Portaerei	Aircraft carrier	Portaerei	Aircraft carrier	ok
+Navi	Corazzata	Battleship	Nave da battaglia	Battleship	ok
+Navi	Incrociatore	Cruiser	Incrociatore	Cruiser	ok
+Navi	Cacciatorpediniere	Destroyer	Cacciatorpediniere	Destroyer	ok
+Navi	Fregata	Frigate	Fregata (nave)	Frigate	ok
+Navi	Dragamine	Minesweeper	Dragamine	Minesweeper	ok
+Navi	Propulsione:	Propulsion			ok
+Navi	Battello a vapore	Steamboat	Piroscafo	Steamboat	ok
+Navi	Ruota a pale	Paddle wheel		Paddle steamer	ok
+Navi	Turbina a vapore	Steam turbine	Turbina a vapore	Steam turbine	ok
+Navi	Motore diesel marino	Marine diesel engine		Marine propulsion	ok
+Navi	Propulsione nucleare navale	Nuclear marine propulsion		Nuclear marine propulsion	ok
+Navi	Propulsione eolica assistita	Wind-assisted propulsion		Wind-assisted propulsion	ok
+Navi	Olio combustibile	Fuel oil	Olio combustibile	Fuel oil	ok
+Barche a vela	Parti:	Parts			ok
+Barche a vela	Albero	Mast	Albero (vela)	Mast (sailing)	ok
+Barche a vela	Boma	Boom	Boma	Boom (sailing)	ok
+Barche a vela	Randa	Mainsail	Randa	Mainsail	ok
+Barche a vela	Fiocco	Jib	Fiocco (vela)	Jib	ok
+Barche a vela	Spinnaker	Spinnaker	Spinnaker	Spinnaker	ok
+Barche a vela	Deriva	Centreboard	Deriva (nautica)	Centreboard	ok
+Barche a vela	Sartie	Shrouds	Sartia	Shroud (sailing)	ok
+Barche a vela	Vele:	Sails			ok
+Barche a vela	Vela quadra	Square rig	Vela quadra	Square rig	ok
+Barche a vela	Vela latina	Lateen sail	Vela latina	Lateen	ok
+Barche a vela	Vela aurica	Gaff rig	Vela aurica	Gaff rig	ok
+Barche a vela	Vela marconi	Bermuda rig	Vela bermudiana	Bermuda rig	ok
+Barche a vela	Vela a chela di granchio	Crab claw sail		Austronesian sail types	ok
+Barche a vela	Vela da giunca	Junk rig		Junk rig	ok
+Barche a vela	Vela alare	Wingsail		Wingsail	ok
+Barche a vela	Armi velici:	Rigs			ok
+Barche a vela	Sloop	Sloop	Sloop	Sloop	ok
+Barche a vela	Cutter	Cutter	Cutter (imbarcazione)	Cutter (boat)	ok
+Barche a vela	Ketch	Ketch	Checchia	Ketch	ok
+Barche a vela	Yawl	Yawl	Iolla	Yawl	ok
+Barche a vela	Goletta	Schooner	Scuna	Schooner	ok
+Barche a vela	Brigantino	Brig	Bricco	Brig	ok
+Barche a vela	Andature e manovre:	Points of sail and manoeuvres			ok
+Barche a vela	Bolina	Close-hauled	Andatura (vela)	Point of sail	ok
+Barche a vela	Traverso	Beam reach	Andatura (vela)	Point of sail	ok
+Barche a vela	Lasco	Broad reach	Andatura (vela)	Point of sail	ok
+Barche a vela	Virata	Tacking	Bordata (navigazione)	Tacking (sailing)	ok
+Barche a vela	Strambata	Jibe	Abbattuta	Jibe	ok
+Barche a vela	Terzaroli	Reefing		Reefing	ok
+Barche a vela	Fisica della vela:	Physics of sailing			ok
+Barche a vela	Vento apparente	Apparent wind	Vento apparente	Apparent wind	ok
+Barche a vela	Forze sulle vele	Forces on sails		Forces on sails	ok
+Barche a vela	Scarroccio	Leeway	Deriva (cinematica)	Leeway	ok
+Barche a vela	Sbandamento	Heeling	Angolo di sbandamento	Angle of list	ok
+Barche a vela	Foil	Hydrofoil		Sailing hydrofoil	ok
+Barche a vela	Barche e regate:	Boats and races			ok
+Barche a vela	Coppa America	America's Cup	America's Cup	America's Cup	ok
+Barche a vela	Vendée Globe	Vendée Globe	Vendée Globe	Vendée Globe	ok
+Barche a vela	Laser	Laser	Laser (natante)	Laser (dinghy)	ok
+Barche a vela	Optimist	Optimist	Optimist	Optimist (dinghy)	ok
+Barche a vela	Multiscafo	Multihull	Multiscafo	Multihull	ok
+Barche a vela	Proa	Proa	Prahos	Proa	ok
+Barche a vela	Nodi marinari	Sailing knots		List of knots	ok
+Sottomarini	Fisica:	Physics			ok
+Sottomarini	Spinta idrostatica	Buoyancy	Spinta idrostatica	Buoyancy	ok
+Sottomarini	Casse di zavorra	Ballast tanks		Ballast tank	ok
+Sottomarini	Pressione idrostatica	Hydrostatic pressure	Fluidostatica	Hydrostatics	ok
+Sottomarini	Quota di collasso	Crush depth		Submarine depth ratings	ok
+Sottomarini	Timoni di profondità	Diving planes		Diving plane	ok
+Sottomarini	Parti:	Parts			ok
+Sottomarini	Scafo resistente	Pressure hull		Submarine hull	ok
+Sottomarini	Periscopio	Periscope	Periscopio	Periscope	ok
+Sottomarini	Vela del sottomarino	Submarine sail		Sail (submarine)	ok
+Sottomarini	Camera di fuga	Escape trunk		Escape trunk	ok
+Sottomarini	Snorkel	Snorkel	Schnorchel	Submarine snorkel	ok
+Sottomarini	Propulsione:	Propulsion			ok
+Sottomarini	Propulsione diesel-elettrica	Diesel–electric propulsion		Diesel–electric powertrain	ok
+Sottomarini	Propulsione nucleare	Nuclear propulsion	Sottomarino nucleare	Nuclear submarine	ok
+Sottomarini	Propulsione indipendente dall'aria	Air-independent propulsion	Air-Independent Propulsion	Air-independent propulsion	ok
+Sottomarini	Elica silenziosa	Quiet propeller	Elica	Propeller	ok
+Sottomarini	Sensori e segnali:	Sensors and signals			ok
+Sottomarini	Sonar	Sonar	Sonar	Sonar	ok
+Sottomarini	Idrofono	Hydrophone	Idrofono	Hydrophone	ok
+Sottomarini	Comunicazioni con i sottomarini	Submarine communications		Communication with submarines	ok
+Sottomarini	Silenziamento acustico	Acoustic quieting		Acoustic quieting	ok
+Sottomarini	Tipi:	Types			ok
+Sottomarini	U-Boot	U-boat	U-Boot	U-boat	ok
+Sottomarini	Sottomarino d'attacco	Attack submarine		Attack submarine	ok
+Sottomarini	Sottomarino lanciamissili	Ballistic missile submarine	Sottomarino lanciamissili balistici	Ballistic missile submarine	ok
+Sottomarini	Batiscafo	Bathyscaphe	Batiscafo	Bathyscaphe	ok
+Sottomarini	Batisfera	Bathysphere	Batisfera	Bathysphere	ok
+Sottomarini	Sommergibile da ricerca	Research submersible	Sommergibile	Submersible	ok
+Sottomarini	Drone subacqueo	Underwater drone	Sottomarino autonomo	Autonomous underwater vehicle	ok
+Sottomarini	Mezzi celebri:	Famous vessels			ok
+Sottomarini	Turtle	Turtle		Turtle (submersible)	ok
+Sottomarini	H. L. Hunley	H. L. Hunley	CSS H. L. Hunley	H. L. Hunley	ok
+Sottomarini	Nautilus	Nautilus	USS Nautilus (SSN-571)	USS Nautilus (SSN-571)	ok
+Sottomarini	Trieste	Trieste	Trieste (batiscafo)	Trieste (bathyscaphe)	ok
+Sottomarini	Alvin	Alvin	DSV Alvin	DSV Alvin	ok
+Sottomarini	Kursk	Kursk	K-141 Kursk	Russian submarine Kursk	ok
+Sottomarini	Enrico Toti	Enrico Toti	Enrico Toti (S 506)	Italian submarine Enrico Toti (S 506)	ok
+Aviazione civile	Settori:	Sectors			ok
+Aviazione civile	Aviazione commerciale	Commercial aviation		Commercial aviation	ok
+Aviazione civile	Aviazione generale	General aviation	Aviazione generale	General aviation	ok
+Aviazione civile	Aviazione d'affari	Business aviation	Business jet	Business jet	ok
+Aviazione civile	Lavoro aereo	Aerial work	Aviazione generale	General aviation	ok
+Aviazione civile	Volo sportivo	Recreational flying	Ultraleggero	Ultralight aviation	ok
+Aviazione civile	Istituzioni:	Institutions			ok
+Aviazione civile	Convenzione di Chicago	Chicago Convention	Convenzione di Chicago	Convention on International Civil Aviation	ok
+Aviazione civile	ICAO	ICAO	Organizzazione internazionale dell'aviazione civile	International Civil Aviation Organization	ok
+Aviazione civile	IATA	IATA	International Air Transport Association	International Air Transport Association	ok
+Aviazione civile	EASA	EASA	Agenzia dell'Unione europea per la sicurezza aerea	European Union Aviation Safety Agency	ok
+Aviazione civile	FAA	FAA	Federal Aviation Administration	Federal Aviation Administration	ok
+Aviazione civile	ENAC	ENAC	Ente nazionale per l'aviazione civile	Italian Civil Aviation Authority	ok
+Aviazione civile	Diritti e accordi:	Rights and agreements			ok
+Aviazione civile	Libertà dell'aria	Freedoms of the air		Freedoms of the air	ok
+Aviazione civile	Cieli aperti	Open skies		Freedoms of the air	ok
+Aviazione civile	Deregolamentazione	Deregulation		Airline deregulation	ok
+Aviazione civile	Diritti dei passeggeri	Passenger rights		Air Passengers Rights Regulation	ok
+Aviazione civile	Convenzione di Montreal	Montreal Convention	Convenzione di Montréal	Montreal Convention	ok
+Aviazione civile	Professioni:	Professions			ok
+Aviazione civile	Pilota	Pilot	Aviatore	Aircraft pilot	ok
+Aviazione civile	Assistente di volo	Flight attendant	Assistente di volo	Flight attendant	ok
+Aviazione civile	Tecnico manutentore	Maintenance technician		Aircraft maintenance technician	ok
+Aviazione civile	Licenza di pilota	Pilot licence	Licenza di pilota	Pilot licensing and certification	ok
+Aviazione civile	Ambiente:	Environment			ok
+Aviazione civile	Impatto ambientale dell'aviazione	Environmental impact of aviation		Environmental impact of aviation	ok
+Aviazione civile	Scie di condensazione	Contrails	Scia di condensazione	Contrail	ok
+Aviazione civile	CORSIA	CORSIA		Carbon Offsetting and Reduction Scheme for International Aviation	ok
+Aviazione civile	Inquinamento acustico	Noise pollution		Aircraft noise pollution	ok
+Aviazione civile	Storia:	History			ok
+Aviazione civile	Primo volo dei fratelli Wright	First Wright brothers flight	Wright Flyer	Wright Flyer	ok
+Aviazione civile	Posta aerea	Airmail	Posta aerea	Airmail	ok
+Aviazione civile	Idrovolanti di linea	Flying boats		Flying boat	ok
+Aviazione civile	Età dei jet	Jet Age		Jet Age	ok
+Aviazione civile	Trasvolata atlantica	Transatlantic flight		Transatlantic flight	ok
+Aeroporti	Area di volo:	Airfield			ok
+Aeroporti	Pista	Runway	Pista (aviazione)	Runway	ok
+Aeroporti	Via di rullaggio	Taxiway	Via di rullaggio	Taxiway	ok
+Aeroporti	Piazzale di sosta	Apron	Area di stazionamento	Airport apron	ok
+Aeroporti	Luci di pista	Runway lights	High Intensity Runway Lighting	Runway edge lights	ok
+Aeroporti	PAPI	PAPI	Precision Approach Path Indicator	Precision approach path indicator	ok
+Aeroporti	Manica a vento	Windsock	Manica a vento	Windsock	ok
+Aeroporti	Terminal:	Terminal			ok
+Aeroporti	Terminal aeroportuale	Airport terminal	Terminal aeroportuale	Airport terminal	ok
+Aeroporti	Banco del check-in	Check-in desk		Airport check-in	ok
+Aeroporti	Controlli di sicurezza	Security screening	Sicurezza aeroportuale	Airport security	ok
+Aeroporti	Controllo passaporti	Passport control		Border control	ok
+Aeroporti	Porta d'imbarco	Gate	Uscita aeroportuale	Gate (airport)	ok
+Aeroporti	Pontile d'imbarco	Jet bridge	Finger (aviazione)	Jet bridge	ok
+Aeroporti	Smistamento bagagli	Baggage handling	Sistema di smistamento bagagli	Baggage handling system	ok
+Aeroporti	Servizi a terra:	Ground services			ok
+Aeroporti	Assistenza a terra	Ground handling		Aircraft ground handling	ok
+Aeroporti	Rifornimento	Refuelling	Carburanti per l'aviazione	Aviation fuel	ok
+Aeroporti	Sghiacciamento	De-icing	De-icing	Deicing	ok
+Aeroporti	Spinta all'indietro	Pushback	Pushback	Pushback (aviation)	ok
+Aeroporti	Vigili del fuoco aeroportuali	Airport fire service		Aircraft rescue and firefighting	ok
+Aeroporti	Gestione:	Management			ok
+Aeroporti	Slot aeroportuale	Airport slot	Slot (aviazione)	Airport slot	ok
+Aeroporti	Hub aeroportuale	Airline hub		Airline hub	ok
+Aeroporti	Codice IATA	IATA code	Codice aeroportuale IATA	IATA airport code	ok
+Aeroporti	Capacità di pista	Runway capacity	Aeroporto	Airport	ok
+Aeroporti	Piano regolatore aeroportuale	Airport master plan	Aeroporto	Airport	ok
+Aeroporti	Tipi:	Types			ok
+Aeroporti	Aeroporto internazionale	International airport		International airport	ok
+Aeroporti	Aviosuperficie	Airstrip		Aerodrome	ok
+Aeroporti	Eliporto	Heliport	Eliporto	Heliport	ok
+Aeroporti	Idroscalo	Seaplane base		Aerodrome	ok
+Aeroporti	Base aerea	Air base	Aeroporto militare	Air base	ok
+Aeroporti	Aeroporti nel mondo:	Airports of the world			ok
+Aeroporti	Aeroporto di Atlanta	Atlanta airport	Aeroporto Internazionale di Atlanta-Hartsfield-Jackson	Hartsfield–Jackson Atlanta International Airport	ok
+Aeroporti	Aeroporto di Dubai	Dubai airport	Aeroporto Internazionale di Dubai	Dubai International Airport	ok
+Aeroporti	Aeroporto di Heathrow	Heathrow Airport	Aeroporto di Londra-Heathrow	Heathrow Airport	ok
+Aeroporti	Aeroporto di Fiumicino	Fiumicino airport	Aeroporto di Roma-Fiumicino	Rome Fiumicino Airport	ok
+Aeroporti	Aeroporto di Haneda	Haneda Airport	Aeroporto Internazionale di Tokyo	Haneda Airport	ok
+Aeroporti	Aeroporto Kansai	Kansai airport	Aeroporto Internazionale del Kansai	Kansai International Airport	ok
+Compagnie aeree	Modelli:	Models			ok
+Compagnie aeree	Compagnia di bandiera	Flag carrier	Compagnia aerea di bandiera	Flag carrier	ok
+Compagnie aeree	Compagnia a basso costo	Low-cost carrier	Compagnia aerea a basso costo	Low-cost carrier	ok
+Compagnie aeree	Compagnia regionale	Regional airline	Compagnia aerea regionale	Regional airline	ok
+Compagnie aeree	Compagnia charter	Charter airline	Volo charter	Air charter	ok
+Compagnie aeree	Hub-and-spoke	Hub-and-spoke	Hub and spoke	Spoke–hub distribution paradigm	ok
+Compagnie aeree	Punto a punto	Point-to-point		Point-to-point transit	ok
+Compagnie aeree	Alleanze:	Alliances			ok
+Compagnie aeree	Star Alliance	Star Alliance	Star Alliance	Star Alliance	ok
+Compagnie aeree	SkyTeam	SkyTeam	SkyTeam	SkyTeam	ok
+Compagnie aeree	Oneworld	Oneworld	Oneworld	Oneworld	ok
+Compagnie aeree	Code sharing	Code sharing	Code sharing	Codeshare agreement	ok
+Compagnie aeree	Ricavi:	Revenue			ok
+Compagnie aeree	Gestione dei ricavi	Yield management	Gestione dei ricavi	Yield management	ok
+Compagnie aeree	Overbooking	Overbooking	Overbooking	Overselling	ok
+Compagnie aeree	Coefficiente di riempimento	Load factor		Passenger load factor	ok
+Compagnie aeree	Programma fedeltà	Frequent-flyer programme	Programma frequent flyer	Frequent-flyer program	ok
+Compagnie aeree	Ricavi accessori	Ancillary revenue		Ancillary revenue	ok
+Compagnie aeree	Classi di viaggio	Travel classes	Classe di viaggio	Travel class	ok
+Compagnie aeree	Operazioni:	Operations			ok
+Compagnie aeree	Pianificazione della flotta	Fleet planning	Gestione della flotta	Fleet management	ok
+Compagnie aeree	Turni degli equipaggi	Crew scheduling		Crew scheduling	ok
+Compagnie aeree	Tempo di sosta	Turnaround time	Compagnia aerea	Airline	ok
+Compagnie aeree	Leasing di aeromobili	Aircraft leasing		Aircraft lease	ok
+Compagnie aeree	Biglietto elettronico	Electronic ticket	Biglietto elettronico	Electronic ticket	ok
+Compagnie aeree	Sistema di prenotazione	Reservation system	Global Distribution System	Computer reservation system	ok
+Compagnie aeree	Compagnie:	Airlines			ok
+Compagnie aeree	KLM	KLM	KLM	KLM	ok
+Compagnie aeree	Lufthansa	Lufthansa	Lufthansa	Lufthansa	ok
+Compagnie aeree	Pan Am	Pan Am	Pan American World Airways	Pan Am	ok
+Compagnie aeree	Alitalia	Alitalia	Alitalia	Alitalia	ok
+Compagnie aeree	Ryanair	Ryanair	Ryanair	Ryanair	ok
+Compagnie aeree	Emirates	Emirates	Emirates	Emirates (airline)	ok
+Compagnie aeree	Ethiopian Airlines	Ethiopian Airlines	Ethiopian Airlines	Ethiopian Airlines	ok
+Compagnie aeree	Singapore Airlines	Singapore Airlines	Singapore Airlines	Singapore Airlines	ok
+Trasporto aereo merci	Mezzi:	Aircraft			ok
+Trasporto aereo merci	Aereo da carico	Cargo aircraft		Cargo aircraft	ok
+Trasporto aereo merci	Stiva passeggeri	Belly cargo		Air cargo	ok
+Trasporto aereo merci	Aereo convertito	Converted freighter		Cargo aircraft	ok
+Trasporto aereo merci	Antonov An-124	Antonov An-124	Antonov An-124 Ruslan	Antonov An-124 Ruslan	ok
+Trasporto aereo merci	Boeing 747 cargo	Boeing 747 freighter	Boeing 747	Boeing 747	ok
+Trasporto aereo merci	Airbus Beluga	Airbus Beluga	Airbus A300-600ST Beluga	Airbus Beluga	ok
+Trasporto aereo merci	Carico:	Loading			ok
+Trasporto aereo merci	Unità di carico	Unit load device	Unit Load Device	Unit load device	ok
+Trasporto aereo merci	Pallet aeronautico	Aircraft pallet	Unit Load Device	Unit load device	ok
+Trasporto aereo merci	Bilanciamento del carico	Load balancing	Weight and balance	Center of gravity of an aircraft	ok
+Trasporto aereo merci	Peso volumetrico	Dimensional weight		Dimensional weight	ok
+Trasporto aereo merci	Portellone di carico	Cargo door		Cargo aircraft	ok
+Trasporto aereo merci	Merci:	Goods			ok
+Trasporto aereo merci	Merci deperibili	Perishable goods		Shelf life	ok
+Trasporto aereo merci	Farmaci	Medicines	Catena del freddo	Cold chain	ok
+Trasporto aereo merci	Animali vivi	Live animals		Pet travel	ok
+Trasporto aereo merci	Merci pericolose	Dangerous goods		Dangerous goods	ok
+Trasporto aereo merci	Posta aerea	Airmail	Posta aerea	Airmail	ok
+Trasporto aereo merci	Operatori:	Operators			ok
+Trasporto aereo merci	Corriere espresso	Express courier	Corriere espresso	Courier	ok
+Trasporto aereo merci	FedEx Express	FedEx Express	FedEx Express	FedEx Express	ok
+Trasporto aereo merci	UPS Airlines	UPS Airlines	UPS Airlines	UPS Airlines	ok
+Trasporto aereo merci	DHL	DHL	DHL	DHL	ok
+Trasporto aereo merci	Cargolux	Cargolux	Cargolux	Cargolux	ok
+Trasporto aereo merci	Spedizioniere	Freight forwarder	Spedizioniere	Freight forwarder	ok
+Trasporto aereo merci	Documenti e scali:	Documents and hubs			ok
+Trasporto aereo merci	Lettera di trasporto aereo	Air waybill	Lettera di vettura aerea	Air waybill	ok
+Trasporto aereo merci	Aeroporto cargo	Cargo airport		Air cargo	ok
+Trasporto aereo merci	Sicurezza delle merci	Cargo security		Cargo scanning	ok
+Trasporto aereo merci	Sdoganamento	Customs clearance	Dogana	Customs	ok
+Trasporto aereo merci	Hub di Memphis	Memphis hub	Aeroporto Internazionale di Memphis	Memphis International Airport	ok
+Trasporto aereo merci	Emergenza:	Emergency			ok
+Trasporto aereo merci	Ponte aereo	Airlift		Airlift	ok
+Trasporto aereo merci	Ponte aereo di Berlino	Berlin airlift	Blocco di Berlino	Berlin Blockade	ok
+Trasporto aereo merci	Lancio di aiuti	Airdrop	Airdrop	Airdrop	ok
+Trasporto aereo merci	Aiuti umanitari	Humanitarian aid	Aiuti umanitari	Humanitarian aid	ok
+Aeroplani	Pionieri:	Pioneers			ok
+Aeroplani	Wright Flyer	Wright Flyer	Wright Flyer	Wright Flyer	ok
+Aeroplani	14-bis	14-bis	Santos-Dumont 14-bis	Santos-Dumont 14-bis	ok
+Aeroplani	Blériot XI	Blériot XI	Blériot XI	Blériot XI	ok
+Aeroplani	Spirit of St. Louis	Spirit of St. Louis	Spirit of St. Louis	Spirit of St. Louis	ok
+Aeroplani	Éole di Ader	Ader Éole	Ader Éole	Ader Éole	ok
+Aeroplani	Forme:	Shapes			ok
+Aeroplani	Monoplano	Monoplane	Monoplano	Monoplane	ok
+Aeroplani	Biplano	Biplane	Biplano	Biplane	ok
+Aeroplani	Triplano	Triplane	Triplano	Triplane	ok
+Aeroplani	Idrovolante	Seaplane	Idrovolante	Seaplane	ok
+Aeroplani	Ala volante	Flying wing	Ala volante	Flying wing	ok
+Aeroplani	Ala a delta	Delta wing	Ala a delta	Delta wing	ok
+Aeroplani	Ala a geometria variabile	Variable-sweep wing	Ala a geometria variabile	Variable-sweep wing	ok
+Aeroplani	Aerei di linea:	Airliners			ok
+Aeroplani	Douglas DC-3	Douglas DC-3	Douglas DC-3	Douglas DC-3	ok
+Aeroplani	Boeing 707	Boeing 707	Boeing 707	Boeing 707	ok
+Aeroplani	Boeing 747	Boeing 747	Boeing 747	Boeing 747	ok
+Aeroplani	Airbus A320	Airbus A320	Famiglia Airbus A320	Airbus A320 family	ok
+Aeroplani	Airbus A380	Airbus A380	Airbus A380	Airbus A380	ok
+Aeroplani	Concorde	Concorde	Concorde	Concorde	ok
+Aeroplani	Tupolev Tu-144	Tupolev Tu-144	Tupolev Tu-144	Tupolev Tu-144	ok
+Aeroplani	Comac C919	Comac C919	Comac C919	Comac C919	ok
+Aeroplani	Aerei militari:	Military aircraft			ok
+Aeroplani	Caccia	Fighter	Aereo da caccia	Fighter aircraft	ok
+Aeroplani	Bombardiere	Bomber	Bombardiere	Bomber	ok
+Aeroplani	Aereo da trasporto	Transport aircraft	Aereo da trasporto militare	Military transport aircraft	ok
+Aeroplani	Aereo da ricognizione	Reconnaissance aircraft	Aereo da ricognizione	Reconnaissance aircraft	ok
+Aeroplani	Aereo stealth	Stealth aircraft	Velivolo stealth	Stealth aircraft	ok
+Aeroplani	Aerorifornimento	Aerial refuelling	Rifornimento in volo	Aerial refueling	ok
+Aeroplani	Motorizzazione:	Propulsion			ok
+Aeroplani	Motore a pistoni	Piston engine	Motore aeronautico	Aircraft engine	ok
+Aeroplani	Elica aeronautica	Aircraft propeller		Propeller (aeronautics)	ok
+Aeroplani	Aereo a turboelica	Turboprop aircraft	Turboelica	Turboprop	ok
+Aeroplani	Aviogetto	Jet aircraft	Aereo a reazione	Jet aircraft	ok
+Aeroplani	Aereo elettrico	Electric aircraft		Electric aircraft	ok
+Aeroplani	Aereo solare	Solar-powered aircraft		Electric aircraft	ok
+Aeroplani	Aerei leggeri e speciali:	Light and special aircraft			ok
+Aeroplani	Ultraleggero	Ultralight	Ultraleggero	Ultralight aviation	ok
+Aeroplani	Aereo acrobatico	Aerobatic aircraft	Acrobazia aerea	Aerobatics	ok
+Aeroplani	Aereo agricolo	Agricultural aircraft	Aereo agricolo	Agricultural aircraft	ok
+Aeroplani	Canadair	Canadair CL-415	Viking Air 415	Canadair CL-415	ok
+Aeroplani	Decollo e atterraggio verticale	Vertical take-off and landing	VTOL	VTOL	ok
+Aeroplani	Cessna 172	Cessna 172	Cessna 172	Cessna 172	ok
+Mongolfiere e dirigibili	Fisica:	Physics			ok
+Mongolfiere e dirigibili	Aerostatica	Aerostatics	Aerostatica	Aerostatics	ok
+Mongolfiere e dirigibili	Principio di Archimede	Archimedes' principle	Principio di Archimede	Archimedes' principle	ok
+Mongolfiere e dirigibili	Gas di sollevamento	Lifting gas		Lifting gas	ok
+Mongolfiere e dirigibili	Mongolfiera ad aria calda	Hot air balloon	Mongolfiera	Hot air balloon	ok
+Mongolfiere e dirigibili	Elio	Helium	Elio	Helium	ok
+Mongolfiere e dirigibili	Idrogeno	Hydrogen	Idrogeno	Hydrogen	ok
+Mongolfiere e dirigibili	Palloni:	Balloons			ok
+Mongolfiere e dirigibili	Pallone a gas	Gas balloon		Gas balloon	ok
+Mongolfiere e dirigibili	Pallone Rozière	Rozière balloon		Rozière balloon	ok
+Mongolfiere e dirigibili	Pallone sonda	Weather balloon	Pallone sonda	Weather balloon	ok
+Mongolfiere e dirigibili	Pallone frenato	Tethered balloon	Pallone frenato	Tethered balloon	ok
+Mongolfiere e dirigibili	Pallone stratosferico	High-altitude balloon		High-altitude balloon	ok
+Mongolfiere e dirigibili	Lanterna cinese	Sky lantern	Lanterna volante	Sky lantern	ok
+Mongolfiere e dirigibili	Parti:	Parts			ok
+Mongolfiere e dirigibili	Involucro	Envelope	Mongolfiera	Hot air balloon	ok
+Mongolfiere e dirigibili	Cesta	Basket	Mongolfiera	Hot air balloon	ok
+Mongolfiere e dirigibili	Bruciatore	Burner	Mongolfiera	Hot air balloon	ok
+Mongolfiere e dirigibili	Zavorra	Ballast		Ship ballast	ok
+Mongolfiere e dirigibili	Ballonet	Ballonet		Ballonet	ok
+Mongolfiere e dirigibili	Dirigibili:	Airships			ok
+Mongolfiere e dirigibili	Dirigibile rigido	Rigid airship		Rigid airship	ok
+Mongolfiere e dirigibili	Dirigibile semirigido	Semi-rigid airship		Semi-rigid airship	ok
+Mongolfiere e dirigibili	Dirigibile floscio	Non-rigid airship	Dirigibile floscio	Blimp	ok
+Mongolfiere e dirigibili	Dirigibile ibrido	Hybrid airship		Hybrid airship	ok
+Mongolfiere e dirigibili	Pilone d'ormeggio	Mooring mast		Mooring mast	ok
+Mongolfiere e dirigibili	Mezzi celebri:	Famous craft			ok
+Mongolfiere e dirigibili	LZ 129 Hindenburg	LZ 129 Hindenburg	LZ 129 Hindenburg	LZ 129 Hindenburg	ok
+Mongolfiere e dirigibili	LZ 127 Graf Zeppelin	LZ 127 Graf Zeppelin	LZ 127 Graf Zeppelin	LZ 127 Graf Zeppelin	ok
+Mongolfiere e dirigibili	Norge	Norge	Norge (dirigibile)	Norge (airship)	ok
+Mongolfiere e dirigibili	Italia	Italia	Italia (dirigibile)	Italia (airship)	ok
+Mongolfiere e dirigibili	Breitling Orbiter 3	Breitling Orbiter 3		Breitling Orbiter	ok
+Mongolfiere e dirigibili	Imprese e usi:	Feats and uses			ok
+Mongolfiere e dirigibili	Primo volo umano	First human flight	Fratelli Montgolfier	Montgolfier brothers	ok
+Mongolfiere e dirigibili	Volo sul Polo Nord	Flight over the North Pole	Norge (dirigibile)	Norge (airship)	ok
+Mongolfiere e dirigibili	Disastro dell'Hindenburg	Hindenburg disaster		Hindenburg disaster	ok
+Mongolfiere e dirigibili	Giro del mondo in pallone	Round-the-world ballooning		Breitling Orbiter	ok
+Mongolfiere e dirigibili	Festival di mongolfiere	Balloon festivals		List of hot air balloon festivals	ok
+Catena di approvvigionamento	Fasi:	Stages			ok
+Catena di approvvigionamento	Approvvigionamento	Procurement	Approvvigionamento	Procurement	ok
+Catena di approvvigionamento	Produzione	Manufacturing	Attività manifatturiera	Manufacturing	ok
+Catena di approvvigionamento	Distribuzione	Distribution	Distribuzione commerciale	Distribution (marketing)	ok
+Catena di approvvigionamento	Vendita al dettaglio	Retail	Vendita al dettaglio	Retail	ok
+Catena di approvvigionamento	Logistica inversa	Reverse logistics	Logistica di ritorno	Reverse logistics	ok
+Catena di approvvigionamento	Pianificazione:	Planning			ok
+Catena di approvvigionamento	Previsione della domanda	Demand forecasting		Demand forecasting	ok
+Catena di approvvigionamento	Pianificazione della produzione	Production planning		Production planning	ok
+Catena di approvvigionamento	Just in time	Just in time	Just-in-time (produzione)	Just-in-time manufacturing	ok
+Catena di approvvigionamento	Scorta di sicurezza	Safety stock	Scorte di sicurezza	Safety stock	ok
+Catena di approvvigionamento	Tempo di approvvigionamento	Lead time	Lead time	Lead time	ok
+Catena di approvvigionamento	Problemi:	Problems			ok
+Catena di approvvigionamento	Effetto frusta	Bullwhip effect	Effetto Forrester	Bullwhip effect	ok
+Catena di approvvigionamento	Interruzione delle forniture	Supply chain disruption		2021–2023 global supply chain crisis	ok
+Catena di approvvigionamento	Collo di bottiglia	Bottleneck		Bottleneck (production)	ok
+Catena di approvvigionamento	Fornitore unico	Single source supplier		Single-source publishing	ok
+Catena di approvvigionamento	Gestione del rischio	Risk management		Supply chain risk management	ok
+Catena di approvvigionamento	Attori:	Players			ok
+Catena di approvvigionamento	Fornitore	Supplier	Fornitore	Vendor	ok
+Catena di approvvigionamento	Operatore logistico	Third-party logistics		Third-party logistics	ok
+Catena di approvvigionamento	Spedizioniere	Freight forwarder	Spedizioniere	Freight forwarder	ok
+Catena di approvvigionamento	Grossista	Wholesaler	Vendita all'ingrosso	Wholesaling	ok
+Catena di approvvigionamento	Strumenti:	Tools			ok
+Catena di approvvigionamento	ERP	ERP	Enterprise resource planning	Enterprise resource planning	ok
+Catena di approvvigionamento	Tracciabilità	Traceability	Tracciabilità	Traceability	ok
+Catena di approvvigionamento	RFID	RFID	Identificazione a radiofrequenza	Radio-frequency identification	ok
+Catena di approvvigionamento	Codice a barre	Barcode	Codice a barre	Barcode	ok
+Catena di approvvigionamento	Problema del trasporto	Transportation problem		Transportation theory (mathematics)	ok
+Catena di approvvigionamento	Modello SCOR	SCOR model	SCOR	Supply chain operations reference	ok
+Catena di approvvigionamento	Responsabilità:	Responsibility			ok
+Catena di approvvigionamento	Commercio equo	Fair trade	Commercio equo e solidale	Fair trade	ok
+Catena di approvvigionamento	Lavoro forzato	Forced labour		Forced labour	ok
+Catena di approvvigionamento	Filiera corta	Short food supply chain	Filiera corta	Short food supply chains	ok
+Catena di approvvigionamento	Rilocalizzazione	Reshoring	Delocalizzazione (economia)	Offshoring	ok
+Catena di approvvigionamento	Catena del freddo	Cold chain	Catena del freddo	Cold chain	ok
+Magazzini	Attività:	Operations			ok
+Magazzini	Ricevimento merci	Goods receipt	Magazzino	Warehouse	ok
+Magazzini	Stoccaggio	Storage	Magazzino	Warehouse	ok
+Magazzini	Prelievo	Order picking		Order picking	ok
+Magazzini	Imballaggio	Packaging	Imballaggio	Packaging	ok
+Magazzini	Spedizione	Shipping		Freight transport	ok
+Magazzini	Cross-docking	Cross-docking	Cross-docking	Cross-docking	ok
+Magazzini	Attrezzature:	Equipment			ok
+Magazzini	Scaffalatura	Pallet racking		Pallet racking	ok
+Magazzini	Pallet	Pallet	Pallet	Pallet	ok
+Magazzini	Carrello elevatore	Forklift	Carrello elevatore	Forklift	ok
+Magazzini	Transpallet	Pallet jack	Transpallet	Pallet jack	ok
+Magazzini	Nastro trasportatore	Conveyor belt	Nastro trasportatore	Conveyor belt	ok
+Magazzini	Ribalta di carico	Loading dock	Piano caricatore	Loading dock	ok
+Magazzini	Automazione:	Automation			ok
+Magazzini	Magazzino automatico	Automated storage and retrieval	Magazzino automatico	Automated storage and retrieval system	ok
+Magazzini	Trasloelevatore	Stacker crane	Magazzino automatico	Automated storage and retrieval system	ok
+Magazzini	Veicolo a guida automatica	Automated guided vehicle	Automated guided vehicle	Automated guided vehicle	ok
+Magazzini	Robot mobile autonomo	Autonomous mobile robot		Autonomous robot	ok
+Magazzini	Smistatore automatico	Sorting system	Algoritmo di ordinamento	Sorting algorithm	ok
+Magazzini	Gestione:	Management			ok
+Magazzini	Software di magazzino	Warehouse management system	Gestione del magazzino	Warehouse management system	ok
+Magazzini	Inventario	Stocktaking	Inventariazione	Stock-taking	ok
+Magazzini	FIFO e LIFO	FIFO and LIFO		FIFO and LIFO accounting	ok
+Magazzini	Codice articolo	Stock keeping unit		Stock keeping unit	ok
+Magazzini	Analisi ABC	ABC analysis	Analisi ABC	ABC analysis	ok
+Magazzini	Tipi:	Types			ok
+Magazzini	Centro di distribuzione	Distribution centre		Distribution center	ok
+Magazzini	Magazzino frigorifero	Cold store	Refrigerazione	Refrigeration	ok
+Magazzini	Deposito doganale	Bonded warehouse		Bonded warehouse	ok
+Magazzini	Silo	Silo	Silo	Silo	ok
+Magazzini	Interporto	Freight village		Dry port	ok
+Magazzini	Granaio	Granary	Granaio	Granary	ok
+Ultimo miglio	Consegna:	Delivery			ok
+Ultimo miglio	Corriere	Courier	Corriere espresso	Courier	ok
+Ultimo miglio	Consegna a domicilio	Home delivery	Consegna a domicilio	Delivery (commerce)	ok
+Ultimo miglio	Consegna in giornata	Same-day delivery		Package delivery	ok
+Ultimo miglio	Punto di ritiro	Pick-up point		Package delivery	ok
+Ultimo miglio	Armadietto per pacchi	Parcel locker	Paccomat	Parcel locker	ok
+Ultimo miglio	Prova di consegna	Proof of delivery		Proof of delivery	ok
+Ultimo miglio	Mezzi:	Vehicles			ok
+Ultimo miglio	Furgone elettrico	Electric van	Veicolo elettrico	Electric vehicle	ok
+Ultimo miglio	Bici da carico	Cargo bike	Bicicletta da trasporto	Cargo bike	ok
+Ultimo miglio	Drone per consegne	Delivery drone		Delivery drone	ok
+Ultimo miglio	Robot per consegne	Delivery robot	Robot per le consegne	Delivery robot	ok
+Ultimo miglio	Tuk-tuk merci	Cargo rickshaw	Tuk-tuk	Auto rickshaw	ok
+Ultimo miglio	Percorsi:	Routing			ok
+Ultimo miglio	Problema del commesso viaggiatore	Travelling salesman problem	Problema del commesso viaggiatore	Travelling salesman problem	ok
+Ultimo miglio	Instradamento dei veicoli	Vehicle routing problem	Vehicle routing problem	Vehicle routing problem	ok
+Ultimo miglio	Finestre di consegna	Delivery time windows	Vehicle routing problem	Vehicle routing problem	ok
+Ultimo miglio	Tracciamento del pacco	Parcel tracking		Track and trace	ok
+Ultimo miglio	Città:	City			ok
+Ultimo miglio	Logistica urbana	Urban logistics		Urban freight distribution	ok
+Ultimo miglio	Microhub urbano	Urban micro-hub	Mobilità dell'ultimo chilometro	Last mile (transportation)	ok
+Ultimo miglio	Piazzola di carico	Loading bay	Piano caricatore	Loading dock	ok
+Ultimo miglio	Zona a traffico limitato	Limited traffic zone	Zona a traffico limitato	Limited traffic zone	ok
+Ultimo miglio	Servizi e lavoro:	Services and work			ok
+Ultimo miglio	Commercio elettronico	E-commerce	Commercio elettronico	E-commerce	ok
+Ultimo miglio	Consegna di cibo	Food delivery		Food delivery	ok
+Ultimo miglio	Rider	Delivery riders		Gig worker	ok
+Ultimo miglio	Dabbawala	Dabbawala		Dabbawala	ok
+Ultimo miglio	Portalettere	Mail carrier		Mail carrier	ok
+Ultimo miglio	Resi	Returns		Product return	ok
+Trasporto intermodale	Modalità:	Modes			ok
+Trasporto intermodale	Trasporto combinato	Combined transport		Combined transport	ok
+Trasporto intermodale	Strada-rotaia	Road–rail		Piggyback (transportation)	ok
+Trasporto intermodale	Nave-rotaia	Ship–rail	Trasporto intermodale	Intermodal freight transport	ok
+Trasporto intermodale	Cabotaggio	Short-sea shipping		Short-sea shipping	ok
+Trasporto intermodale	Autostrada viaggiante	Rolling highway	Autostrada viaggiante	Rolling highway	ok
+Trasporto intermodale	Trasporto fluviale	Inland water transport		Inland navigation	ok
+Trasporto intermodale	Unità di carico:	Load units			ok
+Trasporto intermodale	Container intermodale	Intermodal container	Container	Intermodal container	ok
+Trasporto intermodale	Cassa mobile	Swap body		Swap body	ok
+Trasporto intermodale	Semirimorchio gruabile	Craneable semi-trailer	Semirimorchio	Semi-trailer	ok
+Trasporto intermodale	Carro a tasca	Well car		Well car	ok
+Trasporto intermodale	Nodi:	Nodes			ok
+Trasporto intermodale	Terminal intermodale	Intermodal terminal	Trasporto intermodale	Intermodal freight transport	ok
+Trasporto intermodale	Interporto	Freight village		Dry port	ok
+Trasporto intermodale	Porto	Port	Porto	Port	ok
+Trasporto intermodale	Porto secco	Dry port		Dry port	ok
+Trasporto intermodale	Attrezzature:	Equipment			ok
+Trasporto intermodale	Gru a portale	Gantry crane		Gantry crane	ok
+Trasporto intermodale	Reach stacker	Reach stacker		Reach stacker	ok
+Trasporto intermodale	Carro pianale	Flat wagon		Flatcar	ok
+Trasporto intermodale	Doppia sovrapposizione	Double stacking		Double-stack rail transport	ok
+Trasporto intermodale	Corridoi:	Corridors			ok
+Trasporto intermodale	Reti TEN-T	TEN-T networks	Reti transeuropee dei trasporti	Trans-European Transport Network	ok
+Trasporto intermodale	Galleria di base del Gottardo	Gotthard Base Tunnel	Galleria di base del San Gottardo	Gotthard Base Tunnel	ok
+Trasporto intermodale	Nuova via della seta	Belt and Road Initiative	Nuova via della seta	Belt and Road Initiative	ok
+Trasporto intermodale	Ponte terrestre eurasiatico	Eurasian Land Bridge		Eurasian Land Bridge	ok
+Trasporto intermodale	Corridoio Nord-Sud	North–South corridor		International North–South Transport Corridor	ok
+Trasporto intermodale	Organizzazione:	Organisation			ok
+Trasporto intermodale	Operatore multimodale	Multimodal operator	Trasporto multimodale	Multimodal transport	ok
+Trasporto intermodale	Documento unico di trasporto	Single transport document	Polizza di carico	Bill of lading	ok
+Trasporto intermodale	Spostamento modale	Modal shift	Ripartizione modale	Modal share	ok
+Trasporto intermodale	Costi esterni	External costs	Esternalità	Externality	ok
+Trasporto pubblico	Mezzi:	Vehicles			ok
+Trasporto pubblico	Autobus	Bus	Autobus	Bus	ok
+Trasporto pubblico	Tram	Tram	Tram	Tram	ok
+Trasporto pubblico	Filobus	Trolleybus	Filobus	Trolleybus	ok
+Trasporto pubblico	Metropolitana	Metro	Metropolitana	Rapid transit	ok
+Trasporto pubblico	Funicolare	Funicular	Funicolare	Funicular	ok
+Trasporto pubblico	Cabinovia urbana	Urban gondola lift	Cabinovia	Gondola lift	ok
+Trasporto pubblico	Vaporetto	Water bus	Vaporetto	Vaporetto	ok
+Trasporto pubblico	Taxi collettivo	Share taxi		Share taxi	ok
+Trasporto pubblico	Rete:	Network			ok
+Trasporto pubblico	Linea	Route		Public transport bus service	ok
+Trasporto pubblico	Fermata	Stop		Bus stop	ok
+Trasporto pubblico	Capolinea	Terminus		Bus terminus	ok
+Trasporto pubblico	Nodo di interscambio	Transport hub	Transport hub	Transport hub	ok
+Trasporto pubblico	Orario	Timetable		Public transport timetable	ok
+Trasporto pubblico	Orario cadenzato	Clock-face schedule	Orario cadenzato	Clock-face scheduling	ok
+Trasporto pubblico	Corsie e priorità:	Lanes and priority			ok
+Trasporto pubblico	Corsia preferenziale	Bus lane	Corsia preferenziale	Bus lane	ok
+Trasporto pubblico	Bus rapid transit	Bus rapid transit	Bus Rapid Transit	Bus rapid transit	ok
+Trasporto pubblico	Priorità semaforica	Signal priority	Asservimento semaforico	Transit signal priority	ok
+Trasporto pubblico	Sede propria	Right-of-way		Right of way	ok
+Trasporto pubblico	Tariffe:	Fares			ok
+Trasporto pubblico	Biglietto	Ticket		Train ticket	ok
+Trasporto pubblico	Abbonamento	Season ticket		Season ticket	ok
+Trasporto pubblico	Tariffa integrata	Integrated ticketing	Sistema tariffario integrato	Integrated ticketing	ok
+Trasporto pubblico	Tariffa a zone	Zone fare		Fare	ok
+Trasporto pubblico	Trasporto pubblico gratuito	Free public transport	Tariffa zero	Free public transport	ok
+Trasporto pubblico	Evasione tariffaria	Fare evasion		Fare evasion	ok
+Trasporto pubblico	Servizio:	Service			ok
+Trasporto pubblico	Servizio a chiamata	Demand-responsive transport	Trasporto a chiamata	Demand-responsive transport	ok
+Trasporto pubblico	Accessibilità	Accessibility	Accessibilità (design)	Accessibility	ok
+Trasporto pubblico	Contratto di servizio	Service contract		Public service obligation	ok
+Trasporto pubblico	Pendolarismo	Commuting	Pendolarismo	Commuting	ok
+Trasporto pubblico	Mobilità come servizio	Mobility as a service		Mobility as a service	ok
+Trasporto pubblico	Esempi storici:	Historic examples			ok
+Trasporto pubblico	Carrozze a cinque soldi	Five-sol coaches	Carrosse à cinq sols	Carrosses à cinq sols	ok
+Trasporto pubblico	Tram a cavalli	Horse tram		Horsecar	ok
+Trasporto pubblico	Rete integrata di Curitiba	Curitiba integrated network	Rede Integrada de Transporte	Rede Integrada de Transporte	ok
+Trasporto pubblico	TransMilenio	TransMilenio	TransMilenio	TransMilenio	ok
+Trasporto pubblico	Metrocable di Medellín	Medellín Metrocable	Cabinovie di Medellín	Metrocable (Medellín)	ok
+Ingegneria del traffico	Grandezze del flusso:	Flow quantities			ok
+Ingegneria del traffico	Flusso di traffico	Traffic flow		Traffic flow	ok
+Ingegneria del traffico	Densità veicolare	Vehicle density		Traffic flow	ok
+Ingegneria del traffico	Diagramma fondamentale	Fundamental diagram		Fundamental diagram of traffic flow	ok
+Ingegneria del traffico	Distanziamento temporale	Headway		Headway	ok
+Ingegneria del traffico	Capacità stradale	Road capacity		Highway Capacity Manual	ok
+Ingegneria del traffico	Livello di servizio	Level of service	Livello di servizio	Level of service (transportation)	ok
+Ingegneria del traffico	Fenomeni:	Phenomena			ok
+Ingegneria del traffico	Congestione	Congestion	Congestione stradale	Traffic congestion	ok
+Ingegneria del traffico	Onda di traffico	Traffic wave		Traffic wave	ok
+Ingegneria del traffico	Domanda indotta	Induced demand	Traffico indotto	Induced demand	ok
+Ingegneria del traffico	Paradosso di Braess	Braess's paradox	Paradosso di Braess	Braess's paradox	ok
+Ingegneria del traffico	Ora di punta	Rush hour		Rush hour	ok
+Ingegneria del traffico	Incroci:	Junctions			ok
+Ingegneria del traffico	Semaforo	Traffic light	Semaforo	Traffic light	ok
+Ingegneria del traffico	Rotatoria	Roundabout	Rotatoria	Roundabout	ok
+Ingegneria del traffico	Svincolo	Interchange	Intersezione a livelli sfalsati	Interchange (road)	ok
+Ingegneria del traffico	Onda verde	Green wave	Onda verde (semaforo)	Green wave	ok
+Ingegneria del traffico	Precedenza	Right of way	Priorità a destra	Priority to the right	ok
+Ingegneria del traffico	Intersezione a raso	At-grade intersection	Intersezione a raso	Intersection (road)	ok
+Ingegneria del traffico	Modelli:	Models			ok
+Ingegneria del traffico	Modello a quattro stadi	Four-step model		Transportation forecasting	ok
+Ingegneria del traffico	Matrice origine-destinazione	Origin–destination matrix		Trip distribution	ok
+Ingegneria del traffico	Assegnazione del traffico	Traffic assignment		Route assignment	ok
+Ingegneria del traffico	Equilibrio di Wardrop	Wardrop equilibrium		John Glen Wardrop	ok
+Ingegneria del traffico	Teoria delle code	Queueing theory	Teoria delle code	Queueing theory	ok
+Ingegneria del traffico	Microsimulazione	Microsimulation		Traffic simulation	ok
+Ingegneria del traffico	Gestione:	Management			ok
+Ingegneria del traffico	Sistemi di trasporto intelligenti	Intelligent transportation systems	Intelligent transportation system	Intelligent transportation system	ok
+Ingegneria del traffico	Pedaggio urbano	Congestion pricing		Congestion pricing	ok
+Ingegneria del traffico	Senso unico	One-way traffic	Senso unico	One-way traffic	ok
+Ingegneria del traffico	Moderazione del traffico	Traffic calming	Moderazione del traffico	Traffic calming	ok
+Ingegneria del traffico	Pannello a messaggio variabile	Variable-message sign	Segnaletica luminosa	Variable-message sign	ok
+Ingegneria del traffico	Spira induttiva	Induction loop		Induction loop	ok
+Ingegneria del traffico	Sosta:	Parking			ok
+Ingegneria del traffico	Parcheggio	Parking lot	Parcheggio	Parking lot	ok
+Ingegneria del traffico	Parcheggio di interscambio	Park and ride	Parcheggio di interscambio	Park and ride	ok
+Ingegneria del traffico	Parchimetro	Parking meter	Parchimetro	Parking meter	ok
+Ingegneria del traffico	Requisiti minimi di parcheggio	Minimum parking requirements		Parking mandates	ok
+Mobilità sostenibile	Mobilità attiva:	Active travel			ok
+Mobilità sostenibile	Camminare	Walking	Deambulazione	Walking	ok
+Mobilità sostenibile	Ciclismo urbano	Utility cycling	Mobilità ciclistica	Utility cycling	ok
+Mobilità sostenibile	Mobilità dolce	Active mobility	Viaggio attivo	Active mobility	ok
+Mobilità sostenibile	Pedibus	Walking bus	Piedibus	Walking bus	ok
+Mobilità sostenibile	Rete ciclabile	Cycling network		Cycling infrastructure	ok
+Mobilità sostenibile	Condivisione:	Sharing			ok
+Mobilità sostenibile	Car sharing	Car sharing	Car sharing	Carsharing	ok
+Mobilità sostenibile	Car pooling	Car pooling	Car pooling	Carpool	ok
+Mobilità sostenibile	Bike sharing	Bike sharing	Bike sharing	Bicycle-sharing system	ok
+Mobilità sostenibile	Telelavoro	Remote work	Telelavoro	Remote work	ok
+Mobilità sostenibile	Città:	City			ok
+Mobilità sostenibile	Zona pedonale	Pedestrian zone	Area pedonale	Pedestrian zone	ok
+Mobilità sostenibile	Città dei 15 minuti	15-minute city	Città di 15 minuti	15-minute city	ok
+Mobilità sostenibile	Strade complete	Complete streets	Strada completa	Complete streets	ok
+Mobilità sostenibile	Sviluppo orientato al trasporto	Transit-oriented development	Transit-oriented development	Transit-oriented development	ok
+Mobilità sostenibile	Superilla	Superblock	Isolato	City block	ok
+Mobilità sostenibile	Giornata senza auto	Car-Free Day		Car-free days	ok
+Mobilità sostenibile	Emissioni:	Emissions			ok
+Mobilità sostenibile	Impronta di carbonio	Carbon footprint	Impronta di carbonio	Carbon footprint	ok
+Mobilità sostenibile	Inquinamento atmosferico	Air pollution	Inquinamento atmosferico	Air pollution	ok
+Mobilità sostenibile	Standard europei di emissione	European emission standards	Standard europei sulle emissioni inquinanti	European emission standards	ok
+Mobilità sostenibile	Zona a basse emissioni	Low-emission zone		Low-emission zone	ok
+Mobilità sostenibile	Efficienza energetica dei trasporti	Energy efficiency in transport		Energy efficiency in transport	ok
+Mobilità sostenibile	Tecnologie:	Technologies			ok
+Mobilità sostenibile	Veicolo elettrico	Electric vehicle	Veicolo elettrico	Electric vehicle	ok
+Mobilità sostenibile	Biocarburante	Biofuel	Biocombustibile	Biofuel	ok
+Mobilità sostenibile	Idrogeno verde	Green hydrogen		Green hydrogen	ok
+Mobilità sostenibile	Carburante sintetico	Synthetic fuel	Elettrocombustibile	Electrofuel	ok
+Mobilità sostenibile	Politiche:	Policies			ok
+Mobilità sostenibile	Piano urbano della mobilità	Sustainable urban mobility plan	Mobilità sostenibile	Sustainable transport	ok
+Mobilità sostenibile	Ripartizione modale	Modal share	Ripartizione modale	Modal share	ok
+Mobilità sostenibile	Mobility manager	Mobility manager		Transportation demand management	ok
+Mobilità sostenibile	Tassa sul carburante	Fuel tax		Fuel tax	ok
+Mobilità sostenibile	Divieto dei motori termici	Combustion car phase-out		Phase-out of fossil fuel vehicles	ok
+Micromobilità	Mezzi:	Vehicles			ok
+Micromobilità	Monopattino elettrico	Electric scooter		Motorized scooter	ok
+Micromobilità	Bici elettrica	Electric bicycle		E-bike	ok
+Micromobilità	Hoverboard	Hoverboard	Hoverboard	Self-balancing scooter	ok
+Micromobilità	Monoruota elettrico	Electric unicycle	Monociclo elettrico	Electric unicycle	ok
+Micromobilità	Segway	Segway	Segway	Segway	ok
+Micromobilità	Skateboard elettrico	Electric skateboard	Skateboard elettrico	Electric skateboard	ok
+Micromobilità	Monopattino a spinta	Kick scooter	Monopattino	Kick scooter	ok
+Micromobilità	Servizi condivisi:	Shared services			ok
+Micromobilità	Monopattini condivisi	Shared scooters		Scooter-sharing system	ok
+Micromobilità	Biciclette a flusso libero	Dockless bikes	Bike sharing	Bicycle-sharing system	ok
+Micromobilità	Bici a stazione fissa	Docked bikes	Bike sharing	Bicycle-sharing system	ok
+Micromobilità	Ricarica dei mezzi	Vehicle charging	Stazione di ricarica per veicoli elettrici	Charging station	ok
+Micromobilità	Geofence	Geofence	Geofence	Geofence	ok
+Micromobilità	Tecnica:	Technology			ok
+Micromobilità	Motore nel mozzo	Hub motor	Motore da ruota	Wheel hub motor	ok
+Micromobilità	Controllo a pendolo inverso	Inverted pendulum control		Inverted pendulum	ok
+Micromobilità	Batteria agli ioni di litio	Lithium-ion battery	Accumulatore agli ioni di litio	Lithium-ion battery	ok
+Micromobilità	Pedalata assistita	Pedal assist	Bicicletta a pedalata assistita	Pedelec	ok
+Micromobilità	Regole:	Rules			ok
+Micromobilità	Limite di velocità	Speed limit	Limiti massimi di velocità	Speed limit	ok
+Micromobilità	Obbligo del casco	Helmet requirement		Bicycle helmet laws	ok
+Micromobilità	Circolazione sui marciapiedi	Pavement riding	Marciapiede	Sidewalk	ok
+Micromobilità	Sosta dei monopattini	Scooter parking		Scooter-sharing system	ok
+Micromobilità	Assicurazione	Insurance		Vehicle insurance	ok

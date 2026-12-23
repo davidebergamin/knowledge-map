@@ -1,11 +1,11 @@
 // Controlla su Wikipedia e Wikidata ogni nome delle righe «Persone:» e ne salva date e descrizione in dati/persone.json.
 // Per gli omonimi si scrive il titolo della voce, «John Kerr (fisico)»: la parentesi non compare sul sito.
-// Cerca solo i nomi nuovi e non tocca le correzioni fatte a mano. Uso: node strumenti/persone.mjs (--tutte ricerca tutti, --date ricontrolla solo gli anni).
+// Cerca solo i nomi nuovi e non tocca le correzioni fatte a mano. Uso: node strumenti/persone.mjs (--tutte ricerca tutti, --date confronta anche gli anni con Wikipedia, più lento).
 import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
 
 const FILE = 'dati/persone.json';
 const note = existsSync(FILE) ? JSON.parse(readFileSync(FILE, 'utf8')) : {};
-// Titoli su Wikipedia in inglese per chi si scrive in un altro modo o ha omonimi.
+// Il numero su Wikidata («Q7186») o il titolo su Wikipedia in inglese, per chi si scrive in un altro modo o ha omonimi.
 const voci = JSON.parse(readFileSync('dati/voci.json', 'utf8'));
 const nomi = new Set(readdirSync('mappa/dettagli').flatMap((f) =>
   readFileSync(`mappa/dettagli/${f}`, 'utf8').split('\n').filter((r) => r.startsWith('Persone:')).flatMap((r) => r.slice(8).split(',').map((n) => n.trim()))));
@@ -31,9 +31,10 @@ const pezzi = (lista, n) => Array.from({ length: Math.ceil(lista.length / n) }, 
 
 /** Le persone (solo esseri umani) che su Wikipedia hanno questi titoli, con date e descrizioni di Wikidata. */
 async function wikidata(lingua, titoli) {
+  const chi = lingua === 'id' ? `VALUES ?e { ${titoli.map((t) => `wd:${t}`).join(' ')} } BIND(STRAFTER(STR(?e), 'entity/') AS ?t)` : `VALUES ?t { ${titoli.map((t) => `${JSON.stringify(t)}@${lingua}`).join(' ')} }
+    ?a schema:name ?t; schema:isPartOf <https://${lingua}.wikipedia.org/>; schema:about ?e. ?e wdt:P31 wd:Q5.`;
   const query = `SELECT ?t ?en ?di ?de ?n ?np ?m ?mp WHERE {
-    VALUES ?t { ${titoli.map((t) => `${JSON.stringify(t)}@${lingua}`).join(' ')} }
-    ?a schema:name ?t; schema:isPartOf <https://${lingua}.wikipedia.org/>; schema:about ?e. ?e wdt:P31 wd:Q5.
+    ${chi}
     OPTIONAL { ?b schema:about ?e; schema:isPartOf <https://en.wikipedia.org/>; schema:name ?en }
     OPTIONAL { ?e schema:description ?di FILTER(LANG(?di) = "it") } OPTIONAL { ?e schema:description ?de FILTER(LANG(?de) = "en") }
     OPTIONAL { ?e p:P569 ?x. ?x a wikibase:BestRank; psv:P569 [wikibase:timeValue ?n; wikibase:timePrecision ?np] }
@@ -55,25 +56,34 @@ const anno = (v, precisione) => {
 
 const salva = () => writeFileSync(FILE, `{\n${Object.keys(note).sort().map((n) => `${JSON.stringify(n)}: ${JSON.stringify(note[n])}`).join(',\n')}\n}\n`);
 
-const dubbi = [], avvisi = [];
-async function verifica(gruppo) {
+const dubbi = [], avvisi = [], daRivedere = [];
+async function verifica(gruppo, rinvii) {
   // Prima la voce italiana, seguendo i rinvii; chi non c'è in italiano si cerca in inglese.
   const trovate = {};
+  const titolo = Object.fromEntries(gruppo.map((n) => [n, voci[n] ?? n]));
+  const conId = (n) => /^Q\d+$/.test(voci[n] ?? '');
   async function cerca(lingua, nomi) {
-    const titolo = Object.fromEntries(nomi.map((n) => [n, voci[n] ?? n]));
-    for (const p of pezzi(nomi, 50)) {
+    if (!nomi.length) return;
+    const persone = await wikidata(lingua, [...new Set(nomi.map((n) => titolo[n]))]);
+    for (const n of nomi) if (persone.has(titolo[n])) trovate[n] = persone.get(titolo[n]);
+  }
+  const mancano = () => gruppo.filter((n) => !trovate[n] && !conId(n));
+  await cerca('id', gruppo.filter(conId));
+  await cerca('it', mancano().filter((n) => !voci[n]));
+  await cerca('en', mancano());
+  // Chi non si trova può essere scritto come un rinvio: si segue e si riprova. Wikipedia limita le richieste, quindi solo alla fine e solo per loro.
+  if (rinvii) for (const lingua of ['it', 'en']) {
+    const resto = mancano().filter((n) => lingua === 'en' || !voci[n]);
+    if (!resto.length) continue;
+    for (const p of pezzi(resto, 50)) {
       const { normalized = [], redirects = [] } = await wiki(lingua, { titles: p.map((n) => titolo[n]).join('|') });
       for (const n of p) for (const cambi of [normalized, redirects]) titolo[n] = cambi.find((c) => c.from === titolo[n])?.to ?? titolo[n];
     }
-    if (!nomi.length) return;
-    const persone = await wikidata(lingua, [...new Set(Object.values(titolo))]);
-    for (const n of nomi) if (persone.has(titolo[n])) trovate[n] = persone.get(titolo[n]);
+    await cerca(lingua, resto);
   }
-  await cerca('it', gruppo.filter((n) => !voci[n]));
-  await cerca('en', gruppo.filter((n) => !trovate[n]));
   for (const n of gruppo) {
     const e = trovate[n];
-    if (!e) { dubbi.push(n); continue; }
+    if (!e) { (rinvii ? dubbi : daRivedere).push(n); continue; }
     const { frase, nascita, morte } = e, vita = { nascita, morte };
     // Se Wikidata si contraddice sulle date, o il mestiere fa pensare a un omonimo, decide una persona.
     const scritti = frase.match(/\((\d{3,4})\s*[–-]\s*(\d{3,4})\)/);
@@ -103,14 +113,15 @@ async function confronta(nomi) {
     resta = ancora.map(([n]) => n);
   }
 }
-for (const gruppo of pezzi(nuovi, 100)) await verifica(gruppo);
+for (const gruppo of pezzi(nuovi, 100)) await verifica(gruppo, false);
+for (const gruppo of pezzi([...daRivedere], 100)) await verifica(gruppo, true);
 for (const n of Object.keys(note)) if (!nomi.has(n)) delete note[n];
 salva();
 // La stessa persona scritta in due modi: stesse date e una parola del nome in comune.
 const perDate = Map.groupBy(Object.keys(note).filter((n) => note[n].nascita && note[n].morte), (n) => `${note[n].nascita.anno} ${note[n].morte.anno}`);
 for (const uguali of perDate.values()) for (const [i, a] of uguali.entries()) for (const b of uguali.slice(i + 1))
   if (a.split(' ').some((p) => p.length > 3 && b.split(' ').includes(p))) avvisi.push(`${a} e ${b}: è la stessa persona?`);
-await confronta((process.argv.includes('--date') ? [...nomi] : nuovi).filter((n) => note[n]));
+if (process.argv.includes('--date')) await confronta([...nomi].filter((n) => note[n]));
 console.log(`${Object.keys(note).length} persone verificate, ${nuovi.length} cercate ora.`);
 if (avvisi.length) console.log(`Da guardare:\n${avvisi.join('\n')}`);
 if (dubbi.length) { console.error(`Da correggere, non trovate come persone:\n${dubbi.join('\n')}`); process.exitCode = 1; }

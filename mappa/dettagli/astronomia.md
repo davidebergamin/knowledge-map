@@ -114,7 +114,7 @@ Nomi giusti: Meteoroide, Meteora, Meteorite, Bolide, Micrometeoriti
 Tipi: Condriti, Acondriti, Meteoriti ferrose, Pallasiti, Meteoriti marziane
 Sciami: Perseidi, Leonidi, Geminidi, Quadrantidi, Radiante
 Impatti: Meteor Crater, Chicxulub, Evento di Čeljabinsk, Tectiti
-Persone: Ernst Chladni, Giovanni Schiaparelli, Eugene Shoemaker, Luis Walter Alvarez
+Persone: Ernst Chladni, Giovanni Schiaparelli, Eugene Shoemaker, Luis Walter Álvarez
 
 ## Vento solare
 Cos'è: Plasma solare, Particelle cariche, Vento veloce, Vento lento, Campo magnetico interplanetario

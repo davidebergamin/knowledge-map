@@ -34,3 +34,1089 @@
 	Tossine	Toxins	Tossina	Toxin	ok
 	Antidoti	Antidotes	Antidoto	Antidote	ok
 	Dose letale	Lethal dose	Dose letale	Lethal dose	ok
+Farmacocinetica	Assorbimento:	Absorption			ok
+Farmacocinetica	Via di somministrazione	Route of administration	Somministrazione (farmacologia)	Route of administration	ok
+Farmacocinetica	Biodisponibilità	Bioavailability	Biodisponibilità	Bioavailability	ok
+Farmacocinetica	Effetto di primo passaggio	First-pass effect	Effetto di primo passaggio	First pass effect	ok
+Farmacocinetica	Via orale	Oral administration	Somministrazione orale	Oral administration	ok
+Farmacocinetica	Via sublinguale	Sublingual administration	Somministrazione sublinguale	Sublingual administration	ok
+Farmacocinetica	Regola dei cinque di Lipinski	Lipinski's rule of five	Regola di Lipinski	Lipinski's rule of five	ok
+Farmacocinetica	Distribuzione:	Distribution			ok
+Farmacocinetica	Volume di distribuzione	Volume of distribution	Volume di distribuzione	Volume of distribution	ok
+Farmacocinetica	Legame alle proteine plasmatiche	Plasma protein binding	Legame dei farmaci alle proteine plasmatiche	Plasma protein binding	ok
+Farmacocinetica	Barriera emato-encefalica	Blood–brain barrier	Barriera emato-encefalica	Blood–brain barrier	ok
+Farmacocinetica	Barriera placentare	Placental barrier	Placenta	Placenta	ok
+Farmacocinetica	Coefficiente di ripartizione	Partition coefficient	Coefficiente di ripartizione (chimica)	Partition coefficient	ok
+Farmacocinetica	Metabolismo:	Metabolism			ok
+Farmacocinetica	Citocromo P450	Cytochrome P450	Citocromo P450	Cytochrome P450	ok
+Farmacocinetica	CYP3A4	CYP3A4	Taurochenodeossicolato 6alfa-idrossilasi	CYP3A4	ok
+Farmacocinetica	Glucuronidazione	Glucuronidation		Glucuronidation	ok
+Farmacocinetica	Profarmaco	Prodrug	Profarmaco	Prodrug	ok
+Farmacocinetica	Induzione enzimatica	Enzyme induction	Induttore enzimatico	Enzyme inducer	ok
+Farmacocinetica	Inibizione enzimatica	Enzyme inhibition	Inibitore enzimatico	Enzyme inhibitor	ok
+Farmacocinetica	Metabolita attivo	Active metabolite		Active metabolite	ok
+Farmacocinetica	Eliminazione:	Elimination			ok
+Farmacocinetica	Clearance	Clearance	Clearance	Clearance (pharmacology)	ok
+Farmacocinetica	Emivita	Half-life	Emivita (farmacologia)	Biological half-life	ok
+Farmacocinetica	Escrezione renale	Renal excretion		Kidney	ok
+Farmacocinetica	Circolazione enteroepatica	Enterohepatic circulation	Circolo enteroepatico	Enterohepatic circulation	ok
+Farmacocinetica	Cinetica di primo ordine	First-order kinetics		Elimination rate constant	ok
+Farmacocinetica	Curve e modelli:	Curves and models			ok
+Farmacocinetica	Concentrazione massima	Peak concentration		Cmax (pharmacology)	ok
+Farmacocinetica	Area sotto la curva	Area under the curve	Area Under the Curve	Area under the curve (pharmacokinetics)	ok
+Farmacocinetica	Stato stazionario	Steady state	Farmacocinetica	Pharmacokinetics	ok
+Farmacocinetica	Modello compartimentale	Compartmental model		Multi-compartment model	ok
+Farmacocinetica	Dose di carico	Loading dose		Loading dose	ok
+Farmacocinetica	Applicazioni:	Applications			ok
+Farmacocinetica	Monitoraggio terapeutico	Therapeutic drug monitoring	Monitoraggio terapeutico dei farmaci	Therapeutic drug monitoring	ok
+Farmacocinetica	Farmacogenetica	Pharmacogenetics	Farmacogenomica	Pharmacogenomics	ok
+Farmacocinetica	Bioequivalenza	Bioequivalence	Bioequivalenza	Bioequivalence	ok
+Farmacocinetica	Aggiustamento renale della dose	Renal dose adjustment		Assessment of kidney function	ok
+Farmacodinamica	Bersagli:	Targets			ok
+Farmacodinamica	Recettori	Receptors	Recettore (biochimica)	Receptor (biochemistry)	ok
+Farmacodinamica	Enzimi	Enzymes	Enzima	Enzyme	ok
+Farmacodinamica	Canali ionici	Ion channels	Canale ionico	Ion channel	ok
+Farmacodinamica	Trasportatori	Transporters	Trasportatore di membrana	Membrane transport protein	ok
+Farmacodinamica	Acidi nucleici	Nucleic acids	Acidi nucleici	Nucleic acid	ok
+Farmacodinamica	Bersaglio biologico	Biological target		Biological target	ok
+Farmacodinamica	Azioni:	Actions			ok
+Farmacodinamica	Agonista	Agonist	Agonista	Agonist	ok
+Farmacodinamica	Antagonista	Antagonist	Antagonista (biochimica)	Receptor antagonist	ok
+Farmacodinamica	Agonista parziale	Partial agonist		Partial agonist	ok
+Farmacodinamica	Agonista inverso	Inverse agonist		Inverse agonist	ok
+Farmacodinamica	Modulatore allosterico	Allosteric modulator	Modulatore allosterico	Allosteric modulator	ok
+Farmacodinamica	Inibizione competitiva	Competitive inhibition	Inibitore competitivo	Competitive inhibition	ok
+Farmacodinamica	Grandezze:	Quantities			ok
+Farmacodinamica	Affinità	Affinity	Ligando (biochimica)	Ligand (biochemistry)	ok
+Farmacodinamica	Efficacia intrinseca	Intrinsic efficacy		Intrinsic activity	ok
+Farmacodinamica	Potenza	Potency	Potenza (farmacologia)	Potency (pharmacology)	ok
+Farmacodinamica	Selettività	Selectivity		Binding selectivity	ok
+Farmacodinamica	Costante di dissociazione	Dissociation constant	Costante di dissociazione	Dissociation constant	ok
+Farmacodinamica	Risposta nel tempo:	Response over time			ok
+Farmacodinamica	Tolleranza ai farmaci	Drug tolerance	Tolleranza (fisiologia)	Drug tolerance	ok
+Farmacodinamica	Tachifilassi	Tachyphylaxis	Tachifilassi	Tachyphylaxis	ok
+Farmacodinamica	Tolleranza inversa	Reverse tolerance	Tolleranza (fisiologia)	Drug tolerance	ok
+Farmacodinamica	Effetto rimbalzo	Rebound effect	Effetto rebound (medicina)	Rebound effect	ok
+Farmacodinamica	Durata d'azione	Duration of action	Farmacodinamica	Pharmacodynamics	ok
+Farmacodinamica	Combinare farmaci:	Combining drugs			ok
+Farmacodinamica	Sinergismo	Synergy	Sinergia	Synergy	ok
+Farmacodinamica	Antagonismo	Antagonism		Antagonism (chemistry)	ok
+Farmacodinamica	Potenziamento	Potentiation		Potentiator	ok
+Farmacodinamica	Terapia di combinazione	Combination therapy	Politerapia	Combination therapy	ok
+Recettori	Famiglie:	Families			ok
+Recettori	Recettori accoppiati a proteine G	G protein-coupled receptors	Recettori accoppiati a proteine G	G protein-coupled receptor	ok
+Recettori	Canali ionici a controllo di ligando	Ligand-gated ion channels	Recettore ionotropico	Ligand-gated ion channel	ok
+Recettori	Recettori tirosin-chinasici	Receptor tyrosine kinases	Recettori tirosin chinasici	Receptor tyrosine kinase	ok
+Recettori	Recettori nucleari	Nuclear receptors	Recettore nucleare	Nuclear receptor	ok
+Recettori	Recettori importanti:	Key receptors			ok
+Recettori	Recettori adrenergici	Adrenergic receptors	Recettore adrenergico	Adrenergic receptor	ok
+Recettori	Recettori muscarinici	Muscarinic receptors	Recettore muscarinico	Muscarinic acetylcholine receptor	ok
+Recettori	Recettori nicotinici	Nicotinic receptors	Recettore nicotinico	Nicotinic acetylcholine receptor	ok
+Recettori	Recettori GABA-A	GABA-A receptors	Recettore GABA A	GABAA receptor	ok
+Recettori	Recettori oppioidi	Opioid receptors	Recettori oppioidi	Opioid receptor	ok
+Recettori	Recettori della dopamina	Dopamine receptors	Recettore della dopamina	Dopamine receptor	ok
+Recettori	Recettori della serotonina	Serotonin receptors	Recettore della serotonina	5-HT receptor	ok
+Recettori	Recettori dell'istamina	Histamine receptors	Recettore dell'istamina	Histamine receptor	ok
+Recettori	Ligandi:	Ligands			ok
+Recettori	Ligando endogeno	Endogenous ligand	Ligando (biochimica)	Ligand (biochemistry)	ok
+Recettori	Agonista	Agonist	Agonista	Agonist	ok
+Recettori	Antagonista	Antagonist	Antagonista (biochimica)	Receptor antagonist	ok
+Recettori	Sito attivo	Active site	Sito attivo	Active site	ok
+Recettori	Sito allosterico	Allosteric site	Regolazione allosterica	Allosteric regulation	ok
+Recettori	Trasmissione del segnale:	Signal transduction			ok
+Recettori	Trasduzione del segnale	Signal transduction	Trasduzione del segnale	Signal transduction	ok
+Recettori	Secondo messaggero	Second messenger	Secondo messaggero	Second messenger system	ok
+Recettori	AMP ciclico	Cyclic AMP	Adenosina monofosfato ciclico	Cyclic adenosine monophosphate	ok
+Recettori	Proteina G	G protein	Proteina G	G protein	ok
+Recettori	Arrestina	Arrestin		Arrestin	ok
+Recettori	Agonismo selettivo	Biased agonism		Functional selectivity	ok
+Recettori	Regolazione e studio:	Regulation and study			ok
+Recettori	Desensibilizzazione	Desensitization	Desensibilizzazione (medicina)	Desensitization (medicine)	ok
+Recettori	Sottoregolazione	Downregulation	Sottoregolazione	Downregulation and upregulation	ok
+Recettori	Saggio di legame	Binding assay		Ligand binding assay	ok
+Recettori	Teoria recettoriale	Receptor theory		Receptor theory	ok
+Recettori	Recettori orfani	Orphan receptors		Orphan receptor	ok
+Dose e risposta	Curva:	Curve			ok
+Dose e risposta	Relazione dose-risposta	Dose–response relationship		Dose–response relationship	ok
+Dose e risposta	Curva sigmoide	Sigmoid curve	Funzione sigmoidea	Sigmoid function	ok
+Dose e risposta	Equazione di Hill	Hill equation	Equazione di Hill	Hill equation (biochemistry)	ok
+Dose e risposta	Effetto massimo	Maximal effect		Efficacy	ok
+Dose e risposta	Dose soglia	Threshold dose		Threshold dose	ok
+Dose e risposta	Misure:	Measures			ok
+Dose e risposta	Dose efficace mediana	Median effective dose		Effective dose (pharmacology)	ok
+Dose e risposta	EC50	EC50	EC50	EC50	ok
+Dose e risposta	IC50	IC50	IC50	IC50	ok
+Dose e risposta	Indice terapeutico	Therapeutic index	Indice terapeutico	Therapeutic index	ok
+Dose e risposta	Finestra terapeutica	Therapeutic window	Finestra terapeutica	Therapeutic window	ok
+Dose e risposta	Stabilire la dose:	Setting the dose			ok
+Dose e risposta	Posologia	Posology		Dose (biochemistry)	ok
+Dose e risposta	Dose per peso corporeo	Weight-based dosing		Dose (biochemistry)	ok
+Dose e risposta	Superficie corporea	Body surface area	Superficie corporea	Body surface area	ok
+Dose e risposta	Dose di mantenimento	Maintenance dose		Maintenance dose	ok
+Dose e risposta	Dose massima tollerata	Maximum tolerated dose		Maximum tolerated dose	ok
+Dose e risposta	Dose definita giornaliera	Defined daily dose	Dose definita giornaliera	Defined daily dose	ok
+Dose e risposta	Risposte insolite:	Unusual responses			ok
+Dose e risposta	Ormesi	Hormesis	Ormesi	Hormesis	ok
+Dose e risposta	Risposta paradossa	Paradoxical reaction	Effetto paradosso	Paradoxical reaction	ok
+Dose e risposta	Idiosincrasia	Idiosyncrasy	Farmacoidiosincrasia	Idiosyncratic drug reaction	ok
+Dose e risposta	Ipersensibilità	Hypersensitivity		Drug allergy	ok
+Dose e risposta	Sovradosaggio	Overdose	Sovradosaggio	Drug overdose	ok
+Dose e risposta	Differenze tra persone:	Differences between people			ok
+Dose e risposta	Dosaggio pediatrico	Paediatric dosing		Clark's rule	ok
+Dose e risposta	Farmaci negli anziani	Drugs in older adults		Beers criteria	ok
+Dose e risposta	Metabolizzatori lenti	Poor metabolisers	Farmacogenomica	Pharmacogenomics	ok
+Dose e risposta	Medicina di precisione	Precision medicine		Precision medicine	ok
+Effetto placebo	Fenomeni:	Phenomena			ok
+Effetto placebo	Placebo	Placebo	Placebo	Placebo	ok
+Effetto placebo	Effetto nocebo	Nocebo effect	Nocebo	Nocebo	ok
+Effetto placebo	Aspettativa	Expectation		Subject-expectancy effect	ok
+Effetto placebo	Condizionamento classico	Classical conditioning	Riflesso condizionato	Classical conditioning	ok
+Effetto placebo	Analgesia da placebo	Placebo analgesia	Placebo	Placebo	ok
+Effetto placebo	Meccanismi:	Mechanisms			ok
+Effetto placebo	Endorfine	Endorphins	Endorfine	Endorphins	ok
+Effetto placebo	Dopamina	Dopamine	Dopamina	Dopamine	ok
+Effetto placebo	Naloxone	Naloxone	Naloxone	Naloxone	ok
+Effetto placebo	Relazione medico-paziente	Doctor–patient relationship	Rapporto medico-paziente	Doctor–patient relationship	ok
+Effetto placebo	Suggestione	Suggestion	Suggestione	Suggestion	ok
+Effetto placebo	Fonti di errore:	Sources of error			ok
+Effetto placebo	Regressione verso la media	Regression toward the mean		Regression toward the mean	ok
+Effetto placebo	Decorso naturale della malattia	Natural history of disease		Disease progression	ok
+Effetto placebo	Effetto Hawthorne	Hawthorne effect	Effetto Hawthorne	Hawthorne effect	ok
+Effetto placebo	Distorsione dell'osservatore	Observer bias		Observer bias	ok
+Effetto placebo	Negli studi clinici:	In clinical trials			ok
+Effetto placebo	Gruppo di controllo	Control group		Treatment and control groups	ok
+Effetto placebo	Doppio cieco	Double blind	Esperimento in cieco	Blinded experiment	ok
+Effetto placebo	Studio controllato con placebo	Placebo-controlled study		Placebo-controlled study	ok
+Effetto placebo	Placebo attivo	Active placebo		Active placebo	ok
+Effetto placebo	Forme:	Forms			ok
+Effetto placebo	Pillola di zucchero	Sugar pill	Placebo	Placebo	ok
+Effetto placebo	Chirurgia placebo	Sham surgery		Sham surgery	ok
+Effetto placebo	Placebo in aperto	Open-label placebo	Placebo	Placebo	ok
+Effetto placebo	Medicine alternative	Alternative medicine	Medicina alternativa	Alternative medicine	ok
+Effetto placebo	Etica:	Ethics			ok
+Effetto placebo	Dichiarazione di Helsinki	Declaration of Helsinki	Dichiarazione di Helsinki	Declaration of Helsinki	ok
+Effetto placebo	Consenso informato	Informed consent	Consenso informato	Informed consent	ok
+Effetto placebo	Inganno del paziente	Patient deception	Placebo	Placebo	ok
+Effetto placebo	Equipoise clinico	Clinical equipoise		Clinical equipoise	ok
+Antibiotici	Classi:	Classes			ok
+Antibiotici	Penicilline	Penicillins	Penicillina	Penicillin	ok
+Antibiotici	Cefalosporine	Cephalosporins	Cefalosporine	Cephalosporin	ok
+Antibiotici	Macrolidi	Macrolides	Macrolidi	Macrolide	ok
+Antibiotici	Tetracicline	Tetracyclines	Tetracicline	Tetracycline antibiotics	ok
+Antibiotici	Aminoglicosidi	Aminoglycosides	Amminoglicosidi	Aminoglycoside	ok
+Antibiotici	Chinoloni	Quinolones	Chinoloni	Quinolone antibiotic	ok
+Antibiotici	Sulfamidici	Sulfonamides	Sulfamidici	Sulfonamide (medicine)	ok
+Antibiotici	Glicopeptidi	Glycopeptides	Glicopeptidi	Glycopeptide antibiotic	ok
+Antibiotici	Bersagli:	Targets			ok
+Antibiotici	Parete batterica	Bacterial cell wall	Parete cellulare	Cell wall	ok
+Antibiotici	Ribosoma batterico	Bacterial ribosome		Prokaryotic large ribosomal subunit	ok
+Antibiotici	DNA girasi	DNA gyrase	DNA girasi	DNA gyrase	ok
+Antibiotici	Sintesi dei folati	Folate synthesis	Diidropteroato sintetasi	Dihydropteroate synthase	ok
+Antibiotici	Membrana batterica	Bacterial membrane	Membrana cellulare	Cell membrane	ok
+Antibiotici	Azione:	Action			ok
+Antibiotici	Battericidi	Bactericides	Battericida	Bactericide	ok
+Antibiotici	Batteriostatici	Bacteriostatics	Batteriostatico	Bacteriostatic agent	ok
+Antibiotici	Ampio spettro	Broad spectrum		Broad-spectrum antibiotic	ok
+Antibiotici	Spettro ristretto	Narrow spectrum		Narrow-spectrum antibiotic	ok
+Antibiotici	Concentrazione minima inibente	Minimum inhibitory concentration	Concentrazione minima inibitoria	Minimum inhibitory concentration	ok
+Antibiotici	Farmaci:	Drugs			ok
+Antibiotici	Amoxicillina	Amoxicillin	Amoxicillina	Amoxicillin	ok
+Antibiotici	Streptomicina	Streptomycin	Streptomicina	Streptomycin	ok
+Antibiotici	Azitromicina	Azithromycin	Azitromicina	Azithromycin	ok
+Antibiotici	Ciprofloxacina	Ciprofloxacin	Ciprofloxacina	Ciprofloxacin	ok
+Antibiotici	Vancomicina	Vancomycin	Vancomicina	Vancomycin	ok
+Antibiotici	Rifampicina	Rifampicin	Rifampicina	Rifampicin	ok
+Antibiotici	Colistina	Colistin	Colistina	Colistin	ok
+Antibiotici	Resistenza:	Resistance			ok
+Antibiotici	Beta-lattamasi	Beta-lactamases	Beta-lattamasi	Beta-lactamase	ok
+Antibiotici	MRSA	MRSA	Staphylococcus aureus resistente alla meticillina	Methicillin-resistant Staphylococcus aureus	ok
+Antibiotici	Pompe di efflusso	Efflux pumps		Efflux pump	ok
+Antibiotici	Trasferimento genico orizzontale	Horizontal gene transfer	Trasferimento genico orizzontale	Horizontal gene transfer	ok
+Antibiotici	Acido clavulanico	Clavulanic acid	Acido clavulanico	Clavulanic acid	ok
+Antibiotici	Uso prudente degli antibiotici	Antibiotic stewardship		Antimicrobial stewardship	ok
+Antibiotici	Uso e rischi:	Use and risks			ok
+Antibiotici	Antibiogramma	Antibiogram	Antibiogramma	Antibiotic sensitivity testing	ok
+Antibiotici	Terapia empirica	Empiric therapy	Terapia empirica	Empiric therapy	ok
+Antibiotici	Profilassi antibiotica	Antibiotic prophylaxis		Antibiotic prophylaxis	ok
+Antibiotici	Clostridioides difficile	Clostridioides difficile	Infezione da Clostridioides difficile	Clostridioides difficile infection	ok
+Antibiotici	Allergia alla penicillina	Penicillin allergy		Side effects of penicillin	ok
+Antibiotici	Antibiotici negli allevamenti	Antibiotics in livestock		Antibiotic use in livestock	ok
+Antidolorifici	Non oppioidi:	Non-opioids			ok
+Antidolorifici	Paracetamolo	Paracetamol	Paracetamolo	Paracetamol	ok
+Antidolorifici	Acido acetilsalicilico	Aspirin	Acido acetilsalicilico	Aspirin	ok
+Antidolorifici	Ibuprofene	Ibuprofen	Ibuprofene	Ibuprofen	ok
+Antidolorifici	Metamizolo	Metamizole	Metamizolo	Metamizole	ok
+Antidolorifici	Ketorolac	Ketorolac	Ketorolac	Ketorolac	ok
+Antidolorifici	Oppioidi:	Opioids			ok
+Antidolorifici	Codeina	Codeine	Codeina	Codeine	ok
+Antidolorifici	Tramadolo	Tramadol	Tramadolo	Tramadol	ok
+Antidolorifici	Morfina	Morphine	Morfina	Morphine	ok
+Antidolorifici	Ossicodone	Oxycodone	Ossicodone	Oxycodone	ok
+Antidolorifici	Fentanyl	Fentanyl	Fentanyl	Fentanyl	ok
+Antidolorifici	Adiuvanti:	Adjuvants			ok
+Antidolorifici	Gabapentin	Gabapentin	Gabapentin	Gabapentin	ok
+Antidolorifici	Pregabalin	Pregabalin	Pregabalin	Pregabalin	ok
+Antidolorifici	Amitriptilina	Amitriptyline	Amitriptilina	Amitriptyline	ok
+Antidolorifici	Cannabinoidi	Cannabinoids	Cannabinoidi	Cannabinoid	ok
+Antidolorifici	Capsaicina	Capsaicin	Capsaicina	Capsaicin	ok
+Antidolorifici	Ziconotide	Ziconotide	Ziconotide	Ziconotide	ok
+Antidolorifici	Contro l'emicrania:	For migraine			ok
+Antidolorifici	Triptani	Triptans	Triptani	Triptan	ok
+Antidolorifici	Ergotamina	Ergotamine	Ergotamina	Ergotamine	ok
+Antidolorifici	Anticorpi anti-CGRP	Anti-CGRP antibodies	CGRP	Calcitonin gene-related peptide	ok
+Antidolorifici	Caffeina	Caffeine	Caffeina	Caffeine	ok
+Antidolorifici	Meccanismi:	Mechanisms			ok
+Antidolorifici	Prostaglandine	Prostaglandins	Prostaglandine	Prostaglandin	ok
+Antidolorifici	Cicloossigenasi	Cyclooxygenase	Prostaglandina-endoperossido sintasi	Cyclooxygenase	ok
+Antidolorifici	Nocicettori	Nociceptors	Nocicettore	Nociceptor	ok
+Antidolorifici	Recettore TRPV1	TRPV1 receptor		TRPV1	ok
+Antidolorifici	Canale Nav1.7	Nav1.7 channel		SCN9A	ok
+Antidolorifici	Uso e rischi:	Use and risks			ok
+Antidolorifici	Scala analgesica OMS	WHO analgesic ladder		Pain ladder	ok
+Antidolorifici	Epatotossicità da paracetamolo	Paracetamol hepatotoxicity	Avvelenamento da paracetamolo	Paracetamol poisoning	ok
+Antidolorifici	Cefalea da uso di farmaci	Medication overuse headache	Emicrania da abuso di farmaci	Medication overuse headache	ok
+Antidolorifici	Farmaco da banco	Over-the-counter drug	Farmaco da banco	Over-the-counter drug	ok
+Antidolorifici	Sanguinamento gastrico	Gastric bleeding	Emorragia gastrointestinale	Gastrointestinal bleeding	ok
+Antinfiammatori	Non steroidei:	Non-steroidal			ok
+Antinfiammatori	Acido acetilsalicilico	Aspirin	Acido acetilsalicilico	Aspirin	ok
+Antinfiammatori	Ibuprofene	Ibuprofen	Ibuprofene	Ibuprofen	ok
+Antinfiammatori	Diclofenac	Diclofenac	Diclofenac	Diclofenac	ok
+Antinfiammatori	Naprossene	Naproxen	Naprossene	Naproxen	ok
+Antinfiammatori	Indometacina	Indometacin	Indometacina	Indometacin	ok
+Antinfiammatori	Ketoprofene	Ketoprofen	Ketoprofene	Ketoprofen	ok
+Antinfiammatori	Inibitori della COX-2:	COX-2 inhibitors			ok
+Antinfiammatori	Celecoxib	Celecoxib	Celecoxib	Celecoxib	ok
+Antinfiammatori	Etoricoxib	Etoricoxib	Etoricoxib	Etoricoxib	ok
+Antinfiammatori	Rofecoxib	Rofecoxib	Rofecoxib	Rofecoxib	ok
+Antinfiammatori	Corticosteroidi:	Corticosteroids			ok
+Antinfiammatori	Cortisone	Cortisone	Cortisone	Cortisone	ok
+Antinfiammatori	Idrocortisone	Hydrocortisone	Idrocortisone	Hydrocortisone	ok
+Antinfiammatori	Prednisone	Prednisone	Prednisone	Prednisone	ok
+Antinfiammatori	Desametasone	Dexamethasone	Desametasone	Dexamethasone	ok
+Antinfiammatori	Betametasone	Betamethasone	Betametasone	Betamethasone	ok
+Antinfiammatori	Budesonide	Budesonide	Budesonide	Budesonide	ok
+Antinfiammatori	Meccanismi:	Mechanisms			ok
+Antinfiammatori	Acido arachidonico	Arachidonic acid	Acido arachidonico	Arachidonic acid	ok
+Antinfiammatori	Prostaglandine	Prostaglandins	Prostaglandine	Prostaglandin	ok
+Antinfiammatori	Cicloossigenasi	Cyclooxygenase	Prostaglandina-endoperossido sintasi	Cyclooxygenase	ok
+Antinfiammatori	Leucotrieni	Leukotrienes	Leucotrieni	Leukotriene	ok
+Antinfiammatori	Fosfolipasi A2	Phospholipase A2	Fosfolipasi A2	Phospholipase A2	ok
+Antinfiammatori	Recettore dei glucocorticoidi	Glucocorticoid receptor		Glucocorticoid receptor	ok
+Antinfiammatori	Mirati:	Targeted			ok
+Antinfiammatori	Farmaci anti-TNF	TNF inhibitors		TNF inhibitor	ok
+Antinfiammatori	Inibitori delle JAK	JAK inhibitors	Inibitori delle JAK	Janus kinase inhibitor	ok
+Antinfiammatori	Tocilizumab	Tocilizumab	Tocilizumab	Tocilizumab	ok
+Antinfiammatori	Colchicina	Colchicine	Colchicina	Colchicine	ok
+Antinfiammatori	Metotressato	Methotrexate	Metotrexato	Methotrexate	ok
+Antinfiammatori	Montelukast	Montelukast	Montelukast	Montelukast	ok
+Antinfiammatori	Effetti indesiderati:	Adverse effects			ok
+Antinfiammatori	Ulcera peptica	Peptic ulcer	Ulcera peptica	Peptic ulcer disease	ok
+Antinfiammatori	Sindrome di Cushing	Cushing's syndrome	Sindrome di Cushing	Cushing's syndrome	ok
+Antinfiammatori	Osteoporosi	Osteoporosis	Osteoporosi	Osteoporosis	ok
+Antinfiammatori	Rischio cardiovascolare	Cardiovascular risk	Malattie cardiovascolari	Cardiovascular disease	ok
+Antinfiammatori	Sindrome di Reye	Reye syndrome	Sindrome di Reye	Reye syndrome	ok
+Antinfiammatori	Insufficienza surrenalica	Adrenal insufficiency	Insufficienza surrenalica	Adrenal insufficiency	ok
+Antidepressivi	Classi:	Classes			ok
+Antidepressivi	Inibitori SSRI	Serotonin reuptake inhibitors	Inibitori selettivi della ricaptazione della serotonina	Selective serotonin reuptake inhibitor	ok
+Antidepressivi	Inibitori SNRI	SNRIs	Inibitori della ricaptazione di serotonina e noradrenalina	Serotonin–norepinephrine reuptake inhibitor	ok
+Antidepressivi	Triciclici	Tricyclics	Antidepressivi triciclici	Tricyclic antidepressant	ok
+Antidepressivi	Inibitori delle monoaminossidasi	Monoamine oxidase inhibitors	Inibitore della monoamino ossidasi	Monoamine oxidase inhibitor	ok
+Antidepressivi	Tetraciclici	Tetracyclics		Tetracyclic antidepressant	ok
+Antidepressivi	Farmaci:	Drugs			ok
+Antidepressivi	Fluoxetina	Fluoxetine	Fluoxetina	Fluoxetine	ok
+Antidepressivi	Sertralina	Sertraline	Sertralina	Sertraline	ok
+Antidepressivi	Escitalopram	Escitalopram	Escitalopram	Escitalopram	ok
+Antidepressivi	Venlafaxina	Venlafaxine	Venlafaxina	Venlafaxine	ok
+Antidepressivi	Imipramina	Imipramine	Imipramina	Imipramine	ok
+Antidepressivi	Bupropione	Bupropion	Bupropione	Bupropion	ok
+Antidepressivi	Mirtazapina	Mirtazapine	Mirtazapina	Mirtazapine	ok
+Antidepressivi	Trazodone	Trazodone	Trazodone	Trazodone	ok
+Antidepressivi	Meccanismi:	Mechanisms			ok
+Antidepressivi	Serotonina	Serotonin	Serotonina	Serotonin	ok
+Antidepressivi	Noradrenalina	Noradrenaline	Noradrenalina	Norepinephrine	ok
+Antidepressivi	Ricaptazione	Reuptake	Ricaptazione	Reuptake	ok
+Antidepressivi	Ipotesi monoaminergica	Monoamine hypothesis		Biology of depression	ok
+Antidepressivi	Fattore neurotrofico cerebrale	Brain-derived neurotrophic factor	Fattore neurotrofico cerebrale	Brain-derived neurotrophic factor	ok
+Antidepressivi	Neurogenesi	Neurogenesis		Adult neurogenesis	ok
+Antidepressivi	Usi:	Uses			ok
+Antidepressivi	Disturbo depressivo maggiore	Major depressive disorder	Disturbo depressivo	Major depressive disorder	ok
+Antidepressivi	Disturbi d'ansia	Anxiety disorders	Disturbo d'ansia	Anxiety disorder	ok
+Antidepressivi	Disturbo ossessivo-compulsivo	Obsessive–compulsive disorder	Disturbo ossessivo-compulsivo	Obsessive–compulsive disorder	ok
+Antidepressivi	Dolore neuropatico	Neuropathic pain	Dolore neuropatico	Neuropathic pain	ok
+Antidepressivi	Depressione resistente	Treatment-resistant depression		Treatment-resistant depression	ok
+Antidepressivi	Rischi:	Risks			ok
+Antidepressivi	Sindrome serotoninergica	Serotonin syndrome	Sindrome serotoninergica	Serotonin syndrome	ok
+Antidepressivi	Sindrome da sospensione	Discontinuation syndrome	Sindrome da astinenza da antidepressivi	Antidepressant discontinuation syndrome	ok
+Antidepressivi	Disfunzioni sessuali	Sexual dysfunction	Disfunzione sessuale	Sexual dysfunction	ok
+Antidepressivi	Aumento di peso	Weight gain		Weight gain	ok
+Antidepressivi	Reazione al formaggio	Cheese reaction	Tiramina	Tyramine	ok
+Antidepressivi	Altre strade:	Other approaches			ok
+Antidepressivi	Esketamina	Esketamine		Esketamine	ok
+Antidepressivi	Litio	Lithium	Sali di litio	Lithium (medication)	ok
+Antidepressivi	Iperico	St John's wort	Hypericum perforatum	Hypericum perforatum	ok
+Antidepressivi	Psilocibina	Psilocybin		Psilocybin therapy	ok
+Antidepressivi	Brexanolone	Brexanolone	Allopregnanolone	Allopregnanolone	ok
+Vaccini	Tipi:	Types			ok
+Vaccini	Vaccino attenuato	Attenuated vaccine		Attenuated vaccine	ok
+Vaccini	Vaccino inattivato	Inactivated vaccine		Inactivated vaccine	ok
+Vaccini	Vaccino a subunità	Subunit vaccine		Subunit vaccine	ok
+Vaccini	Vaccino coniugato	Conjugate vaccine		Conjugate vaccine	ok
+Vaccini	Vaccino a mRNA	mRNA vaccine	Vaccino a RNA	MRNA vaccine	ok
+Vaccini	Vaccino a vettore virale	Viral vector vaccine		Viral vector vaccine	ok
+Vaccini	Anatossina	Toxoid	Anatossina	Toxoid	ok
+Vaccini	Vaccini noti:	Notable vaccines			ok
+Vaccini	Vaccino contro il vaiolo	Smallpox vaccine	Vaccino anti-vaiolo	Smallpox vaccine	ok
+Vaccini	Vaccino antirabbico	Rabies vaccine	Vaccino antirabbico	Rabies vaccine	ok
+Vaccini	Vaccino antipolio	Polio vaccine	Vaccino anti-poliomielite	Polio vaccine	ok
+Vaccini	Vaccino trivalente MPR	MMR vaccine	Vaccino MPR	MMR vaccine	ok
+Vaccini	Vaccino BCG	BCG vaccine	Bacillo di Calmette-Guérin	BCG vaccine	ok
+Vaccini	Vaccino antinfluenzale	Influenza vaccine	Vaccino anti-influenzale	Influenza vaccine	ok
+Vaccini	Vaccino anti-HPV	HPV vaccine	Vaccino contro l'HPV	HPV vaccine	ok
+Vaccini	Vaccino anti-COVID-19	COVID-19 vaccine	Vaccino anti-COVID-19	COVID-19 vaccine	ok
+Vaccini	Componenti:	Components			ok
+Vaccini	Antigene	Antigen	Antigene	Antigen	ok
+Vaccini	Adiuvanti	Adjuvants	Adiuvante (immunologia)	Immunologic adjuvant	ok
+Vaccini	Sali di alluminio	Aluminium salts	Allume	Alum	ok
+Vaccini	Nanoparticelle lipidiche	Lipid nanoparticles		Lipid-based nanoparticle	ok
+Vaccini	Conservanti	Preservatives	Thimerosal	Thiomersal	ok
+Vaccini	Effetto:	Effect			ok
+Vaccini	Memoria immunitaria	Immunological memory		Immunological memory	ok
+Vaccini	Anticorpi neutralizzanti	Neutralising antibodies	Anticorpo neutralizzante	Neutralizing antibody	ok
+Vaccini	Immunità di gregge	Herd immunity	Immunità di gregge	Herd immunity	ok
+Vaccini	Dose di richiamo	Booster dose	Richiamo vaccinale	Booster dose	ok
+Vaccini	Efficacia vaccinale	Vaccine efficacy		Vaccine efficacy	ok
+Vaccini	Produzione e uso:	Production and use			ok
+Vaccini	Uova embrionate	Embryonated eggs	Vaccino anti-influenzale	Influenza vaccine	ok
+Vaccini	Colture cellulari	Cell cultures	Coltura cellulare	Cell culture	ok
+Vaccini	Catena del freddo	Cold chain	Catena del freddo	Cold chain	ok
+Vaccini	Calendario vaccinale	Vaccination schedule		Vaccination schedule	ok
+Vaccini	Eradicazione del vaiolo	Smallpox eradication	Vaiolo	Smallpox	ok
+Vaccini	Storia e sicurezza:	History and safety			ok
+Vaccini	Variolizzazione	Variolation	Variolizzazione	Variolation	ok
+Vaccini	Vaiolo bovino	Cowpox	Vaiolo bovino	Cowpox	ok
+Vaccini	Eventi avversi al vaccino	Vaccine adverse events		Vaccine adverse event	ok
+Vaccini	Esitazione vaccinale	Vaccine hesitancy	Antivaccinismo	Vaccine hesitancy	ok
+Vaccini	Truffa di Wakefield	Wakefield fraud	Caso Wakefield	Wakefield MMR-autism fraud	ok
+Anticoagulanti	Iniettabili:	Injectable			ok
+Anticoagulanti	Eparina	Heparin	Eparina	Heparin	ok
+Anticoagulanti	Eparina a basso peso molecolare	Low-molecular-weight heparin	Eparina a basso peso molecolare	Low-molecular-weight heparin	ok
+Anticoagulanti	Fondaparinux	Fondaparinux	Fondaparinux	Fondaparinux	ok
+Anticoagulanti	Bivalirudina	Bivalirudin	Bivalirudina	Bivalirudin	ok
+Anticoagulanti	Argatroban	Argatroban	Argatroban	Argatroban	ok
+Anticoagulanti	Orali:	Oral			ok
+Anticoagulanti	Warfarin	Warfarin	Warfarin	Warfarin	ok
+Anticoagulanti	Acenocumarolo	Acenocoumarol	Acenocumarolo	Acenocoumarol	ok
+Anticoagulanti	Dabigatran	Dabigatran	Dabigatran	Dabigatran	ok
+Anticoagulanti	Rivaroxaban	Rivaroxaban	Rivaroxaban	Rivaroxaban	ok
+Anticoagulanti	Apixaban	Apixaban	Apixaban	Apixaban	ok
+Anticoagulanti	Edoxaban	Edoxaban	Edoxaban	Edoxaban	ok
+Anticoagulanti	Bersagli:	Targets			ok
+Anticoagulanti	Vitamina K	Vitamin K	Vitamina K	Vitamin K	ok
+Anticoagulanti	Trombina	Thrombin	Trombina	Thrombin	ok
+Anticoagulanti	Fattore X	Factor X	Fattore X	Factor X	ok
+Anticoagulanti	Antitrombina	Antithrombin	Antitrombina	Antithrombin	ok
+Anticoagulanti	Cascata della coagulazione	Coagulation cascade	Coagulazione	Coagulation	ok
+Anticoagulanti	Farmaci vicini:	Related drugs			ok
+Anticoagulanti	Antiaggreganti piastrinici	Antiplatelet drugs	Farmaci antiaggreganti	Antiplatelet drug	ok
+Anticoagulanti	Clopidogrel	Clopidogrel	Clopidogrel	Clopidogrel	ok
+Anticoagulanti	Acido acetilsalicilico	Aspirin	Acido acetilsalicilico	Aspirin	ok
+Anticoagulanti	Trombolitici	Thrombolytics	Trombolisi	Thrombolysis	ok
+Anticoagulanti	Alteplasi	Alteplase	Alteplase	Alteplase	ok
+Anticoagulanti	Usi:	Uses			ok
+Anticoagulanti	Fibrillazione atriale	Atrial fibrillation	Fibrillazione atriale	Atrial fibrillation	ok
+Anticoagulanti	Trombosi venosa profonda	Deep vein thrombosis	Trombosi venosa profonda	Deep vein thrombosis	ok
+Anticoagulanti	Embolia polmonare	Pulmonary embolism	Embolia polmonare	Pulmonary embolism	ok
+Anticoagulanti	Valvole cardiache artificiali	Artificial heart valves	Protesi valvolare cardiaca	Artificial heart valve	ok
+Anticoagulanti	Trombofilia	Thrombophilia	Trombofilia	Thrombophilia	ok
+Anticoagulanti	Controllo e rischi:	Monitoring and risks			ok
+Anticoagulanti	INR	INR	Tempo di protrombina	Prothrombin time	ok
+Anticoagulanti	Tempo di tromboplastina parziale	Partial thromboplastin time	Tempo di tromboplastina parziale	Partial thromboplastin time	ok
+Anticoagulanti	Emorragia	Hemorrhage	Emorragia	Bleeding	ok
+Anticoagulanti	Solfato di protamina	Protamine sulfate	Solfato di protamina	Protamine sulfate	ok
+Anticoagulanti	Trombocitopenia da eparina	Heparin-induced thrombocytopenia	Trombocitopenia indotta da eparina	Heparin-induced thrombocytopenia	ok
+Anticoagulanti	Idarucizumab	Idarucizumab	Idarucizumab	Idarucizumab	ok
+Stimolanti	Quotidiani:	Everyday			ok
+Stimolanti	Caffeina	Caffeine	Caffeina	Caffeine	ok
+Stimolanti	Nicotina	Nicotine	Nicotina	Nicotine	ok
+Stimolanti	Teofillina	Theophylline	Teofillina	Theophylline	ok
+Stimolanti	Teobromina	Theobromine	Teobromina	Theobromine	ok
+Stimolanti	Tradizionali:	Traditional			ok
+Stimolanti	Foglie di coca	Coca leaves		Coca	ok
+Stimolanti	Khat	Khat	Catha edulis	Khat	ok
+Stimolanti	Noce di betel	Betel nut	Noce di areca	Areca nut	ok
+Stimolanti	Noce di cola	Kola nut	Noce di cola	Kola nut	ok
+Stimolanti	Yerba mate	Yerba mate	Ilex paraguariensis	Yerba mate	ok
+Stimolanti	Efedra	Ephedra		Ephedra (medicine)	ok
+Stimolanti	Medicinali:	Medicinal			ok
+Stimolanti	Metilfenidato	Methylphenidate	Metilfenidato	Methylphenidate	ok
+Stimolanti	Amfetamina	Amphetamine	Amfetamina	Amphetamine	ok
+Stimolanti	Lisdexamfetamina	Lisdexamfetamine	Lisdexamfetamina	Lisdexamfetamine	ok
+Stimolanti	Modafinil	Modafinil	Modafinil	Modafinil	ok
+Stimolanti	Efedrina	Ephedrine	Efedrina	Ephedrine	ok
+Stimolanti	Pseudoefedrina	Pseudoephedrine	Pseudoefedrina	Pseudoephedrine	ok
+Stimolanti	Illegali:	Illegal			ok
+Stimolanti	Cocaina	Cocaine	Cocaina	Cocaine	ok
+Stimolanti	Crack	Crack cocaine	Crack (droga)	Crack cocaine	ok
+Stimolanti	Metanfetamina	Methamphetamine	Metanfetamina	Methamphetamine	ok
+Stimolanti	MDMA	MDMA	MDMA	MDMA	ok
+Stimolanti	Mefedrone	Mephedrone	Mefedrone	Mephedrone	ok
+Stimolanti	Meccanismi:	Mechanisms			ok
+Stimolanti	Dopamina	Dopamine	Dopamina	Dopamine	ok
+Stimolanti	Noradrenalina	Noradrenaline	Noradrenalina	Norepinephrine	ok
+Stimolanti	Trasportatore della dopamina	Dopamine transporter		Dopamine transporter	ok
+Stimolanti	Recettori dell'adenosina	Adenosine receptors	Recettori per l'adenosina	Adenosine receptor	ok
+Stimolanti	Adrenalina	Adrenaline	Adrenalina	Adrenaline	ok
+Stimolanti	Usi e rischi:	Uses and risks			ok
+Stimolanti	ADHD	ADHD	Disturbo da deficit di attenzione/iperattività	Attention deficit hyperactivity disorder	ok
+Stimolanti	Narcolessia	Narcolepsy	Narcolessia	Narcolepsy	ok
+Stimolanti	Doping	Doping	Doping	Doping in sport	ok
+Stimolanti	Psicosi da stimolanti	Stimulant psychosis		Stimulant psychosis	ok
+Stimolanti	Tachicardia	Tachycardia	Tachicardia	Tachycardia	ok
+Stimolanti	Insonnia	Insomnia	Insonnia	Insomnia	ok
+Oppioidi	Naturali:	Natural			ok
+Oppioidi	Oppio	Opium	Oppio	Opium	ok
+Oppioidi	Papavero da oppio	Opium poppy	Papaver somniferum	Papaver somniferum	ok
+Oppioidi	Morfina	Morphine	Morfina	Morphine	ok
+Oppioidi	Codeina	Codeine	Codeina	Codeine	ok
+Oppioidi	Tebaina	Thebaine	Tebaina	Thebaine	ok
+Oppioidi	Laudano	Laudanum	Laudano	Laudanum	ok
+Oppioidi	Semisintetici:	Semi-synthetic			ok
+Oppioidi	Eroina	Heroin	Eroina	Heroin	ok
+Oppioidi	Ossicodone	Oxycodone	Ossicodone	Oxycodone	ok
+Oppioidi	Idromorfone	Hydromorphone	Idromorfone	Hydromorphone	ok
+Oppioidi	Idrocodone	Hydrocodone	Idrocodone	Hydrocodone	ok
+Oppioidi	Buprenorfina	Buprenorphine	Buprenorfina	Buprenorphine	ok
+Oppioidi	Sintetici:	Synthetic			ok
+Oppioidi	Fentanyl	Fentanyl	Fentanyl	Fentanyl	ok
+Oppioidi	Metadone	Methadone	Metadone	Methadone	ok
+Oppioidi	Petidina	Pethidine	Petidina	Pethidine	ok
+Oppioidi	Tramadolo	Tramadol	Tramadolo	Tramadol	ok
+Oppioidi	Sufentanil	Sufentanil	Sufentanil	Sufentanil	ok
+Oppioidi	Loperamide	Loperamide	Loperamide	Loperamide	ok
+Oppioidi	Endogeni e recettori:	Endogenous and receptors			ok
+Oppioidi	Endorfine	Endorphins	Endorfine	Endorphins	ok
+Oppioidi	Encefaline	Enkephalins	Encefaline	Enkephalin	ok
+Oppioidi	Dinorfine	Dynorphins	Dinorfine	Dynorphin	ok
+Oppioidi	Recettore mu	Mu receptor	Recettori μ-oppioidi	Mu-opioid receptor	ok
+Oppioidi	Recettore kappa	Kappa receptor	Recettori κ-oppioidi	Κ-opioid receptor	ok
+Oppioidi	Recettore delta	Delta receptor		Δ-opioid receptor	ok
+Oppioidi	Effetti:	Effects			ok
+Oppioidi	Analgesia	Analgesia	Terapia del dolore	Pain management	ok
+Oppioidi	Depressione respiratoria	Respiratory depression		Hypoventilation	ok
+Oppioidi	Miosi	Miosis	Miosi	Miosis	ok
+Oppioidi	Stipsi da oppioidi	Opioid-induced constipation	Oppioide	Opioid	ok
+Oppioidi	Euforia	Euphoria	Euforia	Euphoria	ok
+Oppioidi	Tolleranza ai farmaci	Drug tolerance	Tolleranza (fisiologia)	Drug tolerance	ok
+Oppioidi	Dipendenza e risposta:	Addiction and response			ok
+Oppioidi	Disturbo da uso di oppioidi	Opioid use disorder		Opioid use disorder	ok
+Oppioidi	Sindrome da astinenza	Opioid withdrawal		Opioid withdrawal	ok
+Oppioidi	Naloxone	Naloxone	Naloxone	Naloxone	ok
+Oppioidi	Terapia sostitutiva	Opioid agonist therapy		Opioid agonist therapy	ok
+Oppioidi	Crisi degli oppioidi	Opioid epidemic	Crisi degli oppioidi negli Stati Uniti	Opioid epidemic in the United States	ok
+Oppioidi	Guerre dell'oppio	Opium Wars	Guerre dell'oppio	Opium Wars	ok
+Scoperta dei farmaci	Punti di partenza:	Starting points			ok
+Scoperta dei farmaci	Bersaglio biologico	Biological target		Biological target	ok
+Scoperta dei farmaci	Prodotti naturali	Natural products	Sostanza naturale	Natural product	ok
+Scoperta dei farmaci	Etnofarmacologia	Ethnopharmacology		Ethnopharmacology	ok
+Scoperta dei farmaci	Serendipità	Serendipity	Serendipità	Serendipity	ok
+Scoperta dei farmaci	Riposizionamento dei farmaci	Drug repurposing		Drug repositioning	ok
+Scoperta dei farmaci	Cercare la molecola:	Finding the molecule			ok
+Scoperta dei farmaci	Screening ad alta processività	High-throughput screening		High-throughput screening	ok
+Scoperta dei farmaci	Chimica combinatoria	Combinatorial chemistry	Chimica combinatoria	Combinatorial chemistry	ok
+Scoperta dei farmaci	Librerie di composti	Compound libraries	Libreria chimica	Chemical library	ok
+Scoperta dei farmaci	Scoperta basata su frammenti	Fragment-based discovery		Fragment-based lead discovery	ok
+Scoperta dei farmaci	Screening virtuale	Virtual screening		Virtual screening	ok
+Scoperta dei farmaci	Screening fenotipico	Phenotypic screening		Phenotypic screening	ok
+Scoperta dei farmaci	Progettarla:	Designing it			ok
+Scoperta dei farmaci	Progettazione razionale dei farmaci	Rational drug design		Drug design	ok
+Scoperta dei farmaci	Chimica farmaceutica	Medicinal chemistry		Medicinal chemistry	ok
+Scoperta dei farmaci	Farmacoforo	Pharmacophore	Farmacoforo	Pharmacophore	ok
+Scoperta dei farmaci	Relazione struttura-attività	Structure–activity relationship	Relazione struttura-attività	Structure–activity relationship	ok
+Scoperta dei farmaci	Docking molecolare	Molecular docking	Docking (chimica)	Docking (molecular)	ok
+Scoperta dei farmaci	Bioisostero	Bioisosteres		Bioisostere	ok
+Scoperta dei farmaci	Migliorarla:	Optimising it			ok
+Scoperta dei farmaci	Composto guida	Lead compound		Lead compound	ok
+Scoperta dei farmaci	Ottimizzazione del composto guida	Lead optimization		Hit to lead	ok
+Scoperta dei farmaci	ADME	ADME	ADME	ADME	ok
+Scoperta dei farmaci	Solubilità	Solubility	Solubilità	Solubility	ok
+Scoperta dei farmaci	Profarmaco	Prodrug	Profarmaco	Prodrug	ok
+Scoperta dei farmaci	Studi preclinici:	Preclinical studies			ok
+Scoperta dei farmaci	Sviluppo preclinico	Preclinical development		Preclinical development	ok
+Scoperta dei farmaci	Prove in vitro	In vitro testing	In vitro	In vitro	ok
+Scoperta dei farmaci	Sperimentazione animale	Animal testing	Sperimentazione animale	Animal testing	ok
+Scoperta dei farmaci	Organo su chip	Organ-on-a-chip	Organ-on-chip	Organ-on-a-chip	ok
+Scoperta dei farmaci	Test di Ames	Ames test	Test di Ames	Ames test	ok
+Scoperta dei farmaci	Esempi:	Examples			ok
+Scoperta dei farmaci	Penicillina	Penicillin	Penicillina	Penicillin	ok
+Scoperta dei farmaci	Artemisinina	Artemisinin	Artemisinina	Artemisinin	ok
+Scoperta dei farmaci	Imatinib	Imatinib	Imatinib	Imatinib	ok
+Scoperta dei farmaci	Captopril	Captopril	Captopril	Captopril	ok
+Scoperta dei farmaci	Salvarsan	Salvarsan	Salvarsan	Arsphenamine	ok
+Scoperta dei farmaci	Paclitaxel	Paclitaxel	Taxolo	Paclitaxel	ok
+Studi clinici	Fasi:	Phases			ok
+Studi clinici	Fase I	Phase I	Fasi della sperimentazione clinica	Phases of clinical research	ok
+Studi clinici	Fase II	Phase II	Fasi della sperimentazione clinica	Phases of clinical research	ok
+Studi clinici	Fase III	Phase III	Fasi della sperimentazione clinica	Phases of clinical research	ok
+Studi clinici	Fase IV	Phase IV		Postmarketing surveillance	ok
+Studi clinici	Fase 0	Phase 0		Microdosing	ok
+Studi clinici	Disegno:	Design			ok
+Studi clinici	Studio controllato randomizzato	Randomized controlled trial	Studio controllato randomizzato	Randomized controlled trial	ok
+Studi clinici	Doppio cieco	Double blind	Esperimento in cieco	Blinded experiment	ok
+Studi clinici	Gruppo di controllo	Control group		Treatment and control groups	ok
+Studi clinici	Studio incrociato	Crossover study		Crossover study	ok
+Studi clinici	Studio adattativo	Adaptive trial		Adaptive design (medicine)	ok
+Studi clinici	Studio multicentrico	Multicenter trial		Multicenter trial	ok
+Studi clinici	Partecipanti:	Participants			ok
+Studi clinici	Criteri di inclusione	Inclusion criteria		Inclusion and exclusion criteria	ok
+Studi clinici	Volontari sani	Healthy volunteers	Sperimentazione umana	Human subject research	ok
+Studi clinici	Dimensione del campione	Sample size	Piano di campionamento	Sample size determination	ok
+Studi clinici	Randomizzazione	Randomization	Aleatorizzazione	Randomization	ok
+Studi clinici	Abbandono dello studio	Dropout		Attrition (research)	ok
+Studi clinici	Risultati:	Results			ok
+Studi clinici	Endpoint clinico	Clinical endpoint	Endpoint clinico	Clinical endpoint	ok
+Studi clinici	Endpoint surrogato	Surrogate endpoint	Endpoint surrogato	Surrogate endpoint	ok
+Studi clinici	Significatività statistica	Statistical significance	Significatività	Statistical significance	ok
+Studi clinici	Analisi per intenzione di trattare	Intention-to-treat analysis	Intention to treat	Intention-to-treat analysis	ok
+Studi clinici	Numero necessario da trattare	Number needed to treat	Numero necessario da trattare	Number needed to treat	ok
+Studi clinici	Metanalisi	Meta-analysis	Meta-analisi	Meta-analysis	ok
+Studi clinici	Revisione sistematica	Systematic review	Revisione sistematica	Systematic review	ok
+Studi clinici	Etica e regole:	Ethics and rules			ok
+Studi clinici	Consenso informato	Informed consent	Consenso informato	Informed consent	ok
+Studi clinici	Dichiarazione di Helsinki	Declaration of Helsinki	Dichiarazione di Helsinki	Declaration of Helsinki	ok
+Studi clinici	Codice di Norimberga	Nuremberg Code	Codice di Norimberga	Nuremberg Code	ok
+Studi clinici	Comitato etico	Ethics committee		Institutional review board	ok
+Studi clinici	Buona pratica clinica	Good clinical practice	Buona pratica clinica	Good clinical practice	ok
+Studi clinici	Registro degli studi clinici	Clinical trials registry		Preregistration (science)	ok
+Studi clinici	Casi storici:	Historic cases			ok
+Studi clinici	Esperimento di Lind sullo scorbuto	Lind's scurvy experiment	James Lind	James Lind	ok
+Studi clinici	Studio sulla streptomicina	Streptomycin trial	Austin Bradford Hill	Austin Bradford Hill	ok
+Studi clinici	Studio di Tuskegee	Tuskegee study	Studio sulla sifilide di Tuskegee	Tuskegee Syphilis Study	ok
+Studi clinici	Collaborazione Cochrane	Cochrane Collaboration	Cochrane (organizzazione)	Cochrane (organisation)	ok
+Approvazione dei farmaci	Autorità:	Authorities			ok
+Approvazione dei farmaci	Food and Drug Administration	Food and Drug Administration	Food and Drug Administration	Food and Drug Administration	ok
+Approvazione dei farmaci	Agenzia europea per i medicinali	European Medicines Agency	Agenzia europea per i medicinali	European Medicines Agency	ok
+Approvazione dei farmaci	Agenzia italiana del farmaco	Italian Medicines Agency	Agenzia italiana del farmaco	Italian Medicines Agency	ok
+Approvazione dei farmaci	PMDA	PMDA		Pharmaceuticals and Medical Devices Agency	ok
+Approvazione dei farmaci	ICH	ICH	Conferenza internazionale per l'armonizzazione dei requisiti tecnici per la registrazione dei farmaci ad uso umano	International Council for Harmonisation of Technical Requirements for Pharmaceuticals for Human Use	ok
+Approvazione dei farmaci	Procedura:	Procedure			ok
+Approvazione dei farmaci	Domanda di nuovo farmaco	New drug application		New Drug Application	ok
+Approvazione dei farmaci	Immissione in commercio	Marketing authorisation		Marketing authorisation	ok
+Approvazione dei farmaci	Rapporto rischi-benefici	Risk–benefit ratio		Risk–benefit ratio	ok
+Approvazione dei farmaci	Approvazione accelerata	Accelerated approval	Autorizzazione accelerata	Accelerated approval (FDA)	ok
+Approvazione dei farmaci	Autorizzazione d'emergenza	Emergency use authorization		Emergency use authorization	ok
+Approvazione dei farmaci	Uso compassionevole	Compassionate use	Cura compassionevole	Expanded access	ok
+Approvazione dei farmaci	Tipi di farmaco:	Types of drug			ok
+Approvazione dei farmaci	Farmaco generico	Generic drug	Medicinale equivalente	Generic drug	ok
+Approvazione dei farmaci	Farmaco orfano	Orphan drug	Farmaci orfani	Orphan drug	ok
+Approvazione dei farmaci	Farmaco da banco	Over-the-counter drug	Farmaco da banco	Over-the-counter drug	ok
+Approvazione dei farmaci	Farmaco con ricetta	Prescription drug		Prescription drug	ok
+Approvazione dei farmaci	Uso fuori indicazione	Off-label use	Off-label	Off-label use	ok
+Approvazione dei farmaci	Brevetti e prezzi:	Patents and prices			ok
+Approvazione dei farmaci	Brevetto farmaceutico	Pharmaceutical patent		Evergreening	ok
+Approvazione dei farmaci	Esclusiva dei dati	Data exclusivity		Test data exclusivity	ok
+Approvazione dei farmaci	Prezzo dei farmaci	Drug pricing		Prescription drug prices in the United States	ok
+Approvazione dei farmaci	Rimborso dei farmaci	Drug reimbursement	Farmacoeconomia	Pharmacoeconomics	ok
+Approvazione dei farmaci	Farmaci essenziali	Essential medicines		Essential medicines	ok
+Approvazione dei farmaci	Documenti:	Documents			ok
+Approvazione dei farmaci	Foglietto illustrativo	Package leaflet	Foglietto illustrativo	Medication package insert	ok
+Approvazione dei farmaci	Farmacopea	Pharmacopoeia	Farmacopea	Pharmacopoeia	ok
+Approvazione dei farmaci	Denominazione comune internazionale	International name	Denominazione comune internazionale	International nonproprietary name	ok
+Approvazione dei farmaci	Classificazione ATC	ATC classification	Sistema di classificazione anatomico, terapeutico e chimico	Anatomical Therapeutic Chemical Classification System	ok
+Approvazione dei farmaci	Storia:	History			ok
+Approvazione dei farmaci	Disastro dell'elisir sulfanilamide	Elixir sulfanilamide disaster		Elixir sulfanilamide	ok
+Approvazione dei farmaci	Scandalo del talidomide	Thalidomide scandal		Thalidomide scandal	ok
+Approvazione dei farmaci	Emendamento Kefauver-Harris	Kefauver–Harris Amendment		Kefauver–Harris Amendment	ok
+Approvazione dei farmaci	Direttiva 65/65/CEE	Directive 65/65/EEC		Directive 65/65/EEC	ok
+Farmaci biologici	Tipi:	Types			ok
+Farmaci biologici	Anticorpi monoclonali	Monoclonal antibodies	Anticorpo monoclonale	Monoclonal antibody	ok
+Farmaci biologici	Proteine ricombinanti	Recombinant proteins	DNA ricombinante	Recombinant DNA	ok
+Farmaci biologici	Emoderivati	Blood products	Emocomponente	Blood product	ok
+Farmaci biologici	Proteine di fusione	Fusion proteins	Proteina di fusione	Fusion protein	ok
+Farmaci biologici	Terapie cellulari	Cell therapies		Cell therapy	ok
+Farmaci biologici	Terapia genica	Gene therapy	Terapia genica	Gene therapy	ok
+Farmaci biologici	Farmaci:	Drugs			ok
+Farmaci biologici	Insulina ricombinante	Recombinant insulin	Terapia insulinica	Insulin (medication)	ok
+Farmaci biologici	Eritropoietina	Erythropoietin	Eritropoietina	Erythropoietin	ok
+Farmaci biologici	Adalimumab	Adalimumab	Adalimumab	Adalimumab	ok
+Farmaci biologici	Trastuzumab	Trastuzumab	Trastuzumab	Trastuzumab	ok
+Farmaci biologici	Rituximab	Rituximab	Rituximab	Rituximab	ok
+Farmaci biologici	Pembrolizumab	Pembrolizumab	Pembrolizumab	Pembrolizumab	ok
+Farmaci biologici	Interferone beta	Interferon beta	Interferone beta-1a	Interferon beta-1a	ok
+Farmaci biologici	Produzione:	Production			ok
+Farmaci biologici	Ibridoma	Hybridoma	Ibridoma	Hybridoma technology	ok
+Farmaci biologici	DNA ricombinante	Recombinant DNA	DNA ricombinante	Recombinant DNA	ok
+Farmaci biologici	Cellule CHO	CHO cells		Chinese hamster ovary cell	ok
+Farmaci biologici	Bioreattore	Bioreactor	Bioreattore	Bioreactor	ok
+Farmaci biologici	Purificazione delle proteine	Protein purification		Protein purification	ok
+Farmaci biologici	Phage display	Phage display	Phage display	Phage display	ok
+Farmaci biologici	Ingegneria degli anticorpi:	Antibody engineering			ok
+Farmaci biologici	Anticorpi umanizzati	Humanized antibodies	Anticorpo umanizzato	Humanized antibody	ok
+Farmaci biologici	Anticorpi chimerici	Chimeric antibodies	Proteina di fusione	Fusion protein	ok
+Farmaci biologici	Anticorpi coniugati a farmaci	Antibody–drug conjugates	Farmaco immunoconiugato	Antibody–drug conjugate	ok
+Farmaci biologici	Anticorpi bispecifici	Bispecific antibodies	Anticorpo monoclonale bispecifico	Bispecific monoclonal antibody	ok
+Farmaci biologici	Nanocorpi	Nanobodies	Anticorpo a dominio singolo	Single-domain antibody	ok
+Farmaci biologici	RNA e DNA:	RNA and DNA			ok
+Farmaci biologici	Oligonucleotidi antisenso	Antisense oligonucleotides		Antisense therapy	ok
+Farmaci biologici	RNA interferente	Small interfering RNA	Short interfering RNA	Small interfering RNA	ok
+Farmaci biologici	Farmaci a mRNA	mRNA therapeutics	RNA messaggero	Messenger RNA	ok
+Farmaci biologici	Aptameri	Aptamers	Aptamero	Aptamer	ok
+Farmaci biologici	Uso:	Use			ok
+Farmaci biologici	Farmaco biosimilare	Biosimilar	Farmaco biosimilare	Biosimilar	ok
+Farmaci biologici	Immunogenicità	Immunogenicity		Immunogenicity	ok
+Farmaci biologici	Catena del freddo	Cold chain	Catena del freddo	Cold chain	ok
+Farmaci biologici	Reazione all'infusione	Infusion reaction	Sindrome da rilascio di citochine	Cytokine release syndrome	ok
+Compresse	Tipi:	Types			ok
+Compresse	Compressa effervescente	Effervescent tablet	Compressa effervescente	Effervescent tablet	ok
+Compresse	Compressa orodispersibile	Orally disintegrating tablet		Orally disintegrating tablet	ok
+Compresse	Compressa masticabile	Chewable tablet	Compressa	Tablet (pharmacy)	ok
+Compresse	Compressa sublinguale	Sublingual tablet	Somministrazione sublinguale	Sublingual administration	ok
+Compresse	Confetto	Sugar-coated tablet		Pill (pharmacy)	ok
+Compresse	Compressa gastroresistente	Enteric-coated tablet		Enteric coating	ok
+Compresse	Forme vicine:	Related forms			ok
+Compresse	Capsula	Capsule	Capsula (forma farmaceutica)	Capsule (pharmacy)	ok
+Compresse	Pastiglia	Lozenge		Throat lozenge	ok
+Compresse	Granulato	Granules	Granulazione (processo)	Granulation	ok
+Compresse	Pillola	Pill		Pill (pharmacy)	ok
+Compresse	Polvere	Powder		Powder	ok
+Compresse	Componenti:	Ingredients			ok
+Compresse	Principio attivo	Active ingredient	Principio attivo	Active ingredient	ok
+Compresse	Eccipiente	Excipient	Eccipiente	Excipient	ok
+Compresse	Lattosio	Lactose	Lattosio	Lactose	ok
+Compresse	Cellulosa microcristallina	Microcrystalline cellulose		Microcrystalline cellulose	ok
+Compresse	Stearato di magnesio	Magnesium stearate	Stearato di magnesio	Magnesium stearate	ok
+Compresse	Amido	Starch	Amido	Starch	ok
+Compresse	Produzione:	Production			ok
+Compresse	Granulazione	Granulation	Granulazione (processo)	Granulation	ok
+Compresse	Macchina comprimitrice	Tablet press	Comprimitrice	Tablet press	ok
+Compresse	Rivestimento	Film coating		Film coating	ok
+Compresse	Blister	Blister pack	Blister	Blister pack	ok
+Compresse	Compressione diretta	Direct compression		Tableting	ok
+Compresse	Controlli:	Quality control			ok
+Compresse	Test di dissoluzione	Dissolution testing		Dissolution testing	ok
+Compresse	Test di disgregazione	Disintegration test	Eccipiente	Excipient	ok
+Compresse	Friabilità	Friability		Friability	ok
+Compresse	Uniformità di contenuto	Content uniformity	Compressa	Tablet (pharmacy)	ok
+Compresse	Uso:	Use			ok
+Compresse	Via orale	Oral administration	Somministrazione orale	Oral administration	ok
+Compresse	Aderenza alla terapia	Medication adherence	Compliance (terapia medica)	Patient adherence	ok
+Compresse	Portapillole	Pill organizer		Pill organizer	ok
+Compresse	Dividere le compresse	Pill splitting		Pill splitting	ok
+Compresse	Scadenza dei farmaci	Drug expiration		Shelf life	ok
+Iniezioni	Vie:	Routes			ok
+Iniezioni	Iniezione intramuscolare	Intramuscular injection	Iniezione intramuscolare	Intramuscular injection	ok
+Iniezioni	Iniezione sottocutanea	Subcutaneous injection		Subcutaneous administration	ok
+Iniezioni	Iniezione endovenosa	Intravenous injection	Fleboclisi	Intravenous therapy	ok
+Iniezioni	Iniezione intradermica	Intradermal injection		Intradermal injection	ok
+Iniezioni	Iniezione intratecale	Intrathecal injection	Somministrazione intratecale	Intrathecal administration	ok
+Iniezioni	Iniezione intrarticolare	Joint injection		Joint injection	ok
+Iniezioni	Strumenti:	Tools			ok
+Iniezioni	Siringa	Syringe	Siringa (medicina)	Syringe	ok
+Iniezioni	Ago ipodermico	Hypodermic needle	Ago ipodermico	Hypodermic needle	ok
+Iniezioni	Penna da insulina	Insulin pen		Insulin pen	ok
+Iniezioni	Autoiniettore	Autoinjector		Autoinjector	ok
+Iniezioni	Iniettore senza ago	Jet injector	Siringa a pistola	Jet injector	ok
+Iniezioni	Ago cannula	Peripheral cannula	Catetere venoso periferico	Peripheral venous catheter	ok
+Iniezioni	Infusioni:	Infusions			ok
+Iniezioni	Fleboclisi	Intravenous drip	Fleboclisi	Intravenous therapy	ok
+Iniezioni	Soluzione fisiologica	Saline solution	Soluzione fisiologica	Saline (medicine)	ok
+Iniezioni	Pompa da infusione	Infusion pump		Infusion pump	ok
+Iniezioni	Catetere venoso centrale	Central venous catheter	Catetere venoso centrale	Central venous catheter	ok
+Iniezioni	Port	Port	Port-a-cath	Port (medicine)	ok
+Iniezioni	Contenitori:	Containers			ok
+Iniezioni	Fiala	Ampoule	Ampolla	Ampoule	ok
+Iniezioni	Flacone	Vial	Fiala	Vial	ok
+Iniezioni	Siringa preriempita	Prefilled syringe	Siringa (medicina)	Syringe	ok
+Iniezioni	Liofilizzato	Freeze-dried powder	Liofilizzazione	Freeze drying	ok
+Iniezioni	Acqua per preparazioni iniettabili	Water for injection	Acqua per preparazioni iniettabili	Water for injection	ok
+Iniezioni	Sicurezza:	Safety			ok
+Iniezioni	Sterilità	Sterility	Sterilizzazione (igiene)	Sterilization (microbiology)	ok
+Iniezioni	Pirogeni	Pyrogens	Febbre	Fever	ok
+Iniezioni	Puntura accidentale	Needlestick injury		Needlestick injury	ok
+Iniezioni	Smaltimento dei taglienti	Sharps disposal		Sharps waste	ok
+Iniezioni	Scambio di siringhe	Needle exchange		Needle and syringe programmes	ok
+Iniezioni	Stravaso	Extravasation		Extravasation (intravenous)	ok
+Iniezioni	Tecnica:	Technique			ok
+Iniezioni	Tecnica a Z	Z-track technique	Iniezione intramuscolare	Intramuscular injection	ok
+Iniezioni	Venipuntura	Venipuncture	Puntura venosa	Venipuncture	ok
+Iniezioni	Iniezione di deposito	Depot injection	Iniezione di deposito	Depot injection	ok
+Iniezioni	Bolo	Bolus	Bolo	Bolus (medicine)	ok
+Rilascio controllato	Tipi:	Types			ok
+Rilascio controllato	Rilascio prolungato	Extended release		Modified-release dosage	ok
+Rilascio controllato	Rilascio ritardato	Delayed release		Modified-release dosage	ok
+Rilascio controllato	Rilascio pulsatile	Pulsatile release		Drug delivery	ok
+Rilascio controllato	Rilascio mirato	Targeted release		Targeted drug delivery	ok
+Rilascio controllato	Per bocca:	Oral			ok
+Rilascio controllato	Matrice polimerica	Polymer matrix		Modified-release dosage	ok
+Rilascio controllato	Pompa osmotica	Osmotic pump		Osmotic-controlled release oral delivery system	ok
+Rilascio controllato	Rivestimento gastroresistente	Enteric coating		Enteric coating	ok
+Rilascio controllato	Microgranuli	Pellets		Modified-release dosage	ok
+Rilascio controllato	Attraverso la pelle:	Through the skin			ok
+Rilascio controllato	Cerotto transdermico	Transdermal patch	Cerotto transdermico	Transdermal patch	ok
+Rilascio controllato	Cerotto alla nicotina	Nicotine patch		Nicotine patch	ok
+Rilascio controllato	Ionoforesi	Iontophoresis	Ionoforesi	Iontophoresis	ok
+Rilascio controllato	Microaghi	Microneedles		Microneedle drug delivery	ok
+Rilascio controllato	Impianti e depositi:	Implants and depots			ok
+Rilascio controllato	Impianto sottocutaneo	Subcutaneous implant	Impianto sottocutaneo	Subcutaneous implant	ok
+Rilascio controllato	Impianto contraccettivo	Contraceptive implant	Impianto contraccettivo ormonale sottocutaneo	Contraceptive implant	ok
+Rilascio controllato	Iniezione di deposito	Depot injection	Iniezione di deposito	Depot injection	ok
+Rilascio controllato	Stent medicato	Drug-eluting stent	Stent coronarico a rilascio di farmaco	Drug-eluting stent	ok
+Rilascio controllato	Anello vaginale	Vaginal ring	Anello vaginale	Vaginal ring	ok
+Rilascio controllato	Nanovettori:	Nanocarriers			ok
+Rilascio controllato	Liposomi	Liposomes	Liposoma	Liposome	ok
+Rilascio controllato	Nanoparticelle lipidiche	Lipid nanoparticles		Lipid-based nanoparticle	ok
+Rilascio controllato	Micelle	Micelles	Micella	Micelle	ok
+Rilascio controllato	Dendrimeri	Dendrimers	Dendrimero	Dendrimer	ok
+Rilascio controllato	Idrogel	Hydrogels	Idrogel	Hydrogel	ok
+Rilascio controllato	PEGilazione	PEGylation	PEGilazione	PEGylation	ok
+Rilascio controllato	Principi:	Principles			ok
+Rilascio controllato	Diffusione	Diffusion	Diffusione di materia	Diffusion	ok
+Rilascio controllato	Cinetica di ordine zero	Zero-order kinetics	Equazione cinetica	Rate equation	ok
+Rilascio controllato	Polimeri biodegradabili	Biodegradable polymers		Biodegradable polymer	ok
+Rilascio controllato	Finestra terapeutica	Therapeutic window	Finestra terapeutica	Therapeutic window	ok
+Galenica	Preparazioni liquide:	Liquid preparations			ok
+Galenica	Sciroppo	Syrup	Sciroppo	Syrup	ok
+Galenica	Tintura	Tincture	Tintura madre	Tincture	ok
+Galenica	Sospensione	Suspension	Sospensione (chimica)	Suspension (chemistry)	ok
+Galenica	Emulsione	Emulsion	Emulsione	Emulsion	ok
+Galenica	Collirio	Eye drops	Collirio	Eye drop	ok
+Galenica	Infuso	Infusion	Infusione	Infusion	ok
+Galenica	Decotto	Decoction	Decotto	Decoction	ok
+Galenica	Per la pelle:	For the skin			ok
+Galenica	Unguento	Ointment		Topical medication	ok
+Galenica	Crema	Cream	Crema (farmacologia)	Cream (pharmacy)	ok
+Galenica	Gel	Gel	Gel	Gel	ok
+Galenica	Pasta	Paste		Paste (rheology)	ok
+Galenica	Lozione	Lotion		Lotion	ok
+Galenica	Cataplasma	Poultice	Cataplasma	Poultice	ok
+Galenica	Altre forme:	Other forms			ok
+Galenica	Supposta	Suppository	Supposta	Suppository	ok
+Galenica	Capsula	Capsule	Capsula (forma farmaceutica)	Capsule (pharmacy)	ok
+Galenica	Aerosol	Aerosol	Nebulizzatore	Nebulizer	ok
+Galenica	Spray nasale	Nasal spray		Nasal spray	ok
+Galenica	Ovulo vaginale	Pessary	Pessario	Pessary	ok
+Galenica	Tecniche:	Techniques			ok
+Galenica	Mortaio e pestello	Mortar and pestle	Mortaio (utensile)	Mortar and pestle	ok
+Galenica	Bilancia farmaceutica	Pharmacy balance	Bilancia	Weighing scale	ok
+Galenica	Distillazione	Distillation	Distillazione	Distillation	ok
+Galenica	Estrazione	Extraction	Estrazione (chimica)	Extraction (chemistry)	ok
+Galenica	Liofilizzazione	Freeze-drying	Liofilizzazione	Freeze drying	ok
+Galenica	Micronizzazione	Micronization	Micronizzazione	Micronization	ok
+Galenica	Farmacia:	Pharmacy			ok
+Galenica	Preparazione magistrale	Compounding		Compounding	ok
+Galenica	Preparazione officinale	Officinal preparation	Farmacopea	Pharmacopoeia	ok
+Galenica	Farmacopea	Pharmacopoeia	Farmacopea	Pharmacopoeia	ok
+Galenica	Eccipiente	Excipient	Eccipiente	Excipient	ok
+Galenica	Farmacista	Pharmacist	Farmacista	Pharmacist	ok
+Galenica	Stabilità dei farmaci	Drug stability		Shelf life	ok
+Galenica	Storia:	History			ok
+Galenica	Teriaca	Theriac	Teriaca	Theriac	ok
+Galenica	Speziale	Apothecary	Speziale	Apothecary	ok
+Galenica	De materia medica	De materia medica	De materia medica	De materia medica	ok
+Galenica	Medicina islamica	Islamic pharmacy	Medicina islamica	Medicine in the medieval Islamic world	ok
+Galenica	Ricettario Fiorentino	Florentine formulary	Farmacopea	Pharmacopoeia	ok
+Effetti collaterali	Tipi:	Types			ok
+Effetti collaterali	Reazione avversa al farmaco	Adverse drug reaction	Reazione avversa a farmaco	Adverse drug reaction	ok
+Effetti collaterali	Effetti legati alla dose	Dose-related effects	Reazione avversa a farmaco	Adverse drug reaction	ok
+Effetti collaterali	Reazioni idiosincratiche	Idiosyncratic reactions	Farmacoidiosincrasia	Idiosyncratic drug reaction	ok
+Effetti collaterali	Allergia ai farmaci	Drug allergy		Drug allergy	ok
+Effetti collaterali	Effetto nocebo	Nocebo effect	Nocebo	Nocebo	ok
+Effetti collaterali	Effetto rimbalzo	Rebound effect	Effetto rebound (medicina)	Rebound effect	ok
+Effetti collaterali	Disturbi frequenti:	Common complaints			ok
+Effetti collaterali	Nausea	Nausea	Nausea	Nausea	ok
+Effetti collaterali	Sonnolenza	Drowsiness	Sonnolenza	Somnolence	ok
+Effetti collaterali	Secchezza delle fauci	Dry mouth	Xerostomia	Xerostomia	ok
+Effetti collaterali	Stipsi	Constipation	Stitichezza	Constipation	ok
+Effetti collaterali	Cefalea	Headache	Cefalea	Headache	ok
+Effetti collaterali	Eruzione da farmaci	Drug eruption		Drug eruption	ok
+Effetti collaterali	Danni agli organi:	Organ damage			ok
+Effetti collaterali	Epatotossicità	Hepatotoxicity	Epatotossicità	Hepatotoxicity	ok
+Effetti collaterali	Nefrotossicità	Nephrotoxicity	Nefrotossicità	Nephrotoxicity	ok
+Effetti collaterali	Cardiotossicità	Cardiotoxicity	Cardiotossicità	Cardiotoxicity	ok
+Effetti collaterali	Ototossicità	Ototoxicity	Ototossicità	Ototoxicity	ok
+Effetti collaterali	Mielosoppressione	Bone marrow suppression	Soppressione del midollo osseo	Bone marrow suppression	ok
+Effetti collaterali	Prolungamento del QT	QT prolongation		Drug-induced QT prolongation	ok
+Effetti collaterali	Reazioni gravi:	Severe reactions			ok
+Effetti collaterali	Anafilassi	Anaphylaxis	Anafilassi	Anaphylaxis	ok
+Effetti collaterali	Sindrome di Stevens-Johnson	Stevens–Johnson syndrome	Sindrome di Stevens-Johnson	Stevens–Johnson syndrome	ok
+Effetti collaterali	Sindrome neurolettica maligna	Neuroleptic malignant syndrome	Sindrome neurolettica maligna	Neuroleptic malignant syndrome	ok
+Effetti collaterali	Rabdomiolisi	Rhabdomyolysis	Rabdomiolisi	Rhabdomyolysis	ok
+Effetti collaterali	Agranulocitosi	Agranulocytosis	Agranulocitosi	Agranulocytosis	ok
+Effetti collaterali	Gravidanza:	Pregnancy			ok
+Effetti collaterali	Teratogenesi	Teratogenesis	Teratogenesi	Teratology	ok
+Effetti collaterali	Talidomide	Thalidomide	Talidomide	Thalidomide	ok
+Effetti collaterali	Farmaci in gravidanza	Drugs in pregnancy		Drugs in pregnancy	ok
+Effetti collaterali	Dietilstilbestrolo	Diethylstilbestrol	Dietilstilbestrolo	Diethylstilbestrol	ok
+Effetti collaterali	Gestirli:	Managing them			ok
+Effetti collaterali	Rapporto rischi-benefici	Risk–benefit ratio		Risk–benefit ratio	ok
+Effetti collaterali	Foglietto illustrativo	Package leaflet	Foglietto illustrativo	Medication package insert	ok
+Effetti collaterali	Controindicazione	Contraindication	Controindicazione	Contraindication	ok
+Effetti collaterali	Avvertenza nel riquadro	Boxed warning		Black box warning	ok
+Effetti collaterali	Deprescrizione	Deprescribing		Deprescribing	ok
+Interazioni tra farmaci	Farmacocinetiche:	Pharmacokinetic			ok
+Interazioni tra farmaci	Inibitori del CYP3A4	CYP3A4 inhibitors	Taurochenodeossicolato 6alfa-idrossilasi	CYP3A4	ok
+Interazioni tra farmaci	Induttori enzimatici	Enzyme inducers	Induttore enzimatico	Enzyme inducer	ok
+Interazioni tra farmaci	Glicoproteina P	P-glycoprotein	P-glicoproteina	P-glycoprotein	ok
+Interazioni tra farmaci	Spiazzamento proteico	Protein binding displacement	Legame dei farmaci alle proteine plasmatiche	Plasma protein binding	ok
+Interazioni tra farmaci	Chelazione	Chelation	Chelazione	Chelation	ok
+Interazioni tra farmaci	Farmacodinamiche:	Pharmacodynamic			ok
+Interazioni tra farmaci	Sinergismo	Synergy	Sinergia	Synergy	ok
+Interazioni tra farmaci	Antagonismo	Antagonism		Antagonism (chemistry)	ok
+Interazioni tra farmaci	Sindrome serotoninergica	Serotonin syndrome	Sindrome serotoninergica	Serotonin syndrome	ok
+Interazioni tra farmaci	Sedazione additiva	Additive sedation	Sedazione	Sedation	ok
+Interazioni tra farmaci	Con cibi e bevande:	With food and drink			ok
+Interazioni tra farmaci	Succo di pompelmo	Grapefruit juice		Grapefruit–drug interactions	ok
+Interazioni tra farmaci	Tiramina	Tyramine	Tiramina	Tyramine	ok
+Interazioni tra farmaci	Alcol	Alcohol		Alcohol (drug)	ok
+Interazioni tra farmaci	Vitamina K e warfarin	Vitamin K and warfarin	Warfarin	Warfarin	ok
+Interazioni tra farmaci	Latte e antibiotici	Milk and antibiotics	Tetracicline	Tetracycline antibiotics	ok
+Interazioni tra farmaci	Con le erbe:	With herbs			ok
+Interazioni tra farmaci	Iperico	St John's wort	Hypericum perforatum	Hypericum perforatum	ok
+Interazioni tra farmaci	Ginkgo	Ginkgo	Ginkgo biloba	Ginkgo biloba	ok
+Interazioni tra farmaci	Ginseng	Ginseng		Ginseng	ok
+Interazioni tra farmaci	Liquirizia	Liquorice	Glycyrrhiza glabra	Liquorice	ok
+Interazioni tra farmaci	Aglio	Garlic	Allium sativum	Garlic	ok
+Interazioni tra farmaci	Prevenirle:	Preventing them			ok
+Interazioni tra farmaci	Politerapia	Polypharmacy		Polypharmacy	ok
+Interazioni tra farmaci	Riconciliazione farmacologica	Medication reconciliation		Medicines reconciliation	ok
+Interazioni tra farmaci	Banche dati dei farmaci	Drug databases		Drug interaction	ok
+Interazioni tra farmaci	Monitoraggio terapeutico	Therapeutic drug monitoring	Monitoraggio terapeutico dei farmaci	Therapeutic drug monitoring	ok
+Interazioni tra farmaci	Controindicazione	Contraindication	Controindicazione	Contraindication	ok
+Interazioni tra farmaci	Interazioni utili:	Useful interactions			ok
+Interazioni tra farmaci	Ritonavir come potenziatore	Ritonavir boosting	Ritonavir	Ritonavir	ok
+Interazioni tra farmaci	Probenecid e penicillina	Probenecid and penicillin	Probenecid	Probenecid	ok
+Interazioni tra farmaci	Levodopa e carbidopa	Levodopa and carbidopa		Carbidopa/levodopa	ok
+Interazioni tra farmaci	Acido clavulanico	Clavulanic acid	Acido clavulanico	Clavulanic acid	ok
+Dipendenza	Segni:	Signs			ok
+Dipendenza	Craving	Craving	Craving	Craving (withdrawal)	ok
+Dipendenza	Tolleranza ai farmaci	Drug tolerance	Tolleranza (fisiologia)	Drug tolerance	ok
+Dipendenza	Sindrome da astinenza	Withdrawal syndrome	Sindrome d'astinenza	Drug withdrawal	ok
+Dipendenza	Dipendenza fisica	Physical dependence	Dipendenza fisica	Physical dependence	ok
+Dipendenza	Dipendenza psicologica	Psychological dependence	Dipendenza psicologica	Psychological dependence	ok
+Dipendenza	Ricaduta	Relapse	Recidiva (medicina)	Relapse	ok
+Dipendenza	Sostanze:	Substances			ok
+Dipendenza	Alcol	Alcohol		Alcohol (drug)	ok
+Dipendenza	Nicotina	Nicotine	Nicotina	Nicotine	ok
+Dipendenza	Oppioidi	Opioids	Oppioide	Opioid	ok
+Dipendenza	Cocaina	Cocaine	Cocaina	Cocaine	ok
+Dipendenza	Benzodiazepine	Benzodiazepines	Benzodiazepine	Benzodiazepine	ok
+Dipendenza	Barbiturici	Barbiturates	Barbiturici	Barbiturate	ok
+Dipendenza	Cannabis	Cannabis	Marijuana	Cannabis (drug)	ok
+Dipendenza	Cervello:	Brain			ok
+Dipendenza	Sistema di ricompensa	Reward system	Sistema di ricompensa	Reward system	ok
+Dipendenza	Dopamina	Dopamine	Dopamina	Dopamine	ok
+Dipendenza	Nucleo accumbens	Nucleus accumbens	Nucleus accumbens	Nucleus accumbens	ok
+Dipendenza	Area tegmentale ventrale	Ventral tegmental area	Area tegmentale ventrale	Ventral tegmental area	ok
+Dipendenza	Delta FosB	Delta FosB	FOSB	FOSB	ok
+Dipendenza	Rinforzo	Reinforcement	Dipendenza da sostanze	Substance dependence	ok
+Dipendenza	Farmaci per curarla:	Drugs to treat it			ok
+Dipendenza	Metadone	Methadone	Metadone	Methadone	ok
+Dipendenza	Buprenorfina	Buprenorphine	Buprenorfina	Buprenorphine	ok
+Dipendenza	Naltrexone	Naltrexone	Naltrexone	Naltrexone	ok
+Dipendenza	Disulfiram	Disulfiram	Disulfiram	Disulfiram	ok
+Dipendenza	Vareniclina	Varenicline	Vareniclina	Varenicline	ok
+Dipendenza	Terapia sostitutiva della nicotina	Nicotine replacement therapy		Nicotine replacement therapy	ok
+Dipendenza	Percorsi di cura:	Treatment paths			ok
+Dipendenza	Disintossicazione	Detoxification		Drug detoxification	ok
+Dipendenza	Riduzione del danno	Harm reduction	Riduzione del danno	Harm reduction	ok
+Dipendenza	Comunità terapeutica	Therapeutic community	Comunità terapeutica	Therapeutic community	ok
+Dipendenza	Alcolisti Anonimi	Alcoholics Anonymous	Alcolisti Anonimi	Alcoholics Anonymous	ok
+Dipendenza	Colloquio motivazionale	Motivational interviewing		Motivational interviewing	ok
+Dipendenza	Potenziale d'abuso:	Abuse potential			ok
+Dipendenza	Abuso di farmaci da prescrizione	Prescription drug misuse		Prescription drug addiction	ok
+Dipendenza	Autosomministrazione	Self-administration		Self-administration	ok
+Dipendenza	Rat Park	Rat Park	Rat Park	Rat Park	ok
+Dipendenza	Sostanze controllate	Controlled substances		Controlled substance	ok
+Dipendenza	Convenzione unica sugli stupefacenti	Single Convention on Narcotic Drugs	Convenzione unica sugli stupefacenti	Single Convention on Narcotic Drugs	ok
+Farmacovigilanza	Segnalare:	Reporting			ok
+Farmacovigilanza	Segnalazione spontanea	Spontaneous reporting	Farmacovigilanza	Pharmacovigilance	ok
+Farmacovigilanza	Yellow Card	Yellow Card		Yellow Card Scheme	ok
+Farmacovigilanza	MedWatch	MedWatch		MedWatch	ok
+Farmacovigilanza	EudraVigilance	EudraVigilance	EudraVigilance	EudraVigilance	ok
+Farmacovigilanza	VAERS	VAERS	Vaccine Adverse Event Reporting System	Vaccine Adverse Event Reporting System	ok
+Farmacovigilanza	Valutare:	Assessing			ok
+Farmacovigilanza	Algoritmo di Naranjo	Naranjo algorithm		Naranjo algorithm	ok
+Farmacovigilanza	Causalità	Causality		Causal inference	ok
+Farmacovigilanza	Evento avverso	Adverse event		Adverse event	ok
+Farmacovigilanza	Rilevamento del segnale	Signal detection	Farmacovigilanza	Pharmacovigilance	ok
+Farmacovigilanza	Farmacoepidemiologia	Pharmacoepidemiology		Pharmacoepidemiology	ok
+Farmacovigilanza	Test di rechallenge	Rechallenge		Challenge–dechallenge–rechallenge	ok
+Farmacovigilanza	Agire:	Acting			ok
+Farmacovigilanza	Ritiro dal mercato	Market withdrawal		Drug recall	ok
+Farmacovigilanza	Avvertenza nel riquadro	Boxed warning		Black box warning	ok
+Farmacovigilanza	Piano di gestione del rischio	Risk management plan		Risk management plan	ok
+Farmacovigilanza	Studi dopo la commercializzazione	Post-marketing studies		Postmarketing surveillance	ok
+Farmacovigilanza	Comunicazione agli operatori sanitari	Letter to health professionals	Farmacovigilanza	Pharmacovigilance	ok
+Farmacovigilanza	Casi storici:	Historic cases			ok
+Farmacovigilanza	Talidomide	Thalidomide	Talidomide	Thalidomide	ok
+Farmacovigilanza	Rofecoxib	Rofecoxib	Rofecoxib	Rofecoxib	ok
+Farmacovigilanza	Cerivastatina	Cerivastatin	Cerivastatina	Cerivastatin	ok
+Farmacovigilanza	Benfluorex	Benfluorex	Benfluorex	Benfluorex	ok
+Farmacovigilanza	Terfenadina	Terfenadine	Terfenadina	Terfenadine	ok
+Farmacovigilanza	Fenfluramina	Fenfluramine	Fenfluramina	Fenfluramine	ok
+Farmacovigilanza	Organismi:	Bodies			ok
+Farmacovigilanza	Uppsala Monitoring Centre	Uppsala Monitoring Centre		Uppsala Monitoring Centre	ok
+Farmacovigilanza	Agenzia europea per i medicinali	European Medicines Agency	Agenzia europea per i medicinali	European Medicines Agency	ok
+Farmacovigilanza	Agenzia italiana del farmaco	Italian Medicines Agency	Agenzia italiana del farmaco	Italian Medicines Agency	ok
+Farmacovigilanza	Food and Drug Administration	Food and Drug Administration	Food and Drug Administration	Food and Drug Administration	ok
+Farmacovigilanza	Sicurezza d'uso:	Safe use			ok
+Farmacovigilanza	Errore terapeutico	Medication error		Medical error	ok
+Farmacovigilanza	Farmaco contraffatto	Counterfeit medicine		Counterfeit medication	ok
+Farmacovigilanza	Tracciabilità dei farmaci	Drug tracing		Track and trace	ok
+Farmacovigilanza	MedDRA	MedDRA		MedDRA	ok
+Veleni	Inorganici:	Inorganic			ok
+Veleni	Arsenico	Arsenic	Avvelenamento da arsenico	Arsenic poisoning	ok
+Veleni	Mercurio	Mercury	Avvelenamento da mercurio	Mercury poisoning	ok
+Veleni	Piombo	Lead	Saturnismo	Lead poisoning	ok
+Veleni	Cianuro	Cyanide	Cianuro	Cyanide	ok
+Veleni	Tallio	Thallium	Avvelenamento da tallio	Thallium poisoning	ok
+Veleni	Monossido di carbonio	Carbon monoxide	Intossicazione da monossido di carbonio	Carbon monoxide poisoning	ok
+Veleni	Dalle piante:	From plants			ok
+Veleni	Cicuta	Hemlock	Conium maculatum	Conium maculatum	ok
+Veleni	Belladonna	Belladonna	Atropa belladonna	Atropa bella-donna	ok
+Veleni	Aconito	Aconite	Aconitum	Aconitum	ok
+Veleni	Stricnina	Strychnine	Stricnina	Strychnine	ok
+Veleni	Oleandro	Oleander	Nerium oleander	Nerium	ok
+Veleni	Curaro	Curare	Curaro	Curare	ok
+Veleni	Sintetici:	Synthetic			ok
+Veleni	Pesticidi organofosforici	Organophosphate pesticides	Organofosfato	Organophosphate	ok
+Veleni	Paraquat	Paraquat	Paraquat	Paraquat	ok
+Veleni	Agenti nervini	Nerve agents	Gas nervino	Nerve agent	ok
+Veleni	Metanolo	Methanol	Avvelenamento da metanolo	Methanol toxicity	ok
+Veleni	Glicole etilenico	Ethylene glycol		Ethylene glycol poisoning	ok
+Veleni	Rodenticidi	Rodenticides	Rodenticida	Rodenticide	ok
+Veleni	Come agiscono:	How they act			ok
+Veleni	Inibitori dell'acetilcolinesterasi	Acetylcholinesterase inhibitors	Inibitore dell'acetilcolinesterasi	Acetylcholinesterase inhibitor	ok
+Veleni	Blocco della respirazione cellulare	Cellular respiration block	Respirazione cellulare	Cellular respiration	ok
+Veleni	Carbossiemoglobina	Carboxyhemoglobin	Carbossiemoglobina	Carboxyhemoglobin	ok
+Veleni	Neurotossicità	Neurotoxicity	Neurotossicità	Neurotoxicity	ok
+Veleni	Bioaccumulo	Bioaccumulation	Bioaccumulo	Bioaccumulation	ok
+Veleni	Riconoscerli:	Detecting them			ok
+Veleni	Test di Marsh	Marsh test	Saggio di Marsh	Marsh test	ok
+Veleni	Tossicologia forense	Forensic toxicology	Tossicologia forense	Forensic toxicology	ok
+Veleni	Spettrometria di massa	Mass spectrometry	Spettrometria di massa	Mass spectrometry	ok
+Veleni	Toxidromi	Toxidromes		Toxidrome	ok
+Veleni	Centro antiveleni	Poison control center	Centro antiveleni	Poison control center	ok
+Veleni	Storia e casi:	History and cases			ok
+Veleni	Morte di Socrate	Death of Socrates		Trial of Socrates	ok
+Veleni	Malattia di Minamata	Minamata disease	Malattia di Minamata	Minamata disease	ok
+Veleni	Disastro di Bhopal	Bhopal disaster	Disastro di Bhopal	Bhopal disaster	ok
+Veleni	Verde di Scheele	Scheele's green	Verde di Scheele	Scheele's green	ok
+Veleni	Acqua tofana	Aqua Tofana	Acqua tofana	Aqua Tofana	ok
+Veleni	Mitridatismo	Mithridatism	Mitridatismo	Mithridatism	ok
+Tossine	Da batteri:	Bacterial			ok
+Tossine	Tossina botulinica	Botulinum toxin	Tossina botulinica	Botulinum toxin	ok
+Tossine	Tossina tetanica	Tetanus toxin	Tetanospasmina	Tetanus toxin	ok
+Tossine	Tossina colerica	Cholera toxin	Tossina colerica	Cholera toxin	ok
+Tossine	Tossina difterica	Diphtheria toxin	Tossina difterica	Diphtheria toxin	ok
+Tossine	Tossina Shiga	Shiga toxin	Tossina di Shiga	Shiga toxin	ok
+Tossine	Endotossine	Endotoxins	Lipopolisaccaride	Lipopolysaccharide	ok
+Tossine	Superantigeni	Superantigens	Superantigene	Superantigen	ok
+Tossine	Da funghi:	Fungal			ok
+Tossine	Alfa-amanitina	Alpha-amanitin	Amanitina	Α-Amanitin	ok
+Tossine	Aflatossine	Aflatoxins	Aflatossina	Aflatoxin	ok
+Tossine	Micotossine	Mycotoxins	Micotossine	Mycotoxin	ok
+Tossine	Ocratossina A	Ochratoxin A	Ocratossina A	Ochratoxin A	ok
+Tossine	Alcaloidi dell'ergot	Ergot alkaloids		Ergoline	ok
+Tossine	Muscarina	Muscarine	Muscarina	Muscarine	ok
+Tossine	Da animali:	Animal			ok
+Tossine	Tetrodotossina	Tetrodotoxin	Tetrodotossina	Tetrodotoxin	ok
+Tossine	Batracotossina	Batrachotoxin	Batracotossina	Batrachotoxin	ok
+Tossine	Veleno di serpente	Snake venom	Veleno di serpente	Snake venom	ok
+Tossine	Conotossine	Conotoxins	Conotossina	Conotoxin	ok
+Tossine	Melittina	Melittin	Melittina	Melittin	ok
+Tossine	Veleno di scorpione	Scorpion venom		Scorpion toxin	ok
+Tossine	Bungarotossina	Bungarotoxin		Bungarotoxin	ok
+Tossine	Da piante e alghe:	From plants and algae			ok
+Tossine	Ricina	Ricin	Ricina (proteina)	Ricin	ok
+Tossine	Saxitossina	Saxitoxin	Saxitossina	Saxitoxin	ok
+Tossine	Ciguatossina	Ciguatoxin	Ciguatossina	Ciguatoxin	ok
+Tossine	Cianotossine	Cyanotoxins	Cianotossina	Cyanotoxin	ok
+Tossine	Solanina	Solanine	Solanina	Solanine	ok
+Tossine	Abrina	Abrin	Abrina	Abrin	ok
+Tossine	Come agiscono:	How they act			ok
+Tossine	Neurotossine	Neurotoxins	Neurotossina	Neurotoxin	ok
+Tossine	Emotossine	Hemotoxins	Emotossina	Hemotoxin	ok
+Tossine	Citotossine	Cytotoxins	Citotossicità	Cytotoxicity	ok
+Tossine	Tossine formanti pori	Pore-forming toxins		Pore-forming toxin	ok
+Tossine	Tossine AB	AB toxins		AB toxin	ok
+Tossine	Usi:	Uses			ok
+Tossine	Botox	Botox	Tossina botulinica	Botulinum toxin	ok
+Tossine	Ziconotide	Ziconotide	Ziconotide	Ziconotide	ok
+Tossine	Captopril	Captopril	Captopril	Captopril	ok
+Tossine	Anatossina	Toxoid	Anatossina	Toxoid	ok
+Tossine	Immunotossine	Immunotoxins		Immunotoxin	ok
+Antidoti	Farmaci che bloccano:	Blocking drugs			ok
+Antidoti	Naloxone	Naloxone	Naloxone	Naloxone	ok
+Antidoti	Flumazenil	Flumazenil	Flumazenil	Flumazenil	ok
+Antidoti	Atropina	Atropine	Atropina	Atropine	ok
+Antidoti	Fomepizolo	Fomepizole	Fomepizolo	Fomepizole	ok
+Antidoti	Vitamina K	Vitamin K	Vitamina K	Vitamin K	ok
+Antidoti	Fisostigmina	Physostigmine	Fisostigmina	Physostigmine	ok
+Antidoti	Farmaci che riparano:	Restoring drugs			ok
+Antidoti	Acetilcisteina	Acetylcysteine	Acetilcisteina	Acetylcysteine	ok
+Antidoti	Pralidossima	Pralidoxime	Pralidossima	Pralidoxime	ok
+Antidoti	Blu di metilene	Methylene blue	Blu di metilene	Methylene blue	ok
+Antidoti	Idrossocobalamina	Hydroxocobalamin	Idrossocobalamina	Hydroxocobalamin	ok
+Antidoti	Glucagone	Glucagon	Glucagone	Glucagon	ok
+Antidoti	Ossigeno iperbarico	Hyperbaric oxygen	Ossigenoterapia iperbarica	Hyperbaric medicine	ok
+Antidoti	Chelanti:	Chelators			ok
+Antidoti	Dimercaprolo	Dimercaprol	Dimercaprolo	Dimercaprol	ok
+Antidoti	EDTA	EDTA	Acido etilendiamminotetraacetico	Ethylenediaminetetraacetic acid	ok
+Antidoti	Deferoxamina	Deferoxamine	Deferoxamina	Deferoxamine	ok
+Antidoti	Penicillamina	Penicillamine	Penicillamina	Penicillamine	ok
+Antidoti	Blu di Prussia	Prussian blue	Blu di Prussia	Prussian blue	ok
+Antidoti	Anticorpi:	Antibodies			ok
+Antidoti	Siero antivipera	Antivenom		Antivenom	ok
+Antidoti	Anticorpi anti-digossina	Digoxin antibodies		Digoxin immune fab	ok
+Antidoti	Antitossina botulinica	Botulism antitoxin	Botulismo	Botulism	ok
+Antidoti	Antitossina difterica	Diphtheria antitoxin		Diphtheria antitoxin	ok
+Antidoti	Idarucizumab	Idarucizumab	Idarucizumab	Idarucizumab	ok
+Antidoti	Rimuovere il veleno:	Removing the poison			ok
+Antidoti	Carbone attivo	Activated charcoal		Activated charcoal (medication)	ok
+Antidoti	Lavanda gastrica	Gastric lavage	Lavanda gastrica	Gastric lavage	ok
+Antidoti	Emodialisi	Hemodialysis	Emodialisi	Hemodialysis	ok
+Antidoti	Emoperfusione	Hemoperfusion		Hemoperfusion	ok
+Antidoti	Emulsione lipidica	Lipid emulsion		Lipid emulsion	ok
+Antidoti	Decontaminazione	Decontamination		Human decontamination	ok
+Antidoti	Storia:	History			ok
+Antidoti	Teriaca	Theriac	Teriaca	Theriac	ok
+Antidoti	Mitridato	Mithridate		Mithridate	ok
+Antidoti	Bezoar	Bezoar	Bezoario	Bezoar	ok
+Antidoti	Corno di unicorno	Unicorn horn		Unicorn horn	ok
+Antidoti	Antidoto universale	Universal antidote	Antidoto	Antidote	ok
+Dose letale	Misure:	Measures			ok
+Dose letale	Dose letale mediana	Median lethal dose	DL50	Median lethal dose	ok
+Dose letale	Concentrazione letale mediana	Median lethal concentration	DL50	Median lethal dose	ok
+Dose letale	Dose letale minima	Minimum lethal dose	Dose letale	Lethal dose	ok
+Dose letale	NOAEL	NOAEL	NOAEL	No-observed-adverse-effect level	ok
+Dose letale	LOAEL	LOAEL		Lowest-observed-adverse-effect level	ok
+Dose letale	Indice terapeutico	Therapeutic index	Indice terapeutico	Therapeutic index	ok
+Dose letale	Tossicità:	Toxicity			ok
+Dose letale	Tossicità acuta	Acute toxicity		Acute toxicity	ok
+Dose letale	Tossicità cronica	Chronic toxicity		Chronic toxicity	ok
+Dose letale	Effetto cumulativo	Cumulative effect	Bioaccumulo	Bioaccumulation	ok
+Dose letale	Via di esposizione	Exposure route	Somministrazione (farmacologia)	Route of administration	ok
+Dose letale	Peso corporeo	Body weight	Peso corporeo (fisiologia umana)	Human body weight	ok
+Dose letale	Prove:	Tests			ok
+Dose letale	Sperimentazione animale	Animal testing	Sperimentazione animale	Animal testing	ok
+Dose letale	Test di Draize	Draize test	Test di Draize	Draize test	ok
+Dose letale	Metodo a dose fissa	Fixed-dose procedure		Fixed-dose procedure	ok
+Dose letale	Principio delle tre R	Three Rs principle		Three Rs (animal research)	ok
+Dose letale	Tossicologia computazionale	Computational toxicology		Toxicology testing	ok
+Dose letale	Metodo probit	Probit method	Modello probit	Probit model	ok
+Dose letale	Limiti di sicurezza:	Safety limits			ok
+Dose letale	Dose giornaliera accettabile	Acceptable daily intake	Dose giornaliera accettabile	Acceptable daily intake	ok
+Dose letale	Dose di riferimento	Reference dose		Reference dose	ok
+Dose letale	Fattore di sicurezza	Uncertainty factor	Indice terapeutico	Therapeutic index	ok
+Dose letale	Valore limite di soglia	Threshold limit value	Threshold Limit Value	Threshold limit value	ok
+Dose letale	Limite massimo di residuo	Maximum residue limit		Maximum residue limit	ok
+Dose letale	Etichette:	Labels			ok
+Dose letale	GHS	GHS		Globally Harmonized System of Classification and Labelling of Chemicals	ok
+Dose letale	Simboli di pericolo	Hazard symbols	Simboli di rischio chimico	Hazard symbol	ok
+Dose letale	Classi di tossicità	Toxicity classes		Toxicity class	ok
+Dose letale	Scheda di sicurezza	Safety data sheet	Scheda di sicurezza	Safety data sheet	ok
+Dose letale	Sostanze di confronto:	Reference substances			ok
+Dose letale	Tossicità dell'acqua	Water toxicity	Intossicazione acuta da acqua	Water intoxication	ok
+Dose letale	Tossicità della caffeina	Caffeine toxicity	Caffeina	Caffeine	ok
+Dose letale	Tossicità del sale	Salt toxicity		Salt poisoning	ok
+Dose letale	La dose fa il veleno	The dose makes the poison		The dose makes the poison	ok

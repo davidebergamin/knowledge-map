@@ -250,7 +250,7 @@ Inizi: Formazione della Terra, Impatto gigante, Oceani primitivi, Intenso bombar
 Vita: Stromatoliti, Catastrofe dell'ossigeno, Esplosione cambriana, Conquista delle terre emerse
 Estinzioni di massa: Estinzione dell'Ordoviciano, Estinzione del Devoniano, Estinzione del Permiano, Estinzione del Triassico, Estinzione del Cretacico
 Idee: Uniformitarismo, Catastrofismo, Tempo profondo
-Persone: James Hutton, Georges Cuvier, Charles Lyell, Luis Walter Alvarez, Preston Cloud
+Persone: James Hutton, Georges Cuvier, Charles Lyell, Luis Walter Álvarez, Preston Cloud
 
 ## Idrogeologia
 Acqua sotterranea: Falda freatica, Falda artesiana, Acquifero, Zona satura
