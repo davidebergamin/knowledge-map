@@ -76,7 +76,7 @@ main { position: relative; flex: 1; min-height: 0; }
 .testo h2 { font-size: 18px; }
 
 /* ——— La carta: tutto il disegno, che si ingrandisce ——— */
-.mondo { position: absolute; left: 0; top: 0; transform-origin: 0 0; --f: 1; }
+.mondo { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 .mondo.moto { will-change: transform; }
 .fili { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
 

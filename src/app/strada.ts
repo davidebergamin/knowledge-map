@@ -44,7 +44,7 @@ export function strada(scena: HTMLElement, D: DatoDisciplina, R: Nodo, V: Nodo[]
     }
     const centro = traccia({ scritte: [{ x: R, l: 0, cx: 0, cy: 0, w: P.raggio * 2, h: P.raggio * 2, righe: P.righe, lato: 1 }], fili: [], x0, y0 }, c, R).html;
     const nomi = P.zone.map((z) => `<h2 class="livello" style="left:${n1(z.titolo[0] - x0)}px;top:${n1(z.titolo[1] - y0)}px;width:${n1(z.titolo[2])}px;height:${n1(z.titolo[3])}px;font-size:${n1(c.d1)}px">${pulito(livelli[z.s])}</h2>`).join('');
-    f.innerHTML = `<svg class="fili" width="${n1(P.w)}" height="${n1(P.h)}" viewBox="${n1(x0)} ${n1(y0)} ${n1(P.w)} ${n1(P.h)}" aria-hidden="true" style="--forte:${n1(forte)}px">${zone}${vie}${fiori}</svg>${nomi}${centro}${html}`;
+    f.innerHTML = `<svg class="fili" width="${n1(P.w)}" height="${n1(P.h)}" viewBox="${n1(x0)} ${n1(y0)} ${n1(P.w)} ${n1(P.h)}" aria-hidden="true" style="--forte:${n1(forte)}px">${zone}<g class="vie">${vie}</g>${fiori}</svg>${nomi}${centro}${html}`;
     const passi = [...f.querySelectorAll<HTMLElement>('.passo')], fili = [...f.querySelectorAll<SVGElement>('.via')];
     accendi = (i) => {
       const x = i === undefined ? undefined : V[i], serve = x && G.tutti(x.i!);
@@ -56,21 +56,23 @@ export function strada(scena: HTMLElement, D: DatoDisciplina, R: Nodo, V: Nodo[]
     return { w: P.w, h: P.h, posti, massimo: 1.45 };
   }, op.quando);
 
-  let ora: number | undefined;
-  const sopra = (e: Event) => {
-    if (e instanceof PointerEvent && (e.pointerType !== 'mouse' || e.buttons)) return;
-    if (e.type === 'focusin' && !(e.target as HTMLElement).matches(':focus-visible')) return;
-    const b = (e.target as HTMLElement).closest('.nodo')?.closest<HTMLElement>('.passo'), i = b ? Number(b.dataset.i) : undefined;
-    if (i === ora) return;
-    ora = i;
-    accendi(i ?? op.scelto());
+  let ora: number | undefined, attesa = 0;
+  const mostra = (i?: number) => { clearTimeout(attesa); if (i !== ora) { ora = i; accendi(i ?? op.scelto()); } };
+  const suo = (e: Event) => { const b = (e.target as HTMLElement).closest('.nodo')?.closest<HTMLElement>('.passo'); return b ? Number(b.dataset.i) : undefined; };
+  /** Con il mouse si accende solo da fermi: mentre la mappa si muove i nomi passano sotto al cursore e tutto lampeggerebbe. */
+  const sopra = (e: PointerEvent) => {
+    if (e.pointerType !== 'mouse' || e.buttons) return;
+    const i = suo(e);
+    clearTimeout(attesa);
+    if (i !== ora) attesa = window.setTimeout(() => { if (!scena.querySelector('.mondo.moto')) mostra(i); }, 90);
   };
-  const via = () => { ora = undefined; accendi(op.scelto()); };
-  scena.addEventListener('pointerover', sopra); scena.addEventListener('focusin', sopra);
-  scena.addEventListener('pointerleave', via); scena.addEventListener('focusout', via);
+  const fuoco = (e: FocusEvent) => { if ((e.target as HTMLElement).matches(':focus-visible')) mostra(suo(e)); };
+  const via = () => mostra();
+  const eventi = [['pointermove', sopra], ['focusin', fuoco], ['pointerleave', via], ['focusout', via], ['pointerdown', via], ['wheel', via]] as [string, EventListener][];
+  for (const [n, q] of eventi) scena.addEventListener(n, q, { passive: true });
   return {
     ...F,
-    vai(n, subito, segna) { ora = undefined; F.vai(n, subito, segna); accendi(op.scelto()); },
-    ferma() { F.ferma(); scena.removeEventListener('pointerover', sopra); scena.removeEventListener('focusin', sopra); scena.removeEventListener('pointerleave', via); scena.removeEventListener('focusout', via); },
+    vai(n, subito, segna) { clearTimeout(attesa); ora = undefined; F.vai(n, subito, segna); accendi(op.scelto()); },
+    ferma() { F.ferma(); clearTimeout(attesa); for (const [n, q] of eventi) scena.removeEventListener(n, q); },
   };
 }

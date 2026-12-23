@@ -105,7 +105,7 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   scena.querySelectorAll('.mondo').forEach((e) => e.remove());
   const f = crea('div', `mondo ${classe}`, '', scena);
   let W = 0, H = 0, tel = false, D!: Disegno, k = 1, x = 0, y = 0, k0 = 1, kMin = 1, kMax = 8, leggo = 4;
-  let fuoco: Nodo | undefined, giro = 0, attesa = 0, elastici: Elastico[] = [], kFili = 1e-9;
+  let fuoco: Nodo | undefined, giro = 0, attesa = 0, elastici: Elastico[] = [], kFili = 1e-9, vie: SVGElement | null = null;
 
   function limita() {
     k = tra(k, kMin, kMax);
@@ -116,12 +116,13 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   function mostra() {
     limita();
     f.style.transform = `translate(${x}px,${y}px) scale(${k})`;
-    // Sul telefono i fili cambiano spessore a scatti, come i nomi: ridisegnarli a ogni fotogramma sarebbe lento.
-    if (!tel || Math.max(k / kFili, kFili / k) > 1.15) sfila();
+    // I fili cambiano spessore a scatti, come i nomi: ridisegnarli a ogni fotogramma sarebbe lento.
+    if (Math.max(k / kFili, kFili / k) > 1.15) sfila();
     if (elastici.length) stira(1.15);
     f.classList.toggle('vicino', k >= leggo * 0.55);
   }
-  const sfila = () => { kFili = k; f.style.setProperty('--f', String(Math.min(1, (k0 / k) ** 0.75))); };
+  /** Lo spessore si scrive solo sul gruppo dei fili: sulla carta intera il browser ricalcolerebbe migliaia di nomi. */
+  const sfila = () => { kFili = k; vie?.style.setProperty('--f', String(Math.min(1, (k0 / k) ** 0.75))); };
   /** I nomi grandi seguono lo zoom: a scatti mentre ci si muove, giusti quando ci si ferma. */
   function stira(scatto = 1) {
     for (const q of elastici) {
@@ -137,7 +138,7 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
     f.classList.remove('moto');
     if (giro || dita.size) return muove();
     stira();
-    if (tel && kFili !== k) sfila();
+    if (kFili !== k) sfila();
     const n = qui();
     if (n !== fuoco && libera) { fuoco = n; quando(n); }
   }
@@ -305,6 +306,7 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
     f.replaceChildren();
     D = disegna({ f, W, H, tel });
     f.style.width = `${D.w}px`; f.style.height = `${D.h}px`;
+    vie = f.querySelector('.vie'); kFili = 1e-9;
     misure();
     elastici = tel ? allarga(f, D, k0) : [];
     const S = [...D.posti.values()].flatMap((p) => p.s ?? []).sort((a, b) => a - b);
