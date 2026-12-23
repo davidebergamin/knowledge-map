@@ -85,6 +85,7 @@ Struttura dei batteri	Micoplasmi	Mycoplasmas	Mycoplasma	Mycoplasma	ok
 Struttura dei batteri	Actinobatteri	Actinobacteria	Actinobacteria	Actinomycetota	ok
 Struttura dei batteri	Proteobatteri	Proteobacteria	Pseudomonadota	Pseudomonadota	ok
 Struttura dei batteri	Clamidie	Chlamydiae		Chlamydiota	ok
+Struttura dei batteri	Batteri patogeni	Pathogenic bacteria		Pathogenic bacteria	ok
 Biofilm	Fasi:	Stages			ok
 Biofilm	Adesione iniziale	Initial attachment		Bacterial adhesin	ok
 Biofilm	Microcolonie	Microcolonies		Microcolony	ok
@@ -260,6 +261,7 @@ Replicazione virale	Deriva antigenica	Antigenic drift		Antigenic drift	ok
 Replicazione virale	Spostamento antigenico	Antigenic shift		Antigenic shift	ok
 Replicazione virale	Salto di specie	Species jump	Salto di specie	Spillover infection	ok
 Replicazione virale	Ricombinazione virale	Viral recombination	Ricombinazione genetica	Genetic recombination	ok
+Replicazione virale	Evoluzione dei virus	Viral evolution		Viral evolution	ok
 Replicazione virale	Fermare i virus:	Stopping viruses			ok
 Replicazione virale	Farmaci antivirali	Antiviral drugs	Antivirale	Antiviral drug	ok
 Replicazione virale	Interferoni	Interferon	Interferoni	Interferon	ok
@@ -445,6 +447,7 @@ Protozoi	Giardia	Giardia	Giardia	Giardia	ok
 Protozoi	Toxoplasma gondii	Toxoplasma gondii	Toxoplasma gondii	Toxoplasma gondii	ok
 Protozoi	Entamoeba histolytica	Entamoeba histolytica	Entamoeba histolytica	Entamoeba histolytica	ok
 Protozoi	Trichomonas vaginalis	Trichomonas vaginalis	Trichomonas vaginalis	Trichomonas vaginalis	ok
+Protozoi	Naegleria fowleri	Naegleria fowleri	Naegleria fowleri	Naegleria fowleri	ok
 Lieviti	Cellula:	Cell			ok
 Lieviti	Gemmazione	Budding	Gemmazione	Budding	ok
 Lieviti	Parete di glucani e chitina	Glucan and chitin wall	Parete cellulare	Cell wall	ok
@@ -902,6 +905,7 @@ Elminti	Filariosi linfatica	Lymphatic filariasis	Filariasi linfatica	Lymphatic f
 Elminti	Echinococcosi	Echinococcosis	Echinococcosi	Echinococcosis	ok
 Elminti	Cisticercosi	Cysticercosis	Cisticercosi	Cysticercosis	ok
 Elminti	Trichinellosi	Trichinosis	Trichinellosi	Trichinosis	ok
+Elminti	Elmintiasi	Helminthiasis	Elmintiasi	Helminthiasis	ok
 Elminti	Ciclo:	Cycle			ok
 Elminti	Uova	Eggs	Uovo (biologia)	Egg	ok
 Elminti	Larve	Larvae	Larva	Larva	ok
@@ -921,6 +925,7 @@ Vettori di malattie	Anopheles	Anopheles	Anopheles	Anopheles	ok
 Vettori di malattie	Aedes aegypti	Aedes aegypti	Aedes aegypti	Aedes aegypti	ok
 Vettori di malattie	Zanzara tigre	Tiger mosquito	Aedes albopictus	Aedes albopictus	ok
 Vettori di malattie	Culex pipiens	Culex pipiens	Culex pipiens	Culex pipiens	ok
+Vettori di malattie	Malattie da zanzare	Mosquito-borne disease	Malattie trasmesse da zanzare	Mosquito-borne disease	ok
 Vettori di malattie	Altri insetti:	Other insects			ok
 Vettori di malattie	Pulci	Fleas	Siphonaptera	Flea	ok
 Vettori di malattie	Pidocchi	Lice		Louse	ok
@@ -932,6 +937,7 @@ Vettori di malattie	Aracnidi:	Arachnids			ok
 Vettori di malattie	Zecche	Ticks	Ixodida	Tick	ok
 Vettori di malattie	Zecca dei boschi	Castor bean tick	Ixodes ricinus	Ixodes ricinus	ok
 Vettori di malattie	Acari trombiculidi	Chigger mites	Trombiculidae	Trombiculidae	ok
+Vettori di malattie	Malattie da zecche	Tick-borne disease	Malattie trasmesse da zecche	Tick-borne disease	ok
 Vettori di malattie	Malattie trasmesse:	Diseases carried			ok
 Vettori di malattie	Dengue	Dengue fever	Dengue	Dengue fever	ok
 Vettori di malattie	Febbre gialla	Yellow fever	Febbre gialla	Yellow fever	ok

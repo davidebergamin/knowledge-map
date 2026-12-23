@@ -13,6 +13,7 @@
 	Robotica industriale	Industrial robotics	Robot industriale	Industrial robot	ok
 	Utensili	Tools	Attrezzo	Tool	ok
 	Molle e valvole	Springs and valves	Molla	Spring (device)	ok
+	Serrature	Locks	Serratura	Lock and key	ok
 	Motori:	Engines			ok
 	Motore a combustione interna	Internal combustion engine	Motore a combustione interna	Internal combustion engine	ok
 	Turbina	Turbine	Turbina	Turbine	ok
@@ -104,6 +105,15 @@ Dinamica delle macchine	Equilibratura statica	Static balancing		Balancing machin
 Dinamica delle macchine	Contrappeso	Counterweight	Contrappeso	Counterweight	ok
 Dinamica delle macchine	Contralbero di equilibratura	Balance shaft	Contralbero	Balance shaft	ok
 Dinamica delle macchine	Velocità critica	Critical speed	Velocità critica flessionale	Critical speed	ok
+Dinamica delle macchine	Elementi dei meccanismi:	Mechanism elements			ok
+Dinamica delle macchine	Manovella	Crank	Manovella	Crank (mechanism)	ok
+Dinamica delle macchine	Arpionismo	Ratchet	Cricco	Ratchet (device)	ok
+Dinamica delle macchine	Punteria	Tappet	Punteria	Tappet	ok
+Dinamica delle macchine	Sistema articolato	Mechanical linkage		Linkage (mechanical)	ok
+Dinamica delle macchine	Smorzatore viscoso	Dashpot	Dissipatore viscoso	Dashpot	ok
+Dinamica delle macchine	Bilancino di trazione	Whippletree		Whippletree (mechanism)	ok
+Dinamica delle macchine	Cabestano	Capstan	Cabestano	Capstan (nautical)	ok
+Dinamica delle macchine	Verricello	Windlass		Windlass	ok
 Meccanica dei solidi	Tensioni:	Stress			ok
 Meccanica dei solidi	Tensione interna	Stress	Tensione interna	Stress (mechanics)	ok
 Meccanica dei solidi	Tensore degli sforzi	Stress tensor		Cauchy stress tensor	ok
@@ -246,6 +256,7 @@ Macchine semplici	Forbici	Scissors	Forbici	Scissors	ok
 Macchine semplici	Carriola	Wheelbarrow	Carriola	Wheelbarrow	ok
 Macchine semplici	Catapulta	Catapult	Catapulta	Catapult	ok
 Macchine semplici	Cric	Jack	Cric	Jack (device)	ok
+Macchine semplici	Pressa	Machine press	Pressa	Machine press	ok
 Ingranaggi	Tipi:	Types			ok
 Ingranaggi	Ruote a denti dritti	Spur gears		Spur gear	ok
 Ingranaggi	Ruote elicoidali	Helical gears	Ingranaggio	Gear	ok
@@ -348,6 +359,7 @@ Trasmissioni	Trasmissione idrostatica	Hydrostatic transmission	Macchina idraulic
 Trasmissioni	Oleodinamica	Hydraulics	Idraulica	Hydraulics	ok
 Trasmissioni	Pneumatica	Pneumatics	Pneumatica (scienza)	Pneumatics	ok
 Trasmissioni	Trasmissione diesel-elettrica	Diesel-electric transmission		Diesel–electric powertrain	ok
+Trasmissioni	Collettore idraulico	Hydraulic manifold		Hydraulic manifold	ok
 Trasmissioni	Viti di manovra:	Power screws			ok
 Trasmissioni	Vite trapezoidale	Trapezoidal screw		Leadscrew	ok
 Trasmissioni	Vite a ricircolo di sfere	Ball screw	Vite a ricircolo di sfere	Ball screw	ok
@@ -402,6 +414,8 @@ Utensili	Avvitatore	Electric screwdriver		Screw gun	ok
 Utensili	Sega circolare	Circular saw	Sega circolare	Circular saw	ok
 Utensili	Levigatrice	Sander	Levigatrice	Sander	ok
 Utensili	Chiave a impulsi	Impact wrench		Impact wrench	ok
+Utensili	Sparachiodi	Nail gun	Pistola sparachiodi	Nail gun	ok
+Utensili	Rivettatrice	Rivet gun		Rivet gun	ok
 Utensili	Da taglio:	Cutting tools			ok
 Utensili	Punta da trapano	Drill bit	Punta da trapano	Drill bit	ok
 Utensili	Maschio e filiera	Tap and die		Tap and die	ok
@@ -416,6 +430,7 @@ Utensili	Ceramica da taglio	Ceramic cutting tool		Cutting tool (machining)	ok
 Utensili	Nitruro di boro cubico	Cubic boron nitride	Nitruro di boro	Boron nitride	ok
 Utensili	Diamante sintetico	Synthetic diamond	Diamante sintetico	Synthetic diamond	ok
 Utensili	Mola	Grinding wheel		Grinding wheel	ok
+Utensili	Abrasivo	Abrasive	Abrasivo	Abrasive	ok
 Utensili	Di misura:	Measuring tools			ok
 Utensili	Calibro a corsoio	Vernier caliper	Calibro	Calipers	ok
 Utensili	Micrometro	Micrometer	Micrometro (strumento)	Micrometer (device)	ok
@@ -499,6 +514,8 @@ Motore a combustione interna	Motore a V	V engine	Motore a V	V engine	ok
 Motore a combustione interna	Motore boxer	Boxer engine	Motore a cilindri contrapposti	Flat engine	ok
 Motore a combustione interna	Motore Wankel	Wankel engine	Motore Wankel	Wankel engine	ok
 Motore a combustione interna	Motore stellare	Radial engine	Motore radiale	Radial engine	ok
+Motore a combustione interna	Motore alternativo	Reciprocating engine	Motore a movimento alternativo	Reciprocating engine	ok
+Motore a combustione interna	Motore a pistone rotante	Pistonless rotary engine	Motore rotativo senza pistoni	Pistonless rotary engine	ok
 Motore a combustione interna	Prestazioni e scarico:	Performance and exhaust			ok
 Motore a combustione interna	Cilindrata	Engine displacement	Cilindrata	Engine displacement	ok
 Motore a combustione interna	Coppia motrice	Engine torque	Momento meccanico	Torque	ok
@@ -772,6 +789,7 @@ Climatizzazione	Ventilconvettore	Fan coil unit	Ventilconvettore	Fan coil unit	ok
 Climatizzazione	Sistema a portata variabile	Variable air volume		Variable air volume	ok
 Climatizzazione	Trave fredda	Chilled beam		Chilled beam	ok
 Climatizzazione	Climatizzazione dell'auto	Automobile air conditioning	Climatizzatore (veicoli)	Automotive air conditioning	ok
+Climatizzazione	Ventilatore a soffitto	Ceiling fan	Ventilatore a soffitto	Ceiling fan	ok
 Climatizzazione	Sistemi tradizionali:	Traditional systems			ok
 Climatizzazione	Torre del vento	Windcatcher	Torre del vento	Windcatcher	ok
 Climatizzazione	Punkah	Punkah	Punkah	Punkah	ok
@@ -1036,6 +1054,7 @@ Fresatura	Brocciatura	Broaching	Brocciatrice	Broaching (metalworking)	ok
 Fresatura	Taglio laser	Laser cutting		Laser cutting	ok
 Fresatura	Taglio a getto d'acqua	Waterjet cutting	Taglio ad acqua	Water jet cutter	ok
 Fresatura	Piallatura	Planing	Piallatrice	Planer (metalworking)	ok
+Fresatura	Asportazione di truciolo	Machining		Machining	ok
 Saldatura	Ad arco:	Arc welding			ok
 Saldatura	Saldatura a elettrodo rivestito	Stick welding	Saldatura a elettrodo rivestito	Shielded metal arc welding	ok
 Saldatura	Saldatura MIG/MAG	MIG/MAG welding	Saldatura MIG/MAG	Gas metal arc welding	ok
@@ -1047,6 +1066,7 @@ Saldatura	Saldatura ossiacetilenica	Oxyacetylene welding	Saldatura ossiacetileni
 Saldatura	Brasatura forte	Brazing		Brazing	ok
 Saldatura	Brasatura dolce	Soldering	Brasatura	Soldering	ok
 Saldatura	Saldatura alluminotermica	Thermite welding		Exothermic welding	ok
+Saldatura	Cannello	Blowtorch		Blowtorch	ok
 Saldatura	A resistenza e a pressione:	Resistance and pressure welding			ok
 Saldatura	Saldatura a punti	Spot welding		Spot welding	ok
 Saldatura	Saldatura per attrito	Friction welding	Saldatura ad attrito	Friction welding	ok
@@ -1147,3 +1167,22 @@ Stampa 3D	Stampa 3D in edilizia	Construction 3D printing		Construction 3D printi
 Stampa 3D	Protesi stampate	Printed prostheses		Applications of 3D printing	ok
 Stampa 3D	Stampa 3D di alimenti	3D food printing	Stampa alimentare 3D	3D food printing	ok
 Stampa 3D	Stampa 4D	4D printing		4D printing	ok
+Serrature	Meccanismi:	Mechanisms			ok
+Serrature	Serratura a pistoncini	Pin tumbler lock		Pin tumbler lock	ok
+Serrature	Serratura a dischi	Disc tumbler lock		Disc tumbler lock	ok
+Serrature	Serratura a leve	Lever tumbler lock		Lever tumbler lock	ok
+Serrature	Serratura a mappa	Warded lock		Warded lock	ok
+Serrature	Serratura a combinazione	Combination lock	Serratura a combinazione	Combination lock	ok
+Serrature	Chiusure:	Closures			ok
+Serrature	Lucchetto	Padlock	Lucchetto	Padlock	ok
+Serrature	Catenaccio	Deadbolt		Deadbolt	ok
+Serrature	Scrocco	Latch	Chiavistello	Latch	ok
+Serrature	Serratura elettronica	Electronic lock		Electronic lock	ok
+Serrature	Serratura a tempo	Time lock		Time lock	ok
+Serrature	Chiavi e sicurezza:	Keys and security			ok
+Serrature	Chiave	Key	Chiave (serratura)	Key (lock)	ok
+Serrature	Passe-partout	Skeleton key		Skeleton key	ok
+Serrature	Grimaldello	Lock picking		Lock picking	ok
+Serrature	Chiave a percussione	Lock bumping	Key bumping	Lock bumping	ok
+Serrature	Cassaforte	Safe	Cassaforte	Safe	ok
+Serrature	Caveau	Bank vault	Caveau	Bank vault	ok

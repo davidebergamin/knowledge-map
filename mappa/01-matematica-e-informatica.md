@@ -6,7 +6,7 @@ Algebra: Equazioni, Polinomi, Algebra lineare, Matrici, Gruppi, Anelli e campi, 
 Geometria: Geometria euclidea, Trigonometria, Geometria analitica, Geometrie non euclidee, Geometria differenziale, Geometria algebrica, Figure piane, Solidi, Simmetrie
 Analisi: Funzioni, Limiti, Derivate, Integrali, Serie, Equazioni differenziali, Analisi complessa, Analisi funzionale, Analisi di Fourier
 Topologia: Spazi topologici, Teoria dei nodi, Superfici, Omotopia, Varietà
-Matematica discreta: Combinatoria, Teoria dei grafi, Relazioni di ricorrenza, Aritmetica modulare
+Matematica discreta: Combinatoria, Teoria dei grafi, Relazioni di ricorrenza, Aritmetica modulare, Teoria degli ordini
 Matematica applicata: Analisi numerica, Ottimizzazione, Teoria dei giochi, Ricerca operativa, Sistemi dinamici, Fisica matematica
 
 ## Logica

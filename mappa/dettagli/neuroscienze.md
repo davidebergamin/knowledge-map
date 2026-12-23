@@ -93,22 +93,22 @@ Epitalamo e subtalamo: Epifisi, Melatonina, Abenula, Nucleo subtalamico
 Persone: Walter Rudolf Hess, Berta Scharrer, Geoffrey Harris, James Olds, Roger Guillemin, Andrew Schally
 
 ## Vista
-Occhio: Cornea, Cristallino, Iride, Pupilla, Umor vitreo, Accomodazione
+Occhio: Cornea, Cristallino, Iride, Pupilla, Umor vitreo, Accomodazione, Lacrime, Ammiccamento
 Retina: Coni, Bastoncelli, Fovea, Cellule gangliari, Cellule bipolari, Punto cieco, Rodopsina
 Vie visive: Nervo ottico, Chiasma ottico, Corpo genicolato laterale, Radiazione ottica, Corteccia visiva primaria
 Elaborazione: Campo recettivo, Cellule semplici, Cellule complesse, Rilevamento del movimento, Area fusiforme dei volti, Inibizione laterale
-Colore: Teoria tricromatica, Teoria dei processi opponenti, Costanza cromatica, Daltonismo, Tetracromia, Visione dei colori
+Colore: Teoria tricromatica, Teoria dei processi opponenti, Costanza cromatica, Daltonismo, Tetracromia, Visione dei colori, Monocromatismo, Effetto Purkinje
 Profondità e illusioni: Visione binoculare, Disparità retinica, Illusioni ottiche, Percezione della forma, Riempimento percettivo
-Disturbi: Miopia, Cecità, Visione cieca, Acinetopsia, Glaucoma, Ambliopia
+Disturbi: Miopia, Cecità, Visione cieca, Acinetopsia, Glaucoma, Ambliopia, Fotofobia
 Persone: Alhazen, Thomas Young, Hermann von Helmholtz, Ewald Hering, Haldan Keffer Hartline, George Wald, Stephen Kuffler, Torsten Wiesel, David Hubel, Semir Zeki, Margaret Livingstone
 
 ## Udito
-Orecchio: Padiglione auricolare, Timpano, Martello, Incudine, Staffa, Tuba di Eustachio, Coclea
+Orecchio: Padiglione auricolare, Timpano, Martello, Incudine, Staffa, Tuba di Eustachio, Coclea, Orecchio esterno
 Coclea: Organo del Corti, Membrana basilare, Cellule ciliate interne, Cellule ciliate esterne, Membrana tettoria, Endolinfa
 Vie uditive: Nervo cocleare, Nuclei cocleari, Oliva superiore, Collicolo inferiore, Corpo genicolato mediale, Corteccia uditiva
 Percezione: Altezza del suono, Volume percepito, Timbro, Mascheramento, Tonotopia, Effetto cocktail party
 Localizzare i suoni: Differenza interaurale di tempo, Differenza interaurale di intensità, Ecolocalizzazione, Barbagianni
-Perdita e cura: Sordità, Acufene, Presbiacusia, Impianto cocleare, Apparecchio acustico, Audiometria
+Perdita e cura: Sordità, Acufene, Presbiacusia, Impianto cocleare, Apparecchio acustico, Audiometria, Amusia
 Persone: Bartolomeo Eustachi, Domenico Cotugno, Hermann von Helmholtz, Alfonso Corti, Georg von Békésy, Thomas Gold, Graeme Clark, James Hudspeth, Christine Petit
 
 ## Tatto
@@ -135,7 +135,7 @@ Organi: Papille gustative, Bottoni gustativi, Lingua, Palato, Saliva
 Recettori: Recettori T1R, Recettori T2R, Canali del sodio epiteliali, Canale OTOP1, Gustducina
 Vie gustative: Corda del timpano, Nervo glossofaringeo, Nucleo del tratto solitario, Insula, Corteccia gustativa primaria
 Sapore complessivo: Olfatto retronasale, Piccantezza, Consistenza, Effetto della vista, Supergustatori
-Apprendimento e disturbi: Avversione gustativa condizionata, Neofobia alimentare, Ageusia, Disgeusia
+Apprendimento e disturbi: Avversione gustativa condizionata, Neofobia alimentare, Ageusia, Disgeusia, Ipogeusia
 Persone: Ikeda Kikunae, John Garcia, Linda Bartoshuk, Charles Zuker
 
 ## Equilibrio
@@ -143,7 +143,7 @@ Apparato vestibolare: Canali semicircolari, Utricolo, Sacculo, Otoliti, Cupola, 
 Vie nervose: Nervo vestibolare, Nuclei vestibolari, Tratti vestibolospinali, Cervelletto
 Riflessi: Riflesso vestibolo-oculare, Riflessi posturali, Riflesso di raddrizzamento, Nistagmo
 Integrazione dei sensi: Vista, Propriocezione, Percezione della verticale, Accelerazione percepita, Orientamento spaziale
-Disturbi: Vertigine, Sindrome di Ménière, Vertigine posizionale, Labirintite, Cinetosi, Mal di sbarco
+Disturbi: Vertigine, Sindrome di Ménière, Vertigine posizionale, Labirintite, Cinetosi, Mal di sbarco, Capogiro
 Prove: Test di Romberg, Test calorico, Sedia di Bárány, Manovra di Epley, Posturografia
 Persone: Pierre Flourens, Moritz Heinrich Romberg, Prosper Ménière, Ernst Mach, Josef Breuer, Róbert Bárány, Rafael Lorente de Nó
 
@@ -191,7 +191,7 @@ Memoria implicita: Memoria procedurale, Priming, Condizionamento, Abitudine
 Processi: Codifica, Consolidamento, Riconsolidamento, Recupero, Oblio
 Basi biologiche: Engramma, Ippocampo, Potenziamento a lungo termine, Proteina CREB, Sintesi di nuove proteine, Aplysia
 Errori: Falsi ricordi, Effetto della disinformazione, Fenomeno sulla punta della lingua, Curva dell'oblio
-Disturbi e casi: Amnesia anterograda, Amnesia retrograda, Sindrome di Korsakoff, Ipertimesia, Paziente H.M.
+Disturbi e casi: Amnesia anterograda, Amnesia retrograda, Sindrome di Korsakoff, Ipertimesia, Paziente H.M., Amnesia dissociativa
 Persone: Hermann Ebbinghaus, Richard Semon, Karl Lashley, Donald Hebb, Brenda Milner, Endel Tulving, Eric Kandel, Alan Baddeley, Susumu Tonegawa, Larry Squire, Elizabeth Loftus
 
 ## Attenzione

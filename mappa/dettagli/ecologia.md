@@ -2,7 +2,7 @@
 
 ## Catena alimentare
 Livelli trofici: Produttori primari, Consumatori primari, Consumatori secondari, Superpredatori, Decompositori, Detritivori
-Come si nutrono: Autotrofi, Eterotrofi, Erbivori, Carnivori, Onnivori, Spazzini
+Come si nutrono: Autotrofi, Eterotrofi, Erbivori, Carnivori, Onnivori, Spazzini, Ipercarnivori, Brucatura
 Reti: Rete alimentare, Catena del pascolo, Catena del detrito, Lunghezza della catena, Connettanza
 Piramidi: Piramide dei numeri, Piramide della biomassa, Piramide dell'energia, Regola del dieci per cento
 Controlli: Cascata trofica, Specie chiave, Controllo dall'alto, Controllo dal basso, Mesopredatori
@@ -24,7 +24,7 @@ Produzione: Produzione primaria lorda, Produzione primaria netta, Produzione sec
 Passaggi: Efficienza ecologica, Efficienza di assimilazione, Respirazione, Calore disperso, Tempo di ricambio
 Ecosistemi a confronto: Foreste tropicali, Oceano aperto, Estuari, Deserti, Bocche idrotermali
 Misurare: Calorimetria, Telerilevamento della clorofilla, Metodo delle bottiglie chiare e scure, Torri di flusso
-Teorie: Ecologia trofico-dinamica, Emergia, Teoria metabolica dell'ecologia, Principio della massima potenza
+Teorie: Ecologia trofico-dinamica, Emergia, Teoria metabolica dell'ecologia, Principio della massima potenza, Modello di ecosistema
 Persone: Arthur Tansley, Alfred James Lotka, Eugene Odum, Raymond Lindeman, Ramón Margalef, Howard T. Odum, James Brown (ecologo)
 
 ## Nicchia ecologica
@@ -39,10 +39,10 @@ Persone: Joseph Grinnell, Charles Elton, George Evelyn Hutchinson, Georgij Gauze
 ## Habitat
 Fattori abiotici: Luce, Temperatura, Acqua, Suolo, Salinità, Vento
 Fattori biotici: Vegetazione, Prede, Competitori, Parassiti
-Scala: Microhabitat, Biotopo, Areale, Home range, Territorio, Ecotone
+Scala: Microhabitat, Biotopo, Areale, Home range, Territorio, Ecotone, Regione biogeografica
 Tipi: Bosco, Prateria, Grotte, Zone umide, Barriera corallina, Zona intertidale, Città
 Qualità: Idoneità ambientale, Capacità portante, Specie ombrello, Bioindicatori, Rifugi
-Minacce: Perdita di habitat, Frammentazione degli habitat, Effetto margine, Degrado
+Minacce: Perdita di habitat, Frammentazione degli habitat, Effetto margine, Degrado, Collasso degli ecosistemi
 Persone: Alexander von Humboldt, Karl Möbius, Ernst Haeckel, Eugenius Warming, Joseph Grinnell, Richard Southwood, Ilkka Hanski
 
 ## Successione ecologica
@@ -150,8 +150,8 @@ Cambiamenti: Disgelo del permafrost, Emissioni di metano, Inverdimento artico, A
 Persone: Knud Rasmussen, Olaus Murie, Charles Elton, Margaret Murie, Nicholas Polunin, Terry Chapin, Sergej Zimov
 
 ## Acque dolci
-Acque ferme: Laghi, Stagni, Zone umide, Torbiere, Bacini artificiali
-Acque correnti: Sorgenti, Torrenti, Fiumi, Pianure alluvionali, Estuari
+Acque ferme: Laghi, Stagni, Zone umide, Torbiere, Bacini artificiali, Ecosistema lacustre
+Acque correnti: Sorgenti, Torrenti, Fiumi, Pianure alluvionali, Estuari, Ecosistema fluviale
 Zone di un lago: Zona litorale, Zona limnetica, Zona profonda, Zona bentonica, Termoclino, Rimescolamento stagionale
 Vita: Fitoplancton, Zooplancton, Macrofite, Macroinvertebrati, Pesci d'acqua dolce, Anfibi
 Stato: Lago oligotrofico, Lago eutrofico, Ossigeno disciolto, Indicatori biologici, Continuo fluviale
@@ -175,7 +175,7 @@ Animali simbolo: Panda gigante, Tigre, Rinoceronte nero, Vaquita, Gorilla di mon
 In Italia: Orso bruno marsicano, Lupo italiano, Foca monaca, Aquila del Bonelli, Storione cobice, Abete dei Nebrodi
 Cause: Perdita di habitat, Bracconaggio, Commercio illegale, Specie aliene, Cambiamento climatico, Malattie emergenti
 Leggi: CITES, Direttiva Habitat, Endangered Species Act, Convenzione di Bonn, Direttiva Uccelli
-Salvarle: Allevamento in cattività, Banche dei semi, Popolazione minima vitale, Variabilità genetica, Banche genetiche
+Salvarle: Allevamento in cattività, Banche dei semi, Popolazione minima vitale, Variabilità genetica, Banche genetiche, Conservazione della fauna
 Persone: Peter Scott, Gerald Durrell, Dian Fossey, George Schaller, Jane Goodall, Wangari Maathai, Georgina Mace, Carl G. Jones
 
 ## Estinzione
@@ -239,7 +239,7 @@ Altre forme: Inquinamento acustico, Inquinamento luminoso, Inquinamento termico,
 Effetti: Buco dell'ozono, Piogge acide, Eutrofizzazione, Biomagnificazione, Malattie respiratorie, Interferenti endocrini
 Disastri: Seveso, Bhopal, Černobyl', Minamata, Grande smog di Londra, Exxon Valdez, Deepwater Horizon
 Rimedi: Depuratore, Marmitta catalitica, Protocollo di Montréal, Chi inquina paga, Qualità dell'aria, Bonifica ambientale
-Persone: John Evelyn, Robert Angus Smith, Alice Hamilton, Rachel Carson, Barry Commoner, Clair Patterson, Frank Sherwood Rowland, Theo Colborn, Harada Masazumi, Mario Molina
+Persone: John Evelyn, Robert Angus Smith, Alice Hamilton, Rachel Carson, Barry Commoner, Clair Patterson, Frank Sherwood Rowland, Theo Colborn, Masazumi Harada, Mario Molina
 
 ## Deforestazione
 Cause: Allevamento di bovini, Soia, Olio di palma, Legname, Miniere, Strade, Legna da ardere
@@ -261,19 +261,40 @@ Idee: Economia circolare, Rifiuti zero, Obsolescenza programmata, Responsabilit�
 Persone: Eugène Poubelle, George E. Waring Jr., Paul Connett, William Rathje, Walter R. Stahel, Charles J. Moore, William McDonough, Rossano Ercolini, Michael Braungart, Ellen MacArthur
 
 ## Sviluppo sostenibile
-Principi: Generazioni future, Tre pilastri della sostenibilità, Principio di precauzione, Giustizia ambientale, Limiti dello sviluppo
+Principi: Generazioni future, Tre pilastri della sostenibilità, Principio di precauzione, Giustizia ambientale, Limiti dello sviluppo, Tutela dell'ambiente, Conflitti ambientali
 Accordi: Conferenza di Stoccolma, Rapporto Brundtland, Vertice della Terra di Rio, Agenda 2030, Accordo di Parigi, Protocollo di Kyoto
 Obiettivi ONU: Povertà zero, Fame zero, Acqua pulita, Energia pulita, Città sostenibili, Consumo responsabile, Lotta al cambiamento climatico
 Modelli: Limiti planetari, Economia della ciambella, Economia verde, Decrescita, Economia dello stato stazionario
 Settori: Energie rinnovabili, Agricoltura sostenibile, Mobilità sostenibile, Bioedilizia, Pesca sostenibile
-Strumenti: Valutazione di impatto ambientale, Tassa sul carbonio, Bilancio di sostenibilità, Indicatori di sostenibilità, Criteri ESG
+Strumenti: Valutazione di impatto ambientale, Tassa sul carbonio, Bilancio di sostenibilità, Indicatori di sostenibilità, Criteri ESG, Politica ambientale, Gestione delle risorse, Scienze ambientali
 Persone: Aurelio Peccei, Maurice Strong, Herman Daly, Gro Harlem Brundtland, Donella Meadows, Vandana Shiva, Jeffrey Sachs, Johan Rockström, Kate Raworth, Greta Thunberg
 
 ## Impronta ecologica
 Come si calcola: Ettaro globale, Biocapacità, Terreno coltivato, Pascoli, Foreste, Aree di pesca, Superficie costruita
 Risultati: Deficit ecologico, Giorno del superamento terrestre, Impronta per paese, Impronta individuale
 Impronte affini: Impronta di carbonio, Impronta idrica, Acqua virtuale, Impronta dei materiali, Zaino ecologico
-Dal prodotto al pianeta: Analisi del ciclo di vita, Limiti planetari, Equazione IPAT, Antropocene, Grande accelerazione
+Dal prodotto al pianeta: Analisi del ciclo di vita, Limiti planetari, Equazione IPAT, Antropocene, Grande accelerazione, Impatto umano sull'ambiente
 Ridurla: Dieta a base vegetale, Trasporto pubblico, Efficienza energetica, Meno sprechi, Consumo locale
 Critiche: Peso del carbonio nel calcolo, Limiti dell'indicatore, Responsabilità delle imprese
 Persone: Paul R. Ehrlich, Paul Crutzen, John Anthony Allan, William E. Rees, John Holdren, Mathis Wackernagel, Arjen Hoekstra
+
+## Foresta temperata
+Tipi: Foresta decidua temperata, Foresta di conifere, Foresta mista, Foresta pluviale temperata, Foresta mediterranea
+Foreste tropicali: Foresta tropicale umida, Foresta tropicale secca, Conifere tropicali
+Struttura: Volta arborea, Sottobosco, Lettiera, Boschetto, Foresta vetusta
+Vita: Querce, Faggio, Cervo, Cinghiale, Picchi
+Persone: Gifford Pinchot, Aldo Leopold, Suzanne Simard
+
+## Prateria
+Tipi: Prateria temperata, Savana tropicale, Prateria montana, Prateria allagata, Steppa
+Arbusteti: Arbusteto, Chaparral, Fynbos, Brughiera, Zone aride
+Animali: Bisonte americano, Saiga, Cane della prateria, Antilocapra
+Cosa la mantiene: Pascolamento, Incendi, Siccità, Suoli neri
+Persone: Frederic Clements, Aldo Leopold, David Tilman
+
+## Ecosistemi marini
+Ambienti: Zona neritica, Oceano aperto, Zona intertidale, Abissi, Superficie oceanica
+Coste: Ecosistema costiero, Foresta di mangrovie, Barriera corallina, Praterie marine, Palude salmastra
+Vita: Plancton, Necton, Benthos, Neuston
+Condizioni: Habitat marino, Microstrato superficiale, Salinità, Luce
+Persone: Rachel Carson, Jacques-Yves Cousteau, Robert T. Paine, Sylvia Earle

@@ -74,6 +74,7 @@ Logica proposizionale	Leggi di De Morgan	De Morgan's laws	Leggi di De Morgan	De 
 Logica proposizionale	Terzo escluso	Excluded middle	Tertium non datur	Law of excluded middle	ok
 Logica proposizionale	Non contraddizione	Non-contradiction	Principio di non contraddizione	Law of noncontradiction	ok
 Logica proposizionale	Doppia negazione	Double negation	Doppia negazione	Double negation	ok
+Logica proposizionale	Principio di esplosione	Principle of explosion	Ex falso sequitur quodlibet	Principle of explosion	ok
 Logica proposizionale	Regole:	Rules			ok
 Logica proposizionale	Modus ponens	Modus ponens	Modus ponens	Modus ponens	ok
 Logica proposizionale	Modus tollens	Modus tollens	Modus tollens	Modus tollens	ok
@@ -89,11 +90,14 @@ Logica dei predicati	Predicato	Predicate	Predicato (logica)	Predicate (logic)	ok
 Logica dei predicati	Costanti e variabili	Constants and variables	Teoria del primo ordine	First-order logic	ok
 Logica dei predicati	Funzioni	Functions	Teoria del primo ordine	First-order logic	ok
 Logica dei predicati	Dominio del discorso	Domain of discourse	Dominio del discorso	Domain of discourse	ok
+Logica dei predicati	Formula atomica	Atomic formula	Formula atomica	Atomic formula	ok
 Logica dei predicati	Quantificatori:	Quantifiers			ok
 Logica dei predicati	Quantificatore universale	Universal quantifier	Quantificatore universale (simbolo)	Universal quantification	ok
 Logica dei predicati	Quantificatore esistenziale	Existential quantifier	Quantificatore esistenziale (simbolo)	Existential quantification	ok
 Logica dei predicati	Variabili libere e vincolate	Free and bound variables		Free variables and bound variables	ok
 Logica dei predicati	Unicità	Uniqueness quantification	Unicità	Uniqueness quantification	ok
+Logica dei predicati	Forma normale prenessa	Prenex normal form	Forma prenessa	Prenex normal form	ok
+Logica dei predicati	Forma normale di Skolem	Skolem normal form	Forma normale di Skolem	Skolem normal form	ok
 Logica dei predicati	Ordini:	Orders			ok
 Logica dei predicati	Logica del primo ordine	First-order logic	Teoria del primo ordine	First-order logic	ok
 Logica dei predicati	Logica del secondo ordine	Second-order logic		Second-order logic	ok
@@ -147,6 +151,10 @@ Teoria degli insiemi	Appartenenza	Membership	Elemento (insiemistica)	Element of 
 Teoria degli insiemi	Insieme vuoto	Empty set	Insieme vuoto	Empty set	ok
 Teoria degli insiemi	Sottoinsieme	Subset	Inclusione (matematica)	Subset	ok
 Teoria degli insiemi	Insieme delle parti	Power set	Insieme delle parti	Power set	ok
+Teoria degli insiemi	Coppia ordinata	Ordered pair	Coppia (matematica)	Ordered pair	ok
+Teoria degli insiemi	Ennupla	Tuple	Ennupla	Tuple	ok
+Teoria degli insiemi	Multiinsieme	Multiset	Multiinsieme	Multiset	ok
+Teoria degli insiemi	Universo	Universe (mathematics)		Universe (mathematics)	ok
 Teoria degli insiemi	Operazioni:	Operations			ok
 Teoria degli insiemi	Unione	Union	Unione (insiemistica)	Union (set theory)	ok
 Teoria degli insiemi	Intersezione	Intersection	Intersezione (insiemistica)	Intersection (set theory)	ok
@@ -158,16 +166,32 @@ Teoria degli insiemi	Relazione di equivalenza	Equivalence relation	Relazione di 
 Teoria degli insiemi	Relazione d'ordine	Order relation		Partially ordered set	ok
 Teoria degli insiemi	Funzione	Function	Funzione (matematica)	Function (mathematics)	ok
 Teoria degli insiemi	Partizione	Partition	Partizione (teoria degli insiemi)	Partition of a set	ok
+Teoria degli insiemi	Classe di equivalenza	Equivalence class		Equivalence class	ok
+Teoria degli insiemi	Relazione riflessiva	Reflexive relation	Relazione riflessiva	Reflexive relation	ok
+Teoria degli insiemi	Relazione simmetrica	Symmetric relation	Relazione simmetrica	Symmetric relation	ok
+Teoria degli insiemi	Relazione transitiva	Transitive relation	Relazione transitiva	Transitive relation	ok
 Teoria degli insiemi	Assiomi:	Axioms			ok
 Teoria degli insiemi	Assiomi di Zermelo-Fraenkel	Zermelo-Fraenkel axioms	Teoria degli insiemi di Zermelo-Fraenkel	Zermelo–Fraenkel set theory	ok
 Teoria degli insiemi	Assioma della scelta	Axiom of choice	Assioma della scelta	Axiom of choice	ok
 Teoria degli insiemi	Lemma di Zorn	Zorn's lemma	Lemma di Zorn	Zorn's lemma	ok
 Teoria degli insiemi	Teorema del buon ordinamento	Well-ordering theorem	Teorema del buon ordinamento	Well-ordering theorem	ok
+Teoria degli insiemi	Teoria ingenua degli insiemi	Naive set theory	Teoria ingenua degli insiemi	Naive set theory	ok
+Teoria degli insiemi	New Foundations	New Foundations	Nuova fondazione	New Foundations	ok
 Teoria degli insiemi	Risultati:	Results			ok
 Teoria degli insiemi	Teorema di Cantor	Cantor's theorem	Teorema di Cantor	Cantor's theorem	ok
 Teoria degli insiemi	Ipotesi del continuo	Continuum hypothesis	Ipotesi del continuo	Continuum hypothesis	ok
 Teoria degli insiemi	Forcing	Forcing		Forcing (mathematics)	ok
 Teoria degli insiemi	Universo costruibile	Constructible universe		Constructible universe	ok
+Teoria degli insiemi	Universo di von Neumann	Von Neumann universe	Gerarchia di Von Neumann	Von Neumann universe	ok
+Teoria degli insiemi	Assiomi di Zermelo-Fraenkel:	Zermelo–Fraenkel axioms			ok
+Teoria degli insiemi	Assioma di estensionalità	Axiom of extensionality	Assioma di estensionalità	Axiom of extensionality	ok
+Teoria degli insiemi	Assioma di regolarità	Axiom of regularity	Assioma di regolarità	Axiom of regularity	ok
+Teoria degli insiemi	Schema di specificazione	Axiom schema of specification	Schema di assiomi di specificazione	Axiom schema of specification	ok
+Teoria degli insiemi	Assioma della coppia	Axiom of pairing	Assioma della coppia	Axiom of pairing	ok
+Teoria degli insiemi	Assioma dell'unione	Axiom of union	Assioma dell'unione	Axiom of union	ok
+Teoria degli insiemi	Schema di rimpiazzamento	Axiom schema of replacement	Schema di assiomi di rimpiazzamento	Axiom schema of replacement	ok
+Teoria degli insiemi	Assioma dell'infinito	Axiom of infinity	Assioma dell'infinito	Axiom of infinity	ok
+Teoria degli insiemi	Assioma delle parti	Axiom of power set	Assioma dell'insieme potenza	Axiom of power set	ok
 Assiomi	Metodo:	Method			ok
 Assiomi	Sistema assiomatico	Axiomatic system	Sistema assiomatico	Axiomatic system	ok
 Assiomi	Termini primitivi	Primitive notions		Primitive notion	ok
@@ -193,21 +217,34 @@ Teoria delle categorie	Oggetti	Objects		Category (mathematics)	ok
 Teoria delle categorie	Morfismi	Morphisms	Morfismo	Morphism	ok
 Teoria delle categorie	Composizione	Composition	Composizione di funzioni	Function composition	ok
 Teoria delle categorie	Isomorfismo	Isomorphism	Isomorfismo	Isomorphism	ok
+Teoria delle categorie	Diagramma commutativo	Commutative diagram	Diagramma commutativo	Commutative diagram	ok
+Teoria delle categorie	Categoria opposta	Opposite category		Opposite category	ok
+Teoria delle categorie	Sottocategoria	Subcategory		Subcategory	ok
 Teoria delle categorie	Funtori:	Functors			ok
 Teoria delle categorie	Funtore	Functor	Funtore (matematica)	Functor	ok
 Teoria delle categorie	Trasformazione naturale	Natural transformation	Trasformazione naturale	Natural transformation	ok
 Teoria delle categorie	Equivalenza di categorie	Equivalence of categories		Equivalence of categories	ok
 Teoria delle categorie	Funtori aggiunti	Adjoint functors	Funtore aggiunto	Adjoint functors	ok
+Teoria delle categorie	Funtore dimenticante	Forgetful functor		Forgetful functor	ok
+Teoria delle categorie	Funtore Hom	Hom functor		Hom functor	ok
 Teoria delle categorie	Costruzioni:	Constructions			ok
 Teoria delle categorie	Limiti e colimiti	Limits and colimits		Limit (category theory)	ok
 Teoria delle categorie	Prodotto	Product		Product (category theory)	ok
 Teoria delle categorie	Coprodotto	Coproduct		Coproduct	ok
 Teoria delle categorie	Proprietà universale	Universal property		Universal property	ok
+Teoria delle categorie	Oggetto libero	Free object		Free object	ok
+Teoria delle categorie	Oggetti iniziali e terminali	Initial and terminal objects		Initial and terminal objects	ok
 Teoria delle categorie	Risultati:	Results			ok
 Teoria delle categorie	Lemma di Yoneda	Yoneda lemma	Lemma di Yoneda	Yoneda lemma	ok
 Teoria delle categorie	Topos	Topos	Topos (matematica)	Topos	ok
 Teoria delle categorie	Monadi	Monads		Monad (category theory)	ok
 Teoria delle categorie	Categorie superiori	Higher categories		Higher category theory	ok
+Teoria delle categorie	Tipi di categorie:	Types of categories			ok
+Teoria delle categorie	Categoria concreta	Concrete category		Concrete category	ok
+Teoria delle categorie	Categoria cartesiana chiusa	Cartesian closed category		Cartesian closed category	ok
+Teoria delle categorie	Categoria degli insiemi	Category of sets		Category of sets	ok
+Teoria delle categorie	Categoria abeliana	Abelian category	Categoria abeliana	Abelian category	ok
+Teoria delle categorie	Gruppoide	Groupoid	Gruppoide (teoria delle categorie)	Groupoid	ok
 Teoria dei tipi	Origini:	Origins			ok
 Teoria dei tipi	Paradosso di Russell	Russell's paradox	Paradosso di Russell	Russell's paradox	ok
 Teoria dei tipi	Tipi semplici	Simple types		Simply typed lambda calculus	ok
@@ -244,6 +281,7 @@ Infinito	Numeri ordinali	Ordinal numbers	Numero ordinale (teoria degli insiemi)	
 Infinito	Omega	Omega	Numero ordinale (teoria degli insiemi)	Ordinal number	ok
 Infinito	Induzione transfinita	Transfinite induction	Induzione transfinita	Transfinite induction	ok
 Infinito	Grandi cardinali	Large cardinals		Large cardinal	ok
+Infinito	Numeri transfiniti	Transfinite number	Numero transfinito	Transfinite number	ok
 Infinito	Paradossi:	Paradoxes			ok
 Infinito	Albergo di Hilbert	Hilbert's hotel	Paradosso del Grand Hotel di Hilbert	Hilbert's paradox of the Grand Hotel	ok
 Infinito	Paradossi di Zenone	Zeno's paradoxes	Paradossi di Zenone	Zeno's paradoxes	ok
@@ -258,6 +296,8 @@ Teoria dei modelli	Teorema di compattezza	Compactness theorem	Teorema di compatt
 Teoria dei modelli	Teorema di completezza	Completeness theorem	Teorema di completezza di Gödel	Gödel's completeness theorem	ok
 Teoria dei modelli	Teorema di Löwenheim-Skolem	Löwenheim–Skolem theorem	Teorema di Löwenheim-Skolem	Löwenheim–Skolem theorem	ok
 Teoria dei modelli	Categoricità	Categoricity		Categorical theory	ok
+Teoria dei modelli	Paradosso di Skolem	Skolem's paradox		Skolem's paradox	ok
+Teoria dei modelli	Ultraprodotto	Ultraproduct	Ultraprodotto	Ultraproduct	ok
 Teoria dei modelli	Verità:	Truth			ok
 Teoria dei modelli	Definizione di verità di Tarski	Tarski's definition of truth		Semantic theory of truth	ok
 Teoria dei modelli	Definibilità	Definability		Definable set	ok
@@ -288,6 +328,7 @@ Teoria della dimostrazione	Congettura	Conjecture	Congettura	Conjecture	ok
 Teoria della dimostrazione	Lemma	Lemma	Lemma (matematica)	Lemma (mathematics)	ok
 Teoria della dimostrazione	Corollario	Corollary	Corollario	Corollary	ok
 Teoria della dimostrazione	Teorema	Theorem	Teorema	Theorem	ok
+Teoria della dimostrazione	Dimostrazione matematica	Mathematical proof	Dimostrazione matematica	Mathematical proof	ok
 Induzione matematica	Struttura:	Structure			ok
 Induzione matematica	Passo base	Base case	Principio d'induzione	Mathematical induction	ok
 Induzione matematica	Passo induttivo	Induction step	Principio d'induzione	Mathematical induction	ok
@@ -352,6 +393,7 @@ Macchina di Turing	Idee:	Ideas			ok
 Macchina di Turing	Tesi di Church-Turing	Church–Turing thesis	Tesi di Church-Turing	Church–Turing thesis	ok
 Macchina di Turing	Turing-completezza	Turing completeness	Turing equivalenza	Turing completeness	ok
 Macchina di Turing	Computabilità	Computability	Computabilità	Computability	ok
+Macchina di Turing	Modello di calcolo	Model of computation		Model of computation	ok
 Macchina di Turing	Esempi:	Examples			ok
 Macchina di Turing	Alacre castoro	Busy beaver	Alacre castoro	Busy beaver	ok
 Macchina di Turing	Regola 110	Rule 110		Rule 110	ok
@@ -379,6 +421,7 @@ Problema della fermata	Enunciato:	Statement			ok
 Problema della fermata	Terminazione	Termination		Termination analysis	ok
 Problema della fermata	Decidibilità	Decidability	Decidibilità	Decidability (logic)	ok
 Problema della fermata	Semidecidibilità	Semi-decidability	Insieme ricorsivamente enumerabile	Computably enumerable set	ok
+Problema della fermata	Problema di decisione	Decision problem	Problema decisionale	Decision problem	ok
 Problema della fermata	Dimostrazione:	Proof			ok
 Problema della fermata	Diagonalizzazione	Diagonalization	Argomento diagonale di Cantor	Cantor's diagonal argument	ok
 Problema della fermata	Autoriferimento	Self-reference	Autoreferenza	Self-reference	ok
@@ -411,6 +454,7 @@ Funzioni ricorsive	Insiemi ricorsivi	Recursive sets	Insieme ricorsivo	Computable
 Funzioni ricorsive	Insiemi ricorsivamente enumerabili	Recursively enumerable sets	Insieme ricorsivamente enumerabile	Computably enumerable set	ok
 Funzioni ricorsive	Gradi di Turing	Turing degrees		Turing degree	ok
 Funzioni ricorsive	Gerarchia aritmetica	Arithmetical hierarchy		Arithmetical hierarchy	ok
+Funzioni ricorsive	Riduzione di Turing	Turing reduction	Turing riduzione	Turing reduction	ok
 Logica modale	Modalità:	Modalities			ok
 Logica modale	Necessità	Necessity	Logica modale	Modal logic	ok
 Logica modale	Possibilità	Possibility	Logica modale	Modal logic	ok

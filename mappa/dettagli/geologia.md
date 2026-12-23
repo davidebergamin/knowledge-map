@@ -3,31 +3,35 @@
 ## Minerali
 Silicati: Quarzo, Feldspati, Miche, Pirosseni, Anfiboli, Olivina, Caolinite, Amianto
 Altri gruppi: Calcite, Gesso, Salgemma, Pirite, Ematite, Magnetite, Fluorite, Talco
-Elementi nativi: Oro nativo, Argento nativo, Rame nativo, Zolfo, Diamante, Grafite
+Elementi nativi: Oro nativo, Argento nativo, Rame nativo, Zolfo, Diamante, Grafite, Ferro tellurico
 Riconoscerli: Scala di Mohs, Sfaldatura, Lucentezza, Colore della polvere, Abito cristallino
 Struttura: Reticolo cristallino, Sistemi cristallini, Polimorfi, Classificazione di Strunz
+Feldspati e miche: Plagioclasio, Albite, Anortite, Ortoclasio, Microclino, Biotite, Muscovite, Clorite
+Ossidi e solfuri: Corindone, Rutilo, Spinello, Ilmenite, Uraninite, Sfalerite, Arsenopirite, Stibnite
 Persone: Teofrasto, Giorgio Agricola, Niccolò Stenone, René Just Haüy, Friedrich Mohs, James Dwight Dana
 
 ## Rocce magmatiche
-Intrusive: Granito, Diorite, Gabbro, Peridotite
-Effusive: Basalto, Andesite, Riolite, Ossidiana, Pomice, Porfido
-Origine: Magma, Cristallizzazione frazionata, Serie di Bowen, Batoliti, Filoni
-Classificazione: Contenuto di silice, Tessitura, Diagramma QAPF, Rocce acide, Rocce basiche
+Intrusive: Granito, Diorite, Gabbro, Peridotite, Granodiorite
+Effusive: Basalto, Andesite, Riolite, Ossidiana, Pomice, Porfido, Dacite, Komatiite
+Origine: Magma, Cristallizzazione frazionata, Serie di Bowen, Batoliti, Filoni, Intrusione ignea, Differenziazione magmatica
+Classificazione: Contenuto di silice, Tessitura, Diagramma QAPF, Rocce acide, Rocce basiche, Vetro vulcanico
 Persone: James Hutton, Norman Bowen, Albert Streckeisen
 
 ## Rocce sedimentarie
-Clastiche: Arenaria, Argillite, Conglomerato, Breccia, Tufo
-Chimiche: Travertino, Gesso, Salgemma, Selce
+Clastiche: Arenaria, Argillite, Conglomerato, Breccia, Tufo, Siltite, Grovacca
+Chimiche: Travertino, Gesso, Salgemma, Selce, Evaporite, Oolite, Carnallite
 Organogene: Calcare, Dolomia, Gesso di Dover, Carbone, Scisti bituminosi
-Formazione: Trasporto, Deposizione, Ghiaia e sabbia, Compattazione, Cementazione, Diagenesi
-Indizi: Strati, Fossili, Ripple mark, Bacino sedimentario
+Formazione: Trasporto, Deposizione, Ghiaia e sabbia, Compattazione, Cementazione, Diagenesi, Concrezione
+Indizi: Strati, Fossili, Ripple mark, Bacino sedimentario, Stratificazione incrociata, Fratture da disseccamento, Strutture sedimentarie
 Persone: Niccolò Stenone, Déodat de Dolomieu, Henry Clifton Sorby
 
 ## Rocce metamorfiche
-Rocce: Marmo, Ardesia, Scisto, Gneiss, Quarzite, Serpentinite, Eclogite
+Rocce: Marmo, Ardesia, Scisto, Gneiss, Quarzite, Serpentinite, Eclogite, Anfibolite
 Processi: Metamorfismo di contatto, Metamorfismo regionale, Metamorfismo da impatto, Metasomatismo
 Struttura: Foliazione, Scistosità, Grado metamorfico, Facies metamorfiche
 Ciclo: Protolito, Ciclo delle rocce, Migmatite, Fusione parziale
+Altre rocce: Granulite, Cornubianite, Fillade, Scisti verdi, Scisti blu, Milonite, Cataclasite, Tettonite
+Minerali indicatori: Andalusite, Cianite, Sillimanite, Staurolite, Epidoto
 Persone: Charles Lyell, George Barrow, Pentti Eskola, Victor Goldschmidt
 
 ## Gemme
@@ -36,13 +40,14 @@ Altre pietre: Ametista, Topazio, Acquamarina, Opale, Giada, Turchese, Granato, L
 Organiche: Perla, Ambra, Corallo, Avorio, Giaietto
 Valutarle: Carato, Purezza, Colore, Taglio, Indice di rifrazione
 Origine: Kimberliti, Pegmatiti, Gemme sintetiche
+Altre varietà: Berillo, Tormalina, Peridoto, Tanzanite, Calcedonio, Agata, Onice, Corniola
 Persone: Plinio il Vecchio, Al-Biruni, Auguste Verneuil
 
 ## Geochimica
-Composizione: Abbondanza degli elementi, Elementi in traccia, Terre rare, Composizione della crosta
+Composizione: Abbondanza degli elementi, Elementi in traccia, Terre rare, Composizione della crosta, Classificazione di Goldschmidt, Nuclidi primordiali
 Isotopi: Isotopi stabili, Isotopi radiogenici, Rapporti isotopici, Geocronologia
-Cicli: Ciclo delle rocce, Ciclo del carbonio, Ciclo dell'azoto, Ciclo del fosforo, Ciclo dello zolfo
-Applicazioni: Prospezione, Inquinamento, Cosmochimica
+Cicli: Ciclo delle rocce, Ciclo del carbonio, Ciclo dell'azoto, Ciclo del fosforo, Ciclo dello zolfo, Ciclo biogeochimico, Ciclo del calcio
+Applicazioni: Prospezione, Inquinamento, Cosmochimica, Biogeochimica, Geochimica organica
 Persone: Frank Wigglesworth Clarke, Vladimir Ivanovič Vernadskij, Victor Goldschmidt, Clair Patterson
 
 ## Crosta
@@ -77,41 +82,43 @@ Persone: Shen Kuo, William Gilbert, Carl Friedrich Gauss, Matuyama Motonori
 ## Geofisica
 Campi: Sismologia, Gravimetria, Geomagnetismo, Geotermia, Geodesia
 Metodi: Prospezione sismica, Georadar, Magnetometria, Tomografia elettrica
-Forma della Terra: Geoide, Ellissoide, Schiacciamento polare, Raggio terrestre
+Forma della Terra: Geoide, Ellissoide, Schiacciamento polare, Raggio terrestre, Figura della Terra, Rigonfiamento equatoriale, Terra sferica, Esperimento di Schiehallion
 Usi: Ricerca di risorse, Rischio sismico, Archeologia, Studio di altri pianeti
 Persone: Eratostene, Pierre Bouguer, Loránd Eötvös, Harold Jeffreys, Inge Lehmann
 
 ## Tettonica delle placche
-Placche: Placca pacifica, Placca africana, Placca euroasiatica, Placca nordamericana, Placca indo-australiana
-Margini: Margine divergente, Margine convergente, Margine trasforme
+Placche: Placca pacifica, Placca africana, Placca euroasiatica, Placca nordamericana, Placca indo-australiana, Placca antartica, Placca sudamericana
+Margini: Margine divergente, Margine convergente, Margine trasforme, Giunzione tripla, Margine passivo
 Motore: Convezione del mantello, Trazione della placca, Spinta delle dorsali
 Prove: Espansione dei fondali oceanici, Anomalie magnetiche, Distribuzione dei terremoti, Misure GPS
 Effetti: Montagne, Vulcani, Terremoti, Fosse oceaniche, Cintura di fuoco
+Placche minori: Placca arabica, Placca caraibica, Placca di Nazca, Placca di Cocos, Placca di Juan de Fuca, Placca delle Filippine, Placca di Scotia, Placca somala
 Persone: Arthur Holmes, Harry Hammond Hess, Marie Tharp, John Tuzo Wilson, Drummond Matthews, Dan McKenzie, Xavier Le Pichon
 
 ## Deriva dei continenti
-Supercontinenti: Pangea, Gondwana, Laurasia, Rodinia, Ciclo dei supercontinenti
-Oceani scomparsi: Tetide, Panthalassa, Giapeto
+Supercontinenti: Pangea, Gondwana, Laurasia, Rodinia, Ciclo dei supercontinenti, Pannotia, Kenorland, Vaalbara
+Oceani scomparsi: Tetide, Panthalassa, Giapeto, Paleotetide, Oceano Reico
 Prove: Incastro delle coste, Fossili comuni, Rocce corrispondenti, Tracce di ghiacciai
 Storia dell'idea: Ipotesi di Wegener, Critiche iniziali, Paleomagnetismo, Accettazione
+Continenti antichi: Laurentia, Baltica, Paleocontinente
 Persone: Abramo Ortelio, Eduard Suess, Alfred Wegener, Alexander du Toit
 
 ## Orogenesi
 Come nascono: Collisione continentale, Subduzione, Accrezione, Sollevamento
-Strutture: Pieghe, Sovrascorrimenti, Falde, Radici delle montagne
-Orogenesi note: Orogenesi alpina, Orogenesi ercinica, Orogenesi caledoniana
+Strutture: Pieghe, Sovrascorrimenti, Falde, Radici delle montagne, Anticlinale, Sinclinale, Diapiro, Bacino di avampaese
+Orogenesi note: Orogenesi alpina, Orogenesi ercinica, Orogenesi caledoniana, Orogenesi andina, Orogenesi laramide, Orogenesi algomana
 Catene: Alpi, Himalaya, Ande, Appalachi
 Persone: James Hall, Eduard Suess, Albert Heim, Émile Argand
 
 ## Faglie
-Tipi: Faglia normale, Faglia inversa, Faglia trascorrente, Faglia trasforme
-Parti: Piano di faglia, Tetto e letto, Rigetto, Specchio di faglia
-Strutture: Fossa tettonica, Horst, Rift, Pieghe
+Tipi: Faglia normale, Faglia inversa, Faglia trascorrente, Faglia trasforme, Faglia di distacco, Scollamento
+Parti: Piano di faglia, Tetto e letto, Rigetto, Specchio di faglia, Direzione e immersione
+Strutture: Fossa tettonica, Horst, Rift, Pieghe, Zona di taglio, Bacino di pull-apart
 Faglie note: Faglia di Sant'Andrea, Faglia nord-anatolica, Rift dell'Africa orientale
 Persone: Andrew Lawson, Harry Fielding Reid, John Tuzo Wilson
 
 ## Subduzione
-Elementi: Fossa oceanica, Placca in discesa, Prisma di accrezione, Piano di Wadati-Benioff
+Elementi: Fossa oceanica, Placca in discesa, Prisma di accrezione, Piano di Wadati-Benioff, Bacino di retroarco, Avanarco
 Tipi: Oceano sotto continente, Oceano sotto oceano, Obduzione
 Effetti: Archi vulcanici, Megaterremoti, Fusione del mantello, Tsunami
 Dove: Fossa delle Marianne, Ande, Giappone, Arco calabro
@@ -119,18 +126,19 @@ Persone: Wadati Kiyoo, Hugo Benioff, Harry Hammond Hess
 
 ## Vulcani
 Parti: Camera magmatica, Camino, Cratere, Caldera
-Tipi: Vulcano a scudo, Stratovulcano, Cono di scorie, Supervulcano, Vulcano sottomarino
+Tipi: Vulcano a scudo, Stratovulcano, Cono di scorie, Supervulcano, Vulcano sottomarino, Duomo di lava, Neck vulcanico, Maar
 Eruzioni: Eruzione hawaiana, Eruzione stromboliana, Eruzione vulcaniana, Eruzione pliniana
 Prodotti: Lava, Cenere vulcanica, Lapilli, Flusso piroclastico, Lahar, Gas vulcanici
 Vulcani noti: Vesuvio, Etna, Stromboli, Krakatoa, Fuji, Mauna Loa, Yellowstone
 Persone: Plinio il Giovane, William Hamilton, Giuseppe Mercalli, Alfred Lacroix, Katia Krafft, Maurice Krafft
 
 ## Terremoti
-Parti: Ipocentro, Epicentro, Faglia, Rimbalzo elastico
+Parti: Ipocentro, Epicentro, Faglia, Rimbalzo elastico, Meccanismo focale
 Misura: Scala Richter, Magnitudo momento, Scala Mercalli, Sismografo
 Sequenza: Scossa principale, Repliche, Sciame sismico, Liquefazione del terreno
-Prevenzione: Costruzioni antisismiche, Pericolosità sismica, Allerta precoce, Paleosismologia
+Prevenzione: Costruzioni antisismiche, Pericolosità sismica, Allerta precoce, Paleosismologia, Previsione dei terremoti
 Terremoti storici: Lisbona 1755, Messina 1908, Valdivia 1960, Tōhoku 2011
+Tipi: Terremoto interplacca, Terremoto intraplacca, Terremoto lento
 Persone: Zhang Heng, Robert Mallet, Giuseppe Mercalli, Harry Fielding Reid, Charles Richter, Kanamori Hiroo
 
 ## Onde sismiche
@@ -157,12 +165,12 @@ Persone: Robert Wilhelm Bunsen, Piero Ginori Conti
 ## Punti caldi
 Idea: Pennacchio del mantello, Vulcanismo intraplacca, Catena di vulcani, Traccia del punto caldo
 Esempi: Hawaii, Yellowstone, Islanda, Riunione, Galápagos
-Grandi eruzioni: Trappi del Deccan, Trappi siberiani, Grandi province ignee
+Grandi eruzioni: Trappi del Deccan, Trappi siberiani, Grandi province ignee, Basalti del fiume Columbia
 Persone: John Tuzo Wilson, William Jason Morgan
 
 ## Geomorfologia
 Forze: Forze endogene, Forze esogene, Gravità, Clima
-Forme: Montagne, Colline, Valli, Altopiani, Pianure, Canyon, Mesa
+Forme: Montagne, Colline, Valli, Altopiani, Pianure, Canyon, Mesa, Scarpata
 Processi: Degradazione meteorica, Erosione, Trasporto, Sedimentazione
 Modelli: Ciclo di Davis, Equilibrio dinamico, Evoluzione dei versanti
 Persone: Grove Karl Gilbert, William Morris Davis, Walther Penck, Luna Leopold
@@ -175,17 +183,18 @@ Frenarla: Rimboschimento, Terrazzamenti, Copertura vegetale
 Persone: James Hutton, John Playfair, Hugh Hammond Bennett
 
 ## Fiumi
-Parti: Sorgente, Alveo, Affluente, Foce, Bacino idrografico
-Forme: Meandri, Cascate, Rapide, Gole, Terrazzi fluviali, Golena
+Parti: Sorgente, Alveo, Affluente, Foce, Bacino idrografico, Confluenza, Distributore
+Forme: Meandri, Cascate, Rapide, Gole, Terrazzi fluviali, Golena, Sponda erosa, Barra di meandro
 Foci: Delta, Estuario, Conoide di deiezione
-Misure: Portata, Pendenza, Trasporto solido, Piena
+Misure: Portata, Pendenza, Trasporto solido, Piena, Carico di fondo, Carico in sospensione, Carico disciolto
+Tipi di alveo: Fiume a canali intrecciati, Fiume alluvionale, Fiume in roccia
 Persone: Leonardo da Vinci, John Wesley Powell, Luna Leopold
 
 ## Ghiacciai
 Tipi: Ghiacciaio alpino, Calotta glaciale, Piattaforma di ghiaccio, Ghiacciaio pedemontano
-Parti: Zona di accumulo, Zona di ablazione, Fronte, Crepacci, Seracchi
-Forme lasciate: Morene, Circhi glaciali, Valli a U, Fiordi, Massi erratici, Drumlin
-Oggi: Ritiro dei ghiacciai, Bilancio di massa, Permafrost, Iceberg
+Parti: Zona di accumulo, Zona di ablazione, Fronte, Crepacci, Seracchi, Scivolamento basale
+Forme lasciate: Morene, Circhi glaciali, Valli a U, Fiordi, Massi erratici, Drumlin, Esker, Till
+Oggi: Ritiro dei ghiacciai, Bilancio di massa, Permafrost, Iceberg, Glaciologia, Sollevamento postglaciale
 Persone: Horace-Bénédict de Saussure, Jean de Charpentier, Louis Agassiz, James David Forbes
 
 ## Carsismo
@@ -218,7 +227,7 @@ Persone: Ralph Alger Bagnold
 
 ## Stratigrafia
 Principi: Sovrapposizione, Orizzontalità originaria, Intersezione, Successione faunistica
-Unità: Strato, Formazione, Biozona, Facies
+Unità: Strato, Formazione, Biozona, Facies, Litostratigrafia, Stratigrafia sequenziale, Sezione stratigrafica, Località tipo
 Interruzioni: Discordanza, Lacuna, Trasgressione marina, Regressione marina
 Correlare: Fossili guida, Livelli di cenere, Magnetostratigrafia, Limite K-Pg
 Persone: Niccolò Stenone, Giovanni Arduino, William Smith, Georges Cuvier, Amanz Gressly
@@ -229,12 +238,13 @@ Paleozoico: Cambriano, Ordoviciano, Siluriano, Devoniano, Carbonifero, Permiano
 Mesozoico: Triassico, Giurassico, Cretacico
 Cenozoico: Paleogene, Neogene, Quaternario, Pleistocene, Olocene
 Definirli: Chiodo d'oro, Antropocene, Cronostratigrafia
+Precambriano: Eoarcheano, Paleoarcheano, Mesoarcheano, Neoarcheano, Paleoproterozoico, Mesoproterozoico, Neoproterozoico, Ediacarano
 Persone: Adam Sedgwick, Roderick Murchison, John Phillips, Charles Lyell, Arthur Holmes
 
 ## Datazione radiometrica
 Metodi: Uranio-piombo, Potassio-argon, Rubidio-stronzio, Radiocarbonio, Tracce di fissione
 Basi: Emivita, Isotopo padre, Isotopo figlio, Isocrona
-Altri metodi: Luminescenza, Dendrocronologia, Varve, Archeomagnetismo
+Altri metodi: Luminescenza, Dendrocronologia, Varve, Archeomagnetismo, Termocronologia
 Risultati: Età della Terra, Zirconi antichi, Età dei meteoriti
 Persone: Lord Kelvin, Ernest Rutherford, Bertram Boltwood, Arthur Holmes, Willard Libby, Clair Patterson
 
@@ -249,7 +259,7 @@ Persone: Louis Agassiz, James Croll, Albrecht Penck, Milutin Milanković
 Inizi: Formazione della Terra, Impatto gigante, Oceani primitivi, Intenso bombardamento tardivo
 Vita: Stromatoliti, Catastrofe dell'ossigeno, Esplosione cambriana, Conquista delle terre emerse
 Estinzioni di massa: Estinzione dell'Ordoviciano, Estinzione del Devoniano, Estinzione del Permiano, Estinzione del Triassico, Estinzione del Cretacico
-Idee: Uniformitarismo, Catastrofismo, Tempo profondo
+Idee: Uniformitarismo, Catastrofismo, Tempo profondo, Geologia storica, Paleogeografia
 Persone: James Hutton, Georges Cuvier, Charles Lyell, Luis Walter Álvarez, Preston Cloud
 
 ## Idrogeologia
@@ -261,9 +271,9 @@ Persone: Bernard Palissy, Henry Darcy, Oscar Edward Meinzer
 
 ## Giacimenti minerari
 Tipi: Giacimento idrotermale, Placer, Porfidi cupriferi, Giacimenti magmatici, Formazioni ferrifere a bande
-Minerali utili: Bauxite, Ematite, Galena, Calcopirite, Cinabro, Cassiterite
+Minerali utili: Bauxite, Ematite, Galena, Calcopirite, Cinabro, Cassiterite, Apatite, Wolframite
 Dal terreno al metallo: Prospezione, Carotaggio, Tenore, Miniera a cielo aperto, Miniera sotterranea
-Risorse critiche: Terre rare, Litio, Cobalto, Fosfati
+Risorse critiche: Terre rare, Litio, Cobalto, Fosfati, Coltan, Scheelite
 Persone: Giorgio Agricola, Waldemar Lindgren
 
 ## Petrolio e gas
@@ -274,9 +284,10 @@ Limiti: Riserve, Picco del petrolio, Perdite di petrolio
 Persone: Edwin Drake, Marion King Hubbert
 
 ## Suolo
-Strati: Orizzonti del suolo, Lettiera, Humus, Roccia madre del suolo
-Composizione: Sabbia, Limo, Argilla, Sostanza organica, Torba
-Proprietà: Tessitura, Fertilità, pH del suolo, Ritenzione idrica
+Strati: Orizzonti del suolo, Lettiera, Humus, Roccia madre del suolo, Strato superficiale
+Composizione: Sabbia, Limo, Argilla, Sostanza organica, Torba, Terreno franco
+Proprietà: Tessitura, Fertilità, pH del suolo, Ritenzione idrica, Salute del suolo
 Tipi: Černozëm, Podzol, Terra rossa, Laterite, Permafrost
-Problemi: Erosione del suolo, Desertificazione, Salinizzazione, Consumo di suolo
+Problemi: Erosione del suolo, Desertificazione, Salinizzazione, Consumo di suolo, Acidificazione del suolo
+Studio: Pedologia, Scienza del suolo, Edafologia, Pedosfera, Classificazione dei suoli, Fisica del suolo, Chimica del suolo, Morfologia del suolo
 Persone: Vasilij Dokučaev, Hans Jenny

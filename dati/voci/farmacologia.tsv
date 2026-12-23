@@ -241,6 +241,13 @@ Antibiotici	Profilassi antibiotica	Antibiotic prophylaxis		Antibiotic prophylaxi
 Antibiotici	Clostridioides difficile	Clostridioides difficile	Infezione da Clostridioides difficile	Clostridioides difficile infection	ok
 Antibiotici	Allergia alla penicillina	Penicillin allergy		Side effects of penicillin	ok
 Antibiotici	Antibiotici negli allevamenti	Antibiotics in livestock		Antibiotic use in livestock	ok
+Antibiotici	Altri farmaci:	Other drugs			ok
+Antibiotici	Cefalexina	Cefalexin	Cefalexina	Cefalexin	ok
+Antibiotici	Cefazolina	Cefazolin	Cefazolina	Cefazolin	ok
+Antibiotici	Eritromicina	Erythromycin	Eritromicina	Erythromycin	ok
+Antibiotici	Ampicillina	Ampicillin	Ampicillina	Ampicillin	ok
+Antibiotici	Doxiciclina	Doxycycline	Doxiciclina	Doxycycline	ok
+Antibiotici	Neomicina	Neomycin	Neomicina	Neomycin	ok
 Antidolorifici	Non oppioidi:	Non-opioids			ok
 Antidolorifici	Paracetamolo	Paracetamol	Paracetamolo	Paracetamol	ok
 Antidolorifici	Acido acetilsalicilico	Aspirin	Acido acetilsalicilico	Aspirin	ok
@@ -397,6 +404,15 @@ Vaccini	Vaiolo bovino	Cowpox	Vaiolo bovino	Cowpox	ok
 Vaccini	Eventi avversi al vaccino	Vaccine adverse events		Vaccine adverse event	ok
 Vaccini	Esitazione vaccinale	Vaccine hesitancy	Antivaccinismo	Vaccine hesitancy	ok
 Vaccini	Truffa di Wakefield	Wakefield fraud	Caso Wakefield	Wakefield MMR-autism fraud	ok
+Vaccini	Altri vaccini:	Other vaccines			ok
+Vaccini	Vaccino DTP	DPT vaccine	Vaccino anti-difterite, tetano, pertosse	DPT vaccine	ok
+Vaccini	Vaccino anti-epatite B	Hepatitis B vaccine	Vaccino anti-epatite B	Hepatitis B vaccine	ok
+Vaccini	Vaccino anti-Hib	Hib vaccine	Vaccino anti-Haemophilus influenzae	Hib vaccine	ok
+Vaccini	Vaccino meningococcico	Meningococcal vaccine	Vaccino meningococcico	Meningococcal vaccine	ok
+Vaccini	Vaccino pneumococcico	Pneumococcal vaccine	Vaccino anti-pneumococcico	Pneumococcal vaccine	ok
+Vaccini	Vaccino anti-rotavirus	Rotavirus vaccine		Rotavirus vaccine	ok
+Vaccini	Vaccino anti-varicella	Varicella vaccine	Vaccino anti-varicella	Varicella vaccine	ok
+Vaccini	Vaccino contro la febbre gialla	Yellow fever vaccine	Vaccino anti febbre gialla	Yellow fever vaccine	ok
 Anticoagulanti	Iniettabili:	Injectable			ok
 Anticoagulanti	Eparina	Heparin	Eparina	Heparin	ok
 Anticoagulanti	Eparina a basso peso molecolare	Low-molecular-weight heparin	Eparina a basso peso molecolare	Low-molecular-weight heparin	ok
@@ -901,6 +917,7 @@ Dipendenza	Cocaina	Cocaine	Cocaina	Cocaine	ok
 Dipendenza	Benzodiazepine	Benzodiazepines	Benzodiazepine	Benzodiazepine	ok
 Dipendenza	Barbiturici	Barbiturates	Barbiturici	Barbiturate	ok
 Dipendenza	Cannabis	Cannabis	Marijuana	Cannabis (drug)	ok
+Dipendenza	Allucinogeni	Hallucinogen	Allucinogeno	Hallucinogen	ok
 Dipendenza	Cervello:	Brain			ok
 Dipendenza	Sistema di ricompensa	Reward system	Sistema di ricompensa	Reward system	ok
 Dipendenza	Dopamina	Dopamine	Dopamina	Dopamine	ok
@@ -927,6 +944,15 @@ Dipendenza	Autosomministrazione	Self-administration		Self-administration	ok
 Dipendenza	Rat Park	Rat Park	Rat Park	Rat Park	ok
 Dipendenza	Sostanze controllate	Controlled substances		Controlled substance	ok
 Dipendenza	Convenzione unica sugli stupefacenti	Single Convention on Narcotic Drugs	Convenzione unica sugli stupefacenti	Single Convention on Narcotic Drugs	ok
+Dipendenza	Sostanze psicoattive	Psychoactive drug	Sostanza psicoattiva	Psychoactive drug	ok
+Dipendenza	Farmaci deprimenti	Depressant		Depressant	ok
+Dipendenza	Uso ricreativo di droghe	Recreational drug use		Recreational drug use	ok
+Dipendenza	Modi di fumare:	Ways of smoking			ok
+Dipendenza	Sigaretta	Cigarette	Sigaretta	Cigarette	ok
+Dipendenza	Sigaro	Cigar	Sigaro	Cigar	ok
+Dipendenza	Pipa	Pipe	Pipa	Tobacco pipe	ok
+Dipendenza	Narghilè	Hookah	Narghilè	Hookah	ok
+Dipendenza	Sigaretta elettronica	Electronic cigarette	Sigaretta elettronica	Electronic cigarette	ok
 Farmacovigilanza	Segnalare:	Reporting			ok
 Farmacovigilanza	Segnalazione spontanea	Spontaneous reporting	Farmacovigilanza	Pharmacovigilance	ok
 Farmacovigilanza	Yellow Card	Yellow Card		Yellow Card Scheme	ok
@@ -970,6 +996,7 @@ Veleni	Piombo	Lead	Saturnismo	Lead poisoning	ok
 Veleni	Cianuro	Cyanide	Cianuro	Cyanide	ok
 Veleni	Tallio	Thallium	Avvelenamento da tallio	Thallium poisoning	ok
 Veleni	Monossido di carbonio	Carbon monoxide	Intossicazione da monossido di carbonio	Carbon monoxide poisoning	ok
+Veleni	Avvelenamento da metalli	Metal toxicity		Metal toxicity	ok
 Veleni	Dalle piante:	From plants			ok
 Veleni	Cicuta	Hemlock	Conium maculatum	Conium maculatum	ok
 Veleni	Belladonna	Belladonna	Atropa belladonna	Atropa bella-donna	ok

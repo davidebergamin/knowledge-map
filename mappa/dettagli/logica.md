@@ -11,14 +11,14 @@ Persone: Aristotele, Crisippo di Soli, Boezio, Avicenna, Pietro Ispano, John Ven
 ## Logica proposizionale
 Elementi: Proposizione, Variabile proposizionale, Valore di verità, Formula ben formata
 Connettivi: Negazione, Congiunzione, Disgiunzione, Implicazione, Doppia implicazione
-Leggi: Leggi di De Morgan, Terzo escluso, Non contraddizione, Doppia negazione
+Leggi: Leggi di De Morgan, Terzo escluso, Non contraddizione, Doppia negazione, Principio di esplosione
 Regole: Modus ponens, Modus tollens, Risoluzione, Deduzione naturale
 Proprietà: Tautologia, Soddisfacibilità, Completezza, Decidibilità
 Persone: Crisippo di Soli, Augustus De Morgan, George Boole, Gottlob Frege, Emil Post
 
 ## Logica dei predicati
-Elementi: Predicato, Costanti e variabili, Funzioni, Dominio del discorso
-Quantificatori: Quantificatore universale, Quantificatore esistenziale, Variabili libere e vincolate, Unicità
+Elementi: Predicato, Costanti e variabili, Funzioni, Dominio del discorso, Formula atomica
+Quantificatori: Quantificatore universale, Quantificatore esistenziale, Variabili libere e vincolate, Unicità, Forma normale prenessa, Forma normale di Skolem
 Ordini: Logica del primo ordine, Logica del secondo ordine, Logica di ordine superiore
 Risultati: Teorema di completezza, Teorema di compattezza, Indecidibilità, Teorema di Löwenheim-Skolem
 Persone: Gottlob Frege, Charles Sanders Peirce, Bertrand Russell, Thoralf Skolem, Kurt Gödel, Alonzo Church
@@ -38,11 +38,12 @@ Usi: Circuiti digitali, Ricerche booleane, Semplificazione di funzioni, Funzioni
 Persone: George Boole, Augustus De Morgan, William Stanley Jevons, Ernst Schröder, Marshall Harvey Stone, Claude Shannon
 
 ## Teoria degli insiemi
-Basi: Appartenenza, Insieme vuoto, Sottoinsieme, Insieme delle parti
+Basi: Appartenenza, Insieme vuoto, Sottoinsieme, Insieme delle parti, Coppia ordinata, Ennupla, Multiinsieme, Universo
 Operazioni: Unione, Intersezione, Differenza, Prodotto cartesiano, Complementare
-Relazioni: Relazione di equivalenza, Relazione d'ordine, Funzione, Partizione
-Assiomi: Assiomi di Zermelo-Fraenkel, Assioma della scelta, Lemma di Zorn, Teorema del buon ordinamento
-Risultati: Teorema di Cantor, Ipotesi del continuo, Forcing, Universo costruibile
+Relazioni: Relazione di equivalenza, Relazione d'ordine, Funzione, Partizione, Classe di equivalenza, Relazione riflessiva, Relazione simmetrica, Relazione transitiva
+Assiomi: Assiomi di Zermelo-Fraenkel, Assioma della scelta, Lemma di Zorn, Teorema del buon ordinamento, Teoria ingenua degli insiemi, New Foundations
+Risultati: Teorema di Cantor, Ipotesi del continuo, Forcing, Universo costruibile, Universo di von Neumann
+Assiomi di Zermelo-Fraenkel: Assioma di estensionalità, Assioma di regolarità, Schema di specificazione, Assioma della coppia, Assioma dell'unione, Schema di rimpiazzamento, Assioma dell'infinito, Assioma delle parti
 Persone: Bernard Bolzano, Georg Cantor, Richard Dedekind, Ernst Zermelo, Abraham Fraenkel, Kurt Gödel, Paul Cohen
 
 ## Assiomi
@@ -53,10 +54,11 @@ Correnti: Formalismo, Logicismo, Intuizionismo, Programma di Hilbert, Gruppo Bou
 Persone: Euclide, Giuseppe Peano, David Hilbert, Alfred North Whitehead, Bertrand Russell
 
 ## Teoria delle categorie
-Basi: Oggetti, Morfismi, Composizione, Isomorfismo
-Funtori: Funtore, Trasformazione naturale, Equivalenza di categorie, Funtori aggiunti
-Costruzioni: Limiti e colimiti, Prodotto, Coprodotto, Proprietà universale
+Basi: Oggetti, Morfismi, Composizione, Isomorfismo, Diagramma commutativo, Categoria opposta, Sottocategoria
+Funtori: Funtore, Trasformazione naturale, Equivalenza di categorie, Funtori aggiunti, Funtore dimenticante, Funtore Hom
+Costruzioni: Limiti e colimiti, Prodotto, Coprodotto, Proprietà universale, Oggetto libero, Oggetti iniziali e terminali
 Risultati: Lemma di Yoneda, Topos, Monadi, Categorie superiori
+Tipi di categorie: Categoria concreta, Categoria cartesiana chiusa, Categoria degli insiemi, Categoria abeliana, Gruppoide
 Persone: Samuel Eilenberg, Saunders Mac Lane, Nobuo Yoneda, Alexander Grothendieck, William Lawvere
 
 ## Teoria dei tipi
@@ -69,13 +71,13 @@ Persone: Bertrand Russell, Alonzo Church, Haskell Curry, Per Martin-Löf, Jean-Y
 ## Infinito
 Idee: Infinito potenziale, Infinito attuale, Infinitesimi, Regresso all'infinito
 Cardinalità: Insiemi numerabili, Insiemi non numerabili, Alef-zero, Cardinalità del continuo, Argomento diagonale
-Ordinali: Numeri ordinali, Omega, Induzione transfinita, Grandi cardinali
+Ordinali: Numeri ordinali, Omega, Induzione transfinita, Grandi cardinali, Numeri transfiniti
 Paradossi: Albergo di Hilbert, Paradossi di Zenone, Paradosso di Galileo
 Persone: Zenone di Elea, Aristotele, Galileo Galilei, Bernard Bolzano, Georg Cantor, David Hilbert, Abraham Robinson
 
 ## Teoria dei modelli
 Basi: Struttura, Interpretazione, Soddisfacibilità, Modello di una teoria
-Risultati: Teorema di compattezza, Teorema di completezza, Teorema di Löwenheim-Skolem, Categoricità
+Risultati: Teorema di compattezza, Teorema di completezza, Teorema di Löwenheim-Skolem, Categoricità, Paradosso di Skolem, Ultraprodotto
 Verità: Definizione di verità di Tarski, Definibilità, Equivalenza elementare
 Usi: Analisi non standard, Modelli non standard, Eliminazione dei quantificatori
 Persone: Leopold Löwenheim, Thoralf Skolem, Alfred Tarski, Abraham Robinson, Saharon Shelah
@@ -85,7 +87,7 @@ Sistemi: Sistemi alla Hilbert, Deduzione naturale, Calcolo dei sequenti
 Risultati: Eliminazione del taglio, Dimostrazioni di coerenza, Analisi ordinale
 Tipi di prova: Dimostrazione diretta, Dimostrazione costruttiva, Dimostrazione per casi, Controesempio
 Al computer: Dimostrazione automatica, Assistenti di dimostrazione, Verifica formale
-Lessico: Congettura, Lemma, Corollario, Teorema
+Lessico: Congettura, Lemma, Corollario, Teorema, Dimostrazione matematica
 Persone: David Hilbert, Jacques Herbrand, Gerhard Gentzen, Dag Prawitz, Jean-Yves Girard
 
 ## Induzione matematica
@@ -112,7 +114,7 @@ Persone: David Hilbert, John von Neumann, Alfred Tarski, Kurt Gödel, John Barkl
 ## Macchina di Turing
 Parti: Nastro, Testina, Stati, Tabella di transizione
 Varianti: Macchina universale, Macchina non deterministica, Macchina con oracolo, Macchina multinastro
-Idee: Tesi di Church-Turing, Turing-completezza, Computabilità
+Idee: Tesi di Church-Turing, Turing-completezza, Computabilità, Modello di calcolo
 Esempi: Alacre castoro, Regola 110, Macchina a registri
 Persone: Emil Post, Alonzo Church, Alan Turing, Stephen Kleene
 
@@ -124,7 +126,7 @@ Sviluppi: Lambda calcolo tipato, Logica combinatoria, Programmazione funzionale
 Persone: Moses Schönfinkel, Haskell Curry, Alonzo Church, Stephen Kleene, John McCarthy, Dana Scott
 
 ## Problema della fermata
-Enunciato: Terminazione, Decidibilità, Semidecidibilità
+Enunciato: Terminazione, Decidibilità, Semidecidibilità, Problema di decisione
 Dimostrazione: Diagonalizzazione, Autoriferimento, Riduzione
 Conseguenze: Teorema di Rice, Entscheidungsproblem, Decimo problema di Hilbert, Costante di Chaitin
 Problemi indecidibili: Problema della corrispondenza di Post, Problema della parola, Tassellatura del piano
@@ -134,7 +136,7 @@ Persone: David Hilbert, Emil Post, Alonzo Church, Alan Turing, Jurij Matijasevi�
 Funzioni base: Funzione zero, Funzione successore, Proiezione, Composizione
 Classi: Funzioni ricorsive primitive, Funzioni ricorsive parziali, Funzioni ricorsive generali, Minimizzazione
 Esempi: Funzione di Ackermann, Fattoriale, Fibonacci
-Insiemi: Insiemi ricorsivi, Insiemi ricorsivamente enumerabili, Gradi di Turing, Gerarchia aritmetica
+Insiemi: Insiemi ricorsivi, Insiemi ricorsivamente enumerabili, Gradi di Turing, Gerarchia aritmetica, Riduzione di Turing
 Persone: Wilhelm Ackermann, Rózsa Péter, Kurt Gödel, Jacques Herbrand, Stephen Kleene
 
 ## Logica modale

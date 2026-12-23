@@ -16,14 +16,15 @@ Persone: Antoine-Laurent de Lavoisier, Max Planck, Bryan Kibble
 
 ## Secondo
 Definizioni: Frazione del giorno solare, Secondo delle effemeridi, Transizione del cesio-133
-Parti: Millisecondo, Microsecondo, Nanosecondo, Femtosecondo
+Parti: Millisecondo, Microsecondo, Nanosecondo, Femtosecondo, Shake
 Origine: Sistema sessagesimale, Minuti primi, Minuti secondi
 Futuro: Orologi ottici, Nuova definizione
+Multipli: Ora, Decennio, Millennio, Eone
 Persone: Al-Biruni, Christiaan Huygens, Louis Essen
 
 ## Ampere
 Definizioni: Forza tra due fili, Carica elementare, Elettroni al secondo
-Grandezze legate: Coulomb, Volt, Ohm, Faraday
+Grandezze legate: Coulomb, Volt, Ohm, Faraday, Amperora
 Misurare: Amperometro, Pinza amperometrica, Multimetro
 Valori tipici: Lampadina, Fulmine, Batteria del telefono, Corrente pericolosa
 Persone: André-Marie Ampère, Charles Augustin de Coulomb, Georg Simon Ohm
@@ -36,41 +37,41 @@ Persone: Daniel Gabriel Fahrenheit, René-Antoine Ferchault de Réaumur, Anders 
 
 ## Candela
 Definizioni: Fiamma di candela, Platino fuso, Efficacia luminosa
-Grandezze legate: Lumen, Lux, Luminanza, Intensità luminosa
+Grandezze legate: Lumen, Lux, Luminanza, Intensità luminosa, Potenza in candele
 Percezione: Sensibilità dell'occhio, Visione diurna, Visione notturna
 Misurare: Fotometro, Luxmetro, Esposimetro
 Persone: Pierre Bouguer, Johann Heinrich Lambert, Robert Wilhelm Bunsen
 
 ## Mole
 Definizioni: Numero di Avogadro, Dodici grammi di carbonio-12, Quantità di sostanza
-Usi: Massa molare, Volume molare, Concentrazione
+Usi: Massa molare, Volume molare, Concentrazione, Katal, Unità enzimatica
 Curiosità: Giorno della mole, Quanto è grande il numero
 Persone: Amedeo Avogadro, Wilhelm Ostwald, Jean Baptiste Perrin
 
 ## Newton
 Definizione: Massa per accelerazione, Chilogrammo per metro al secondo quadrato
-Altre unità: Chilogrammo-forza, Dina, Libbra-forza
+Altre unità: Chilogrammo-forza, Dina, Libbra-forza, Gravità standard, Newton secondo
 Misurare: Dinamometro, Cella di carico, Legge di Hooke
 Esempi: Peso di una mela, Spinta di un razzo, Forza di presa
 Persone: Robert Hooke, Isaac Newton
 
 ## Joule
 Definizione: Newton per metro, Watt per secondo
-Altre unità: Caloria, Chilowattora, Elettronvolt, BTU, Tonnellata di TNT
+Altre unità: Caloria, Chilowattora, Elettronvolt, BTU, Tonnellata di TNT, Joule secondo
 Misurare: Calorimetro, Contatore elettrico, Mulinello di Joule
 Esempi: Energia di un pasto, Benzina, Fulmine, Bomba atomica
 Persone: James Prescott Joule, Julius Robert von Mayer
 
 ## Watt
 Definizione: Joule al secondo, Volt per ampere
-Altre unità: Cavallo vapore, Chilowatt, Megawatt, Gigawatt
+Altre unità: Cavallo vapore, Chilowatt, Megawatt, Gigawatt, Luminosità solare
 Misurare: Wattmetro, Contatore, Freno Prony
 Esempi: Lampadina a LED, Ciclista, Centrale elettrica, Sole
 Persone: James Watt, Gaspard de Prony
 
 ## Pascal
 Definizione: Newton per metro quadrato
-Altre unità: Bar, Atmosfera, Millimetro di mercurio, PSI
+Altre unità: Bar, Atmosfera, Millimetro di mercurio, PSI, Torr
 Misurare: Manometro, Barometro, Sfigmomanometro, Vacuometro
 Esempi: Pressione atmosferica, Pneumatico, Pressione del sangue, Fondo dell'oceano
 Persone: Evangelista Torricelli, Blaise Pascal, Eugène Bourdon
@@ -82,7 +83,7 @@ Esempi: Pila stilo, Presa di casa, Alta tensione, Neurone
 Persone: Alessandro Volta, Edward Weston, Brian Josephson
 
 ## Hertz
-Definizione: Cicli al secondo, Inverso del periodo
+Definizione: Cicli al secondo, Inverso del periodo, Secondo reciproco, Radiante al secondo, Giri al minuto
 Multipli: Chilohertz, Megahertz, Gigahertz, Terahertz
 Misurare: Frequenzimetro, Diapason, Oscilloscopio, Stroboscopio
 Esempi: Rete elettrica, La a 440, Radio FM, Processore, Luce visibile
@@ -90,7 +91,7 @@ Persone: Heinrich Hertz
 
 ## Becquerel
 Definizione: Decadimenti al secondo, Attività di una sorgente
-Unità legate: Curie, Gray, Sievert, Rem
+Unità legate: Curie, Gray, Sievert, Rem, Roentgen, Rad
 Misurare: Contatore Geiger, Scintillatore, Dosimetro
 Esempi: Banana, Radon, Radiografia, Corpo umano
 Persone: Henri Becquerel, Marie Curie, Hans Wilhelm Geiger, Louis Harold Gray, Rolf Sievert
@@ -100,28 +101,28 @@ Unità di base: Metro, Chilogrammo, Secondo, Ampere, Kelvin, Mole, Candela
 Prefissi: Kilo, Mega, Giga, Milli, Micro, Nano
 Costanti che definiscono: Velocità della luce, Costante di Planck, Carica elementare, Costante di Boltzmann, Numero di Avogadro
 Chi lo gestisce: Ufficio internazionale dei pesi e delle misure, Conferenza generale, Istituti metrologici nazionali
-Storia: Sistema metrico decimale, Convenzione del Metro, Nascita del SI nel 1960, Ridefinizione del 2019
+Storia: Sistema metrico decimale, Convenzione del Metro, Nascita del SI nel 1960, Ridefinizione del 2019, Sistema MKS
 Persone: Gabriel Mouton, Charles-Maurice de Talleyrand-Périgord, Giovanni Giorgi
 
 ## Sistema imperiale
-Lunghezza: Pollice, Piede, Iarda, Miglio
-Peso: Oncia, Libbra, Stone, Tonnellata corta
-Volume: Pinta, Gallone, Oncia fluida, Barile
-Uso: Stati Uniti, Regno Unito, Aviazione, Schermi
+Lunghezza: Pollice, Piede, Iarda, Miglio, Braccio marino, Furlong
+Peso: Oncia, Libbra, Stone, Tonnellata corta, Sistema avoirdupois, Peso troy, Grano, Hundredweight
+Volume: Pinta, Gallone, Oncia fluida, Barile, Bushel, Quarto, Cucchiaio da tavola, Tazza
+Uso: Stati Uniti, Regno Unito, Aviazione, Schermi, Unità consuetudinarie statunitensi, Iarda e libbra internazionali, Sistema piede-libbra-secondo
 Errori famosi: Mars Climate Orbiter, Volo Air Canada 143
 Persone: Edmund Gunter
 
 ## Sistema CGS
 Unità di base: Centimetro, Grammo, Secondo
 Unità derivate: Dina, Erg, Poise, Stokes
-Elettromagnetismo: Gauss, Oersted, Maxwell, Unità elettrostatiche
+Elettromagnetismo: Gauss, Oersted, Maxwell, Unità elettrostatiche, Unità di Heaviside-Lorentz
 Dove resta: Astrofisica, Fisica teorica
 Persone: Carl Friedrich Gauss, Wilhelm Eduard Weber, James Clerk Maxwell
 
 ## Unità naturali
 Unità di Planck: Lunghezza di Planck, Tempo di Planck, Massa di Planck, Temperatura di Planck
 Unità atomiche: Raggio di Bohr, Hartree, Massa dell'elettrone
-Costanti poste a uno: Velocità della luce, Costante di Planck ridotta, Costante gravitazionale
+Costanti poste a uno: Velocità della luce, Costante di Planck ridotta, Costante gravitazionale, Unità geometrizzate
 Senza dimensioni: Costante di struttura fine, Radiante, Rapporto tra masse
 Persone: George Johnstone Stoney, Max Planck, Arnold Sommerfeld
 
@@ -131,41 +132,42 @@ Distanze: Stadio, Lega, Miglio romano, Li, Parasanga
 Pesi: Talento, Mina, Siclo, Libbra romana, Dracma
 Volumi e terre: Anfora, Staio, Moggio, Iugero, Pertica
 Standard antichi: Cubito reale, Pesi di Harappa, Unificazione di Qin
+Asia orientale: Chi, Cun, Shaku, Ken, Jin, Picul
 Persone: Erodoto, Qin Shi Huang, Vitruvio, Carlo Magno
 
 ## Lunghezza
 Scale: Atomo, Virus, Capello, Essere umano, Terra, Galassia
 Strumenti: Righello, Metro a nastro, Calibro, Micrometro, Telemetro laser
 Tecniche: Triangolazione, Interferometria, Parallasse, Sonar
-Unità speciali: Ångström, Miglio nautico, Anno luce, Parsec
+Unità speciali: Ångström, Miglio nautico, Anno luce, Parsec, Sistema astronomico di unità, Raggio solare, Unità X
 Persone: Eratostene, Anders Jonas Ångström, Albert Michelson
 
 ## Massa
 Scale: Elettrone, Granello di sabbia, Elefante, Terra, Sole
 Strumenti: Bilancia a bracci uguali, Bilancia elettronica, Spettrometro di massa
-Unità speciali: Unità di massa atomica, Carato, Massa solare, Oncia troy
+Unità speciali: Unità di massa atomica, Carato, Massa solare, Oncia troy, Massa terrestre, Massa gioviana
 Idee: Massa e peso, Massa inerziale, Conservazione della massa
 Persone: Henry Cavendish, Antoine-Laurent de Lavoisier
 
 ## Area e volume
-Area: Metro quadrato, Ettaro, Acro, Chilometro quadrato
+Area: Metro quadrato, Ettaro, Acro, Chilometro quadrato, Miglio quadrato, Barn, Pyeong
 Volume: Metro cubo, Litro, Millilitro, Barile
 Misurare: Planimetro, Cilindro graduato, Spostamento dell'acqua, Flussometro
 Formule: Area del cerchio, Volume della sfera, Metodo di esaustione, Integrali
 Persone: Eudosso di Cnido, Archimede, Bonaventura Cavalieri
 
 ## Velocità
-Unità: Metri al secondo, Chilometri orari, Nodo, Mach
+Unità: Metri al secondo, Chilometri orari, Nodo, Mach, Miglia orarie
 Strumenti: Tachimetro, Autovelox, Tubo di Pitot, Solcometro
 Velocità note: Luce, Suono, Ghepardo, Terra attorno al Sole
 Misura della luce: Lune di Giove, Ruota dentata, Specchio rotante
 Persone: Ole Rømer, Henri Pitot, Hippolyte Fizeau, Léon Foucault, Ernst Mach
 
 ## Angolo
-Unità: Grado, Radiante, Primo d'arco, Secondo d'arco, Gradiente
+Unità: Grado, Radiante, Primo d'arco, Secondo d'arco, Gradiente, Milliradiante
 Strumenti: Goniometro, Sestante, Teodolite, Livella
 Usi: Navigazione, Topografia, Astronomia, Edilizia
-Tre dimensioni: Angolo solido, Steradiante, Inclinazione
+Tre dimensioni: Angolo solido, Steradiante, Inclinazione, Grado quadrato
 Persone: Ipparco di Nicea, Roger Cotes, John Hadley
 
 ## Energia
@@ -176,9 +178,9 @@ Scale: Fotone, Barretta di cioccolato, Fulmine, Supernova
 Persone: James Prescott Joule, Nicolas Clément, Wilbur Atwater
 
 ## Analisi dimensionale
-Idee: Dimensioni fisiche, Omogeneità, Grandezze adimensionali, Conversione di unità
+Idee: Dimensioni fisiche, Omogeneità, Grandezze adimensionali, Conversione di unità, Grandezza fisica, Costante fisica, Sistema internazionale delle grandezze
 Strumenti: Teorema di Buckingham, Leggi di scala, Modelli in scala
-Numeri puri: Numero di Reynolds, Numero di Mach, Numero di Froude
+Numeri puri: Numero di Reynolds, Numero di Mach, Numero di Froude, Neper, Frazione in volume, Parti per milione, Densità relativa
 Incertezza: Errore di misura, Cifre significative, Precisione e accuratezza, Taratura
 Persone: Joseph Fourier, William Froude, Osborne Reynolds, Edgar Buckingham
 

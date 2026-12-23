@@ -32,6 +32,7 @@ Equazioni differenziali: Integrali
 Aritmetica modulare: Numeri primi, Equazioni
 Teoria dei numeri: Aritmetica modulare
 Teoria dei grafi: Combinatoria, Logica/Teoria degli insiemi
+Teoria degli ordini: Logica/Teoria degli insiemi
 Relazioni di ricorrenza: Combinatoria, Polinomi
 Geometrie non euclidee: Trigonometria
 Serie: Derivate

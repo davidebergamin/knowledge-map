@@ -31,6 +31,8 @@
 	Polimeri	Polymers	Polimero	Polymer	ok
 	Sintesi organica	Organic synthesis	Sintesi organica	Organic synthesis	ok
 	Biomolecole	Biomolecules	Biomolecola	Biomolecule	ok
+	Sostanze naturali	Natural products	Sostanza naturale	Natural product	ok
+	Composti eterociclici	Heterocyclic compounds	Composto eterociclico	Heterocyclic compound	ok
 	Chimica inorganica:	Inorganic chemistry			ok
 	Metalli	Metals	Metallo	Metal	ok
 	Sali	Salts	Sale	Salt (chemistry)	ok
@@ -38,6 +40,7 @@
 	Chimica metallorganica	Organometallic chemistry	Chimica metallorganica	Organometallic chemistry	ok
 	Ossidi	Oxides	Ossido	Oxide	ok
 	Acidi inorganici	Inorganic acids	Acido minerale	Mineral acid	ok
+	Composti molecolari	Molecular compounds	Molecola	Molecule	ok
 	Chimica fisica:	Physical chemistry			ok
 	Termochimica	Thermochemistry	Termochimica	Thermochemistry	ok
 	Elettrochimica	Electrochemistry	Elettrochimica	Electrochemistry	ok
@@ -87,6 +90,8 @@ Tavola periodica	Gruppi	Groups	Gruppo della tavola periodica	Group (periodic tab
 Tavola periodica	Periodi	Periods	Periodo della tavola periodica	Period (periodic table)	ok
 Tavola periodica	Blocchi s p d f	S p d f blocks	Blocco della tavola periodica	Block (periodic table)	ok
 Tavola periodica	Legge periodica	Periodic law	Proprietà periodica	Periodic trends	ok
+Tavola periodica	Elementi dei gruppi principali	Main-group elements		Main-group element	ok
+Tavola periodica	Peso atomico standard	Standard atomic weight		Standard atomic weight	ok
 Tavola periodica	Metalli:	Metals			ok
 Tavola periodica	Metalli alcalini	Alkali metal	Metalli alcalini	Alkali metal	ok
 Tavola periodica	Metalli alcalino-terrosi	Alkaline earth metals	Metalli alcalino terrosi	Alkaline earth metal	ok
@@ -94,22 +99,32 @@ Tavola periodica	Elementi di transizione	Transition metal	Elementi di transizion
 Tavola periodica	Lantanoidi	Lanthanide	Lantanoidi	Lanthanide	ok
 Tavola periodica	Attinoidi	Actinide	Attinoidi	Actinide	ok
 Tavola periodica	Metalli del blocco p	P-block metals	Metalli di post-transizione	Post-transition metal	ok
+Tavola periodica	Metalli nobili	Noble metals	Metallo nobile	Noble metal	ok
+Tavola periodica	Gruppo del platino	Platinum group	Metalli del gruppo del platino	Platinum group	ok
 Tavola periodica	Semimetalli e non metalli:	Metalloids and nonmetals			ok
 Tavola periodica	Semimetalli	Metalloids	Metalloide	Metalloid	ok
 Tavola periodica	Non metalli	Nonmetals	Non metallo	Nonmetal	ok
 Tavola periodica	Alogeni	Halogen	Alogeni	Halogen	ok
 Tavola periodica	Gas nobili	Noble gas	Gas nobili	Noble gas	ok
 Tavola periodica	Calcogeni	Chalcogens	Elementi del gruppo 16	Chalcogen	ok
+Tavola periodica	Gruppo del boro	Boron group	Gruppo del boro	Boron group	ok
+Tavola periodica	Gruppo del carbonio	Carbon group	Gruppo del carbonio	Carbon group	ok
+Tavola periodica	Pnictogeni	Pnictogens	Gruppo dell'azoto	Pnictogen	ok
 Tavola periodica	Proprietà periodiche:	Periodic trends			ok
 Tavola periodica	Elettronegatività	Electronegativity	Elettronegatività	Electronegativity	ok
 Tavola periodica	Raggio atomico	Atomic radius	Raggio atomico	Atomic radius	ok
 Tavola periodica	Energia di ionizzazione	Ionization energy	Energia di ionizzazione	Ionization energy	ok
 Tavola periodica	Carattere metallico	Metallic character	Metallo	Metal	ok
+Tavola periodica	Raggio di van der Waals	Van der Waals radius	Raggio di van der Waals	Van der Waals radius	ok
 Tavola periodica	Storia:	History			ok
 Tavola periodica	Triadi di Döbereiner	Döbereiner's triads		Döbereiner's triads	ok
 Tavola periodica	Legge delle ottave	Law of octaves		History of the periodic table	ok
 Tavola periodica	Tavola di Mendeleev	Mendeleev's table		History of the periodic table	ok
 Tavola periodica	Elementi superpesanti	Superheavy elements	Transattinoidi	Superheavy element	ok
+Tavola periodica	Elementi sintetici	Synthetic elements		Synthetic element	ok
+Tavola periodica	Elementi transuranici	Transuranium elements	Elemento transuranico	Transuranium element	ok
+Tavola periodica	Tavola periodica estesa	Extended periodic table	Tavola periodica degli elementi estesa	Extended periodic table	ok
+Tavola periodica	Ununennio	Ununennium	Ununennio	Ununennium	ok
 Orbitali	Forme:	Shapes			ok
 Orbitali	Orbitale s	S orbital	Orbitale atomico	Atomic orbital	ok
 Orbitali	Orbitale p	P orbital	Orbitale atomico	Atomic orbital	ok
@@ -142,6 +157,9 @@ Legame chimico	Legame doppio	Double bond	Doppio legame	Double bond	ok
 Legame chimico	Legame triplo	Triple bond	Triplo legame	Triple bond	ok
 Legame chimico	Legame polare	Polar bond	Polarità	Chemical polarity	ok
 Legame chimico	Elettronegatività	Electronegativity	Elettronegatività	Electronegativity	ok
+Legame chimico	Legame sigma	Sigma bond	Legame σ	Sigma bond	ok
+Legame chimico	Legame pi greco	Pi bond	Legame π	Pi bond	ok
+Legame chimico	Valenza	Valence	Valenza (chimica)	Valence (chemistry)	ok
 Legame chimico	Teorie:	Theories			ok
 Legame chimico	Regola dell'ottetto	Octet rule	Regola dell'ottetto	Octet rule	ok
 Legame chimico	Strutture di Lewis	Lewis structures	Struttura di Lewis	Lewis structure	ok
@@ -153,9 +171,14 @@ Legame chimico	Teoria VSEPR	VSEPR theory	Teoria VSEPR	VSEPR theory	ok
 Legame chimico	Angolo di legame	Bond angle	Angolo di legame	Molecular geometry	ok
 Legame chimico	Lunghezza di legame	Bond length	Lunghezza di legame	Bond length	ok
 Legame chimico	Momento di dipolo	Dipole moment		Electric dipole moment	ok
+Legame chimico	Geometria lineare	Linear geometry		Linear molecular geometry	ok
+Legame chimico	Geometria angolare	Bent geometry		Bent molecular geometry	ok
+Legame chimico	Geometria trigonale planare	Trigonal planar geometry		Trigonal planar molecular geometry	ok
+Legame chimico	Geometria trigonale piramidale	Trigonal pyramidal geometry		Trigonal pyramidal molecular geometry	ok
 Legame chimico	Energia:	Energy			ok
 Legame chimico	Energia di legame	Binding energy	Energia di legame	Binding energy	ok
 Legame chimico	Energia reticolare	Lattice energy	Energia reticolare	Lattice energy	ok
+Legame chimico	Energia di dissociazione	Bond dissociation energy	Energia di dissociazione di legame	Bond dissociation energy	ok
 Isotopi	Idea:	Concept			ok
 Isotopi	Nuclide	Nuclide	Nuclide	Nuclide	ok
 Isotopi	Numero di neutroni	Neutron number	Numero neutronico	Neutron number	ok
@@ -167,6 +190,9 @@ Isotopi	Trizio	Tritium	Trizio	Tritium	ok
 Isotopi	Carbonio-14	Carbon-14	Carbonio-14	Carbon-14	ok
 Isotopi	Uranio-235	Uranium-235	Uranio-235	Uranium-235	ok
 Isotopi	Uranio-238	Uranium-238		Uranium-238	ok
+Isotopi	Elio-4	Helium-4	Elio-4	Helium-4	ok
+Isotopi	Potassio-40	Potassium-40		Potassium-40	ok
+Isotopi	Cobalto-60	Cobalt-60	Cobalto-60	Cobalt-60	ok
 Isotopi	Stabilità:	Stability			ok
 Isotopi	Isotopi stabili	Stable isotopes	Isotopo stabile	Stable isotope	ok
 Isotopi	Radioisotopi	Radioisotopes	Radionuclide	Radionuclide	ok
@@ -193,6 +219,8 @@ Forze intermolecolari	Tensione superficiale	Surface tension	Tensione superficial
 Forze intermolecolari	Viscosità	Viscosity	Viscosità	Viscosity	ok
 Forze intermolecolari	Capillarità	Capillary action	Capillarità	Capillary action	ok
 Forze intermolecolari	Solubilità	Solubility	Solubilità	Solubility	ok
+Forze intermolecolari	Idrofilia	Hydrophilicity		Hydrophile	ok
+Forze intermolecolari	Lipofilia	Lipophilicity	Liposolubilità	Lipophilicity	ok
 Forze intermolecolari	Dove contano:	Where they matter			ok
 Forze intermolecolari	Struttura dell'acqua	Structure of water		Properties of water	ok
 Forze intermolecolari	Ripiegamento delle proteine	Protein folding	Ripiegamento delle proteine	Protein folding	ok
@@ -203,6 +231,10 @@ Forze intermolecolari	Riconoscimento molecolare	Molecular recognition	Riconoscim
 Forze intermolecolari	Autoassemblaggio	Self-assembly	Auto-assemblaggio molecolare	Molecular self-assembly	ok
 Forze intermolecolari	Eteri corona	Crown ether	Eteri corona	Crown ether	ok
 Forze intermolecolari	Macchine molecolari	Molecular machines	Nanomacchina	Molecular machine	ok
+Forze intermolecolari	Chimica host-guest	Host-guest chemistry	Chimica ospite/ospitante	Host–guest chemistry	ok
+Forze intermolecolari	Clatrati	Clathrates	Clatrato	Clathrate compound	ok
+Forze intermolecolari	Fullereni endoedrici	Endohedral fullerenes	Fullerene endoedrico	Endohedral fullerene	ok
+Forze intermolecolari	Anfifili	Amphiphiles	Anfifilico	Amphiphile	ok
 Elementi chimici	Non metalli:	Nonmetals			ok
 Elementi chimici	Idrogeno	Hydrogen	Idrogeno	Hydrogen	ok
 Elementi chimici	Carbonio	Carbon	Carbonio	Carbon	ok
@@ -352,6 +384,10 @@ Stechiometria	Formula minima	Empirical formula	Formula minima	Empirical formula	
 Stechiometria	Formula molecolare	Molecular formula	Formula molecolare	Molecular formula	ok
 Stechiometria	Formula di struttura	Structural formula	Formula di struttura	Structural formula	ok
 Stechiometria	Nomenclatura chimica	Chemical nomenclature	Nomenclatura chimica	Chemical nomenclature	ok
+Stechiometria	Formula scheletrica	Skeletal formula		Skeletal formula	ok
+Stechiometria	Composti non stechiometrici	Non-stoichiometric compounds	Composto non stechiometrico	Non-stoichiometric compound	ok
+Stechiometria	Nomenclatura IUPAC inorganica	IUPAC inorganic nomenclature	Nomenclatura chimica inorganica	IUPAC nomenclature of inorganic chemistry	ok
+Stechiometria	Nomenclatura IUPAC organica	IUPAC organic nomenclature	Nomenclatura IUPAC dei composti organici	IUPAC nomenclature of organic chemistry	ok
 Stechiometria	Equazioni:	Equations			ok
 Stechiometria	Equazione chimica	Chemical equation	Equazione chimica	Chemical equation	ok
 Stechiometria	Bilanciamento	Balancing	Equazione chimica	Chemical equation	ok
@@ -395,16 +431,34 @@ Acidi e basi	Acido citrico	Citric acid	Acido citrico	Citric acid	ok
 Acidi e basi	Ammoniaca	Ammonia	Ammoniaca	Ammonia	ok
 Acidi e basi	Soda caustica	Caustic soda	Idrossido di sodio	Sodium hydroxide	ok
 Acidi e basi	Bicarbonato di sodio	Sodium bicarbonate	Bicarbonato di sodio	Sodium bicarbonate	ok
+Acidi e basi	Idrossido di potassio	Potassium hydroxide	Idrossido di potassio	Potassium hydroxide	ok
+Acidi e basi	Idrossido di calcio	Calcium hydroxide	Idrossido di calcio	Calcium hydroxide	ok
+Acidi e basi	Idrossido di magnesio	Magnesium hydroxide	Idrossido di magnesio	Magnesium hydroxide	ok
+Acidi e basi	Particelle e specie:	Particles and species			ok
+Acidi e basi	Protonazione	Protonation	Protonazione	Protonation	ok
+Acidi e basi	Deprotonazione	Deprotonation		Deprotonation	ok
+Acidi e basi	Ione idronio	Hydronium	Idronio	Hydronium	ok
+Acidi e basi	Elettrofili	Electrophiles	Elettrofilo	Electrophile	ok
+Acidi e basi	Nucleofili	Nucleophiles	Nucleofilo	Nucleophile	ok
+Acidi e basi	Teoria HSAB	HSAB theory	Teoria HSAB	HSAB theory	ok
+Acidi e basi	Superbasi	Superbases	Superbase	Superbase	ok
+Acidi e basi	Alcali	Alkali		Alkali	ok
 Ossidoriduzione	Idea:	Concept			ok
 Ossidoriduzione	Ossidazione	Oxidation	Ossidazione	Oxidation	ok
 Ossidoriduzione	Riduzione	Reduction	Ossidoriduzione	Redox	ok
 Ossidoriduzione	Numero di ossidazione	Oxidation number	Stato di ossidazione	Oxidation state	ok
 Ossidoriduzione	Trasferimento di elettroni	Electron transfer	Trasferimento di elettroni	Electron transfer	ok
+Ossidoriduzione	Semireazione	Half-reaction	Semireazione	Half-reaction	ok
+Ossidoriduzione	Disproporzione	Disproportionation	Dismutazione (chimica)	Disproportionation	ok
 Ossidoriduzione	Agenti:	Agents			ok
 Ossidoriduzione	Ossidanti	Oxidizing agents	Ossidante	Oxidizing agent	ok
 Ossidoriduzione	Riducenti	Reducing agents	Riducente	Reducing agent	ok
 Ossidoriduzione	Coppia redox	Redox couple	Ossidoriduzione	Redox	ok
 Ossidoriduzione	Potenziale di riduzione	Reduction potential	Potenziale di riduzione	Reduction potential	ok
+Ossidoriduzione	Permanganato di potassio	Potassium permanganate	Permanganato di potassio	Potassium permanganate	ok
+Ossidoriduzione	Dicromato di potassio	Potassium dichromate	Bicromato di potassio	Potassium dichromate	ok
+Ossidoriduzione	Boroidruro di sodio	Sodium borohydride	Boroidruro di sodio	Sodium borohydride	ok
+Ossidoriduzione	Litio alluminio idruro	Lithium aluminium hydride	Tetraidroalluminato di litio	Lithium aluminium hydride	ok
 Ossidoriduzione	Nella vita di tutti i giorni:	In everyday life			ok
 Ossidoriduzione	Combustione	Combustion	Combustione	Combustion	ok
 Ossidoriduzione	Ruggine	Rust	Ruggine	Rust	ok
@@ -433,17 +487,22 @@ Cinetica chimica	Teoria delle collisioni	Collision theory	Teoria delle collision
 Cinetica chimica	Stato di transizione	Transition state	Stato di transizione	Transition state	ok
 Cinetica chimica	Energia di attivazione	Activation energy	Energia di attivazione	Activation energy	ok
 Cinetica chimica	Equazione di Arrhenius	Arrhenius equation	Equazione di Arrhenius	Arrhenius equation	ok
+Cinetica chimica	Postulato di Hammond	Hammond's postulate	Postulato di Hammond	Hammond's postulate	ok
+Cinetica chimica	Coordinata di reazione	Reaction coordinate	Coordinata di reazione	Reaction coordinate	ok
 Cinetica chimica	Meccanismi:	Mechanisms			ok
 Cinetica chimica	Stadio elementare	Elementary step	Reazione elementare	Elementary reaction	ok
 Cinetica chimica	Stadio lento	Rate-determining step	Stadio cineticamente determinante	Rate-determining step	ok
 Cinetica chimica	Intermedio di reazione	Reaction intermediate	Intermedio di reazione	Reaction intermediate	ok
 Cinetica chimica	Reazione a catena	Chain reaction	Reazione a catena	Chain reaction	ok
 Cinetica chimica	Radicali liberi	Free radicals	Radicale libero	Radical (chemistry)	ok
+Cinetica chimica	Meccanismo di reazione	Reaction mechanism	Meccanismo di reazione	Reaction mechanism	ok
+Cinetica chimica	Frecce curve	Arrow pushing		Arrow pushing	ok
 Equilibrio chimico	Idea:	Concept			ok
 Equilibrio chimico	Reazione reversibile	Reversible reaction	Reazione reversibile	Reversible reaction	ok
 Equilibrio chimico	Equilibrio dinamico	Dynamic equilibrium	Equilibrio dinamico	Dynamic equilibrium	ok
 Equilibrio chimico	Costante di equilibrio	Equilibrium constant	Costante di equilibrio	Equilibrium constant	ok
 Equilibrio chimico	Quoziente di reazione	Reaction quotient		Reaction quotient	ok
+Equilibrio chimico	Legge di azione di massa	Law of mass action	Legge di azione di massa	Law of mass action	ok
 Equilibrio chimico	Spostarlo:	Shifting it			ok
 Equilibrio chimico	Principio di Le Châtelier	Le Chatelier's principle	Principio di Le Châtelier	Le Chatelier's principle	ok
 Equilibrio chimico	Effetto della pressione	Effect of pressure	Principio di Le Châtelier	Le Chatelier's principle	ok
@@ -476,6 +535,7 @@ Catalisi	Processo di contatto	Contact process		Contact process	ok
 Catalisi	Cracking catalitico	Catalytic cracking	Cracking catalitico	Fluid catalytic cracking	ok
 Catalisi	Marmitta catalitica	Catalytic converter	Convertitore catalitico	Catalytic converter	ok
 Catalisi	Idrogenazione	Hydrogenation	Idrogenazione	Hydrogenation	ok
+Catalisi	Reazione del gas d'acqua	Water-gas shift reaction	Reazione di spostamento del gas d'acqua	Water–gas shift reaction	ok
 Catalisi	Catalizzatori:	Catalysts			ok
 Catalisi	Zeoliti	Zeolites	Zeolite	Zeolite	ok
 Catalisi	Platino	Platinum	Platino	Platinum	ok
@@ -495,6 +555,7 @@ Mole	Molarità	Molarity	Concentrazione di quantità di sostanza	Molar concentrat
 Mole	Molalità	Molality	Molalità	Molality	ok
 Mole	Frazione molare	Mole fraction	Frazione molare	Mole fraction	ok
 Mole	Parti per milione	Parts per million	Parti per milione	Parts per million	ok
+Mole	Concentrazione di massa	Mass concentration	Concentrazione massica	Mass concentration (chemistry)	ok
 Mole	Storia:	History			ok
 Mole	Ipotesi di Avogadro	Avogadro's hypothesis	Legge di Avogadro	Avogadro's law	ok
 Mole	Congresso di Karlsruhe	Karlsruhe Congress	Congresso di Karlsruhe	Karlsruhe Congress	ok
@@ -566,6 +627,8 @@ Solidi cristallini	Polimorfismo	Polymorphism	Polimorfismo (chimica)	Crystal poly
 Solidi cristallini	Allotropia	Allotropy	Allotropia (chimica)	Allotropy	ok
 Solidi cristallini	Solidi amorfi	Amorphous solids	Solido amorfo	Amorphous solid	ok
 Solidi cristallini	Vetro	Glass	Vetro	Glass	ok
+Solidi cristallini	Allotropi del fosforo	Allotropes of phosphorus	Allotropi del fosforo	Allotropes of phosphorus	ok
+Solidi cristallini	Allotropi dello zolfo	Allotropes of sulfur		Allotropes of sulfur	ok
 Solidi cristallini	Allotropi del carbonio:	Carbon allotropes			ok
 Solidi cristallini	Diamante	Diamond	Diamante	Diamond	ok
 Solidi cristallini	Grafite	Graphite	Grafite	Graphite	ok
@@ -578,6 +641,8 @@ Soluzioni	Soluto	Solute	Soluto	Solute	ok
 Soluzioni	Solubilità	Solubility	Solubilità	Solubility	ok
 Soluzioni	Saturazione	Saturation		Saturation (chemistry)	ok
 Soluzioni	Soluzione satura	Saturated solution	Solubilità	Solubility	ok
+Soluzioni	Soluzione acquosa	Aqueous solution	Soluzione acquosa	Aqueous solution	ok
+Soluzioni	Miscibilità	Miscibility		Miscibility	ok
 Soluzioni	Concentrazione:	Concentration			ok
 Soluzioni	Molarità	Molarity	Concentrazione di quantità di sostanza	Molar concentration	ok
 Soluzioni	Molalità	Molality	Molalità	Molality	ok
@@ -593,6 +658,9 @@ Soluzioni	Dissociazione	Dissociation	Dissociazione (chimica)	Dissociation (chemi
 Soluzioni	Elettroliti	Electrolytes	Elettrolita	Electrolyte	ok
 Soluzioni	Idratazione	Hydration	Sfera di solvatazione	Solvation shell	ok
 Soluzioni	Forza ionica	Ionic strength	Forza ionica	Ionic strength	ok
+Soluzioni	Solvatazione	Solvation	Solvatazione	Solvation	ok
+Soluzioni	Attività chimica	Thermodynamic activity	Attività (chimica)	Thermodynamic activity	ok
+Soluzioni	Coefficiente di attività	Activity coefficient	Coefficiente di attività	Activity coefficient	ok
 Soluzioni	Gas nei liquidi:	Gases in liquids			ok
 Soluzioni	Legge di Henry	Henry's law	Legge di Henry	Henry's law	ok
 Soluzioni	Bevande gassate	Fizzy drinks	Bibita	Soft drink	ok
@@ -626,6 +694,7 @@ Miscele	Sospensione	Suspension	Sospensione (chimica)	Suspension (chemistry)	ok
 Miscele	Lega metallica	Alloy	Lega (metallurgia)	Alloy	ok
 Miscele	Amalgama	Amalgam	Amalgama	Amalgam (chemistry)	ok
 Miscele	Sostanza pura	Substance	Sostanza pura	Substance (chemistry)	ok
+Miscele	Composto chimico	Chemical compound	Composto chimico	Chemical compound	ok
 Miscele	Separare:	Separating			ok
 Miscele	Filtrazione	Filtration	Filtrazione	Filtration	ok
 Miscele	Distillazione	Distillation	Distillazione	Distillation	ok
@@ -656,6 +725,8 @@ Idrocarburi	Metano	Methane	Metano	Methane	ok
 Idrocarburi	Etano	Ethane	Etano	Ethane	ok
 Idrocarburi	Propano	Propane	Propano	Propane	ok
 Idrocarburi	Butano	Butane	Butano	Butane	ok
+Idrocarburi	Ciclopentano	Cyclopentane	Ciclopentano	Cyclopentane	ok
+Idrocarburi	Cicloesano	Cyclohexane	Cicloesano	Cyclohexane	ok
 Idrocarburi	Insaturi:	Unsaturated			ok
 Idrocarburi	Alcheni	Alkene	Alcheni	Alkene	ok
 Idrocarburi	Alchini	Alkyne	Alchini	Alkyne	ok
@@ -668,6 +739,7 @@ Idrocarburi	Toluene	Toluene	Toluene	Toluene	ok
 Idrocarburi	Naftalene	Naphthalene	Naftalene	Naphthalene	ok
 Idrocarburi	Aromaticità	Aromaticity		Aromaticity	ok
 Idrocarburi	Regola di Hückel	Hückel's rule	Regola di Hückel	Hückel's rule	ok
+Idrocarburi	Antiaromaticità	Antiaromaticity		Antiaromaticity	ok
 Idrocarburi	Reazioni:	Reactions			ok
 Idrocarburi	Combustione	Combustion	Combustione	Combustion	ok
 Idrocarburi	Addizione	Addition	Reazione di addizione	Addition reaction	ok
@@ -679,6 +751,12 @@ Idrocarburi	Petrolio	Petroleum	Petrolio	Petroleum	ok
 Idrocarburi	Gas naturale	Natural gas	Gas naturale	Natural gas	ok
 Idrocarburi	Carbone	Coal	Carbone	Coal	ok
 Idrocarburi	Raffinazione	Refining	Raffinazione	Refining	ok
+Idrocarburi	Anelli e catene:	Rings and chains			ok
+Idrocarburi	Composti alifatici	Aliphatic compounds	Composti alifatici	Aliphatic compound	ok
+Idrocarburi	Composti aliciclici	Alicyclic compounds	Composti aliciclici	Alicyclic compound	ok
+Idrocarburi	Ciclopropano	Cyclopropane	Ciclopropano	Cyclopropane	ok
+Idrocarburi	Ciclobutano	Cyclobutane	Ciclobutano	Cyclobutane	ok
+Idrocarburi	Adamantano	Adamantane	Adamantano	Adamantane	ok
 Gruppi funzionali	Con l'ossigeno:	With oxygen			ok
 Gruppi funzionali	Alcoli	Alcohol	Alcoli	Alcohol (chemistry)	ok
 Gruppi funzionali	Fenoli	Phenols	Fenoli	Phenols	ok
@@ -696,10 +774,19 @@ Gruppi funzionali	Ammine	Amine	Ammine	Amine	ok
 Gruppi funzionali	Nitrili	Nitrile	Nitrili	Nitrile	ok
 Gruppi funzionali	Nitrocomposti	Nitro compounds	Nitroderivati	Nitro compound	ok
 Gruppi funzionali	Tioli	Thiol	Tioli	Thiol	ok
+Gruppi funzionali	Metilammina	Methylamine	Metilammina	Methylamine	ok
+Gruppi funzionali	Etilendiammina	Ethylenediamine	Etilendiammina	Ethylenediamine	ok
+Gruppi funzionali	Dimetilformammide	Dimethylformamide	Dimetilformammide	Dimethylformamide	ok
+Gruppi funzionali	Dimetilsolfossido	Dimethyl sulfoxide	Dimetilsolfossido	Dimethyl sulfoxide	ok
 Gruppi funzionali	Con gli alogeni:	With halogens			ok
 Gruppi funzionali	Alogenuri alchilici	Haloalkane	Alogenuri alchilici	Haloalkane	ok
 Gruppi funzionali	Clorofluorocarburi	Chlorofluorocarbons		Chlorofluorocarbon	ok
 Gruppi funzionali	Alogenuri arilici	Aryl halide	Alogenuri arilici	Aryl halide	ok
+Gruppi funzionali	Clorometano	Chloromethane	Clorometano	Chloromethane	ok
+Gruppi funzionali	Diclorometano	Dichloromethane	Diclorometano	Dichloromethane	ok
+Gruppi funzionali	Tetracloruro di carbonio	Carbon tetrachloride	Tetracloruro di carbonio	Carbon tetrachloride	ok
+Gruppi funzionali	Diclorodifluorometano	Dichlorodifluoromethane	Diclorodifluorometano	Dichlorodifluoromethane	ok
+Gruppi funzionali	Fluorocarburi	Fluorocarbons	Fluorocarburi	Fluorocarbon	ok
 Gruppi funzionali	Composti noti:	Well-known compounds			ok
 Gruppi funzionali	Etanolo	Ethanol	Etanolo	Ethanol	ok
 Gruppi funzionali	Metanolo	Methanol	Metanolo	Methanol	ok
@@ -709,6 +796,21 @@ Gruppi funzionali	Acido acetico	Acetic acid	Acido acetico	Acetic acid	ok
 Gruppi funzionali	Acido lattico	Lactic acid	Acido lattico	Lactic acid	ok
 Gruppi funzionali	Urea	Urea	Urea	Urea	ok
 Gruppi funzionali	Glicerina	Glycerol	Glicerolo	Glycerol	ok
+Gruppi funzionali	Altri composti:	Other compounds			ok
+Gruppi funzionali	Acido formico	Formic acid	Acido formico	Formic acid	ok
+Gruppi funzionali	Acido ossalico	Oxalic acid	Acido ossalico	Oxalic acid	ok
+Gruppi funzionali	Acido tartarico	Tartaric acid	Acido tartarico	Tartaric acid	ok
+Gruppi funzionali	Acetaldeide	Acetaldehyde	Acetaldeide	Acetaldehyde	ok
+Gruppi funzionali	Alcol isopropilico	Isopropyl alcohol	2-propanolo	Isopropyl alcohol	ok
+Gruppi funzionali	Acetato di etile	Ethyl acetate	Acetato di etile	Ethyl acetate	ok
+Gruppi funzionali	Etere dimetilico	Dimethyl ether	Etere dimetilico	Dimethyl ether	ok
+Gruppi funzionali	Parti della molecola:	Parts of the molecule			ok
+Gruppi funzionali	Gruppo carbonilico	Carbonyl group	Carbonile	Carbonyl group	ok
+Gruppi funzionali	Gruppo acile	Acyl group	Acile	Acyl group	ok
+Gruppi funzionali	Enoli	Enols	Enoli	Enol	ok
+Gruppi funzionali	Dioli	Diols	Dioli	Diol	ok
+Gruppi funzionali	Polioli	Polyols	Polioli	Polyol	ok
+Gruppi funzionali	Sostituenti	Substituents	Sostituente	Substituent	ok
 Isomeria	Di struttura:	Structural			ok
 Isomeria	Isomeria di catena	Chain isomerism		Structural isomer	ok
 Isomeria	Isomeria di posizione	Position isomerism		Structural isomer	ok
@@ -719,27 +821,45 @@ Isomeria	Isomeria cis-trans	Cis–trans isomerism	Isomeria cis-trans	Cis–trans
 Isomeria	Enantiomeri	Enantiomers	Enantiomero	Enantiomer	ok
 Isomeria	Diastereoisomeri	Diastereomers	Diastereoisomero	Diastereomer	ok
 Isomeria	Conformazioni	Conformations	Conformazione	Rotamer	ok
+Isomeria	Atropisomeri	Atropisomers	Atropoisomeria	Atropisomer	ok
+Isomeria	Composto meso	Meso compound	Composto meso	Meso compound	ok
 Isomeria	Chiralità:	Chirality			ok
 Isomeria	Carbonio asimmetrico	Asymmetric carbon		Asymmetric carbon	ok
 Isomeria	Attività ottica	Optical activity		Optical rotation	ok
 Isomeria	Miscela racemica	Racemic mixture	Racemo (miscela)	Racemic mixture	ok
 Isomeria	Luce polarizzata	Polarized light	Polarizzazione della radiazione elettromagnetica	Polarization (waves)	ok
+Isomeria	Stereocentro	Stereocenter	Elemento stereogenico	Stereocenter	ok
+Isomeria	Configurazione assoluta	Absolute configuration		Absolute configuration	ok
+Isomeria	Regole di Cahn-Ingold-Prelog	Cahn-Ingold-Prelog rules		Cahn–Ingold–Prelog priority rules	ok
+Isomeria	Racemizzazione	Racemization		Racemization	ok
 Isomeria	Perché conta:	Why it matters			ok
 Isomeria	Talidomide	Thalidomide	Talidomide	Thalidomide	ok
 Isomeria	Farmaci chirali	Chiral drugs		Chiral drugs	ok
 Isomeria	Sintesi asimmetrica	Enantioselective synthesis	Sintesi asimmetrica	Enantioselective synthesis	ok
 Isomeria	Omochiralità della vita	Homochirality of life	Omochiralità	Homochirality	ok
+Isomeria	Forme nello spazio:	Shapes in space			ok
+Isomeria	Stereochimica	Stereochemistry	Stereochimica	Stereochemistry	ok
+Isomeria	Notazione E-Z	E-Z notation		E–Z notation	ok
+Isomeria	Proiezione di Newman	Newman projection	Proiezione di Newman	Newman projection	ok
+Isomeria	Conformazioni del cicloesano	Cyclohexane conformations		Cyclohexane conformation	ok
+Isomeria	Effetto gauche	Gauche effect	Effetto gauche	Gauche effect	ok
+Isomeria	Effetti sterici	Steric effects	Ingombro sterico	Steric effects	ok
 Polimeri	Idee:	Ideas			ok
 Polimeri	Monomero	Monomer	Monomero	Monomer	ok
 Polimeri	Macromolecola	Macromolecule	Macromolecola	Macromolecule	ok
 Polimeri	Grado di polimerizzazione	Degree of polymerization	Grado di polimerizzazione	Degree of polymerization	ok
 Polimeri	Copolimero	Copolymer	Copolimero	Copolymer	ok
 Polimeri	Reticolazione	Cross-link	Reticolazione	Cross-link	ok
+Polimeri	Oligomero	Oligomer	Oligomero	Oligomer	ok
 Polimeri	Formarli:	Making them			ok
 Polimeri	Poliaddizione	Addition polymerization		Addition polymer	ok
 Polimeri	Policondensazione	Condensation polymerization	Polimerizzazione per condensazione	Condensation polymer	ok
 Polimeri	Polimerizzazione radicalica	Radical polymerization	Polimerizzazione radicalica	Radical polymerization	ok
 Polimeri	Vulcanizzazione	Vulcanization	Vulcanizzazione	Vulcanization	ok
+Polimeri	Polimerizzazione a stadi	Step-growth polymerization	Polimerizzazione a stadi	Step-growth polymerization	ok
+Polimeri	Polimerizzazione a catena	Chain-growth polymerization	Polimerizzazione a catena	Chain-growth polymerization	ok
+Polimeri	Polimerizzazione ad apertura d'anello	Ring-opening polymerization		Ring-opening polymerization	ok
+Polimeri	Polimerizzazione in emulsione	Emulsion polymerization	Polimerizzazione in emulsione	Emulsion polymerization	ok
 Polimeri	Plastiche:	Plastics			ok
 Polimeri	Polietilene	Polyethylene	Polietilene	Polyethylene	ok
 Polimeri	Polipropilene	Polypropylene	Polipropilene	Polypropylene	ok
@@ -747,6 +867,7 @@ Polimeri	PVC	PVC	Polivinilcloruro	Polyvinyl chloride	ok
 Polimeri	Polistirene	Polystyrene	Polistirene	Polystyrene	ok
 Polimeri	PET	PET	Polietilene tereftalato	Polyethylene terephthalate	ok
 Polimeri	Teflon	Teflon	Politetrafluoroetilene	Polytetrafluoroethylene	ok
+Polimeri	Alcol polivinilico	Polyvinyl alcohol	Alcol polivinilico	Polyvinyl alcohol	ok
 Polimeri	Fibre e gomme:	Fibres and rubbers			ok
 Polimeri	Nylon	Nylon	Nylon	Nylon	ok
 Polimeri	Poliestere	Polyester	Poliesteri	Polyester	ok
@@ -754,6 +875,7 @@ Polimeri	Kevlar	Kevlar	Kevlar	Kevlar	ok
 Polimeri	Gomma naturale	Natural rubber	Caucciù	Natural rubber	ok
 Polimeri	Gomma sintetica	Synthetic rubber		Synthetic rubber	ok
 Polimeri	Siliconi	Silicone	Siliconi	Silicone	ok
+Polimeri	Poliisoprene	Polyisoprene	Poliisoprene	Polyisoprene	ok
 Polimeri	Naturali:	Natural			ok
 Polimeri	Cellulosa	Cellulose	Cellulosa	Cellulose	ok
 Polimeri	Amido	Starch	Amido	Starch	ok
@@ -766,12 +888,17 @@ Sintesi organica	Eliminazione	Elimination	Reazione di eliminazione	Elimination r
 Sintesi organica	Addizione nucleofila	Nucleophilic addition	Addizione nucleofila	Nucleophilic addition	ok
 Sintesi organica	Addizione elettrofila	Electrophilic addition	Addizione elettrofila	Electrophilic addition	ok
 Sintesi organica	Trasposizione	Rearrangement	Reazione di riarrangiamento	Rearrangement reaction	ok
+Sintesi organica	Reazione SN1	SN1 reaction	Reazione SN1	SN1 reaction	ok
+Sintesi organica	Reazione SN2	SN2 reaction	Reazione SN2	SN2 reaction	ok
+Sintesi organica	Cicloaddizione	Cycloaddition	Cicloaddizione	Cycloaddition	ok
 Sintesi organica	Reazioni con un nome:	Named reactions			ok
 Sintesi organica	Reazione di Grignard	Grignard reaction	Reazione di Grignard	Grignard reaction	ok
 Sintesi organica	Reazione di Diels-Alder	Diels–Alder reaction	Reazione di Diels-Alder	Diels–Alder reaction	ok
 Sintesi organica	Reazione di Wittig	Wittig reaction	Reazione di Wittig	Wittig reaction	ok
 Sintesi organica	Condensazione aldolica	Aldol condensation		Aldol condensation	ok
 Sintesi organica	Reazione di Suzuki	Suzuki reaction	Condensazione di Suzuki	Suzuki reaction	ok
+Sintesi organica	Reazione di Friedel-Crafts	Friedel-Crafts reaction	Reazione di Friedel-Crafts	Friedel–Crafts reaction	ok
+Sintesi organica	Reazione aloformica	Haloform reaction	Reazione dell'aloformio	Haloform reaction	ok
 Sintesi organica	Strategia:	Strategy			ok
 Sintesi organica	Retrosintesi	Retrosynthesis	Analisi retrosintetica	Retrosynthetic analysis	ok
 Sintesi organica	Gruppo protettore	Protecting group	Gruppo protettivo	Protecting group	ok
@@ -782,6 +909,13 @@ Sintesi organica	Chimica click	Click chemistry	Click chemistry	Click chemistry	o
 Sintesi organica	Chimica bioortogonale	Bioorthogonal chemistry	Chimica bioortogonale	Bioorthogonal chemistry	ok
 Sintesi organica	Metatesi	Metathesis	Metatesi olefinica	Olefin metathesis	ok
 Sintesi organica	Sintesi in fase solida	Solid-phase synthesis		Solid-phase synthesis	ok
+Sintesi organica	Altri meccanismi:	Other mechanisms			ok
+Sintesi organica	Reazioni pericicliche	Pericyclic reactions	Reazione periciclica	Pericyclic reaction	ok
+Sintesi organica	Addizione radicalica	Free-radical addition	Addizione radicalica	Free-radical addition	ok
+Sintesi organica	Eliminazione E1cB	E1cB elimination		E1cB-elimination reaction	ok
+Sintesi organica	Sostituzione nucleofila aromatica	Nucleophilic aromatic substitution	Sostituzione nucleofila aromatica	Nucleophilic aromatic substitution	ok
+Sintesi organica	Trasposizione allilica	Allylic rearrangement	Trasposizione allilica	Allylic rearrangement	ok
+Sintesi organica	Gruppo uscente	Leaving group	Gruppo uscente	Leaving group	ok
 Biomolecole	Glucidi:	Carbohydrates			ok
 Biomolecole	Glucosio	Glucose	Glucosio	Glucose	ok
 Biomolecole	Fruttosio	Fructose	Fruttosio	Fructose	ok
@@ -790,6 +924,7 @@ Biomolecole	Lattosio	Lactose	Lattosio	Lactose	ok
 Biomolecole	Amido	Starch	Amido	Starch	ok
 Biomolecole	Cellulosa	Cellulose	Cellulosa	Cellulose	ok
 Biomolecole	Glicogeno	Glycogen	Glicogeno	Glycogen	ok
+Biomolecole	Sorbitolo	Sorbitol	Sorbitolo	Sorbitol	ok
 Biomolecole	Lipidi:	Lipids			ok
 Biomolecole	Acidi grassi	Fatty acid	Acidi grassi	Fatty acid	ok
 Biomolecole	Trigliceridi	Triglyceride	Trigliceridi	Triglyceride	ok
@@ -860,11 +995,35 @@ Sali	Solfato di calcio	Calcium sulfate	Solfato di calcio	Calcium sulfate	ok
 Sali	Solfato di rame	Copper sulfate	Solfato rameico	Copper(II) sulfate	ok
 Sali	Solfato di magnesio	Magnesium sulfate	Solfato di magnesio	Magnesium sulfate	ok
 Sali	Allume	Alum	Allume	Alum	ok
+Sali	Solfato di sodio	Sodium sulfate	Solfato di sodio	Sodium sulfate	ok
+Sali	Solfato di alluminio	Aluminium sulfate	Solfato di alluminio	Aluminium sulfate	ok
+Sali	Solfato di ferro(II)	Iron(II) sulfate	Solfato ferroso	Iron(II) sulfate	ok
+Sali	Solfato di zinco	Zinc sulfate	Solfato di zinco	Zinc sulfate	ok
 Sali	Nitrati e fosfati:	Nitrates and phosphates			ok
 Sali	Nitrato di potassio	Potassium nitrate	Nitrato di potassio	Potassium nitrate	ok
 Sali	Nitrato d'ammonio	Ammonium nitrate	Nitrato d'ammonio	Ammonium nitrate	ok
 Sali	Nitrato di sodio	Sodium nitrate	Nitrato di sodio	Sodium nitrate	ok
 Sali	Fosfati	Phosphates	Fosfato	Phosphate	ok
+Sali	Nitrato d'argento	Silver nitrate	Nitrato d'argento	Silver nitrate	ok
+Sali	Nitrato di piombo(II)	Lead(II) nitrate	Nitrato di piombo	Lead(II) nitrate	ok
+Sali	Alogenuri e solfuri:	Halides and sulfides			ok
+Sali	Bromuro di potassio	Potassium bromide	Bromuro di potassio	Potassium bromide	ok
+Sali	Ioduro di potassio	Potassium iodide	Ioduro di potassio	Potassium iodide	ok
+Sali	Fluoruro di sodio	Sodium fluoride	Fluoruro di sodio	Sodium fluoride	ok
+Sali	Fluoruro di calcio	Calcium fluoride	Fluoruro di calcio	Calcium fluoride	ok
+Sali	Cloruro di ferro(III)	Iron(III) chloride	Cloruro ferrico	Iron(III) chloride	ok
+Sali	Cloruro di alluminio	Aluminium chloride	Cloruro d'alluminio	Aluminium chloride	ok
+Sali	Solfuro di zinco	Zinc sulfide	Solfuro di zinco	Zinc sulfide	ok
+Sali	Solfuro di cadmio	Cadmium sulfide	Solfuro di cadmio	Cadmium sulfide	ok
+Sali	Altri sali:	Other salts			ok
+Sali	Acetato di sodio	Sodium acetate	Acetato di sodio	Sodium acetate	ok
+Sali	Citrato trisodico	Trisodium citrate	Citrato di sodio	Trisodium citrate	ok
+Sali	Cianuro di potassio	Potassium cyanide	Cianuro di potassio	Potassium cyanide	ok
+Sali	Azoturo di sodio	Sodium azide	Azoturo di sodio	Sodium azide	ok
+Sali	Ipoclorito di sodio	Sodium hypochlorite	Ipoclorito di sodio	Sodium hypochlorite	ok
+Sali	Borace	Borax	Borace	Borax	ok
+Sali	Silicato di sodio	Sodium silicate		Sodium silicate	ok
+Sali	Carburo di calcio	Calcium carbide	Carburo di calcio	Calcium carbide	ok
 Complessi di coordinazione	Struttura:	Structure			ok
 Complessi di coordinazione	Ione centrale	Central ion	Complesso (chimica)	Coordination complex	ok
 Complessi di coordinazione	Leganti	Ligands	Ligando	Ligand	ok
@@ -887,6 +1046,8 @@ Complessi di coordinazione	Clorofilla	Chlorophyll	Clorofilla	Chlorophyll	ok
 Complessi di coordinazione	Blu di Prussia	Prussian blue	Blu di Prussia	Prussian blue	ok
 Complessi di coordinazione	Cisplatino	Cisplatin	Cisplatino	Cisplatin	ok
 Complessi di coordinazione	Vitamina B12	Vitamin B12	Cobalamina	Vitamin B12	ok
+Complessi di coordinazione	Ferricianuro di potassio	Potassium ferricyanide	Ferricianuro di potassio	Potassium ferricyanide	ok
+Complessi di coordinazione	Ferrocianuro di potassio	Potassium ferrocyanide	Ferrocianuro di potassio	Potassium ferrocyanide	ok
 Chimica metallorganica	Composti:	Compounds			ok
 Chimica metallorganica	Reattivi di Grignard	Grignard reagent	Reattivi di Grignard	Grignard reagent	ok
 Chimica metallorganica	Organolitio	Organolithium	Reattivi di organo-litio	Organolithium reagent	ok
@@ -908,18 +1069,25 @@ Ossidi	Ossidi basici	Basic oxides	Base (chimica)	Base (chemistry)	ok
 Ossidi	Ossidi acidi	Acidic oxides		Acidic oxide	ok
 Ossidi	Ossidi anfoteri	Amphoteric oxides	Anfotero	Amphoterism	ok
 Ossidi	Perossidi	Peroxide	Perossidi	Peroxide	ok
+Ossidi	Superossidi	Superoxides	Superossido	Superoxide	ok
 Ossidi	Di metalli:	Of metals			ok
 Ossidi	Ossido di ferro	Iron oxide	Ossido di ferro	Iron oxide	ok
 Ossidi	Allumina	Alumina	Ossido di alluminio	Aluminium oxide	ok
 Ossidi	Calce viva	Quicklime	Ossido di calcio	Calcium oxide	ok
 Ossidi	Biossido di titanio	Titanium dioxide	Biossido di titanio	Titanium dioxide	ok
 Ossidi	Ossido di zinco	Zinc oxide	Ossido di zinco	Zinc oxide	ok
+Ossidi	Ossido di rame(II)	Copper(II) oxide	Ossido rameico	Copper(II) oxide	ok
+Ossidi	Ossido di stagno(IV)	Tin(IV) oxide	Diossido di stagno	Tin(IV) oxide	ok
+Ossidi	Tetrossido di osmio	Osmium tetroxide	Tetrossido di osmio	Osmium tetroxide	ok
 Ossidi	Di non metalli:	Of nonmetals			ok
 Ossidi	Anidride carbonica	Carbon dioxide	Anidride carbonica	Carbon dioxide	ok
 Ossidi	Silice	Silicon dioxide	Silice	Silicon dioxide	ok
 Ossidi	Ossidi di azoto	Nitrogen oxides		Nitrogen oxide	ok
 Ossidi	Anidride solforosa	Sulfur dioxide	Anidride solforosa	Sulfur dioxide	ok
 Ossidi	Protossido d'azoto	Nitrous oxide	Ossido di diazoto	Nitrous oxide	ok
+Ossidi	Anidride solforica	Sulfur trioxide	Anidride solforica	Sulfur trioxide	ok
+Ossidi	Diossido di cloro	Chlorine dioxide	Diossido di cloro	Chlorine dioxide	ok
+Ossidi	Difluoruro di ossigeno	Oxygen difluoride	Difluoruro di ossigeno	Oxygen difluoride	ok
 Ossidi	Usi:	Uses			ok
 Ossidi	Pigmenti	Pigments	Pigmento	Pigment	ok
 Ossidi	Ceramiche	Ceramics	Ceramica	Ceramic	ok
@@ -932,6 +1100,8 @@ Acidi inorganici	Acido fosforico	Phosphoric acid	Acido fosforico	Phosphoric acid
 Acidi inorganici	Acido carbonico	Carbonic acid	Acido carbonico	Carbonic acid	ok
 Acidi inorganici	Acido borico	Boric acid	Acido borico	Boric acid	ok
 Acidi inorganici	Acido perclorico	Perchloric acid	Acido perclorico	Perchloric acid	ok
+Acidi inorganici	Acido ipocloroso	Hypochlorous acid	Acido ipocloroso	Hypochlorous acid	ok
+Acidi inorganici	Acido fluorosolforico	Fluorosulfuric acid	Acido fluorosolfonico	Fluorosulfuric acid	ok
 Acidi inorganici	Acidi senza ossigeno:	Acids without oxygen			ok
 Acidi inorganici	Acido cloridrico	Hydrochloric acid	Acido cloridrico	Hydrochloric acid	ok
 Acidi inorganici	Acido fluoridrico	Hydrofluoric acid	Acido fluoridrico	Hydrofluoric acid	ok
@@ -947,6 +1117,11 @@ Acidi inorganici	Processo Ostwald	Ostwald process	Processo Ostwald	Ostwald proce
 Acidi inorganici	Fertilizzanti	Fertilizers	Fertilizzante	Fertilizer	ok
 Acidi inorganici	Esplosivi	Explosives	Esplosivo	Explosive	ok
 Acidi inorganici	Decapaggio	Pickling	Decapaggio	Pickling (metal)	ok
+Acidi inorganici	Superacidi noti:	Known superacids			ok
+Acidi inorganici	Acido triflico	Triflic acid	Acido trifluorometansolfonico	Triflic acid	ok
+Acidi inorganici	Acido magico	Magic acid	Acido magico	Magic acid	ok
+Acidi inorganici	Acido fluoroantimonico	Fluoroantimonic acid	Acido fluoroantimonico	Fluoroantimonic acid	ok
+Acidi inorganici	Acidi carboranici	Carborane acids		Carborane acid	ok
 Termochimica	Calore di reazione:	Heat of reaction			ok
 Termochimica	Reazione esotermica	Exothermic reaction		Exothermic reaction	ok
 Termochimica	Reazione endotermica	Endothermic reaction	Processo endotermico	Endothermic process	ok
@@ -972,11 +1147,13 @@ Elettrochimica	Cella elettrolitica	Electrolytic cell	Cella elettrolitica	Electro
 Elettrochimica	Anodo	Anode	Anodo	Anode	ok
 Elettrochimica	Catodo	Cathode	Catodo	Cathode	ok
 Elettrochimica	Ponte salino	Salt bridge	Ponte salino	Salt bridge	ok
+Elettrochimica	Semicella	Half-cell		Half-cell	ok
 Elettrochimica	Leggi:	Laws			ok
 Elettrochimica	Equazione di Nernst	Nernst equation	Equazione di Nernst	Nernst equation	ok
 Elettrochimica	Leggi di Faraday	Faraday's laws	Leggi di Faraday sull'elettrolisi	Faraday's laws of electrolysis	ok
 Elettrochimica	Potenziale standard	Standard potential	Potenziale standard di riduzione	Standard electrode potential	ok
 Elettrochimica	Serie elettrochimica	Electrochemical series		Standard electrode potential (data page)	ok
+Elettrochimica	Elettrodo standard a idrogeno	Standard hydrogen electrode	Elettrodo standard a idrogeno	Standard hydrogen electrode	ok
 Elettrochimica	Batterie:	Batteries			ok
 Elettrochimica	Pila di Volta	Voltaic pile	Pila di Volta	Voltaic pile	ok
 Elettrochimica	Batteria al piombo	Lead-acid battery	Batteria piombo-acido	Lead–acid battery	ok
@@ -987,6 +1164,12 @@ Elettrochimica	Elettrolisi	Electrolysis	Elettrolisi	Electrolysis	ok
 Elettrochimica	Galvanostegia	Electroplating	Galvanostegia	Electroplating	ok
 Elettrochimica	Corrosione galvanica	Galvanic corrosion		Galvanic corrosion	ok
 Elettrochimica	Processo cloro-soda	Chloralkali process	Processo cloro-soda	Chloralkali process	ok
+Elettrochimica	Elettrosintesi	Electrosynthesis	Elettrosintesi	Electrosynthesis	ok
+Elettrochimica	Analisi elettrochimica:	Electroanalysis			ok
+Elettrochimica	Coulombometria	Coulometry	Coulombometria	Coulometry	ok
+Elettrochimica	Voltammetria ciclica	Cyclic voltammetry	Ciclovoltammetria	Cyclic voltammetry	ok
+Elettrochimica	Polarografia	Polarography	Polarografia	Polarography	ok
+Elettrochimica	Spettroscopia dielettrica	Dielectric spectroscopy	Spettroscopia dielettrica	Dielectric spectroscopy	ok
 Fotochimica	Luce e molecole:	Light and molecules			ok
 Fotochimica	Assorbimento della luce	Light absorption	Assorbimento (ottica)	Absorption (electromagnetic radiation)	ok
 Fotochimica	Stato eccitato	Excited state	Eccitazione (meccanica quantistica)	Excited state	ok
@@ -1008,6 +1191,7 @@ Fotochimica	Fotocatalisi	Photocatalysis	Fotocatalisi	Photocatalysis	ok
 Fotochimica	Fotoresist	Photoresist	Fotoresist	Photoresist	ok
 Fotochimica	Terapia fotodinamica	Photodynamic therapy	Terapia fotodinamica	Photodynamic therapy	ok
 Fotochimica	Celle solari organiche	Organic solar cells		Organic solar cell	ok
+Fotochimica	Fotocromismo	Photochromism	Effetto fotocromatico	Photochromism	ok
 Chimica quantistica	Basi:	Basics			ok
 Chimica quantistica	Funzione d'onda	Wave function	Funzione d'onda	Wave function	ok
 Chimica quantistica	Equazione di Schrödinger	Schrödinger equation	Equazione di Schrödinger	Schrödinger equation	ok
@@ -1038,6 +1222,8 @@ Chimica delle superfici	Isoterma di Langmuir	Langmuir isotherm		Langmuir adsorpt
 Chimica delle superfici	Monostrati	Monolayers	Monostrato	Monolayer	ok
 Chimica delle superfici	Chemisorbimento	Chemisorption		Chemisorption	ok
 Chimica delle superfici	Fisisorbimento	Physisorption		Physisorption	ok
+Chimica delle superfici	Isoterma di Freundlich	Freundlich isotherm		Freundlich equation	ok
+Chimica delle superfici	Teoria BET	BET theory		BET theory	ok
 Chimica delle superfici	Strumenti:	Instruments			ok
 Chimica delle superfici	Microscopio a effetto tunnel	Scanning tunneling microscope	Microscopio a effetto tunnel	Scanning tunneling microscope	ok
 Chimica delle superfici	Microscopio a forza atomica	Atomic force microscope	Microscopio a forza atomica	Atomic force microscope	ok
@@ -1072,12 +1258,15 @@ Cromatografia	Fase stazionaria	Stationary phase	Cromatografia	Chromatography	ok
 Cromatografia	Fase mobile	Mobile phase	Eluizione	Elution	ok
 Cromatografia	Tempo di ritenzione	Retention time	Cromatografia	Chromatography	ok
 Cromatografia	Ripartizione	Partitioning	Coefficiente di ripartizione (chimica)	Partition coefficient	ok
+Cromatografia	Equazione di Van Deemter	Van Deemter equation	Equazione di Van Deemter	Van Deemter equation	ok
 Cromatografia	Tecniche:	Techniques			ok
 Cromatografia	Cromatografia su carta	Paper chromatography	Cromatografia su carta	Paper chromatography	ok
 Cromatografia	Cromatografia su strato sottile	Thin-layer chromatography	Cromatografia su strato sottile	Thin-layer chromatography	ok
 Cromatografia	Gascromatografia	Gas chromatography	Gascromatografia	Gas chromatography	ok
 Cromatografia	HPLC	HPLC	Cromatografia liquida ad alta prestazione	High-performance liquid chromatography	ok
 Cromatografia	Cromatografia a scambio ionico	Ion chromatography	Cromatografia a scambio ionico	Ion chromatography	ok
+Cromatografia	Cromatografia su colonna	Column chromatography	Cromatografia su colonna	Column chromatography	ok
+Cromatografia	Cromatografia a permeazione di gel	Gel permeation chromatography	Cromatografia a permeazione di gel	Gel permeation chromatography	ok
 Cromatografia	Leggere i risultati:	Reading the results			ok
 Cromatografia	Cromatogramma	Chromatogram	Cromatografia	Chromatography	ok
 Cromatografia	Rivelatore	Detector		Chromatography detector	ok
@@ -1092,6 +1281,8 @@ Spettroscopia	Spettroscopia UV-visibile	UV-visible spectroscopy	Spettroscopia ul
 Spettroscopia	Spettroscopia infrarossa	Infrared spectroscopy	Spettroscopia infrarossa	Infrared spectroscopy	ok
 Spettroscopia	Spettroscopia Raman	Raman spectroscopy	Spettroscopia Raman	Raman spectroscopy	ok
 Spettroscopia	Fluorescenza a raggi X	X-ray fluorescence	Fluorescenza X	X-ray fluorescence	ok
+Spettroscopia	Spettroscopia a microonde	Microwave spectroscopy		Microwave spectroscopy	ok
+Spettroscopia	Spettroscopia laser ultraveloce	Ultrafast laser spectroscopy		Ultrafast laser spectroscopy	ok
 Spettroscopia	Atomica:	Atomic			ok
 Spettroscopia	Assorbimento atomico	Atomic absorption	Spettroscopia di assorbimento atomico	Atomic absorption spectroscopy	ok
 Spettroscopia	Emissione atomica	Atomic emission	Spettroscopia di emissione atomica	Atomic emission spectroscopy	ok
@@ -1253,3 +1444,91 @@ Radiochimica	Sicurezza:	Safety			ok
 Radiochimica	Scorie radioattive	Radioactive waste	Rifiuto radioattivo	Radioactive waste	ok
 Radiochimica	Schermatura	Shielding	Radioprotezione	Radiation protection	ok
 Radiochimica	Dosimetria	Dosimetry	Dosimetria	Dosimetry	ok
+Composti molecolari	Idruri:	Hydrides			ok
+Composti molecolari	Borani	Boranes		Boranes	ok
+Composti molecolari	Diborano	Diborane	Diborano	Diborane	ok
+Composti molecolari	Carborani	Carboranes	Carborani	Carborane	ok
+Composti molecolari	Ammoniaca	Ammonia	Ammoniaca	Ammonia	ok
+Composti molecolari	Fosfina	Phosphine	Fosfina	Phosphine	ok
+Composti molecolari	Difosfano	Diphosphane	Difosfano	Diphosphane	ok
+Composti molecolari	Arsina	Arsine	Arsina	Arsine	ok
+Composti molecolari	Stibina	Stibine	Idruro di antimonio	Stibine	ok
+Composti molecolari	Composti con i calcogeni:	Compounds with chalcogens			ok
+Composti molecolari	Acqua	Water	Acqua	Water	ok
+Composti molecolari	Perossido di idrogeno	Hydrogen peroxide	Perossido di idrogeno	Hydrogen peroxide	ok
+Composti molecolari	Solfuro di idrogeno	Hydrogen sulfide	Acido solfidrico	Hydrogen sulfide	ok
+Composti molecolari	Seleniuro di idrogeno	Hydrogen selenide	Seleniuro di idrogeno	Hydrogen selenide	ok
+Composti molecolari	Polisolfani	Polysulfanes	Polisolfani	Polysulfane	ok
+Composti molecolari	Radicale ossidrile	Hydroxyl radical	Radicale ossidrile	Hydroxyl radical	ok
+Composti molecolari	Alogenuri di idrogeno:	Hydrogen halides			ok
+Composti molecolari	Fluoruro di idrogeno	Hydrogen fluoride		Hydrogen fluoride	ok
+Composti molecolari	Cloruro di idrogeno	Hydrogen chloride		Hydrogen chloride	ok
+Composti molecolari	Bromuro di idrogeno	Hydrogen bromide		Hydrogen bromide	ok
+Composti molecolari	Ioduro di idrogeno	Hydrogen iodide		Hydrogen iodide	ok
+Composti molecolari	Alogenuri molecolari:	Molecular halides			ok
+Composti molecolari	Trifluoruro di boro	Boron trifluoride	Trifluoruro di boro	Boron trifluoride	ok
+Composti molecolari	Pentacloruro di fosforo	Phosphorus pentachloride	Pentacloruro di fosforo	Phosphorus pentachloride	ok
+Composti molecolari	Esafluoruro di zolfo	Sulfur hexafluoride	Esafluoruro di zolfo	Sulfur hexafluoride	ok
+Composti molecolari	Esafluoruro di uranio	Uranium hexafluoride	Esafluoruro di uranio	Uranium hexafluoride	ok
+Composti molecolari	Composti dei gas nobili:	Noble gas compounds			ok
+Composti molecolari	Difluoruro di kripton	Krypton difluoride	Difluoruro di kripton	Krypton difluoride	ok
+Composti molecolari	Tetrafluoruro di xeno	Xenon tetrafluoride	Tetrafluoruro di xenon	Xenon tetrafluoride	ok
+Composti molecolari	Esafluoroplatinato di xeno	Xenon hexafluoroplatinate	Esafluoroplatinato di xenon	Xenon hexafluoroplatinate	ok
+Composti molecolari	Fluoroidruro di argon	Argon fluorohydride	Idrofluoruro di argon	Argon fluorohydride	ok
+Composti molecolari	Composti dell'elio	Helium compounds		Helium compounds	ok
+Sostanze naturali	Terpeni:	Terpenes			ok
+Sostanze naturali	Isoprene	Isoprene	Isoprene	Isoprene	ok
+Sostanze naturali	Limonene	Limonene	Limonene	Limonene	ok
+Sostanze naturali	Pinene	Pinene	Pinene	Pinene	ok
+Sostanze naturali	Squalene	Squalene	Squalene	Squalene	ok
+Sostanze naturali	Mentolo	Menthol	Mentolo	Menthol	ok
+Sostanze naturali	Canfora	Camphor	Canfora	Camphor	ok
+Sostanze naturali	Linalolo	Linalool	Linalolo	Linalool	ok
+Sostanze naturali	Timolo	Thymol	Timolo	Thymol	ok
+Sostanze naturali	Oli essenziali:	Essential oils			ok
+Sostanze naturali	Carvone	Carvone	Carvone	Carvone	ok
+Sostanze naturali	Citrale	Citral	Citrale	Citral	ok
+Sostanze naturali	Citronellale	Citronellal		Citronellal	ok
+Sostanze naturali	Eucaliptolo	Eucalyptol	Eucaliptolo	Eucalyptol	ok
+Sostanze naturali	Umulene	Humulene		Humulene	ok
+Sostanze naturali	Cariofillene	Caryophyllene	Β-cariofillene	Caryophyllene	ok
+Sostanze naturali	Zingiberene	Zingiberene		Zingiberene	ok
+Sostanze naturali	Polifenoli:	Polyphenols			ok
+Sostanze naturali	Flavonoidi	Flavonoids	Flavonoidi	Flavonoid	ok
+Sostanze naturali	Catechine	Catechins	Catechina	Catechin	ok
+Sostanze naturali	Antocianidine	Anthocyanidins	Antocianidina	Anthocyanidin	ok
+Sostanze naturali	Antoxantine	Anthoxanthins	Antoxantina	Anthoxanthin	ok
+Sostanze naturali	Acido tannico	Tannic acid	Acido tannico	Tannic acid	ok
+Sostanze naturali	Fenilpropanoidi:	Phenylpropanoids			ok
+Sostanze naturali	Cinnamaldeide	Cinnamaldehyde	Aldeide cinnamica	Cinnamaldehyde	ok
+Sostanze naturali	Safrolo	Safrole	Safrolo	Safrole	ok
+Sostanze naturali	Eugenolo	Eugenol	Eugenolo	Eugenol	ok
+Sostanze naturali	Anetolo	Anethole	Anetolo	Anethole	ok
+Sostanze naturali	Alcaloidi:	Alkaloids			ok
+Sostanze naturali	Caffeina	Caffeine	Caffeina	Caffeine	ok
+Sostanze naturali	Nicotina	Nicotine	Nicotina	Nicotine	ok
+Sostanze naturali	Morfina	Morphine	Morfina	Morphine	ok
+Sostanze naturali	Chinina	Quinine	Chinino	Quinine	ok
+Sostanze naturali	Atropina	Atropine	Atropina	Atropine	ok
+Sostanze naturali	Scopolamina	Scopolamine	Scopolamina	Scopolamine	ok
+Composti eterociclici	Anelli piccoli:	Small rings			ok
+Composti eterociclici	Ossido di etilene	Ethylene oxide	Ossido di etilene	Ethylene oxide	ok
+Composti eterociclici	Aziridina	Aziridine	Aziridina	Aziridine	ok
+Composti eterociclici	Epossidi	Epoxides	Epossidi	Epoxide	ok
+Composti eterociclici	Anelli a cinque atomi:	Five-membered rings			ok
+Composti eterociclici	Pirrolo	Pyrrole	Pirrolo	Pyrrole	ok
+Composti eterociclici	Furano	Furan	Furano	Furan	ok
+Composti eterociclici	Tiofene	Thiophene	Tiofene	Thiophene	ok
+Composti eterociclici	Imidazolo	Imidazole	Imidazolo	Imidazole	ok
+Composti eterociclici	Tetraidrofurano	Tetrahydrofuran	Tetraidrofurano	Tetrahydrofuran	ok
+Composti eterociclici	Anelli a sei atomi:	Six-membered rings			ok
+Composti eterociclici	Piridina	Pyridine	Piridina	Pyridine	ok
+Composti eterociclici	Pirimidina	Pyrimidine	Pirimidina	Pyrimidine	ok
+Composti eterociclici	Piperidina	Piperidine	Piperidina	Piperidine	ok
+Composti eterociclici	Pirano	Pyran		Pyran	ok
+Composti eterociclici	Diossano	Dioxane	Diossano	1,4-Dioxane	ok
+Composti eterociclici	Anelli fusi:	Fused rings			ok
+Composti eterociclici	Indolo	Indole	Indolo	Indole	ok
+Composti eterociclici	Purina	Purine	Purina	Purine	ok
+Composti eterociclici	Xantina	Xanthine	Xantina	Xanthine	ok
+Composti eterociclici	Chinolina	Quinoline	Chinolina	Quinoline	ok

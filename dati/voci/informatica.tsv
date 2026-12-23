@@ -63,11 +63,13 @@ Automi	Automa a stati finiti	Finite-state machine	Automa a stati finiti	Finite-s
 Automi	Automa a pila	Pushdown automaton	Automa a pila	Pushdown automaton	ok
 Automi	Automa limitato linearmente	Linear bounded automaton	Automa lineare limitato	Linear bounded automaton	ok
 Automi	Macchina di Turing	Turing machine	Macchina di Turing	Turing machine	ok
+Automi	Macchina astratta	Abstract machine	Automa (informatica)	Abstract machine	ok
 Automi	Linguaggi:	Languages			ok
 Automi	Linguaggi regolari	Regular languages	Linguaggio regolare	Regular language	ok
 Automi	Linguaggi liberi dal contesto	Context-free languages	Linguaggio libero dal contesto	Context-free language	ok
 Automi	Linguaggi sensibili al contesto	Context-sensitive languages	Linguaggio dipendente dal contesto	Context-sensitive language	ok
 Automi	Gerarchia di Chomsky	Chomsky hierarchy	Gerarchia di Chomsky	Chomsky hierarchy	ok
+Automi	Linguaggio formale	Formal language	Linguaggio formale	Formal language	ok
 Automi	Strumenti:	Tools			ok
 Automi	Espressioni regolari	Regular expressions	Espressione regolare	Regular expression	ok
 Automi	Grammatiche formali	Formal grammars	Grammatica formale	Formal grammar	ok
@@ -84,6 +86,7 @@ Complessità computazionale	Spazio di memoria	Memory space		Space complexity	ok
 Complessità computazionale	Notazione O grande	Big O notation	O-grande	Big O notation	ok
 Complessità computazionale	Caso peggiore	Worst case		Worst-case complexity	ok
 Complessità computazionale	Caso medio	Average case		Average-case complexity	ok
+Complessità computazionale	Analisi degli algoritmi	Analysis of algorithms		Analysis of algorithms	ok
 Complessità computazionale	Classi:	Classes			ok
 Complessità computazionale	Classe P	Class P	P (complessità)	P (complexity)	ok
 Complessità computazionale	Classe NP	Class NP	NP (complessità)	NP (complexity)	ok
@@ -101,6 +104,7 @@ Complessità computazionale	Riduzione polinomiale	Polynomial reduction	Riduzione
 Complessità computazionale	Completezza	Completeness	Completo (complessità)	Complete (complexity)	ok
 Complessità computazionale	Gerarchia polinomiale	Polynomial hierarchy	Gerarchia polinomiale	Polynomial hierarchy	ok
 Complessità computazionale	Dimostrazioni interattive	Interactive proofs		Interactive proof system	ok
+Complessità computazionale	Teorema di gerarchia temporale	Time hierarchy theorem		Time hierarchy theorem	ok
 Complessità computazionale	Affrontare i problemi difficili:	Tackling hard problems			ok
 Complessità computazionale	Algoritmi di approssimazione	Approximation algorithms	Algoritmo di approssimazione	Approximation algorithm	ok
 Complessità computazionale	Algoritmi randomizzati	Randomized algorithms	Algoritmo randomizzato	Randomized algorithm	ok
@@ -253,6 +257,8 @@ Tabelle hash	Array	Array	Array	Array (data structure)	ok
 Tabelle hash	Lista concatenata	Linked list	Lista concatenata	Linked list	ok
 Tabelle hash	Pila	Stack	Pila (informatica)	Stack (abstract data type)	ok
 Tabelle hash	Coda	Queue	Coda (informatica)	Queue (abstract data type)	ok
+Tabelle hash	Struttura dati	Data structure	Struttura dati	Data structure	ok
+Tabelle hash	Tipo di dato astratto	Abstract data type	Tipo di dato astratto	Abstract data type	ok
 Grafi	Rappresentazioni:	Representations			ok
 Grafi	Matrice di adiacenza	Adjacency matrix	Matrice delle adiacenze	Adjacency matrix	ok
 Grafi	Lista di adiacenza	Adjacency list	Lista di adiacenza	Adjacency list	ok
@@ -397,6 +403,7 @@ Memoria	Prestazioni:	Performance			ok
 Memoria	Latenza	Latency	Latenza	Latency (engineering)	ok
 Memoria	Banda	Bandwidth		Memory bandwidth	ok
 Memoria	Località dei riferimenti	Locality of reference	Principio di località (informatica)	Locality of reference	ok
+Memoria	Politiche di sostituzione	Cache replacement policies		Cache replacement policies	ok
 Memoria	Problemi:	Problems			ok
 Memoria	Perdita di memoria	Memory leak	Memory leak	Memory leak	ok
 Memoria	Buffer overflow	Buffer overflow	Buffer overflow	Buffer overflow	ok
@@ -943,6 +950,7 @@ Database	Modello a documenti	Document model	Base di dati orientata al documento	
 Database	Chiave-valore	Key-value		Key–value database	ok
 Database	Modello a grafo	Graph model	Base di dati a grafo	Graph database	ok
 Database	Modello gerarchico	Hierarchical database model	Modello gerarchico	Hierarchical database model	ok
+Database	Modello dei dati	Data model	Modello dei dati	Data model	ok
 Database	Progetto:	Design			ok
 Database	Modello entità-relazione	Entity-relationship model	Modello E-R	Entity–relationship model	ok
 Database	Chiave primaria	Primary key	Chiave primaria	Primary key	ok

@@ -426,6 +426,8 @@ Vista	Iride	Iris	Iride (anatomia)	Iris (anatomy)	ok
 Vista	Pupilla	Pupil	Pupilla	Pupil	ok
 Vista	Umor vitreo	Vitreous humour	Corpo vitreo	Vitreous body	ok
 Vista	Accomodazione	Accommodation	Accomodazione	Accommodation (vertebrate eye)	ok
+Vista	Lacrime	Tears	Lacrima	Tears	ok
+Vista	Ammiccamento	Blinking	Ammiccamento	Blinking	ok
 Vista	Retina:	Retina			ok
 Vista	Coni	Cones	Cono (biologia)	Cone cell	ok
 Vista	Bastoncelli	Rods	Bastoncello	Rod cell	ok
@@ -454,6 +456,8 @@ Vista	Costanza cromatica	Colour constancy		Color constancy	ok
 Vista	Daltonismo	Colour blindness	Discromatopsia	Color blindness	ok
 Vista	Tetracromia	Tetrachromacy	Tetracromia	Tetrachromacy	ok
 Vista	Visione dei colori	Color vision	Visione del colore	Color vision	ok
+Vista	Monocromatismo	Monochromacy		Monochromacy	ok
+Vista	Effetto Purkinje	Purkinje effect	Effetto Purkinje	Purkinje effect	ok
 Vista	Profondità e illusioni:	Depth and illusions			ok
 Vista	Visione binoculare	Binocular vision	Visione binoculare	Binocular vision	ok
 Vista	Disparità retinica	Retinal disparity		Binocular disparity	ok
@@ -467,6 +471,7 @@ Vista	Visione cieca	Blindsight	Visione cieca	Blindsight	ok
 Vista	Acinetopsia	Akinetopsia	Achinetopsia	Akinetopsia	ok
 Vista	Glaucoma	Glaucoma	Glaucoma	Glaucoma	ok
 Vista	Ambliopia	Amblyopia	Ambliopia	Amblyopia	ok
+Vista	Fotofobia	Photophobia	Fotofobia	Photophobia	ok
 Udito	Orecchio:	Ear			ok
 Udito	Padiglione auricolare	Auricle	Padiglione auricolare	Auricle (anatomy)	ok
 Udito	Timpano	Eardrum	Timpano (anatomia)	Eardrum	ok
@@ -475,6 +480,7 @@ Udito	Incudine	Incus	Incudine (anatomia)	Incus	ok
 Udito	Staffa	Stapes	Staffa (anatomia)	Stapes	ok
 Udito	Tuba di Eustachio	Eustachian tube	Tromba di Eustachio	Eustachian tube	ok
 Udito	Coclea	Cochlea	Coclea (anatomia)	Cochlea	ok
+Udito	Orecchio esterno	Outer ear	Orecchio esterno	Outer ear	ok
 Udito	Coclea:	Cochlea			ok
 Udito	Organo del Corti	Organ of Corti	Organo del Corti	Organ of Corti	ok
 Udito	Membrana basilare	Basilar membrane	Membrana basilare	Basilar membrane	ok
@@ -508,6 +514,7 @@ Udito	Presbiacusia	Presbycusis	Presbiacusia	Presbycusis	ok
 Udito	Impianto cocleare	Cochlear implant	Impianto cocleare	Cochlear implant	ok
 Udito	Apparecchio acustico	Hearing aid	Apparecchio acustico	Hearing aid	ok
 Udito	Audiometria	Audiometry	Esame audiometrico	Audiometry	ok
+Udito	Amusia	Amusia	Amusia	Amusia	ok
 Tatto	Recettori:	Receptors			ok
 Tatto	Corpuscoli di Meissner	Meissner corpuscles	Corpuscolo di Meissner	Tactile corpuscle	ok
 Tatto	Corpuscoli di Pacini	Pacinian corpuscles	Corpuscolo di Pacini	Pacinian corpuscle	ok
@@ -616,6 +623,7 @@ Gusto	Avversione gustativa condizionata	Conditioned taste aversion		Conditioned 
 Gusto	Neofobia alimentare	Food neophobia		Food neophobia	ok
 Gusto	Ageusia	Ageusia	Ageusia	Ageusia	ok
 Gusto	Disgeusia	Dysgeusia	Disgeusia	Dysgeusia	ok
+Gusto	Ipogeusia	Hypogeusia		Hypogeusia	ok
 Equilibrio	Apparato vestibolare:	Vestibular apparatus			ok
 Equilibrio	Canali semicircolari	Semicircular canals	Canali semicircolari	Semicircular canals	ok
 Equilibrio	Utricolo	Utricle	Utricolo	Utricle (ear)	ok
@@ -646,6 +654,7 @@ Equilibrio	Vertigine posizionale	Positional vertigo	Cupololitiasi	Benign paroxys
 Equilibrio	Labirintite	Labyrinthitis	Labirintite	Labyrinthitis	ok
 Equilibrio	Cinetosi	Motion sickness	Chinetosi	Motion sickness	ok
 Equilibrio	Mal di sbarco	Mal de débarquement		Mal de debarquement	ok
+Equilibrio	Capogiro	Dizziness		Dizziness	ok
 Equilibrio	Prove:	Tests			ok
 Equilibrio	Test di Romberg	Romberg's test	Test di Romberg	Romberg's test	ok
 Equilibrio	Test calorico	Caloric test	Prova termica vestibolare	Caloric reflex test	ok
@@ -842,6 +851,7 @@ Memoria	Amnesia retrograda	Retrograde amnesia	Amnesia retrograda	Retrograde amne
 Memoria	Sindrome di Korsakoff	Korsakoff syndrome	Sindrome di Korsakoff	Korsakoff syndrome	ok
 Memoria	Ipertimesia	Hyperthymesia	Ipertimesia	Hyperthymesia	ok
 Memoria	Paziente H.M.	Patient H.M.	H.M.	Henry Molaison	ok
+Memoria	Amnesia dissociativa	Dissociative amnesia		Dissociative amnesia	ok
 Attenzione	Tipi:	Types			ok
 Attenzione	Attenzione selettiva	Selective attention	Concentrazione mentale	Attentional control	ok
 Attenzione	Attenzione sostenuta	Sustained attention		Vigilance (psychology)	ok

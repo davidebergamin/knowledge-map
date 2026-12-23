@@ -1,17 +1,17 @@
 # Informatica
 
 ## Automi
-Modelli: Automa a stati finiti, Automa a pila, Automa limitato linearmente, Macchina di Turing
-Linguaggi: Linguaggi regolari, Linguaggi liberi dal contesto, Linguaggi sensibili al contesto, Gerarchia di Chomsky
+Modelli: Automa a stati finiti, Automa a pila, Automa limitato linearmente, Macchina di Turing, Macchina astratta
+Linguaggi: Linguaggi regolari, Linguaggi liberi dal contesto, Linguaggi sensibili al contesto, Gerarchia di Chomsky, Linguaggio formale
 Strumenti: Espressioni regolari, Grammatiche formali, Diagrammi di stato, Pumping lemma
 Varianti: Automi deterministici, Automi non deterministici, Automi cellulari, Macchine di Moore e di Mealy
 Persone: Warren McCulloch, Stephen Kleene, Noam Chomsky, Michael Rabin, Dana Scott
 
 ## Complessità computazionale
-Misure: Tempo di esecuzione, Spazio di memoria, Notazione O grande, Caso peggiore, Caso medio
+Misure: Tempo di esecuzione, Spazio di memoria, Notazione O grande, Caso peggiore, Caso medio, Analisi degli algoritmi
 Classi: Classe P, Classe NP, PSPACE, EXPTIME, BPP
 Ordini di crescita: Tempo costante, Tempo logaritmico, Tempo lineare, Tempo quadratico, Tempo esponenziale
-Strumenti: Riduzione polinomiale, Completezza, Gerarchia polinomiale, Dimostrazioni interattive
+Strumenti: Riduzione polinomiale, Completezza, Gerarchia polinomiale, Dimostrazioni interattive, Teorema di gerarchia temporale
 Affrontare i problemi difficili: Algoritmi di approssimazione, Algoritmi randomizzati, Euristiche
 Persone: Juris Hartmanis, Richard Stearns, Manuel Blum, Stephen Cook, Richard Karp, Avi Wigderson
 
@@ -63,7 +63,7 @@ Parti: Chiave, Valore, Funzione hash, Bucket
 Collisioni: Liste concatenate, Indirizzamento aperto, Doppio hashing, Fattore di carico
 Varianti: Filtro di Bloom, Hashing coerente, Tabella hash distribuita
 Usi: Dizionari, Insiemi, Cache, Indici
-Altre strutture: Array, Lista concatenata, Pila, Coda
+Altre strutture: Array, Lista concatenata, Pila, Coda, Struttura dati, Tipo di dato astratto
 Persone: Hans Peter Luhn, Donald Knuth, Ronald Rivest
 
 ## Grafi
@@ -109,7 +109,7 @@ Persone: Charles Babbage, Ada Lovelace, Konrad Zuse, John von Neumann, Gordon Mo
 Gerarchia: Registri, Cache, Memoria principale, Memoria di massa
 Tipi: RAM, DRAM, SRAM, ROM, Memoria flash
 Gestione: Stack, Heap, Puntatori, Garbage collection, Memoria virtuale
-Prestazioni: Latenza, Banda, Località dei riferimenti
+Prestazioni: Latenza, Banda, Località dei riferimenti, Politiche di sostituzione
 Problemi: Perdita di memoria, Buffer overflow, Frammentazione
 Persone: Frederic Calland Williams, Jay Forrester, Robert Dennard, Fujio Masuoka
 
@@ -286,7 +286,7 @@ Sicurezza: WPA, Reti aperte, Punto di accesso
 Persone: Hedy Lamarr, Norman Abramson, Martin Cooper, Andrew Viterbi, Jaap Haartsen
 
 ## Database
-Modelli: Modello relazionale, Modello a documenti, Chiave-valore, Modello a grafo, Modello gerarchico
+Modelli: Modello relazionale, Modello a documenti, Chiave-valore, Modello a grafo, Modello gerarchico, Modello dei dati
 Progetto: Modello entità-relazione, Chiave primaria, Chiave esterna, Normalizzazione, Schema
 Transazioni: Proprietà ACID, Isolamento, Blocchi, Ripristino
 Prestazioni: Indici, Piano di esecuzione, Replicazione, Partizionamento

@@ -7,6 +7,7 @@
 	Distanze astronomiche	Astronomical distances	Scala delle distanze cosmiche	Cosmic distance ladder	ok
 	Stagioni ed equinozi	Seasons and equinoxes	Stagione	Season	ok
 	Osservatori	Observatories		Observatory	ok
+	Astronomia osservativa	Observational astronomy	Astronomia osservativa	Observational astronomy	ok
 	Sistema solare:	Solar System			ok
 	Sole	Sun	Sole	Sun	ok
 	Pianeti	Planets	Pianeta	Planet	ok
@@ -63,12 +64,18 @@ Costellazioni	Orsa Minore	Ursa Minor	Orsa Minore	Ursa Minor	ok
 Costellazioni	Cassiopea	Cassiopeia	Cassiopea (costellazione)	Cassiopeia (constellation)	ok
 Costellazioni	Cigno	Cygnus	Cigno (costellazione)	Cygnus (constellation)	ok
 Costellazioni	Lira	Lyra	Lira (costellazione)	Lyra	ok
+Costellazioni	Andromeda	Andromeda	Andromeda (costellazione)	Andromeda (constellation)	ok
+Costellazioni	Auriga	Auriga	Auriga (costellazione)	Auriga	ok
+Costellazioni	Boote	Boötes	Boote	Boötes	ok
 Costellazioni	Equatoriali e australi:	Equatorial and southern			ok
 Costellazioni	Orione	Orion	Orione (costellazione)	Orion (constellation)	ok
 Costellazioni	Cane Maggiore	Canis Major	Cane Maggiore	Canis Major	ok
 Costellazioni	Croce del Sud	Crux	Croce del Sud	Crux	ok
 Costellazioni	Centauro	Centaurus	Centauro (costellazione)	Centaurus	ok
 Costellazioni	Carena	Carina	Carena (costellazione)	Carina (constellation)	ok
+Costellazioni	Aquila	Aquila	Aquila (costellazione)	Aquila (constellation)	ok
+Costellazioni	Eridano	Eridanus	Eridano (costellazione)	Eridanus	ok
+Costellazioni	Ofiuco	Ophiuchus	Ofiuco	Ophiuchus	ok
 Costellazioni	Zodiaco:	Zodiac			ok
 Costellazioni	Ariete	Aries	Ariete (costellazione)	Aries (constellation)	ok
 Costellazioni	Toro	Taurus	Toro (costellazione)	Taurus (constellation)	ok
@@ -98,6 +105,27 @@ Costellazioni	Magnitudine apparente	Apparent magnitude	Magnitudine apparente	App
 Costellazioni	Lettere di Bayer	Bayer designations	Nomenclatura di Bayer	Bayer designation	ok
 Costellazioni	Atlanti celesti	Star atlases	Carta celeste	Star chart	ok
 Costellazioni	Catalogo di Messier	Messier catalogue	Catalogo di Messier	Messier object	ok
+Costellazioni	New General Catalogue	New General Catalogue	New General Catalogue	New General Catalogue	ok
+Costellazioni	Catalogo Henry Draper	Henry Draper Catalogue	Catalogo Henry Draper	Henry Draper Catalogue	ok
+Costellazioni	Catalogo di Uppsala	Uppsala General Catalogue	Uppsala General Catalogue	Uppsala General Catalogue	ok
+Costellazioni	Altre costellazioni:	Other constellations			ok
+Costellazioni	Ercole	Hercules	Ercole (costellazione)	Hercules (constellation)	ok
+Costellazioni	Balena	Cetus	Balena (costellazione)	Cetus (constellation)	ok
+Costellazioni	Chioma di Berenice	Coma Berenices	Chioma di Berenice (costellazione)	Coma Berenices	ok
+Costellazioni	Corona Boreale	Corona Borealis	Corona Boreale	Corona Borealis	ok
+Costellazioni	Cani da Caccia	Canes Venatici	Cani da Caccia (costellazione)	Canes Venatici	ok
+Costellazioni	Delfino	Delphinus	Delfino (costellazione)	Delphinus	ok
+Costellazioni	Poppa	Puppis	Poppa (costellazione)	Puppis	ok
+Costellazioni	Vele	Vela	Vele (costellazione)	Vela (constellation)	ok
+Costellazioni	Altre stelle note:	Other notable stars			ok
+Costellazioni	Altair	Altair	Altair	Altair	ok
+Costellazioni	Deneb	Deneb	Deneb	Deneb	ok
+Costellazioni	Aldebaran	Aldebaran	Aldebaran	Aldebaran	ok
+Costellazioni	Antares	Antares	Antares	Antares	ok
+Costellazioni	Spica	Spica	Spica	Spica	ok
+Costellazioni	Regolo	Regulus	Regolo (stella)	Regulus	ok
+Costellazioni	Polluce	Pollux	Polluce (astronomia)	Pollux (star)	ok
+Costellazioni	Proxima Centauri	Proxima Centauri	Proxima Centauri	Proxima Centauri	ok
 Telescopi	Ottici:	Optical			ok
 Telescopi	Telescopio rifrattore	Refracting telescope	Telescopio rifrattore	Refracting telescope	ok
 Telescopi	Telescopio riflettore	Reflecting telescope	Telescopio riflettore	Reflecting telescope	ok
@@ -141,10 +169,17 @@ Radioastronomia	Radiogalassie	Radio galaxies	Radiogalassia	Radio galaxy	ok
 Radioastronomia	Riga a 21 cm	21-centimetre line	Riga dell'idrogeno neutro	Hydrogen line	ok
 Radioastronomia	Lampi radio veloci	Fast radio bursts	Lampo radio veloce	Fast radio burst	ok
 Radioastronomia	Fondo cosmico a microonde	Cosmic microwave background	Radiazione cosmica di fondo	Cosmic microwave background	ok
+Radioastronomia	Maser astrofisico	Astrophysical maser		Astrophysical maser	ok
+Radioastronomia	Megamaser	Megamaser		Megamaser	ok
 Radioastronomia	Ricerca di segnali:	Signal search			ok
 Radioastronomia	SETI	Search for extraterrestrial intelligence	SETI	Search for extraterrestrial intelligence	ok
 Radioastronomia	Segnale Wow!	Wow! signal	Segnale Wow!	Wow! signal	ok
 Radioastronomia	Messaggio di Arecibo	Arecibo message	Messaggio di Arecibo	Arecibo message	ok
+Radioastronomia	Grandezze:	Quantities			ok
+Radioastronomia	Temperatura di brillanza	Brightness temperature		Brightness temperature	ok
+Radioastronomia	Indice spettrale	Spectral index	Indice spettrale	Spectral index	ok
+Radioastronomia	Densità di flusso	Flux density		Spectral flux density	ok
+Radioastronomia	Radiazione di sincrotrone	Synchrotron radiation	Radiazione di sincrotrone	Synchrotron radiation	ok
 Sfera celeste	Punti e cerchi:	Points and circles			ok
 Sfera celeste	Zenit	Zenith	Zenit	Zenith	ok
 Sfera celeste	Nadir	Nadir	Nadir	Nadir	ok
@@ -158,11 +193,15 @@ Sfera celeste	Ascensione retta	Right ascension	Ascensione retta	Right ascension	
 Sfera celeste	Declinazione	Declination	Declinazione (astronomia)	Declination	ok
 Sfera celeste	Coordinate altazimutali	Horizontal coordinates	Sistema di coordinate orizzontali	Horizontal coordinate system	ok
 Sfera celeste	Coordinate galattiche	Galactic coordinates	Sistema di coordinate galattiche	Galactic coordinate system	ok
+Sfera celeste	Astronomia sferica	Spherical astronomy	Astronomia sferica	Spherical astronomy	ok
+Sfera celeste	Equinozio di riferimento	Equinox of coordinates		Equinox (celestial coordinates)	ok
+Sfera celeste	Angolo di posizione	Position angle	Angolo di posizione	Position angle	ok
 Sfera celeste	Movimenti apparenti:	Apparent motions			ok
 Sfera celeste	Moto diurno	Diurnal motion	Moto diurno	Diurnal motion	ok
 Sfera celeste	Moto annuo del Sole	Annual motion of the Sun	Eclittica	Ecliptic	ok
 Sfera celeste	Moto retrogrado	Retrograde and prograde motion	Moto retrogrado	Retrograde and prograde motion	ok
 Sfera celeste	Precessione degli equinozi	Axial precession	Precessione degli equinozi	Axial precession	ok
+Sfera celeste	Tempo siderale	Sidereal time	Tempo siderale	Sidereal time	ok
 Sfera celeste	Strumenti antichi:	Ancient instruments			ok
 Sfera celeste	Astrolabio	Astrolabe	Astrolabio	Astrolabe	ok
 Sfera celeste	Sfera armillare	Armillary sphere	Sfera armillare	Armillary sphere	ok
@@ -178,11 +217,14 @@ Distanze astronomiche	Radar planetario	Planetary radar	Astronomia radar	Radar as
 Distanze astronomiche	Parallasse	Parallax	Parallasse	Parallax	ok
 Distanze astronomiche	Transito di Venere	Transit of Venus	Transito di Venere	Transit of Venus	ok
 Distanze astronomiche	Astrometria	Astrometry	Astrometria	Astrometry	ok
+Distanze astronomiche	Transito astronomico	Astronomical transit	Transito (astronomia)	Astronomical transit	ok
+Distanze astronomiche	Transito di Mercurio	Transit of Mercury	Transito di Mercurio dalla Terra	Transit of Mercury	ok
 Distanze astronomiche	Lontano:	Far away			ok
 Distanze astronomiche	Cefeidi	Cepheids	Cefeide	Cepheid variable	ok
 Distanze astronomiche	Supernove di tipo Ia	Type Ia supernovae	Supernova di tipo Ia	Type Ia supernova	ok
 Distanze astronomiche	Relazione di Tully-Fisher	Tully–Fisher relation	Relazione di Tully-Fisher	Tully–Fisher relation	ok
 Distanze astronomiche	Spostamento verso il rosso	Redshift	Spostamento verso il rosso	Redshift	ok
+Distanze astronomiche	Relazione di Faber-Jackson	Faber–Jackson relation	Relazione di Faber-Jackson	Faber–Jackson relation	ok
 Distanze astronomiche	Luminosità:	Brightness			ok
 Distanze astronomiche	Magnitudine assoluta	Absolute magnitude	Magnitudine assoluta	Absolute magnitude	ok
 Distanze astronomiche	Modulo di distanza	Distance modulus	Modulo di distanza	Distance modulus	ok
@@ -203,6 +245,7 @@ Stagioni ed equinozi	Durata del dì	Length of day	Dì	Daytime	ok
 Stagioni ed equinozi	Crepuscolo	Twilight	Crepuscolo	Twilight	ok
 Stagioni ed equinozi	Sole di mezzanotte	Midnight sun	Sole di mezzanotte	Midnight sun	ok
 Stagioni ed equinozi	Notte polare	Polar night	Notte polare	Polar night	ok
+Stagioni ed equinozi	Cintura di Venere	Belt of Venus	Cintura di Venere (astronomia)	Belt of Venus	ok
 Stagioni ed equinozi	Tempi lunghi:	Long timescales			ok
 Stagioni ed equinozi	Precessione degli equinozi	Axial precession	Precessione degli equinozi	Axial precession	ok
 Stagioni ed equinozi	Cicli di Milanković	Milankovitch cycles	Cicli di Milanković	Milankovitch cycles	ok
@@ -230,6 +273,14 @@ Osservatori	ESO	ESO	Osservatorio europeo australe	European Southern Observatory	
 Osservatori	NASA	NASA	NASA	NASA	ok
 Osservatori	ESA	ESA	Agenzia spaziale europea	European Space Agency	ok
 Osservatori	Unione Astronomica Internazionale	International Astronomical Union	Unione Astronomica Internazionale	International Astronomical Union	ok
+Osservatori	Rassegne e archivi:	Surveys and archives			ok
+Osservatori	Sloan Digital Sky Survey	Sloan Digital Sky Survey	Sloan Digital Sky Survey	Sloan Digital Sky Survey	ok
+Osservatori	2MASS	2MASS	2MASS	2MASS	ok
+Osservatori	Campo profondo di Hubble	Hubble Deep Field	Campo profondo di Hubble	Hubble Deep Field	ok
+Osservatori	Campo ultraprofondo di Hubble	Hubble Ultra-Deep Field	Campo ultra profondo di Hubble	Hubble Ultra-Deep Field	ok
+Osservatori	SIMBAD	SIMBAD	SIMBAD	SIMBAD	ok
+Osservatori	Astrophysics Data System	Astrophysics Data System	Astrophysics Data System	Astrophysics Data System	ok
+Osservatori	Database extragalattico NED	NASA/IPAC Extragalactic Database	NASA/IPAC Extragalactic Database	NASA/IPAC Extragalactic Database	ok
 Sole	Struttura:	Structure			ok
 Sole	Nucleo solare	Solar core	Nucleo solare	Solar core	ok
 Sole	Zona radiativa	Radiative zone	Zona radiativa	Radiative zone	ok
@@ -263,39 +314,69 @@ Pianeti	Giove	Jupiter	Giove (astronomia)	Jupiter	ok
 Pianeti	Saturno	Saturn	Saturno (astronomia)	Saturn	ok
 Pianeti	Grande Macchia Rossa	Great Red Spot	Grande Macchia Rossa	Great Red Spot	ok
 Pianeti	Anelli di Saturno	Rings of Saturn	Anelli di Saturno	Rings of Saturn	ok
+Pianeti	Anelli di Giove	Rings of Jupiter	Anelli di Giove	Rings of Jupiter	ok
 Pianeti	Giganti ghiacciati:	Ice giants			ok
 Pianeti	Urano	Uranus	Urano (astronomia)	Uranus	ok
 Pianeti	Nettuno	Neptune	Nettuno (astronomia)	Neptune	ok
+Pianeti	Anelli di Urano	Rings of Uranus	Anelli di Urano	Rings of Uranus	ok
+Pianeti	Anelli di Nettuno	Rings of Neptune	Anelli di Nettuno	Rings of Neptune	ok
 Pianeti	Caratteristiche:	Features			ok
 Pianeti	Atmosfera planetaria	Planetary atmosphere	Atmosfera	Atmosphere	ok
 Pianeti	Campo magnetico	Magnetic field	Campo magnetico	Magnetic field	ok
 Pianeti	Rotazione	Rotation	Rotazione	Rotation	ok
 Pianeti	Rivoluzione	Revolution	Orbita	Orbit	ok
 Pianeti	Differenziazione planetaria	Planetary differentiation	Differenziazione planetaria	Planetary differentiation	ok
+Pianeti	Nucleo planetario	Planetary core	Nucleo (esogeologia)	Planetary core	ok
+Pianeti	Massa planetaria	Planetary mass		Planetary mass	ok
 Pianeti	Origine:	Origin			ok
 Pianeti	Nebulosa solare	Solar Nebula	Nebulosa solare	Solar Nebula	ok
 Pianeti	Disco protoplanetario	Protoplanetary disk	Disco protoplanetario	Protoplanetary disk	ok
 Pianeti	Accrescimento	Accretion	Accrescimento (astronomia)	Accretion (astrophysics)	ok
 Pianeti	Planetesimi	Planetesimals	Planetesimo	Planetesimal	ok
 Pianeti	Migrazione planetaria	Planetary migration	Migrazione orbitale	Planetary migration	ok
+Pianeti	Formazione del sistema solare	Formation of the Solar System	Formazione ed evoluzione del sistema solare	Formation and evolution of the Solar System	ok
+Pianeti	Modello di Nizza	Nice model	Modello di Nizza	Nice model	ok
+Pianeti	Tipi di pianeti:	Types of planets			ok
+Pianeti	Definizione di pianeta	Definition of planet	Definizione di pianeta	Definition of planet	ok
+Pianeti	Pianeta terrestre	Terrestrial planet	Pianeta terrestre	Terrestrial planet	ok
+Pianeti	Pianeta gigante	Giant planet		Giant planet	ok
+Pianeti	Pianeta di carbonio	Carbon planet	Pianeta di carbonio	Carbon planet	ok
+Pianeti	Pianeta di ferro	Iron planet	Pianeta di ferro	Iron planet	ok
+Pianeti	Pianeta ctonio	Chthonian planet	Pianeta ctonio	Chthonian planet	ok
+Pianeti	Analogo terrestre	Earth analog	Analogo terrestre	Earth analog	ok
+Pianeti	Protopianeta	Protoplanet	Protopianeta	Protoplanet	ok
+Pianeti	Mondi da vicino:	Worlds up close			ok
+Pianeti	Calotte polari di Marte	Martian polar ice caps		Martian polar ice caps	ok
+Pianeti	Storia geologica di Marte	Geological history of Mars	Scala dei tempi geologici di Marte	Geological history of Mars	ok
+Pianeti	Atmosfera di Giove	Atmosphere of Jupiter	Atmosfera di Giove	Atmosphere of Jupiter	ok
+Pianeti	Magnetosfera di Giove	Magnetosphere of Jupiter	Magnetosfera di Giove	Magnetosphere of Jupiter	ok
+Pianeti	Magnetosfera di Saturno	Magnetosphere of Saturn	Magnetosfera di Saturno	Magnetosphere of Saturn	ok
+Pianeti	Esagono di Saturno	Saturn's hexagon	Esagono di Saturno	Saturn's hexagon	ok
+Pianeti	Atmosfera di Urano	Atmosphere of Uranus	Atmosfera di Urano	Atmosphere of Uranus	ok
+Pianeti	Grande Macchia Scura	Great Dark Spot	Grande Macchia Scura	Great Dark Spot	ok
 Luna	Superficie:	Surface			ok
 Luna	Mari lunari	Lunar maria	Mare (esogeologia)	Lunar mare	ok
 Luna	Crateri lunari	Lunar craters	Crateri lunari	Lunar craters	ok
 Luna	Regolite	Regolith	Regolite	Regolith	ok
 Luna	Terre alte	Highlands	Selenologia	Geology of the Moon	ok
 Luna	Faccia nascosta	Far side	Faccia nascosta della Luna	Far side of the Moon	ok
+Luna	Selenografia	Selenography	Selenografia	Selenography	ok
+Luna	Faccia visibile	Near side	Faccia visibile della Luna	Near side of the Moon	ok
+Luna	Struttura interna della Luna	Internal structure of the Moon	Struttura interna della Luna	Internal structure of the Moon	ok
 Luna	Fasi:	Phases			ok
 Luna	Luna nuova	New moon	Novilunio	New moon	ok
 Luna	Primo quarto	First quarter	Fasi lunari	Lunar phase	ok
 Luna	Luna piena	Full moon	Plenilunio	Full moon	ok
 Luna	Ultimo quarto	Last quarter	Fasi lunari	Lunar phase	ok
 Luna	Luce cinerea	Earthshine	Luce cinerea	Planetshine	ok
+Luna	Superluna	Supermoon	Superluna	Supermoon	ok
 Luna	Moto:	Motion			ok
 Luna	Rotazione sincrona	Tidal locking	Rotazione sincrona	Tidal locking	ok
 Luna	Mese sinodico	Synodic month	Mese sinodico	Lunar month	ok
 Luna	Mese siderale	Sidereal month	Mese siderale	Lunar month	ok
 Luna	Librazione	Libration	Librazione	Libration	ok
 Luna	Perigeo e apogeo	Perigee and apogee	Apside	Apsis	ok
+Luna	Orbita della Luna	Orbit of the Moon	Orbita della Luna	Orbit of the Moon	ok
 Luna	Origine:	Origin			ok
 Luna	Impatto gigante	Giant impact		Giant-impact hypothesis	ok
 Luna	Theia	Theia	Theia (pianeta ipotetico)	Theia (hypothetical planet)	ok
@@ -311,6 +392,7 @@ Asteroidi	Fascia principale	Asteroid belt	Fascia principale	Asteroid belt	ok
 Asteroidi	Asteroidi near-Earth	Near-Earth asteroids	Oggetto near-Earth	Near-Earth object	ok
 Asteroidi	Troiani	Trojans	Troiano (astronomia)	Trojan (celestial body)	ok
 Asteroidi	Fascia di Kuiper	Kuiper belt	Fascia di Kuiper	Kuiper belt	ok
+Asteroidi	Centauri	Centaurs	Centauro (astronomia)	Centaur (small Solar System body)	ok
 Asteroidi	Asteroidi noti:	Well-known asteroids			ok
 Asteroidi	Vesta	Vesta	4 Vesta	4 Vesta	ok
 Asteroidi	Pallade	Pallas	2 Pallas	2 Pallas	ok
@@ -318,6 +400,8 @@ Asteroidi	Eros	Eros	433 Eros	433 Eros	ok
 Asteroidi	Bennu	Bennu	101955 Bennu	101955 Bennu	ok
 Asteroidi	Ryugu	Ryugu	162173 Ryugu	162173 Ryugu	ok
 Asteroidi	Apophis	Apophis	99942 Apophis	99942 Apophis	ok
+Asteroidi	Giunone	Juno	3 Juno	3 Juno	ok
+Asteroidi	Igea	Hygiea	10 Hygiea	10 Hygiea	ok
 Asteroidi	Tipi:	Types			ok
 Asteroidi	Asteroidi carboniosi	Carbonaceous asteroids	Asteroide di tipo C	C-type asteroid	ok
 Asteroidi	Asteroidi silicatici	Stony asteroids	Asteroide di tipo S	S-type asteroid	ok
@@ -338,17 +422,25 @@ Comete	Nube di Oort	Oort cloud	Nube di Oort	Oort cloud	ok
 Comete	Fascia di Kuiper	Kuiper belt	Fascia di Kuiper	Kuiper belt	ok
 Comete	Comete a lungo periodo	Long-period comets	Cometa	Comet	ok
 Comete	Comete a corto periodo	Short-period comets		List of periodic comets	ok
+Comete	Nube di Hills	Hills cloud		Hills cloud	ok
+Comete	Comete radenti	Sungrazing comets	Cometa radente	Sungrazing comet	ok
 Comete	Comete famose:	Famous comets			ok
 Comete	Cometa di Halley	Halley's Comet	Cometa di Halley	Halley's Comet	ok
 Comete	Hale-Bopp	Hale-Bopp	Cometa Hale-Bopp	Comet Hale–Bopp	ok
 Comete	Shoemaker-Levy 9	Shoemaker-Levy 9	Cometa Shoemaker-Levy 9	Comet Shoemaker–Levy 9	ok
 Comete	67P Churyumov-Gerasimenko	67P Churyumov-Gerasimenko	67P/Churyumov-Gerasimenko	67P/Churyumov–Gerasimenko	ok
 Comete	Encke	Encke	Cometa Encke	Comet Encke	ok
+Comete	Cometa Hyakutake	Comet Hyakutake	Cometa Hyakutake	Comet Hyakutake	ok
+Comete	Comete di Kreutz	Kreutz sungrazers	Comete radenti di Kreutz	Kreutz sungrazer	ok
 Comete	Missioni:	Missions			ok
 Comete	Giotto	Giotto	Missione Giotto	Giotto (spacecraft)	ok
 Comete	Rosetta	Rosetta	Rosetta (sonda spaziale)	Rosetta (spacecraft)	ok
 Comete	Stardust	Stardust	Sonda Stardust	Stardust (spacecraft)	ok
 Comete	Deep Impact	Deep Impact	Deep Impact (missione spaziale)	Deep Impact (spacecraft)	ok
+Comete	Visitatori interstellari:	Interstellar visitors			ok
+Comete	Oggetto interstellare	Interstellar object	Oggetto interstellare	Interstellar object	ok
+Comete	'Oumuamua	'Oumuamua	1I/ʻOumuamua	1I/ʻOumuamua	ok
+Comete	Cometa Borisov	Comet Borisov	2I/Borisov	2I/Borisov	ok
 Eclissi	Di Sole:	Of the Sun			ok
 Eclissi	Eclissi totale di Sole	Total solar eclipse	Eclissi solare	Solar eclipse	ok
 Eclissi	Eclissi anulare	Annular eclipse	Eclissi solare	Solar eclipse	ok
@@ -384,10 +476,15 @@ Pianeti nani	Fascia di Kuiper	Kuiper belt	Fascia di Kuiper	Kuiper belt	ok
 Pianeti nani	Disco diffuso	Scattered disc	Disco diffuso	Scattered disc	ok
 Pianeti nani	Sedna	Sedna	90377 Sedna	Sedna (dwarf planet)	ok
 Pianeti nani	Oggetti transnettuniani	Trans-Neptunian objects	Oggetto transnettuniano	Trans-Neptunian object	ok
+Pianeti nani	Quaoar	Quaoar	50000 Quaoar	Quaoar	ok
+Pianeti nani	Orco	Orcus	90482 Orcus	Orcus (dwarf planet)	ok
+Pianeti nani	Gonggong	Gonggong	225088 Gonggong	Gonggong (dwarf planet)	ok
+Pianeti nani	Pianeta Nove	Planet Nine	Pianeta Nove	Planet Nine	ok
 Pianeti nani	Esplorazione:	Exploration			ok
 Pianeti nani	New Horizons	New Horizons	New Horizons	New Horizons	ok
 Pianeti nani	Dawn	Dawn	Missione Dawn	Dawn (spacecraft)	ok
 Pianeti nani	Caronte	Charon	Caronte (astronomia)	Charon (moon)	ok
+Pianeti nani	Arrokoth	Arrokoth	486958 Arrokoth	486958 Arrokoth	ok
 Satelliti naturali	Di Giove:	Of Jupiter			ok
 Satelliti naturali	Io	Io	Io (astronomia)	Io (moon)	ok
 Satelliti naturali	Europa	Europa	Europa (astronomia)	Europa (moon)	ok
@@ -398,18 +495,24 @@ Satelliti naturali	Titano	Titan	Titano (astronomia)	Titan (moon)	ok
 Satelliti naturali	Encelado	Enceladus	Encelado (astronomia)	Enceladus	ok
 Satelliti naturali	Mimas	Mimas	Mimas (astronomia)	Mimas	ok
 Satelliti naturali	Giapeto	Iapetus	Giapeto (astronomia)	Iapetus (moon)	ok
+Satelliti naturali	Teti	Tethys	Teti (astronomia)	Tethys (moon)	ok
+Satelliti naturali	Dione	Dione	Dione (astronomia)	Dione (moon)	ok
 Satelliti naturali	Degli altri:	Of the others			ok
 Satelliti naturali	Fobos	Phobos	Fobos (astronomia)	Phobos (moon)	ok
 Satelliti naturali	Deimos	Deimos	Deimos (astronomia)	Deimos (moon)	ok
 Satelliti naturali	Tritone	Triton	Tritone (astronomia)	Triton (moon)	ok
 Satelliti naturali	Titania	Titania	Titania (astronomia)	Titania (moon)	ok
 Satelliti naturali	Miranda	Miranda	Miranda (astronomia)	Miranda (moon)	ok
+Satelliti naturali	Ariel	Ariel	Ariel (astronomia)	Ariel (moon)	ok
+Satelliti naturali	Umbriel	Umbriel	Umbriel	Umbriel	ok
+Satelliti naturali	Oberon	Oberon	Oberon (astronomia)	Oberon (moon)	ok
 Satelliti naturali	Fenomeni:	Phenomena			ok
 Satelliti naturali	Riscaldamento mareale	Tidal heating		Tidal heating	ok
 Satelliti naturali	Oceani sotterranei	Subsurface oceans	Pianeta oceanico	Ocean world	ok
 Satelliti naturali	Criovulcani	Cryovolcanoes	Criovulcano	Cryovolcano	ok
 Satelliti naturali	Risonanze orbitali	Orbital resonances	Risonanza orbitale	Orbital resonance	ok
 Satelliti naturali	Limite di Roche	Roche limit	Limite di Roche	Roche limit	ok
+Satelliti naturali	Esolune	Exomoons	Satellite extrasolare	Exomoon	ok
 Meteoriti	Nomi giusti:	Proper names			ok
 Meteoriti	Meteoroide	Meteoroid	Meteoroide	Meteoroid	ok
 Meteoriti	Meteora	Meteor	Meteora	Meteor	ok
@@ -439,6 +542,9 @@ Vento solare	Particelle cariche	Charged particles		Charged particle	ok
 Vento solare	Vento veloce	Fast wind	Vento solare	Solar wind	ok
 Vento solare	Vento lento	Slow wind	Vento solare	Solar wind	ok
 Vento solare	Campo magnetico interplanetario	Interplanetary magnetic field	Campo magnetico interplanetario	Interplanetary magnetic field	ok
+Vento solare	Mezzo interplanetario	Interplanetary medium	Mezzo interplanetario	Interplanetary medium	ok
+Vento solare	Luce zodiacale	Zodiacal light	Luce zodiacale	Zodiacal light	ok
+Vento solare	Gegenschein	Gegenschein	Gegenschein	Gegenschein	ok
 Vento solare	Incontro con la Terra:	Meeting the Earth			ok
 Vento solare	Magnetosfera	Magnetosphere	Magnetosfera	Magnetosphere	ok
 Vento solare	Fasce di Van Allen	Van Allen radiation belt	Fasce di Van Allen	Van Allen radiation belt	ok
@@ -458,12 +564,18 @@ Formazione stellare	Nube molecolare	Molecular cloud	Nube molecolare	Molecular cl
 Formazione stellare	Globuli di Bok	Bok globules	Globulo di Bok	Bok globule	ok
 Formazione stellare	Regione H II	H II region	Regione H II	H II region	ok
 Formazione stellare	Pilastri della creazione	Pillars of Creation	Pilastri della Creazione	Pillars of Creation	ok
+Formazione stellare	Nucleo prestellare	Pre-stellar core		Pre-stellar core	ok
+Formazione stellare	Nube di Rho Ophiuchi	Rho Ophiuchi cloud complex	Nube di Rho Ophiuchi	Rho Ophiuchi cloud complex	ok
+Formazione stellare	Nebulosa Sacco di Carbone	Coalsack Nebula	Nebulosa Sacco di Carbone	Coalsack Nebula	ok
 Formazione stellare	Fasi:	Stages			ok
 Formazione stellare	Collasso gravitazionale	Gravitational collapse	Collasso gravitazionale	Gravitational collapse	ok
 Formazione stellare	Protostella	Protostar	Protostella	Protostar	ok
 Formazione stellare	Disco di accrescimento	Accretion disk	Disco di accrescimento	Accretion disk	ok
 Formazione stellare	Stelle T Tauri	T Tauri stars	Stella T Tauri	T Tauri star	ok
 Formazione stellare	Sequenza principale	Main sequence	Sequenza principale	Main sequence	ok
+Formazione stellare	Oggetto stellare giovane	Young stellar object	Oggetto stellare giovane	Young stellar object	ok
+Formazione stellare	Pre-sequenza principale	Pre-main-sequence star	Stella pre-sequenza principale	Pre-main-sequence star	ok
+Formazione stellare	Stelle Herbig Ae/Be	Herbig Ae/Be stars	Stella Ae/Be di Herbig	Herbig Ae/Be star	ok
 Formazione stellare	Condizioni:	Conditions			ok
 Formazione stellare	Massa di Jeans	Jeans mass	Instabilità di Jeans	Jeans instability	ok
 Formazione stellare	Frammentazione	Fragmentation	Formazione stellare	Star formation	ok
@@ -473,6 +585,12 @@ Formazione stellare	Quasi stelle:	Near-stars			ok
 Formazione stellare	Nane brune	Brown dwarfs	Nana bruna	Brown dwarf	ok
 Formazione stellare	Limite di massa	Mass limit	Limite di Eddington	Eddington luminosity	ok
 Formazione stellare	Oggetti di Herbig-Haro	Herbig-Haro objects	Oggetto di Herbig-Haro	Herbig–Haro object	ok
+Formazione stellare	Oggetto substellare	Substellar object	Oggetto substellare	Substellar object	ok
+Formazione stellare	Sub-nana bruna	Sub-brown dwarf	Sub-nana bruna	Sub-brown dwarf	ok
+Formazione stellare	Dischi attorno alle stelle:	Discs around stars			ok
+Formazione stellare	Disco circumstellare	Circumstellar disc	Disco circumstellare	Circumstellar disc	ok
+Formazione stellare	Disco di detriti	Debris disk	Cintura asteroidale	Debris disk	ok
+Formazione stellare	Proplidi	Proplyds		Proplyd	ok
 Evoluzione stellare	Vita:	Life			ok
 Evoluzione stellare	Sequenza principale	Main sequence	Sequenza principale	Main sequence	ok
 Evoluzione stellare	Fusione dell'idrogeno	Hydrogen fusion	Nucleosintesi stellare	Stellar nucleosynthesis	ok
@@ -483,6 +601,7 @@ Evoluzione stellare	Gigante rossa	Red giant	Gigante rossa	Red giant	ok
 Evoluzione stellare	Supergigante	Supergiant	Stella supergigante	Supergiant	ok
 Evoluzione stellare	Fusione dell'elio	Helium fusion	Processo tre alfa	Triple-alpha process	ok
 Evoluzione stellare	Stelle di Wolf-Rayet	Wolf-Rayet stars	Stella di Wolf-Rayet	Wolf–Rayet star	ok
+Evoluzione stellare	Flash dell'elio	Helium flash	Flash dell'elio	Helium flash	ok
 Evoluzione stellare	Fine:	End			ok
 Evoluzione stellare	Nebulosa planetaria	Planetary nebula	Nebulosa planetaria	Planetary nebula	ok
 Evoluzione stellare	Nana bianca	White dwarf	Nana bianca	White dwarf	ok
@@ -494,31 +613,49 @@ Evoluzione stellare	Nucleosintesi stellare	Stellar nucleosynthesis	Nucleosintesi
 Evoluzione stellare	Processo s	S-process	Processo s	S-process	ok
 Evoluzione stellare	Processo r	R-process	Processo r	R-process	ok
 Evoluzione stellare	Metallicità	Metallicity	Metallicità	Metallicity	ok
+Evoluzione stellare	Combustione del carbonio	Carbon-burning process	Processo di fusione del carbonio	Carbon-burning process	ok
 Evoluzione stellare	Stelle variabili:	Variable stars			ok
 Evoluzione stellare	Cefeidi	Cepheids	Cefeide	Cepheid variable	ok
 Evoluzione stellare	Mira	Mira	Mira (astronomia)	Mira	ok
 Evoluzione stellare	RR Lyrae	RR Lyrae	RR Lyrae	RR Lyrae	ok
 Evoluzione stellare	Novae	Novae	Nova	Nova	ok
+Evoluzione stellare	Stelle a brillamento	Flare stars	Stella a brillamento	Flare star	ok
+Evoluzione stellare	Variabili blu luminose	Luminous blue variables	Variabile S Doradus	Luminous blue variable	ok
+Evoluzione stellare	Cefeidi di tipo II	Type II Cepheids	Cefeide di tipo II	Type II Cepheid	ok
+Evoluzione stellare	Interno e superficie:	Interior and surface			ok
+Evoluzione stellare	Struttura stellare	Stellar structure	Struttura stellare	Stellar structure	ok
+Evoluzione stellare	Nucleo stellare	Stellar core		Stellar core	ok
+Evoluzione stellare	Atmosfera stellare	Stellar atmosphere	Atmosfera stellare	Stellar atmosphere	ok
+Evoluzione stellare	Vento stellare	Stellar wind	Vento stellare	Stellar wind	ok
+Evoluzione stellare	Asterosismologia	Asteroseismology	Astrosismologia	Asteroseismology	ok
+Evoluzione stellare	Relazione massa-luminosità	Mass–luminosity relation	Relazione massa-luminosità	Mass–luminosity relation	ok
 Supernove	Tipi:	Types			ok
 Supernove	Supernova di tipo Ia	Type Ia supernova	Supernova di tipo Ia	Type Ia supernova	ok
 Supernove	Supernova di tipo II	Type II supernova	Supernova di tipo II	Type II supernova	ok
 Supernove	Collasso del nucleo	Core collapse	Supernova di tipo II	Type II supernova	ok
 Supernove	Ipernova	Hypernova	Ipernova	Hypernova	ok
+Supernove	Supernova di tipo Ib e Ic	Type Ib and Ic supernovae	Supernovae di tipo Ib e Ic	Type Ib and Ic supernovae	ok
+Supernove	Supernova superluminosa	Superluminous supernova	Supernova superluminosa	Superluminous supernova	ok
+Supernove	Instabilità di coppia	Pair-instability supernova	Supernova a instabilità di coppia	Pair-instability supernova	ok
 Supernove	Storiche:	Historical			ok
 Supernove	SN 1054	SN 1054	SN 1054	SN 1054	ok
 Supernove	Supernova di Tycho	Tycho's supernova	SN 1572	SN 1572	ok
 Supernove	Supernova di Keplero	Kepler's supernova	SN 1604	Kepler's Supernova	ok
 Supernove	SN 1987A	SN 1987A	SN 1987a	SN 1987A	ok
+Supernove	SN 1006	SN 1006	SN 1006	SN 1006	ok
 Supernove	Cosa resta:	What remains			ok
 Supernove	Resto di supernova	Supernova remnant	Resto di supernova	Supernova remnant	ok
 Supernove	Nebulosa Granchio	Crab Nebula	Nebulosa Granchio	Crab Nebula	ok
 Supernove	Stella di neutroni	Neutron star	Stella di neutroni	Neutron star	ok
 Supernove	Buco nero stellare	Stellar black hole	Buco nero stellare	Stellar black hole	ok
+Supernove	Cassiopea A	Cassiopeia A	Cassiopeia A	Cassiopeia A	ok
+Supernove	Anello del Cigno	Cygnus Loop		Cygnus Loop	ok
 Supernove	Effetti:	Effects			ok
 Supernove	Lampi gamma	Gamma-ray bursts	Lampo gamma	Gamma-ray burst	ok
 Supernove	Raggi cosmici	Cosmic ray	Raggi cosmici	Cosmic ray	ok
 Supernove	Elementi pesanti	Heavy elements	Nucleosintesi	Nucleosynthesis	ok
 Supernove	Neutrini	Neutrinos	Neutrino	Neutrino	ok
+Supernove	Nucleosintesi delle supernove	Supernova nucleosynthesis	Nucleosintesi delle supernovae	Supernova nucleosynthesis	ok
 Nane bianche	Struttura:	Structure			ok
 Nane bianche	Materia degenere	Degenerate matter	Materia degenere	Degenerate matter	ok
 Nane bianche	Pressione di degenerazione	Degeneracy pressure	Materia degenere	Degenerate matter	ok
@@ -547,9 +684,12 @@ Stelle di neutroni	Pulsar	Pulsar	Pulsar	Pulsar	ok
 Stelle di neutroni	Magnetar	Magnetar	Magnetar	Magnetar	ok
 Stelle di neutroni	Binarie a raggi X	X-ray binaries	Stella binaria a raggi X	X-ray binary	ok
 Stelle di neutroni	Stelle di quark	Quark stars	Stella di quark	Quark star	ok
+Stelle di neutroni	Stella esotica	Exotic star	Stella esotica	Exotic star	ok
+Stelle di neutroni	Stelle di neutroni radioquiete	Radio-quiet neutron stars		Radio-quiet neutron star	ok
 Stelle di neutroni	Limiti:	Limits			ok
 Stelle di neutroni	Limite di Tolman-Oppenheimer-Volkoff	Tolman–Oppenheimer–Volkoff limit	Limite di Tolman-Oppenheimer-Volkoff	Tolman–Oppenheimer–Volkoff limit	ok
 Stelle di neutroni	Collasso in buco nero	Collapse into a black hole	Collasso gravitazionale	Gravitational collapse	ok
+Stelle di neutroni	Oggetto compatto	Compact object	Stella degenere	Compact object	ok
 Stelle di neutroni	Fusioni:	Mergers			ok
 Stelle di neutroni	Kilonova	Kilonova	Kilonova	Kilonova	ok
 Stelle di neutroni	Onde gravitazionali	Gravitational waves	Onda gravitazionale	Gravitational wave	ok
@@ -566,6 +706,9 @@ Diagramma Hertzsprung-Russell	Ramo delle giganti	Giant branch	Ramo delle giganti
 Diagramma Hertzsprung-Russell	Supergiganti	Supergiants	Stella supergigante	Supergiant	ok
 Diagramma Hertzsprung-Russell	Nane bianche	White dwarfs	Nana bianca	White dwarf	ok
 Diagramma Hertzsprung-Russell	Striscia di instabilità	Instability strip	Striscia di instabilità	Instability strip	ok
+Diagramma Hertzsprung-Russell	Ramo asintotico	Asymptotic giant branch	Ramo asintotico delle giganti	Asymptotic giant branch	ok
+Diagramma Hertzsprung-Russell	Ramo orizzontale	Horizontal branch	Ramo orizzontale	Horizontal branch	ok
+Diagramma Hertzsprung-Russell	Traccia di Hayashi	Hayashi track	Traccia di Hayashi	Hayashi track	ok
 Diagramma Hertzsprung-Russell	Classi spettrali:	Spectral classes			ok
 Diagramma Hertzsprung-Russell	Classe O	Class O		O-type star	ok
 Diagramma Hertzsprung-Russell	Classe B	Class B		B-type star	ok
@@ -578,6 +721,15 @@ Diagramma Hertzsprung-Russell	Usi:	Uses			ok
 Diagramma Hertzsprung-Russell	Età degli ammassi	Cluster ages	Ammasso stellare	Star cluster	ok
 Diagramma Hertzsprung-Russell	Percorsi evolutivi	Evolutionary tracks	Evoluzione stellare	Stellar evolution	ok
 Diagramma Hertzsprung-Russell	Parallasse spettroscopica	Spectroscopic parallax		Spectroscopic parallax	ok
+Diagramma Hertzsprung-Russell	Tipi di stelle:	Types of stars			ok
+Diagramma Hertzsprung-Russell	Nana rossa	Red dwarf	Nana rossa	Red dwarf	ok
+Diagramma Hertzsprung-Russell	Subnana	Subdwarf	Stella subnana	Subdwarf	ok
+Diagramma Hertzsprung-Russell	Subgigante	Subgiant	Stella subgigante	Subgiant	ok
+Diagramma Hertzsprung-Russell	Gigante blu	Blue giant	Gigante blu	Blue giant	ok
+Diagramma Hertzsprung-Russell	Supergigante blu	Blue supergiant	Supergigante blu	Blue supergiant	ok
+Diagramma Hertzsprung-Russell	Supergigante rossa	Red supergiant	Supergigante rossa	Red supergiant	ok
+Diagramma Hertzsprung-Russell	Ipergigante	Hypergiant	Stella ipergigante	Hypergiant	ok
+Diagramma Hertzsprung-Russell	Stella al carbonio	Carbon star	Stella al carbonio	Carbon star	ok
 Stelle binarie	Tipi:	Types			ok
 Stelle binarie	Binarie visuali	Visual binaries	Binaria visuale	Visual binary	ok
 Stelle binarie	Binarie spettroscopiche	Spectroscopic binaries	Stella binaria	Binary star	ok
@@ -588,6 +740,7 @@ Stelle binarie	Centro di massa	Center of mass	Centro di massa	Center of mass	ok
 Stelle binarie	Lobo di Roche	Roche lobe	Lobo di Roche	Roche lobe	ok
 Stelle binarie	Trasferimento di massa	Mass transfer	Scambio di materia	Mass transfer	ok
 Stelle binarie	Massa delle stelle	Stellar masses		Stellar mass	ok
+Stelle binarie	Inviluppo comune	Common envelope		Common envelope	ok
 Stelle binarie	Esempi:	Examples			ok
 Stelle binarie	Alfa Centauri	Alpha Centauri	Alfa Centauri	Alpha Centauri	ok
 Stelle binarie	Algol	Algol	Algol (astronomia)	Algol	ok
@@ -603,11 +756,16 @@ Ammassi stellari	Pleiadi	Pleiades	Pleiadi (astronomia)	Pleiades	ok
 Ammassi stellari	Iadi	Hyades	Iadi	Hyades (star cluster)	ok
 Ammassi stellari	Presepe	Beehive Cluster	Presepe (astronomia)	Beehive Cluster	ok
 Ammassi stellari	Ammasso doppio di Perseo	Double Cluster in Perseus	Ammasso Doppio di Perseo	Double Cluster	ok
+Ammassi stellari	Messier 7	Messier 7	M7 (astronomia)	Messier 7	ok
+Ammassi stellari	Ammasso del Trapezio	Trapezium Cluster	Trapezio (astronomia)	Trapezium Cluster	ok
 Ammassi stellari	Globulari:	Globular clusters			ok
 Ammassi stellari	Omega Centauri	Omega Centauri	Omega Centauri	Omega Centauri	ok
 Ammassi stellari	47 Tucanae	47 Tucanae	47 Tucanae	47 Tucanae	ok
 Ammassi stellari	M13	M13	Ammasso Globulare di Ercole	Messier 13	ok
 Ammassi stellari	Alone galattico	Galactic halo	Alone galattico	Galactic halo	ok
+Ammassi stellari	M4	Messier 4	M4 (astronomia)	Messier 4	ok
+Ammassi stellari	M15	Messier 15	M15 (astronomia)	Messier 15	ok
+Ammassi stellari	M22	Messier 22	M22 (astronomia)	Messier 22	ok
 Ammassi stellari	Caratteristiche:	Features			ok
 Ammassi stellari	Età	Age		Stellar age estimation	ok
 Ammassi stellari	Punto di turn-off	Main sequence turnoff	Punto di turn-off	Main sequence turnoff	ok
@@ -616,6 +774,7 @@ Ammassi stellari	Blue straggler	Blue stragglers	Stella vagabonda blu	Blue stragg
 Ammassi stellari	Gruppi larghi:	Loose groups			ok
 Ammassi stellari	Associazioni stellari	Stellar associations	Associazione stellare	Stellar association	ok
 Ammassi stellari	Correnti stellari	Stellar streams	Corrente stellare	Stellar stream	ok
+Ammassi stellari	Superammasso stellare	Super star cluster	Superammasso stellare	Super star cluster	ok
 Pulsar	Come funziona:	How it works			ok
 Pulsar	Rotazione rapida	Rapid rotation	Rotazione stellare	Stellar rotation	ok
 Pulsar	Fascio radio	Radio beam	Pulsar	Pulsar	ok
@@ -684,6 +843,7 @@ Radiazione di Hawking	Conseguenze:	Consequences			ok
 Radiazione di Hawking	Paradosso dell'informazione	Information paradox	Paradosso dell'informazione del buco nero	Black hole information paradox	ok
 Radiazione di Hawking	Buchi neri primordiali	Primordial black holes	Buco nero primordiale	Primordial black hole	ok
 Radiazione di Hawking	Principio olografico	Holographic principle	Principio olografico	Holographic principle	ok
+Radiazione di Hawking	Micro buco nero	Micro black hole	Micro buco nero	Micro black hole	ok
 Quasar	Cosa sono:	What they are			ok
 Quasar	Nucleo galattico attivo	Active galactic nucleus	Nucleo galattico attivo	Active galactic nucleus	ok
 Quasar	Buco nero centrale	Central black hole	Buco nero supermassiccio	Supermassive black hole	ok
@@ -708,16 +868,27 @@ Via Lattea	Disco galattico	Galactic disc	Disco galattico	Galactic disc	ok
 Via Lattea	Alone	Halo	Alone galattico	Galactic halo	ok
 Via Lattea	Bracci a spirale	Spiral arms		Spiral arm	ok
 Via Lattea	Barra centrale	Central bar	Galassia a spirale barrata	Barred spiral galaxy	ok
+Via Lattea	Disco sottile	Thin disk	Disco sottile	Thin disk	ok
+Via Lattea	Disco spesso	Thick disk	Disco spesso	Thick disk	ok
+Via Lattea	Alone di materia oscura	Dark matter halo	Alone oscuro	Dark matter halo	ok
 Via Lattea	Luoghi:	Places			ok
 Via Lattea	Centro galattico	Galactic Center	Centro della Via Lattea	Galactic Center	ok
 Via Lattea	Sagittarius A*	Sagittarius A*	Sagittarius A*	Sagittarius A*	ok
 Via Lattea	Braccio di Orione	Orion Arm	Braccio di Orione	Orion Arm	ok
 Via Lattea	Posizione del Sole	Position of the Sun	Sistema di coordinate galattiche	Galactic coordinate system	ok
+Via Lattea	Bolla locale	Local Bubble	Bolla Locale	Local Bubble	ok
+Via Lattea	Nube interstellare locale	Local Interstellar Cloud	Nube Interstellare Locale	Local Interstellar Cloud	ok
+Via Lattea	Braccio di Perseo	Perseus Arm	Braccio di Perseo	Perseus Arm	ok
+Via Lattea	Braccio Scudo-Centauro	Scutum–Centaurus Arm	Braccio Scudo-Croce	Scutum–Centaurus Arm	ok
 Via Lattea	Vicinato:	Neighborhood			ok
 Via Lattea	Gruppo Locale	Local Group	Gruppo Locale	Local Group	ok
 Via Lattea	Galassia di Andromeda	Andromeda Galaxy	Galassia di Andromeda	Andromeda Galaxy	ok
 Via Lattea	Grande Nube di Magellano	Large Magellanic Cloud	Grande Nube di Magellano	Large Magellanic Cloud	ok
 Via Lattea	Piccola Nube di Magellano	Small Magellanic Cloud	Piccola Nube di Magellano	Small Magellanic Cloud	ok
+Via Lattea	Galassie satelliti	Satellite galaxies	Galassia satellite	Satellite galaxy	ok
+Via Lattea	Nana del Sagittario	Sagittarius Dwarf	Galassia Nana Ellittica del Sagittario	Sagittarius Dwarf Spheroidal Galaxy	ok
+Via Lattea	Corrente Magellanica	Magellanic Stream	Corrente Magellanica	Magellanic Stream	ok
+Via Lattea	Nebulosa Tarantola	Tarantula Nebula	Nebulosa Tarantola	Tarantula Nebula	ok
 Via Lattea	Moto:	Motion			ok
 Via Lattea	Rotazione galattica	Galactic rotation	Curva di rotazione galattica	Galaxy rotation curve	ok
 Via Lattea	Anno galattico	Galactic year	Anno galattico	Galactic year	ok
@@ -728,40 +899,76 @@ Tipi di galassie	Galassia a spirale barrata	Barred spiral galaxy	Galassia a spir
 Tipi di galassie	Galassia ellittica	Elliptical galaxy	Galassia ellittica	Elliptical galaxy	ok
 Tipi di galassie	Galassia lenticolare	Lenticular galaxy	Galassia lenticolare	Lenticular galaxy	ok
 Tipi di galassie	Galassia irregolare	Irregular galaxy	Galassia irregolare	Irregular galaxy	ok
+Tipi di galassie	Galassia ad anello	Ring galaxy	Galassia ad anello	Ring galaxy	ok
+Tipi di galassie	Galassia peculiare	Peculiar galaxy	Galassia peculiare	Peculiar galaxy	ok
 Tipi di galassie	Dimensioni:	Sizes			ok
 Tipi di galassie	Galassie nane	Dwarf galaxies	Galassia nana	Dwarf galaxy	ok
 Tipi di galassie	Galassie giganti	Giant galaxies	Galassia di tipo cD	Type-cD galaxy	ok
 Tipi di galassie	Galassie ultradiffuse	Ultra-diffuse galaxies	Galassia ultra diffusa	Ultra-diffuse galaxy	ok
+Tipi di galassie	IC 1101	IC 1101	IC 1101	IC 1101	ok
+Tipi di galassie	Nana ellittica	Dwarf elliptical	Galassia nana ellittica	Dwarf elliptical galaxy	ok
+Tipi di galassie	Galassie a bassa brillanza	Low surface brightness galaxies	Galassia a bassa luminosità superficiale	Low surface brightness galaxy	ok
+Tipi di galassie	Galassie oscure	Dark galaxies	Galassia oscura	Dark galaxy	ok
 Tipi di galassie	Esempi:	Examples			ok
 Tipi di galassie	Galassia di Andromeda	Andromeda Galaxy	Galassia di Andromeda	Andromeda Galaxy	ok
 Tipi di galassie	Galassia del Triangolo	Triangulum Galaxy	Galassia del Triangolo	Triangulum Galaxy	ok
 Tipi di galassie	Galassia Vortice	Whirlpool Galaxy	M51 (astronomia)	Whirlpool Galaxy	ok
 Tipi di galassie	Galassia Sombrero	Sombrero Galaxy	Galassia Sombrero	Sombrero Galaxy	ok
 Tipi di galassie	Galassia Girandola	Pinwheel Galaxy	Galassia Girandola	Pinwheel Galaxy	ok
+Tipi di galassie	Galassia di Bode	Bode's Galaxy	Galassia di Bode	Messier 81	ok
+Tipi di galassie	Galassia Sigaro	Cigar Galaxy	Galassia Sigaro	Messier 82	ok
+Tipi di galassie	Galassia dello Scultore	Sculptor Galaxy	NGC 253	Sculptor Galaxy	ok
 Tipi di galassie	Evoluzione:	Evolution			ok
 Tipi di galassie	Sequenza di Hubble	Hubble sequence	Sequenza di Hubble	Hubble sequence	ok
 Tipi di galassie	Fusione di galassie	Galaxy mergers	Fusione galattica	Galaxy merger	ok
 Tipi di galassie	Galassie starburst	Starburst galaxies	Galassia starburst	Starburst galaxy	ok
 Tipi di galassie	Formazione delle galassie	Galaxy formation	Formazione ed evoluzione galattica	Galaxy formation and evolution	ok
+Tipi di galassie	Galassie interagenti	Interacting galaxies	Galassie interagenti	Interacting galaxy	ok
+Tipi di galassie	Marea galattica	Galactic tide	Marea galattica	Galactic tide	ok
+Tipi di galassie	Galassie Antenne	Antennae Galaxies	Galassie Antenne	Antennae Galaxies	ok
+Tipi di galassie	Galassia Ruota di Carro	Cartwheel Galaxy	ESO 350-40	Cartwheel Galaxy	ok
+Tipi di galassie	Bracci a spirale:	Spiral arms			ok
+Tipi di galassie	Teoria delle onde di densità	Density wave theory		Density wave theory	ok
+Tipi di galassie	Spirale a grande disegno	Grand design spiral	Galassia a spirale grand design	Grand design spiral galaxy	ok
+Tipi di galassie	Spirale flocculenta	Flocculent spiral	Galassia a spirale flocculenta	Flocculent spiral galaxy	ok
+Tipi di galassie	Spirale magellanica	Magellanic spiral	Galassia a spirale magellanica	Magellanic spiral	ok
+Tipi di galassie	Spirale non barrata	Unbarred spiral		Unbarred spiral galaxy	ok
 Ammassi di galassie	Scale:	Scales			ok
 Ammassi di galassie	Gruppo Locale	Local Group	Gruppo Locale	Local Group	ok
 Ammassi di galassie	Ammasso della Vergine	Virgo Cluster	Ammasso della Vergine	Virgo Cluster	ok
 Ammassi di galassie	Superammasso Laniakea	Laniakea Supercluster	Laniakea	Laniakea Supercluster	ok
 Ammassi di galassie	Filamenti	Filaments	Filamento (astronomia)	Galaxy filament	ok
 Ammassi di galassie	Vuoti cosmici	Cosmic voids	Vuoto (astronomia)	Void (astronomy)	ok
+Ammassi di galassie	Gruppo di galassie	Galaxy group	Gruppo di galassie	Galaxy group	ok
+Ammassi di galassie	Superammasso	Supercluster	Superammasso di galassie	Supercluster	ok
+Ammassi di galassie	Superammasso della Vergine	Virgo Supercluster	Superammasso della Vergine	Virgo Supercluster	ok
 Ammassi di galassie	Contenuto:	Contents			ok
 Ammassi di galassie	Gas caldo	Hot gas		Intracluster medium	ok
 Ammassi di galassie	Materia oscura	Dark matter	Materia oscura	Dark matter	ok
 Ammassi di galassie	Galassia centrale	Central galaxy	Galassia di ammasso più luminosa	Brightest cluster galaxy	ok
+Ammassi di galassie	Mezzo intergalattico caldo	Warm–hot intergalactic medium		Warm–hot intergalactic medium	ok
+Ammassi di galassie	Polvere intergalattica	Intergalactic dust	Polvere intergalattica	Intergalactic dust	ok
 Ammassi di galassie	Ammassi noti:	Known clusters			ok
 Ammassi di galassie	Ammasso della Chioma	Coma Cluster	Ammasso della Chioma	Coma Cluster	ok
 Ammassi di galassie	Ammasso Proiettile	Bullet Cluster		Bullet Cluster	ok
 Ammassi di galassie	Ammasso di Perseo	Perseus Cluster	Ammasso di Perseo	Perseus Cluster	ok
 Ammassi di galassie	Grande Attrattore	Great Attractor	Grande Attrattore	Great Attractor	ok
+Ammassi di galassie	Ammasso della Fornace	Fornax Cluster	Ammasso della Fornace	Fornax Cluster	ok
+Ammassi di galassie	Superammasso di Shapley	Shapley Supercluster	Superammasso di Shapley	Shapley Supercluster	ok
+Ammassi di galassie	Gruppo di M81	M81 Group	Gruppo di M81	M81 Group	ok
 Ammassi di galassie	Osservarli:	Observing them			ok
 Ammassi di galassie	Emissione di raggi X	X-ray emission	Astronomia a raggi X	X-ray astronomy	ok
 Ammassi di galassie	Effetto Sunyaev-Zel'dovich	Sunyaev–Zeldovich effect	Effetto Sunyaev-Zel'dovich	Sunyaev–Zeldovich effect	ok
 Ammassi di galassie	Lente gravitazionale	Gravitational lens	Lente gravitazionale	Gravitational lens	ok
+Ammassi di galassie	Grandi strutture e vuoti:	Large structures and voids			ok
+Ammassi di galassie	Grande Muraglia BOSS	BOSS Great Wall	BOSS Great Wall	BOSS Great Wall	ok
+Ammassi di galassie	Muraglia del Polo Sud	South Pole Wall	Muro del Polo Sud	South Pole Wall	ok
+Ammassi di galassie	Huge-LQG	Huge-LQG	Huge-LQG	Huge-LQG	ok
+Ammassi di galassie	Grandi gruppi di quasar	Large quasar groups	Ammasso di quasar	Large quasar group	ok
+Ammassi di galassie	Complesso Pesci-Balena	Pisces–Cetus Complex	Complesso di superammassi dei Pesci-Balena	Pisces–Cetus Supercluster Complex	ok
+Ammassi di galassie	Vuoto di Boote	Boötes Void	Vuoto del Boote	Boötes Void	ok
+Ammassi di galassie	Vuoto locale	Local Void	Vuoto Locale	Local Void	ok
+Ammassi di galassie	Dipolo repulsore	Dipole repeller	Dipolo repellente	Dipole repeller	ok
 Materia oscura	Prove:	Evidence			ok
 Materia oscura	Curve di rotazione	Rotation curves	Curva di rotazione galattica	Galaxy rotation curve	ok
 Materia oscura	Massa mancante	Missing mass	Materia oscura	Dark matter	ok
@@ -792,16 +999,28 @@ Nebulose	Nebulosa Testa di Cavallo	Horsehead Nebula	Nebulosa Testa di Cavallo	Ho
 Nebulose	Nebulosa Aquila	Eagle Nebula	Nebulosa Aquila	Eagle Nebula	ok
 Nebulose	Nebulosa della Carena	Carina Nebula	Nebulosa della Carena	Carina Nebula	ok
 Nebulose	Nebulosa Anello	Ring Nebula	Nebulosa Anello	Ring Nebula	ok
+Nebulose	Nebulosa Laguna	Lagoon Nebula	Nebulosa Laguna	Lagoon Nebula	ok
+Nebulose	Nebulosa Trifida	Trifid Nebula	Nebulosa Trifida	Trifid Nebula	ok
+Nebulose	Nebulosa Rosetta	Rosette Nebula	Nebulosa Rosetta	Rosette Nebula	ok
 Nebulose	Fisica:	Physics			ok
 Nebulose	Gas ionizzato	Ionized gas	Regione H II	H II region	ok
 Nebulose	Polveri interstellari	Interstellar dust	Polvere interstellare	Cosmic dust	ok
 Nebulose	Righe di emissione	Emission lines	Linea spettrale	Spectral line	ok
 Nebulose	Idrogeno alfa	Hydrogen-alpha	H-alfa	Hydrogen-alpha	ok
+Nebulose	Nebulose planetarie:	Planetary nebulae			ok
+Nebulose	Nebulosa Occhio di Gatto	Cat's Eye Nebula	Nebulosa Occhio di Gatto	Cat's Eye Nebula	ok
+Nebulose	Nebulosa Manubrio	Dumbbell Nebula	Nebulosa Manubrio	Dumbbell Nebula	ok
+Nebulose	Nebulosa Farfalla	Butterfly Nebula	Nebulosa Farfalla	NGC 6302	ok
+Nebulose	NGC 7027	NGC 7027	NGC 7027	NGC 7027	ok
+Nebulose	Nebulosa protoplanetaria	Protoplanetary nebula	Nebulosa protoplanetaria	Protoplanetary nebula	ok
 Galassie attive	Tipi:	Types			ok
 Galassie attive	Galassie di Seyfert	Seyfert galaxies	Galassia di Seyfert	Seyfert galaxy	ok
 Galassie attive	Radiogalassie	Radio galaxies	Radiogalassia	Radio galaxy	ok
 Galassie attive	Blazar	Blazar	Blazar	Blazar	ok
 Galassie attive	Quasar	Quasar	Quasar	Quasar	ok
+Galassie attive	Oggetti BL Lacertae	BL Lac objects	Oggetto BL Lacertae	BL Lacertae object	ok
+Galassie attive	LINER	LINER	Regione nucleare a linee di emissione a bassa ionizzazione	Low-ionization nuclear emission-line region	ok
+Galassie attive	Galassie infrarosse luminose	Luminous infrared galaxies	Galassia luminosa all'infrarosso	Luminous infrared galaxy	ok
 Galassie attive	Motore:	Engine			ok
 Galassie attive	Buco nero supermassiccio	Supermassive black hole	Buco nero supermassiccio	Supermassive black hole	ok
 Galassie attive	Disco di accrescimento	Accretion disk	Disco di accrescimento	Accretion disk	ok
@@ -812,6 +1031,10 @@ Galassie attive	Centaurus A	Centaurus A	NGC 5128	Centaurus A	ok
 Galassie attive	M87	M87	Galassia Virgo A	Messier 87	ok
 Galassie attive	Cygnus A	Cygnus A	Cygnus A	Cygnus A	ok
 Galassie attive	NGC 1068	NGC 1068	M77 (astronomia)	Messier 77	ok
+Galassie attive	Markarian 421	Markarian 421	Markarian 421	Markarian 421	ok
+Galassie attive	NGC 4151	NGC 4151	NGC 4151	NGC 4151	ok
+Galassie attive	NGC 1275	NGC 1275	NGC 1275	NGC 1275	ok
+Galassie attive	Arp 220	Arp 220	Arp 220	Arp 220	ok
 Galassie attive	Effetti:	Effects			ok
 Galassie attive	Lobi radio	Radio lobes	Radiogalassia	Radio galaxy	ok
 Galassie attive	Emissione X	X-ray emission	Astronomia a raggi X	X-ray astronomy	ok
@@ -821,6 +1044,10 @@ Mezzo interstellare	Gas interstellare	Interstellar gas	Mezzo interstellare	Inter
 Mezzo interstellare	Polvere interstellare	Cosmic dust	Polvere interstellare	Cosmic dust	ok
 Mezzo interstellare	Raggi cosmici	Cosmic ray	Raggi cosmici	Cosmic ray	ok
 Mezzo interstellare	Campo magnetico galattico	Galactic magnetic field	Galassia	Galaxy	ok
+Mezzo interstellare	Nube interstellare	Interstellar cloud	Nube interstellare	Interstellar cloud	ok
+Mezzo interstellare	Superbolla	Superbubble	Superbolla	Superbubble	ok
+Mezzo interstellare	Nubi ad alta velocità	High-velocity clouds		High-velocity cloud	ok
+Mezzo interstellare	Raggi cosmici estremi	Ultra-high-energy cosmic rays	Raggi cosmici ad altissima energia	Ultra-high-energy cosmic ray	ok
 Mezzo interstellare	Fasi:	Phases			ok
 Mezzo interstellare	Nubi molecolari	Molecular clouds	Nube molecolare	Molecular cloud	ok
 Mezzo interstellare	Idrogeno neutro	Neutral hydrogen	Regione H I	H I region	ok
@@ -835,17 +1062,22 @@ Mezzo interstellare	Chimica dello spazio:	Space chemistry			ok
 Mezzo interstellare	Molecole interstellari	Interstellar molecules	Molecole del mezzo interstellare	List of interstellar and circumstellar molecules	ok
 Mezzo interstellare	Ghiacci	Ices		Interstellar ice	ok
 Mezzo interstellare	Idrocarburi policiclici aromatici	Polycyclic aromatic hydrocarbon	Idrocarburi policiclici aromatici	Polycyclic aromatic hydrocarbon	ok
+Mezzo interstellare	Astrochimica	Astrochemistry	Astrochimica	Astrochemistry	ok
 Big Bang	Prime fasi:	Early phases			ok
 Big Bang	Era di Planck	Planck epoch	Era di Planck	Planck epoch	ok
 Big Bang	Grande unificazione	Grand unification		Grand unification epoch	ok
 Big Bang	Era dei quark	Quark epoch		Quark epoch	ok
 Big Bang	Nucleosintesi primordiale	Big Bang nucleosynthesis	Nucleosintesi primordiale	Big Bang nucleosynthesis	ok
 Big Bang	Ricombinazione	Recombination		Recombination (cosmology)	ok
+Big Bang	Epoca elettrodebole	Electroweak epoch		Electroweak epoch	ok
+Big Bang	Bariogenesi	Baryogenesis	Bariogenesi	Baryogenesis	ok
+Big Bang	Epoca dei fotoni	Photon epoch		Photon epoch	ok
 Big Bang	Prove:	Evidence			ok
 Big Bang	Espansione	Expansion	Espansione metrica dello spazio	Expansion of the universe	ok
 Big Bang	Fondo cosmico a microonde	Cosmic microwave background	Radiazione cosmica di fondo	Cosmic microwave background	ok
 Big Bang	Abbondanza di elio	Helium abundance	Nucleosintesi primordiale	Big Bang nucleosynthesis	ok
 Big Bang	Evoluzione delle galassie	Galaxy evolution	Formazione ed evoluzione galattica	Galaxy formation and evolution	ok
+Big Bang	Fondo cosmico di neutrini	Cosmic neutrino background		Cosmic neutrino background	ok
 Big Bang	Dopo:	Afterwards			ok
 Big Bang	Età oscura	Dark Ages	Storia dell'universo	Chronology of the universe	ok
 Big Bang	Prime stelle	First stars	Popolazioni stellari	Stellar population	ok
@@ -869,11 +1101,15 @@ Espansione dell'universo	Dimensioni:	Dimensions			ok
 Espansione dell'universo	Universo osservabile	Observable universe	Universo osservabile	Observable universe	ok
 Espansione dell'universo	Età dell'universo	Age of the universe	Età dell'universo	Age of the universe	ok
 Espansione dell'universo	Orizzonte cosmologico	Cosmological horizon	Orizzonte cosmologico	Cosmological horizon	ok
+Espansione dell'universo	Orizzonte delle particelle	Particle horizon	Orizzonte di particella	Particle horizon	ok
+Espansione dell'universo	Volume di Hubble	Hubble volume		Hubble volume	ok
+Espansione dell'universo	Distanza comovente	Comoving distance	Distanza comovente	Comoving and proper distances	ok
 Espansione dell'universo	Destino dell'universo:	Fate of the universe			ok
 Espansione dell'universo	Big Freeze	Big Freeze	Morte termica dell'universo	Heat death of the universe	ok
 Espansione dell'universo	Big Crunch	Big Crunch	Big Crunch	Big Crunch	ok
 Espansione dell'universo	Big Rip	Big Rip	Big Rip	Big Rip	ok
 Espansione dell'universo	Geometria dell'universo	Shape of the universe	Forma dell'universo	Shape of the universe	ok
+Espansione dell'universo	Futuro lontano	Far future	Cronologia del futuro lontano	Timeline of the far future	ok
 Radiazione cosmica di fondo	Cos'è:	What it is			ok
 Radiazione cosmica di fondo	Luce fossile	Fossil light	Radiazione cosmica di fondo	Cosmic microwave background	ok
 Radiazione cosmica di fondo	Corpo nero a 2.7 K	Black body at 2.7 K		Black-body radiation	ok
@@ -884,6 +1120,7 @@ Radiazione cosmica di fondo	Anisotropie	Anisotropies	Radiazione cosmica di fondo
 Radiazione cosmica di fondo	Spettro di potenza	Power spectrum	Spettro di potenza	Spectral density	ok
 Radiazione cosmica di fondo	Polarizzazione	Polarization	Radiazione cosmica di fondo	Cosmic microwave background	ok
 Radiazione cosmica di fondo	Oscillazioni acustiche	Acoustic oscillations	Oscillazioni acustiche dei barioni	Baryon acoustic oscillations	ok
+Radiazione cosmica di fondo	Macchia fredda	CMB cold spot	Macchia fredda nella radiazione cosmica di fondo	CMB cold spot	ok
 Radiazione cosmica di fondo	Missioni:	Missions			ok
 Radiazione cosmica di fondo	COBE	COBE	Cosmic Background Explorer	Cosmic Background Explorer	ok
 Radiazione cosmica di fondo	WMAP	WMAP	Wilkinson Microwave Anisotropy Probe	Wilkinson Microwave Anisotropy Probe	ok
@@ -917,6 +1154,7 @@ Inflazione cosmica	Struttura a grande scala	Large-scale structure of the univers
 Inflazione cosmica	Onde gravitazionali primordiali	Primordial gravitational waves		Primordial gravitational wave	ok
 Inflazione cosmica	Inflazione eterna	Eternal inflation	Inflazione eterna	Eternal inflation	ok
 Inflazione cosmica	Multiverso	Multiverse	Multiverso	Multiverse	ok
+Inflazione cosmica	Principio antropico	Anthropic principle	Principio antropico	Anthropic principle	ok
 Esopianeti	Metodi:	Methods			ok
 Esopianeti	Transito	Transit	Metodi di individuazione di pianeti extrasolari	Methods of detecting exoplanets	ok
 Esopianeti	Velocità radiale	Radial velocity	Velocità radiale	Radial velocity	ok
@@ -934,6 +1172,10 @@ Esopianeti	51 Pegasi b	51 Pegasi b	51 Pegasi b	51 Pegasi b	ok
 Esopianeti	Proxima Centauri b	Proxima Centauri b	Proxima Centauri b	Proxima Centauri b	ok
 Esopianeti	TRAPPIST-1	TRAPPIST-1	TRAPPIST-1	TRAPPIST-1	ok
 Esopianeti	Kepler-452b	Kepler-452b	Kepler-452 b	Kepler-452b	ok
+Esopianeti	K2-18b	K2-18b	K2-18 b	K2-18b	ok
+Esopianeti	Kepler-186f	Kepler-186f	Kepler-186 f	Kepler-186f	ok
+Esopianeti	HD 209458 b	HD 209458 b	HD 209458 b	HD 209458 b	ok
+Esopianeti	55 Cancri e	55 Cancri e	55 Cancri Ae	55 Cancri Ae	ok
 Esopianeti	Missioni:	Missions			ok
 Esopianeti	Kepler	Kepler	Missione Kepler	Kepler space telescope	ok
 Esopianeti	TESS	TESS	Transiting Exoplanet Survey Satellite	Transiting Exoplanet Survey Satellite	ok
@@ -1013,17 +1255,24 @@ Meccanica celeste	Parametri orbitali	Orbital elements	Parametri orbitali	Orbital
 Meccanica celeste	Problema dei due corpi	Two-body problem	Problema dei due corpi	Two-body problem	ok
 Meccanica celeste	Problema dei tre corpi	Three-body problem	Problema dei tre corpi	Three-body problem	ok
 Meccanica celeste	Perturbazioni	Perturbations	Perturbazione (astronomia)	Perturbation (astronomy)	ok
+Meccanica celeste	Baricentro	Barycenter	Baricentro (astronomia)	Barycenter	ok
 Meccanica celeste	Punti e risonanze:	Points and resonances			ok
 Meccanica celeste	Punti di Lagrange	Lagrange point	Punti di Lagrange	Lagrange point	ok
 Meccanica celeste	Risonanza orbitale	Orbital resonance	Risonanza orbitale	Orbital resonance	ok
 Meccanica celeste	Limite di Roche	Roche limit	Limite di Roche	Roche limit	ok
 Meccanica celeste	Sfera di Hill	Hill sphere	Sfera di Hill	Hill sphere	ok
+Meccanica celeste	Configurazione coorbitale	Co-orbital configuration		Co-orbital configuration	ok
+Meccanica celeste	Orbita a ferro di cavallo	Horseshoe orbit	Orbita a ferro di cavallo	Horseshoe orbit	ok
+Meccanica celeste	Orbita di Lissajous	Lissajous orbit	Orbita di Lissajous	Lissajous orbit	ok
 Meccanica celeste	Volo spaziale:	Spaceflight			ok
 Meccanica celeste	Velocità di fuga	Escape velocity	Velocità di fuga	Escape velocity	ok
 Meccanica celeste	Trasferimento alla Hohmann	Hohmann transfer orbit	Trasferimento alla Hohmann	Hohmann transfer orbit	ok
 Meccanica celeste	Fionda gravitazionale	Gravity assist	Fionda gravitazionale	Gravity assist	ok
 Meccanica celeste	Orbita geostazionaria	Geostationary orbit	Orbita geostazionaria	Geostationary orbit	ok
 Meccanica celeste	Orbita terrestre bassa	Low Earth orbit	Orbita terrestre bassa	Low Earth orbit	ok
+Meccanica celeste	Orbita geosincrona	Geosynchronous orbit	Orbita geosincrona	Geosynchronous orbit	ok
+Meccanica celeste	Trasferimento bi-ellittico	Bi-elliptic transfer	Trasferimento alla Sternfeld	Bi-elliptic transfer	ok
+Meccanica celeste	Orbita congelata	Frozen orbit		Frozen orbit	ok
 Meccanica celeste	Stabilità:	Stability			ok
 Meccanica celeste	Caos nel sistema solare	Chaos in the solar system	Stabilità del sistema solare	Stability of the Solar System	ok
 Meccanica celeste	Precessione di Mercurio	Precession of Mercury	Prove della relatività generale	Tests of general relativity	ok
@@ -1062,3 +1311,37 @@ Calendari	Riforme:	Reforms			ok
 Calendari	Riforma giuliana	Julian reform	Calendario giuliano	Julian calendar	ok
 Calendari	Riforma gregoriana	Gregorian Reform	Riforma gregoriana	Gregorian Reform	ok
 Calendari	Calendario rivoluzionario francese	French Republican calendar	Calendario rivoluzionario francese	French Republican calendar	ok
+Astronomia osservativa	Bande di osservazione:	Observing bands			ok
+Astronomia osservativa	Astronomia nel visibile	Visible-light astronomy	Astronomia ottica	Visible-light astronomy	ok
+Astronomia osservativa	Astronomia infrarossa	Infrared astronomy	Astronomia dell'infrarosso	Infrared astronomy	ok
+Astronomia osservativa	Astronomia ultravioletta	Ultraviolet astronomy	Astronomia dell'ultravioletto	Ultraviolet astronomy	ok
+Astronomia osservativa	Astronomia submillimetrica	Submillimetre astronomy		Submillimetre astronomy	ok
+Astronomia osservativa	Astrofisica delle alte energie	High-energy astrophysics		High-energy astrophysics	ok
+Astronomia osservativa	Sorgenti di raggi X	Astrophysical X-ray sources		Astrophysical X-ray source	ok
+Astronomia osservativa	Astronomia gravitazionale	Gravitational-wave astronomy	Astronomia delle onde gravitazionali	Gravitational-wave astronomy	ok
+Astronomia osservativa	Astronomia multimessaggera	Multi-messenger astronomy	Astronomia multi-messaggio	Multi-messenger astronomy	ok
+Astronomia osservativa	Misurare la luce:	Measuring light			ok
+Astronomia osservativa	Curva di luce	Light curve	Curva di luce	Light curve	ok
+Astronomia osservativa	Sistema fotometrico	Photometric system	Sistema fotometrico	Photometric system	ok
+Astronomia osservativa	Sistema UBV	UBV system	Sistema fotometrico UBV	UBV photometric system	ok
+Astronomia osservativa	Brillanza superficiale	Surface brightness	Luminosità superficiale	Surface brightness	ok
+Astronomia osservativa	Distribuzione spettrale	Spectral energy distribution	Distribuzione spettrale di energia	Spectral energy distribution	ok
+Astronomia osservativa	Astronomia nel dominio del tempo	Time-domain astronomy		Time-domain astronomy	ok
+Astronomia osservativa	Leggere gli spettri:	Reading spectra			ok
+Astronomia osservativa	Spettroscopia astronomica	Astronomical spectroscopy	Spettroscopia astronomica	Astronomical spectroscopy	ok
+Astronomia osservativa	Righe di Fraunhofer	Fraunhofer lines	Linee di Fraunhofer	Fraunhofer lines	ok
+Astronomia osservativa	Transizioni proibite	Forbidden transitions	Linea proibita	Forbidden mechanism	ok
+Astronomia osservativa	Polarizzazione	Polarization		Polarization in astronomy	ok
+Astronomia osservativa	Posizioni e moti:	Positions and motions			ok
+Astronomia osservativa	Parallasse stellare	Stellar parallax		Stellar parallax	ok
+Astronomia osservativa	Moto proprio	Proper motion	Moto proprio	Proper motion	ok
+Astronomia osservativa	Diametro angolare	Angular diameter	Diametro angolare	Angular diameter	ok
+Astronomia osservativa	Velocità di recessione	Recessional velocity		Recessional velocity	ok
+Astronomia osservativa	Distanza di luminosità	Luminosity distance	Distanza di luminosità	Luminosity distance	ok
+Astronomia osservativa	Il cielo disturba:	Interference from the sky			ok
+Astronomia osservativa	Massa d'aria	Air mass		Air mass (astronomy)	ok
+Astronomia osservativa	Contaminazione tellurica	Telluric contamination		Telluric contamination	ok
+Astronomia osservativa	Luminescenza notturna	Airglow	Airglow	Airglow	ok
+Astronomia osservativa	Luminosità del cielo	Sky brightness		Sky brightness	ok
+Astronomia osservativa	Seeing	Seeing	Seeing	Astronomical seeing	ok
+Astronomia osservativa	Zona di evitamento	Zone of Avoidance	Zona di evitamento	Zone of Avoidance	ok

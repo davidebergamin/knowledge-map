@@ -79,6 +79,7 @@ Cinematica	Punto materiale	Point particle	Punto materiale	Point particle	ok
 Cinematica	Sistema di riferimento	Frame of reference	Sistema di riferimento	Frame of reference	ok
 Cinematica	Moto relativo	Relative motion		Relative velocity	ok
 Cinematica	Trasformazioni galileiane	Galilean transformations	Trasformazione galileiana	Galilean transformation	ok
+Cinematica	Invarianza galileiana	Galilean invariance	Relatività galileiana	Galilean invariance	ok
 Cinematica	Matematica del moto:	Mathematics of motion			ok
 Cinematica	Legge oraria	Equation of motion	Equazione del moto	Equations of motion	ok
 Cinematica	Velocità istantanea	Instantaneous velocity	Velocità	Velocity	ok
@@ -95,6 +96,8 @@ Leggi di Newton	Attrito	Friction	Attrito	Friction	ok
 Leggi di Newton	Tensione	Tension	Tensione (meccanica)	Tension (physics)	ok
 Leggi di Newton	Forza elastica	Elastic force	Legge di Hooke	Hooke's law	ok
 Leggi di Newton	Forza centripeta	Centripetal force	Forza centripeta	Centripetal force	ok
+Leggi di Newton	Forza centrale	Central force	Forza centrale	Central force	ok
+Leggi di Newton	Forza di richiamo	Restoring force	Forza elastica	Restoring force	ok
 Leggi di Newton	Massa e inerzia:	Mass and inertia			ok
 Leggi di Newton	Massa inerziale	Inertial mass	Massa (fisica)	Mass	ok
 Leggi di Newton	Massa e peso	Mass and weight	Differenza tra massa e peso	Mass versus weight	ok
@@ -105,6 +108,7 @@ Leggi di Newton	Sistemi inerziali	Inertial frames	Sistema di riferimento inerzia
 Leggi di Newton	Forze apparenti	Fictitious forces	Interazione apparente	Fictitious force	ok
 Leggi di Newton	Forza centrifuga	Centrifugal force	Forza centrifuga	Centrifugal force	ok
 Leggi di Newton	Forza di Coriolis	Coriolis force	Forza di Coriolis	Coriolis force	ok
+Leggi di Newton	Sistema non inerziale	Non-inertial frame	Sistema di riferimento non inerziale	Non-inertial reference frame	ok
 Leggi di Newton	Equilibrio:	Equilibrium			ok
 Leggi di Newton	Forza risultante	Net force	Forza risultante	Net force	ok
 Leggi di Newton	Diagramma di corpo libero	Free body diagram	Diagramma di corpo libero	Free body diagram	ok
@@ -127,6 +131,8 @@ Leggi di Newton	Modulo di Young	Young's modulus		Young's modulus	ok
 Leggi di Newton	Coefficiente di Poisson	Poisson's ratio	Coefficiente di Poisson	Poisson's ratio	ok
 Leggi di Newton	Torsione	Torsion	Torsione	Torsion (mechanics)	ok
 Leggi di Newton	Modulo di taglio	Shear modulus	Modulo di taglio	Shear modulus	ok
+Leggi di Newton	Modulo di comprimibilità	Bulk modulus	Modulo di compressibilità	Bulk modulus	ok
+Leggi di Newton	Rigidezza	Stiffness	Rigidezza	Stiffness	ok
 Energia e lavoro	Lavoro:	Work			ok
 Energia e lavoro	Lavoro di una forza	Work of a force	Lavoro (fisica)	Work (physics)	ok
 Energia e lavoro	Potenza	Power	Potenza (fisica)	Power (physics)	ok
@@ -146,6 +152,7 @@ Energia e lavoro	Simmetrie:	Symmetries			ok
 Energia e lavoro	Teorema di Noether	Noether's theorem	Teorema di Noether	Noether's theorem	ok
 Energia e lavoro	Costanti del moto	Constants of motion	Costante del moto	Constant of motion	ok
 Energia e lavoro	Teorema del viriale	Virial theorem	Teorema del viriale	Virial theorem	ok
+Energia e lavoro	Leggi di conservazione	Conservation laws	Legge di conservazione	Conservation law	ok
 Energia e lavoro	Misure:	Measures			ok
 Energia e lavoro	Joule	Joule	Joule	Joule	ok
 Energia e lavoro	Watt	Watt	Watt	Watt	ok
@@ -175,6 +182,7 @@ Moto rotatorio	Velocità angolare	Angular velocity	Velocità angolare	Angular ve
 Moto rotatorio	Accelerazione angolare	Angular acceleration	Accelerazione angolare	Angular acceleration	ok
 Moto rotatorio	Asse di rotazione	Axis of rotation		Rotation around a fixed axis	ok
 Moto rotatorio	Rotolamento puro	Pure rolling	Moto di puro rotolamento	Rolling	ok
+Moto rotatorio	Spostamento angolare	Angular displacement		Angular displacement	ok
 Moto rotatorio	Cause:	Causes			ok
 Moto rotatorio	Momento di una forza	Torque	Momento meccanico	Torque	ok
 Moto rotatorio	Momento d'inerzia	Moment of inertia	Momento di inerzia	Moment of inertia	ok
@@ -190,6 +198,7 @@ Moto rotatorio	Corpo rigido:	Rigid body			ok
 Moto rotatorio	Equazioni di Eulero	Euler's equations	Equazioni di Eulero (dinamica del corpo rigido)	Euler's equations (rigid body dynamics)	ok
 Moto rotatorio	Assi principali	Principal axes	Momento di inerzia	Moment of inertia	ok
 Moto rotatorio	Energia cinetica di rotazione	Rotational kinetic energy	Energia rotazionale	Rotational energy	ok
+Moto rotatorio	Teorema di Chasles	Chasles' theorem		Chasles' theorem (kinematics)	ok
 Moto rotatorio	Applicazioni:	Applications			ok
 Moto rotatorio	Leva	Lever	Leva (fisica)	Lever	ok
 Moto rotatorio	Volano	Flywheel	Volano (meccanica)	Flywheel	ok
@@ -219,6 +228,7 @@ Gravitazione	Problema dei due corpi	Two-body problem	Problema dei due corpi	Two-
 Gravitazione	Problema dei tre corpi	Three-body problem	Problema dei tre corpi	Three-body problem	ok
 Gravitazione	Punti di Lagrange	Lagrange point	Punti di Lagrange	Lagrange point	ok
 Gravitazione	Perturbazioni	Perturbations	Perturbazione (astronomia)	Perturbation (astronomy)	ok
+Gravitazione	Problema di Keplero	Kepler problem		Kepler problem	ok
 Gravitazione	Effetti:	Effects			ok
 Gravitazione	Maree	Tides	Marea	Tide	ok
 Gravitazione	Forze di marea	Tidal forces	Forza di marea	Tidal force	ok
@@ -266,6 +276,7 @@ Meccanica dei fluidi	Numero di Mach	Mach number	Numero di Mach	Mach number	ok
 Meccanica dei fluidi	Onda d'urto	Shock wave	Onda d'urto	Shock wave	ok
 Meccanica dei fluidi	Flusso comprimibile	Compressible flow	Flusso compressibile	Compressible flow	ok
 Meccanica dei fluidi	Regime supersonico	Supersonic speed	Regime supersonico	Supersonic speed	ok
+Meccanica dei fluidi	Flusso incomprimibile	Incompressible flow	Flusso incomprimibile	Incompressible flow	ok
 Temperatura e calore	Temperatura:	Temperature			ok
 Temperatura e calore	Equilibrio termico	Thermal equilibrium		Thermal equilibrium	ok
 Temperatura e calore	Principio zero	Zeroth law	Principio zero della termodinamica	Zeroth law of thermodynamics	ok
@@ -274,12 +285,15 @@ Temperatura e calore	Scala Kelvin	Kelvin scale	Kelvin	Kelvin	ok
 Temperatura e calore	Zero assoluto	Absolute zero	Zero assoluto	Absolute zero	ok
 Temperatura e calore	Termometro	Thermometer	Termometro	Thermometer	ok
 Temperatura e calore	Costante di Boltzmann	Boltzmann constant	Costante di Boltzmann	Boltzmann constant	ok
+Temperatura e calore	Temperatura termodinamica	Thermodynamic temperature	Temperatura assoluta	Thermodynamic temperature	ok
 Temperatura e calore	Calore:	Heat			ok
 Temperatura e calore	Capacità termica	Heat capacity	Capacità termica	Heat capacity	ok
 Temperatura e calore	Calore specifico	Specific heat capacity	Calore specifico	Specific heat capacity	ok
 Temperatura e calore	Calore latente	Latent heat	Calore latente	Latent heat	ok
 Temperatura e calore	Caloria	Calorie	Caloria	Calorie	ok
 Temperatura e calore	Calorimetria	Calorimetry	Calorimetria	Calorimetry	ok
+Temperatura e calore	Indice adiabatico	Heat capacity ratio	Coefficiente di dilatazione adiabatica	Heat capacity ratio	ok
+Temperatura e calore	Energia termica	Thermal energy	Energia termica	Thermal energy	ok
 Temperatura e calore	Trasmissione:	Heat transfer			ok
 Temperatura e calore	Conduzione	Conduction	Conduzione termica	Thermal conduction	ok
 Temperatura e calore	Convezione	Convection	Convezione	Convection	ok
@@ -297,6 +311,9 @@ Temperatura e calore	Legge di Stefan-Boltzmann	Stefan–Boltzmann law	Legge di S
 Temperatura e calore	Legge di Wien	Wien's displacement law	Legge di Wien	Wien's displacement law	ok
 Temperatura e calore	Legge di Planck	Planck's law	Legge di Planck	Planck's law	ok
 Temperatura e calore	Catastrofe ultravioletta	Ultraviolet catastrophe	Catastrofe ultravioletta	Ultraviolet catastrophe	ok
+Temperatura e calore	Approssimazione di Wien	Wien approximation		Wien approximation	ok
+Temperatura e calore	Trasferimento radiativo	Radiative transfer	Trasferimento radiativo	Radiative transfer	ok
+Temperatura e calore	Profondità ottica	Optical depth	Profondità ottica	Optical depth	ok
 Principi della termodinamica	I principi:	The laws			ok
 Principi della termodinamica	Principio zero	Zeroth law	Principio zero della termodinamica	Zeroth law of thermodynamics	ok
 Principi della termodinamica	Primo principio	First law	Primo principio della termodinamica	First law of thermodynamics	ok
@@ -316,6 +333,8 @@ Principi della termodinamica	Isocora	Isochoric	Isocora	Isochoric process	ok
 Principi della termodinamica	Adiabatica	Adiabatic	Trasformazione adiabatica	Adiabatic process	ok
 Principi della termodinamica	Trasformazione reversibile	Reversible process	Trasformazione reversibile	Reversible process (thermodynamics)	ok
 Principi della termodinamica	Trasformazione quasistatica	Quasistatic process	Trasformazione quasistatica	Quasistatic process	ok
+Principi della termodinamica	Isoentropica	Isentropic process	Trasformazione isoentropica	Isentropic process	ok
+Principi della termodinamica	Diagramma pressione-volume	Pressure–volume diagram	Piano di Clapeyron	Pressure–volume diagram	ok
 Principi della termodinamica	Macchine termiche:	Heat engines			ok
 Principi della termodinamica	Ciclo di Carnot	Carnot cycle	Ciclo di Carnot	Carnot cycle	ok
 Principi della termodinamica	Ciclo Otto	Otto cycle	Ciclo Otto	Otto cycle	ok
@@ -332,6 +351,7 @@ Principi della termodinamica	Energia libera di Gibbs	Gibbs free energy	Energia l
 Principi della termodinamica	Energia libera di Helmholtz	Helmholtz free energy	Energia libera di Helmholtz	Helmholtz free energy	ok
 Principi della termodinamica	Potenziale chimico	Chemical potential	Potenziale chimico	Chemical potential	ok
 Principi della termodinamica	Relazioni di Maxwell	Maxwell relations	Relazioni di Maxwell	Maxwell relations	ok
+Principi della termodinamica	Relazione termodinamica fondamentale	Fundamental thermodynamic relation		Fundamental thermodynamic relation	ok
 Principi della termodinamica	Gas:	Gases			ok
 Principi della termodinamica	Gas ideale	Ideal gas	Gas ideale	Ideal gas	ok
 Principi della termodinamica	Equazione di stato	Equation of state	Equazione di stato	Equation of state	ok
@@ -339,11 +359,14 @@ Principi della termodinamica	Legge di Boyle	Boyle's law	Legge di Boyle-Mariotte	
 Principi della termodinamica	Legge di Charles	Charles's law	Prima legge di Gay-Lussac	Charles's law	ok
 Principi della termodinamica	Legge di Avogadro	Avogadro's law	Legge di Avogadro	Avogadro's law	ok
 Principi della termodinamica	Equazione di van der Waals	Van der Waals equation	Legge di van der Waals	Van der Waals equation	ok
+Principi della termodinamica	Equazione del viriale	Virial expansion		Virial expansion	ok
+Principi della termodinamica	Condizioni standard	Standard temperature and pressure	Condizioni standard	Standard temperature and pressure	ok
 Entropia	Definizioni:	Definitions			ok
 Entropia	Entropia termodinamica	Thermodynamic entropy		Entropy (classical thermodynamics)	ok
 Entropia	Entropia di Boltzmann	Boltzmann entropy	Legge di Boltzmann	Boltzmann's entropy formula	ok
 Entropia	Entropia di Gibbs	Gibbs entropy		Entropy (statistical thermodynamics)	ok
 Entropia	Entropia dell'informazione	Information entropy	Entropia (teoria dell'informazione)	Entropy (information theory)	ok
+Entropia	Entropia di mescolamento	Entropy of mixing		Entropy of mixing	ok
 Entropia	Secondo principio:	Second law			ok
 Entropia	Aumento dell'entropia	Increase of entropy	Secondo principio della termodinamica	Second law of thermodynamics	ok
 Entropia	Processi irreversibili	Irreversible processes		Irreversible process	ok
@@ -376,6 +399,8 @@ Meccanica statistica	Insieme canonico	Canonical ensemble	Insieme canonico	Canoni
 Meccanica statistica	Insieme gran canonico	Grand canonical ensemble	Insieme gran canonico	Grand canonical ensemble	ok
 Meccanica statistica	Funzione di partizione	Partition function	Funzione di partizione (meccanica statistica)	Partition function (statistical mechanics)	ok
 Meccanica statistica	Ipotesi ergodica	Ergodic hypothesis	Ipotesi ergodica	Ergodic hypothesis	ok
+Meccanica statistica	Distribuzione di Boltzmann	Boltzmann distribution	Distribuzione di Boltzmann	Boltzmann distribution	ok
+Meccanica statistica	Limite termodinamico	Thermodynamic limit	Limite termodinamico	Thermodynamic limit	ok
 Meccanica statistica	Statistiche quantistiche:	Quantum statistics			ok
 Meccanica statistica	Statistica di Fermi-Dirac	Fermi–Dirac statistics	Statistica di Fermi-Dirac	Fermi–Dirac statistics	ok
 Meccanica statistica	Statistica di Bose-Einstein	Bose–Einstein statistics	Statistica di Bose-Einstein	Bose–Einstein statistics	ok
@@ -383,16 +408,22 @@ Meccanica statistica	Particelle identiche	Indistinguishable particles	Particelle
 Meccanica statistica	Energia di Fermi	Fermi energy	Energia di Fermi	Fermi energy	ok
 Meccanica statistica	Gas di fotoni	Photon gas	Gas di fotoni	Photon gas	ok
 Meccanica statistica	Densità degli stati	Density of states	Densità degli stati	Density of states	ok
+Meccanica statistica	Gas di Fermi	Fermi gas	Gas di Fermi	Fermi gas	ok
+Meccanica statistica	Gas di Bose	Bose gas	Gas di Bose	Bose gas	ok
 Meccanica statistica	Modelli:	Models			ok
 Meccanica statistica	Modello di Ising	Ising model	Modello di Ising	Ising model	ok
 Meccanica statistica	Teoria di campo medio	Mean-field theory	Teoria di campo medio	Mean-field theory	ok
 Meccanica statistica	Gruppo di rinormalizzazione	Renormalization group	Gruppo di rinormalizzazione	Renormalization group	ok
 Meccanica statistica	Vetri di spin	Spin glasses	Vetro di spin	Spin glass	ok
+Meccanica statistica	Solido di Einstein	Einstein solid	Modello di Einstein	Einstein solid	ok
+Meccanica statistica	Modello di Potts	Potts model		Potts model	ok
 Meccanica statistica	Fuori equilibrio:	Out of equilibrium			ok
 Meccanica statistica	Equazione di Boltzmann	Boltzmann equation	Equazione di Boltzmann	Boltzmann equation	ok
 Meccanica statistica	Fluttuazione e dissipazione	Fluctuation and dissipation	Teorema di fluttuazione-dissipazione	Fluctuation–dissipation theorem	ok
 Meccanica statistica	Diffusione	Diffusion	Diffusione di materia	Diffusion	ok
 Meccanica statistica	Fenomeni di trasporto	Transport phenomena	Fenomeni di trasporto	Transport phenomena	ok
+Meccanica statistica	Bilancio dettagliato	Detailed balance		Detailed balance	ok
+Meccanica statistica	Teorema H	H-theorem		H-theorem	ok
 Transizioni di fase	Stati della materia:	States of matter			ok
 Transizioni di fase	Solido	Solid	Solido	Solid	ok
 Transizioni di fase	Liquido	Liquid	Liquido	Liquid	ok
@@ -401,6 +432,7 @@ Transizioni di fase	Plasma	Plasma	Plasma (fisica)	Plasma (physics)	ok
 Transizioni di fase	Fluido supercritico	Supercritical fluid	Stato supercritico	Supercritical fluid	ok
 Transizioni di fase	Cristalli liquidi	Liquid crystal	Cristalli liquidi	Liquid crystal	ok
 Transizioni di fase	Condensato di Bose-Einstein	Bose–Einstein condensate	Condensato di Bose-Einstein	Bose–Einstein condensate	ok
+Transizioni di fase	Vapore	Vapor	Vapore	Vapor	ok
 Transizioni di fase	Passaggi:	Phase changes			ok
 Transizioni di fase	Fusione	Melting	Fusione (fisica)	Melting	ok
 Transizioni di fase	Solidificazione	Freezing	Solidificazione	Freezing	ok
@@ -435,6 +467,7 @@ Oscillazioni	Periodo	Period	Frequenza	Frequency	ok
 Oscillazioni	Frequenza	Frequency	Frequenza	Frequency	ok
 Oscillazioni	Fase	Phase	Fase (fisica)	Phase (waves)	ok
 Oscillazioni	Legge di Hooke	Hooke's law	Legge di Hooke	Hooke's law	ok
+Oscillazioni	Pulsazione	Angular frequency		Angular frequency	ok
 Oscillazioni	Oscillatori:	Oscillators			ok
 Oscillazioni	Molla	Spring	Molla	Spring (device)	ok
 Oscillazioni	Pendolo semplice	Simple pendulum		Pendulum (mechanics)	ok
@@ -456,6 +489,7 @@ Oscillazioni	Velocità di gruppo	Group velocity	Velocità di gruppo	Group veloci
 Oscillazioni	Dispersione	Dispersion	Relazione di dispersione	Dispersion relation	ok
 Oscillazioni	Pacchetto d'onda	Wave packet	Pacchetto d'onda	Wave packet	ok
 Oscillazioni	Solitoni	Solitons	Solitone	Soliton	ok
+Oscillazioni	Vettore d'onda	Wave vector	Vettore d'onda	Wave vector	ok
 Oscillazioni	Analisi:	Analysis			ok
 Oscillazioni	Armoniche	Harmonics	Armonica (fisica)	Harmonic	ok
 Oscillazioni	Serie di Fourier	Fourier series	Serie di Fourier	Fourier series	ok
@@ -473,6 +507,7 @@ Acustica	Decibel	Decibel	Decibel	Decibel	ok
 Acustica	Livello sonoro	Sound level	Pressione acustica	Sound pressure	ok
 Acustica	Spettro sonoro	Sound spectrum	Spettro di potenza	Spectral density	ok
 Acustica	Fonometro	Sound level meter	Fonometro	Sound level meter	ok
+Acustica	Camera anecoica	Anechoic chamber	Camera anecoica	Anechoic chamber	ok
 Acustica	Fenomeni:	Phenomena			ok
 Acustica	Eco	Echo	Eco	Echo	ok
 Acustica	Riverbero	Reverberation	Riverbero	Reverberation	ok
@@ -586,6 +621,7 @@ Campo elettrico	Linee di campo	Field lines	Linea di campo	Field line	ok
 Campo elettrico	Intensità del campo	Field strength	Campo elettrico	Electric field	ok
 Campo elettrico	Dipolo elettrico	Electric dipole	Dipolo elettrico	Electric dipole moment	ok
 Campo elettrico	Campo uniforme	Uniform field	Campo elettrico	Electric field	ok
+Campo elettrico	Elettrostatica	Electrostatics	Elettrostatica	Electrostatics	ok
 Campo elettrico	Potenziale:	Potential			ok
 Campo elettrico	Potenziale elettrico	Electric potential	Potenziale elettrico	Electric potential	ok
 Campo elettrico	Differenza di potenziale	Potential difference	Tensione elettrica	Voltage	ok
@@ -595,6 +631,7 @@ Campo elettrico	Flusso:	Flux			ok
 Campo elettrico	Flusso elettrico	Electric flux	Flusso elettrico	Electric flux	ok
 Campo elettrico	Teorema di Gauss	Gauss's theorem	Teorema del flusso	Gauss's law	ok
 Campo elettrico	Densità di carica	Charge density	Densità di carica	Charge density	ok
+Campo elettrico	Spostamento elettrico	Electric displacement field	Induzione elettrica	Electric displacement field	ok
 Campo elettrico	Conduttori:	Conductors			ok
 Campo elettrico	Gabbia di Faraday	Faraday cage	Gabbia di Faraday	Faraday cage	ok
 Campo elettrico	Potere delle punte	Point discharge	Effetto corona	Corona discharge	ok
@@ -615,6 +652,7 @@ Magnetismo	Legge di Biot-Savart	Biot–Savart law	Legge di Biot-Savart	Biot–Sa
 Magnetismo	Legge di Ampère	Ampère's circuital law	Legge di Ampère	Ampère's circuital law	ok
 Magnetismo	Flusso magnetico	Magnetic flux	Flusso magnetico	Magnetic flux	ok
 Magnetismo	Regola della mano destra	Right-hand rule	Regola della mano destra	Right-hand rule	ok
+Magnetismo	Magnetostatica	Magnetostatics	Magnetostatica	Magnetostatics	ok
 Magnetismo	Nella materia:	In matter			ok
 Magnetismo	Ferromagnetismo	Ferromagnetism	Ferromagnetismo	Ferromagnetism	ok
 Magnetismo	Paramagnetismo	Paramagnetism	Paramagnetismo	Paramagnetism	ok
@@ -631,6 +669,8 @@ Magnetismo	Domini magnetici	Magnetic domains	Dominio di Weiss	Magnetic domain	ok
 Magnetismo	Monopolo magnetico	Magnetic monopole	Monopolo magnetico	Magnetic monopole	ok
 Magnetismo	Magnetone di Bohr	Bohr magneton	Magnetone di Bohr	Bohr magneton	ok
 Magnetismo	Dipolo magnetico	Magnetic dipole	Dipolo magnetico	Magnetic dipole	ok
+Magnetismo	Magnetizzazione	Magnetization	Polarizzazione magnetica	Magnetization	ok
+Magnetismo	Rapporto giromagnetico	Gyromagnetic ratio	Rapporto giromagnetico	Gyromagnetic ratio	ok
 Magnetismo	Applicazioni:	Applications			ok
 Magnetismo	Bussola	Compass	Bussola	Compass	ok
 Magnetismo	Motore elettrico	Electric motor	Motore elettrico	Electric motor	ok
@@ -679,6 +719,9 @@ Equazioni di Maxwell	Campo elettromagnetico	Electromagnetic field	Campo elettrom
 Equazioni di Maxwell	Corrente di spostamento	Displacement current	Corrente di spostamento	Displacement current density	ok
 Equazioni di Maxwell	Velocità della luce	Speed of light	Velocità della luce	Speed of light	ok
 Equazioni di Maxwell	Unificazione di elettricità e magnetismo	Electromagnetic unification		Electromagnetism	ok
+Equazioni di Maxwell	Permittività del vuoto	Vacuum permittivity	Costante dielettrica del vuoto	Vacuum permittivity	ok
+Equazioni di Maxwell	Permeabilità del vuoto	Vacuum permeability		Vacuum permeability	ok
+Equazioni di Maxwell	Impedenza del vuoto	Impedance of free space	Impedenza caratteristica del vuoto	Impedance of free space	ok
 Equazioni di Maxwell	Forme:	Forms			ok
 Equazioni di Maxwell	Forma integrale	Integral form	Equazioni di Maxwell	Maxwell's equations	ok
 Equazioni di Maxwell	Forma differenziale	Differential form	Equazioni di Maxwell	Maxwell's equations	ok
@@ -689,6 +732,8 @@ Equazioni di Maxwell	Potenziale scalare	Scalar potential	Potenziale scalare	Scal
 Equazioni di Maxwell	Potenziale vettore	Vector potential	Potenziale vettore	Vector potential	ok
 Equazioni di Maxwell	Invarianza di gauge	Gauge invariance	Teoria di gauge	Gauge theory	ok
 Equazioni di Maxwell	Gauge di Lorenz	Lorenz gauge	Gauge di Lorenz	Lorenz gauge condition	ok
+Equazioni di Maxwell	Quadripotenziale	Four-potential	Quadripotenziale	Electromagnetic four-potential	ok
+Equazioni di Maxwell	Tempo ritardato	Retarded time		Retarded time	ok
 Equazioni di Maxwell	Energia:	Energy			ok
 Equazioni di Maxwell	Vettore di Poynting	Poynting vector	Vettore di Poynting	Poynting vector	ok
 Equazioni di Maxwell	Densità di energia	Energy density	Densità energetica	Energy density	ok
@@ -709,6 +754,8 @@ Onde elettromagnetiche	Frequenza e lunghezza d'onda	Frequency and wavelength	Spe
 Onde elettromagnetiche	Polarizzazione	Polarization	Polarizzazione della radiazione elettromagnetica	Polarization (waves)	ok
 Onde elettromagnetiche	Intensità	Intensity		Intensity (physics)	ok
 Onde elettromagnetiche	Pressione di radiazione	Radiation pressure	Pressione di radiazione	Radiation pressure	ok
+Onde elettromagnetiche	Equazione delle onde elettromagnetiche	Electromagnetic wave equation		Electromagnetic wave equation	ok
+Onde elettromagnetiche	Banda di assorbimento	Absorption band		Absorption band	ok
 Onde elettromagnetiche	Produzione:	Production			ok
 Onde elettromagnetiche	Antenna	Antenna	Antenna	Antenna (radio)	ok
 Onde elettromagnetiche	Carica accelerata	Accelerating charge	Equazione di Larmor	Larmor formula	ok
@@ -717,6 +764,7 @@ Onde elettromagnetiche	Radiazione di frenamento	Bremsstrahlung	Bremsstrahlung	Br
 Onde elettromagnetiche	Radiazione di Čerenkov	Cherenkov radiation	Effetto Čerenkov	Cherenkov radiation	ok
 Onde elettromagnetiche	Campo vicino e campo lontano	Near and far field	Campo vicino e campo lontano	Near and far field	ok
 Onde elettromagnetiche	Onda evanescente	Evanescent wave	Onda evanescente	Evanescent field	ok
+Onde elettromagnetiche	Radiazione di ciclotrone	Cyclotron radiation	Radiazione di ciclotrone	Cyclotron radiation	ok
 Onde elettromagnetiche	Interazione:	Interaction			ok
 Onde elettromagnetiche	Assorbimento	Absorption	Assorbimento (ottica)	Absorption (electromagnetic radiation)	ok
 Onde elettromagnetiche	Diffusione	Scattering	Scattering	Scattering	ok
@@ -761,6 +809,8 @@ Riflessione	Riflessione diffusa	Diffuse reflection	Riflessione diffusa	Diffuse r
 Riflessione	Riflessione totale	Total reflection	Riflessione interna totale	Total internal reflection	ok
 Riflessione	Albedo	Albedo	Albedo	Albedo	ok
 Riflessione	Leggi di Fresnel	Fresnel equations	Leggi di Fresnel	Fresnel equations	ok
+Riflessione	Coefficiente di riflessione	Reflection coefficient		Reflection coefficient	ok
+Riflessione	Coefficiente di trasmissione	Transmission coefficient		Transmission coefficient	ok
 Riflessione	Specchi:	Mirrors			ok
 Riflessione	Specchio piano	Plane mirror		Plane mirror	ok
 Riflessione	Specchio concavo	Concave mirror	Specchio curvo	Curved mirror	ok
@@ -798,6 +848,8 @@ Rifrazione	Rifrazione negativa	Negative refraction		Negative refraction	ok
 Rifrazione	Trasparenza	Transparency	Trasparenza e traslucenza	Transparency and translucency	ok
 Rifrazione	Cristalli fotonici	Photonic crystals	Cristallo fotonico	Photonic crystal	ok
 Rifrazione	Opacità	Opacity	Opacità	Opacity	ok
+Rifrazione	Ottica dei cristalli	Crystal optics		Crystal optics	ok
+Rifrazione	Invisibilità	Invisibility	Invisibilità	Invisibility	ok
 Lenti	Tipi:	Types			ok
 Lenti	Lente convergente	Converging lens	Lente	Lens	ok
 Lenti	Lente divergente	Diverging lens	Lente	Lens	ok
@@ -884,22 +936,29 @@ Colore	Spettro visibile	Visible spectrum	Spettro visibile	Visible spectrum	ok
 Colore	Luce bianca	White light	Luce	Light	ok
 Colore	Lunghezza d'onda dominante	Dominant wavelength		Dominant wavelength	ok
 Colore	Temperatura di colore	Color temperature	Temperatura di colore	Color temperature	ok
+Colore	Colore spettrale	Spectral color		Spectral color	ok
+Colore	Cromaticità	Chromaticity	Cromaticità	Chromaticity	ok
 Colore	Mescolare:	Mixing			ok
 Colore	Sintesi additiva	Additive mixing	Mescolanza additiva	Additive color	ok
 Colore	Sintesi sottrattiva	Subtractive mixing	Mescolanza sottrattiva	Subtractive color	ok
 Colore	Colori primari	Primary colors	Colore primario	Primary color	ok
 Colore	Colori complementari	Complementary colors	Colori complementari	Complementary colors	ok
+Colore	Modello RYB	RYB color model	Modello di colore RYB	RYB color model	ok
 Colore	Attributi:	Attributes			ok
 Colore	Tonalità	Hue	Tonalità (colorimetria)	Hue	ok
 Colore	Saturazione	Saturation	Saturazione (colorimetria)	Colorfulness	ok
 Colore	Luminosità	Brightness	Luminosità (percezione)	Brightness	ok
 Colore	Contrasto	Contrast	Contrasto	Contrast (vision)	ok
+Colore	Tinte e sfumature	Tints and shades		Tint, shade and tone	ok
 Colore	Sistemi:	Systems			ok
 Colore	RGB	RGB	RGB	RGB color model	ok
 Colore	CMYK	CMYK	CMYK	CMYK color model	ok
 Colore	Spazio CIE	CIE color space	CIE XYZ	CIE 1931 color space	ok
 Colore	Sistema Munsell	Munsell system	Sistema Munsell dei colori	Munsell color system	ok
 Colore	Gamut	Gamut	Gamut	Gamut	ok
+Colore	Modello di colore	Color model	Modello di colore	Color model	ok
+Colore	CIELAB	CIELAB	Spazio colore Lab	CIELAB color space	ok
+Colore	sRGB	sRGB	Spazio colore sRGB	SRGB	ok
 Colore	Colori in natura:	Colors in nature			ok
 Colore	Blu del cielo	Blue sky		Diffuse sky radiation	ok
 Colore	Rosso del tramonto	Red sunset	Tramonto	Sunset	ok
@@ -911,6 +970,7 @@ Colore	Coni e bastoncelli	Cones and rods	Fotorecettore	Photoreceptor cell	ok
 Colore	Teoria tricromatica	Trichromatic theory	Teoria di Young-Helmholtz	Young–Helmholtz theory	ok
 Colore	Daltonismo	Color blindness	Discromatopsia	Color blindness	ok
 Colore	Costanza del colore	Color constancy		Color constancy	ok
+Colore	Colori impossibili	Impossible colors		Impossible color	ok
 Colore	Misurare la luce:	Measuring light			ok
 Colore	Fotometria	Photometry	Fotometria (ottica)	Photometry (optics)	ok
 Colore	Flusso luminoso	Luminous flux	Flusso luminoso	Luminous flux	ok
@@ -918,6 +978,8 @@ Colore	Intensità luminosa	Luminous intensity	Intensità luminosa	Luminous inten
 Colore	Illuminamento	Illuminance	Illuminamento	Illuminance	ok
 Colore	Luminanza	Luminance	Luminanza (fisica)	Luminance	ok
 Colore	Radiometria	Radiometry	Radiometria	Radiometry	ok
+Colore	Irradianza	Irradiance	Irradianza	Irradiance	ok
+Colore	Radianza	Radiance	Radianza	Radiance	ok
 Polarizzazione	Tipi:	Types			ok
 Polarizzazione	Polarizzazione lineare	Linear polarization		Linear polarization	ok
 Polarizzazione	Polarizzazione circolare	Circular polarization		Circular polarization	ok
@@ -936,6 +998,7 @@ Polarizzazione	Effetti:	Effects			ok
 Polarizzazione	Effetto Faraday	Faraday effect	Effetto Faraday	Faraday effect	ok
 Polarizzazione	Effetto Kerr	Kerr effect	Effetto Kerr	Kerr effect	ok
 Polarizzazione	Effetto Pockels	Pockels effect	Effetto Pockels	Pockels effect	ok
+Polarizzazione	Dicroismo	Dichroism		Dichroism	ok
 Polarizzazione	Applicazioni:	Applications			ok
 Polarizzazione	Occhiali polarizzati	Polarized glasses		Polarized 3D system	ok
 Polarizzazione	Schermi a cristalli liquidi	Liquid-crystal displays	Display a cristalli liquidi	Liquid-crystal display	ok
@@ -957,6 +1020,7 @@ Relatività ristretta	Quantità di moto relativistica	Relativistic momentum	Quan
 Relatività ristretta	Limite della velocità della luce	Speed of light limit	Velocità della luce	Speed of light	ok
 Relatività ristretta	Velocità superluminale	Faster-than-light	Velocità superluminale	Faster-than-light	ok
 Relatività ristretta	Tachione	Tachyon	Tachione	Tachyon	ok
+Relatività ristretta	Relazione energia-impulso	Energy–momentum relation		Energy–momentum relation	ok
 Relatività ristretta	Strumenti:	Tools			ok
 Relatività ristretta	Trasformazioni di Lorentz	Lorentz transformations	Trasformazione di Lorentz	Lorentz transformation	ok
 Relatività ristretta	Fattore di Lorentz	Lorentz factor	Fattore di Lorentz	Lorentz factor	ok
@@ -965,9 +1029,11 @@ Relatività ristretta	Tempo proprio	Proper time	Tempo proprio	Proper time	ok
 Relatività ristretta	Quadrimpulso	Four-momentum	Quadrimpulso	Four-momentum	ok
 Relatività ristretta	Rapidità	Rapidity	Rapidità (relatività ristretta)	Rapidity	ok
 Relatività ristretta	Gruppo di Poincaré	Poincaré group	Gruppo di Poincaré	Poincaré group	ok
+Relatività ristretta	Covarianza di Lorentz	Lorentz covariance	Covarianza di Lorentz	Lorentz covariance	ok
 Relatività ristretta	Paradossi:	Paradoxes			ok
 Relatività ristretta	Paradosso dei gemelli	Twin paradox	Paradosso dei gemelli	Twin paradox	ok
 Relatività ristretta	Paradosso della scala nel garage	Ladder paradox	Paradosso della scala nel garage	Ladder paradox	ok
+Relatività ristretta	Magnete e conduttore	Magnet and conductor problem		Moving magnet and conductor problem	ok
 Relatività ristretta	Prove:	Evidence			ok
 Relatività ristretta	Esperimento di Michelson-Morley	Michelson–Morley experiment	Esperimento di Michelson-Morley	Michelson–Morley experiment	ok
 Relatività ristretta	Etere luminifero	Luminiferous aether	Etere luminifero	Luminiferous aether	ok
@@ -988,6 +1054,8 @@ Relatività generale	Metrica di Kerr	Kerr metric	Metrica di Kerr	Kerr metric	ok
 Relatività generale	Metrica di Friedmann	Friedmann metric	Metrica di Friedmann-Lemaître-Robertson-Walker	Friedmann–Lemaître–Robertson–Walker metric	ok
 Relatività generale	Singolarità	Singularity	Singolarità gravitazionale	Gravitational singularity	ok
 Relatività generale	Ponte di Einstein-Rosen	Einstein–Rosen bridge	Ponte di Einstein-Rosen	Einstein–Rosen bridge	ok
+Relatività generale	Metrica di Kerr-Newman	Kerr–Newman metric	Metrica di Kerr-Newman	Kerr–Newman metric	ok
+Relatività generale	Teoremi di singolarità	Singularity theorems		Penrose–Hawking singularity theorems	ok
 Relatività generale	Prove:	Evidence			ok
 Relatività generale	Precessione del perielio di Mercurio	Mercury's perihelion precession	Prove della relatività generale	Tests of general relativity	ok
 Relatività generale	Deflessione della luce	Deflection of light	Lente gravitazionale	Gravitational lens	ok
@@ -1019,6 +1087,7 @@ Spaziotempo	Spaziotempo di Minkowski	Minkowski spacetime	Spaziotempo di Minkowsk
 Spaziotempo	Curvatura	Curvature	Curvatura	Curvature	ok
 Spaziotempo	Metrica	Metric		Metric tensor (general relativity)	ok
 Spaziotempo	Diagramma di Penrose	Penrose diagram	Diagramma di Penrose	Penrose diagram	ok
+Spaziotempo	Diagramma di Minkowski	Spacetime diagram		Spacetime diagram	ok
 Spaziotempo	Ipotesi:	Hypotheses			ok
 Spaziotempo	Wormhole	Wormhole		Wormhole	ok
 Spaziotempo	Viaggio nel tempo	Time travel	Viaggio nel tempo	Time travel	ok
@@ -1053,6 +1122,7 @@ Gravità quantistica	Singolarità	Singularities	Singolarità gravitazionale	Grav
 Gravità quantistica	Non rinormalizzabilità	Non-renormalizability	Rinormalizzazione	Renormalization	ok
 Gravità quantistica	Problema del tempo	Problem of time	Problema del tempo	Problem of time	ok
 Gravità quantistica	Teoria del tutto	Theory of everything	Teoria del tutto	Theory of everything	ok
+Gravità quantistica	Teoria del campo unificato	Unified field theory	Teoria del campo unificato	Unified field theory	ok
 Gravità quantistica	Teoria delle stringhe:	String theory			ok
 Gravità quantistica	Stringhe	Strings	Stringa (fisica)	String (physics)	ok
 Gravità quantistica	Brane	Branes	Brana (fisica)	Brane	ok
@@ -1076,6 +1146,7 @@ Gravità quantistica	Radiazione di Hawking	Hawking radiation	Radiazione di Hawki
 Gravità quantistica	Entropia dei buchi neri	Black hole entropy	Termodinamica dei buchi neri	Black hole thermodynamics	ok
 Gravità quantistica	Paradosso dell'informazione	Information paradox	Paradosso dell'informazione del buco nero	Black hole information paradox	ok
 Gravità quantistica	Gravitone	Graviton	Gravitone	Graviton	ok
+Gravità quantistica	Schiuma quantistica	Quantum foam	Schiuma quantistica	Quantum foam	ok
 Meccanica quantistica	Origini:	Origins			ok
 Meccanica quantistica	Ipotesi di Planck	Planck's hypothesis		Planck relation	ok
 Meccanica quantistica	Effetto fotoelettrico	Photoelectric effect	Effetto fotoelettrico	Photoelectric effect	ok
@@ -1103,6 +1174,7 @@ Meccanica quantistica	Operatori	Operators	Operatore (fisica)	Operator (physics)	
 Meccanica quantistica	Commutatori	Commutators	Commutatore (matematica)	Commutator	ok
 Meccanica quantistica	Integrale sui cammini	Path integral	Integrale sui cammini	Path-integral formulation	ok
 Meccanica quantistica	Matrici di Pauli	Pauli matrices	Matrici di Pauli	Pauli matrices	ok
+Meccanica quantistica	Valore di aspettazione	Expectation value		Expectation value (quantum mechanics)	ok
 Meccanica quantistica	Fenomeni:	Phenomena			ok
 Meccanica quantistica	Effetto tunnel	Quantum tunnelling	Effetto tunnel	Quantum tunnelling	ok
 Meccanica quantistica	Spin	Spin	Spin	Spin (physics)	ok
@@ -1133,6 +1205,7 @@ Dualismo onda-particella	Idee:	Ideas			ok
 Dualismo onda-particella	Complementarità	Complementarity	Principio di complementarità	Complementarity (physics)	ok
 Dualismo onda-particella	Relazione di Planck	Planck relation		Planck relation	ok
 Dualismo onda-particella	Quanto di energia	Energy quantum	Quanto	Quantum	ok
+Dualismo onda-particella	Lunghezza d'onda Compton	Compton wavelength	Lunghezza d'onda Compton	Compton wavelength	ok
 Dualismo onda-particella	Applicazioni:	Applications			ok
 Dualismo onda-particella	Microscopio elettronico	Electron microscope	Microscopio elettronico	Electron microscope	ok
 Dualismo onda-particella	Diffrazione di neutroni	Neutron diffraction	Diffrazione neutronica	Neutron diffraction	ok
@@ -1161,11 +1234,13 @@ Entanglement	Stati non separabili	Non-separable states		Separable state	ok
 Entanglement	Correlazioni quantistiche	Quantum correlations		Quantum correlation	ok
 Entanglement	Non località	Nonlocality		Quantum nonlocality	ok
 Entanglement	Divieto di comunicazione	No-communication theorem	Teorema di non-comunicazione	No-communication theorem	ok
+Entanglement	Principio di località	Principle of locality	Principio di località	Principle of locality	ok
 Entanglement	Dibattito:	Debate			ok
 Entanglement	Paradosso EPR	EPR paradox	Paradosso di Einstein-Podolsky-Rosen	Einstein–Podolsky–Rosen paradox	ok
 Entanglement	Variabili nascoste locali	Local hidden variables		Local hidden-variable theory	ok
 Entanglement	Teorema di Bell	Bell's theorem	Teorema di Bell	Bell's theorem	ok
 Entanglement	Disuguaglianza CHSH	CHSH inequality		CHSH inequality	ok
+Entanglement	Contestualità quantistica	Quantum contextuality		Quantum contextuality	ok
 Entanglement	Esperimenti:	Experiments			ok
 Entanglement	Esperimenti di Aspect	Aspect's experiments	Esperimento sulla correlazione quantistica di Aspect	Aspect's experiment	ok
 Entanglement	Test di Bell senza scappatoie	Loophole-free Bell tests	Esperimenti sulle disuguaglianze di Bell	Bell test	ok
@@ -1175,6 +1250,7 @@ Entanglement	Teletrasporto quantistico	Quantum teleportation	Teletrasporto quant
 Entanglement	Crittografia quantistica	Quantum cryptography	Crittografia quantistica	Quantum cryptography	ok
 Entanglement	Computer quantistici	Quantum computers	Computazione quantistica	Quantum computing	ok
 Entanglement	Reti quantistiche	Quantum networks	Rete quantistica	Quantum network	ok
+Entanglement	Informazione quantistica	Quantum information	Informazione quantistica	Quantum information	ok
 Entanglement	Fragilità:	Fragility			ok
 Entanglement	Decoerenza	Decoherence	Decoerenza quantistica	Quantum decoherence	ok
 Entanglement	Misura dell'entanglement	Entanglement measures	Entanglement quantistico	Quantum entanglement	ok
@@ -1185,17 +1261,22 @@ Teoria quantistica dei campi	Creazione e annichilazione	Creation and annihilatio
 Teoria quantistica dei campi	Seconda quantizzazione	Second quantization	Seconda quantizzazione	Second quantization	ok
 Teoria quantistica dei campi	Vuoto quantistico	Quantum vacuum		Quantum vacuum state	ok
 Teoria quantistica dei campi	Equazione di Dirac	Dirac equation	Equazione di Dirac	Dirac equation	ok
+Teoria quantistica dei campi	Particella elementare	Elementary particle	Particella elementare	Elementary particle	ok
+Teoria quantistica dei campi	Teoria classica dei campi	Classical field theory	Teoria classica dei campi	Classical field theory	ok
 Teoria quantistica dei campi	Calcolare:	Calculating			ok
 Teoria quantistica dei campi	Diagrammi di Feynman	Feynman diagrams	Diagramma di Feynman	Feynman diagram	ok
 Teoria quantistica dei campi	Propagatore	Propagator	Propagatore	Propagator	ok
 Teoria quantistica dei campi	Rinormalizzazione	Renormalization	Rinormalizzazione	Renormalization	ok
 Teoria quantistica dei campi	Matrice S	S-matrix	Matrice S	S-matrix	ok
 Teoria quantistica dei campi	Integrale sui cammini	Path integral	Integrale sui cammini	Path-integral formulation	ok
+Teoria quantistica dei campi	Lagrangiana di campo	Field Lagrangian		Lagrangian (field theory)	ok
 Teoria quantistica dei campi	Teorie:	Theories			ok
 Teoria quantistica dei campi	Elettrodinamica quantistica	Quantum electrodynamics	Elettrodinamica quantistica	Quantum electrodynamics	ok
 Teoria quantistica dei campi	Cromodinamica quantistica	Quantum chromodynamics	Cromodinamica quantistica	Quantum chromodynamics	ok
 Teoria quantistica dei campi	Teoria elettrodebole	Electroweak theory	Interazione elettrodebole	Electroweak interaction	ok
 Teoria quantistica dei campi	Teorie di Yang-Mills	Yang-Mills theories	Teoria di Yang-Mills	Yang–Mills theory	ok
+Teoria quantistica dei campi	Teoria di campo conforme	Conformal field theory	Teoria dei campi conforme	Conformal field theory	ok
+Teoria quantistica dei campi	Teoria del campo scalare	Scalar field theory	Teoria dei campi scalare	Scalar field theory	ok
 Teoria quantistica dei campi	Simmetrie:	Symmetries			ok
 Teoria quantistica dei campi	Simmetria di gauge	Gauge symmetry	Teoria di gauge	Gauge theory	ok
 Teoria quantistica dei campi	Rottura spontanea di simmetria	Spontaneous symmetry breaking	Rottura spontanea di simmetria	Spontaneous symmetry breaking	ok
@@ -1211,18 +1292,26 @@ Equazione di Schrödinger	Equazione dipendente dal tempo	Time-dependent equation
 Equazione di Schrödinger	Equazione stazionaria	Stationary equation	Stato stazionario (fisica)	Stationary state	ok
 Equazione di Schrödinger	Operatore hamiltoniano	Hamiltonian operator	Operatore hamiltoniano	Hamiltonian (quantum mechanics)	ok
 Equazione di Schrödinger	Funzione d'onda	Wave function	Funzione d'onda	Wave function	ok
+Equazione di Schrödinger	Operatore posizione	Position operator	Operatore posizione	Position operator	ok
+Equazione di Schrödinger	Operatore quantità di moto	Momentum operator	Operatore impulso	Momentum operator	ok
+Equazione di Schrödinger	Operatore momento angolare	Angular momentum operator	Operatore momento angolare	Angular momentum operator	ok
 Equazione di Schrödinger	Soluzioni esatte:	Exact solutions			ok
 Equazione di Schrödinger	Particella libera	Free particle	Particella libera	Free particle	ok
 Equazione di Schrödinger	Buca di potenziale	Potential well	Buca di potenziale	Potential well	ok
 Equazione di Schrödinger	Oscillatore armonico quantistico	Quantum harmonic oscillator	Oscillatore armonico quantistico	Quantum harmonic oscillator	ok
 Equazione di Schrödinger	Atomo di idrogeno	Hydrogen atom	Atomo di idrogeno	Hydrogen atom	ok
 Equazione di Schrödinger	Barriera di potenziale	Potential barrier	Barriera di potenziale	Rectangular potential barrier	ok
+Equazione di Schrödinger	Particella in una scatola	Particle in a box	Particella in una scatola	Particle in a box	ok
+Equazione di Schrödinger	Rotatore rigido	Rigid rotor		Rigid rotor	ok
+Equazione di Schrödinger	Armoniche sferiche	Spherical harmonics	Armoniche sferiche	Spherical harmonics	ok
 Equazione di Schrödinger	Concetti:	Concepts			ok
 Equazione di Schrödinger	Livelli energetici	Energy levels	Livello energetico	Energy level	ok
 Equazione di Schrödinger	Stato fondamentale	Ground state	Stato fondamentale	Ground state	ok
 Equazione di Schrödinger	Autovalori	Eigenvalues	Autovettore e autovalore	Eigenvalues and eigenvectors	ok
 Equazione di Schrödinger	Densità di probabilità	Probability density	Ampiezza di probabilità	Probability amplitude	ok
 Equazione di Schrödinger	Normalizzazione	Normalization	Funzione d'onda	Wave function	ok
+Equazione di Schrödinger	Stato legato	Bound state		Bound state	ok
+Equazione di Schrödinger	Degenerazione	Degenerate energy levels	Livelli di energia degeneri	Degenerate energy levels	ok
 Equazione di Schrödinger	Metodi:	Methods			ok
 Equazione di Schrödinger	Teoria delle perturbazioni	Perturbation theory	Teoria perturbativa (meccanica quantistica)	Perturbation theory (quantum mechanics)	ok
 Equazione di Schrödinger	Metodo variazionale	Variational method	Metodo variazionale	Variational method (quantum mechanics)	ok
@@ -1234,6 +1323,7 @@ Equazione di Schrödinger	Estensioni:	Extensions			ok
 Equazione di Schrödinger	Equazione di Dirac	Dirac equation	Equazione di Dirac	Dirac equation	ok
 Equazione di Schrödinger	Equazione di Klein-Gordon	Klein–Gordon equation	Equazione di Klein-Gordon	Klein–Gordon equation	ok
 Equazione di Schrödinger	Equazione di Pauli	Pauli equation	Equazione di Pauli	Pauli equation	ok
+Equazione di Schrödinger	Meccanica quantistica relativistica	Relativistic quantum mechanics	Meccanica quantistica relativistica	Relativistic quantum mechanics	ok
 Fisica atomica	Modelli:	Models			ok
 Fisica atomica	Modello di Thomson	Thomson model	Modello atomico di Thomson	Plum pudding model	ok
 Fisica atomica	Modello di Rutherford	Rutherford model	Modello atomico di Rutherford	Rutherford model	ok
@@ -1242,6 +1332,7 @@ Fisica atomica	Modello di Sommerfeld	Sommerfeld model	Formula di Wilson-Sommerfe
 Fisica atomica	Modello a orbitali	Orbital model	Orbitale atomico	Atomic orbital	ok
 Fisica atomica	Esperimento di Franck-Hertz	Franck–Hertz experiment	Esperimento di Franck-Hertz	Franck–Hertz experiment	ok
 Fisica atomica	Costante di struttura fine	Fine-structure constant	Costante di struttura fine	Fine-structure constant	ok
+Fisica atomica	Esperimento di Rutherford	Rutherford experiment	Esperimento di Rutherford	Rutherford scattering experiments	ok
 Fisica atomica	Elettroni:	Electrons			ok
 Fisica atomica	Numeri quantici	Quantum numbers	Numero quantico	Quantum number	ok
 Fisica atomica	Orbitali atomici	Atomic orbitals	Orbitale atomico	Atomic orbital	ok
@@ -1260,6 +1351,7 @@ Fisica atomica	Struttura fine	Fine structure	Struttura fine	Fine structure	ok
 Fisica atomica	Struttura iperfine	Hyperfine structure	Struttura iperfine	Hyperfine structure	ok
 Fisica atomica	Riga a 21 cm	21-centimetre line	Riga dell'idrogeno neutro	Hydrogen line	ok
 Fisica atomica	Regole di selezione	Selection rules	Regola di selezione	Selection rule	ok
+Fisica atomica	Atomo idrogenoide	Hydrogen-like atom	Atomo idrogenoide	Hydrogen-like atom	ok
 Fisica atomica	Campi esterni:	External fields			ok
 Fisica atomica	Effetto Zeeman	Zeeman effect	Effetto Zeeman	Zeeman effect	ok
 Fisica atomica	Effetto Stark	Stark effect	Effetto Stark-Lo Surdo	Stark effect	ok
@@ -1275,6 +1367,12 @@ Fisica atomica	Legame molecolare	Molecular bond	Legame chimico	Chemical bond	ok
 Fisica atomica	Orbitali molecolari	Molecular orbitals	Orbitale molecolare	Molecular orbital	ok
 Fisica atomica	Dinamica molecolare	Molecular dynamics	Dinamica molecolare	Molecular dynamics	ok
 Fisica atomica	Spettroscopia rotazionale	Rotational spectroscopy	Spettroscopia rotazionale	Rotational spectroscopy	ok
+Fisica atomica	Spettroscopia rotovibrazionale	Rovibrational spectroscopy		Rotational–vibrational spectroscopy	ok
+Fisica atomica	Atomi esotici:	Exotic atoms			ok
+Fisica atomica	Atomo esotico	Exotic atom	Atomo esotico	Exotic atom	ok
+Fisica atomica	Onio	Onium	Onio (fisica)	Onium	ok
+Fisica atomica	Positronio	Positronium	Positronio	Positronium	ok
+Fisica atomica	Antiidrogeno	Antihydrogen	Anti-idrogeno	Antihydrogen	ok
 Fisica nucleare	Nucleo:	Nucleus			ok
 Fisica nucleare	Protoni	Protons	Protone	Proton	ok
 Fisica nucleare	Neutroni	Neutrons	Neutrone	Neutron	ok
@@ -1299,6 +1397,7 @@ Fisica nucleare	Massa critica	Critical mass	Massa critica (fisica)	Critical mass
 Fisica nucleare	Cattura neutronica	Neutron capture	Cattura neutronica	Neutron capture	ok
 Fisica nucleare	Sezione d'urto	Cross section		Nuclear cross section	ok
 Fisica nucleare	Fusione nucleare fredda	Cold fusion	Fusione nucleare fredda	Cold fusion	ok
+Fisica nucleare	Reazione nucleare	Nuclear reaction	Reazione nucleare	Nuclear reaction	ok
 Fisica nucleare	Nelle stelle:	In stars			ok
 Fisica nucleare	Nucleosintesi stellare	Stellar nucleosynthesis	Nucleosintesi stellare	Stellar nucleosynthesis	ok
 Fisica nucleare	Catena protone-protone	Proton–proton chain	Catena protone-protone	Proton–proton chain	ok
@@ -1309,6 +1408,7 @@ Fisica nucleare	Reattore nucleare	Nuclear reactor	Reattore nucleare	Nuclear reac
 Fisica nucleare	Bomba atomica	Atomic bomb	Bomba atomica	Atomic bomb	ok
 Fisica nucleare	Medicina nucleare	Nuclear medicine	Medicina nucleare	Nuclear medicine	ok
 Fisica nucleare	Radiodatazione	Radiometric dating	Datazione radiometrica	Radiometric dating	ok
+Fisica nucleare	Separazione isotopica	Isotope separation		Isotope separation	ok
 Fisica delle particelle	Famiglie:	Families			ok
 Fisica delle particelle	Fermioni	Fermions	Fermione	Fermion	ok
 Fisica delle particelle	Bosoni	Bosons	Bosone (fisica)	Boson	ok
@@ -1327,18 +1427,23 @@ Fisica delle particelle	Antiprotone	Antiproton	Antiprotone	Antiproton	ok
 Fisica delle particelle	Annichilazione	Annihilation	Annichilazione	Annihilation	ok
 Fisica delle particelle	Produzione di coppie	Pair production	Produzione di coppia	Pair production	ok
 Fisica delle particelle	Asimmetria barionica	Baryon asymmetry	Asimmetria barionica	Baryon asymmetry	ok
+Fisica delle particelle	Antiparticella	Antiparticle	Antiparticella	Antiparticle	ok
+Fisica delle particelle	Antineutrone	Antineutron	Antineutrone	Antineutron	ok
 Fisica delle particelle	Acceleratori:	Accelerators			ok
 Fisica delle particelle	Ciclotrone	Cyclotron	Ciclotrone	Cyclotron	ok
 Fisica delle particelle	Sincrotrone	Synchrotron	Sincrotrone	Synchrotron	ok
 Fisica delle particelle	Acceleratore lineare	Linear particle accelerator	Acceleratore lineare	Linear particle accelerator	ok
 Fisica delle particelle	Large Hadron Collider	Large Hadron Collider	Large Hadron Collider	Large Hadron Collider	ok
 Fisica delle particelle	Collisore	Collider	Collisore	Collider	ok
+Fisica delle particelle	Tevatron	Tevatron	Tevatron	Tevatron	ok
+Fisica delle particelle	Relativistic Heavy Ion Collider	Relativistic Heavy Ion Collider	Relativistic Heavy Ion Collider	Relativistic Heavy Ion Collider	ok
 Fisica delle particelle	Rivelatori:	Detectors			ok
 Fisica delle particelle	Camera a nebbia	Cloud chamber	Camera a nebbia	Cloud chamber	ok
 Fisica delle particelle	Camera a bolle	Bubble chamber	Camera a bolle	Bubble chamber	ok
 Fisica delle particelle	Calorimetro	Calorimeter	Calorimetro (fisica delle particelle)	Calorimeter (particle physics)	ok
 Fisica delle particelle	Rivelatori al silicio	Silicon detectors	Rivelatore a semiconduttore	Semiconductor detector	ok
 Fisica delle particelle	Rivelatori di neutrini	Neutrino detectors		Neutrino detector	ok
+Fisica delle particelle	Esperimento di Cowan e Reines	Cowan–Reines experiment	Esperimento del neutrino di Cowan e Reines	Cowan–Reines neutrino experiment	ok
 Fisica delle particelle	Numeri quantici:	Quantum numbers			ok
 Fisica delle particelle	Spin	Spin	Spin	Spin (physics)	ok
 Fisica delle particelle	Stranezza	Strangeness	Stranezza	Strangeness	ok
@@ -1353,6 +1458,11 @@ Fisica delle particelle	Raggi cosmici:	Cosmic rays			ok
 Fisica delle particelle	Sciami atmosferici	Air showers		Air shower (physics)	ok
 Fisica delle particelle	Muoni	Muons	Muone	Muon	ok
 Fisica delle particelle	Astroparticelle	Astroparticles		Astroparticle physics	ok
+Fisica delle particelle	Processi:	Processes			ok
+Fisica delle particelle	Decadimento delle particelle	Particle decay	Decadimento particellare	Particle decay	ok
+Fisica delle particelle	Diffusione elastica	Elastic scattering	Scattering elastico	Elastic scattering	ok
+Fisica delle particelle	Diffusione anelastica	Inelastic scattering		Inelastic scattering	ok
+Fisica delle particelle	Oscillazione di particelle neutre	Neutral particle oscillation		Neutral particle oscillation	ok
 Fisica della materia condensata	Cristalli:	Crystals			ok
 Fisica della materia condensata	Reticolo cristallino	Crystal lattice		Crystal structure	ok
 Fisica della materia condensata	Reticoli di Bravais	Bravais lattices	Reticolo di Bravais	Bravais lattice	ok
@@ -1371,6 +1481,7 @@ Fisica della materia condensata	Teorema di Bloch	Bloch's theorem	Teorema di Bloc
 Fisica della materia condensata	Lacune	Holes	Lacuna (fisica)	Electron hole	ok
 Fisica della materia condensata	Livello di Fermi	Fermi level	Livello di Fermi	Fermi level	ok
 Fisica della materia condensata	Modello di Hubbard	Hubbard model	Modello di Hubbard	Hubbard model	ok
+Fisica della materia condensata	Modello a elettroni liberi	Free electron model	Modello di Sommerfeld	Free electron model	ok
 Fisica della materia condensata	Quasiparticelle:	Quasiparticles			ok
 Fisica della materia condensata	Fononi	Phonons	Fonone	Phonon	ok
 Fisica della materia condensata	Plasmoni	Plasmons	Plasmone	Plasmon	ok
@@ -1392,12 +1503,24 @@ Fisica della materia condensata	Effetto Hall quantistico	Quantum Hall effect	Eff
 Fisica della materia condensata	Isolanti topologici	Topological insulators	Isolante topologico	Topological insulator	ok
 Fisica della materia condensata	Isolanti di Mott	Mott insulators	Isolante di Mott	Mott insulator	ok
 Fisica della materia condensata	Liquidi di Fermi	Fermi liquids	Liquido di Fermi	Fermi liquid theory	ok
+Fisica della materia condensata	Supersolido	Supersolid	Supersolido	Supersolid	ok
+Fisica della materia condensata	Idrogeno metallico	Metallic hydrogen	Idrogeno metallico	Metallic hydrogen	ok
+Fisica della materia condensata	Ordine topologico	Topological order		Topological order	ok
 Fisica della materia condensata	Materia soffice:	Soft matter			ok
 Fisica della materia condensata	Cristalli liquidi	Liquid crystal	Cristalli liquidi	Liquid crystal	ok
 Fisica della materia condensata	Polimeri	Polymers	Polimero	Polymer	ok
 Fisica della materia condensata	Gel	Gel	Gel	Gel	ok
 Fisica della materia condensata	Schiume	Foams	Schiuma	Foam	ok
 Fisica della materia condensata	Materiali granulari	Granular materials	Materia granulare	Granular material	ok
+Fisica della materia condensata	Angolo di riposo	Angle of repose	Angolo di resistenza al taglio	Angle of repose	ok
+Fisica della materia condensata	Convezione granulare	Granular convection	Convezione granulare	Granular convection	ok
+Fisica della materia condensata	Simmetrie cristalline:	Crystal symmetries			ok
+Fisica della materia condensata	Sistema cubico	Cubic system	Sistema cubico	Cubic crystal system	ok
+Fisica della materia condensata	Sistema tetragonale	Tetragonal system	Sistema tetragonale	Tetragonal crystal system	ok
+Fisica della materia condensata	Sistema ortorombico	Orthorhombic system	Sistema ortorombico	Orthorhombic crystal system	ok
+Fisica della materia condensata	Sistema esagonale	Hexagonal system	Sistema esagonale	Hexagonal crystal family	ok
+Fisica della materia condensata	Sistema monoclino	Monoclinic system	Sistema monoclino	Monoclinic crystal system	ok
+Fisica della materia condensata	Sistema triclino	Triclinic system	Sistema triclino	Triclinic crystal system	ok
 Superconduttività	Fenomeni:	Phenomena			ok
 Superconduttività	Resistenza nulla	Zero resistance	Superconduttività	Superconductivity	ok
 Superconduttività	Effetto Meissner	Meissner effect	Effetto Meissner-Ochsenfeld	Meissner effect	ok
@@ -1430,6 +1553,7 @@ Plasma	Quasi neutralità	Quasineutrality	Plasma (fisica)	Plasma (physics)	ok
 Plasma	Lunghezza di Debye	Debye length	Lunghezza di Debye	Debye length	ok
 Plasma	Frequenza di plasma	Plasma frequency	Frequenza di plasma	Plasma oscillation	ok
 Plasma	Temperatura elettronica	Electron temperature		Electron temperature	ok
+Plasma	Ricombinazione	Plasma recombination		Plasma recombination	ok
 Plasma	In natura:	In nature			ok
 Plasma	Fulmini	Lightning	Fulmine	Lightning	ok
 Plasma	Aurora polare	Aurora	Aurora polare	Aurora	ok
@@ -1443,6 +1567,7 @@ Plasma	Magnetoidrodinamica	Magnetohydrodynamics	Magnetoidrodinamica	Magnetohydro
 Plasma	Onde di Alfvén	Alfvén waves	Onda di Alfvén	Alfvén wave	ok
 Plasma	Riconnessione magnetica	Magnetic reconnection	Riconnessione magnetica	Magnetic reconnection	ok
 Plasma	Instabilità di plasma	Plasma instabilities		Plasma stability	ok
+Plasma	Equazione di Vlasov	Vlasov equation		Vlasov equation	ok
 Plasma	Fusione:	Fusion			ok
 Plasma	Tokamak	Tokamak	Tokamak	Tokamak	ok
 Plasma	Stellarator	Stellarator	Stellarator	Stellarator	ok
@@ -1460,11 +1585,15 @@ Radioattività	Decadimento beta	Beta decay	Decadimento beta	Beta decay	ok
 Radioattività	Decadimento gamma	Gamma decay	Decadimento gamma	Gamma decay	ok
 Radioattività	Cattura elettronica	Electron capture	Cattura elettronica	Electron capture	ok
 Radioattività	Fissione spontanea	Spontaneous fission	Fissione spontanea	Spontaneous fission	ok
+Radioattività	Particella alfa	Alpha particle	Particella α	Alpha particle	ok
+Radioattività	Particella beta	Beta particle	Particella β	Beta particle	ok
+Radioattività	Radiazione di neutroni	Neutron radiation		Neutron radiation	ok
 Radioattività	Leggi:	Laws			ok
 Radioattività	Tempo di dimezzamento	Half-life	Emivita (fisica)	Half-life	ok
 Radioattività	Legge del decadimento	Decay law	Decadimento radioattivo	Radioactive decay	ok
 Radioattività	Attività	Activity	Decadimento radioattivo	Radioactive decay	ok
 Radioattività	Catene di decadimento	Decay chains	Catena di decadimento	Decay chain	ok
+Radioattività	Energia di decadimento	Decay energy		Decay energy	ok
 Radioattività	Sostanze:	Substances			ok
 Radioattività	Uranio	Uranium	Uranio	Uranium	ok
 Radioattività	Radio	Radium	Radio (elemento chimico)	Radium	ok
@@ -1472,6 +1601,7 @@ Radioattività	Polonio	Polonium	Polonio	Polonium	ok
 Radioattività	Radon	Radon	Radon	Radon	ok
 Radioattività	Torio	Thorium	Torio	Thorium	ok
 Radioattività	Trizio	Tritium	Trizio	Tritium	ok
+Radioattività	Sorgente radioattiva	Radioactive source		Radioactive source	ok
 Radioattività	Misura:	Measurement			ok
 Radioattività	Contatore Geiger	Geiger counter	Contatore Geiger	Geiger counter	ok
 Radioattività	Becquerel	Becquerel	Becquerel	Becquerel	ok
@@ -1504,18 +1634,25 @@ Modello standard	Fotone	Photon	Fotone	Photon	ok
 Modello standard	Gluoni	Gluons	Gluone	Gluon	ok
 Modello standard	Bosoni W e Z	W and Z bosons	Bosoni W e Z	W and Z bosons	ok
 Modello standard	Bosone di Higgs	Higgs boson	Bosone di Higgs	Higgs boson	ok
+Modello standard	Bosoni di gauge	Gauge bosons	Bosone di gauge	Gauge boson	ok
 Modello standard	Interazioni:	Interactions			ok
 Modello standard	Interazione forte	Strong interaction	Interazione forte	Strong interaction	ok
 Modello standard	Interazione debole	Weak interaction	Interazione debole	Weak interaction	ok
 Modello standard	Interazione elettromagnetica	Electromagnetic interaction	Interazione elettromagnetica	Electromagnetic interaction	ok
 Modello standard	Interazione elettrodebole	Electroweak interaction	Interazione elettrodebole	Electroweak interaction	ok
 Modello standard	Meccanismo di Higgs	Higgs mechanism	Meccanismo di Brout-Englert-Higgs-Hagen-Guralnik-Kibble	Higgs mechanism	ok
+Modello standard	Isospin debole	Weak isospin	Isospin debole	Weak isospin	ok
+Modello standard	Ipercarica debole	Weak hypercharge	Ipercarica debole	Weak hypercharge	ok
+Modello standard	Quinta forza	Fifth force	Quinta forza	Fifth force	ok
 Modello standard	Regole:	Rules			ok
 Modello standard	Confinamento dei quark	Color confinement	Confinamento dei quark	Color confinement	ok
 Modello standard	Tre generazioni	Three generations	Generazione (fisica)	Generation (particle physics)	ok
 Modello standard	Violazione di CP	CP violation		CP violation	ok
 Modello standard	Mescolamento dei quark	Quark mixing	Matrice CKM	Cabibbo–Kobayashi–Maskawa matrix	ok
 Modello standard	Sapore	Flavour	Sapore (fisica)	Flavour (particle physics)	ok
+Modello standard	Modello a quark	Quark model	Modello a quark costituenti	Quark model	ok
+Modello standard	Via dell'ottetto	Eightfold way	Via dell'ottetto	Eightfold way (physics)	ok
+Modello standard	Esperimento di Wu	Wu experiment	Esperimento di Wu	Wu experiment	ok
 Modello standard	Oltre il modello:	Beyond the model			ok
 Modello standard	Materia oscura	Dark matter	Materia oscura	Dark matter	ok
 Modello standard	Massa dei neutrini	Neutrino mass	Neutrino	Neutrino	ok

@@ -89,6 +89,7 @@ Petrolio	Piattaforma petrolifera	Oil platform	Piattaforma petrolifera	Oil platfo
 Petrolio	Fango di perforazione	Drilling mud	Fango di perforazione	Drilling fluid	ok
 Petrolio	Perforazione direzionale	Directional drilling		Directional drilling	ok
 Petrolio	Carotaggio geofisico	Well logging	Logging	Well logging	ok
+Petrolio	Ingegneria petrolifera	Petroleum engineering	Ingegneria petrolifera	Petroleum engineering	ok
 Petrolio	Produzione:	Production			ok
 Petrolio	Pompa a cavalletto	Pumpjack	Pompa petrolifera	Pumpjack	ok
 Petrolio	Recupero assistito	Enhanced recovery		Enhanced oil recovery	ok
@@ -492,6 +493,7 @@ Reattori nucleari	Propulsione nucleare navale	Naval nuclear propulsion		Nuclear 
 Reattori nucleari	Produzione di radioisotopi	Radioisotope production	Radionuclide	Radionuclide	ok
 Reattori nucleari	Centrale di Obninsk	Obninsk plant	Centrale nucleare di Obninsk	Obninsk Nuclear Power Plant	ok
 Reattori nucleari	Centrale di Calder Hall	Calder Hall	Centrale nucleare di Calder Hall	Calder Hall nuclear power station	ok
+Reattori nucleari	Ingegneria nucleare	Nuclear engineering	Ingegneria nucleare	Nuclear engineering	ok
 Reattori nucleari	Istituzioni:	Institutions			ok
 Reattori nucleari	AIEA	IAEA	Agenzia internazionale per l'energia atomica	International Atomic Energy Agency	ok
 Reattori nucleari	Trattato di non proliferazione	Non-Proliferation Treaty	Trattato di non proliferazione nucleare	Treaty on the Non-Proliferation of Nuclear Weapons	ok
@@ -599,6 +601,7 @@ Batterie	Pila zinco-carbone	Zinc–carbon battery	Pila zinco-carbone	Zinc–carb
 Batterie	Pila alcalina	Alkaline battery		Alkaline battery	ok
 Batterie	Pila a bottone	Button cell		Button cell	ok
 Batterie	Pila al litio	Lithium battery		Lithium metal battery	ok
+Batterie	Batteria atomica	Atomic battery	Batteria atomica	Atomic battery	ok
 Batterie	Accumulatori:	Rechargeable batteries			ok
 Batterie	Batteria al piombo	Lead–acid battery	Batteria piombo-acido	Lead–acid battery	ok
 Batterie	Nichel-cadmio	Nickel–cadmium	Accumulatore nichel-cadmio	Nickel–cadmium battery	ok
@@ -669,6 +672,7 @@ Idrogeno	Veicoli a idrogeno	Hydrogen vehicles	Veicolo a idrogeno	Hydrogen vehicl
 Idrogeno	Treno a idrogeno	Hydrogen train	Treno a idrogeno	Hydrogen train	ok
 Idrogeno	Carburanti sintetici	Synthetic fuels	Combustibile sintetico	Synthetic fuel	ok
 Idrogeno	Economia dell'idrogeno	Hydrogen economy	Economia dell'idrogeno	Hydrogen economy	ok
+Idrogeno	Power-to-X	Power-to-X		Power-to-X	ok
 Pompaggio idroelettrico	Schema:	Layout			ok
 Pompaggio idroelettrico	Bacino superiore	Upper reservoir		Pumped-storage hydroelectricity	ok
 Pompaggio idroelettrico	Bacino inferiore	Lower reservoir		Pumped-storage hydroelectricity	ok
@@ -750,6 +754,7 @@ Centrali elettriche	Centrale turbogas	Gas turbine plant	Turbina a gas	Gas-turbin
 Centrali elettriche	Centrale nucleare	Nuclear power plant	Centrale nucleare	Nuclear power plant	ok
 Centrali elettriche	Centrale geotermica	Geothermal plant		Geothermal power	ok
 Centrali elettriche	Gruppo elettrogeno	Diesel generator		Diesel generator	ok
+Centrali elettriche	Centrale termoelettrica	Thermal power station	Centrale termoelettrica	Thermal power station	ok
 Centrali elettriche	Rinnovabili:	Renewable			ok
 Centrali elettriche	Centrale idroelettrica	Hydroelectric plant	Energia idroelettrica	Hydroelectricity	ok
 Centrali elettriche	Parco eolico	Wind farm	Parco eolico	Wind farm	ok
@@ -781,6 +786,7 @@ Centrali elettriche	Carico di base	Base load	Carico di base	Base load	ok
 Centrali elettriche	Centrale di punta	Peaking power plant		Peaking power plant	ok
 Centrali elettriche	Sala di controllo	Control room	Torre di controllo	Control room	ok
 Centrali elettriche	Ordine di merito	Merit order	Ordine di merito	Merit order	ok
+Centrali elettriche	Fattore di disponibilità	Availability factor	Fattore di disponibilità	Availability factor	ok
 Centrali elettriche	Fumi:	Flue gas			ok
 Centrali elettriche	Desolforazione dei fumi	Flue-gas desulfurization		Flue-gas desulfurization	ok
 Centrali elettriche	Precipitatore elettrostatico	Electrostatic precipitator	Filtro elettrostatico	Electrostatic precipitator	ok
@@ -802,6 +808,7 @@ Reti intelligenti	Centrale elettrica virtuale	Virtual power plant		Virtual power
 Reti intelligenti	Super rete	Super grid		Super grid	ok
 Reti intelligenti	Rete in corrente continua	DC grid	Corrente continua ad alta tensione	High-voltage direct current	ok
 Reti intelligenti	Funzionamento in isola	Islanding		Islanding	ok
+Reti intelligenti	Microgenerazione	Microgeneration		Microgeneration (energy)	ok
 Reti intelligenti	Domanda:	Demand			ok
 Reti intelligenti	Gestione della domanda	Demand response		Demand response	ok
 Reti intelligenti	Tariffe orarie	Time-of-use pricing		Time-based pricing	ok
@@ -821,6 +828,9 @@ Reti intelligenti	Previsione della domanda	Load forecasting		Energy forecasting	
 Reti intelligenti	Previsione eolica	Wind power forecasting		Wind power forecasting	ok
 Reti intelligenti	Stima dello stato	State estimation		Power system operations and control	ok
 Reti intelligenti	Bilanciamento della rete	Grid balancing		Grid balancing	ok
+Reti intelligenti	Regolazione a statismo	Droop control		Droop speed control	ok
+Reti intelligenti	Centrali a inseguimento	Load following		Load-following power plant	ok
+Reti intelligenti	Fonti non programmabili	Variable renewables		Variable renewable energy	ok
 Reti intelligenti	Rischi:	Risks			ok
 Reti intelligenti	Attacchi informatici	Cyberattacks	Attacco informatico	Cyberattack	ok
 Reti intelligenti	Attacco alla rete ucraina del 2015	2015 Ukraine grid hack		2015 Ukraine power grid hack	ok
@@ -843,6 +853,7 @@ Alta tensione	Conduttori a fascio	Bundled conductors	Elettrodotto	Overhead power
 Alta tensione	HVDC	HVDC	Corrente continua ad alta tensione	High-voltage direct current	ok
 Alta tensione	Ultra alta tensione	Ultra-high voltage		Ultra-high-voltage electricity transmission in China	ok
 Alta tensione	Cavo interrato	Underground cable	Cavi elettrici interrati	Underground power line	ok
+Alta tensione	Palo elettrico	Utility pole		Utility pole	ok
 Alta tensione	Apparecchiature:	Equipment			ok
 Alta tensione	Interruttore in SF6	SF6 circuit breaker		Sulfur hexafluoride circuit breaker	ok
 Alta tensione	Sezionatore	Disconnector	Sezionatore	Disconnector	ok
@@ -897,6 +908,7 @@ Mercato dell'energia	ARERA	ARERA		Energy market	ok
 Mercato dell'energia	ENTSO-E	ENTSO-E	ENTSO-E	European Network of Transmission System Operators for Electricity	ok
 Mercato dell'energia	Separazione proprietaria	Ownership unbundling		Ownership unbundling	ok
 Mercato dell'energia	Nazionalizzazione elettrica	Electricity nationalization	Enel	Enel	ok
+Mercato dell'energia	Codice di rete	Grid code		Grid code	ok
 Mercato dell'energia	Incentivi e quote:	Incentives and quotas			ok
 Mercato dell'energia	Conto energia	Feed-in tariff	Conto energia	Feed-in tariff	ok
 Mercato dell'energia	Certificati verdi	Green certificates	Certificato verde	Green certificate	ok
@@ -919,6 +931,7 @@ Illuminazione	Lampada a petrolio	Kerosene lamp	Lampada a cherosene	Kerosene lamp
 Illuminazione	Illuminazione a gas	Gas lighting	Illuminazione a gas	Gas lighting	ok
 Illuminazione	Reticella Auer	Gas mantle	Reticelle Auer	Gas mantle	ok
 Illuminazione	Lampada ad acetilene	Carbide lamp	Lampada a carburo	Carbide lamp	ok
+Illuminazione	Fiaccola	Torch	Torcia	Torch	ok
 Illuminazione	Lampade elettriche:	Electric lamps			ok
 Illuminazione	Lampada ad arco	Arc lamp	Lampada ad arco	Arc lamp	ok
 Illuminazione	Lampada a incandescenza	Incandescent light bulb	Lampada a incandescenza	Incandescent light bulb	ok
@@ -950,6 +963,8 @@ Illuminazione	Illuminazione scenica	Stage lighting		Stage lighting	ok
 Illuminazione	Luce naturale	Daylighting		Daylighting (architecture)	ok
 Illuminazione	Illuminazione di emergenza	Emergency lighting	Lampada di emergenza	Emergency light	ok
 Illuminazione	Faro	Lighthouse	Faro	Lighthouse	ok
+Illuminazione	Torcia elettrica	Flashlight	Torcia elettrica	Flashlight	ok
+Illuminazione	Condotto solare	Light tube		Light tube	ok
 Illuminazione	Effetti:	Effects			ok
 Illuminazione	Inquinamento luminoso	Light pollution	Inquinamento luminoso	Light pollution	ok
 Illuminazione	Abbagliamento	Glare		Glare (vision)	ok

@@ -9,7 +9,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "deploy": "astro build && wrangler deploy"
+    "deploy": "astro build && node strumenti/pacchetti.mjs && wrangler deploy"
   },
   "dependencies": {
     "@fontsource-variable/instrument-sans": "^5.3.1",

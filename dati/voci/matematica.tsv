@@ -48,6 +48,7 @@
 	Teoria dei grafi	Graph theory	Teoria dei grafi	Graph theory	ok
 	Relazioni di ricorrenza	Recurrence relations	Relazione di ricorrenza	Recurrence relation	ok
 	Aritmetica modulare	Modular arithmetic	Aritmetica modulare	Modular arithmetic	ok
+	Teoria degli ordini	Order theory	Teoria degli ordini	Order theory	ok
 	Matematica applicata:	Applied mathematics			ok
 	Analisi numerica	Numerical analysis	Analisi numerica	Numerical analysis	ok
 	Ottimizzazione	Optimization	Ottimizzazione (matematica)	Mathematical optimization	ok
@@ -68,6 +69,8 @@ Numeri naturali	Sistema decimale	Decimal system	Sistema numerico decimale	Decima
 Numeri naturali	Sistema binario	Binary system	Sistema numerico binario	Binary number	ok
 Numeri naturali	Sistema sessagesimale	Sexagesimal system	Sistema numerico sessagesimale	Sexagesimal	ok
 Numeri naturali	Numeri romani	Roman numerals	Sistema di numerazione romano	Roman numerals	ok
+Numeri naturali	Sistema di numerazione	Numeral system	Sistema di numerazione	Numeral system	ok
+Numeri naturali	Numeri arabi	Arabic numerals		Arabic numerals	ok
 Numeri naturali	Fondamenti:	Foundations			ok
 Numeri naturali	Assiomi di Peano	Peano axioms	Assiomi di Peano	Peano axioms	ok
 Numeri naturali	Principio di induzione	Principle of induction	Principio d'induzione	Mathematical induction	ok
@@ -77,10 +80,18 @@ Numeri naturali	Numeri pari e dispari	Parity	Numeri pari e dispari	Parity (mathe
 Numeri naturali	Numeri triangolari	Triangular numbers	Numero triangolare	Triangular number	ok
 Numeri naturali	Numeri quadrati	Square numbers	Quadrato perfetto	Square number	ok
 Numeri naturali	Numeri perfetti	Perfect numbers	Numero perfetto	Perfect number	ok
+Numeri naturali	Somma aliquota	Aliquot sum		Aliquot sum	ok
+Numeri naturali	Numeri fortunati	Lucky number	Numero fortunato	Lucky number	ok
 Numeri naturali	Verso gli interi:	Towards the integers			ok
 Numeri naturali	Numeri negativi	Negative numbers	Numero negativo	Negative number	ok
 Numeri naturali	Numeri interi	Integers	Numero intero	Integer	ok
 Numeri naturali	Valore assoluto	Absolute value	Valore assoluto	Absolute value	ok
+Numeri naturali	Antiche numerazioni:	Ancient numerals			ok
+Numeri naturali	Conteggio a tacche	Tally marks		Tally marks	ok
+Numeri naturali	Numerazione egizia	Egyptian numerals	Sistema di numerazione egizio	Egyptian numerals	ok
+Numeri naturali	Numerazione cinese	Chinese numerals	Sistema di numerazione cinese	Chinese numerals	ok
+Numeri naturali	Numerazione babilonese	Babylonian numerals	Sistema di numerazione babilonese	Babylonian cuneiform numerals	ok
+Numeri naturali	Numerazione maya	Maya numerals	Sistema di numerazione maya	Maya numerals	ok
 Numeri razionali	Forme:	Forms			ok
 Numeri razionali	Frazione	Fraction	Frazione (matematica)	Fraction	ok
 Numeri razionali	Numero decimale finito	Terminating decimal		Decimal representation	ok
@@ -104,6 +115,9 @@ Numeri reali	Numeri irrazionali	Irrational numbers	Numero irrazionale	Irrational
 Numeri reali	Radice quadrata di due	Square root of two	Radice quadrata di 2	Square root of 2	ok
 Numeri reali	Numeri algebrici	Algebraic numbers	Numero algebrico	Algebraic number	ok
 Numeri reali	Numeri trascendenti	Transcendental numbers	Numero trascendente	Transcendental number	ok
+Numeri reali	Numeri normali	Normal number	Numero normale	Normal number	ok
+Numeri reali	Numeri costruibili	Constructible number		Constructible number	ok
+Numeri reali	Numeri computabili	Computable number		Computable number	ok
 Numeri reali	Costruzione:	Construction			ok
 Numeri reali	Sezioni di Dedekind	Dedekind cuts	Sezione di Dedekind	Dedekind cut	ok
 Numeri reali	Successioni di Cauchy	Cauchy sequences	Successione di Cauchy	Cauchy sequence	ok
@@ -114,16 +128,19 @@ Numeri reali	Pi greco	Pi	Pi greco	Pi	ok
 Numeri reali	Numero di Nepero	Euler's number	E (costante matematica)	E (mathematical constant)	ok
 Numeri reali	Sezione aurea	Golden ratio	Sezione aurea	Golden ratio	ok
 Numeri reali	Costante di Eulero-Mascheroni	Euler-Mascheroni constant	Costante di Eulero-Mascheroni	Euler's constant	ok
+Numeri reali	Costante matematica	Mathematical constant	Costante matematica	Mathematical constant	ok
 Numeri reali	Struttura:	Structure			ok
 Numeri reali	Retta reale	Real line	Retta dei numeri reali	Number line	ok
 Numeri reali	Intervalli	Intervals	Intervallo (matematica)	Interval (mathematics)	ok
 Numeri reali	Proprietà archimedea	Archimedean property		Archimedean property	ok
 Numeri reali	Non numerabilità	Uncountability	Insieme non numerabile	Uncountable set	ok
+Numeri reali	Retta reale estesa	Extended real number line		Extended real number line	ok
 Numeri complessi	Basi:	Basics			ok
 Numeri complessi	Unità immaginaria	Imaginary unit	Unità immaginaria	Imaginary unit	ok
 Numeri complessi	Parte reale e immaginaria	Real and imaginary part	Numero complesso	Complex number	ok
 Numeri complessi	Coniugato	Conjugate	Complesso coniugato	Complex conjugate	ok
 Numeri complessi	Modulo e argomento	Modulus and argument		Argument (complex analysis)	ok
+Numeri complessi	Numero immaginario	Imaginary number		Imaginary number	ok
 Numeri complessi	Geometria:	Geometry			ok
 Numeri complessi	Piano complesso	Complex plane	Piano complesso	Complex plane	ok
 Numeri complessi	Forma polare	Polar form	Sistema di coordinate polari	Polar coordinate system	ok
@@ -146,6 +163,8 @@ Teoria dei numeri	Massimo comune divisore	Greatest common divisor	Massimo comun 
 Teoria dei numeri	Minimo comune multiplo	Least common multiple	Minimo comune multiplo	Least common multiple	ok
 Teoria dei numeri	Algoritmo di Euclide	Euclidean algorithm	Algoritmo di Euclide	Euclidean algorithm	ok
 Teoria dei numeri	Identità di Bézout	Bézout's identity	Identità di Bézout	Bézout's identity	ok
+Teoria dei numeri	Algoritmo di Euclide esteso	Extended Euclidean algorithm	Algoritmo esteso di Euclide	Extended Euclidean algorithm	ok
+Teoria dei numeri	Numeri altamente composti	Highly composite number	Numero altamente composto	Highly composite number	ok
 Teoria dei numeri	Equazioni:	Equations			ok
 Teoria dei numeri	Equazioni diofantee	Diophantine equations	Equazione diofantea	Diophantine equation	ok
 Teoria dei numeri	Terne pitagoriche	Pythagorean triples	Terna pitagorica	Pythagorean triple	ok
@@ -155,40 +174,56 @@ Teoria dei numeri	Teoria analitica:	Analytic theory			ok
 Teoria dei numeri	Funzione zeta di Riemann	Riemann zeta function	Funzione zeta di Riemann	Riemann zeta function	ok
 Teoria dei numeri	Ipotesi di Riemann	Riemann hypothesis	Ipotesi di Riemann	Riemann hypothesis	ok
 Teoria dei numeri	Serie di Dirichlet	Dirichlet series	Serie di Dirichlet	Dirichlet series	ok
+Teoria dei numeri	Carattere di Dirichlet	Dirichlet character	Carattere di Dirichlet	Dirichlet character	ok
 Teoria dei numeri	Teoria algebrica:	Algebraic theory			ok
 Teoria dei numeri	Campi di numeri	Number fields	Campo di numeri	Algebraic number field	ok
 Teoria dei numeri	Interi algebrici	Algebraic integers	Intero algebrico	Algebraic integer	ok
 Teoria dei numeri	Ideali	Ideals	Ideale (matematica)	Ideal (ring theory)	ok
 Teoria dei numeri	Numeri di classe	Class numbers		Ideal class group	ok
+Teoria dei numeri	Interi di Gauss	Gaussian integer	Intero di Gauss	Gaussian integer	ok
+Teoria dei numeri	Teorema di Minkowski	Minkowski's theorem		Minkowski's theorem	ok
+Teoria dei numeri	Teoria dei campi di classe	Class field theory		Class field theory	ok
 Teoria dei numeri	Curve e forme:	Curves and forms			ok
 Teoria dei numeri	Curve ellittiche	Elliptic curves	Curva ellittica	Elliptic curve	ok
 Teoria dei numeri	Forme modulari	Modular forms	Forma modulare	Modular form	ok
 Teoria dei numeri	Congettura di Birch e Swinnerton-Dyer	Birch and Swinnerton-Dyer conjecture	Congettura di Birch e Swinnerton-Dyer	Birch and Swinnerton-Dyer conjecture	ok
 Teoria dei numeri	Programma di Langlands	Langlands program	Programma Langlands	Langlands program	ok
+Teoria dei numeri	Teorema di modularità	Modularity theorem	Teorema di Taniyama-Shimura	Modularity theorem	ok
 Teoria dei numeri	Problemi aperti:	Open problems			ok
 Teoria dei numeri	Congettura di Collatz	Collatz conjecture	Congettura di Collatz	Collatz conjecture	ok
 Teoria dei numeri	Congettura abc	ABC conjecture	Congettura abc	Abc conjecture	ok
 Teoria dei numeri	Congettura di Goldbach	Goldbach's conjecture	Congettura di Goldbach	Goldbach's conjecture	ok
 Teoria dei numeri	Problemi di Hilbert	Hilbert's problems	Problemi di Hilbert	Hilbert's problems	ok
+Teoria dei numeri	Funzioni aritmetiche:	Arithmetic functions			ok
+Teoria dei numeri	Funzione aritmetica	Arithmetic function	Funzione aritmetica	Arithmetic function	ok
+Teoria dei numeri	Funzione moltiplicativa	Multiplicative function	Funzione moltiplicativa	Multiplicative function	ok
+Teoria dei numeri	Funzione additiva	Additive function	Funzione additiva	Additive function	ok
+Teoria dei numeri	Funzione di Möbius	Möbius function	Funzione di Möbius	Möbius function	ok
+Teoria dei numeri	Formula di inversione di Möbius	Möbius inversion formula	Formula di inversione di Möbius	Möbius inversion formula	ok
 Numeri primi	Basi:	Basics			ok
 Numeri primi	Fattorizzazione	Factorization	Fattorizzazione	Factorization	ok
 Numeri primi	Teorema fondamentale dell'aritmetica	Fundamental theorem of arithmetic	Teorema fondamentale dell'aritmetica	Fundamental theorem of arithmetic	ok
 Numeri primi	Infinità dei numeri primi	Infinitude of primes	Teorema dell'infinità dei numeri primi	Euclid's theorem	ok
 Numeri primi	Numeri coprimi	Coprime numbers	Interi coprimi	Coprime integers	ok
+Numeri primi	Divisore	Divisor	Divisore	Divisor	ok
+Numeri primi	Numero composto	Composite number	Numero composto	Composite number	ok
 Numeri primi	Trovarli:	Finding them			ok
 Numeri primi	Crivello di Eratostene	Sieve of Eratosthenes	Crivello di Eratostene	Sieve of Eratosthenes	ok
 Numeri primi	Test di primalità	Primality test	Test di primalità	Primality test	ok
 Numeri primi	Test di Miller-Rabin	Miller–Rabin primality test	Test di Miller-Rabin	Miller–Rabin primality test	ok
 Numeri primi	Test AKS	AKS test	Algoritmo AKS	AKS primality test	ok
+Numeri primi	Pseudoprimi	Pseudoprime	Pseudoprimo	Pseudoprime	ok
 Numeri primi	Distribuzione:	Distribution			ok
 Numeri primi	Teorema dei numeri primi	Prime number theorem	Teorema dei numeri primi	Prime number theorem	ok
 Numeri primi	Funzione enumerativa dei primi	Prime-counting function	Funzione enumerativa dei primi	Prime-counting function	ok
 Numeri primi	Intervalli tra i primi	Prime gaps		Prime gap	ok
+Numeri primi	Teorema di Dirichlet	Dirichlet's theorem on arithmetic progressions	Teorema di Dirichlet	Dirichlet's theorem on arithmetic progressions	ok
 Numeri primi	Famiglie:	Families			ok
 Numeri primi	Primi di Mersenne	Mersenne primes	Numero primo di Mersenne	Mersenne prime	ok
 Numeri primi	Primi di Fermat	Fermat primes	Numero di Fermat	Fermat number	ok
 Numeri primi	Primi gemelli	Twin primes	Numeri primi gemelli	Twin prime	ok
 Numeri primi	Primi di Sophie Germain	Sophie Germain primes		Safe and Sophie Germain primes	ok
+Numeri primi	Numeri semiprimi	Semiprime	Numero semiprimo	Semiprime	ok
 Numeri primi	Usi:	Uses			ok
 Numeri primi	RSA	RSA	RSA (crittografia)	RSA cryptosystem	ok
 Numeri primi	Fattorizzazione di interi	Integer factorization		Integer factorization	ok
@@ -198,6 +233,7 @@ Operazioni	Addizione	Addition	Addizione	Addition	ok
 Operazioni	Sottrazione	Subtraction	Sottrazione	Subtraction	ok
 Operazioni	Moltiplicazione	Multiplication	Moltiplicazione	Multiplication	ok
 Operazioni	Divisione	Division	Divisione (matematica)	Division (mathematics)	ok
+Operazioni	Divisione per zero	Division by zero	Divisione per zero	Division by zero	ok
 Operazioni	Proprietà:	Properties			ok
 Operazioni	Proprietà commutativa	Commutative property	Commutatività	Commutative property	ok
 Operazioni	Proprietà associativa	Associative property	Associatività	Associative property	ok
@@ -209,6 +245,7 @@ Operazioni	Ordine delle operazioni	Order of operations	Ordine delle operazioni	O
 Operazioni	Parentesi	Parentheses	Parentesi	Bracket	ok
 Operazioni	Riporto	Carrying	Riporto	Carry (arithmetic)	ok
 Operazioni	Divisione con resto	Division with remainder	Divisione euclidea	Euclidean division	ok
+Operazioni	Divisione in colonna	Long division		Long division	ok
 Operazioni	Altre operazioni:	Other operations			ok
 Operazioni	Elevamento a potenza	Raising to a power	Potenza (matematica)	Exponentiation	ok
 Operazioni	Radice	Root	Radicale (matematica)	Nth root	ok
@@ -283,6 +320,7 @@ Equazioni	Equazione di secondo grado	Quadratic equation	Equazione di secondo gra
 Equazioni	Equazione cubica	Cubic equation	Equazione di terzo grado	Cubic equation	ok
 Equazioni	Equazione di quarto grado	Quartic equation	Equazione di quarto grado	Quartic equation	ok
 Equazioni	Equazione di quinto grado	Quintic equation	Equazione di quinto grado	Quintic equation	ok
+Equazioni	Equazione algebrica	Algebraic equation	Equazione algebrica	Algebraic equation	ok
 Equazioni	Sistemi:	Systems			ok
 Equazioni	Sistema di equazioni	System of equations	Sistema di equazioni	System of equations	ok
 Equazioni	Sostituzione	Substitution		Substitution (algebra)	ok
@@ -304,16 +342,20 @@ Polinomi	Binomio	Binomial	Binomio	Binomial (polynomial)	ok
 Polinomi	Coefficiente	Coefficient	Coefficiente	Coefficient	ok
 Polinomi	Grado	Degree		Degree of a polynomial	ok
 Polinomi	Termine noto	Constant term	Termine noto	Constant term	ok
+Polinomi	Trinomio	Trinomial	Trinomio	Trinomial	ok
+Polinomi	Espressione algebrica	Algebraic expression		Algebraic expression	ok
 Polinomi	Calcolo:	Calculation			ok
 Polinomi	Prodotti notevoli	Special products		FOIL method	ok
 Polinomi	Divisione tra polinomi	Polynomial division	Divisione dei polinomi	Polynomial long division	ok
 Polinomi	Regola di Ruffini	Ruffini's rule	Regola di Ruffini	Ruffini's rule	ok
 Polinomi	Scomposizione in fattori	Factoring		Factorization of polynomials	ok
+Polinomi	Schema di Horner	Horner's method	Regola di Horner	Horner's method	ok
 Polinomi	Radici:	Roots			ok
 Polinomi	Radice di un polinomio	Root of a polynomial	Radice (matematica)	Zero of a function	ok
 Polinomi	Molteplicità	Multiplicity		Multiplicity (mathematics)	ok
 Polinomi	Teorema del resto	Polynomial remainder theorem	Teorema del resto	Polynomial remainder theorem	ok
 Polinomi	Relazioni di Viète	Vieta's formulas	Formule di Viète	Vieta's formulas	ok
+Polinomi	Risultante	Resultant	Risultante (polinomi)	Resultant	ok
 Polinomi	Teoremi:	Theorems			ok
 Polinomi	Teorema binomiale	Binomial theorem	Teorema binomiale	Binomial theorem	ok
 Polinomi	Triangolo di Tartaglia	Pascal's triangle	Triangolo di Tartaglia	Pascal's triangle	ok
@@ -323,12 +365,14 @@ Polinomi	Polinomi di Legendre	Legendre polynomials	Polinomio di Legendre	Legendr
 Polinomi	Polinomi di Čebyšëv	Chebyshev polynomials	Polinomio di Čebyšëv	Chebyshev polynomials	ok
 Polinomi	Polinomi di Hermite	Hermite polynomials	Polinomi di Hermite	Hermite polynomials	ok
 Polinomi	Polinomi simmetrici	Symmetric polynomials	Polinomio simmetrico	Symmetric polynomial	ok
+Polinomi	Polinomi omogenei	Homogeneous polynomial		Homogeneous polynomial	ok
 Algebra lineare	Spazi:	Spaces			ok
 Algebra lineare	Spazio vettoriale	Vector space	Spazio vettoriale	Vector space	ok
 Algebra lineare	Sottospazio	Subspace	Sottospazio vettoriale	Linear subspace	ok
 Algebra lineare	Base	Basis	Base (algebra lineare)	Basis (linear algebra)	ok
 Algebra lineare	Dimensione	Dimension	Dimensione (spazio vettoriale)	Dimension (vector space)	ok
 Algebra lineare	Spazio duale	Dual space	Spazio duale	Dual space	ok
+Algebra lineare	Spazio affine	Affine space	Spazio affine	Affine space	ok
 Algebra lineare	Applicazioni:	Maps			ok
 Algebra lineare	Applicazione lineare	Linear map	Trasformazione lineare	Linear map	ok
 Algebra lineare	Nucleo e immagine	Kernel and image		Kernel (linear algebra)	ok
@@ -346,6 +390,9 @@ Algebra lineare	Prodotto scalare	Dot product	Prodotto scalare	Dot product	ok
 Algebra lineare	Ortogonalità	Orthogonality		Orthogonality	ok
 Algebra lineare	Ortonormalizzazione di Gram-Schmidt	Gram-Schmidt process	Ortogonalizzazione di Gram-Schmidt	Gram–Schmidt process	ok
 Algebra lineare	Forme quadratiche	Quadratic forms	Forma quadratica	Quadratic form	ok
+Algebra lineare	Spazio con prodotto interno	Inner product space	Spazio prehilbertiano	Inner product space	ok
+Algebra lineare	Disuguaglianza di Cauchy-Schwarz	Cauchy–Schwarz inequality	Disuguaglianza di Cauchy-Schwarz	Cauchy–Schwarz inequality	ok
+Algebra lineare	Disuguaglianza triangolare	Triangle inequality	Disuguaglianza triangolare	Triangle inequality	ok
 Algebra lineare	Sistemi lineari:	Linear systems			ok
 Algebra lineare	Metodo di eliminazione di Gauss	Gaussian elimination	Metodo di eliminazione di Gauss	Gaussian elimination	ok
 Algebra lineare	Teorema di Rouché-Capelli	Rouché–Capelli theorem	Teorema di Rouché-Capelli	Rouché–Capelli theorem	ok
@@ -354,6 +401,7 @@ Algebra lineare	Oltre:	Beyond			ok
 Algebra lineare	Tensori	Tensors	Tensore	Tensor	ok
 Algebra lineare	Algebra multilineare	Multilinear algebra		Multilinear algebra	ok
 Algebra lineare	Algebra esterna	Exterior algebra	Algebra esterna	Exterior algebra	ok
+Algebra lineare	Prodotto tensoriale	Tensor product	Prodotto tensoriale	Tensor product	ok
 Matrici	Forma:	Form			ok
 Matrici	Righe e colonne	Rows and columns		Row and column vectors	ok
 Matrici	Matrice quadrata	Square matrix	Matrice quadrata	Square matrix	ok
@@ -386,6 +434,8 @@ Gruppi	Sottogruppo	Subgroup	Sottogruppo	Subgroup	ok
 Gruppi	Gruppo abeliano	Abelian group	Gruppo abeliano	Abelian group	ok
 Gruppi	Ordine di un gruppo	Order of a group		Order (group theory)	ok
 Gruppi	Generatori	Generators		Generating set of a group	ok
+Gruppi	Monoide	Monoid	Monoide	Monoid	ok
+Gruppi	Struttura algebrica	Algebraic structure	Struttura algebrica	Algebraic structure	ok
 Gruppi	Struttura:	Structure			ok
 Gruppi	Classi laterali	Cosets	Classe laterale	Coset	ok
 Gruppi	Sottogruppo normale	Normal subgroup	Sottogruppo normale	Normal subgroup	ok
@@ -393,11 +443,15 @@ Gruppi	Gruppo quoziente	Quotient group	Gruppo quoziente	Quotient group	ok
 Gruppi	Omomorfismo di gruppi	Group homomorphism	Omomorfismo di gruppi	Group homomorphism	ok
 Gruppi	Teorema di Lagrange	Lagrange's theorem	Teorema di Lagrange (teoria dei gruppi)	Lagrange's theorem (group theory)	ok
 Gruppi	Teoremi di Sylow	Sylow theorems	Teoremi di Sylow	Sylow theorems	ok
+Gruppi	Teoremi di isomorfismo	Isomorphism theorems	Teorema di isomorfismo	Isomorphism theorems	ok
+Gruppi	Classi di coniugio	Conjugacy class	Classe di coniugio	Conjugacy class	ok
 Gruppi	Esempi:	Examples			ok
 Gruppi	Gruppo ciclico	Cyclic group	Gruppo ciclico	Cyclic group	ok
 Gruppi	Gruppo simmetrico	Symmetric group	Gruppo simmetrico	Symmetric group	ok
 Gruppi	Gruppo diedrale	Dihedral group	Gruppo diedrale	Dihedral group	ok
 Gruppi	Gruppi di matrici	Matrix groups		Linear group	ok
+Gruppi	Gruppo alterno	Alternating group		Alternating group	ok
+Gruppi	Gruppo modulare	Modular group	Gruppo modulare	Modular group	ok
 Gruppi	Gruppi semplici:	Simple groups			ok
 Gruppi	Classificazione dei gruppi semplici	Classification of simple groups	Classificazione dei gruppi semplici finiti	Classification of finite simple groups	ok
 Gruppi	Gruppi sporadici	Sporadic groups	Gruppo sporadico	Sporadic group	ok
@@ -410,6 +464,7 @@ Gruppi	Rappresentazioni:	Representations			ok
 Gruppi	Teoria delle rappresentazioni	Representation theory	Teoria delle rappresentazioni	Representation theory	ok
 Gruppi	Caratteri	Characters	Teoria dei caratteri	Character theory	ok
 Gruppi	Azione di gruppo	Group action	Azione di gruppo	Group action	ok
+Gruppi	Tableau di Young	Young tableau	Tabella di Young	Young tableau	ok
 Anelli e campi	Anelli:	Rings			ok
 Anelli e campi	Anello commutativo	Commutative ring	Anello commutativo	Commutative ring	ok
 Anelli e campi	Dominio d'integrità	Integral domain	Dominio d'integrità	Integral domain	ok
@@ -420,6 +475,7 @@ Anelli e campi	Ideale primo	Prime ideal	Ideale primo	Prime ideal	ok
 Anelli e campi	Ideale massimale	Maximal ideal	Ideale massimale	Maximal ideal	ok
 Anelli e campi	Anello quoziente	Quotient ring		Quotient ring	ok
 Anelli e campi	Anelli noetheriani	Noetherian rings	Anello noetheriano	Noetherian ring	ok
+Anelli e campi	Teorema della base di Hilbert	Hilbert's basis theorem	Teorema della base di Hilbert	Hilbert's basis theorem	ok
 Anelli e campi	Campi:	Fields			ok
 Anelli e campi	Caratteristica di un campo	Characteristic of a field	Caratteristica (algebra)	Characteristic (algebra)	ok
 Anelli e campi	Campi finiti	Finite fields	Campo finito	Finite field	ok
@@ -433,11 +489,15 @@ Anelli e campi	Moduli:	Modules			ok
 Anelli e campi	Moduli	Modules	Modulo (algebra)	Module (mathematics)	ok
 Anelli e campi	Algebra commutativa	Commutative algebra	Algebra commutativa	Commutative algebra	ok
 Anelli e campi	Algebra omologica	Homological algebra	Algebra omologica	Homological algebra	ok
+Anelli e campi	Algebra su un campo	Algebra over a field	Algebra su campo	Algebra over a field	ok
+Anelli e campi	Lemma dei cinque	Five lemma		Five lemma	ok
+Anelli e campi	Lemma del serpente	Snake lemma		Snake lemma	ok
 Vettori	Basi:	Basics			ok
 Vettori	Direzione e verso	Direction and sense	Direzione (geometria)	Direction (geometry)	ok
 Vettori	Modulo di un vettore	Magnitude of a vector		Magnitude (mathematics)	ok
 Vettori	Versore	Unit vector	Versore	Unit vector	ok
 Vettori	Componenti	Components	Base (algebra lineare)	Basis (linear algebra)	ok
+Vettori	Scalare	Scalar (mathematics)	Scalare (matematica)	Scalar (mathematics)	ok
 Vettori	Calcolo:	Calculation			ok
 Vettori	Somma di vettori	Vector addition	Vettore (matematica)	Euclidean vector	ok
 Vettori	Regola del parallelogramma	Parallelogram rule	Legge del parallelogramma	Parallelogram law	ok
@@ -457,17 +517,23 @@ Vettori	Gradiente	Gradient	Gradiente	Gradient	ok
 Vettori	Divergenza	Divergence	Divergenza	Divergence	ok
 Vettori	Rotore	Curl	Rotore (matematica)	Curl (mathematics)	ok
 Vettori	Operatore nabla	Del operator	Operatore nabla	Del	ok
+Vettori	Campo conservativo	Conservative vector field	Campo vettoriale conservativo	Conservative vector field	ok
+Vettori	Campo solenoidale	Solenoidal vector field	Campo vettoriale solenoidale	Solenoidal vector field	ok
+Vettori	Laplaciano	Laplace operator	Operatore di Laplace	Laplace operator	ok
 Geometria euclidea	Enti primitivi:	Primitive notions			ok
 Geometria euclidea	Punto	Point	Punto (geometria)	Point (geometry)	ok
 Geometria euclidea	Retta	Line	Retta	Line (geometry)	ok
 Geometria euclidea	Piano	Plane		Plane (mathematics)	ok
 Geometria euclidea	Segmento	Line segment	Segmento	Line segment	ok
 Geometria euclidea	Semiretta	Ray	Semiretta	Ray (geometry)	ok
+Geometria euclidea	Spazio euclideo	Euclidean space	Spazio euclideo	Euclidean space	ok
+Geometria euclidea	Luogo geometrico	Locus (mathematics)	Luogo (geometria)	Locus (mathematics)	ok
 Geometria euclidea	Assiomi:	Axioms			ok
 Geometria euclidea	Elementi di Euclide	Euclid's Elements	Elementi (Euclide)	Euclid's Elements	ok
 Geometria euclidea	Postulati di Euclide	Euclid's postulates	Geometria euclidea	Euclidean geometry	ok
 Geometria euclidea	Quinto postulato	Fifth postulate	V postulato di Euclide	Parallel postulate	ok
 Geometria euclidea	Assiomi di Hilbert	Hilbert's axioms	Assiomi di Hilbert	Hilbert's axioms	ok
+Geometria euclidea	Assiomi di Tarski	Tarski's axioms		Tarski's axioms	ok
 Geometria euclidea	Angoli:	Angles			ok
 Geometria euclidea	Angolo retto	Right angle	Angolo retto	Right angle	ok
 Geometria euclidea	Angolo acuto	Acute angle	Angolo acuto	Acute angle	ok
@@ -479,6 +545,7 @@ Geometria euclidea	Rette parallele	Parallel lines	Parallelismo (geometria)	Paral
 Geometria euclidea	Perpendicolarità	Perpendicularity	Perpendicolarità	Perpendicular	ok
 Geometria euclidea	Congruenza	Congruence	Congruenza (geometria)	Congruence (geometry)	ok
 Geometria euclidea	Similitudine	Similarity	Similitudine (geometria)	Similarity (geometry)	ok
+Geometria euclidea	Rette sghembe	Skew lines		Skew lines	ok
 Geometria euclidea	Teoremi:	Theorems			ok
 Geometria euclidea	Teorema di Talete	Intercept theorem	Teorema di Talete	Intercept theorem	ok
 Geometria euclidea	Teorema di Pitagora	Pythagorean theorem	Teorema di Pitagora	Pythagorean theorem	ok
@@ -511,22 +578,27 @@ Trigonometria	Estensioni:	Extensions			ok
 Trigonometria	Trigonometria sferica	Spherical trigonometry	Trigonometria sferica	Spherical trigonometry	ok
 Trigonometria	Funzioni iperboliche	Hyperbolic functions	Funzioni iperboliche	Hyperbolic functions	ok
 Trigonometria	Triangolazione	Triangulation	Triangolazione	Triangulation	ok
+Trigonometria	Funzioni iperboliche inverse	Inverse hyperbolic functions		Inverse hyperbolic functions	ok
+Trigonometria	Angolo iperbolico	Hyperbolic angle		Hyperbolic angle	ok
 Geometria analitica	Coordinate:	Coordinates			ok
 Geometria analitica	Piano cartesiano	Cartesian plane	Sistema di riferimento cartesiano	Cartesian coordinate system	ok
 Geometria analitica	Coordinate polari	Polar coordinates	Sistema di coordinate polari	Polar coordinate system	ok
 Geometria analitica	Coordinate cilindriche	Cylindrical coordinates		Cylindrical coordinate system	ok
 Geometria analitica	Coordinate sferiche	Spherical coordinates	Sistema sferico	Spherical coordinate system	ok
+Geometria analitica	Sistema di coordinate	Coordinate system	Sistema di coordinate	Coordinate system	ok
 Geometria analitica	Rette e piani:	Lines and planes			ok
 Geometria analitica	Equazione della retta	Equation of a line	Equazione lineare	Linear equation	ok
 Geometria analitica	Coefficiente angolare	Slope	Coefficiente angolare	Slope	ok
 Geometria analitica	Equazione del piano	Equation of a plane		Plane (mathematics)	ok
 Geometria analitica	Distanza tra due punti	Distance between two points	Distanza euclidea	Euclidean distance	ok
+Geometria analitica	Intersezione di rette	Line–line intersection		Line–line intersection	ok
 Geometria analitica	Coniche:	Conics			ok
 Geometria analitica	Circonferenza	Circle	Circonferenza	Circle	ok
 Geometria analitica	Ellisse	Ellipse	Ellisse	Ellipse	ok
 Geometria analitica	Parabola	Parabola	Parabola (geometria)	Parabola	ok
 Geometria analitica	Iperbole	Hyperbola	Iperbole (geometria)	Hyperbola	ok
 Geometria analitica	Eccentricità	Eccentricity	Eccentricità (matematica)	Eccentricity (mathematics)	ok
+Geometria analitica	Sezione conica	Conic section	Sezione conica	Conic section	ok
 Geometria analitica	Superfici:	Surfaces			ok
 Geometria analitica	Quadriche	Quadrics	Quadrica	Quadric	ok
 Geometria analitica	Ellissoide	Ellipsoid	Ellissoide	Ellipsoid	ok
@@ -537,11 +609,20 @@ Geometria analitica	Traslazione	Translation	Traslazione (geometria)	Translation 
 Geometria analitica	Rotazione	Rotation	Rotazione (matematica)	Rotation (mathematics)	ok
 Geometria analitica	Omotetia	Homothety	Omotetia	Homothety	ok
 Geometria analitica	Trasformazioni affini	Affine transformations	Trasformazione affine	Affine transformation	ok
+Geometria analitica	Trasformazione di taglio	Shear mapping		Shear mapping	ok
+Geometria analitica	Curve celebri:	Famous curves			ok
+Geometria analitica	Cardioide	Cardioid	Cardioide	Cardioid	ok
+Geometria analitica	Cicloide	Cycloid	Cicloide	Cycloid	ok
+Geometria analitica	Brachistocrona	Brachistochrone curve	Brachistocrona	Brachistochrone curve	ok
+Geometria analitica	Lemniscata	Lemniscate	Lemniscata	Lemniscate	ok
+Geometria analitica	Catenaria	Catenary	Catenaria	Catenary	ok
+Geometria analitica	Spirale di Archimede	Archimedean spiral	Spirale archimedea	Archimedean spiral	ok
 Geometrie non euclidee	Geometria iperbolica:	Hyperbolic geometry			ok
 Geometrie non euclidee	Disco di Poincaré	Poincaré disk model	Disco di Poincaré	Poincaré disk model	ok
 Geometrie non euclidee	Rette parallele multiple	Multiple parallel lines	Geometria iperbolica	Hyperbolic geometry	ok
 Geometrie non euclidee	Angolo di parallelismo	Angle of parallelism	Angolo di parallelismo	Angle of parallelism	ok
 Geometrie non euclidee	Pseudosfera	Pseudosphere	Pseudosfera	Pseudosphere	ok
+Geometrie non euclidee	Triangoli iperbolici	Hyperbolic triangle	Triangolo iperbolico	Hyperbolic triangle	ok
 Geometrie non euclidee	Geometria ellittica:	Elliptic geometry			ok
 Geometrie non euclidee	Geometria sferica	Spherical geometry	Geometria sferica	Spherical geometry	ok
 Geometrie non euclidee	Geodetiche	Geodesics	Geodetica	Geodesic	ok
@@ -556,6 +637,10 @@ Geometrie non euclidee	Geometria proiettiva	Projective geometry	Geometria proiet
 Geometrie non euclidee	Geometria affine	Affine geometry	Geometria affine	Affine geometry	ok
 Geometrie non euclidee	Geometrie finite	Finite geometries	Geometrie finite	Finite geometry	ok
 Geometrie non euclidee	Programma di Erlangen	Erlangen program	Programma di Erlangen	Erlangen program	ok
+Geometrie non euclidee	Geometria inversiva	Inversive geometry		Inversive geometry	ok
+Geometrie non euclidee	Proiezione stereografica	Stereographic projection	Proiezione stereografica	Stereographic projection	ok
+Geometrie non euclidee	Omografia	Homography	Omografia (matematica)	Homography	ok
+Geometrie non euclidee	Spazio proiettivo	Projective space	Spazio proiettivo	Projective space	ok
 Geometria differenziale	Curve:	Curves			ok
 Geometria differenziale	Curvatura	Curvature	Curvatura	Curvature	ok
 Geometria differenziale	Torsione	Torsion		Torsion of a curve	ok
@@ -577,6 +662,8 @@ Geometria differenziale	Forme differenziali	Differential forms	Forma differenzia
 Geometria differenziale	Calcolo tensoriale	Tensor calculus	Calcolo tensoriale	Tensor calculus	ok
 Geometria differenziale	Derivata covariante	Covariant derivative	Derivata covariante	Covariant derivative	ok
 Geometria differenziale	Fibrati	Fiber bundles	Fibrato	Fiber bundle	ok
+Geometria differenziale	Notazione di Einstein	Einstein notation	Notazione di Einstein	Einstein notation	ok
+Geometria differenziale	Tensore metrico	Metric tensor	Tensore metrico	Metric tensor	ok
 Geometria differenziale	Teoremi:	Theorems			ok
 Geometria differenziale	Teorema di Gauss-Bonnet	Gauss–Bonnet theorem	Teorema di Gauss-Bonnet	Gauss–Bonnet theorem	ok
 Geometria differenziale	Teorema di Nash	Nash theorem		Nash embedding theorems	ok
@@ -586,6 +673,7 @@ Geometria algebrica	Varietà algebriche	Algebraic varieties	Varietà algebrica	A
 Geometria algebrica	Curve algebriche	Algebraic curves		Algebraic curve	ok
 Geometria algebrica	Superfici algebriche	Algebraic surfaces	Superficie algebrica	Algebraic surface	ok
 Geometria algebrica	Curve ellittiche	Elliptic curves	Curva ellittica	Elliptic curve	ok
+Geometria algebrica	Spazio dei moduli	Moduli space		Moduli space	ok
 Geometria algebrica	Strumenti:	Tools			ok
 Geometria algebrica	Teorema degli zeri di Hilbert	Hilbert's Nullstellensatz	Teorema degli zeri di Hilbert	Hilbert's Nullstellensatz	ok
 Geometria algebrica	Topologia di Zariski	Zariski topology	Topologia di Zariski	Zariski topology	ok
@@ -618,6 +706,10 @@ Figure piane	Pentagono	Pentagon	Pentagono	Pentagon	ok
 Figure piane	Esagono	Hexagon	Esagono	Hexagon	ok
 Figure piane	Poligoni regolari	Regular polygons	Poligono regolare	Regular polygon	ok
 Figure piane	Diagonali	Diagonals	Diagonale	Diagonal	ok
+Figure piane	Angoli interni ed esterni	Internal and external angles	Angolo interno ed esterno	Internal and external angles	ok
+Figure piane	Ottagono	Octagon	Ottagono	Octagon	ok
+Figure piane	Poligono stellato	Star polygon	Poligono stellato	Star polygon	ok
+Figure piane	Pentagramma	Pentagram	Pentagramma (geometria)	Pentagram	ok
 Figure piane	Cerchio:	Circle			ok
 Figure piane	Raggio	Radius	Raggio (geometria)	Radius	ok
 Figure piane	Diametro	Diameter	Diametro	Diameter	ok
@@ -625,6 +717,8 @@ Figure piane	Corda	Chord	Corda (geometria)	Chord (geometry)	ok
 Figure piane	Arco	Arc		Circular arc	ok
 Figure piane	Settore circolare	Circular sector	Settore circolare	Circular sector	ok
 Figure piane	Tangente	Tangent	Tangente alla circonferenza	Tangent lines to circles	ok
+Figure piane	Angolo al centro	Central angle		Central angle	ok
+Figure piane	Angolo alla circonferenza	Inscribed angle		Inscribed angle	ok
 Figure piane	Misure:	Measures			ok
 Figure piane	Perimetro	Perimeter	Perimetro	Perimeter	ok
 Figure piane	Area	Area	Area	Area	ok
@@ -645,11 +739,13 @@ Solidi	Sfera	Sphere	Sfera	Sphere	ok
 Solidi	Cilindro	Cylinder	Cilindro (geometria)	Cylinder	ok
 Solidi	Cono	Cone	Cono	Cone	ok
 Solidi	Toro	Torus	Toro (geometria)	Torus	ok
+Solidi	Superficie di rivoluzione	Surface of revolution	Superficie di rotazione	Surface of revolution	ok
 Solidi	Misure:	Measures			ok
 Solidi	Volume	Volume	Volume	Volume	ok
 Solidi	Superficie	Surface area		Surface area	ok
 Solidi	Angolo solido	Solid angle	Angolo solido	Solid angle	ok
 Solidi	Principio di Cavalieri	Cavalieri's principle	Metodo degli indivisibili	Cavalieri's principle	ok
+Solidi	Angolo diedro	Dihedral angle	Angolo diedro	Dihedral angle	ok
 Solidi	Relazioni:	Relations			ok
 Solidi	Facce spigoli e vertici	Faces edges and vertices	Poliedro	Polyhedron	ok
 Solidi	Formula di Eulero per i poliedri	Euler's polyhedron formula	Caratteristica di Eulero	Euler characteristic	ok
@@ -658,6 +754,11 @@ Solidi	Oltre le tre dimensioni:	Beyond three dimensions			ok
 Solidi	Politopi	Polytopes	Politopo	Polytope	ok
 Solidi	Ipercubo	Hypercube	Ipercubo	Hypercube	ok
 Solidi	Quarta dimensione	Four-dimensional space	Quarta dimensione	Four-dimensional space	ok
+Solidi	3-sfera	3-sphere	3-sfera	3-sphere	ok
+Solidi	Pentacoro	5-cell	Ipertetraedro	5-cell	ok
+Solidi	Esadecacoro	16-cell	Esadecacoro	16-cell	ok
+Solidi	Icositetracoro	24-cell	24-celle	24-cell	ok
+Solidi	Rotazioni in quattro dimensioni	Rotations in 4-dimensional Euclidean space		Rotations in 4-dimensional Euclidean space	ok
 Simmetrie	Trasformazioni:	Transformations			ok
 Simmetrie	Riflessione	Reflection	Riflessione (geometria)	Reflection (mathematics)	ok
 Simmetrie	Rotazione	Rotation	Rotazione (matematica)	Rotation (mathematics)	ok
@@ -684,6 +785,7 @@ Funzioni	Dominio e codominio	Domain and codomain	Insieme di definizione	Domain o
 Funzioni	Grafico di una funzione	Graph of a function	Grafico di una funzione	Graph of a function	ok
 Funzioni	Funzione composta	Composite function	Composizione di funzioni	Function composition	ok
 Funzioni	Funzione inversa	Inverse function	Funzione inversa	Inverse function	ok
+Funzioni	Immagine di una funzione	Range of a function		Range of a function	ok
 Funzioni	Proprietà:	Properties			ok
 Funzioni	Iniettività	Injectivity	Funzione iniettiva	Injective function	ok
 Funzioni	Suriettività	Surjectivity	Funzione suriettiva	Surjective function	ok
@@ -691,22 +793,46 @@ Funzioni	Biettività	Bijectivity	Corrispondenza biunivoca	Bijection	ok
 Funzioni	Funzioni pari e dispari	Even and odd functions	Funzioni pari e dispari	Even and odd functions	ok
 Funzioni	Funzioni periodiche	Periodic functions	Funzione periodica	Periodic function	ok
 Funzioni	Funzioni monotone	Monotonic functions	Funzione monotona	Monotonic function	ok
+Funzioni	Funzione limitata	Bounded function	Funzione limitata	Bounded function	ok
+Funzioni	Funzione omogenea	Homogeneous function	Funzione omogenea	Homogeneous function	ok
 Funzioni	Funzioni elementari:	Elementary functions			ok
 Funzioni	Funzione lineare	Linear function	Funzione lineare	Linear function (calculus)	ok
 Funzioni	Funzione quadratica	Quadratic function	Funzione quadratica	Quadratic function	ok
 Funzioni	Funzione esponenziale	Exponential function		Exponential function	ok
 Funzioni	Funzione logaritmica	Logarithmic function	Logaritmo	Logarithm	ok
 Funzioni	Funzioni trigonometriche	Trigonometric functions	Funzione trigonometrica	Trigonometric functions	ok
+Funzioni	Funzione algebrica	Algebraic function	Funzione algebrica	Algebraic function	ok
+Funzioni	Funzione razionale	Rational function	Funzione razionale	Rational function	ok
+Funzioni	Funzione cubica	Cubic function	Funzione cubica	Cubic function	ok
 Funzioni	Funzioni speciali:	Special functions			ok
 Funzioni	Funzione gamma	Gamma function	Funzione Gamma	Gamma function	ok
 Funzioni	Funzione zeta	Zeta function	Funzione zeta di Riemann	Riemann zeta function	ok
 Funzioni	Funzioni di Bessel	Bessel functions	Armoniche cilindriche	Bessel function	ok
 Funzioni	Funzione degli errori	Error function	Funzione degli errori	Error function	ok
+Funzioni	Funzione gaussiana	Gaussian function	Funzione gaussiana	Gaussian function	ok
+Funzioni	Funzione W di Lambert	Lambert W function	Funzione W di Lambert	Lambert W function	ok
+Funzioni	Esponenziale integrale	Exponential integral	Funzione integrale esponenziale	Exponential integral	ok
+Funzioni	Funzioni ellittiche	Elliptic function	Funzione ellittica	Elliptic function	ok
 Funzioni	Studio di funzione:	Curve sketching			ok
 Funzioni	Massimi e minimi	Maxima and minima	Massimo e minimo di una funzione	Maximum and minimum	ok
 Funzioni	Flessi	Inflection points	Punto di flesso	Inflection point	ok
 Funzioni	Asintoti	Asymptotes	Asintoto	Asymptote	ok
 Funzioni	Concavità	Concavity	Funzione concava	Concave function	ok
+Funzioni	Generalizzazioni:	Generalizations			ok
+Funzioni	Funzioni di più variabili	Function of several real variables		Function of several real variables	ok
+Funzioni	Funzione a valori vettoriali	Vector-valued function	Funzione vettoriale	Vector-valued function	ok
+Funzioni	Funzione implicita	Implicit function	Funzione implicita	Implicit function	ok
+Funzioni	Funzione a tratti	Piecewise function	Funzione definita a tratti	Piecewise function	ok
+Funzioni	Funzione parziale	Partial function	Funzione parziale	Partial function	ok
+Funzioni	Funzione a più valori	Multivalued function	Funzione polidroma	Multivalued function	ok
+Funzioni	Casi particolari:	Special cases			ok
+Funzioni	Funzione costante	Constant function	Funzione costante	Constant function	ok
+Funzioni	Funzione identità	Identity function	Funzione identità	Identity function	ok
+Funzioni	Funzione segno	Sign function	Funzione segno	Sign function	ok
+Funzioni	Funzione a gradino	Step function	Funzione gradino	Step function	ok
+Funzioni	Parte intera	Floor and ceiling functions	Parte intera	Floor and ceiling functions	ok
+Funzioni	Funzione di Weierstrass	Weierstrass function	Funzione di Weierstrass	Weierstrass function (nowhere-differentiable function)	ok
+Funzioni	Delta di Kronecker	Kronecker delta	Delta di Kronecker	Kronecker delta	ok
 Limiti	Successioni:	Sequences			ok
 Limiti	Limite di una successione	Limit of a sequence	Limite di una successione	Limit of a sequence	ok
 Limiti	Convergenza	Convergence	Limite di una successione	Limit of a sequence	ok
@@ -733,35 +859,47 @@ Derivate	Rapporto incrementale	Difference quotient	Rapporto incrementale	Differe
 Derivate	Retta tangente	Tangent line	Tangente (geometria)	Tangent	ok
 Derivate	Tasso di variazione	Rate of change	Derivata	Derivative	ok
 Derivate	Differenziale	Differential	Differenziale (matematica)	Differential of a function	ok
+Derivate	Funzione derivabile	Differentiable function	Funzione differenziabile	Differentiable function	ok
+Derivate	Derivata seconda	Second derivative		Second derivative	ok
 Derivate	Regole:	Rules			ok
 Derivate	Derivata di una somma	Derivative of a sum		Linearity of differentiation	ok
 Derivate	Regola del prodotto	Product rule	Regola del prodotto	Product rule	ok
 Derivate	Regola del quoziente	Quotient rule	Regola del quoziente	Quotient rule	ok
 Derivate	Regola della catena	Chain rule	Regola della catena	Chain rule	ok
+Derivate	Derivata di una potenza	Power rule	Regola della potenza	Power rule	ok
+Derivate	Derivate trigonometriche	Differentiation of trigonometric functions		Differentiation of trigonometric functions	ok
 Derivate	Teoremi:	Theorems			ok
 Derivate	Teorema di Fermat	Fermat's theorem	Teorema di Fermat sui punti stazionari	Interior extremum theorem	ok
 Derivate	Teorema di Rolle	Rolle's theorem	Teorema di Rolle	Rolle's theorem	ok
 Derivate	Teorema di Lagrange	Mean value theorem	Teorema di Lagrange	Mean value theorem	ok
 Derivate	Teorema della funzione implicita	Implicit function theorem	Teorema delle funzioni implicite	Implicit function theorem	ok
+Derivate	Teorema di Taylor	Taylor's theorem	Teorema di Taylor	Taylor's theorem	ok
 Derivate	Più variabili:	Several variables			ok
 Derivate	Derivata parziale	Partial derivative	Derivata parziale	Partial derivative	ok
 Derivate	Gradiente	Gradient	Gradiente	Gradient	ok
 Derivate	Matrice jacobiana	Jacobian matrix	Matrice jacobiana	Jacobian matrix and determinant	ok
 Derivate	Matrice hessiana	Hessian matrix	Matrice hessiana	Hessian matrix	ok
+Derivate	Derivata direzionale	Directional derivative	Derivata direzionale	Directional derivative	ok
 Derivate	Usi:	Uses			ok
 Derivate	Punti stazionari	Stationary points		Stationary point	ok
 Derivate	Serie di Taylor	Taylor series	Serie di Taylor	Taylor series	ok
 Derivate	Calcolo delle variazioni	Calculus of variations	Calcolo delle variazioni	Calculus of variations	ok
 Derivate	Moltiplicatori di Lagrange	Lagrange multipliers	Metodo dei moltiplicatori di Lagrange	Lagrange multiplier	ok
+Derivate	Approssimazione lineare	Linear approximation	Approssimazione lineare	Linear approximation	ok
+Derivate	Punto di sella	Saddle point	Punto di sella	Saddle point	ok
 Integrali	Significato:	Meaning			ok
 Integrali	Area sotto la curva	Area under the curve	Integrale	Integral	ok
 Integrali	Metodo di esaustione	Method of exhaustion	Metodo di esaustione	Method of exhaustion	ok
 Integrali	Somme di Riemann	Riemann sums		Riemann sum	ok
 Integrali	Primitiva	Antiderivative	Primitiva (matematica)	Antiderivative	ok
+Integrali	Integrale di Riemann	Riemann integral	Integrale di Riemann	Riemann integral	ok
 Integrali	Teorema fondamentale:	Fundamental theorem			ok
 Integrali	Teorema fondamentale del calcolo integrale	Fundamental theorem of calculus	Teorema fondamentale del calcolo integrale	Fundamental theorem of calculus	ok
 Integrali	Integrale definito	Definite integral	Integrale	Integral	ok
 Integrali	Integrale indefinito	Indefinite integral	Primitiva (matematica)	Antiderivative	ok
+Integrali	Costante di integrazione	Constant of integration		Constant of integration	ok
+Integrali	Estremi di integrazione	Limits of integration		Limits of integration	ok
+Integrali	Valore principale di Cauchy	Cauchy principal value	Valore principale di Cauchy	Cauchy principal value	ok
 Integrali	Tecniche:	Techniques			ok
 Integrali	Integrazione per parti	Integration by parts	Integrazione per parti	Integration by parts	ok
 Integrali	Integrazione per sostituzione	Integration by substitution	Integrazione per sostituzione	Integration by substitution	ok
@@ -772,10 +910,14 @@ Integrali	Integrali doppi	Double integrals	Integrale multiplo	Multiple integral	
 Integrali	Integrali tripli	Triple integrals	Integrale multiplo	Multiple integral	ok
 Integrali	Integrali di linea	Line integrals	Integrale di linea	Line integral	ok
 Integrali	Integrali di superficie	Surface integrals	Integrale di superficie	Surface integral	ok
+Integrali	Integrali iterati	Iterated integral		Iterated integral	ok
+Integrali	Teorema di Fubini	Fubini's theorem	Teorema di Fubini	Fubini's theorem	ok
 Integrali	Teoremi:	Theorems			ok
 Integrali	Teorema della divergenza	Divergence theorem	Teorema della divergenza	Divergence theorem	ok
 Integrali	Teorema di Stokes	Stokes' theorem	Teorema del rotore	Stokes' theorem	ok
 Integrali	Teorema di Green	Green's theorem	Teorema di Green	Green's theorem	ok
+Integrali	Teorema del gradiente	Gradient theorem	Teorema del gradiente	Gradient theorem	ok
+Integrali	Teorema di Helmholtz	Helmholtz decomposition	Teorema di Helmholtz	Helmholtz decomposition	ok
 Integrali	Teoria della misura:	Measure theory			ok
 Integrali	Misura di Lebesgue	Lebesgue measure	Misura di Lebesgue	Lebesgue measure	ok
 Integrali	Integrale di Lebesgue	Lebesgue integral	Integrale di Lebesgue	Lebesgue integral	ok
@@ -785,11 +927,13 @@ Serie	Somme parziali	Partial sums	Serie (matematica)	Series (mathematics)	ok
 Serie	Convergenza	Convergence	Serie convergente	Convergent series	ok
 Serie	Convergenza assoluta	Absolute convergence		Absolute convergence	ok
 Serie	Serie alternate	Alternating series	Serie alternata	Alternating series	ok
+Serie	Sommatoria	Summation	Sommatoria	Summation	ok
 Serie	Serie note:	Famous series			ok
 Serie	Serie geometrica	Geometric series	Serie geometrica	Geometric series	ok
 Serie	Serie armonica	Harmonic series	Serie armonica	Harmonic series (mathematics)	ok
 Serie	Serie telescopiche	Telescoping series	Serie telescopica	Telescoping series	ok
 Serie	Problema di Basilea	Basel problem	Problema di Basilea	Basel problem	ok
+Serie	Serie binomiale	Binomial series		Binomial series	ok
 Serie	Criteri:	Tests			ok
 Serie	Criterio del rapporto	Ratio test		Ratio test	ok
 Serie	Criterio della radice	Root test		Root test	ok
@@ -800,20 +944,31 @@ Serie	Serie di potenze	Power series	Serie di potenze	Power series	ok
 Serie	Serie di Taylor	Taylor series	Serie di Taylor	Taylor series	ok
 Serie	Serie di Maclaurin	Maclaurin series	Serie di Taylor	Taylor series	ok
 Serie	Raggio di convergenza	Radius of convergence	Raggio di convergenza	Radius of convergence	ok
+Serie	Sviluppo in serie	Series expansion		Series expansion	ok
+Serie	Convergenza uniforme	Uniform convergence		Uniform convergence	ok
 Serie	Successioni:	Sequences			ok
 Serie	Progressione aritmetica	Arithmetic progression	Progressione aritmetica	Arithmetic progression	ok
 Serie	Progressione geometrica	Geometric progression	Progressione geometrica	Geometric progression	ok
 Serie	Prodotti infiniti	Infinite products	Prodotto infinito	Infinite product	ok
+Serie	Approssimazione di Stirling	Stirling's approximation	Approssimazione di Stirling	Stirling's approximation	ok
+Serie	Formula di Eulero-Maclaurin	Euler–Maclaurin formula	Formula di Eulero-Maclaurin	Euler–Maclaurin formula	ok
+Serie	Analisi asintotica	Asymptotic analysis	Stima asintotica	Asymptotic analysis	ok
 Equazioni differenziali	Ordinarie:	Ordinary			ok
 Equazioni differenziali	Problema di Cauchy	Cauchy problem	Problema di Cauchy	Cauchy problem	ok
 Equazioni differenziali	Variabili separabili	Separable variables	Separazione delle variabili	Separation of variables	ok
 Equazioni differenziali	Equazioni lineari	Linear equations	Equazione differenziale lineare	Linear differential equation	ok
 Equazioni differenziali	Sistemi di equazioni differenziali	Systems of differential equations		System of differential equations	ok
+Equazioni differenziali	Equazioni omogenee	Homogeneous differential equation		Homogeneous differential equation	ok
+Equazioni differenziali	Fattore integrante	Integrating factor	Fattore di integrazione	Integrating factor	ok
 Equazioni differenziali	Alle derivate parziali:	Partial			ok
 Equazioni differenziali	Equazione del calore	Heat equation	Equazione del calore	Heat equation	ok
 Equazioni differenziali	Equazione delle onde	Wave equation	Equazione delle onde	Wave equation	ok
 Equazioni differenziali	Equazione di Laplace	Laplace's equation	Equazione di Laplace	Laplace's equation	ok
 Equazioni differenziali	Equazione di Poisson	Poisson's equation	Equazione di Poisson	Poisson's equation	ok
+Equazioni differenziali	Equazioni ellittiche	Elliptic partial differential equation	Equazione differenziale alle derivate parziali ellittica	Elliptic partial differential equation	ok
+Equazioni differenziali	Equazioni paraboliche	Parabolic partial differential equation	Equazione differenziale alle derivate parziali parabolica	Parabolic partial differential equation	ok
+Equazioni differenziali	Equazioni iperboliche	Hyperbolic partial differential equation	Equazione differenziale alle derivate parziali iperbolica	Hyperbolic partial differential equation	ok
+Equazioni differenziali	Problema di Dirichlet	Dirichlet problem	Problema di Dirichlet	Dirichlet problem	ok
 Equazioni differenziali	Metodi:	Methods			ok
 Equazioni differenziali	Trasformata di Laplace	Laplace transform	Trasformata di Laplace	Laplace transform	ok
 Equazioni differenziali	Separazione delle variabili	Separation of variables	Separazione delle variabili	Separation of variables	ok
@@ -834,6 +989,9 @@ Analisi complessa	Funzioni olomorfe	Holomorphic functions	Funzione olomorfa	Holo
 Analisi complessa	Equazioni di Cauchy-Riemann	Cauchy–Riemann equations	Equazioni di Cauchy-Riemann	Cauchy–Riemann equations	ok
 Analisi complessa	Funzioni meromorfe	Meromorphic functions	Funzione meromorfa	Meromorphic function	ok
 Analisi complessa	Funzioni intere	Entire functions	Funzione intera	Entire function	ok
+Analisi complessa	Logaritmo complesso	Complex logarithm	Logaritmo complesso	Complex logarithm	ok
+Analisi complessa	Funzioni analitiche	Analytic function	Funzione analitica	Analytic function	ok
+Analisi complessa	Funzioni armoniche	Harmonic function	Funzione armonica	Harmonic function	ok
 Analisi complessa	Integrali:	Integrals			ok
 Analisi complessa	Integrale di contorno	Contour integral	Integrazione di contorno	Contour integration	ok
 Analisi complessa	Teorema integrale di Cauchy	Cauchy's integral theorem	Teorema integrale di Cauchy	Cauchy's integral theorem	ok
@@ -849,6 +1007,7 @@ Analisi complessa	Mappe conformi	Conformal maps	Mappa conforme	Conformal map	ok
 Analisi complessa	Superfici di Riemann	Riemann surfaces	Superficie di Riemann	Riemann surface	ok
 Analisi complessa	Trasformazioni di Möbius	Möbius transformations	Trasformazione di Möbius	Möbius transformation	ok
 Analisi complessa	Prolungamento analitico	Analytic continuation	Prolungamento analitico	Analytic continuation	ok
+Analisi complessa	Sfera di Riemann	Riemann sphere	Sfera di Riemann	Riemann sphere	ok
 Analisi complessa	Teoremi:	Theorems			ok
 Analisi complessa	Teorema di Liouville	Liouville's theorem	Teorema di Liouville (analisi complessa)	Liouville's theorem (complex analysis)	ok
 Analisi complessa	Teorema della mappa di Riemann	Riemann mapping theorem	Teorema della mappa di Riemann	Riemann mapping theorem	ok
@@ -859,11 +1018,15 @@ Analisi funzionale	Spazi normati	Normed spaces	Spazio normato	Normed vector spac
 Analisi funzionale	Spazi di Banach	Banach spaces	Spazio di Banach	Banach space	ok
 Analisi funzionale	Spazi di Hilbert	Hilbert spaces	Spazio di Hilbert	Hilbert space	ok
 Analisi funzionale	Spazi Lp	Lp spaces	Spazio Lp	Lp space	ok
+Analisi funzionale	Spazi di successioni	Sequence space	Spazio delle successioni	Sequence space	ok
+Analisi funzionale	Disuguaglianza di Hölder	Hölder's inequality	Disuguaglianza di Hölder	Hölder's inequality	ok
 Analisi funzionale	Operatori:	Operators			ok
 Analisi funzionale	Operatori lineari	Linear operators	Trasformazione lineare	Linear map	ok
 Analisi funzionale	Operatori compatti	Compact operators	Operatore compatto	Compact operator	ok
 Analisi funzionale	Operatori autoaggiunti	Self-adjoint operators	Operatore autoaggiunto	Self-adjoint operator	ok
 Analisi funzionale	Teoria spettrale	Spectral theory	Teoria spettrale	Spectral theory	ok
+Analisi funzionale	Operatori differenziali	Differential operator	Operatore differenziale	Differential operator	ok
+Analisi funzionale	Operatori ellittici	Elliptic operator		Elliptic operator	ok
 Analisi funzionale	Teoremi:	Theorems			ok
 Analisi funzionale	Teorema di Hahn-Banach	Hahn–Banach theorem	Teorema di Hahn-Banach	Hahn–Banach theorem	ok
 Analisi funzionale	Teorema del punto fisso di Banach	Banach fixed-point theorem	Teorema di Banach-Caccioppoli	Banach fixed-point theorem	ok
@@ -922,6 +1085,7 @@ Spazi topologici	Teoremi:	Theorems			ok
 Spazi topologici	Teorema del punto fisso di Brouwer	Brouwer fixed-point theorem	Teorema del punto fisso di Brouwer	Brouwer fixed-point theorem	ok
 Spazi topologici	Teorema di Tichonov	Tychonoff's theorem	Teorema di Tichonov	Tychonoff's theorem	ok
 Spazi topologici	Lemma di Urysohn	Urysohn's lemma	Lemma di Urysohn	Urysohn's lemma	ok
+Spazi topologici	Teoremi del punto fisso	Fixed-point theorems	Punto fisso	Fixed point (mathematics)	ok
 Teoria dei nodi	Oggetti:	Objects			ok
 Teoria dei nodi	Nodo banale	Unknot	Nodo banale	Unknot	ok
 Teoria dei nodi	Nodo a trifoglio	Trefoil knot	Nodo a trifoglio	Trefoil knot	ok
@@ -965,6 +1129,7 @@ Omotopia	Deformazione continua	Continuous deformation	Omotopia	Homotopy	ok
 Omotopia	Equivalenza omotopica	Homotopy equivalence	Omotopia	Homotopy	ok
 Omotopia	Spazi contraibili	Contractible spaces	Spazio contraibile	Contractible space	ok
 Omotopia	Lacci	Loops		Loop (topology)	ok
+Omotopia	Indice di avvolgimento	Winding number	Indice di avvolgimento	Winding number	ok
 Omotopia	Gruppi:	Groups			ok
 Omotopia	Gruppo fondamentale	Fundamental group	Gruppo fondamentale	Fundamental group	ok
 Omotopia	Gruppi di omotopia superiori	Higher homotopy groups	Gruppi di omotopia	Homotopy group	ok
@@ -999,6 +1164,7 @@ Varietà	Varietà tridimensionali	Three-manifolds	3-varietà	3-manifold	ok
 Varietà	Geometrizzazione	Geometrization	Congettura di geometrizzazione di Thurston	Geometrization conjecture	ok
 Varietà	Congettura di Poincaré	Poincaré conjecture	Congettura di Poincaré	Poincaré conjecture	ok
 Varietà	Flusso di Ricci	Ricci flow		Ricci flow	ok
+Varietà	Quadrivarietà	4-manifold		4-manifold	ok
 Varietà	Dimensioni alte:	High dimensions			ok
 Varietà	Sfere esotiche	Exotic spheres		Exotic sphere	ok
 Varietà	Cobordismo	Cobordism	Cobordismo	Cobordism	ok
@@ -1014,26 +1180,37 @@ Combinatoria	Principio dei cassetti	Pigeonhole principle	Principio dei cassetti	
 Combinatoria	Principio di inclusione-esclusione	Inclusion–exclusion principle	Principio di inclusione-esclusione	Inclusion–exclusion principle	ok
 Combinatoria	Funzioni generatrici	Generating functions	Funzione generatrice	Generating function	ok
 Combinatoria	Dimostrazione biettiva	Bijective proof	Dimostrazione mediante biiezione	Bijective proof	ok
+Combinatoria	Principio di addizione	Addition principle		Addition principle	ok
+Combinatoria	Principio di moltiplicazione	Rule of product		Rule of product	ok
+Combinatoria	Doppio conteggio	Double counting (proof technique)	Dimostrazione mediante doppio conteggio	Double counting (proof technique)	ok
 Combinatoria	Successioni:	Sequences			ok
 Combinatoria	Numeri di Fibonacci	Fibonacci numbers	Successione di Fibonacci	Fibonacci sequence	ok
 Combinatoria	Numeri di Catalan	Catalan numbers	Numero di Catalan	Catalan number	ok
 Combinatoria	Numeri di Bell	Bell number	Numeri di Bell	Bell number	ok
 Combinatoria	Partizioni di un intero	Integer partitions	Partizione di un intero	Integer partition	ok
+Combinatoria	Numeri di Stirling di prima specie	Stirling numbers of the first kind		Stirling numbers of the first kind	ok
+Combinatoria	Numeri di Stirling di seconda specie	Stirling numbers of the second kind		Stirling numbers of the second kind	ok
+Combinatoria	Numeri di Lah	Lah number		Lah number	ok
 Combinatoria	Strutture:	Structures			ok
 Combinatoria	Quadrati latini	Latin squares	Quadrato latino	Latin square	ok
 Combinatoria	Quadrati magici	Magic squares	Quadrato magico	Magic square	ok
 Combinatoria	Disegni combinatori	Combinatorial designs		Combinatorial design	ok
 Combinatoria	Matroidi	Matroids	Matroide	Matroid	ok
+Combinatoria	Quadrati latini ortogonali	Mutually orthogonal Latin squares		Mutually orthogonal Latin squares	ok
 Combinatoria	Teoria estremale:	Extremal theory			ok
 Combinatoria	Teoria di Ramsey	Ramsey theory	Teoria di Ramsey	Ramsey theory	ok
 Combinatoria	Metodo probabilistico	Probabilistic method	Dimostrazione probabilistica	Probabilistic method	ok
 Combinatoria	Combinatoria additiva	Additive combinatorics		Additive combinatorics	ok
+Combinatoria	Teorema di Ramsey	Ramsey's theorem	Teorema di Ramsey	Ramsey's theorem	ok
 Teoria dei grafi	Basi:	Basics			ok
 Teoria dei grafi	Nodi e archi	Vertices and edges	Grafo	Graph (discrete mathematics)	ok
 Teoria dei grafi	Grado di un nodo	Vertex degree		Degree (graph theory)	ok
 Teoria dei grafi	Grafo orientato	Directed graph	Digrafo (matematica)	Directed graph	ok
 Teoria dei grafi	Grafo pesato	Weighted graph	Grafo	Graph (discrete mathematics)	ok
 Teoria dei grafi	Grafo completo	Complete graph	Grafo completo	Complete graph	ok
+Teoria dei grafi	Lemma delle strette di mano	Handshaking lemma	Handshake (matematica)	Handshaking lemma	ok
+Teoria dei grafi	Matrice dei gradi	Degree matrix	Matrice di grado	Degree matrix	ok
+Teoria dei grafi	Matrice laplaciana	Laplacian matrix	Matrice laplaciana	Laplacian matrix	ok
 Teoria dei grafi	Percorsi:	Paths			ok
 Teoria dei grafi	Cammino euleriano	Eulerian path	Cammino euleriano	Eulerian path	ok
 Teoria dei grafi	Cammino hamiltoniano	Hamiltonian path	Cammino hamiltoniano	Hamiltonian path	ok
@@ -1050,10 +1227,31 @@ Teoria dei grafi	Grafi planari:	Planar graphs			ok
 Teoria dei grafi	Teorema di Kuratowski	Kuratowski's theorem		Kuratowski's theorem	ok
 Teoria dei grafi	Colorazione dei grafi	Graph coloring	Colorazione dei grafi	Graph coloring	ok
 Teoria dei grafi	Teorema dei quattro colori	Four color theorem	Teorema dei quattro colori	Four color theorem	ok
+Teoria dei grafi	Polinomio cromatico	Chromatic polynomial	Polinomio cromatico	Chromatic polynomial	ok
+Teoria dei grafi	Problema delle tre case	Three utilities problem	Problema dei servizi	Three utilities problem	ok
 Teoria dei grafi	Flussi:	Flows			ok
 Teoria dei grafi	Reti di flusso	Flow networks	Rete di flusso	Flow network	ok
 Teoria dei grafi	Taglio minimo	Minimum cut		Minimum cut	ok
 Teoria dei grafi	Accoppiamento	Matching	Accoppiamento (teoria dei grafi)	Matching (graph theory)	ok
+Teoria dei grafi	Teorema del flusso massimo e taglio minimo	Max-flow min-cut theorem	Teorema del flusso massimo e taglio minimo	Max-flow min-cut theorem	ok
+Teoria dei grafi	Algoritmo push-relabel	Push–relabel maximum flow algorithm		Push–relabel maximum flow algorithm	ok
+Teoria dei grafi	Copertura dei vertici	Vertex cover	Copertura dei vertici	Vertex cover	ok
+Teoria dei grafi	Teorema di Kőnig	Kőnig's theorem (graph theory)		Kőnig's theorem (graph theory)	ok
+Teoria dei grafi	Algoritmo blossom	Blossom algorithm		Blossom algorithm	ok
+Teoria dei grafi	Trasformazioni e confronti:	Transformations and comparisons			ok
+Teoria dei grafi	Omomorfismo di grafi	Graph homomorphism		Graph homomorphism	ok
+Teoria dei grafi	Isomorfismo di grafi	Graph isomorphism		Graph isomorphism	ok
+Teoria dei grafi	Automorfismo di grafi	Graph automorphism		Graph automorphism	ok
+Teoria dei grafi	Contrazione di un arco	Edge contraction	Contrazione degli spigoli	Edge contraction	ok
+Teoria dei grafi	Minore di un grafo	Graph minor		Graph minor	ok
+Teoria dei grafi	Grafo di linea	Line graph		Line graph	ok
+Teoria dei grafi	Famiglie:	Families			ok
+Teoria dei grafi	Multigrafo	Multigraph	Multigrafo	Multigraph	ok
+Teoria dei grafi	Ipergrafo	Hypergraph	Ipergrafo	Hypergraph	ok
+Teoria dei grafi	Grafo di Cayley	Cayley graph	Grafo di Cayley	Cayley graph	ok
+Teoria dei grafi	Grafo di intersezione	Intersection graph		Intersection graph	ok
+Teoria dei grafi	Grafo di Petersen	Petersen graph	Grafo di Petersen	Petersen graph	ok
+Teoria dei grafi	Snark	Snark (graph theory)	Snark (teoria dei grafi)	Snark (graph theory)	ok
 Relazioni di ricorrenza	Esempi:	Examples			ok
 Relazioni di ricorrenza	Successione di Fibonacci	Fibonacci sequence	Successione di Fibonacci	Fibonacci sequence	ok
 Relazioni di ricorrenza	Torre di Hanoi	Tower of Hanoi	Torre di Hanoi	Tower of Hanoi	ok
@@ -1088,6 +1286,8 @@ Aritmetica modulare	Residui quadratici	Quadratic residues	Residuo quadratico	Qua
 Aritmetica modulare	Reciprocità quadratica	Quadratic reciprocity	Reciprocità quadratica	Quadratic reciprocity	ok
 Aritmetica modulare	Radici primitive	Primitive roots	Radice primitiva modulo n	Primitive root modulo n	ok
 Aritmetica modulare	Funzione phi di Eulero	Euler's phi function	Funzione φ di Eulero	Euler's totient function	ok
+Aritmetica modulare	Simbolo di Legendre	Legendre symbol	Simbolo di Legendre	Legendre symbol	ok
+Aritmetica modulare	Simbolo di Jacobi	Jacobi symbol	Simbolo di Jacobi	Jacobi symbol	ok
 Aritmetica modulare	Usi:	Uses			ok
 Aritmetica modulare	Crittografia RSA	RSA cryptography	RSA (crittografia)	RSA cryptosystem	ok
 Aritmetica modulare	Logaritmo discreto	Discrete logarithm	Logaritmo discreto	Discrete logarithm	ok
@@ -1104,6 +1304,8 @@ Analisi numerica	Metodo di bisezione	Bisection method	Metodo della bisezione	Bis
 Analisi numerica	Metodo di Newton	Newton's method	Metodo delle tangenti	Newton's method	ok
 Analisi numerica	Metodo delle secanti	Secant method	Metodo delle secanti	Secant method	ok
 Analisi numerica	Iterazione di punto fisso	Fixed-point iteration	Iterazione di punto fisso	Fixed-point iteration	ok
+Analisi numerica	Ricerca degli zeri	Root-finding algorithm	Calcolo di uno zero di una funzione	Root-finding algorithm	ok
+Analisi numerica	Metodo della falsa posizione	Regula falsi	Metodo di falsa posizione in Fibonacci	Regula falsi	ok
 Analisi numerica	Approssimare:	Approximation			ok
 Analisi numerica	Interpolazione	Interpolation	Interpolazione (matematica)	Interpolation	ok
 Analisi numerica	Spline	Splines	Funzione spline	Spline (mathematics)	ok
@@ -1118,10 +1320,14 @@ Analisi numerica	Metodo di Eulero	Euler method	Metodo di Eulero	Euler method	ok
 Analisi numerica	Metodi di Runge-Kutta	Runge–Kutta methods	Metodi di Runge-Kutta	Runge–Kutta methods	ok
 Analisi numerica	Metodo degli elementi finiti	Finite element method	Metodo degli elementi finiti	Finite element method	ok
 Analisi numerica	Differenze finite	Finite differences	Metodo delle differenze finite	Finite difference method	ok
+Analisi numerica	Metodo di shooting	Shooting method		Shooting method	ok
+Analisi numerica	Metodo di Crank-Nicolson	Crank–Nicolson method		Crank–Nicolson method	ok
+Analisi numerica	Metodo delle linee	Method of lines		Method of lines	ok
 Analisi numerica	Sistemi lineari:	Linear systems			ok
 Analisi numerica	Metodi iterativi	Iterative methods	Metodo iterativo	Iterative method	ok
 Analisi numerica	Metodo di Jacobi	Jacobi method	Metodo di Jacobi	Jacobi method	ok
 Analisi numerica	Gradiente coniugato	Conjugate gradient	Metodo del gradiente coniugato	Conjugate gradient method	ok
+Analisi numerica	Metodo di Gauss-Seidel	Gauss–Seidel method	Metodo di Gauss-Seidel	Gauss–Seidel method	ok
 Ottimizzazione	Basi:	Basics			ok
 Ottimizzazione	Funzione obiettivo	Objective function	Funzione obiettivo	Loss function	ok
 Ottimizzazione	Vincoli	Constraints	Vincolo (matematica)	Constraint (mathematics)	ok
@@ -1152,6 +1358,9 @@ Teoria dei giochi	Giocatori e strategie	Players and strategies	Strategia (teoria
 Teoria dei giochi	Matrice dei payoff	Payoff matrix	Forma normale (teoria dei giochi)	Normal-form game	ok
 Teoria dei giochi	Strategia dominante	Dominant strategy	Dominanza (teoria dei giochi)	Strategic dominance	ok
 Teoria dei giochi	Strategia mista	Mixed strategy	Strategia (teoria dei giochi)	Strategy (game theory)	ok
+Teoria dei giochi	Forma estesa	Extensive-form game	Gioco in forma estesa	Extensive-form game	ok
+Teoria dei giochi	Insieme informativo	Information set (game theory)	Insieme informativo	Information set (game theory)	ok
+Teoria dei giochi	Conoscenza comune	Common knowledge (logic)	Conoscenza comune	Common knowledge (logic)	ok
 Teoria dei giochi	Equilibri:	Equilibria			ok
 Teoria dei giochi	Equilibrio di Nash	Nash equilibrium	Equilibrio di Nash	Nash equilibrium	ok
 Teoria dei giochi	Teorema minimax	Minimax theorem	Teorema del minimax	Minimax theorem	ok
@@ -1172,6 +1381,8 @@ Teoria dei giochi	Teoria evolutiva dei giochi	Evolutionary game theory	Teoria ev
 Teoria dei giochi	Progettazione dei meccanismi	Mechanism design		Mechanism design	ok
 Teoria dei giochi	Teoria delle aste	Auction theory	Teoria delle aste	Auction theory	ok
 Teoria dei giochi	Valore di Shapley	Shapley value	Valore di Shapley	Shapley value	ok
+Teoria dei giochi	Algoritmo di Gale-Shapley	Gale–Shapley algorithm		Gale–Shapley algorithm	ok
+Teoria dei giochi	Problema dei coinquilini stabili	Stable roommates problem		Stable roommates problem	ok
 Ricerca operativa	Problemi:	Problems			ok
 Ricerca operativa	Assegnamento	Assignment	Problema di assegnazione	Assignment problem	ok
 Ricerca operativa	Trasporto	Transportation		Transportation theory (mathematics)	ok
@@ -1183,6 +1394,7 @@ Ricerca operativa	Programmazione lineare	Linear programming	Programmazione linea
 Ricerca operativa	Algoritmo del simplesso	Simplex algorithm	Algoritmo del simplesso	Simplex algorithm	ok
 Ricerca operativa	Branch and bound	Branch and bound	Branch and bound	Branch and bound	ok
 Ricerca operativa	Programmazione a vincoli	Constraint programming	Programmazione a vincoli	Constraint programming	ok
+Ricerca operativa	Algoritmo ungherese	Hungarian algorithm	Algoritmo ungherese	Hungarian algorithm	ok
 Ricerca operativa	Organizzare:	Organizing			ok
 Ricerca operativa	Schedulazione	Scheduling		Scheduling (production processes)	ok
 Ricerca operativa	Gestione delle scorte	Inventory management	Gestione delle scorte	Inventory management (business)	ok
@@ -1197,11 +1409,14 @@ Sistemi dinamici	Spazio delle fasi	Phase space	Spazio delle fasi	Phase space	ok
 Sistemi dinamici	Orbite	Orbits	Orbita (matematica)	Orbit (dynamics)	ok
 Sistemi dinamici	Punti fissi	Fixed points	Punto fisso	Fixed point (mathematics)	ok
 Sistemi dinamici	Mappe iterate	Iterated maps	Algoritmo iterativo	Iterated function	ok
+Sistemi dinamici	Sistemi dinamici lineari	Linear dynamical system	Sistema dinamico lineare	Linear dynamical system	ok
+Sistemi dinamici	Quantità conservate	Conserved quantity		Conserved quantity	ok
 Sistemi dinamici	Comportamenti:	Behaviours			ok
 Sistemi dinamici	Cicli limite	Limit cycles	Ciclo limite	Limit cycle	ok
 Sistemi dinamici	Attrattori	Attractors	Attrattore	Attractor	ok
 Sistemi dinamici	Biforcazioni	Bifurcations	Teoria delle biforcazioni	Bifurcation theory	ok
 Sistemi dinamici	Caos deterministico	Deterministic chaos	Teoria del caos	Chaos theory	ok
+Sistemi dinamici	Margine del caos	Edge of chaos		Edge of chaos	ok
 Sistemi dinamici	Misure:	Measures			ok
 Sistemi dinamici	Esponenti di Ljapunov	Lyapunov exponents	Esponente di Ljapunov	Lyapunov exponent	ok
 Sistemi dinamici	Entropia topologica	Topological entropy		Topological entropy	ok
@@ -1224,6 +1439,7 @@ Fisica matematica	Equazioni di Maxwell	Maxwell's equations	Equazioni di Maxwell	
 Fisica matematica	Teoria del potenziale	Potential theory	Teoria del potenziale	Potential theory	ok
 Fisica matematica	Teorie di gauge	Gauge theories	Teoria di gauge	Gauge theory	ok
 Fisica matematica	Equazioni di Einstein	Einstein's equations	Equazione di campo di Einstein	Einstein field equations	ok
+Fisica matematica	Sviluppo in multipoli	Multipole expansion	Sviluppo in multipoli	Multipole expansion	ok
 Fisica matematica	Quantistica:	Quantum			ok
 Fisica matematica	Spazi di Hilbert	Hilbert spaces	Spazio di Hilbert	Hilbert space	ok
 Fisica matematica	Algebre di operatori	Operator algebras		Operator algebra	ok
@@ -1237,3 +1453,25 @@ Fisica matematica	Problemi:	Problems			ok
 Fisica matematica	Equazione di Yang-Baxter	Yang-Baxter equation		Yang–Baxter equation	ok
 Fisica matematica	Solitoni	Solitons	Solitone	Soliton	ok
 Fisica matematica	Gap di massa di Yang-Mills	Yang-Mills mass gap	Esistenza di Yang-Mills e del gap di massa	Yang–Mills existence and mass gap	ok
+Teoria degli ordini	Relazioni:	Relations			ok
+Teoria degli ordini	Preordine	Preorder	Preordine	Preorder	ok
+Teoria degli ordini	Ordine parziale	Partially ordered set		Partially ordered set	ok
+Teoria degli ordini	Ordine totale	Total order	Ordine totale	Total order	ok
+Teoria degli ordini	Relazione antisimmetrica	Antisymmetric relation		Antisymmetric relation	ok
+Teoria degli ordini	Relazione connessa	Connected relation	Relazione totale	Connected relation	ok
+Teoria degli ordini	Elementi notevoli:	Special elements			ok
+Teoria degli ordini	Massimo e minimo	Greatest element and least element		Greatest element and least element	ok
+Teoria degli ordini	Elementi massimali e minimali	Maximal and minimal elements		Maximal and minimal elements	ok
+Teoria degli ordini	Maggioranti e minoranti	Upper and lower bounds	Maggiorante e minorante	Upper and lower bounds	ok
+Teoria degli ordini	Estremo superiore e inferiore	Infimum and supremum	Estremo superiore e estremo inferiore	Infimum and supremum	ok
+Teoria degli ordini	Join e meet	Join and meet		Join and meet	ok
+Teoria degli ordini	Strutture:	Structures			ok
+Teoria degli ordini	Diagramma di Hasse	Hasse diagram	Diagramma di Hasse	Hasse diagram	ok
+Teoria degli ordini	Anticatena	Antichain		Antichain	ok
+Teoria degli ordini	Reticolo	Lattice (order)	Reticolo (teoria degli ordini)	Lattice (order)	ok
+Teoria degli ordini	Teoria dei domini	Domain theory		Domain theory	ok
+Teoria degli ordini	Buoni ordini:	Well-orders			ok
+Teoria degli ordini	Buon ordine	Well-order	Buon ordine	Well-order	ok
+Teoria degli ordini	Relazione ben fondata	Well-founded relation	Relazione ben fondata	Well-founded relation	ok
+Teoria degli ordini	Lemma di Zorn	Zorn's lemma	Lemma di Zorn	Zorn's lemma	ok
+Teoria degli ordini	Teorema di Dilworth	Dilworth's theorem		Dilworth's theorem	ok

@@ -20,6 +20,7 @@ Via Lattea: Sole
 Sfera celeste: Costellazioni, Stagioni ed equinozi
 Telescopi: Fisica/Lenti
 Osservatori: Telescopi
+Astronomia osservativa: Telescopi
 Distanze astronomiche: Sfera celeste, Matematica/Trigonometria
 Leggi di Keplero: Pianeti
 Meccanica celeste: Leggi di Keplero, Fisica/Gravitazione

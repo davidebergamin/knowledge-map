@@ -1,7 +1,7 @@
 # Probabilità e statistica
 
 ## Eventi e spazio campionario
-Basi: Esperimento aleatorio, Esito, Evento certo, Evento impossibile
+Basi: Esperimento aleatorio, Esito, Evento certo, Evento impossibile, Spazio di probabilità
 Operazioni: Unione di eventi, Intersezione di eventi, Evento complementare, Eventi incompatibili
 Definizioni di probabilità: Definizione classica, Definizione frequentista, Definizione soggettiva, Assiomi di Kolmogorov
 Calcolo: Casi favorevoli, Regola della somma, Regola del prodotto, Combinatoria
@@ -24,7 +24,7 @@ Persone: Thomas Bayes, Richard Price, Pierre Simon Laplace, Harold Jeffreys, Jud
 
 ## Variabili casuali
 Tipi: Variabili discrete, Variabili continue, Variabili miste, Vettori aleatori
-Descriverle: Funzione di probabilità, Funzione di densità, Funzione di ripartizione, Funzione caratteristica
+Descriverle: Funzione di probabilità, Funzione di densità, Funzione di ripartizione, Funzione caratteristica, Funzione generatrice dei momenti
 Riassumerle: Valore atteso, Varianza, Momenti, Quantili
 Insieme: Distribuzione congiunta, Covarianza, Indipendenza, Somma di variabili casuali
 Persone: Pafnutij Čebyšëv, Andrej Markov, Aleksandr Ljapunov, Paul Lévy, Andrej Kolmogorov
@@ -75,15 +75,15 @@ Persone: Carl Friedrich Gauss, Friedrich Wilhelm Bessel, Karl Pearson, Corrado G
 ## Correlazione
 Misure: Coefficiente di Pearson, Coefficiente di Spearman, Tau di Kendall, Covarianza
 Forme: Correlazione positiva, Correlazione negativa, Correlazione nulla, Relazioni non lineari
-Trappole: Correlazione e causalità, Variabile confondente, Correlazioni spurie, Quartetto di Anscombe
-Strumenti: Diagramma di dispersione, Matrice di correlazione, Correlazione parziale, Autocorrelazione
+Trappole: Correlazione e causalità, Variabile confondente, Correlazioni spurie, Quartetto di Anscombe, Unità areale modificabile, Unità temporale modificabile
+Strumenti: Diagramma di dispersione, Matrice di correlazione, Correlazione parziale, Autocorrelazione, Correlogramma
 Persone: Auguste Bravais, Francis Galton, Karl Pearson, Charles Spearman, Maurice Kendall, Francis Anscombe
 
 ## Grafici statistici
-Confrontare: Grafico a barre, Grafico a torta, Grafico a punti, Barre in pila
-Distribuzioni: Istogramma, Diagramma a scatola, Curva di densità, Ramo-foglia
+Confrontare: Grafico a barre, Grafico a torta, Grafico a punti, Barre in pila, Grafico radar
+Distribuzioni: Istogramma, Diagramma a scatola, Curva di densità, Ramo-foglia, Grafico a violino
 Relazioni: Diagramma di dispersione, Mappa di calore, Grafico a bolle
-Tempo: Grafico a linee, Grafico ad area, Scala logaritmica
+Tempo: Grafico a linee, Grafico ad area, Scala logaritmica, Grafico a candele
 Inganni: Asse troncato, Doppio asse, Scale non proporzionali
 Persone: William Playfair, Florence Nightingale, Charles Joseph Minard, John Tukey, Edward Tufte
 
@@ -102,7 +102,7 @@ Tipi di dati: Dati qualitativi, Dati quantitativi, Scala nominale, Scala ordinal
 Persone: John Graunt, Adolphe Quetelet, Karl Pearson, Stanley Smith Stevens
 
 ## Campionamento
-Basi: Popolazione statistica, Campione, Unità statistica, Parametro e statistica
+Basi: Popolazione statistica, Campione, Unità statistica, Parametro e statistica, Inferenza statistica
 Metodi casuali: Campionamento casuale semplice, Campionamento stratificato, Campionamento a grappoli, Campionamento sistematico
 Metodi non casuali: Campionamento per quote, Campionamento di convenienza, Campionamento a valanga
 Errori: Errore di campionamento, Bias di selezione, Bias di sopravvivenza, Numerosità del campione
@@ -111,8 +111,8 @@ Persone: Pierre Simon Laplace, Jerzy Neyman, George Gallup, William Cochran, Bra
 
 ## Stima
 Stimatori: Stima puntuale, Stimatore corretto, Stimatore consistente, Stimatore efficiente
-Metodi: Massima verosimiglianza, Metodo dei momenti, Minimi quadrati, Stima bayesiana
-Teoria: Informazione di Fisher, Limite di Cramér-Rao, Statistica sufficiente
+Metodi: Massima verosimiglianza, Metodo dei momenti, Minimi quadrati, Stima bayesiana, Massimo a posteriori, Algoritmo EM
+Teoria: Informazione di Fisher, Limite di Cramér-Rao, Statistica sufficiente, Inferenza frequentista
 Errore: Distorsione, Errore quadratico medio, Errore standard, Compromesso tra distorsione e varianza
 Persone: Adrien-Marie Legendre, Carl Friedrich Gauss, Karl Pearson, Ronald Fisher, Harald Cramér, Calyampudi Radhakrishna Rao
 
@@ -139,8 +139,8 @@ Persone: Thomas Bayes, Pierre Simon Laplace, Harold Jeffreys, Bruno de Finetti, 
 
 ## Regressione lineare
 Basi: Variabile dipendente, Variabile indipendente, Retta di regressione, Intercetta, Pendenza
-Stima: Minimi quadrati, Residui, Coefficiente di determinazione, Teorema di Gauss-Markov
-Estensioni: Regressione multipla, Regressione polinomiale, Regressione logistica, Modelli lineari generalizzati
+Stima: Minimi quadrati, Residui, Coefficiente di determinazione, Teorema di Gauss-Markov, Minimi quadrati non lineari
+Estensioni: Regressione multipla, Regressione polinomiale, Regressione logistica, Modelli lineari generalizzati, Kriging
 Problemi: Multicollinearità, Eteroschedasticità, Valori influenti
 Regolarizzare: Regressione ridge, Lasso, Selezione delle variabili
 Persone: Adrien-Marie Legendre, Carl Friedrich Gauss, Francis Galton, Udny Yule, Robert Tibshirani
@@ -156,7 +156,7 @@ Persone: Udny Yule, George Box, Gwilym Jenkins, Robert Engle, Clive Granger
 Ridurre: Analisi delle componenti principali, Analisi fattoriale, Scaling multidimensionale, Analisi delle corrispondenze
 Raggruppare: Analisi dei gruppi, Raggruppamento gerarchico, K-means
 Separare: Analisi discriminante, Distanza di Mahalanobis, Regressione logistica
-Basi: Distribuzione normale multivariata, Matrice di covarianza, Correlazione canonica
+Basi: Distribuzione normale multivariata, Matrice di covarianza, Correlazione canonica, Media e covarianza campionarie
 Persone: Karl Pearson, Charles Spearman, Harold Hotelling, Prasanta Chandra Mahalanobis, Ronald Fisher
 
 ## Analisi della varianza

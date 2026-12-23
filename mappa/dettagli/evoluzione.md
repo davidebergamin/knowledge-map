@@ -42,7 +42,7 @@ Difendersi: Mimetismo criptico, Mimetismo batesiano, Mimetismo mülleriano, Apos
 Ambienti difficili: Adattamento al freddo, Adattamento all'aridità, Adattamento all'alta quota, Vita nelle grotte, Vita negli abissi
 Regole geografiche: Regola di Bergmann, Regola di Allen, Regola di Gloger, Gigantismo insulare, Nanismo insulare
 Limiti: Compromesso evolutivo, Vincoli dello sviluppo, Trappola evolutiva, Disadattamento, Strutture vestigiali
-Origine dei caratteri: Exattamento, Pennacchi di San Marco, Preadattamento, Plasticità fenotipica, Evoluzione convergente
+Origine dei caratteri: Exattamento, Pennacchi di San Marco, Preadattamento, Plasticità fenotipica, Evoluzione convergente, Evoluzione del sesso
 Persone: Jean-Baptiste de Lamarck, Carl Bergmann, Fritz Müller, Henry Walter Bates, Joel Asaph Allen, George Christopher Williams, Richard Lewontin, Stephen Jay Gould, Elisabeth Vrba
 
 ## Speciazione
@@ -52,7 +52,7 @@ Concetti di specie: Concetto biologico di specie, Concetto morfologico di specie
 Ritmi: Gradualismo filetico, Equilibri punteggiati, Anagenesi, Cladogenesi, Stasi evolutiva
 Zone di contatto: Specie ad anello, Zona ibrida, Introgressione, Cline, Rinforzo
 Casi studiati: Fringuelli di Darwin, Ciclidi dei laghi africani, Mosca della mela, Salamandra Ensatina, Lucertole Anolis
-Persone: Charles Darwin, Moritz Wagner, Theodosius Dobzhansky, Ernst Mayr, George Ledyard Stebbins, Guy Louis Bush, Peter Raymond Grant, Niles Eldredge, Jerry Coyne, Dolph Schluter
+Persone: Charles Darwin, Moritz Wagner, Theodosius Dobzhansky, Ernst Mayr, George Ledyard Stebbins, Guy Louis Bush, Peter Grant, Niles Eldredge, Jerry Coyne, Dolph Schluter
 
 ## Isolamento riproduttivo
 Barriere prezigotiche: Isolamento geografico, Isolamento ecologico, Isolamento temporale, Isolamento comportamentale, Isolamento meccanico, Isolamento gametico
@@ -68,7 +68,7 @@ Sulle isole: Fringuelli delle Galápagos, Drepanidini delle Hawaii, Drosofile de
 Nei laghi: Ciclidi del lago Vittoria, Ciclidi del lago Malawi, Ciclidi del Tanganica, Spinarelli, Gammaridi del Bajkal
 Grandi radiazioni: Radiazione dei mammiferi, Radiazione degli uccelli, Radiazione delle angiosperme, Radiazione degli insetti, Radiazione dei marsupiali
 Dinamica: Spostamento dei caratteri, Divergenza ecologica, Tasso di diversificazione, Saturazione delle nicchie, Convergenza tra radiazioni
-Persone: Charles Darwin, Henry Fairfield Osborn, George Gaylord Simpson, David Lack, Rosemary Grant, Peter Raymond Grant, Dolph Schluter, Jonathan Losos
+Persone: Charles Darwin, Henry Fairfield Osborn, George Gaylord Simpson, David Lack, Rosemary Grant, Peter Grant, Dolph Schluter, Jonathan Losos
 
 ## Coevoluzione
 Conflitto: Preda e predatore, Ospite e parassita, Corsa agli armamenti evolutiva, Ipotesi della Regina Rossa, Parassitismo di cova
@@ -107,7 +107,7 @@ Esempi: Mano e ala del pipistrello, Pinna del delfino, Ossicini dell'orecchio, S
 Persone: Étienne Geoffroy Saint-Hilaire, Richard Owen, Charles Darwin, Edwin Ray Lankester, Willi Hennig, Walter Fitch, Colin Patterson, Günter Wagner
 
 ## Orologio molecolare
-Principio: Tasso di sostituzione, Distanza genetica, Sostituzioni neutrali, Effetto del tempo di generazione, Saturazione delle sostituzioni
+Principio: Tasso di sostituzione, Distanza genetica, Sostituzioni neutrali, Effetto del tempo di generazione, Saturazione delle sostituzioni, Evoluzione molecolare
 Molecole usate: Emoglobina, Citocromo c, DNA mitocondriale, RNA ribosomiale, Cromosoma Y
 Calibrazione: Calibrazione con i fossili, Eventi geologici datati, DNA antico, Datazione dei campioni virali
 Modelli: Orologio rigido, Orologio rilassato, Modello di Jukes-Cantor, Modello di Kimura a due parametri, Inferenza bayesiana, Massima verosimiglianza
@@ -193,7 +193,7 @@ Tappe: Levante, Penisola arabica, Asia meridionale, Sahul, Europa, Beringia, Ame
 Siti: Skhul e Qafzeh, Misliya, Lago Mungo, Madjedbebe, Monte Verde, Grotta di Blombos
 Incontri: Incrocio con i Neanderthal, Incrocio con i Denisova, Introgressione adattativa, Effetto del fondatore in serie
 Adattamenti recenti: Colore della pelle, Tolleranza al lattosio, Vita in alta quota, Resistenza alla malaria
-Persone: Luigi Luca Cavalli-Sforza, Allan Wilson, Milford Wolpoff, Chris Stringer, Rebecca Cann, Svante Pääbo, Sarah Tishkoff, Spencer Wells, David Reich (genetista)
+Persone: Luigi Luca Cavalli-Sforza, Allan Wilson, Milford Wolpoff, Chris Stringer, Rebecca Cann, Svante Pääbo, Sarah Tishkoff, Spencer Wells, David Reich
 
 ## Darwinismo
 Precursori: Lamarckismo, Zoonomia, Uniformitarismo, Principio di popolazione di Malthus, Catastrofismo

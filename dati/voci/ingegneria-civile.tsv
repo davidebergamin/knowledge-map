@@ -108,6 +108,7 @@ Cemento armato	Getto	Concrete placing	Calcestruzzo	Concrete	ok
 Cemento armato	Vibrazione del calcestruzzo	Concrete vibration	Calcestruzzo	Concrete	ok
 Cemento armato	Stagionatura	Curing	Calcestruzzo	Concrete	ok
 Cemento armato	Prefabbricazione	Precast concrete		Precast concrete	ok
+Cemento armato	Calcestruzzo preconfezionato	Ready-mix concrete		Ready-mix concrete	ok
 Cemento armato	Precompressione:	Prestressing			ok
 Cemento armato	Cemento armato precompresso	Prestressed concrete	Calcestruzzo armato precompresso	Prestressed concrete	ok
 Cemento armato	Pre-tensione	Pre-tensioning	Calcestruzzo armato precompresso	Prestressed concrete	ok
@@ -344,6 +345,8 @@ Dighe	Diga di Assuan	Aswan Dam	Diga di Assuan	Aswan High Dam	ok
 Dighe	Diga di Itaipú	Itaipu Dam	Diga di Itaipú	Itaipu Dam	ok
 Dighe	Diga delle Tre Gole	Three Gorges Dam	Diga delle Tre Gole	Three Gorges Dam	ok
 Dighe	Dujiangyan	Dujiangyan	Sistema di irrigazione del Dujiangyan	Dujiangyan	ok
+Dighe	Diga di Kariba	Kariba Dam	Diga di Kariba	Kariba Dam	ok
+Dighe	Diga della Grande Dixence	Grande Dixence Dam	Grande Dixence	Grande Dixence Dam	ok
 Idraulica	Idrostatica:	Hydrostatics			ok
 Idraulica	Pressione idrostatica	Hydrostatic pressure	Fluidostatica	Hydrostatics	ok
 Idraulica	Legge di Stevino	Stevin's law	Fluidostatica	Hydrostatics	ok
@@ -446,6 +449,7 @@ Fognature	Acque grigie	Greywater		Greywater	ok
 Fognature	Acque meteoriche	Stormwater		Stormwater	ok
 Fognature	Scarichi industriali	Industrial wastewater		Industrial wastewater treatment	ok
 Fognature	Fatberg	Fatberg		Fatberg	ok
+Fognature	Liquami fognari	Sewage		Sewage	ok
 Fognature	Manutenzione:	Maintenance			ok
 Fognature	Videoispezione	Pipe inspection		Pipeline video inspection	ok
 Fognature	Relining	Relining	Cured in Place Pipe	Cured-in-place pipe	ok
@@ -566,6 +570,7 @@ Strade	Segnaletica orizzontale	Road markings	Segnaletica orizzontale	Road surfac
 Strade	Barriera New Jersey	Jersey barrier	Jersey (barriera di sicurezza)	Jersey barrier	ok
 Strade	Barriera antirumore	Noise barrier	Barriera antirumore	Noise barrier	ok
 Strade	Illuminazione stradale	Street lighting	Lampione	Street light	ok
+Strade	Cunetta	Street gutter	Cunetta	Street gutter	ok
 Strade	Storia:	History			ok
 Strade	Strade romane	Roman roads	Strade romane	Roman roads	ok
 Strade	Strada reale persiana	Royal Road	Via Reale di Persia	Royal Road	ok
@@ -581,6 +586,7 @@ Ponti	Ponte strallato	Cable-stayed bridge	Ponte strallato	Cable-stayed bridge	ok
 Ponti	Ponte a sbalzo	Cantilever bridge	Ponte a sbalzo	Cantilever bridge	ok
 Ponti	Ponte reticolare	Truss bridge		Truss bridge	ok
 Ponti	Ponte mobile	Movable bridge	Ponte mobile	Moveable bridge	ok
+Ponti	Ponte a cavalletti	Trestle bridge	Ponte a cavalletto	Trestle bridge	ok
 Ponti	Parti:	Parts			ok
 Ponti	Pila	Pier		Pier (bridge structure)	ok
 Ponti	Spalla	Abutment		Abutment	ok
@@ -618,6 +624,15 @@ Ponti	Ponte di Tacoma	Tacoma Narrows Bridge		Tacoma Narrows Bridge (1940)	ok
 Ponti	Ponte di Akashi Kaikyō	Akashi Kaikyo Bridge	Ponte dello stretto di Akashi	Akashi Kaikyo Bridge	ok
 Ponti	Viadotto di Millau	Millau Viaduct	Viadotto di Millau	Millau Viaduct	ok
 Ponti	Ponte Morandi	Morandi Bridge	Viadotto Polcevera	Ponte Morandi	ok
+Ponti	Altri ponti famosi:	Other famous bridges			ok
+Ponti	Ponte di Alcántara	Alcántara Bridge	Ponte di Alcántara	Alcántara Bridge	ok
+Ponti	Ponte di Rialto	Rialto Bridge	Ponte di Rialto	Rialto Bridge	ok
+Ponti	Ponte Carlo	Charles Bridge	Ponte Carlo	Charles Bridge	ok
+Ponti	Ponte di Mehmed Paša Sokolović	Mehmed Paša Bridge	Ponte di Mehmed Paša Sokolović	Mehmed Paša Sokolović Bridge	ok
+Ponti	Forth Bridge	Forth Bridge	Forth Bridge	Forth Bridge	ok
+Ponti	Tower Bridge	Tower Bridge	Tower Bridge	Tower Bridge	ok
+Ponti	Sydney Harbour Bridge	Sydney Harbour Bridge	Sydney Harbour Bridge	Sydney Harbour Bridge	ok
+Ponti	Ponte di Øresund	Øresund Bridge	Ponte di Øresund	Øresund Bridge	ok
 Ferrovie	Binario:	Track			ok
 Ferrovie	Rotaia	Rail		Rail profile	ok
 Ferrovie	Traversine	Sleepers	Traversa (ferrovia)	Railroad tie	ok
@@ -773,6 +788,12 @@ Topografia	Calcolo dei volumi di terra	Earthwork volumes	Scavo (edilizia)	Earthw
 Topografia	Catasto	Cadastre	Catasto	Cadastre	ok
 Topografia	Monitoraggio delle deformazioni	Deformation monitoring		Deformation monitoring	ok
 Topografia	Teoria degli errori	Theory of errors	Errore di misurazione	Observational error	ok
+Topografia	Strumenti storici e ausiliari:	Historical and auxiliary instruments			ok
+Topografia	Grafometro	Graphometer	Grafometro	Graphometer	ok
+Topografia	Catena di Gunter	Gunter's chain	Catena di Gunter	Gunter's chain	ok
+Topografia	Ruota metrica	Surveyor's wheel	Odometro	Surveyor's wheel	ok
+Topografia	Inclinometro	Inclinometer	Clinometro	Inclinometer	ok
+Topografia	Tiltmetro	Tiltmeter		Tiltmeter	ok
 Progettazione	Fasi:	Stages			ok
 Progettazione	Studio di fattibilità	Feasibility study	Studio di fattibilità	Feasibility study	ok
 Progettazione	Progetto preliminare	Preliminary design		Engineering design process	ok
@@ -922,6 +943,7 @@ Materiali da costruzione	Cartongesso	Plasterboard	Cartongesso	Drywall	ok
 Materiali da costruzione	Pittura murale	Wall paint	Vernice	Paint	ok
 Materiali da costruzione	Linoleum	Linoleum	Linoleum	Linoleum	ok
 Materiali da costruzione	Stucco	Stucco	Stucco	Stucco	ok
+Materiali da costruzione	Intonaco su listelli	Lath and plaster		Lath and plaster	ok
 Gru e macchine	Gru:	Cranes			ok
 Gru e macchine	Gru a torre	Tower crane	Gru (macchinario)	Crane (machine)	ok
 Gru e macchine	Autogru	Mobile crane	Autogrù	Mobile crane	ok
@@ -1010,6 +1032,8 @@ Impianti	Autoclave	Booster pump		Booster pump	ok
 Impianti	Scaldabagno	Water heater		Water heating	ok
 Impianti	Sanitari	Plumbing fixtures	Sanitario (idraulica)	Plumbing fixture	ok
 Impianti	Colonna di scarico	Soil stack		Drain-waste-vent system	ok
+Impianti	Orinatoio	Urinal	Orinatoio	Urinal	ok
+Impianti	Gabinetto alla turca	Squat toilet	Toilette alla turca	Squat toilet	ok
 Impianti	Riscaldamento:	Heating			ok
 Impianti	Caldaia a condensazione	Condensing boiler	Caldaia a condensazione	Condensing boiler	ok
 Impianti	Radiatore	Radiator	Calorifero	Radiator (heating)	ok
@@ -1038,6 +1062,7 @@ Impianti	Rivelatore di fumo	Smoke detector	Impianto di rivelamento incendi	Smoke
 Impianti	Idrante	Fire hydrant	Idrante	Fire hydrant	ok
 Impianti	Porta tagliafuoco	Fire door	Porta tagliafuoco	Fire door	ok
 Impianti	Estintore	Fire extinguisher	Estintore	Fire extinguisher	ok
+Impianti	Allarme antincendio	Fire alarm system	Impianto di rilevazione e allarme antincendio	Fire alarm system	ok
 Impianti	Automazione:	Automation			ok
 Impianti	Domotica	Home automation	Domotica	Home automation	ok
 Impianti	Gestione dell'edificio	Building management system		Building management system	ok
@@ -1152,6 +1177,7 @@ Tetti e pareti	Paglia	Thatch	Tetto di paglia	Thatching	ok
 Tetti e pareti	Guaina bituminosa	Bitumen membrane	Cartone catramato	Bituminous waterproofing	ok
 Tetti e pareti	Lamiera	Metal roofing		Metal roof	ok
 Tetti e pareti	Tetto verde	Green roof	Tetto verde	Green roof	ok
+Tetti e pareti	Scandole	Roof shingle		Roof shingle	ok
 Tetti e pareti	Pareti:	Walls			ok
 Tetti e pareti	Muro portante	Load-bearing wall	Muro portante	Load-bearing wall	ok
 Tetti e pareti	Muratura	Masonry	Muratura	Masonry	ok
@@ -1159,6 +1185,7 @@ Tetti e pareti	Tramezzo	Partition wall	Tramezzo	Partition wall	ok
 Tetti e pareti	Muro a secco	Dry stone wall	Muro a secco	Dry stone	ok
 Tetti e pareti	Facciata continua	Curtain wall	Facciata continua	Curtain wall (architecture)	ok
 Tetti e pareti	Parete a intercapedine	Cavity wall	Intercapedine	Cavity wall	ok
+Tetti e pareti	Rivestimento a doghe	Siding		Siding (construction)	ok
 Tetti e pareti	Costruzioni in legno:	Timber building			ok
 Tetti e pareti	Struttura a telaio	Timber framing	Costruzione a graticcio	Timber framing	ok
 Tetti e pareti	Balloon frame	Balloon framing		Framing (construction)	ok

@@ -101,6 +101,7 @@ Attuatori	Controllo PID	PID control	Controllo PID	PID controller	ok
 Attuatori	Modulazione di larghezza d'impulso	Pulse-width modulation	Modulazione di larghezza d'impulso	Pulse-width modulation	ok
 Attuatori	Ponte H	H-bridge	H-bridge	H-bridge	ok
 Attuatori	Controllo di coppia	Torque control		Direct torque control	ok
+Attuatori	Meccatronica	Mechatronics	Ingegneria meccatronica	Mechatronics	ok
 Attuatori	Morbidi e piccoli:	Soft and small			ok
 Attuatori	Robotica morbida	Soft robotics		Soft robotics	ok
 Attuatori	Attuatore elastico in serie	Series elastic actuator	Attuatore	Actuator	ok
@@ -378,6 +379,7 @@ Catena di montaggio	Parti intercambiabili	Interchangeable parts		Interchangeable
 Catena di montaggio	Produzione di massa	Mass production	Produzione di massa	Mass production	ok
 Catena di montaggio	Fordismo	Fordism	Fordismo	Fordism	ok
 Catena di montaggio	Standardizzazione	Standardization		Standardization	ok
+Catena di montaggio	Meccanizzazione	Mechanization	Meccanizzazione	Mechanization	ok
 Catena di montaggio	Tempi:	Timing			ok
 Catena di montaggio	Organizzazione scientifica del lavoro	Scientific management	Taylorismo	Scientific management	ok
 Catena di montaggio	Studio dei tempi e metodi	Time and motion study		Time and motion study	ok
@@ -631,6 +633,7 @@ Sicurezza industriale	Interblocco	Interlock	Interblocco	Interlock (engineering)	
 Sicurezza industriale	Lockout-tagout	Lockout-tagout	Lockout/tagout	Lockout–tagout	ok
 Sicurezza industriale	Barriera fotoelettrica	Light curtain		Light curtain	ok
 Sicurezza industriale	Gerarchia dei controlli	Hierarchy of controls	Gerarchia dei controlli del rischio	Hierarchy of hazard controls	ok
+Sicurezza industriale	Respiratore	Respirator	Maschera respiratoria	Respirator	ok
 Sicurezza industriale	Sicurezza funzionale:	Functional safety			ok
 Sicurezza industriale	Livello di integrità della sicurezza	Safety integrity level	Safety Integrity Level	Safety integrity level	ok
 Sicurezza industriale	IEC 61508	IEC 61508	IEC 61508	IEC 61508	ok
@@ -878,6 +881,8 @@ Storia della tecnologia	Trasferimento tecnologico	Technology transfer	Trasferime
 Storia della tecnologia	Scoperte multiple	Multiple discovery	Scoperta indipendente	Multiple discovery	ok
 Storia della tecnologia	Distruzione creatrice	Creative destruction	Distruzione creativa	Creative destruction	ok
 Storia della tecnologia	Legge di Moore	Moore's law	Legge di Moore	Moore's law	ok
+Storia della tecnologia	Tecnologie emergenti	Emerging technologies	Tecnologie emergenti	Emerging technologies	ok
+Storia della tecnologia	Ciclo di adozione	Technology adoption		Technology adoption life cycle	ok
 Storia della tecnologia	Idee sulla tecnica:	Ideas about technology			ok
 Storia della tecnologia	Determinismo tecnologico	Technological determinism	Determinismo tecnologico	Technological determinism	ok
 Storia della tecnologia	Costruzione sociale della tecnologia	Social construction of technology	Costruzione sociale della tecnologia	Social construction of technology	ok
@@ -885,6 +890,7 @@ Storia della tecnologia	Luddismo	Luddism	Luddismo	Luddites	ok
 Storia della tecnologia	Filosofia della tecnologia	Philosophy of technology		Philosophy of technology	ok
 Storia della tecnologia	Tecnologia appropriata	Appropriate technology	Tecnologia appropriata	Appropriate technology	ok
 Storia della tecnologia	Archeologia industriale	Industrial archaeology	Archeologia industriale	Industrial archaeology	ok
+Storia della tecnologia	Valutazione delle tecnologie	Technology assessment		Technology assessment	ok
 Biomimetica	Superfici:	Surfaces			ok
 Biomimetica	Effetto loto	Lotus effect	Effetto loto	Lotus effect	ok
 Biomimetica	Adesione del geco	Gecko adhesion		Gecko feet	ok

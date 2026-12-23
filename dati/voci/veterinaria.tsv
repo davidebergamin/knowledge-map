@@ -59,6 +59,7 @@ Anatomia veterinaria	Corna	Horns		Horn (anatomy)	ok
 Anatomia veterinaria	Vibrisse	Whiskers	Vibrissa	Whiskers	ok
 Anatomia veterinaria	Ghiandola mammaria	Mammary gland	Ghiandola mammaria	Mammary gland	ok
 Anatomia veterinaria	Squame	Scales	Scaglia	Scale (zoology)	ok
+Anatomia veterinaria	Mammella animale	Udder		Udder	ok
 Anatomia veterinaria	Organi di senso:	Sense organs			ok
 Anatomia veterinaria	Organo vomeronasale	Vomeronasal organ	Organo vomeronasale	Vomeronasal organ	ok
 Anatomia veterinaria	Tapetum lucidum	Tapetum lucidum	Tapetum lucidum	Tapetum lucidum	ok
@@ -228,6 +229,15 @@ Medicina del cane	Sterilizzazione	Neutering		Neutering	ok
 Medicina del cane	Toelettatura	Grooming	Toelettatura	Dog grooming	ok
 Medicina del cane	Microchip	Microchip	Microchip (identificazione animali)	Microchip implant (animal)	ok
 Medicina del cane	Educazione cinofila	Dog training		Dog training	ok
+Medicina del cane	Razze note:	Well-known breeds			ok
+Medicina del cane	Pastore tedesco	German Shepherd	Cane da pastore tedesco	German Shepherd	ok
+Medicina del cane	Labrador retriever	Labrador Retriever	Labrador retriever	Labrador Retriever	ok
+Medicina del cane	Golden retriever	Golden Retriever	Golden retriever	Golden Retriever	ok
+Medicina del cane	Barboncino	Poodle	Barbone (razza canina)	Poodle	ok
+Medicina del cane	Bulldog	Bulldog	Bulldog inglese	Bulldog	ok
+Medicina del cane	Beagle	Beagle	Beagle (razza canina)	Beagle	ok
+Medicina del cane	Levriero	Sighthound	Levriero	Sighthound	ok
+Medicina del cane	Chihuahua	Chihuahua	Chihuahua (razza canina)	Chihuahua (dog breed)	ok
 Medicina del gatto	Malattie virali:	Viral diseases			ok
 Medicina del gatto	Panleucopenia felina	Feline panleukopenia		Carnivore protoparvovirus 1	ok
 Medicina del gatto	FIV	FIV	Virus dell'immunodeficienza felina	Feline immunodeficiency virus	ok
@@ -267,6 +277,15 @@ Medicina del gatto	Sterilizzazione	Neutering		Neutering	ok
 Medicina del gatto	Vaccinazione del gatto	Cat vaccination		Feline vaccination	ok
 Medicina del gatto	Colonia felina	Cat colony		Feral cat	ok
 Medicina del gatto	Programma TNR	Trap-neuter-return		Trap–neuter–return	ok
+Medicina del gatto	Razze:	Breeds			ok
+Medicina del gatto	Persiano	Persian cat	Persiano (gatto)	Persian cat	ok
+Medicina del gatto	Maine Coon	Maine Coon	Maine Coon	Maine Coon	ok
+Medicina del gatto	Sphynx	Sphynx cat	Sphynx	Sphynx cat	ok
+Medicina del gatto	Ragdoll	Ragdoll	Ragdoll (gatto)	Ragdoll	ok
+Medicina del gatto	Sacro di Birmania	Birman	Gatto sacro di Birmania	Birman	ok
+Medicina del gatto	Blu di Russia	Russian Blue	Blu di Russia	Russian Blue	ok
+Medicina del gatto	Abissino	Abyssinian cat	Abissino	Abyssinian cat	ok
+Medicina del gatto	Soriano	Tabby cat	Gatto soriano	Tabby cat	ok
 Animali esotici	Piccoli mammiferi:	Small mammals			ok
 Animali esotici	Coniglio domestico	Domestic rabbit	Oryctolagus cuniculus domesticus	Domestic rabbit	ok
 Animali esotici	Porcellino d'India	Guinea pig	Cavia porcellus	Guinea pig	ok
@@ -318,6 +337,7 @@ Comportamento animale	Imprinting	Imprinting	Imprinting	Imprinting (psychology)	o
 Comportamento animale	Riflesso	Reflex	Riflesso	Reflex	ok
 Comportamento animale	Migrazione	Migration	Migrazione	Animal migration	ok
 Comportamento animale	Territorialità	Territoriality	Territorio (biologia)	Territory (animal)	ok
+Comportamento animale	Comportamento di sciame	Swarm behaviour	Formazione a sciame	Swarm behaviour	ok
 Comportamento animale	Apprendimento:	Learning			ok
 Comportamento animale	Condizionamento classico	Classical conditioning	Riflesso condizionato	Classical conditioning	ok
 Comportamento animale	Condizionamento operante	Operant conditioning	Condizionamento operante	Operant conditioning	ok
@@ -332,6 +352,8 @@ Comportamento animale	Gioco	Play	Gioco	Play (activity)	ok
 Comportamento animale	Cure parentali	Parental care	Investimento parentale	Parental investment	ok
 Comportamento animale	Corteggiamento	Courtship		Courtship display	ok
 Comportamento animale	Grooming sociale	Social grooming	Tolettatura	Social grooming	ok
+Comportamento animale	Comportamento sessuale	Animal sexual behaviour		Animal sexual behaviour	ok
+Comportamento animale	Copula	Copulation		Copulation (zoology)	ok
 Comportamento animale	Problemi di comportamento:	Behaviour problems			ok
 Comportamento animale	Ansia da separazione	Separation anxiety		Separation anxiety in dogs	ok
 Comportamento animale	Aggressività	Aggression		Dog aggression	ok
@@ -394,6 +416,15 @@ Bovini	Trasferimento di embrioni	Embryo transfer		Embryo transfer	ok
 Bovini	Parto distocico	Difficult calving		Obstructed labour	ok
 Bovini	Vitellone	Bullock		Ox	ok
 Bovini	Toro	Bull		Bull	ok
+Bovini	Razze nel mondo:	Breeds around the world			ok
+Bovini	Charolaise	Charolais cattle	Charolaise	Charolais cattle	ok
+Bovini	Limousine	Limousin cattle	Limousine (razza bovina)	Limousin cattle	ok
+Bovini	Hereford	Hereford cattle	Hereford (razza bovina)	Hereford cattle	ok
+Bovini	Simmental	Simmental cattle	Simmental (razza bovina)	Simmental cattle	ok
+Bovini	Jersey	Jersey cattle	Jersey (razza bovina)	Jersey cattle	ok
+Bovini	Highland	Highland cattle	Highlander (razza bovina)	Highland cattle	ok
+Bovini	Brahman	American Brahman		American Brahman	ok
+Bovini	Toro da combattimento	Spanish Fighting Bull	Toro de lidia	Spanish Fighting Bull	ok
 Suini	Specie e razze:	Species and breeds			ok
 Suini	Cinghiale	Wild boar	Sus scrofa	Wild boar	ok
 Suini	Large White	Large White	Large White	Large White pig	ok
@@ -402,6 +433,7 @@ Suini	Cinta senese	Cinta Senese	Cinta senese	Cinta Senese	ok
 Suini	Mora romagnola	Mora Romagnola	Mora Romagnola	Mora Romagnola	ok
 Suini	Maiale iberico	Iberian pig		Black Iberian pig	ok
 Suini	Meishan	Meishan		Meishan pig	ok
+Suini	Berkshire	Berkshire pig	Berkshire (maiale)	Berkshire pig	ok
 Suini	Allevamento:	Farming			ok
 Suini	Scrofa	Sow	Sus scrofa domesticus	Pig	ok
 Suini	Verro	Boar	Sus scrofa domesticus	Pig	ok
@@ -450,6 +482,7 @@ Pollame	Padovana	Padovana	Padovana (pollo)	Padovana chicken	ok
 Pollame	Plymouth Rock	Plymouth Rock	Plymouth rock (pollo)	Plymouth Rock chicken	ok
 Pollame	Moroseta	Silkie	Gallus gallus domesticus	Chicken	ok
 Pollame	Gallo rosso della giungla	Red junglefowl	Gallus gallus	Red junglefowl	ok
+Pollame	Australorp	Australorp	Australorp	Australorp	ok
 Pollame	Allevamento:	Farming			ok
 Pollame	Pollo da carne	Broiler	Broiler	Broiler	ok
 Pollame	Ovaiole	Laying hens	Gallus gallus domesticus	Chicken	ok
@@ -522,6 +555,14 @@ Cavalli	Ippica	Horse racing	Ippica	Horse racing	ok
 Cavalli	Doma	Horse breaking		Horse training	ok
 Cavalli	Ippoterapia	Hippotherapy	Ippoterapia	Equine-assisted therapy	ok
 Cavalli	Medicina sportiva equina	Equine sports medicine	Equus ferus caballus	Horse	ok
+Cavalli	Altre razze:	Other breeds			ok
+Cavalli	Andaluso	Andalusian horse	Andaluso	Andalusian horse	ok
+Cavalli	Frisone	Friesian horse	Frisone (cavallo)	Friesian horse	ok
+Cavalli	Clydesdale	Clydesdale horse	Clydesdale (cavallo)	Clydesdale horse	ok
+Cavalli	Appaloosa	Appaloosa	Appaloosa	Appaloosa	ok
+Cavalli	Mustang	Mustang	Mustang (cavallo)	Mustang	ok
+Cavalli	Pony Shetland	Shetland pony	Shetland (cavallo)	Shetland pony	ok
+Cavalli	Cavallo miniatura	Miniature horse		Miniature horse	ok
 Api	Specie:	Species			ok
 Api	Apis mellifera	Western honey bee	Apis mellifera	Western honey bee	ok
 Api	Apis cerana	Apis cerana	Apis cerana	Apis cerana	ok
@@ -746,6 +787,7 @@ Zoonosi	Leishmaniosi	Leishmaniasis	Leishmaniosi umana	Leishmaniasis	ok
 Zoonosi	Trichinellosi	Trichinosis	Trichinellosi	Trichinosis	ok
 Zoonosi	Malattia del sonno	African trypanosomiasis	Tripanosomiasi africana umana	African trypanosomiasis	ok
 Zoonosi	Teniasi	Taeniasis	Teniasi	Taeniasis	ok
+Zoonosi	Toxocariasi	Toxocariasis	Toxocariasi	Toxocariasis	ok
 Zoonosi	Da cibo:	Foodborne			ok
 Zoonosi	Salmonellosi	Salmonellosis	Salmonellosi	Salmonellosis	ok
 Zoonosi	Campilobatteriosi	Campylobacteriosis	Campylobatteriosi	Campylobacteriosis	ok

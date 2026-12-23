@@ -11,6 +11,9 @@ Savana: Habitat
 Foresta pluviale: Habitat
 Taiga: Habitat
 Tundra: Habitat
+Foresta temperata: Habitat
+Prateria: Habitat
+Ecosistemi marini: Habitat
 Acque dolci: Habitat
 Inquinamento: Habitat
 Deforestazione: Habitat

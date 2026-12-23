@@ -58,7 +58,7 @@ Corpo: Anatomia comparata, Scheletro, Volo, Mimetismo, Ibernazione
 ## Ecologia
 Ecosistemi: Catena alimentare, Ciclo dei nutrienti, Flusso di energia, Nicchia ecologica, Habitat, Successione ecologica
 Popolazioni: Dinamica delle popolazioni, Competizione, Predazione, Simbiosi, Specie invasive
-Biomi: Foresta pluviale, Savana, Deserto, Taiga, Tundra, Acque dolci
+Biomi: Foresta pluviale, Savana, Deserto, Taiga, Tundra, Acque dolci, Foresta temperata, Prateria, Ecosistemi marini
 Biodiversità: Punti caldi di biodiversità, Specie a rischio, Estinzione, Servizi ecosistemici
 Conservazione: Aree protette, Reintroduzione, Restauro ecologico, Corridoi ecologici
 Impatto umano: Inquinamento, Deforestazione, Rifiuti, Sviluppo sostenibile, Impronta ecologica
@@ -66,7 +66,7 @@ Impatto umano: Inquinamento, Deforestazione, Rifiuti, Sviluppo sostenibile, Impr
 ## Paleontologia
 Fossili: Fossilizzazione, Fossili guida, Ambra, Icnofossili
 Ere: Precambriano, Paleozoico, Mesozoico, Cenozoico
-Animali estinti: Trilobiti, Ammoniti, Dinosauri, Pterosauri, Mammut
+Animali estinti: Trilobiti, Ammoniti, Dinosauri, Pterosauri, Mammut, Famiglie di dinosauri, Rettili e anfibi preistorici, Mammiferi preistorici
 Estinzioni: Estinzione del Permiano, Estinzione dei dinosauri, Estinzioni del Quaternario
 Discipline paleontologiche: Paleobotanica, Micropaleontologia, Paleoantropologia, Paleoecologia
 Metodi: Scavo paleontologico, Datazione dei fossili, Ricostruzione degli animali estinti

@@ -49,7 +49,7 @@ Persone: Charles Doolittle Walcott, Martin Glaessner, Preston Cloud, Boris Sokol
 ## Paleozoico
 Periodi: Cambriano, Ordoviciano, Siluriano, Devoniano, Carbonifero, Permiano
 Mari: Trilobiti, Brachiopodi, Crinoidi, Euripteridi, Graptoliti, Coralli tabulati e rugosi, Ortoceratidi
-Pesci: Ostracodermi, Placodermi, Dunkleosteus, Acantodi, Primi squali, Sarcopterigi
+Pesci: Ostracodermi, Placodermi, Dunkleosteus, Acantodi, Primi squali, Sarcopterigi, Bothriolepis, Helicoprion
 Sulla terraferma: Cooksonia, Foreste carbonifere, Lepidodendron, Meganeura, Arthropleura, Tiktaalik
 Vertebrati terrestri: Ichthyostega, Hylonomus, Dimetrodon, Terapsidi, Temnospondili, Gorgonopsidi, Sinapsidi
 Continenti e clima: Gondwana, Laurussia, Pangea, Orogenesi ercinica, Glaciazione del Carbonifero-Permiano
@@ -108,7 +108,7 @@ Persone: Gideon Mantell, Richard Owen, Othniel Charles Marsh, Edward Drinker Cop
 ## Pterosauri
 Corpo: Patagio, Quarto dito alare, Picnofibre, Creste craniche, Ossa cave, Notarium
 Gruppi: Ranforincoidei, Pterodattiloidi, Anurognatidi, Azhdarchidi, Pteranodontidi, Tapejaridi
-Generi noti: Pterodactylus, Rhamphorhynchus, Pteranodon, Quetzalcoatlus, Dimorphodon, Eudimorphodon, Pterodaustro
+Generi noti: Pterodactylus, Rhamphorhynchus, Pteranodon, Quetzalcoatlus, Dimorphodon, Eudimorphodon, Pterodaustro, Hatzegopteryx
 Vita: Volo attivo, Decollo a quattro zampe, Camminata quadrupede, Uova molli, Caccia ai pesci
 Storia: Origine nel Triassico, Lagerpetidi, Giganti del Cretaceo, Estinzione di fine Cretaceo
 Giacimenti: Solnhofen, Santana, Jehol, Niobrara, Cene
@@ -170,12 +170,13 @@ Usi: Biostratigrafia, Ricerca petrolifera, Temperature degli oceani antichi, Pal
 Persone: Christian Gottfried Ehrenberg, Alcide d'Orbigny, Ernst Haeckel, Joseph Augustine Cushman, Helen Jeanne Plummer, Alva Ellisor, Esther Applin, Cesare Emiliani, Maria Bianca Cita, Isabella Premoli Silva
 
 ## Paleoantropologia
-Primi ominini: Sahelanthropus, Orrorin, Ardipithecus, Kenyanthropus
-Australopitechi: Australopithecus afarensis, Australopithecus africanus, Australopithecus sediba, Paranthropus
+Primi ominini: Sahelanthropus, Orrorin, Ardipithecus, Kenyanthropus, Ardipithecus kadabba, Graecopithecus
+Australopitechi: Australopithecus afarensis, Australopithecus africanus, Australopithecus sediba, Paranthropus, Australopithecus deyiremeda
 Genere Homo: Homo habilis, Homo erectus, Homo heidelbergensis, Homo neanderthalensis, Homo floresiensis, Homo naledi, Homo sapiens
 Siti: Gola di Olduvai, Hadar, Sterkfontein, Zhoukoudian, Dmanisi, Atapuerca, Denisova
 Metodi: Antropometria, Paleogenetica, Usura dei denti, Endocast, Isotopi della dieta, Paleoproteomica
 Domande: Origine del bipedismo, Crescita del cervello, Origine del linguaggio, Origine africana, Uomo di Piltdown
+Reperti fossili: Ardi, Uomo di Lantian, Uomo di Nanchino, Uomo di Solo, Uomo di Yuanmou, Penghu 1, Manot 1, Uomini della grotta del Cervo Rosso
 Persone: Eugène Dubois, Franz Weidenreich, Raymond Dart, Louis Leakey, Mary Leakey, Phillip Tobias, Yves Coppens, Meave Leakey, Donald Johanson, Svante Pääbo, Yohannes Haile-Selassie
 
 ## Paleoecologia
@@ -214,3 +215,31 @@ Strumenti digitali: Tomografia computerizzata, Modelli 3D, Fotogrammetria, Stamp
 Paleoarte: Illustrazione scientifica, Dinosauri di Crystal Palace, Diorami, Animazione digitale, Errori storici
 Biologia: Istologia ossea, Anelli di crescita, Endocast, DNA antico, Proteine fossili
 Persone: Georges Cuvier, Benjamin Waterhouse Hawkins, Louis Dollo, Charles R. Knight, Zdeněk Burian, Robert McNeill Alexander, Gregory Scott Paul, Mary Higby Schweitzer, Emily Rayfield
+
+## Famiglie di dinosauri
+Grandi teropodi: Carnosauri, Abelisauridi, Ceratosaurus, Dilophosaurus, Giganotosaurus, Spinosauridi, Baryonyx, Coelophysis
+Celurosauri: Compsognathus, Deinonychus, Microraptor, Utahraptor, Oviraptor, Deinocheirus, Yutyrannus, Anchiornis
+Sauropodi: Apatosaurus, Camarasaurus, Amargasaurus, Europasaurus, Titanosauri, Mamenchisauridi
+Ornitopodi: Adrosauridi, Edmontosaurus, Corythosaurus, Lambeosaurus, Hypsilophodon, Leaellynasaura, Heterodontosaurus
+Marginocefali: Ceratopsi, Protoceratops, Styracosaurus, Pachyrhinosaurus, Yinlong, Pachicefalosauri, Stegoceras
+Tireofori: Stegosauri, Kentrosaurus, Anchilosauri, Nodosauridi, Euoplocephalus, Scelidosaurus
+Uccelli estinti: Confuciusornis, Hesperornis, Ichthyornis, Asteriornis, Gastornis, Phorusrhacos, Argentavis, Pelagornis
+Persone: Richard Owen, Othniel Charles Marsh, Edward Drinker Cope, John Ostrom, Paul Sereno
+
+## Rettili e anfibi preistorici
+Rettili marini: Ichthyosaurus, Shonisaurus, Nothosaurus, Placodonti, Plesiosaurus, Elasmosaurus, Liopleurodon, Kronosaurus
+Serpenti e lucertole estinti: Mosasaurus, Tylosaurus, Dallasaurus, Najash, Titanoboa
+Coccodrilli antichi: Notosuchi, Simosuchus, Kaprosuchus, Baurusuchidi, Metriorinchidi, Teleosauridi, Mekosuchus
+Arcosauri del Triassico: Aetosauri, Fitosauri, Postosuchus, Silesauridi, Scleromochlus, Euparkeria, Effigia, Proterosuchus
+Forme bizzarre: Tanystropheus, Sharovipteryx, Longisquama, Rincosauri, Drepanosauri, Coristoderi
+Anfibi e pararettili: Scutosaurus, Mesosaurus, Seymouria, Diadectes, Koolasuchus, Triadobatrachus
+Persone: Mary Anning, William Buckland, Richard Owen, Alfred Romer
+
+## Mammiferi preistorici
+Antenati sinapsidi: Pelicosauri, Edaphosaurus, Cotylorhynchus, Moschops, Gorgonops, Dicinodonti, Thrinaxodon, Inostrancevia
+Primi mammiferi: Mammaliaformi, Megazostrodon, Castorocauda, Multitubercolati, Eomaia, Repenomamus, Purgatorius
+Predatori estinti: Hyaenodon, Mesonichidi, Amphicyon, Nimravidi, Borophagus, Enocione, Iena delle caverne
+Ungulati estinti: Brontoteri, Calicoteri, Macrauchenia, Notoungulati, Coryphodon, Entelodontidi, Sivatherium
+Cavalli rinoceronti e cammelli: Eohippus, Hipparion, Palaeotherium, Elasmotherium, Teleoceras, Aepycamelus
+Proboscidati e altri giganti: Moeritherium, Platybelodon, Gonfoteri, Stegodon, Arsinoitherium, Desmostili, Megalonyx
+Persone: Georges Cuvier, Henry Fairfield Osborn, George Gaylord Simpson, Björn Kurtén

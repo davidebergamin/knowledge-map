@@ -83,6 +83,7 @@ Radici	Barbabietola	Beet	Beta vulgaris	Beta vulgaris	ok
 Radici	Rapa	Turnip	Rapa	Turnip	ok
 Radici	Manioca	Cassava	Manihot esculenta	Cassava	ok
 Radici	Batata	Sweet potato	Ipomoea batatas	Sweet potato	ok
+Radici	Sedano rapa	Celeriac		Celeriac	ok
 Radici	Alleanze nel suolo:	Alliances in the soil			ok
 Radici	Micorrize	Mycorrhizae	Micorriza	Mycorrhiza	ok
 Radici	Noduli radicali	Root nodules		Root nodule	ok
@@ -279,6 +280,7 @@ Frutti	Cariosside	Caryopsis	Cariosside	Caryopsis	ok
 Frutti	Samara	Samara	Samara	Samara	ok
 Frutti	Noce	Nut	Noce (tipo di frutto)	Nut (fruit)	ok
 Frutti	Schizocarpo	Schizocarp	Schizocarpo	Schizocarp	ok
+Frutti	Ghianda	Acorn	Ghianda	Acorn	ok
 Frutti	Frutti composti:	Compound fruits			ok
 Frutti	Frutto aggregato	Aggregate fruit	Frutto aggregato	Aggregate fruit	ok
 Frutti	Infruttescenza	Infructescence	Infruttescenza	Infructescence	ok
@@ -431,6 +433,10 @@ Xilema e floema	Piante vascolari	Vascular plants	Tracheophyta	Vascular plant	ok
 Xilema e floema	Rhynia	Rhynia		Rhynia	ok
 Xilema e floema	Cooksonia	Cooksonia	Cooksonia	Cooksonia	ok
 Xilema e floema	Idroidi dei muschi	Moss hydroids		Hydroid (botany)	ok
+Xilema e floema	Polisporangiofite	Polysporangiophyte		Polysporangiophyte	ok
+Xilema e floema	Riniofite	Rhyniophyte	Riniofite	Rhyniophyte	ok
+Xilema e floema	Zosterofille	Zosterophylls		Zosterophyll	ok
+Xilema e floema	Trimerofite	Trimerophytes		Trimerophytopsida	ok
 Meristemi	Meristemi primari:	Primary meristems			ok
 Meristemi	Meristema apicale del germoglio	Shoot apical meristem	Meristema	Meristem	ok
 Meristemi	Meristema apicale della radice	Root apical meristem	Meristema	Meristem	ok
@@ -673,6 +679,7 @@ Alghe	Nori	Nori	Nori	Nori	ok
 Alghe	Spirogyra	Spirogyra	Spirogyra	Spirogyra	ok
 Alghe	Volvox	Volvox	Volvox	Volvox	ok
 Alghe	Chlorella	Chlorella		Chlorella	ok
+Alghe	Fucus	Rockweed	Fucus	Fucus	ok
 Alghe	Ambienti:	Environments			ok
 Alghe	Fitoplancton	Phytoplankton	Fitoplancton	Phytoplankton	ok
 Alghe	Foreste di kelp	Kelp forests	Foresta di kelp	Kelp forest	ok
@@ -743,6 +750,7 @@ Felci	Licopodi	Clubmosses	Lycopodiopsida	Lycopodiopsida	ok
 Felci	Selaginelle	Spikemosses	Selaginella	Selaginella	ok
 Felci	Isoeti	Quillworts	Isoetes	Isoetes	ok
 Felci	Felci arboree	Tree ferns		Tree fern	ok
+Felci	Felci leptosporangiate	Leptosporangiate ferns		Leptosporangiate fern	ok
 Felci	Struttura:	Structure			ok
 Felci	Rizoma	Rhizome	Rizoma	Rhizome	ok
 Felci	Fronda	Frond	Fronda (botanica)	Frond	ok
@@ -766,17 +774,29 @@ Felci	Lingua cervina	Hart's-tongue fern	Asplenium scolopendrium	Asplenium scolop
 Felci	Felce florida	Royal fern	Osmunda regalis	Osmunda regalis	ok
 Felci	Salvinia	Salvinia	Salvinia	Salvinia	ok
 Felci	Azolla	Azolla	Azolla	Azolla	ok
+Felci	Licopodio	Clubmoss	Lycopodium	Lycopodium	ok
 Felci	Storia:	History			ok
 Felci	Foreste del Carbonifero	Carboniferous forests		Coal forest	ok
 Felci	Felci con semi	Seed ferns		Pteridosperm	ok
 Felci	Lepidodendron	Lepidodendron	Lepidodendron	Lepidodendron	ok
 Felci	Calamites	Calamites	Calamites	Calamites	ok
 Felci	Formazione del carbone	Coal formation	Carbone	Coal	ok
+Felci	Progimnosperme	Progymnosperms	Progymnospermophyta	Progymnosperm	ok
+Felci	Archaeopteris	Archaeopteris	Archaeopteris	Archaeopteris	ok
+Felci	Wattieza	Wattieza	Wattieza	Wattieza	ok
 Felci	Con l'uomo:	With humans			ok
 Felci	Febbre delle felci	Fern fever		Pteridomania	ok
 Felci	Felci ornamentali	Ornamental ferns		Fern	ok
 Felci	Azolla nelle risaie	Azolla in rice paddies	Azolla	Azolla	ok
 Felci	Germogli commestibili	Edible fiddleheads	Testa di violino	Fiddlehead	ok
+Felci	Polvere di licopodio	Lycopodium powder		Lycopodium powder	ok
+Felci	Famiglie:	Families			ok
+Felci	Licopodiacee	Lycopodiaceae	Lycopodiaceae	Lycopodiaceae	ok
+Felci	Aspleniacee	Aspleniaceae	Aspleniaceae	Aspleniaceae	ok
+Felci	Driopteridacee	Dryopteridaceae	Dryopteridaceae	Dryopteridaceae	ok
+Felci	Marattiacee	Marattiaceae	Marattiaceae	Marattiaceae	ok
+Felci	Salviniali	Salviniales	Salviniales	Salviniales	ok
+Felci	Ciateali	Cyatheales	Cyatheales	Cyatheales	ok
 Conifere	Famiglie:	Families			ok
 Conifere	Pinacee	Pinaceae	Pinaceae	Pinaceae	ok
 Conifere	Cupressacee	Cupressaceae	Cupressaceae	Cupressaceae	ok
@@ -798,6 +818,7 @@ Conifere	Cicadee	Cycads	Cycadales	Cycad	ok
 Conifere	Gnetofite	Gnetophytes	Gnetophyta	Gnetophyta	ok
 Conifere	Welwitschia	Welwitschia		Welwitschia	ok
 Conifere	Efedra	Ephedra	Ephedra	Ephedra (plant)	ok
+Conifere	Melinjo	Melinjo	Gnetum gnemon	Gnetum gnemon	ok
 Conifere	Riproduzione:	Reproduction			ok
 Conifere	Coni maschili	Male cones	Strobilo	Cone (botany)	ok
 Conifere	Coni femminili	Female cones	Strobilo	Cone (botany)	ok
@@ -830,6 +851,9 @@ Piante a fiore	Eudicotiledoni	Eudicots	Eudicotiledoni	Eudicots	ok
 Piante a fiore	Magnoliidi	Magnoliids	Magnoliidi	Magnoliids	ok
 Piante a fiore	Ninfeali	Water lilies	Nymphaeales	Nymphaeales	ok
 Piante a fiore	Amborella	Amborella		Amborella	ok
+Piante a fiore	Dicotiledoni	Dicotyledons	Dicotyledon	Dicotyledon	ok
+Piante a fiore	Asparagali	Asparagales	Asparagales	Asparagales	ok
+Piante a fiore	Cariofillali	Caryophyllales	Caryophyllales	Caryophyllales	ok
 Piante a fiore	Grandi famiglie:	Large families			ok
 Piante a fiore	Asteracee	Asteraceae	Asteraceae	Asteraceae	ok
 Piante a fiore	Lamiacee	Lamiaceae	Lamiaceae	Lamiaceae	ok
@@ -934,6 +958,7 @@ Graminacee	Erba mazzolina	Cock's-foot	Dactylis glomerata	Dactylis glomerata	ok
 Graminacee	Festuca	Fescue	Festuca (botanica)	Festuca	ok
 Graminacee	Loglio	Ryegrass	Lolium	Lolium	ok
 Graminacee	Gramigna	Couch grass	Elymus repens	Elymus repens	ok
+Graminacee	Lacrime di Giobbe	Job's tears	Coix lacryma-jobi	Job's tears	ok
 Graminacee	Struttura:	Structure			ok
 Graminacee	Culmo	Culm	Culmo	Culm (botany)	ok
 Graminacee	Nodi	Nodes	Fusto (botanica)	Plant stem	ok
@@ -973,6 +998,7 @@ Palme	Palma nana	European fan palm	Chamaerops	Chamaerops	ok
 Palme	Washingtonia	Washingtonia	Washingtonia	Washingtonia	ok
 Palme	Areca	Areca	Areca	Areca	ok
 Palme	Palma da zucchero	Sugar palm	Arenga pinnata	Arenga pinnata	ok
+Palme	Palma reale	Cuban royal palm	Roystonea regia	Roystonea regia	ok
 Palme	Struttura:	Structure			ok
 Palme	Stipite	Stipe		Stipe (botany)	ok
 Palme	Corona di foglie	Leaf crown	Corona (botanica)	Crown (botany)	ok
@@ -1001,6 +1027,7 @@ Palme	Cuore di palma	Heart of palm	Palmito	Heart of palm	ok
 Palme	Sago	Sago	Sago (amido)	Sago	ok
 Palme	Copra	Copra	Copra	Copra	ok
 Palme	Vino di palma	Palm wine	Vino di palma	Palm wine	ok
+Palme	Avorio vegetale	Vegetable ivory	Phytelephas	Phytelephas	ok
 Palme	Problemi:	Problems			ok
 Palme	Punteruolo rosso	Red palm weevil	Rhynchophorus ferrugineus	Rhynchophorus ferrugineus	ok
 Palme	Deforestazione	Deforestation	Diboscamento	Deforestation	ok
@@ -1130,6 +1157,7 @@ Foreste	Foresta primaria	Old-growth forest	Foresta vergine	Old-growth forest	ok
 Foreste	Foresta secondaria	Secondary forest	Foresta secondaria	Secondary forest	ok
 Foreste	Incendi boschivi	Wildfires	Incendio boschivo	Wildfire	ok
 Foreste	Alberi monumentali	Monumental trees		List of individual trees	ok
+Foreste	Pando	Pando	Pando (albero)	Pando (tree)	ok
 Foreste	Servizi:	Services			ok
 Foreste	Stoccaggio del carbonio	Carbon storage		Carbon sequestration	ok
 Foreste	Ciclo dell'acqua	Water cycle	Ciclo dell'acqua	Water cycle	ok
@@ -1218,6 +1246,7 @@ Piante del deserto	Baobab	Baobab	Adansonia	Adansonia	ok
 Piante del deserto	Joshua tree	Joshua tree	Yucca brevifolia	Yucca brevifolia	ok
 Piante del deserto	Cespuglio di creosoto	Creosote bush	Larrea tridentata	Larrea tridentata	ok
 Piante del deserto	Welwitschia mirabilis	Welwitschia mirabilis	Welwitschia mirabilis	Welwitschia mirabilis	ok
+Piante del deserto	Xanthorrhoea	Grass tree	Xanthorrhoea	Xanthorrhoea	ok
 Piante del deserto	Deserti:	Deserts			ok
 Piante del deserto	Sahara	Sahara	Deserto del Sahara	Sahara	ok
 Piante del deserto	Sonora	Sonoran Desert	Deserto di Sonora	Sonoran Desert	ok
@@ -1268,6 +1297,7 @@ Piante acquatiche	Produzione di ossigeno	Oxygen production	Fotosintesi clorofill
 Piante acquatiche	Riso allagato	Flooded rice	Risaia	Paddy field	ok
 Piante acquatiche	Acquari	Aquariums	Acquario (contenitore)	Aquarium	ok
 Piante acquatiche	Piante acquatiche infestanti	Invasive water weeds		Aquatic plant management	ok
+Piante acquatiche	Spinacio d'acqua	Water spinach	Ipomoea aquatica	Ipomoea aquatica	ok
 Flora alpina	Specie note:	Well-known species			ok
 Flora alpina	Stella alpina	Edelweiss	Leontopodium nivale	Edelweiss	ok
 Flora alpina	Genziana	Gentian	Gentiana	Gentiana	ok
@@ -1361,6 +1391,9 @@ Alberi	Pioppo	Poplar	Populus	Populus	ok
 Alberi	Ontano	Alder	Alnus	Alder	ok
 Alberi	Olmo	Elm	Ulmus	Elm	ok
 Alberi	Platano	Plane tree	Platanus	Platanus	ok
+Alberi	Cipresso calvo	Bald cypress	Taxodium distichum	Taxodium distichum	ok
+Alberi	Pioppo tremulo	European aspen	Populus tremula	Populus tremula	ok
+Alberi	Salice bianco	White willow	Salix alba	Salix alba	ok
 Alberi	Conifere:	Conifers			ok
 Alberi	Pino	Pine	Pinus	Pine	ok
 Alberi	Abete bianco	Silver fir	Abies alba	Abies alba	ok
@@ -1378,6 +1411,7 @@ Alberi	Kapok	Kapok	Ceiba pentandra	Ceiba pentandra	ok
 Alberi	Baobab	Baobab	Adansonia	Adansonia	ok
 Alberi	Albero della gomma	Rubber tree	Hevea brasiliensis	Hevea brasiliensis	ok
 Alberi	Baniano	Banyan		Banyan	ok
+Alberi	Palissandro	Rosewood	Dalbergia	Dalbergia	ok
 Alberi	Alberi australi:	Southern trees			ok
 Alberi	Eucalipto	Eucalyptus	Eucalyptus	Eucalyptus	ok
 Alberi	Araucaria	Araucaria	Araucaria	Araucaria	ok
@@ -1396,6 +1430,8 @@ Alberi	Arboricoltura	Arboriculture	Arboricoltura	Arboriculture	ok
 Alberi	Bonsai	Bonsai	Bonsai	Bonsai	ok
 Alberi	Alberi monumentali	Notable trees		List of individual trees	ok
 Alberi	Grafiosi dell'olmo	Dutch elm disease	Grafiosi	Dutch elm disease	ok
+Alberi	Quercia da sughero	Cork oak	Quercus suber	Quercus suber	ok
+Alberi	Acero da zucchero	Sugar maple	Acer saccharum	Acer saccharum	ok
 Piante da frutto	Agrumi:	Citrus fruits			ok
 Piante da frutto	Arancio	Orange	Arancia	Orange (fruit)	ok
 Piante da frutto	Limone	Lemon	Citrus × limon	Lemon	ok
@@ -1422,6 +1458,7 @@ Piante da frutto	Papaya	Papaya	Carica papaya	Papaya	ok
 Piante da frutto	Avocado	Avocado	Persea americana	Avocado	ok
 Piante da frutto	Guava	Guava		Guava	ok
 Piante da frutto	Frutto della passione	Passion fruit	Passiflora edulis	Passiflora edulis	ok
+Piante da frutto	Banana Cavendish	Cavendish banana	Cavendish (banana)	Cavendish banana	ok
 Piante da frutto	Alberi da frutto tropicali:	Tropical fruit trees			ok
 Piante da frutto	Mango	Mango	Mango (frutto)	Mango	ok
 Piante da frutto	Litchi	Lychee	Litchi chinensis	Lychee	ok
@@ -1429,6 +1466,8 @@ Piante da frutto	Durian	Durian	Durian	Durian	ok
 Piante da frutto	Giaca	Jackfruit	Artocarpus heterophyllus	Jackfruit	ok
 Piante da frutto	Albero del pane	Breadfruit	Artocarpus altilis	Breadfruit	ok
 Piante da frutto	Mangostano	Mangosteen	Garcinia mangostana	Mangosteen	ok
+Piante da frutto	Cherimoya	Cherimoya	Annona cherimola	Cherimoya	ok
+Piante da frutto	Sapotiglia	Sapodilla	Manilkara zapota	Manilkara zapota	ok
 Piante da frutto	Frutta a guscio:	Nuts			ok
 Piante da frutto	Nocciolo	Hazel	Corylus	Hazel	ok
 Piante da frutto	Noce	Walnut	Noce (alimento)	Walnut	ok
@@ -1446,6 +1485,7 @@ Piante da frutto	Mirtillo nero	Bilberry	Vaccinium myrtillus	Vaccinium myrtillus	
 Piante da frutto	Mirtillo rosso americano	Cranberry	Oxycoccus	Cranberry	ok
 Piante da frutto	Sambuco	Elder	Sambucus nigra	Sambucus nigra	ok
 Piante da frutto	Kiwi	Kiwifruit	Kiwi (frutto)	Kiwifruit	ok
+Piante da frutto	Mirtillo rosso	Lingonberry	Vaccinium vitis-idaea	Vaccinium vitis-idaea	ok
 Piante da frutto	Coltivazione:	Cultivation			ok
 Piante da frutto	Innesto	Grafting	Innesto	Grafting	ok
 Piante da frutto	Portainnesto	Rootstock	Portinnesto	Rootstock	ok
@@ -1477,6 +1517,7 @@ Ortaggi	Porro	Leek		Leek	ok
 Ortaggi	Scalogno	Shallot	Allium ascalonicum	Shallot	ok
 Ortaggi	Asparago	Asparagus	Asparagus officinalis	Asparagus	ok
 Ortaggi	Germogli di bambù	Bamboo shoots	Germoglio di bambù	Bamboo shoot	ok
+Ortaggi	Cipolletta	Welsh onion	Allium fistulosum	Allium fistulosum	ok
 Ortaggi	Foglie e coste:	Leaves and stalks			ok
 Ortaggi	Lattuga	Lettuce	Lactuca sativa	Lettuce	ok
 Ortaggi	Spinacio	Spinach	Spinacia oleracea	Spinach	ok
@@ -1492,6 +1533,7 @@ Ortaggi	Pomodoro	Tomato	Solanum lycopersicum	Tomato	ok
 Ortaggi	Peperone	Bell pepper	Peperone	Bell pepper	ok
 Ortaggi	Melanzana	Eggplant	Solanum melongena	Eggplant	ok
 Ortaggi	Gombo	Okra	Abelmoschus esculentus	Okra	ok
+Ortaggi	Cime di rapa	Rapini	Brassica rapa sylvestris	Rapini	ok
 Ortaggi	Cucurbitacee:	Cucurbits			ok
 Ortaggi	Zucca	Pumpkin	Zucca	Pumpkin	ok
 Ortaggi	Zucchina	Zucchini		Zucchini	ok
@@ -1500,6 +1542,7 @@ Ortaggi	Melone	Melon	Cucumis melo	Cucumis melo	ok
 Ortaggi	Anguria	Watermelon	Citrullus lanatus	Watermelon	ok
 Ortaggi	Zucca a fiasco	Calabash	Lagenaria siceraria	Calabash	ok
 Ortaggi	Luffa	Luffa	Luffa	Luffa	ok
+Ortaggi	Melone amaro	Bitter melon	Momordica charantia	Momordica charantia	ok
 Ortaggi	Legumi freschi:	Fresh legumes			ok
 Ortaggi	Fagiolo comune	Common bean	Phaseolus vulgaris	Phaseolus vulgaris	ok
 Ortaggi	Fagiolino	Green bean	Fagiolino	Green bean	ok
@@ -1507,6 +1550,8 @@ Ortaggi	Fagiolo di Lima	Lima bean	Phaseolus lunatus	Lima bean	ok
 Ortaggi	Pisello	Pea		Pea	ok
 Ortaggi	Fava	Broad bean	Vicia faba	Vicia faba	ok
 Ortaggi	Edamame	Edamame	Edamame	Edamame	ok
+Ortaggi	Taccola	Snow pea		Snow pea	ok
+Ortaggi	Pisello mangiatutto	Snap pea		Snap pea	ok
 Erbe aromatiche e spezie	Foglie:	Leaves			ok
 Erbe aromatiche e spezie	Basilico	Basil	Ocimum basilicum	Basil	ok
 Erbe aromatiche e spezie	Menta	Mint	Mentha	Mentha	ok
@@ -1524,6 +1569,7 @@ Erbe aromatiche e spezie	Coriandolo	Coriander	Coriandrum sativum	Coriander	ok
 Erbe aromatiche e spezie	Aneto	Dill	Anethum graveolens	Dill	ok
 Erbe aromatiche e spezie	Senape	Mustard		Mustard seed	ok
 Erbe aromatiche e spezie	Fieno greco	Fenugreek	Trigonella foenum-graecum	Fenugreek	ok
+Erbe aromatiche e spezie	Carvi	Caraway	Carum carvi	Caraway	ok
 Erbe aromatiche e spezie	Radici e rizomi:	Roots and rhizomes			ok
 Erbe aromatiche e spezie	Zenzero	Ginger	Zingiber officinale	Ginger	ok
 Erbe aromatiche e spezie	Curcuma	Turmeric	Curcuma longa	Turmeric	ok
@@ -1531,6 +1577,7 @@ Erbe aromatiche e spezie	Galanga	Galangal		Galangal	ok
 Erbe aromatiche e spezie	Rafano	Horseradish	Armoracia rusticana	Horseradish	ok
 Erbe aromatiche e spezie	Wasabi	Wasabi	Eutrema japonicum	Wasabi	ok
 Erbe aromatiche e spezie	Liquirizia	Liquorice	Glycyrrhiza glabra	Liquorice	ok
+Erbe aromatiche e spezie	Calamo aromatico	Sweet flag	Acorus calamus	Acorus calamus	ok
 Erbe aromatiche e spezie	Fiori e cortecce:	Flowers and barks			ok
 Erbe aromatiche e spezie	Zafferano	Saffron	Zafferano (spezia)	Saffron	ok
 Erbe aromatiche e spezie	Chiodi di garofano	Cloves	Syzygium aromaticum	Clove	ok
@@ -1545,6 +1592,7 @@ Erbe aromatiche e spezie	Cardamomo	Cardamom	Cardamomo	Cardamom	ok
 Erbe aromatiche e spezie	Noce moscata	Nutmeg		Nutmeg	ok
 Erbe aromatiche e spezie	Pimento	Allspice		Allspice	ok
 Erbe aromatiche e spezie	Anice stellato	Star anise	Illicium verum	Illicium verum	ok
+Erbe aromatiche e spezie	Bacche di ginepro	Juniper berry		Juniper berry	ok
 Erbe aromatiche e spezie	Sostanze aromatiche:	Aroma compounds			ok
 Erbe aromatiche e spezie	Oli essenziali	Essential oils	Olio essenziale	Essential oil	ok
 Erbe aromatiche e spezie	Mentolo	Menthol	Mentolo	Menthol	ok
@@ -1557,6 +1605,7 @@ Erbe aromatiche e spezie	Commercio delle spezie	Spice trade		Spice trade	ok
 Erbe aromatiche e spezie	Isole delle Spezie	Spice Islands	Molucche	Maluku Islands	ok
 Erbe aromatiche e spezie	Orto dei semplici	Physic garden	Giardino fisico	Physic garden	ok
 Erbe aromatiche e spezie	Curry	Curry powder	Curry	Curry powder	ok
+Erbe aromatiche e spezie	Silfio	Silphium	Silfio	Silphium	ok
 Piante ornamentali	Fiori da bulbo:	Bulb flowers			ok
 Piante ornamentali	Tulipano	Tulip	Tulipa	Tulip	ok
 Piante ornamentali	Narciso	Daffodil	Narcissus	Narcissus (plant)	ok
@@ -1565,6 +1614,7 @@ Piante ornamentali	Giacinto	Hyacinth	Hyacinthus	Hyacinth	ok
 Piante ornamentali	Gladiolo	Gladiolus	Gladiolus	Gladiolus	ok
 Piante ornamentali	Amarillide	Amaryllis	Amaryllis	Amaryllis	ok
 Piante ornamentali	Croco	Crocus	Crocus	Crocus	ok
+Piante ornamentali	Fritillaria	Fritillary	Fritillaria	Fritillaria	ok
 Piante ornamentali	Fiori da giardino:	Garden flowers			ok
 Piante ornamentali	Rosa	Rose	Rosa (botanica)	Rose	ok
 Piante ornamentali	Crisantemo	Chrysanthemum	Chrysanthemum	Chrysanthemum	ok
@@ -1591,6 +1641,7 @@ Piante ornamentali	Ficus beniamino	Weeping fig	Ficus benjamina	Ficus benjamina	o
 Piante ornamentali	Yucca	Yucca	Yucca	Yucca	ok
 Piante ornamentali	Dracena	Dracaena	Dracaena	Dracaena (plant)	ok
 Piante ornamentali	Pothos	Pothos	Epipremnum aureum	Epipremnum aureum	ok
+Piante ornamentali	Dieffenbachia	Dumb cane	Dieffenbachia	Dieffenbachia	ok
 Piante ornamentali	Fiori tropicali:	Tropical flowers			ok
 Piante ornamentali	Eliconia	Heliconia	Heliconia (botanica)	Heliconia	ok
 Piante ornamentali	Canna	Canna	Canna (botanica)	Canna (plant)	ok
@@ -1599,6 +1650,7 @@ Piante ornamentali	Bougainvillea	Bougainvillea	Bougainvillea	Bougainvillea	ok
 Piante ornamentali	Protea	Protea	Protea (botanica)	Protea	ok
 Piante ornamentali	Frangipani	Frangipani	Plumeria	Plumeria	ok
 Piante ornamentali	Pandano	Pandanus	Pandanus	Pandanus	ok
+Piante ornamentali	Albero del viaggiatore	Traveller's palm		Ravenala	ok
 Piante ornamentali	Rampicanti:	Climbers			ok
 Piante ornamentali	Edera	Ivy	Hedera	Hedera	ok
 Piante ornamentali	Gelsomino	Jasmine	Jasminum	Jasmine	ok
@@ -1627,6 +1679,7 @@ Fiori di campo	Campanula	Bellflower	Campanula	Campanula	ok
 Fiori di campo	Colchico d'autunno	Autumn crocus	Colchicum autumnale	Colchicum autumnale	ok
 Fiori di campo	Malva	Common mallow	Malva sylvestris	Malva sylvestris	ok
 Fiori di campo	Salvia dei prati	Meadow clary	Salvia pratensis	Salvia pratensis	ok
+Fiori di campo	Asclepiade	Milkweed	Asclepias	Asclepias	ok
 Fiori di campo	Fiori del bosco:	Woodland flowers			ok
 Fiori di campo	Mughetto	Lily of the valley	Convallaria majalis	Lily of the valley	ok
 Fiori di campo	Primula	Primrose	Primula vulgaris	Primula vulgaris	ok
@@ -1635,6 +1688,7 @@ Fiori di campo	Ciclamino	Cyclamen	Cyclamen	Cyclamen	ok
 Fiori di campo	Bucaneve	Snowdrop	Galanthus nivalis	Galanthus nivalis	ok
 Fiori di campo	Anemone dei boschi	Wood anemone	Anemonoides nemorosa	Anemonoides nemorosa	ok
 Fiori di campo	Elleboro	Hellebore	Helleborus	Hellebore	ok
+Fiori di campo	Nontiscordardimé	Forget-me-not	Myosotis	Myosotis	ok
 Fiori di campo	Erbe dei bordi:	Roadside herbs			ok
 Fiori di campo	Iperico	St John's wort	Hypericum perforatum	Hypericum perforatum	ok
 Fiori di campo	Verbena	Vervain	Verbena officinalis	Verbena officinalis	ok
@@ -1642,6 +1696,8 @@ Fiori di campo	Ortica	Stinging nettle	Urtica dioica	Urtica dioica	ok
 Fiori di campo	Piantaggine	Plantain	Plantago	Plantago	ok
 Fiori di campo	Borragine	Borage	Borago officinalis	Borage	ok
 Fiori di campo	Equiseto	Horsetail	Equisetum	Equisetum	ok
+Fiori di campo	Artemisia comune	Mugwort		Mugwort	ok
+Fiori di campo	Edera velenosa	Poison ivy		Poison ivy	ok
 Fiori di campo	Erbe di palude:	Marsh plants			ok
 Fiori di campo	Tifa	Cattail	Typha	Typha	ok
 Fiori di campo	Giunchi	Rushes	Juncus	Juncus	ok
@@ -1766,6 +1822,7 @@ Piante alimentari	Scambio colombiano	Columbian exchange	Scambio colombiano	Colum
 Piante alimentari	Selezione	Selective breeding	Selezione artificiale	Selective breeding	ok
 Piante alimentari	Agrobiodiversità	Agrobiodiversity		Agricultural biodiversity	ok
 Piante alimentari	Piante selvatiche commestibili	Wild edible plants	Foraggiamento	Foraging	ok
+Piante alimentari	Melo di Sievers	Sievers apple	Malus sieversii	Malus sieversii	ok
 Etnobotanica	Usi delle piante:	Uses of plants			ok
 Etnobotanica	Piante alimentari spontanee	Wild food plants	Foraggiamento	Foraging	ok
 Etnobotanica	Piante medicinali	Medicinal plants	Pianta medicinale	Medicinal plants	ok
@@ -1781,6 +1838,7 @@ Etnobotanica	Tabacco	Tobacco	Tabacco	Tobacco	ok
 Etnobotanica	Kava	Kava	Piper methysticum	Kava	ok
 Etnobotanica	Betel	Betel	Piper betle	Betel	ok
 Etnobotanica	Albero della Bodhi	Bodhi tree	Albero della Bodhi	Bodhi tree	ok
+Etnobotanica	Tulsi	Holy basil	Ocimum tenuiflorum	Ocimum tenuiflorum	ok
 Etnobotanica	Fibre e materiali:	Fibres and materials			ok
 Etnobotanica	Cotone	Cotton	Cotone (fibra)	Cotton	ok
 Etnobotanica	Lino	Flax	Linum usitatissimum	Flax	ok
@@ -1795,6 +1853,8 @@ Etnobotanica	Zafferano	Saffron	Zafferano (spezia)	Saffron	ok
 Etnobotanica	Henné	Henna		Henna	ok
 Etnobotanica	Incenso	Incense	Incenso	Incense	ok
 Etnobotanica	Sandalo	Sandalwood	Sandalo (essenza)	Sandalwood	ok
+Etnobotanica	Cartamo	Safflower	Carthamus tinctorius	Safflower	ok
+Etnobotanica	Storace	Storax	Styrax	Styrax	ok
 Etnobotanica	Ricerca sul campo:	Field research			ok
 Etnobotanica	Interviste	Interviews		Research interview	ok
 Etnobotanica	Informatori locali	Local informants	Informatore	Informant	ok

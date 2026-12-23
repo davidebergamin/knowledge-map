@@ -101,6 +101,7 @@ Secondo	Millisecondo	Millisecond	Millisecondo	Millisecond	ok
 Secondo	Microsecondo	Microsecond	Microsecondo	Microsecond	ok
 Secondo	Nanosecondo	Nanosecond	Nanosecondo	Nanosecond	ok
 Secondo	Femtosecondo	Femtosecond	Femtosecondo	Femtosecond	ok
+Secondo	Shake	Shake		Shake (unit)	ok
 Secondo	Origine:	Origin			ok
 Secondo	Sistema sessagesimale	Sexagesimal system	Sistema numerico sessagesimale	Sexagesimal	ok
 Secondo	Minuti primi	Prime minutes	Minuto	Minute	ok
@@ -108,6 +109,11 @@ Secondo	Minuti secondi	Second minutes	Secondo	Second	ok
 Secondo	Futuro:	Future			ok
 Secondo	Orologi ottici	Optical clocks	Orologio atomico	Atomic clock	ok
 Secondo	Nuova definizione	New definition	Secondo	Second	ok
+Secondo	Multipli:	Multiples			ok
+Secondo	Ora	Hour	Ora	Hour	ok
+Secondo	Decennio	Decade	Decennio	Decade	ok
+Secondo	Millennio	Millennium	Millennio	Millennium	ok
+Secondo	Eone	Aeon	Eone (cosmologia)	Aeon	ok
 Ampere	Definizioni:	Definitions			ok
 Ampere	Forza tra due fili	Force between two wires		Ampère's force law	ok
 Ampere	Carica elementare	Elementary charge	Carica elementare	Elementary charge	ok
@@ -117,6 +123,7 @@ Ampere	Coulomb	Coulomb	Coulomb	Coulomb	ok
 Ampere	Volt	Volt	Volt	Volt	ok
 Ampere	Ohm	Ohm	Ohm	Ohm	ok
 Ampere	Faraday	Farad	Farad	Farad	ok
+Ampere	Amperora	Ampere-hour	Ampere-ora	Ampere-hour	ok
 Ampere	Misurare:	Measuring			ok
 Ampere	Amperometro	Ammeter	Amperometro	Ammeter	ok
 Ampere	Pinza amperometrica	Current clamp	Pinza amperometrica	Current clamp	ok
@@ -149,6 +156,7 @@ Candela	Lumen	Lumen	Lumen	Lumen (unit)	ok
 Candela	Lux	Lux	Lux	Lux	ok
 Candela	Luminanza	Luminance	Luminanza (fisica)	Luminance	ok
 Candela	Intensità luminosa	Luminous intensity	Intensità luminosa	Luminous intensity	ok
+Candela	Potenza in candele	Candlepower		Candlepower	ok
 Candela	Percezione:	Perception			ok
 Candela	Sensibilità dell'occhio	Eye sensitivity	Funzione di efficienza luminosa	Luminous efficiency function	ok
 Candela	Visione diurna	Daylight vision	Visione fotopica	Photopic vision	ok
@@ -165,6 +173,8 @@ Mole	Usi:	Uses			ok
 Mole	Massa molare	Molar mass	Massa molare	Molar mass	ok
 Mole	Volume molare	Molar volume	Volume molare	Molar volume	ok
 Mole	Concentrazione	Concentration	Concentrazione (chimica)	Concentration	ok
+Mole	Katal	Katal	Katal	Katal	ok
+Mole	Unità enzimatica	Enzyme unit	Unità enzimatica	Enzyme unit	ok
 Mole	Curiosità:	Curiosities			ok
 Mole	Giorno della mole	Mole Day	Giorno della mole	Mole Day	ok
 Mole	Quanto è grande il numero	How big the number is	Grandi numeri	Large numbers	ok
@@ -175,6 +185,8 @@ Newton	Altre unità:	Other units			ok
 Newton	Chilogrammo-forza	Kilogram-force	Chilogrammo forza	Kilogram-force	ok
 Newton	Dina	Dyne	Dyne	Dyne	ok
 Newton	Libbra-forza	Pound-force	Libbra forza	Pound (force)	ok
+Newton	Gravità standard	Standard gravity		Standard gravity	ok
+Newton	Newton secondo	Newton-second		Newton-second	ok
 Newton	Misurare:	Measuring			ok
 Newton	Dinamometro	Spring scale	Dinamometro	Spring scale	ok
 Newton	Cella di carico	Load cell	Cella di carico	Load cell	ok
@@ -192,6 +204,7 @@ Joule	Chilowattora	Kilowatt-hour		Kilowatt-hour	ok
 Joule	Elettronvolt	Electronvolt	Elettronvolt	Electronvolt	ok
 Joule	BTU	BTU	British thermal unit	British thermal unit	ok
 Joule	Tonnellata di TNT	Ton of TNT	Equivalente in TNT	TNT equivalent	ok
+Joule	Joule secondo	Joule-second		Joule-second	ok
 Joule	Misurare:	Measuring			ok
 Joule	Calorimetro	Calorimeter	Calorimetro	Calorimeter	ok
 Joule	Contatore elettrico	Electricity meter	Contatore elettrico	Electricity meter	ok
@@ -209,6 +222,7 @@ Watt	Cavallo vapore	Horsepower	Cavallo vapore	Horsepower	ok
 Watt	Chilowatt	Kilowatt	Chilowatt	Kilowatt	ok
 Watt	Megawatt	Megawatt	Watt	Watt	ok
 Watt	Gigawatt	Gigawatt	Watt	Watt	ok
+Watt	Luminosità solare	Solar luminosity	Luminosità solare	Solar luminosity	ok
 Watt	Misurare:	Measuring			ok
 Watt	Wattmetro	Wattmeter	Wattmetro	Wattmeter	ok
 Watt	Contatore	Energy meter	Contatore elettrico	Electricity meter	ok
@@ -225,6 +239,7 @@ Pascal	Bar	Bar	Bar (unità di misura)	Bar (unit)	ok
 Pascal	Atmosfera	Atmosphere	Atmosfera	Atmosphere	ok
 Pascal	Millimetro di mercurio	Millimetre of mercury		Millimetre of mercury	ok
 Pascal	PSI	PSI	Psi (unità di misura)	Pound per square inch	ok
+Pascal	Torr	Torr	Torr	Torr	ok
 Pascal	Misurare:	Measuring			ok
 Pascal	Manometro	Manometer	Manometro	Manometer	ok
 Pascal	Barometro	Barometer	Barometro	Barometer	ok
@@ -251,6 +266,9 @@ Volt	Neurone	Neuron	Neurone	Neuron	ok
 Hertz	Definizione:	Definition			ok
 Hertz	Cicli al secondo	Cycles per second		Cycle per second	ok
 Hertz	Inverso del periodo	Inverse of the period	Frequenza	Frequency	ok
+Hertz	Secondo reciproco	Inverse second		Inverse second	ok
+Hertz	Radiante al secondo	Radian per second		Radian per second	ok
+Hertz	Giri al minuto	Revolutions per minute	Giri al minuto	Revolutions per minute	ok
 Hertz	Multipli:	Multiples			ok
 Hertz	Chilohertz	Kilohertz	Hertz	Hertz	ok
 Hertz	Megahertz	Megahertz	Hertz	Hertz	ok
@@ -275,6 +293,8 @@ Becquerel	Curie	Curie	Curie (unità di misura)	Curie (unit)	ok
 Becquerel	Gray	Gray	Gray (unità di misura)	Gray (unit)	ok
 Becquerel	Sievert	Sievert	Sievert	Sievert	ok
 Becquerel	Rem	Rem	Röntgen equivalent man	Roentgen equivalent man	ok
+Becquerel	Roentgen	Roentgen	Röntgen (unità di misura)	Roentgen (unit)	ok
+Becquerel	Rad	Rad	Rad (unità di misura)	Rad (radiation unit)	ok
 Becquerel	Misurare:	Measuring			ok
 Becquerel	Contatore Geiger	Geiger counter	Contatore Geiger	Geiger counter	ok
 Becquerel	Scintillatore	Scintillator	Scintillatore	Scintillator	ok
@@ -314,26 +334,40 @@ Sistema internazionale	Sistema metrico decimale	Decimal metric system		Metric sy
 Sistema internazionale	Convenzione del Metro	Metre Convention	Convention du Mètre	Metre Convention	ok
 Sistema internazionale	Nascita del SI nel 1960	Birth of the SI in 1960	Sistema internazionale di unità di misura	International System of Units	ok
 Sistema internazionale	Ridefinizione del 2019	2019 redefinition		2019 revision of the SI	ok
+Sistema internazionale	Sistema MKS	MKS system		MKS units	ok
 Sistema imperiale	Lunghezza:	Length			ok
 Sistema imperiale	Pollice	Inch	Pollice (unità di misura)	Inch	ok
 Sistema imperiale	Piede	Foot	Piede (unità di misura)	Foot (unit)	ok
 Sistema imperiale	Iarda	Yard	Iarda	Yard	ok
 Sistema imperiale	Miglio	Mile	Miglio (unità di misura)	Mile	ok
+Sistema imperiale	Braccio marino	Fathom		Fathom	ok
+Sistema imperiale	Furlong	Furlong	Furlong	Furlong	ok
 Sistema imperiale	Peso:	Weight			ok
 Sistema imperiale	Oncia	Ounce	Oncia (unità di misura)	Ounce	ok
 Sistema imperiale	Libbra	Pound	Libbra	Pound (mass)	ok
 Sistema imperiale	Stone	Stone	Stone (unità di misura)	Stone (unit)	ok
 Sistema imperiale	Tonnellata corta	Short ton		Short ton	ok
+Sistema imperiale	Sistema avoirdupois	Avoirdupois	Sistema avoirdupois	Avoirdupois	ok
+Sistema imperiale	Peso troy	Troy weight	Sistema troy	Troy weight	ok
+Sistema imperiale	Grano	Grain	Grano (unità di misura)	Grain (unit)	ok
+Sistema imperiale	Hundredweight	Hundredweight	Hundredweight	Hundredweight	ok
 Sistema imperiale	Volume:	Volume			ok
 Sistema imperiale	Pinta	Pint	Pinta (unità di misura)	Pint	ok
 Sistema imperiale	Gallone	Gallon	Gallone	Gallon	ok
 Sistema imperiale	Oncia fluida	Fluid ounce	Oncia liquida	Fluid ounce	ok
 Sistema imperiale	Barile	Barrel	Barile (unità di misura)	Barrel (unit)	ok
+Sistema imperiale	Bushel	Bushel	Bushel	Bushel	ok
+Sistema imperiale	Quarto	Quart	Quarto (unità di misura)	Quart	ok
+Sistema imperiale	Cucchiaio da tavola	Tablespoon	Cucchiaio da tavola	Tablespoon	ok
+Sistema imperiale	Tazza	Cup		Cup (unit)	ok
 Sistema imperiale	Uso:	Use			ok
 Sistema imperiale	Stati Uniti	United States	Stati Uniti d'America	United States	ok
 Sistema imperiale	Regno Unito	United Kingdom	Regno Unito	United Kingdom	ok
 Sistema imperiale	Aviazione	Aviation	Aviazione	Aviation	ok
 Sistema imperiale	Schermi	Screens		Display size	ok
+Sistema imperiale	Unità consuetudinarie statunitensi	US customary units	Sistema consuetudinario statunitense	United States customary units	ok
+Sistema imperiale	Iarda e libbra internazionali	International yard and pound		International yard and pound	ok
+Sistema imperiale	Sistema piede-libbra-secondo	Foot–pound–second system		Foot–pound–second system of units	ok
 Sistema imperiale	Errori famosi:	Famous mistakes			ok
 Sistema imperiale	Mars Climate Orbiter	Mars Climate Orbiter	Mars Climate Orbiter	Mars Climate Orbiter	ok
 Sistema imperiale	Volo Air Canada 143	Gimli Glider	Volo Air Canada 143	Gimli Glider	ok
@@ -351,6 +385,7 @@ Sistema CGS	Gauss	Gauss	Gauss (unità di misura)	Gauss (unit)	ok
 Sistema CGS	Oersted	Oersted	Oersted (unità di misura)	Oersted	ok
 Sistema CGS	Maxwell	Maxwell	Maxwell (unità di misura)	Maxwell (unit)	ok
 Sistema CGS	Unità elettrostatiche	Electrostatic units		Electrostatic units	ok
+Sistema CGS	Unità di Heaviside-Lorentz	Heaviside–Lorentz units		Heaviside–Lorentz units	ok
 Sistema CGS	Dove resta:	Where it survives			ok
 Sistema CGS	Astrofisica	Astrophysics	Astrofisica	Astrophysics	ok
 Sistema CGS	Fisica teorica	Theoretical physics	Fisica teorica	Theoretical physics	ok
@@ -367,6 +402,7 @@ Unità naturali	Costanti poste a uno:	Constants set to one			ok
 Unità naturali	Velocità della luce	Speed of light	Velocità della luce	Speed of light	ok
 Unità naturali	Costante di Planck ridotta	Reduced Planck constant	Costante di Planck	Planck constant	ok
 Unità naturali	Costante gravitazionale	Gravitational constant	Costante di gravitazione universale	Gravitational constant	ok
+Unità naturali	Unità geometrizzate	Geometrized units	Unità geometrizzate	Geometrized unit system	ok
 Unità naturali	Senza dimensioni:	Dimensionless			ok
 Unità naturali	Costante di struttura fine	Fine-structure constant	Costante di struttura fine	Fine-structure constant	ok
 Unità naturali	Radiante	Radian	Radiante	Radian	ok
@@ -399,6 +435,13 @@ Misure antiche	Standard antichi:	Ancient standards			ok
 Misure antiche	Cubito reale	Royal cubit	Cubito	Cubit	ok
 Misure antiche	Pesi di Harappa	Harappan weights	Civiltà della valle dell'Indo	Indus Valley Civilisation	ok
 Misure antiche	Unificazione di Qin	Qin unification	Guerre di unificazione dello stato di Qin	Qin's wars of unification	ok
+Misure antiche	Asia orientale:	East Asia			ok
+Misure antiche	Chi	Chi		Chi (unit)	ok
+Misure antiche	Cun	Cun	Cun (unità di misura)	Cun (unit)	ok
+Misure antiche	Shaku	Shaku	Shaku	Shaku (unit of length)	ok
+Misure antiche	Ken	Ken	Ken (unità di misura)	Ken (unit)	ok
+Misure antiche	Jin	Jin	Jin (unità di misura)	Jin (mass)	ok
+Misure antiche	Picul	Picul	Picul	Picul	ok
 Lunghezza	Scale:	Scales			ok
 Lunghezza	Atomo	Atom	Atomo	Atom	ok
 Lunghezza	Virus	Virus	Virus (biologia)	Virus	ok
@@ -422,6 +465,9 @@ Lunghezza	Ångström	Angstrom	Ångström	Angstrom	ok
 Lunghezza	Miglio nautico	Nautical mile	Miglio nautico	Nautical mile	ok
 Lunghezza	Anno luce	Light-year	Anno luce	Light-year	ok
 Lunghezza	Parsec	Parsec	Parsec	Parsec	ok
+Lunghezza	Sistema astronomico di unità	Astronomical system of units	Sistema astronomico di unità di misura	Astronomical system of units	ok
+Lunghezza	Raggio solare	Solar radius	Raggio solare	Solar radius	ok
+Lunghezza	Unità X	X unit		X unit	ok
 Massa	Scale:	Scales			ok
 Massa	Elettrone	Electron	Elettrone	Electron	ok
 Massa	Granello di sabbia	Grain of sand	Sabbia	Sand	ok
@@ -437,6 +483,8 @@ Massa	Unità di massa atomica	Dalton	Unità di massa atomica	Dalton (unit)	ok
 Massa	Carato	Carat	Carato	Carat (mass)	ok
 Massa	Massa solare	Solar mass	Massa solare	Solar mass	ok
 Massa	Oncia troy	Troy ounce	Oncia troy	Troy ounce	ok
+Massa	Massa terrestre	Earth mass	Massa terrestre	Earth mass	ok
+Massa	Massa gioviana	Jupiter mass	Massa gioviana	Jupiter mass	ok
 Massa	Idee:	Ideas			ok
 Massa	Massa e peso	Mass and weight	Differenza tra massa e peso	Mass versus weight	ok
 Massa	Massa inerziale	Inertial mass	Massa (fisica)	Mass	ok
@@ -446,6 +494,9 @@ Area e volume	Metro quadrato	Square metre	Metro quadrato	Square metre	ok
 Area e volume	Ettaro	Hectare	Ettaro	Hectare	ok
 Area e volume	Acro	Acre	Acro	Acre	ok
 Area e volume	Chilometro quadrato	Square kilometre	Chilometro quadrato	Square kilometre	ok
+Area e volume	Miglio quadrato	Square mile	Miglio quadro	Square mile	ok
+Area e volume	Barn	Barn	Barn	Barn (unit)	ok
+Area e volume	Pyeong	Pyeong		Pyeong	ok
 Area e volume	Volume:	Volume			ok
 Area e volume	Metro cubo	Cubic metre	Metro cubo	Cubic metre	ok
 Area e volume	Litro	Litre	Litro	Litre	ok
@@ -466,6 +517,7 @@ Velocità	Metri al secondo	Metres per second	Metro al secondo	Metre per second	o
 Velocità	Chilometri orari	Kilometres per hour	Chilometro orario	Kilometres per hour	ok
 Velocità	Nodo	Knot	Nodo (unità di misura)	Knot (unit)	ok
 Velocità	Mach	Mach	Numero di Mach	Mach number	ok
+Velocità	Miglia orarie	Miles per hour	Miglio orario	Miles per hour	ok
 Velocità	Strumenti:	Instruments			ok
 Velocità	Tachimetro	Speedometer	Tachimetro	Speedometer	ok
 Velocità	Autovelox	Speed camera	Sorpassometro	Traffic enforcement camera	ok
@@ -486,6 +538,7 @@ Angolo	Radiante	Radian	Radiante	Radian	ok
 Angolo	Primo d'arco	Arcminute		Minute and second of arc	ok
 Angolo	Secondo d'arco	Arcsecond		Minute and second of arc	ok
 Angolo	Gradiente	Gradian	Grado centesimale	Gradian	ok
+Angolo	Milliradiante	Milliradian	Millesimo di radiante	Milliradian	ok
 Angolo	Strumenti:	Instruments			ok
 Angolo	Goniometro	Goniometer	Goniometro	Goniometer	ok
 Angolo	Sestante	Sextant	Sestante	Sextant	ok
@@ -500,6 +553,7 @@ Angolo	Tre dimensioni:	Three dimensions			ok
 Angolo	Angolo solido	Solid angle	Angolo solido	Solid angle	ok
 Angolo	Steradiante	Steradian	Steradiante	Steradian	ok
 Angolo	Inclinazione	Inclination	Pendenza topografica	Grade (slope)	ok
+Angolo	Grado quadrato	Square degree		Square degree	ok
 Energia	Unità:	Units			ok
 Energia	Joule	Joule	Joule	Joule	ok
 Energia	Caloria	Calorie	Caloria	Calorie	ok
@@ -525,6 +579,9 @@ Analisi dimensionale	Dimensioni fisiche	Physical dimensions	Analisi dimensionale
 Analisi dimensionale	Omogeneità	Homogeneity	Analisi dimensionale	Dimensional analysis	ok
 Analisi dimensionale	Grandezze adimensionali	Dimensionless quantities		Dimensionless quantity	ok
 Analisi dimensionale	Conversione di unità	Unit conversion	Conversione delle unità di misura	Conversion of units	ok
+Analisi dimensionale	Grandezza fisica	Physical quantity	Grandezza fisica	Physical quantity	ok
+Analisi dimensionale	Costante fisica	Physical constant	Costante fisica	Physical constant	ok
+Analisi dimensionale	Sistema internazionale delle grandezze	International System of Quantities		International System of Quantities	ok
 Analisi dimensionale	Strumenti:	Tools			ok
 Analisi dimensionale	Teorema di Buckingham	Buckingham pi theorem	Teorema di Buckingham	Buckingham pi theorem	ok
 Analisi dimensionale	Leggi di scala	Scaling laws	Legge di potenza	Power law	ok
@@ -533,6 +590,10 @@ Analisi dimensionale	Numeri puri:	Pure numbers			ok
 Analisi dimensionale	Numero di Reynolds	Reynolds number	Numero di Reynolds	Reynolds number	ok
 Analisi dimensionale	Numero di Mach	Mach number	Numero di Mach	Mach number	ok
 Analisi dimensionale	Numero di Froude	Froude number	Numero di Froude	Froude number	ok
+Analisi dimensionale	Neper	Neper	Neper	Neper	ok
+Analisi dimensionale	Frazione in volume	Volume fraction	Frazione volumica	Volume fraction	ok
+Analisi dimensionale	Parti per milione	Parts-per notation	Notazione per parti	Parts-per notation	ok
+Analisi dimensionale	Densità relativa	Relative density		Relative density	ok
 Analisi dimensionale	Incertezza:	Uncertainty			ok
 Analisi dimensionale	Errore di misura	Measurement error	Errore di misurazione	Observational error	ok
 Analisi dimensionale	Cifre significative	Significant figures	Cifra significativa	Significant figures	ok

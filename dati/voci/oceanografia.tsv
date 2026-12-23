@@ -166,15 +166,18 @@ Maree	Maree sigiziali	Spring tides	Marea	Tide	ok
 Maree	Maree di quadratura	Neap tides	Marea	Tide	ok
 Maree	Baia di Fundy	Bay of Fundy	Baia di Fundy	Bay of Fundy	ok
 Maree	Mont Saint-Michel	Mont Saint-Michel	Le Mont-Saint-Michel	Mont-Saint-Michel	ok
+Maree	Escursione di marea	Tidal range		Tidal range	ok
 Maree	Fenomeni:	Phenomena			ok
 Maree	Macareto	Tidal bore	Mascheretto	Tidal bore	ok
 Maree	Acqua alta a Venezia	Acqua alta in Venice	Acqua alta	Acqua alta	ok
 Maree	Piana di marea	Mudflat	Piana di marea	Mudflat	ok
 Maree	Sesse	Seiches	Sessa (idrologia)	Seiche	ok
+Maree	Pozza di marea	Tide pool	Pozza di marea	Tide pool	ok
 Maree	Usi:	Uses			ok
 Maree	Tavole di marea	Tide tables		Tide table	ok
 Maree	Energia mareomotrice	Tidal power	Energia mareomotrice	Tidal power	ok
 Maree	Navigazione nei porti	Navigation in ports	Navigazione costiera	Piloting	ok
+Maree	Teoria delle maree	Theory of tides	Teoria delle maree	Theory of tides	ok
 Circolazione termoalina	Meccanismo:	Mechanism			ok
 Circolazione termoalina	Acqua fredda	Cold water	Circolazione termoalina	Thermohaline circulation	ok
 Circolazione termoalina	Acqua salata	Salty water	Acqua di mare	Seawater	ok
@@ -250,6 +253,8 @@ Piattaforma continentale	Rialzo continentale	Continental rise		Continental rise	
 Piattaforma continentale	Piana abissale	Abyssal plain	Piana abissale	Abyssal plain	ok
 Piattaforma continentale	Canyon sottomarini	Submarine canyons	Canyon sottomarino	Submarine canyon	ok
 Piattaforma continentale	Montagne sottomarine	Seamounts	Montagna sottomarina	Seamount	ok
+Piattaforma continentale	Bacino oceanico	Oceanic basin	Bacino oceanico	Oceanic basin	ok
+Piattaforma continentale	Margine continentale	Continental margin	Margine continentale	Continental margin	ok
 Piattaforma continentale	Depositi:	Deposits			ok
 Piattaforma continentale	Sedimenti	Sediments		Marine sediment	ok
 Piattaforma continentale	Correnti di torbida	Turbidity currents	Corrente torbida	Turbidity current	ok
@@ -334,6 +339,7 @@ Ecosistemi abissali	Zona mesopelagica	Mesopelagic zone	Zona mesopelagica	Mesopel
 Ecosistemi abissali	Zona batipelagica	Bathypelagic zone	Piano batiale	Bathypelagic zone	ok
 Ecosistemi abissali	Zona abissale	Abyssal zone	Piano abissale	Abyssal zone	ok
 Ecosistemi abissali	Zona adale	Hadal zone	Piano adale	Hadal zone	ok
+Ecosistemi abissali	Zona fotica	Photic zone	Zona eufotica	Photic zone	ok
 Ecosistemi abissali	Adattamenti:	Adaptations			ok
 Ecosistemi abissali	Bioluminescenza	Bioluminescence	Bioluminescenza	Bioluminescence	ok
 Ecosistemi abissali	Gigantismo abissale	Deep-sea gigantism	Gigantismo abissale	Deep-sea gigantism	ok
@@ -426,22 +432,35 @@ Coste	Baie	Bays	Baia	Bay	ok
 Coste	Promontori	Headlands		Headland	ok
 Coste	Penisole	Peninsulas	Penisola	Peninsula	ok
 Coste	Faraglioni	Sea stacks	Faraglione	Stack (geology)	ok
+Coste	Capo	Cape	Capo (geografia)	Cape (geography)	ok
+Coste	Istmo	Isthmus	Istmo	Isthmus	ok
 Coste	Depositi:	Deposits			ok
 Coste	Lagune	Lagoons	Laguna	Lagoon	ok
 Coste	Cordoni litoranei	Barrier spits	Cordone litorale	Spit (landform)	ok
 Coste	Tomboli	Tombolos	Tombolo (geomorfologia)	Tombolo	ok
 Coste	Dune costiere	Coastal dunes	Duna	Dune	ok
+Coste	Spiaggia di ciottoli	Shingle beach		Shingle beach	ok
+Coste	Secca	Shoal	Bassofondo	Shoal	ok
 Coste	Coste particolari:	Special coasts			ok
 Coste	Fiordi	Fjords	Fiordo	Fjord	ok
 Coste	Rias	Rias	Ría	Ria	ok
 Coste	Coste dalmate	Dalmatian coasts		Discordant coastline	ok
 Coste	Mangrovie	Mangroves	Mangrovia	Mangrove	ok
+Coste	Costa a falesie	Cliffed coast		Cliffed coast	ok
+Coste	Costa piatta	Flat coast		Flat coast	ok
 Coste	Uomo e mare:	People and the sea			ok
 Coste	Erosione costiera	Coastal erosion		Coastal erosion	ok
 Coste	Frangiflutti	Breakwaters	Frangiflutti	Breakwater (structure)	ok
 Coste	Ripascimento	Beach nourishment	Ripascimento	Beach nourishment	ok
 Coste	Polder	Polder	Polder	Polder	ok
 Coste	Isole artificiali	Artificial islands	Isola artificiale	Artificial island	ok
+Coste	Isole:	Islands			ok
+Coste	Arcipelago	Archipelago	Arcipelago	Archipelago	ok
+Coste	Isola barriera	Barrier island		Barrier island	ok
+Coste	Isola corallina	Coral island		Coral island	ok
+Coste	Isola vulcanica	Volcanic island		Volcanic island	ok
+Coste	Isola di marea	Tidal island	Isola tidale	Tidal island	ok
+Coste	Isolotto	Islet	Isolotto	Islet	ok
 Estuari	Tipi:	Types			ok
 Estuari	Estuario a cuneo salino	Salt wedge estuary	Estuario	Estuary	ok
 Estuari	Estuario misto	Partially mixed estuary	Estuario	Estuary	ok
@@ -468,11 +487,14 @@ Laghi	Lago vulcanico	Volcanic lake		Volcanogenic lake	ok
 Laghi	Lago di sbarramento	Barrier lake		Landslide dam	ok
 Laghi	Lago artificiale	Reservoir	Bacino (idraulica)	Reservoir	ok
 Laghi	Oxbow	Oxbow lake	Lanca	Oxbow lake	ok
+Laghi	Lago proglaciale	Proglacial lake	Lago proglaciale	Proglacial lake	ok
+Laghi	Lago pluviale	Pluvial lake		Pluvial lake	ok
 Laghi	Struttura:	Structure			ok
 Laghi	Epilimnio	Epilimnion	Epilimnio	Epilimnion	ok
 Laghi	Metalimnio	Metalimnion	Termoclino	Thermocline	ok
 Laghi	Ipolimnio	Hypolimnion		Hypolimnion	ok
 Laghi	Rimescolamento stagionale	Seasonal turnover		Dimictic lake	ok
+Laghi	Limnologia	Limnology	Limnologia	Limnology	ok
 Laghi	Stato:	Condition			ok
 Laghi	Lago oligotrofico	Oligotrophic lake	Oligotrofi	Oligotroph	ok
 Laghi	Lago eutrofico	Eutrophic lake	Eutrofizzazione	Eutrophication	ok
@@ -484,12 +506,19 @@ Laghi	Lago Vittoria	Lake Victoria	Lago Vittoria	Lake Victoria	ok
 Laghi	Mar Caspio	Caspian Sea	Mar Caspio	Caspian Sea	ok
 Laghi	Lago Vostok	Lake Vostok	Lago Vostok	Lake Vostok	ok
 Laghi	Garda	Lake Garda	Lago di Garda	Lake Garda	ok
+Laghi	Altri tipi:	Other types			ok
+Laghi	Lago alpino	Alpine lake		Alpine lake	ok
+Laghi	Lago sotterraneo	Underground lake	Lago sotterraneo	Underground lake	ok
+Laghi	Lago effimero	Dry lake		Dry lake	ok
+Laghi	Salar	Salt flat	Salina (geologia)	Salt flat	ok
+Laghi	Pozzanghera	Puddle	Pozzanghera	Puddle	ok
 Zone umide	Tipi:	Types			ok
 Zone umide	Palude	Marsh	Palude	Marsh	ok
 Zone umide	Torbiera	Bog	Torbiera	Bog	ok
 Zone umide	Acquitrino	Swamp	Acquitrino	Swamp	ok
 Zone umide	Mangrovia	Mangrove	Mangrovia	Mangrove	ok
 Zone umide	Delta	River delta	Delta fluviale	River delta	ok
+Zone umide	Torbiera alcalina	Fen	Cariceto	Fen	ok
 Zone umide	Servizi:	Services			ok
 Zone umide	Depurazione dell'acqua	Water purification	Potabilizzazione dell'acqua	Water purification	ok
 Zone umide	Difesa dalle piene	Flood protection		Flood management	ok
@@ -522,6 +551,10 @@ Ciclo dell'acqua	Bilancio:	Budget			ok
 Ciclo dell'acqua	Tempo di residenza	Residence time	Tempo di residenza	Residence time (fluid dynamics)	ok
 Ciclo dell'acqua	Bilancio idrico	Water balance	Bilancio idrico	Water balance	ok
 Ciclo dell'acqua	Acqua dolce disponibile	Available fresh water	Risorse idriche	Water resources	ok
+Ciclo dell'acqua	Idrologia	Hydrology	Idrologia	Hydrology	ok
+Ciclo dell'acqua	Idrografia	Hydrography	Idrografia	Hydrography	ok
+Ciclo dell'acqua	Idrosfera	Hydrosphere	Idrosfera	Hydrosphere	ok
+Ciclo dell'acqua	Corpo idrico	Body of water		Body of water	ok
 Ciclo dell'acqua	Uomo:	People			ok
 Ciclo dell'acqua	Dighe	Dams	Diga	Dam	ok
 Ciclo dell'acqua	Irrigazione	Irrigation	Irrigazione	Irrigation	ok

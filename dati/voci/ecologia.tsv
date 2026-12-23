@@ -19,6 +19,9 @@
 	Taiga	Taiga	Taiga	Taiga	ok
 	Tundra	Tundra	Tundra	Tundra	ok
 	Acque dolci	Fresh water		Freshwater ecosystem	ok
+	Foresta temperata	Temperate forest	Foresta temperata	Temperate forest	ok
+	Prateria	Grassland	Prateria	Grassland	ok
+	Ecosistemi marini	Marine ecosystem		Marine ecosystem	ok
 	Biodiversità:	Biodiversity			ok
 	Punti caldi di biodiversità	Biodiversity hotspots	Punto caldo di biodiversità	Biodiversity hotspot	ok
 	Specie a rischio	Threatened species	Specie a rischio	Threatened species	ok
@@ -49,6 +52,8 @@ Catena alimentare	Erbivori	Herbivores	Erbivoro	Herbivore	ok
 Catena alimentare	Carnivori	Carnivores	Carnivoro	Carnivore	ok
 Catena alimentare	Onnivori	Omnivores	Onnivoro	Omnivore	ok
 Catena alimentare	Spazzini	Scavengers	Spazzino (zoologia)	Scavenger	ok
+Catena alimentare	Ipercarnivori	Hypercarnivore	Ipercarnivoro	Hypercarnivore	ok
+Catena alimentare	Brucatura	Browsing	Brucazione	Browsing (herbivory)	ok
 Catena alimentare	Reti:	Webs			ok
 Catena alimentare	Rete alimentare	Food web	Rete alimentare	Food web	ok
 Catena alimentare	Catena del pascolo	Grazing food chain	Catena alimentare	Food chain	ok
@@ -141,6 +146,7 @@ Flusso di energia	Ecologia trofico-dinamica	Trophic-dynamic ecology		Raymond Lin
 Flusso di energia	Emergia	Emergy	Emergia	Emergy	ok
 Flusso di energia	Teoria metabolica dell'ecologia	Metabolic theory of ecology		Metabolic theory of ecology	ok
 Flusso di energia	Principio della massima potenza	Maximum power principle		Maximum power principle	ok
+Flusso di energia	Modello di ecosistema	Ecosystem model		Ecosystem model	ok
 Nicchia ecologica	Definizioni:	Definitions			ok
 Nicchia ecologica	Nicchia di Grinnell	Grinnellian niche	Nicchia ecologica	Ecological niche	ok
 Nicchia ecologica	Nicchia di Elton	Eltonian niche	Nicchia ecologica	Ecological niche	ok
@@ -191,6 +197,7 @@ Habitat	Areale	Range	Areale	Species distribution	ok
 Habitat	Home range	Home range	Home range	Home range	ok
 Habitat	Territorio	Territory	Territorio (biologia)	Territory (animal)	ok
 Habitat	Ecotone	Ecotone	Ecotono	Ecotone	ok
+Habitat	Regione biogeografica	Biogeographic realm	Ecozona	Biogeographic realm	ok
 Habitat	Tipi:	Types			ok
 Habitat	Bosco	Woodland	Bosco	Woodland	ok
 Habitat	Prateria	Grassland	Prateria	Grassland	ok
@@ -210,6 +217,7 @@ Habitat	Perdita di habitat	Habitat loss	Distruzione dell'habitat	Habitat destruc
 Habitat	Frammentazione degli habitat	Habitat fragmentation	Frammentazione ambientale	Habitat fragmentation	ok
 Habitat	Effetto margine	Edge effect		Edge effects	ok
 Habitat	Degrado	Degradation	Degrado ambientale	Environmental degradation	ok
+Habitat	Collasso degli ecosistemi	Ecosystem collapse		Ecosystem collapse	ok
 Successione ecologica	Tipi:	Types			ok
 Successione ecologica	Successione primaria	Primary succession		Primary succession	ok
 Successione ecologica	Successione secondaria	Secondary succession		Secondary succession	ok
@@ -662,12 +670,14 @@ Acque dolci	Stagni	Ponds	Stagno (idrografia)	Pond	ok
 Acque dolci	Zone umide	Wetlands	Zona umida	Wetland	ok
 Acque dolci	Torbiere	Peat bogs	Torbiera	Bog	ok
 Acque dolci	Bacini artificiali	Reservoirs	Bacino (idraulica)	Reservoir	ok
+Acque dolci	Ecosistema lacustre	Lake ecosystem		Lake ecosystem	ok
 Acque dolci	Acque correnti:	Running waters			ok
 Acque dolci	Sorgenti	Springs	Sorgente	Spring (hydrology)	ok
 Acque dolci	Torrenti	Streams		Stream	ok
 Acque dolci	Fiumi	Rivers	Fiume	River	ok
 Acque dolci	Pianure alluvionali	Floodplains	Golena	Floodplain	ok
 Acque dolci	Estuari	Estuaries	Estuario	Estuary	ok
+Acque dolci	Ecosistema fluviale	River ecosystem		River ecosystem	ok
 Acque dolci	Zone di un lago:	Zones of a lake			ok
 Acque dolci	Zona litorale	Littoral zone	Battigia	Littoral zone	ok
 Acque dolci	Zona limnetica	Limnetic zone		Limnetic zone	ok
@@ -785,6 +795,7 @@ Specie a rischio	Banche dei semi	Seed banks	Banca dei semi	Seed bank	ok
 Specie a rischio	Popolazione minima vitale	Minimum viable population		Minimum viable population	ok
 Specie a rischio	Variabilità genetica	Genetic variability		Genetic variability	ok
 Specie a rischio	Banche genetiche	Gene banks		Gene bank	ok
+Specie a rischio	Conservazione della fauna	Wildlife conservation		Wildlife conservation	ok
 Estinzione	Tipi:	Types			ok
 Estinzione	Estinzione di fondo	Background extinction		Background extinction rate	ok
 Estinzione	Estinzione di massa	Mass extinction	Estinzione di massa	Extinction event	ok
@@ -1144,6 +1155,8 @@ Sviluppo sostenibile	Tre pilastri della sostenibilità	Three pillars of sustaina
 Sviluppo sostenibile	Principio di precauzione	Precautionary principle	Principio di precauzione	Precautionary principle	ok
 Sviluppo sostenibile	Giustizia ambientale	Environmental justice	Giustizia ambientale	Environmental justice	ok
 Sviluppo sostenibile	Limiti dello sviluppo	The Limits to Growth	Rapporto sui limiti dello sviluppo	The Limits to Growth	ok
+Sviluppo sostenibile	Tutela dell'ambiente	Environmental protection	Protezione ambientale	Environmental protection	ok
+Sviluppo sostenibile	Conflitti ambientali	Environmental conflict	Conflitto ambientale	Environmental conflict	ok
 Sviluppo sostenibile	Accordi:	Agreements			ok
 Sviluppo sostenibile	Conferenza di Stoccolma	Stockholm Conference	Conferenza delle Nazioni Unite sull'ambiente umano	United Nations Conference on the Human Environment	ok
 Sviluppo sostenibile	Rapporto Brundtland	Brundtland Report	Rapporto Brundtland	Our Common Future	ok
@@ -1177,6 +1190,9 @@ Sviluppo sostenibile	Tassa sul carbonio	Carbon tax	Carbon tax	Carbon tax	ok
 Sviluppo sostenibile	Bilancio di sostenibilità	Sustainability report	Bilancio di sostenibilità	Sustainability reporting	ok
 Sviluppo sostenibile	Indicatori di sostenibilità	Sustainability indicators		Sustainability measurement	ok
 Sviluppo sostenibile	Criteri ESG	ESG criteria	Environmental, social, and corporate governance	Environmental, social, and governance	ok
+Sviluppo sostenibile	Politica ambientale	Environmental policy		Environmental policy	ok
+Sviluppo sostenibile	Gestione delle risorse	Environmental resource management		Environmental resource management	ok
+Sviluppo sostenibile	Scienze ambientali	Environmental science	Scienze ambientali	Environmental science	ok
 Impronta ecologica	Come si calcola:	How it is calculated			ok
 Impronta ecologica	Ettaro globale	Global hectare	Ettaro globale	Global hectare	ok
 Impronta ecologica	Biocapacità	Biocapacity		Biocapacity	ok
@@ -1202,6 +1218,7 @@ Impronta ecologica	Limiti planetari	Planetary boundaries		Planetary boundaries	o
 Impronta ecologica	Equazione IPAT	IPAT equation		I = PAT	ok
 Impronta ecologica	Antropocene	Anthropocene	Antropocene	Anthropocene	ok
 Impronta ecologica	Grande accelerazione	Great Acceleration		Great Acceleration	ok
+Impronta ecologica	Impatto umano sull'ambiente	Human impact on the environment	Antropogenico	Human impact on the environment	ok
 Impronta ecologica	Ridurla:	Reducing it			ok
 Impronta ecologica	Dieta a base vegetale	Plant-based diet		Plant-based diet	ok
 Impronta ecologica	Trasporto pubblico	Public transport	Trasporto pubblico	Public transport	ok
@@ -1212,3 +1229,69 @@ Impronta ecologica	Critiche:	Criticisms			ok
 Impronta ecologica	Peso del carbonio nel calcolo	Weight of carbon in the count	Impronta ecologica	Ecological footprint	ok
 Impronta ecologica	Limiti dell'indicatore	Limits of the indicator	Impronta ecologica	Ecological footprint	ok
 Impronta ecologica	Responsabilità delle imprese	Corporate responsibility	Responsabilità sociale d'impresa	Corporate social responsibility	ok
+Foresta temperata	Tipi:	Types			ok
+Foresta temperata	Foresta decidua temperata	Temperate deciduous forest	Foresta decidua temperata	Temperate deciduous forest	ok
+Foresta temperata	Foresta di conifere	Temperate coniferous forest	Foreste di conifere temperate	Temperate coniferous forest	ok
+Foresta temperata	Foresta mista	Temperate broadleaf and mixed forests	Foreste di latifoglie e foreste miste temperate	Temperate broadleaf and mixed forests	ok
+Foresta temperata	Foresta pluviale temperata	Temperate rainforest	Foresta pluviale temperata	Temperate rainforest	ok
+Foresta temperata	Foresta mediterranea	Mediterranean forests, woodlands, and scrub	Ecosistemi mediterranei	Mediterranean forests, woodlands, and scrub	ok
+Foresta temperata	Foreste tropicali:	Tropical forests			ok
+Foresta temperata	Foresta tropicale umida	Tropical and subtropical moist broadleaf forests		Tropical and subtropical moist broadleaf forests	ok
+Foresta temperata	Foresta tropicale secca	Tropical and subtropical dry broadleaf forests	Foresta arida di latifoglie tropicale e subtropicale	Tropical and subtropical dry broadleaf forests	ok
+Foresta temperata	Conifere tropicali	Tropical and subtropical coniferous forests	Foreste di conifere tropicali e subtropicali	Tropical and subtropical coniferous forests	ok
+Foresta temperata	Struttura:	Structure			ok
+Foresta temperata	Volta arborea	Canopy	Canopia	Canopy (botany)	ok
+Foresta temperata	Sottobosco	Understory	Sottobosco	Understory	ok
+Foresta temperata	Lettiera	Plant litter	Lettiera	Plant litter	ok
+Foresta temperata	Boschetto	Grove		Grove (nature)	ok
+Foresta temperata	Foresta vetusta	Old-growth forest	Foresta vergine	Old-growth forest	ok
+Foresta temperata	Vita:	Life			ok
+Foresta temperata	Querce	Oak	Quercus	Oak	ok
+Foresta temperata	Faggio	Beech	Fagus	Beech	ok
+Foresta temperata	Cervo	Red deer	Cervus elaphus	Red deer	ok
+Foresta temperata	Cinghiale	Wild boar	Sus scrofa	Wild boar	ok
+Foresta temperata	Picchi	Woodpecker	Picidae	Woodpecker	ok
+Prateria	Tipi:	Types			ok
+Prateria	Prateria temperata	Temperate grasslands, savannas, and shrublands	Praterie, savane e macchie temperate	Temperate grasslands, savannas, and shrublands	ok
+Prateria	Savana tropicale	Tropical and subtropical grasslands, savannas, and shrublands	Praterie, savane e macchie tropicali e subtropicali	Tropical and subtropical grasslands, savannas, and shrublands	ok
+Prateria	Prateria montana	Montane grasslands and shrublands	Praterie e boscaglie montane	Montane grasslands and shrublands	ok
+Prateria	Prateria allagata	Flooded grasslands and savannas	Praterie e savane inondabili	Flooded grasslands and savannas	ok
+Prateria	Steppa	Steppe	Steppa	Steppe	ok
+Prateria	Arbusteti:	Shrublands			ok
+Prateria	Arbusteto	Shrubland		Shrubland	ok
+Prateria	Chaparral	Chaparral	Chaparral	Chaparral	ok
+Prateria	Fynbos	Fynbos	Fynbos	Fynbos	ok
+Prateria	Brughiera	Moorland	Brughiera	Moorland	ok
+Prateria	Zone aride	Drylands		Drylands	ok
+Prateria	Animali:	Animals			ok
+Prateria	Bisonte americano	American bison	Bison bison	American bison	ok
+Prateria	Saiga	Saiga antelope	Saiga tatarica	Saiga antelope	ok
+Prateria	Cane della prateria	Prairie dog	Cynomys	Prairie dog	ok
+Prateria	Antilocapra	Pronghorn	Antilocapra americana	Pronghorn	ok
+Prateria	Cosa la mantiene:	What maintains it			ok
+Prateria	Pascolamento	Grazing		Grazing	ok
+Prateria	Incendi	Wildfire	Incendio boschivo	Wildfire	ok
+Prateria	Siccità	Drought	Siccità	Drought	ok
+Prateria	Suoli neri	Chernozem	Černozëm	Chernozem	ok
+Ecosistemi marini	Ambienti:	Environments			ok
+Ecosistemi marini	Zona neritica	Neritic zone		Neritic zone	ok
+Ecosistemi marini	Oceano aperto	Pelagic zone	Dominio pelagico	Pelagic zone	ok
+Ecosistemi marini	Zona intertidale	Intertidal zone	Piano mesolitorale	Intertidal zone	ok
+Ecosistemi marini	Abissi	Deep sea		Deep sea	ok
+Ecosistemi marini	Superficie oceanica	Ocean surface ecosystem		Ocean surface ecosystem	ok
+Ecosistemi marini	Coste:	Coasts			ok
+Ecosistemi marini	Ecosistema costiero	Marine coastal ecosystem	Ecosistema marino costiero	Marine coastal ecosystem	ok
+Ecosistemi marini	Foresta di mangrovie	Mangrove forest		Mangrove forest	ok
+Ecosistemi marini	Barriera corallina	Coral reef	Barriera corallina	Coral reef	ok
+Ecosistemi marini	Praterie marine	Seagrass meadow	Prateria di fanerogame marine	Seagrass meadow	ok
+Ecosistemi marini	Palude salmastra	Salt marsh	Palude salmastra	Salt marsh	ok
+Ecosistemi marini	Vita:	Life			ok
+Ecosistemi marini	Plancton	Plankton	Plancton	Plankton	ok
+Ecosistemi marini	Necton	Nekton	Necton	Nekton	ok
+Ecosistemi marini	Benthos	Benthos	Benthos	Benthos	ok
+Ecosistemi marini	Neuston	Neuston	Neuston	Neuston	ok
+Ecosistemi marini	Condizioni:	Conditions			ok
+Ecosistemi marini	Habitat marino	Marine habitat		Marine habitat	ok
+Ecosistemi marini	Microstrato superficiale	Sea surface microlayer		Sea surface microlayer	ok
+Ecosistemi marini	Salinità	Salinity	Salinità	Salinity	ok
+Ecosistemi marini	Luce	Sunlight		Sunlight	ok

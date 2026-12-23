@@ -48,6 +48,8 @@ Bilanci di massa	Operazioni unitarie	Unit operations	Operazione unitaria	Unit op
 Bilanci di massa	Processo continuo	Continuous process		Continuous production	ok
 Bilanci di massa	Processo discontinuo	Batch process	Processo batch	Batch production	ok
 Bilanci di massa	Processo industriale	Industrial process	Processo di produzione industriale	Industrial processes	ok
+Bilanci di massa	Ingegneria di processo	Process engineering	Ingegneria di processo	Process engineering	ok
+Bilanci di massa	Impianto chimico	Chemical plant	Impianto chimico	Chemical plant	ok
 Bilanci di massa	Rendimento:	Performance			ok
 Bilanci di massa	Conversione	Conversion	Conversione (chimica)	Conversion (chemistry)	ok
 Bilanci di massa	Resa	Yield	Resa (chimica)	Yield (chemistry)	ok
@@ -59,6 +61,7 @@ Bilanci di massa	Schema di tubazioni e strumenti	Piping and instrumentation diag
 Bilanci di massa	Simulazione di processo	Process simulation	Simulazione di processo	Process simulation	ok
 Bilanci di massa	Analisi pinch	Pinch analysis		Pinch analysis	ok
 Bilanci di massa	Impianto pilota	Pilot plant	Impianto pilota	Pilot plant	ok
+Bilanci di massa	Progettazione di processo	Process design		Process design	ok
 Reattori chimici	Tipi:	Types			ok
 Reattori chimici	Reattore discontinuo	Batch reactor	Reattore chimico batch	Batch reactor	ok
 Reattori chimici	Reattore semicontinuo	Semibatch reactor		Semibatch reactor	ok
@@ -67,6 +70,7 @@ Reattori chimici	Reattore con flusso a pistone	Plug flow reactor	Reattore chimic
 Reattori chimici	Reattore a letto fisso	Packed bed reactor	Colonna a riempimento	Packed bed	ok
 Reattori chimici	Reattore a letto fluido	Fluidised bed reactor		Fluidized bed reactor	ok
 Reattori chimici	Microreattore	Microreactor		Microreactor	ok
+Reattori chimici	Reattore a flusso laminare	Laminar flow reactor		Laminar flow reactor	ok
 Reattori chimici	Cinetica:	Kinetics			ok
 Reattori chimici	Velocità di reazione	Reaction rate	Velocità di reazione	Reaction rate	ok
 Reattori chimici	Ordine di reazione	Reaction order	Equazione cinetica	Rate equation	ok
@@ -84,6 +88,7 @@ Reattori chimici	Mescolamento	Mixing	Miscelazione	Mixing (process engineering)	o
 Reattori chimici	Numero di Damköhler	Damköhler number	Numero di Damköhler	Damköhler numbers	ok
 Reattori chimici	Modulo di Thiele	Thiele modulus	Modulo di Thiele	Thiele modulus	ok
 Reattori chimici	Scambiatore di calore	Heat exchanger	Scambiatore di calore	Heat exchanger	ok
+Reattori chimici	Ingegneria delle reazioni	Reaction engineering		Chemical reaction engineering	ok
 Reattori chimici	Sicurezza:	Safety			ok
 Reattori chimici	Reazione fuori controllo	Thermal runaway	Runaway (chimica)	Thermal runaway	ok
 Reattori chimici	Valvola di sicurezza	Safety valve	Valvola di sicurezza	Safety valve	ok
@@ -170,6 +175,7 @@ Distillazione	Distillazione azeotropica	Azeotropic distillation	Distillazione az
 Distillazione	Distillazione estrattiva	Extractive distillation	Distillazione estrattiva	Extractive distillation	ok
 Distillazione	Distillazione reattiva	Reactive distillation		Reactive distillation	ok
 Distillazione	Distillazione molecolare	Molecular distillation	Distillazione molecolare	Molecular distillation	ok
+Distillazione	Distillazione continua	Continuous distillation		Continuous distillation	ok
 Distillazione	Apparecchi:	Equipment			ok
 Distillazione	Alambicco	Alembic	Alambicco	Alembic	ok
 Distillazione	Colonna di distillazione	Distillation column		Fractionating column	ok
@@ -177,6 +183,8 @@ Distillazione	Riempimento strutturato	Structured packing		Structured packing	ok
 Distillazione	Ribollitore	Reboiler		Reboiler	ok
 Distillazione	Condensatore	Condenser	Condensatore (termotecnica)	Condenser (heat transfer)	ok
 Distillazione	Evaporatore rotante	Rotary evaporator	Evaporatore rotante	Rotary evaporator	ok
+Distillazione	Apparecchio di Dean-Stark	Dean-Stark apparatus		Dean–Stark apparatus	ok
+Distillazione	Riempimento alla rinfusa	Random column packing		Random column packing	ok
 Distillazione	Calcolo:	Calculation			ok
 Distillazione	Piatto teorico	Theoretical plate		Theoretical plate	ok
 Distillazione	Metodo di McCabe-Thiele	McCabe–Thiele method	Metodo di McCabe-Thiele	McCabe–Thiele method	ok
@@ -195,6 +203,7 @@ Filtrazione	Filtrazione di profondità	Depth filtration		Depth filter	ok
 Filtrazione	Porosità	Porosity	Porosità	Porosity	ok
 Filtrazione	Legge di Darcy	Darcy's law	Legge di Darcy	Darcy's law	ok
 Filtrazione	Farina fossile	Diatomaceous earth	Farina fossile	Diatomaceous earth	ok
+Filtrazione	Filtrazione sotto vuoto	Suction filtration		Suction filtration	ok
 Filtrazione	Filtri:	Filters			ok
 Filtrazione	Filtropressa	Filter press	Filtropressa	Filter press	ok
 Filtrazione	Filtro rotativo sotto vuoto	Rotary vacuum-drum filter	Filtro a tamburo	Rotary vacuum-drum filter	ok
@@ -218,6 +227,7 @@ Filtrazione	Centrifugazione	Centrifugation		Centrifugation	ok
 Filtrazione	Flottazione	Froth flotation	Flottazione	Froth flotation	ok
 Filtrazione	Separatore a ciclone	Cyclone separator	Ciclone (ingegneria)	Cyclonic separation	ok
 Filtrazione	Precipitatore elettrostatico	Electrostatic precipitator	Filtro elettrostatico	Electrostatic precipitator	ok
+Filtrazione	Ultracentrifuga	Ultracentrifuge	Ultracentrifuga	Ultracentrifuge	ok
 Estrazione	Principi:	Principles			ok
 Estrazione	Solubilità	Solubility	Solubilità	Solubility	ok
 Estrazione	Solvente	Solvent	Solvente	Solvent	ok
@@ -275,6 +285,7 @@ Cristallizzazione	Centrifuga	Centrifuge	Centrifuga (tecnologie chimiche)	Centrif
 Cristallizzazione	Essiccazione	Drying	Essiccamento	Drying	ok
 Cristallizzazione	Essiccazione a spruzzo	Spray drying	Atomizzatore	Spray drying	ok
 Cristallizzazione	Liofilizzazione	Freeze drying	Liofilizzazione	Freeze drying	ok
+Cristallizzazione	Essiccazione sotto vuoto	Vacuum drying		Vacuum drying	ok
 Cristallizzazione	Prodotti:	Products			ok
 Cristallizzazione	Sale marino	Sea salt		Sea salt	ok
 Cristallizzazione	Saline	Salt pans	Salina	Salt evaporation pond	ok

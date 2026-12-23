@@ -17,6 +17,7 @@ const gruppi = AREE.map((a) => ({
 
 <Base lingua={lingua} titolo={t.titoloHome} descrizione={t.descrizioneHome(DISCIPLINE.length, numero(VOCI, lingua))}>
   <Mappa titolo={t.mappa} gruppi={gruppi} etichetta={t.tutte}>
-    <p>{t.conta(DISCIPLINE.length, numero(VOCI, lingua), numero(PERSONE.length, lingua))}<br />{t.apri}</p>
+    <p>{t.conta(DISCIPLINE.length, numero(VOCI, lingua), numero(PERSONE.length, lingua))}</p>
+    <p class="apri">{t.apri}</p>
   </Mappa>
 </Base>

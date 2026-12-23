@@ -15,6 +15,9 @@
 	Dinosauri	Dinosaurs	Dinosauria	Dinosaur	ok
 	Pterosauri	Pterosaurs	Pterosauria	Pterosaur	ok
 	Mammut	Mammoths	Mammuthus	Mammoth	ok
+	Famiglie di dinosauri	Dinosaur families	Dinosauria	Dinosaur	ok
+	Rettili e anfibi preistorici	Prehistoric reptiles and amphibians		Evolution of reptiles	ok
+	Mammiferi preistorici	Prehistoric mammals		Evolution of mammals	ok
 	Estinzioni:	Extinctions			ok
 	Estinzione del Permiano	Permian extinction	Estinzione di massa del Permiano-Triassico	Permian–Triassic extinction event	ok
 	Estinzione dei dinosauri	Dinosaur extinction	Estinzione di massa del Cretaceo-Paleogene	Cretaceous–Paleogene extinction event	ok
@@ -242,6 +245,8 @@ Paleozoico	Dunkleosteus	Dunkleosteus	Dunkleosteus	Dunkleosteus	ok
 Paleozoico	Acantodi	Acanthodians	Acanthodii	Acanthodii	ok
 Paleozoico	Primi squali	First sharks	Evoluzione dei pesci	Evolution of fish	ok
 Paleozoico	Sarcopterigi	Lobe-finned fish	Sarcopterygii	Sarcopterygii	ok
+Paleozoico	Bothriolepis	Bothriolepis	Bothriolepis	Bothriolepis	ok
+Paleozoico	Helicoprion	Helicoprion	Helicoprion	Helicoprion	ok
 Paleozoico	Sulla terraferma:	On dry land			ok
 Paleozoico	Cooksonia	Cooksonia	Cooksonia	Cooksonia	ok
 Paleozoico	Foreste carbonifere	Coal forests		Coal forest	ok
@@ -512,6 +517,7 @@ Pterosauri	Quetzalcoatlus	Quetzalcoatlus	Quetzalcoatlus	Quetzalcoatlus	ok
 Pterosauri	Dimorphodon	Dimorphodon	Dimorphodon	Dimorphodon	ok
 Pterosauri	Eudimorphodon	Eudimorphodon	Eudimorphodon	Eudimorphodon	ok
 Pterosauri	Pterodaustro	Pterodaustro	Pterodaustro	Pterodaustro	ok
+Pterosauri	Hatzegopteryx	Hatzegopteryx	Hatzegopteryx	Hatzegopteryx	ok
 Pterosauri	Vita:	Life			ok
 Pterosauri	Volo attivo	Powered flight		Flying and gliding animals	ok
 Pterosauri	Decollo a quattro zampe	Quad launch	Pterosauria	Pterosaur	ok
@@ -763,11 +769,14 @@ Paleoantropologia	Sahelanthropus	Sahelanthropus		Sahelanthropus	ok
 Paleoantropologia	Orrorin	Orrorin	Orrorin	Orrorin	ok
 Paleoantropologia	Ardipithecus	Ardipithecus	Ardipithecus	Ardipithecus	ok
 Paleoantropologia	Kenyanthropus	Kenyanthropus		Kenyanthropus	ok
+Paleoantropologia	Ardipithecus kadabba	Ardipithecus kadabba	Ardipithecus kadabba	Ardipithecus kadabba	ok
+Paleoantropologia	Graecopithecus	Graecopithecus	Graecopithecus	Graecopithecus	ok
 Paleoantropologia	Australopitechi:	Australopiths			ok
 Paleoantropologia	Australopithecus afarensis	Australopithecus afarensis	Australopithecus afarensis	Australopithecus afarensis	ok
 Paleoantropologia	Australopithecus africanus	Australopithecus africanus	Australopithecus africanus	Australopithecus africanus	ok
 Paleoantropologia	Australopithecus sediba	Australopithecus sediba	Australopithecus sediba	Australopithecus sediba	ok
 Paleoantropologia	Paranthropus	Paranthropus	Paranthropus	Paranthropus	ok
+Paleoantropologia	Australopithecus deyiremeda	Australopithecus deyiremeda	Australopithecus deyiremeda	Australopithecus deyiremeda	ok
 Paleoantropologia	Genere Homo:	Genus Homo			ok
 Paleoantropologia	Homo habilis	Homo habilis	Homo habilis	Homo habilis	ok
 Paleoantropologia	Homo erectus	Homo erectus	Homo erectus	Homo erectus	ok
@@ -797,6 +806,15 @@ Paleoantropologia	Crescita del cervello	Brain expansion		Evolution of the brain	
 Paleoantropologia	Origine del linguaggio	Origin of language	Origine del linguaggio umano	Origin of language	ok
 Paleoantropologia	Origine africana	African origin	Origine africana dell'Homo sapiens	Recent African origin of modern humans	ok
 Paleoantropologia	Uomo di Piltdown	Piltdown Man	Uomo di Piltdown	Piltdown Man	ok
+Paleoantropologia	Reperti fossili:	Fossil finds			ok
+Paleoantropologia	Ardi	Ardi	ARA-VP-6/500	Ardi	ok
+Paleoantropologia	Uomo di Lantian	Lantian Man		Lantian Man	ok
+Paleoantropologia	Uomo di Nanchino	Nanjing Man		Nanjing Man	ok
+Paleoantropologia	Uomo di Solo	Solo Man	Homo erectus soloensis	Solo Man	ok
+Paleoantropologia	Uomo di Yuanmou	Yuanmou Man		Yuanmou Man	ok
+Paleoantropologia	Penghu 1	Penghu 1	Penghu 1	Penghu 1	ok
+Paleoantropologia	Manot 1	Manot 1		Manot 1	ok
+Paleoantropologia	Uomini della grotta del Cervo Rosso	Red Deer Cave people	Gente della Grotta del Cervo Rosso	Red Deer Cave people	ok
 Paleoecologia	Ambienti antichi:	Ancient environments			ok
 Paleoecologia	Paleoambiente	Paleoenvironment	Paleoambiente	Paleoenvironment	ok
 Paleoecologia	Scogliere fossili	Fossil reefs	Scogliera	Reef	ok
@@ -945,3 +963,154 @@ Ricostruzione degli animali estinti	Anelli di crescita	Growth rings		Skeletochro
 Ricostruzione degli animali estinti	Endocast	Endocast	Endocast	Endocast	ok
 Ricostruzione degli animali estinti	DNA antico	Ancient DNA	DNA antico	Ancient DNA	ok
 Ricostruzione degli animali estinti	Proteine fossili	Fossil proteins		Paleoproteomics	ok
+Famiglie di dinosauri	Grandi teropodi:	Large theropods			ok
+Famiglie di dinosauri	Carnosauri	Carnosauria	Carnosauria	Carnosauria	ok
+Famiglie di dinosauri	Abelisauridi	Abelisauridae	Abelisauridae	Abelisauridae	ok
+Famiglie di dinosauri	Ceratosaurus	Ceratosaurus	Ceratosaurus	Ceratosaurus	ok
+Famiglie di dinosauri	Dilophosaurus	Dilophosaurus	Dilophosaurus wetherilli	Dilophosaurus	ok
+Famiglie di dinosauri	Giganotosaurus	Giganotosaurus	Giganotosaurus carolinii	Giganotosaurus	ok
+Famiglie di dinosauri	Spinosauridi	Spinosauridae	Spinosauridae	Spinosauridae	ok
+Famiglie di dinosauri	Baryonyx	Baryonyx	Baryonyx walkeri	Baryonyx	ok
+Famiglie di dinosauri	Coelophysis	Coelophysis	Coelophysis bauri	Coelophysis	ok
+Famiglie di dinosauri	Celurosauri:	Coelurosaurs			ok
+Famiglie di dinosauri	Compsognathus	Compsognathus	Compsognathus longipes	Compsognathus	ok
+Famiglie di dinosauri	Deinonychus	Deinonychus	Deinonychus antirrhopus	Deinonychus	ok
+Famiglie di dinosauri	Microraptor	Microraptor	Microraptor	Microraptor	ok
+Famiglie di dinosauri	Utahraptor	Utahraptor	Utahraptor ostrommaysorum	Utahraptor	ok
+Famiglie di dinosauri	Oviraptor	Oviraptor	Oviraptor philoceratops	Oviraptor	ok
+Famiglie di dinosauri	Deinocheirus	Deinocheirus	Deinocheirus mirificus	Deinocheirus	ok
+Famiglie di dinosauri	Yutyrannus	Yutyrannus	Yutyrannus huali	Yutyrannus	ok
+Famiglie di dinosauri	Anchiornis	Anchiornis		Anchiornis	ok
+Famiglie di dinosauri	Sauropodi:	Sauropods			ok
+Famiglie di dinosauri	Apatosaurus	Apatosaurus	Apatosaurus	Apatosaurus	ok
+Famiglie di dinosauri	Camarasaurus	Camarasaurus	Camarasaurus	Camarasaurus	ok
+Famiglie di dinosauri	Amargasaurus	Amargasaurus		Amargasaurus	ok
+Famiglie di dinosauri	Europasaurus	Europasaurus		Europasaurus	ok
+Famiglie di dinosauri	Titanosauri	Titanosauria	Titanosauria	Titanosauria	ok
+Famiglie di dinosauri	Mamenchisauridi	Mamenchisauridae	Mamenchisauridae	Mamenchisauridae	ok
+Famiglie di dinosauri	Ornitopodi:	Ornithopods			ok
+Famiglie di dinosauri	Adrosauridi	Hadrosauridae	Hadrosauridae	Hadrosauridae	ok
+Famiglie di dinosauri	Edmontosaurus	Edmontosaurus	Edmontosaurus	Edmontosaurus	ok
+Famiglie di dinosauri	Corythosaurus	Corythosaurus	Corythosaurus	Corythosaurus	ok
+Famiglie di dinosauri	Lambeosaurus	Lambeosaurus	Lambeosaurus	Lambeosaurus	ok
+Famiglie di dinosauri	Hypsilophodon	Hypsilophodon	Hypsilophodon foxii	Hypsilophodon	ok
+Famiglie di dinosauri	Leaellynasaura	Leaellynasaura	Leaellynasaura amicagraphica	Leaellynasaura	ok
+Famiglie di dinosauri	Heterodontosaurus	Heterodontosaurus	Heterodontosaurus tucki	Heterodontosaurus	ok
+Famiglie di dinosauri	Marginocefali:	Marginocephalians			ok
+Famiglie di dinosauri	Ceratopsi	Ceratopsia	Ceratopsia	Ceratopsia	ok
+Famiglie di dinosauri	Protoceratops	Protoceratops	Protoceratops	Protoceratops	ok
+Famiglie di dinosauri	Styracosaurus	Styracosaurus	Styracosaurus albertensis	Styracosaurus	ok
+Famiglie di dinosauri	Pachyrhinosaurus	Pachyrhinosaurus	Pachyrhinosaurus	Pachyrhinosaurus	ok
+Famiglie di dinosauri	Yinlong	Yinlong	Yinlong downsi	Yinlong	ok
+Famiglie di dinosauri	Pachicefalosauri	Pachycephalosauria	Pachycephalosauria	Pachycephalosauria	ok
+Famiglie di dinosauri	Stegoceras	Stegoceras	Stegoceras	Stegoceras	ok
+Famiglie di dinosauri	Tireofori:	Thyreophorans			ok
+Famiglie di dinosauri	Stegosauri	Stegosauria	Stegosauria	Stegosauria	ok
+Famiglie di dinosauri	Kentrosaurus	Kentrosaurus	Kentrosaurus aethiopicus	Kentrosaurus	ok
+Famiglie di dinosauri	Anchilosauri	Ankylosauria	Ankylosauria	Ankylosauria	ok
+Famiglie di dinosauri	Nodosauridi	Nodosauridae	Nodosauridae	Nodosauridae	ok
+Famiglie di dinosauri	Euoplocephalus	Euoplocephalus	Euoplocephalus tutus	Euoplocephalus	ok
+Famiglie di dinosauri	Scelidosaurus	Scelidosaurus		Scelidosaurus	ok
+Famiglie di dinosauri	Uccelli estinti:	Extinct birds			ok
+Famiglie di dinosauri	Confuciusornis	Confuciusornis	Confuciusornis	Confuciusornis	ok
+Famiglie di dinosauri	Hesperornis	Hesperornis	Hesperornis	Hesperornis	ok
+Famiglie di dinosauri	Ichthyornis	Ichthyornis	Ichthyornis dispar	Ichthyornis	ok
+Famiglie di dinosauri	Asteriornis	Asteriornis	Asteriornis	Asteriornis	ok
+Famiglie di dinosauri	Gastornis	Gastornis	Gastornis	Gastornis	ok
+Famiglie di dinosauri	Phorusrhacos	Phorusrhacos	Phorusrhacos	Phorusrhacos	ok
+Famiglie di dinosauri	Argentavis	Argentavis		Argentavis	ok
+Famiglie di dinosauri	Pelagornis	Pelagornis	Pelagornis	Pelagornis	ok
+Rettili e anfibi preistorici	Rettili marini:	Marine reptiles			ok
+Rettili e anfibi preistorici	Ichthyosaurus	Ichthyosaurus	Ichthyosaurus	Ichthyosaurus	ok
+Rettili e anfibi preistorici	Shonisaurus	Shonisaurus	Shonisaurus	Shonisaurus	ok
+Rettili e anfibi preistorici	Nothosaurus	Nothosaurus	Nothosaurus	Nothosaurus	ok
+Rettili e anfibi preistorici	Placodonti	Placodontia	Placodontia	Placodontia	ok
+Rettili e anfibi preistorici	Plesiosaurus	Plesiosaurus	Plesiosaurus dolichodeirus	Plesiosaurus	ok
+Rettili e anfibi preistorici	Elasmosaurus	Elasmosaurus	Elasmosaurus platyurus	Elasmosaurus	ok
+Rettili e anfibi preistorici	Liopleurodon	Liopleurodon	Liopleurodon	Liopleurodon	ok
+Rettili e anfibi preistorici	Kronosaurus	Kronosaurus	Kronosaurus	Kronosaurus	ok
+Rettili e anfibi preistorici	Serpenti e lucertole estinti:	Extinct snakes and lizards			ok
+Rettili e anfibi preistorici	Mosasaurus	Mosasaurus	Mosasaurus	Mosasaurus	ok
+Rettili e anfibi preistorici	Tylosaurus	Tylosaurus	Tylosaurus	Tylosaurus	ok
+Rettili e anfibi preistorici	Dallasaurus	Dallasaurus	Dallasaurus turneri	Dallasaurus	ok
+Rettili e anfibi preistorici	Najash	Najash	Najash rionegrina	Najash	ok
+Rettili e anfibi preistorici	Titanoboa	Titanoboa		Titanoboa	ok
+Rettili e anfibi preistorici	Coccodrilli antichi:	Ancient crocodilians			ok
+Rettili e anfibi preistorici	Notosuchi	Notosuchia	Notosuchia	Notosuchia	ok
+Rettili e anfibi preistorici	Simosuchus	Simosuchus	Simosuchus	Simosuchus	ok
+Rettili e anfibi preistorici	Kaprosuchus	Kaprosuchus		Kaprosuchus	ok
+Rettili e anfibi preistorici	Baurusuchidi	Baurusuchidae		Baurusuchidae	ok
+Rettili e anfibi preistorici	Metriorinchidi	Metriorhynchidae	Metriorhynchidae	Metriorhynchidae	ok
+Rettili e anfibi preistorici	Teleosauridi	Teleosauridae	Teleosauridae	Teleosauridae	ok
+Rettili e anfibi preistorici	Mekosuchus	Mekosuchus		Mekosuchus	ok
+Rettili e anfibi preistorici	Arcosauri del Triassico:	Triassic archosaurs			ok
+Rettili e anfibi preistorici	Aetosauri	Aetosauria	Aetosauria	Aetosauria	ok
+Rettili e anfibi preistorici	Fitosauri	Phytosauria	Phytosauria	Phytosauria	ok
+Rettili e anfibi preistorici	Postosuchus	Postosuchus	Postosuchus kirkpatricki	Postosuchus	ok
+Rettili e anfibi preistorici	Silesauridi	Silesauridae	Silesauridae	Silesauridae	ok
+Rettili e anfibi preistorici	Scleromochlus	Scleromochlus	Scleromochlus taylori	Scleromochlus	ok
+Rettili e anfibi preistorici	Euparkeria	Euparkeria	Euparkeria capensis	Euparkeria	ok
+Rettili e anfibi preistorici	Effigia	Effigia	Effigia okeeffeae	Effigia	ok
+Rettili e anfibi preistorici	Proterosuchus	Proterosuchus	Proterosuchus	Proterosuchus	ok
+Rettili e anfibi preistorici	Forme bizzarre:	Strange shapes			ok
+Rettili e anfibi preistorici	Tanystropheus	Tanystropheus	Tanystropheus	Tanystropheus	ok
+Rettili e anfibi preistorici	Sharovipteryx	Sharovipteryx	Sharovipteryx	Sharovipteryx	ok
+Rettili e anfibi preistorici	Longisquama	Longisquama		Longisquama	ok
+Rettili e anfibi preistorici	Rincosauri	Rhynchosauria	Rhynchosauria	Rhynchosauria	ok
+Rettili e anfibi preistorici	Drepanosauri	Drepanosauromorpha	Drepanosauromorpha	Drepanosauromorpha	ok
+Rettili e anfibi preistorici	Coristoderi	Choristodera	Choristodera	Choristodera	ok
+Rettili e anfibi preistorici	Anfibi e pararettili:	Amphibians and parareptiles			ok
+Rettili e anfibi preistorici	Scutosaurus	Scutosaurus	Scutosaurus karpinskii	Scutosaurus	ok
+Rettili e anfibi preistorici	Mesosaurus	Mesosaurus	Mesosaurus	Mesosaurus	ok
+Rettili e anfibi preistorici	Seymouria	Seymouria	Seymouria	Seymouria	ok
+Rettili e anfibi preistorici	Diadectes	Diadectes	Diadectes	Diadectes	ok
+Rettili e anfibi preistorici	Koolasuchus	Koolasuchus	Koolasuchus cleelandi	Koolasuchus	ok
+Rettili e anfibi preistorici	Triadobatrachus	Triadobatrachus	Triadobatrachus massinoti	Triadobatrachus	ok
+Mammiferi preistorici	Antenati sinapsidi:	Synapsid ancestors			ok
+Mammiferi preistorici	Pelicosauri	Pelycosaur	Pelycosauria	Pelycosaur	ok
+Mammiferi preistorici	Edaphosaurus	Edaphosaurus	Edaphosaurus	Edaphosaurus	ok
+Mammiferi preistorici	Cotylorhynchus	Cotylorhynchus	Cotylorhynchus	Cotylorhynchus	ok
+Mammiferi preistorici	Moschops	Moschops	Moschops	Moschops	ok
+Mammiferi preistorici	Gorgonops	Gorgonops	Gorgonops	Gorgonops	ok
+Mammiferi preistorici	Dicinodonti	Dicynodontia	Dicynodontia	Dicynodontia	ok
+Mammiferi preistorici	Thrinaxodon	Thrinaxodon	Thrinaxodon	Thrinaxodon	ok
+Mammiferi preistorici	Inostrancevia	Inostrancevia	Inostrancevia	Inostrancevia	ok
+Mammiferi preistorici	Primi mammiferi:	First mammals			ok
+Mammiferi preistorici	Mammaliaformi	Mammaliaformes	Mammaliaformes	Mammaliaformes	ok
+Mammiferi preistorici	Megazostrodon	Megazostrodon	Megazostrodon	Megazostrodon	ok
+Mammiferi preistorici	Castorocauda	Castorocauda	Castorocauda lutrasimilis	Castorocauda	ok
+Mammiferi preistorici	Multitubercolati	Multituberculata	Multituberculata	Multituberculata	ok
+Mammiferi preistorici	Eomaia	Eomaia	Eomaia scansoria	Eomaia	ok
+Mammiferi preistorici	Repenomamus	Repenomamus	Repenomamus	Repenomamus	ok
+Mammiferi preistorici	Purgatorius	Purgatorius	Purgatorius	Purgatorius	ok
+Mammiferi preistorici	Predatori estinti:	Extinct predators			ok
+Mammiferi preistorici	Hyaenodon	Hyaenodon	Hyaenodon	Hyaenodon	ok
+Mammiferi preistorici	Mesonichidi	Mesonychidae		Mesonychidae	ok
+Mammiferi preistorici	Amphicyon	Amphicyon	Amphicyon	Amphicyon	ok
+Mammiferi preistorici	Nimravidi	Nimravidae	Nimravidae	Nimravidae	ok
+Mammiferi preistorici	Borophagus	Borophagus	Borophagus	Borophagus	ok
+Mammiferi preistorici	Enocione	Dire wolf	Aenocyon dirus	Dire wolf	ok
+Mammiferi preistorici	Iena delle caverne	Cave hyena	Crocuta crocuta spelaea	Cave hyena	ok
+Mammiferi preistorici	Ungulati estinti:	Extinct ungulates			ok
+Mammiferi preistorici	Brontoteri	Brontotheriidae	Brontotheriidae	Brontotheriidae	ok
+Mammiferi preistorici	Calicoteri	Chalicotheriidae	Chalicotheriidae	Chalicotheriidae	ok
+Mammiferi preistorici	Macrauchenia	Macrauchenia	Macrauchenia	Macrauchenia	ok
+Mammiferi preistorici	Notoungulati	Notoungulata	Notoungulata	Notoungulata	ok
+Mammiferi preistorici	Coryphodon	Coryphodon	Coryphodon	Coryphodon	ok
+Mammiferi preistorici	Entelodontidi	Entelodontidae	Entelodontidae	Entelodontidae	ok
+Mammiferi preistorici	Sivatherium	Sivatherium	Sivatherium	Sivatherium	ok
+Mammiferi preistorici	Cavalli rinoceronti e cammelli:	Horses, rhinos and camels			ok
+Mammiferi preistorici	Eohippus	Eohippus	Eohippus angustidens	Eohippus	ok
+Mammiferi preistorici	Hipparion	Hipparion	Hipparion	Hipparion	ok
+Mammiferi preistorici	Palaeotherium	Palaeotherium	Palaeotherium	Palaeotherium	ok
+Mammiferi preistorici	Elasmotherium	Elasmotherium	Elasmotherium	Elasmotherium	ok
+Mammiferi preistorici	Teleoceras	Teleoceras	Teleoceras	Teleoceras	ok
+Mammiferi preistorici	Aepycamelus	Aepycamelus	Aepycamelus	Aepycamelus	ok
+Mammiferi preistorici	Proboscidati e altri giganti:	Proboscideans and other giants			ok
+Mammiferi preistorici	Moeritherium	Moeritherium	Moeritherium	Moeritherium	ok
+Mammiferi preistorici	Platybelodon	Platybelodon	Platybelodon	Platybelodon	ok
+Mammiferi preistorici	Gonfoteri	Gomphothere	Gomphotheriidae	Gomphothere	ok
+Mammiferi preistorici	Stegodon	Stegodon	Stegodon	Stegodon	ok
+Mammiferi preistorici	Arsinoitherium	Arsinoitherium	Arsinoitherium	Arsinoitherium	ok
+Mammiferi preistorici	Desmostili	Desmostylia	Desmostylia	Desmostylia	ok
+Mammiferi preistorici	Megalonyx	Megalonyx	Megalonyx	Megalonyx	ok

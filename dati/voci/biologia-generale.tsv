@@ -63,6 +63,7 @@ Membrana cellulare	Fosfolipidi	Phospholipids	Fosfolipide	Phospholipid	ok
 Membrana cellulare	Colesterolo	Cholesterol	Colesterolo	Cholesterol	ok
 Membrana cellulare	Zattere lipidiche	Lipid rafts	Zattera lipidica	Lipid raft	ok
 Membrana cellulare	Glicocalice	Glycocalyx	Glicocalice	Glycocalyx	ok
+Membrana cellulare	Membrana biologica	Biological membrane		Biological membrane	ok
 Membrana cellulare	Proteine di membrana:	Membrane proteins			ok
 Membrana cellulare	Proteine integrali di membrana	Integral membrane proteins	Proteine intrinseche di membrana	Integral membrane protein	ok
 Membrana cellulare	Proteine periferiche di membrana	Peripheral membrane proteins		Peripheral membrane protein	ok
@@ -70,6 +71,7 @@ Membrana cellulare	Canali ionici	Ion channels	Canale ionico	Ion channel	ok
 Membrana cellulare	Acquaporine	Aquaporins	Acquaporine	Aquaporin	ok
 Membrana cellulare	Trasportatori	Membrane transporters	Trasportatore di membrana	Membrane transport protein	ok
 Membrana cellulare	Recettori di membrana	Membrane receptors	Recettore transmembrana	Cell surface receptor	ok
+Membrana cellulare	ATPasi	ATPase	ATPasi	ATPase	ok
 Membrana cellulare	Trasporto passivo:	Passive transport			ok
 Membrana cellulare	Permeabilità selettiva	Selective permeability	Membrana semipermeabile	Semipermeable membrane	ok
 Membrana cellulare	Diffusione semplice	Simple diffusion		Molecular diffusion	ok
@@ -95,12 +97,14 @@ Membrana cellulare	Desmosomi	Desmosomes	Desmosoma	Desmosome	ok
 Membrana cellulare	Giunzioni comunicanti	Gap junctions	Gap junction	Gap junction	ok
 Membrana cellulare	Plasmodesmi	Plasmodesmata	Plasmodesma	Plasmodesma	ok
 Membrana cellulare	Integrine	Integrins	Integrina	Integrin	ok
+Membrana cellulare	Giunzione cellulare	Cell junction	Giunzione cellulare	Cell junction	ok
 Membrana cellulare	Segnalazione:	Signaling			ok
 Membrana cellulare	Recettori accoppiati a proteine G	G protein-coupled receptors	Recettori accoppiati a proteine G	G protein-coupled receptor	ok
 Membrana cellulare	Recettori tirosin-chinasici	Receptor tyrosine kinases	Recettori tirosin chinasici	Receptor tyrosine kinase	ok
 Membrana cellulare	Secondi messaggeri	Second messengers	Secondo messaggero	Second messenger system	ok
 Membrana cellulare	AMP ciclico	Cyclic AMP	Adenosina monofosfato ciclico	Cyclic adenosine monophosphate	ok
 Membrana cellulare	Trasduzione del segnale	Signal transduction	Trasduzione del segnale	Signal transduction	ok
+Membrana cellulare	Cascata biochimica	Biochemical cascade		Biochemical cascade	ok
 Nucleo cellulare	Struttura:	Structure			ok
 Nucleo cellulare	Involucro nucleare	Nuclear envelope	Membrana nucleare	Nuclear envelope	ok
 Nucleo cellulare	Lamina nucleare	Nuclear lamina	Lamina nucleare	Nuclear lamina	ok
@@ -247,6 +251,7 @@ Cellule staminali	Medicina rigenerativa	Regenerative medicine	Medicina rigenerat
 Cellule staminali	Organoidi	Organoids	Organoide	Organoid	ok
 Cellule staminali	Modelli di malattia	Disease models		Medical model	ok
 Cellule staminali	Riprogrammazione cellulare	Cell reprogramming	Riprogrammazione epigenetica	Epigenetic reprogramming	ok
+Cellule staminali	Terapia con cellule staminali	Stem-cell therapy		Stem-cell therapy	ok
 Cellule staminali	Questioni aperte:	Open questions			ok
 Cellule staminali	Cellule staminali tumorali	Cancer stem cells	Cellula staminale tumorale	Cancer stem cell	ok
 Cellule staminali	Bioetica degli embrioni	Embryo bioethics		Stem cell controversy	ok
@@ -327,6 +332,7 @@ Organelli	Clatrina	Clathrin	Clatrina	Clathrin	ok
 Organelli	Proteine COPI	COPI proteins		COPI	ok
 Organelli	Proteine COPII	COPII proteins		COPII	ok
 Organelli	Peptide segnale	Signal peptide	Peptide segnale	Signal peptide	ok
+Organelli	Sistema di endomembrane	Endomembrane system	Sistema endomembranoso	Endomembrane system	ok
 Citoscheletro	Microfilamenti:	Microfilaments			ok
 Citoscheletro	Actina	Actin	Actina	Actin	ok
 Citoscheletro	Miosina	Myosin	Miosina	Myosin	ok
@@ -357,6 +363,7 @@ Citoscheletro	Lamellipodi	Lamellipodia	Lamellipodio	Lamellipodium	ok
 Citoscheletro	Filopodi	Filopodia		Filopodia	ok
 Citoscheletro	Pseudopodi	Pseudopodia	Pseudopodo	Pseudopodia	ok
 Citoscheletro	Movimento ameboide	Amoeboid movement	Movimento ameboide	Amoeboid movement	ok
+Citoscheletro	Migrazione cellulare	Cell migration	Migrazione cellulare	Cell migration	ok
 Citoscheletro	Farmaci e tossine:	Drugs and toxins			ok
 Citoscheletro	Colchicina	Colchicine	Colchicina	Colchicine	ok
 Citoscheletro	Taxolo	Paclitaxel	Taxolo	Paclitaxel	ok
@@ -373,6 +380,7 @@ Proteine	Struttura terziaria	Tertiary structure	Struttura terziaria	Protein tert
 Proteine	Struttura quaternaria	Quaternary structure	Struttura quaternaria	Protein quaternary structure	ok
 Proteine	Dominio proteico	Protein domain	Dominio (biochimica)	Protein domain	ok
 Proteine	Legame peptidico	Peptide bond	Legame peptidico	Peptide bond	ok
+Proteine	Peptide	Peptide	Peptide	Peptide	ok
 Proteine	Forme ricorrenti:	Recurring shapes			ok
 Proteine	Alfa elica	Alpha helix	Alfa elica	Alpha helix	ok
 Proteine	Foglietto beta	Beta sheet	Foglietto β	Beta sheet	ok
@@ -441,6 +449,7 @@ Enzimi	Ioni metallici	Metal ions	Metalloproteina	Metalloprotein	ok
 Enzimi	NAD	NAD	Nicotinammide adenina dinucleotide	Nicotinamide adenine dinucleotide	ok
 Enzimi	Coenzima A	Coenzyme A	Coenzima A	Coenzyme A	ok
 Enzimi	FAD	FAD	Flavina adenina dinucleotide	Flavin adenine dinucleotide	ok
+Enzimi	Glutatione	Glutathione	Glutatione	Glutathione	ok
 Enzimi	Regolazione:	Regulation			ok
 Enzimi	Inibizione competitiva	Competitive inhibition	Inibitore competitivo	Competitive inhibition	ok
 Enzimi	Inibizione non competitiva	Non-competitive inhibition		Non-competitive inhibition	ok
@@ -469,6 +478,7 @@ Carboidrati	Galattosio	Galactose	Galattosio	Galactose	ok
 Carboidrati	Ribosio	Ribose	Ribosio	Ribose	ok
 Carboidrati	Desossiribosio	Deoxyribose	Deossiribosio	Deoxyribose	ok
 Carboidrati	Mannosio	Mannose	Mannosio	Mannose	ok
+Carboidrati	Gliceraldeide	Glyceraldehyde	Gliceraldeide	Glyceraldehyde	ok
 Carboidrati	Disaccaridi:	Disaccharides			ok
 Carboidrati	Saccarosio	Sucrose	Saccarosio	Sucrose	ok
 Carboidrati	Lattosio	Lactose	Lattosio	Lactose	ok
@@ -630,6 +640,7 @@ Amminoacidi	Carbonio alfa	Alpha carbon		Alpha and beta carbon	ok
 Amminoacidi	Chiralità	Chirality	Chiralità (chimica)	Chirality (chemistry)	ok
 Amminoacidi	Zwitterione	Zwitterion	Zwitterione	Zwitterion	ok
 Amminoacidi	Punto isoelettrico	Isoelectric point	Punto isoelettrico	Isoelectric point	ok
+Amminoacidi	Amminoacidi proteinogenici	Proteinogenic amino acid	Amminoacidi proteinogenici	Proteinogenic amino acid	ok
 Amminoacidi	Apolari:	Nonpolar			ok
 Amminoacidi	Alanina	Alanine	Alanina	Alanine	ok
 Amminoacidi	Valina	Valine	Valina	Valine	ok
@@ -715,6 +726,7 @@ Pigmenti	Flavonoidi	Flavonoids	Flavonoidi	Flavonoid	ok
 Pigmenti	Betalaine	Betalains	Betalaina	Betalain	ok
 Pigmenti	Licopene	Lycopene	Licopene	Lycopene	ok
 Pigmenti	Xantofille	Xanthophylls	Xantofille	Xanthophyll	ok
+Pigmenti	Luteina	Lutein	Luteina	Lutein	ok
 Pigmenti	Animali:	Animal pigments			ok
 Pigmenti	Eumelanina	Eumelanin	Melanina	Melanin	ok
 Pigmenti	Feomelanina	Pheomelanin	Feomelanina	Pheomelanin	ok
@@ -957,6 +969,8 @@ Sistema nervoso	Nervi spinali	Spinal nerves	Nervo spinale	Spinal nerve	ok
 Sistema nervoso	Gangli	Ganglia	Ganglio	Ganglion	ok
 Sistema nervoso	Nervi sensitivi	Sensory nerves		Sensory nerve	ok
 Sistema nervoso	Nervi motori	Motor nerves		Motor nerve	ok
+Sistema nervoso	Nervo	Nerve	Nervo	Nerve	ok
+Sistema nervoso	Sistema sensoriale	Sensory nervous system	Sensibilità (fisiologia)	Sensory nervous system	ok
 Sistema nervoso	Sistema autonomo:	Autonomic system			ok
 Sistema nervoso	Sistema simpatico	Sympathetic system	Sistema nervoso simpatico	Sympathetic nervous system	ok
 Sistema nervoso	Sistema parasimpatico	Parasympathetic system	Sistema nervoso parasimpatico	Parasympathetic nervous system	ok
@@ -995,6 +1009,8 @@ Circolazione	Capillari	Capillaries	Capillare	Capillary	ok
 Circolazione	Arteriole	Arterioles	Arteriola	Arteriole	ok
 Circolazione	Aorta	Aorta	Aorta	Aorta	ok
 Circolazione	Endotelio	Endothelium	Tessuto endoteliale	Endothelium	ok
+Circolazione	Venula	Venule	Venula	Venule	ok
+Circolazione	Vasi sanguigni	Blood vessel	Vaso sanguigno	Blood vessel	ok
 Circolazione	Circuiti:	Circuits			ok
 Circolazione	Circolazione polmonare	Pulmonary circulation	Piccola circolazione	Pulmonary circulation	ok
 Circolazione	Circolazione sistemica	Systemic circulation	Apparato circolatorio	Circulatory system	ok
@@ -1009,6 +1025,7 @@ Circolazione	Plasma	Plasma	Plasma (biologia)	Blood plasma	ok
 Circolazione	Coagulazione	Coagulation	Coagulazione	Coagulation	ok
 Circolazione	Gruppi sanguigni	Blood groups	Gruppo sanguigno	Blood type	ok
 Circolazione	Emopoiesi	Haematopoiesis	Emopoiesi	Haematopoiesis	ok
+Circolazione	Cellule del sangue	Blood cell		Blood cell	ok
 Circolazione	Pressione:	Pressure			ok
 Circolazione	Pressione arteriosa	Blood pressure	Pressione del sangue	Blood pressure	ok
 Circolazione	Polso	Pulse	Polso arterioso	Pulse	ok
@@ -1058,6 +1075,7 @@ Respirazione	Chemocettori	Chemoreceptors	Chemiorecettore	Chemoreceptor	ok
 Respirazione	Iperventilazione	Hyperventilation	Iperventilazione	Hyperventilation	ok
 Respirazione	Apnea	Apnea	Apnea	Apnea	ok
 Respirazione	Acclimatazione alla quota	Altitude acclimatization		Effects of high altitude on humans	ok
+Respirazione	Eruttazione	Belching	Eruttazione	Belching	ok
 Respirazione	Negli animali:	In animals			ok
 Respirazione	Branchie	Gills	Branchia	Gill	ok
 Respirazione	Trachee degli insetti	Insect tracheae	Apparato respiratorio degli insetti	Respiratory system of insects	ok
@@ -1109,6 +1127,7 @@ Digestione	Ventriglio	Gizzard	Ventriglio	Gizzard	ok
 Digestione	Ingluvie	Crop	Gozzo (anatomia)	Crop (anatomy)	ok
 Digestione	Cavità gastrovascolare	Gastrovascular cavity	Cavità gastrovascolare	Gastrovascular cavity	ok
 Digestione	Digestione extracellulare	Extracellular digestion	Digestione	Digestion	ok
+Digestione	Rigurgito	Regurgitation	Rigurgito	Regurgitation (digestion)	ok
 Ormoni	Ghiandole:	Glands			ok
 Ormoni	Ipofisi	Pituitary gland	Ipofisi	Pituitary gland	ok
 Ormoni	Ipotalamo	Hypothalamus	Ipotalamo	Hypothalamus	ok
@@ -1135,6 +1154,8 @@ Ormoni	Adrenalina	Adrenaline	Adrenalina	Adrenaline	ok
 Ormoni	Noradrenalina	Norepinephrine	Noradrenalina	Norepinephrine	ok
 Ormoni	Aldosterone	Aldosterone	Aldosterone	Aldosterone	ok
 Ormoni	Asse ipotalamo-ipofisi-surrene	HPA axis		Hypothalamic–pituitary–adrenal axis	ok
+Ormoni	Glucocorticoidi	Glucocorticoid	Glucocorticoide	Glucocorticoid	ok
+Ormoni	Catecolamine	Catecholamine	Catecolamina	Catecholamine	ok
 Ormoni	Sessuali e riproduttivi:	Sex and reproduction			ok
 Ormoni	Testosterone	Testosterone	Testosterone	Testosterone	ok
 Ormoni	Estrogeni	Estrogens	Estrogeno	Estrogen	ok
@@ -1142,6 +1163,8 @@ Ormoni	Progesterone	Progesterone	Progesterone	Progesterone	ok
 Ormoni	Ossitocina	Oxytocin	Ossitocina	Oxytocin	ok
 Ormoni	Prolattina	Prolactin	Prolattina	Prolactin	ok
 Ormoni	Gonadotropine	Gonadotropins	Gonadotropina	Gonadotropin	ok
+Ormoni	Androgeni	Androgen	Androgeno	Androgen	ok
+Ormoni	Estradiolo	Estradiol	Estradiolo	Estradiol	ok
 Ormoni	Funzionamento:	How they work			ok
 Ormoni	Recettori ormonali	Hormone receptors	Recettori ormonali	Hormone receptor	ok
 Ormoni	Retroazione negativa	Negative feedback	Retroazione negativa	Negative feedback	ok
@@ -1153,6 +1176,7 @@ Ormoni	Ecdisone	Ecdysone	Ecdisone	Ecdysone	ok
 Ormoni	Ormone giovanile	Juvenile hormone	Neotenina	Juvenile hormone	ok
 Ormoni	Feromoni	Pheromones	Feromone	Pheromone	ok
 Ormoni	Fitormoni	Plant hormones	Fitormone	Plant hormone	ok
+Ormoni	Giasmonati	Jasmonate	Jasmonato	Jasmonate	ok
 Riproduzione	Asessuata:	Asexual			ok
 Riproduzione	Scissione binaria	Binary fission	Scissione (biologia)	Fission (biology)	ok
 Riproduzione	Gemmazione	Budding	Gemmazione	Budding	ok
@@ -1167,6 +1191,8 @@ Riproduzione	Isogamia	Isogamy	Isogamia	Isogamy	ok
 Riproduzione	Anisogamia	Anisogamy		Anisogamy	ok
 Riproduzione	Ermafroditismo	Hermaphroditism	Ermafroditismo	Hermaphroditism	ok
 Riproduzione	Alternanza di generazioni	Alternation of generations	Ciclo vitale aplodiplonte	Alternation of generations	ok
+Riproduzione	Linea germinale	Germline	Linea germinale	Germline	ok
+Riproduzione	Sesso biologico	Biological sex	Sesso (biologia)	Biological sex	ok
 Riproduzione	Apparato maschile:	Male system			ok
 Riproduzione	Testicoli	Testes	Testicolo	Testicle	ok
 Riproduzione	Spermatogenesi	Spermatogenesis	Spermatogenesi	Spermatogenesis	ok
@@ -1182,6 +1208,7 @@ Riproduzione	Utero	Uterus	Utero	Uterus	ok
 Riproduzione	Vagina	Vagina	Vagina	Vagina	ok
 Riproduzione	Clitoride	Clitoris	Clitoride	Clitoris	ok
 Riproduzione	Mammella	Breast	Mammella	Breast	ok
+Riproduzione	Capezzolo	Nipple	Capezzolo	Nipple	ok
 Riproduzione	Ciclo mestruale:	Menstrual cycle			ok
 Riproduzione	Follicolo ovarico	Ovarian follicle	Follicolo ovarico	Ovarian follicle	ok
 Riproduzione	Ovulazione	Ovulation	Ovulazione	Ovulation	ok
@@ -1210,6 +1237,7 @@ Sistema immunitario	Cellule natural killer	Natural killer cells	Linfocita NK	Nat
 Sistema immunitario	Sistema del complemento	Complement system	Sistema del complemento	Complement system	ok
 Sistema immunitario	Infiammazione	Inflammation	Infiammazione	Inflammation	ok
 Sistema immunitario	Recettori Toll-like	Toll-like receptors	Toll-like receptor	Toll-like receptor	ok
+Sistema immunitario	Eosinofili	Eosinophil	Granulocita eosinofilo	Eosinophil	ok
 Sistema immunitario	Immunità adattativa:	Adaptive immunity			ok
 Sistema immunitario	Linfociti B	B cells	Linfocita B	B cell	ok
 Sistema immunitario	Linfociti T helper	Helper T cells	Linfocita T helper	T helper cell	ok
@@ -1272,6 +1300,7 @@ Escrezione	Uretere	Ureter	Uretere	Ureter	ok
 Escrezione	Vescica	Bladder	Vescica urinaria	Bladder	ok
 Escrezione	Uretra	Urethra	Uretra	Urethra	ok
 Escrezione	Minzione	Urination	Minzione	Urination	ok
+Escrezione	Apparato urinario	Urinary system	Apparato urinario	Urinary system	ok
 Escrezione	Regolazione:	Regulation			ok
 Escrezione	Ormone antidiuretico	Antidiuretic hormone	Vasopressina	Vasopressin	ok
 Escrezione	Aldosterone	Aldosterone	Aldosterone	Aldosterone	ok
@@ -1295,6 +1324,10 @@ Termoregolazione	Endotermia	Endothermy		Endotherm	ok
 Termoregolazione	Ectotermia	Ectothermy	Ectotermia	Ectotherm	ok
 Termoregolazione	Omeotermia	Homeothermy	Omeotermia	Homeothermy	ok
 Termoregolazione	Eterotermia	Heterothermy	Eterotermia	Heterothermy	ok
+Termoregolazione	Pecilotermia	Poikilothermy		Poikilotherm	ok
+Termoregolazione	Euritermia	Eurythermy	Euritermia	Eurytherm	ok
+Termoregolazione	Stenotermia	Stenothermy	Stenotermia	Stenotherm	ok
+Termoregolazione	Mesotermia	Mesothermy		Mesotherm	ok
 Termoregolazione	Scambi di calore:	Heat exchange			ok
 Termoregolazione	Conduzione	Conduction	Conduzione termica	Thermal conduction	ok
 Termoregolazione	Convezione	Convection	Convezione	Convection	ok
@@ -1314,6 +1347,8 @@ Termoregolazione	Tessuto adiposo bruno	Brown adipose tissue	Tessuto adiposo brun
 Termoregolazione	Piloerezione	Goose bumps	Piloerezione	Goose bumps	ok
 Termoregolazione	Isolamento termico	Thermal insulation	Isolamento termico	Thermal insulation	ok
 Termoregolazione	Proteine antigelo	Antifreeze proteins	Proteina antigelo	Antifreeze protein	ok
+Termoregolazione	Cleptotermia	Kleptothermy		Kleptothermy	ok
+Termoregolazione	Gigantotermia	Gigantothermy	Gigantotermia	Gigantothermy	ok
 Termoregolazione	Controllo:	Control			ok
 Termoregolazione	Ipotalamo	Hypothalamus	Ipotalamo	Hypothalamus	ok
 Termoregolazione	Termocettori	Thermoreceptors	Termocettore	Thermoreceptor	ok
@@ -1327,11 +1362,13 @@ Termoregolazione	Ibernazione	Hibernation	Ibernazione	Hibernation	ok
 Termoregolazione	Torpore	Torpor	Torpore	Torpor	ok
 Termoregolazione	Regola di Bergmann	Bergmann's rule	Regola di Bergmann	Bergmann's rule	ok
 Termoregolazione	Regola di Allen	Allen's rule	Regola di Allen	Allen's rule	ok
+Termoregolazione	Ipertermia	Hyperthermia	Ipertermia	Hyperthermia	ok
 Muscoli	Tipi:	Types			ok
 Muscoli	Muscolo scheletrico	Skeletal muscle		Skeletal muscle	ok
 Muscoli	Muscolo liscio	Smooth muscle	Tessuto muscolare liscio	Smooth muscle	ok
 Muscoli	Muscolo cardiaco	Cardiac muscle	Miocardio	Cardiac muscle	ok
 Muscoli	Muscoli striati	Striated muscles	Tessuto muscolare striato	Striated muscle tissue	ok
+Muscoli	Sistema muscolare	Muscular system	Sistema muscolare	Muscular system	ok
 Muscoli	Struttura:	Structure			ok
 Muscoli	Fibra muscolare	Muscle fiber	Fibrocellula	Muscle cell	ok
 Muscoli	Miofibrille	Myofibrils	Miofibrilla	Myofibril	ok
@@ -1377,6 +1414,8 @@ Fecondazione	Chemiotassi degli spermatozoi	Sperm chemotaxis		Sperm chemotaxis	ok
 Fecondazione	Reazione acrosomiale	Acrosome reaction		Acrosome reaction	ok
 Fecondazione	Fusione dei gameti	Gamete fusion	Fecondazione	Fertilisation	ok
 Fecondazione	Anfimissi	Amphimixis	Fecondazione	Fertilisation	ok
+Fecondazione	Inseminazione	Insemination		Insemination	ok
+Fecondazione	Eiaculazione	Ejaculation	Eiaculazione	Ejaculation	ok
 Fecondazione	Blocco della polispermia:	Polyspermy block			ok
 Fecondazione	Reazione corticale	Cortical reaction		Cortical reaction	ok
 Fecondazione	Blocco rapido	Fast block		Polyspermy	ok
@@ -1443,12 +1482,14 @@ Embrione	Teratogeni	Teratogens	Teratogenesi	Teratology	ok
 Embrione	Gravidanza ectopica	Ectopic pregnancy	Gravidanza ectopica	Ectopic pregnancy	ok
 Embrione	Gemelli	Twins	Gemelli (biologia)	Twin	ok
 Embrione	Malformazioni congenite	Birth defects	Malattia congenita	Birth defect	ok
+Embrione	Gemelli siamesi	Conjoined twins	Gemelli siamesi	Conjoined twins	ok
 Differenziamento cellulare	Meccanismi:	Mechanisms			ok
 Differenziamento cellulare	Espressione genica differenziale	Differential gene expression	Regolazione genica	Regulation of gene expression	ok
 Differenziamento cellulare	Determinazione	Cell determination	Differenziazione cellulare	Cellular differentiation	ok
 Differenziamento cellulare	Induzione	Induction	Differenziazione cellulare	Cellular differentiation	ok
 Differenziamento cellulare	Inibizione laterale	Lateral inhibition		Lateral inhibition	ok
 Differenziamento cellulare	Memoria epigenetica	Epigenetic memory	Epigenetica	Epigenetics	ok
+Differenziamento cellulare	Polarità cellulare	Cell polarity		Cell polarity	ok
 Differenziamento cellulare	Segnali:	Signals			ok
 Differenziamento cellulare	Via di Wnt	Wnt pathway	Via di segnalazione di Wnt	Wnt signaling pathway	ok
 Differenziamento cellulare	Via di Notch	Notch pathway	Notch	Notch signaling pathway	ok
@@ -1473,6 +1514,7 @@ Differenziamento cellulare	Osteoblasti	Osteoblasts	Osteoblasto	Osteoblast	ok
 Differenziamento cellulare	Epatociti	Hepatocytes	Epatocita	Hepatocyte	ok
 Differenziamento cellulare	Cheratinociti	Keratinocytes	Cheratinocita	Keratinocyte	ok
 Differenziamento cellulare	Cellule germinali	Germ cells	Cellula germinale	Germ cell	ok
+Differenziamento cellulare	Cellule somatiche	Somatic cell	Cellula somatica	Somatic cell	ok
 Differenziamento cellulare	Tornare indietro:	Going back			ok
 Differenziamento cellulare	Dedifferenziamento	Dedifferentiation		Dedifferentiation	ok
 Differenziamento cellulare	Transdifferenziamento	Transdifferentiation	Transdifferenziazione	Transdifferentiation	ok
@@ -1565,6 +1607,8 @@ Tassonomia	Priorità	Priority		Priority (biology)	ok
 Tassonomia	Sinonimo	Synonym	Sinonimo (tassonomia)	Synonym (taxonomy)	ok
 Tassonomia	Olotipo	Holotype	Olotipo	Holotype	ok
 Tassonomia	Autore del nome	Name authority		Author citation (zoology)	ok
+Tassonomia	Taxon	Taxon	Taxon	Taxon	ok
+Tassonomia	Incertae sedis	Incertae sedis	Incertae sedis	Incertae sedis	ok
 Tassonomia	Codici:	Codes			ok
 Tassonomia	Codice di nomenclatura zoologica	Zoological nomenclature code	Codice internazionale di nomenclatura zoologica	International Code of Zoological Nomenclature	ok
 Tassonomia	Codice di nomenclatura botanica	Botanical nomenclature code	Codice internazionale per la nomenclatura delle alghe, funghi e piante	International Code of Nomenclature for algae, fungi, and plants	ok
@@ -1576,6 +1620,8 @@ Tassonomia	Descrizione delle specie	Species description		Species description	ok
 Tassonomia	Fenetica	Phenetics	Fenetica	Phenetics	ok
 Tassonomia	Cladistica	Cladistics	Cladistica	Cladistics	ok
 Tassonomia	DNA barcoding	DNA barcoding	DNA barcoding	DNA barcoding	ok
+Tassonomia	Specie tipo	Type species	Serie tipo	Type species	ok
+Tassonomia	Genere tipo	Type genus		Type genus	ok
 Tassonomia	Collezioni:	Collections			ok
 Tassonomia	Musei di storia naturale	Natural history museums	Museo di storia naturale	Natural history museum	ok
 Tassonomia	Erbari	Herbaria	Erbario (raccolta)	Herbarium	ok
@@ -1659,6 +1705,7 @@ Domini e regni	Virus	Viruses	Virus (biologia)	Virus	ok
 Domini e regni	Archei di Asgard	Asgard archaea	Asgard (Archaea)	Asgard archaea	ok
 Domini e regni	Virus giganti	Giant viruses		Giant virus	ok
 Domini e regni	Viroidi	Viroids	Viroide	Viroid	ok
+Domini e regni	Forme di vita non cellulari	Non-cellular life	Acytota	Non-cellular life	ok
 Filogenesi	Alberi:	Trees			ok
 Filogenesi	Albero filogenetico	Phylogenetic tree	Albero filogenetico	Phylogenetic tree	ok
 Filogenesi	Cladogramma	Cladogram	Cladogramma	Cladogram	ok
@@ -1745,6 +1792,8 @@ Biomeccanica	Salto	Jumping	Salto (movimento)	Jumping	ok
 Biomeccanica	Nuoto degli animali	Animal swimming		Aquatic locomotion	ok
 Biomeccanica	Volo animale	Animal flight		Flying and gliding animals	ok
 Biomeccanica	Arrampicata	Climbing	Arboricolo	Arboreal locomotion	ok
+Biomeccanica	Locomozione animale	Animal locomotion	Locomozione animale	Animal locomotion	ok
+Biomeccanica	Locomozione terrestre	Terrestrial locomotion	Locomozione terrestre	Terrestrial locomotion	ok
 Biomeccanica	Corpo umano:	Human body			ok
 Biomeccanica	Leve del corpo	Body levers	Leva (fisica)	Lever	ok
 Biomeccanica	Articolazioni	Joints	Articolazione	Joint	ok
@@ -1941,6 +1990,8 @@ Biologia dei sistemi	Trascrittomica	Transcriptomics	Trascrittomica	Transcriptomi
 Biologia dei sistemi	Proteomica	Proteomics	Proteomica	Proteomics	ok
 Biologia dei sistemi	Metabolomica	Metabolomics	Metabolomica	Metabolomics	ok
 Biologia dei sistemi	Integrazione multi-omica	Multi-omics integration		Multiomics	ok
+Biologia dei sistemi	Trascrittoma	Transcriptome	Trascrittoma	Transcriptome	ok
+Biologia dei sistemi	Proteoma	Proteome	Proteoma	Proteome	ok
 Biologia dei sistemi	Modelli:	Models			ok
 Biologia dei sistemi	Equazioni differenziali	Differential equations	Equazione differenziale	Differential equation	ok
 Biologia dei sistemi	Analisi del bilancio dei flussi	Flux balance analysis	Flux balance analysis	Flux balance analysis	ok
@@ -1997,3 +2048,4 @@ Origine della vita	Astrobiologia	Astrobiology	Astrobiologia	Astrobiology	ok
 Origine della vita	Esopianeti abitabili	Habitable exoplanets	Abitabilità planetaria	Planetary habitability	ok
 Origine della vita	Biofirme	Biosignatures	Biofirma	Biosignature	ok
 Origine della vita	Definizione di vita	Definition of life	Vita	Life	ok
+Origine della vita	Vita basata sul carbonio	Carbon-based life		Carbon-based life	ok

@@ -14,14 +14,14 @@ Struttura della materia: Fisica atomica, Fisica nucleare, Fisica delle particell
 Struttura della materia: Atomo, Tavola periodica, Orbitali, Legame chimico, Isotopi, Forze intermolecolari, Elementi chimici, Metalli di transizione, Lantanoidi e attinoidi
 Reazioni: Stechiometria, Acidi e basi, Ossidoriduzione, Cinetica chimica, Equilibrio chimico, Catalisi, Mole
 Stati e soluzioni: Gas, Liquidi, Solidi cristallini, Soluzioni, Colloidi, Miscele
-Chimica organica: Idrocarburi, Gruppi funzionali, Isomeria, Polimeri, Sintesi organica, Biomolecole
-Chimica inorganica: Metalli, Sali, Complessi di coordinazione, Chimica metallorganica, Ossidi, Acidi inorganici
+Chimica organica: Idrocarburi, Gruppi funzionali, Isomeria, Polimeri, Sintesi organica, Biomolecole, Sostanze naturali, Composti eterociclici
+Chimica inorganica: Metalli, Sali, Complessi di coordinazione, Chimica metallorganica, Ossidi, Acidi inorganici, Composti molecolari
 Chimica fisica: Termochimica, Elettrochimica, Fotochimica, Chimica quantistica, Chimica delle superfici
 Chimica analitica: Titolazione, Cromatografia, Spettroscopia, Spettrometria di massa, Risonanza magnetica nucleare
 Chimica applicata: Chimica ambientale, Chimica degli alimenti, Chimica farmaceutica, Chimica verde, Radiochimica
 
 ## Astronomia
-Osservare il cielo: Costellazioni, Telescopi, Radioastronomia, Sfera celeste, Distanze astronomiche, Stagioni ed equinozi, Osservatori
+Osservare il cielo: Costellazioni, Telescopi, Radioastronomia, Sfera celeste, Distanze astronomiche, Stagioni ed equinozi, Osservatori, Astronomia osservativa
 Sistema solare: Sole, Pianeti, Luna, Asteroidi, Comete, Eclissi, Pianeti nani, Satelliti naturali, Meteoriti, Vento solare
 Stelle: Formazione stellare, Evoluzione stellare, Supernove, Nane bianche, Stelle di neutroni, Diagramma Hertzsprung-Russell, Stelle binarie, Ammassi stellari, Pulsar
 Buchi neri: Orizzonte degli eventi, Buchi neri supermassicci, Radiazione di Hawking, Quasar

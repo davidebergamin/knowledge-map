@@ -303,6 +303,7 @@ Verdure	Bietola	Chard	Bietola	Chard	ok
 Verdure	Radicchio	Radicchio		Radicchio	ok
 Verdure	Cavolo cinese	Chinese cabbage	Cavolo di Pechino	Napa cabbage	ok
 Verdure	Rucola	Rocket		Eruca vesicaria	ok
+Verdure	Verza	Savoy cabbage	Verza	Savoy cabbage	ok
 Verdure	Radici e tuberi:	Roots and tubers			ok
 Verdure	Carota	Carrot	Carota	Carrot	ok
 Verdure	Patata	Potato	Solanum tuberosum	Potato	ok
@@ -334,6 +335,7 @@ Verdure	Zucchina	Zucchini		Zucchini	ok
 Verdure	Cetriolo	Cucumber	Cucumis sativus	Cucumber	ok
 Verdure	Zucca	Pumpkin	Zucca	Pumpkin	ok
 Verdure	Okra	Okra	Abelmoschus esculentus	Okra	ok
+Verdure	Mais dolce	Sweet corn		Sweet corn	ok
 Verdure	Alghe:	Seaweeds			ok
 Verdure	Nori	Nori	Nori	Nori	ok
 Verdure	Kombu	Kombu	Kombu	Kombu	ok
@@ -447,6 +449,8 @@ Legumi	Fagiolo nero	Black bean		Black turtle bean	ok
 Legumi	Fagiolo di Lima	Lima bean	Phaseolus lunatus	Lima bean	ok
 Legumi	Azuki	Adzuki bean	Vigna angularis	Adzuki bean	ok
 Legumi	Fagiolo mungo	Mung bean	Vigna radiata	Mung bean	ok
+Legumi	Fagiolo rosso	Kidney bean		Kidney bean	ok
+Legumi	Fagiolo urad	Urad bean	Vigna mungo	Vigna mungo	ok
 Legumi	Altri legumi:	Other pulses			ok
 Legumi	Ceci	Chickpeas	Cicer arietinum	Chickpea	ok
 Legumi	Lenticchie	Lentils	Vicia lens	Lentil	ok
@@ -507,6 +511,7 @@ Spezie	Scala di Scoville	Scoville scale	Scala di Scoville	Scoville scale	ok
 Spezie	Jalapeño	Jalapeño	Jalapeño	Jalapeño	ok
 Spezie	Habanero	Habanero	Habanero	Habanero	ok
 Spezie	Pepe di Sichuan	Sichuan pepper	Pepe del Sichuan	Sichuan pepper	ok
+Spezie	Pepe di Caienna	Cayenne pepper	Pepe di Caienna	Cayenne pepper	ok
 Spezie	Erbe aromatiche:	Herbs			ok
 Spezie	Basilico	Basil	Ocimum basilicum	Basil	ok
 Spezie	Prezzemolo	Parsley	Petroselinum crispum	Parsley	ok
@@ -596,6 +601,7 @@ Cereali	Miglio	Millet		Millet	ok
 Cereali	Teff	Teff	Eragrostis tef	Teff	ok
 Cereali	Fonio	Fonio		Fonio	ok
 Cereali	Khorasan	Khorasan wheat	Triticum turgidum turanicum	Khorasan wheat	ok
+Cereali	Eleusine	Finger millet	Eleusine coracana	Finger millet	ok
 Cereali	Pseudocereali:	Pseudocereals			ok
 Cereali	Quinoa	Quinoa	Chenopodium quinoa	Quinoa	ok
 Cereali	Grano saraceno	Buckwheat	Fagopyrum esculentum	Buckwheat	ok
@@ -608,6 +614,8 @@ Cereali	Riso glutinoso	Glutinous rice	Riso glutinoso	Glutinous rice	ok
 Cereali	Riso arborio	Arborio rice	Arborio (riso)	Arborio rice	ok
 Cereali	Riso integrale	Brown rice	Riso integrale	Brown rice	ok
 Cereali	Riso selvatico	Wild rice	Zizania	Wild rice	ok
+Cereali	Riso asiatico	Asian rice	Oryza sativa	Oryza sativa	ok
+Cereali	Riso africano	African rice	Oryza glaberrima	Oryza glaberrima	ok
 Cereali	Prodotti:	Products			ok
 Cereali	Farina	Flour	Farina	Flour	ok
 Cereali	Semola	Semolina	Semolino	Semolina	ok
@@ -632,6 +640,7 @@ Cereali	Nixtamalizzazione	Nixtamalization		Nixtamalization	ok
 Cereali	Parboilizzazione	Parboiling	Riso parboiled	Parboiled rice	ok
 Cereali	Glutine	Gluten	Glutine	Gluten	ok
 Cereali	Maltazione	Malting	Maltazione	Malting	ok
+Cereali	Riso bianco	White rice		White rice	ok
 Uova	Tipi:	Kinds			ok
 Uova	Uovo di gallina	Chicken egg	Uovo (alimento)	Eggs as food	ok
 Uova	Uovo di quaglia	Quail egg	Uovo di quaglia	Quail eggs	ok
@@ -686,6 +695,7 @@ Frutta	Albicocca	Apricot	Albicocca	Apricot	ok
 Frutta	Ciliegia	Cherry	Ciliegia	Cherry	ok
 Frutta	Prugna	Plum	Susina	Plum	ok
 Frutta	Oliva	Olive	Oliva	Olive	ok
+Frutta	Nashi	Asian pear	Pyrus pyrifolia	Pyrus pyrifolia	ok
 Frutta	Agrumi:	Citrus			ok
 Frutta	Arancia	Orange	Arancia	Orange (fruit)	ok
 Frutta	Limone	Lemon	Citrus × limon	Lemon	ok
@@ -694,6 +704,7 @@ Frutta	Pompelmo	Grapefruit	Citrus × paradisi	Grapefruit	ok
 Frutta	Lime	Lime	Limetta	Lime (fruit)	ok
 Frutta	Yuzu	Yuzu	Citrus × junos	Yuzu	ok
 Frutta	Bergamotto	Bergamot	Citrus × bergamia	Bergamot orange	ok
+Frutta	Pomelo	Pomelo	Citrus maxima	Pomelo	ok
 Frutta	Frutti di bosco:	Berries			ok
 Frutta	Fragola	Strawberry	Fragaria × ananassa	Strawberry	ok
 Frutta	Lampone	Raspberry	Lampone	Raspberry	ok
@@ -827,6 +838,8 @@ Funghi	Orecchione	Oyster mushroom	Pleurotus ostreatus	Pleurotus ostreatus	ok
 Funghi	Enoki	Enoki	Flammulina filiformis	Flammulina filiformis	ok
 Funghi	Cardoncello	King oyster mushroom	Pleurotus eryngii	Pleurotus eryngii	ok
 Funghi	Orecchio di Giuda	Wood ear		Auricularia heimuer	ok
+Funghi	Maitake	Maitake	Grifola frondosa	Grifola frondosa	ok
+Funghi	Fungo della paglia	Straw mushroom	Volvariella volvacea	Volvariella volvacea	ok
 Funghi	Selvatici:	Wild			ok
 Funghi	Porcino	Porcini	Boletus edulis	Boletus edulis	ok
 Funghi	Finferlo	Chanterelle		Chanterelle	ok
@@ -835,6 +848,7 @@ Funghi	Spugnola	Morel	Morchella	Morchella	ok
 Funghi	Mazza di tamburo	Parasol mushroom	Macrolepiota procera	Macrolepiota procera	ok
 Funghi	Chiodino	Honey fungus	Armillaria mellea	Armillaria mellea	ok
 Funghi	Matsutake	Matsutake	Tricholoma matsutake	Matsutake	ok
+Funghi	Coprino chiomato	Shaggy ink cap	Coprinus comatus	Coprinus comatus	ok
 Funghi	Tartufi:	Truffles			ok
 Funghi	Tartufo bianco	White truffle	Tuber magnatum	Tuber magnatum	ok
 Funghi	Tartufo nero	Black truffle	Tuber melanosporum	Tuber melanosporum	ok
@@ -1702,6 +1716,7 @@ Cucina cinese	Doubanjiang	Doubanjiang		Doubanjiang	ok
 Cucina cinese	Cavolo cinese	Napa cabbage	Cavolo di Pechino	Napa cabbage	ok
 Cucina cinese	Aceto di riso	Rice vinegar	Aceto di riso	Rice vinegar	ok
 Cucina cinese	Shaoxing	Shaoxing wine		Shaoxing wine	ok
+Cucina cinese	Gai lan	Gai lan	Broccolo cinese	Gai lan	ok
 Cucina cinese	Tecniche:	Techniques			ok
 Cucina cinese	Wok	Wok	Wok	Wok	ok
 Cucina cinese	Stir frying	Stir-frying	Frittura al salto	Stir frying	ok
@@ -1802,6 +1817,7 @@ Cucina indiana	Cumino	Cumin	Cuminum cyminum	Cumin	ok
 Cucina indiana	Tadka	Tadka		Tempering (spices)	ok
 Cucina indiana	Assafetida	Asafoetida		Asafoetida	ok
 Cucina indiana	Foglie di curry	Curry leaves		Curry tree	ok
+Cucina indiana	Amchur	Amchoor		Amchoor	ok
 Cucina indiana	Spuntini e accompagnamenti:	Snacks and sides			ok
 Cucina indiana	Samosa	Samosa	Samosa	Samosa	ok
 Cucina indiana	Pakora	Pakora	Pakora	Pakora	ok
@@ -1865,6 +1881,7 @@ Cucina messicana	Jalapeño	Jalapeño	Jalapeño	Jalapeño	ok
 Cucina messicana	Chipotle	Chipotle	Chipotle	Chipotle	ok
 Cucina messicana	Poblano	Poblano	Ancho Poblano	Poblano	ok
 Cucina messicana	Molcajete	Molcajete	Molcajete	Molcajete	ok
+Cucina messicana	Tomatillo	Tomatillo	Physalis philadelphica	Tomatillo	ok
 Cucina messicana	Bevande:	Drinks			ok
 Cucina messicana	Tequila	Tequila	Tequila	Tequila	ok
 Cucina messicana	Mezcal	Mezcal	Mescal (distillato)	Mezcal	ok

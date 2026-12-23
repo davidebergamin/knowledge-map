@@ -26,12 +26,12 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia (vista Struttura) 
 | Percorso | Cosa contiene |
 |---|---|
 | `mappa/NN-area.md` | I contenuti: un file per area, l'ordine dei file è l'ordine sulla mappa |
-| `mappa/dettagli/<disciplina>.md` | Il terzo livello: cosa c'è dentro ogni argomento e le persone. Fatte due aree intere: Matematica e informatica; Fisica, chimica e scienze della Terra |
-| `mappa/percorsi/<disciplina>.md` | I prerequisiti di ogni argomento, divisi per scuola in cui si incontra (o per livello, dove la scuola non dice molto) |
+| `mappa/dettagli/<disciplina>.md` | Il terzo livello: cosa c'è dentro ogni argomento e le persone. Ci sono tutte le 93 discipline |
+| `mappa/percorsi/<disciplina>.md` | I prerequisiti di ogni argomento, divisi per scuola in cui si incontra (o per livello, dove la scuola non dice molto). Ci sono per 33 discipline: dove l'ordine non è obbligato (storia, arti, mestieri) il percorso non si fa |
 | `dati/persone.json` | Date e descrizioni da Wikidata, scritte da `strumenti/persone.mjs`; le correzioni a mano restano |
 | `dati/voci/<disciplina>.tsv` | Per ogni nome: nome inglese e voci di Wikipedia, da `strumenti/voci.mjs`; «ok» in fondo vuol dire rivista |
 | `dati/persone-inglese.json` | Nome, descrizione inglese e voci delle persone, da `strumenti/persone-inglese.mjs` |
-| `dati/voci.json` | Titolo della voce inglese per le persone senza voce italiana, con un altro nome o con omonimi |
+| `dati/voci.json` | Titolo della voce inglese per le persone senza voce italiana, con un altro nome o con omonimi; oppure l'id Wikidata («Q…») se la voce manca |
 | `dati/essenziali.json` | 7.678 voci: le essenziali di Wikipedia (livello 4 senza biografie, città e paesi; livello 5 per Fisica), con cui si misura cosa manca |
 | `src/lib/mappa.ts` | Legge i file e li controlla: un errore ferma il build con file e riga |
 | `src/lib/lingua.ts` | Le due lingue: testi del sito, indirizzi, link a Wikipedia |
@@ -40,6 +40,7 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia (vista Struttura) 
 | `src/lib/percorso.ts` | Legge i percorsi, li controlla e calcola il disegno a strati |
 | `src/components/Percorso.astro` | Il disegno del Percorso, orizzontale e verticale |
 | `src/lib/muovi.ts` | Spostare e ingrandire con le dita, per entrambi i disegni |
+| `src/worker.js`, `src/pacchetti.js`, `strumenti/pacchetti.mjs` | Le pagine delle persone (27.000) superano i 20.000 file del piano gratuito di Cloudflare: dopo il build si raggruppano in pacchetti e il Worker le apre agli stessi indirizzi |
 | `src/components/Cerca.astro` | La ricerca (tasto `/`), sull'indice `indice.json` |
 
 ### Formato dei contenuti
@@ -94,5 +95,5 @@ Argomento: prerequisito, prerequisito, Altra disciplina/Argomento
 
 - Locale: `portless teacher npx astro dev` → http://teacher.localhost
 - Prova: `npm run build`. Dopo modifiche a disegno o contenuti, controllare a 1440, 1280 e 390 px che i nomi non si sovrappongano.
-- Pubblicazione: ogni versione nuova va online senza chiedere (deciso da Davide il 23 dicembre 2026): commit, push, `npm run deploy` (Cloudflare Workers), controllo dal vivo.
+- Pubblicazione: ogni versione nuova va online senza chiedere (deciso da Davide il 23 dicembre 2026): commit, push, `npm run deploy` (Cloudflare Workers; mai `wrangler deploy` da solo, salta i pacchetti delle persone), controllo dal vivo, persone comprese.
 - La versione precedente (mappa in pixel art con lezioni e progressi) è in git, fino al commit `8d7f124`.

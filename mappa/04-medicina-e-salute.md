@@ -8,7 +8,7 @@ Organi interni: Gastroenterologia, Epatologia, Nefrologia, Endocrinologia, Medic
 Nervi e sensi: Neurologia, Oculistica, Otorinolaringoiatria, Dermatologia, Malattia di Alzheimer, Epilessia
 Difese e tumori: Immunologia, Allergologia, Reumatologia, Malattie infettive, Oncologia, Malattie autoimmuni, AIDS
 Età della vita: Pediatria, Geriatria, Ginecologia, Ostetricia, Andrologia
-Cura: Medicina generale, Medicina d'urgenza, Terapia intensiva, Cure palliative, Medicine complementari
+Cura: Medicina generale, Medicina d'urgenza, Terapia intensiva, Cure palliative, Medicine complementari, Traumatologia
 
 ## Chirurgia
 Basi: Anatomia chirurgica, Asepsi, Suture, Strumenti chirurgici

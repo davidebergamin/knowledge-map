@@ -56,6 +56,7 @@
 	Terapia intensiva	Intensive care	Rianimazione	Intensive care medicine	ok
 	Cure palliative	Palliative care	Cure palliative	Palliative care	ok
 	Medicine complementari	Complementary medicine	Medicina alternativa	Alternative medicine	ok
+	Traumatologia	Traumatology	Traumatologia	Traumatology	ok
 Anatomia umana	Regioni del corpo:	Body regions			ok
 Anatomia umana	Testa	Head	Testa	Head	ok
 Anatomia umana	Collo	Neck	Collo	Neck	ok
@@ -64,6 +65,7 @@ Anatomia umana	Addome	Abdomen	Addome	Abdomen	ok
 Anatomia umana	Pelvi	Pelvis	Bacino (anatomia)	Pelvis	ok
 Anatomia umana	Arti superiori	Upper limbs	Arto superiore	Upper limb	ok
 Anatomia umana	Arti inferiori	Lower limbs	Arto inferiore	Human leg	ok
+Anatomia umana	Dorso	Human back	Schiena	Human back	ok
 Anatomia umana	Livelli:	Levels			ok
 Anatomia umana	Cellule	Cells	Cellula	Cell (biology)	ok
 Anatomia umana	Tessuti	Tissues	Tessuto (biologia)	Tissue (biology)	ok
@@ -81,6 +83,8 @@ Anatomia umana	Anatomia topografica	Topographical anatomy	Corpo umano	Human body
 Anatomia umana	Anatomia funzionale	Functional anatomy	Anatomia	Anatomy	ok
 Anatomia umana	Anatomia radiologica	Radiographic anatomy		Radiographic anatomy	ok
 Anatomia umana	Dissezione	Dissection	Dissezione (anatomia)	Dissection	ok
+Anatomia umana	Embriologia	Embryology	Embriologia	Embryology	ok
+Anatomia umana	Cadavere	Cadaver	Cadavere	Cadaver	ok
 Anatomia umana	Cavità e rivestimenti:	Cavities and linings			ok
 Anatomia umana	Cavità corporee	Body cavities		Body cavity	ok
 Anatomia umana	Cavità toracica	Thoracic cavity		Thoracic cavity	ok
@@ -96,6 +100,15 @@ Anatomia umana	Tavole anatomiche	Anatomical illustrations		Medical illustration	
 Anatomia umana	Cere anatomiche	Anatomical waxworks		Anatomical model	ok
 Anatomia umana	Gray's Anatomy	Gray's Anatomy	Anatomia del Gray	Gray's Anatomy	ok
 Anatomia umana	Plastinazione	Plastination	Plastinazione	Plastination	ok
+Anatomia umana	Parti del corpo:	Body parts			ok
+Anatomia umana	Guancia	Cheek	Guancia	Cheek	ok
+Anatomia umana	Fronte	Forehead	Fronte (anatomia)	Forehead	ok
+Anatomia umana	Ombelico	Navel	Ombelico	Navel	ok
+Anatomia umana	Avambraccio	Forearm	Avambraccio	Forearm	ok
+Anatomia umana	Dito	Finger		Finger	ok
+Anatomia umana	Inguine	Groin	Regione inguinale	Groin	ok
+Anatomia umana	Natiche	Buttocks	Natiche	Buttocks	ok
+Anatomia umana	Coscia	Thigh	Coscia	Thigh	ok
 Fisiologia umana	Equilibrio interno:	Internal balance			ok
 Fisiologia umana	Omeostasi	Homeostasis	Omeostasi	Homeostasis	ok
 Fisiologia umana	Retroazione negativa	Negative feedback	Retroazione negativa	Negative feedback	ok
@@ -184,6 +197,7 @@ Sistema immunitario	Cellule natural killer	Natural killer cells	Linfocita NK	Nat
 Sistema immunitario	Mastociti	Mast cells	Mastocita	Mast cell	ok
 Sistema immunitario	Sistema del complemento	Complement system	Sistema del complemento	Complement system	ok
 Sistema immunitario	Fagocitosi	Phagocytosis	Fagocitosi	Phagocytosis	ok
+Sistema immunitario	Basofili	Basophil	Granulocita basofilo	Basophil	ok
 Sistema immunitario	Immunità adattativa:	Adaptive immunity			ok
 Sistema immunitario	Linfociti T	T cells	Linfocita T	T cell	ok
 Sistema immunitario	Linfociti B	B cells	Linfocita B	B cell	ok
@@ -225,6 +239,7 @@ Apparato locomotore	Femore	Femur	Femore	Femur	ok
 Apparato locomotore	Bacino	Pelvis	Bacino (anatomia)	Pelvis	ok
 Apparato locomotore	Ossa della mano	Bones of the hand	Mano	Hand	ok
 Apparato locomotore	Ossa del piede	Bones of the foot	Piede	Foot	ok
+Apparato locomotore	Osso sacro	Sacrum	Osso sacro	Sacrum	ok
 Apparato locomotore	Articolazioni:	Joints			ok
 Apparato locomotore	Spalla	Shoulder joint	Articolazione scapolo-omerale	Shoulder joint	ok
 Apparato locomotore	Gomito	Elbow	Gomito	Elbow	ok
@@ -232,6 +247,7 @@ Apparato locomotore	Anca	Hip	Anca	Hip	ok
 Apparato locomotore	Ginocchio	Knee	Ginocchio	Knee	ok
 Apparato locomotore	Caviglia	Ankle	Caviglia	Ankle	ok
 Apparato locomotore	Dischi intervertebrali	Intervertebral discs	Disco intervertebrale	Intervertebral disc	ok
+Apparato locomotore	Polso	Wrist	Polso	Wrist	ok
 Apparato locomotore	Muscoli:	Muscles			ok
 Apparato locomotore	Bicipite brachiale	Biceps	Muscolo bicipite brachiale	Biceps	ok
 Apparato locomotore	Quadricipite	Quadriceps	Muscolo quadricipite femorale	Quadriceps	ok
@@ -240,12 +256,14 @@ Apparato locomotore	Addominali	Abdominal muscles	Muscolo retto dell'addome	Rectu
 Apparato locomotore	Muscolo trapezio	Trapezius	Muscolo trapezio	Trapezius	ok
 Apparato locomotore	Unità motoria	Motor unit	Unità motoria	Motor unit	ok
 Apparato locomotore	Sarcomero	Sarcomere	Sarcomero	Sarcomere	ok
+Apparato locomotore	Deltoide	Deltoid muscle	Muscolo deltoide	Deltoid muscle	ok
 Apparato locomotore	Tessuti di collegamento:	Connecting tissues			ok
 Apparato locomotore	Tendini	Tendons	Tendine	Tendon	ok
 Apparato locomotore	Legamenti	Ligaments	Legamento	Ligament	ok
 Apparato locomotore	Cartilagine articolare	Articular cartilage	Tessuto cartilagineo ialino	Hyaline cartilage	ok
 Apparato locomotore	Membrana sinoviale	Synovial membrane	Membrana sinoviale	Synovial membrane	ok
 Apparato locomotore	Menischi	Menisci	Menisco	Meniscus (anatomy)	ok
+Apparato locomotore	Legamento crociato anteriore	Anterior cruciate ligament	Legamento crociato anteriore	Anterior cruciate ligament	ok
 Apparato locomotore	Crescita dell'osso:	Bone growth			ok
 Apparato locomotore	Ossificazione	Ossification	Ossificazione	Ossification	ok
 Apparato locomotore	Cartilagine di accrescimento	Growth plate	Fisi	Epiphyseal plate	ok
@@ -260,6 +278,16 @@ Apparato locomotore	Scoliosi	Scoliosis	Scoliosi	Scoliosis	ok
 Apparato locomotore	Ernia del disco	Spinal disc herniation	Ernia del disco	Disc herniation	ok
 Apparato locomotore	Distrofia muscolare	Muscular dystrophy	Distrofia muscolare	Muscular dystrophy	ok
 Apparato locomotore	Osteomielite	Osteomyelitis	Osteomielite	Osteomyelitis	ok
+Apparato locomotore	Mialgia	Myalgia	Mialgia	Myalgia	ok
+Apparato locomotore	Singole ossa:	Individual bones			ok
+Apparato locomotore	Clavicola	Clavicle	Clavicola	Clavicle	ok
+Apparato locomotore	Scapola	Scapula	Scapola	Scapula	ok
+Apparato locomotore	Sterno	Sternum	Sterno	Sternum	ok
+Apparato locomotore	Omero	Humerus	Omero (anatomia)	Humerus	ok
+Apparato locomotore	Ulna	Ulna	Ulna	Ulna	ok
+Apparato locomotore	Tibia	Tibia	Tibia (anatomia)	Tibia	ok
+Apparato locomotore	Rotula	Patella	Rotula	Patella	ok
+Apparato locomotore	Mascellare	Maxilla	Osso mascellare	Maxilla	ok
 Apparato digerente	Tubo digerente:	Digestive tract			ok
 Apparato digerente	Bocca	Mouth	Bocca	Mouth	ok
 Apparato digerente	Faringe	Pharynx	Faringe	Pharynx	ok
@@ -268,6 +296,7 @@ Apparato digerente	Stomaco	Stomach	Stomaco	Stomach	ok
 Apparato digerente	Intestino tenue	Small intestine	Intestino tenue	Small intestine	ok
 Apparato digerente	Intestino crasso	Large intestine	Intestino crasso	Large intestine	ok
 Apparato digerente	Retto	Rectum	Retto	Rectum	ok
+Apparato digerente	Ano	Anus		Human anus	ok
 Apparato digerente	Ghiandole:	Glands			ok
 Apparato digerente	Ghiandole salivari	Salivary glands	Ghiandola salivare	Salivary gland	ok
 Apparato digerente	Fegato	Liver	Fegato	Liver	ok
@@ -308,6 +337,8 @@ Apparato respiratorio	Laringe	Larynx	Laringe	Larynx	ok
 Apparato respiratorio	Trachea	Trachea	Trachea	Trachea	ok
 Apparato respiratorio	Bronchi	Bronchi	Bronco	Bronchus	ok
 Apparato respiratorio	Bronchioli	Bronchioles	Bronchiolo	Bronchiole	ok
+Apparato respiratorio	Narici	Nostril	Narice	Nostril	ok
+Apparato respiratorio	Ugola	Uvula	Ugola	Uvula	ok
 Apparato respiratorio	Polmoni:	Lungs			ok
 Apparato respiratorio	Lobi polmonari	Lung lobes	Polmone	Lung	ok
 Apparato respiratorio	Alveoli polmonari	Pulmonary alveoli	Alveolo polmonare	Pulmonary alveolus	ok
@@ -393,6 +424,7 @@ Semeiotica	Percussione	Percussion	Percussione (medicina)	Percussion (medicine)	o
 Semeiotica	Auscultazione	Auscultation	Auscultazione	Auscultation	ok
 Semeiotica	Esame neurologico	Neurological examination		Neurological examination	ok
 Semeiotica	Esplorazione rettale	Rectal examination	Esplorazione rettale	Rectal examination	ok
+Semeiotica	Rumori respiratori	Respiratory sounds	Rumori respiratori	Respiratory sounds	ok
 Semeiotica	Strumenti:	Instruments			ok
 Semeiotica	Stetoscopio	Stethoscope	Stetofonendoscopio	Stethoscope	ok
 Semeiotica	Sfigmomanometro	Sphygmomanometer	Sfigmomanometro	Sphygmomanometer	ok
@@ -409,6 +441,7 @@ Semeiotica	Edema	Edema	Edema	Edema	ok
 Semeiotica	Dispnea	Dyspnea	Dispnea	Shortness of breath	ok
 Semeiotica	Pallore	Pallor	Pallore	Pallor	ok
 Semeiotica	Ippocratismo digitale	Nail clubbing	Dita ippocratiche	Nail clubbing	ok
+Semeiotica	Eruzione cutanea	Rash	Eruzione cutanea	Rash	ok
 Semeiotica	Segni con un nome:	Named signs			ok
 Semeiotica	Segno di Babinski	Babinski reflex		Plantar reflex	ok
 Semeiotica	Segno di Blumberg	Blumberg sign	Segno di Blumberg	Blumberg's sign	ok
@@ -445,6 +478,7 @@ Esami del sangue	Creatinina	Creatinine	Creatinina	Creatinine	ok
 Esami del sangue	Azotemia	Blood urea nitrogen	Azoto ureico	Blood urea nitrogen	ok
 Esami del sangue	Gamma-glutamiltransferasi	Gamma-glutamyltransferase	Gammaglutammiltransferasi	Gamma-glutamyltransferase	ok
 Esami del sangue	Fosfatasi alcalina	Alkaline phosphatase		Alkaline phosphatase	ok
+Esami del sangue	Pannello metabolico completo	Comprehensive metabolic panel		Comprehensive metabolic panel	ok
 Esami del sangue	Infiammazione e coagulazione:	Inflammation and clotting			ok
 Esami del sangue	Velocità di eritrosedimentazione	Erythrocyte sedimentation rate	Velocità di eritrosedimentazione	Erythrocyte sedimentation rate	ok
 Esami del sangue	Proteina C reattiva	C-reactive protein	Proteina C-reattiva	C-reactive protein	ok
@@ -564,6 +598,8 @@ Patologia	Infarto	Infarction	Infarto (anatomia patologica)	Infarction	ok
 Patologia	Emorragia	Hemorrhage	Emorragia	Bleeding	ok
 Patologia	Edema	Edema	Edema	Edema	ok
 Patologia	Shock	Shock	Shock	Shock (circulatory)	ok
+Patologia	Shock distributivo	Distributive shock	Shock distributivo	Distributive shock	ok
+Patologia	Shock ostruttivo	Obstructive shock	Shock ostruttivo	Obstructive shock	ok
 Patologia	Cause delle malattie:	Causes of disease			ok
 Patologia	Eziologia	Etiology	Eziologia	Etiology	ok
 Patologia	Patogenesi	Pathogenesis	Patogenesi	Pathogenesis	ok
@@ -668,6 +704,7 @@ Cardiologia	Stent	Stent		Coronary stent	ok
 Cardiologia	Betabloccanti	Beta blockers	Betabloccanti	Beta blocker	ok
 Cardiologia	Ablazione	Catheter ablation	Ablazione transcatetere	Catheter ablation	ok
 Cardiologia	Statine	Statins	Statine	Statin	ok
+Cardiologia	Atorvastatina	Atorvastatin	Atorvastatina	Atorvastatin	ok
 Pneumologia	Malattie ostruttive:	Obstructive diseases			ok
 Pneumologia	Asma	Asthma	Asma	Asthma	ok
 Pneumologia	Broncopneumopatia cronica ostruttiva	COPD	Broncopneumopatia cronica ostruttiva	Chronic obstructive pulmonary disease	ok
@@ -708,6 +745,7 @@ Pneumologia	Ossigenoterapia	Oxygen therapy	Ossigenoterapia	Oxygen therapy	ok
 Pneumologia	Ventilazione meccanica	Mechanical ventilation	Ventilazione meccanica	Mechanical ventilation	ok
 Pneumologia	CPAP	CPAP	C-PAP	Continuous positive airway pressure	ok
 Pneumologia	Inalatore	Inhaler	Inalatore	Inhaler	ok
+Pneumologia	Salbutamolo	Salbutamol	Salbutamolo	Salbutamol	ok
 Ematologia	Produzione del sangue:	Blood formation			ok
 Ematologia	Emopoiesi	Haematopoiesis	Emopoiesi	Haematopoiesis	ok
 Ematologia	Midollo osseo	Bone marrow	Midollo osseo	Bone marrow	ok
@@ -756,6 +794,7 @@ Angiologia	Claudicatio intermittens	Intermittent claudication	Claudicatio interm
 Angiologia	Aneurisma dell'aorta	Aortic aneurysm	Aneurisma aortico	Aortic aneurysm	ok
 Angiologia	Dissezione aortica	Aortic dissection	Dissecazione aortica	Aortic dissection	ok
 Angiologia	Stenosi carotidea	Carotid artery stenosis	Stenosi carotidea	Carotid artery stenosis	ok
+Angiologia	Aneurisma	Aneurysm	Aneurisma	Aneurysm	ok
 Angiologia	Vene:	Veins			ok
 Angiologia	Vene varicose	Varicose veins	Varicosi	Varicose veins	ok
 Angiologia	Trombosi venosa profonda	Deep vein thrombosis	Trombosi venosa profonda	Deep vein thrombosis	ok
@@ -818,6 +857,7 @@ Infarto	Acido acetilsalicilico	Aspirin	Acido acetilsalicilico	Aspirin	ok
 Infarto	Bypass coronarico	Coronary artery bypass surgery	Bypass aorto-coronarico	Coronary artery bypass surgery	ok
 Infarto	Stent coronarico	Coronary stent		Coronary stent	ok
 Infarto	Riabilitazione cardiologica	Cardiac rehabilitation		Cardiac rehabilitation	ok
+Infarto	Terapia di riperfusione	Reperfusion therapy		Reperfusion therapy	ok
 Infarto	Complicanze:	Complications			ok
 Infarto	Arresto cardiaco	Cardiac arrest	Arresto cardiaco	Cardiac arrest	ok
 Infarto	Shock cardiogeno	Cardiogenic shock	Shock cardiogeno	Cardiogenic shock	ok
@@ -869,6 +909,7 @@ Ipertensione	Sfigmomanometro	Sphygmomanometer	Sfigmomanometro	Sphygmomanometer	o
 Ipertensione	Toni di Korotkoff	Korotkoff sounds	Rumori di Korotkov	Korotkoff sounds	ok
 Ipertensione	Monitoraggio nelle 24 ore	Ambulatory monitoring	Monitoraggio dinamico della pressione arteriosa	Ambulatory blood pressure	ok
 Ipertensione	Ipertensione da camice bianco	White coat hypertension	Ipertensione da camice bianco	White coat hypertension	ok
+Ipertensione	Ipotensione	Hypotension	Ipotensione arteriosa	Hypotension	ok
 Ipertensione	Tipi:	Types			ok
 Ipertensione	Ipertensione essenziale	Essential hypertension	Ipertensione arteriosa essenziale	Essential hypertension	ok
 Ipertensione	Ipertensione secondaria	Secondary hypertension	Ipertensione arteriosa secondaria	Secondary hypertension	ok
@@ -895,6 +936,7 @@ Ipertensione	Ictus	Stroke	Ictus	Stroke	ok
 Ipertensione	Retinopatia ipertensiva	Hypertensive retinopathy	Retinopatia ipertensiva	Hypertensive retinopathy	ok
 Ipertensione	Nefropatia ipertensiva	Hypertensive nephropathy	Nefroangiosclerosi benigna	Hypertensive kidney disease	ok
 Ipertensione	Insufficienza cardiaca	Heart failure	Insufficienza cardiaca	Heart failure	ok
+Ipertensione	Cardiopatia ipertensiva	Hypertensive heart disease	Cardiopatia ipertensiva	Hypertensive heart disease	ok
 Ipertensione	Cure:	Treatments			ok
 Ipertensione	Dieta DASH	DASH diet		DASH diet	ok
 Ipertensione	Diuretici	Diuretics	Diuretici	Diuretic	ok
@@ -902,6 +944,7 @@ Ipertensione	ACE-inibitori	ACE inhibitors	ACE-inibitore	ACE inhibitor	ok
 Ipertensione	Sartani	Angiotensin II receptor blockers	Antagonista del recettore per l'angiotensina II	Angiotensin II receptor blocker	ok
 Ipertensione	Calcio-antagonisti	Calcium channel blockers	Calcio-antagonisti	Calcium channel blocker	ok
 Ipertensione	Betabloccanti	Beta blockers	Betabloccanti	Beta blocker	ok
+Ipertensione	Propranololo	Propranolol	Propranololo	Propranolol	ok
 Gastroenterologia	Esofago e stomaco:	Esophagus and stomach			ok
 Gastroenterologia	Malattia da reflusso gastroesofageo	Gastroesophageal reflux disease	Malattia da reflusso gastroesofageo	Gastroesophageal reflux disease	ok
 Gastroenterologia	Gastrite	Gastritis	Gastrite	Gastritis	ok
@@ -937,6 +980,7 @@ Gastroenterologia	Vomito	Vomiting	Vomito	Vomiting	ok
 Gastroenterologia	Dispepsia	Dyspepsia	Dispepsia	Indigestion	ok
 Gastroenterologia	Melena	Melena	Melena	Melena	ok
 Gastroenterologia	Dolore addominale	Abdominal pain	Dolore addominale	Abdominal pain	ok
+Gastroenterologia	Bruciore di stomaco	Heartburn	Pirosi	Heartburn	ok
 Gastroenterologia	Esami e cure:	Tests and treatments			ok
 Gastroenterologia	Gastroscopia	Gastroscopy	Gastroscopia	Esophagogastroduodenoscopy	ok
 Gastroenterologia	Colonscopia	Colonoscopy	Colonscopia	Colonoscopy	ok
@@ -944,6 +988,8 @@ Gastroenterologia	Sangue occulto nelle feci	Fecal occult blood	Sangue occulto	Fe
 Gastroenterologia	Test del respiro	Urea breath test		Urea breath test	ok
 Gastroenterologia	Inibitori di pompa protonica	Proton-pump inhibitors	Inibitore della pompa protonica	Proton-pump inhibitor	ok
 Gastroenterologia	Trapianto di microbiota fecale	Fecal microbiota transplant	Batterioterapia fecale	Fecal microbiota transplant	ok
+Gastroenterologia	Cimetidina	Cimetidine	Cimetidina	Cimetidine	ok
+Gastroenterologia	Ranitidina	Ranitidine	Ranitidina	Ranitidine	ok
 Epatologia	Fegato:	Liver			ok
 Epatologia	Epatociti	Hepatocytes	Epatocita	Hepatocyte	ok
 Epatologia	Lobulo epatico	Liver lobule		Lobules of liver	ok
@@ -1068,6 +1114,7 @@ Endocrinologia	Metformina	Metformin	Metformina	Metformin	ok
 Endocrinologia	Levotiroxina	Levothyroxine	Levotiroxina	Levothyroxine	ok
 Endocrinologia	Iodio-131	Iodine-131	Iodio-131	Iodine-131	ok
 Endocrinologia	Agonisti del GLP-1	GLP-1 receptor agonists		GLP-1 receptor agonist	ok
+Endocrinologia	Terapia ormonale sostitutiva	Hormone replacement therapy	Terapia ormonale sostitutiva	Hormone replacement therapy	ok
 Medicina interna	Sindromi generali:	General syndromes			ok
 Medicina interna	Febbre di origine sconosciuta	Fever of unknown origin	Febbre di origine sconosciuta	Fever of unknown origin	ok
 Medicina interna	Sepsi	Sepsis	Sepsi	Sepsis	ok
@@ -1103,6 +1150,7 @@ Medicina interna	Diagnosi differenziale	Differential diagnosis	Diagnosi differen
 Medicina interna	Linee guida	Guidelines	Linea guida (sanità)	Medical guideline	ok
 Medicina interna	Giro visite	Ward round		Grand rounds	ok
 Medicina interna	Diagnosi di esclusione	Diagnosis of exclusion		Diagnosis of exclusion	ok
+Medicina interna	Terapia sintomatica	Symptomatic treatment		Symptomatic treatment	ok
 Medicina interna	Ricovero:	Hospital care			ok
 Medicina interna	Reparto ospedaliero	Hospital ward	Ospedale	Hospital	ok
 Medicina interna	Consulto medico	Medical consultation	Visita medica	Doctor's visit	ok
@@ -1130,6 +1178,8 @@ Neurologia	Sindrome del tunnel carpale	Carpal tunnel syndrome	Sindrome del tunne
 Neurologia	Sciatica	Sciatica	Sciatalgia	Sciatica	ok
 Neurologia	Nevralgia del trigemino	Trigeminal neuralgia	Nevralgia del trigemino	Trigeminal neuralgia	ok
 Neurologia	Paralisi di Bell	Bell's palsy	Paralisi di Bell	Bell's palsy	ok
+Neurologia	Paralisi	Paralysis	Paralisi	Paralysis	ok
+Neurologia	Ipoestesia	Hypoesthesia	Ipoestesia	Hypoesthesia	ok
 Neurologia	Mal di testa e coscienza:	Headache and consciousness			ok
 Neurologia	Emicrania	Migraine	Emicrania	Migraine	ok
 Neurologia	Cefalea a grappolo	Cluster headache	Cefalea a grappolo	Cluster headache	ok
@@ -1145,6 +1195,7 @@ Neurologia	Sindrome di Tourette	Tourette syndrome	Sindrome di Tourette	Tourette 
 Neurologia	Narcolessia	Narcolepsy	Narcolessia	Narcolepsy	ok
 Neurologia	Insonnia	Insomnia	Insonnia	Insomnia	ok
 Neurologia	Sindrome delle gambe senza riposo	Restless legs syndrome	Sindrome delle gambe senza riposo	Restless legs syndrome	ok
+Neurologia	Paralisi cerebrale	Cerebral palsy	Paralisi cerebrale infantile	Cerebral palsy	ok
 Neurologia	Esami e cure:	Tests and treatments			ok
 Neurologia	Puntura lombare	Lumbar puncture	Rachicentesi	Lumbar puncture	ok
 Neurologia	Elettroencefalogramma	Electroencephalogram	Elettroencefalografia	Electroencephalography	ok
@@ -1160,6 +1211,7 @@ Oculistica	Cristallino	Lens	Cristallino	Lens (vertebrate anatomy)	ok
 Oculistica	Retina	Retina	Retina	Retina	ok
 Oculistica	Umor vitreo	Vitreous body	Corpo vitreo	Vitreous body	ok
 Oculistica	Nervo ottico	Optic nerve	Nervo ottico	Optic nerve	ok
+Oculistica	Palpebra	Eyelid	Palpebra	Eyelid	ok
 Oculistica	Difetti di vista:	Refractive errors			ok
 Oculistica	Miopia	Myopia	Miopia	Myopia	ok
 Oculistica	Ipermetropia	Hyperopia	Ipermetropia	Farsightedness	ok
@@ -1168,6 +1220,7 @@ Oculistica	Presbiopia	Presbyopia	Presbiopia	Presbyopia	ok
 Oculistica	Strabismo	Strabismus	Strabismo	Strabismus	ok
 Oculistica	Ambliopia	Amblyopia	Ambliopia	Amblyopia	ok
 Oculistica	Daltonismo	Colour blindness	Discromatopsia	Color blindness	ok
+Oculistica	Vista offuscata	Blurred vision		Blurred vision	ok
 Oculistica	Malattie:	Diseases			ok
 Oculistica	Cataratta	Cataract	Cataratta	Cataract	ok
 Oculistica	Glaucoma	Glaucoma	Glaucoma	Glaucoma	ok
@@ -1193,6 +1246,7 @@ Oculistica	LASIK	LASIK		LASIK	ok
 Oculistica	Trapianto di cornea	Corneal transplantation	Cheratoplastica	Corneal transplantation	ok
 Oculistica	Lente intraoculare	Intraocular lens	Lente intraoculare	Intraocular lens	ok
 Oculistica	Iniezione intravitreale	Intravitreal injection		Intravitreal administration	ok
+Oculistica	Optometria	Optometry	Optometria	Optometry	ok
 Oculistica	Cecità:	Blindness			ok
 Oculistica	Ipovisione	Low vision	Disabilità visiva	Visual impairment	ok
 Oculistica	Braille	Braille	Braille	Braille	ok
@@ -1213,6 +1267,7 @@ Otorinolaringoiatria	Vertigine	Vertigo	Vertigine	Vertigo	ok
 Otorinolaringoiatria	Malattia di Ménière	Ménière's disease	Sindrome di Menière	Ménière's disease	ok
 Otorinolaringoiatria	Labirintite	Labyrinthitis	Labirintite	Labyrinthitis	ok
 Otorinolaringoiatria	Cupololitiasi	Benign positional vertigo	Cupololitiasi	Benign paroxysmal positional vertigo	ok
+Otorinolaringoiatria	Audiologia	Audiology	Audiologia	Audiology	ok
 Otorinolaringoiatria	Naso:	Nose			ok
 Otorinolaringoiatria	Sinusite	Sinusitis	Sinusite	Sinusitis	ok
 Otorinolaringoiatria	Rinite	Rhinitis	Rinite	Rhinitis	ok
@@ -1220,6 +1275,8 @@ Otorinolaringoiatria	Deviazione del setto nasale	Nasal septum deviation	Deviazio
 Otorinolaringoiatria	Polipi nasali	Nasal polyps	Poliposi nasosinusale	Nasal polyp	ok
 Otorinolaringoiatria	Epistassi	Nosebleed	Epistassi	Nosebleed	ok
 Otorinolaringoiatria	Anosmia	Anosmia	Anosmia	Anosmia	ok
+Otorinolaringoiatria	Rinorrea	Rhinorrhea	Rinorrea	Running nose	ok
+Otorinolaringoiatria	Scolo retronasale	Post-nasal drip		Post-nasal drip	ok
 Otorinolaringoiatria	Gola:	Throat			ok
 Otorinolaringoiatria	Tonsillite	Tonsillitis	Tonsillite	Tonsillitis	ok
 Otorinolaringoiatria	Faringite	Pharyngitis	Faringite	Pharyngitis	ok
@@ -1228,6 +1285,7 @@ Otorinolaringoiatria	Noduli alle corde vocali	Vocal cord nodules	Noduli vocali	V
 Otorinolaringoiatria	Disfagia	Dysphagia	Disfagia	Dysphagia	ok
 Otorinolaringoiatria	Russamento	Snoring	Roncopatia	Snoring	ok
 Otorinolaringoiatria	Tumore della laringe	Laryngeal cancer		Laryngeal cancer	ok
+Otorinolaringoiatria	Tumori di testa e collo	Head and neck cancer	Tumori della testa e del collo	Head and neck cancer	ok
 Otorinolaringoiatria	Esami:	Tests			ok
 Otorinolaringoiatria	Audiometria	Audiometry	Esame audiometrico	Audiometry	ok
 Otorinolaringoiatria	Otoscopia	Otoscopy		Otoscope	ok
@@ -1250,6 +1308,7 @@ Dermatologia	Melanina	Melanin	Melanina	Melanin	ok
 Dermatologia	Cheratina	Keratin	Cheratina	Keratin	ok
 Dermatologia	Follicolo pilifero	Hair follicle	Follicolo pilifero	Hair follicle	ok
 Dermatologia	Ghiandole sebacee	Sebaceous glands	Ghiandola sebacea	Sebaceous gland	ok
+Dermatologia	Ghiandole sudoripare	Sweat gland	Ghiandola sudoripara	Sweat gland	ok
 Dermatologia	Infiammazioni:	Inflammation			ok
 Dermatologia	Dermatite atopica	Atopic dermatitis	Dermatite atopica	Atopic dermatitis	ok
 Dermatologia	Dermatite da contatto	Contact dermatitis		Contact dermatitis	ok
@@ -1258,6 +1317,7 @@ Dermatologia	Acne	Acne	Acne	Acne	ok
 Dermatologia	Orticaria	Hives	Orticaria	Hives	ok
 Dermatologia	Dermatite seborroica	Seborrhoeic dermatitis	Dermatite seborroica	Seborrhoeic dermatitis	ok
 Dermatologia	Rosacea	Rosacea	Rosacea	Rosacea	ok
+Dermatologia	Comedone	Comedo	Comedone	Comedo	ok
 Dermatologia	Infezioni e parassiti:	Infections and parasites			ok
 Dermatologia	Micosi cutanea	Ringworm	Dermatofitosi	Dermatophytosis	ok
 Dermatologia	Impetigine	Impetigo	Impetigine	Impetigo	ok
@@ -1266,6 +1326,7 @@ Dermatologia	Herpes zoster	Shingles	Herpes zoster	Shingles	ok
 Dermatologia	Scabbia	Scabies	Scabbia	Scabies	ok
 Dermatologia	Pediculosi	Pediculosis	Pediculosi	Pediculosis	ok
 Dermatologia	Lebbra	Leprosy	Lebbra	Leprosy	ok
+Dermatologia	Erisipela	Erysipelas	Erisipela	Erysipelas	ok
 Dermatologia	Tumori e nei:	Tumours and moles			ok
 Dermatologia	Melanoma	Melanoma	Melanoma	Melanoma	ok
 Dermatologia	Carcinoma basocellulare	Basal-cell carcinoma	Carcinoma basocellulare	Basal-cell carcinoma	ok
@@ -1280,6 +1341,8 @@ Dermatologia	Alopecia areata	Alopecia areata	Alopecia areata	Alopecia areata	ok
 Dermatologia	Calvizie	Hair loss		Hair loss	ok
 Dermatologia	Iperidrosi	Hyperhidrosis	Iperidrosi	Hyperhidrosis	ok
 Dermatologia	Onicomicosi	Onychomycosis	Onicomicosi	Onychomycosis	ok
+Dermatologia	Peli	Body hair		Body hair	ok
+Dermatologia	Effluvio telogen	Telogen effluvium	Telogen effluvium	Telogen effluvium	ok
 Dermatologia	Esami e cure:	Tests and treatments			ok
 Dermatologia	Dermatoscopia	Dermatoscopy	Dermatoscopia	Dermatoscopy	ok
 Dermatologia	Biopsia cutanea	Skin biopsy	Biopsia cutanea	Skin biopsy	ok
@@ -1447,6 +1510,10 @@ Allergologia	Antistaminici	Antihistamines	Antistaminico	Antihistamine	ok
 Allergologia	Immunoterapia allergenica	Allergen immunotherapy	Immunoterapia specifica	Allergen immunotherapy	ok
 Allergologia	Cromoglicato	Cromoglicic acid	Sodio cromoglicato	Cromoglicic acid	ok
 Allergologia	Ipotesi dell'igiene	Hygiene hypothesis		Hygiene hypothesis	ok
+Allergologia	Antistaminici:	Antihistamines			ok
+Allergologia	Difenidramina	Diphenhydramine	Difenidramina	Diphenhydramine	ok
+Allergologia	Idrossizina	Hydroxyzine	Idroxizina	Hydroxyzine	ok
+Allergologia	Loratadina	Loratadine	Loratadina	Loratadine	ok
 Reumatologia	Artriti:	Arthritis			ok
 Reumatologia	Artrite reumatoide	Rheumatoid arthritis	Artrite reumatoide	Rheumatoid arthritis	ok
 Reumatologia	Spondilite anchilosante	Ankylosing spondylitis	Spondilite anchilosante	Ankylosing spondylitis	ok
@@ -1454,6 +1521,7 @@ Reumatologia	Artrite psoriasica	Psoriatic arthritis	Artrite psoriasica	Psoriatic
 Reumatologia	Artrite idiopatica giovanile	Juvenile idiopathic arthritis	Artrite idiopatica giovanile	Juvenile idiopathic arthritis	ok
 Reumatologia	Artrite reattiva	Reactive arthritis	Artrite reattiva	Reactive arthritis	ok
 Reumatologia	Artrite settica	Septic arthritis	Artrite settica	Septic arthritis	ok
+Reumatologia	Artropatia	Arthropathy	Artropatia	Arthropathy	ok
 Reumatologia	Da cristalli e da usura:	Crystal and wear			ok
 Reumatologia	Gotta	Gout	Gotta	Gout	ok
 Reumatologia	Condrocalcinosi	Chondrocalcinosis	Condrocalcinosi	Chondrocalcinosis	ok
@@ -1472,6 +1540,7 @@ Reumatologia	Polimialgia reumatica	Polymyalgia rheumatica	Polimialgia reumatica	
 Reumatologia	Malattia di Behçet	Behçet's disease	Sindrome di Behçet	Behçet's disease	ok
 Reumatologia	Granulomatosi con poliangite	Granulomatosis with polyangiitis	Granulomatosi associata a poliangioite	Granulomatosis with polyangiitis	ok
 Reumatologia	Fibromialgia	Fibromyalgia	Fibromialgia	Fibromyalgia	ok
+Reumatologia	Encefalomielite mialgica	Myalgic encephalomyelitis	Encefalomielite mialgica/Sindrome da fatica cronica	Myalgic encephalomyelitis/chronic fatigue syndrome	ok
 Reumatologia	Tessuti molli e osso:	Soft tissues and bone			ok
 Reumatologia	Tendinite	Tendinitis	Tendinopatia	Tendinopathy	ok
 Reumatologia	Borsite	Bursitis	Borsite	Bursitis	ok
@@ -1536,6 +1605,15 @@ Malattie infettive	Vaccini	Vaccines	Vaccino	Vaccine	ok
 Malattie infettive	Isolamento	Isolation		Isolation (health care)	ok
 Malattie infettive	Quarantena	Quarantine	Quarantena	Quarantine	ok
 Malattie infettive	Resistenza agli antibiotici	Antibiotic resistance	Resistenza agli antibiotici	Antimicrobial resistance	ok
+Malattie infettive	Per sede:	By site			ok
+Malattie infettive	Batteriemia	Bloodstream infection	Batteriemia	Bloodstream infection	ok
+Malattie infettive	Infezione respiratoria	Respiratory tract infection		Respiratory tract infection	ok
+Malattie infettive	Infezione urinaria	Urinary tract infection	Infezione delle vie urinarie	Urinary tract infection	ok
+Malattie infettive	Infezione della pelle	Skin infection		Skin infection	ok
+Malattie infettive	Cheratite	Keratitis	Cheratite	Keratitis	ok
+Malattie infettive	Epatite	Hepatitis	Epatite	Hepatitis	ok
+Malattie infettive	Meningoencefalite amebica	Amoebic meningoencephalitis	Meningoencefalite amebica primaria	Primary amoebic meningoencephalitis	ok
+Malattie infettive	Parotite	Mumps	Parotite	Mumps	ok
 Oncologia	Come nasce un tumore:	How cancer arises			ok
 Oncologia	Carcinogenesi	Carcinogenesis	Cancerogenesi	Carcinogenesis	ok
 Oncologia	Oncogeni	Oncogenes	Oncogene	Oncogene	ok
@@ -1543,6 +1621,7 @@ Oncologia	Geni oncosoppressori	Tumor suppressor genes	Gene oncosoppressore	Tumor
 Oncologia	p53	p53	P53	P53	ok
 Oncologia	Angiogenesi	Angiogenesis	Angiogenesi	Angiogenesis	ok
 Oncologia	Metastasi	Metastasis	Metastasi	Metastasis	ok
+Oncologia	Neoplasia	Neoplasm	Neoplasia	Neoplasm	ok
 Oncologia	Tipi:	Types			ok
 Oncologia	Carcinoma	Carcinoma	Carcinoma	Carcinoma	ok
 Oncologia	Sarcoma	Sarcoma	Sarcoma	Sarcoma	ok
@@ -1550,6 +1629,8 @@ Oncologia	Leucemia	Leukemia	Leucemia	Leukemia	ok
 Oncologia	Linfoma	Lymphoma	Linfoma	Lymphoma	ok
 Oncologia	Melanoma	Melanoma	Melanoma	Melanoma	ok
 Oncologia	Glioblastoma	Glioblastoma	Glioblastoma	Glioblastoma	ok
+Oncologia	Medulloblastoma	Medulloblastoma	Medulloblastoma	Medulloblastoma	ok
+Oncologia	Tumore delle ossa	Bone tumor	Tumori delle ossa	Bone tumor	ok
 Oncologia	Tumori frequenti:	Common cancers			ok
 Oncologia	Tumore della mammella	Breast cancer	Tumore alla mammella	Breast cancer	ok
 Oncologia	Tumore del polmone	Lung cancer	Carcinoma del polmone	Lung cancer	ok
@@ -1558,6 +1639,7 @@ Oncologia	Tumore della prostata	Prostate cancer	Carcinoma della prostata	Prostat
 Oncologia	Tumore dello stomaco	Stomach cancer	Tumore dello stomaco	Stomach cancer	ok
 Oncologia	Tumore del fegato	Liver cancer	Tumore del fegato	Liver cancer	ok
 Oncologia	Tumore della cervice uterina	Cervical cancer	Neoplasie della cervice uterina	Cervical cancer	ok
+Oncologia	Tumore della pelle	Skin cancer	Tumore cutaneo	Skin cancer	ok
 Oncologia	Cause:	Causes			ok
 Oncologia	Cancerogeni	Carcinogens	Carcinogeno	Carcinogen	ok
 Oncologia	Fumo di tabacco	Tobacco smoking		Tobacco smoking	ok
@@ -1690,6 +1772,8 @@ Pediatria	Coliche del lattante	Infant colic	Colica infantile	Baby colic	ok
 Pediatria	Convulsioni febbrili	Febrile seizures	Convulsioni febbrili	Febrile seizure	ok
 Pediatria	Malattia di Kawasaki	Kawasaki disease	Sindrome di Kawasaki	Kawasaki disease	ok
 Pediatria	Fibrosi cistica	Cystic fibrosis	Fibrosi cistica	Cystic fibrosis	ok
+Pediatria	Croup	Croup	Croup	Croup	ok
+Pediatria	Faringite streptococcica	Streptococcal pharyngitis	Faringite streptococcica	Streptococcal pharyngitis	ok
 Pediatria	Prevenzione:	Prevention			ok
 Pediatria	Calendario vaccinale	Vaccination schedule		Vaccination schedule	ok
 Pediatria	Morte in culla	Sudden infant death syndrome	Sindrome della morte improvvisa del lattante	SIDS	ok
@@ -1709,6 +1793,8 @@ Geriatria	Longevità	Longevity	Longevità	Longevity	ok
 Geriatria	Sarcopenia	Sarcopenia	Sarcopenia	Sarcopenia	ok
 Geriatria	Menopausa	Menopause	Menopausa	Menopause	ok
 Geriatria	Centenari	Centenarians		Centenarian	ok
+Geriatria	Estensione della vita	Life extension	Estensione della vita	Life extension	ok
+Geriatria	Gerontologia	Gerontology	Gerontologia	Gerontology	ok
 Geriatria	Sindromi geriatriche:	Geriatric syndromes			ok
 Geriatria	Fragilità	Frailty		Frailty syndrome	ok
 Geriatria	Cadute	Falls		Falls in older adults	ok
@@ -1751,6 +1837,8 @@ Ginecologia	Fase luteale	Luteal phase	Fase luteale	Luteal phase	ok
 Ginecologia	Menarca	Menarche	Menarca	Menarche	ok
 Ginecologia	Menopausa	Menopause	Menopausa	Menopause	ok
 Ginecologia	Sindrome premestruale	Premenstrual syndrome	Sindrome premestruale	Premenstrual syndrome	ok
+Ginecologia	Vampate di calore	Hot flash	Vampata di calore	Hot flash	ok
+Ginecologia	Dismenorrea	Dysmenorrhea	Dismenorrea	Dysmenorrhea	ok
 Ginecologia	Malattie:	Diseases			ok
 Ginecologia	Endometriosi	Endometriosis	Endometriosi	Endometriosis	ok
 Ginecologia	Sindrome dell'ovaio policistico	Polycystic ovary syndrome	Sindrome dell'ovaio policistico	Polyendocrine metabolic ovarian syndrome	ok
@@ -1759,6 +1847,7 @@ Ginecologia	Vaginite	Vaginitis	Vaginite	Vaginitis	ok
 Ginecologia	Malattia infiammatoria pelvica	Pelvic inflammatory disease	Malattia infiammatoria pelvica	Pelvic inflammatory disease	ok
 Ginecologia	Prolasso uterino	Uterine prolapse	Prolasso uterino	Uterine prolapse	ok
 Ginecologia	Vulvodinia	Vulvodynia	Vulvodinia	Vulvodynia	ok
+Ginecologia	Irsutismo	Hirsutism	Irsutismo	Hirsutism	ok
 Ginecologia	Tumori:	Tumours			ok
 Ginecologia	Tumore della cervice uterina	Cervical cancer	Neoplasie della cervice uterina	Cervical cancer	ok
 Ginecologia	Tumore dell'ovaio	Ovarian cancer	Carcinoma dell'ovaio	Ovarian cancer	ok
@@ -1771,6 +1860,7 @@ Ginecologia	Dispositivo intrauterino	Intrauterine device	Spirale intrauterina	In
 Ginecologia	Preservativo	Condom	Profilattico	Condom	ok
 Ginecologia	Diaframma	Diaphragm	Diaframma (contraccezione)	Diaphragm (birth control)	ok
 Ginecologia	Contraccezione d'emergenza	Emergency contraception	Contraccezione post-coitale	Emergency contraception	ok
+Ginecologia	Salute sessuale e riproduttiva	Sexual and reproductive health		Sexual and reproductive health	ok
 Ginecologia	Visite e interventi:	Exams and procedures			ok
 Ginecologia	Pap test	Pap test	Test di Papanicolaou	Pap test	ok
 Ginecologia	Colposcopia	Colposcopy	Colposcopia	Colposcopy	ok
@@ -1808,6 +1898,7 @@ Ostetricia	Placenta previa	Placenta praevia	Placenta previa	Placenta praevia	ok
 Ostetricia	Distacco di placenta	Placental abruption	Distacco intempestivo di placenta	Placental abruption	ok
 Ostetricia	Emorragia post-partum	Postpartum hemorrhage		Postpartum bleeding	ok
 Ostetricia	Presentazione podalica	Breech birth		Breech birth	ok
+Ostetricia	Gravidanza oltre il termine	Postterm pregnancy		Postterm pregnancy	ok
 Ostetricia	Dopo il parto:	After birth			ok
 Ostetricia	Puerperio	Postpartum period	Puerperio	Postpartum period	ok
 Ostetricia	Secondamento	Afterbirth		Placental expulsion	ok
@@ -1827,6 +1918,8 @@ Andrologia	Prostata	Prostate	Prostata	Prostate	ok
 Andrologia	Vescicole seminali	Seminal vesicles	Vescicola seminale	Seminal vesicles	ok
 Andrologia	Pene	Penis	Pene umano	Human penis	ok
 Andrologia	Scroto	Scrotum	Scroto	Scrotum	ok
+Andrologia	Prepuzio	Foreskin	Prepuzio	Foreskin	ok
+Andrologia	Glande	Glans penis	Glande	Glans penis	ok
 Andrologia	Fertilità:	Fertility			ok
 Andrologia	Spermatogenesi	Spermatogenesis	Spermatogenesi	Spermatogenesis	ok
 Andrologia	Spermiogramma	Semen analysis	Spermiogramma	Semen analysis	ok
@@ -1853,12 +1946,15 @@ Andrologia	Orchite	Orchitis	Orchite	Orchitis	ok
 Andrologia	Idrocele	Hydrocele	Idrocele	Hydrocele	ok
 Andrologia	Fimosi	Phimosis	Fimosi	Phimosis	ok
 Andrologia	Balanite	Balanitis	Balanite	Balanitis	ok
+Andrologia	Tumore del pene	Penile cancer	Tumore del pene	Penile cancer	ok
+Andrologia	Gonorrea	Gonorrhea	Gonorrea	Gonorrhea	ok
 Andrologia	Cure:	Treatments			ok
 Andrologia	Sildenafil	Sildenafil	Sildenafil	Sildenafil	ok
 Andrologia	Terapia con testosterone	Testosterone therapy		Androgen replacement therapy	ok
 Andrologia	Vasectomia	Vasectomy	Vasectomia	Vasectomy	ok
 Andrologia	Circoncisione	Circumcision	Circoncisione	Circumcision	ok
 Andrologia	Prelievo di spermatozoi	Sperm retrieval	Estrazione testicolare dello sperma	Testicular sperm extraction	ok
+Andrologia	Salute maschile	Men's health		Men's health	ok
 Medicina generale	Il medico di famiglia:	The family doctor			ok
 Medicina generale	Medico di medicina generale	General practitioner	Medico di medicina generale	General practitioner	ok
 Medicina generale	Ambulatorio	Doctor's office		Doctor's office	ok
@@ -1873,6 +1969,7 @@ Medicina generale	Cefalea	Headache	Cefalea	Headache	ok
 Medicina generale	Lombalgia	Low back pain	Lombalgia	Low back pain	ok
 Medicina generale	Cistite	Cystitis	Cistite	Cystitis	ok
 Medicina generale	Gastroenterite	Gastroenteritis	Gastroenterite	Gastroenteritis	ok
+Medicina generale	Herpes labiale	Cold sore	Herpes labiale	Cold sore	ok
 Medicina generale	Malattie croniche:	Chronic conditions			ok
 Medicina generale	Ipertensione arteriosa	Hypertension	Ipertensione arteriosa	Hypertension	ok
 Medicina generale	Diabete di tipo 2	Type 2 diabetes	Diabete mellito di tipo 2	Type 2 diabetes	ok
@@ -2038,6 +2135,7 @@ Medicine complementari	Fitoterapia	Herbal medicine	Erboristeria	Herbal medicine	
 Medicine complementari	Aromaterapia	Aromatherapy	Aromaterapia	Aromatherapy	ok
 Medicine complementari	Fiori di Bach	Bach flower remedies	Fiori di Bach	Bach flower remedies	ok
 Medicine complementari	Integratori alimentari	Dietary supplements	Integratore alimentare	Dietary supplement	ok
+Medicine complementari	Naturopatia	Naturopathy	Naturopatia	Naturopathy	ok
 Medicine complementari	Corpo e mente:	Mind and body			ok
 Medicine complementari	Meditazione	Meditation	Meditazione	Meditation	ok
 Medicine complementari	Ipnosi	Hypnotherapy	Ipnositerapia	Hypnotherapy	ok
@@ -2051,3 +2149,30 @@ Medicine complementari	Medicina integrativa	Integrative medicine	Medicina altern
 Medicine complementari	Medicina basata su prove di efficacia	Evidence-based medicine	Medicina basata sulle evidenze	Evidence-based medicine	ok
 Medicine complementari	Pseudoscienza	Pseudoscience	Pseudoscienza	Pseudoscience	ok
 Medicine complementari	Memoria dell'acqua	Water memory	Memoria dell'acqua	Water memory	ok
+Medicine complementari	Ciarlataneria	Quackery	Ciarlataneria	Quackery	ok
+Traumatologia	Tessuti molli:	Soft tissues			ok
+Traumatologia	Contusione	Bruise	Contusione	Bruise	ok
+Traumatologia	Avulsione	Avulsion injury		Avulsion injury	ok
+Traumatologia	Ferita da punta	Stab wound		Stab wound	ok
+Traumatologia	Scheggia	Splinter		Splinter	ok
+Traumatologia	Emorragia interna	Internal bleeding	Emorragia interna	Internal bleeding	ok
+Traumatologia	Ustione da liquidi	Scalding		Scalding	ok
+Traumatologia	Fratture:	Fractures			ok
+Traumatologia	Frattura del cranio	Skull fracture	Frattura cranica	Skull fracture	ok
+Traumatologia	Frattura della mandibola	Mandibular fracture	Frattura della mandibola	Mandibular fracture	ok
+Traumatologia	Frattura del naso	Nasal fracture		Nasal fracture	ok
+Traumatologia	Frattura da stress	Stress fracture		Stress fracture	ok
+Traumatologia	Articolazioni e tendini:	Joints and tendons			ok
+Traumatologia	Lussazione	Joint dislocation	Lussazione	Joint dislocation	ok
+Traumatologia	Distorsione	Sprain	Distorsione (medicina)	Sprain	ok
+Traumatologia	Gomito del tennista	Tennis elbow	Epicondilite	Tennis elbow	ok
+Traumatologia	Stiramento muscolare	Strain	Strappo muscolare	Strain (injury)	ok
+Traumatologia	Testa e denti:	Head and teeth			ok
+Traumatologia	Lesione cerebrale	Brain injury	Cerebrolesione	Brain injury	ok
+Traumatologia	Trauma dentale	Dental trauma		Dental trauma	ok
+Traumatologia	Avulsione dentale	Dental avulsion		Dental avulsion	ok
+Traumatologia	Traumi gravi:	Major injuries			ok
+Traumatologia	Traumi maggiori	Major trauma		Major trauma	ok
+Traumatologia	Trauma contusivo	Blunt trauma		Blunt trauma	ok
+Traumatologia	Trauma penetrante	Penetrating trauma		Penetrating trauma	ok
+Traumatologia	Sindrome da schiacciamento	Crush syndrome	Sindrome da schiacciamento	Crush syndrome	ok

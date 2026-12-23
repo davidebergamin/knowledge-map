@@ -43,6 +43,7 @@ Eventi e spazio campionario	Esperimento aleatorio	Random experiment		Experiment 
 Eventi e spazio campionario	Esito	Outcome		Outcome (probability)	ok
 Eventi e spazio campionario	Evento certo	Certain event	Spazio campionario	Sample space	ok
 Eventi e spazio campionario	Evento impossibile	Impossible event	Evento (teoria della probabilità)	Event (probability theory)	ok
+Eventi e spazio campionario	Spazio di probabilità	Probability space	Misura di probabilità	Probability space	ok
 Eventi e spazio campionario	Operazioni:	Operations			ok
 Eventi e spazio campionario	Unione di eventi	Union of events	Evento (teoria della probabilità)	Event (probability theory)	ok
 Eventi e spazio campionario	Intersezione di eventi	Intersection of events	Distribuzione congiunta	Joint probability distribution	ok
@@ -111,6 +112,7 @@ Variabili casuali	Funzione di probabilità	Probability mass function	Funzione di
 Variabili casuali	Funzione di densità	Density function	Funzione di densità di probabilità	Probability density function	ok
 Variabili casuali	Funzione di ripartizione	Cumulative distribution function	Funzione di ripartizione	Cumulative distribution function	ok
 Variabili casuali	Funzione caratteristica	Characteristic function	Funzione caratteristica (teoria della probabilità)	Characteristic function (probability theory)	ok
+Variabili casuali	Funzione generatrice dei momenti	Moment generating function	Funzione generatrice dei momenti	Moment generating function	ok
 Variabili casuali	Riassumerle:	Summarizing them			ok
 Variabili casuali	Valore atteso	Expected value	Valore atteso	Expected value	ok
 Variabili casuali	Varianza	Variance	Varianza	Variance	ok
@@ -252,21 +254,26 @@ Correlazione	Correlazione e causalità	Correlation and causation		Correlation do
 Correlazione	Variabile confondente	Confounding variable	Confondente	Confounding	ok
 Correlazione	Correlazioni spurie	Spurious correlations	Correlazione spuria	Spurious relationship	ok
 Correlazione	Quartetto di Anscombe	Anscombe's quartet	Quartetto di Anscombe	Anscombe's quartet	ok
+Correlazione	Unità areale modificabile	Modifiable areal unit problem		Modifiable areal unit problem	ok
+Correlazione	Unità temporale modificabile	Modifiable temporal unit problem		Modifiable temporal unit problem	ok
 Correlazione	Strumenti:	Tools			ok
 Correlazione	Diagramma di dispersione	Scatter plot	Grafico di dispersione	Scatter plot	ok
 Correlazione	Matrice di correlazione	Correlation matrix	Correlazione (statistica)	Correlation	ok
 Correlazione	Correlazione parziale	Partial correlation		Partial correlation	ok
 Correlazione	Autocorrelazione	Autocorrelation	Autocorrelazione	Autocorrelation	ok
+Correlazione	Correlogramma	Correlogram	Correlogramma	Correlogram	ok
 Grafici statistici	Confrontare:	Compare			ok
 Grafici statistici	Grafico a barre	Bar chart	Ortogramma	Bar chart	ok
 Grafici statistici	Grafico a torta	Pie chart	Diagramma a torta	Pie chart	ok
 Grafici statistici	Grafico a punti	Dot plot		Dot plot (statistics)	ok
 Grafici statistici	Barre in pila	Stacked bars	Ortogramma	Bar chart	ok
+Grafici statistici	Grafico radar	Radar chart	Diagramma di Kiviat	Radar chart	ok
 Grafici statistici	Distribuzioni:	Distributions			ok
 Grafici statistici	Istogramma	Histogram	Istogramma	Histogram	ok
 Grafici statistici	Diagramma a scatola	Box plot	Diagramma a scatola e baffi	Box plot	ok
 Grafici statistici	Curva di densità	Density curve	Funzione di densità di probabilità	Probability density function	ok
 Grafici statistici	Ramo-foglia	Stem-and-leaf plot		Stem-and-leaf display	ok
+Grafici statistici	Grafico a violino	Violin plot	Diagramma a violino	Violin plot	ok
 Grafici statistici	Relazioni:	Relationships			ok
 Grafici statistici	Diagramma di dispersione	Scatter plot	Grafico di dispersione	Scatter plot	ok
 Grafici statistici	Mappa di calore	Heat map	Mappa di calore	Heat map	ok
@@ -275,6 +282,7 @@ Grafici statistici	Tempo:	Time			ok
 Grafici statistici	Grafico a linee	Line chart		Line chart	ok
 Grafici statistici	Grafico ad area	Area chart	Areogramma	Area chart	ok
 Grafici statistici	Scala logaritmica	Logarithmic scale	Scala logaritmica	Logarithmic scale	ok
+Grafici statistici	Grafico a candele	Candlestick chart	Candlestick	Candlestick chart	ok
 Grafici statistici	Inganni:	Pitfalls			ok
 Grafici statistici	Asse troncato	Truncated axis	Grafico fuorviante	Misleading graph	ok
 Grafici statistici	Doppio asse	Dual axis		Line chart	ok
@@ -322,6 +330,7 @@ Campionamento	Popolazione statistica	Statistical population	Popolazione statisti
 Campionamento	Campione	Sample	Campionamento statistico	Sample (statistics)	ok
 Campionamento	Unità statistica	Statistical unit		Statistical unit	ok
 Campionamento	Parametro e statistica	Parameter and statistic		Statistical parameter	ok
+Campionamento	Inferenza statistica	Statistical inference	Inferenza statistica	Statistical inference	ok
 Campionamento	Metodi casuali:	Random methods			ok
 Campionamento	Campionamento casuale semplice	Simple random sampling		Simple random sample	ok
 Campionamento	Campionamento stratificato	Stratified sampling	Campionamento stratificato	Stratified sampling	ok
@@ -350,10 +359,13 @@ Stima	Massima verosimiglianza	Maximum likelihood	Metodo della massima verosimigl
 Stima	Metodo dei momenti	Method of moments	Metodo dei momenti (statistica)	Method of moments (statistics)	ok
 Stima	Minimi quadrati	Least squares	Metodo dei minimi quadrati	Least squares	ok
 Stima	Stima bayesiana	Bayesian estimation	Stimatore di Bayes	Bayes estimator	ok
+Stima	Massimo a posteriori	Maximum a posteriori estimation	Stima del massimo a posteriori	Maximum a posteriori estimation	ok
+Stima	Algoritmo EM	Expectation–maximization algorithm	Algoritmo EM	Expectation–maximization algorithm	ok
 Stima	Teoria:	Theory			ok
 Stima	Informazione di Fisher	Fisher information	Informazione di Fisher	Fisher information	ok
 Stima	Limite di Cramér-Rao	Cramér-Rao bound	Disuguaglianza di Cramér-Rao	Cramér–Rao bound	ok
 Stima	Statistica sufficiente	Sufficient statistic	Sufficienza (statistica)	Sufficient statistic	ok
+Stima	Inferenza frequentista	Frequentist inference	Statistica frequentista	Frequentist inference	ok
 Stima	Errore:	Error			ok
 Stima	Distorsione	Bias		Bias of an estimator	ok
 Stima	Errore quadratico medio	Mean squared error	Errore quadratico medio	Mean squared error	ok
@@ -427,11 +439,13 @@ Regressione lineare	Minimi quadrati	Least squares	Metodo dei minimi quadrati	Lea
 Regressione lineare	Residui	Residuals		Errors and residuals	ok
 Regressione lineare	Coefficiente di determinazione	Coefficient of determination	Coefficiente di determinazione	Coefficient of determination	ok
 Regressione lineare	Teorema di Gauss-Markov	Gauss–Markov theorem	Teorema di Gauss-Markov	Gauss–Markov theorem	ok
+Regressione lineare	Minimi quadrati non lineari	Non-linear least squares		Non-linear least squares	ok
 Regressione lineare	Estensioni:	Extensions			ok
 Regressione lineare	Regressione multipla	Multiple regression	Regressione multipla	Multiple regression	ok
 Regressione lineare	Regressione polinomiale	Polynomial regression		Polynomial regression	ok
 Regressione lineare	Regressione logistica	Logistic regression	Modello logit	Logistic regression	ok
 Regressione lineare	Modelli lineari generalizzati	Generalized linear models	Modello lineare generalizzato	Generalized linear model	ok
+Regressione lineare	Kriging	Kriging	Kriging	Kriging	ok
 Regressione lineare	Problemi:	Issues			ok
 Regressione lineare	Multicollinearità	Multicollinearity		Multicollinearity	ok
 Regressione lineare	Eteroschedasticità	Heteroscedasticity	Eteroschedasticità	Homoscedasticity and heteroscedasticity	ok
@@ -477,6 +491,7 @@ Analisi multivariata	Basi:	Basics			ok
 Analisi multivariata	Distribuzione normale multivariata	Multivariate normal distribution	Distribuzione normale multivariata	Multivariate normal distribution	ok
 Analisi multivariata	Matrice di covarianza	Covariance matrix	Matrice delle covarianze	Covariance matrix	ok
 Analisi multivariata	Correlazione canonica	Canonical correlation	Analisi della correlazione canonica	Canonical correlation	ok
+Analisi multivariata	Media e covarianza campionarie	Sample mean and covariance		Sample mean and covariance	ok
 Analisi della varianza	Basi:	Basics			ok
 Analisi della varianza	Varianza tra i gruppi	Between-group variance	Analisi della varianza	Analysis of variance	ok
 Analisi della varianza	Varianza entro i gruppi	Within-group variance	Analisi della varianza	Analysis of variance	ok

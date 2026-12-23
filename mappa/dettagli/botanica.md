@@ -5,7 +5,7 @@ Tipi: Radice a fittone, Radice fascicolata, Radici avventizie, Radici aeree, Pne
 Zone della radice: Cuffia radicale, Zona di allungamento, Zona pilifera, Peli radicali, Radici laterali
 Struttura interna: Rizoderma, Corteccia radicale, Endoderma, Banda del Caspary, Periciclo, Cilindro centrale
 Lavoro: Ancoraggio, Assorbimento dell'acqua, Assorbimento dei sali minerali, Pressione radicale, Gravitropismo
-Radici di riserva: Radici tuberizzate, Carota, Barbabietola, Rapa, Manioca, Batata
+Radici di riserva: Radici tuberizzate, Carota, Barbabietola, Rapa, Manioca, Batata, Sedano rapa
 Alleanze nel suolo: Micorrize, Noduli radicali, Rizosfera, Essudati radicali, Austori
 Persone: Stephen Hales, Charles Darwin, Robert Caspary, Julius von Sachs, Albert Bernhard Frank, Martinus Beijerinck, John Ernest Weaver
 
@@ -49,7 +49,7 @@ Persone: Teofrasto, Joseph Gaertner, Wilhelm Hofmeister, Sergej Navašin, Nikola
 Parti: Pericarpo, Epicarpo, Mesocarpo, Endocarpo, Peduncolo
 Frutti carnosi: Bacca, Drupa, Pomo, Esperidio, Peponide, Balausta
 Frutti secchi che si aprono: Legume, Capsula, Siliqua, Follicolo
-Frutti secchi che non si aprono: Achenio, Cariosside, Samara, Noce, Schizocarpo
+Frutti secchi che non si aprono: Achenio, Cariosside, Samara, Noce, Schizocarpo, Ghianda
 Frutti composti: Frutto aggregato, Infruttescenza, Siconio, Sorosio, Falso frutto
 Maturazione: Allegagione, Etilene, Frutti climaterici, Frutti non climaterici, Partenocarpia, Frutti senza semi
 Persone: Teofrasto, Andrea Cesalpino, Joseph Gaertner, Augustin Pyrame de Candolle
@@ -86,7 +86,7 @@ Floema: Tubi cribrosi, Cellule compagne, Placche cribrose, Fibre floematiche, Li
 Trasporto: Teoria della coesione-tensione, Capillarità, Pressione radicale, Ipotesi del flusso di massa, Cavitazione
 Disposizione: Fascio collaterale, Fascio concentrico, Protostele, Eustele, Atactostele
 Legno e libro: Cambio cribro-vascolare, Legno primaverile, Legno estivo, Tille, Dendrocronologia
-Evoluzione: Piante vascolari, Rhynia, Cooksonia, Idroidi dei muschi
+Evoluzione: Piante vascolari, Rhynia, Cooksonia, Idroidi dei muschi, Polisporangiofite, Riniofite, Zosterofille, Trimerofite
 Persone: Marcello Malpighi, Stephen Hales, Theodor Hartig, Carl Nägeli, Eduard Strasburger, Henry Horatio Dixon, Ernst Münch, Katherine Esau
 
 ## Meristemi
@@ -147,7 +147,7 @@ Persone: Rudolf Jakob Camerarius, Joseph Gottlieb Kölreuter, Christian Konrad S
 Gruppi: Alghe verdi, Alghe rosse, Alghe brune, Diatomee, Dinoflagellati, Caroficee, Euglenofite, Clorofite
 Struttura: Tallo, Rizoidi, Fronda, Pneumatocisti, Pigmenti accessori, Alghe unicellulari
 Riproduzione: Alternanza di generazioni, Spore, Gameti, Zigospora, Coniugazione
-Specie note: Kelp, Lattuga di mare, Sargasso, Nori, Spirogyra, Volvox, Chlorella
+Specie note: Kelp, Lattuga di mare, Sargasso, Nori, Spirogyra, Volvox, Chlorella, Fucus
 Ambienti: Fitoplancton, Foreste di kelp, Mar dei Sargassi, Alghe coralline, Alghe delle nevi, Zooxantelle
 Fenomeni: Fioritura algale, Marea rossa, Eutrofizzazione, Bioluminescenza
 Usi: Agar agar, Alginati, Carragenina, Alghe alimentari, Alghicoltura, Biocarburanti
@@ -164,18 +164,19 @@ Usi: Torba, Giardini di muschio, Medicazioni di sfagno, Bioindicatori
 Persone: Johann Jacob Dillenius, Johann Hedwig, Wilhelm Hofmeister, William Mitten, Elizabeth Gertrude Britton, Robin Wall Kimmerer
 
 ## Felci
-Gruppi: Pteridofite, Polypodiopsida, Equiseti, Licopodi, Selaginelle, Isoeti, Felci arboree
+Gruppi: Pteridofite, Polypodiopsida, Equiseti, Licopodi, Selaginelle, Isoeti, Felci arboree, Felci leptosporangiate
 Struttura: Rizoma, Fronda, Rachide, Pinne, Vernazione circinata, Radici avventizie
 Ciclo vitale: Sori, Sporangi, Indusio, Spore, Protallo, Anteridi, Archegoni
-Specie note: Felce aquilina, Capelvenere, Felce maschio, Lingua cervina, Felce florida, Salvinia, Azolla
-Storia: Foreste del Carbonifero, Felci con semi, Lepidodendron, Calamites, Formazione del carbone
-Con l'uomo: Febbre delle felci, Felci ornamentali, Azolla nelle risaie, Germogli commestibili
+Specie note: Felce aquilina, Capelvenere, Felce maschio, Lingua cervina, Felce florida, Salvinia, Azolla, Licopodio
+Storia: Foreste del Carbonifero, Felci con semi, Lepidodendron, Calamites, Formazione del carbone, Progimnosperme, Archaeopteris, Wattieza
+Con l'uomo: Febbre delle felci, Felci ornamentali, Azolla nelle risaie, Germogli commestibili, Polvere di licopodio
+Famiglie: Licopodiacee, Aspleniacee, Driopteridacee, Marattiacee, Salviniali, Ciateali
 Persone: William Jackson Hooker, Wilhelm Hofmeister, John Gilbert Baker, Edwin Copeland, Rolla Milton Tryon
 
 ## Conifere
 Famiglie: Pinacee, Cupressacee, Taxacee, Araucariacee, Podocarpacee
 Alberi noti: Pino, Abete, Larice, Cedro, Cipresso, Ginepro, Tasso, Sequoia
-Altre gimnosperme: Ginkgo biloba, Cicadee, Gnetofite, Welwitschia, Efedra
+Altre gimnosperme: Ginkgo biloba, Cicadee, Gnetofite, Welwitschia, Efedra, Melinjo
 Riproduzione: Coni maschili, Coni femminili, Strobilo, Semi nudi, Polline con sacche aeree, Arillo
 Struttura: Aghi, Squame fogliari, Canali resiniferi, Tracheidi, Chioma conica
 Primati: Matusalemme, Generale Sherman, Hyperion, Old Tjikko, Wollemia
@@ -183,7 +184,7 @@ Usi: Legno di conifera, Resina, Trementina, Pinoli, Carta, Tassolo
 Persone: Robert Brown (botanico 1773), Stephan Endlicher, Aylmer Bourke Lambert, David Douglas, Friedrich Welwitsch, Hirase Sakugorō, Hu Xiansu, Aljos Farjon
 
 ## Piante a fiore
-Gruppi: Monocotiledoni, Eudicotiledoni, Magnoliidi, Ninfeali, Amborella
+Gruppi: Monocotiledoni, Eudicotiledoni, Magnoliidi, Ninfeali, Amborella, Dicotiledoni, Asparagali, Cariofillali
 Grandi famiglie: Asteracee, Lamiacee, Brassicacee, Solanacee, Apiacee, Euforbiacee, Rubiacee, Cactacee
 Altre famiglie: Liliacee, Iridacee, Amarillidacee, Ranuncolacee, Fagacee, Betulacee, Malvacee, Ericacee
 Fiori noti: Tulipano, Giglio, Narciso, Iris, Girasole, Margherita, Viola, Lavanda
@@ -204,7 +205,7 @@ Persone: Georg Eberhard Rumphius, John Lindley, Charles Darwin, James Bateman, H
 
 ## Graminacee
 Cereali: Grano, Riso, Mais, Orzo, Avena, Segale, Sorgo, Miglio
-Altre graminacee: Bambù, Canna da zucchero, Canna comune, Erba mazzolina, Festuca, Loglio, Gramigna
+Altre graminacee: Bambù, Canna da zucchero, Canna comune, Erba mazzolina, Festuca, Loglio, Gramigna, Lacrime di Giobbe
 Struttura: Culmo, Nodi, Guaina fogliare, Ligula, Radice fascicolata, Accestimento
 Fiore e frutto: Spighetta, Glume, Glumette, Arista, Cariosside, Impollinazione anemofila
 Adattamenti: Fotosintesi C4, Ricrescita dopo il pascolo, Silice nelle foglie, Resistenza al fuoco
@@ -213,11 +214,11 @@ Domesticazione: Mezzaluna fertile, Teosinte, Perdita della disarticolazione, Gra
 Persone: Carl Bernhard von Trinius, Eduard Hackel, Albert Spear Hitchcock, Agnes Chase, Nikolaj Vavilov, Barbara McClintock, Norman Borlaug, Yuan Longping
 
 ## Palme
-Specie note: Palma da cocco, Palma da dattero, Palma da olio, Palma nana, Washingtonia, Areca, Palma da zucchero
+Specie note: Palma da cocco, Palma da dattero, Palma da olio, Palma nana, Washingtonia, Areca, Palma da zucchero, Palma reale
 Struttura: Stipite, Corona di foglie, Foglie pennate, Foglie palmate, Gemma apicale, Spata, Spadice
 Frutti: Cocco, Dattero, Noce di areca, Açaí, Coco de mer
 Ambienti: Foreste tropicali, Oasi, Coste tropicali, Mangrovie, Macchia mediterranea
-Usi: Olio di palma, Rafia, Rattan, Cuore di palma, Sago, Copra, Vino di palma
+Usi: Olio di palma, Rafia, Rattan, Cuore di palma, Sago, Copra, Vino di palma, Avorio vegetale
 Problemi: Punteruolo rosso, Deforestazione, Ingiallimento letale
 Persone: Georg Eberhard Rumphius, Carl Friedrich Philipp von Martius, Alfred Russel Wallace, Odoardo Beccari, Liberty Hyde Bailey, Harold Emery Moore, Natalie Uhl, John Dransfield
 
@@ -245,7 +246,7 @@ Persone: Pierre-Joseph Redouté, Antoine Nicolas Duchesne, John Lindley, Thomas 
 Tipi: Foresta pluviale, Foresta temperata, Foresta boreale, Foresta monsonica, Foresta nebulosa, Mangrovie, Foresta mediterranea
 Strati: Strato emergente, Volta forestale, Strato arbustivo, Strato erbaceo, Lettiera, Suolo forestale
 Alberi: Quercia, Faggio, Castagno, Betulla, Acero, Frassino, Tiglio, Abete rosso
-Dinamica: Successione ecologica, Radura, Foresta primaria, Foresta secondaria, Incendi boschivi, Alberi monumentali
+Dinamica: Successione ecologica, Radura, Foresta primaria, Foresta secondaria, Incendi boschivi, Alberi monumentali, Pando
 Servizi: Stoccaggio del carbonio, Ciclo dell'acqua, Protezione del suolo, Biodiversità
 Gestione: Selvicoltura, Bosco ceduo, Fustaia, Rimboschimento, Deforestazione
 Grandi foreste: Amazzonia, Bacino del Congo, Taiga siberiana, Foresta di Białowieża, Foresta Nera
@@ -265,7 +266,7 @@ Strategie: Xerofite, Succulenza, Freatofite, Piante effimere, Piante della resur
 Adattamenti: Fotosintesi CAM, Spine, Cuticola spessa, Peli riflettenti, Radici superficiali, Radici a fittone profonde
 Cactus: Saguaro, Fico d'India, Peyote, Echinocactus, Mammillaria, Cactus colonnari
 Altre succulente: Agave, Aloe, Euforbie succulente, Lithops, Crassulacee
-Alberi e arbusti: Acacia, Tamerice, Baobab, Joshua tree, Cespuglio di creosoto, Welwitschia mirabilis
+Alberi e arbusti: Acacia, Tamerice, Baobab, Joshua tree, Cespuglio di creosoto, Welwitschia mirabilis, Xanthorrhoea
 Deserti: Sahara, Sonora, Atacama, Namib, Karoo
 Usi: Tequila, Aloe vera, Olio di jojoba, Cocciniglia del carminio
 Persone: Friedrich Welwitsch, George Engelmann, Nathaniel Lord Britton, Joseph Nelson Rose, Daniel Trembly MacDougal, Forrest Shreve, Curt Backeberg
@@ -276,7 +277,7 @@ Specie note: Ninfea, Loto, Victoria amazonica, Lenticchia d'acqua, Giacinto d'ac
 Fanerogame marine: Posidonia oceanica, Zostera marina, Cymodocea nodosa, Praterie marine
 Adattamenti: Aerenchima, Eterofillia, Stomi sulla pagina superiore, Impollinazione in acqua, Galleggiamento
 Ambienti: Stagni, Laghi, Fiumi, Paludi, Lagune
-Ruolo e usi: Fitodepurazione, Rifugio per i pesci, Produzione di ossigeno, Riso allagato, Acquari, Piante acquatiche infestanti
+Ruolo e usi: Fitodepurazione, Rifugio per i pesci, Produzione di ossigeno, Riso allagato, Acquari, Piante acquatiche infestanti, Spinacio d'acqua
 Persone: Thaddäus Haenke, Robert Hermann Schomburgk, John Lindley, Agnes Arber
 
 ## Flora alpina
@@ -300,59 +301,59 @@ Persone: John Ellis, William Bartram, Charles Darwin, Joseph Dalton Hooker, Mary
 
 ## Alberi
 Latifoglie: Quercia, Faggio, Castagno, Betulla, Acero, Frassino, Tiglio, Carpino bianco
-Alberi dei fiumi: Salice, Pioppo, Ontano, Olmo, Platano
+Alberi dei fiumi: Salice, Pioppo, Ontano, Olmo, Platano, Cipresso calvo, Pioppo tremulo, Salice bianco
 Conifere: Pino, Abete bianco, Abete rosso, Larice, Cedro, Cipresso, Abete di Douglas, Podocarpo
-Alberi tropicali: Mogano, Teak, Ebano, Kapok, Baobab, Albero della gomma, Baniano
+Alberi tropicali: Mogano, Teak, Ebano, Kapok, Baobab, Albero della gomma, Baniano, Palissandro
 Alberi australi: Eucalipto, Araucaria, Faggi australi, Banksia, Casuarina
 Parti: Tronco, Corteccia, Chioma, Radici, Anelli di accrescimento
-Con l'uomo: Legname, Arboricoltura, Bonsai, Alberi monumentali, Grafiosi dell'olmo
+Con l'uomo: Legname, Arboricoltura, Bonsai, Alberi monumentali, Grafiosi dell'olmo, Quercia da sughero, Acero da zucchero
 Persone: Teofrasto, John Evelyn, André Michaux, David Douglas, Charles Sprague Sargent, Augustine Henry, Ernest Henry Wilson
 
 ## Piante da frutto
 Agrumi: Arancio, Limone, Mandarino, Pompelmo, Lime, Cedro, Bergamotto, Kumquat
 Frutti mediterranei: Fico, Fico sicomoro, Olivo, Vite, Melograno, Gelso, Cachi, Nespolo comune
-Frutti tropicali: Ananas, Banano, Platano da cottura, Papaya, Avocado, Guava, Frutto della passione
-Alberi da frutto tropicali: Mango, Litchi, Durian, Giaca, Albero del pane, Mangostano
+Frutti tropicali: Ananas, Banano, Platano da cottura, Papaya, Avocado, Guava, Frutto della passione, Banana Cavendish
+Alberi da frutto tropicali: Mango, Litchi, Durian, Giaca, Albero del pane, Mangostano, Cherimoya, Sapotiglia
 Frutta a guscio: Nocciolo, Noce, Pecan, Hickory, Pistacchio, Anacardio, Macadamia, Noce del Brasile
-Piccoli frutti: Ribes nero, Ribes rosso, Uva spina, Mirtillo nero, Mirtillo rosso americano, Sambuco, Kiwi
+Piccoli frutti: Ribes nero, Ribes rosso, Uva spina, Mirtillo nero, Mirtillo rosso americano, Sambuco, Kiwi, Mirtillo rosso
 Coltivazione: Innesto, Portainnesto, Potatura, Frutteto, Pomologia
 Persone: Jean-Baptiste de La Quintinie, Thomas Andrew Knight, Giorgio Gallesio, Luther Burbank, Ivan Mičurin, David Fairchild, Walter Tennyson Swingle
 
 ## Ortaggi
 Cavoli: Cavolo cappuccio, Broccolo, Cavolfiore, Cavolo riccio, Cavolo rapa, Cavolo da foglia, Cavoletti di Bruxelles, Cavolo cinese
 Radici: Ravanello, Daikon, Rapa, Rutabaga, Pastinaca, Carota, Barbabietola, Arrowroot
-Bulbi e germogli: Cipolla, Aglio, Porro, Scalogno, Asparago, Germogli di bambù
+Bulbi e germogli: Cipolla, Aglio, Porro, Scalogno, Asparago, Germogli di bambù, Cipolletta
 Foglie e coste: Lattuga, Spinacio, Bietola, Radicchio, Rucola, Sedano, Amaranto, Rabarbaro
-Fiori e frutti: Carciofo, Pomodoro, Peperone, Melanzana, Gombo
-Cucurbitacee: Zucca, Zucchina, Cetriolo, Melone, Anguria, Zucca a fiasco, Luffa
-Legumi freschi: Fagiolo comune, Fagiolino, Fagiolo di Lima, Pisello, Fava, Edamame
+Fiori e frutti: Carciofo, Pomodoro, Peperone, Melanzana, Gombo, Cime di rapa
+Cucurbitacee: Zucca, Zucchina, Cetriolo, Melone, Anguria, Zucca a fiasco, Luffa, Melone amaro
+Legumi freschi: Fagiolo comune, Fagiolino, Fagiolo di Lima, Pisello, Fava, Edamame, Taccola, Pisello mangiatutto
 Persone: Giacomo Castelvetro, Jean-Baptiste de La Quintinie, Alphonse Pyrame de Candolle, Nikolaj Vavilov, Woo Jang-choon
 
 ## Erbe aromatiche e spezie
 Foglie: Basilico, Menta, Salvia, Rosmarino, Timo, Origano, Prezzemolo, Alloro
-Semi: Anice, Cumino, Finocchio, Coriandolo, Aneto, Senape, Fieno greco
-Radici e rizomi: Zenzero, Curcuma, Galanga, Rafano, Wasabi, Liquirizia
+Semi: Anice, Cumino, Finocchio, Coriandolo, Aneto, Senape, Fieno greco, Carvi
+Radici e rizomi: Zenzero, Curcuma, Galanga, Rafano, Wasabi, Liquirizia, Calamo aromatico
 Fiori e cortecce: Zafferano, Chiodi di garofano, Cannella, Cappero, Luppolo
-Frutti: Pepe nero, Peperoncino, Vaniglia, Cardamomo, Noce moscata, Pimento, Anice stellato
+Frutti: Pepe nero, Peperoncino, Vaniglia, Cardamomo, Noce moscata, Pimento, Anice stellato, Bacche di ginepro
 Sostanze aromatiche: Oli essenziali, Mentolo, Capsaicina, Piperina, Eugenolo, Gingerolo
-Storia: Commercio delle spezie, Isole delle Spezie, Orto dei semplici, Curry
+Storia: Commercio delle spezie, Isole delle Spezie, Orto dei semplici, Curry, Silfio
 Persone: Dioscoride Pedanio, Ildegarda di Bingen, Garcia de Orta, Nicholas Culpeper, Pierre Poivre, Edmond Albius
 
 ## Piante ornamentali
-Fiori da bulbo: Tulipano, Narciso, Giglio, Giacinto, Gladiolo, Amarillide, Croco
+Fiori da bulbo: Tulipano, Narciso, Giglio, Giacinto, Gladiolo, Amarillide, Croco, Fritillaria
 Fiori da giardino: Rosa, Crisantemo, Dalia, Tagete, Peonia, Begonia, Balsamina, Nasturzio
 Arbusti da fiore: Camelia, Gardenia, Azalea, Ortensia, Oleandro, Ibisco, Lillà, Corniolo
-Piante da appartamento: Anturio, Filodendro, Stella di Natale, Ficus beniamino, Yucca, Dracena, Pothos
-Fiori tropicali: Eliconia, Canna, Sterlizia, Bougainvillea, Protea, Frangipani, Pandano
+Piante da appartamento: Anturio, Filodendro, Stella di Natale, Ficus beniamino, Yucca, Dracena, Pothos, Dieffenbachia
+Fiori tropicali: Eliconia, Canna, Sterlizia, Bougainvillea, Protea, Frangipani, Pandano, Albero del viaggiatore
 Rampicanti: Edera, Gelsomino, Clematide, Caprifoglio, Glicine
 Con l'uomo: Floricoltura, Linguaggio dei fiori, Ikebana, Bolla dei tulipani, Ibridi
 Persone: Carlo Clusio, Joseph Banks, Pierre-Joseph Redouté, Philipp Franz von Siebold, Robert Fortune, Gertrude Jekyll, Ernest Henry Wilson
 
 ## Fiori di campo
 Composite: Pratolina, Tarassaco, Cicoria, Cardi, Grespino, Verga d'oro, Fiordaliso, Achillea
-Fiori dei prati: Papavero comune, Ranuncolo, Campanula, Colchico d'autunno, Malva, Salvia dei prati
-Fiori del bosco: Mughetto, Primula, Viola mammola, Ciclamino, Bucaneve, Anemone dei boschi, Elleboro
-Erbe dei bordi: Iperico, Verbena, Ortica, Piantaggine, Borragine, Equiseto
+Fiori dei prati: Papavero comune, Ranuncolo, Campanula, Colchico d'autunno, Malva, Salvia dei prati, Asclepiade
+Fiori del bosco: Mughetto, Primula, Viola mammola, Ciclamino, Bucaneve, Anemone dei boschi, Elleboro, Nontiscordardimé
+Erbe dei bordi: Iperico, Verbena, Ortica, Piantaggine, Borragine, Equiseto, Artemisia comune, Edera velenosa
 Erbe di palude: Tifa, Giunchi, Carici, Calta palustre, Iris giallo
 Con l'uomo: Fitoalimurgia, Erbe infestanti, Prati fioriti, Specie protette
 Persone: Conrad Gessner, Linneo, William Curtis, Antonio Bertoloni, Adriano Fiori, Sandro Pignatti
@@ -374,14 +375,14 @@ Legumi e semi: Fagiolo, Soia, Cece, Lenticchia, Arachide, Mandorla, Sesamo, Colz
 Ortaggi: Pomodoro, Cipolla, Cavolo, Lattuga, Zucca, Peperone, Melanzana, Spinacio
 Frutta: Mela, Banana, Agrumi, Uva, Mango, Oliva, Avocado, Ananas
 Bevande dolci e spezie: Caffè, Tè, Cacao, Canna da zucchero, Pepe, Zafferano, Cannella, Peperoncino
-Origine e varietà: Centri di origine, Domesticazione delle piante, Scambio colombiano, Selezione, Agrobiodiversità, Piante selvatiche commestibili
+Origine e varietà: Centri di origine, Domesticazione delle piante, Scambio colombiano, Selezione, Agrobiodiversità, Piante selvatiche commestibili, Melo di Sievers
 Persone: Alphonse Pyrame de Candolle, Antoine Parmentier, Luther Burbank, Nikolaj Vavilov, Jack Harlan, Norman Borlaug, Yuan Longping, Monkombu Sambasivan Swaminathan
 
 ## Etnobotanica
 Usi delle piante: Piante alimentari spontanee, Piante medicinali, Piante tintorie, Piante da fibra, Piante velenose, Legno da costruzione
-Piante sacre e psicoattive: Ayahuasca, Peyote, Coca, Tabacco, Kava, Betel, Albero della Bodhi
+Piante sacre e psicoattive: Ayahuasca, Peyote, Coca, Tabacco, Kava, Betel, Albero della Bodhi, Tulsi
 Fibre e materiali: Cotone, Lino, Canapa, Juta, Bambù, Caucciù
-Coloranti e profumi: Indaco, Robbia, Zafferano, Henné, Incenso, Sandalo
+Coloranti e profumi: Indaco, Robbia, Zafferano, Henné, Incenso, Sandalo, Cartamo, Storace
 Ricerca sul campo: Interviste, Informatori locali, Raccolta di campioni, Nomi popolari delle piante, Tassonomia popolare
 Saperi e diritti: Conoscenza indigena, Biopirateria, Protocollo di Nagoya, Consenso informato, Perdita dei saperi
 Persone: John William Harshberger, Melvin Gilmore, Richard Evans Schultes, Harold Conklin, Brent Berlin, Timothy Plowman, Wade Davis, Robin Wall Kimmerer

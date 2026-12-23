@@ -10,7 +10,7 @@ Edifici: Isolamento termico, Impianti, Efficienza energetica, Manutenzione degli
 
 ## Ingegneria meccanica
 Meccanica applicata: Statica, Dinamica delle macchine, Meccanica dei solidi, Fluidodinamica, Lubrificazione
-Macchine: Macchine semplici, Ingranaggi, Cuscinetti, Trasmissioni, Robotica industriale, Utensili, Molle e valvole
+Macchine: Macchine semplici, Ingranaggi, Cuscinetti, Trasmissioni, Robotica industriale, Utensili, Molle e valvole, Serrature
 Motori: Motore a combustione interna, Turbina, Motore a vapore, Pompe, Compressori
 Calore: Trasmissione del calore, Refrigerazione, Pompe di calore, Climatizzazione
 Progetto: Disegno tecnico, CAD, Tolleranze, Vibrazioni meccaniche, Metodo degli elementi finiti

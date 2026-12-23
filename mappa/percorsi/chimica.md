@@ -34,9 +34,12 @@ Idrocarburi: Legame chimico
 Isomeria: Idrocarburi
 Gruppi funzionali: Idrocarburi
 Polimeri: Gruppi funzionali
+Composti molecolari: Legame chimico
 Biomolecole: Gruppi funzionali
 
 ## Università
+Sostanze naturali: Gruppi funzionali
+Composti eterociclici: Gruppi funzionali
 Metalli di transizione: Orbitali, Metalli
 Lantanoidi e attinoidi: Orbitali, Metalli
 Complessi di coordinazione: Metalli di transizione, Acidi e basi

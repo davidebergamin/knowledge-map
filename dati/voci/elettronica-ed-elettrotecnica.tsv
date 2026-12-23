@@ -45,6 +45,7 @@ Legge di Ohm	Coefficiente di temperatura	Temperature coefficient		Temperature co
 Legge di Ohm	Modello di Drude	Drude model	Modello di Drude	Drude model	ok
 Legge di Ohm	Conduttori non ohmici	Non-ohmic conductors	Legge di Ohm	Ohm's law	ok
 Legge di Ohm	Legge di Pouillet	Pouillet's law		Electrical resistivity and conductivity	ok
+Legge di Ohm	Resistenza negativa	Negative resistance	Resistenza negativa	Negative resistance	ok
 Legge di Ohm	Leggi dei circuiti:	Circuit laws			ok
 Legge di Ohm	Leggi di Kirchhoff	Kirchhoff's laws	Leggi di Kirchhoff	Kirchhoff's circuit laws	ok
 Legge di Ohm	Effetto Joule	Joule heating	Effetto Joule	Joule heating	ok
@@ -217,6 +218,7 @@ Diodi	Polarizzazione diretta e inversa	Forward and reverse bias	Giunzione p-n	P�
 Diodi	Equazione di Shockley	Shockley diode equation	Equazione del diodo ideale di Shockley	Shockley diode equation	ok
 Diodi	Tensione di soglia	Threshold voltage	Diodo	Diode	ok
 Diodi	Effetto valanga	Avalanche breakdown	Effetto valanga (elettronica)	Avalanche breakdown	ok
+Diodi	Contatto ohmico	Ohmic contact		Ohmic contact	ok
 Diodi	Primi rivelatori:	Early detectors			ok
 Diodi	Diodo termoionico	Thermionic diode	Valvola termoionica	Vacuum tube	ok
 Diodi	Rivelatore a cristallo	Crystal detector		Crystal detector	ok
@@ -569,6 +571,8 @@ Corrente alternata	Turbogeneratore	Turbo generator		Turbo generator	ok
 Corrente alternata	Macchina sincrona	Synchronous machine	Motore sincrono	Synchronous motor	ok
 Corrente alternata	Eccitatrice	Exciter		Excitation (magnetic)	ok
 Corrente alternata	Campo magnetico rotante	Rotating magnetic field	Campo magnetico rotante	Rotating magnetic field	ok
+Corrente alternata	Generatore elettrico	Electric generator	Generatore elettrico	Electric generator	ok
+Corrente alternata	Generatore a induzione	Induction generator		Induction generator	ok
 Corrente alternata	Impianti domestici:	Household wiring			ok
 Corrente alternata	Messa a terra	Earthing		Ground (electricity)	ok
 Corrente alternata	Interruttore differenziale	Residual-current device	Interruttore differenziale	Residual-current device	ok
@@ -577,6 +581,7 @@ Corrente alternata	Fusibile	Fuse	Fusibile elettrico	Fuse (electrical)	ok
 Corrente alternata	Spine e prese	Plugs and sockets	Spina elettrica	AC power plugs and sockets	ok
 Corrente alternata	Quadro elettrico	Distribution board	Quadro elettrico	Distribution board	ok
 Corrente alternata	Folgorazione	Electric shock	Folgorazione	Electrical injury	ok
+Corrente alternata	Tensione di rete	Mains electricity		Mains electricity	ok
 Corrente alternata	Storia:	History			ok
 Corrente alternata	Guerra delle correnti	War of the currents	Guerra delle correnti	War of the currents	ok
 Corrente alternata	Dinamo	Dynamo	Dinamo	Dynamo	ok
@@ -672,6 +677,7 @@ Rete elettrica	Corrente continua ad alta tensione	High-voltage direct current	Co
 Rete elettrica	Isolatore	Insulator	Isolante elettrico	Insulator (electricity)	ok
 Rete elettrica	Effetto corona	Corona discharge	Effetto corona	Corona discharge	ok
 Rete elettrica	Cavo interrato	Underground cable	Cavi elettrici interrati	Underground power line	ok
+Rete elettrica	Linea aerea	Overhead line		Overhead cable	ok
 Rete elettrica	Equilibrio:	Balancing			ok
 Rete elettrica	Regolazione della frequenza	Frequency control		Automatic generation control	ok
 Rete elettrica	Dispacciamento	Dispatching		Economic dispatch	ok
@@ -680,6 +686,7 @@ Rete elettrica	Carico di punta	Peak demand	Picco di domanda	Peak demand	ok
 Rete elettrica	Riserva operativa	Operating reserve		Operating reserve	ok
 Rete elettrica	Inerzia della rete	Grid inertia		Inertial response	ok
 Rete elettrica	Flusso di potenza	Power flow	Load flow	Power-flow study	ok
+Rete elettrica	Interconnessione elettrica	Interconnector		Interconnector	ok
 Rete elettrica	Protezione:	Protection			ok
 Rete elettrica	Interruttore di potenza	Circuit breaker	Interruttore automatico	Circuit breaker	ok
 Rete elettrica	Relè di protezione	Protective relay		Protective relay	ok
@@ -687,6 +694,7 @@ Rete elettrica	Sezionatore	Disconnector	Sezionatore	Disconnector	ok
 Rete elettrica	Scaricatore di sovratensione	Surge arrester		Surge arrester	ok
 Rete elettrica	Esafluoruro di zolfo	Sulfur hexafluoride	Esafluoruro di zolfo	Sulfur hexafluoride	ok
 Rete elettrica	Parafulmine	Lightning rod	Parafulmine	Lightning rod	ok
+Rete elettrica	Interruttore per arco elettrico	Arc-fault interrupter	Arc Fault Detection Devices	Arc-fault circuit interrupter	ok
 Rete elettrica	Guasti:	Failures			ok
 Rete elettrica	Blackout	Blackout	Black out	Power outage	ok
 Rete elettrica	Guasto a catena	Cascading failure		Cascading failure	ok
@@ -694,6 +702,7 @@ Rete elettrica	Distacco del carico	Load shedding	Interrompibilità	Rolling black
 Rete elettrica	Avviamento da zero	Black start		Black start	ok
 Rete elettrica	Calo di tensione	Voltage sag		Voltage sag	ok
 Rete elettrica	Collasso di tensione	Voltage collapse	Rete elettrica	Electrical grid	ok
+Rete elettrica	Qualità dell'energia elettrica	Power quality	Qualità dell'energia	Electric power quality	ok
 Inverter	Componenti:	Components			ok
 Inverter	IGBT	IGBT	Transistor bipolare a gate isolato	Insulated-gate bipolar transistor	ok
 Inverter	MOSFET di potenza	Power MOSFET	MOSFET di potenza	Power MOSFET	ok

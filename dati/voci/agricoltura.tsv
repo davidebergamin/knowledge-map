@@ -89,6 +89,7 @@ Ortaggi	Melanzana	Aubergine	Solanum melongena	Eggplant	ok
 Ortaggi	Zucchina	Courgette		Zucchini	ok
 Ortaggi	Zucca	Pumpkin	Zucca	Pumpkin	ok
 Ortaggi	Cetriolo	Cucumber	Cucumis sativus	Cucumber	ok
+Ortaggi	Zucca violina	Butternut squash		Butternut squash	ok
 Ortaggi	Da foglia:	Leaf vegetables			ok
 Ortaggi	Lattuga	Lettuce	Lactuca sativa	Lettuce	ok
 Ortaggi	Spinacio	Spinach	Spinacia oleracea	Spinach	ok
@@ -137,6 +138,7 @@ Frutticoltura	Pesco	Peach	Prunus persica	Peach	ok
 Frutticoltura	Albicocco	Apricot	Albicocca	Apricot	ok
 Frutticoltura	Ciliegio	Cherry	Ciliegia	Cherry	ok
 Frutticoltura	Susino	Plum	Susina	Plum	ok
+Frutticoltura	Giuggiolo	Jujube	Ziziphus jujuba	Jujube	ok
 Frutticoltura	Agrumi:	Citrus fruit			ok
 Frutticoltura	Arancio	Orange	Arancia	Orange (fruit)	ok
 Frutticoltura	Limone	Lemon	Citrus × limon	Lemon	ok
@@ -144,6 +146,8 @@ Frutticoltura	Mandarino	Mandarin	Citrus reticulata	Mandarin orange	ok
 Frutticoltura	Pompelmo	Grapefruit	Citrus × paradisi	Grapefruit	ok
 Frutticoltura	Bergamotto	Bergamot	Citrus × bergamia	Bergamot orange	ok
 Frutticoltura	Cedro	Citron	Citrus medica	Citron	ok
+Frutticoltura	Arancio amaro	Bitter orange	Citrus × aurantium	Bitter orange	ok
+Frutticoltura	Clementina	Clementine	Citrus × clementina	Clementine	ok
 Frutticoltura	Frutti tropicali:	Tropical fruit			ok
 Frutticoltura	Banano	Banana	Banana	Banana	ok
 Frutticoltura	Mango	Mango	Mango (frutto)	Mango	ok
@@ -263,6 +267,7 @@ Attrezzi agricoli	Badile	Shovel	Pala (attrezzo)	Shovel	ok
 Attrezzi agricoli	Rastrello	Rake	Rastrello	Rake (tool)	ok
 Attrezzi agricoli	Piccone	Pickaxe	Piccone	Pickaxe	ok
 Attrezzi agricoli	Chaquitaclla	Chakitaqlla	Macchina agricola	Agricultural machinery	ok
+Attrezzi agricoli	Gravina	Mattock		Mattock	ok
 Attrezzi agricoli	Tirati da animali:	Animal-drawn			ok
 Attrezzi agricoli	Aratro	Plough	Aratro	Plough	ok
 Attrezzi agricoli	Aratro semplice	Ard		Ard (plough)	ok
@@ -315,12 +320,14 @@ Macchine agricole	Mietitrebbiatrice	Combine harvester	Mietitrebbiatrice	Combine 
 Macchine agricole	Raccoglipatate	Potato harvester		Potato harvester	ok
 Macchine agricole	Raccoglitrice di cotone	Cotton picker		Cotton picker	ok
 Macchine agricole	Sgranatrice di cotone	Cotton gin	Sgranatrice di cotone	Cotton gin	ok
+Macchine agricole	Mietilegatrice	Reaper-binder	Mietilegatrice	Reaper-binder	ok
 Macchine agricole	Fienagione:	Haymaking			ok
 Macchine agricole	Falciatrice	Mower	Rasaerba	Mower	ok
 Macchine agricole	Voltafieno	Tedder	Spandivoltafieno	Tedder (machine)	ok
 Macchine agricole	Ranghinatore	Hay rake	Ranghinatore	Hay rake	ok
 Macchine agricole	Imballatrice	Baler	Raccogli-imballatrice	Baler	ok
 Macchine agricole	Falciatrinciacaricatrice	Forage harvester		Forage harvester	ok
+Macchine agricole	Falciandanatrice	Swather		Swather	ok
 Macchine agricole	Cura e allevamento:	Crop and livestock care			ok
 Macchine agricole	Irroratrice	Sprayer	Atomizzatore agricolo	Sprayer	ok
 Macchine agricole	Aereo agricolo	Agricultural aircraft	Aereo agricolo	Agricultural aircraft	ok

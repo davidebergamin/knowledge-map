@@ -14,7 +14,7 @@ Gene: Locus genico, Esone, Introne, Promotore, Cornice di lettura aperta, Un gen
 Alleli: Allele selvatico, Allele mutante, Alleli multipli, Allele nullo, Polimorfismo
 Genotipo: Omozigosi, Eterozigosi, Emizigosi, Aplotipo
 Fenotipo: Carattere qualitativo, Carattere quantitativo, Penetranza, Espressività, Norma di reazione, Ereditabilità
-Interazioni tra geni: Epistasi, Pleiotropia, Eredità poligenica, Geni modificatori, Complementazione
+Interazioni tra geni: Epistasi, Pleiotropia, Eredità poligenica, Geni modificatori, Complementazione, Genetica quantitativa
 Famiglie di geni: Geni ortologhi, Geni paraloghi, Pseudogeni, Geni housekeeping, Geni sovrapposti, Cluster genico
 Persone: Wilhelm Johannsen, William Bateson, Thomas Hunt Morgan, Alfred Sturtevant, Barbara McClintock, George Wells Beadle, Edward Lawrie Tatum, Seymour Benzer
 
@@ -61,7 +61,7 @@ Genomiche: Aneuploidia, Poliploidia, Trisomia, Monosomia
 Origine: Errori di replicazione, Raggi ultravioletti, Radiazioni ionizzanti, Mutageni chimici, Trasposoni, Espansione di triplette
 Dove avvengono: Mutazioni germinali, Mutazioni somatiche, Mutazioni de novo, Mosaicismo, Punti caldi di mutazione
 Effetti: Perdita di funzione, Guadagno di funzione, Mutazione neutrale, Mutazione letale, Mutazione vantaggiosa
-Studiarle: Test di Ames, Esperimento di Luria-Delbrück, Mutagenesi, Tasso di mutazione, Riparazione del DNA
+Studiarle: Test di Ames, Esperimento di Luria-Delbrück, Mutagenesi, Tasso di mutazione, Riparazione del DNA, Genetica inversa
 Persone: Hugo de Vries, Hermann Joseph Muller, Charlotte Auerbach, Barbara McClintock, Max Delbrück, Salvador Luria, Evelyn Witkin, Motoo Kimura, Bruce Ames
 
 ## Genoma umano
@@ -104,7 +104,7 @@ Persone: Barbara McClintock, Jacques Monod, Edward Lewis, François Jacob, Walte
 ## Epigenetica
 Metilazione del DNA: 5-metilcitosina, Isole CpG, DNA metiltransferasi, Demetilazione, Enzimi TET
 Istoni: Acetilazione degli istoni, Metilazione degli istoni, Istone deacetilasi, Codice istonico, Varianti istoniche
-Cromatina: Eucromatina, Eterocromatina, Rimodellamento della cromatina, Proteine Polycomb, Proteine Trithorax
+Cromatina: Eucromatina, Eterocromatina, Rimodellamento della cromatina, Proteine Polycomb, Proteine Trithorax, Epigenoma, Epigenomica
 Fenomeni: Inattivazione del cromosoma X, Imprinting genomico, Paramutazione, Variegazione per effetto di posizione, Eredità epigenetica transgenerazionale
 Ambiente: Alimentazione, Stress, Studi sui gemelli, Carestia olandese del 1944, Vernalizzazione
 Usi medici: Epigenetica dei tumori, Orologio epigenetico, Farmaci epigenetici, Riprogrammazione cellulare
@@ -149,7 +149,7 @@ Vie: Migrazione, Dispersione del polline, Dispersione dei semi, Ibridazione, Int
 Barriere: Isolamento geografico, Isolamento riproduttivo, Barriere ecologiche, Isolamento per distanza, Frammentazione dell'habitat
 Modelli: Modello a isola, Modello stepping stone, Metapopolazione, Cline
 Misure: Indice di fissazione, Tasso di migrazione, Struttura di popolazione, Test di assegnazione
-Effetti: Omogeneizzazione delle popolazioni, Salvataggio genetico, Inquinamento genetico, Zona ibrida
+Effetti: Omogeneizzazione delle popolazioni, Salvataggio genetico, Inquinamento genetico, Zona ibrida, Mescolanza genetica
 Esempi: Geni neanderthaliani, Lupo e cane, Colture e piante selvatiche, Trasferimento di plasmidi
 Persone: Sewall Wright, Theodosius Dobzhansky, Ernst Mayr, Gustave Malécot, Motoo Kimura, Montgomery Slatkin
 
@@ -163,7 +163,7 @@ Usi: Genealogia genetica, Genetica forense, Studi di associazione, Demografia st
 Persone: Ludwik Hirszfeld, John Burdon Sanderson Haldane, Arthur Mourant, Luigi Luca Cavalli-Sforza, Richard Lewontin, Allan Wilson, Rebecca Cann, Svante Pääbo, Sarah Tishkoff, David Reich
 
 ## Clonazione
-Clonazione molecolare: DNA ricombinante, Plasmide, Enzimi di restrizione, DNA ligasi, Vettore di clonaggio, Trasformazione batterica
+Clonazione molecolare: DNA ricombinante, Plasmide, Enzimi di restrizione, DNA ligasi, Vettore di clonaggio, Trasformazione batterica, Vettore di espressione
 Clonazione di organismi: Trasferimento nucleare, Divisione dell'embrione, Clonazione riproduttiva, Clonazione terapeutica
 Cloni naturali: Gemelli monozigoti, Partenogenesi, Propagazione vegetativa, Talee, Micropropagazione
 Animali clonati: Pecora Dolly, Gatto CC, Cane Snuppy, Macachi Zhong Zhong e Hua Hua, Rana di Gurdon
@@ -211,7 +211,7 @@ Persone: Har Gobind Khorana, Thomas Brock, Kjell Kleppe, Kary Mullis
 
 ## Malattie genetiche
 Autosomiche recessive: Fibrosi cistica, Fenilchetonuria, Anemia falciforme, Talassemia, Malattia di Tay-Sachs, Atrofia muscolare spinale
-Autosomiche dominanti: Malattia di Huntington, Acondroplasia, Sindrome di Marfan, Neurofibromatosi, Ipercolesterolemia familiare
+Autosomiche dominanti: Malattia di Huntington, Acondroplasia, Sindrome di Marfan, Neurofibromatosi, Ipercolesterolemia familiare, Sindrome di Ehlers-Danlos
 Legate all'X: Emofilia, Distrofia muscolare di Duchenne, Sindrome dell'X fragile, Sindrome di Rett, Favismo
 Cromosomiche: Sindrome di Down, Sindrome di Edwards, Sindrome di Patau, Sindrome di Turner, Sindrome di Klinefelter, Sindrome del cri du chat
 Mitocondriali: Neuropatia ottica ereditaria di Leber, Sindrome MELAS, Sindrome MERRF, Sindrome di Leigh

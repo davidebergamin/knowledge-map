@@ -197,6 +197,7 @@ Vaccinazione	Vaccino contro il vaiolo	Smallpox vaccine	Vaccino anti-vaiolo	Small
 Vaccinazione	Vaccino antirabbico	Rabies vaccine	Vaccino antirabbico	Rabies vaccine	ok
 Vaccinazione	Vaccino antipolio	Polio vaccine	Vaccino anti-poliomielite	Polio vaccine	ok
 Vaccinazione	Eradicazione del vaiolo	Smallpox eradication	Vaiolo	Smallpox	ok
+Vaccinazione	Inoculazione	Inoculation	Inoculo	Inoculation	ok
 Vaccinazione	Tipi di vaccino:	Vaccine types			ok
 Vaccinazione	Vaccino vivo attenuato	Live attenuated vaccine		Attenuated vaccine	ok
 Vaccinazione	Vaccino inattivato	Inactivated vaccine		Inactivated vaccine	ok
@@ -218,6 +219,7 @@ Vaccinazione	Obbligo vaccinale	Vaccine mandate		Vaccination policy	ok
 Vaccinazione	Copertura vaccinale	Vaccination coverage	Vaccinazione	Vaccination	ok
 Vaccinazione	Catena del freddo	Cold chain	Catena del freddo	Cold chain	ok
 Vaccinazione	GAVI	GAVI	GAVI Alliance	GAVI	ok
+Vaccinazione	Immunizzazione	Immunization	Immunizzazione	Immunization	ok
 Vaccinazione	Fiducia e sicurezza:	Trust and safety			ok
 Vaccinazione	Esitazione vaccinale	Vaccine hesitancy	Antivaccinismo	Vaccine hesitancy	ok
 Vaccinazione	Bufala su vaccini e autismo	Vaccine-autism hoax	Presunta correlazione tra vaccini e autismo	Vaccines and autism	ok
@@ -259,6 +261,9 @@ Igiene	Sapone	Soap	Sapone	Soap	ok
 Igiene	Bagno	Bathing	Bagno (immersione del corpo)	Bathing	ok
 Igiene	Igiene mestruale	Menstrual hygiene		Menstrual hygiene management	ok
 Igiene	Igiene orale	Oral hygiene	Igiene orale	Oral hygiene	ok
+Igiene	Rasatura	Shaving	Rasatura	Shaving	ok
+Igiene	Asciugamano	Towel	Asciugamano	Towel	ok
+Igiene	Igiene anale	Anal hygiene	Igiene anale	Anal hygiene	ok
 Igiene	Risanamento:	Sanitation			ok
 Igiene	Fognatura	Sewerage	Fognatura	Sewerage	ok
 Igiene	Latrina	Latrine	Gabinetto (igiene)	Latrine	ok
@@ -288,6 +293,15 @@ Igiene	Disinfestazione	Pest control	Disinfestazione	Pest control	ok
 Igiene	Derattizzazione	Rodent control	Disinfestazione	Pest control	ok
 Igiene	Zanzariere	Mosquito nets	Zanzariera	Mosquito net	ok
 Igiene	Bonifica delle paludi	Marsh drainage	Terra sottratta al mare	Land reclamation	ok
+Igiene	Prodotti per l'igiene:	Hygiene products			ok
+Igiene	Assorbente	Menstrual pad	Assorbente igienico	Menstrual pad	ok
+Igiene	Assorbente interno	Tampon		Tampon	ok
+Igiene	Coppetta mestruale	Menstrual cup	Coppa mestruale	Menstrual cup	ok
+Igiene	Carta igienica	Toilet paper	Carta igienica	Toilet paper	ok
+Igiene	Fazzoletto di carta	Facial tissue		Facial tissue	ok
+Igiene	Salvietta umidificata	Wet wipe		Wet wipe	ok
+Igiene	Carta da cucina	Paper towel	Rotolo da cucina	Paper towel	ok
+Igiene	Rasoio di sicurezza	Safety razor	Rasoio di sicurezza	Safety razor	ok
 Educazione sanitaria	Modelli di comportamento:	Behavior models			ok
 Educazione sanitaria	Modello delle credenze sulla salute	Health belief model		Health belief model	ok
 Educazione sanitaria	Modello transteorico	Transtheoretical model		Transtheoretical model	ok
@@ -530,6 +544,7 @@ Ospedali	Ospedale psichiatrico	Psychiatric hospital	Ospedale psichiatrico	Psychi
 Ospedali	Ospedale da campo	Field hospital	Ospedale da campo	Field hospital	ok
 Ospedali	Hospice	Hospice		Hospice	ok
 Ospedali	Day hospital	Day hospital		Day hospital	ok
+Ospedali	Struttura sanitaria	Health facility		Health facility	ok
 Ospedali	Reparti:	Departments			ok
 Ospedali	Pronto soccorso	Emergency department	Pronto soccorso	Emergency department	ok
 Ospedali	Terapia intensiva	Intensive care unit	Terapia intensiva	Intensive care unit	ok
@@ -669,6 +684,8 @@ Malattie tropicali	Ebola	Ebola	Malattia da virus Ebola	Ebola	ok
 Malattie tropicali	Zika	Zika fever	Malattia da virus Zika	Zika fever	ok
 Malattie tropicali	Chikungunya	Chikungunya	Chikungunya	Chikungunya	ok
 Malattie tropicali	Febbre di Lassa	Lassa fever	Febbre di Lassa	Lassa fever	ok
+Malattie tropicali	Encefalite giapponese	Japanese encephalitis	Encefalite giapponese	Japanese encephalitis	ok
+Malattie tropicali	Febbre della Rift Valley	Rift Valley fever	Febbre della Rift Valley	Rift Valley fever	ok
 Malattie tropicali	Da batteri e veleni:	Bacterial and venomous			ok
 Malattie tropicali	Lebbra	Leprosy	Lebbra	Leprosy	ok
 Malattie tropicali	Tracoma	Trachoma	Tracoma	Trachoma	ok

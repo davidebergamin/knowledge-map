@@ -211,12 +211,15 @@ Dipendenze	Dipendenza da oppioidi	Opioid use disorder		Opioid use disorder	ok
 Dipendenze	Dipendenza da cocaina	Cocaine dependence	Dipendenza da cocaina	Cocaine dependence	ok
 Dipendenze	Dipendenza da cannabis	Cannabis dependence	Dipendenza da cannabis	Cannabis use disorder	ok
 Dipendenze	Dipendenza da farmaci	Prescription drug addiction		Prescription drug addiction	ok
+Dipendenze	Disturbo da uso di sostanze	Substance use disorder	Disturbo da uso di sostanze	Substance use disorder	ok
 Dipendenze	Comportamentali:	Behavioral			ok
 Dipendenze	Gioco d'azzardo patologico	Problem gambling	Disturbo da gioco d'azzardo	Problem gambling	ok
 Dipendenze	Dipendenza da internet	Internet addiction	Dipendenza da Internet	Internet addiction disorder	ok
 Dipendenze	Dipendenza da videogiochi	Video game addiction	Dipendenza da videogiochi	Video game addiction	ok
 Dipendenze	Shopping compulsivo	Compulsive buying	Sindrome da acquisto compulsivo	Compulsive buying disorder	ok
 Dipendenze	Dipendenza sessuale	Sexual addiction		Sexual addiction	ok
+Dipendenze	Cleptomania	Kleptomania	Cleptomania	Kleptomania	ok
+Dipendenze	Piromania	Pyromania	Piromania	Pyromania	ok
 Dipendenze	Meccanismi:	Mechanisms			ok
 Dipendenze	Sistema di ricompensa	Reward system	Sistema di ricompensa	Reward system	ok
 Dipendenze	Dopamina	Dopamine	Dopamina	Dopamine	ok
@@ -224,6 +227,7 @@ Dipendenze	Tolleranza	Tolerance	Tolleranza (fisiologia)	Drug tolerance	ok
 Dipendenze	Sindrome da astinenza	Withdrawal	Sindrome d'astinenza	Drug withdrawal	ok
 Dipendenze	Craving	Craving	Craving	Craving (withdrawal)	ok
 Dipendenze	Rinforzo	Reinforcement	Condizionamento operante	Operant conditioning	ok
+Dipendenze	Delirium tremens	Delirium tremens	Delirium tremens	Delirium tremens	ok
 Dipendenze	Cambiamento:	Change			ok
 Dipendenze	Modello transteorico	Transtheoretical model		Transtheoretical model	ok
 Dipendenze	Colloquio motivazionale	Motivational interviewing		Motivational interviewing	ok
@@ -411,6 +415,7 @@ Disabilità intellettiva	Quoziente d'intelligenza	Intelligence quotient	Quozient
 Disabilità intellettiva	Comportamento adattivo	Adaptive behavior		Adaptive behavior	ok
 Disabilità intellettiva	Ritardo dello sviluppo	Developmental delay	Ritardo globale dello sviluppo	Global developmental delay	ok
 Disabilità intellettiva	Livelli di gravità	Severity levels	Disabilità intellettiva	Intellectual disability	ok
+Disabilità intellettiva	Disabilità dello sviluppo	Developmental disability		Developmental disability	ok
 Disabilità intellettiva	Cause genetiche:	Genetic causes			ok
 Disabilità intellettiva	Sindrome di Down	Down syndrome	Sindrome di Down	Down syndrome	ok
 Disabilità intellettiva	Sindrome dell'X fragile	Fragile X syndrome	Sindrome dell'X fragile	Fragile X syndrome	ok
@@ -574,6 +579,8 @@ Psichiatria	Disturbo da sintomi somatici	Somatic symptom disorder	Disturbo somat
 Psichiatria	Delirium	Delirium	Delirium	Delirium	ok
 Psichiatria	Demenza	Dementia	Demenza	Dementia	ok
 Psichiatria	Parafilie	Paraphilias	Parafilia	Paraphilia	ok
+Psichiatria	Disturbi del neurosviluppo	Neurodevelopmental disorder	Disturbi del neurosviluppo	Neurodevelopmental disorder	ok
+Psichiatria	Depersonalizzazione	Depersonalization		Depersonalization-derealization disorder	ok
 Psicoterapia	Orientamenti:	Approaches			ok
 Psicoterapia	Terapia psicodinamica	Psychodynamic therapy	Psicoterapia psicodinamica	Psychodynamic psychotherapy	ok
 Psicoterapia	Terapia umanistica	Humanistic therapy	Psicologia umanistica	Humanistic psychology	ok
@@ -697,12 +704,15 @@ Psicofarmaci	Aloperidolo	Haloperidol	Aloperidolo	Haloperidol	ok
 Psicofarmaci	Clozapina	Clozapine	Clozapina	Clozapine	ok
 Psicofarmaci	Antipsicotici atipici	Atypical antipsychotics	Antipsicotico atipico	Atypical antipsychotic	ok
 Psicofarmaci	Antipsicotici depot	Long-acting injectables	Neurolettico	Antipsychotic	ok
+Psicofarmaci	Flufenazina	Fluphenazine	Flufenazina	Fluphenazine	ok
 Psicofarmaci	Ansiolitici e ipnotici:	Anxiolytics and hypnotics			ok
 Psicofarmaci	Benzodiazepine	Benzodiazepines	Benzodiazepine	Benzodiazepine	ok
 Psicofarmaci	Diazepam	Diazepam	Diazepam	Diazepam	ok
 Psicofarmaci	Buspirone	Buspirone	Buspirone	Buspirone	ok
 Psicofarmaci	Barbiturici	Barbiturates	Barbiturici	Barbiturate	ok
 Psicofarmaci	Farmaci Z	Z-drugs	Nonbenzodiazepine	Nonbenzodiazepine	ok
+Psicofarmaci	Clonazepam	Clonazepam	Clonazepam	Clonazepam	ok
+Psicofarmaci	Sedativi	Sedative		Sedative	ok
 Psicofarmaci	Stabilizzatori e stimolanti:	Stabilizers and stimulants			ok
 Psicofarmaci	Litio	Lithium	Sali di litio	Lithium (medication)	ok
 Psicofarmaci	Acido valproico	Valproate	Acido valproico	Valproate	ok
@@ -943,6 +953,7 @@ Prevenzione	Linee telefoniche di aiuto	Helplines		Crisis hotline	ok
 Prevenzione	Limitazione dei mezzi	Means restriction		Suicide prevention	ok
 Prevenzione	Effetto Werther	Werther effect	Effetto Werther	Copycat suicide	ok
 Prevenzione	Effetto Papageno	Papageno effect	Effetto Papageno	Papageno effect	ok
+Prevenzione	Crisi suicidaria	Suicidal crisis		Suicide crisis	ok
 Prevenzione	Infanzia e adolescenza:	Childhood and adolescence			ok
 Prevenzione	Bullismo	Bullying	Bullismo	Bullying	ok
 Prevenzione	Cyberbullismo	Cyberbullying	Cyberbullismo	Cyberbullying	ok

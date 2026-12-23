@@ -7,7 +7,7 @@ Appendici: Flagelli batterici, Pili, Fimbrie, Sistemi di secrezione
 Forme: Cocchi, Bacilli, Spirilli, Spirochete, Vibrioni, Stafilococchi, Streptococchi
 Sopravvivere e dividersi: Endospore, Scissione binaria, Quorum sensing, Chemiotassi, Cellule persistenti
 Scambio di geni: Coniugazione batterica, Trasformazione batterica, Trasduzione, Trasposoni
-Gruppi: Gram-positivi, Gram-negativi, Micoplasmi, Actinobatteri, Proteobatteri, Clamidie
+Gruppi: Gram-positivi, Gram-negativi, Micoplasmi, Actinobatteri, Proteobatteri, Clamidie, Batteri patogeni
 Persone: Antoni van Leeuwenhoek, Christian Gottfried Ehrenberg, Ferdinand Cohn, Robert Koch, Frederick Griffith, Oswald Avery, Élie Wollman, Esther Lederberg, Joshua Lederberg
 
 ## Biofilm
@@ -52,7 +52,7 @@ Ingresso: Recettori cellulari, Fusione delle membrane, Endocitosi, Tropismo vira
 Copiare il genoma: RNA polimerasi RNA-dipendente, Trascrittasi inversa, DNA polimerasi virale, Poliproteine virali
 Uscita ed effetti: Lisi cellulare, Gemmazione, Effetto citopatico, Sincizi
 Tipi di infezione: Infezione acuta, Infezione latente, Infezione cronica, Virus oncogeni
-Variare: Quasispecie, Deriva antigenica, Spostamento antigenico, Salto di specie, Ricombinazione virale
+Variare: Quasispecie, Deriva antigenica, Spostamento antigenico, Salto di specie, Ricombinazione virale, Evoluzione dei virus
 Fermare i virus: Farmaci antivirali, Interferoni, Anticorpi neutralizzanti, Vaccini
 Persone: Peyton Rous, John Franklin Enders, Max Delbrück, Salvador Luria, Renato Dulbecco, Alick Isaacs, Howard Temin, Harvey J. Alter, Harald zur Hausen, David Baltimore
 
@@ -98,7 +98,7 @@ Gruppi: Amebe, Ciliati, Flagellati, Apicomplexa, Foraminiferi, Radiolari, Euglen
 Generi noti: Paramecium, Amoeba, Euglena, Stentor, Vorticella, Tetrahymena
 Cellula: Vacuolo contrattile, Vacuolo digestivo, Macronucleo, Micronucleo, Cisti, Trofozoite
 Vita: Fagocitosi, Scissione, Coniugazione, Predazione di batteri, Simbiosi nelle termiti
-Patogeni: Plasmodium, Trypanosoma, Leishmania, Giardia, Toxoplasma gondii, Entamoeba histolytica, Trichomonas vaginalis
+Patogeni: Plasmodium, Trypanosoma, Leishmania, Giardia, Toxoplasma gondii, Entamoeba histolytica, Trichomonas vaginalis, Naegleria fowleri
 Persone: Antoni van Leeuwenhoek, Otto Friedrich Müller, Félix Dujardin, Karl Theodor Ernst von Siebold, Otto Bütschli, David Bruce, Carlos Chagas, Tracy Sonneborn
 
 ## Lieviti
@@ -192,7 +192,7 @@ Gruppi: Protozoi parassiti, Elminti, Artropodi parassiti, Piante parassite, Para
 Strategie: Evasione immunitaria, Variazione antigenica, Manipolazione dell'ospite, Cicli vitali complessi, Castrazione parassitaria
 Malattie: Toxoplasmosi, Leishmaniosi, Malattia di Chagas, Malattia del sonno, Amebiasi, Giardiasi, Scabbia
 Diagnosi e cura: Esame delle feci, Striscio di sangue, Test sierologici, Antiparassitari, Malattie tropicali neglette
-Persone: Francesco Redi, Giovanni Cosimo Bonomo, Agostino Bassi, Pierre-Joseph van Beneden, Patrick Manson, Battista Grassi, Carlos Chagas, Miriam Rothschild, William Cecil Campbell, Satoshi Ōmura
+Persone: Francesco Redi, Giovanni Cosimo Bonomo, Agostino Bassi, Pierre-Joseph van Beneden, Patrick Manson, Battista Grassi, Carlos Chagas, Miriam Rothschild, William Cecil Campbell, Ōmura Satoshi
 
 ## Malaria
 Parassita: Plasmodium falciparum, Plasmodium vivax, Plasmodium malariae, Plasmodium ovale, Plasmodium knowlesi
@@ -208,15 +208,15 @@ Persone: Giovanni Maria Lancisi, Pierre Joseph Pelletier, Camillo Golgi, Alphons
 Nematodi parassiti: Ascaris lumbricoides, Anchilostoma, Ossiuri, Trichinella, Filarie, Tricocefalo, Verme di Guinea
 Cestodi: Taenia solium, Taenia saginata, Echinococcus, Diphyllobothrium latum
 Trematodi: Schistosoma, Fasciola epatica, Clonorchis sinensis, Paragonimus
-Malattie: Schistosomiasi, Oncocercosi, Filariosi linfatica, Echinococcosi, Cisticercosi, Trichinellosi
+Malattie: Schistosomiasi, Oncocercosi, Filariosi linfatica, Echinococcosi, Cisticercosi, Trichinellosi, Elmintiasi
 Ciclo: Uova, Larve, Cercarie, Miracidi, Chiocciole ospiti, Cisti
 Lotta: Ivermectina, Praziquantel, Albendazolo, Acqua pulita, Trattamenti di massa, Eradicazione del verme di Guinea
 Persone: Edward Tyson, Karl Rudolphi, Friedrich Küchenmeister, Rudolf Leuckart, Theodor Bilharz, Patrick Manson, Arthur Looss, Robert Thomson Leiper, William Cecil Campbell
 
 ## Vettori di malattie
-Zanzare: Anopheles, Aedes aegypti, Zanzara tigre, Culex pipiens
+Zanzare: Anopheles, Aedes aegypti, Zanzara tigre, Culex pipiens, Malattie da zanzare
 Altri insetti: Pulci, Pidocchi, Flebotomi, Mosca tse-tse, Cimici triatomine, Simulidi
-Aracnidi: Zecche, Zecca dei boschi, Acari trombiculidi
+Aracnidi: Zecche, Zecca dei boschi, Acari trombiculidi, Malattie da zecche
 Malattie trasmesse: Dengue, Febbre gialla, Zika, Chikungunya, Malattia di Lyme, Peste, Tifo esantematico, Febbre del Nilo occidentale
 Come trasmettono: Trasmissione biologica, Trasmissione meccanica, Capacità vettoriale, Arbovirus, Periodo di incubazione estrinseco
 Controllo: Insetticidi, Tecnica dell'insetto sterile, Wolbachia, Repellenti, Rimozione dell'acqua stagnante

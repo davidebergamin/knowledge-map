@@ -49,6 +49,7 @@ Ferro e acciaio	Forno elettrico ad arco	Electric arc furnace	Forno elettrico ad 
 Ferro e acciaio	Puddellaggio	Puddling	Puddellaggio	Puddling (metallurgy)	ok
 Ferro e acciaio	Colata continua	Continuous casting	Colata continua	Continuous casting	ok
 Ferro e acciaio	Acciaio da idrogeno	Hydrogen steelmaking		Direct reduced iron	ok
+Ferro e acciaio	Acciaio al crogiolo	Crucible steel		Crucible steel	ok
 Ferro e acciaio	Strutture:	Phases			ok
 Ferro e acciaio	Ferrite	Ferrite		Allotropes of iron	ok
 Ferro e acciaio	Austenite	Austenite	Austenite	Austenite	ok
@@ -208,18 +209,23 @@ Metallurgia	Biolisciviazione	Bioleaching		Bioleaching	ok
 Metallurgia	Processo Kroll	Kroll process	Processo Kroll	Kroll process	ok
 Metallurgia	Cianurazione	Gold cyanidation	Cianurazione dell'oro	Gold cyanidation	ok
 Metallurgia	Diagramma di Ellingham	Ellingham diagram	Diagramma di Ellingham	Ellingham diagram	ok
+Metallurgia	Metallurgia estrattiva	Extractive metallurgy		Extractive metallurgy	ok
 Metallurgia	Struttura dei metalli:	Metal structure			ok
 Metallurgia	Reticolo cristallino	Crystal lattice		Crystal structure	ok
 Metallurgia	Grani cristallini	Crystal grains	Cristallite	Crystallite	ok
 Metallurgia	Dislocazioni	Dislocations	Dislocazione (cristallografia)	Dislocation	ok
 Metallurgia	Bordo di grano	Grain boundary	Bordo di grano	Grain boundary	ok
 Metallurgia	Metallografia	Metallography	Metallografia	Metallography	ok
+Metallurgia	Vacanza reticolare	Vacancy defect	Difetto di vacanza	Vacancy defect	ok
+Metallurgia	Geminazione	Crystal twinning	Geminato	Crystal twinning	ok
+Metallurgia	Fattore di impacchettamento	Atomic packing factor	Fattore di impacchettamento atomico	Atomic packing factor	ok
 Metallurgia	Rafforzamento:	Strengthening			ok
 Metallurgia	Incrudimento	Work hardening	Incrudimento	Work hardening	ok
 Metallurgia	Affinamento del grano	Grain refinement	Affinamento del grano	Grain boundary strengthening	ok
 Metallurgia	Indurimento per precipitazione	Precipitation hardening	Indurimento per precipitazione	Precipitation hardening	ok
 Metallurgia	Trattamento termico	Heat treatment	Trattamento termico	Heat treating	ok
 Metallurgia	Ricristallizzazione	Recrystallisation	Ricristallizzazione	Recrystallization (metallurgy)	ok
+Metallurgia	Crescita del grano	Grain growth		Grain growth	ok
 Metallurgia	Lavorazione:	Metalworking			ok
 Metallurgia	Forgiatura	Forging	Forgiatura	Forging	ok
 Metallurgia	Laminazione	Rolling	Laminazione	Rolling (metalworking)	ok
@@ -227,12 +233,22 @@ Metallurgia	Trafilatura	Drawing	Trafilatura	Wire drawing	ok
 Metallurgia	Stampaggio	Stamping		Stamping (metalworking)	ok
 Metallurgia	Estrusione	Extrusion	Estrusione	Extrusion	ok
 Metallurgia	Imbutitura	Deep drawing	Imbutitura	Deep drawing	ok
+Metallurgia	Maglio	Power hammer		Power hammer	ok
+Metallurgia	Lamiera	Sheet metal	Lamiera	Sheet metal	ok
 Metallurgia	Polveri e superfici:	Powders and surfaces			ok
 Metallurgia	Metallurgia delle polveri	Powder metallurgy	Metallurgia delle polveri	Powder metallurgy	ok
 Metallurgia	Sinterizzazione	Sintering	Sinterizzazione	Sintering	ok
 Metallurgia	Galvanostegia	Electroplating	Galvanostegia	Electroplating	ok
 Metallurgia	Zincatura	Galvanising	Zincatura	Galvanization	ok
 Metallurgia	Rivestimenti PVD	PVD coatings	Deposizione fisica da vapore	Physical vapor deposition	ok
+Metallurgia	Placcatura	Plating		Plating	ok
+Metallurgia	Verniciatura a polvere	Powder coating	Verniciatura a polvere	Powder coating	ok
+Metallurgia	Separazione dei minerali:	Mineral separation			ok
+Metallurgia	Vagliatura	Mechanical screening		Mechanical screening	ok
+Metallurgia	Vaglio a tamburo	Trommel screen		Trommel screen	ok
+Metallurgia	Separatore a spirale	Spiral separator		Spiral separator	ok
+Metallurgia	Mulino a pestelli	Stamp mill		Stamp mill	ok
+Metallurgia	Draga aurifera	Gold dredge		Gold dredge	ok
 Ceramica	Materie prime:	Raw materials			ok
 Ceramica	Argilla	Clay	Argilla	Clay	ok
 Ceramica	Caolino	Kaolin	Caolinite	Kaolinite	ok
@@ -677,6 +693,7 @@ Carta	Carta patinata	Coated paper	Carta patinata	Coated paper	ok
 Carta	Carta velina	Tissue paper		Tissue paper	ok
 Carta	Carta filtro	Filter paper		Filter paper	ok
 Carta	Carta termica	Thermal paper	Carta termica	Thermal paper	ok
+Carta	Cartone	Cardboard	Cartone	Cardboard	ok
 Carta	Proprietà:	Properties			ok
 Carta	Grammatura	Grammage	Grammatura	Grammage	ok
 Carta	Opacità	Opacity	Opacità	Opacity	ok
@@ -735,6 +752,12 @@ Fibre tessili	Tintura	Dyeing	Tintura	Dyeing	ok
 Fibre tessili	Mercerizzazione	Mercerisation	Mercerizzazione	Mercerisation	ok
 Fibre tessili	Impermeabilizzazione	Waterproofing		Waterproof fabric	ok
 Fibre tessili	Tessuti tecnici	Technical textiles		Technical textile	ok
+Fibre tessili	Macchine tessili:	Textile machines			ok
+Fibre tessili	Filatura a mano	Hand spinning		Hand spinning	ok
+Fibre tessili	Filatoio idraulico	Water frame	Telaio idraulico	Water frame	ok
+Fibre tessili	Mule-jenny	Spinning mule		Spinning mule	ok
+Fibre tessili	Filatoio ad anelli	Ring spinning		Ring spinning	ok
+Fibre tessili	Navetta	Shuttle	Navetta (tessitura)	Shuttle (weaving)	ok
 Nanomateriali	Forme:	Forms			ok
 Nanomateriali	Nanoparticelle	Nanoparticles	Nanoparticella	Nanoparticle	ok
 Nanomateriali	Nanotubi di carbonio	Carbon nanotubes	Nanotubo di carbonio	Carbon nanotube	ok
@@ -768,11 +791,13 @@ Nanomateriali	Nanoelettronica	Nanoelectronics	Nanoelettronica	Nanoelectronics	ok
 Nanomateriali	Rivestimenti autopulenti	Self-cleaning coatings		Self-cleaning surfaces	ok
 Nanomateriali	Catalizzatori nanostrutturati	Nanocatalysts		Nanomaterial-based catalyst	ok
 Nanomateriali	Metamateriali	Metamaterials	Metamateriale	Metamaterial	ok
+Nanomateriali	Sistemi nanoelettromeccanici	Nanoelectromechanical systems	NEMS	Nanoelectromechanical systems	ok
 Nanomateriali	Rischi e storia:	Risks and history			ok
 Nanomateriali	Nanotossicologia	Nanotoxicology	Nanotossicologia	Nanotoxicology	ok
 Nanomateriali	Coppa di Licurgo	Lycurgus Cup	Coppa di Licurgo	Lycurgus Cup	ok
 Nanomateriali	Oro colloidale	Colloidal gold	Oro colloidale	Colloidal gold	ok
 Nanomateriali	There's Plenty of Room at the Bottom	There's Plenty of Room at the Bottom	There's Plenty of Room at the Bottom	There's Plenty of Room at the Bottom	ok
+Nanomateriali	Nanotecnologia	Nanotechnology	Nanotecnologia	Nanotechnology	ok
 Grafene	Struttura:	Structure			ok
 Grafene	Reticolo esagonale	Hexagonal lattice		Hexagonal lattice	ok
 Grafene	Ibridazione sp2	Sp2 hybridisation	Ibridizzazione	Orbital hybridisation	ok

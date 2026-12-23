@@ -1,13 +1,13 @@
 # Biologia generale
 
 ## Membrana cellulare
-Struttura: Doppio strato fosfolipidico, Modello a mosaico fluido, Fosfolipidi, Colesterolo, Zattere lipidiche, Glicocalice
-Proteine di membrana: Proteine integrali di membrana, Proteine periferiche di membrana, Canali ionici, Acquaporine, Trasportatori, Recettori di membrana
+Struttura: Doppio strato fosfolipidico, Modello a mosaico fluido, Fosfolipidi, Colesterolo, Zattere lipidiche, Glicocalice, Membrana biologica
+Proteine di membrana: Proteine integrali di membrana, Proteine periferiche di membrana, Canali ionici, Acquaporine, Trasportatori, Recettori di membrana, ATPasi
 Trasporto passivo: Permeabilità selettiva, Diffusione semplice, Diffusione facilitata, Osmosi, Tonicità
 Trasporto attivo: Trasporto attivo primario, Trasporto attivo secondario, Pompa sodio-potassio, Pompa del calcio, Trasportatori ABC
 Trasporto con vescicole: Endocitosi, Fagocitosi, Pinocitosi, Esocitosi, Clatrina
-Contatti tra cellule: Giunzioni strette, Giunzioni aderenti, Desmosomi, Giunzioni comunicanti, Plasmodesmi, Integrine
-Segnalazione: Recettori accoppiati a proteine G, Recettori tirosin-chinasici, Secondi messaggeri, AMP ciclico, Trasduzione del segnale
+Contatti tra cellule: Giunzioni strette, Giunzioni aderenti, Desmosomi, Giunzioni comunicanti, Plasmodesmi, Integrine, Giunzione cellulare
+Segnalazione: Recettori accoppiati a proteine G, Recettori tirosin-chinasici, Secondi messaggeri, AMP ciclico, Trasduzione del segnale, Cascata biochimica
 Persone: Ernest Overton, Hugh Davson, James Danielli, Jens Christian Skou, Seymour Jonathan Singer, Martin Rodbell, Garth Nicolson, Robert Lefkowitz, Peter Agre, Roderick MacKinnon
 
 ## Nucleo cellulare
@@ -44,7 +44,7 @@ Potenza: Totipotenza, Pluripotenza, Multipotenza, Unipotenza
 Tipi: Cellule staminali embrionali, Cellule staminali adulte, Cellule staminali pluripotenti indotte, Cellule staminali fetali, Cellule staminali cordonali
 Nei tessuti: Cellule staminali emopoietiche, Cellule staminali mesenchimali, Cellule staminali neurali, Cellule staminali intestinali, Cellule satellite
 Biologia: Autorinnovamento, Nicchia staminale, Divisione asimmetrica, Differenziamento, Fattori di Yamanaka
-Usi: Trapianto di midollo osseo, Medicina rigenerativa, Organoidi, Modelli di malattia, Riprogrammazione cellulare
+Usi: Trapianto di midollo osseo, Medicina rigenerativa, Organoidi, Modelli di malattia, Riprogrammazione cellulare, Terapia con cellule staminali
 Questioni aperte: Cellule staminali tumorali, Bioetica degli embrioni, Teratoma, Clonazione terapeutica
 Persone: Aleksandr Maksimov, Edward Donnall Thomas, Ernest McCulloch, James Till, John Gurdon, Irving Weissman, Martin Evans, Hans Clevers, Shinya Yamanaka
 
@@ -64,7 +64,7 @@ Degradazione: Lisosomi, Perossisomi, Endosomi, Proteasoma, Vacuolo
 Ribosomi: Subunità maggiore, Subunità minore, Polisomi, Ribosomi liberi, Ribosomi legati alla membrana
 Organelli energetici: Mitocondrio, Cloroplasto, Tilacoidi, Idrogenosoma
 Plastidi: Cromoplasti, Leucoplasti, Amiloplasti, Proplastidi
-Traffico vescicolare: Via secretoria, Proteine SNARE, Clatrina, Proteine COPI, Proteine COPII, Peptide segnale
+Traffico vescicolare: Via secretoria, Proteine SNARE, Clatrina, Proteine COPI, Proteine COPII, Peptide segnale, Sistema di endomembrane
 Persone: Camillo Golgi, Albert Claude, Keith Porter, George Emil Palade, Christian de Duve, Günter Blobel, Randy Schekman, James Rothman
 
 ## Citoscheletro
@@ -72,13 +72,13 @@ Microfilamenti: Actina, Miosina, Corteccia cellulare, Nucleazione dell'actina, F
 Microtubuli: Tubulina, Instabilità dinamica, Centrosoma, Centrioli, Proteine associate ai microtubuli
 Filamenti intermedi: Cheratina, Vimentina, Desmina, Neurofilamenti, Lamine
 Motori molecolari: Chinesina, Dineina, Miosina V, Trasporto intracellulare
-Movimento: Ciglia, Flagelli, Lamellipodi, Filopodi, Pseudopodi, Movimento ameboide
+Movimento: Ciglia, Flagelli, Lamellipodi, Filopodi, Pseudopodi, Movimento ameboide, Migrazione cellulare
 Farmaci e tossine: Colchicina, Taxolo, Falloidina, Citocalasina
 Nei procarioti: FtsZ, MreB, Crescentina
 Persone: Albert Szent-Györgyi, Keith Porter, Straub Ferenc Brunó, Ian Gibbons, James Spudich, Marc Kirschner, Michael Sheetz, Tim Mitchison, Ronald Vale
 
 ## Proteine
-Struttura: Struttura primaria, Struttura secondaria, Struttura terziaria, Struttura quaternaria, Dominio proteico, Legame peptidico
+Struttura: Struttura primaria, Struttura secondaria, Struttura terziaria, Struttura quaternaria, Dominio proteico, Legame peptidico, Peptide
 Forme ricorrenti: Alfa elica, Foglietto beta, Coiled coil, Dito di zinco, Ponte disolfuro
 Ripiegamento: Paradosso di Levinthal, Chaperoni molecolari, Denaturazione, Proteine disordinate, Prioni, Fibrille amiloidi
 Funzioni: Enzimi, Proteine strutturali, Proteine di trasporto, Anticorpi, Recettori, Proteine di riserva
@@ -91,14 +91,14 @@ Persone: Jöns Jacob Berzelius, Gerardus Johannes Mulder, Hermann Emil Fischer, 
 Funzionamento: Sito attivo, Substrato, Complesso enzima-substrato, Modello chiave-serratura, Adattamento indotto, Energia di attivazione
 Cinetica: Cinetica di Michaelis-Menten, Costante di Michaelis, Velocità massima, Numero di turnover, Grafico di Lineweaver-Burk
 Classi: Ossidoreduttasi, Transferasi, Idrolasi, Liasi, Isomerasi, Ligasi, Translocasi
-Cofattori: Coenzimi, Gruppo prostetico, Ioni metallici, NAD, Coenzima A, FAD
+Cofattori: Coenzimi, Gruppo prostetico, Ioni metallici, NAD, Coenzima A, FAD, Glutatione
 Regolazione: Inibizione competitiva, Inibizione non competitiva, Allosteria, Retroinibizione, Zimogeni, Isoenzimi
 Esempi: Amilasi, Pepsina, Lattasi, Catalasi, DNA polimerasi, Lisozima, Rubisco
 Usi: Biocatalisi, Detersivi enzimatici, Caglio, Enzimi di restrizione, Inibitori enzimatici
 Persone: Anselme Payen, Wilhelm Kühne, Hermann Emil Fischer, Eduard Buchner, Leonor Michaelis, Maud Menten, James Sumner, John Howard Northrop, Jacques Monod, Daniel Koshland, Frances Arnold
 
 ## Carboidrati
-Monosaccaridi: Glucosio, Fruttosio, Galattosio, Ribosio, Desossiribosio, Mannosio
+Monosaccaridi: Glucosio, Fruttosio, Galattosio, Ribosio, Desossiribosio, Mannosio, Gliceraldeide
 Disaccaridi: Saccarosio, Lattosio, Maltosio, Trealosio, Cellobiosio
 Polisaccaridi: Amido, Glicogeno, Cellulosa, Chitina, Pectina, Inulina
 Struttura: Aldosi, Chetosi, Anomeri, Forma ciclica, Legame glicosidico, Proiezione di Fischer
@@ -136,7 +136,7 @@ Senza ossigeno: Fermentazione lattica, Fermentazione alcolica, Respirazione anae
 Persone: Louis Pasteur, Gustav Embden, Otto Heinrich Warburg, Otto Fritz Meyerhof, David Keilin, Albert Szent-Györgyi, Hans Adolf Krebs, Paul Boyer, Peter Mitchell, John Walker
 
 ## Amminoacidi
-Struttura: Gruppo amminico, Gruppo carbossilico, Catena laterale, Carbonio alfa, Chiralità, Zwitterione, Punto isoelettrico
+Struttura: Gruppo amminico, Gruppo carbossilico, Catena laterale, Carbonio alfa, Chiralità, Zwitterione, Punto isoelettrico, Amminoacidi proteinogenici
 Apolari: Alanina, Valina, Leucina, Isoleucina, Metionina, Prolina, Glicina
 Polari: Serina, Treonina, Cisteina, Asparagina, Glutammina
 Aromatici: Fenilalanina, Tirosina, Triptofano, Istidina
@@ -156,7 +156,7 @@ Persone: James Lind, Christiaan Eijkman, Frederick Gowland Hopkins, Umetarō Suz
 
 ## Pigmenti
 Fotosintetici: Clorofilla a, Clorofilla b, Batterioclorofilla, Ficocianina, Ficoeritrina, Carotenoidi
-Vegetali: Antociani, Flavonoidi, Betalaine, Licopene, Xantofille
+Vegetali: Antociani, Flavonoidi, Betalaine, Licopene, Xantofille, Luteina
 Animali: Eumelanina, Feomelanina, Bilirubina, Biliverdina, Pteridine
 Respiratori: Emoglobina, Mioglobina, Emocianina, Emoeritrina, Clorocruorina
 Della vista: Rodopsina, Fotopsine, Melanopsina, Retinale
@@ -214,7 +214,7 @@ Persone: William Thomas Astbury, John Desmond Bernal, Dorothy Crowfoot Hodgkin, 
 
 ## Sistema nervoso
 Sistema nervoso centrale: Encefalo, Midollo spinale, Meningi, Liquido cefalorachidiano, Sostanza grigia, Sostanza bianca
-Sistema nervoso periferico: Nervi cranici, Nervi spinali, Gangli, Nervi sensitivi, Nervi motori
+Sistema nervoso periferico: Nervi cranici, Nervi spinali, Gangli, Nervi sensitivi, Nervi motori, Nervo, Sistema sensoriale
 Sistema autonomo: Sistema simpatico, Sistema parasimpatico, Sistema nervoso enterico, Nervo vago, Reazione di attacco o fuga
 Cellule: Neuroni, Astrociti, Oligodendrociti, Cellule di Schwann, Microglia
 Segnali: Impulso nervoso, Sinapsi, Neurotrasmettitori, Arco riflesso
@@ -223,9 +223,9 @@ Persone: Galeno, Luigi Galvani, Charles Bell, Camillo Golgi, Santiago Ramón y C
 
 ## Circolazione
 Cuore: Atri, Ventricoli, Valvole cardiache, Nodo senoatriale, Ciclo cardiaco, Miocardio, Gittata cardiaca
-Vasi: Arterie, Vene, Capillari, Arteriole, Aorta, Endotelio
+Vasi: Arterie, Vene, Capillari, Arteriole, Aorta, Endotelio, Venula, Vasi sanguigni
 Circuiti: Circolazione polmonare, Circolazione sistemica, Circolazione coronarica, Circolazione portale, Circolazione fetale
-Sangue: Globuli rossi, Globuli bianchi, Piastrine, Plasma, Coagulazione, Gruppi sanguigni, Emopoiesi
+Sangue: Globuli rossi, Globuli bianchi, Piastrine, Plasma, Coagulazione, Gruppi sanguigni, Emopoiesi, Cellule del sangue
 Pressione: Pressione arteriosa, Polso, Barocettori, Vasocostrizione, Vasodilatazione
 Sistema linfatico: Linfa, Vasi linfatici, Linfonodi, Milza, Dotto toracico
 Negli animali: Circolazione aperta, Circolazione chiusa, Emolinfa, Cuore a due cavità, Cuore a quattro cavità
@@ -236,7 +236,7 @@ Vie aeree: Naso, Faringe, Laringe, Trachea, Bronchi, Bronchioli
 Polmoni: Alveoli polmonari, Pleura, Surfattante, Lobi polmonari
 Meccanica: Diaframma, Muscoli intercostali, Inspirazione, Espirazione, Capacità vitale, Volume corrente
 Scambi gassosi: Pressione parziale, Diffusione dei gas, Emoglobina, Effetto Bohr, Bicarbonato nel sangue
-Controllo: Centro respiratorio, Chemocettori, Iperventilazione, Apnea, Acclimatazione alla quota
+Controllo: Centro respiratorio, Chemocettori, Iperventilazione, Apnea, Acclimatazione alla quota, Eruttazione
 Negli animali: Branchie, Trachee degli insetti, Respirazione cutanea, Sacchi aerei degli uccelli, Polmoni a libro
 Persone: Marcello Malpighi, John Mayow, Lazzaro Spallanzani, Joseph Priestley, Antoine-Laurent de Lavoisier, Christian Bohr, John Scott Haldane, August Krogh, Marie Krogh, Corneille Heymans
 
@@ -247,31 +247,31 @@ Intestino: Duodeno, Digiuno, Ileo, Colon, Villi intestinali, Appendice
 Ghiandole: Fegato, Bile, Cistifellea, Pancreas, Ghiandole salivari
 Enzimi digestivi: Amilasi, Tripsina, Lipasi, Lattasi, Peptidasi
 Assorbimento e controllo: Assorbimento intestinale, Microbiota intestinale, Gastrina, Secretina, Grelina, Fame e sazietà
-Negli animali: Ruminazione, Ventriglio, Ingluvie, Cavità gastrovascolare, Digestione extracellulare
+Negli animali: Ruminazione, Ventriglio, Ingluvie, Cavità gastrovascolare, Digestione extracellulare, Rigurgito
 Persone: René-Antoine Ferchault de Réaumur, Lazzaro Spallanzani, William Prout, William Beaumont, Theodor Schwann, Claude Bernard, Ivan Pavlov, William Bayliss, Ernest Starling
 
 ## Ormoni
 Ghiandole: Ipofisi, Ipotalamo, Tiroide, Paratiroidi, Surrene, Isole di Langerhans, Epifisi
 Tipi: Ormoni peptidici, Ormoni steroidei, Ormoni amminici, Eicosanoidi
 Metabolismo e crescita: Insulina, Glucagone, Tiroxina, Ormone della crescita, Leptina, Paratormone
-Stress: Cortisolo, Adrenalina, Noradrenalina, Aldosterone, Asse ipotalamo-ipofisi-surrene
-Sessuali e riproduttivi: Testosterone, Estrogeni, Progesterone, Ossitocina, Prolattina, Gonadotropine
+Stress: Cortisolo, Adrenalina, Noradrenalina, Aldosterone, Asse ipotalamo-ipofisi-surrene, Glucocorticoidi, Catecolamine
+Sessuali e riproduttivi: Testosterone, Estrogeni, Progesterone, Ossitocina, Prolattina, Gonadotropine, Androgeni, Estradiolo
 Funzionamento: Recettori ormonali, Retroazione negativa, Segnalazione endocrina, Segnalazione paracrina, Ritmo di secrezione
-In altri organismi: Ecdisone, Ormone giovanile, Feromoni, Fitormoni
+In altri organismi: Ecdisone, Ormone giovanile, Feromoni, Fitormoni, Giasmonati
 Persone: Arnold Adolph Berthold, Takamine Jōkichi, William Bayliss, Ernest Starling, Edward Calvin Kendall, Bernardo Houssay, Frederick Banting, Charles Best, Berta Scharrer, Earl Sutherland, Rosalyn Yalow, Roger Guillemin
 
 ## Riproduzione
 Asessuata: Scissione binaria, Gemmazione, Frammentazione, Sporulazione, Partenogenesi, Propagazione vegetativa
-Sessuata: Gameti, Meiosi, Isogamia, Anisogamia, Ermafroditismo, Alternanza di generazioni
+Sessuata: Gameti, Meiosi, Isogamia, Anisogamia, Ermafroditismo, Alternanza di generazioni, Linea germinale, Sesso biologico
 Apparato maschile: Testicoli, Spermatogenesi, Prostata, Pene, Epididimo, Sperma
-Apparato femminile: Ovaie, Oogenesi, Tube di Falloppio, Utero, Vagina, Clitoride, Mammella
+Apparato femminile: Ovaie, Oogenesi, Tube di Falloppio, Utero, Vagina, Clitoride, Mammella, Capezzolo
 Ciclo mestruale: Follicolo ovarico, Ovulazione, Corpo luteo, Endometrio, Mestruazione, Menopausa
 Gravidanza: Placenta, Cordone ombelicale, Parto, Allattamento, Gestazione, Feto
 Strategie: Oviparità, Viviparità, Ovoviviparità, Cure parentali, Strategia r e K
 Persone: Gabriele Falloppio, Francesco Redi, Antoni van Leeuwenhoek, Regnier de Graaf, Charles Bonnet, Lazzaro Spallanzani, Karl Ernst von Baer, Kyusaku Ogino, Gregory Pincus, Min Chueh Chang
 
 ## Sistema immunitario
-Immunità innata: Barriere fisiche, Macrofagi, Neutrofili, Cellule natural killer, Sistema del complemento, Infiammazione, Recettori Toll-like
+Immunità innata: Barriere fisiche, Macrofagi, Neutrofili, Cellule natural killer, Sistema del complemento, Infiammazione, Recettori Toll-like, Eosinofili
 Immunità adattativa: Linfociti B, Linfociti T helper, Linfociti T citotossici, Linfociti T regolatori, Memoria immunologica, Selezione clonale
 Anticorpi: IgG, IgM, IgA, IgE, IgD, Antigene, Ricombinazione V(D)J
 Presentazione dell'antigene: MHC di classe I, MHC di classe II, Cellule dendritiche, Recettore dei linfociti T, Epitopo
@@ -284,23 +284,23 @@ Persone: Il'ja Mečnikov, Emil von Behring, Paul Ehrlich, Karl Landsteiner, Jule
 Rene: Corteccia renale, Midollare renale, Pelvi renale, Arteria renale
 Nefrone: Glomerulo renale, Capsula di Bowman, Tubulo prossimale, Ansa di Henle, Tubulo distale, Dotto collettore
 Formazione dell'urina: Filtrazione glomerulare, Riassorbimento, Secrezione tubulare, Moltiplicazione controcorrente, Urina
-Vie urinarie: Uretere, Vescica, Uretra, Minzione
+Vie urinarie: Uretere, Vescica, Uretra, Minzione, Apparato urinario
 Regolazione: Ormone antidiuretico, Aldosterone, Sistema renina-angiotensina, Osmoregolazione, Equilibrio acido-base
 Rifiuti: Urea, Acido urico, Ammoniaca, Creatinina, Sudore
 Negli animali: Nefridi, Tubuli malpighiani, Protonefridi, Ghiandole del sale, Cloaca
 Persone: Marcello Malpighi, Lorenzo Bellini, Jakob Henle, William Bowman, Carl Ludwig, Homer Smith, Willem Johan Kolff
 
 ## Termoregolazione
-Strategie: Endotermia, Ectotermia, Omeotermia, Eterotermia
+Strategie: Endotermia, Ectotermia, Omeotermia, Eterotermia, Pecilotermia, Euritermia, Stenotermia, Mesotermia
 Scambi di calore: Conduzione, Convezione, Irraggiamento, Evaporazione, Scambio controcorrente
 Contro il caldo: Sudorazione, Vasodilatazione, Ansimare, Estivazione, Comportamento termoregolatore
-Contro il freddo: Brivido, Vasocostrizione, Tessuto adiposo bruno, Piloerezione, Isolamento termico, Proteine antigelo
+Contro il freddo: Brivido, Vasocostrizione, Tessuto adiposo bruno, Piloerezione, Isolamento termico, Proteine antigelo, Cleptotermia, Gigantotermia
 Controllo: Ipotalamo, Termocettori, Febbre, Temperatura corporea, Pirogeni
-Limiti: Ipotermia, Colpo di calore, Ibernazione, Torpore, Regola di Bergmann, Regola di Allen
+Limiti: Ipotermia, Colpo di calore, Ibernazione, Torpore, Regola di Bergmann, Regola di Allen, Ipertermia
 Persone: Charles Blagden, Claude Bernard, Carl Bergmann, Carl Reinhold August Wunderlich, Joel Asaph Allen, Per Fredrik Scholander, Knut Schmidt-Nielsen
 
 ## Muscoli
-Tipi: Muscolo scheletrico, Muscolo liscio, Muscolo cardiaco, Muscoli striati
+Tipi: Muscolo scheletrico, Muscolo liscio, Muscolo cardiaco, Muscoli striati, Sistema muscolare
 Struttura: Fibra muscolare, Miofibrille, Sarcomero, Tendini, Fascia muscolare
 Proteine: Actina, Miosina, Titina, Troponina, Tropomiosina, Distrofina
 Contrazione: Teoria dello scorrimento dei filamenti, Ponti trasversali, Ioni calcio, Placca motrice, Accoppiamento eccitazione-contrazione, Unità motoria
@@ -310,7 +310,7 @@ Persone: Giovanni Alfonso Borelli, Niccolò Stenone, Luigi Galvani, Archibald Vi
 
 ## Fecondazione
 Gameti: Spermatozoo, Cellula uovo, Acrosoma, Zona pellucida, Corona radiata
-Incontro: Capacitazione, Chemiotassi degli spermatozoi, Reazione acrosomiale, Fusione dei gameti, Anfimissi
+Incontro: Capacitazione, Chemiotassi degli spermatozoi, Reazione acrosomiale, Fusione dei gameti, Anfimissi, Inseminazione, Eiaculazione
 Blocco della polispermia: Reazione corticale, Blocco rapido, Blocco lento, Onda di calcio
 Risultato: Zigote, Pronuclei, Attivazione dell'uovo, Segmentazione
 Modalità: Fecondazione esterna, Fecondazione interna, Autofecondazione, Doppia fecondazione nelle piante, Fecondazione incrociata
@@ -324,15 +324,15 @@ Organogenesi: Neurulazione, Tubo neurale, Notocorda, Somiti, Cresta neurale, Abb
 Annessi embrionali: Amnios, Corion, Sacco vitellino, Allantoide, Placenta
 Piano corporeo: Geni Hox, Morfogeni, Organizzatore di Spemann, Assi corporei, Simmetria bilaterale, Induzione embrionale
 Organismi modello: Drosophila melanogaster, Pesce zebra, Xenopus, Embrione di pollo, Topo, Caenorhabditis elegans, Riccio di mare
-Problemi: Teratogeni, Gravidanza ectopica, Gemelli, Malformazioni congenite
+Problemi: Teratogeni, Gravidanza ectopica, Gemelli, Malformazioni congenite, Gemelli siamesi
 Persone: Caspar Friedrich Wolff, Karl Ernst von Baer, Ernst Haeckel, Wilhelm Roux, Hans Driesch, Hans Spemann, Hilde Mangold, Viktor Hamburger, Edward Lewis, Lewis Wolpert, Nicole Le Douarin, Christiane Nüsslein-Volhard
 
 ## Differenziamento cellulare
-Meccanismi: Espressione genica differenziale, Determinazione, Induzione, Inibizione laterale, Memoria epigenetica
+Meccanismi: Espressione genica differenziale, Determinazione, Induzione, Inibizione laterale, Memoria epigenetica, Polarità cellulare
 Segnali: Via di Wnt, Via di Notch, Via di Hedgehog, Proteine BMP, Fattori di crescita, Acido retinoico
 Modelli: Paesaggio epigenetico di Waddington, Mappa dei destini cellulari, Linea cellulare, Gradiente di morfogeni
 Tessuti animali: Tessuto epiteliale, Tessuto connettivo, Tessuto muscolare, Tessuto nervoso
-Cellule specializzate: Eritrociti, Adipociti, Osteoblasti, Epatociti, Cheratinociti, Cellule germinali
+Cellule specializzate: Eritrociti, Adipociti, Osteoblasti, Epatociti, Cheratinociti, Cellule germinali, Cellule somatiche
 Tornare indietro: Dedifferenziamento, Transdifferenziamento, Rigenerazione, Riprogrammazione cellulare, Metaplasia
 Persone: Xavier Bichat, August Weismann, Conrad Hal Waddington, Nicole Le Douarin, John Gurdon, Harold Weintraub, Eric Wieschaus, Shinya Yamanaka
 
@@ -355,9 +355,9 @@ Persone: August Weismann, Peter Medawar, Denham Harman, George Christopher Willi
 
 ## Tassonomia
 Ranghi: Dominio, Regno, Phylum, Classe, Ordine, Famiglia, Genere, Specie
-Nomenclatura: Nomenclatura binomiale, Nome scientifico, Priorità, Sinonimo, Olotipo, Autore del nome
+Nomenclatura: Nomenclatura binomiale, Nome scientifico, Priorità, Sinonimo, Olotipo, Autore del nome, Taxon, Incertae sedis
 Codici: Codice di nomenclatura zoologica, Codice di nomenclatura botanica, Codice di nomenclatura dei procarioti, Classificazione dei virus
-Metodi: Chiave dicotomica, Descrizione delle specie, Fenetica, Cladistica, DNA barcoding
+Metodi: Chiave dicotomica, Descrizione delle specie, Fenetica, Cladistica, DNA barcoding, Specie tipo, Genere tipo
 Collezioni: Musei di storia naturale, Erbari, Collezioni zoologiche, Catalogue of Life
 Classificazioni storiche: Scala naturae, Systema Naturae, Classificazione di Aristotele, Tassonomie popolari
 Persone: Aristotele, Teofrasto, Li Shizhen, Andrea Cesalpino, John Ray, Joseph Pitton de Tournefort, Linneo, Georges Cuvier, Ernst Mayr, Robert Sokal
@@ -377,7 +377,7 @@ Regni degli eucarioti: Animali, Piante, Funghi, Protisti, Cromisti
 Supergruppi eucarioti: Opistoconti, Archeplastidi, Ameboidi, Excavati, SAR, Alveolati, Eterokonti, Rizari
 Procarioti ed eucarioti: Assenza di nucleo, Peptidoglicano, Lipidi degli archei, Organismi unicellulari, Organismi pluricellulari
 Sistemi storici: Sistema dei due regni, Sistema dei tre regni, Sistema dei quattro regni, Sistema dei cinque regni, Sistema dei sei regni
-Ai confini: Virus, Archei di Asgard, Virus giganti, Viroidi
+Ai confini: Virus, Archei di Asgard, Virus giganti, Viroidi, Forme di vita non cellulari
 Persone: Linneo, Ernst Haeckel, Édouard Chatton, Herbert Copeland, Robert Whittaker, Carl Woese, Lynn Margulis, Thomas Cavalier-Smith
 
 ## Filogenesi
@@ -400,7 +400,7 @@ Bloccanti: Tetrodotossina, Anestetici locali, Saxitossina, Tetraetilammonio
 Persone: Luigi Galvani, Carlo Matteucci, Emil du Bois-Reymond, Hermann von Helmholtz, Julius Bernstein, Edgar Adrian, Kenneth Stewart Cole, John Eccles, Alan Lloyd Hodgkin, Andrew Huxley, Bert Sakmann, Erwin Neher
 
 ## Biomeccanica
-Locomozione: Camminata, Corsa, Salto, Nuoto degli animali, Volo animale, Arrampicata
+Locomozione: Camminata, Corsa, Salto, Nuoto degli animali, Volo animale, Arrampicata, Locomozione animale, Locomozione terrestre
 Corpo umano: Leve del corpo, Articolazioni, Centro di massa, Postura, Ergonomia
 Materiali biologici: Osso, Tendini, Cartilagine, Seta di ragno, Legno, Viscoelasticità, Legge di Wolff
 Fluidi: Emodinamica, Legge di Poiseuille, Flusso turbolento, Viscosità del sangue, Numero di Reynolds
@@ -448,7 +448,7 @@ Persone: Stéphane Leduc, Craig Venter, Tom Knight, Jack Szostak, George Church,
 ## Biologia dei sistemi
 Reti: Rete di regolazione genica, Rete metabolica, Rete di interazioni proteiche, Vie di segnalazione, Motivi di rete
 Proprietà: Robustezza, Proprietà emergenti, Omeostasi, Bistabilità, Oscillazioni biologiche, Retroazione
-Dati omici: Genomica, Trascrittomica, Proteomica, Metabolomica, Integrazione multi-omica
+Dati omici: Genomica, Trascrittomica, Proteomica, Metabolomica, Integrazione multi-omica, Trascrittoma, Proteoma
 Modelli: Equazioni differenziali, Analisi del bilancio dei flussi, Reti booleane, Modelli stocastici, Modelli ad agenti
 Modelli di forme: Modello di Turing, Fillotassi, Reazione-diffusione, L-system
 Progetti: Cellula virtuale, Physiome Project, Human Cell Atlas, SBML
@@ -461,5 +461,5 @@ Ipotesi: Mondo a RNA, Metabolismo prima, Mondo a ferro-zolfo, Mondo a lipidi, Om
 Prime cellule: Protocellula, Coacervati, Vescicole lipidiche, LUCA, Eucariogenesi
 Tracce antiche: Stromatoliti, Microfossili, Grafite biogenica, Grande evento ossidativo
 Idee storiche: Generazione spontanea, Esperimento di Redi, Esperimento di Pasteur, Biogenesi, Abiogenesi
-Vita altrove: Astrobiologia, Esopianeti abitabili, Biofirme, Definizione di vita
+Vita altrove: Astrobiologia, Esopianeti abitabili, Biofirme, Definizione di vita, Vita basata sul carbonio
 Persone: Francesco Redi, Louis Pasteur, John Burdon Sanderson Haldane, Harold Urey, Aleksandr Oparin, Manfred Eigen, Leslie Orgel, Stanley Miller, Graham Cairns-Smith, Günter Wächtershäuser, Jack Szostak

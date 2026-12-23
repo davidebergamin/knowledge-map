@@ -45,9 +45,9 @@ Persone: Franz Josef von Gerstner, George Gabriel Stokes, Walter Munk
 
 ## Maree
 Ritmo: Alta marea, Bassa marea, Maree semidiurne, Maree diurne
-Ampiezza: Maree sigiziali, Maree di quadratura, Baia di Fundy, Mont Saint-Michel
-Fenomeni: Macareto, Acqua alta a Venezia, Piana di marea, Sesse
-Usi: Tavole di marea, Energia mareomotrice, Navigazione nei porti
+Ampiezza: Maree sigiziali, Maree di quadratura, Baia di Fundy, Mont Saint-Michel, Escursione di marea
+Fenomeni: Macareto, Acqua alta a Venezia, Piana di marea, Sesse, Pozza di marea
+Usi: Tavole di marea, Energia mareomotrice, Navigazione nei porti, Teoria delle maree
 Persone: Pitea, Isaac Newton, Pierre Simon Laplace, Lord Kelvin
 
 ## Circolazione termoalina
@@ -78,7 +78,7 @@ Discese: Challenger Deep, Trieste, Deepsea Challenger
 Persone: Jacques Piccard, Don Walsh, James Cameron, Victor Vescovo
 
 ## Piattaforma continentale
-Forme: Scarpata continentale, Rialzo continentale, Piana abissale, Canyon sottomarini, Montagne sottomarine
+Forme: Scarpata continentale, Rialzo continentale, Piana abissale, Canyon sottomarini, Montagne sottomarine, Bacino oceanico, Margine continentale
 Depositi: Sedimenti, Correnti di torbida, Torbiditi, Fanghi abissali
 Risorse: Pesca, Petrolio, Gas idrati, Noduli polimetallici
 Diritto: Zona economica esclusiva, Acque territoriali, Acque internazionali
@@ -107,7 +107,7 @@ Luoghi: Grande barriera corallina, Triangolo dei coralli, Mar Rosso, Belize
 Persone: Charles Darwin, Ruth Gates
 
 ## Ecosistemi abissali
-Zone: Zona mesopelagica, Zona batipelagica, Zona abissale, Zona adale
+Zone: Zona mesopelagica, Zona batipelagica, Zona abissale, Zona adale, Zona fotica
 Adattamenti: Bioluminescenza, Gigantismo abissale, Occhi enormi, Resistenza alla pressione
 Animali: Rana pescatrice, Calamaro gigante, Isopode gigante, Squalo goblin
 Nutrimento: Neve marina, Carcasse di balena, Chemiosintesi
@@ -142,10 +142,11 @@ Misura: Metodo di Winkler, Sensori ottici, Domanda biologica di ossigeno
 Persone: Lajos Winkler
 
 ## Coste
-Forme: Spiagge, Falesie, Baie, Promontori, Penisole, Faraglioni
-Depositi: Lagune, Cordoni litoranei, Tomboli, Dune costiere
-Coste particolari: Fiordi, Rias, Coste dalmate, Mangrovie
+Forme: Spiagge, Falesie, Baie, Promontori, Penisole, Faraglioni, Capo, Istmo
+Depositi: Lagune, Cordoni litoranei, Tomboli, Dune costiere, Spiaggia di ciottoli, Secca
+Coste particolari: Fiordi, Rias, Coste dalmate, Mangrovie, Costa a falesie, Costa piatta
 Uomo e mare: Erosione costiera, Frangiflutti, Ripascimento, Polder, Isole artificiali
+Isole: Arcipelago, Isola barriera, Isola corallina, Isola vulcanica, Isola di marea, Isolotto
 Persone: Douglas Wilson Johnson, Johan van Veen, Rachel Carson
 
 ## Estuari
@@ -155,14 +156,15 @@ Dinamica: Maree, Sedimenti, Punto di torbidità
 Esempi: Tamigi, Río de la Plata, San Lorenzo, Chesapeake
 
 ## Laghi
-Origine: Lago glaciale, Lago tettonico, Lago vulcanico, Lago di sbarramento, Lago artificiale, Oxbow
-Struttura: Epilimnio, Metalimnio, Ipolimnio, Rimescolamento stagionale
+Origine: Lago glaciale, Lago tettonico, Lago vulcanico, Lago di sbarramento, Lago artificiale, Oxbow, Lago proglaciale, Lago pluviale
+Struttura: Epilimnio, Metalimnio, Ipolimnio, Rimescolamento stagionale, Limnologia
 Stato: Lago oligotrofico, Lago eutrofico, Lago salato, Stagno
 Laghi particolari: Bajkal, Lago Vittoria, Mar Caspio, Lago Vostok, Garda
+Altri tipi: Lago alpino, Lago sotterraneo, Lago effimero, Salar, Pozzanghera
 Persone: François-Alphonse Forel, George Evelyn Hutchinson
 
 ## Zone umide
-Tipi: Palude, Torbiera, Acquitrino, Mangrovia, Delta
+Tipi: Palude, Torbiera, Acquitrino, Mangrovia, Delta, Torbiera alcalina
 Servizi: Depurazione dell'acqua, Difesa dalle piene, Riserva di carbonio, Biodiversità
 Esempi: Pantanal, Okavango, Everglades, Delta del Po, Sundarbans
 Tutela: Convenzione di Ramsar, Bonifica, Ripristino
@@ -171,7 +173,7 @@ Persone: Marjory Stoneman Douglas
 ## Ciclo dell'acqua
 Passaggi: Evaporazione, Traspirazione, Condensazione, Precipitazione, Infiltrazione, Deflusso
 Serbatoi: Oceani, Ghiacciai, Falde, Atmosfera, Laghi e fiumi
-Bilancio: Tempo di residenza, Bilancio idrico, Acqua dolce disponibile
+Bilancio: Tempo di residenza, Bilancio idrico, Acqua dolce disponibile, Idrologia, Idrografia, Idrosfera, Corpo idrico
 Uomo: Dighe, Irrigazione, Impronta idrica, Dissalazione
 Persone: Bernard Palissy, Pierre Perrault, Edme Mariotte, Edmond Halley
 
