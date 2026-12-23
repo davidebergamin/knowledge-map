@@ -7,7 +7,6 @@ Attrezzi: Semenzaio, Vaso di torba, Seminatrice, Piantabulbi, Rastrello, Letto c
 Terreno: Terriccio, Letto di semina, Torba, Vermiculite, Perlite, Umidità del suolo, pH del suolo
 Semi e sementi: Banca dei semi, Ibrido F1, Varietà antiche, Conservazione dei semi, Biblioteca dei semi, Impollinazione aperta
 Quando: Calendario di semina, Ultima gelata, Zona di rusticità, Fotoperiodo, Calendario lunare
-Persone: Jethro Tull (agronomo), Philippe André de Vilmorin, Washington Atlee Burpee, Nikolaj Vavilov, Masanobu Fukuoka, Vandana Shiva
 
 ## Trapianto
 La piantina: Plantula, Radice nuda, Zolla, Pianta in vasetto, Apparato radicale, Peli radicali
@@ -23,7 +22,6 @@ Aromatiche: Basilico, Prezzemolo, Menta, Rosmarino, Timo, Erba cipollina, Salvia
 Condizioni: Esposizione al sole, Vento, Drenaggio, Portata del balcone, Terriccio, Microclima
 Tecniche: Orto verticale, Idroponica, Irrigazione a goccia, Tralicci, Compostaggio in casa, Microortaggi, Luci per piante
 Coltivare in città: Agricoltura urbana, Orto comunitario, Tetto verde, Orto sul tetto, Orto quadrato, Organopónicos, Guerrilla gardening
-Persone: Mel Bartholomew, Patrick Blanc, Ron Finley, Will Allen (urban farmer)
 
 ## Consociazioni
 Abbinamenti classici: Tre sorelle, Pomodoro e basilico, Carota e cipolla, Tagete, Nasturzio, Milpa
@@ -31,7 +29,6 @@ Come funzionano: Fissazione dell'azoto, Allelopatia, Coltura trappola, Piante re
 Aiutanti: Insetti utili, Coccinella, Impollinatori, Sirfidi, Rizobi, Fiori per impollinatori
 Sistemi: Policoltura, Coltura intercalare, Coltura a fasce, Giardino foresta, Permacultura, Agricoltura biodinamica, Rotazione delle colture
 Incompatibilità: Noce nero, Juglone, Finocchio, Competizione per la luce, Malattie in comune, Stanchezza del terreno
-Persone: George Washington Carver, Robert Hart (horticulturist), Masanobu Fukuoka, Bill Mollison, Buffalo Bird Woman
 
 ## Raccolto
 Quando raccogliere: Maturazione, Indice di maturità, Grado Brix, Stagionalità, Raccolta scalare, Prolungamento della stagione
@@ -48,7 +45,6 @@ Cure: Taglio dell'erba, Arieggiatura, Scarificatura, Irrigazione a pioggia, Conc
 Attrezzi: Tosaerba, Robot tosaerba, Decespugliatore, Rastrello, Irrigatore, Bordatore
 Problemi: Muschio, Dente di leone, Digitaria, Feltro, Talpa, Cerchi delle streghe, Malattie del prato
 Usi e alternative: Prato all'inglese, Campo da golf, Prato fiorito, Erba sintetica, Xeriscaping, Giardino di muschio, Coprisuolo
-Persone: Lancelot Brown, Edwin Beard Budding
 
 ## Siepi
 Sempreverdi: Bosso, Alloro, Tasso, Leccio, Lauroceraso, Fotinia, Cipresso di Leyland, Agrifoglio
@@ -57,7 +53,6 @@ Tipi: Siepe formale, Siepe mista, Siepe difensiva, Frangivento, Siepe campestre,
 Forme: Arte topiaria, Labirinto di siepi, Parterre, Giardino a nodi, Karikomi, Pleaching
 Lavori: Impianto, Potatura delle siepi, Tagliasiepi, Intreccio della siepe, Cesoie, Distanze dal confine
 Ambiente e problemi: Nidi di uccelli, Corridoio ecologico, Piralide del bosso, Deperimento del bosso, Colpo di fuoco batterico, Privacy, Regola di Hooper
-Persone: André Le Nôtre, Max Hooper, Pearl Fryar
 
 ## Alberi ornamentali
 Per i fiori: Ciliegio da fiore, Magnolia, Jacaranda, Albero di Giuda, Glicine, Corniolo da fiore, Flamboyant, Mimosa
@@ -67,7 +62,6 @@ In città: Viale alberato, Platano, Tiglio, Foresta urbana, Isola di calore, Alb
 Cure: Messa a dimora, Arboricoltura, Tree climbing, Capitozzatura, Tutore, Dendrochirurgia, Valutazione di stabilità
 Malattie: Grafiosi dell'olmo, Cancro colorato del platano, Punteruolo rosso, Processionaria del pino, Marciume radicale
 Collezioni e tradizioni: Arboreto, Hanami, Cacciatori di piante, Albero monumentale, Kew Gardens
-Persone: André Michaux, John Claudius Loudon, David Douglas, Ernest Henry Wilson, Collingwood Ingram, Alex Shigo, Wangari Maathai
 
 ## Rose
 Specie: Rosa canina, Rosa gallica, Rosa damascena, Rosa rugosa, Rosa chinensis, Rosa banksiae, Rosa multiflora
@@ -77,7 +71,6 @@ Cure: Potatura delle rose, Innesto a gemma, Portainnesto, Rimozione dei fiori se
 Malattie e parassiti: Ticchiolatura, Oidio, Ruggine, Afidi, Mosaico della rosa
 Usi: Acqua di rose, Olio essenziale di rosa, Cinorrodo, Rosa recisa, Valle delle Rose, Potpourri
 Storia e simboli: Roseto, Guerra delle due rose, Rosa Tudor, Rosa d'oro, Simbologia della rosa, Linguaggio dei fiori
-Persone: Giuseppina di Beauharnais, Pierre-Joseph Redouté, Gertrude Jekyll, Francis Meilland, Graham Stuart Thomas, David C. H. Austin, Peter Beales
 
 ## Progetto del giardino
 Elementi: Vialetto, Aiuola, Bordura, Pergola, Fontana, Laghetto, Muretto, Gazebo
@@ -87,7 +80,6 @@ Stili del mondo: Giardino giapponese, Giardino zen, Giardino cinese, Giardino pe
 Tipi: Giardino roccioso, Giardino pensile, Giardino acquatico, Giardino sensoriale, Giardino della pioggia, Orto botanico, Giardino terapeutico, Giardino d'inverno
 Progettare: Rilievo, Analisi del suolo, Planimetria, Scelta delle piante, Architettura del paesaggio, Movimento New Perennial
 Giardini celebri: Giardini di Versailles, Villa d'Este, Ryōan-ji, Shalimar Bagh, Giardini di Suzhou, Sissinghurst, Giardino Majorelle, Keukenhof
-Persone: Musō Soseki, Ji Cheng, André Le Nôtre, Lancelot Brown, Frederick Law Olmsted, Gertrude Jekyll, Beatrix Farrand, Roberto Burle Marx, Pietro Porcinai, Mirei Shigemori, Piet Oudolf, Gilles Clément
 
 ## Piante da interno
 Da foglia: Pothos, Monstera, Ficus elastica, Dracaena, Filodendro, Sansevieria, Falangio, Zamioculcas
@@ -96,7 +88,6 @@ Felci e palme: Felce di Boston, Capelvenere, Kentia, Areca, Camedorea
 Condizioni: Luce, Umidità dell'aria, Temperatura, Terriccio, Fototropismo, Acclimatazione, Luci per piante
 Problemi: Ragnetto rosso, Cocciniglia, Moscerini del terriccio, Marciume radicale, Eccesso d'acqua, Clorosi, Piante velenose per animali
 Contenitori e storia: Terrario, Cassa di Ward, Giardino d'inverno, Kokedama, Vaso, Studio NASA sull'aria
-Persone: Nathaniel Bagshaw Ward, Joel Roberts Poinsett, D. G. Hessayon
 
 ## Bonsai
 Stili: Chokkan, Moyogi, Shakan, Kengai, Bunjin, Yose-ue, Fukinagashi
@@ -105,7 +96,6 @@ Specie: Ginepro cinese, Pino nero giapponese, Pino bianco giapponese, Acero giap
 Materiali: Vaso da bonsai, Akadama, Pomice, Kanuma, Pinza concava, Filo di rame
 Arti sorelle: Penjing, Hòn non bộ, Saikei, Suiseki, Bonkei, Mame, Kusamono
 Estetica e luoghi: Wabi-sabi, Tokonoma, Omiya, Yamadori, National Bonsai Museum, Pino Yamaki
-Persone: Yuji Yoshimura, John Naka, Masahiko Kimura (bonsai artist), Walter Pall
 
 ## Piante grasse
 Cactus: Opuntia, Saguaro, Mammillaria, Echinocactus grusonii, Cactus di Natale, Astrophytum, Cereus
@@ -114,7 +104,6 @@ Pietre viventi e caudiciformi: Lithops, Conophytum, Rosa del deserto, Pachypodiu
 Adattamenti: Metabolismo CAM, Spine, Areola, Cuticola, Xerofite, Convergenza evolutiva
 Cure: Terriccio drenante, Riposo invernale, Annaffiatura scarsa, Talea di foglia, Polloni, Innesto di cactus
 Usi e tutela: Fico d'India, Tequila, Pitaya, Peyote, Bracconaggio di piante, CITES, Giardino di cactus
-Persone: Adrian Hardy Haworth, Joseph Nelson Rose, Nathaniel Lord Britton, Curt Backeberg, Gordon Rowley
 
 ## Orchidee
 Generi coltivati: Phalaenopsis, Cymbidium, Cattleya, Dendrobium, Vanda, Paphiopedilum, Oncidium, Vanilla
@@ -123,7 +112,6 @@ Biologia: Epifite, Labello, Pseudobulbo, Pollinio, Micorriza delle orchidee, Vel
 Cure: Corteccia, Sfagno, Umidità, Vaso trasparente, Rifioritura, Serra, Keiki
 Moltiplicazione: Semina in vitro, Coltura di tessuti, Ibridazione, Divisione, Clonazione
 Storia e società: Orchidelirium, Cacciatori di orchidee, Orchidee nella cultura cinese, CITES, American Orchid Society, Orto botanico di Singapore, Salep
-Persone: Georg Eberhard Rumphius, John Lindley, Joseph Paxton, Charles Darwin, Frederick Sander, Lewis Knudson, Agnes Joaquim, Robert Louis Dressler
 
 ## Potatura
 Scopi: Potatura di formazione, Potatura di produzione, Potatura di ringiovanimento, Potatura verde, Rimonda del secco
@@ -132,7 +120,6 @@ Attrezzi: Cesoie, Troncarami, Segaccio, Svettatoio, Motosega, Tagliasiepi, Potat
 Biologia: Gemma, Dominanza apicale, Cambio, Compartimentazione, Colletto del ramo, Callo, Auxine
 Forme allevate: Spalliera, Cordone, Vaso, Piramide, Arte topiaria, Niwaki, Pergola
 Piante: Olivo, Vite, Melo, Rosa, Siepe, Ortensia, Glicine
-Persone: Catone il Censore, Lucio Giunio Moderato Columella, Jean-Baptiste de La Quintinie, Jules Guyot, Alex Shigo
 
 ## Innesto
 Parti: Portainnesto, Marza, Gemma, Cambio, Punto di innesto, Callo
@@ -142,7 +129,6 @@ Scopi: Propagazione vegetativa, Portainnesti nanizzanti, Resistenza alle malatti
 Biologia: Compatibilità, Chimera da innesto, Florigeno, Virus delle piante, Tessuto vascolare
 Piante innestate: Vite europea, Agrumi, Melo, Pomodoro innestato, Pomato, Cactus luna
 Storia: Fillossera, Bizzarria, Portainnesti di East Malling, Albero di 40 frutti
-Persone: Teofrasto, Jia Sixie, Ibn al-'Awwam, Thomas Andrew Knight, Jules Émile Planchon, Thomas Volney Munson, Ronald Hatton, Sam Van Aken
 
 ## Talea
 Tipi: Talea erbacea, Talea semilegnosa, Talea legnosa, Talea di foglia, Talea di radice, Talea in acqua
@@ -151,7 +137,6 @@ Radicazione: Ormone radicante, Acido indolbutirrico, Radici avventizie, Acqua di
 Ambiente: Mini serra, Nebulizzazione, Calore di fondo, Umidità, Perlite, Vermiculite, Sabbia
 Piante facili: Geranio, Rosmarino, Pothos, Salice, Fico, Lavanda, Ortensia
 Rischi: Muffa grigia, Marciume del fusto, Disidratazione, Uniformità genetica, Brevetto vegetale
-Persone: Kenneth Thimann, Frits Warmolt Went
 
 ## Annaffiatura
 Attrezzi: Annaffiatoio, Tubo da giardino, Irrigatore, Irrigazione a goccia, Tubo poroso, Programmatore, Olla, Nebulizzatore
@@ -160,7 +145,6 @@ Acqua: Acqua piovana, Cisterna per la pioggia, Acque grigie, Durezza dell'acqua,
 La pianta e l'acqua: Osmosi, Stomi, Traspirazione, Xilema, Turgore, Guttazione
 Errori: Eccesso d'acqua, Marciume radicale, Stress idrico, Ristagno, Dilavamento, Appassimento
 Risparmiare acqua: Pacciamatura, Xeriscaping, Subirrigazione, Piante resistenti alla siccità, Giardino della pioggia, Raccolta dell'acqua piovana
-Persone: Simcha Blass, Beth Chatto
 
 ## Rinvaso
 Segnali: Radici avvolte a spirale, Crescita ferma, Terriccio esaurito, Accumulo di sali, Foro di drenaggio
@@ -177,7 +161,6 @@ Principi: Shin soe hikae, Asimmetria, Spazio vuoto, Wabi-sabi, Stagionalità, Li
 Strumenti: Kenzan, Forbici da ikebana, Suiban, Vaso, Cesto di bambù
 Piante: Pino, Bambù, Ume, Crisantemo, Iris, Ciliegio, Camelia
 Contesto: Tokonoma, Offerta di fiori buddhista, Cerimonia del tè, Kadō, Iemoto, Kkotkkoji, Ikebana International, Tempio Rokkaku-dō
-Persone: Ono no Imoko, Sen no Rikyū, Teshigahara Sōfū, Hiroshi Teshigahara
 
 ## Composizioni floreali
 Forme: Bouquet, Ghirlanda, Corona di fiori, Centrotavola, Boutonnière, Corsage, Nosegay, Cesto di fiori
@@ -186,7 +169,6 @@ Materiali: Spugna floreale, Filo da fiorista, Nastro, Vaso, Fogliame, Fiori secc
 Stili e tradizioni: Ikebana, Composizione fiamminga, Lei hawaiana, Phuang malai, Rangoli di fiori, Ghirlande indiane, Composizione cinese
 Occasioni: Fiori per matrimonio, Fiori per funerale, San Valentino, Festa della mamma, Infiorata, Corona dell'Avvento, Tappeti di fiori
 Mestiere: Fiorista, Scuola di arte floreale, Interflora, Consegna di fiori, Chelsea Flower Show, Linguaggio dei fiori
-Persone: Constance Spry, Paula Pryke, Azuma Makoto
 
 ## Fiori recisi
 Specie: Rosa, Tulipano, Garofano, Crisantemo, Giglio, Gerbera, Girasole, Protea
@@ -195,4 +177,3 @@ Raccolta: Taglio obliquo, Stadio di raccolta, Giardino da taglio, Serra, Forzatu
 Farli durare: Durata in vaso, Conservante per fiori, Etilene, Catena del freddo, Senescenza, Tiosolfato d'argento
 Conservarli: Fiori pressati, Fiori secchi, Liofilizzazione, Oshibana, Erbario, Gel di silice
 Mercato: Asta di Aalsmeer, Asta olandese, Mercato dei fiori, Tulipomania, Fiori del Kenya, Fiori della Colombia, Slow flowers
-Persone: Carolus Clusius, Luther Burbank, Sarah Raven

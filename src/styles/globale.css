@@ -27,7 +27,7 @@ body.conmappa { display: flex; flex-direction: column; height: 100svh; overflow:
 header { flex: none; display: flex; align-items: center; gap: 12px; height: 68px; padding: 0 24px; }
 header svg { width: 1.3em; height: 1.3em; fill: currentColor; flex: none; }
 .logo { display: flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap; text-decoration: none; }
-[data-tipo=disciplina] .logo span, [data-tipo=elenco] .logo span, header:has(.briciole) .logo span { display: none; }
+[data-tipo=disciplina] .logo span, header:has(.briciole) .logo span { display: none; }
 header:not(:has(#dove)) .logo { margin-right: auto; }
 #dove { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 14px; white-space: nowrap; }
 .briciole { color: var(--grigio); }
@@ -120,27 +120,6 @@ a.v:hover, a.rm:hover { text-decoration: underline; text-underline-offset: 2px; 
 .acceso .fili g:not(.luce) { opacity: .08; }
 .passo.lui .titolo { box-shadow: 0 0 0 3px #fff, 0 0 0 6px var(--k); }
 
-/* ——— «Nel tempo» ——— */
-.asse { position: absolute; left: 0; right: 0; top: 0; z-index: 3; height: 40px; background: #fff; border-bottom: 2px solid var(--riga); font-size: 14px; font-weight: 600; color: var(--grigio); }
-.asse span { position: absolute; top: 10px; translate: -50% 0; white-space: nowrap; }
-.asse .fine { translate: -100% 0; }
-.asse .primo { translate: none; }
-.mondo > s { position: absolute; top: 40px; z-index: 1; width: 1px; background: #171a2414; pointer-events: none; }
-.corsia { position: absolute; left: 8px; right: 8px; border-radius: 18px; background: color-mix(in oklab, var(--k) 7%, #fff); }
-.corsia h2 { position: absolute; left: 10px; top: 12px; width: 142px; padding: 8px 12px; border-radius: 12px; background: var(--k); color: #fff; font-size: 16px; line-height: 1.15; z-index: 2; }
-.blocco { position: absolute; z-index: 1; cursor: pointer; }
-.blocco > u { position: absolute; left: var(--a); top: 0; width: var(--b); height: 10px; border-radius: 99px; background: var(--k); }
-.blocco > q { left: 0; right: 0; border-radius: 9px; background: color-mix(in oklab, var(--c) 13%, #fff); }
-.blocco > q::before, .blocco > q::after { content: none; }
-.blocco.lui > q { box-shadow: 0 0 0 2px color-mix(in oklab, var(--k) 55%, #fff); }
-.blocco > :not(u) { position: absolute; white-space: nowrap; font-size: 14px; line-height: 20px; font-style: normal; text-decoration: none; }
-.blocco > .titolo { left: 0; top: 15px; font-size: 17px; font-weight: 700; line-height: 22px; color: color-mix(in oklab, var(--k) 70%, #0d0f16); }
-.blocco > em { font-size: 13.5px; font-weight: 500; line-height: 19px; color: var(--grigio); }
-.blocco > b { left: 10px; font-weight: 700; color: color-mix(in oklab, var(--c) 80%, #0d0f16); }
-.blocco > :is(a, span, i) { font-weight: 500; color: #23273a; }
-.blocco > a:hover { text-decoration: underline; text-underline-offset: 2px; }
-.blocco > .segnato { border-radius: 5px; background: color-mix(in oklab, var(--k) 30%, #fff); box-shadow: 0 0 0 3px color-mix(in oklab, var(--k) 30%, #fff); }
-
 .persa { min-height: calc(100svh - 68px); display: grid; place-content: center; gap: 14px; padding: 24px; text-align: center; }
 .persa h1 { font-size: 34px; line-height: 1.1; }
 
@@ -162,8 +141,6 @@ a.v:hover, a.rm:hover { text-decoration: underline; text-underline-offset: 2px; 
   #dove h1 { font-size: 20px; }
   /* Con i link accanto non c'è posto per il percorso di una materia: ci si torna dal simbolo. */
   #dove:has(.altro + .altro) .briciole { display: none; }
-  [data-tipo=elenco] #dove { flex-wrap: wrap; gap: 2px 14px; }
-  [data-tipo=elenco] #dove p { flex-basis: 100%; order: 1; white-space: normal; }
   #numeri { gap: 0; justify-content: space-around; height: 44px; padding: 2px 6px 0; font-size: 14px; line-height: 1.15; text-align: center; }
   #numeri b { display: block; font-size: 19px; }
   .viste { width: 100%; }
@@ -172,8 +149,6 @@ a.v:hover, a.rm:hover { text-decoration: underline; text-underline-offset: 2px; 
   .fascia i { left: 10px; top: 6px; width: 25px; height: 25px; font-size: 15px; }
   .fascia h2 { left: 44px; top: 8px; width: auto; }
   .fascia p { left: auto; right: 14px; top: 9px; bottom: auto; }
-  .corsia { left: 4px; right: 4px; }
-  .corsia h2 { top: 8px; width: auto; padding: 5px 12px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, ::before, ::after { transition: none !important; animation: none !important; }

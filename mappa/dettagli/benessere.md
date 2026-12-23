@@ -7,7 +7,6 @@ Respiro ed energia: Pranayama, Prana, Chakra, Bandha, Nadi, Mudra
 Vie dello yoga: Raja yoga, Karma yoga, Bhakti yoga, Jnana yoga, Tantra
 Testi: Yoga Sutra, Hatha Yoga Pradipika, Bhagavad Gita, Upanishad
 Meditazione: Dharana, Dhyana, Samadhi, Mantra, Yoga Nidra
-Persone: Patañjali, Vivekananda, Sivananda Saraswati, Tirumalai Krishnamacharya, Paramahansa Yogananda, Indra Devi, K. Pattabhi Jois, B. K. S. Iyengar
 
 ## Pilates
 Principi: Centro, Respirazione, Controllo, Precisione, Fluidità, Contrology
@@ -16,7 +15,6 @@ Attrezzi: Reformer, Cadillac, Wunda Chair, Tappetino, Cerchio pilates, Banda ela
 Esercizi: The Hundred, Roll up, Plank, Ponte, Leg circles, Swimming
 Effetti: Postura, Flessibilità, Equilibrio, Mal di schiena, Forza muscolare
 Radici: Ginnastica, Yoga, Danza moderna, Riabilitazione, Pilates clinico
-Persone: Joseph Pilates, Carola Trier, Eve Gentry, Romana Kryzanowska
 
 ## Stretching
 Tipi: Stretching statico, Stretching dinamico, Stretching balistico, Stretching PNF, Stretching passivo, Stretching attivo
@@ -25,7 +23,6 @@ Muscoli e tessuti: Muscoli posteriori della coscia, Quadricipite, Polpaccio, Ile
 Esercizi: Spaccata, Affondo, Ponte, Torsione del busto, Rullo di schiuma
 Quando: Riscaldamento, Defaticamento, Pausa attiva, Risveglio muscolare
 Effetti e rischi: Rigidità muscolare, Crampo, Stiramento muscolare, Indolenzimento muscolare, Ipermobilità articolare
-Persone: Pehr Henrik Ling, Charles Scott Sherrington, Moshé Feldenkrais, Hans Kraus
 
 ## Tai chi
 Stili: Stile Chen, Stile Yang, Stile Wu, Stile Sun, Stile Wu Hao
@@ -34,7 +31,6 @@ Forme con armi: Spada dritta, Sciabola, Lancia, Ventaglio, Taijijian
 Idee: Yin e yang, Taiji, Qi, Taoismo, Wu wei, Dantian, Neijin
 Benefici: Equilibrio, Prevenzione delle cadute, Rilassamento, Coordinazione motoria
 Arti vicine: Qigong, Baguazhang, Xingyiquan, Arti marziali interne, Baduanjin, Kung fu
-Persone: Zhang Sanfeng, Chen Wangting, Yang Luchan, Sun Lutang, Wu Jianquan, Yang Chengfu, Cheng Man-ch'ing
 
 ## Camminata
 Forme: Camminata veloce, Nordic walking, Escursionismo, Trekking, Marcia, Passeggiata, Camminata a piedi nudi
@@ -44,7 +40,6 @@ Misura: Diecimila passi, Contapassi, Regola di Naismith, Activity tracker
 Cammini: Cammino di Santiago, Via Francigena, Pellegrinaggio di Shikoku, Appalachian Trail, Pellegrinaggio, Kumano Kodo
 Camminare e pensare: Flâneur, Shinrin-yoku, Meditazione camminata, Scuola peripatetica, Labirinto, Psicogeografia
 Città a piedi: Pedonabilità, Zona pedonale, Pedibus, Marciapiede
-Persone: Jean-Jacques Rousseau, Henry David Thoreau, William W. Naismith, Grandma Gatewood, Jerry Morris, Rebecca Solnit
 
 ## Consapevolezza
 Radici buddhiste: Sati, Vipassana, Satipatthana, Anapanasati, Zen, Zazen, Nobile ottuplice sentiero
@@ -53,7 +48,6 @@ Programmi clinici: MBSR, MBCT, Terapia dialettico-comportamentale, ACT, Prevenzi
 Atteggiamenti: Attenzione al presente, Non giudizio, Accettazione, Autocompassione, Decentramento, Gratitudine
 Mente e cervello: Rete di default, Regolazione delle emozioni, Mente che vaga, Ruminazione, Neuroplasticità, Metacognizione
 Diffusione: App di meditazione, Mindfulness a scuola, Critica della McMindfulness
-Persone: Gautama Buddha, Dōgen, Mahasi Sayadaw, Thích Nhất Hạnh, Jon Kabat-Zinn, Ellen Langer, Zindel Segal
 
 ## Respirazione consapevole
 Tecniche: Respirazione diaframmatica, Respirazione quadrata, Respirazione a narici alternate, Respirazione a labbra socchiuse, Sospiro fisiologico, Respirazione circolare
@@ -62,7 +56,6 @@ Corpo: Diaframma, Nervo vago, Sistema nervoso parasimpatico, Variabilità della 
 Metodi moderni: Metodo Buteyko, Metodo Wim Hof, Respirazione olotropica, Rebirthing, Biofeedback, Training autogeno
 Usi: Ansia, Preparazione al parto, Canto, Apnea, Rilassamento, Sonno
 Rischi: Iperventilazione, Alcalosi respiratoria, Ipossia, Blackout in apnea
-Persone: Patañjali, Johannes Heinrich Schultz, Fernand Lamaze, Konstantin Buteyko, Stanislav Grof, Herbert Benson, Wim Hof
 
 ## Gestione dello stress
 Reazione del corpo: Reazione di attacco o fuga, Cortisolo, Adrenalina, Asse ipotalamo-ipofisi-surrene, Sindrome generale di adattamento, Carico allostatico
@@ -71,7 +64,6 @@ Strategie di coping: Coping, Ristrutturazione cognitiva, Soluzione dei problemi,
 Tecniche di rilassamento: Rilassamento muscolare progressivo, Training autogeno, Meditazione, Biofeedback, Immaginazione guidata, Massaggio
 Stile di vita: Esercizio fisico, Sonno, Tempo libero, Contatto con la natura, Equilibrio tra vita e lavoro, Disconnessione digitale
 Valutazione: Modello transazionale, Scala di Holmes e Rahe, Resilienza, Stressor
-Persone: Walter Bradford Cannon, Johannes Heinrich Schultz, Edmund Jacobson, Hans Selye, Richard Lazarus, Herbert Benson, Jon Kabat-Zinn, Robert Sapolsky
 
 ## Diario
 Forme: Diario personale, Diario di viaggio, Journal intime, Bullet journal, Blog, Zibaldone, Diario visivo
@@ -79,7 +71,6 @@ Diari per il benessere: Scrittura espressiva, Diario della gratitudine, Diario d
 Cosa contiene: Emozioni, Ricordi, Introspezione, Monitoraggio di sé, Flusso di coscienza, Abitudini
 Diari celebri: Diario di Anna Frank, Note del guanciale, Diario di Samuel Pepys, Colloqui con se stesso, Diario di Murasaki Shikibu, Diario di Frida Kahlo
 Strumenti: Taccuino, Penna, Agenda, App per diari, Archivio dei diari
-Persone: Marco Aurelio, Sei Shōnagon, Murasaki Shikibu, Samuel Pepys, Virginia Woolf, Anaïs Nin, Ira Progoff, Anna Frank, James W. Pennebaker
 
 ## Igiene del sonno
 Ambiente: Buio, Camera da letto, Rumore, Materasso, Cuscino, Temperatura della stanza
@@ -88,7 +79,6 @@ Da limitare: Caffeina, Alcol, Nicotina, Cena pesante, Pisolino, Uso di schermi
 Disturbi del sonno: Insonnia, Apnee notturne, Sindrome delle gambe senza riposo, Narcolessia, Sonnambulismo, Bruxismo, Russamento
 Cure: CBT-I, Controllo degli stimoli, Restrizione del sonno, Melatonina, Ipnotici, Fototerapia
 Effetti della mancanza: Privazione del sonno, Debito di sonno, Sonnolenza diurna, Colpo di sonno, Jet lag, Lavoro a turni
-Persone: Paolo Mantegazza, Nathaniel Kleitman, William Dement, Charles Czeisler
 
 ## Cicli del sonno
 Fasi: Addormentamento, Sonno leggero, Sonno profondo, Sonno REM, Sonno non REM, Risveglio
@@ -97,7 +87,6 @@ Orologio interno: Ritmo circadiano, Nucleo soprachiasmatico, Melatonina, Pressio
 Sogni e fenomeni: Sogno, Sogno lucido, Incubo, Paralisi del sonno, Allucinazioni ipnagogiche, Scatto ipnico, Atonia muscolare
 Misura: Polisonnografia, Elettroencefalogramma, Ipnogramma, Actigrafia, Elettrooculografia
 Durata e forme: Sonno neonatale, Sonno bifasico, Latenza del sonno, Inerzia del sonno, Consolidamento della memoria
-Persone: Hans Berger, Alfred Lee Loomis, Nathaniel Kleitman, Eugene Aserinsky, Michel Jouvet, William Dement, Allan Rechtschaffen, Franz Halberg
 
 ## Riposo
 Forme: Pisolino, Siesta, Pausa, Rilassamento, Tempo libero, Ozio, Niksen
@@ -105,7 +94,6 @@ Riposo organizzato: Riposo settimanale, Ferie, Fine settimana, Anno sabbatico, G
 Tradizioni: Shabbat, Domenica, Otium, Hygge, Sauna, Onsen, Hammam
 Recupero del corpo: Fatica, Recupero muscolare, Riposo a letto, Massaggio, Sovrallenamento, Convalescenza
 Recupero della mente: Affaticamento mentale, Rigenerazione dell'attenzione, Noia, Sogno a occhi aperti, Disconnessione digitale, Esaurimento
-Persone: Robert Owen, Silas Weir Mitchell, Paul Lafargue, Bertrand Russell, Josef Pieper
 
 ## Cura della pelle
 Struttura della pelle: Epidermide, Derma, Strato corneo, Film idrolipidico, Collagene, Melanina, Microbiota cutaneo
@@ -114,7 +102,6 @@ Protezione dal sole: Crema solare, Fattore di protezione solare, Raggi ultraviol
 Principi attivi: Retinolo, Acido ialuronico, Vitamina C, Niacinamide, Acido salicilico, Acido glicolico, Ceramidi
 Problemi comuni: Acne, Pelle secca, Rosacea, Rughe, Dermatite atopica, Iperpigmentazione, Cellulite
 Tradizioni: Cosmetica coreana, Sapone di Aleppo, Cold cream, Burro di karité, Gua sha, Thanaka
-Persone: Galeno, Paul Gerson Unna, Oscar Troplowitz, Helena Rubinstein, Albert Kligman, Thomas B. Fitzpatrick
 
 ## Cosmetica
 Trucco: Fondotinta, Rossetto, Mascara, Ombretto, Eyeliner, Fard, Cipria, Smalto per unghie
@@ -123,7 +110,6 @@ Profumi: Profumo, Acqua di Colonia, Piramide olfattiva, Olio essenziale, Attar
 Ingredienti: Emulsione, Tensioattivi, Glicerina, Parabeni, Siliconi, Lanolina, Pigmenti
 Sicurezza e leggi: INCI, Regolamento europeo sui cosmetici, Test cosmetici sugli animali, Dermatite da contatto, Microplastiche
 Cosmetici nel mondo: Kajal, Henné, Biacca, Oshiroi, Trucco nell'antico Egitto, Ocra rossa, Belletto romano
-Persone: Abulcasis, Trotula de Ruggiero, Madam C. J. Walker, Helena Rubinstein, François Coty, Max Factor, Elizabeth Arden, Eugène Schueller, Hazel Bishop, Estée Lauder
 
 ## Cura dei capelli
 Struttura del capello: Follicolo pilifero, Cheratina, Cuticola, Sebo, Cuoio capelluto, Crescita dei capelli
@@ -132,7 +118,6 @@ Lavaggio e nutrimento: Shampoo, Balsamo, Olio per capelli, Maschera per capelli,
 Taglio e piega: Taglio di capelli, Asciugacapelli, Piastra, Permanente, Trecce, Dreadlock, Gel per capelli
 Colore: Tinta per capelli, Decolorazione, Henné, Colpi di sole, Balayage
 Problemi: Forfora, Alopecia androgenetica, Alopecia areata, Doppie punte, Pidocchi, Dermatite seborroica, Trapianto di capelli
-Persone: Madam C. J. Walker, Annie Malone, Karl Nessler, Garrett Morgan, Eugène Schueller, Lyda Newman, Vidal Sassoon
 
 ## Postura
 Colonna: Colonna vertebrale, Lordosi, Cifosi, Disco intervertebrale, Bacino, Posizione neutra
@@ -141,7 +126,6 @@ Equilibrio: Propriocezione, Sistema vestibolare, Tono muscolare, Baricentro, Mus
 Problemi: Scoliosi, Ipercifosi, Mal di schiena, Cervicalgia, Collo da smartphone, Piede piatto, Sindrome del tunnel carpale
 Lavoro: Ergonomia, Sedia ergonomica, Scrivania regolabile, Sollevamento dei pesi, Sedentarietà, Supporto lombare
 Metodi: Tecnica Alexander, Metodo Feldenkrais, Rolfing, Metodo Mézières, Ginnastica posturale, Back school
-Persone: Nicolas Andry, Frederick Matthias Alexander, Bess Mensendieck, Ida Pauline Rolf, Moshé Feldenkrais
 
 ## Comunicazione di coppia
 Abilità: Ascolto attivo, Empatia, Assertività, Comunicazione non verbale, Apertura di sé, Messaggi in prima persona
@@ -150,7 +134,6 @@ Conflitti: Critica, Disprezzo, Atteggiamento difensivo, Ostruzionismo, Gelosia, 
 Temi di coppia: Sessualità, Consenso, Denaro, Divisione dei lavori domestici, Carico mentale, Progetti familiari
 Fasi: Corteggiamento, Innamoramento, Convivenza, Matrimonio, Crisi e separazione, Relazione a distanza
 Aiuto e metodi: Terapia di coppia, Comunicazione nonviolenta, Metodo Gottman, Terapia focalizzata sulle emozioni, Mediazione familiare, Terapia Imago
-Persone: Virginia Satir, Paul Watzlawick, Marshall Rosenberg, John Gottman, Deborah Tannen, Sue Johnson
 
 ## Gestione dei conflitti
 Tipi di conflitto: Conflitto interpersonale, Conflitto organizzativo, Conflitto di gruppo, Conflitto familiare, Conflitto di ruolo
@@ -159,7 +142,6 @@ Negoziazione: Negoziazione, Vincita per tutti, BATNA, Interessi e posizioni, Dil
 Terze parti: Mediazione, Arbitrato, Conciliazione, Facilitazione, Giustizia riparativa, Palabre
 Comunicazione: Comunicazione nonviolenta, Ascolto attivo, Assertività, De-escalation, Scuse, Domande aperte
 Psicologia del conflitto: Rabbia, Gestione della rabbia, Aggressività, Errore di attribuzione, Triangolo drammatico, Riconciliazione
-Persone: Mary Parker Follett, Mahatma Gandhi, Kurt Lewin, Morton Deutsch, Johan Galtung, Roger Fisher (academic), Marshall Rosenberg, William Ury
 
 ## Amicizia
 Fondamenti: Fiducia, Reciprocità, Lealtà, Affetto, Empatia, Apertura di sé
@@ -168,7 +150,6 @@ Età della vita: Gioco tra bambini, Gruppo dei pari, Amicizia tra adolescenti, A
 Nella filosofia: Philia, Etica Nicomachea, Laelius de amicitia, Giardino di Epicuro, Amicizia spirituale, Cinque relazioni confuciane
 Nella scienza: Numero di Dunbar, Omofilia, Effetto di prossimità, Capitale sociale, Legami deboli, Amicizia animale, Paradosso dell'amicizia
 Difficoltà: Solitudine, Fine di un'amicizia, Gelosia, Pressione dei pari, Timidezza, Friend zone, Isolamento sociale
-Persone: Aristotele, Epicuro, Marco Tullio Cicerone, Aelredo di Rievaulx, Michel de Montaigne, Francesco Alberoni, Robin Dunbar, John Cacioppo
 
 ## Genitorialità
 Stili educativi: Stile autorevole, Stile autoritario, Stile permissivo, Genitori elicottero, Genitorialità lenta, Disciplina positiva, Genitorialità ad alto contatto
@@ -177,7 +158,6 @@ Cura quotidiana: Allattamento, Pannolino, Sonno del neonato, Educazione al vasin
 Educazione: Regole e limiti, Rinforzo positivo, Autonomia, Capricci, Paghetta, Tempo davanti allo schermo, Punizioni corporali
 Famiglie: Coppia di genitori, Famiglia monoparentale, Adozione, Affidamento familiare, Famiglia ricostituita, Genitori dello stesso sesso, Nonni
 Lavoro e diritti: Congedo parentale, Asilo nido, Baby-sitter, Diritti dei bambini, Responsabilità genitoriale, Depressione post partum
-Persone: Maria Montessori, Jean Piaget, Donald Winnicott, Emmi Pikler, Benjamin Spock, John Bowlby, Françoise Dolto, Mary Ainsworth, Diana Baumrind
 
 ## Gestione del tempo
 Metodi: Tecnica del pomodoro, Getting Things Done, Matrice di Eisenhower, Time blocking, Metodo ABC, Metodo Kanban
@@ -186,7 +166,6 @@ Leggi e principi: Legge di Parkinson, Principio di Pareto, Legge di Hofstadter, 
 Ostacoli: Procrastinazione, Multitasking, Perfezionismo, Interruzioni, Sovraccarico di informazioni, Scadenze
 Equilibrio: Equilibrio tra vita e lavoro, Delega, Dire di no, Orario flessibile, Settimana di quattro giorni, Movimento slow
 Percezione del tempo: Percezione del tempo, Cronotipo, Puntualità, Tempo monocronico e policronico, Regola delle diecimila ore
-Persone: Lucio Anneo Seneca, Benjamin Franklin, Frederick Winslow Taylor, Henry Gantt, Dwight D. Eisenhower, Cyril Northcote Parkinson, Alan Lakein, Stephen Covey
 
 ## Definire obiettivi
 Criteri: Obiettivi SMART, Specificità, Difficoltà dell'obiettivo, Scadenza, Feedback
@@ -195,7 +174,6 @@ Metodi: OKR, Gestione per obiettivi, WOOP, Intenzioni di implementazione, Pianif
 Motivazione: Motivazione intrinseca, Teoria dell'autodeterminazione, Autoefficacia, Mentalità di crescita, Grinta, Gratificazione differita
 Abitudini: Formazione delle abitudini, Autodisciplina, Monitoraggio dei progressi, Patto di Ulisse, Coaching, Visualizzazione
 Ostacoli: Paura del fallimento, Procrastinazione, Costi sommersi, Affaticamento da decisione, Legge di Goodhart
-Persone: Kurt Lewin, Peter Drucker, Albert Bandura, Edwin Locke, Andrew Grove, Carol Dweck, Gabriele Oettingen, Angela Duckworth
 
 ## Concentrazione
 Tipi di attenzione: Attenzione selettiva, Attenzione sostenuta, Attenzione divisa, Flusso, Iperfocalizzazione, Effetto cocktail party
@@ -204,4 +182,3 @@ Distrazioni: Notifiche, Multitasking, Mente che vaga, Rumore, Economia dell'atte
 Allenamento: Meditazione, Lavoro profondo, Tecnica del pomodoro, Lettura, Scacchi, Pause
 Condizioni favorevoli: Sonno, Musica di sottofondo, Rumore bianco, Caffeina, Luce naturale, Legge di Yerkes-Dodson, Silenzio
 Difficoltà: ADHD, Affaticamento mentale, Ansia, Noia, Nebbia mentale, Dipendenza da smartphone
-Persone: William James, Bluma Zeigarnik, Colin Cherry, Donald Broadbent, Mihály Csíkszentmihályi, Daniel Kahneman, Anne Treisman, Cal Newport

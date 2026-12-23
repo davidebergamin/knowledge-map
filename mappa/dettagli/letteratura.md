@@ -7,7 +7,6 @@ Forme fisse: Sonetto, Canzone, Sestina, Madrigale, Villanella, Limerick
 Forme di altre culture: Haiku, Tanka, Ghazal, Quartina persiana, Qasida, Shi, Pantun
 Poesia del Novecento: Verso libero, Ermetismo, Imagismo, Poesia concreta, Poesia sonora
 Poesia ad alta voce: Poesia orale, Aedi, Trovatori, Griot, Poetry slam, Improvvisazione poetica
-Persone: Saffo, Pindaro, Francesco Petrarca, Emily Dickinson, Charles Baudelaire, Rainer Maria Rilke, Anna Achmatova, Pablo Neruda, Wisława Szymborska
 
 ## Romanzo
 Origini: Romanzo ellenistico, Romanzo cavalleresco, Storia di Genji, Romanzo picaresco, Don Chisciotte della Mancia
@@ -15,7 +14,6 @@ Tipi: Romanzo di formazione, Romanzo storico, Romanzo epistolare, Romanzo psicol
 Romanzo e società: Romanzo sociale, Saga familiare, Romanzo distopico, Romanzo a chiave, Romanzo di guerra
 Forme e formati: Romanzo d'appendice, Romanzo breve, Ciclo di romanzi, Romanzo grafico, Light novel
 Romanzo sperimentale: Flusso di coscienza, Antiromanzo, Nouveau roman, Metaromanzo, Romanzo polifonico
-Persone: Murasaki Shikibu, Miguel de Cervantes, Daniel Defoe, Samuel Richardson, Jane Austen, Honoré de Balzac, Gustave Flaubert, Lev Tolstoj, James Joyce, Gabriel García Márquez
 
 ## Racconto
 Forme brevi: Novella, Aneddoto, Bozzetto, Microracconto, Exemplum, Storia incorniciata
@@ -23,7 +21,6 @@ Raccolte antiche e medievali: Le mille e una notte, Decameron, I racconti di Can
 Tipi: Racconto fantastico, Racconto filosofico, Storia di fantasmi, Racconto popolare, Racconto umoristico
 Come funziona: Unità di effetto, Teoria dell'iceberg, Epifania, Finale a sorpresa, In medias res
 Raccolte moderne: Novelle per un anno, Gente di Dublino, Finzioni, Racconti di Pietroburgo, I quarantanove racconti
-Persone: Giovanni Boccaccio, Pu Songling, Edgar Allan Poe, Guy de Maupassant, Anton Čechov, Luigi Pirandello, Ryūnosuke Akutagawa, Katherine Mansfield, Jorge Luis Borges, Raymond Carver, Alice Munro
 
 ## Teatro
 Generi drammatici: Tragedia, Commedia, Tragicommedia, Dramma satiresco, Farsa, Dramma borghese, Melodramma
@@ -32,7 +29,6 @@ Testo teatrale: Atto, Scena, Dialogo, Monologo, Didascalia, Soliloquio, A parte
 Teorie: Poetica di Aristotele, Unità aristoteliche, Catarsi, Straniamento, Quarta parete
 Drammi del Novecento: Teatro dell'assurdo, Teatro epico, Teatro della crudeltà, Metateatro, Teatro dell'oppresso
 Drammi dell'Asia: Nō, Kabuki, Kyōgen, Dramma sanscrito, Opera cinese, Zaju
-Persone: Sofocle, Aristofane, Kālidāsa, Zeami Motokiyo, William Shakespeare, Molière, Carlo Goldoni, Henrik Ibsen, Bertolt Brecht, Samuel Beckett, Wole Soyinka
 
 ## Saggio
 Origini: Saggi di Montaigne, Saggi di Bacone, Trattato, Dialogo filosofico, Note del guanciale, Zuihitsu
@@ -40,7 +36,6 @@ Tipi: Saggio critico, Saggio filosofico, Saggio personale, Saggio politico, Sagg
 Forme vicine: Pamphlet, Aforisma, Articolo di fondo, Elzeviro, Prefazione, Lettera aperta
 Parti e metodo: Tesi, Argomentazione, Confutazione, Citazione, Digressione
 Saggi famosi: Una stanza tutta per sé, Disobbedienza civile, Il mito di Sisifo, Il secondo sesso, Lezioni americane, Contro l'interpretazione
-Persone: Sei Shōnagon, Michel de Montaigne, Francesco Bacone, Ralph Waldo Emerson, Virginia Woolf, Walter Benjamin, George Orwell, Susan Sontag, Joan Didion
 
 ## Epica
 Poemi antichi: Iliade, Odissea, Eneide, Epopea di Gilgamesh, Ramayana, Mahabharata
@@ -49,7 +44,6 @@ Poemi moderni: Orlando furioso, Orlando innamorato, Gerusalemme liberata, I Lusi
 Epica di altri popoli: Shahnameh, Epopea di Sundiata, Epopea di Manas, Re Gesar, Kalevala, Popol Vuh, Davide di Sasun
 Tradizione orale: Aedo, Rapsodo, Formula orale, Epiteto, Ciclo bretone, Ciclo carolingio
 Elementi: Proemio, Invocazione alla Musa, Eroe epico, Catalogo delle navi, Discesa agli inferi, Poema eroicomico
-Persone: Vyāsa, Omero, Vālmīki, Publio Virgilio Marone, Firdusi, Ludovico Ariosto, Luís de Camões, Torquato Tasso, John Milton, Elias Lönnrot, Milman Parry
 
 ## Fiaba
 Raccolte: Le fiabe dei Grimm, I racconti di Mamma Oca, Lo cunto de li cunti, Fiabe italiane, Antiche fiabe russe, Fiabe norvegesi, Le mille e una notte
@@ -58,7 +52,6 @@ Fiabe di altri paesi: Ye Xian, Aladino, Alì Babà e i quaranta ladroni, Momotar
 Fiabe d'autore: La sirenetta, Il brutto anatroccolo, La regina delle nevi, Il principe felice, Lo schiaccianoci e il re dei topi
 Personaggi e oggetti: Fata, Strega, Orco, Matrigna, Baba Jaga, Aiutante magico, Oggetto magico
 Studio: Morfologia della fiaba, Funzioni di Propp, Indice Aarne-Thompson-Uther, Motivo, Il mondo incantato, Tradizione orale
-Persone: Giambattista Basile, Madame d'Aulnoy, Charles Perrault, Jacob Grimm, Wilhelm Grimm, Hans Christian Andersen, Aleksandr Afanas'ev, Giuseppe Pitrè, Vladimir Propp, Italo Calvino
 
 ## Favola
 Raccolte: Favole di Esopo, Pañcatantra, Kalila e Dimna, Jātaka, Favole di La Fontaine, Hitopadesha
@@ -66,7 +59,6 @@ Favole famose: La volpe e l'uva, La cicala e la formica, La lepre e la tartaruga
 Elementi: Morale, Animali parlanti, Personificazione, Antropomorfismo, Allegoria
 Generi vicini: Apologo, Parabola, Proverbio, Bestiario, Roman de Renart
 Favole moderne: La fattoria degli animali, Favole di Krylov, Favole di Trilussa, Storie proprio così, Favole per il nostro tempo
-Persone: Esopo, Fedro, Babrio, Ibn al-Muqaffaʿ, Maria di Francia, Jean de La Fontaine, Ivan Krylov, Trilussa, James Thurber
 
 ## Biografia
 Forme: Autobiografia, Memorie, Diario, Epistolario, Agiografia, Biografia romanzata, Necrologio
@@ -74,7 +66,6 @@ Vite antiche: Vite parallele, Vite dei Cesari, Vite dei filosofi, Memorie di uno
 Vite medievali e moderne: Legenda aurea, Vita Karoli Magni, Le vite di Vasari, Baburnama, Vita di Samuel Johnson
 Autobiografie e diari: Le confessioni di Agostino, Le confessioni di Rousseau, Vita di Benvenuto Cellini, Diario di Anna Frank, Vita di Frederick Douglass, Lungo cammino verso la libertà
 Metodo: Fonti primarie, Intervista, Dizionario biografico, Patto autobiografico, Autofiction, Prosopografia
-Persone: Sima Qian, Plutarco, Svetonio, Agostino d'Ippona, Giorgio Vasari, James Boswell, Samuel Pepys, Frederick Douglass, Lytton Strachey, Stefan Zweig
 
 ## Satira
 Satira antica: Satira menippea, Satire di Orazio, Satire di Giovenale, Satyricon, Apocolocyntosis, Commedia antica, Lisistrata
@@ -82,7 +73,6 @@ Mezzi: Ironia, Sarcasmo, Parodia, Iperbole, Caricatura, Umorismo nero, Grottesco
 Opere: Elogio della follia, Gargantua e Pantagruele, I viaggi di Gulliver, Una modesta proposta, Candido, Il giorno, Comma 22
 Satira nel mondo: Viaggio in Occidente, I letterati, Io sono un gatto, Maqāma, Hija, Il maestro e Margherita
 Bersagli e formati: Satira politica, Satira religiosa, Satira sociale, Giornale satirico, Vignetta, Notizie satiriche
-Persone: Aristofane, Quinto Orazio Flacco, Decimo Giunio Giovenale, Erasmo da Rotterdam, François Rabelais, Jonathan Swift, Voltaire, Mark Twain, Karl Kraus, Dario Fo
 
 ## Fantascienza
 Sottogeneri: Fantascienza hard, Space opera, Cyberpunk, Steampunk, Ucronia, Fantascienza climatica, Fantascienza militare, Solarpunk
@@ -91,7 +81,6 @@ Società immaginate: Utopia, Distopia, Apocalisse, Colonizzazione dello spazio, 
 Precursori: Storia vera, Frankenstein, Dalla Terra alla Luna, La macchina del tempo, La guerra dei mondi, Noi
 Classici: Ciclo delle Fondazioni, Fahrenheit 451, Dune, Solaris, La mano sinistra delle tenebre, Neuromante, Il problema dei tre corpi
 Storia del genere: Pulp magazine, Età d'oro della fantascienza, New Wave, Afrofuturismo, Premio Hugo, Tre leggi della robotica
-Persone: Mary Shelley, Jules Verne, Herbert George Wells, Isaac Asimov, Arthur C. Clarke, Stanisław Lem, Philip K. Dick, Ursula K. Le Guin, Octavia E. Butler, William Gibson, Liu Cixin
 
 ## Fantasy
 Sottogeneri: High fantasy, Sword and sorcery, Urban fantasy, Dark fantasy, Fantasy storico, Realismo magico, Wuxia
@@ -100,7 +89,6 @@ Elementi: Mondo immaginario, Magia, Creature leggendarie, Drago, Elfo, Nano, Mis
 Opere del Novecento: Il Signore degli Anelli, Lo Hobbit, Le cronache di Narnia, Ciclo di Earthsea, La storia infinita, Conan il barbaro, Mondo Disco
 Saghe recenti: Harry Potter, Cronache del ghiaccio e del fuoco, Queste oscure materie, La Ruota del Tempo, The Witcher, Figli di sangue e ossa
 Costruire un mondo: Worldbuilding, Mappa fantastica, Sistema magico, Terra di Mezzo, Bestiario
-Persone: George MacDonald, Lord Dunsany, Robert Ervin Howard, John Ronald Reuel Tolkien, Clive Staples Lewis, Ursula K. Le Guin, Michael Ende, Terry Pratchett, George R. R. Martin, Joanne Rowling
 
 ## Giallo
 Sottogeneri: Giallo classico, Hard boiled, Noir, Poliziesco procedurale, Thriller, Legal thriller, Spionaggio
@@ -108,7 +96,6 @@ Meccanismi: Enigma della camera chiusa, Indizio, Falsa pista, Alibi, Movente, Co
 Investigatori: Auguste Dupin, Sherlock Holmes, Hercule Poirot, Miss Marple, Maigret, Philip Marlowe, Salvo Montalbano
 Opere: I delitti della rue Morgue, La pietra di luna, Dieci piccoli indiani, Il mastino dei Baskerville, Il falcone maltese, Il nome della rosa, Il giorno della civetta
 Scuole nel mondo: Età d'oro del giallo, Giallo giapponese, Gialli del giudice Dee, Giallo scandinavo, Gialli Mondadori
-Persone: Edgar Allan Poe, Wilkie Collins, Arthur Conan Doyle, Agatha Christie, Dashiell Hammett, Raymond Chandler, Georges Simenon, Edogawa Ranpo, Leonardo Sciascia, Andrea Camilleri
 
 ## Horror
 Romanzo gotico: Il castello di Otranto, I misteri di Udolpho, Il monaco, Castello in rovina, Gotico sudista
@@ -117,7 +104,6 @@ Opere dell'Ottocento: Frankenstein, Dracula, Carmilla, Lo strano caso del dottor
 Opere del Novecento: Miti di Cthulhu, L'incubo di Hill House, Io sono leggenda, Shining, It, Ring
 Sottogeneri: Orrore cosmico, Horror psicologico, Body horror, Weird fiction, Horror popolare, Splatterpunk
 Racconti di paura nel mondo: Kaidan, Yōkai, Jinn, Jiangshi, La Llorona, Leggenda metropolitana
-Persone: Horace Walpole, Ann Radcliffe, Mary Shelley, Edgar Allan Poe, Bram Stoker, Howard Phillips Lovecraft, Shirley Jackson, Stephen King, Kōji Suzuki
 
 ## Letteratura per ragazzi
 Età e formati: Albo illustrato, Filastrocca, Prime letture, Narrativa per giovani adulti, Libro pop-up, Libro game
@@ -126,7 +112,6 @@ Classici americani: Piccole donne, Le avventure di Tom Sawyer, Il mago di Oz, Za
 Avventura: L'isola del tesoro, Il libro della giungla, Ventimila leghe sotto i mari, Sandokan, I ragazzi della via Pál
 Opere del secondo Novecento: Favole al telefono, La fabbrica di cioccolato, Matilde, I Mumin, Momo, Piccoli brividi
 Premi e studio: Premio Andersen, Medaglia Newbery, Medaglia Caldecott, Grammatica della fantasia, Illustrazione per ragazzi
-Persone: Lewis Carroll, Louisa May Alcott, Carlo Collodi, Emilio Salgari, Beatrix Potter, Antoine de Saint-Exupéry, Astrid Lindgren, Tove Jansson, Roald Dahl, Gianni Rodari, Maurice Sendak
 
 ## Metrica
 Sistemi: Metrica quantitativa, Metrica accentuativa, Metrica sillabica, Metrica accentuativo-sillabica, Metrica tonale cinese
@@ -136,7 +121,6 @@ Piedi: Giambo, Trocheo, Dattilo, Anapesto, Spondeo
 Strofe: Distico, Terzina, Terza rima, Quartina, Ottava rima, Strofa saffica, Strofa
 Rima e suono: Rima, Schema metrico, Assonanza, Consonanza, Allitterazione, Rima interna
 Pause e sillabe: Cesura, Enjambement, Sinalefe, Dialefe, Dieresi, Sineresi
-Persone: Al-Khalil ibn Ahmad al-Farahidi, Jacopo da Lentini, Guittone d'Arezzo, Dante Alighieri, Pierre de Ronsard, Giosuè Carducci, Gerard Manley Hopkins
 
 ## Figure retoriche
 Figure di significato: Metafora, Metonimia, Sineddoche, Ossimoro, Sinestesia, Antonomasia, Catacresi
@@ -145,7 +129,6 @@ Figure di ripetizione: Anafora, Epifora, Anadiplosi, Poliptoto, Epanalessi
 Figure di ordine: Chiasmo, Anastrofe, Iperbato, Asindeto, Polisindeto, Climax, Zeugma
 Figure di pensiero: Similitudine, Iperbole, Litote, Ironia, Antitesi, Personificazione, Allegoria, Apostrofe
 Dire e non dire: Eufemismo, Perifrasi, Preterizione, Reticenza, Ellissi, Domanda retorica
-Persone: Gorgia, Aristotele, Marco Fabio Quintiliano, Dandin, Heinrich Lausberg, Roman Jakobson, George Lakoff
 
 ## Narratore
 Tipi: Narratore onnisciente, Narratore interno, Narratore esterno, Narratore inattendibile, Seconda persona
@@ -154,7 +137,6 @@ Voci e pensieri: Discorso diretto, Discorso indiretto, Discorso indiretto libero
 Chi scrive e chi legge: Autore implicito, Lettore implicito, Narratario, Persona poetica, Patto narrativo
 Livelli e tempi: Diegesi, Mimesi, Metalessi, Racconto nel racconto, Mostrare e raccontare, Tempo della narrazione
 Narratori famosi: Sherazade, Ismaele, Zeno Cosini, Holden Caulfield, Tristram Shandy, Humbert Humbert
-Persone: Laurence Sterne, Henry James, Percy Lubbock, Michail Bachtin, Wayne Booth, Franz Karl Stanzel, Gérard Genette, Mieke Bal
 
 ## Trama
 Parti: Esposizione, Incidente scatenante, Climax narrativo, Scioglimento, Epilogo, Prologo
@@ -163,7 +145,6 @@ Tempo del racconto: Fabula e intreccio, Analessi, Prolessi, Ellissi narrativa, I
 Conflitto: Conflitto narrativo, Conflitto interiore, Posta in gioco, Ostacolo, Dilemma
 Espedienti: Colpo di scena, Deus ex machina, MacGuffin, Pistola di Čechov, Prefigurazione, Cliffhanger, Agnizione, Peripezia
 Trame ricorrenti: Ricerca, Vendetta, Amore contrastato, Rovesciamento di fortuna, Trentasei situazioni drammatiche
-Persone: Aristotele, Gustav Freytag, Georges Polti, Viktor Šklovskij, Edward Morgan Forster, Joseph Campbell, Christopher Booker, Robert McKee
 
 ## Personaggio
 Ruoli: Protagonista, Antagonista, Deuteragonista, Aiutante, Spalla comica, Personaggio specchio
@@ -172,7 +153,6 @@ Costruzione: Caratterizzazione, Evoluzione del personaggio, Motivazione, Difetto
 Teorie: Modello attanziale, Archetipo, Eroe dai mille volti, Caratteri di Teofrasto, Funzione del personaggio
 Figure ricorrenti: Dongiovanni, Femme fatale, Eroe byroniano, Uomo superfluo, Inetto, Buon selvaggio, Pícaro
 Personaggi celebri: Ulisse, Amleto, Don Chisciotte, Sun Wukong, Anna Karenina, Madame Bovary, Sherlock Holmes
-Persone: Teofrasto, Miguel de Cervantes, Edward Morgan Forster, Vladimir Propp, Algirdas Julien Greimas, Joseph Campbell
 
 ## Omero
 Iliade: Ira di Achille, Guerra di Troia, Catalogo delle navi, Scudo di Achille, Morte di Patroclo, Duello di Achille ed Ettore
@@ -181,7 +161,6 @@ Personaggi: Achille, Ulisse, Agamennone, Elena, Andromaca, Penelope, Priamo, Cir
 Stile: Esametro dattilico, Greco omerico, Epiteto omerico, Similitudine omerica, Scena tipica, Xenia
 Questione omerica: Analitici e unitari, Teoria dell'oralità, Troia di Schliemann, Redazione pisistratea, Scoli omerici
 Altri poemi: Inni omerici, Batracomiomachia, Ciclo epico, Margite, Cypria
-Persone: Omero, Zenodoto di Efeso, Aristarco di Samotracia, Friedrich August Wolf, Heinrich Schliemann, Milman Parry, Albert Lord, Moses Finley, Emily Wilson
 
 ## Tragedia greca
 Struttura: Prologo, Parodo, Episodio, Stasimo, Esodo, Coro, Corifeo
@@ -190,7 +169,6 @@ Sofocle: Edipo re, Antigone, Edipo a Colono, Elettra di Sofocle, Aiace, Filottet
 Euripide: Medea, Baccanti, Troiane, Alcesti, Ippolito, Ifigenia in Aulide
 Idee: Hybris, Hamartia, Catarsi, Fato, Peripezia, Agnizione, Deus ex machina
 Messa in scena: Grandi Dionisie, Teatro di Dioniso, Orchestra, Skené, Maschera teatrale, Coregia, Mechane
-Persone: Tespi, Frinico (tragico), Eschilo, Sofocle, Euripide, Agatone, Aristotele, Friedrich Nietzsche, Jean-Pierre Vernant
 
 ## Virgilio
 Bucoliche: Titiro e Melibeo, Quarta egloga, Arcadia, Poesia pastorale
@@ -198,7 +176,6 @@ Georgiche: Lavoro dei campi, Allevamento, Api, Orfeo ed Euridice, Poesia didasca
 Eneide: Enea, Didone, Cavallo di Troia, Laocoonte, Sibilla cumana, Turno, Eurialo e Niso
 Valori e contesto: Pietas, Età augustea, Circolo di Mecenate, Origini di Roma, Gens Iulia
 Fortuna: Virgilio mago, Virgilio nella Divina Commedia, Sortes vergilianae, Appendix Vergiliana, Virgilio Vaticano
-Persone: Teocrito, Quinto Ennio, Gaio Cilnio Mecenate, Publio Virgilio Marone, Augusto, Servio Mario Onorato, Annibale Caro, John Dryden
 
 ## Epopea di Gilgamesh
 Personaggi: Gilgamesh, Enkidu, Humbaba, Ishtar, Utnapishtim, Shamhat, Siduri
@@ -207,7 +184,6 @@ Versioni: Poemi sumerici di Gilgamesh, Versione paleobabilonese, Versione classi
 Scoperta: Biblioteca di Assurbanipal, Ninive, Scrittura cuneiforme, Tavola del diluvio, Tavoletta d'argilla
 Significati: Ricerca dell'immortalità, Amicizia, Paura della morte, Natura e civiltà, Regalità
 Opere mesopotamiche vicine: Atrahasis, Enuma Elish, Discesa di Inanna, Epopea di Erra, Ludlul bel nemeqi
-Persone: Sîn-lēqi-unninni, Assurbanipal, Austen Henry Layard, Hormuzd Rassam, George Smith (assiriologo), Andrew R. George
 
 ## Mahabharata
 Pandava e Kaurava: Yudhishthira, Bhima, Arjuna, Nakula e Sahadeva, Draupadi, Duryodhana, Karna
@@ -216,7 +192,6 @@ Episodi: Partita a dadi, Esilio nella foresta, Battaglia di Kurukshetra, Morte d
 Parti: Bhagavadgita, Nala e Damayanti, Storia di Savitri, Harivamsha, Storia di Shakuntala, Parva
 Concetti: Dharma, Karma, Kshatriya, Dharma-yuddha, Avatar, Moksha
 Tradizione e fortuna: Itihasa, Shloka, Edizione critica di Pune, Teatro kathakali, Teatro d'ombre giavanese, Mahabharata di Peter Brook
-Persone: Vyāsa, Kālidāsa, Vishnu Sitaram Sukthankar, Peter Brook, Rasipuram Krishnaswami Narayan
 
 ## Letteratura latina
 Età arcaica: Leggi delle dodici tavole, Annales di Ennio, Palliata, Miles gloriosus, Adelphoe, Origines di Catone
@@ -225,7 +200,6 @@ Età augustea: Eneide, Odi di Orazio, Metamorfosi di Ovidio, Elegia latina, Ab U
 Età imperiale: Lettere a Lucilio, Pharsalia, Satyricon, Annali di Tacito, Epigrammi di Marziale, L'asino d'oro
 Tarda antichità e Medioevo: Le confessioni, Vulgata, De consolatione philosophiae, Carmina Burana, Latino umanistico
 Generi: Satira, Oratoria, Storiografia romana, Epistolografia, Commedia latina
-Persone: Tito Maccio Plauto, Publio Terenzio Afro, Marco Tullio Cicerone, Tito Lucrezio Caro, Gaio Valerio Catullo, Quinto Orazio Flacco, Tito Livio, Publio Ovidio Nasone, Lucio Anneo Seneca, Publio Cornelio Tacito, Apuleio
 
 ## Dante
 Divina Commedia: Inferno, Purgatorio, Paradiso, Canto, Contrappasso, Terzina dantesca
@@ -235,7 +209,6 @@ Altre opere: Vita nuova, Convivio, De vulgari eloquentia, De Monarchia, Rime, Ep
 Idee: Dolce stil novo, Amor cortese, Quattro sensi delle scritture, Volgare, Allegoria
 Vita e tempo: Guelfi e ghibellini, Guelfi bianchi e neri, Battaglia di Campaldino, Esilio, Tomba di Dante
 Fortuna: Lectura Dantis, Illustrazioni di Botticelli, Illustrazioni di Doré, Società Dantesca Italiana, Dantedì
-Persone: Brunetto Latini, Guido Guinizzelli, Guido Cavalcanti, Beatrice Portinari, Dante Alighieri, Giovanni Boccaccio, Francesco De Sanctis, Charles S. Singleton
 
 ## Petrarca
 Canzoniere: Laura, Voi ch'ascoltate in rime sparse, Chiare fresche et dolci acque, Solo et pensoso, Rime in vita e in morte
@@ -244,7 +217,6 @@ Umanesimo: Riscoperta dei classici, Lettere di Cicerone ad Attico, Idea dei seco
 Forme: Sonetto petrarchesco, Canzone petrarchesca, Sestina lirica, Antitesi, Ossimoro
 Vita: Avignone papale, Valchiusa, Ascesa al Monte Ventoso, Incoronazione poetica, Arquà Petrarca
 Petrarchismo: Prose della volgar lingua, Sonetti di Ronsard, Sonetto elisabettiano, Petrarchismo femminile, Antipetrarchismo
-Persone: Francesco Petrarca, Giovanni Boccaccio, Coluccio Salutati, Pietro Bembo, Vittoria Colonna, Gaspara Stampa, Thomas Wyatt, Gianfranco Contini
 
 ## Boccaccio
 Decameron: Peste del 1348, Brigata, Cornice narrativa, Fortuna e ingegno, Dieci giornate
@@ -252,7 +224,6 @@ Novelle famose: Andreuccio da Perugia, Lisabetta da Messina, Federigo degli Albe
 Opere giovanili: Filocolo, Filostrato, Teseida, Elegia di Madonna Fiammetta, Ninfale fiesolano
 Opere erudite e tarde: Genealogia deorum gentilium, De mulieribus claris, De casibus virorum illustrium, Trattatello in laude di Dante, Corbaccio
 Fortuna: I racconti di Canterbury, Heptaméron, Novellistica italiana, Ottava rima, Decameron di Pasolini
-Persone: Giovanni Boccaccio, Francesco Petrarca, Geoffrey Chaucer, Franco Sacchetti, Matteo Bandello, Margherita di Navarra, Vittore Branca
 
 ## Manzoni
 I promessi sposi: Renzo e Lucia, Don Abbondio, Don Rodrigo, L'Innominato, Monaca di Monza, Fra Cristoforo
@@ -261,7 +232,6 @@ Poesia: Inni sacri, Il cinque maggio, Marzo 1821, Ode civile
 Tragedie: Il conte di Carmagnola, Adelchi, Coro manzoniano, Lettera a Chauvet
 Lingua: Fermo e Lucia, Ventisettana e quarantana, Fiorentino colto, Questione della lingua
 Idee: Provvidenza, Romanzo storico, Vero storico e vero poetico, Giansenismo, Romanticismo italiano
-Persone: Cesare Beccaria, Alessandro Manzoni, Claude Fauriel, Tommaso Grossi, Walter Scott, Ermes Visconti, Francesco De Sanctis
 
 ## Leopardi
 Idilli: L'infinito, Alla luna, La sera del dì di festa, Il sogno
@@ -270,7 +240,6 @@ Prosa: Operette morali, Zibaldone, Pensieri, Dialogo della Natura e di un Island
 Pensiero: Pessimismo, Teoria del piacere, Noia, Natura matrigna, Illusioni, Solidarietà umana
 Poetica: Vago e indefinito, Rimembranza, Canzone libera, Classicismo e romanticismo
 Luoghi: Recanati, Biblioteca di Monaldo, Firenze, Napoli, Torre del Greco
-Persone: Pietro Giordani, Monaldo Leopardi, Giacomo Leopardi, Antonio Ranieri, Paolina Leopardi, Francesco De Sanctis, Walter Binni
 
 ## Calvino
 Romanzi realisti e civili: Il sentiero dei nidi di ragno, La speculazione edilizia, La giornata d'uno scrutatore, Ultimo viene il corvo
@@ -279,7 +248,6 @@ Racconti e fiabe: Marcovaldo, Le cosmicomiche, Ti con zero, Fiabe italiane, Gli 
 Opere combinatorie: Le città invisibili, Il castello dei destini incrociati, Se una notte d'inverno un viaggiatore, Palomar, Oulipo
 Saggi: Lezioni americane, Perché leggere i classici, Una pietra sopra, Leggerezza, Cibernetica e fantasmi
 Contesto: Neorealismo letterario, Einaudi, Il Menabò, Resistenza italiana
-Persone: Cesare Pavese, Elio Vittorini, Raymond Queneau, Natalia Ginzburg, Italo Calvino, Georges Perec
 
 ## Letteratura inglese
 Medioevo: Beowulf, I racconti di Canterbury, Sir Gawain e il Cavaliere Verde, Piers Plowman, La morte di Artù
@@ -289,7 +257,6 @@ Romanticismo: Ballate liriche, La ballata del vecchio marinaio, Don Juan di Byro
 Età vittoriana: Cime tempestose, Jane Eyre, Canto di Natale, Grandi speranze, Middlemarch, Tess dei d'Urberville, Il ritratto di Dorian Gray
 Novecento: Cuore di tenebra, La signora Dalloway, La terra desolata, 1984, Il signore delle mosche, I figli della mezzanotte
 Letteratura irlandese: Cicli mitologici irlandesi, Ulisse di Joyce, Rinascimento celtico, Aspettando Godot, Pigmalione
-Persone: Geoffrey Chaucer, John Milton, Jane Austen, William Wordsworth, Charles Dickens, Charlotte Brontë, Emily Brontë, George Eliot, Oscar Wilde, Virginia Woolf, James Joyce, George Orwell
 
 ## Letteratura francese
 Medioevo: Chanson de geste, Chanson de Roland, Romanzo cortese, Lais di Maria di Francia, Romanzo della Rosa, Poesia trobadorica
@@ -299,7 +266,6 @@ Ottocento in prosa: La commedia umana, Il rosso e il nero, I miserabili, I tre m
 Ottocento in versi: I fiori del male, Poeti maledetti, Parnassianesimo, Una stagione all'inferno, Contemplazioni
 Novecento: Alla ricerca del tempo perduto, Surrealismo, Lo straniero, La nausea, Nouveau roman, Memorie di Adriano
 Francofonia: Négritude, Diario di un ritorno al paese natale, Letteratura del Québec, L'amante, Letteratura beur
-Persone: François Rabelais, Molière, Voltaire, Honoré de Balzac, Victor Hugo, Gustave Flaubert, Charles Baudelaire, Marcel Proust, Albert Camus, Aimé Césaire, Marguerite Yourcenar, Annie Ernaux
 
 ## Letteratura tedesca
 Medioevo e Riforma: Nibelunghi, Minnesang, Parzival, Bibbia di Lutero, La nave dei folli, Simplicissimus
@@ -308,7 +274,6 @@ Ottocento: Romanticismo tedesco, Inni alla notte, Biedermeier, Michael Kohlhaas,
 Primo Novecento: I Buddenbrook, La montagna incantata, Elegie duinesi, Espressionismo letterario, Berlin Alexanderplatz, Il lupo della steppa, Niente di nuovo sul fronte occidentale
 Autori di Praga e Vienna: La metamorfosi, Il processo, Il castello, L'uomo senza qualità, La cripta dei cappuccini, Auto da fé
 Dopo il 1945: Letteratura delle macerie, Gruppo 47, Il tamburo di latta, Letteratura della DDR, Austerlitz, La visita della vecchia signora
-Persone: Gotthold Ephraim Lessing, Johann Wolfgang von Goethe, Friedrich Schiller, Friedrich Hölderlin, Novalis, Heinrich Heine, Rainer Maria Rilke, Thomas Mann, Franz Kafka, Bertolt Brecht, Ingeborg Bachmann, Günter Grass
 
 ## Letteratura spagnola
 Medioevo: Cantare del Cid, Mester de clerecía, Libro de buen amor, El conde Lucanor, Kharja, Romancero, La Celestina
@@ -317,7 +282,6 @@ Siglo de Oro a teatro: Comedia nueva, Fuenteovejuna, La vita è sogno, L'inganna
 Ottocento: Don Juan Tenorio, Rimas y leyendas, La Regenta, Fortunata e Jacinta, Costumbrismo
 Novecento: Generazione del '98, Nebbia, Generazione del '27, Romancero gitano, La casa di Bernarda Alba, Nada, La famiglia di Pascual Duarte
 Altre lingue di Spagna: Tirante il Bianco, Renaixença, Cantares gallegos, Rexurdimento, Letteratura basca, La piazza del Diamante
-Persone: Teresa d'Avila, Miguel de Cervantes, Luis de Góngora, Lope de Vega, Francisco de Quevedo, Pedro Calderón de la Barca, Benito Pérez Galdós, Rosalía de Castro, Miguel de Unamuno, Antonio Machado, Federico García Lorca, Mercè Rodoreda
 
 ## Letteratura russa
 Origini e Settecento: Cantare della schiera di Igor, Cronaca degli anni passati, Byliny, Vita dell'arciprete Avvakum, Povera Liza
@@ -326,7 +290,6 @@ Grandi romanzi: Guerra e pace, Anna Karenina, Delitto e castigo, I fratelli Kara
 Teatro: Il revisore, Il gabbiano, Zio Vanja, Tre sorelle, Il giardino dei ciliegi, Che disgrazia l'ingegno
 Età d'argento: Simbolismo russo, Acmeismo, Futurismo russo, Pietroburgo, I dodici, Formalismo russo
 Età sovietica e dissenso: Il maestro e Margherita, Requiem, Il dottor Živago, Realismo socialista, Samizdat, Arcipelago Gulag, Vita e destino
-Persone: Aleksandr Sergeevič Puškin, Nikolaj Vasil'evič Gogol', Ivan Turgenev, Fëdor Dostoevskij, Lev Tolstoj, Anton Čechov, Anna Achmatova, Marina Cvetaeva, Michail Bulgakov, Boris Pasternak, Vasilij Grossman, Aleksandr Solženicyn
 
 ## Shakespeare
 Tragedie: Amleto, Romeo e Giulietta, Macbeth, Otello, Re Lear, Giulio Cesare, Antonio e Cleopatra
@@ -336,7 +299,6 @@ Drammi romanzeschi: La tempesta, Il racconto d'inverno, Cimbelino, Pericle princ
 Poesia e lingua: Sonetti di Shakespeare, Dark Lady, Venere e Adone, Blank verse, Essere o non essere, Parole coniate da Shakespeare
 Teatro del tempo: Globe Theatre, Lord Chamberlain's Men, Blackfriars Theatre, Ragazzi attori, Teatro elisabettiano
 Testi e attribuzione: First Folio, Edizioni in quarto, Questione dell'autore, Cronologia delle opere, Royal Shakespeare Company
-Persone: Christopher Marlowe, William Shakespeare, Ben Jonson, Richard Burbage, David Garrick, Samuel Taylor Coleridge, Andrew Cecil Bradley, Laurence Olivier, Harold Bloom, Stephen Greenblatt
 
 ## Cervantes
 Don Chisciotte della Mancia: Don Chisciotte, Sancho Panza, Dulcinea del Toboso, Ronzinante, Mulini a vento, Sansón Carrasco, Cide Hamete Benengeli
@@ -345,7 +307,6 @@ Altre opere: Novelle esemplari, Rinconete e Cortadillo, La Galatea, I travagli d
 Vita: Battaglia di Lepanto, Prigionia ad Algeri, Siglo de Oro, Alcalá de Henares
 Modelli: Amadigi di Gaula, Romanzo picaresco, Romanzo pastorale, Orlando furioso
 Fortuna: Don Chisciotte apocrifo, Pierre Menard autore del Chisciotte, Man of La Mancha, Premio Cervantes, Instituto Cervantes
-Persone: Garci Rodríguez de Montalvo, Miguel de Cervantes, Lope de Vega, Alonso Fernández de Avellaneda, Miguel de Unamuno, José Ortega y Gasset, Jorge Luis Borges, Martín de Riquer
 
 ## Goethe
 Faust: Mefistofele, Margherita, Patto col diavolo, Notte di Valpurga, Faust prima parte, Faust seconda parte, Urfaust
@@ -354,7 +315,6 @@ Poesia: Prometeo, Il re degli elfi, Divano occidentale-orientale, Elegie romane,
 Teatro: Götz von Berlichingen, Egmont, Ifigenia in Tauride, Torquato Tasso
 Scienza e viaggi: Viaggio in Italia, Teoria dei colori, Metamorfosi delle piante, Pianta originaria, Morfologia
 Contesto e idee: Sturm und Drang, Classicismo di Weimar, Bildung, Letteratura mondiale, Dalla mia vita. Poesia e verità
-Persone: Hafez, Johann Gottfried Herder, Charlotte von Stein, Johann Wolfgang von Goethe, Friedrich Schiller, Bettina von Arnim, Johann Peter Eckermann
 
 ## Letteratura americana
 Origini: Letteratura coloniale americana, Letteratura dei nativi americani, Racconti di schiavi, La leggenda di Sleepy Hollow, L'ultimo dei Mohicani
@@ -364,7 +324,6 @@ Generazione perduta e anni Trenta: Generazione perduta, Il grande Gatsby, Addio 
 Letteratura afroamericana: Harlem Renaissance, I loro occhi guardavano Dio, Uomo invisibile, Amatissima, Il colore viola, Un grappolo di sole
 Dopoguerra: Beat Generation, Il giovane Holden, Sulla strada, Il buio oltre la siepe, Lolita, Mattatoio n. 5, La campana di vetro
 Teatro: Un tram che si chiama Desiderio, Morte di un commesso viaggiatore, Lungo viaggio verso la notte, Chi ha paura di Virginia Woolf?, Angels in America
-Persone: Edgar Allan Poe, Nathaniel Hawthorne, Herman Melville, Walt Whitman, Emily Dickinson, Mark Twain, Henry James, William Faulkner, Ernest Hemingway, Langston Hughes, Toni Morrison, Philip Roth
 
 ## Letteratura latinoamericana
 Letteratura precolombiana: Popol Vuh, Poesia nahuatl, Rabinal Achí, Ollantay, Libri di Chilam Balam
@@ -374,7 +333,6 @@ Prosa del Novecento: Finzioni, Pedro Páramo, Il regno di questo mondo, Uomini d
 Boom latinoamericano: Cent'anni di solitudine, Il gioco del mondo, La città e i cani, La morte di Artemio Cruz, Realismo magico, Romanzo del dittatore
 Poesia: Azul, Venti poesie d'amore, Canto generale, Trilce, Pietra del sole
 Dopo il Boom: La casa degli spiriti, I detective selvaggi, 2666, L'ora della stella, McOndo, Letteratura testimoniale
-Persone: Juana Inés de la Cruz, Machado de Assis, José Martí, Rubén Darío, Gabriela Mistral, César Vallejo, Jorge Luis Borges, Pablo Neruda, Julio Cortázar, Clarice Lispector, Gabriel García Márquez, Roberto Bolaño
 
 ## Letteratura cinese
 Classici antichi: Classico della poesia, Canti di Chu, Dialoghi di Confucio, Zhuangzi, Memorie di uno storico, Quattro libri e cinque classici
@@ -384,7 +342,6 @@ Racconto e teatro: Chuanqi, Huaben, Il padiglione occidentale, Il padiglione del
 Novecento: Movimento della nuova cultura, Diario di un pazzo, La vera storia di Ah Q, Famiglia, Il ragazzo del risciò, Casa da tè
 Letteratura contemporanea: Letteratura delle cicatrici, Poeti nebbiosi, Sorgo rosso, La montagna dell'anima, Vivere!, Letteratura taiwanese
 Lingua e critica: Cinese classico, Baihua, Wenxin diaolong, Saggio in otto parti, Chengyu
-Persone: Qu Yuan, Tao Yuanming, Li Bai, Du Fu, Su Shi, Li Qingzhao, Wu Cheng'en, Cao Xueqin, Lu Xun, Lao She, Eileen Chang, Mo Yan
 
 ## Letteratura giapponese
 Età antica e Heian: Kojiki, Man'yōshū, Kokin Wakashū, Storia di Genji, Note del guanciale, Storie di Ise
@@ -394,7 +351,6 @@ Generi e forme: Waka, Haiku, Monogatari, Nikki bungaku, Zuihitsu, Romanzo dell'i
 Età moderna: Kokoro, Io sono un gatto, Rashōmon, Neve sottile, Il paese delle nevi, Lo squalificato, Il padiglione d'oro
 Età contemporanea: Letteratura della bomba atomica, La donna di sabbia, Un'esperienza personale, Norwegian Wood, Kitchen, La ragazza del convenience store
 Estetica: Mono no aware, Yūgen, Wabi-sabi, Kireji, Kigo
-Persone: Murasaki Shikibu, Sei Shōnagon, Matsuo Bashō, Ihara Saikaku, Chikamatsu Monzaemon, Natsume Sōseki, Higuchi Ichiyō, Ryūnosuke Akutagawa, Jun'ichirō Tanizaki, Yasunari Kawabata, Yukio Mishima, Haruki Murakami
 
 ## Letteratura indiana
 Testi vedici ed epici: Rigveda, Upanishad, Mahabharata, Ramayana, Purana
@@ -404,7 +360,6 @@ Poesia devozionale: Movimento bhakti, Ramcharitmanas, Doha, Poesia di Mirabai, A
 Letteratura urdu e hindi: Ghazal urdu, Diwan-e-Ghalib, Godaan, Toba Tek Singh, Umrao Jaan Ada
 Letteratura bengalese: Rinascimento bengalese, Gitanjali, Anandamath, Devdas, Pather Panchali, Il ribelle
 Letteratura indiana in inglese: I figli della mezzanotte, Il dio delle piccole cose, Malgudi, Il ragazzo giusto, La tigre bianca, Letteratura dalit
-Persone: Kālidāsa, Kabir, Mirabai, Tulsidas, Mirza Ghalib, Bankim Chandra Chattopadhyay, Rabindranath Tagore, Premchand, Saadat Hasan Manto, Mahasweta Devi, Salman Rushdie, Arundhati Roy
 
 ## Letteratura araba
 Poesia preislamica: Mu'allaqat, Qasida, Rithā', Poeti briganti, Romanzo di Antar
@@ -413,7 +368,6 @@ Poesia abbaside e andalusa: Khamriyya, Badi', Muwashshah, Zajal, Il collare dell
 Narrativa popolare: Le mille e una notte, Epopea dei Banu Hilal, Sindbad il marinaio, Layla e Majnun, Hakawati
 Rinascita e Novecento: Nahda, Mahjar, Il profeta, Trilogia del Cairo, La stagione della migrazione a nord, Uomini sotto il sole, Verso libero arabo
 Narrativa contemporanea: Firdaus, La memoria del corpo, Palazzo Yacoubian, Corpi celesti, Premio per la narrativa araba
-Persone: Al-Khansāʾ, Imru' al-Qays, Abu Nuwas, Al-Jahiz, Al-Mutanabbi, Abū l-ʿAlāʾ al-Maʿarrī, Ibn Hazm, Kahlil Gibran, Taha Hussein, Nagib Mahfuz, Nawal al-Sa'dawi, Mahmoud Darwish
 
 ## Letteratura persiana
 Epica e corti: Shahnameh, Vis e Ramin, Rostam e Sohrab, Panegirico, Romanzo di Alessandro
@@ -423,7 +377,6 @@ Poesia mistica: Il verbo degli uccelli, Masnavi di Rumi, Sufismo, Simurgh, Divan
 Prosa: Qabusnama, Siyasatnama, Quattro discorsi, Libro del pappagallo
 Persiano fuori dall'Iran: Stile indiano, Letteratura tagica, Persiano alla corte Moghul, Corte ottomana
 Età moderna: Poesia nuova, La civetta cieca, Nascita di un nuovo giorno, Mio zio Napoleone, Suvashun, Persepolis
-Persone: Rudaki, Firdusi, Omar Khayyam, Nezami, Farid al-Din Attar, Gialal al-Din Rumi, Sa'di, Hafez, Nima Yushij, Sadeq Hedayat, Simin Daneshvar, Forugh Farrokhzad
 
 ## Letteratura africana
 Tradizione orale: Griot, Epopea di Sundiata, Anansi, Oriki, Epopea di Mwindo, Orature
@@ -432,7 +385,6 @@ Lotta e indipendenza: Négritude, Il crollo, Il bevitore di vino di palma, Un ba
 Africa occidentale: La morte e il cavaliere del re, Metà di un sole giallo, Cara Mariama, Xala, I soli delle indipendenze, Letteratura di Onitsha
 Africa australe: Letteratura dell'apartheid, Vergogna, Piangi terra amata, Chaka, Una questione di potere, Terra sonnambula
 Africa orientale e lingue: Decolonizzare la mente, Il diavolo sulla croce, Paradiso di Gurnah, Canto di Lawino, Letteratura in lingua yoruba, Letteratura in amarico
-Persone: Thomas Mofolo, Léopold Sédar Senghor, Amos Tutuola, Nadine Gordimer, Mariama Bâ, Chinua Achebe, Wole Soyinka, Ngũgĩ wa Thiong'o, John Maxwell Coetzee, Abdulrazak Gurnah, Mia Couto, Chimamanda Ngozi Adichie
 
 ## Romanticismo
 Idee: Sublime, Genio, Sehnsucht, Immaginazione, Ironia romantica, Spirito del popolo, Mal du siècle
@@ -442,7 +394,6 @@ Francia: René, Hernani, Notre-Dame de Paris, Meditazioni poetiche, De l'Allemag
 Italia: Ultime lettere di Jacopo Ortis, Dei sepolcri, Il Conciliatore, Classicisti e romantici, Letteratura del Risorgimento
 Altri paesi: Pan Tadeusz, Evgenij Onegin, Romanticismo spagnolo, Romanticismo americano, Poesia di Eminescu
 Motivi: Notte, Rovine, Viandante, Folclore, Medievalismo, Natura selvaggia
-Persone: William Blake, Madame de Staël, Friedrich Schlegel, William Wordsworth, Novalis, Ugo Foscolo, George Gordon Byron, Percy Bysshe Shelley, John Keats, Adam Mickiewicz, Aleksandr Sergeevič Puškin, Victor Hugo
 
 ## Realismo letterario
 Correnti: Naturalismo, Verismo, Realismo russo, Realismo sociale, Neorealismo, Realismo socialista, Regionalismo
@@ -451,7 +402,6 @@ Italia: I Malavoglia, Mastro-don Gesualdo, Rosso Malpelo, Ideale dell'ostrica, I
 Altri paesi: Middlemarch, Anna Karenina, Casa di bambola, Effi Briest, La Regenta, I Maia, La signorina Julie
 Tecniche: Impersonalità, Discorso indiretto libero, Regressione del narratore, Descrizione, Effetto di realtà
 Contesto: Positivismo, Determinismo, Borghesia, Questione sociale, Rivoluzione industriale, Romanzo d'appendice
-Persone: Stendhal, Honoré de Balzac, Charles Dickens, Gustave Flaubert, Henrik Ibsen, Lev Tolstoj, Luigi Capuana, Giovanni Verga, Émile Zola, José Maria de Eça de Queirós, Guy de Maupassant
 
 ## Simbolismo
 Idee: Corrispondenze, Poesia pura, Musicalità del verso, Veggente, Arte per l'arte, Spleen
@@ -460,7 +410,6 @@ Decadentismo: Controcorrente, Il piacere, Salomè, Dandy, Estetismo, Fin de siè
 Italia: Myricae, Poetica del fanciullino, Alcyone, Crepuscolarismo, Canti orfici
 Europa e mondo: Simbolismo russo, Giovane Polonia, Modernismo ispanoamericano, Pelléas et Mélisande, Bruges la morta, Celtic Twilight
 Tecniche: Simbolo, Sinestesia, Analogia, Fonosimbolismo, Verso libero, Poema in prosa
-Persone: Charles Baudelaire, Stéphane Mallarmé, Paul Verlaine, Arthur Rimbaud, Joris-Karl Huysmans, Giovanni Pascoli, Maurice Maeterlinck, Gabriele D'Annunzio, William Butler Yeats, Aleksandr Blok
 
 ## Modernismo
 Romanzi: Ulisse, Alla ricerca del tempo perduto, Gita al faro, La coscienza di Zeno, L'uomo senza qualità, Il processo, L'urlo e il furore
@@ -469,7 +418,6 @@ Avanguardie: Futurismo, Dadaismo, Surrealismo, Imagismo, Vorticismo, Espressioni
 Tecniche: Flusso di coscienza, Monologo interiore, Correlativo oggettivo, Epifania, Metodo mitico, Collage, Paroliberismo
 Contesto: Prima guerra mondiale, Psicoanalisi, Tempo interiore, Bloomsbury Group, Generazione perduta, Alienazione
 Modernismi nel mondo: Settimana d'arte moderna, Manifesto antropofago, Movimento del 4 maggio, Shinkankakuha, Orpheu
-Persone: Luigi Pirandello, Italo Svevo, Marcel Proust, Virginia Woolf, James Joyce, Franz Kafka, Ezra Pound, Thomas Stearns Eliot, Fernando Pessoa, Giuseppe Ungaretti, Mário de Andrade, Eugenio Montale
 
 ## Postmodernismo
 Tecniche: Metanarrazione, Intertestualità, Pastiche, Ironia, Narratore inattendibile, Romanzo ipertestuale, Metanarrazione storiografica
@@ -478,7 +426,6 @@ Romanzi di altri paesi: Se una notte d'inverno un viaggiatore, Il nome della ros
 Precursori: Tristram Shandy, Finzioni, Finnegans Wake, Fuoco pallido, Teatro dell'assurdo
 Teorie: Fine delle grandi narrazioni, La condizione postmoderna, Morte dell'autore, Decostruzione, Simulacro, Letteratura dell'esaurimento
 Gruppi e correnti: Oulipo, Gruppo 63, Realismo isterico, Avantpop, Letteratura postcoloniale, Post-postmodernismo
-Persone: Jorge Luis Borges, Vladimir Nabokov, Italo Calvino, Kurt Vonnegut, John Barth, Umberto Eco, Don DeLillo, Thomas Pynchon, Margaret Atwood, Salman Rushdie, Orhan Pamuk, David Foster Wallace
 
 ## Critica letteraria
 Scuole: Critica storicista, Critica stilistica, New Criticism, Critica marxista, Critica psicoanalitica, Critica femminista, Critica archetipica
@@ -487,7 +434,6 @@ Critica italiana: Storia della letteratura italiana, Estetica di Croce, Critica 
 Giudicare e scegliere: Canone letterario, Classico, Premio letterario, Premio Nobel per la letteratura, Stroncatura, Ricezione
 Opere: Poetica, Del sublime, Mimesis, Anatomia della critica, Orientalismo, La pazza in soffitta
 Tradizioni non europee: Teoria dei rasa, Dhvani, Natyashastra, Wenxin diaolong, Critica poetica araba
-Persone: Aristotele, Anandavardhana, Samuel Johnson, Francesco De Sanctis, Benedetto Croce, Leo Spitzer, Erich Auerbach, Northrop Frye, Roland Barthes, Edward Said, Harold Bloom, Elaine Showalter
 
 ## Filologia
 Critica del testo: Metodo di Lachmann, Recensio, Collazione, Stemma codicum, Emendazione, Lectio difficilior, Archetipo
@@ -496,7 +442,6 @@ Edizioni: Edizione critica, Edizione diplomatica, Apparato critico, Editio princ
 Rami: Filologia classica, Filologia romanza, Filologia germanica, Filologia biblica, Filologia d'autore, Kaozheng
 Discipline ausiliarie: Paleografia, Codicologia, Papirologia, Epigrafia, Diplomatica, Linguistica storica
 Casi famosi: Donazione di Costantino, Palinsesto di Archimede, Scoperta del De rerum natura, Papiri di Ossirinco, Kokugaku
-Persone: Aristarco di Samotracia, Poggio Bracciolini, Lorenzo Valla, Angelo Poliziano, Richard Bentley, Dai Zhen, Motoori Norinaga, Karl Lachmann, Joseph Bédier, Giorgio Pasquali, Gianfranco Contini
 
 ## Letterature comparate
 Oggetti di confronto: Letteratura mondiale, Tematologia, Genere letterario, Mito letterario, Topos, Imagologia
@@ -505,7 +450,6 @@ Traduzione e circolazione: Traduzione letteraria, Studi sulla traduzione, Intrad
 Letteratura e altre arti: Ecfrasi, Adattamento cinematografico, Ut pictura poesis, Letteratura e musica, Intermedialità
 Approcci: Scuola francese, Scuola americana, Studi postcoloniali, Studi culturali, Teoria dei polisistemi, Ecocritica
 Figure senza confini: Faust, Don Giovanni, Ulisse, Medea, Antigone, Majnun
-Persone: Madame de Staël, Johann Wolfgang von Goethe, Ernst Robert Curtius, Erich Auerbach, René Wellek, Itamar Even-Zohar, Edward Said, Gayatri Chakravorty Spivak, Franco Moretti, David Damrosch
 
 ## Teoria della letteratura
 Correnti: Formalismo russo, Strutturalismo, Post-strutturalismo, Decostruzione, Teoria della ricezione, Ermeneutica letteraria, Nuovo storicismo
@@ -514,4 +458,3 @@ Narratologia: Fabula e intreccio, Diegesi, Focalizzazione, Cronotopo, Modello at
 Rapporti tra i testi: Intertestualità, Transtestualità, Paratesto, Ipertesto letterario, Dialogismo, Carnevalesco
 Genere e identità: Écriture féminine, Teoria queer, Teoria postcoloniale, Subalterno, Studi di genere, Teoria critica della razza
 Generi letterari: Teoria dei generi, Lirica epica dramma, Mimesi, Finzione, Fantastico
-Persone: Platone, Viktor Šklovskij, Michail Bachtin, Roman Jakobson, Roland Barthes, Hans-Georg Gadamer, Jacques Derrida, Gérard Genette, Hans Robert Jauss, Wolfgang Iser, Julia Kristeva, Umberto Eco

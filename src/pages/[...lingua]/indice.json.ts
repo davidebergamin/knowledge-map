@@ -1,6 +1,6 @@
 import type { APIContext } from 'astro';
 import { inOgniLingua, nome, via, type Lingua } from '../../lib/lingua';
-import { DISCIPLINE, PERSONE } from '../../lib/mappa';
+import { DISCIPLINE } from '../../lib/mappa';
 
 export const getStaticPaths = () => inOgniLingua([{}]);
 
@@ -18,6 +18,5 @@ export const GET = ({ props }: APIContext) => {
         ...r.voci.filter((a) => a.rami.length).map((a) => [`${n(d)}, ${n(a)}`, h(`/${d.id}/${a.id}/#`), 3, ...a.rami.flatMap((s) => s.voci.flatMap((c) => [n(c), c.id]))]),
       ]),
     ]),
-    ...PERSONE.map((p) => [(lingua === 'it' ? [p.vita, p.chi] : [p.vitaEn, p.chiEn]).filter(Boolean).join(', '), h('/persone/'), 1, n(p), `${p.id}/`]),
   ]);
 };

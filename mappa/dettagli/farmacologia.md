@@ -7,7 +7,6 @@ Metabolismo: Citocromo P450, CYP3A4, Glucuronidazione, Profarmaco, Induzione enz
 Eliminazione: Clearance, Emivita, Escrezione renale, Circolazione enteroepatica, Cinetica di primo ordine
 Curve e modelli: Concentrazione massima, Area sotto la curva, Stato stazionario, Modello compartimentale, Dose di carico
 Applicazioni: Monitoraggio terapeutico, Farmacogenetica, Bioequivalenza, Aggiustamento renale della dose
-Persone: Bernard Brodie (biochemist), Julius Axelrod, Christopher Lipinski
 
 ## Farmacodinamica
 Bersagli: Recettori, Enzimi, Canali ionici, Trasportatori, Acidi nucleici, Bersaglio biologico
@@ -15,7 +14,6 @@ Azioni: Agonista, Antagonista, Agonista parziale, Agonista inverso, Modulatore a
 Grandezze: Affinità, Efficacia intrinseca, Potenza, Selettività, Costante di dissociazione
 Risposta nel tempo: Tolleranza ai farmaci, Tachifilassi, Tolleranza inversa, Effetto rimbalzo, Durata d'azione
 Combinare farmaci: Sinergismo, Antagonismo, Potenziamento, Terapia di combinazione
-Persone: Paul Ehrlich, John Newport Langley, Alfred Joseph Clark, Everhardus Ariëns, Robert Furchgott, James Black
 
 ## Recettori
 Famiglie: Recettori accoppiati a proteine G, Canali ionici a controllo di ligando, Recettori tirosin-chinasici, Recettori nucleari
@@ -23,7 +21,6 @@ Recettori importanti: Recettori adrenergici, Recettori muscarinici, Recettori ni
 Ligandi: Ligando endogeno, Agonista, Antagonista, Sito attivo, Sito allosterico
 Trasmissione del segnale: Trasduzione del segnale, Secondo messaggero, AMP ciclico, Proteina G, Arrestina, Agonismo selettivo
 Regolazione e studio: Desensibilizzazione, Sottoregolazione, Saggio di legame, Teoria recettoriale, Recettori orfani
-Persone: John Newport Langley, Paul Ehrlich, Raymond P. Ahlquist, Earl Sutherland, Martin Rodbell, Robert Lefkowitz, Brian Kobilka, Candace Pert
 
 ## Dose e risposta
 Curva: Relazione dose-risposta, Curva sigmoide, Equazione di Hill, Effetto massimo, Dose soglia
@@ -31,7 +28,6 @@ Misure: Dose efficace mediana, EC50, IC50, Indice terapeutico, Finestra terapeut
 Stabilire la dose: Posologia, Dose per peso corporeo, Superficie corporea, Dose di mantenimento, Dose massima tollerata, Dose definita giornaliera
 Risposte insolite: Ormesi, Risposta paradossa, Idiosincrasia, Ipersensibilità, Sovradosaggio
 Differenze tra persone: Dosaggio pediatrico, Farmaci negli anziani, Metabolizzatori lenti, Medicina di precisione
-Persone: Paracelso, Archibald Vivian Hill, Alfred Joseph Clark, Hugo Paul Friedrich Schulz, Chester Ittner Bliss
 
 ## Effetto placebo
 Fenomeni: Placebo, Effetto nocebo, Aspettativa, Condizionamento classico, Analgesia da placebo
@@ -40,7 +36,6 @@ Fonti di errore: Regressione verso la media, Decorso naturale della malattia, Ef
 Negli studi clinici: Gruppo di controllo, Doppio cieco, Studio controllato con placebo, Placebo attivo
 Forme: Pillola di zucchero, Chirurgia placebo, Placebo in aperto, Medicine alternative
 Etica: Dichiarazione di Helsinki, Consenso informato, Inganno del paziente, Equipoise clinico
-Persone: Henry Beecher, Archie Cochrane, Fabrizio Benedetti, Ted Kaptchuk, Irving Kirsch
 
 ## Antibiotici
 Classi: Penicilline, Cefalosporine, Macrolidi, Tetracicline, Aminoglicosidi, Chinoloni, Sulfamidici, Glicopeptidi
@@ -50,7 +45,6 @@ Farmaci: Amoxicillina, Streptomicina, Azitromicina, Ciprofloxacina, Vancomicina,
 Resistenza: Beta-lattamasi, MRSA, Pompe di efflusso, Trasferimento genico orizzontale, Acido clavulanico, Uso prudente degli antibiotici
 Uso e rischi: Antibiogramma, Terapia empirica, Profilassi antibiotica, Clostridioides difficile, Allergia alla penicillina, Antibiotici negli allevamenti
 Altri farmaci: Cefalexina, Cefazolina, Eritromicina, Ampicillina, Doxiciclina, Neomicina
-Persone: Paul Ehrlich, Alexander Fleming, Gerhard Domagk, Howard Florey, Ernst Boris Chain, Selman Waksman, Giuseppe Brotzu, Dorothy Crowfoot Hodgkin, Yellapragada Subbarow
 
 ## Antidolorifici
 Non oppioidi: Paracetamolo, Acido acetilsalicilico, Ibuprofene, Metamizolo, Ketorolac
@@ -59,7 +53,6 @@ Adiuvanti: Gabapentin, Pregabalin, Amitriptilina, Cannabinoidi, Capsaicina, Zico
 Contro l'emicrania: Triptani, Ergotamina, Anticorpi anti-CGRP, Caffeina
 Meccanismi: Prostaglandine, Cicloossigenasi, Nocicettori, Recettore TRPV1, Canale Nav1.7
 Uso e rischi: Scala analgesica OMS, Epatotossicità da paracetamolo, Cefalea da uso di farmaci, Farmaco da banco, Sanguinamento gastrico
-Persone: Friedrich Sertürner, Felix Hoffmann, Harmon Northrop Morse, Julius Axelrod, John Vane, Stewart Adams (chemist), Baldomero Olivera
 
 ## Antinfiammatori
 Non steroidei: Acido acetilsalicilico, Ibuprofene, Diclofenac, Naprossene, Indometacina, Ketoprofene
@@ -68,7 +61,6 @@ Corticosteroidi: Cortisone, Idrocortisone, Prednisone, Desametasone, Betametason
 Meccanismi: Acido arachidonico, Prostaglandine, Cicloossigenasi, Leucotrieni, Fosfolipasi A2, Recettore dei glucocorticoidi
 Mirati: Farmaci anti-TNF, Inibitori delle JAK, Tocilizumab, Colchicina, Metotressato, Montelukast
 Effetti indesiderati: Ulcera peptica, Sindrome di Cushing, Osteoporosi, Rischio cardiovascolare, Sindrome di Reye, Insufficienza surrenalica
-Persone: Edward Stone (natural philosopher), Felix Hoffmann, Edward Calvin Kendall, Philip Showalter Hench, Tadeus Reichstein, Percy Lavon Julian, Sune Bergström, John Vane, Stewart Adams (chemist)
 
 ## Antidepressivi
 Classi: Inibitori SSRI, Inibitori SNRI, Triciclici, Inibitori delle monoaminossidasi, Tetraciclici
@@ -77,7 +69,6 @@ Meccanismi: Serotonina, Noradrenalina, Ricaptazione, Ipotesi monoaminergica, Fat
 Usi: Disturbo depressivo maggiore, Disturbi d'ansia, Disturbo ossessivo-compulsivo, Dolore neuropatico, Depressione resistente
 Rischi: Sindrome serotoninergica, Sindrome da sospensione, Disfunzioni sessuali, Aumento di peso, Reazione al formaggio
 Altre strade: Esketamina, Litio, Iperico, Psilocibina, Brexanolone
-Persone: Roland Kuhn, Nathan S. Kline, Julius Axelrod, Arvid Carlsson, David T. Wong, Bryan Molloy, Irving Kirsch
 
 ## Vaccini
 Tipi: Vaccino attenuato, Vaccino inattivato, Vaccino a subunità, Vaccino coniugato, Vaccino a mRNA, Vaccino a vettore virale, Anatossina
@@ -87,7 +78,6 @@ Effetto: Memoria immunitaria, Anticorpi neutralizzanti, Immunità di gregge, Dos
 Produzione e uso: Uova embrionate, Colture cellulari, Catena del freddo, Calendario vaccinale, Eradicazione del vaiolo
 Storia e sicurezza: Variolizzazione, Vaiolo bovino, Eventi avversi al vaccino, Esitazione vaccinale, Truffa di Wakefield
 Altri vaccini: Vaccino DTP, Vaccino anti-epatite B, Vaccino anti-Hib, Vaccino meningococcico, Vaccino pneumococcico, Vaccino anti-rotavirus, Vaccino anti-varicella, Vaccino contro la febbre gialla
-Persone: Mary Wortley Montagu, Edward Jenner, Louis Pasteur, Waldemar Haffkine, Albert Calmette, Jonas Salk, Albert Sabin, Maurice Hilleman, Rino Rappuoli, Katalin Karikó
 
 ## Anticoagulanti
 Iniettabili: Eparina, Eparina a basso peso molecolare, Fondaparinux, Bivalirudina, Argatroban
@@ -96,7 +86,6 @@ Bersagli: Vitamina K, Trombina, Fattore X, Antitrombina, Cascata della coagulazi
 Farmaci vicini: Antiaggreganti piastrinici, Clopidogrel, Acido acetilsalicilico, Trombolitici, Alteplasi
 Usi: Fibrillazione atriale, Trombosi venosa profonda, Embolia polmonare, Valvole cardiache artificiali, Trombofilia
 Controllo e rischi: INR, Tempo di tromboplastina parziale, Emorragia, Solfato di protamina, Trombocitopenia da eparina, Idarucizumab
-Persone: Jay McLean, William Henry Howell, Charles Best, Erik Jorpes, Henrik Dam, Karl Paul Link
 
 ## Stimolanti
 Quotidiani: Caffeina, Nicotina, Teofillina, Teobromina
@@ -105,7 +94,6 @@ Medicinali: Metilfenidato, Amfetamina, Lisdexamfetamina, Modafinil, Efedrina, Ps
 Illegali: Cocaina, Crack, Metanfetamina, MDMA, Mefedrone
 Meccanismi: Dopamina, Noradrenalina, Trasportatore della dopamina, Recettori dell'adenosina, Adrenalina
 Usi e rischi: ADHD, Narcolessia, Doping, Psicosi da stimolanti, Tachicardia, Insonnia
-Persone: Friedlieb Ferdinand Runge, Albert Niemann (chimico), Nagai Nagayoshi, Lazăr Edeleanu, Gordon Alles
 
 ## Oppioidi
 Naturali: Oppio, Papavero da oppio, Morfina, Codeina, Tebaina, Laudano
@@ -114,7 +102,6 @@ Sintetici: Fentanyl, Metadone, Petidina, Tramadolo, Sufentanil, Loperamide
 Endogeni e recettori: Endorfine, Encefaline, Dinorfine, Recettore mu, Recettore kappa, Recettore delta
 Effetti: Analgesia, Depressione respiratoria, Miosi, Stipsi da oppioidi, Euforia, Tolleranza ai farmaci
 Dipendenza e risposta: Disturbo da uso di oppioidi, Sindrome da astinenza, Naloxone, Terapia sostitutiva, Crisi degli oppioidi, Guerre dell'oppio
-Persone: Paracelso, Thomas Sydenham, Friedrich Sertürner, Charles Romley Alder Wright, Paul Janssen, Hans Kosterlitz, John Hughes (neuroscientist), Solomon Snyder, Candace Pert
 
 ## Scoperta dei farmaci
 Punti di partenza: Bersaglio biologico, Prodotti naturali, Etnofarmacologia, Serendipità, Riposizionamento dei farmaci
@@ -123,7 +110,6 @@ Progettarla: Progettazione razionale dei farmaci, Chimica farmaceutica, Farmacof
 Migliorarla: Composto guida, Ottimizzazione del composto guida, ADME, Solubilità, Profarmaco
 Studi preclinici: Sviluppo preclinico, Prove in vitro, Sperimentazione animale, Organo su chip, Test di Ames
 Esempi: Penicillina, Artemisinina, Imatinib, Captopril, Salvarsan, Paclitaxel
-Persone: Paul Ehrlich, Alexander Fleming, Gertrude Elion, George Hitchings, James Black, Paul Janssen, Tu Youyou, Ōmura Satoshi, Akira Endo
 
 ## Studi clinici
 Fasi: Fase I, Fase II, Fase III, Fase IV, Fase 0
@@ -132,7 +118,6 @@ Partecipanti: Criteri di inclusione, Volontari sani, Dimensione del campione, Ra
 Risultati: Endpoint clinico, Endpoint surrogato, Significatività statistica, Analisi per intenzione di trattare, Numero necessario da trattare, Metanalisi, Revisione sistematica
 Etica e regole: Consenso informato, Dichiarazione di Helsinki, Codice di Norimberga, Comitato etico, Buona pratica clinica, Registro degli studi clinici
 Casi storici: Esperimento di Lind sullo scorbuto, Studio sulla streptomicina, Studio di Tuskegee, Collaborazione Cochrane
-Persone: James Lind, Ronald Fisher, Austin Bradford Hill, Archie Cochrane, Richard Doll, Iain Chalmers, Richard Peto
 
 ## Approvazione dei farmaci
 Autorità: Food and Drug Administration, Agenzia europea per i medicinali, Agenzia italiana del farmaco, PMDA, ICH
@@ -141,7 +126,6 @@ Tipi di farmaco: Farmaco generico, Farmaco orfano, Farmaco da banco, Farmaco con
 Brevetti e prezzi: Brevetto farmaceutico, Esclusiva dei dati, Prezzo dei farmaci, Rimborso dei farmaci, Farmaci essenziali
 Documenti: Foglietto illustrativo, Farmacopea, Denominazione comune internazionale, Classificazione ATC
 Storia: Disastro dell'elisir sulfanilamide, Scandalo del talidomide, Emendamento Kefauver-Harris, Direttiva 65/65/CEE
-Persone: Harvey Washington Wiley, Estes Kefauver, Frances Oldham Kelsey, Halfdan Mahler, Janet Woodcock
 
 ## Farmaci biologici
 Tipi: Anticorpi monoclonali, Proteine ricombinanti, Emoderivati, Proteine di fusione, Terapie cellulari, Terapia genica
@@ -150,7 +134,6 @@ Produzione: Ibridoma, DNA ricombinante, Cellule CHO, Bioreattore, Purificazione 
 Ingegneria degli anticorpi: Anticorpi umanizzati, Anticorpi chimerici, Anticorpi coniugati a farmaci, Anticorpi bispecifici, Nanocorpi
 RNA e DNA: Oligonucleotidi antisenso, RNA interferente, Farmaci a mRNA, Aptameri
 Uso: Farmaco biosimilare, Immunogenicità, Catena del freddo, Reazione all'infusione
-Persone: Frederick Banting, Georges Köhler, César Milstein, Herbert Boyer, Gregory Winter
 
 ## Compresse
 Tipi: Compressa effervescente, Compressa orodispersibile, Compressa masticabile, Compressa sublinguale, Confetto, Compressa gastroresistente
@@ -159,7 +142,6 @@ Componenti: Principio attivo, Eccipiente, Lattosio, Cellulosa microcristallina, 
 Produzione: Granulazione, Macchina comprimitrice, Rivestimento, Blister, Compressione diretta
 Controlli: Test di dissoluzione, Test di disgregazione, Friabilità, Uniformità di contenuto
 Uso: Via orale, Aderenza alla terapia, Portapillole, Dividere le compresse, Scadenza dei farmaci
-Persone: William Brockedon, Henry Wellcome, William E. Upjohn
 
 ## Iniezioni
 Vie: Iniezione intramuscolare, Iniezione sottocutanea, Iniezione endovenosa, Iniezione intradermica, Iniezione intratecale, Iniezione intrarticolare
@@ -168,7 +150,6 @@ Infusioni: Fleboclisi, Soluzione fisiologica, Pompa da infusione, Catetere venos
 Contenitori: Fiala, Flacone, Siringa preriempita, Liofilizzato, Acqua per preparazioni iniettabili
 Sicurezza: Sterilità, Pirogeni, Puntura accidentale, Smaltimento dei taglienti, Scambio di siringhe, Stravaso
 Tecnica: Tecnica a Z, Venipuntura, Iniezione di deposito, Bolo
-Persone: Christopher Wren, Francis Rynd, Charles Gabriel Pravaz, Alexander Wood (physician), Thomas Latta, Marc Koska
 
 ## Rilascio controllato
 Tipi: Rilascio prolungato, Rilascio ritardato, Rilascio pulsatile, Rilascio mirato
@@ -177,7 +158,6 @@ Attraverso la pelle: Cerotto transdermico, Cerotto alla nicotina, Ionoforesi, Mi
 Impianti e depositi: Impianto sottocutaneo, Impianto contraccettivo, Iniezione di deposito, Stent medicato, Anello vaginale
 Nanovettori: Liposomi, Nanoparticelle lipidiche, Micelle, Dendrimeri, Idrogel, PEGilazione
 Principi: Diffusione, Cinetica di ordine zero, Polimeri biodegradabili, Finestra terapeutica
-Persone: Judah Folkman, Alejandro Zaffaroni, Alec Bangham, Robert Langer, Pieter Cullis
 
 ## Galenica
 Preparazioni liquide: Sciroppo, Tintura, Sospensione, Emulsione, Collirio, Infuso, Decotto
@@ -186,7 +166,6 @@ Altre forme: Supposta, Capsula, Aerosol, Spray nasale, Ovulo vaginale
 Tecniche: Mortaio e pestello, Bilancia farmaceutica, Distillazione, Estrazione, Liofilizzazione, Micronizzazione
 Farmacia: Preparazione magistrale, Preparazione officinale, Farmacopea, Eccipiente, Farmacista, Stabilità dei farmaci
 Storia: Teriaca, Speziale, De materia medica, Medicina islamica, Ricettario Fiorentino
-Persone: Dioscoride Pedanio, Galeno, Avicenna, Paracelso, Valerius Cordus, Antoine Baumé
 
 ## Effetti collaterali
 Tipi: Reazione avversa al farmaco, Effetti legati alla dose, Reazioni idiosincratiche, Allergia ai farmaci, Effetto nocebo, Effetto rimbalzo
@@ -195,7 +174,6 @@ Danni agli organi: Epatotossicità, Nefrotossicità, Cardiotossicità, Ototossic
 Reazioni gravi: Anafilassi, Sindrome di Stevens-Johnson, Sindrome neurolettica maligna, Rabdomiolisi, Agranulocitosi
 Gravidanza: Teratogenesi, Talidomide, Farmaci in gravidanza, Dietilstilbestrolo
 Gestirli: Rapporto rischi-benefici, Foglietto illustrativo, Controindicazione, Avvertenza nel riquadro, Deprescrizione
-Persone: Louis Lewin, Frances Oldham Kelsey, Widukind Lenz, William McBride (doctor)
 
 ## Interazioni tra farmaci
 Farmacocinetiche: Inibitori del CYP3A4, Induttori enzimatici, Glicoproteina P, Spiazzamento proteico, Chelazione
@@ -204,7 +182,6 @@ Con cibi e bevande: Succo di pompelmo, Tiramina, Alcol, Vitamina K e warfarin, L
 Con le erbe: Iperico, Ginkgo, Ginseng, Liquirizia, Aglio
 Prevenirle: Politerapia, Riconciliazione farmacologica, Banche dati dei farmaci, Monitoraggio terapeutico, Controindicazione
 Interazioni utili: Ritonavir come potenziatore, Probenecid e penicillina, Levodopa e carbidopa, Acido clavulanico
-Persone: Bernard Brodie (biochemist), Julius Axelrod, Gertrude Elion
 
 ## Dipendenza
 Segni: Craving, Tolleranza ai farmaci, Sindrome da astinenza, Dipendenza fisica, Dipendenza psicologica, Ricaduta
@@ -214,7 +191,6 @@ Farmaci per curarla: Metadone, Buprenorfina, Naltrexone, Disulfiram, Vareniclina
 Percorsi di cura: Disintossicazione, Riduzione del danno, Comunità terapeutica, Alcolisti Anonimi, Colloquio motivazionale
 Potenziale d'abuso: Abuso di farmaci da prescrizione, Autosomministrazione, Rat Park, Sostanze controllate, Convenzione unica sugli stupefacenti, Sostanze psicoattive, Farmaci deprimenti, Uso ricreativo di droghe
 Modi di fumare: Sigaretta, Sigaro, Pipa, Narghilè, Sigaretta elettronica
-Persone: Thomas Trotter, Marie Nyswander, Vincent Dole, James Olds, Bruce K. Alexander, Nora Volkow, Avram Goldstein
 
 ## Farmacovigilanza
 Segnalare: Segnalazione spontanea, Yellow Card, MedWatch, EudraVigilance, VAERS
@@ -223,7 +199,6 @@ Agire: Ritiro dal mercato, Avvertenza nel riquadro, Piano di gestione del rischi
 Casi storici: Talidomide, Rofecoxib, Cerivastatina, Benfluorex, Terfenadina, Fenfluramina
 Organismi: Uppsala Monitoring Centre, Agenzia europea per i medicinali, Agenzia italiana del farmaco, Food and Drug Administration
 Sicurezza d'uso: Errore terapeutico, Farmaco contraffatto, Tracciabilità dei farmaci, MedDRA
-Persone: Widukind Lenz, William McBride (doctor), Frances Oldham Kelsey, Bill Inman, David Graham (epidemiologist), Irène Frachon
 
 ## Veleni
 Inorganici: Arsenico, Mercurio, Piombo, Cianuro, Tallio, Monossido di carbonio, Avvelenamento da metalli
@@ -232,7 +207,6 @@ Sintetici: Pesticidi organofosforici, Paraquat, Agenti nervini, Metanolo, Glicol
 Come agiscono: Inibitori dell'acetilcolinesterasi, Blocco della respirazione cellulare, Carbossiemoglobina, Neurotossicità, Bioaccumulo
 Riconoscerli: Test di Marsh, Tossicologia forense, Spettrometria di massa, Toxidromi, Centro antiveleni
 Storia e casi: Morte di Socrate, Malattia di Minamata, Disastro di Bhopal, Verde di Scheele, Acqua tofana, Mitridatismo
-Persone: Mitridate VI, Paracelso, Mathieu Orfila, James Marsh (chemist), Claude Bernard, Alice Hamilton, Masazumi Harada
 
 ## Tossine
 Da batteri: Tossina botulinica, Tossina tetanica, Tossina colerica, Tossina difterica, Tossina Shiga, Endotossine, Superantigeni
@@ -241,7 +215,6 @@ Da animali: Tetrodotossina, Batracotossina, Veleno di serpente, Conotossine, Mel
 Da piante e alghe: Ricina, Saxitossina, Ciguatossina, Cianotossine, Solanina, Abrina
 Come agiscono: Neurotossine, Emotossine, Citotossine, Tossine formanti pori, Tossine AB
 Usi: Botox, Ziconotide, Captopril, Anatossina, Immunotossine
-Persone: Francesco Redi, Felice Fontana, Émile Roux, Alexandre Yersin, Kitasato Shibasaburō, Vital Brazil, Baldomero Olivera
 
 ## Antidoti
 Farmaci che bloccano: Naloxone, Flumazenil, Atropina, Fomepizolo, Vitamina K, Fisostigmina
@@ -250,7 +223,6 @@ Chelanti: Dimercaprolo, EDTA, Deferoxamina, Penicillamina, Blu di Prussia
 Anticorpi: Siero antivipera, Anticorpi anti-digossina, Antitossina botulinica, Antitossina difterica, Idarucizumab
 Rimuovere il veleno: Carbone attivo, Lavanda gastrica, Emodialisi, Emoperfusione, Emulsione lipidica, Decontaminazione
 Storia: Teriaca, Mitridato, Bezoar, Corno di unicorno, Antidoto universale
-Persone: Mitridate VI, Galeno, Maimonide, Albert Calmette, Vital Brazil, Rudolph Peters
 
 ## Dose letale
 Misure: Dose letale mediana, Concentrazione letale mediana, Dose letale minima, NOAEL, LOAEL, Indice terapeutico
@@ -259,4 +231,3 @@ Prove: Sperimentazione animale, Test di Draize, Metodo a dose fissa, Principio d
 Limiti di sicurezza: Dose giornaliera accettabile, Dose di riferimento, Fattore di sicurezza, Valore limite di soglia, Limite massimo di residuo
 Etichette: GHS, Simboli di pericolo, Classi di tossicità, Scheda di sicurezza
 Sostanze di confronto: Tossicità dell'acqua, Tossicità della caffeina, Tossicità del sale, La dose fa il veleno
-Persone: Paracelso, Chester Ittner Bliss, W. M. S. Russell

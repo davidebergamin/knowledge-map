@@ -26,7 +26,7 @@ for (const f of readdirSync('mappa/dettagli')) {
   for (const r of readFileSync(`mappa/dettagli/${f}`, 'utf8').split('\n').map((x) => x.trim()).filter(Boolean)) {
     if (r.startsWith('## ')) a = r.slice(3);
     else if (r.startsWith('# ')) d = r.slice(2);
-    else if (!r.startsWith('Persone:')) {
+    else {
       const i = r.indexOf(':');
       mappa.get(d).push([a, `${r.slice(0, i)}:`, true], ...r.slice(i + 1).split(',').map((v) => [a, v.trim(), false]));
     }

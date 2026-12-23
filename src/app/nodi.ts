@@ -8,7 +8,7 @@ export interface Nodo {
   /** Il colore nel disegno di adesso: ogni ramo di quello che sta al centro ha il suo. */
   t?: string;
   su?: Nodo; f: Nodo[];
-  ic?: string; href?: string; lingua?: string; grigio?: boolean;
+  ic?: string; href?: string; lingua?: string;
   /** Solo per gli argomenti di una disciplina. */
   a?: DatoArgomento; i?: number;
   /** Solo per l'inizio e le aree. */
@@ -18,12 +18,11 @@ export interface Nodo {
 }
 export const LINGUA = document.documentElement.lang === 'en' ? 'en' : 'it';
 export const via = (h: string) => (LINGUA === 'en' ? `/en${h}` : h);
-export const GRIGIO = '#5a6072';
 /** I colori dei rami, in modo che due vicini non si somiglino. */
 const COLORI = ['#2463d6', '#d5385c', '#2f8a2b', '#b06a00', '#8649cc', '#0b8290', '#c94a10', '#bd3192', '#4b5f86', '#0a855a', '#4f4bc6', '#ad4a2c'];
 export const colore = (i: number) => COLORI[i % COLORI.length];
 export function tingi(centro: Nodo) {
-  const g = (x: Nodo, t: string) => { x.t = x.grigio ? GRIGIO : t; x.f.forEach((f) => g(f, x.t!)); };
+  const g = (x: Nodo, t: string) => { x.t = t; x.f.forEach((f) => g(f, t)); };
   centro.t = centro.k;
   centro.f.forEach((f, i) => g(f, f.d === 1 ? f.k : colore(i)));
 }
@@ -48,7 +47,7 @@ export function voce(v: DatoVoce, disciplina: string): { n: string; href?: strin
   return w[0] === '/' ? { n, href: via(`/${disciplina}${w}/`) } : { n, ...wiki(w) };
 }
 
-export function daDisciplina(D: DatoDisciplina, persone: string) {
+export function daDisciplina(D: DatoDisciplina) {
   const R = nodo(undefined, D.n, '', { k: D.k, ic: D.ic });
   const argomenti: Nodo[] = [];
   for (const [n, id, voci] of D.r) {
@@ -60,10 +59,6 @@ export function daDisciplina(D: DatoDisciplina, persone: string) {
         const y = nodo(x, s, `ramo-${slug(s)}`, { href: x.href });
         for (const c of concetti) { const v = voce(c, D.id); nodo(y, v.n, slug(v.n), { href: v.href, lingua: v.lingua }); }
       }
-      if (a.p.length) {
-        const y = nodo(x, persone, 'ramo-persone', { k: GRIGIO, grigio: true, href: x.href });
-        for (const [p, pid] of a.p) nodo(y, p, pid, { grigio: true, href: via(`/persone/${pid}/`) });
-      }
     }
   }
   conta(R);
@@ -72,11 +67,11 @@ export function daDisciplina(D: DatoDisciplina, persone: string) {
 
 /** Quante cose ci sono sotto un nodo, ognuna contata una volta sola. */
 export function quanti(x: Nodo): [keyof typeof TESTI.it.conta, number][] {
-  if (x.c) return [...(x.d ? [] : [['aree', x.f.length]]) as [], ['materie', x.d ? x.f.length : x.f.reduce((s, a) => s + a.f.length, 0)], ['argomenti', x.c[0]], ['concetti', x.c[1]], ['persone', x.c[2]]];
+  if (x.c) return [...(x.d ? [] : [['aree', x.f.length]]) as [], ['materie', x.d ? x.f.length : x.f.reduce((s, a) => s + a.f.length, 0)], ['argomenti', x.c[0]], ['concetti', x.c[1]]];
   let livello = [x];
   while (livello[0].d < 2) livello = livello.flatMap((n) => n.f);
-  const rami = livello.flatMap((n) => n.f), diversi = (g: boolean) => new Set(rami.filter((r) => !!r.grigio === g).flatMap((r) => r.f.map((v) => v.id))).size;
-  return [...(x.d === 1 ? [] : [['rami', x.f.filter((r) => !r.grigio).length]]) as [], ...(x.d === 2 ? [] : [['argomenti', livello.length]]) as [], ['concetti', diversi(false)], ['persone', diversi(true)]];
+  const concetti = new Set(livello.flatMap((n) => n.f.flatMap((r) => r.f.map((v) => v.id)))).size;
+  return [...(x.d === 1 ? [] : [['rami', x.f.length]]) as [], ...(x.d === 2 ? [] : [['argomenti', livello.length]]) as [], ['concetti', concetti]];
 }
 
 export function daInizio(M: DatoInizio, titolo: string) {
@@ -91,18 +86,6 @@ export function daInizio(M: DatoInizio, titolo: string) {
       }
     }
   }
-  conta(R);
-  return R;
-}
-
-/** Un elenco già pronto nella pagina: gruppi di collegamenti intorno a un titolo. */
-export type DatoElenco = { n: string; k: string; g: { n: string; k?: string; href?: string; grigio?: boolean; f: [string, string][] }[] };
-export function daElenco(E: DatoElenco) {
-  const R = nodo(undefined, E.n, '', { k: E.k });
-  E.g.forEach((g, i) => {
-    const G = nodo(R, g.n, `g${i}`, { k: g.grigio ? GRIGIO : g.k ?? colore(i), grigio: g.grigio, href: g.href });
-    for (const [n, href] of g.f) nodo(G, n, href, { grigio: g.grigio, href });
-  });
   conta(R);
   return R;
 }

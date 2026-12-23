@@ -1,16 +1,15 @@
 // Mette insieme le viste di una pagina: legge l'indirizzo, disegna, e tiene in pari testata e indirizzo.
 import type { DatoDisciplina, DatoInizio } from '../lib/dati';
-import { TESTI, numero } from '../lib/lingua';
+import { TAPPE, TESTI, numero } from '../lib/lingua';
 import { crea, type Vista } from './mondo';
-import { LINGUA, antenati, daDisciplina, daElenco, daInizio, quanti, via, wiki, type DatoElenco, type Nodo } from './nodi';
+import { LINGUA, antenati, daDisciplina, daInizio, quanti, via, wiki, type Nodo } from './nodi';
 import { raggiera } from './raggiera';
 import { legami, strada, type Legami } from './strada';
-import { tempo } from './tempo';
 
 const t = TESTI[LINGUA];
 const $ = <E extends HTMLElement>(s: string) => document.querySelector<E>(s)!;
 const scena = $('#scena'), dove = $('#dove'), viste = document.querySelector<HTMLElement>('.viste');
-type Nome = 'albero' | 'strada' | 'tempo';
+type Nome = 'albero' | 'strada';
 
 /** In testata: i rami da cui si passa, dove siamo, e cosa si può aprire da qui. */
 function scriviDove(passi: [string, string][], titolo: string, { nota = '', azioni = [], muto = false }: { nota?: string; azioni?: [string, string, string?][]; muto?: boolean } = {}) {
@@ -58,14 +57,15 @@ function paginaInizio(M: DatoInizio) {
 }
 
 function paginaDisciplina(D: DatoDisciplina) {
-  const { R, argomenti: V } = daDisciplina(D, t.persone);
+  const { R, argomenti: V } = daDisciplina(D);
   const base = via(`/${D.id}/`), G: Legami | undefined = D.tappe && legami(V);
   let vista: Nome | undefined, A: Vista | undefined, scelto: number | undefined, detto: Nodo = R;
+  const tappa = (n: Nodo) => { const s = D.tappe![n.a!.s!]; return LINGUA === 'en' ? TAPPE[s] : s; };
   const area: [string, string] = [D.a, via(`/#${D.aid}`)];
 
   function leggi(): { v: Nome; n: Nodo; segna?: Nodo } {
     const [, , uno] = location.pathname.slice(LINGUA === 'en' ? 3 : 0).split('/'), h = decodeURIComponent(location.hash.slice(1));
-    if (uno === 'percorso' || uno === 'tempo') return { v: uno === 'tempo' ? 'tempo' : 'strada', n: V.find((x) => x.id === h) ?? R };
+    if (uno === 'percorso') return { v: 'strada', n: V.find((x) => x.id === h) ?? R };
     if (uno) {
       const n = V.find((x) => x.id === uno) ?? R, segna = h ? n.f.find((r) => r.id === h) ?? n.f.flatMap((r) => r.f).find((c) => c.id === h) : undefined;
       return { v: 'albero', n, segna };
@@ -74,21 +74,20 @@ function paginaDisciplina(D: DatoDisciplina) {
   }
   /** Dove porta Esc: un passo indietro, senza uscire dalla vista. */
   const indietro = () => (vista !== 'albero' ? (scelto === undefined ? base : qui()) : detto.d > 1 ? antenati(detto)[detto.d > 2 ? 2 : 1].href! : detto.d ? base : area[1]);
-  const qui = () => (vista === 'albero' ? base : `${base}${vista === 'strada' ? 'percorso' : 'tempo'}/`);
+  const qui = () => (vista === 'albero' ? base : `${base}percorso/`);
   function parla(n: Nodo) {
     const p = antenati(n), arg = p[2], q = arg ?? p[1] ?? R, w = wiki(q === R ? D.w : arg?.a!.w), azioni: [string, string, string?][] = [];
-    if (q === R && D.persone && vista === 'albero') azioni.push([t.lePersone, `${base}persone/`]);
     if (w && vista === 'albero') azioni.push([t.wikipedia, w.href, w.lingua]);
-    scriviDove(q === R ? [area] : p.slice(0, p.indexOf(q)).map((x) => [x.n, x.d ? x.href! : qui()]), q.n, { azioni, nota: vista === 'tempo' && !D.vere && q === R ? t.dateStimate : '' });
+    scriviDove(q === R ? [area] : p.slice(0, p.indexOf(q)).map((x) => [x.n, x.d ? x.href! : qui()]), q.n, { azioni, nota: vista === 'strada' && arg ? tappa(arg) : '' });
   }
   function intesta(n: Nodo) {
-    document.title = vista === 'strada' ? t.titoloPercorso(D.n) : vista === 'tempo' ? t.titoloTempo(D.n) : t.titolo(n.d ? n.n : D.n);
+    document.title = vista === 'strada' ? t.titoloPercorso(D.n) : t.titolo(n.d ? n.n : D.n);
     // Passando da una vista all'altra si resta sullo stesso argomento.
     const x = n.d === 2 ? n : n.d > 2 ? antenati(n)[2] : undefined;
     viste?.querySelectorAll<HTMLAnchorElement>('a').forEach((a) => {
       const v = a.dataset.v as Nome;
       if (v === vista) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
-      a.href = v === 'albero' ? (x ? x.href! : base) : `${base}${v === 'strada' ? 'percorso' : 'tempo'}/${x ? `#${x.id}` : ''}`;
+      a.href = v === 'albero' ? (x ? x.href! : base) : `${base}percorso/${x ? `#${x.id}` : ''}`;
     });
     altraLingua();
   }
@@ -103,7 +102,7 @@ function paginaDisciplina(D: DatoDisciplina) {
     if (cambia) {
       // Muovendosi sulla mappa la testata dice su che ramo si è.
       const op = { scelto: () => scelto, quando: (m: Nodo = R) => parla(m) };
-      A = v === 'albero' ? raggiera(scena, R, { centro: n, quando: op.quando }) : v === 'strada' ? strada(scena, D, V, G!, op) : tempo(scena, D, R.f, op);
+      A = v === 'albero' ? raggiera(scena, R, { centro: n, quando: op.quando }) : strada(scena, D, R, V, G!, op);
       if (!subito && n.d) A.vai(n, true, segna);
     }
     if (!cambia || (subito && n.d)) A!.vai(n.d ? n : undefined, subito, segna);
@@ -115,10 +114,8 @@ function paginaDisciplina(D: DatoDisciplina) {
     if (cambia && 'startViewTransition' in document && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(() => tutto());
     else tutto();
   }
-  const mio = (p: string) => p === base || (p.startsWith(base) && p !== `${base}persone/`);
+  const mio = (p: string) => p === base || (p.startsWith(base));
   document.addEventListener('click', (e) => {
-    const b = (e.target as HTMLElement).closest('a') ? null : (e.target as HTMLElement).closest<HTMLElement>('.passo, .blocco');
-    if (b) return vaiA(`${base}${vista === 'strada' ? 'percorso' : 'tempo'}/${Number(b.dataset.i) === scelto ? '' : `#${V[Number(b.dataset.i)].id}`}`);
     const a = nostro(e);
     if (a && mio(a.pathname)) { e.preventDefault(); return vaiA(a.pathname + a.hash); }
   });
@@ -130,17 +127,13 @@ function paginaDisciplina(D: DatoDisciplina) {
 async function parti() {
   const { tipo, dati } = scena.dataset;
   const [D] = await Promise.all([
-    tipo === 'elenco' ? JSON.parse($('#dati').textContent!) : fetch(dati!).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status))))),
+    fetch(dati!).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status))))),
     document.fonts.load("600 16px 'Gabarito Variable'").catch(() => {}),
   ]);
   document.querySelector('.testo')?.remove();
   let P: { su(): void; A(): Vista | undefined; R: Nodo };
   if (tipo === 'inizio') P = paginaInizio(D);
-  else if (tipo === 'disciplina') P = paginaDisciplina(D);
-  else {
-    const R = daElenco(D as DatoElenco), A = raggiera(scena, R, { quando() {} });
-    P = { su: () => { [...dove.querySelectorAll<HTMLAnchorElement>('.briciole a')].at(-1)?.click(); }, A: () => A, R };
-  }
+  else P = paginaDisciplina(D);
   addEventListener('keydown', (e) => {
     if (e.target instanceof HTMLInputElement || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.key === 'Escape') P.su();

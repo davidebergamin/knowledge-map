@@ -11,8 +11,8 @@ interface Props {
   sola?: boolean;
   colore?: string;
   /** Una pagina con il disegno: che dati usa e come si disegna. */
-  mappa?: { tipo: 'inizio' | 'disciplina' | 'elenco'; dati?: string };
-  viste?: { id: string; attiva: 'albero' | 'strada' | 'tempo'; strada: boolean };
+  mappa?: { tipo: 'inizio' | 'disciplina'; dati?: string };
+  viste?: { id: string; attiva: 'albero' | 'strada'; strada: boolean };
 }
 const { titolo, descrizione, lingua = 'it', sola, colore, mappa, viste } = Astro.props;
 const t = TESTI[lingua];
@@ -20,10 +20,9 @@ const qui = Astro.url.pathname;
 const inItaliano = lingua === 'it' ? qui : qui.replace(/^\/en/, ''), inInglese = lingua === 'it' ? `/en${qui}` : qui;
 const SITO = 'https://universal-teacher.davidebergamin.workers.dev';
 const disegno = icone.disegni as Record<string, string>;
-const schede = viste && [
+const schede = viste?.strada && [
   { v: 'albero', nome: t.contieneVista, icona: 'tree-structure', href: via(lingua, `/${viste.id}/`) },
-  ...(viste.strada ? [{ v: 'strada', nome: t.stradaVista, icona: 'path', href: via(lingua, `/${viste.id}/percorso/`) }] : []),
-  { v: 'tempo', nome: t.tempoVista, icona: 'clock-counter-clockwise', href: via(lingua, `/${viste.id}/tempo/`) },
+  { v: 'strada', nome: t.stradaVista, icona: 'path', href: via(lingua, `/${viste.id}/percorso/`) },
 ];
 ---
 
@@ -50,7 +49,7 @@ const schede = viste && [
     </header>
     {mappa ? (
       <>
-        {mappa.tipo !== 'elenco' && <ul id="numeri" aria-label={t.numeri}><slot name="numeri" /></ul>}
+        <ul id="numeri" aria-label={t.numeri} />
         <main>
           <div id="scena" data-tipo={mappa.tipo} data-dati={mappa.dati} />
           <div class="testo"><slot /></div>
