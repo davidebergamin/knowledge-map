@@ -7,6 +7,8 @@
 	Giochi da tavolo moderni	Modern board games	Gioco in stile tedesco	Eurogame	ok
 	Mahjong	Mahjong	Mah Jong	Mahjong	ok
 	Domino	Dominoes	Domino	Dominoes	ok
+	Giochi di percorso	Race games	Gioco di percorso	Race game	ok
+	Giochi astratti	Abstract games	Gioco astratto	Abstract strategy game	ok
 	Carte:	Cards			ok
 	Scopa	Scopa	Scopa (gioco)	Scopa	ok
 	Briscola	Briscola	Briscola	Briscola	ok
@@ -14,6 +16,18 @@
 	Bridge	Contract bridge	Bridge	Contract bridge	ok
 	Solitario	Solitaire	Solitario	Solitaire	ok
 	Tressette	Tressette	Tressette	Tressette	ok
+	Ramino	Rummy	Ramino	Rummy	ok
+	Giochi di carte nel mondo	Card games around the world	Gioco di carte	Card game	ok
+	Carte collezionabili	Collectible card games	Gioco di carte collezionabili	Collectible card game	ok
+	Fortuna e azzardo:	Chance and gambling			ok
+	Giochi da casinò	Casino games	Casinò	Casino game	ok
+	Lotterie e scommesse	Lotteries and betting	Gioco d'azzardo	Gambling	ok
+	Giochi di dadi	Dice games		Dice game	ok
+	Abilità e precisione:	Skill and precision			ok
+	Biliardo	Cue sports	Biliardo	Cue sports	ok
+	Bocce e birilli	Bowls and skittles	Bocce	Boules	ok
+	Giochi da sala	Parlour table games	Sala giochi	Arcade game	ok
+	Giochi di destrezza	Dexterity games	Giochi di abilità	Game of skill	ok
 	Immaginazione:	Imagination			ok
 	Giochi di ruolo	Role-playing games	Gioco di ruolo	Role-playing game	ok
 	Giochi di ruolo dal vivo	Live action role-playing	Gioco di ruolo dal vivo	Live action role-playing game	ok
@@ -31,11 +45,21 @@
 	Giocattoli	Toys	Giocattolo	Toy	ok
 	Bambole	Dolls	Bambola	Doll	ok
 	Parchi di divertimento	Amusement parks	Parco di divertimento	Amusement park	ok
+	Parco giochi	Playground	Parco giochi	Playground	ok
+	Giocattoli celebri	Famous toys	Giocattolo	Toy	ok
+	Giochi con la palla	Ball games	Sport con la palla	Ball game	ok
+	Compagnia:	Social games and leisure			ok
+	Tipi di giochi	Types of games	Gioco	Game	ok
+	Tempo libero	Leisure	Tempo libero	Leisure	ok
+	Quiz	Quizzes	Quiz	Quiz	ok
+	Feste e giochi di gruppo	Parties and party games	Gioco di società	Party game	ok
+	Concorsi e sfide	Contests and challenges	Competizione	Competition	ok
 	Collezioni:	Collections			ok
 	Filatelia	Philately	Filatelia	Philately	ok
 	Collezionismo di monete	Coin collecting	Collezionismo di monete	Coin collecting	ok
 	Trenini	Model trains	Modellismo ferroviario	Rail transport modelling	ok
 	Vinili	Vinyl records	Disco fonografico	Phonograph record	ok
+	Libri e figurine	Books and trading cards	Collezionismo	Collecting	ok
 Scacchi	Pezzi:	Pieces			ok
 Scacchi	Re	King	Re (scacchi)	King (chess)	ok
 Scacchi	Donna	Queen	Donna (scacchi)	Queen (chess)	ok
@@ -58,6 +82,7 @@ Scacchi	Difesa siciliana	Sicilian Defence	Difesa siciliana	Sicilian Defence	ok
 Scacchi	Gambetto di donna	Queen's Gambit	Gambetto di donna	Queen's Gambit	ok
 Scacchi	Difesa francese	French Defence	Difesa francese	French Defence	ok
 Scacchi	Difesa indiana di re	King's Indian Defence	Difesa est-indiana	King's Indian Defence	ok
+Scacchi	Teoria degli scacchi	Chess theory		Chess theory	ok
 Scacchi	Tattica e strategia:	Tactics and strategy			ok
 Scacchi	Inchiodatura	Pin	Inchiodatura	Pin (chess)	ok
 Scacchi	Forchetta	Fork	Forchetta (scacchi)	Fork (chess)	ok
@@ -202,6 +227,7 @@ Giochi da tavolo moderni	Scarabeo	Scrabble	Scrabble	Scrabble	ok
 Giochi da tavolo moderni	Trivial Pursuit	Trivial Pursuit	Trivial Pursuit	Trivial Pursuit	ok
 Giochi da tavolo moderni	Forza 4	Connect Four	Forza quattro	Connect Four	ok
 Giochi da tavolo moderni	Pictionary	Pictionary	Pictionary	Pictionary	ok
+Giochi da tavolo moderni	Stratego	Stratego	Stratego (gioco da tavolo)	Stratego	ok
 Giochi da tavolo moderni	Giochi d'autore:	Designer games			ok
 Giochi da tavolo moderni	Catan	Catan	I coloni di Catan	Catan	ok
 Giochi da tavolo moderni	Carcassonne	Carcassonne	Carcassonne (gioco)	Carcassonne (board game)	ok
@@ -405,6 +431,13 @@ Poker	Pluribus	Pluribus		Pluribus (poker bot)	ok
 Poker	Cepheus	Cepheus		Cepheus (poker bot)	ok
 Poker	Gioco d'azzardo patologico	Problem gambling	Disturbo da gioco d'azzardo	Problem gambling	ok
 Poker	Collusione	Collusion		Cheating in poker	ok
+Poker	Famiglie di poker:	Poker families			ok
+Poker	Community card poker	Community card poker	Community card poker	Community card poker	ok
+Poker	Draw poker	Draw poker	Draw poker	Draw poker	ok
+Poker	Stud poker	Stud poker	Stud poker	Stud poker	ok
+Poker	Lowball	Lowball		Lowball (poker)	ok
+Poker	Video poker	Video poker	Video poker	Video poker	ok
+Poker	Strip poker	Strip poker	Strip poker	Strip poker	ok
 Bridge	Licita:	Bidding			ok
 Bridge	Dichiarazione	Bid	Bridge	Contract bridge	ok
 Bridge	Contro	Double		Glossary of contract bridge terms	ok
@@ -576,6 +609,7 @@ Giochi di ruolo dal vivo	Murder party	Murder mystery game	Murder party (gioco)	M
 Giochi di ruolo dal vivo	Escape room	Escape room	Escape room	Escape room	ok
 Giochi di ruolo dal vivo	Quidditch	Quadball	Quadball	Quadball	ok
 Giochi di ruolo dal vivo	Softair	Airsoft	Softair	Airsoft	ok
+Giochi di ruolo dal vivo	Paintball	Paintball	Paintball	Paintball	ok
 Wargame	Forme:	Forms			ok
 Wargame	Wargame da tavolo	Board wargame		Board wargame	ok
 Wargame	Wargame tridimensionale	Miniature wargaming	Wargame tridimensionale	Miniature wargame	ok
@@ -784,6 +818,7 @@ Puzzle	Rush Hour	Rush Hour		Rush Hour (puzzle)	ok
 Puzzle	Labirinto a biglia	Ball-in-a-maze puzzle		Ball-in-a-maze puzzle	ok
 Puzzle	Sokoban	Sokoban	Sokoban	Sokoban	ok
 Puzzle	Tetris	Tetris	Tetris	Tetris	ok
+Puzzle	Puzzle a scorrimento	Sliding puzzle		Sliding puzzle	ok
 Puzzle	Costruire e risolvere:	Making and solving			ok
 Puzzle	Traforo	Fretwork		Fretwork	ok
 Puzzle	Fustellatura	Die cutting		Die cutting (web)	ok
@@ -868,6 +903,15 @@ Giochi popolari	Ampe	Ampe		Ampe (game)	ok
 Giochi popolari	Kagome Kagome	Kagome Kagome	Kagome Kagome	Kagome Kagome	ok
 Giochi popolari	Pallone col bracciale	Pallone col bracciale	Pallone (gioco)	Pallone	ok
 Giochi popolari	Pok-ta-pok	Mesoamerican ballgame	Gioco della palla centroamericano	Mesoamerican ballgame	ok
+Giochi popolari	Movimento e squadre:	Movement and teams			ok
+Giochi popolari	Duck duck goose	Duck, duck, goose	Duck, duck, goose	Duck, duck, goose	ok
+Giochi popolari	Il pavimento è lava	The floor is lava		The floor is lava	ok
+Giochi popolari	Red Rover	Red Rover		Red Rover	ok
+Giochi popolari	Kho kho	Kho kho		Kho kho	ok
+Giochi popolari	Marco Polo	Marco Polo		Marco Polo (game)	ok
+Giochi popolari	Sedie musicali	Musical chairs	Sedie musicali	Musical chairs	ok
+Giochi popolari	Simon dice	Simon says	Simon dice	Simon Says	ok
+Giochi popolari	Caccia al tesoro	Treasure hunt	Caccia al tesoro	Treasure hunt (game)	ok
 Costruzioni	Mattoncini:	Bricks			ok
 Costruzioni	LEGO	Lego		Lego	ok
 Costruzioni	Duplo	Lego Duplo	Duplo (LEGO)	Lego Duplo	ok
@@ -1005,6 +1049,7 @@ Parchi di divertimento	Autoscontro	Bumper cars	Autoscontro	Bumper cars	ok
 Parchi di divertimento	Torre di caduta	Drop tower	Torre a caduta libera	Drop tower	ok
 Parchi di divertimento	Barca pirata	Pirate ship	Nave pirata (attrazione)	Pirate ship (ride)	ok
 Parchi di divertimento	Tronchi	Log flume		Log flume (ride)	ok
+Parchi di divertimento	Acquascivolo	Water slide	Acquascivolo	Water slide	ok
 Parchi di divertimento	Attrazioni al chiuso:	Dark attractions			ok
 Parchi di divertimento	Casa stregata	Haunted attraction	Casa dell'orrore	Haunted attraction	ok
 Parchi di divertimento	Dark ride	Dark ride	Treno fantasma (attrazione)	Dark ride	ok
@@ -1019,6 +1064,8 @@ Parchi di divertimento	Luna park	Travelling funfair	Luna park itinerante	Traveli
 Parchi di divertimento	Parco in miniatura	Miniature park	Parco in miniatura	Miniature park	ok
 Parchi di divertimento	Parco avventura	Adventure park	Parco avventura	Adventure park	ok
 Parchi di divertimento	Parco giochi	Playground	Parco giochi	Playground	ok
+Parchi di divertimento	Centro di divertimento per famiglie	Family entertainment center		Family entertainment center	ok
+Parchi di divertimento	Parco di mammiferi marini	Marine mammal park		Marine mammal park	ok
 Parchi di divertimento	Parchi famosi:	Famous parks			ok
 Parchi di divertimento	Disneyland	Disneyland	Disneyland	Disneyland	ok
 Parchi di divertimento	Walt Disney World	Walt Disney World	Walt Disney World Resort	Walt Disney World	ok
@@ -1042,6 +1089,15 @@ Parchi di divertimento	Parata	Parade	Parata (evento)	Parade	ok
 Parchi di divertimento	Montagne russe di ghiaccio	Russian mountains		Russian Mountains	ok
 Parchi di divertimento	Imagineering	Imagineering		Walt Disney Imagineering	ok
 Parchi di divertimento	Giardini di piacere	Pleasure gardens		Pleasure garden	ok
+Parchi di divertimento	Altri parchi e catene:	More parks and chains			ok
+Parchi di divertimento	Cedar Point	Cedar Point	Cedar Point	Cedar Point	ok
+Parchi di divertimento	Efteling	Efteling	Efteling	Efteling	ok
+Parchi di divertimento	SeaWorld	SeaWorld	SeaWorld	SeaWorld	ok
+Parchi di divertimento	Six Flags	Six Flags	Six Flags	Six Flags	ok
+Parchi di divertimento	Parchi Universal	Universal parks	Parchi tematici degli Universal Studios	Universal Destinations & Experiences	ok
+Parchi di divertimento	Everland	Everland		Everland	ok
+Parchi di divertimento	Ocean Park Hong Kong	Ocean Park Hong Kong		Ocean Park Hong Kong	ok
+Parchi di divertimento	PortAventura	PortAventura	PortAventura World	PortAventura World	ok
 Filatelia	Francobolli:	Stamps			ok
 Filatelia	Francobollo	Postage stamp	Francobollo	Postage stamp	ok
 Filatelia	Penny Black	Penny Black	Penny Black	Penny Black	ok
@@ -1078,6 +1134,7 @@ Filatelia	Cartolina	Postcard	Cartolina postale	Postcard	ok
 Filatelia	Lettera prefilatelica	Prephilately	Storia postale	Postal history	ok
 Filatelia	Intero postale	Postal stationery		Postal stationery	ok
 Filatelia	Marcofilia	Marcophily	Marcofilia	Marcophily	ok
+Filatelia	Busta	Envelope	Busta	Envelope	ok
 Filatelia	Istituzioni:	Institutions			ok
 Filatelia	Unione postale universale	Universal Postal Union	Unione postale universale	Universal Postal Union	ok
 Filatelia	Esposizione filatelica	Philatelic exhibition		Philatelic exhibition	ok
@@ -1216,3 +1273,440 @@ Vinili	Jukebox	Jukebox	Jukebox	Jukebox	ok
 Vinili	Cilindro fonografico	Phonograph cylinder	Cilindro fonografico	Phonograph cylinder	ok
 Vinili	Sound system giamaicano	Jamaican sound system	Sound system (collettivo musicale)	Sound system (Jamaican)	ok
 Vinili	Dischi sui raggi X	Bone records	Rëbra	Ribs (recordings)	ok
+Giochi di percorso	Classici:	Classics			ok
+Giochi di percorso	Ludo	Ludo	Ludo (gioco)	Ludo	ok
+Giochi di percorso	Non t'arrabbiare	Mensch ärgere Dich nicht	Non t'arrabbiare	Mensch ärgere Dich nicht	ok
+Giochi di percorso	Scale e serpenti	Snakes and ladders	Scale e serpenti	Snakes and ladders	ok
+Giochi di percorso	Gioco di percorso	Race game	Gioco di percorso	Race game	ok
+Giochi di percorso	Candy Land	Candy Land		Candy Land	ok
+Giochi di percorso	Il gioco della vita	The Game of Life		The Game of Life	ok
+Giochi di percorso	Nel mondo:	Around the world			ok
+Giochi di percorso	Parchís	Parchís	Parchís	Parchís	ok
+Giochi di percorso	Parcheesi	Parcheesi		Parcheesi	ok
+Giochi di percorso	Petits chevaux	Jeu des petits chevaux		Jeu des petits chevaux	ok
+Giochi di percorso	Aeroplane chess	Aeroplane chess		Aeroplane chess	ok
+Giochi di percorso	Antichi:	Ancient			ok
+Giochi di percorso	Mehen	Mehen		Mehen (game)	ok
+Giochi di percorso	Patolli	Patolli	Patolli	Patolli	ok
+Giochi di percorso	Liubo	Liubo		Liubo	ok
+Giochi di percorso	Cani e sciacalli	Hounds and Jackals	Cani e sciacalli	Hounds and jackals	ok
+Giochi astratti	Classici:	Classics			ok
+Giochi astratti	Othello	Reversi	Othello (gioco)	Reversi	ok
+Giochi astratti	Mastermind	Mastermind	Mastermind	Mastermind (board game)	ok
+Giochi astratti	Abalone	Abalone	Abalone	Abalone (board game)	ok
+Giochi astratti	Hex	Hex	Hex (gioco)	Hex (board game)	ok
+Giochi astratti	Quarto	Quarto	Quarto!	Quarto (board game)	ok
+Giochi astratti	Blokus	Blokus	Blokus	Blokus	ok
+Giochi astratti	Quoridor	Quoridor	Quoridor	Quoridor	ok
+Giochi astratti	Hive	Hive	Hive (gioco)	Hive (game)	ok
+Giochi astratti	Tradizioni:	Traditions			ok
+Giochi astratti	Tafl	Tafl games	Hnefatafl	Tafl games	ok
+Giochi astratti	Oware	Oware	Wari	Oware	ok
+Giochi astratti	Bao	Bao	Bao (gioco)	Bao (game)	ok
+Giochi astratti	Bagh-Chal	Bagh-chal		Bagh-chal	ok
+Giochi astratti	Surakarta	Surakarta		Surakarta (game)	ok
+Giochi astratti	Ludus latrunculorum	Ludus latrunculorum	Latrunculi	Ludus latrunculorum	ok
+Giochi astratti	Volpe e oche	Fox and geese		Fox games	ok
+Giochi astratti	Teoria:	Theory			ok
+Giochi astratti	Informazione perfetta	Perfect information		Perfect information	ok
+Giochi astratti	Teoria combinatoria dei giochi	Combinatorial game theory		Combinatorial game theory	ok
+Giochi astratti	Nim	Nim	Nim (gioco)	Nim	ok
+Giochi astratti	Gioco risolto	Solved game		Solved game	ok
+Ramino	Varianti:	Variants			ok
+Ramino	Gin rummy	Gin rummy	Gin rummy	Gin rummy	ok
+Ramino	Canasta	Canasta	Canasta	Canasta	ok
+Ramino	Rummikub	Rummikub	Rummikub	Rummikub	ok
+Ramino	Conquián	Conquian		Conquian	ok
+Ramino	Burraco	Burraco	Burraco	Buraco	ok
+Ramino	Scala quaranta	Scala 40	Scala 40		ok
+Ramino	Machiavelli	Machiavelli	Machiavelli (gioco)	Machiavelli (Italian card game)	ok
+Ramino	Ramino indiano	Indian rummy		Indian Rummy	ok
+Ramino	Combinazioni:	Melds			ok
+Ramino	Combinazione	Meld		Meld (cards)	ok
+Ramino	Jolly	Joker	Jolly	Joker (playing card)	ok
+Ramino	Mazzo francese	Standard 52-card deck	Carte a semi francesi	Standard 52-card deck	ok
+Ramino	Giochi di scarto e memoria:	Shedding and matching games			ok
+Ramino	Otto americano	Crazy Eights	Otto americano	Crazy Eights	ok
+Ramino	Memory	Concentration	Memoria (gioco)	Concentration (card game)	ok
+Ramino	Cribbage	Cribbage	Cribbage	Cribbage	ok
+Ramino	Guerra	War		War (card game)	ok
+Ramino	Uomo nero	Old maid	Asino (gioco di carte)	Old maid (card game)	ok
+Ramino	Presidente	President	Presidente (gioco)	President (card game)	ok
+Ramino	Go fish	Go Fish		Go Fish	ok
+Giochi di carte nel mondo	Europa:	Europe			ok
+Giochi di carte nel mondo	Durak	Durak		Durak	ok
+Giochi di carte nel mondo	Mariage	Mariage		Mariage (card game)	ok
+Giochi di carte nel mondo	Schnapsen	Schnapsen		Schnapsen	ok
+Giochi di carte nel mondo	Belote	Belote	Belote	Belote	ok
+Giochi di carte nel mondo	Jass	Jass	Jass	Jass	ok
+Giochi di carte nel mondo	Piquet	Piquet	Piquet (gioco di carte)	Piquet	ok
+Giochi di carte nel mondo	Mus	Mus	Mus (gioco di carte)	Mus (card game)	ok
+Giochi di carte nel mondo	Doppelkopf	Doppelkopf		Doppelkopf	ok
+Giochi di carte nel mondo	Asia e Americhe:	Asia and the Americas			ok
+Giochi di carte nel mondo	Karuta	Karuta	Karuta	Karuta	ok
+Giochi di carte nel mondo	Koi-koi	Koi-Koi		Koi-Koi	ok
+Giochi di carte nel mondo	Ganjifa	Ganjifa	Ganjifa	Ganjifa	ok
+Giochi di carte nel mondo	Dou dizhu	Dou dizhu	Dou Di Zhu	Dou dizhu	ok
+Giochi di carte nel mondo	Tien len	Tiến lên		Tiến lên	ok
+Giochi di carte nel mondo	Truco	Truco	Trucco (gioco di carte)	Truco	ok
+Giochi di carte nel mondo	Spades	Spades	Spades	Spades (card game)	ok
+Giochi di carte nel mondo	Carte e mazzi:	Cards and decks			ok
+Giochi di carte nel mondo	Gioco di carte	Card game	Gioco di carte	Card game	ok
+Giochi di carte nel mondo	Carte da gioco	Playing cards	Carte da gioco	Playing card	ok
+Giochi di carte nel mondo	Semi	Suits		Playing card suit	ok
+Giochi di carte nel mondo	Carte spagnole	Spanish playing cards	Baraja (carte da gioco)	Spanish-suited playing cards	ok
+Giochi di carte nel mondo	Carte tedesche	German playing cards		German-suited playing cards	ok
+Giochi di carte nel mondo	Mescolare le carte	Shuffling		Shuffling	ok
+Giochi di carte nel mondo	Castello di carte	House of cards	Castello di carte	House of cards	ok
+Carte collezionabili	Giochi:	Games			ok
+Carte collezionabili	Gioco di carte collezionabili	Collectible card game	Gioco di carte collezionabili	Collectible card game	ok
+Carte collezionabili	Pokémon	Pokémon Trading Card Game	Gioco di Carte Collezionabili Pokémon	Pokémon Trading Card Game	ok
+Carte collezionabili	Yu-Gi-Oh!	Yu-Gi-Oh! Trading Card Game	Yu-Gi-Oh! (gioco di carte)	Yu-Gi-Oh! Trading Card Game	ok
+Carte collezionabili	Magic	Magic: The Gathering	Magic: l'Adunanza	Magic: The Gathering	ok
+Carte collezionabili	Legend of the Five Rings	Legend of the Five Rings	La leggenda dei cinque anelli	Legend of the Five Rings	ok
+Carte collezionabili	Flesh and Blood	Flesh and Blood		Flesh and Blood (card game)	ok
+Carte collezionabili	Disney Lorcana	Disney Lorcana		Disney Lorcana	ok
+Carte collezionabili	Carte e tornei:	Cards and tournaments			ok
+Carte collezionabili	Bustina	Booster pack		Booster pack	ok
+Carte collezionabili	Black Lotus	Black Lotus	Black Lotus (Magic)	Black Lotus (Magic: The Gathering)	ok
+Carte collezionabili	Metagioco	Metagame		Metagame	ok
+Carte collezionabili	Mondiali Pokémon	Pokémon World Championships	Campionati mondiali Pokémon	Pokémon World Championships	ok
+Carte collezionabili	Digitali e affini:	Digital and related			ok
+Carte collezionabili	Gioco di carte digitale	Digital collectible card game		Digital collectible card game	ok
+Carte collezionabili	Magic Online	Magic Online	Magic On-Line	Magic: The Gathering Online	ok
+Carte collezionabili	Gioco di carte vivente	Living card game	Fantasy Flight Games	Fantasy Flight Games	ok
+Carte collezionabili	Gioco di miniature collezionabili	Collectible miniatures game		Collectible miniatures game	ok
+Giochi da casinò	Al tavolo:	Table games			ok
+Giochi da casinò	Roulette	Roulette	Roulette	Roulette	ok
+Giochi da casinò	Blackjack	Blackjack	Blackjack	Blackjack	ok
+Giochi da casinò	Baccarà	Baccarat	Baccarà	Baccarat	ok
+Giochi da casinò	Craps	Craps		Craps	ok
+Giochi da casinò	Sic bo	Sic bo	Sic bo	Sic bo	ok
+Giochi da casinò	Fan-tan	Fan-tan	Fan-Tan	Fan-Tan	ok
+Giochi da casinò	Faraone	Faro		Faro (card game)	ok
+Giochi da casinò	Trente et quarante	Trente et Quarante	Trente et quarante	Trente et quarante	ok
+Giochi da casinò	Macchine:	Machines			ok
+Giochi da casinò	Slot machine	Slot machine	Slot machine	Slot machine	ok
+Giochi da casinò	Pachinko	Pachinko	Pachinko	Pachinko	ok
+Giochi da casinò	Videolottery	Video lottery terminal	Videolottery	Video lottery terminal	ok
+Giochi da casinò	Banco e probabilità:	House and odds			ok
+Giochi da casinò	Casinò	Casino	Casinò	Casino	ok
+Giochi da casinò	Croupier	Croupier	Croupier	Croupier	ok
+Giochi da casinò	Vantaggio del banco	House edge		Casino game	ok
+Giochi da casinò	Gettone	Casino token	Fiche	Casino token	ok
+Giochi da casinò	Conteggio delle carte	Card counting	Conteggio delle carte	Card counting	ok
+Giochi da casinò	Martingala	Martingale	Martingala (gioco d'azzardo)	Martingale (betting system)	ok
+Giochi da casinò	Rovina del giocatore	Gambler's ruin		Gambler's ruin	ok
+Giochi da casinò	Luoghi:	Places			ok
+Giochi da casinò	Las Vegas Strip	Las Vegas Strip	Las Vegas Strip	Las Vegas Strip	ok
+Giochi da casinò	Macao	Gambling in Macau		Gambling in Macau	ok
+Giochi da casinò	Casinò di Montecarlo	Monte Carlo Casino	Casinò di Monte Carlo	Monte Carlo Casino	ok
+Giochi da casinò	Casinò di Venezia	Casino of Venice	Casinò di Venezia		ok
+Lotterie e scommesse	Lotterie:	Lotteries			ok
+Lotterie e scommesse	Lotteria	Lottery	Lotteria	Lottery	ok
+Lotterie e scommesse	Mega Millions	Mega Millions	Mega Millions	Mega Millions	ok
+Lotterie e scommesse	Powerball	Powerball	Powerball (lotteria)	Powerball	ok
+Lotterie e scommesse	Lotto	Lotto	Lotto	Lottery	ok
+Lotterie e scommesse	Gratta e vinci	Scratchcard	Gratta e vinci	Scratchcard	ok
+Lotterie e scommesse	Lotteria di Natale	Spanish Christmas Lottery		Spanish Christmas Lottery	ok
+Lotterie e scommesse	EuroMillions	EuroMillions	EuroMillions	EuroMillions	ok
+Lotterie e scommesse	Bingo e affini:	Bingo and others			ok
+Lotterie e scommesse	Bingo americano	Bingo	Bingo	Bingo (American version)	ok
+Lotterie e scommesse	Bingo britannico	Bingo		Bingo (British version)	ok
+Lotterie e scommesse	Lotería	Lotería		Lotería	ok
+Lotterie e scommesse	Tombola	Tombola	Tombola	Tombola (game)	ok
+Lotterie e scommesse	Keno	Keno	Keno (gioco)	Keno	ok
+Lotterie e scommesse	Scommesse:	Betting			ok
+Lotterie e scommesse	Scommessa sportiva	Sports betting	Scommessa sportiva	Sports betting	ok
+Lotterie e scommesse	Scommesse ippiche	Horse race betting		Betting on horse racing	ok
+Lotterie e scommesse	Quota	Odds	Odds	Odds	ok
+Lotterie e scommesse	Allibratore	Bookmaker	Allibratore	Bookmaker	ok
+Lotterie e scommesse	Totalizzatore	Parimutuel betting		Parimutuel betting	ok
+Lotterie e scommesse	Totocalcio	Football pools	Totocalcio	Football pools	ok
+Lotterie e scommesse	Mercato predittivo	Prediction market		Prediction market	ok
+Lotterie e scommesse	Fantasport	Fantasy sport	Fantasport	Fantasy sport	ok
+Lotterie e scommesse	Rischi e truffe:	Risks and scams			ok
+Lotterie e scommesse	Gioco delle tre campanelle	Shell game	Gioco delle tre campanelle	Shell game	ok
+Lotterie e scommesse	Roulette russa	Russian roulette	Roulette russa	Russian roulette	ok
+Lotterie e scommesse	Gioco d'azzardo	Gambling	Gioco d'azzardo	Gambling	ok
+Lotterie e scommesse	Gioco online	Online gambling		Online gambling	ok
+Lotterie e scommesse	Fallacia dello scommettitore	Gambler's fallacy	Fallacia dello scommettitore	Gambler's fallacy	ok
+Lotterie e scommesse	Giocatori anonimi	Gamblers Anonymous		Gamblers Anonymous	ok
+Giochi di dadi	Giochi:	Games			ok
+Giochi di dadi	Yahtzee	Yahtzee	Yahtzee	Yahtzee	ok
+Giochi di dadi	Perudo	Liar's dice	Perudo	Liar's dice	ok
+Giochi di dadi	Farkle	Farkle		Farkle	ok
+Giochi di dadi	Zara	Hazard	Zara (gioco)	Hazard (game)	ok
+Giochi di dadi	Chō-han	Chō-han		Chō-han	ok
+Giochi di dadi	Bầu cua cá cọp	Bầu cua cá cọp		Bầu cua cá cọp	ok
+Giochi di dadi	Boggle	Boggle	Il Paroliere	Boggle	ok
+Giochi di dadi	Dadi:	Dice			ok
+Giochi di dadi	Dado	Dice	Dado (gioco)	Dice	ok
+Giochi di dadi	Astragali	Astragali	Aliossi	Knucklebones	ok
+Giochi di dadi	Dadi non transitivi	Intransitive dice		Intransitive dice	ok
+Giochi di dadi	Caso e calcolo:	Chance and calculation			ok
+Giochi di dadi	Probabilità	Probability	Probabilità	Probability	ok
+Giochi di dadi	Problema dei punti	Problem of points		Problem of points	ok
+Giochi di dadi	Cleromanzia	Cleromancy	Cleromanzia	Cleromancy	ok
+Biliardo	Biliardo a buche:	Pool			ok
+Biliardo	Biliardo americano	Pool	Biliardo americano	Pool (cue sports)	ok
+Biliardo	Palla 8	Eight-ball	Palla 8	Eight-ball	ok
+Biliardo	Palla 9	Nine-ball	Palla 9	Nine-ball	ok
+Biliardo	Blackball	Blackball	Casinò (biliardo)	Eight-ball pool (British variation)	ok
+Biliardo	Straight pool	Straight pool	Straight pool	Straight pool	ok
+Biliardo	One-pocket	One-pocket		One-pocket	ok
+Biliardo	Snooker e affini:	Snooker and others			ok
+Biliardo	Snooker	Snooker	Snooker	Snooker	ok
+Biliardo	Biliardo inglese	English billiards	Biliardo inglese	English billiards	ok
+Biliardo	Campionato mondiale di snooker	World Snooker Championship	Campionato mondiale di snooker	World Snooker Championship	ok
+Biliardo	World Snooker Tour	World Snooker Tour		World Snooker Tour	ok
+Biliardo	Break massimo	Maximum break	Maximum break	Maximum break	ok
+Biliardo	Biliardo russo	Russian pyramid	Pyramid (biliardo)	Russian pyramid	ok
+Biliardo	Carambola e birilli:	Carom and skittles			ok
+Biliardo	Carambola	Carom billiards	Carambola (biliardo)	Carom billiards	ok
+Biliardo	Tre sponde	Three-cushion billiards		Three-cushion billiards	ok
+Biliardo	Cinque birilli	Five-pin billiards	Internazionale 5 quilles	Five-pin billiards	ok
+Biliardo	Goriziana	Goriziana	Internazionale 5 quilles	Five-pin billiards	ok
+Biliardo	Attrezzi e tecnica:	Equipment and technique			ok
+Biliardo	Palla da biliardo	Billiard ball		Billiard ball	ok
+Biliardo	Stecca da biliardo	Cue stick	Stecca da biliardo	Cue stick	ok
+Biliardo	Trick shot	Trick shot		Trick shot	ok
+Biliardo	Tavolo da biliardo	Billiard table		Billiard table	ok
+Biliardo	Panno	Baize	Panno	Baize	ok
+Bocce e birilli	Bocce:	Bowls			ok
+Bocce e birilli	Bowls	Bowls	Bowls	Bowls	ok
+Bocce e birilli	Bocce	Bocce	Bocce	Bocce	ok
+Bocce e birilli	Pétanque	Pétanque	Pétanque	Pétanque	ok
+Bocce e birilli	Jeu provençal	Jeu provençal		Jeu provençal	ok
+Bocce e birilli	Carpet bowls	Carpet bowls		Carpet bowls	ok
+Bocce e birilli	Lyonnaise	Boule lyonnaise	Volo (bocce)	Bocce volo	ok
+Bocce e birilli	Stock sport	Ice stock sport	Stock sport	Ice stock sport	ok
+Bocce e birilli	Birilli:	Skittles			ok
+Bocce e birilli	Bowling	Ten-pin bowling	Bowling	Tenpin bowling	ok
+Bocce e birilli	Birilli da nove	Nine-pin bowling		Nine-pin bowling	ok
+Bocce e birilli	Candlepin	Candlepin bowling		Candlepin bowling	ok
+Bocce e birilli	Mölkky	Mölkky	Mölkky	Mölkky	ok
+Bocce e birilli	Kubb	Kubb	Kubb	Kubb	ok
+Bocce e birilli	Giochi da prato:	Lawn games			ok
+Bocce e birilli	Giochi da prato	Lawn game		Lawn game	ok
+Bocce e birilli	Cornhole	Cornhole	Cornhole	Cornhole	ok
+Bocce e birilli	Lancio del ferro di cavallo	Horseshoes		Horseshoes (game)	ok
+Bocce e birilli	Croquet	Croquet	Croquet	Croquet	ok
+Bocce e birilli	Lawn darts	Lawn darts		Lawn darts	ok
+Bocce e birilli	Lancio degli anelli	Quoits		Quoits	ok
+Bocce e birilli	Tejo	Tejo	Tejo (sport)	Tejo (sport)	ok
+Giochi da sala	Al tavolo:	Table games			ok
+Giochi da sala	Calcio-balilla	Foosball	Calcio-balilla	Foosball	ok
+Giochi da sala	Hockey da tavolo	Air hockey	Hockey da tavolo	Air hockey	ok
+Giochi da sala	Carrom	Carrom	Carrom	Carrom	ok
+Giochi da sala	Subbuteo	Subbuteo	Subbuteo	Subbuteo	ok
+Giochi da sala	Shuffleboard da tavolo	Table shuffleboard		Table shuffleboard	ok
+Giochi da sala	Crokinole	Crokinole	Crokinole	Crokinole	ok
+Giochi da sala	Novuss	Novuss		Novuss	ok
+Giochi da sala	Macchine a gettone:	Coin-operated machines			ok
+Giochi da sala	Gioco arcade	Arcade game		Arcade game	ok
+Giochi da sala	Flipper	Pinball	Flipper	Pinball	ok
+Giochi da sala	Gru a pinza	Claw machine	Claw crane	Claw machine	ok
+Giochi da sala	Skee-ball	Skee-Ball		Skee-Ball	ok
+Giochi da sala	Whac-A-Mole	Whac-A-Mole	Whac-A-Mole	Whac-A-Mole	ok
+Giochi da sala	Freccette:	Darts			ok
+Giochi da sala	Professional Darts Corporation	Professional Darts Corporation	Professional Darts Corporation	Professional Darts Corporation	ok
+Giochi da sala	Freccette	Darts	Freccette	Darts	ok
+Giochi da sala	Campionato mondiale PDC	PDC World Darts Championship	Campionato del mondo PDC	PDC World Darts Championship	ok
+Giochi da sala	Chiusura in nove freccette	Nine-dart finish	Nine-dart finish	Nine-dart finish	ok
+Giochi di destrezza	Da tavolo:	Tabletop			ok
+Giochi di destrezza	Jenga	Jenga	Jenga	Jenga	ok
+Giochi di destrezza	Gioco delle pulci	Tiddlywinks	Gioco delle pulci	Tiddlywinks	ok
+Giochi di destrezza	Shanghai	Pick-up sticks	Sciangai (gioco)	Pick-up sticks	ok
+Giochi di destrezza	L'allegro chirurgo	Operation	L'allegro chirurgo	Operation (game)	ok
+Giochi di destrezza	Con il corpo:	With the body			ok
+Giochi di destrezza	Twister	Twister	Twister (gioco)	Twister (game)	ok
+Giochi di destrezza	Footbag	Hacky sack	Footbag	Hacky sack	ok
+Giochi di destrezza	Guerra dei pollici	Thumb war		Thumb war	ok
+Giochi di destrezza	Bilboquet	Cup-and-ball		Cup-and-ball	ok
+Giochi di destrezza	Sport stacking	Sport stacking		Sport stacking	ok
+Giochi di destrezza	Lancio delle carte	Card throwing	Lancio delle carte	Card throwing	ok
+Giochi di destrezza	Giocoleria da tasca:	Skill toys			ok
+Giochi di destrezza	Yo-yo	Yo-yo	Yo-yo	Yo-yo	ok
+Giochi di destrezza	Pen spinning	Pen spinning	Pen spinning	Pen spinning	ok
+Giochi di destrezza	Contact juggling	Contact juggling	Contact juggling	Contact juggling	ok
+Giochi di destrezza	Astrojax	Astrojax	Astrojax	Astrojax	ok
+Parco giochi	Attrezzi:	Equipment			ok
+Parco giochi	Struttura per arrampicarsi	Jungle gym		Jungle gym	ok
+Parco giochi	Giostra girevole	Roundabout		Roundabout (play)	ok
+Parco giochi	Scivolo	Playground slide	Scivolo (gioco)	Playground slide	ok
+Parco giochi	Sabbiera	Sandpit	Sabbiera (area gioco)	Sandpit	ok
+Parco giochi	Altalena basculante	Seesaw	Altalena (basculante)	Seesaw	ok
+Parco giochi	Altalena	Swing	Altalena (oscillante)	Swing (seat)	ok
+Parco giochi	Tappeto elastico	Trampoline	Tappeto elastico	Trampoline	ok
+Parco giochi	Percorso a ostacoli	Obstacle course		Obstacle course	ok
+Parco giochi	Idee e progetti:	Ideas and design			ok
+Parco giochi	Parco avventura per bambini	Adventure playground		Adventure playground	ok
+Parco giochi	Playscape	Playscape		Playscape	ok
+Parco giochi	Splash pad	Splash pad		Splash pad	ok
+Parco giochi	A scuola e in città:	At school and in town			ok
+Parco giochi	Ricreazione	Recess	Ricreazione	Recess (break)	ok
+Parco giochi	Ludoteca	Toy library	Ludoteca	Toy library	ok
+Parco giochi	Scuola nel bosco	Forest school		Forest school (learning style)	ok
+Giocattoli celebri	Personaggi:	Characters			ok
+Giocattoli celebri	G.I. Joe	G.I. Joe	G.I. Joe	G.I. Joe	ok
+Giocattoli celebri	Masters of the Universe	Masters of the Universe	Masters of the Universe	Masters of the Universe	ok
+Giocattoli celebri	My Little Pony	My Little Pony	My Little Pony	My Little Pony	ok
+Giocattoli celebri	Troll	Troll doll		Troll doll	ok
+Giocattoli celebri	Mr. Potato	Mr. Potato Head	Mr. Potato	Mr. Potato Head	ok
+Giocattoli celebri	Playmobil	Playmobil	Playmobil	Playmobil	ok
+Giocattoli celebri	Big Jim	Big Jim	Big Jim	Big Jim (toy line)	ok
+Giocattoli celebri	Sylvanian Families	Sylvanian Families		Sylvanian Families	ok
+Giocattoli celebri	Invenzioni curiose:	Curious inventions			ok
+Giocattoli celebri	Magic 8 ball	Magic 8 Ball	Magic 8 ball	Magic 8 Ball	ok
+Giocattoli celebri	Silly Putty	Silly Putty		Silly Putty	ok
+Giocattoli celebri	Dolce Forno	Easy-Bake Oven		Easy-Bake Oven	ok
+Giocattoli celebri	Gashapon	Gashapon		Gashapon	ok
+Giocattoli celebri	Pupazzo a molla	Jack-in-the-box	Pupazzo a molla	Jack-in-the-box	ok
+Giocattoli celebri	Sevivon	Dreidel	Sevivon	Dreidel	ok
+Giocattoli celebri	Spirograph	Spirograph	Sabella spallanzanii	Spirograph	ok
+Giocattoli celebri	View-Master	View-Master	View-Master	View-Master	ok
+Giocattoli celebri	Aria e acqua:	Air and water			ok
+Giocattoli celebri	Pallone da spiaggia	Beach ball	Pallone da spiaggia	Beach ball	ok
+Giocattoli celebri	Paperella di gomma	Rubber duck	Paperella di gomma	Rubber duck	ok
+Giocattoli celebri	Palloncino	Toy balloon	Palloncino	Toy balloon	ok
+Giocattoli celebri	Pistola ad acqua	Water gun	Pistola ad acqua	Water gun	ok
+Giocattoli celebri	Pogo stick	Pogo stick	Salterello (dispositivo)	Pogo stick	ok
+Giocattoli celebri	Boomerang	Boomerang	Boomerang	Boomerang	ok
+Giocattoli celebri	Pallina rimbalzante	Bouncy ball		Bouncy ball	ok
+Giocattoli celebri	Modellini e armi finte:	Models and toy weapons			ok
+Giocattoli celebri	Modellino pressofuso	Die-cast toy		Die-cast toy	ok
+Giocattoli celebri	Trenino giocattolo	Toy train	Trenino giocattolo	Toy train	ok
+Giocattoli celebri	Pista elettrica	Slot car racing		Slot car racing	ok
+Giocattoli celebri	Arma giocattolo	Toy gun	Arma giocattolo	Toy gun	ok
+Giocattoli celebri	Nerf	Nerf	Nerf	Nerf	ok
+Giocattoli celebri	Matchbox	Matchbox	Matchbox (modellismo)	Matchbox (brand)	ok
+Giocattoli celebri	Cerbottana	Pea shooter		Peashooter (toy)	ok
+Giochi con la palla	Antichi:	Ancient			ok
+Giochi con la palla	Episkyros	Episkyros	Episkyros	Episkyros	ok
+Giochi con la palla	Harpastum	Harpastum	Harpastum	Harpastum	ok
+Giochi con la palla	Kemari	Kemari	Kemari	Kemari	ok
+Giochi con la palla	Marn grook	Marn Grook		Marn Grook	ok
+Giochi con la palla	Knattleikr	Knattleikr		Knattleikr	ok
+Giochi con la palla	Tradizionali:	Traditional			ok
+Giochi con la palla	Lapta	Lapta		Lapta (game)	ok
+Giochi con la palla	Pallapugno	Pallapugno	Pallapugno	Pallone	ok
+Giochi con la palla	Chinlone	Chinlone		Chinlone	ok
+Giochi con la palla	Calcio medievale	Medieval football		Medieval football	ok
+Giochi con la palla	Oină	Oină	Oina	Oină	ok
+Giochi con la palla	Da cortile:	Schoolyard			ok
+Giochi con la palla	Four square	Four square		Four square	ok
+Giochi con la palla	Tetherball	Tetherball	Tetherball	Tetherball	ok
+Giochi con la palla	Palla asino	H-O-R-S-E		Variations of basketball	ok
+Giochi con la palla	Wiffle ball	Wiffle ball	Wiffleball	Wiffle ball	ok
+Giochi con la palla	Palla al muro	Wall ball			ok
+Tipi di giochi	Per abilità o fortuna:	By skill or luck			ok
+Tipi di giochi	Giochi di sorte	Game of chance	Giochi di sorte	Game of chance	ok
+Tipi di giochi	Giochi di abilità	Game of skill	Giochi di abilità	Game of skill	ok
+Tipi di giochi	Gioco educativo	Educational game	Gioco educativo	Educational game	ok
+Tipi di giochi	Gioco di strategia	Strategy game	Gioco di strategia	Strategy game	ok
+Tipi di giochi	Gioco a somma zero	Zero-sum game	Gioco a somma zero	Zero-sum game	ok
+Tipi di giochi	Per luogo e materiale:	By place and material			ok
+Tipi di giochi	Giochi da tavolo	Tabletop game		Tabletop game	ok
+Tipi di giochi	Giochi di strada	Street game	Giochi di strada	Street game	ok
+Tipi di giochi	Giochi di mani	Hand game		Hand game	ok
+Tipi di giochi	Gioco con carta e matita	Paper-and-pencil game	Gioco di carta e matita	Paper-and-pencil game	ok
+Tipi di giochi	Gioco per posta	Play-by-mail game	Play by Mail	Play-by-mail game	ok
+Tipi di giochi	Gioco di parole	Word game		Word game	ok
+Tipi di giochi	Studiare il gioco:	Studying games			ok
+Tipi di giochi	Gioco	Play	Gioco	Play (activity)	ok
+Tipi di giochi	I giochi e gli uomini	Man, Play and Games		Man, Play and Games	ok
+Tipi di giochi	Homo ludens	Homo Ludens	Homo ludens	Homo Ludens	ok
+Tipi di giochi	Studi sul gioco	Game studies	Ludologia	Game studies	ok
+Tipi di giochi	Regole della casa	House rules	House rules	House rule	ok
+Tempo libero	Idee:	Ideas			ok
+Tempo libero	Intrattenimento	Entertainment	Intrattenimento	Entertainment	ok
+Tempo libero	Hobby	Hobby	Hobby	Hobby	ok
+Tempo libero	Svago	Recreation	Svago	Recreation	ok
+Tempo libero	Vacanza	Vacation	Vacanza	Vacation	ok
+Tempo libero	Teoria della classe agiata	The Theory of the Leisure Class		The Theory of the Leisure Class	ok
+Tempo libero	Passatempi:	Hobbies			ok
+Tempo libero	Fai da te	Do it yourself	Fai da te	Do it yourself	ok
+Tempo libero	Modellismo	Scale modelling	Modellismo	Scale model	ok
+Tempo libero	Aeromodellismo	Model aircraft	Aeromodellismo	Model aircraft	ok
+Tempo libero	Radioamatori	Amateur radio	Radioamatore	Amateur radio	ok
+Tempo libero	Trainspotting	Railfan	Feramatore	Railfan	ok
+Tempo libero	Libri da colorare	Colouring book	Libro da colorare	Coloring book	ok
+Tempo libero	Raduni e appassionati:	Gatherings and fans			ok
+Tempo libero	Convention di appassionati	Fan convention		Fan convention	ok
+Tempo libero	Convention di fantascienza	Science fiction convention		Science fiction convention	ok
+Tempo libero	Fan club	Fan club	Fan club	Fan club	ok
+Tempo libero	Burning Man	Burning Man	Burning Man	Burning Man	ok
+Quiz	Forme:	Forms			ok
+Quiz	Gioco a quiz	Quiz	Quiz	Quiz	ok
+Quiz	Quiz bowl	Quiz bowl		Quiz bowl	ok
+Quiz	Trivia	Trivia		Trivia	ok
+Quiz	Quiz da pub	Pub quiz		Pub quiz	ok
+Quiz	Spelling bee	Spelling bee	Spelling bee	Spelling bee	ok
+Quiz	Rompicapo	Brain teaser		Brain teaser	ok
+Quiz	Alla televisione:	On television			ok
+Quiz	Quiz televisivo	Game show	Concorso a premi	Game show	ok
+Quiz	Chi vuol essere milionario?	Who Wants to Be a Millionaire?	Chi vuol essere milionario?	Who Wants to Be a Millionaire?	ok
+Quiz	Jeopardy!	Jeopardy!	Jeopardy!	Jeopardy!	ok
+Quiz	Lascia o raddoppia?	Lascia o raddoppia?	Lascia o raddoppia?	Lascia o raddoppia?	ok
+Quiz	Domande e risposte:	Questions and answers			ok
+Quiz	Cultura generale	General knowledge	Cultura generale	General knowledge	ok
+Quiz	Scelta multipla	Multiple choice	Scelta multipla	Multiple choice	ok
+Quiz	Venti domande	Twenty questions		Twenty questions	ok
+Feste e giochi di gruppo	Giochi da festa:	Party games			ok
+Feste e giochi di gruppo	Obbligo o verità	Truth or dare?		Truth or dare?	ok
+Feste e giochi di gruppo	Limbo	Limbo	Limbo (ballo)	Limbo (dance)	ok
+Feste e giochi di gruppo	Karaoke	Karaoke	Karaoke	Karaoke	ok
+Feste e giochi di gruppo	Ballo in maschera	Masquerade ball	Ballo in maschera	Masquerade ball	ok
+Feste e giochi di gruppo	Mimo a squadre	Charades	Sciarada	Charades	ok
+Feste e giochi di gruppo	Gioco della bottiglia	Spin the bottle	Gioco della bottiglia	Spin the bottle	ok
+Feste e giochi di gruppo	Attacca la coda all'asino	Pin the tail on the donkey		Pin the tail on the donkey	ok
+Feste e giochi di gruppo	Giochi di bevute:	Drinking games			ok
+Feste e giochi di gruppo	Gioco di bevute	Drinking game	Gioco di bevute	Drinking game	ok
+Feste e giochi di gruppo	Beer pong	Beer pong	Birra pong	Beer pong	ok
+Feste e giochi di gruppo	Non ho mai	Never have I ever	Never have I ever	Never have I ever	ok
+Feste e giochi di gruppo	Flip cup	Flip cup	Flip cup	Flip cup	ok
+Feste e giochi di gruppo	Kottabos	Kottabos	Cottabo	Kottabos	ok
+Feste e giochi di gruppo	Passatella	Passatella	Passatella		ok
+Feste e giochi di gruppo	Feste:	Parties			ok
+Feste e giochi di gruppo	Compleanno	Birthday	Compleanno	Birthday	ok
+Feste e giochi di gruppo	Rompighiaccio	Icebreaker		Icebreaker (facilitation)	ok
+Feste e giochi di gruppo	Pigiama party	Sleepover	Pigiama party	Sleepover	ok
+Concorsi e sfide	Bellezza:	Beauty			ok
+Concorsi e sfide	Concorso di bellezza	Beauty pageant	Concorso di bellezza	Beauty pageant	ok
+Concorsi e sfide	Miss Universo	Miss Universe	Miss Universo	Miss Universe	ok
+Concorsi e sfide	Miss Mondo	Miss World	Miss Mondo	Miss World	ok
+Concorsi e sfide	Miss Italia	Miss Italia	Miss Italia	Miss Italia	ok
+Concorsi e sfide	Miss America	Miss America	Miss America	Miss America	ok
+Concorsi e sfide	Sfide curiose:	Odd challenges			ok
+Concorsi e sfide	Gara di cibo	Competitive eating	Gara di cibo	Competitive eating	ok
+Concorsi e sfide	Rotolamento del formaggio	Cheese rolling	Cooper's Hill Cheese-Rolling and Wake	Cooper's Hill Cheese-Rolling and Wake	ok
+Concorsi e sfide	Trasporto della moglie	Wife carrying	Trasporto della moglie	Wife-carrying	ok
+Concorsi e sfide	Air guitar	Air guitar	Air guitar	Air guitar	ok
+Concorsi e sfide	Gara di sguardi	Staring contest		Staring	ok
+Concorsi e sfide	Mente e primati:	Mind and records			ok
+Concorsi e sfide	Campionato mondiale di memoria	World Memory Championships	Campionati mondiali di memoria	World Memory Championships	ok
+Concorsi e sfide	Olimpiadi internazionali della scienza	International Science Olympiad		International Olympiads	ok
+Concorsi e sfide	Guinness dei primati	Guinness World Records	Guinness dei primati	Guinness World Records	ok
+Concorsi e sfide	Mind Sports Olympiad	Mind Sports Olympiad	Mind Sports Organisation	Mind Sports Olympiad	ok
+Libri e figurine	Figurine e carte:	Trading cards			ok
+Libri e figurine	Figurina	Trading card	Figurina	Trading card	ok
+Libri e figurine	Figurine del baseball	Baseball card		Baseball card	ok
+Libri e figurine	Album Panini	Panini album	Panini (azienda)	Panini Group	ok
+Libri e figurine	Honus Wagner T206	T206 Honus Wagner		T206 Honus Wagner	ok
+Libri e figurine	Figurine Liebig	Liebig cards	Figurine Liebig	Trade card	ok
+Libri e figurine	Schede telefoniche	Phonecards	Scheda telefonica	Telephone card	ok
+Libri e figurine	Libri e fumetti:	Books and comics			ok
+Libri e figurine	Bibliofilia	Book collecting		Book collecting	ok
+Libri e figurine	Prima edizione	First edition	Edizione	Edition (book)	ok
+Libri e figurine	Incunabolo	Incunable	Incunabolo	Incunable	ok
+Libri e figurine	Ex libris	Bookplate	Ex libris	Ex libris (bookplate)	ok
+Libri e figurine	Collezionismo di fumetti	Comic book collecting	Collezionismo di fumetti	Comic book collecting	ok
+Libri e figurine	Oggetti:	Objects			ok
+Libri e figurine	Cartoline	Deltiology		Deltiology	ok
+Libri e figurine	Antiquariato	Antiques	Antiquariato	Antique	ok
+Libri e figurine	Autografi	Autograph collecting		Autograph collecting	ok
+Libri e figurine	Spille olimpiche	Pin trading		Pin trading and collecting	ok
+Libri e figurine	Memorabilia sportivi	Sports memorabilia		Sports memorabilia	ok
+Libri e figurine	Scatole di fiammiferi	Phillumeny	Fillumenistica	Phillumeny	ok
+Libri e figurine	Conchiglie	Shell collecting	Concologia	Conchology	ok

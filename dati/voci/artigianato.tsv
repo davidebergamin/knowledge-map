@@ -5,11 +5,15 @@
 	Intaglio	Carving	Intaglio	Carving	ok
 	Tornitura del legno	Woodturning		Woodturning	ok
 	Liuteria	Lutherie	Liuteria	Luthier	ok
+	Cesteria	Basketry	Cesteria	Basket weaving	ok
+	Botti barche e carri	Barrels boats and carts	Bottaio	Cooper (profession)	ok
 	Metallo:	Metal			ok
 	Forgiatura	Forging	Forgiatura	Forging	ok
 	Oreficeria	Goldsmithing	Oreficeria	Goldsmithing	ok
 	Coltelleria	Knife making	Coltellineria	Knife making	ok
 	Orologeria	Horology	Orologeria	Horology	ok
+	Fonderia artistica	Art casting		Metal casting	ok
+	Rame ottone e stagno	Copper brass and tin		Coppersmith	ok
 	Tessuto:	Fabric			ok
 	Tessitura	Weaving	Tessitura	Weaving	ok
 	Cucito	Sewing	Cucito	Sewing	ok
@@ -17,16 +21,31 @@
 	Uncinetto	Crochet		Crochet	ok
 	Ricamo	Embroidery	Ricamo	Embroidery	ok
 	Tintura	Dyeing	Tintura	Dyeing	ok
+	Stoffe	Fabrics	Tessuto (materiale)	Textile	ok
+	Merletto	Lace	Merletto	Lace	ok
+	Feltro e cappelleria	Felt and hat making		Hatmaking	ok
 	Terra e vetro:	Earth and glass			ok
 	Vasi al tornio	Wheel throwing	Tornio da vasaio	Potter's wheel	ok
 	Cottura della ceramica	Pottery firing		Kiln	ok
 	Vetro soffiato	Glassblowing	Soffiatura del vetro	Glassblowing	ok
 	Mosaico	Mosaic	Mosaico	Mosaic	ok
+	Lavorazione della pietra	Stoneworking	Taglio della pietra	Stonemasonry	ok
 	Carta e cuoio:	Paper and leather			ok
 	Rilegatura	Bookbinding	Legatoria	Bookbinding	ok
 	Origami	Origami	Origami	Origami	ok
 	Pelletteria	Leatherworking		Leather crafting	ok
 	Calzoleria	Shoemaking	Industria calzaturiera	Shoemaking	ok
+	Carta fatta a mano	Handmade paper		Papermaking	ok
+	Stampa artigianale	Craft printing	Stampa (arte)	Printmaking	ok
+	Cartapesta e maschere	Papier-mâché and masks	Cartapesta	Papier-mâché	ok
+	Cera lacca e perline:	Wax lacquer and beads			ok
+	Candele saponi e incensi	Candles soaps and incense	Storia della fabbricazione delle candele	History of candle making	ok
+	Lacca	Lacquerware	Lacca (tecnica)	Lacquerware	ok
+	Perline	Beadwork	Lavorazione delle perline	Beadwork	ok
+	Mestieri e botteghe:	Trades and workshops			ok
+	Botteghe e corporazioni	Workshops and guilds	Artigiano	Artisan	ok
+	Mestieri dell'edilizia	Building trades		Construction worker	ok
+	Mestieri di strada	Street trades	Venditore ambulante	Hawker (trade)	ok
 	Fai da te:	Do it yourself			ok
 	Modellismo	Scale modelling	Modello in scala	Scale model	ok
 	Autocostruzione	Self-building	Fai da te	Do it yourself	ok
@@ -370,6 +389,7 @@ Coltelleria	Coltello da cucina	Kitchen knife	Coltello da cucina	Kitchen knife	ok
 Coltelleria	Bowie	Bowie knife	Coltello Bowie	Bowie knife	ok
 Coltelleria	Forbici	Scissors	Forbici	Scissors	ok
 Coltelleria	Rasoio a mano libera	Straight razor	Rasoio a mano libera	Straight razor	ok
+Coltelleria	Taglierino	Utility knife	Taglierino	Utility knife	ok
 Coltelleria	Parti:	Parts			ok
 Coltelleria	Lama	Blade	Lama (strumento)	Blade	ok
 Coltelleria	Codolo	Tang	Codolo	Tang (blade)	ok
@@ -1345,3 +1365,567 @@ Elettronica amatoriale	Popular Electronics	Popular Electronics	Popular Electroni
 Elettronica amatoriale	Make	Make magazine		Make (magazine)	ok
 Elettronica amatoriale	Adafruit	Adafruit	Adafruit Industries	Adafruit Industries	ok
 Elettronica amatoriale	Hackaday	Hackaday		Hackaday	ok
+Cesteria	Materiali:	Materials			ok
+Cesteria	Vimini	Wicker	Vimine	Wicker	ok
+Cesteria	Rattan	Rattan	Rattan	Rattan	ok
+Cesteria	Bambù	Bamboo	Bambusoideae	Bamboo	ok
+Cesteria	Giunco	Rush	Juncus	Juncus	ok
+Cesteria	Rafia	Raffia	Raphia (botanica)	Raffia palm	ok
+Cesteria	Salice da vimini	Osier	Salix viminalis	Salix viminalis	ok
+Cesteria	Paglia	Straw	Paglia	Straw	ok
+Cesteria	Foglie di palma	Palm leaves	Arecaceae	Arecaceae	ok
+Cesteria	Tecniche:	Techniques			ok
+Cesteria	Intreccio	Weaving	Cesteria	Basket weaving	ok
+Cesteria	Cesteria a spirale	Coiling		Basket weaving	ok
+Cesteria	Intreccio della paglia	Straw plaiting		Straw plaiting	ok
+Cesteria	Impagliatura delle sedie	Chair caning		Caning (furniture)	ok
+Cesteria	Bambola di grano	Corn dolly		Corn dolly	ok
+Cesteria	Oggetti:	Objects			ok
+Cesteria	Cesto	Basket	Cesto	Basket	ok
+Cesteria	Stuoia	Mat	Zerbino	Mat	ok
+Cesteria	Gerla	Pack basket		Pack basket	ok
+Cesteria	Nassa	Fish trap	Nassa (pesca)	Fish trap	ok
+Cesteria	Setaccio	Sieve	Setaccio	Sieve	ok
+Cesteria	Canestro da picnic	Picnic basket	Cestino da picnic	Picnic basket	ok
+Cesteria	Culla di vimini	Moses basket		Bassinet	ok
+Cesteria	Tradizioni:	Traditions			ok
+Cesteria	Cesti dei nativi americani	Native American basketry	Cesteria	Basket weaving	ok
+Cesteria	Cesti zulu	Zulu baskets	Zulu	Zulu people	ok
+Cesteria	Cesti sweetgrass	Sweetgrass baskets		Gullah	ok
+Cesteria	Cesteria giapponese di bambù	Japanese bamboo weaving		Japanese bamboo weaving	ok
+Cesteria	Stuoia fine samoana	ʻIe tōga		ʻIe tōga	ok
+Botti barche e carri	Botti:	Barrels			ok
+Botti barche e carri	Bottaio	Cooper	Bottaio	Cooper (profession)	ok
+Botti barche e carri	Botte	Barrel	Botte	Barrel	ok
+Botti barche e carri	Doga	Stave		Stave (wood)	ok
+Botti barche e carri	Barrique	Barrique	Barrique	Oak (wine)	ok
+Botti barche e carri	Tino	Vat		Barrel	ok
+Botti barche e carri	Barche:	Boats			ok
+Botti barche e carri	Maestro d'ascia	Shipwright		Shipbuilding	ok
+Botti barche e carri	Fasciame a clinker	Clinker	Clinker (nautica)	Clinker (boat building)	ok
+Botti barche e carri	Fasciame a paro	Carvel		Carvel (boat building)	ok
+Botti barche e carri	Calafataggio	Caulking	Calafataggio	Caulk	ok
+Botti barche e carri	Gondola	Gondola	Gondola	Gondola	ok
+Botti barche e carri	Dhow	Dhow	Dau (imbarcazione)	Dhow	ok
+Botti barche e carri	Canoa di corteccia	Bark canoe		Canoe	ok
+Botti barche e carri	Piroga	Dugout canoe	Cayuco	Dugout canoe	ok
+Botti barche e carri	Carri e ruote:	Carts and wheels			ok
+Botti barche e carri	Carradore	Wheelwright		Wheelwright	ok
+Botti barche e carri	Ruota a raggi	Spoked wheel		Wire wheel	ok
+Botti barche e carri	Carrozza	Carriage	Carrozza	Carriage	ok
+Botti barche e carri	Carretto siciliano	Sicilian cart	Carretto siciliano	Sicilian cart	ok
+Botti barche e carri	Slitta	Sled	Slitta	Sled	ok
+Botti barche e carri	Troika	Troika	Troika (veicolo)	Troika (driving)	ok
+Botti barche e carri	Altri oggetti di legno:	Other wooden objects			ok
+Botti barche e carri	Sci di legno	Wooden ski	Sci (attrezzo)	Ski	ok
+Botti barche e carri	Arco	Bow		Bow and arrow	ok
+Botti barche e carri	Boomerang	Boomerang	Boomerang	Boomerang	ok
+Botti barche e carri	Mazza da cricket	Cricket bat		Cricket bat	ok
+Botti barche e carri	Zoccoli	Clog	Zoccolo (calzatura)	Clog	ok
+Botti barche e carri	Pipa	Tobacco pipe	Pipa	Tobacco pipe	ok
+Fonderia artistica	Metodi:	Methods			ok
+Fonderia artistica	Fusione a cera persa	Lost-wax casting	Cera persa	Lost-wax casting	ok
+Fonderia artistica	Fusione in sabbia	Sand casting	Colata in sabbia	Sand casting	ok
+Fonderia artistica	Fusione a conchiglia	Permanent mold casting		Permanent mold casting	ok
+Fonderia artistica	Fusione in osso di seppia	Cuttlebone casting	Osso di seppia	Cuttlebone	ok
+Fonderia artistica	Colata	Casting		Casting	ok
+Fonderia artistica	Patina	Patina	Patina	Patina	ok
+Fonderia artistica	Materiali:	Materials			ok
+Fonderia artistica	Bronzo	Bronze	Bronzo	Bronze	ok
+Fonderia artistica	Ottone	Brass	Ottone (lega)	Brass	ok
+Fonderia artistica	Ghisa	Cast iron	Ghisa	Cast iron	ok
+Fonderia artistica	Peltro	Pewter	Peltro	Pewter	ok
+Fonderia artistica	Crogiolo	Crucible	Crogiolo	Crucible	ok
+Fonderia artistica	Lega	Alloy	Lega (metallurgia)	Alloy	ok
+Fonderia artistica	Campane:	Bells			ok
+Fonderia artistica	Campana	Bell	Campana	Bell	ok
+Fonderia artistica	Fonditore di campane	Bellfounding	Fusione delle campane	Bellfounding	ok
+Fonderia artistica	Carillon	Carillon	Carillon (batteria di campane)	Carillon	ok
+Fonderia artistica	Batacchio	Clapper	Battacio	Clapper (musical instrument)	ok
+Fonderia artistica	Bronzo da campane	Bell metal		Bell metal	ok
+Fonderia artistica	Bonshō	Bonshō	Bonshō	Bonshō	ok
+Fonderia artistica	Marinelli	Marinelli Bell Foundry	Pontificia fonderia di campane Marinelli	Pontificia Fonderia Marinelli	ok
+Fonderia artistica	Tradizioni:	Traditions			ok
+Fonderia artistica	Bronzi del Benin	Benin Bronzes	Bronzi del Benin	Benin Bronzes	ok
+Fonderia artistica	Bronzi di Chola	Chola bronzes		Chola art and architecture	ok
+Fonderia artistica	Dhokra	Dhokra		Dhokra	ok
+Fonderia artistica	Bronzi rituali cinesi	Chinese ritual bronzes	Bronzi rituali cinesi	Chinese ritual bronzes	ok
+Fonderia artistica	Bronzi di Igbo-Ukwu	Igbo-Ukwu bronzes		Archaeology of Igbo-Ukwu	ok
+Fonderia artistica	Bronzi di Riace	Riace bronzes	Bronzi di Riace	Riace bronzes	ok
+Rame ottone e stagno	Lavorazione della lastra:	Sheet working			ok
+Rame ottone e stagno	Lamiera	Sheet metal	Lamiera	Sheet metal	ok
+Rame ottone e stagno	Battitura	Planishing		Planishing	ok
+Rame ottone e stagno	Sbalzo e cesello	Repoussé and chasing	Sbalzo (arte)	Repoussé and chasing	ok
+Rame ottone e stagno	Imbutitura	Deep drawing	Imbutitura	Deep drawing	ok
+Rame ottone e stagno	Tornitura in lastra	Metal spinning	Tornitura in lastra	Metal spinning	ok
+Rame ottone e stagno	Brasatura dolce	Soldering	Brasatura	Soldering	ok
+Rame ottone e stagno	Rivetto	Rivet	Rivetto	Rivet	ok
+Rame ottone e stagno	Decorazione:	Decoration			ok
+Rame ottone e stagno	Ageminatura	Damascening	Agemina	Damascening	ok
+Rame ottone e stagno	Acquaforte su metallo	Etching	Acquaforte	Etching	ok
+Rame ottone e stagno	Champlevé	Champlevé	Champlevé	Champlevé	ok
+Rame ottone e stagno	Bidri	Bidriware	Bidri	Bidriware	ok
+Rame ottone e stagno	Koftgari	Koftgari		Damascening	ok
+Rame ottone e stagno	Placcatura in argento	Sheffield plate		Old Sheffield Plate	ok
+Rame ottone e stagno	Incisione su metallo	Engraving	Incisione	Engraving	ok
+Rame ottone e stagno	Mestieri:	Trades			ok
+Rame ottone e stagno	Calderaio	Coppersmith		Coppersmith	ok
+Rame ottone e stagno	Lattoniere	Tinsmith	Magnano (mestiere)	Tinsmith	ok
+Rame ottone e stagno	Peltraio	Pewterer	Peltro	Pewter	ok
+Rame ottone e stagno	Arrotino	Knife grinder		Knife sharpening	ok
+Rame ottone e stagno	Incisore	Engraver	Incisione	Engraving	ok
+Rame ottone e stagno	Oggetti e centri:	Objects and centres			ok
+Rame ottone e stagno	Paiolo	Cauldron	Calderone (cucina)	Cauldron	ok
+Rame ottone e stagno	Alambicco	Alembic	Alambicco	Alembic	ok
+Rame ottone e stagno	Lanterna	Lantern	Lanterna	Lantern	ok
+Rame ottone e stagno	Ottone di Moradabad	Moradabad	Moradabad	Moradabad	ok
+Rame ottone e stagno	Thatheras di Jandiala Guru	Jandiala Guru	Jandiala (Amritsar)	Jandiala Guru	ok
+Rame ottone e stagno	Latta messicana	Mexican tinwork		Mexican handcrafts and folk art	ok
+Stoffe	Cotone e lino:	Cotton and linen			ok
+Stoffe	Tela	Canvas	Canovaccio (tessuto)	Canvas	ok
+Stoffe	Denim	Denim	Denim	Denim	ok
+Stoffe	Chino	Chino cloth	Chino (tessuto)	Chino cloth	ok
+Stoffe	Mussola	Muslin	Mussola	Muslin	ok
+Stoffe	Popeline	Poplin	Popeline	Poplin	ok
+Stoffe	Percalle	Percale	Percalle	Percale	ok
+Stoffe	Seersucker	Seersucker	Seersucker	Seersucker	ok
+Stoffe	Gingham	Gingham		Gingham	ok
+Stoffe	Lana:	Wool			ok
+Stoffe	Flanella	Flannel	Flanella	Flannel	ok
+Stoffe	Tweed	Tweed	Tweed (tessuto)	Tweed	ok
+Stoffe	Loden	Loden		Loden cape	ok
+Stoffe	Gabardine	Gabardine	Gabardine	Gabardine	ok
+Stoffe	Feltro	Felt	Feltro	Felt	ok
+Stoffe	Harris Tweed	Harris Tweed		Harris tweed	ok
+Stoffe	Lana cotta	Boiled wool	Lana cotta	Boiled wool	ok
+Stoffe	Bouclé	Bouclé	Bouclé	Bouclé	ok
+Stoffe	Seta e stoffe leggere:	Silk and light fabrics			ok
+Stoffe	Chiffon	Chiffon	Chiffon	Chiffon (fabric)	ok
+Stoffe	Organza	Organza	Organza	Organza	ok
+Stoffe	Taffetà	Taffeta	Taffetà	Taffeta	ok
+Stoffe	Tulle	Tulle	Tulle (tessuto)	Tulle (netting)	ok
+Stoffe	Crêpe	Crêpe	Crêpe (tessuto)	Crêpe (textile)	ok
+Stoffe	Shantung	Shantung	Shantung	Shantung (fabric)	ok
+Stoffe	Georgette	Georgette	Georgette	Georgette (fabric)	ok
+Stoffe	Stoffe a pelo:	Pile fabrics			ok
+Stoffe	Velluto	Velvet	Velluto	Velvet	ok
+Stoffe	Velluto a coste	Corduroy	Velluto a coste	Corduroy	ok
+Stoffe	Ciniglia	Chenille fabric	Ciniglia	Chenille fabric	ok
+Stoffe	Spugna	Terrycloth	Spugna (tessile)	Terrycloth	ok
+Stoffe	Velveteen	Velveteen		Velveteen	ok
+Stoffe	Peluche	Plush	Peluche	Plush	ok
+Stoffe	Stoffe del mondo:	Fabrics of the world			ok
+Stoffe	Songket	Songket	Songket	Songket	ok
+Stoffe	Broccato di Banaras	Banarasi brocade		Banarasi sari	ok
+Stoffe	Kente	Kente cloth	Kente	Kente cloth	ok
+Stoffe	Tapa	Tapa cloth	Tapa (tessuto)	Tapa cloth	ok
+Stoffe	Barkcloth dell'Uganda	Barkcloth		Barkcloth	ok
+Stoffe	Pashmina	Pashmina	Pashmina	Pashmina (material)	ok
+Stoffe	Aso oke	Aso oke fabric		Aso oke	ok
+Stoffe	Jamdani	Jamdani		Jamdani	ok
+Stoffe	Motivi:	Patterns			ok
+Stoffe	Tartan	Tartan	Tartan	Tartan	ok
+Stoffe	Paisley	Paisley	Paisley (disegno)	Paisley (design)	ok
+Stoffe	Pied-de-poule	Houndstooth	Pied-de-poule	Houndstooth	ok
+Stoffe	Gessato	Pin stripes	Gessato	Pinstripes	ok
+Stoffe	Spina di pesce	Herringbone		Herringbone (cloth)	ok
+Stoffe	Pois	Polka dot	Pois	Polka dot	ok
+Stoffe	Argyle	Argyle		Argyle (pattern)	ok
+Merletto	Tipi:	Kinds			ok
+Merletto	Merletto a tombolo	Bobbin lace	Tombolo (merletto)	Bobbin lace	ok
+Merletto	Merletto ad ago	Needle lace		Needle lace	ok
+Merletto	Chiacchierino	Tatting	Chiacchierino	Tatting	ok
+Merletto	Macramè	Macramé	Macramè	Macramé	ok
+Merletto	Merletto a uncinetto	Crochet lace		Crochet	ok
+Merletto	Merletto meccanico	Machine-made lace		Leavers machine	ok
+Merletto	Filet	Filet lace		Filet lace	ok
+Merletto	Attrezzi e tecnica:	Tools and technique			ok
+Merletto	Fuselli	Lace bobbins	Rocchetto (filo)	Bobbin	ok
+Merletto	Tombolo	Lace pillow		Lace pillow	ok
+Merletto	Reticella	Reticella	Reticello	Reticella	ok
+Merletto	Centri:	Centres			ok
+Merletto	Merletto di Burano	Burano lace	Burano	Burano	ok
+Merletto	Merletto di Bruxelles	Brussels lace		Brussels lace	ok
+Merletto	Merletto di Chantilly	Chantilly lace		Chantilly lace	ok
+Merletto	Merletto di Alençon	Alençon lace		Alençon lace	ok
+Merletto	Merletto di Pago	Pag lace	Merletto di Pago	Pag lace	ok
+Merletto	Merletto di Honiton	Honiton lace		Honiton lace	ok
+Merletto	Merletto di Lefkara	Lefkaritika		Lefkara lace	ok
+Merletto	Merletto di Idrija	Idrija lace	Merletto di Idria	Idrija lace	ok
+Merletto	Tradizioni nel mondo:	World traditions			ok
+Merletto	Ñandutí	Ñandutí	Ñandutí	Ñandutí	ok
+Merletto	Oya	Oya		Oya (lace)	ok
+Merletto	Renda di Peniche	Peniche lace		Bobbin lace	ok
+Merletto	Merletto di Vologda	Vologda lace		Russian lace	ok
+Feltro e cappelleria	Feltro:	Felt			ok
+Feltro e cappelleria	Infeltrimento a umido	Wet felting		Felt	ok
+Feltro e cappelleria	Feltro ad ago	Needle felting		Needle felting	ok
+Feltro e cappelleria	Follatura	Fulling	Follatura	Fulling	ok
+Feltro e cappelleria	Gualchiera	Fulling mill	Follatura	Fulling	ok
+Feltro e cappelleria	Shyrdak	Shyrdak		Shyrdak	ok
+Feltro e cappelleria	Cappelli:	Hats			ok
+Feltro e cappelleria	Modista	Milliner		Hatmaking	ok
+Feltro e cappelleria	Cappellaio	Hatter		Hatmaking	ok
+Feltro e cappelleria	Cappello Panama	Panama hat	Panama (copricapo)	Panama hat	ok
+Feltro e cappelleria	Forma da cappello	Hat block		Hat block	ok
+Feltro e cappelleria	Borsalino	Borsalino	Borsalino	Borsalino	ok
+Feltro e cappelleria	Fascinator	Fascinator		Fascinator	ok
+Feltro e cappelleria	Avvelenamento dei cappellai	Erethism		Erethism	ok
+Feltro e cappelleria	Pellicce e piume:	Fur and feathers			ok
+Feltro e cappelleria	Pellicciaio	Furrier	Pelliccia (indumento)	Fur clothing	ok
+Feltro e cappelleria	Pelliccia	Fur	Pelliccia	Fur	ok
+Feltro e cappelleria	Visone	Mink	Neogale vison	American mink	ok
+Feltro e cappelleria	Arte plumaria	Featherwork		Featherwork	ok
+Feltro e cappelleria	Tassidermia	Taxidermy	Tassidermia	Taxidermy	ok
+Feltro e cappelleria	Commercio di pellicce	Fur trade	Commercio delle pellicce	Fur trade	ok
+Feltro e cappelleria	Pelliccia sintetica	Fake fur	Pelliccia ecologica	Fake fur	ok
+Feltro e cappelleria	Tappezzeria:	Upholstery			ok
+Feltro e cappelleria	Tappezziere	Upholsterer	Tappezzeria	Upholstery	ok
+Feltro e cappelleria	Crine	Horsehair		Horsehair	ok
+Feltro e cappelleria	Capitonné	Deep buttoning		Tufting	ok
+Feltro e cappelleria	Molle	Coil spring		Coil spring	ok
+Feltro e cappelleria	Materassaio	Mattress maker	Materasso	Mattress	ok
+Lavorazione della pietra	Mestieri:	Trades			ok
+Lavorazione della pietra	Scalpellino	Stonemason	Taglio della pietra	Stonemasonry	ok
+Lavorazione della pietra	Marmista	Marble worker		Marble sculpture	ok
+Lavorazione della pietra	Tagliatore di pietre	Lapidary		Lapidary	ok
+Lavorazione della pietra	Spaccapietre	Quarryman	Cava	Quarry	ok
+Lavorazione della pietra	Scultore	Sculptor	Scultura	Sculpture	ok
+Lavorazione della pietra	Tecniche:	Techniques			ok
+Lavorazione della pietra	Bugnato	Rustication	Rustico (architettura)	Rustication (architecture)	ok
+Lavorazione della pietra	Bocciardatura	Bush hammer	Bocciardatura	Bush hammer	ok
+Lavorazione della pietra	Scheggiatura	Knapping		Knapping	ok
+Lavorazione della pietra	Incisione di lapidi	Letter cutting	Epigrafia	Epigraphy	ok
+Lavorazione della pietra	Muro a secco	Dry stone	Muro a secco	Dry stone	ok
+Lavorazione della pietra	Pietre:	Stones			ok
+Lavorazione della pietra	Marmo di Carrara	Carrara marble	Marmo di Carrara	Carrara marble	ok
+Lavorazione della pietra	Granito	Granite	Granito	Granite	ok
+Lavorazione della pietra	Travertino	Travertine	Travertino	Travertine	ok
+Lavorazione della pietra	Ardesia	Slate	Ardesia	Slate	ok
+Lavorazione della pietra	Alabastro	Alabaster	Alabastro	Alabaster	ok
+Lavorazione della pietra	Pietra ollare	Soapstone	Steatite	Soapstone	ok
+Lavorazione della pietra	Ossidiana	Obsidian	Ossidiana	Obsidian	ok
+Lavorazione della pietra	Porfido	Porphyry	Porfido	Porphyry (geology)	ok
+Lavorazione della pietra	Pietre dure e intarsio:	Hardstone and inlay			ok
+Lavorazione della pietra	Commesso fiorentino	Pietra dura	Pietre dure	Pietra dura	ok
+Lavorazione della pietra	Parchin kari	Parchin kari	Pietre dure	Pietra dura	ok
+Lavorazione della pietra	Lapislazzuli	Lapis lazuli	Lapislazzuli	Lapis lazuli	ok
+Lavorazione della pietra	Malachite	Malachite	Malachite	Malachite	ok
+Lavorazione della pietra	Giada	Jade	Giada	Jade	ok
+Lavorazione della pietra	Cosmatesco	Cosmatesque	Stile cosmatesco	Cosmatesque	ok
+Lavorazione della pietra	Scagliola	Scagliola	Scagliola (gesso)	Scagliola	ok
+Lavorazione della pietra	Stucco e gesso:	Stucco and plaster			ok
+Lavorazione della pietra	Stucco	Stucco	Stucco	Stucco	ok
+Lavorazione della pietra	Gesso	Plaster	Gesso (materiale)	Plaster	ok
+Lavorazione della pietra	Stuccatore	Plasterer		Plasterer	ok
+Lavorazione della pietra	Calco in gesso	Plaster cast		Plaster cast	ok
+Lavorazione della pietra	Pargeting	Pargeting		Pargeting	ok
+Lavorazione della pietra	Tadelakt	Tadelakt	Tadelakt	Tadelakt	ok
+Lavorazione della pietra	Muqarnas	Muqarnas	Muqarnaṣ	Muqarnas	ok
+Lavorazione della pietra	Tradizioni:	Traditions			ok
+Lavorazione della pietra	Khachkar	Khachkar	Khachkar	Khachkar	ok
+Lavorazione della pietra	Scultura shona	Shona sculpture		Sculpture of Zimbabwe	ok
+Lavorazione della pietra	Macina	Millstone	Macina	Millstone	ok
+Lavorazione della pietra	Metate	Metate	Metate	Metate	ok
+Carta fatta a mano	Materie prime:	Raw materials			ok
+Carta fatta a mano	Cellulosa	Cellulose	Cellulosa	Cellulose	ok
+Carta fatta a mano	Stracci	Rags	Tessuto (materiale)	Textile	ok
+Carta fatta a mano	Gelso da carta	Paper mulberry	Broussonetia papyrifera	Paper mulberry	ok
+Carta fatta a mano	Papiro	Papyrus	Papiro	Papyrus	ok
+Carta fatta a mano	Pergamena	Parchment	Pergamena	Parchment	ok
+Carta fatta a mano	Canapa	Hemp		Hemp	ok
+Carta fatta a mano	Lavorazione:	Making			ok
+Carta fatta a mano	Fabbricazione della carta	Papermaking		Papermaking	ok
+Carta fatta a mano	Polpa di carta	Pulp	Polpa (carta)	Pulp (paper)	ok
+Carta fatta a mano	Telaio per carta	Papermaking mould		Papermaking	ok
+Carta fatta a mano	Vergatura	Laid paper		Laid paper	ok
+Carta fatta a mano	Collatura	Sizing		Sizing	ok
+Carta fatta a mano	Filigrana	Watermark	Filigrana (carta)	Watermark	ok
+Carta fatta a mano	Carte del mondo:	Papers of the world			ok
+Carta fatta a mano	Washi	Washi	Washi	Washi	ok
+Carta fatta a mano	Hanji	Hanji	Carta coreana	Korean paper	ok
+Carta fatta a mano	Xuan	Xuan paper		Xuan paper	ok
+Carta fatta a mano	Lokta	Lokta paper		Lokta paper	ok
+Carta fatta a mano	Amate	Amate	Amatl	Amate	ok
+Carta fatta a mano	Carta di Samarcanda	Samarkand paper		Samarkand paper	ok
+Carta fatta a mano	Carta di Fabriano	Fabriano paper	Fabriano	Fabriano	ok
+Carta fatta a mano	Lavori con la carta:	Paper crafts			ok
+Carta fatta a mano	Marmorizzazione	Paper marbling	Marmorizzazione	Paper marbling	ok
+Carta fatta a mano	Ebru	Ebru	Marmorizzazione	Paper marbling	ok
+Carta fatta a mano	Quilling	Quilling	Filigrana di carta	Quilling	ok
+Carta fatta a mano	Papel picado	Papel picado	Papel picado	Papel picado	ok
+Carta fatta a mano	Jianzhi	Chinese paper cutting		Chinese paper cutting	ok
+Carta fatta a mano	Wycinanki	Wycinanki		Slavic paper cutting	ok
+Carta fatta a mano	Pop-up	Pop-up book	Libro animato	Pop-up book	ok
+Carta fatta a mano	Decoupage	Decoupage	Découpage (arte)	Decoupage	ok
+Carta fatta a mano	Oggetti:	Objects			ok
+Carta fatta a mano	Lanterna di carta	Paper lantern	Lanterna di carta	Paper lantern	ok
+Carta fatta a mano	Aquilone	Kite	Aquilone	Kite	ok
+Carta fatta a mano	Ombrello di carta	Oil-paper umbrella		Oil-paper umbrella	ok
+Carta fatta a mano	Ventaglio	Hand fan	Ventaglio	Hand fan	ok
+Carta fatta a mano	Busta	Envelope	Busta	Envelope	ok
+Carta fatta a mano	Carta da parati	Wallpaper	Carta da parati	Wallpaper	ok
+Stampa artigianale	Stampa a rilievo:	Relief printing			ok
+Stampa artigianale	Xilografia	Woodcut	Xilografia	Woodcut	ok
+Stampa artigianale	Linoleografia	Linocut	Linoleografia	Linocut	ok
+Stampa artigianale	Ukiyo-e	Ukiyo-e	Ukiyo-e	Ukiyo-e	ok
+Stampa artigianale	Timbro	Rubber stamp	Timbro (strumento)	Rubber stamp	ok
+Stampa artigianale	Xilografia di testa	Wood engraving		Wood engraving	ok
+Stampa artigianale	Stampa tipografica	Letterpress printing		Letterpress printing	ok
+Stampa artigianale	Nianhua	New Year picture	Nianhua	New Year picture	ok
+Stampa artigianale	Incisione su lastra:	Intaglio printing			ok
+Stampa artigianale	Acquaforte	Etching	Acquaforte	Etching	ok
+Stampa artigianale	Bulino	Burin	Bulino	Burin (engraving)	ok
+Stampa artigianale	Puntasecca	Drypoint	Puntasecca	Drypoint	ok
+Stampa artigianale	Acquatinta	Aquatint	Acquatinta	Aquatint	ok
+Stampa artigianale	Mezzatinta	Mezzotint	Maniera nera	Mezzotint	ok
+Stampa artigianale	Calcografia	Intaglio		Intaglio (printmaking)	ok
+Stampa artigianale	Stampa in piano e a schermo:	Planographic and screen printing			ok
+Stampa artigianale	Litografia	Lithography	Litografia	Lithography	ok
+Stampa artigianale	Serigrafia	Screen printing	Serigrafia	Screen printing	ok
+Stampa artigianale	Risografia	Risograph		Risograph	ok
+Stampa artigianale	Monotipo	Monotyping	Monotipo (editoria)	Monotyping	ok
+Stampa artigianale	Cianotipia	Cyanotype	Cianotipia	Cyanotype	ok
+Stampa artigianale	Stencil	Stencil	Stencil	Stencil	ok
+Stampa artigianale	Bottega tipografica:	Print shop			ok
+Stampa artigianale	Caratteri mobili	Movable type	Stampa a caratteri mobili	Movable type	ok
+Stampa artigianale	Compositore	Typesetter	Composizione tipografica	Typesetting	ok
+Stampa artigianale	Torchio	Printing press	Torchio tipografico	Printing press	ok
+Stampa artigianale	Inchiostro da stampa	Printing ink	Stampa	Printing	ok
+Stampa artigianale	Compositoio	Composing stick		Composing stick	ok
+Stampa artigianale	Clicherie	Stereotype plate	Cliché (tipografia)	Stereotype (printing)	ok
+Stampa artigianale	Punzonista	Punchcutter	Punzone (tipografia)	Punchcutting	ok
+Stampa artigianale	Insegne e decorazione:	Signs and decoration			ok
+Stampa artigianale	Pittore di insegne	Sign painting		Sign painting	ok
+Stampa artigianale	Doratura su vetro	Glass gilding	Doratura	Gilding	ok
+Stampa artigianale	Fileteado	Fileteado	Fileteado	Fileteado	ok
+Stampa artigianale	Pinstriping	Pinstriping	Pinstriping	Pinstriping	ok
+Stampa artigianale	Truck art	Truck art in South Asia	Arte del camion nell'Asia meridionale	Truck art in South Asia	ok
+Stampa artigianale	Ex libris	Bookplate	Ex libris	Ex libris (bookplate)	ok
+Cartapesta e maschere	Cartapesta:	Papier-mâché			ok
+Cartapesta e maschere	Cartapesta	Papier-mâché	Cartapesta	Papier-mâché	ok
+Cartapesta e maschere	Cartapesta del Kashmir	Kashmir papier-mâché		Kashmir papier-mâché	ok
+Cartapesta e maschere	Cartapesta leccese	Lecce papier-mâché	Cartapesta	Papier-mâché	ok
+Cartapesta e maschere	Alebrije	Alebrije	Alebrije	Alebrije	ok
+Cartapesta e maschere	Piñata	Piñata	Pentolaccia	Piñata	ok
+Cartapesta e maschere	Falla di Valencia	Falles	Fallas	Fallas	ok
+Cartapesta e maschere	Maschere:	Masks			ok
+Cartapesta e maschere	Maschera	Mask	Maschera	Mask	ok
+Cartapesta e maschere	Maschere veneziane	Venetian masks	Carnevale di Venezia	Carnival of Venice	ok
+Cartapesta e maschere	Maschera nō	Noh mask	Nō	Noh	ok
+Cartapesta e maschere	Maschera di Barong	Barong mask	Barong (mitologia)	Barong (mythology)	ok
+Cartapesta e maschere	Maschere hahoe	Hahoe masks	Maschere coreane	Korean mask	ok
+Cartapesta e maschere	Topeng	Topeng		Topeng dances	ok
+Cartapesta e maschere	Maschera dell'Opera di Pechino	Peking opera mask	Opera di Pechino	Peking opera	ok
+Cartapesta e maschere	Burattini e bambole:	Puppets and dolls			ok
+Cartapesta e maschere	Marionetta	Marionette	Marionetta	Marionette	ok
+Cartapesta e maschere	Burattino	Puppet		Puppet	ok
+Cartapesta e maschere	Wayang	Wayang		Wayang	ok
+Cartapesta e maschere	Opera dei pupi	Opera dei pupi	Opera dei pupi		ok
+Cartapesta e maschere	Bambola di stoffa	Rag doll		Rag doll	ok
+Cartapesta e maschere	Bambola di porcellana	China doll		China doll	ok
+Cartapesta e maschere	Daruma	Daruma doll	Daruma	Daruma doll	ok
+Cartapesta e maschere	Bambole kachina	Kachina dolls		Kachina	ok
+Cartapesta e maschere	Carri e figure di festa:	Floats and festival figures			ok
+Cartapesta e maschere	Carro allegorico	Float	Carro allegorico	Float (parade)	ok
+Cartapesta e maschere	Giganti processionali	Processional giants	Giganti (folclore calabro-siciliano)	Processional giant	ok
+Cartapesta e maschere	Presepe napoletano	Neapolitan nativity scene	Presepe napoletano	Neapolitan nativity scene	ok
+Cartapesta e maschere	Presepe	Nativity scene	Presepe	Nativity scene	ok
+Cartapesta e maschere	Santon	Santon	Santons della Provenza	Santon (figurine)	ok
+Cartapesta e maschere	Lanterne di Zigong	Festival lanterns	Festa delle lanterne	Lantern Festival	ok
+Candele saponi e incensi	Candele:	Candles			ok
+Candele saponi e incensi	Candela	Candle	Candela (illuminazione)	Candle	ok
+Candele saponi e incensi	Fabbricazione delle candele	Candle making	Storia della fabbricazione delle candele	History of candle making	ok
+Candele saponi e incensi	Stoppino	Candle wick	Stoppino	Candle wick	ok
+Candele saponi e incensi	Cera d'api	Beeswax	Cera d'api	Beeswax	ok
+Candele saponi e incensi	Paraffina	Paraffin wax	Paraffina	Paraffin wax	ok
+Candele saponi e incensi	Candela profumata	Scented candle		Scented candle	ok
+Candele saponi e incensi	Cera:	Wax			ok
+Candele saponi e incensi	Ceroplastica	Wax sculpture	Ceroplastica	Wax sculpture	ok
+Candele saponi e incensi	Museo delle cere	Wax museum	Museo delle cere	Wax museum	ok
+Candele saponi e incensi	Ceralacca	Sealing wax	Ceralacca	Sealing wax	ok
+Candele saponi e incensi	Cera carnauba	Carnauba wax	Cera di carnauba	Carnauba wax	ok
+Candele saponi e incensi	Pysanka	Pysanka	Pisanka	Egg decorating in Slavic culture	ok
+Candele saponi e incensi	Sapone:	Soap			ok
+Candele saponi e incensi	Saponificazione	Saponification	Saponificazione	Saponification	ok
+Candele saponi e incensi	Sapone a freddo	Cold-process soap	Sapone	Soap	ok
+Candele saponi e incensi	Soda caustica	Lye	Idrossido di sodio	Sodium hydroxide	ok
+Candele saponi e incensi	Sapone di Marsiglia	Marseille soap	Sapone di Marsiglia	Marseille soap	ok
+Candele saponi e incensi	Sapone di Aleppo	Aleppo soap	Sapone di Aleppo	Aleppo soap	ok
+Candele saponi e incensi	Sapone di Nablus	Nabulsi soap		Nabulsi soap	ok
+Candele saponi e incensi	Sapone nero africano	African black soap		African black soap	ok
+Candele saponi e incensi	Sapone di Castiglia	Castile soap		Castile soap	ok
+Candele saponi e incensi	Incenso:	Incense			ok
+Candele saponi e incensi	Incenso	Incense	Incenso	Incense	ok
+Candele saponi e incensi	Incensiere	Censer	Incensiere	Censer	ok
+Candele saponi e incensi	Mirra	Myrrh	Mirra	Myrrh	ok
+Candele saponi e incensi	Olibano	Frankincense	Franchincenso	Frankincense	ok
+Candele saponi e incensi	Bastoncini d'incenso	Incense sticks	Incenso	Incense	ok
+Candele saponi e incensi	Kōdō	Kōdō	Kōdō	Kōdō	ok
+Candele saponi e incensi	Oud	Agarwood	Agarwood	Agarwood	ok
+Candele saponi e incensi	Copale	Copal	Copale	Copal	ok
+Candele saponi e incensi	Fuochi d'artificio:	Fireworks			ok
+Candele saponi e incensi	Fuochi d'artificio	Fireworks	Fuochi d'artificio	Fireworks	ok
+Candele saponi e incensi	Pirotecnico	Pyrotechnician	Pirotecnica	Pyrotechnics	ok
+Candele saponi e incensi	Petardo	Firecracker	Petardo (pirotecnica)	Firecracker	ok
+Candele saponi e incensi	Lanterna volante	Sky lantern	Lanterna volante	Sky lantern	ok
+Candele saponi e incensi	Stellina	Sparkler	Sparklers	Sparkler	ok
+Lacca	Materie:	Materials			ok
+Lacca	Lacca	Lacquer		Lacquer	ok
+Lacca	Albero della lacca	Toxicodendron vernicifluum	Toxicodendron vernicifluum	Toxicodendron vernicifluum	ok
+Lacca	Urushiolo	Urushiol	Urushiol	Urushiol	ok
+Lacca	Gommalacca	Shellac	Gommalacca	Shellac	ok
+Lacca	Tecniche:	Techniques			ok
+Lacca	Maki-e	Maki-e	Makie	Maki-e	ok
+Lacca	Raden	Raden		Raden	ok
+Lacca	Lacca intagliata	Carved lacquer		Carved lacquer	ok
+Lacca	Laccatura europea	Japanning		Japanning	ok
+Lacca	Coromandel	Coromandel lacquer	Paravento di Coromandel	Coromandel lacquer	ok
+Lacca	Kintsugi	Kintsugi	Kintsugi	Kintsugi	ok
+Lacca	Madreperla	Nacre	Madreperla	Nacre	ok
+Lacca	Scuole:	Schools			ok
+Lacca	Lacca di Wajima	Wajima lacquerware		Japanese lacquerware	ok
+Lacca	Lacca birmana	Burmese lacquerware		Lacquerware	ok
+Lacca	Lacca di Fuzhou	Fuzhou lacquerware		Lacquerware	ok
+Lacca	Miniatura di Palekh	Palekh miniature		Palekh miniature	ok
+Lacca	Lacca najeonchilgi	Najeonchilgi		Najeonchilgi	ok
+Lacca	Pittura laccata vietnamita	Vietnamese lacquer painting		Lacquerware	ok
+Lacca	Chochloma	Khokhloma		Khokhloma	ok
+Perline	Tipi di perline:	Kinds of beads			ok
+Perline	Perlina	Bead		Bead	ok
+Perline	Perline di vetro	Glass beads	Perle di vetro	Glass bead making	ok
+Perline	Conterie	Seed bead		Seed bead	ok
+Perline	Perline commerciali	Trade beads		Trade beads	ok
+Perline	Wampum	Wampum	Wampum	Wampum	ok
+Perline	Cauri	Cowrie shells		Shell money	ok
+Perline	Occhio di Allah	Nazar bead	Nazar (amuleto)	Nazar (amulet)	ok
+Perline	Tecniche:	Techniques			ok
+Perline	Infilatura	Bead stringing		Bead stringing	ok
+Perline	Punto peyote	Peyote stitch		Peyote stitch	ok
+Perline	Punto mattone	Brick stitch		Brick stitch	ok
+Perline	Telaio per perline	Bead weaving		Bead weaving	ok
+Perline	Ricamo di perline	Bead embroidery		Bead embroidery	ok
+Perline	Wire wrapping	Wire wrapped jewelry		Wire wrapped jewelry	ok
+Perline	Tradizioni:	Traditions			ok
+Perline	Perline masai	Maasai beadwork	Masai	Maasai people	ok
+Perline	Perline zulu	Zulu beadwork	Zulu	Zulu people	ok
+Perline	Perline yoruba	Yoruba beadwork		Yoruba art	ok
+Perline	Arte huichol	Huichol art		Huichol art	ok
+Perline	Perline dei nativi americani	Native American beadwork		Native American jewelry	ok
+Perline	Perline peranakan	Peranakan beadwork	Peranakan	Peranakans	ok
+Perline	Fili e nodi:	Threads and knots			ok
+Perline	Braccialetto dell'amicizia	Friendship bracelet		Friendship bracelet	ok
+Perline	Kumihimo	Kumihimo		Kumihimo	ok
+Perline	Nodo cinese	Chinese knotting		Chinese knotting	ok
+Perline	Maedeup	Maedeup	Nodi coreani	Korean knots	ok
+Perline	Scoubidou	Scoubidou	Scoubidou	Scoubidou	ok
+Perline	Passamaneria	Passementerie	Passamaneria	Passementerie	ok
+Perline	Nappa	Tassel	Nappa (ornamento)	Tassel	ok
+Perline	Quillwork	Quillwork		Quillwork	ok
+Botteghe e corporazioni	Imparare il mestiere:	Learning the trade			ok
+Botteghe e corporazioni	Artigiano	Artisan	Artigiano	Artisan	ok
+Botteghe e corporazioni	Apprendistato	Apprenticeship	Apprendistato	Apprenticeship	ok
+Botteghe e corporazioni	Garzone	Journeyman		Journeyman	ok
+Botteghe e corporazioni	Maestro artigiano	Master craftsman		Master craftsman	ok
+Botteghe e corporazioni	Capolavoro	Masterwork	Capolavoro	Masterpiece	ok
+Botteghe e corporazioni	Compagnonnage	Compagnons du Devoir		Compagnons du Devoir	ok
+Botteghe e corporazioni	Anni di vagabondaggio	Journeyman years		Wandering journeyman	ok
+Botteghe e corporazioni	Istruzione professionale	Vocational education		Vocational education	ok
+Botteghe e corporazioni	Corporazioni:	Guilds			ok
+Botteghe e corporazioni	Corporazione	Guild	Gilda (corporazione)	Guild	ok
+Botteghe e corporazioni	Arti di Firenze	Guilds of Florence	Arti di Firenze	Guilds of Florence	ok
+Botteghe e corporazioni	Livery company	Livery company	Livery Company	Livery company	ok
+Botteghe e corporazioni	Za	Za	Za (corporazione)	Za (guilds)	ok
+Botteghe e corporazioni	Hansa	Hanseatic League	Lega anseatica	Hanseatic League	ok
+Botteghe e corporazioni	Akhiyya	Ahi brotherhood	Ahî	Ahis	ok
+Botteghe e corporazioni	Scuole grandi di Venezia	Scuole Grandi of Venice	Scuola (Venezia)	Scuole Grandi of Venice	ok
+Botteghe e corporazioni	Luoghi:	Places			ok
+Botteghe e corporazioni	Bottega	Workshop	Officina meccanica	Workshop	ok
+Botteghe e corporazioni	Atelier	Atelier	Atelier	Atelier	ok
+Botteghe e corporazioni	Souk	Souk	Bazar	Bazaar	ok
+Botteghe e corporazioni	Manifattura	Manufactory	Attività manifatturiera	Manufacturing	ok
+Botteghe e corporazioni	Industria a domicilio	Putting-out system	Verlagssystem	Putting-out system	ok
+Botteghe e corporazioni	Distretto artigiano	Industrial district	Distretto industriale	Industrial district	ok
+Botteghe e corporazioni	Fiera dell'artigianato	Craft fair		Craft	ok
+Botteghe e corporazioni	Proteggere i saperi:	Safeguarding skills			ok
+Botteghe e corporazioni	Patrimonio immateriale	Intangible cultural heritage	Patrimonio culturale immateriale	Intangible cultural heritage	ok
+Botteghe e corporazioni	Tesoro nazionale vivente	Living National Treasure	Tesoro nazionale vivente	Living national treasure (Japan)	ok
+Botteghe e corporazioni	Mingei	Mingei	Mingei	Mingei	ok
+Botteghe e corporazioni	Arts and Crafts	Arts and Crafts movement	Arts and Crafts	Arts and Crafts movement	ok
+Botteghe e corporazioni	Marchio di fabbrica	Trademark	Marchio registrato	Trademark	ok
+Botteghe e corporazioni	Punzone	Hallmark	Marchio orafo	Hallmark	ok
+Botteghe e corporazioni	Indicazione geografica	Geographical indication	Indicazione geografica	Geographical indication	ok
+Botteghe e corporazioni	Lavorare in proprio:	Self-employment			ok
+Botteghe e corporazioni	Lavoro autonomo	Self-employment	Lavoro autonomo	Self-employment	ok
+Botteghe e corporazioni	Su commissione	Commission		Commission (art)	ok
+Botteghe e corporazioni	Etsy	Etsy	Etsy	Etsy	ok
+Botteghe e corporazioni	Cooperativa artigiana	Worker cooperative		Worker cooperative	ok
+Botteghe e corporazioni	Commercio equo	Fair trade	Commercio equo e solidale	Fair trade	ok
+Mestieri dell'edilizia	Struttura:	Structure			ok
+Mestieri dell'edilizia	Muratore	Bricklayer	Muratore	Bricklayer	ok
+Mestieri dell'edilizia	Carpentiere	Carpenter	Carpenteria	Carpentry	ok
+Mestieri dell'edilizia	Ferraiolo	Ironworker	Mastro ferraio	Ironworker	ok
+Mestieri dell'edilizia	Ponteggiatore	Scaffolder	Ponteggio	Scaffolding	ok
+Mestieri dell'edilizia	Gruista	Crane operator	Gru (macchinario)	Crane (machine)	ok
+Mestieri dell'edilizia	Saldatore	Welder		Welder	ok
+Mestieri dell'edilizia	Finiture:	Finishing			ok
+Mestieri dell'edilizia	Piastrellista	Tiler	Piastrella	Tile	ok
+Mestieri dell'edilizia	Intonacatore	Plasterer		Plasterer	ok
+Mestieri dell'edilizia	Imbianchino	House painter and decorator		House painter and decorator	ok
+Mestieri dell'edilizia	Vetraio	Glazier		Glazier	ok
+Mestieri dell'edilizia	Parquettista	Floor layer		Flooring	ok
+Mestieri dell'edilizia	Impianti:	Installations			ok
+Mestieri dell'edilizia	Idraulico	Plumber	Idraulico	Plumber	ok
+Mestieri dell'edilizia	Elettricista	Electrician	Elettricista	Electrician	ok
+Mestieri dell'edilizia	Termotecnico	Heating technician	HVAC	Heating, ventilation, and air conditioning	ok
+Mestieri dell'edilizia	Lattoniere	Tinsmith	Magnano (mestiere)	Tinsmith	ok
+Mestieri dell'edilizia	Ascensorista	Elevator mechanic		Elevator mechanic	ok
+Mestieri dell'edilizia	Antennista	Antenna installer	Antenna televisiva	Television antenna	ok
+Mestieri dell'edilizia	Tetti e altezze:	Roofs and heights			ok
+Mestieri dell'edilizia	Copritetto	Roofer		Roofer	ok
+Mestieri dell'edilizia	Impagliatore di tetti	Thatcher	Tetto di paglia	Thatching	ok
+Mestieri dell'edilizia	Spazzacamino	Chimney sweep	Spazzacamino	Chimney sweep	ok
+Mestieri dell'edilizia	Lavoro su fune	Rope access		Rope access	ok
+Mestieri dell'edilizia	Steeplejack	Steeplejack		Steeplejack	ok
+Mestieri dell'edilizia	Pulitore di finestre	Window cleaner		Window cleaner	ok
+Mestieri dell'edilizia	Terra e acqua:	Earth and water			ok
+Mestieri dell'edilizia	Scavatore di pozzi	Well digger	Pozzo	Well	ok
+Mestieri dell'edilizia	Palombaro	Commercial diver	Immersione professionale	Professional diving	ok
+Mestieri dell'edilizia	Minatore	Miner		Miner	ok
+Mestieri dell'edilizia	Brillamento mine	Shotfirer		Drilling and blasting	ok
+Mestieri dell'edilizia	Selciatore	Paver	Pavimentazione stradale	Road surface	ok
+Mestieri di strada	Vendere:	Selling			ok
+Mestieri di strada	Venditore ambulante	Street vendor	Venditore ambulante	Hawker (trade)	ok
+Mestieri di strada	Bancarella	Market stall	Bancarella	Market stall	ok
+Mestieri di strada	Merciaio ambulante	Peddler	Colportore	Peddler	ok
+Mestieri di strada	Strillone	Newspaper hawker		Newspaper hawker	ok
+Mestieri di strada	Fioraio	Florist		Floristry	ok
+Mestieri di strada	Pescivendolo	Fishmonger	Pescivendolo	Fishmonger	ok
+Mestieri di strada	Riparare e servire:	Mending and serving			ok
+Mestieri di strada	Lustrascarpe	Shoeshiner	Lustrascarpe	Shoeshiner	ok
+Mestieri di strada	Arrotino	Knife grinder		Knife sharpening	ok
+Mestieri di strada	Stagnino	Tinker		Tinker	ok
+Mestieri di strada	Scrivano pubblico	Public scribe		Scribe	ok
+Mestieri di strada	Materassaio	Mattress maker	Materasso	Mattress	ok
+Mestieri di strada	Trasportare:	Carrying			ok
+Mestieri di strada	Facchino	Porter	Portatore (mestiere)	Porter (carrier)	ok
+Mestieri di strada	Portatore d'acqua	Water carrier		Water carrier	ok
+Mestieri di strada	Risciò	Rickshaw	Risciò	Rickshaw	ok
+Mestieri di strada	Vetturino	Coachman	Cocchiere	Coachman	ok
+Mestieri di strada	Corriere in bicicletta	Bicycle messenger	Bike messenger	Bicycle messenger	ok
+Mestieri di strada	Rider	Delivery rider		Food delivery	ok
+Mestieri di strada	Mulattiere	Muleteer		Arriero	ok
+Mestieri di strada	Portantina	Litter	Lettiga	Litter (vehicle)	ok
+Mestieri di strada	Pulire e raccogliere:	Cleaning and collecting			ok
+Mestieri di strada	Netturbino	Waste collector	Netturbino	Waste collector	ok
+Mestieri di strada	Spazzino	Street sweeper	Spazzatrice	Street sweeper	ok
+Mestieri di strada	Raccoglitore di rifiuti	Waste picker		Waste picker	ok
+Mestieri di strada	Straccivendolo	Rag-and-bone man	Cenciaiolo	Rag-and-bone man	ok
+Mestieri di strada	Becchino	Gravedigger	Necroforo	Gravedigger	ok
+Mestieri di strada	Mestieri scomparsi:	Lost trades			ok
+Mestieri di strada	Lampionaio	Lamplighter		Lamplighter	ok
+Mestieri di strada	Svegliatore	Knocker-up	Svegliatore	Knocker-up	ok
+Mestieri di strada	Lavandaia	Washerwoman		Washerwoman	ok
+Mestieri di strada	Carbonaio	Charcoal burner	Carbonaio	Charcoal burner	ok
+Mestieri di strada	Venditore di ghiaccio	Iceman		Iceman (occupation)	ok
+Mestieri di strada	Banditore	Town crier	Banditore	Town crier	ok

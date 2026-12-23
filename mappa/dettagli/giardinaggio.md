@@ -21,7 +21,7 @@ Ortaggi adatti: Pomodorino, Lattuga, Peperoncino, Ravanello, Fagiolo nano, Frago
 Aromatiche: Basilico, Prezzemolo, Menta, Rosmarino, Timo, Erba cipollina, Salvia, Dragoncello
 Condizioni: Esposizione al sole, Vento, Drenaggio, Portata del balcone, Terriccio, Microclima
 Tecniche: Orto verticale, Idroponica, Irrigazione a goccia, Tralicci, Compostaggio in casa, Microortaggi, Luci per piante
-Coltivare in città: Agricoltura urbana, Orto comunitario, Tetto verde, Orto sul tetto, Orto quadrato, Organopónicos, Guerrilla gardening
+Coltivare in città: Agricoltura urbana, Orto comunitario, Tetto verde, Orto sul tetto, Orto quadrato, Organopónicos, Guerrilla gardening, Orticoltura urbana
 
 ## Consociazioni
 Abbinamenti classici: Tre sorelle, Pomodoro e basilico, Carota e cipolla, Tagete, Nasturzio, Milpa
@@ -75,7 +75,7 @@ Storia e simboli: Roseto, Guerra delle due rose, Rosa Tudor, Rosa d'oro, Simbolo
 ## Progetto del giardino
 Elementi: Vialetto, Aiuola, Bordura, Pergola, Fontana, Laghetto, Muretto, Gazebo
 Principi: Asse visivo, Prospettiva, Stanza da giardino, Schema dei colori, Fioritura scalare, Paesaggio preso in prestito
-Stili europei: Giardino all'italiana, Giardino alla francese, Giardino all'inglese, Hortus conclusus, Cottage garden, Giardino all'olandese
+Stili europei: Giardino all'italiana, Giardino alla francese, Giardino all'inglese, Hortus conclusus, Cottage garden, Giardino all'olandese, Giardino spagnolo
 Stili del mondo: Giardino giapponese, Giardino zen, Giardino cinese, Giardino persiano, Giardino moghul, Giardino islamico, Chinampa, Charbagh
 Tipi: Giardino roccioso, Giardino pensile, Giardino acquatico, Giardino sensoriale, Giardino della pioggia, Orto botanico, Giardino terapeutico, Giardino d'inverno
 Progettare: Rilievo, Analisi del suolo, Planimetria, Scelta delle piante, Architettura del paesaggio, Movimento New Perennial
@@ -177,3 +177,48 @@ Raccolta: Taglio obliquo, Stadio di raccolta, Giardino da taglio, Serra, Forzatu
 Farli durare: Durata in vaso, Conservante per fiori, Etilene, Catena del freddo, Senescenza, Tiosolfato d'argento
 Conservarli: Fiori pressati, Fiori secchi, Liofilizzazione, Oshibana, Erbario, Gel di silice
 Mercato: Asta di Aalsmeer, Asta olandese, Mercato dei fiori, Tulipomania, Fiori del Kenya, Fiori della Colombia, Slow flowers
+
+## Frutteto di casa
+Alberi e arbusti: Melo, Pero, Ciliegio, Pesco, Fico, Nocciolo, Lampone, Uva spina
+Impianto: Impollinazione dei fruttiferi, Portainnesto, Spalliera, Frutteto comunitario
+Cure: Potatura degli alberi da frutto, Innesto a gemma, Olio bianco, Raccolta della frutta
+
+## Fiori da aiuola
+Annuali: Petunia, Tagete, Zinnia, Bocca di leone, Alisso, Cosmea, Nigella, Impatiens
+Biennali e perenni: Viola del pensiero, Digitale, Malvarosa, Peonia, Hosta, Emerocallide, Garofano, Lupino
+Fiori d'autunno e d'inverno: Crisantemo, Dalia, Settembrino, Elleboro, Primula
+Graminacee e tappezzanti: Erba della pampa, Festuca glauca, Pachisandra, Pervinca minore, Bugula, Timo serpillo
+
+## Bulbose
+Di primavera: Tulipano, Narciso, Giacinto, Croco, Muscari, Bucaneve, Scilla, Fritillaria
+D'estate e d'autunno: Giglio, Gladiolo, Fresia, Canna indica, Begonia tuberosa, Amaryllis, Agapanto, Colchico
+Organi di riserva: Bulbo, Bulbo-tubero, Tubero, Rizoma, Radice tuberosa
+Coltivazione: Forzatura dei bulbi, Naturalizzazione, Piantabulbi, Bulbillo
+
+## Arbusti da fiore
+Terreno acido: Camelia, Azalea, Rododendro, Ortensia, Gardenia, Pieris
+Clima mediterraneo: Lavanda, Oleandro, Cisto, Rosmarino, Mirto, Viburno tino, Callistemon
+Fioriture di primavera: Lillà, Forsizia, Spirea, Weigela, Deutzia, Filadelfo, Cotogno giapponese, Kerria
+Estate e inverno: Ibisco cinese, Buddleja, Fucsia, Lagerstroemia, Calicanto, Amamelide, Mahonia
+
+## Rampicanti
+Da fiore: Glicine, Clematide, Bougainvillea, Falso gelsomino, Caprifoglio, Passiflora, Campsis, Pisello odoroso
+Da foglia: Edera, Vite americana, Parthenocissus tricuspidata, Actinidia kolomikta
+Come si arrampicano: Viticci, Fusti volubili, Radici aeree
+Sostegni: Pergola, Graticcio, Arco da giardino, Muro verde
+
+## Attrezzi da giardino
+Terreno: Vanga, Forca-vanga, Zappa, Rastrello, Paletta, Motozappa
+Taglio: Forbici da potatura, Troncarami, Tagliasiepi, Motosega, Tosaerba, Decespugliatore, Falce
+Trasporto e pulizia: Carriola, Soffiatore, Biotrituratore, Annaffiatoio, Secchio
+
+## Serre
+Tipi: Serra fredda, Letto caldo, Tunnel di plastica, Limonaia, Giardino d'inverno, Serra seminterrata, Campana
+Clima: Effetto serra, Ventilazione, Luci per piante, Ombreggiante
+Serre celebri: Kibble Palace, Crystal Palace, Eden Project, Gardens by the Bay, Serre reali di Laeken
+
+## Nemici del giardino
+Animali: Afidi, Cocciniglie, Chiocciole, Limacce, Ragnetto rosso, Grillotalpa, Oziorrinco, Popillia japonica
+Malattie: Oidio, Peronospora, Ruggine, Muffa grigia, Fumaggine, Moria delle piantine
+Infestanti: Erba infestante, Gramigna, Podagraria, Poligono giapponese
+Difesa naturale: Coccinelle, Crisopa, Sapone insetticida, Olio di neem, Hotel per insetti

@@ -36,16 +36,20 @@
 	Insalate	Salads	Insalata	Salad	ok
 	Salumi	Cured meats	Salume	Salumi	ok
 	Formaggi	Cheeses	Formaggio	Cheese	ok
-	Cucine del mondo:	World cuisines			ok
+	Cucine d'Europa e d'America:	Cuisines of Europe and the Americas			ok
 	Cucina italiana	Italian cuisine	Cucina italiana	Italian cuisine	ok
 	Cucina francese	French cuisine	Cucina francese	French cuisine	ok
+	Cucine europee	European cuisines	Cucina europea	European cuisine	ok
+	Cucina messicana	Mexican cuisine	Cucina messicana	Mexican cuisine	ok
+	Cucine americane	Cuisines of the Americas		Cuisine of the Americas	ok
+	Cucine d'Asia e d'Africa:	Cuisines of Asia and Africa			ok
 	Cucina cinese	Chinese cuisine	Cucina cinese	Chinese cuisine	ok
 	Cucina giapponese	Japanese cuisine	Cucina giapponese	Japanese cuisine	ok
+	Cucine asiatiche e del Pacifico	Asian and Pacific cuisines	Cucina asiatica	Asian cuisine	ok
+	Cucina thailandese	Thai cuisine	Cucina thailandese	Thai cuisine	ok
 	Cucina indiana	Indian cuisine	Cucina indiana	Indian cuisine	ok
-	Cucina messicana	Mexican cuisine	Cucina messicana	Mexican cuisine	ok
 	Cucina mediorientale	Middle Eastern cuisine	Cucina mediorientale	Middle Eastern cuisine	ok
 	Cucina africana	African cuisine	Cucina africana	African cuisine	ok
-	Cucina thailandese	Thai cuisine	Cucina thailandese	Thai cuisine	ok
 	Bevande:	Drinks			ok
 	Vino	Wine	Vino	Wine	ok
 	Birra	Beer	Birra	Beer	ok
@@ -57,7 +61,6 @@
 	Sapere:	Knowledge			ok
 	Gastronomia	Gastronomy	Gastronomia	Gastronomy	ok
 	Analisi sensoriale	Sensory analysis	Analisi sensoriale	Sensory analysis	ok
-	Igiene in cucina	Kitchen hygiene		Food safety	ok
 	Chimica della cucina	Kitchen chemistry	Gastronomia molecolare	Molecular gastronomy	ok
 Taglio	Tagli di verdure:	Vegetable cuts			ok
 Taglio	Julienne	Julienne		Julienning	ok
@@ -86,6 +89,7 @@ Taglio	Sfilettatura	Filleting	Filetto (taglio di carne)	Fillet (cut)	ok
 Taglio	Scalcatura	Carving		Meat carving	ok
 Taglio	Sashimi	Sashimi	Sashimi	Sashimi	ok
 Taglio	Carpaccio	Carpaccio	Carpaccio (gastronomia)	Carpaccio	ok
+Taglio	Tartare	Steak tartare	Tartare	Steak tartare	ok
 Taglio	Affilatura:	Sharpening			ok
 Taglio	Acciaino	Honing steel	Acciaino	Honing steel	ok
 Taglio	Pietra per affilare	Sharpening stone	Cote	Sharpening stone	ok
@@ -116,6 +120,7 @@ Bollitura	Court-bouillon	Court-bouillon	Court bouillon	Court-bouillon	ok
 Bollitura	Dashi	Dashi	Dashi	Dashi	ok
 Bollitura	Dado da brodo	Bouillon cube	Dado (cucina)	Bouillon cube	ok
 Bollitura	Consommé	Consommé	Brodo chiarificato	Consommé	ok
+Bollitura	Brodo di pollo	Chicken soup	Brodo di pollo	Chicken soup	ok
 Bollitura	Bolliti:	Boiled dishes			ok
 Bollitura	Bollito misto	Bollito misto	Bollito misto	Bollito misto	ok
 Bollitura	Pot-au-feu	Pot-au-feu	Pot-au-feu	Pot-au-feu	ok
@@ -154,15 +159,16 @@ Frittura	Pangrattato	Breadcrumbs	Pangrattato	Breadcrumbs	ok
 Frittura	Panko	Panko	Pangrattato	Breadcrumbs	ok
 Frittura	Infarinatura	Dredging		Dredging (cooking)	ok
 Frittura	Impanatura	Breading	Panatura	Breading	ok
+Frittura	Cotoletta	Cutlet		Cutlet	ok
 Frittura	Fritti salati:	Savoury fried foods			ok
-Frittura	Patate fritte	French fries	Patate fritte	French fries	ok
 Frittura	Tempura	Tempura	Tempura	Tempura	ok
 Frittura	Pollo fritto	Fried chicken	Pollo fritto	Fried chicken	ok
 Frittura	Fish and chips	Fish and chips	Fish and chips	Fish and chips	ok
-Frittura	Falafel	Falafel	Falafel	Falafel	ok
 Frittura	Arancini	Arancini	Arancino	Arancini	ok
 Frittura	Samosa	Samosa	Samosa	Samosa	ok
 Frittura	Acarajé	Acarajé	Acarajé	Acarajé	ok
+Frittura	Nugget di pollo	Chicken nugget	Nugget di pollo	Chicken nugget	ok
+Frittura	Frittella	Fritter		Fritter	ok
 Frittura	Fritti dolci:	Sweet fried foods			ok
 Frittura	Ciambella	Doughnut	Donut	Doughnut	ok
 Frittura	Churros	Churros	Churros	Churro	ok
@@ -177,6 +183,14 @@ Frittura	Padella	Frying pan	Padella	Frying pan	ok
 Frittura	Acroleina	Acrolein	Acroleina	Acrolein	ok
 Frittura	Acrilammide	Acrylamide	Acrilammide	Acrylamide	ok
 Frittura	Incendio di olio da cucina	Cooking oil fire		Class B fire	ok
+Frittura	Patate e verdure fritte:	Fried potatoes and vegetables			ok
+Frittura	Patate fritte	French fries	Patate fritte	French fries	ok
+Frittura	Falafel	Falafel	Falafel	Falafel	ok
+Frittura	Patatine	Potato chips	Patatine	Potato chips	ok
+Frittura	Anelli di cipolla	Onion ring	Anelli di cipolla	Onion ring	ok
+Frittura	Crocchetta	Croquette	Crocchetta	Croquette	ok
+Frittura	Rösti	Rösti	Rösti	Rösti	ok
+Frittura	Pakora	Pakora	Pakora	Pakora	ok
 Arrosto	Metodi:	Methods			ok
 Arrosto	Cottura al forno	Oven roasting	Arrosto	Roasting	ok
 Arrosto	Spiedo	Spit roasting	Spiedo	Rotisserie	ok
@@ -204,8 +218,6 @@ Arrosto	Riposo della carne	Resting		Carryover cooking	ok
 Arrosto	Fondo bruno	Gravy	Salsa gravy	Gravy	ok
 Arrosto	Deglassatura	Deglazing		Deglazing (cooking)	ok
 Arrosto	Arrosti del mondo:	Roasts of the world			ok
-Arrosto	Porchetta	Porchetta	Porchetta	Porchetta	ok
-Arrosto	Sunday roast	Sunday roast	Sunday roast	Sunday roast	ok
 Arrosto	Anatra alla pechinese	Peking duck	Anatra laccata alla pechinese	Peking duck	ok
 Arrosto	Asado	Asado	Asado	Asado	ok
 Arrosto	Kebab	Kebab	Kebab	Kebab	ok
@@ -218,6 +230,15 @@ Arrosto	Tandoor	Tandoor	Tandoor	Tandoor	ok
 Arrosto	Forno a legna	Wood-fired oven	Forno a legna	Wood-fired oven	ok
 Arrosto	Carbonella	Charcoal	Carbone vegetale	Charcoal	ok
 Arrosto	Churrasqueira	Churrasco grill	Churrasco	Churrasco	ok
+Arrosto	Forno ventilato	Convection oven		Convection oven	ok
+Arrosto	Cucina elettrica	Electric stove	Forno elettrico da cucina	Electric stove	ok
+Arrosto	Arrosti europei:	European roasts			ok
+Arrosto	Porchetta	Porchetta	Porchetta	Porchetta	ok
+Arrosto	Sunday roast	Sunday roast	Sunday roast	Sunday roast	ok
+Arrosto	Pollo arrosto	Roast chicken	Pollo arrosto	Roast chicken	ok
+Arrosto	Roast beef	Roast beef	Roast beef	Roast beef	ok
+Arrosto	Arrosticini	Arrosticini	Arrosticini	Arrosticini	ok
+Arrosto	Gyros	Gyros	Gyros	Gyros	ok
 Brasatura	Tecnica:	Technique			ok
 Brasatura	Calore umido	Moist heat	Brasato	Braising	ok
 Brasatura	Rosolatura	Searing		Searing	ok
@@ -250,6 +271,7 @@ Brasatura	Boeuf bourguignon	Beef bourguignon	Manzo alla borgognona	Beef bourguig
 Brasatura	Coq au vin	Coq au vin	Coq au vin	Coq au vin	ok
 Brasatura	Gulasch	Goulash	Gulasch	Goulash	ok
 Brasatura	Sauerbraten	Sauerbraten	Sauerbraten	Sauerbraten	ok
+Brasatura	Casserole	Casserole	Casserole	Casserole	ok
 Brasatura	Piatti dal mondo:	World dishes			ok
 Brasatura	Adobo filippino	Philippine adobo	Adobo filippino	Adobo (Filipino dish)	ok
 Brasatura	Birria	Birria		Birria	ok
@@ -257,6 +279,7 @@ Brasatura	Dongpo rou	Dongpo pork	Maiale Dongpo	Dongpo pork	ok
 Brasatura	Rendang	Rendang	Rendang	Rendang	ok
 Brasatura	Mole poblano	Mole poblano	Mole (salsa)	Mole (sauce)	ok
 Brasatura	Galbi-jjim	Galbi-jjim		Galbi-jjim	ok
+Brasatura	Polpette	Meatball		Meatball	ok
 Cottura a vapore	Principio:	Principle			ok
 Cottura a vapore	Vapore acqueo	Steam		Steam	ok
 Cottura a vapore	Calore latente	Latent heat	Calore latente	Latent heat	ok
@@ -281,6 +304,7 @@ Cottura a vapore	Mantou	Mantou	Mantou	Mantou	ok
 Cottura a vapore	Xiaolongbao	Xiaolongbao	Xiaolongbao	Xiaolongbao	ok
 Cottura a vapore	Momo	Momo	Momo (gastronomia)	Momo (food)	ok
 Cottura a vapore	Har gow	Har gow	Har gow	Har gow	ok
+Cottura a vapore	Dumpling	Dumpling		Dumpling	ok
 Cottura a vapore	Impasti di riso e mais:	Rice and corn doughs			ok
 Cottura a vapore	Tamale	Tamales	Tamales	Tamale	ok
 Cottura a vapore	Idli	Idli	Idli	Idli	ok
@@ -288,6 +312,7 @@ Cottura a vapore	Mochi	Mochi	Mochi	Mochi	ok
 Cottura a vapore	Zongzi	Zongzi	Zongzi	Zongzi	ok
 Cottura a vapore	Hallaca	Hallaca	Hallaca	Hallaca	ok
 Cottura a vapore	Puto	Puto		Puto (food)	ok
+Cottura a vapore	Torta di riso	Rice cake		Rice cake	ok
 Cottura a vapore	Altri piatti:	Other dishes			ok
 Cottura a vapore	Cuscus	Couscous	Cuscus	Couscous	ok
 Cottura a vapore	Chawanmushi	Chawanmushi	Chawanmushi	Chawanmushi	ok
@@ -348,6 +373,7 @@ Verdure	Parmigiana di melanzane	Parmigiana	Parmigiana di melanzane	Parmigiana	ok
 Verdure	Contorno	Side dish	Contorno	Side dish	ok
 Verdure	Namul	Namul	Namul	Namul	ok
 Verdure	Crudité	Crudités	Crudités	Crudités	ok
+Verdure	Purè di patate	Mashed potato	Purè di patate	Mashed potato	ok
 Carne	Bovini e ovini:	Cattle and sheep			ok
 Carne	Manzo	Beef	Manzo	Beef	ok
 Carne	Vitello	Veal		Veal	ok
@@ -362,19 +388,26 @@ Carne	Tacchino	Turkey	Carne di tacchino	Turkey as food	ok
 Carne	Anatra	Duck		Duck as food	ok
 Carne	Oca	Goose		Goose as food	ok
 Carne	Coniglio	Rabbit	Oryctolagus cuniculus domesticus	Domestic rabbit	ok
+Carne	Piccione	Squab		Squab	ok
+Carne	Carni bianche	White meat		White meat	ok
 Carne	Selvaggina e altre:	Game and others			ok
 Carne	Selvaggina	Game	Selvaggina	Game (hunting)	ok
 Carne	Cervo	Venison	Carne di cervo	Venison	ok
 Carne	Cinghiale	Wild boar	Sus scrofa	Wild boar	ok
 Carne	Carne di cavallo	Horse meat	Carne di cavallo	Horse meat	ok
 Carne	Insetti commestibili	Edible insects		Insects as food	ok
+Carne	Lumaca di Borgogna	Burgundy snail	Helix pomatia	Helix pomatia	ok
+Carne	Bushmeat	Bushmeat	Bushmeat	Bushmeat	ok
+Carne	Cosce di rana	Frog legs	Cosce di rana	Frog legs	ok
 Carne	Tagli:	Cuts			ok
-Carne	Filetto	Tenderloin		Beef tenderloin	ok
+Carne	Filetto	Beef tenderloin		Beef tenderloin	ok
 Carne	Controfiletto	Sirloin	Lombo (taglio di carne)	Sirloin steak	ok
 Carne	Costata	Rib eye		Rib eye steak	ok
 Carne	Bistecca alla fiorentina	Florentine steak	Bistecca alla fiorentina	Bistecca alla fiorentina	ok
 Carne	Pancia di maiale	Pork belly		Pork belly	ok
-Carne	Frattaglie	Offal	Frattaglie	Offal	ok
+Carne	Bistecca	Steak		Steak	ok
+Carne	Bavetta	Flank steak		Flank steak	ok
+Carne	Filet mignon	Filet mignon		Filet mignon	ok
 Carne	Lavorazione:	Processing			ok
 Carne	Macellazione	Slaughter	Macellazione	Animal slaughter	ok
 Carne	Macelleria	Butchery	Macellaio	Butcher	ok
@@ -382,16 +415,22 @@ Carne	Frollatura	Ageing	Frollatura	Beef aging	ok
 Carne	Carne macinata	Ground meat	Carne macinata	Ground meat	ok
 Carne	Refrigerazione	Refrigeration	Refrigerazione	Refrigeration	ok
 Carne	Marezzatura	Marbling	Marezzatura (carne)	Marbled meat	ok
-Carne	Regole religiose:	Religious rules			ok
+Carne	Macellaio	Butcher	Macellaio	Butcher	ok
+Carne	Regole e tabù:	Rules and taboos			ok
 Carne	Halal	Halal	Ḥalāl	Halal	ok
 Carne	Casherut	Kosher rules	Casherut	Kashrut	ok
 Carne	Tabù alimentari	Food taboos	Tabù alimentare	Food and drink prohibitions	ok
 Carne	Jhatka	Jhatka		Jhatka	ok
-Carne	Alternative:	Alternatives			ok
-Carne	Carne coltivata	Cultured meat	Carne coltivata	Cultured meat	ok
-Carne	Sostituti della carne	Meat substitutes		Meat alternative	ok
-Carne	Hamburger vegetale	Veggie burger	Hamburger vegetariano	Veggie burger	ok
-Carne	Seitan	Seitan	Seitan	Seitan	ok
+Carne	Carne di cane	Dog meat	Carne di cane	Dog meat	ok
+Carne	Carne di gatto	Cat meat	Carne di gatto	Cat meat	ok
+Carne	Frattaglie:	Offal			ok
+Carne	Frattaglie	Offal	Frattaglie	Offal	ok
+Carne	Fegato	Liver as food	Fegato (alimento)	Liver as food	ok
+Carne	Trippa	Tripe	Trippa	Tripe	ok
+Carne	Animella	Sweetbread	Animella	Sweetbread	ok
+Carne	Sangue	Blood as food	Sangue (alimento)	Blood as food	ok
+Carne	Rognone	Kidney	Rognone	Kidneys as food	ok
+Carne	Lingua di bue	Beef tongue		Beef tongue	ok
 Pesce	Pesci di mare:	Sea fish			ok
 Pesce	Tonno	Tuna		Tuna	ok
 Pesce	Merluzzo	Cod	Merluzzo	Cod	ok
@@ -400,6 +439,7 @@ Pesce	Acciuga	Anchovy		Anchovies as food	ok
 Pesce	Sgombro	Mackerel		Mackerel as food	ok
 Pesce	Branzino	Sea bass	Dicentrarchus labrax	European seabass	ok
 Pesce	Orata	Gilt-head bream	Sparus aurata	Gilt-head bream	ok
+Pesce	Nasello	Hake	Nasello	Hake	ok
 Pesce	Pesci di acqua dolce:	Freshwater fish			ok
 Pesce	Trota	Trout	Trota	Trout	ok
 Pesce	Salmone	Salmon		Salmon as food	ok
@@ -407,6 +447,7 @@ Pesce	Carpa	Carp		Carp	ok
 Pesce	Tilapia	Tilapia		Tilapia	ok
 Pesce	Anguilla	Eel		Eel as food	ok
 Pesce	Persico	Perch	Perca (zoologia)	Perch	ok
+Pesce	Tinca	Tench	Tinca tinca	Tench	ok
 Pesce	Molluschi:	Molluscs			ok
 Pesce	Cozza	Mussel		Mussel	ok
 Pesce	Vongola	Clam	Vongola	Clam	ok
@@ -415,19 +456,25 @@ Pesce	Capasanta	Scallop	Pectinidae	Scallop	ok
 Pesce	Polpo	Octopus		Octopus as food	ok
 Pesce	Calamaro	Squid		Squid as food	ok
 Pesce	Seppia	Cuttlefish	Sepiidae	Cuttlefish	ok
-Pesce	Crostacei:	Crustaceans			ok
+Pesce	Frutti di mare	Seafood		Seafood	ok
+Pesce	Crostacei e altri animali:	Crustaceans and other animals			ok
 Pesce	Gambero	Shrimp		Shrimp and prawn as food	ok
 Pesce	Aragosta	Lobster		Lobster as food	ok
 Pesce	Granchio	Crab		Crab meat	ok
 Pesce	Scampo	Langoustine	Nephrops norvegicus	Nephrops norvegicus	ok
+Pesce	Percebes	Goose barnacles	Pollicipes pollicipes	Pollicipes pollicipes	ok
+Pesce	Mazzancolla tropicale	Whiteleg shrimp	Penaeus vannamei	Whiteleg shrimp	ok
+Pesce	Gambero boreale	Northern prawn	Pandalus borealis	Pandalus borealis	ok
+Pesce	Medusa	Jellyfish as food		Jellyfish as food	ok
 Pesce	Conservazione:	Preservation			ok
 Pesce	Baccalà	Salt cod	Baccalà	Dried and salted cod	ok
 Pesce	Stoccafisso	Stockfish	Stoccafisso	Stockfish	ok
 Pesce	Salmone affumicato	Smoked salmon	Salmone affumicato	Smoked salmon	ok
-Pesce	Caviale	Caviar	Caviale	Caviar	ok
 Pesce	Aringa marinata	Pickled herring		Pickled herring	ok
-Pesce	Bottarga	Bottarga	Bottarga	Bottarga	ok
 Pesce	Salsa di pesce	Fish sauce	Salsa di pesce	Fish sauce	ok
+Pesce	Pesce essiccato	Dried fish		Dried fish	ok
+Pesce	Pesce salato	Salted fish		Salted fish	ok
+Pesce	Surimi	Surimi	Surimi	Surimi	ok
 Pesce	Piatti:	Dishes			ok
 Pesce	Sushi	Sushi	Sushi	Sushi	ok
 Pesce	Ceviche	Ceviche	Ceviche	Ceviche	ok
@@ -436,12 +483,15 @@ Pesce	Cacciucco	Cacciucco	Cacciucco	Cacciucco	ok
 Pesce	Fish and chips	Fish and chips	Fish and chips	Fish and chips	ok
 Pesce	Moqueca	Moqueca	Moqueca	Moqueca	ok
 Pesce	Poke	Poke	Poke (gastronomia)	Poke (dish)	ok
-Pesce	Scelta e sicurezza:	Choice and safety			ok
+Pesce	Scelta e lavorazione:	Selection and processing			ok
 Pesce	Frodo di specie	Seafood mislabelling		Seafood mislabelling	ok
 Pesce	Anisakis	Anisakis	Anisakis	Anisakis	ok
 Pesce	Pesca sostenibile	Sustainable seafood	Pesce sostenibile	Sustainable seafood	ok
 Pesce	Mercurio nel pesce	Mercury in fish	Mercurio nei pesci	Mercury in fish	ok
 Pesce	Fugu	Fugu	Fugu (gastronomia)	Fugu	ok
+Pesce	Filetto di pesce	Fish fillet	Filetto di pesce	Fish fillet	ok
+Pesce	Lavorazione del pesce	Fish processing		Fish processing	ok
+Pesce	Mercato del pesce	Fish market	Mercato ittico	Fish market	ok
 Legumi	Fagioli:	Beans			ok
 Legumi	Fagiolo comune	Common bean	Phaseolus vulgaris	Phaseolus vulgaris	ok
 Legumi	Fagiolo dell'occhio	Black-eyed pea		Black-eyed pea	ok
@@ -487,6 +537,13 @@ Legumi	Farinata	Farinata	Farinata	Farinata	ok
 Legumi	Ful medames	Ful medames	Ful (gastronomia)	Ful medames	ok
 Legumi	Chili con carne	Chili con carne	Chili con carne	Chili con carne	ok
 Legumi	Cassoulet	Cassoulet	Cassoulet	Cassoulet	ok
+Legumi	Alternative alla carne:	Meat alternatives			ok
+Legumi	Carne coltivata	Cultured meat	Carne coltivata	Cultured meat	ok
+Legumi	Sostituti della carne	Meat substitutes		Meat alternative	ok
+Legumi	Hamburger vegetale	Veggie burger	Hamburger vegetariano	Veggie burger	ok
+Legumi	Seitan	Seitan	Seitan	Seitan	ok
+Legumi	Proteine vegetali testurizzate	Textured vegetable protein		Textured vegetable protein	ok
+Legumi	Tofurky	Tofurky		Tofurky	ok
 Spezie	Semi e frutti:	Seeds and fruits			ok
 Spezie	Pepe nero	Black pepper	Piper nigrum	Black pepper	ok
 Spezie	Cumino	Cumin	Cuminum cyminum	Cumin	ok
@@ -536,11 +593,15 @@ Spezie	Isole delle spezie	Spice Islands	Molucche	Maluku Islands	ok
 Spezie	Compagnia delle Indie orientali	Dutch East India Company	Compagnia olandese delle Indie orientali	Dutch East India Company	ok
 Spezie	Via dell'incenso	Incense trade route	Via dell'incenso	Incense trade route	ok
 Spezie	Scambio colombiano	Columbian exchange	Scambio colombiano	Columbian exchange	ok
-Spezie	Uso:	Use			ok
+Spezie	Sale e attrezzi:	Salt and tools			ok
 Spezie	Mortaio e pestello	Mortar and pestle	Mortaio (utensile)	Mortar and pestle	ok
 Spezie	Tostatura delle spezie	Tadka		Tempering (spices)	ok
 Spezie	Macinapepe	Pepper mill		Burr mill	ok
 Spezie	Bouquet garni	Bouquet garni	Mazzetto aromatico	Bouquet garni	ok
+Spezie	Sale da cucina	Table salt	Sale da cucina	Salt	ok
+Spezie	Sale marino	Sea salt		Sea salt	ok
+Spezie	Sale rosa dell'Himalaya	Himalayan salt	Sale rosa dell'Himalaya	Himalayan salt	ok
+Spezie	Fior di sale	Fleur de sel		Fleur de sel	ok
 Latticini	Latte:	Milk			ok
 Latticini	Latte vaccino	Cow's milk	Latte	Milk	ok
 Latticini	Latte di capra	Goat milk	Latte caprino	Goat milk	ok
@@ -549,6 +610,7 @@ Latticini	Latte di bufala	Buffalo milk	Latte bufalino	Buffalo milk	ok
 Latticini	Latte di cammella	Camel milk	Latte di cammella	Camel milk	ok
 Latticini	Latte condensato	Condensed milk	Latte condensato	Condensed milk	ok
 Latticini	Latte in polvere	Powdered milk	Latte in polvere	Powdered milk	ok
+Latticini	Latte al cioccolato	Chocolate milk	Latte al cioccolato	Chocolate milk	ok
 Latticini	Panna e burro:	Cream and butter			ok
 Latticini	Panna	Cream	Panna	Cream	ok
 Latticini	Burro	Butter	Burro	Butter	ok
@@ -586,6 +648,13 @@ Latticini	Siero di latte	Whey	Siero di latte	Whey	ok
 Latticini	Intolleranza al lattosio	Lactose intolerance	Intolleranza al lattosio	Lactose intolerance	ok
 Latticini	Grasso del latte	Butterfat		Butterfat	ok
 Latticini	Lattobacilli	Lactobacilli	Lactobacillus	Lactobacillus	ok
+Latticini	Alternative vegetali:	Plant-based alternatives			ok
+Latticini	Sostituti del latte	Milk substitute		Milk substitute	ok
+Latticini	Latte d'avena	Oat milk		Oat milk	ok
+Latticini	Creamer per caffè	Non-dairy creamer		Non-dairy creamer	ok
+Latticini	Latte di riso	Rice milk	Latte di riso	Rice milk	ok
+Latticini	Latte di mandorla	Almond milk	Latte di mandorla	Almond milk	ok
+Latticini	Formaggio vegano	Vegan cheese		Vegan cheese	ok
 Cereali	Principali:	Major cereals			ok
 Cereali	Frumento	Wheat	Triticum	Wheat	ok
 Cereali	Riso	Rice	Riso (alimento)	Rice	ok
@@ -593,6 +662,7 @@ Cereali	Mais	Maize	Zea mays	Maize	ok
 Cereali	Orzo	Barley	Hordeum vulgare	Barley	ok
 Cereali	Avena	Oat	Avena sativa	Oat	ok
 Cereali	Segale	Rye	Secale cereale	Rye	ok
+Cereali	Alimento di base	Staple food	Alimento di base	Staple food	ok
 Cereali	Antichi e minori:	Ancient and minor cereals			ok
 Cereali	Farro	Farro	Farro	Farro	ok
 Cereali	Spelta	Spelt	Triticum aestivum spelta	Spelt	ok
@@ -641,12 +711,16 @@ Cereali	Parboilizzazione	Parboiling	Riso parboiled	Parboiled rice	ok
 Cereali	Glutine	Gluten	Glutine	Gluten	ok
 Cereali	Maltazione	Malting	Maltazione	Malting	ok
 Cereali	Riso bianco	White rice		White rice	ok
+Cereali	Chicco	Grain		Grain	ok
+Cereali	Cereali decorticati	Groats		Groat (grain)	ok
 Uova	Tipi:	Kinds			ok
 Uova	Uovo di gallina	Chicken egg	Uovo (alimento)	Eggs as food	ok
 Uova	Uovo di quaglia	Quail egg	Uovo di quaglia	Quail eggs	ok
 Uova	Uovo di anatra	Duck egg		Duck as food	ok
 Uova	Uovo di struzzo	Ostrich egg		Ostrich egg	ok
 Uova	Uova di pesce	Roe	Uova di pesce	Roe	ok
+Uova	Caviale	Caviar	Caviale	Caviar	ok
+Uova	Bottarga	Bottarga	Bottarga	Bottarga	ok
 Uova	Parti:	Parts			ok
 Uova	Tuorlo	Yolk	Tuorlo	Yolk	ok
 Uova	Albume	Egg white	Albume	Egg white	ok
@@ -668,6 +742,7 @@ Uova	Shakshuka	Shakshuka	Shakshuka	Shakshouka	ok
 Uova	Uova alla Benedict	Eggs Benedict	Uova alla Benedict	Eggs Benedict	ok
 Uova	Tamagoyaki	Tamagoyaki	Tamagoyaki	Tamagoyaki	ok
 Uova	Quiche	Quiche	Quiche	Quiche	ok
+Uova	French toast	French toast	French toast	French toast	ok
 Uova	Funzioni in cucina:	Uses in cooking			ok
 Uova	Emulsione	Emulsion	Emulsione	Emulsion	ok
 Uova	Meringa	Meringue	Meringa	Meringue	ok
@@ -675,6 +750,7 @@ Uova	Maionese	Mayonnaise	Maionese	Mayonnaise	ok
 Uova	Soufflé	Soufflé	Soufflé	Soufflé	ok
 Uova	Crema pasticcera	Custard	Crema (dolce al cucchiaio)	Custard	ok
 Uova	Zabaione	Zabaglione	Zabaione	Zabaione	ok
+Uova	Sostituti dell'uovo	Egg substitutes		Egg substitutes	ok
 Uova	Conservazione:	Preservation			ok
 Uova	Uovo centenario	Century egg	Uovo centenario	Century egg	ok
 Uova	Uova sotto sale	Salted duck egg		Salted duck egg	ok
@@ -737,6 +813,8 @@ Frutta	Frutta essiccata	Dried fruit	Frutta essiccata	Dried fruit	ok
 Frutta	Frutta candita	Candied fruit	Canditura	Candied fruit	ok
 Frutta	Composta	Compote	Composta (cucina)	Compote	ok
 Frutta	Smoothie	Smoothie	Frullato	Smoothie	ok
+Frutta	Sidro	Cider	Sidro	Cider	ok
+Frutta	Kompot	Kompot	Kompot	Kompot	ok
 Frutta	Maturazione:	Ripening			ok
 Frutta	Etilene	Ethylene		Ethylene (plant hormone)	ok
 Frutta	Frutti climaterici	Climacteric fruits	Frutto climaterico	Climacteric (botany)	ok
@@ -754,9 +832,9 @@ Oli e grassi	Olio di arachidi	Peanut oil	Olio di semi di arachide	Peanut oil	ok
 Oli e grassi	Olio di mais	Corn oil	Olio di semi di mais	Corn oil	ok
 Oli e grassi	Olio di soia	Soybean oil	Olio di semi di soia	Soybean oil	ok
 Oli e grassi	Olio di colza	Rapeseed oil	Olio di colza	Rapeseed oil	ok
-Oli e grassi	Olio di sesamo	Sesame oil	Olio di semi di sesamo	Sesame oil	ok
-Oli e grassi	Olio di vinaccioli	Grape seed oil	Olio di vinaccioli	Grape seed oil	ok
-Oli e grassi	Olio di argan	Argan oil	Olio di argan	Argan oil	ok
+Oli e grassi	Olio di semi di cotone	Cottonseed oil	Olio di semi di cotone	Cottonseed oil	ok
+Oli e grassi	Olio di cartamo	Safflower oil	Carthamus tinctorius	Safflower	ok
+Oli e grassi	Olio di crusca di riso	Rice bran oil	Olio di riso	Rice bran oil	ok
 Oli e grassi	Grassi animali:	Animal fats			ok
 Oli e grassi	Burro	Butter	Burro	Butter	ok
 Oli e grassi	Strutto	Lard	Strutto	Lard	ok
@@ -783,6 +861,14 @@ Oli e grassi	Irrancidimento	Rancidification	Irrancidimento	Rancidification	ok
 Oli e grassi	Emulsione	Emulsion	Emulsione	Emulsion	ok
 Oli e grassi	Acidità	Acidity	Numero di acidità	Acid value	ok
 Oli e grassi	Acidi grassi	Fatty acids	Acidi grassi	Fatty acid	ok
+Oli e grassi	Oli da condimento:	Finishing oils			ok
+Oli e grassi	Olio di sesamo	Sesame oil	Olio di semi di sesamo	Sesame oil	ok
+Oli e grassi	Olio di vinaccioli	Grape seed oil	Olio di vinaccioli	Grape seed oil	ok
+Oli e grassi	Olio di argan	Argan oil	Olio di argan	Argan oil	ok
+Oli e grassi	Olio di noci	Walnut oil	Olio di noci	Walnut oil	ok
+Oli e grassi	Olio di semi di zucca	Pumpkin seed oil	Olio di semi di zucca	Pumpkin seed oil	ok
+Oli e grassi	Olio di lino	Linseed oil	Olio di lino	Linseed oil	ok
+Oli e grassi	Olio di perilla	Perilla oil		Perilla oil	ok
 Zucchero e miele	Zuccheri:	Sugars			ok
 Zucchero e miele	Zucchero bianco	White sugar	Zucchero bianco	White sugar	ok
 Zucchero e miele	Zucchero di canna	Brown sugar	Zucchero bruno	Brown sugar	ok
@@ -798,6 +884,7 @@ Zucchero e miele	Sciroppo di glucosio	Glucose syrup		Glucose syrup	ok
 Zucchero e miele	Sciroppo d'agave	Agave syrup		Agave syrup	ok
 Zucchero e miele	Zucchero invertito	Invert sugar		Inverted sugar syrup	ok
 Zucchero e miele	Golden syrup	Golden syrup	Golden syrup	Golden syrup	ok
+Zucchero e miele	Sciroppo ad alto fruttosio	High-fructose corn syrup		High-fructose corn syrup	ok
 Zucchero e miele	Miele:	Honey			ok
 Zucchero e miele	Miele millefiori	Wildflower honey	Miele	Honey	ok
 Zucchero e miele	Miele monoflorale	Monofloral honey		Monofloral honey	ok
@@ -824,7 +911,8 @@ Zucchero e miele	Marshmallow	Marshmallow	Marshmallow	Marshmallow	ok
 Zucchero e miele	Liquirizia	Liquorice	Liquirizia (dolciume)	Liquorice (confectionery)	ok
 Zucchero e miele	Halva	Halva	Halva	Halva	ok
 Zucchero e miele	Lokum	Turkish delight	Lokum	Turkish delight	ok
-Zucchero e miele	Croccante	Brittle	Croccante	Brittle (food)	ok
+Zucchero e miele	Lecca-lecca	Lollipop	Lecca lecca	Lollipop	ok
+Zucchero e miele	Gomma da masticare	Chewing gum	Gomma da masticare	Chewing gum	ok
 Zucchero e miele	Dolcificanti:	Sweeteners			ok
 Zucchero e miele	Stevia	Stevia		Stevia	ok
 Zucchero e miele	Aspartame	Aspartame	Aspartame	Aspartame	ok
@@ -910,12 +998,14 @@ Frutta secca	Burro di mandorle	Almond butter		Almond butter	ok
 Frutta secca	Latte di mandorla	Almond milk	Latte di mandorla	Almond milk	ok
 Frutta secca	Tahina	Tahini	Tahina	Tahini	ok
 Frutta secca	Orzata	Orgeat syrup	Orzata	Orgeat syrup	ok
+Frutta secca	Crema spalmabile	Spread		Spread (food)	ok
 Frutta secca	Dolci:	Sweets			ok
 Frutta secca	Marzapane	Marzipan	Marzapane	Marzipan	ok
 Frutta secca	Torrone	Nougat	Nougat	Nougat	ok
 Frutta secca	Pralina	Praline		Praline (nut confection)	ok
 Frutta secca	Amaretto	Amaretti	Amaretti di Saronno	Amaretti di Saronno	ok
 Frutta secca	Baklava	Baklava	Baklava	Baklava	ok
+Frutta secca	Croccante	Brittle	Croccante	Brittle (food)	ok
 Frutta secca	Lavorazione e rischi:	Processing and risks			ok
 Frutta secca	Tostatura	Roasting	Arrosto	Roasting	ok
 Frutta secca	Schiaccianoci	Nutcracker	Schiaccianoci	Nutcracker	ok
@@ -928,6 +1018,8 @@ Panificazione	Acqua	Water	Acqua	Water	ok
 Panificazione	Sale	Salt	Sale da cucina	Salt	ok
 Panificazione	Glutine	Gluten	Glutine	Gluten	ok
 Panificazione	Malto	Malt	Malto	Malt	ok
+Panificazione	Farina di mais	Cornmeal		Cornmeal	ok
+Panificazione	Farina di riso	Rice flour	Farina di riso	Rice flour	ok
 Panificazione	Fasi:	Steps			ok
 Panificazione	Impasto	Dough	Impasto (cucina)	Dough	ok
 Panificazione	Impastamento	Kneading		Kneading	ok
@@ -965,6 +1057,15 @@ Panificazione	Panetteria	Bakery	Panificio	Bakery	ok
 Panificazione	Pane azzimo	Unleavened bread	Pane azzimo	Unleavened bread	ok
 Panificazione	Pane affettato	Sliced bread		Sliced bread	ok
 Panificazione	Rivolte per il pane	Food riots	Rivolta del pane	Food riot	ok
+Panificazione	Panini:	Sandwiches			ok
+Panificazione	Sandwich	Sandwich	Sandwich	Sandwich	ok
+Panificazione	Club sandwich	Club sandwich	Club sandwich	Club sandwich	ok
+Panificazione	Bánh mì	Bánh mì	Bánh mì	Bánh mì	ok
+Panificazione	Hamburger	Hamburger	Hamburger (panino)	Hamburger	ok
+Panificazione	Cheeseburger	Cheeseburger	Cheeseburger	Cheeseburger	ok
+Panificazione	Submarine sandwich	Submarine sandwich	Submarine sandwich	Submarine sandwich	ok
+Panificazione	Panino con burro d'arachidi	Peanut butter and jelly sandwich	Peanut butter and jelly sandwich	Peanut butter and jelly sandwich	ok
+Panificazione	Toast	Toast	Toast	Toast (food)	ok
 Lievitazione	Biologica:	Biological			ok
 Lievitazione	Lievito di birra	Baker's yeast		Baker's yeast	ok
 Lievitazione	Pasta madre	Sourdough		Sourdough	ok
@@ -1000,6 +1101,15 @@ Lievitazione	Colomba pasquale	Colomba di Pasqua	Colomba pasquale	Colomba pasqual
 Lievitazione	Brioche	Brioche	Brioche	Brioche	ok
 Lievitazione	Babà	Rum baba	Babà	Rum baba	ok
 Lievitazione	Kugelhupf	Gugelhupf	Gugelhupf	Gugelhupf	ok
+Lievitazione	Dolci con lievito chimico:	Baking powder cakes			ok
+Lievitazione	Muffin	Muffin	Muffin	Muffin	ok
+Lievitazione	Scone	Scone	Scone (gastronomia)	Scone	ok
+Lievitazione	Cupcake	Cupcake	Cupcake	Cupcake	ok
+Lievitazione	Pancake	Pancake	Pancake	Pancake	ok
+Lievitazione	Olad'i	Oladyi	Olad'i	Oladyi	ok
+Lievitazione	Gaufre	Waffle	Gaufre	Waffle	ok
+Lievitazione	Plum cake	Fruitcake		Fruitcake	ok
+Lievitazione	Shortcake	Shortcake	Shortcake	Shortcake	ok
 Pasticceria	Impasti di base:	Basic doughs			ok
 Pasticceria	Pasta frolla	Shortcrust pastry	Pasta brisé	Shortcrust pastry	ok
 Pasticceria	Pasta sfoglia	Puff pastry	Pasta sfoglia	Puff pastry	ok
@@ -1007,7 +1117,7 @@ Pasticceria	Pasta choux	Choux pastry	Pasta choux	Choux pastry	ok
 Pasticceria	Pan di Spagna	Sponge cake	Torta soffice	Sponge cake	ok
 Pasticceria	Pasta fillo	Filo	Pasta fillo	Filo	ok
 Pasticceria	Pasta brisée	Pie dough	Pasta brisé	Shortcrust pastry	ok
-Pasticceria	Creme:	Creams			ok
+Pasticceria	Creme e glasse:	Creams and icings			ok
 Pasticceria	Crema pasticcera	Pastry cream	Crema (dolce al cucchiaio)	Custard	ok
 Pasticceria	Crema chantilly	Chantilly cream	Panna montata	Whipped cream	ok
 Pasticceria	Crema al burro	Buttercream	Crema al burro	Buttercream	ok
@@ -1015,14 +1125,16 @@ Pasticceria	Ganache	Ganache	Crema ganache	Ganache	ok
 Pasticceria	Crema inglese	Crème anglaise	Crema inglese	Crème anglaise	ok
 Pasticceria	Bavarese	Bavarian cream	Crema bavarese	Bavarian cream	ok
 Pasticceria	Frangipane	Frangipane	Crema frangipane	Frangipane	ok
-Pasticceria	Torte:	Cakes			ok
+Pasticceria	Glassa	Icing	Glassa	Icing (food)	ok
+Pasticceria	Torte celebri:	Famous cakes			ok
 Pasticceria	Sachertorte	Sachertorte	Torta Sacher	Sachertorte	ok
 Pasticceria	Tarte Tatin	Tarte Tatin	Tarte Tatin	Tarte Tatin	ok
 Pasticceria	Cheesecake	Cheesecake	Cheesecake	Cheesecake	ok
 Pasticceria	Torta Foresta Nera	Black Forest cake	Torta della Foresta Nera	Black Forest gateau	ok
 Pasticceria	Pavlova	Pavlova	Pavlova	Pavlova	ok
 Pasticceria	Apple pie	Apple pie	Torta di mele	Apple pie	ok
-Pasticceria	Torta nuziale	Wedding cake	Torta nuziale	Wedding cake	ok
+Pasticceria	Tres leches	Tres leches	Tres leches	Tres leches cake	ok
+Pasticceria	Torta di zucca	Pumpkin pie	Torta di zucca	Pumpkin pie	ok
 Pasticceria	Piccola pasticceria:	Small pastries			ok
 Pasticceria	Bignè	Cream puff	Profiterole	Profiterole	ok
 Pasticceria	Éclair	Éclair	Éclair	Éclair	ok
@@ -1031,14 +1143,15 @@ Pasticceria	Croissant	Croissant	Croissant	Croissant	ok
 Pasticceria	Cannolo	Cannoli	Cannolo siciliano	Cannoli	ok
 Pasticceria	Sfogliatella	Sfogliatella	Sfogliatella	Sfogliatella	ok
 Pasticceria	Biscotti	Biscuits	Biscotto	Biscuit	ok
+Pasticceria	Cookie	Chocolate chip cookie	Cookie (gastronomia)	Chocolate chip cookie	ok
 Pasticceria	Dolci dal mondo:	Sweets of the world			ok
 Pasticceria	Baklava	Baklava	Baklava	Baklava	ok
 Pasticceria	Mooncake	Mooncake	Torta lunare	Mooncake	ok
 Pasticceria	Wagashi	Wagashi	Wagashi	Wagashi	ok
 Pasticceria	Gulab jamun	Gulab jamun	Gulab jamun	Gulab jamun	ok
 Pasticceria	Pastel de nata	Pastel de nata	Pastel de nata	Pastel de nata	ok
-Pasticceria	Tres leches	Tres leches	Tres leches	Tres leches cake	ok
 Pasticceria	Brigadeiro	Brigadeiro	Brigadeiro	Brigadeiro	ok
+Pasticceria	Barquillo	Barquillo	Barquillo	Barquillo	ok
 Pasticceria	Dolci al cucchiaio:	Spoon desserts			ok
 Pasticceria	Tiramisù	Tiramisu	Tiramisù	Tiramisu	ok
 Pasticceria	Panna cotta	Panna cotta	Panna cotta	Panna cotta	ok
@@ -1046,13 +1159,17 @@ Pasticceria	Crème brûlée	Crème brûlée	Crème brûlée	Crème brûlée	ok
 Pasticceria	Crème caramel	Crème caramel	Crème caramel	Crème caramel	ok
 Pasticceria	Mousse	Mousse	Mousse	Mousse	ok
 Pasticceria	Zuppa inglese	Zuppa inglese	Zuppa inglese	Zuppa inglese	ok
-Pasticceria	Attrezzi e decorazione:	Tools and decoration			ok
-Pasticceria	Sac à poche	Pastry bag	Sac à poche	Pastry bag	ok
-Pasticceria	Frusta	Whisk	Frusta da cucina	Whisk	ok
-Pasticceria	Mattarello	Rolling pin	Matterello	Rolling pin	ok
-Pasticceria	Glassa	Icing	Glassa	Icing (food)	ok
+Pasticceria	Pudding	Pudding	Pudding	Pudding	ok
+Pasticceria	Gelatina	Gelatine dessert	Gelatina (dolce)	Gelatine dessert	ok
+Pasticceria	Tipi di torta:	Kinds of cake			ok
+Pasticceria	Torta nuziale	Wedding cake	Torta nuziale	Wedding cake	ok
 Pasticceria	Decorazione di torte	Cake decorating	Cake design	Cake decorating	ok
-Pasticceria	Stampo per torte	Cake pan	Placca da forno	Sheet pan	ok
+Pasticceria	Torta	Cake	Cake (gastronomia)	Cake	ok
+Pasticceria	Torta a strati	Layer cake		Layer cake	ok
+Pasticceria	Crostata	Tart		Tart	ok
+Pasticceria	Pie	Pie	Pie (gastronomia)	Pie	ok
+Pasticceria	Torta di compleanno	Birthday cake	Torta di compleanno	Birthday cake	ok
+Pasticceria	Torta al cioccolato	Chocolate cake	Torta al cioccolato	Chocolate cake	ok
 Cioccolato	Dal cacao:	From cacao			ok
 Cioccolato	Theobroma cacao	Theobroma cacao	Theobroma cacao	Theobroma cacao	ok
 Cioccolato	Fave di cacao	Cocoa beans		Cocoa bean	ok
@@ -1133,6 +1250,7 @@ Gelato	Banana split	Banana split	Banana split	Banana split	ok
 Gelato	Camioncino dei gelati	Ice cream van	Camioncino dei gelati	Ice cream van	ok
 Gelato	Gelateria	Ice cream parlor	Gelateria	Ice cream parlor	ok
 Gelato	Baked Alaska	Baked Alaska	Omelette norvegese	Baked Alaska	ok
+Gelato	Frappé	Milkshake	Frappé	Milkshake	ok
 Gelato	Storia:	History			ok
 Gelato	Neviera	Snow cellar	Ghiacciaia	Ice house (building)	ok
 Gelato	Yakhchāl	Yakhchal	Yakhchal	Yakhchāl	ok
@@ -1154,6 +1272,7 @@ Pasta	Farfalle	Farfalle	Farfalle (pasta)	Farfalle	ok
 Pasta	Orecchiette	Orecchiette	Orecchiette	Orecchiette	ok
 Pasta	Conchiglie	Conchiglie	Conchiglie (pasta)	Conchiglie	ok
 Pasta	Paccheri	Paccheri	Paccheri	Paccheri	ok
+Pasta	Maccheroni	Macaroni	Maccheroni	Macaroni	ok
 Pasta	Ripiena e al forno:	Filled and baked			ok
 Pasta	Ravioli	Ravioli	Ravioli	Ravioli	ok
 Pasta	Tortellini	Tortellini	Tortellini	Tortellini	ok
@@ -1191,6 +1310,7 @@ Pasta	Lamian	Lamian	Lamian	Lamian	ok
 Pasta	Spaghetti di riso	Rice noodles	Pasta di riso	Rice noodles	ok
 Pasta	Spaghetti di soia	Cellophane noodles		Glass noodles	ok
 Pasta	Naengmyeon	Naengmyeon	Naengmyeon	Naengmyeon	ok
+Pasta	Noodle istantanei	Instant noodles	Noodle istantanei	Instant noodles	ok
 Salse	Salse madri:	Mother sauces			ok
 Salse	Besciamella	Béchamel sauce	Besciamella	Béchamel sauce	ok
 Salse	Vellutata	Velouté sauce	Salsa vellutata	Velouté sauce	ok
@@ -1204,6 +1324,7 @@ Salse	Aioli	Aioli	Aioli	Aioli	ok
 Salse	Salsa bernese	Béarnaise sauce	Salsa bernese	Béarnaise sauce	ok
 Salse	Salsa tartara	Tartar sauce	Salsa tartara	Tartar sauce	ok
 Salse	Salsa rosa	Marie Rose sauce		Marie Rose sauce	ok
+Salse	Salsa Thousand Island	Thousand Island dressing	Salsa Thousand Island	Thousand Island dressing	ok
 Salse	Italiane:	Italian			ok
 Salse	Pesto alla genovese	Genoese pesto	Pesto alla genovese	Pesto	ok
 Salse	Ragù alla bolognese	Bolognese sauce	Ragù bolognese	Bolognese sauce	ok
@@ -1224,9 +1345,10 @@ Salse	Mole	Mole	Mole (salsa)	Mole (sauce)	ok
 Salse	Guacamole	Guacamole	Guacamole	Guacamole	ok
 Salse	Salsa messicana	Mexican salsa	Salsa (gastronomia messicana)	Salsa (food)	ok
 Salse	Chimichurri	Chimichurri	Chimichurri	Chimichurri	ok
-Salse	Salsa barbecue	Barbecue sauce	Salsa barbecue	Barbecue sauce	ok
 Salse	Harissa	Harissa	Harissa	Harissa	ok
 Salse	Tabasco	Tabasco sauce	Tabasco (salsa)	Tabasco sauce	ok
+Salse	Salsa chili	Chili sauce and paste	Salsa chili	Chili sauce and paste	ok
+Salse	Salsa piccante	Hot sauce		Hot sauce	ok
 Salse	Da tavola:	Condiments			ok
 Salse	Ketchup	Ketchup	Ketchup	Ketchup	ok
 Salse	Senape	Mustard	Senape (salsa)	Mustard (condiment)	ok
@@ -1235,12 +1357,14 @@ Salse	Tahina	Tahini	Tahina	Tahini	ok
 Salse	Salsa Worcester	Worcestershire sauce	Salsa Worcestershire	Worcestershire sauce	ok
 Salse	Aceto balsamico	Balsamic vinegar	Aceto balsamico	Balsamic vinegar	ok
 Salse	Cren	Horseradish sauce	Armoracia rusticana	Horseradish	ok
+Salse	Salsa barbecue	Barbecue sauce	Salsa barbecue	Barbecue sauce	ok
 Salse	Tecnica:	Technique			ok
 Salse	Roux	Roux	Roux	Roux	ok
 Salse	Addensanti	Thickeners		Thickening agent	ok
 Salse	Emulsione	Emulsion	Emulsione	Emulsion	ok
 Salse	Riduzione	Reduction	Riduzione (cucina)	Reduction (cooking)	ok
 Salse	Fondo bruno	Demi-glace	Demi-glace	Demi-glace	ok
+Salse	Condimento	Condiment	Condimento	Condiment	ok
 Zuppe	Tipi:	Types			ok
 Zuppe	Brodo	Broth	Brodo	Broth	ok
 Zuppe	Minestra	Soup	Zuppa	Soup	ok
@@ -1249,6 +1373,7 @@ Zuppe	Bisque	Bisque	Bisque (gastronomia)	Bisque (food)	ok
 Zuppe	Chowder	Chowder	Chowder	Chowder	ok
 Zuppe	Zuppa fredda	Cold soup		List of cold soups	ok
 Zuppe	Stufato	Stew	Stufato	Stew	ok
+Zuppe	Zuppa di verdure	Vegetable soup		Vegetable soup	ok
 Zuppe	Europee:	European			ok
 Zuppe	Minestrone	Minestrone	Minestrone	Minestrone	ok
 Zuppe	Ribollita	Ribollita	Ribollita	Ribollita	ok
@@ -1266,6 +1391,7 @@ Zuppe	Tom yum	Tom yum	Tom yam	Tom yum	ok
 Zuppe	Laksa	Laksa	Laksa	Laksa	ok
 Zuppe	Zuppa agropiccante	Hot and sour soup		Hot and sour soup	ok
 Zuppe	Samgyetang	Samgyetang	Samgyetang	Samgye-tang	ok
+Zuppe	Zuppa con noodle	Noodle soup	Zuppa con noodle	Noodle soup	ok
 Zuppe	Mediorientali e africane:	Middle Eastern and African			ok
 Zuppe	Harira	Harira	Harira	Harira	ok
 Zuppe	Mercimek çorbası	Lentil soup	Zuppa di lenticchie	Lentil soup	ok
@@ -1280,6 +1406,7 @@ Zuppe	Pozole	Pozole	Pozol	Pozole	ok
 Zuppe	Sopa de tortilla	Tortilla soup		Tortilla soup	ok
 Zuppe	Ajiaco	Ajiaco	Ajiaco	Ajiaco	ok
 Zuppe	Sancocho	Sancocho	Sancocho	Sancocho	ok
+Zuppe	Zuppa di pomodoro	Tomato soup	Zuppa di pomodoro	Tomato soup	ok
 Zuppe	Accompagnare e addensare:	Garnish and thicken			ok
 Zuppe	Crostini	Croutons		Crouton	ok
 Zuppe	Bouquet garni	Bouquet garni	Mazzetto aromatico	Bouquet garni	ok
@@ -1308,6 +1435,7 @@ Conserve	Liofilizzazione	Freeze-drying	Liofilizzazione	Freeze drying	ok
 Conserve	Sottovuoto	Vacuum packing	Confezionamento sottovuoto	Vacuum packing	ok
 Conserve	Alte pressioni	High pressure processing	Pascalizzazione	Pascalization	ok
 Conserve	Irradiazione	Food irradiation	Irradiazione degli alimenti	Food irradiation	ok
+Conserve	Piatto pronto surgelato	Frozen meal		Frozen meal	ok
 Conserve	Dolci:	Sweet			ok
 Conserve	Marmellata	Marmalade	Marmellata	Marmalade	ok
 Conserve	Confettura	Jam		Fruit preserves	ok
@@ -1324,12 +1452,14 @@ Conserve	Pomodori secchi	Sun-dried tomato	Pomodori secchi	Sun-dried tomato	ok
 Conserve	Olive da tavola	Table olives	Oliva	Olive	ok
 Conserve	Achar	Achar		South Asian pickle	ok
 Conserve	Limoni sotto sale	Preserved lemon		Preserved lemon	ok
+Conserve	Spam	Spam	Spam (carne)	Spam (food)	ok
 Conserve	Contenitori:	Containers			ok
 Conserve	Vasetto	Mason jar	Arbanella	Mason jar	ok
 Conserve	Lattina	Tin can		Tin can	ok
 Conserve	Apriscatole	Can opener	Apriscatole	Can opener	ok
 Conserve	Tetra Pak	Tetra Pak	Tetra Pak	Tetra Pak	ok
 Conserve	Orcio	Storage jar	Pithos	Pithos	ok
+Conserve	Barattolo	Jar	Barattolo	Jar	ok
 Conserve	Sicurezza:	Safety			ok
 Conserve	Botulismo	Botulism	Botulismo	Botulism	ok
 Conserve	Clostridium botulinum	Clostridium botulinum	Clostridium botulinum	Clostridium botulinum	ok
@@ -1373,6 +1503,7 @@ Fermentati	Pulque	Pulque	Pulque	Pulque	ok
 Fermentati	Idromele	Mead	Idromele	Mead	ok
 Fermentati	Amazake	Amazake	Amazake	Amazake	ok
 Fermentati	Chicha	Chicha	Chicha	Chicha	ok
+Fermentati	Vino di riso	Rice wine	Vino di riso	Rice wine	ok
 Fermentati	Microrganismi:	Microorganisms			ok
 Fermentati	Batteri lattici	Lactic acid bacteria		Lactic acid bacteria	ok
 Fermentati	Lieviti	Yeasts	Lievito	Yeast	ok
@@ -1386,6 +1517,7 @@ Fermentati	Douchi	Douchi		Douchi	ok
 Fermentati	Iru	Iru		Iru (food)	ok
 Fermentati	Doubanjiang	Doubanjiang		Doubanjiang	ok
 Fermentati	Aglio nero	Black garlic	Aglio nero	Black garlic	ok
+Fermentati	Aceto di mele	Apple cider vinegar		Apple cider vinegar	ok
 Pizza	Stili italiani:	Italian styles			ok
 Pizza	Pizza napoletana	Neapolitan pizza	Pizza napoletana	Neapolitan pizza	ok
 Pizza	Pizza romana	Roman pizza		Pizza al taglio	ok
@@ -1457,6 +1589,7 @@ Insalate	Insalata caprese	Caprese salad	Caprese (gastronomia)	Caprese salad	ok
 Insalate	Insalata Waldorf	Waldorf salad	Insalata Waldorf	Waldorf salad	ok
 Insalate	Cobb salad	Cobb salad	Insalata Cobb	Cobb salad	ok
 Insalate	Insalata Olivier	Olivier salad	Insalata russa	Olivier salad	ok
+Insalate	Insalata di uova	Egg salad	Insalata di uova	Egg salad	ok
 Insalate	Dal mondo:	Around the world			ok
 Insalate	Tabbouleh	Tabbouleh	Tabbouleh	Tabbouleh	ok
 Insalate	Fattoush	Fattoush	Fattoush	Fattoush	ok
@@ -1478,16 +1611,25 @@ Insalate	Buffet di insalate	Salad bar		Salad bar	ok
 Insalate	Lavaggio delle verdure	Washing vegetables		Food safety	ok
 Insalate	Insalata in busta	Bagged salad	Insalata	Salad	ok
 Insalate	Germogli	Sprouts		Sprouting	ok
-Salumi	Interi:	Whole cuts			ok
+Salumi	Prosciutti:	Hams			ok
 Salumi	Prosciutto crudo	Prosciutto	Prosciutto crudo	Prosciutto	ok
 Salumi	Prosciutto cotto	Cooked ham	Prosciutto	Ham	ok
 Salumi	Speck	Speck	Speck	Speck	ok
+Salumi	Culatello	Culatello	Prosciutto crudo	Prosciutto	ok
+Salumi	Prosciutto di Parma	Prosciutto di Parma	Prosciutto crudo	Prosciutto	ok
+Salumi	Prosciutto di San Daniele	Prosciutto di San Daniele	Prosciutto crudo	Prosciutto	ok
+Salumi	Jamón ibérico	Jamón ibérico	Jamón ibérico	Jamón ibérico	ok
+Salumi	Prosciutto di Jinhua	Jinhua ham		Jinhua ham	ok
+Salumi	Salumi interi:	Whole-muscle cured meats			ok
 Salumi	Bresaola	Bresaola	Bresaola	Bresaola	ok
 Salumi	Pancetta	Pancetta	Pancetta	Pancetta	ok
 Salumi	Guanciale	Guanciale	Guanciale (gastronomia)	Guanciale	ok
-Salumi	Culatello	Culatello	Prosciutto crudo	Prosciutto	ok
 Salumi	Coppa	Capocollo	Coppa (salume)	Capocollo	ok
-Salumi	Insaccati:	Sausages			ok
+Salumi	Pastırma	Pastirma	Pastırma	Pastirma	ok
+Salumi	Biltong	Biltong	Biltong	Biltong	ok
+Salumi	Bacon	Bacon	Bacon (salume)	Bacon	ok
+Salumi	Corned beef	Corned beef	Corned beef	Corned beef	ok
+Salumi	Insaccati italiani:	Italian sausages			ok
 Salumi	Salame	Salami	Salame	Salami	ok
 Salumi	Salsiccia	Sausage	Insaccato	Sausage	ok
 Salumi	Mortadella	Mortadella	Mortadella	Mortadella	ok
@@ -1495,15 +1637,14 @@ Salumi	Cotechino	Cotechino	Cotechino	Cotechino	ok
 Salumi	Nduja	'Nduja	'Nduja	'Nduja	ok
 Salumi	Zampone	Zampone	Cotechino Modena	Cotechino Modena	ok
 Salumi	Sanguinaccio	Blood sausage	Sanguinaccio (insaccato)	Blood sausage	ok
-Salumi	Dal mondo:	Around the world			ok
-Salumi	Jamón ibérico	Jamón ibérico	Jamón ibérico	Jamón ibérico	ok
+Salumi	Insaccati dal mondo:	Sausages of the world			ok
 Salumi	Chorizo	Chorizo	Chorizo	Chorizo	ok
 Salumi	Würstel	Frankfurter	Würstel di Francoforte	Frankfurter Würstchen	ok
 Salumi	Kielbasa	Kielbasa	Kiełbasa	Kielbasa	ok
-Salumi	Pastırma	Pastirma	Pastırma	Pastirma	ok
-Salumi	Biltong	Biltong	Biltong	Biltong	ok
-Salumi	Prosciutto di Jinhua	Jinhua ham		Jinhua ham	ok
 Salumi	Lap cheong	Lap cheong	Salsiccia cinese	Chinese sausage	ok
+Salumi	Würstel di Vienna	Vienna sausage	Würstel di Vienna	Vienna sausage	ok
+Salumi	Merguez	Merguez	Merguez	Merguez	ok
+Salumi	Boerewors	Boerewors	Boerewors	Boerewors	ok
 Salumi	Lavorazione:	Processing			ok
 Salumi	Salagione	Curing	Stagionatura (conservazione degli alimenti)	Curing (food preservation)	ok
 Salumi	Stagionatura	Ageing	Stagionatura (conservazione degli alimenti)	Curing (food preservation)	ok
@@ -1511,23 +1652,20 @@ Salumi	Affumicatura	Smoking	Affumicatura	Smoking (cooking)	ok
 Salumi	Budello	Casing		Sausage casing	ok
 Salumi	Norcineria	Pork butchery	Charcuterie	Charcuterie	ok
 Salumi	Mattanza del maiale	Pig slaughter		Pig slaughter	ok
-Salumi	Conservanti e rischi:	Preservatives and risks			ok
+Salumi	Rischi e tutela:	Risks and protection			ok
 Salumi	Nitrito di sodio	Sodium nitrite	Nitrito di sodio	Sodium nitrite	ok
 Salumi	Nitrato di potassio	Potassium nitrate	Nitrato di potassio	Potassium nitrate	ok
 Salumi	Sale	Salt	Sale da cucina	Salt	ok
 Salumi	Trichinosi	Trichinosis	Trichinellosi	Trichinosis	ok
 Salumi	Carne lavorata	Processed meat	Carne lavorata	Processed meat	ok
+Salumi	Denominazione di origine protetta	Protected designation of origin	Denominazione di origine protetta	Protected designation of origin	ok
+Salumi	Indicazione geografica protetta	Protected geographical indication	Prodotti alimentari tipici	Geographical indications and traditional specialities in the European Union	ok
 Salumi	Servire:	Serving			ok
 Salumi	Affettatrice	Meat slicer	Affettatrice	Meat slicer	ok
 Salumi	Tagliere di salumi	Charcuterie board	Charcuterie	Charcuterie	ok
 Salumi	Antipasto	Antipasto	Antipasto	Antipasto	ok
 Salumi	Panino	Panino	Panino	Panini (sandwich)	ok
 Salumi	Hot dog	Hot dog	Hot dog	Hot dog	ok
-Salumi	Tutela:	Protection			ok
-Salumi	Prosciutto di Parma	Prosciutto di Parma	Prosciutto crudo	Prosciutto	ok
-Salumi	Prosciutto di San Daniele	Prosciutto di San Daniele	Prosciutto crudo	Prosciutto	ok
-Salumi	Denominazione di origine protetta	Protected designation of origin	Denominazione di origine protetta	Protected designation of origin	ok
-Salumi	Indicazione geografica protetta	Protected geographical indication	Prodotti alimentari tipici	Geographical indications and traditional specialities in the European Union	ok
 Formaggi	Freschi:	Fresh			ok
 Formaggi	Mozzarella	Mozzarella	Mozzarella	Mozzarella	ok
 Formaggi	Ricotta	Ricotta	Ricotta	Ricotta	ok
@@ -1536,6 +1674,7 @@ Formaggi	Burrata	Burrata	Burrata	Burrata	ok
 Formaggi	Paneer	Paneer	Paneer	Paneer	ok
 Formaggi	Caprino	Goat cheese		Goat cheese	ok
 Formaggi	Queso fresco	Queso fresco		White cheese	ok
+Formaggi	Formaggio spalmabile	Cream cheese	Formaggio spalmabile	Cream cheese	ok
 Formaggi	Molli ed erborinati:	Soft and blue			ok
 Formaggi	Brie	Brie	Brie	Brie	ok
 Formaggi	Camembert	Camembert	Camembert	Camembert	ok
@@ -1568,6 +1707,7 @@ Formaggi	Salatura	Salting	Salagione	Salting (food)	ok
 Formaggi	Pasta filata	Pasta filata		Pasta filata	ok
 Formaggi	Stagionatura	Ripening		Cheese ripening	ok
 Formaggi	Siero di latte	Whey	Siero di latte	Whey	ok
+Formaggi	Casaro	Cheesemaker		Cheesemaking	ok
 Formaggi	Microbi e crosta:	Microbes and rind			ok
 Formaggi	Penicillium roqueforti	Penicillium roqueforti	Penicillium roqueforti	Penicillium roqueforti	ok
 Formaggi	Penicillium camemberti	Penicillium camemberti	Penicillium camemberti	Penicillium camemberti	ok
@@ -1582,6 +1722,7 @@ Formaggi	Tagliere di formaggi	Cheese board	Formaggio	Cheese	ok
 Formaggi	Coltello da formaggio	Cheese knife	Coltello da formaggio	Cheese knife	ok
 Formaggi	Formaggio fuso	Processed cheese	Formaggio a pasta fusa	Processed cheese	ok
 Formaggi	Khachapuri	Khachapuri	Khach'ap'uri	Khachapuri	ok
+Formaggi	Formaggio fuso a fette	American cheese	Formaggio fuso a fette	American cheese	ok
 Cucina italiana	Nord:	North			ok
 Cucina italiana	Risotto alla milanese	Risotto alla milanese	Risotto	Risotto	ok
 Cucina italiana	Polenta	Polenta	Polenta	Polenta	ok
@@ -1615,6 +1756,7 @@ Cucina italiana	Aceto balsamico di Modena	Balsamic vinegar of Modena	Aceto balsa
 Cucina italiana	Mozzarella di bufala	Buffalo mozzarella	Mozzarella di bufala campana	Buffalo mozzarella	ok
 Cucina italiana	Prosciutto di Parma	Prosciutto di Parma	Prosciutto crudo	Prosciutto	ok
 Cucina italiana	Pomodoro San Marzano	San Marzano tomato	Pomodoro di San Marzano dell'agro sarnese-nocerino	San Marzano tomato	ok
+Cucina italiana	Marsala	Marsala wine	Marsala (vino)	Marsala wine	ok
 Cucina italiana	Dolci:	Sweets			ok
 Cucina italiana	Tiramisù	Tiramisu	Tiramisù	Tiramisu	ok
 Cucina italiana	Cannolo siciliano	Sicilian cannoli	Cannolo siciliano	Cannoli	ok
@@ -1700,6 +1842,7 @@ Cucina cinese	Maiale in agrodolce	Sweet and sour pork		Sweet and sour pork	ok
 Cucina cinese	Riso fritto	Fried rice	Riso fritto	Fried rice	ok
 Cucina cinese	Dongpo rou	Dongpo pork	Maiale Dongpo	Dongpo pork	ok
 Cucina cinese	Hot pot	Hot pot	Hot pot	Hot pot	ok
+Cucina cinese	Char siu	Char siu	Char siu	Char siu	ok
 Cucina cinese	Impasti:	Dough foods			ok
 Cucina cinese	Jiaozi	Jiaozi	Jiaozi	Jiaozi	ok
 Cucina cinese	Wonton	Wonton	Wonton	Wonton	ok
@@ -1731,6 +1874,15 @@ Cucina cinese	Mooncake	Mooncake	Torta lunare	Mooncake	ok
 Cucina cinese	Tè cinese	Chinese tea	Tè cinese	Chinese tea	ok
 Cucina cinese	Zongzi	Zongzi	Zongzi	Zongzi	ok
 Cucina cinese	Banchetto Manchu Han	Manchu Han Imperial Feast		Manchu–Han Imperial Feast	ok
+Cucina cinese	Tagliolini:	Noodles			ok
+Cucina cinese	Spaghetti cinesi	Chinese noodles	Spaghetti cinesi	Chinese noodles	ok
+Cucina cinese	Spaghetti Dandan	Dandan noodles	Spaghetti Dandan	Dandan noodles	ok
+Cucina cinese	Misua	Misua		Misua	ok
+Cucina cinese	Zhajiangmian	Zhajiangmian		Zhajiangmian	ok
+Cucina cinese	Shahe fen	Shahe fen		Shahe fen	ok
+Cucina cinese	Silver needle noodles	Silver needle noodles		Silver needle noodles	ok
+Cucina cinese	Zuppa di wonton e tagliolini	Wonton noodles		Wonton noodles	ok
+Cucina cinese	Lo mein	Lo mein	Lo mein	Lo mein	ok
 Cucina giapponese	Pesce:	Fish			ok
 Cucina giapponese	Sushi	Sushi	Sushi	Sushi	ok
 Cucina giapponese	Sashimi	Sashimi	Sashimi	Sashimi	ok
@@ -1738,6 +1890,8 @@ Cucina giapponese	Nigiri	Nigiri	Sushi	Sushi	ok
 Cucina giapponese	Maki	Maki	Sushi	Sushi	ok
 Cucina giapponese	Unadon	Unadon	Unadon	Unadon	ok
 Cucina giapponese	Fugu	Fugu	Fugu (gastronomia)	Fugu	ok
+Cucina giapponese	Tonnetto striato	Skipjack tuna	Katsuwonus pelamis	Skipjack tuna	ok
+Cucina giapponese	Costardella del Pacifico	Pacific saury	Cololabis saira	Pacific saury	ok
 Cucina giapponese	Tagliolini e riso:	Noodles and rice			ok
 Cucina giapponese	Ramen	Ramen	Ramen	Ramen	ok
 Cucina giapponese	Soba	Soba	Soba	Soba	ok
@@ -1746,6 +1900,7 @@ Cucina giapponese	Onigiri	Onigiri	Onigiri	Onigiri	ok
 Cucina giapponese	Donburi	Donburi	Donburi	Donburi	ok
 Cucina giapponese	Curry giapponese	Japanese curry	Curry giapponese	Japanese curry	ok
 Cucina giapponese	Ochazuke	Ochazuke	Chazuke	Chazuke	ok
+Cucina giapponese	Yakisoba	Yakisoba	Yakisoba	Yakisoba	ok
 Cucina giapponese	Fritti e griglia:	Fried and grilled			ok
 Cucina giapponese	Tempura	Tempura	Tempura	Tempura	ok
 Cucina giapponese	Tonkatsu	Tonkatsu	Tonkatsu	Tonkatsu	ok
@@ -1809,6 +1964,7 @@ Cucina indiana	Dosa	Dosa	Dosa (gastronomia)	Dosa (food)	ok
 Cucina indiana	Idli	Idli	Idli	Idli	ok
 Cucina indiana	Basmati	Basmati	Basmati	Basmati	ok
 Cucina indiana	Papadum	Papadam	Papadum	Papadam	ok
+Cucina indiana	Roti	Roti	Roti	Roti	ok
 Cucina indiana	Spezie:	Spices			ok
 Cucina indiana	Garam masala	Garam masala	Garam masala	Garam masala	ok
 Cucina indiana	Curcuma	Turmeric	Curcuma longa	Turmeric	ok
@@ -1857,6 +2013,7 @@ Cucina messicana	Tostada	Tostada		Tostada (tortilla)	ok
 Cucina messicana	Chilaquiles	Chilaquiles	Chilaquiles	Chilaquiles	ok
 Cucina messicana	Burrito	Burrito	Burrito	Burrito	ok
 Cucina messicana	Flauta	Taquito	Taquito	Taquito	ok
+Cucina messicana	Nachos	Nachos	Nachos	Nachos	ok
 Cucina messicana	Altri piatti:	Other dishes			ok
 Cucina messicana	Mole poblano	Mole poblano	Mole (salsa)	Mole (sauce)	ok
 Cucina messicana	Pozole	Pozole	Pozol	Pozole	ok
@@ -1865,6 +2022,7 @@ Cucina messicana	Cochinita pibil	Cochinita pibil		Cochinita pibil	ok
 Cucina messicana	Barbacoa	Barbacoa	Barbacoa	Barbacoa	ok
 Cucina messicana	Birria	Birria		Birria	ok
 Cucina messicana	Ceviche	Ceviche	Ceviche	Ceviche	ok
+Cucina messicana	Menudo	Menudo	Menudo (gastronomia)	Menudo (Mexican soup)	ok
 Cucina messicana	Ingredienti:	Ingredients			ok
 Cucina messicana	Fagioli	Beans	Phaseolus vulgaris	Phaseolus vulgaris	ok
 Cucina messicana	Peperoncino	Chilli pepper	Peperoncino	Chili pepper	ok
@@ -1897,7 +2055,7 @@ Cucina messicana	Cucina oaxaqueña	Oaxacan cuisine	Cucina di Oaxaca	Oaxacan cuis
 Cucina messicana	Pan de muerto	Pan de muerto	Pan de muerto	Pan de muerto	ok
 Cucina messicana	Tex-Mex	Tex-Mex	Tex-Mex	Tex-Mex	ok
 Cucina messicana	Taquería	Taqueria		Taco stand	ok
-Cucina mediorientale	Antipasti:	Starters			ok
+Cucina mediorientale	Antipasti e salse:	Starters and sauces			ok
 Cucina mediorientale	Meze	Meze	Meze	Meze	ok
 Cucina mediorientale	Hummus	Hummus	Hummus	Hummus	ok
 Cucina mediorientale	Baba ganush	Baba ghanoush	Baba ganush	Baba ghanoush	ok
@@ -1905,6 +2063,7 @@ Cucina mediorientale	Tabbouleh	Tabbouleh	Tabbouleh	Tabbouleh	ok
 Cucina mediorientale	Falafel	Falafel	Falafel	Falafel	ok
 Cucina mediorientale	Labneh	Labneh	Labaneh	Strained yogurt	ok
 Cucina mediorientale	Dolma	Dolma	Dolma (gastronomia)	Dolma	ok
+Cucina mediorientale	Tahina	Tahini	Tahina	Tahini	ok
 Cucina mediorientale	Carne:	Meat			ok
 Cucina mediorientale	Kebab	Kebab	Kebab	Kebab	ok
 Cucina mediorientale	Shawarma	Shawarma	Shawarma	Shawarma	ok
@@ -1913,7 +2072,7 @@ Cucina mediorientale	Kibbeh	Kibbeh	Qubbah	Kibbeh	ok
 Cucina mediorientale	Mansaf	Mansaf	Mansaf	Mansaf	ok
 Cucina mediorientale	Döner kebab	Doner kebab		Doner kebab	ok
 Cucina mediorientale	Mandi	Mandi		Mandi (food)	ok
-Cucina mediorientale	Pane riso e grano:	Bread rice and wheat			ok
+Cucina mediorientale	Pane riso e spezie:	Bread rice and spices			ok
 Cucina mediorientale	Pita	Pita	Pita	Pita	ok
 Cucina mediorientale	Lavash	Lavash	Lavash	Lavash	ok
 Cucina mediorientale	Manakish	Manakish	Manaqish	Manakish	ok
@@ -1921,29 +2080,16 @@ Cucina mediorientale	Bulgur	Bulgur	Bulgur	Bulgur	ok
 Cucina mediorientale	Freekeh	Freekeh	Freekeh	Freekeh	ok
 Cucina mediorientale	Pilaf	Pilaf	Pilaf	Pilaf	ok
 Cucina mediorientale	Tahdig	Tahdig		Scorched rice	ok
-Cucina mediorientale	Condimenti:	Seasonings			ok
-Cucina mediorientale	Tahina	Tahini	Tahina	Tahini	ok
-Cucina mediorientale	Za'atar	Za'atar	Za'atar	Za'atar	ok
 Cucina mediorientale	Sommacco	Sumac	Rhus	Sumac	ok
-Cucina mediorientale	Melassa di melagrana	Pomegranate molasses	Nar ekşisi	Pomegranate molasses	ok
-Cucina mediorientale	Acqua di rose	Rose water	Acqua di rose	Rose water	ok
-Cucina mediorientale	Zafferano	Saffron	Zafferano (spezia)	Saffron	ok
-Cucina mediorientale	Cucine:	Cuisines			ok
-Cucina mediorientale	Cucina libanese	Lebanese cuisine	Cucina libanese	Lebanese cuisine	ok
-Cucina mediorientale	Cucina turca	Turkish cuisine	Cucina turca	Turkish cuisine	ok
-Cucina mediorientale	Cucina persiana	Iranian cuisine	Cucina iraniana	Iranian cuisine	ok
-Cucina mediorientale	Cucina siriana	Syrian cuisine	Cucina siriana	Syrian cuisine	ok
-Cucina mediorientale	Cucina irachena	Iraqi cuisine	Cucina irachena	Iraqi cuisine	ok
-Cucina mediorientale	Cucina palestinese	Palestinian cuisine	Cucina palestinese	Palestinian cuisine	ok
-Cucina mediorientale	Cucina israeliana	Israeli cuisine	Cucina israeliana	Israeli cuisine	ok
-Cucina mediorientale	Cucina yemenita	Yemeni cuisine	Cucina yemenita	Yemeni cuisine	ok
-Cucina mediorientale	Dolci:	Sweets			ok
+Cucina mediorientale	Dolci e aromi:	Sweets and flavourings			ok
 Cucina mediorientale	Baklava	Baklava	Baklava	Baklava	ok
 Cucina mediorientale	Kanafeh	Kanafeh	Kanafeh	Knafeh	ok
 Cucina mediorientale	Halva	Halva	Halva	Halva	ok
 Cucina mediorientale	Lokum	Turkish delight	Lokum	Turkish delight	ok
 Cucina mediorientale	Maamoul	Ma'amoul	Ma'mul	Ma'amoul	ok
 Cucina mediorientale	Muhallebi	Muhallebi	Muhallebi	Muhallebi	ok
+Cucina mediorientale	Melassa di melagrana	Pomegranate molasses	Nar ekşisi	Pomegranate molasses	ok
+Cucina mediorientale	Acqua di rose	Rose water	Acqua di rose	Rose water	ok
 Cucina mediorientale	Bevande e usanze:	Drinks and customs			ok
 Cucina mediorientale	Caffè turco	Turkish coffee	Caffè turco	Turkish coffee	ok
 Cucina mediorientale	Caffè arabo	Arabic coffee	Caffè arabo	Arabic coffee	ok
@@ -1951,6 +2097,21 @@ Cucina mediorientale	Ayran	Ayran	Ayran	Ayran	ok
 Cucina mediorientale	Arak	Arak	Arak	Arak (drink)	ok
 Cucina mediorientale	Iftar	Iftar	Ifṭār	Iftar	ok
 Cucina mediorientale	Tè alla menta	Mint tea	Tè alla menta	Maghrebi mint tea	ok
+Cucina mediorientale	Cucine del Levante:	Levantine cuisines			ok
+Cucina mediorientale	Cucina libanese	Lebanese cuisine	Cucina libanese	Lebanese cuisine	ok
+Cucina mediorientale	Cucina siriana	Syrian cuisine	Cucina siriana	Syrian cuisine	ok
+Cucina mediorientale	Cucina palestinese	Palestinian cuisine	Cucina palestinese	Palestinian cuisine	ok
+Cucina mediorientale	Cucina israeliana	Israeli cuisine	Cucina israeliana	Israeli cuisine	ok
+Cucina mediorientale	Cucina levantina	Levantine cuisine	Cucina levantina	Levantine cuisine	ok
+Cucina mediorientale	Cucina giordana	Jordanian cuisine	Cucina giordana	Jordanian cuisine	ok
+Cucina mediorientale	Cucine araba turca e persiana:	Arab Turkish and Persian cuisines			ok
+Cucina mediorientale	Cucina turca	Turkish cuisine	Cucina turca	Turkish cuisine	ok
+Cucina mediorientale	Cucina persiana	Iranian cuisine	Cucina iraniana	Iranian cuisine	ok
+Cucina mediorientale	Cucina irachena	Iraqi cuisine	Cucina irachena	Iraqi cuisine	ok
+Cucina mediorientale	Cucina yemenita	Yemeni cuisine	Cucina yemenita	Yemeni cuisine	ok
+Cucina mediorientale	Cucina araba	Arab cuisine	Cucina araba	Arab cuisine	ok
+Cucina mediorientale	Cucina curda	Kurdish cuisine		Kurdish cuisine	ok
+Cucina mediorientale	Cucina azera	Azerbaijani cuisine	Cucina azera	Azerbaijani cuisine	ok
 Cucina africana	Cereali e tuberi:	Cereals and tubers			ok
 Cucina africana	Fufu	Fufu	Fufu (gastronomia)	Fufu	ok
 Cucina africana	Ugali	Ugali	Ugali	Ugali	ok
@@ -1968,6 +2129,7 @@ Cucina africana	Brik	Brik	Brik (gastronomia)	Brik	ok
 Cucina africana	Koshary	Koshary	Koshari	Koshary	ok
 Cucina africana	Chermoula	Chermoula	Chermoula	Chermoula	ok
 Cucina africana	Mechoui	Mechoui		Méchoui	ok
+Cucina africana	Cucina egiziana	Egyptian cuisine	Cucina egiziana	Egyptian cuisine	ok
 Cucina africana	Africa occidentale:	West Africa			ok
 Cucina africana	Riso jollof	Jollof rice	Riso jollof	Jollof rice	ok
 Cucina africana	Thieboudienne	Thieboudienne	Thieboudienne	Thieboudienne	ok
@@ -1976,6 +2138,7 @@ Cucina africana	Yassa	Yassa	Yassa	Yassa (food)	ok
 Cucina africana	Zuppa di egusi	Egusi soup	Egusi	Egusi	ok
 Cucina africana	Suya	Suya		Suya	ok
 Cucina africana	Akara	Akara	Acarajé	Acarajé	ok
+Cucina africana	Cucina nigeriana	Nigerian cuisine	Cucina nigeriana	Nigerian cuisine	ok
 Cucina africana	Africa orientale:	East Africa			ok
 Cucina africana	Wat	Wat	Wat (cucina)	Wat (food)	ok
 Cucina africana	Kitfo	Kitfo	Kitfo	Kitfo	ok
@@ -1984,6 +2147,7 @@ Cucina africana	Pilau	Pilau	Pilaf	Pilaf	ok
 Cucina africana	Sukuma wiki	Sukuma wiki	Brassica oleracea var. viridis	Collard (plant)	ok
 Cucina africana	Matoke	Matoke	Matoke	Matoke	ok
 Cucina africana	Rolex	Rolex		Rolex (food)	ok
+Cucina africana	Cucina etiopica	Ethiopian cuisine	Cucina etiopica	Ethiopian cuisine	ok
 Cucina africana	Africa centrale e meridionale:	Central and Southern Africa			ok
 Cucina africana	Moambe	Moambe		Moambe chicken	ok
 Cucina africana	Ndolé	Ndolé		Ndolé	ok
@@ -2110,6 +2274,7 @@ Vino	Cavatappi	Corkscrew	Cavatappi	Corkscrew	ok
 Vino	Kvevri	Kvevri	Kwevri	Kvevri	ok
 Vino	Fillossera	Phylloxera		Great French Wine Blight	ok
 Vino	Giudizio di Parigi	Judgment of Paris		Judgment of Paris (wine)	ok
+Vino	Enoteca	Wine bar		Wine bar	ok
 Birra	Ingredienti:	Ingredients			ok
 Birra	Malto d'orzo	Barley malt	Malto	Malt	ok
 Birra	Luppolo	Hops		Hops	ok
@@ -2153,6 +2318,7 @@ Birra	Umqombothi	Umqombothi	Umqombothi	Umqombothi	ok
 Birra	Birra dei Sumeri	Sumerian beer	Storia della birra	History of beer	ok
 Birra	Kvas	Kvass	Kvas	Kvass	ok
 Birra	Birra di miglio	Millet beer		Millet beer	ok
+Birra	Birra analcolica	Low-alcohol beer	Birra analcolica	Low-alcohol beer	ok
 Birra	Servire:	Serving			ok
 Birra	Schiuma	Beer head		Beer head	ok
 Birra	Spillatura	Draught beer	Spillatura	Draught beer	ok
@@ -2199,6 +2365,7 @@ Caffè	Caffè vietnamita	Vietnamese iced coffee		Vietnamese iced coffee	ok
 Caffè	Caffè filtro indiano	Indian filter coffee		Indian filter coffee	ok
 Caffè	Café de olla	Café de olla	Café de olla	Café de olla	ok
 Caffè	Kopi luwak	Kopi luwak	Kopi luwak	Kopi luwak	ok
+Caffè	Caffè con ghiaccio	Iced coffee	Caffè con ghiaccio	Iced coffee	ok
 Caffè	Cultura:	Culture			ok
 Caffè	Bar	Coffee bar	Caffè (pubblico esercizio)	Coffeehouse	ok
 Caffè	Caffetteria	Coffeehouse	Caffè (pubblico esercizio)	Coffeehouse	ok
@@ -2215,6 +2382,7 @@ Tè	Tè oolong	Oolong	Oolong	Oolong	ok
 Tè	Pu'er	Pu'er tea	Tè Pu'er	Pu'er tea	ok
 Tè	Tè giallo	Yellow tea	Tè giallo	Yellow tea	ok
 Tè	Matcha	Matcha	Matcha	Matcha	ok
+Tè	Tè postfermentato	Fermented tea	Tè postfermentato	Fermented tea	ok
 Tè	Varietà famose:	Famous varieties			ok
 Tè	Darjeeling	Darjeeling	Darjeeling (tè)	Darjeeling tea	ok
 Tè	Assam	Assam	Assam (tè)	Assam tea	ok
@@ -2223,6 +2391,7 @@ Tè	Lapsang souchong	Lapsang souchong	Lapsang Souchong	Lapsang souchong	ok
 Tè	Earl Grey	Earl Grey	Earl Grey	Earl Grey tea	ok
 Tè	Sencha	Sencha		Sencha	ok
 Tè	Tè di Ceylon	Ceylon tea		Tea production in Sri Lanka	ok
+Tè	Miscele di tè	Tea blending and additives		Tea blending and additives	ok
 Tè	Pianta e lavorazione:	Plant and processing			ok
 Tè	Camellia sinensis	Camellia sinensis	Camellia sinensis	Camellia sinensis	ok
 Tè	Raccolta delle foglie	Tea plucking		Tea processing	ok
@@ -2247,6 +2416,7 @@ Tè	Bustina di tè	Tea bag	Bustina di tè	Tea bag	ok
 Tè	Tazza da tè	Teacup	Tazza da tè	Teacup	ok
 Tè	Gaiwan	Gaiwan	Gaiwan	Gaiwan	ok
 Tè	Infusione	Steeping	Infusione	Infusion	ok
+Tè	Tè con latte	Milk tea	Tè con latte	Milk tea	ok
 Tè	Nel mondo:	Around the world			ok
 Tè	Masala chai	Masala chai	Masala chai	Masala chai	ok
 Tè	Tè alla menta	Mint tea	Tè alla menta	Maghrebi mint tea	ok
@@ -2255,6 +2425,7 @@ Tè	Bubble tea	Bubble tea	Bubble tea	Bubble tea	ok
 Tè	Tè freddo	Iced tea	Tè freddo	Iced tea	ok
 Tè	Hong Kong milk tea	Hong Kong-style milk tea	Tè al latte di Hong Kong	Hong Kong–style milk tea	ok
 Tè	Tè turco	Turkish tea	Tè turco	Tea in Turkey	ok
+Tè	Tè thailandese	Thai tea	Tè thailandese	Thai tea	ok
 Tè	Infusi senza tè:	Herbal infusions			ok
 Tè	Tisana	Herbal tea	Tisana	Herbal tea	ok
 Tè	Camomilla	Chamomile		Chamomile	ok
@@ -2314,14 +2485,15 @@ Cocktail	Punch	Punch	Punch (bevanda)	Punch (drink)	ok
 Cocktail	Proibizionismo	Prohibition	Proibizionismo	Prohibition in the United States	ok
 Cocktail	Cultura tiki	Tiki culture	Cultura Tiki	Tiki culture	ok
 Cocktail	International Bartenders Association	International Bartenders Association	International Bartenders Association	International Bartenders Association	ok
-Distillati	Di cereali:	From grain			ok
-Distillati	Whisky	Whisky	Whisky	Whisky	ok
-Distillati	Whisky scozzese	Scotch whisky	Scotch whisky	Scotch whisky	ok
-Distillati	Bourbon	Bourbon	Bourbon	Bourbon whiskey	ok
+Cocktail	Eggnog	Eggnog	Eggnog	Eggnog	ok
+Distillati	Di altri cereali:	From other grains			ok
 Distillati	Vodka	Vodka	Vodka	Vodka	ok
 Distillati	Gin	Gin	Gin	Gin	ok
 Distillati	Baijiu	Baijiu	Baijiu	Baijiu	ok
 Distillati	Soju	Soju	Soju	Soju	ok
+Distillati	Shōchū	Shōchū	Shōchū	Shōchū	ok
+Distillati	Akvavit	Akvavit	Aquavit	Akvavit	ok
+Distillati	Jenever	Jenever	Jenever	Jenever	ok
 Distillati	Di uva e frutta:	From grapes and fruit			ok
 Distillati	Cognac	Cognac	Cognac	Cognac	ok
 Distillati	Armagnac	Armagnac	Armagnac (distillato)	Armagnac	ok
@@ -2340,12 +2512,12 @@ Distillati	Aguardiente	Aguardiente	Aguardiente	Aguardiente	ok
 Distillati	All'anice e liquori:	Anise spirits and liqueurs			ok
 Distillati	Assenzio	Absinthe	Assenzio	Absinthe	ok
 Distillati	Ouzo	Ouzo	Ouzo	Ouzo	ok
-Distillati	Arak	Arak	Arak	Arak (drink)	ok
 Distillati	Rakı	Rakı	Rakı	Rakı	ok
 Distillati	Sambuca	Sambuca	Sambuca (liquore)	Sambuca	ok
 Distillati	Amaro	Amaro		Amaro (liqueur)	ok
 Distillati	Limoncello	Limoncello	Limoncello	Limoncello	ok
 Distillati	Pastis	Pastis	Pastis	Pastis	ok
+Distillati	Liquore	Liqueur	Liquore	Liqueur	ok
 Distillati	Produzione:	Production			ok
 Distillati	Alambicco	Alembic	Alambicco	Alembic	ok
 Distillati	Distillazione discontinua	Batch distillation		Batch distillation	ok
@@ -2354,33 +2526,38 @@ Distillati	Testa cuore e coda	Heads hearts and tails	Distillato	Liquor	ok
 Distillati	Invecchiamento in botte	Barrel ageing	Botte	Barrel	ok
 Distillati	Angel's share	Angel's share	Distillato	Liquor	ok
 Distillati	Torba	Peat	Torba	Peat	ok
-Distillati	Misure e rischi:	Measures and risks			ok
+Distillati	Alcol e gradazione:	Alcohol and strength			ok
 Distillati	Titolo alcolometrico	Alcohol by volume	Titolo alcolometrico	Alcohol by volume	ok
 Distillati	Etanolo	Ethanol	Etanolo	Ethanol	ok
 Distillati	Metanolo	Methanol	Metanolo	Methanol	ok
 Distillati	Distillazione clandestina	Moonshine	Distillazione clandestina	Moonshine	ok
 Distillati	Alcolismo	Alcoholism	Alcolismo	Alcoholism	ok
+Distillati	Bevanda alcolica	Alcoholic beverage	Bevanda alcolica	Alcoholic beverage	ok
+Distillati	Whisky:	Whisky			ok
+Distillati	Whisky	Whisky	Whisky	Whisky	ok
+Distillati	Whisky scozzese	Scotch whisky	Scotch whisky	Scotch whisky	ok
+Distillati	Bourbon	Bourbon	Bourbon	Bourbon whiskey	ok
+Distillati	Whiskey irlandese	Irish whiskey	Whiskey irlandese	Irish whiskey	ok
+Distillati	Whiskey americano	American whiskey		American whiskey	ok
+Distillati	Whisky giapponese	Japanese whisky	Whisky giapponese	Japanese whisky	ok
+Distillati	Single malt	Single malt whisky		Single malt whisky	ok
+Distillati	Rye whiskey	Rye whiskey	Rye whiskey	Rye whiskey	ok
 Bibite	Gassate:	Fizzy drinks			ok
 Bibite	Cola	Cola	Cola (bevanda)	Cola	ok
 Bibite	Gazzosa	Lemon-lime soda		List of lemon-lime drink brands	ok
 Bibite	Aranciata	Orange soda	Aranciata	Orange soft drink	ok
 Bibite	Chinotto	Chinotto	Chinotto (bevanda)	Chinotto (drink)	ok
-Bibite	Acqua tonica	Tonic water	Acqua tonica	Tonic water	ok
 Bibite	Ginger ale	Ginger ale	Ginger ale	Ginger ale	ok
 Bibite	Root beer	Root beer	Root beer	Root beer	ok
 Bibite	Guaraná	Guaraná	Paullinia cupana	Guarana	ok
-Bibite	Non gassate:	Still drinks			ok
-Bibite	Limonata	Lemonade	Limonata	Lemonade	ok
-Bibite	Tè freddo	Iced tea	Tè freddo	Iced tea	ok
-Bibite	Succo d'arancia	Orange juice	Succo d'arancia	Orange juice	ok
-Bibite	Smoothie	Smoothie	Frullato	Smoothie	ok
-Bibite	Nettare di frutta	Nectar	Nettare (bevanda)	Nectar (drink)	ok
-Bibite	Sciroppo	Squash		Squash (drink)	ok
-Bibite	Energia e sport:	Energy and sport			ok
+Bibite	Cream Soda	Cream soda	Cream Soda	Cream soda	ok
+Bibite	Energia e salute:	Energy and health			ok
 Bibite	Bevanda energetica	Energy drink	Bevanda energetica	Energy drink	ok
 Bibite	Bevanda isotonica	Sports drink	Sport drink	Sports drink	ok
 Bibite	Caffeina	Caffeine	Caffeina	Caffeine	ok
 Bibite	Taurina	Taurine	Taurina	Taurine	ok
+Bibite	Tassa sulle bibite	Sugary drink tax	Tassa sulle bibite zuccherate	Sugary drink tax	ok
+Bibite	Bibita dietetica	Diet drink		Diet soft drink	ok
 Bibite	Tradizionali:	Traditional			ok
 Bibite	Horchata	Horchata		Horchata	ok
 Bibite	Acqua di cocco	Coconut water	Acqua di cocco	Coconut water	ok
@@ -2390,12 +2567,14 @@ Bibite	Kvas	Kvass	Kvas	Kvass	ok
 Bibite	Karkadè	Hibiscus tea		Hibiscus tea	ok
 Bibite	Sherbet	Sherbet	Sharbat	Sharbat (drink)	ok
 Bibite	Tamarindo	Tamarind drink	Tamarindus indica	Tamarind	ok
-Bibite	Acqua:	Water			ok
+Bibite	Acqua e sciroppi:	Water and syrups			ok
 Bibite	Acqua minerale	Mineral water	Acqua minerale	Mineral water	ok
 Bibite	Acqua frizzante	Carbonated water	Acqua gassata	Carbonated water	ok
 Bibite	Acqua in bottiglia	Bottled water		Bottled water	ok
 Bibite	Seltz	Seltzer		Soda siphon	ok
 Bibite	Acqua aromatizzata	Flavored water		Enhanced water	ok
+Bibite	Acqua tonica	Tonic water	Acqua tonica	Tonic water	ok
+Bibite	Sciroppo	Squash		Squash (drink)	ok
 Bibite	Produzione:	Production			ok
 Bibite	Carbonazione	Carbonation		Carbonation	ok
 Bibite	Lattina	Drink can		Drink can	ok
@@ -2403,13 +2582,23 @@ Bibite	Bottiglia di plastica	Plastic bottle		Plastic bottle	ok
 Bibite	Dolcificanti	Sweeteners		Sugar substitute	ok
 Bibite	Distributore automatico	Vending machine	Distributore automatico	Vending machine	ok
 Bibite	Distributore alla spina	Soda fountain	Soda fountain	Soda fountain	ok
-Bibite	Marchi e salute:	Brands and health			ok
+Bibite	Succhi e limonate:	Juices and lemonades			ok
+Bibite	Succo d'arancia	Orange juice	Succo d'arancia	Orange juice	ok
+Bibite	Nettare di frutta	Nectar	Nettare (bevanda)	Nectar (drink)	ok
+Bibite	Limonata	Lemonade	Limonata	Lemonade	ok
+Bibite	Succo di mela	Apple juice	Succo di mela	Apple juice	ok
+Bibite	Succo d'uva	Grape juice		Grape juice	ok
+Bibite	Succo di pomodoro	Tomato juice	Succo di pomodoro	Tomato juice	ok
+Bibite	Succo di ossicocco	Cranberry juice	Succo di ossicocco	Cranberry juice	ok
+Bibite	Limonata di lime	Limeade		Limeade	ok
+Bibite	Marchi:	Brands			ok
 Bibite	Coca-Cola	Coca-Cola	Coca-Cola	Coca-Cola	ok
 Bibite	Pepsi	Pepsi	Pepsi-Cola	Pepsi	ok
 Bibite	Guerra delle cole	Cola wars	Guerra delle cola	Cola wars	ok
-Bibite	Tassa sulle bibite	Sugary drink tax	Tassa sulle bibite zuccherate	Sugary drink tax	ok
-Bibite	Bibita dietetica	Diet drink		Diet soft drink	ok
 Bibite	Red Bull	Red Bull	Red Bull	Red Bull	ok
+Bibite	7 Up	7 Up	7 Up	7 Up	ok
+Bibite	Fanta	Fanta	Fanta	Fanta	ok
+Bibite	Gatorade	Gatorade	Gatorade	Gatorade	ok
 Gastronomia	Che cosa studia:	What it studies			ok
 Gastronomia	Gastronomia	Gastronomy	Gastronomia	Gastronomy	ok
 Gastronomia	Cultura alimentare	Food culture		Food studies	ok
@@ -2417,6 +2606,8 @@ Gastronomia	Antropologia dell'alimentazione	Anthropology of food		Anthropology o
 Gastronomia	Storia dell'alimentazione	Food history		Food history	ok
 Gastronomia	Fisiologia del gusto	The Physiology of Taste	Anthelme Brillat-Savarin	Jean Anthelme Brillat-Savarin	ok
 Gastronomia	Gusto	Taste	Gusto (filosofia)	Aesthetic taste	ok
+Gastronomia	Arte culinaria	Culinary arts	Arte culinaria	Culinary arts	ok
+Gastronomia	Alimentazione medievale	Medieval cuisine	Alimentazione medievale	Medieval cuisine	ok
 Gastronomia	Correnti:	Movements			ok
 Gastronomia	Grande cuisine	Haute cuisine	Haute cuisine	Haute cuisine	ok
 Gastronomia	Nouvelle cuisine	Nouvelle cuisine	Nouvelle cuisine	Nouvelle cuisine	ok
@@ -2434,12 +2625,16 @@ Gastronomia	Antipasto	Hors d'oeuvre		Hors d'oeuvre	ok
 Gastronomia	Dessert	Dessert	Dessert	Dessert	ok
 Gastronomia	Banchetto	Banquet	Banchetto	Banquet	ok
 Gastronomia	Menu degustazione	Tasting menu	Degustazione	Degustation	ok
+Gastronomia	Brunch	Brunch	Brunch	Brunch	ok
 Gastronomia	A tavola:	At the table			ok
 Gastronomia	Galateo a tavola	Table manners		Table manners	ok
 Gastronomia	Apparecchiatura	Table setting	Coperto	Table setting	ok
 Gastronomia	Servizio alla russa	Service à la russe		Service à la russe	ok
 Gastronomia	Bacchette	Chopsticks	Bacchette (gastronomia)	Chopsticks	ok
 Gastronomia	Presentazione del piatto	Food presentation	Servizio a tavola	Food presentation	ok
+Gastronomia	Portata	Course		Course (food)	ok
+Gastronomia	Entrée	Entrée		Entrée	ok
+Gastronomia	Picnic	Picnic	Picnic	Picnic	ok
 Gastronomia	Mestieri e luoghi:	Jobs and places			ok
 Gastronomia	Chef	Chef	Chef	Chef	ok
 Gastronomia	Brigata di cucina	Kitchen brigade	Brigata di cucina	Kitchen brigade	ok
@@ -2448,6 +2643,7 @@ Gastronomia	Critico gastronomico	Food critic		Food critic	ok
 Gastronomia	Scuola di cucina	Cooking school		Cooking school	ok
 Gastronomia	Cibo di strada	Street food	Cibo di strada	Street food	ok
 Gastronomia	Fast food	Fast food	Fast food	Fast food	ok
+Gastronomia	Cibo da asporto	Take-out	Cibo da asporto	Take-out	ok
 Gastronomia	Guide e libri:	Guides and books			ok
 Gastronomia	Ricetta	Recipe	Ricetta (cucina)	Recipe	ok
 Gastronomia	Libro di cucina	Cookbook	Ricettario	Cookbook	ok
@@ -2512,53 +2708,6 @@ Analisi sensoriale	Lingua elettronica	Electronic tongue		Electronic tongue	ok
 Analisi sensoriale	Gascromatografia-olfattometria	Gas chromatography–olfactometry		Gas chromatography-olfactometry	ok
 Analisi sensoriale	Reometro	Rheometer		Rheometer	ok
 Analisi sensoriale	Texture analyzer	Texture analyzer		Food rheology	ok
-Igiene in cucina	Contaminanti:	Contaminants			ok
-Igiene in cucina	Salmonella	Salmonella	Salmonella	Salmonella	ok
-Igiene in cucina	Escherichia coli	Escherichia coli	Escherichia coli	Escherichia coli	ok
-Igiene in cucina	Listeria monocytogenes	Listeria	Listeria monocytogenes	Listeria monocytogenes	ok
-Igiene in cucina	Campylobacter	Campylobacter	Campylobacter	Campylobacter	ok
-Igiene in cucina	Norovirus	Norovirus	Norovirus	Norovirus	ok
-Igiene in cucina	Clostridium botulinum	Clostridium botulinum	Clostridium botulinum	Clostridium botulinum	ok
-Igiene in cucina	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	Staphylococcus aureus	ok
-Igiene in cucina	Bacillus cereus	Bacillus cereus	Bacillus cereus	Bacillus cereus	ok
-Igiene in cucina	Malattie:	Illnesses			ok
-Igiene in cucina	Intossicazione alimentare	Foodborne illness	Intossicazione alimentare	Foodborne illness	ok
-Igiene in cucina	Salmonellosi	Salmonellosis	Salmonellosi	Salmonellosis	ok
-Igiene in cucina	Botulismo	Botulism	Botulismo	Botulism	ok
-Igiene in cucina	Listeriosi	Listeriosis	Listeriosi	Listeriosis	ok
-Igiene in cucina	Toxoplasmosi	Toxoplasmosis	Toxoplasmosi	Toxoplasmosis	ok
-Igiene in cucina	Epatite A	Hepatitis A	Epatite A	Hepatitis A	ok
-Igiene in cucina	Pratiche:	Practices			ok
-Igiene in cucina	Lavaggio delle mani	Hand washing	Lavaggio delle mani	Hand washing	ok
-Igiene in cucina	Contaminazione crociata	Cross-contamination		Contamination	ok
-Igiene in cucina	Lavaggio dei piatti	Dishwashing		Dishwashing	ok
-Igiene in cucina	Sanificazione	Sanitation		Sanitation	ok
-Igiene in cucina	Taglieri separati	Separate cutting boards	Tagliere	Cutting board	ok
-Igiene in cucina	Disinfezione	Disinfection		Disinfectant	ok
-Igiene in cucina	Cuffia per capelli	Hairnet		Hairnet	ok
-Igiene in cucina	Temperature:	Temperatures			ok
-Igiene in cucina	Zona di pericolo	Danger zone		Danger zone (food safety)	ok
-Igiene in cucina	Catena del freddo	Cold chain	Catena del freddo	Cold chain	ok
-Igiene in cucina	Refrigerazione	Refrigeration	Refrigerazione	Refrigeration	ok
-Igiene in cucina	Scongelamento	Thawing	Fusione (fisica)	Melting	ok
-Igiene in cucina	Termometro da carne	Meat thermometer		Meat thermometer	ok
-Igiene in cucina	Pastorizzazione	Pasteurization	Pastorizzazione	Pasteurization	ok
-Igiene in cucina	Frigorifero	Refrigerator	Frigorifero	Refrigerator	ok
-Igiene in cucina	Conservazione:	Storage			ok
-Igiene in cucina	Data di scadenza	Expiration date		Shelf life	ok
-Igiene in cucina	FIFO	First in first out		FIFO and LIFO accounting	ok
-Igiene in cucina	Contenitori per alimenti	Food storage container		Food storage container	ok
-Igiene in cucina	Pellicola alimentare	Plastic wrap	Pellicola alimentare	Plastic wrap	ok
-Igiene in cucina	Dispensa	Pantry	Dispensa (architettura)	Pantry	ok
-Igiene in cucina	Deterioramento degli alimenti	Food spoilage		Food spoilage	ok
-Igiene in cucina	Regole:	Rules			ok
-Igiene in cucina	HACCP	HACCP	HACCP	Hazard Analysis Critical Control Point	ok
-Igiene in cucina	Codex Alimentarius	Codex Alimentarius	Codex Alimentarius	Codex Alimentarius	ok
-Igiene in cucina	Allergeni	Allergens	Allergia alimentare	Food allergy	ok
-Igiene in cucina	Etichetta alimentare	Food labelling	Etichetta nutrizionale	Nutrition facts label	ok
-Igiene in cucina	Tracciabilità	Traceability	Tracciabilità	Traceability	ok
-Igiene in cucina	Ispezione sanitaria	Health inspection		Food safety	ok
-Igiene in cucina	ISO 22000	ISO 22000	ISO 22000	ISO 22000	ok
 Chimica della cucina	Calore e colore:	Heat and colour			ok
 Chimica della cucina	Reazione di Maillard	Maillard reaction	Reazione di Maillard	Maillard reaction	ok
 Chimica della cucina	Caramellizzazione	Caramelization	Caramellizzazione	Caramelization	ok
@@ -2609,3 +2758,182 @@ Chimica della cucina	Evaporatore rotante	Rotary evaporator	Evaporatore rotante	R
 Chimica della cucina	Centrifuga	Centrifuge	Centrifuga (tecnologie chimiche)	Centrifuge	ok
 Chimica della cucina	Forno a microonde	Microwave oven	Forno a microonde	Microwave oven	ok
 Chimica della cucina	Transglutaminasi	Transglutaminase	Transglutaminasi	Transglutaminase	ok
+Cucine europee	Regno Unito e Irlanda:	United Kingdom and Ireland			ok
+Cucine europee	Cucina britannica	British cuisine	Cucina britannica	British cuisine	ok
+Cucine europee	Bun	Bun	Bun (gastronomia)	Bun	ok
+Cucine europee	Hot cross bun	Hot cross bun	Hot cross bun	Hot cross bun	ok
+Cucine europee	Pasticcio di carne	Meat pie	Pasticcio di carne	Meat pie	ok
+Cucine europee	Cottage pie	Shepherd's pie	Cottage pie	Shepherd's pie	ok
+Cucine europee	Chicken tikka masala	Chicken tikka masala	Chicken tikka masala	Chicken tikka masala	ok
+Cucine europee	Haggis	Haggis	Haggis	Haggis	ok
+Cucine europee	Irish stew	Irish stew	Irish stew	Irish stew	ok
+Cucine europee	Germania e Austria:	Germany and Austria			ok
+Cucine europee	Cucina tedesca	German cuisine	Cucina tedesca	German cuisine	ok
+Cucine europee	Cucina austriaca	Austrian cuisine	Cucina austriaca	Austrian cuisine	ok
+Cucine europee	Schnitzel	Schnitzel		Schnitzel	ok
+Cucine europee	Bratwurst	Bratwurst	Bratwurst	Bratwurst	ok
+Cucine europee	Brezel	Pretzel	Brezel	Pretzel	ok
+Cucine europee	Spätzle	Spätzle	Spätzle	Spätzle	ok
+Cucine europee	Strudel di mele	Apple strudel	Strudel di mele	Apple strudel	ok
+Cucine europee	Currywurst	Currywurst	Currywurst	Currywurst	ok
+Cucine europee	Spagna e Portogallo:	Spain and Portugal			ok
+Cucine europee	Cucina spagnola	Spanish cuisine	Cucina spagnola	Spanish cuisine	ok
+Cucine europee	Cucina portoghese	Portuguese cuisine	Cucina portoghese	Portuguese cuisine	ok
+Cucine europee	Tapas	Tapas	Tapa (cibo)	Tapas	ok
+Cucine europee	Cocido madrileño	Cocido madrileño		Cocido madrileño	ok
+Cucine europee	Fabada asturiana	Fabada asturiana	Fabada	Fabada asturiana	ok
+Cucine europee	Pulpo a la gallega	Polbo á feira	Polbo á feira	Polbo á feira	ok
+Cucine europee	Caldo verde	Caldo verde	Caldo verde	Caldo verde	ok
+Cucine europee	Francesinha	Francesinha	Francesinha	Francesinha	ok
+Cucine europee	Grecia e Balcani:	Greece and the Balkans			ok
+Cucine europee	Cucina greca	Greek cuisine	Cucina greca	Greek cuisine	ok
+Cucine europee	Moussakà	Moussaka	Moussakà	Moussaka	ok
+Cucine europee	Souvlaki	Souvlaki	Souvlaki	Souvlaki	ok
+Cucine europee	Spanakopita	Spanakopita	Spanakopita	Savory spinach pie	ok
+Cucine europee	Ćevapi	Ćevapčići	Ćevapčići	Ćevapi	ok
+Cucine europee	Burek	Börek	Börek	Börek	ok
+Cucine europee	Sarma	Sarma	Sarma (gastronomia)	Stuffed leaves	ok
+Cucine europee	Ajvar	Ajvar	Ajvar	Ajvar	ok
+Cucine europee	Russia ed Europa orientale:	Russia and Eastern Europe			ok
+Cucine europee	Cucina russa	Russian cuisine	Cucina russa	Russian cuisine	ok
+Cucine europee	Cucina polacca	Polish cuisine	Cucina polacca	Polish cuisine	ok
+Cucine europee	Cucina ucraina	Ukrainian cuisine	Cucina ucraina	Ukrainian cuisine	ok
+Cucine europee	Cucina ungherese	Hungarian cuisine	Cucina ungherese	Hungarian cuisine	ok
+Cucine europee	Pel'meni	Pelmeni	Pel'meni	Pelmeni	ok
+Cucine europee	Pierogi	Pierogi	Pierogi	Pierogi	ok
+Cucine europee	Blini	Blini	Bliny	Blini	ok
+Cucine europee	Bigos	Bigos	Bigos	Bigos	ok
+Cucine europee	Paesi nordici:	Nordic countries			ok
+Cucine europee	Cucina svedese	Swedish cuisine	Cucina svedese	Swedish cuisine	ok
+Cucine europee	Smörgåsbord	Smörgåsbord	Smörgåsbord	Smorgasbord	ok
+Cucine europee	Smørrebrød	Smørrebrød	Smørrebrød	Smørrebrød	ok
+Cucine europee	Gravlax	Gravlax	Gravlax	Gravlax	ok
+Cucine europee	Lutefisk	Lutefisk	Lutefisk	Lutefisk	ok
+Cucine europee	Rollini alla cannella	Cinnamon roll	Kanelbulle	Cinnamon roll	ok
+Cucine europee	Pasticcio careliano	Karelian pasty	Karjalanpiirakka	Karelian pasty	ok
+Cucine europee	Cucina ebraica:	Jewish cuisine			ok
+Cucine europee	Cucina ebraica	Jewish cuisine	Cucina ebraica	Jewish cuisine	ok
+Cucine europee	Cucina ashkenazita	Ashkenazi Jewish cuisine		Ashkenazi Jewish cuisine	ok
+Cucine europee	Cucina sefardita	Sephardic Jewish cuisine		Sephardic Jewish cuisine	ok
+Cucine europee	Bagel	Bagel	Bagel	Bagel	ok
+Cucine europee	Gefilte fish	Gefilte fish	Gefilte fish	Gefilte fish	ok
+Cucine europee	Cholent	Cholent	Cholent	Cholent	ok
+Cucine europee	Latke	Latke		Latke	ok
+Cucine americane	Stati Uniti:	United States			ok
+Cucine americane	Cucina statunitense	American cuisine	Cucina statunitense	American cuisine	ok
+Cucine americane	Soul food	Soul food	Soul food	Soul food	ok
+Cucine americane	Cucina cajun	Cajun cuisine	Cucina cajun	Cajun cuisine	ok
+Cucine americane	Cucina creola della Louisiana	Louisiana Creole cuisine	Cucina creola della Louisiana	Louisiana Creole cuisine	ok
+Cucine americane	Buffalo wings	Buffalo wing	Buffalo wings	Buffalo wing	ok
+Cucine americane	Pane all'aglio	Garlic bread	Pane all'aglio	Garlic bread	ok
+Cucine americane	California Roll	California roll	California Roll	California roll	ok
+Cucine americane	Biscuits and gravy	Biscuits and gravy		Biscuits and gravy	ok
+Cucine americane	Canada:	Canada			ok
+Cucine americane	Cucina canadese	Canadian cuisine	Cucina canadese	Canadian cuisine	ok
+Cucine americane	Poutine	Poutine	Poutine	Poutine	ok
+Cucine americane	Tourtière	Tourtière	Tourtière	Tourtière	ok
+Cucine americane	Nanaimo bar	Nanaimo bar		Nanaimo bar	ok
+Cucine americane	Butter tart	Butter tart		Butter tart	ok
+Cucine americane	Nativi americani:	Native Americans			ok
+Cucine americane	Cucina dei nativi americani	Indigenous cuisine of the Americas	Cucina dei nativi americani	Indigenous cuisine of the Americas	ok
+Cucine americane	Pemmican	Pemmican	Pemmican	Pemmican	ok
+Cucine americane	Frybread	Frybread	Frybread	Frybread	ok
+Cucine americane	Succotash	Succotash	Succotash	Succotash	ok
+Cucine americane	Bannock	Bannock		Bannock (Indigenous American food)	ok
+Cucine americane	Cucina inuit	Inuit cuisine		Inuit cuisine	ok
+Cucine americane	Caraibi:	Caribbean			ok
+Cucine americane	Cucina caraibica	Caribbean cuisine	Cucina caraibica	Caribbean cuisine	ok
+Cucine americane	Cucina giamaicana	Jamaican cuisine	Cucina giamaicana	Jamaican cuisine	ok
+Cucine americane	Cucina cubana	Cuban cuisine	Cucina cubana	Cuban cuisine	ok
+Cucine americane	Cucina haitiana	Haitian cuisine	Cucina haitiana	Haitian cuisine	ok
+Cucine americane	Jerk	Jerk	Jerk (gastronomia)	Jerk (cooking)	ok
+Cucine americane	Ackee and saltfish	Ackee and saltfish	Ackee and saltfish	Ackee and saltfish	ok
+Cucine americane	Ropa vieja	Ropa vieja		Ropa vieja	ok
+Cucine americane	Mofongo	Mofongo	Mofongo	Mofongo	ok
+Cucine americane	America centrale:	Central America			ok
+Cucine americane	Pupusa	Pupusa	Pupusa	Pupusa	ok
+Cucine americane	Cucina guatemalteca	Guatemalan cuisine	Cucina guatemalteca	Guatemalan cuisine	ok
+Cucine americane	Cucina salvadoregna	Salvadoran cuisine	Cucina salvadoregna	Salvadoran cuisine	ok
+Cucine americane	Gallo pinto	Gallo pinto	Gallo pinto	Gallo pinto	ok
+Cucine americane	Baleada	Baleada		Baleada	ok
+Cucine americane	Brasile:	Brazil			ok
+Cucine americane	Cucina brasiliana	Brazilian cuisine	Cucina brasiliana	Brazilian cuisine	ok
+Cucine americane	Feijoada	Feijoada	Feijoada	Feijoada	ok
+Cucine americane	Churrasco	Churrasco	Churrasco	Churrasco	ok
+Cucine americane	Pão de queijo	Pão de queijo	Pão de queijo	Pão de queijo	ok
+Cucine americane	Coxinha	Coxinha	Coxinha	Coxinha	ok
+Cucine americane	Farofa	Farofa	Farofa	Farofa	ok
+Cucine americane	Vatapá	Vatapá	Vatapá	Vatapá	ok
+Cucine americane	Tacacá	Tacacá	Tacacá	Tacacá	ok
+Cucine americane	Ande e Cono Sud:	Andes and Southern Cone			ok
+Cucine americane	Cucina peruviana	Peruvian cuisine	Cucina peruviana	Peruvian cuisine	ok
+Cucine americane	Cucina argentina	Argentine cuisine	Cucina argentina	Argentine cuisine	ok
+Cucine americane	Empanada	Empanada	Empanada	Empanada	ok
+Cucine americane	Arepa	Arepa	Arepa	Arepa	ok
+Cucine americane	Lomo saltado	Lomo saltado	Lomo saltado	Lomo saltado	ok
+Cucine americane	Causa	Causa limeña	Causa limeña	Causa limeña	ok
+Cucine americane	Pachamanca	Pachamanca	Pachamanca	Pachamanca	ok
+Cucine americane	Dulce de leche	Dulce de leche	Dulce de leche	Dulce de leche	ok
+Cucine asiatiche e del Pacifico	Corea:	Korea			ok
+Cucine asiatiche e del Pacifico	Cucina coreana	Korean cuisine	Cucina coreana	Korean cuisine	ok
+Cucine asiatiche e del Pacifico	Bibimbap	Bibimbap	Bibimbap	Bibimbap	ok
+Cucine asiatiche e del Pacifico	Bulgogi	Bulgogi	Bulgogi	Bulgogi	ok
+Cucine asiatiche e del Pacifico	Barbecue coreano	Korean barbecue	Barbecue coreano	Korean barbecue	ok
+Cucine asiatiche e del Pacifico	Banchan	Banchan	Banchan	Banchan	ok
+Cucine asiatiche e del Pacifico	Tteokbokki	Tteokbokki	Tteokbokki	Tteokbokki	ok
+Cucine asiatiche e del Pacifico	Kimbap	Gimbap	Gimbap	Gimbap	ok
+Cucine asiatiche e del Pacifico	Japchae	Japchae	Japchae	Japchae	ok
+Cucine asiatiche e del Pacifico	Vietnam:	Vietnam			ok
+Cucine asiatiche e del Pacifico	Cucina vietnamita	Vietnamese cuisine	Cucina vietnamita	Vietnamese cuisine	ok
+Cucine asiatiche e del Pacifico	Phở	Pho	Phở	Pho	ok
+Cucine asiatiche e del Pacifico	Bún chả	Bún chả	Bún chả	Bun cha	ok
+Cucine asiatiche e del Pacifico	Gỏi cuốn	Gỏi cuốn	Involtino estate	Gỏi cuốn	ok
+Cucine asiatiche e del Pacifico	Bún bò Huế	Bún bò Huế		Bún bò Huế	ok
+Cucine asiatiche e del Pacifico	Cao lầu	Cao lầu		Cao lầu	ok
+Cucine asiatiche e del Pacifico	Bánh xèo	Bánh xèo	Bánh xèo	Bánh xèo	ok
+Cucine asiatiche e del Pacifico	Nước chấm	Nước chấm	Nước chấm	Nước chấm	ok
+Cucine asiatiche e del Pacifico	Indonesia:	Indonesia			ok
+Cucine asiatiche e del Pacifico	Cucina indonesiana	Indonesian cuisine	Cucina indonesiana	Indonesian cuisine	ok
+Cucine asiatiche e del Pacifico	Nasi goreng	Nasi goreng	Nasi goreng	Nasi goreng	ok
+Cucine asiatiche e del Pacifico	Rendang	Rendang	Rendang	Rendang	ok
+Cucine asiatiche e del Pacifico	Satay	Satay	Saté	Satay	ok
+Cucine asiatiche e del Pacifico	Tempeh	Tempeh	Tempeh	Tempeh	ok
+Cucine asiatiche e del Pacifico	Gado-gado	Gado-gado	Gado-gado	Gado-gado	ok
+Cucine asiatiche e del Pacifico	Tumpeng	Tumpeng	Tumpeng	Tumpeng	ok
+Cucine asiatiche e del Pacifico	Bakso	Bakso		Bakso	ok
+Cucine asiatiche e del Pacifico	Malesia e Singapore:	Malaysia and Singapore			ok
+Cucine asiatiche e del Pacifico	Cucina malese	Malaysian cuisine	Cucina malaysiana	Malaysian cuisine	ok
+Cucine asiatiche e del Pacifico	Cucina di Singapore	Singaporean cuisine	Cucina singaporiana	Singaporean cuisine	ok
+Cucine asiatiche e del Pacifico	Cucina peranakan	Peranakan cuisine	Cucina nonya	Peranakan cuisine	ok
+Cucine asiatiche e del Pacifico	Nasi lemak	Nasi lemak	Nasi lemak	Nasi lemak	ok
+Cucine asiatiche e del Pacifico	Riso con pollo all'hainanese	Hainanese chicken rice	Riso con pollo all'hainanese	Hainanese chicken rice	ok
+Cucine asiatiche e del Pacifico	Char kway teow	Char kway teow		Char kway teow	ok
+Cucine asiatiche e del Pacifico	Economy rice	Economy rice		Economy rice	ok
+Cucine asiatiche e del Pacifico	Laksa	Laksa	Laksa	Laksa	ok
+Cucine asiatiche e del Pacifico	Filippine:	Philippines			ok
+Cucine asiatiche e del Pacifico	Cucina filippina	Filipino cuisine	Cucina filippina	Filipino cuisine	ok
+Cucine asiatiche e del Pacifico	Adobo filippino	Philippine adobo	Adobo filippino	Adobo (Filipino dish)	ok
+Cucine asiatiche e del Pacifico	Sinigang	Sinigang		Sinigang	ok
+Cucine asiatiche e del Pacifico	Lumpia	Lumpia	Lumpia	Lumpia	ok
+Cucine asiatiche e del Pacifico	Pancit	Pancit	Pancit	Pancit	ok
+Cucine asiatiche e del Pacifico	Kare-kare	Kare-kare	Kare-kare	Kare-kare	ok
+Cucine asiatiche e del Pacifico	Sisig	Sisig	Sisig	Sisig	ok
+Cucine asiatiche e del Pacifico	Kinilaw	Kinilaw		Kinilaw	ok
+Cucine asiatiche e del Pacifico	Asia centrale e Himalaya:	Central Asia and the Himalayas			ok
+Cucine asiatiche e del Pacifico	Cucina uzbeka	Uzbek cuisine	Cucina uzbeka	Uzbek cuisine	ok
+Cucine asiatiche e del Pacifico	Cucina mongola	Mongolian cuisine	Cucina mongola	Mongolian cuisine	ok
+Cucine asiatiche e del Pacifico	Cucina tibetana	Tibetan cuisine	Cucina tibetana	Tibetan cuisine	ok
+Cucine asiatiche e del Pacifico	Cucina nepalese	Nepalese cuisine	Cucina nepalese	Nepalese cuisine	ok
+Cucine asiatiche e del Pacifico	Bešbarmak	Beshbarmak	Bešbarmak	Beshbarmak	ok
+Cucine asiatiche e del Pacifico	Manti	Manti	Manti (gastronomia)	Manti (food)	ok
+Cucine asiatiche e del Pacifico	Süütei tsai	Suutei tsai	Süütei tsai	Suutei tsai	ok
+Cucine asiatiche e del Pacifico	Thukpa	Thukpa	Thukpa	Thukpa	ok
+Cucine asiatiche e del Pacifico	Oceania:	Oceania			ok
+Cucine asiatiche e del Pacifico	Cucina australiana	Australian cuisine	Cucina australiana	Australian cuisine	ok
+Cucine asiatiche e del Pacifico	Cucina neozelandese	New Zealand cuisine	Cucina neozelandese	New Zealand cuisine	ok
+Cucine asiatiche e del Pacifico	Cucina hawaiana	Cuisine of Hawaii	Cucina hawaiana	Cuisine of Hawaii	ok
+Cucine asiatiche e del Pacifico	Bush tucker	Bushfood		Bush tucker	ok
+Cucine asiatiche e del Pacifico	Vegemite	Vegemite	Vegemite	Vegemite	ok
+Cucine asiatiche e del Pacifico	Lamington	Lamington	Lamington (gastronomia)	Lamington	ok
+Cucine asiatiche e del Pacifico	Poi	Poi		Taro	ok
+Cucine asiatiche e del Pacifico	Kava	Kava	Piper methysticum	Kava	ok

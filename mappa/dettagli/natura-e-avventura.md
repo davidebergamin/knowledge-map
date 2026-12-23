@@ -91,16 +91,16 @@ Grotte celebri: Mammoth Cave, Abisso Veryovkina, Hang Son Doong, Grotte di Frasa
 Sicurezza: Soccorso speleologico, Piena improvvisa, Salvataggio di Tham Luang, Istoplasmosi
 
 ## Pesca sportiva
-Tecniche: Pesca a mosca, Spinning, Pesca al colpo, Surfcasting, Traina, Carpfishing, Pesca nel ghiaccio
+Tecniche: Pesca a mosca, Spinning, Pesca al colpo, Surfcasting, Traina, Carpfishing, Pesca nel ghiaccio, Lancio
 Attrezzatura: Canna da pesca, Mulinello, Amo, Lenza, Galleggiante, Piombo, Guadino
 Esche: Mosca artificiale, Cucchiaino, Minnow, Esca viva, Pastura, Boilie, Jig
-Prede: Trota, Carpa, Luccio, Persico trota, Spigola, Marlin, Salmone
+Prede: Trota, Carpa, Luccio, Persico trota, Spigola, Marlin, Salmone, Tarpon
 Regole ed etica: Licenza di pesca, Cattura e rilascio, Misura minima, Periodo di divieto, Dolore nei pesci
-Altre forme: Pesca d'altura, Pesca subacquea, Tenkara, Pesca con il cormorano, Pesca a mani nude, Pesca dalla barca
+Altre forme: Pesca d'altura, Pesca subacquea, Tenkara, Pesca con il cormorano, Pesca a mani nude, Pesca dalla barca, Pesca con la canna, Bass fishing
 
 ## Caccia
 Metodi: Caccia alla cerca, Appostamento, Battuta, Falconeria, Caccia con l'arco, Caccia con i cani, Trappole
-Selvaggina: Cinghiale, Capriolo, Cervo, Lepre, Fagiano, Beccaccia, Anatre
+Selvaggina: Cinghiale, Capriolo, Cervo, Lepre, Fagiano, Beccaccia, Anatre, Pernici
 Mezzi e tracce: Fucile da caccia, Carabina, Richiami, Lettura delle tracce, Mimetismo, Altana, Segugio
 Gestione e legge: Licenza di caccia, Stagione venatoria, Caccia di selezione, Bracconaggio, Gestione della fauna, Riserva di caccia, CITES
 Culture: Cacciatori-raccoglitori, Caccia per sfinimento, Berkutchi, Caccia inuit, Caccia di sussistenza, Pittura di caccia, Caccia alla volpe
@@ -152,7 +152,7 @@ Volo a vela: Termica, Volo di pendio, Onda orografica, Traino aereo, Verricello,
 Pilotaggio: Beccheggio, Rollio, Imbardata, Stallo, Atterraggio, Virata coordinata
 Licenze e regole: Licenza di pilota privato, Licenza di pilota di aliante, Volo a vista, Spazio aereo, Aeroclub, NOTAM
 Competizioni: Acrobazia aerea, Coppa Gordon Bennett, Red Bull Air Race, Campionato mondiale di volo a vela, Federazione aeronautica internazionale, Albuquerque Balloon Fiesta
-Altri voli: Tuta alare, Volo a motore umano, Zaino a razzo, Aquilone, Drone da corsa
+Altri voli: Tuta alare, Volo a motore umano, Zaino a razzo, Aquilone, Drone da corsa, Paracadutismo ascensionale
 
 ## Parapendio
 Attrezzatura: Vela, Imbrago, Fasci funicolari, Paracadute di emergenza, Variometro, Acceleratore
@@ -168,3 +168,48 @@ Imparare: Lancio in tandem, Caduta libera accelerata, Fune di vincolo, Galleria 
 Specialità: Lavoro relativo, Freefly, Lavoro in vela, Precisione in atterraggio, Swoop, Tuta alare, BASE jumping
 Usi e record: Truppe aviotrasportate, Lanci HALO, Red Bull Stratos, Progetto Excelsior, Smokejumper, Aviolancio
 Rischi e affini: Ipossia, Malfunzionamento, Bungee jumping, Tuffi dalle torri di Pentecoste, Rope jumping
+
+## Torrentismo
+Discipline: Discesa in forra, Coasteering, Kayak in acque bianche, Hydrospeed
+Tecnica e attrezzi: Discesa in corda doppia, Muta, Discensore a otto, Sacca stagna
+Ambiente e rischi: Forra, Piena improvvisa, Marmitta dei giganti, Slot canyon
+
+## Sport estremi
+In equilibrio e in quota: Slackline, Bungee jumping, BASE jumping, Zip line, Buildering
+Acqua neve e terra: Cliff diving, Sci estremo, Ice swimming, Mountainboard
+Gare e cultura: Sport estremo, X Games, Raid di avventura, Corsa a ostacoli in natura, Ricerca di sensazioni
+
+## Sport con gli animali
+Cani da slitta e corsa: Corsa con i cani da slitta, Corse di levrieri, Mushing, Iditarod, Skijoring, Canicross, Lure coursing
+Abilità del cane: Agility dog, Dock jumping, Obedience, Flyball, Disc dog, Gara per cani da pastore
+Altre corse di animali: Corse di cammelli, Corse di colombi viaggiatori, Kambala, Corse di lumache
+Sport cruenti: Sport cruenti, Combattimento di galli, Corrida, Combattimento tra cani, Combattimento con l'orso
+
+## Bushcraft
+Lavorare il legno: Intaglio con il coltello, Accetta, Spaccare la legna, Kuksa
+Fibre pelli e corde: Concia delle pelli, Intreccio di cesti, Fibre liberiane, Colla di betulla
+Cibo selvatico: Raccolta di cibo selvatico, Pemmican, Entomofagia, Essiccazione della carne, Trappola a laccio
+Scuole e saperi: Arte della sopravvivenza, Seguire le tracce, Survivalismo, Kit di sopravvivenza
+
+## Ambienti estremi
+Freddo: Ipotermia, Congelamento, Cecità da neve, White-out
+Caldo e deserto: Colpo di calore, Miraggio, Tempesta di sabbia
+Mare e giungla: Naufragio, Scialuppa di salvataggio, Malaria, Sabbie mobili
+Primo soccorso: Primo soccorso in natura, Morso di serpente, Laccio emostatico, Steccatura
+Storie celebri: Spedizione Endurance, Disastro aereo delle Ande, Apollo 13
+
+## Osservare gli animali
+Dove e cosa: Safari, Osservazione dei cetacei, Big Five, Lucciole, Pozze di marea
+Tracce: Impronte, Tana, Escrementi, Bolo
+Metodi: Fototrappola, Bat detector, iNaturalist, BioBlitz, Macrofotografia
+
+## Cercare minerali e reperti
+Cosa si cerca: Minerali, Fossili, Meteoriti, Oro nei fiumi, Ambra, Geodi
+Come si cerca: Ricerca con il metal detector, Martello da geologo, Passeggiata sulla battigia, Mudlarking, Pesca con il magnete
+Riconoscere e conservare: Scala di Mohs, Lente da orafo, Burattatura
+
+## Zoo e acquari
+Tipi: Acquario, Giardino zoologico, Parco safari, Zoo didattico, Voliera, Delfinario, Insettario
+Zoo celebri: Zoo di Berlino, Zoo del Bronx, Zoo di Londra, Zoo di San Diego, Zoo di Schönbrunn, Zoo di Singapore, Tierpark Hagenbeck
+Acquari celebri: Acquario di Genova, Acquario di Monterey, Acquario Churaumi di Okinawa, Georgia Aquarium
+Storia e cura: Serraglio, Guardiano dello zoo, Riproduzione in cattività, Arricchimento ambientale

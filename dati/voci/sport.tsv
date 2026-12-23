@@ -62,6 +62,7 @@
 	Mondiali di calcio	FIFA World Cup	Campionato mondiale di calcio	FIFA World Cup	ok
 	Arbitraggio	Refereeing	Arbitro (sport)	Referee	ok
 	Doping	Doping in sport	Doping	Doping in sport	ok
+	Organizzazione dello sport	Sports organization	Federazione sportiva	Sports governing body	ok
 Calcio	Ruoli:	Positions			ok
 Calcio	Portiere	Goalkeeper	Portiere (calcio)	Goalkeeper (association football)	ok
 Calcio	Difensore	Defender	Difensore (calcio)	Defender (association football)	ok
@@ -85,6 +86,7 @@ Calcio	Calcio di punizione	Free kick	Calcio di punizione	Free kick (association 
 Calcio	Calcio d'angolo	Corner kick	Calcio d'angolo	Corner kick	ok
 Calcio	Rimessa laterale	Throw-in	Rimessa dalla linea laterale	Throw-in	ok
 Calcio	Tiri di rigore	Penalty shoot-out	Tiri di rigore	Penalty shoot-out (association football)	ok
+Calcio	Pallone da calcio	Ball	Pallone da calcio	Ball (association football)	ok
 Calcio	Tattica:	Tactics			ok
 Calcio	Moduli di gioco	Formations	Modulo (calcio)	Formation (association football)	ok
 Calcio	Calcio totale	Total football	Calcio totale	Total Football	ok
@@ -99,6 +101,8 @@ Calcio	Coppa Libertadores	Copa Libertadores	Coppa Libertadores	Copa Libertadores
 Calcio	Coppa d'Africa	Africa Cup of Nations	Coppa delle nazioni africane	Africa Cup of Nations	ok
 Calcio	Campionato mondiale femminile	Women's World Cup	Campionato mondiale femminile di calcio	FIFA Women's World Cup	ok
 Calcio	Campionato europeo	European Championship	Campionato europeo maschile di calcio	UEFA European Championship	ok
+Calcio	Copa América	Copa América	Copa América	Copa América	ok
+Calcio	UEFA	UEFA	UEFA	UEFA	ok
 Calcio	Varianti e antenati:	Variants and ancestors			ok
 Calcio	Calcio a 5	Futsal	Calcio a 5	Futsal	ok
 Calcio	Beach soccer	Beach soccer	Beach soccer	Beach soccer	ok
@@ -106,6 +110,15 @@ Calcio	Calcio storico fiorentino	Calcio storico	Calcio storico fiorentino	Calcio
 Calcio	Cuju	Cuju	Cuju	Cuju	ok
 Calcio	Calcio femminile	Women's football	Calcio femminile	Women's association football	ok
 Calcio	Freestyle	Freestyle football	Freestyle (calcio)	Freestyle football	ok
+Calcio	Campionati nazionali:	National leagues			ok
+Calcio	Premier League	Premier League	Premier League	Premier League	ok
+Calcio	La Liga	La Liga	Primera División (Spagna)	La Liga	ok
+Calcio	Serie A	Serie A	Serie A	Serie A	ok
+Calcio	Bundesliga	Bundesliga	Bundesliga	Bundesliga	ok
+Calcio	Ligue 1	Ligue 1	Ligue 1	Ligue 1	ok
+Calcio	Brasileirão	Brasileirão	Campeonato Brasileiro Série A	Campeonato Brasileiro Série A	ok
+Calcio	Major League Soccer	Major League Soccer	Major League Soccer	Major League Soccer	ok
+Calcio	Women's Super League	Women's Super League	Women's Super League (Inghilterra)	Women's Super League	ok
 Pallacanestro	Ruoli:	Positions			ok
 Pallacanestro	Playmaker	Point guard	Playmaker	Point guard	ok
 Pallacanestro	Guardia tiratrice	Shooting guard	Guardia tiratrice	Shooting guard	ok
@@ -143,12 +156,20 @@ Pallacanestro	Eurolega	EuroLeague	Euroleague Basketball	EuroLeague	ok
 Pallacanestro	Campionato mondiale	World Cup	Campionati mondiali maschili di pallacanestro	FIBA Basketball World Cup	ok
 Pallacanestro	Harlem Globetrotters	Harlem Globetrotters	Harlem Globetrotters	Harlem Globetrotters	ok
 Pallacanestro	Dream Team	Dream Team		1992 United States men's Olympic basketball team	ok
+Pallacanestro	FIBA	FIBA	Federazione Internazionale Pallacanestro	FIBA	ok
+Pallacanestro	Basketball Africa League	Basketball Africa League	Basketball Africa League	Basketball Africa League	ok
 Pallacanestro	Varianti:	Variants			ok
 Pallacanestro	Pallacanestro 3x3	3x3 basketball	Pallacanestro 3x3	3x3 basketball	ok
 Pallacanestro	Pallacanestro in carrozzina	Wheelchair basketball	Pallacanestro in carrozzina	Wheelchair basketball	ok
 Pallacanestro	Streetball	Streetball	Streetball	Streetball	ok
 Pallacanestro	Netball	Netball	Netball	Netball	ok
 Pallacanestro	Korfball	Korfball	Korfball	Korfball	ok
+Pallacanestro	Pallacanestro femminile	Women's basketball		Women's basketball	ok
+Pallacanestro	Attrezzatura:	Equipment			ok
+Pallacanestro	Pallone da pallacanestro	Basketball	Pallone da pallacanestro	Basketball (ball)	ok
+Pallacanestro	Campo da pallacanestro	Basketball court	Campo da pallacanestro	Basketball court	ok
+Pallacanestro	Tabellone	Backboard		Backboard (basketball)	ok
+Pallacanestro	Canestro sganciabile	Breakaway rim		Breakaway rim	ok
 Pallavolo	Fondamentali:	Skills			ok
 Pallavolo	Battuta	Serve		Volleyball jargon	ok
 Pallavolo	Ricezione	Pass	Pallavolo	Volleyball	ok
@@ -168,12 +189,15 @@ Pallavolo	Rotazione	Rotation	Pallavolo	Volleyball	ok
 Pallavolo	Tre tocchi	Three touches	Pallavolo	Volleyball	ok
 Pallavolo	Rete	Net	Pallavolo	Volleyball	ok
 Pallavolo	Tie-break	Tie-break	Tie-break	Tiebreaker	ok
+Pallavolo	Pallone da pallavolo	Volleyball	Pallone da pallavolo	Volleyball (ball)	ok
 Pallavolo	Competizioni:	Competitions			ok
 Pallavolo	Campionato mondiale maschile	Men's World Championship	Campionato mondiale maschile di pallavolo	FIVB Men's Volleyball World Cup	ok
 Pallavolo	Campionato mondiale femminile	Women's World Championship	Campionato mondiale femminile di pallavolo	FIVB Women's Volleyball World Cup	ok
 Pallavolo	Volleyball Nations League	Volleyball Nations League	Volleyball Nations League maschile	FIVB Men's Volleyball Nations League	ok
 Pallavolo	World Grand Prix	World Grand Prix	World Grand Prix di pallavolo	FIVB Volleyball World Grand Prix	ok
 Pallavolo	Champions League	Champions League	CEV Champions League (maschile)	CEV Champions League	ok
+Pallavolo	FIVB	FIVB	Fédération Internationale de Volleyball	Fédération Internationale de Volleyball	ok
+Pallavolo	Circuito mondiale di beach volley	Volleyball World Beach Pro Tour	World tour di beach volley	Volleyball World Beach Pro Tour	ok
 Pallavolo	Varianti:	Variants			ok
 Pallavolo	Beach volley	Beach volleyball	Beach volley	Beach volleyball	ok
 Pallavolo	Pallavolo da seduti	Sitting volleyball	Pallavolo paralimpica	Sitting volleyball	ok
@@ -189,6 +213,7 @@ Rugby	Rugby a 7	Rugby sevens	Rugby a 7	Rugby sevens	ok
 Rugby	Rugby in carrozzina	Wheelchair rugby	Rugby in carrozzina	Wheelchair rugby	ok
 Rugby	Touch rugby	Touch rugby		Touch (sport)	ok
 Rugby	Beach rugby	Beach rugby	Beach rugby	Beach rugby	ok
+Rugby	Tag rugby	Tag rugby	Tag rugby	Tag rugby	ok
 Rugby	Fasi di gioco:	Phases of play			ok
 Rugby	Mischia	Scrum	Mischia chiusa	Scrum (rugby)	ok
 Rugby	Touche	Line-out	Touche	Line-out (rugby union)	ok
@@ -216,6 +241,8 @@ Rugby	Coppa del Mondo di rugby	Rugby World Cup	Coppa del Mondo di rugby	Rugby Wo
 Rugby	The Rugby Championship	The Rugby Championship	The Rugby Championship	The Rugby Championship	ok
 Rugby	State of Origin	State of Origin	Rugby League State of Origin	State of Origin series	ok
 Rugby	Super Rugby	Super Rugby	Super Rugby	Super Rugby	ok
+Rugby	Coppa del Mondo femminile	Women's Rugby World Cup	Coppa del Mondo di rugby femminile	Women's Rugby World Cup	ok
+Rugby	Coppa del Mondo di rugby a 13	Rugby League World Cup	Coppa del Mondo di rugby a 13	Rugby League World Cup	ok
 Rugby	Cultura:	Culture			ok
 Rugby	Haka	Haka		Haka in sports	ok
 Rugby	Terzo tempo	Third half	Rugby a 15	Rugby union	ok
@@ -223,6 +250,12 @@ Rugby	All Blacks	All Blacks	Nazionale maschile di rugby a 15 della Nuova Zelanda
 Rugby	Springboks	Springboks	Nazionale maschile di rugby a 15 del Sudafrica	South Africa national rugby union team	ok
 Rugby	British and Irish Lions	British and Irish Lions	British and Irish Lions	British & Irish Lions	ok
 Rugby	Barbarian Football Club	Barbarians	Barbarian Football Club	Barbarian F.C.	ok
+Rugby	Leghe e organizzazione:	Leagues and organization			ok
+Rugby	World Rugby	World Rugby	World Rugby	World Rugby	ok
+Rugby	National Rugby League	National Rugby League	National Rugby League	National Rugby League	ok
+Rugby	Super League	Super League	Super League (rugby a 13)	Super League	ok
+Rugby	United Rugby Championship	United Rugby Championship	United Rugby Championship	United Rugby Championship	ok
+Rugby	Top 14	Top 14	Campionato francese di rugby a 15	Top 14	ok
 Baseball	Ruoli:	Positions			ok
 Baseball	Lanciatore	Pitcher	Lanciatore	Pitcher	ok
 Baseball	Ricevitore	Catcher	Ricevitore (baseball)	Catcher	ok
@@ -265,6 +298,14 @@ Baseball	Softball	Softball	Softball	Softball	ok
 Baseball	Baseball5	Baseball5	Baseball5	Baseball5	ok
 Baseball	Media PGL	Earned run average	Media PGL	Earned run average	ok
 Baseball	Pesäpallo	Pesäpallo	Pesäpallo	Pesäpallo	ok
+Baseball	Rounders	Rounders		Rounders	ok
+Baseball	Kickball	Kickball		Kickball	ok
+Baseball	Attrezzatura:	Equipment			ok
+Baseball	Palla da baseball	Baseball	Palla da baseball	Baseball (ball)	ok
+Baseball	Mazza da baseball	Baseball bat	Mazza da baseball	Baseball bat	ok
+Baseball	Guanto da baseball	Baseball glove	Guanto da baseball	Baseball glove	ok
+Baseball	Cappellino da baseball	Baseball cap	Berretto da baseball	Baseball cap	ok
+Baseball	Campo da baseball	Baseball field	Diamante (baseball)	Baseball field	ok
 Hockey	Forme:	Forms			ok
 Hockey	Hockey su prato	Field hockey	Hockey su prato	Field hockey	ok
 Hockey	Hockey indoor	Indoor hockey	Hockey su prato indoor	Indoor hockey	ok
@@ -272,6 +313,8 @@ Hockey	Hockey su pista	Roller hockey	Hockey su pista	Roller hockey (quad)	ok
 Hockey	Hockey in linea	Inline hockey	Hockey in-line	Inline hockey	ok
 Hockey	Floorball	Floorball	Floorball	Floorball	ok
 Hockey	Hockey subacqueo	Underwater hockey	Hockey subacqueo	Underwater hockey	ok
+Hockey	Street hockey	Street hockey	Street hockey	Street hockey	ok
+Hockey	Hockey a rotelle	Roller hockey		Roller hockey	ok
 Hockey	Giochi affini:	Related games			ok
 Hockey	Bandy	Bandy	Bandy	Bandy	ok
 Hockey	Hurling	Hurling	Hurling	Hurling	ok
@@ -279,6 +322,7 @@ Hockey	Shinty	Shinty	Shinty	Shinty	ok
 Hockey	Camogie	Camogie	Camogie	Camogie	ok
 Hockey	Lacrosse	Lacrosse	Lacrosse	Lacrosse	ok
 Hockey	Beikou	Beikou		Beikou	ok
+Hockey	Floor hockey	Floor hockey		Floor hockey	ok
 Hockey	Gesti tecnici:	Skills			ok
 Hockey	Push	Push	Hockey su prato	Field hockey	ok
 Hockey	Drag flick	Drag flick		Penalty corner	ok
@@ -302,6 +346,14 @@ Hockey	Coppa del Mondo femminile	Women's World Cup	Campionato mondiale femminile
 Hockey	Pro League	Pro League		Men's FIH Pro League	ok
 Hockey	Champions Trophy	Champions Trophy	Hockey su prato	Field hockey	ok
 Hockey	Coppa d'Asia	Asia Cup		Men's Hockey Asia Cup	ok
+Hockey	Specialità del lacrosse:	Lacrosse			ok
+Hockey	Lacrosse su campo	Field lacrosse		Field lacrosse	ok
+Hockey	Indoor lacrosse	Box lacrosse	Indoor lacrosse	Box lacrosse	ok
+Hockey	Major League Lacrosse	Major League Lacrosse	Major League Lacrosse	Major League Lacrosse	ok
+Hockey	National Lacrosse League	National Lacrosse League	National Lacrosse League	National Lacrosse League	ok
+Hockey	Lacrosse femminile	Women's lacrosse		Women's lacrosse	ok
+Hockey	Lacrosse sixes	Lacrosse sixes		Lacrosse sixes	ok
+Hockey	Stickball	Indigenous stickball		Indigenous North American stickball	ok
 Cricket	Formati:	Formats			ok
 Cricket	Test cricket	Test cricket	Test cricket	Test cricket	ok
 Cricket	One Day International	One Day International	One Day International	One Day International	ok
@@ -344,6 +396,8 @@ Cricket	Indian Premier League	Indian Premier League	Indian Premier League	Indian
 Cricket	Women's Cricket World Cup	Women's Cricket World Cup	Coppa del Mondo di cricket femminile	Women's Cricket World Cup	ok
 Cricket	T20 World Cup	T20 World Cup	Coppa del Mondo T20 maschile di cricket	Men's T20 World Cup	ok
 Cricket	Ranji Trophy	Ranji Trophy		Ranji Trophy	ok
+Cricket	International Cricket Council	International Cricket Council	International Cricket Council	International Cricket Council	ok
+Cricket	Big Bash League	Big Bash League	Big Bash League	Big Bash League	ok
 Pallamano	Ruoli:	Positions			ok
 Pallamano	Portiere	Goalkeeper	Pallamano	Handball	ok
 Pallamano	Pivot	Pivot	Pallamano	Handball	ok
@@ -379,6 +433,14 @@ Pallamano	Pallamano a 11	Field handball	Pallamano a 11	Field handball	ok
 Pallamano	Pallamano in carrozzina	Wheelchair handball	Pallamano in carrozzina	Wheelchair handball	ok
 Pallamano	Hazena	Czech handball		Czech handball	ok
 Pallamano	Goalball	Goalball	Goalball	Goalball	ok
+Pallamano	Altri giochi di squadra:	Other team games			ok
+Pallamano	Dodgeball	Dodgeball	Dodgeball (sport)	Dodgeball	ok
+Pallamano	Tchoukball	Tchoukball	Tchoukball	Tchoukball	ok
+Pallamano	Ultimate	Ultimate	Ultimate (sport)	Ultimate frisbee	ok
+Pallamano	Pallamano americana	American handball		American handball	ok
+Pallamano	Kin-ball	Kin-ball		Kin-Ball	ok
+Pallamano	Giochi con il frisbee	Flying disc games		Frisbee sports	ok
+Pallamano	Bo-taoshi	Bo-taoshi	Bōtaoshi	Bo-taoshi	ok
 Pallanuoto	Gesti tecnici:	Skills			ok
 Pallanuoto	Bicicletta	Eggbeater kick		Eggbeater kick	ok
 Pallanuoto	Nuoto a testa alta	Head-up crawl	Crawl	Front crawl	ok
@@ -402,6 +464,7 @@ Pallanuoto	Campionato mondiale	World Championship	Campionati mondiali di pallanu
 Pallanuoto	Campionato europeo	European Championship	Campionato europeo di pallanuoto	European Water Polo Championship	ok
 Pallanuoto	Champions League	Champions League	LEN Champions League	European Aquatics Champions League	ok
 Pallanuoto	Coppa del Mondo	World Cup	Coppa del Mondo di pallanuoto	World Aquatics Water Polo World Cup	ok
+Pallanuoto	World League di pallanuoto	FINA Water Polo World League	World League di pallanuoto	FINA Water Polo World League	ok
 Pallanuoto	Storia e varianti:	History and variants			ok
 Pallanuoto	Bagno di sangue di Melbourne	Blood in the Water match	Bagno di sangue di Melbourne	Blood in the Water match	ok
 Pallanuoto	Settebello	Settebello	Nazionale maschile di pallanuoto dell'Italia	Italy men's national water polo team	ok
@@ -450,6 +513,15 @@ Football americano	Football canadese	Canadian football	Football canadese	Canadia
 Football americano	Arena football	Arena football	Football a 8	Arena football	ok
 Football americano	Encefalopatia traumatica cronica	Chronic traumatic encephalopathy	Encefalopatia traumatica cronica	Chronic traumatic encephalopathy	ok
 Football americano	Casco	Helmet		Football helmet	ok
+Football americano	Famiglia del football:	Football family			ok
+Football americano	Football	Football		Football	ok
+Football americano	Gridiron football	Gridiron football		Gridiron football	ok
+Football americano	Football australiano	Australian rules football	Football australiano	Australian rules football	ok
+Football americano	Calcio gaelico	Gaelic football	Calcio gaelico	Gaelic football	ok
+Football americano	Australian Football League	Australian Football League	Australian Football League	Australian Football League	ok
+Football americano	Canadian Football League	Canadian Football League	Canadian Football League	Canadian Football League	ok
+Football americano	International rules football	International rules football		International rules football	ok
+Football americano	Fantasy football	Fantasy football		Fantasy football (gridiron)	ok
 Tennis	Colpi:	Shots			ok
 Tennis	Servizio	Serve	Servizio (tennis)	Serve (tennis)	ok
 Tennis	Diritto	Forehand		Forehand	ok
@@ -492,6 +564,13 @@ Tennis	WTA	WTA	Women's Tennis Association	Women's Tennis Association	ok
 Tennis	Battaglia dei sessi	Battle of the Sexes	Battaglia dei sessi (tennis)	Battle of the Sexes (tennis)	ok
 Tennis	Tennis in carrozzina	Wheelchair tennis	Tennis in carrozzina	Wheelchair tennis	ok
 Tennis	Occhio di falco	Hawk-Eye	Hawk-Eye	Hawk-Eye	ok
+Tennis	Circuiti:	Tours			ok
+Tennis	ATP Tour	ATP Tour	ATP Tour	ATP Tour	ok
+Tennis	WTA Tour	WTA Tour		WTA Tour	ok
+Tennis	World Tennis	World Tennis	World Tennis	World Tennis	ok
+Tennis	Masters 1000	ATP Masters 1000	ATP Tour Masters 1000	ATP Masters 1000 tournaments	ok
+Tennis	ATP Finals	ATP Finals	ATP Finals	ATP Finals	ok
+Tennis	United Cup	United Cup	United Cup	United Cup	ok
 Tennistavolo	Colpi:	Strokes			ok
 Tennistavolo	Topspin	Topspin	Topspin	Topspin	ok
 Tennistavolo	Backspin	Backspin	Backspin	Backspin	ok
@@ -520,6 +599,7 @@ Tennistavolo	Coppa del Mondo	World Cup	Tennistavolo	Table tennis	ok
 Tennistavolo	Torneo olimpico	Olympic tournament	Tennistavolo ai Giochi olimpici	Table tennis at the Summer Olympics	ok
 Tennistavolo	World Table Tennis	World Table Tennis		World Table Tennis (ITTF)	ok
 Tennistavolo	Coppa Swaythling	Swaythling Cup	Campionati mondiali di tennistavolo	World Table Tennis Championships	ok
+Tennistavolo	ITTF World Tour	ITTF World Tour	ITTF World Tour	ITTF World Tour	ok
 Tennistavolo	Storia e cultura:	History and culture			ok
 Tennistavolo	Diplomazia del ping-pong	Ping-pong diplomacy	Diplomazia del ping pong	Ping-pong diplomacy	ok
 Tennistavolo	Tennistavolo paralimpico	Para table tennis	Tennistavolo paralimpico	Para table tennis	ok
@@ -585,6 +665,7 @@ Padel	Platform tennis	Platform tennis	Platform tennis	Platform tennis	ok
 Padel	Beach tennis	Beach tennis	Tennis da spiaggia	Beach tennis	ok
 Padel	Frontenis	Frontenis	Frontenis	Frontenis	ok
 Padel	Pelota basca	Basque pelota	Palla basca	Basque pelota	ok
+Padel	Jai alai	Jai alai	Jai alai	Jai alai	ok
 Squash	Colpi:	Shots			ok
 Squash	Drive	Drive	Squash	Squash (sport)	ok
 Squash	Boast	Boast	Squash	Squash (sport)	ok
@@ -621,6 +702,8 @@ Atletica leggera	Fondo	Long-distance running	Fondo (atletica leggera)	Long-dista
 Atletica leggera	Corsa a ostacoli	Hurdling	Ostacoli (atletica leggera)	Hurdling	ok
 Atletica leggera	Tremila siepi	Steeplechase	3000 metri siepi	3000 metres steeplechase	ok
 Atletica leggera	Staffetta 4×100	4 × 100 metres relay	Staffetta 4×100 metri	4 × 100 metres relay	ok
+Atletica leggera	200 metri piani	200 metres	200 metri piani	200 metres	ok
+Atletica leggera	Staffetta	Relay race	Staffetta	Relay race	ok
 Atletica leggera	Salti:	Jumps			ok
 Atletica leggera	Salto in lungo	Long jump	Salto in lungo	Long jump	ok
 Atletica leggera	Salto triplo	Triple jump	Salto triplo	Triple jump	ok
@@ -676,12 +759,19 @@ Sollevamento pesi	Lancio del tronco	Caber toss		Caber toss	ok
 Sollevamento pesi	Pietre di Husafell	Husafell Stone		Húsafell Stone	ok
 Sollevamento pesi	Zurkhaneh	Zurkhaneh	Varzesh-e Pahlavani	Pahlevani and zoorkhaneh rituals	ok
 Sollevamento pesi	Braccio di ferro	Arm wrestling	Braccio di ferro (sport)	Arm wrestling	ok
+Sollevamento pesi	Woodchopping	Woodchopping		Woodchopping	ok
 Sollevamento pesi	Regole e gare:	Rules and events			ok
 Sollevamento pesi	Categorie di peso	Weight classes		Weight class	ok
 Sollevamento pesi	Formula di Sinclair	Sinclair coefficients		Sinclair coefficient	ok
 Sollevamento pesi	Campionato mondiale	World Championships	Campionati mondiali di sollevamento pesi	World Weightlifting Championships	ok
 Sollevamento pesi	Panca paralimpica	Para powerlifting	Pesistica paralimpica	Para powerlifting	ok
 Sollevamento pesi	CrossFit	CrossFit	CrossFit	CrossFit	ok
+Sollevamento pesi	Cultura fisica:	Physical culture			ok
+Sollevamento pesi	Culturismo	Bodybuilding	Culturismo	Bodybuilding	ok
+Sollevamento pesi	Body fitness	Fitness and figure competition		Fitness and figure competition	ok
+Sollevamento pesi	Mister Olympia	Mr. Olympia	Mister Olympia	Mr. Olympia	ok
+Sollevamento pesi	Arnold Classic	Arnold Classic	Arnold Classic	Arnold Sports Festival	ok
+Sollevamento pesi	Culturismo femminile	Female bodybuilding		Female bodybuilding	ok
 Ginnastica artistica	Attrezzi maschili:	Men's apparatus			ok
 Ginnastica artistica	Anelli	Rings	Anelli	Rings (gymnastics)	ok
 Ginnastica artistica	Cavallo con maniglie	Pommel horse	Cavallo con maniglie	Pommel horse	ok
@@ -719,6 +809,14 @@ Ginnastica artistica	Turnen	Turnen		Turners	ok
 Ginnastica artistica	Ginnastica svedese	Swedish gymnastics	Pehr Henrik Ling	Pehr Henrik Ling	ok
 Ginnastica artistica	Ginnastica olimpica	Olympic gymnastics		Gymnastics at the Summer Olympics	ok
 Ginnastica artistica	Concorso generale	All-around	Ginnastica artistica	Artistic gymnastics	ok
+Ginnastica artistica	World Gymnastics	World Gymnastics	Federazione Internazionale di Ginnastica	World Gymnastics	ok
+Ginnastica artistica	Discipline acrobatiche:	Acrobatic disciplines			ok
+Ginnastica artistica	Cheerleading	Cheerleading	Cheerleading	Cheerleading	ok
+Ginnastica artistica	Pole sport	Pole sports		Pole sports	ok
+Ginnastica artistica	Ruota tedesca	Wheel gymnastics	Ruota di Rhon	Wheel gymnastics	ok
+Ginnastica artistica	Salto della corda sportivo	Competitive rope jumping	Salto alla corda	Skipping rope	ok
+Ginnastica artistica	TeamGym	TeamGym	TeamGym	TeamGym	ok
+Ginnastica artistica	Freerunning	Freerunning	Free running	Freerunning	ok
 Maratona	Percorsi:	Races			ok
 Maratona	Maratona di Boston	Boston Marathon	Maratona di Boston	Boston Marathon	ok
 Maratona	Maratona di New York	New York City Marathon	Maratona di New York	New York City Marathon	ok
@@ -804,6 +902,7 @@ Nuoto	Costume tecnico	High-tech swimwear		High-technology swimwear	ok
 Nuoto	Occhialini	Goggles		Goggles	ok
 Nuoto	Tavoletta	Kickboard		Pool float	ok
 Nuoto	Cuffia	Swim cap		Swim cap	ok
+Nuoto	Piscina	Swimming pool	Piscina	Swimming pool	ok
 Nuoto	Altre discipline:	Other disciplines			ok
 Nuoto	Tuffi	Diving	Tuffi	Diving (sport)	ok
 Nuoto	Nuoto artistico	Artistic swimming	Nuoto artistico	Synchronised swimming	ok
@@ -927,6 +1026,7 @@ Canottaggio	Presa in acqua	Catch		Rowing stroke	ok
 Canottaggio	Ripresa	Recovery		Rowing stroke	ok
 Canottaggio	Timoniere	Coxswain		Coxswain (rowing)	ok
 Canottaggio	Frequenza di voga	Stroke rate		Glossary of rowing terms	ok
+Canottaggio	Voga	Rowing		Rowing	ok
 Canottaggio	Attrezzatura:	Equipment			ok
 Canottaggio	Remo	Oar		Oar (sport rowing)	ok
 Canottaggio	Scalmo	Oarlock	Scalmo	Rowlock	ok
@@ -956,13 +1056,14 @@ Immersione	Immersione sui relitti	Wreck diving	Immersione in relitto	Wreck divin
 Immersione	Immersione tecnica	Technical diving	Immersione tecnica	Technical diving	ok
 Immersione	Immersione in saturazione	Saturation diving		Saturation diving	ok
 Immersione	Attrezzatura:	Equipment			ok
-Immersione	Autorespiratore ad aria	Aqua-Lung	Aqua-lung	Aqua-Lung	ok
+Immersione	Autorespiratore ad aria	Scuba set	Attrezzatura per immersioni	Scuba set	ok
 Immersione	Erogatore	Regulator	Erogatore	Diving regulator	ok
 Immersione	Giubbetto equilibratore	Buoyancy compensator	Giubbotto ad assetto variabile	Buoyancy compensator (diving)	ok
 Immersione	Rebreather	Rebreather	Rebreather	Rebreather	ok
 Immersione	Computer subacqueo	Dive computer	Computer subacqueo	Dive computer	ok
 Immersione	Muta stagna	Dry suit	Muta stagna	Dry suit	ok
 Immersione	Pinne	Swimfins	Pinne (subacquea)	Swimfin	ok
+Immersione	Aeratore	Snorkel	Aeratore (subacquea)	Snorkel (swimming)	ok
 Immersione	Fisica e gas:	Physics and gases			ok
 Immersione	Pressione idrostatica	Hydrostatic pressure	Fluidostatica	Hydrostatics	ok
 Immersione	Legge di Henry	Henry's law	Legge di Henry	Henry's law	ok
@@ -1013,6 +1114,7 @@ Alpinismo	Progressione su ghiacciaio	Glacier travel	Cordata	Rope team	ok
 Alpinismo	Arrampicata su ghiaccio	Ice climbing	Arrampicata su ghiaccio	Ice climbing	ok
 Alpinismo	Autoarresto	Self-arrest		Self-arrest	ok
 Alpinismo	Soccorso in crepaccio	Crevasse rescue		Crevasse rescue	ok
+Alpinismo	Dry tooling	Dry-tooling	Dry-tooling	Dry-tooling	ok
 Alpinismo	Pericoli:	Hazards			ok
 Alpinismo	Mal di montagna	Altitude sickness	Mal di montagna	Altitude sickness	ok
 Alpinismo	Zona della morte	Death zone	Zona della morte	Death zone	ok
@@ -1043,11 +1145,13 @@ Arrampicata	Free solo	Free solo	Free solo	Free solo climbing	ok
 Arrampicata	Arrampicata artificiale	Aid climbing	Arrampicata artificiale	Aid climbing	ok
 Arrampicata	Arrampicata su grandi pareti	Big wall climbing		Big wall climbing	ok
 Arrampicata	Arrampicata indoor	Indoor climbing	Arrampicata indoor	Indoor climbing	ok
+Arrampicata	Arrampicata su roccia	Rock climbing		Rock climbing	ok
 Arrampicata	Gara:	Competition			ok
 Arrampicata	Lead	Lead	Capocordata	Lead climbing	ok
 Arrampicata	Speed	Speed	Arrampicata di velocità	Speed climbing	ok
 Arrampicata	Combinata olimpica	Olympic combined	Arrampicata sportiva ai Giochi olimpici	Sport climbing at the Summer Olympics	ok
 Arrampicata	Coppa del mondo	World Cup	Coppa del mondo di arrampicata	World Climbing Series	ok
+Arrampicata	Arrampicata di competizione	Competition climbing		Competition climbing	ok
 Arrampicata	Attrezzatura:	Equipment			ok
 Arrampicata	Scarpette	Climbing shoes	Scarpette da arrampicata	Climbing shoe	ok
 Arrampicata	Rinvio	Quickdraw	Rinvio	Quickdraw	ok
@@ -1056,6 +1160,7 @@ Arrampicata	Friend	Cams	Friend (arrampicata)	Spring-loaded camming device	ok
 Arrampicata	Spit	Bolts	Spit	Bolt (climbing)	ok
 Arrampicata	Nut	Nuts	Nut (arrampicata)	Nut (climbing)	ok
 Arrampicata	Crash pad	Crash pad		Bouldering mat	ok
+Arrampicata	Parete artificiale	Climbing wall		Climbing wall	ok
 Arrampicata	Movimenti e prese:	Moves and holds			ok
 Arrampicata	Dinamico	Dyno		Climbing technique	ok
 Arrampicata	Lolotte	Drop knee		Climbing technique	ok
@@ -1118,6 +1223,13 @@ Sci alpino	Freestyle	Freestyle skiing	Freestyle (sci)	Freestyle skiing	ok
 Sci alpino	Telemark	Telemark	Telemark (sci)	Telemark skiing	ok
 Sci alpino	Biathlon	Biathlon	Biathlon	Biathlon	ok
 Sci alpino	Combinata nordica	Nordic combined	Combinata nordica	Nordic combined	ok
+Sci alpino	Bob e slittino:	Sliding sports			ok
+Sci alpino	Bob	Bobsleigh	Bob	Bobsleigh	ok
+Sci alpino	Slittino	Luge	Slittino	Luge	ok
+Sci alpino	Skeleton	Skeleton	Skeleton	Skeleton (sport)	ok
+Sci alpino	Slittino su pista naturale	Natural track luge	Slittino su pista naturale	Natural track luge	ok
+Sci alpino	Cresta Run	Cresta Run	Cresta Run	Cresta Run	ok
+Sci alpino	Skibob	Skibobbing		Skibobbing	ok
 Snowboard	Specialità:	Disciplines			ok
 Snowboard	Halfpipe	Halfpipe	Halfpipe	Half-pipe	ok
 Snowboard	Slopestyle	Slopestyle	Slopestyle	Slopestyle	ok
@@ -1125,6 +1237,7 @@ Snowboard	Big air	Big air	Big air	Big air	ok
 Snowboard	Snowboard cross	Snowboard cross	Snowboard cross	Snowboard cross	ok
 Snowboard	Slalom gigante parallelo	Parallel giant slalom	Slalom gigante	Giant slalom	ok
 Snowboard	Freeride	Freeriding	Freeride (sci)	Freeriding (winter sport)	ok
+Snowboard	Gare di snowboard	Snowboard racing		Snowboard racing	ok
 Snowboard	Trick:	Tricks			ok
 Snowboard	Ollie	Ollie	Ollie	Ollie (skateboarding)	ok
 Snowboard	Grab	Grab	Snowboard	Snowboarding	ok
@@ -1220,6 +1333,9 @@ Pattinaggio	Pattinaggio in linea	Inline skating	Pattinaggio in linea	Inline skat
 Pattinaggio	Roller derby	Roller derby	Roller derby	Roller derby	ok
 Pattinaggio	Pattini a rotelle	Roller skates		Roller skates	ok
 Pattinaggio	Pattinaggio aggressivo	Aggressive inline skating	Roller freestyle	Aggressive inline skating	ok
+Pattinaggio	Pattinaggio a rotelle	Roller skating	Pattinaggio a rotelle	Roller skating	ok
+Pattinaggio	Pattinaggio di velocità in linea	Inline speed skating	Pattinaggio di velocità in linea	Inline speed skating	ok
+Pattinaggio	Pattini in linea	Inline skates	Pattino in linea	Inline skates	ok
 Pattinaggio	Punteggio e piste:	Scoring and rinks			ok
 Pattinaggio	Sistema 6.0	6.0 system		6.0 system	ok
 Pattinaggio	Sistema di giudizio ISU	ISU Judging System	ISU Judging System	ISU Judging System	ok
@@ -1231,6 +1347,15 @@ Pattinaggio	Campionati mondiali di figura	World Figure Skating Championships	Cam
 Pattinaggio	Pattinaggio olimpico	Olympic figure skating	Pattinaggio di figura ai Giochi olimpici	Figure skating at the Olympic Games	ok
 Pattinaggio	Grand Prix	Grand Prix	Grand Prix ISU di pattinaggio di figura	ISU Grand Prix of Figure Skating	ok
 Pattinaggio	Campionati europei di figura	European Figure Skating Championships	Campionati europei di pattinaggio di figura	European Figure Skating Championships	ok
+Pattinaggio	International Skating Union	International Skating Union	International Skating Union	International Skating Union	ok
+Pattinaggio	Skateboard:	Skateboarding			ok
+Pattinaggio	Skateboard freestyle	Freestyle skateboarding	Freestyle (skateboard)	Freestyle skateboarding	ok
+Pattinaggio	Street	Street skateboarding	Street (skateboard)	Street skateboarding	ok
+Pattinaggio	Street League Skateboarding	Street League Skateboarding	Skateboard della Street League	Street League Skateboarding	ok
+Pattinaggio	Skatepark	Skatepark	Skatepark	Skatepark	ok
+Pattinaggio	Vert	Vert skateboarding	Vert (skateboard)	Vert skateboarding	ok
+Pattinaggio	Longboard	Longboarding	Longboard (skateboard)	Longboarding	ok
+Pattinaggio	Kickflip	Kickflip	Kickflip	Kickflip	ok
 Hockey su ghiaccio	Ruoli:	Positions			ok
 Hockey su ghiaccio	Portiere	Goaltender	Portiere (hockey su ghiaccio)	Goaltender	ok
 Hockey su ghiaccio	Difensore	Defenceman	Difensore (hockey su ghiaccio)	Defenceman	ok
@@ -1263,6 +1388,8 @@ Hockey su ghiaccio	Campionato mondiale	World Championship	Campionato mondiale di
 Hockey su ghiaccio	Kontinental Hockey League	Kontinental Hockey League	Kontinental Hockey League	Kontinental Hockey League	ok
 Hockey su ghiaccio	Miracolo sul ghiaccio	Miracle on Ice	Miracolo sul ghiaccio	Miracle on Ice	ok
 Hockey su ghiaccio	Summit Series	Summit Series	Summit Series	Summit Series	ok
+Hockey su ghiaccio	IIHF	IIHF	International Ice Hockey Federation	International Ice Hockey Federation	ok
+Hockey su ghiaccio	Professional Women's Hockey League	Professional Women's Hockey League	Professional Women's Hockey League	Professional Women's Hockey League	ok
 Hockey su ghiaccio	Varianti:	Variants			ok
 Hockey su ghiaccio	Para hockey su ghiaccio	Para ice hockey	Hockey su slittino	Sledge hockey	ok
 Hockey su ghiaccio	Hockey femminile	Women's hockey		Women's ice hockey	ok
@@ -1305,6 +1432,15 @@ Judo	Judo olimpico	Olympic judo	Judo ai Giochi olimpici	Judo at the Summer Olymp
 Judo	Campionati mondiali	World Championships	Campionati mondiali di judo	World Judo Championships	ok
 Judo	Judo paralimpico	Paralympic judo	Judo paralimpico	Para judo	ok
 Judo	Grande Slam di Parigi	Paris Grand Slam	Paris Grand Slam	Judo Grand Slam Paris	ok
+Judo	Altre arti giapponesi:	Other Japanese arts			ok
+Judo	Daitō-ryū	Daitō-ryū Aiki-jūjutsu	Daitō-Ryū Aikijūjutsu	Daitō-ryū Aiki-jūjutsu	ok
+Judo	Ninjutsu	Ninjutsu	Ninjutsu	Ninjutsu	ok
+Judo	Niten Ichi-ryū	Niten Ichi-ryū	Hyōhō Niten Ichi-ryū	Niten Ichi-ryū	ok
+Judo	Jujutsu	Jujutsu	Jujutsu	Jujutsu	ok
+Judo	Iaido	Iaido	Iaidō	Iaido	ok
+Judo	Kenjutsu	Kenjutsu	Kenjutsu	Kenjutsu	ok
+Judo	Naginatajutsu	Naginatajutsu	Naginata-do	Naginatajutsu	ok
+Judo	Jōdō	Jōdō	Jodo	Jōdō	ok
 Karate	Stili:	Styles			ok
 Karate	Shotokan	Shōtōkan	Stile Shotokan	Shotokan	ok
 Karate	Goju-ryu	Gōjū-ryū	Gōjū-ryū	Gōjū-ryū	ok
@@ -1370,6 +1506,8 @@ Pugilato	World Boxing Council	World Boxing Council	World Boxing Council	World Bo
 Pugilato	Campione indiscusso	Undisputed champion		Undisputed championship (boxing)	ok
 Pugilato	Rumble in the Jungle	Rumble in the Jungle	The Rumble in the Jungle	The Rumble in the Jungle	ok
 Pugilato	Thrilla in Manila	Thrilla in Manila	Thrilla in Manila	Thrilla in Manila	ok
+Pugilato	Pugilato dilettantistico	Amateur boxing		Amateur boxing	ok
+Pugilato	International Boxing Association	International Boxing Association	Associazione internazionale boxe amatori	International Boxing Association	ok
 Pugilato	Storia e tradizioni:	History and traditions			ok
 Pugilato	Pugilato antico	Ancient Greek boxing	Pugilato nell'antica Grecia	Ancient Greek boxing	ok
 Pugilato	Pugno nudo	Bare-knuckle boxing	Bareknuckle boxing	Bare-knuckle boxing	ok
@@ -1407,6 +1545,7 @@ Scherma	Kendo	Kendo	Kendō	Kendo	ok
 Scherma	Silambam	Silambam	Silambam	Silambam	ok
 Scherma	Scherma storica	Historical fencing	Scherma tradizionale	Historical European martial arts	ok
 Scherma	Duello	Duel	Duello	Duel	ok
+Scherma	Canne de combat	Canne de combat	Scherma col bastone	Canne de combat	ok
 Scherma	Competizioni:	Competitions			ok
 Scherma	Scherma olimpica	Olympic fencing	Scherma ai Giochi olimpici	Fencing at the Summer Olympics	ok
 Scherma	Campionati mondiali	World Championships	Campionati mondiali di scherma	World Fencing Championships	ok
@@ -1432,6 +1571,7 @@ Lotta	Kushti	Kushti	Pehlwani	Pehlwani	ok
 Lotta	Glima	Glima	Glíma	Glíma	ok
 Lotta	S'istrumpa	S'istrumpa	Lotta popolare	Folk wrestling	ok
 Lotta	Ssireum	Ssireum	Ssirŭm	Ssireum	ok
+Lotta	Kurash	Kurash	Kurash	Kurash	ok
 Lotta	Altre forme:	Other forms			ok
 Lotta	Sambo	Sambo	Sambo	Sambo (martial art)	ok
 Lotta	Grappling	Grappling	Grappling	Grappling	ok
@@ -1445,6 +1585,15 @@ Lotta	Materasso	Mat	Zerbino	Mat	ok
 Lotta	Superiorità tecnica	Technical superiority		Technical fall	ok
 Lotta	Campionati mondiali	World Championships	Campionati mondiali di lotta	World Wrestling Championships	ok
 Lotta	Pancrazio	Pankration	Pancrazio	Pankration	ok
+Lotta	Mondo del wrestling:	Professional wrestling			ok
+Lotta	Kayfabe	Kayfabe	Kayfabe	Kayfabe	ok
+Lotta	Puroresu	Puroresu	Puroresu	Puroresu	ok
+Lotta	WWE	WWE	WWE	WWE	ok
+Lotta	New Japan Pro-Wrestling	New Japan Pro-Wrestling	New Japan Pro-Wrestling	New Japan Pro-Wrestling	ok
+Lotta	Consejo Mundial de Lucha Libre	Consejo Mundial de Lucha Libre	Consejo Mundial de Lucha Libre	Consejo Mundial de Lucha Libre	ok
+Lotta	National Wrestling Alliance	National Wrestling Alliance	National Wrestling Alliance	National Wrestling Alliance	ok
+Lotta	Extreme Championship Wrestling	Extreme Championship Wrestling	Extreme Championship Wrestling	Extreme Championship Wrestling	ok
+Lotta	World Championship Wrestling	World Championship Wrestling	World Championship Wrestling	World Championship Wrestling	ok
 Taekwondo	Tecniche:	Techniques			ok
 Taekwondo	Dollyo chagi	Roundhouse kick	Calcio circolare	Roundhouse kick	ok
 Taekwondo	Ap chagi	Front kick		Front kick	ok
@@ -1477,6 +1626,12 @@ Taekwondo	Caschetto	Headgear		Headgear (martial arts)	ok
 Taekwondo	Sistema dei dan	Dan ranks	Dan (arti marziali)	Dan (rank)	ok
 Taekwondo	Cinture	Belts	Taekwondo	Taekwondo	ok
 Taekwondo	Principi del taekwondo	Taekwondo tenets	Taekwondo	Taekwondo	ok
+Taekwondo	Altre arti coreane:	Other Korean arts			ok
+Taekwondo	Arti marziali coreane	Korean martial arts	Arti marziali coreane	Korean martial arts	ok
+Taekwondo	Hapkido	Hapkido	Hapkido	Hapkido	ok
+Taekwondo	Kuk sool won	Kuk Sool Won	Kuk Sool Won	Kuk Sool Won	ok
+Taekwondo	Hwa Rang Do	Hwa Rang Do	Hwa Rang Do	Hwa Rang Do	ok
+Taekwondo	Haidong Gumdo	Haidong Gumdo	Haidong Gumdo		ok
 Arti marziali miste	Fasi di combattimento:	Phases of combat			ok
 Arti marziali miste	Combattimento in piedi	Stand-up fighting		Stand-up fighting	ok
 Arti marziali miste	Clinch	Clinch	Lotta in piedi	Clinch fighting	ok
@@ -1498,6 +1653,8 @@ Arti marziali miste	Kickboxing	Kickboxing	Kickboxing	Kickboxing	ok
 Arti marziali miste	Lotta	Wrestling	Lotta	Wrestling	ok
 Arti marziali miste	Sambo da combattimento	Combat sambo	Sambo	Sambo (martial art)	ok
 Arti marziali miste	Sanda	Sanda	Sanda (sport)	Sanda (sport)	ok
+Arti marziali miste	Arti marziali	Martial arts	Arte marziale	Martial arts	ok
+Arti marziali miste	Combattimento da strada	Street fighting	Combattimento da strada	Street fighting	ok
 Arti marziali miste	Regole:	Rules			ok
 Arti marziali miste	Regole unificate	Unified Rules		Mixed martial arts rules	ok
 Arti marziali miste	Gabbia	Cage	Arti marziali miste	Mixed martial arts	ok
@@ -1520,6 +1677,15 @@ Arti marziali miste	Capoeira	Capoeira	Capoeira	Capoeira	ok
 Arti marziali miste	Aikido	Aikido	Aikidō	Aikido	ok
 Arti marziali miste	Wing chun	Wing chun	Wing Chun	Wing Chun	ok
 Arti marziali miste	Kali filippino	Filipino eskrima	Escrima	Arnis	ok
+Arti marziali miste	Cina India e sud-est asiatico:	China India and Southeast Asia			ok
+Arti marziali miste	Kung fu Shaolin	Shaolin kung fu	Shaolinquan	Shaolin kung fu	ok
+Arti marziali miste	Shuai jiao	Shuai jiao	Shuai jiao	Shuai jiao	ok
+Arti marziali miste	Wushu	Wushu		Wushu (sport)	ok
+Arti marziali miste	Pradal Serey	Kun Khmer	Pradal Serey	Kun Khmer	ok
+Arti marziali miste	Silat Melayu	Silat Melayu		Silat Melayu	ok
+Arti marziali miste	Vovinam	Vovinam	Vovinam viet vo dao	Vovinam	ok
+Arti marziali miste	Pencak silat	Pencak silat	Silat	Pencak silat	ok
+Arti marziali miste	Kalaripayattu	Kalaripayattu	Kalarippayattu	Kalaripayattu	ok
 Sumo	Incontro:	The bout			ok
 Sumo	Dohyo	Dohyō	Dohyō	Dohyō	ok
 Sumo	Mawashi	Mawashi	Mawashi	Mawashi	ok
@@ -1605,6 +1771,15 @@ Ciclismo	Keirin	Keirin	Keirin	Keirin	ok
 Ciclismo	Inseguimento individuale	Individual pursuit	Inseguimento	Individual pursuit	ok
 Ciclismo	Americana	Madison	Americana (ciclismo)	Madison (cycling)	ok
 Ciclismo	Ciclismo artistico	Artistic cycling		Artistic cycling	ok
+Ciclismo	Fuoristrada e acrobazie:	Off-road and stunts			ok
+Ciclismo	BMX racing	BMX racing		BMX racing	ok
+Ciclismo	BMX freestyle	Freestyle BMX	BMX freestyle	Freestyle BMX	ok
+Ciclismo	Cycle speedway	Cycle speedway		Cycle speedway	ok
+Ciclismo	Gare di mountain bike	Mountain bike racing		Mountain bike racing	ok
+Ciclismo	Monopattino freestyle	Freestyle scootering		Freestyle scootering	ok
+Ciclismo	Enduro	Enduro		Enduro mountain biking	ok
+Ciclismo	Bike trial	Mountain bike trials	Bike trial	Mountain bike trials	ok
+Ciclismo	Pump track	Pump track	Pump track	Pump track	ok
 Automobilismo	Categorie:	Categories			ok
 Automobilismo	Formula 1	Formula One	Formula 1	Formula One	ok
 Automobilismo	Rally	Rallying	Rally	Rallying	ok
@@ -1613,6 +1788,7 @@ Automobilismo	NASCAR	NASCAR	NASCAR	NASCAR	ok
 Automobilismo	IndyCar	IndyCar	IndyCar Series	IndyCar Series	ok
 Automobilismo	Formula E	Formula E	Formula E	Formula E	ok
 Automobilismo	Kart	Kart racing	Karting	Kart racing	ok
+Automobilismo	Vetture formula	Formula racing	Formula (automobilismo)	Formula racing	ok
 Automobilismo	Grandi corse:	Great races			ok
 Automobilismo	24 Ore di Le Mans	24 Hours of Le Mans	24 Ore di Le Mans	24 Hours of Le Mans	ok
 Automobilismo	500 Miglia di Indianapolis	Indianapolis 500	500 Miglia di Indianapolis	Indianapolis 500	ok
@@ -1620,12 +1796,16 @@ Automobilismo	Gran Premio di Monaco	Monaco Grand Prix	Gran Premio di Monaco	Mona
 Automobilismo	Mille Miglia	Mille Miglia	Mille Miglia	Mille Miglia	ok
 Automobilismo	Rally Dakar	Dakar Rally	Rally Dakar	Dakar Rally	ok
 Automobilismo	Targa Florio	Targa Florio	Targa Florio	Targa Florio	ok
-Automobilismo	Tecnica di guida:	Driving technique			ok
+Automobilismo	Campionato del mondo rally	World Rally Championship	Campionato del mondo rally	World Rally Championship	ok
+Automobilismo	Gran Premio	Grand Prix motor racing	Gran Premio di automobilismo	Grand Prix motor racing	ok
+Automobilismo	Pilota e guida:	Driver and driving			ok
 Automobilismo	Traiettoria	Racing line		Racing line	ok
 Automobilismo	Punta-tacco	Heel-and-toe shifting		Heel-and-toe shifting	ok
 Automobilismo	Derapata	Drifting	Drifting	Drifting (motorsport)	ok
 Automobilismo	Scia	Slipstreaming		Drafting (aerodynamics)	ok
 Automobilismo	Sottosterzo e sovrasterzo	Understeer and oversteer		Understeer and oversteer	ok
+Automobilismo	Collare HANS	HANS device	Sistema HANS	HANS device	ok
+Automobilismo	Tuta ignifuga	Racing suit		Racing suit	ok
 Automobilismo	Vettura:	The car			ok
 Automobilismo	Monoposto	Open-wheel car	Monoposto	Open-wheel car	ok
 Automobilismo	Deportanza	Downforce		Downforce	ok
@@ -1633,19 +1813,17 @@ Automobilismo	Effetto suolo	Ground effect	Wing car	Ground effect (cars)	ok
 Automobilismo	Pneumatici slick	Slick tyres	Pneumatico slick	Racing slick	ok
 Automobilismo	Telaio monoscocca	Monocoque	Scocca	Monocoque	ok
 Automobilismo	Telemetria	Telemetry	Telemetria	Telemetry	ok
-Automobilismo	Gara:	Racing			ok
+Automobilismo	Halo	Halo	Halo (automobilismo)	Halo (safety device)	ok
+Automobilismo	Gabbia di sicurezza	Roll cage	Roll-bar	Roll cage	ok
+Automobilismo	Gara e regole:	Racing and rules			ok
 Automobilismo	Griglia di partenza	Starting grid	Sport motoristico	Motorsport	ok
 Automobilismo	Pole position	Pole position	Pole position	Pole position	ok
 Automobilismo	Pit stop	Pit stop	Pit stop	Pit stop	ok
 Automobilismo	Safety car	Safety car	Safety car	Safety car	ok
 Automobilismo	Bandiere	Racing flags		Racing flags	ok
 Automobilismo	Qualifiche	Qualifying		Formula One race weekend	ok
-Automobilismo	Sicurezza:	Safety			ok
-Automobilismo	Halo	Halo	Halo (automobilismo)	Halo (safety device)	ok
-Automobilismo	Collare HANS	HANS device	Sistema HANS	HANS device	ok
-Automobilismo	Tuta ignifuga	Racing suit		Racing suit	ok
 Automobilismo	Vie di fuga	Run-off area		Run-off area	ok
-Automobilismo	Gabbia di sicurezza	Roll cage	Roll-bar	Roll cage	ok
+Automobilismo	FIA	FIA	Federazione Internazionale dell'Automobile	Fédération Internationale de l'Automobile	ok
 Automobilismo	Motociclismo e affini:	Motorcycling and others			ok
 Automobilismo	MotoGP	MotoGP	Motomondiale	Grand Prix motorcycle racing	ok
 Automobilismo	Motocross	Motocross	Motocross	Motocross	ok
@@ -1653,6 +1831,17 @@ Automobilismo	Superbike	Superbike	Campionato mondiale Superbike	Superbike World 
 Automobilismo	Speedway	Speedway	Speedway	Motorcycle speedway	ok
 Automobilismo	Accelerazione	Drag racing	Dragster	Drag racing	ok
 Automobilismo	Tourist Trophy	Tourist Trophy	Tourist Trophy	Isle of Man TT	ok
+Automobilismo	Gare motociclistiche	Motorcycle racing		Motorcycle racing	ok
+Automobilismo	Motonautica d'altura	Offshore powerboat racing	Offshore (motonautica)	Offshore powerboat racing	ok
+Automobilismo	Altre gare su ruote:	Other forms of racing			ok
+Automobilismo	Dirt track racing	Dirt track racing	Dirt track racing	Dirt track racing	ok
+Automobilismo	Rallycross	Rallycross	Rallycross	Rallycross	ok
+Automobilismo	Gare fuoristrada	Off-road racing		Off-road racing	ok
+Automobilismo	Corse clandestine	Street racing		Street racing	ok
+Automobilismo	Vetture sport	Sports car racing	Vetture sport	Sports car racing	ok
+Automobilismo	Stock car	Stock car racing	Stock car	Stock car racing	ok
+Automobilismo	Turismo	Touring car racing	Turismo (automobilismo)	Touring car racing	ok
+Automobilismo	Truck racing	Truck racing	Truck racing	Truck racing	ok
 Equitazione	Discipline olimpiche:	Olympic disciplines			ok
 Equitazione	Dressage	Dressage	Dressage	Dressage	ok
 Equitazione	Salto ostacoli	Show jumping	Salto ostacoli	Show jumping	ok
@@ -1678,6 +1867,8 @@ Equitazione	Volteggio	Vaulting	Volteggio a cavallo	Equestrian vaulting	ok
 Equitazione	Monta western	Western riding	Equitazione americana	Western riding	ok
 Equitazione	Attacchi	Driving	Attacchi	Combined driving	ok
 Equitazione	Ippoterapia	Hippotherapy	Ippoterapia	Equine-assisted therapy	ok
+Equitazione	Tent pegging	Tent pegging	Tent pegging	Tent pegging	ok
+Equitazione	Giostra medievale	Jousting		Jousting	ok
 Equitazione	Corse e giochi:	Races and games			ok
 Equitazione	Ippica	Horse racing	Ippica	Horse racing	ok
 Equitazione	Polo	Polo	Polo (sport)	Polo	ok
@@ -1686,6 +1877,7 @@ Equitazione	Palio di Siena	Palio di Siena	Palio di Siena	Palio di Siena	ok
 Equitazione	Charreada	Charreada	Charrería	Charrería	ok
 Equitazione	Yabusame	Yabusame	Yabusame	Yabusame	ok
 Equitazione	Naadam	Naadam	Naadam	Naadam	ok
+Equitazione	Corsa dei carri	Chariot racing	Corsa dei carri	Chariot racing	ok
 Equitazione	Scuole e tecnica:	Schools and technique			ok
 Equitazione	Alta scuola	Haute école		Classical dressage	ok
 Equitazione	Scuola di equitazione spagnola	Spanish Riding School	Scuola di equitazione spagnola	Spanish Riding School	ok
@@ -1693,6 +1885,15 @@ Equitazione	Sistema naturale	Forward seat		Hunt seat	ok
 Equitazione	Aiuti	Riding aids		Riding aids	ok
 Equitazione	Doma dolce	Natural horsemanship	Doma gentile	Natural horsemanship	ok
 Equitazione	Maneggio	Riding hall	Maneggio	Riding hall	ok
+Equitazione	Ippodromo e rodeo:	Racecourse and rodeo			ok
+Equitazione	Steeplechase	Steeplechase	Steeplechase	Steeplechase (horse racing)	ok
+Equitazione	Corse al trotto	Harness racing		Harness racing	ok
+Equitazione	Kentucky Derby	Kentucky Derby	Kentucky Derby	Kentucky Derby	ok
+Equitazione	Rodeo	Rodeo	Rodeo	Rodeo	ok
+Equitazione	Barrel racing	Barrel racing	Barrel racing	Barrel racing	ok
+Equitazione	Bull riding	Bull riding		Bull riding	ok
+Equitazione	Bronc riding	Bronc riding	Bronc riding	Bronc riding	ok
+Equitazione	Steer wrestling	Steer wrestling	Steer wrestling	Steer wrestling	ok
 Golf	Colpi:	Shots			ok
 Golf	Drive	Drive	Swing (golf)	Golf swing	ok
 Golf	Approccio	Approach shot	Golf	Golf	ok
@@ -1707,6 +1908,7 @@ Golf	Wedge	Wedge		Wedge (golf)	ok
 Golf	Putter	Putter	Putter	Putter	ok
 Golf	Ibrido	Hybrid		Hybrid (golf)	ok
 Golf	Tee	Tee		Tee	ok
+Golf	Palla da golf	Golf ball	Palla da golf	Golf ball	ok
 Golf	Campo:	Course			ok
 Golf	Green	Green	Campo da golf	Golf course	ok
 Golf	Fairway	Fairway	Campo da golf	Golf course	ok
@@ -1729,6 +1931,8 @@ Golf	The Open Championship	The Open Championship	The Open Championship	The Open 
 Golf	PGA Championship	PGA Championship	PGA Championship	PGA Championship	ok
 Golf	Ryder Cup	Ryder Cup	Ryder Cup	Ryder Cup	ok
 Golf	Solheim Cup	Solheim Cup		Solheim Cup	ok
+Golf	Grande Slam	Grand Slam		Grand Slam (golf)	ok
+Golf	PGA Tour	PGA Tour	PGA Tour	PGA Tour	ok
 Golf	Storia e varianti:	History and variants			ok
 Golf	St Andrews	St Andrews		Old Course at St Andrews	ok
 Golf	Royal and Ancient	R&A		The R&A	ok
@@ -1782,6 +1986,13 @@ Tiro con l'arco	Pétanque	Pétanque	Pétanque	Pétanque	ok
 Tiro con l'arco	Biliardo	Billiards	Biliardo	Cue sports	ok
 Tiro con l'arco	Bowling	Bowling		Bowling	ok
 Tiro con l'arco	Curling	Curling	Curling	Curling	ok
+Tiro con l'arco	Discipline di tiro:	Shooting disciplines			ok
+Tiro con l'arco	Fossa olimpica	Trap shooting		Trap shooting	ok
+Tiro con l'arco	Tiro dinamico	Practical shooting	Tiro dinamico	Practical shooting	ok
+Tiro con l'arco	Skeet	Skeet shooting	Tiro a volo	Skeet shooting	ok
+Tiro con l'arco	Double trap	Double trap		Double trap	ok
+Tiro con l'arco	Tiro al bersaglio mobile	Running target shooting		Running target shooting	ok
+Tiro con l'arco	Tiro ad avancarica	Muzzle-loading shooting	Avancarica	Muzzleloader	ok
 Scienze motorie	Fisiologia:	Physiology			ok
 Scienze motorie	Fisiologia dell'esercizio	Exercise physiology		Exercise physiology	ok
 Scienze motorie	Massimo consumo di ossigeno	VO2 max	Massimo consumo di ossigeno	VO2 max	ok
@@ -1824,6 +2035,7 @@ Scienze motorie	Test di Cooper	Cooper test	Test di Cooper	Cooper test	ok
 Scienze motorie	Test di Wingate	Wingate test	Test di Wingate	Wingate test	ok
 Scienze motorie	Test incrementale navetta	Beep test	Test della Navetta di Léger	Multi-stage fitness test	ok
 Scienze motorie	Equivalente metabolico	Metabolic equivalent	Equivalente metabolico di attività	Metabolic equivalent of task	ok
+Scienze motorie	Pedana di forza	Force platform		Force platform	ok
 Preparazione atletica	Forza:	Strength			ok
 Preparazione atletica	Allenamento con i pesi	Weight training		Weight training	ok
 Preparazione atletica	Pliometria	Plyometrics	Pliometria	Plyometrics	ok
@@ -1839,6 +2051,7 @@ Preparazione atletica	Allenamento ad alta intensità	High-intensity interval tra
 Preparazione atletica	Allenamento in altitudine	Altitude training	Allenamento ad alta quota	Altitude training	ok
 Preparazione atletica	Allenamento polarizzato	Polarized training	Allenamento della resistenza	Endurance training	ok
 Preparazione atletica	Tabata	Tabata	High Intensity Interval Training	High-intensity interval training	ok
+Preparazione atletica	Jogging	Jogging	Jogging	Jogging	ok
 Preparazione atletica	Programmazione:	Planning			ok
 Preparazione atletica	Periodizzazione	Periodisation	Periodizzazione dell'allenamento sportivo	Sports periodization	ok
 Preparazione atletica	Supercompensazione	Supercompensation	Supercompensazione	Supercompensation	ok
@@ -1864,6 +2077,15 @@ Preparazione atletica	Personal trainer	Personal trainer	Personal trainer	Persona
 Preparazione atletica	Allenatore	Coach	Allenatore	Coach (sport)	ok
 Preparazione atletica	Palestra	Gym	Palestra	Gym	ok
 Preparazione atletica	Centro sportivo	Sports complex		Sports complex	ok
+Preparazione atletica	Attrezzi:	Equipment			ok
+Preparazione atletica	Palla da ginnastica	Exercise ball	Palla da ginnastica	Exercise ball	ok
+Preparazione atletica	Clubbell	Indian club	Clubbell	Indian club	ok
+Preparazione atletica	Palla medica	Medicine ball	Palla medica	Medicine ball	ok
+Preparazione atletica	Tapis roulant	Treadmill	Tapis roulant	Treadmill	ok
+Preparazione atletica	Cyclette	Stationary bicycle	Cyclette	Stationary bicycle	ok
+Preparazione atletica	Ellittica	Elliptical trainer	Ellisse	Elliptical trainer	ok
+Preparazione atletica	Banda elastica	Exercise band		Resistance band	ok
+Preparazione atletica	Sbarra per trazioni	Pull-up bar	Trazioni alla sbarra	Pull-up	ok
 Recupero	Riposo:	Rest			ok
 Recupero	Sonno	Sleep	Sonno	Sleep	ok
 Recupero	Recupero attivo	Active recovery	Defaticamento	Cooling down	ok
@@ -1962,6 +2184,7 @@ Olimpiadi	Boicottaggi olimpici	Olympic boycotts		List of Olympic Games boycotts	
 Olimpiadi	Pugno alzato del 1968	1968 raised fist	Pugno chiuso di Tommie Smith e John Carlos	1968 Olympics Black Power salute	ok
 Olimpiadi	Atleti olimpici rifugiati	Refugee Olympic Team	Atleti Olimpici Rifugiati	Refugee Olympic Team	ok
 Olimpiadi	GANEFO	GANEFO		GANEFO	ok
+Olimpiadi	Mosca 1980	1980 Summer Olympics	Giochi della XXII Olimpiade	1980 Summer Olympics	ok
 Olimpiadi	Organizzare i Giochi:	Staging the Games			ok
 Olimpiadi	Candidatura	Bids	Candidature olimpiche	Bids for the Olympic Games	ok
 Olimpiadi	Villaggio olimpico	Olympic Village	Villaggio olimpico	Olympic Village	ok
@@ -2015,6 +2238,7 @@ Paralimpiadi	Special Olympics	Special Olympics	Special Olympics	Special Olympics
 Paralimpiadi	Deaflympics	Deaflympics	Giochi olimpici silenziosi	Deaflympics	ok
 Paralimpiadi	Invictus Games	Invictus Games	Invictus Games	Invictus Games	ok
 Paralimpiadi	Cybathlon	Cybathlon		Cybathlon	ok
+Paralimpiadi	Giochi mondiali Special Olympics	Special Olympics World Games	Giochi olimpici speciali	Special Olympics World Games	ok
 Mondiali di calcio	Edizioni storiche:	Historic editions			ok
 Mondiali di calcio	Uruguay 1930	Uruguay 1930	Campionato mondiale di calcio 1930	1930 FIFA World Cup	ok
 Mondiali di calcio	Brasile 1950	Brazil 1950	Campionato mondiale di calcio 1950	1950 FIFA World Cup	ok
@@ -2122,3 +2346,57 @@ Doping	Squalifica	Suspension		Suspension (punishment)	ok
 Doping	Tribunale arbitrale dello sport	Court of Arbitration for Sport	Tribunale Arbitrale dello Sport	Court of Arbitration for Sport	ok
 Doping	Revoca delle medaglie	Stripped medals	Medaglie olimpiche ritirate	List of stripped Olympic medals	ok
 Doping	Etica dello sport	Sports ethics	Filosofia dello sport	Philosophy of sport	ok
+Organizzazione dello sport	Livelli e categorie:	Levels and categories			ok
+Organizzazione dello sport	Sport professionistico	Professional sports	Sport professionistico	Professional sports	ok
+Organizzazione dello sport	Sport dilettantistico	Amateur sports		Amateur sports	ok
+Organizzazione dello sport	Sport universitario	University and college sport		University and college sport	ok
+Organizzazione dello sport	Sport femminile	Women's sports	Sport femminile	Women's sports	ok
+Organizzazione dello sport	Sport per disabili	Parasports	Sport per disabili	Parasports	ok
+Organizzazione dello sport	Sport mentali	Mind sport		Mind sport	ok
+Organizzazione dello sport	Sport invernali	Winter sports	Sport invernali	Winter sports	ok
+Organizzazione dello sport	Sport giovanile	Youth sports		Youth sports	ok
+Organizzazione dello sport	Atleti e squadre:	Athletes and teams			ok
+Organizzazione dello sport	Atleta	Athlete	Atleta	Athlete	ok
+Organizzazione dello sport	Società sportiva	Sports club		Sports club	ok
+Organizzazione dello sport	Nazionale sportiva	National sports team		National sports team	ok
+Organizzazione dello sport	Maglia sportiva	Team jersey		Team jersey	ok
+Organizzazione dello sport	Tifoseria	Supporters	Tifo (sport)	Sports fandom	ok
+Organizzazione dello sport	Mascotte	Mascot	Mascotte	Mascot	ok
+Organizzazione dello sport	Trasferimento dei giocatori	Transfer		Transfer (association football)	ok
+Organizzazione dello sport	Gare e campionati:	Competitions and leagues			ok
+Organizzazione dello sport	Lega sportiva	Sports league	Franchigia (sport)	Sports league	ok
+Organizzazione dello sport	Amichevole	Exhibition game	Amichevole	Exhibition game	ok
+Organizzazione dello sport	Promozione e retrocessione	Promotion and relegation	Promozione e retrocessione	Promotion and relegation	ok
+Organizzazione dello sport	Gara di velocità	Racing		Racing	ok
+Organizzazione dello sport	Gol	Goal	Gol	Goal (sports)	ok
+Organizzazione dello sport	Manifestazione multisportiva	Multi-sport event	Manifestazione multisportiva	Multi-sport event	ok
+Organizzazione dello sport	Torneo	Tournament	Torneo (sport)	Tournament	ok
+Organizzazione dello sport	Playoff	Playoffs	Play-off	Playoffs	ok
+Organizzazione dello sport	Federazioni:	Governing bodies			ok
+Organizzazione dello sport	Federazione sportiva	Sports governing body	Federazione sportiva	Sports governing body	ok
+Organizzazione dello sport	NCAA	NCAA	National Collegiate Athletic Association	National Collegiate Athletic Association	ok
+Organizzazione dello sport	Unione Ciclistica Internazionale	Union Cycliste Internationale	Unione Ciclistica Internazionale	Union Cycliste Internationale	ok
+Organizzazione dello sport	FIS	FIS	Federazione internazionale sci e snowboard	International Ski and Snowboard Federation	ok
+Organizzazione dello sport	Comitato olimpico nazionale italiano	Italian National Olympic Committee	Comitato Olimpico Nazionale Italiano	Italian National Olympic Committee	ok
+Organizzazione dello sport	Giochi multisportivi:	Multi-sport games			ok
+Organizzazione dello sport	Giochi europei	European Games	Giochi europei	European Games	ok
+Organizzazione dello sport	Giochi del Pacifico	Pacific Games	Giochi del Pacifico	Pacific Games	ok
+Organizzazione dello sport	Giochi mondiali	World Games	Giochi mondiali	World Games	ok
+Organizzazione dello sport	Giochi del Sud-est asiatico	Southeast Asian Games	Giochi del Sud-est asiatico	SEA Games	ok
+Organizzazione dello sport	Giochi panarabi	Pan Arab Games	Giochi panarabi	Arab Games	ok
+Organizzazione dello sport	Giochi mondiali dei nomadi	World Nomad Games	World Nomad Games	World Nomad Games	ok
+Organizzazione dello sport	Giochi mondiali militari	Military World Games	Giochi mondiali militari	Military World Games	ok
+Organizzazione dello sport	Highland games	Highland games	Highland Games	Highland games	ok
+Organizzazione dello sport	Campionati nel mondo:	Leagues around the world			ok
+Organizzazione dello sport	Eredivisie	Eredivisie	Eredivisie	Eredivisie	ok
+Organizzazione dello sport	J1 League	J1 League	J1 League	J1 League	ok
+Organizzazione dello sport	Liga MX	Liga MX	Liga MX	Liga MX	ok
+Organizzazione dello sport	Prem'er-Liga russa	Russian Premier League	Prem'er-Liga	Russian Premier League	ok
+Organizzazione dello sport	Süper Lig	Süper Lig	Süper Lig	Süper Lig	ok
+Organizzazione dello sport	Pro Kabaddi League	Pro Kabaddi League		Pro Kabaddi League	ok
+Organizzazione dello sport	Impianti e attrezzi:	Venues and equipment			ok
+Organizzazione dello sport	Arena	Arena	Arena (edificio)	Arena	ok
+Organizzazione dello sport	Attrezzatura sportiva	Sports equipment		Sports equipment	ok
+Organizzazione dello sport	Palla	Ball	Palla (sport)	Ball	ok
+Organizzazione dello sport	Stadio	Stadium	Stadio	Stadium	ok
+Organizzazione dello sport	Erba sintetica	Artificial turf	Erba sintetica	Artificial turf	ok
