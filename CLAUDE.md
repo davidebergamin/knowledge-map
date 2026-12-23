@@ -70,5 +70,5 @@ Persone: Nome Cognome, Nome Cognome
 
 - Locale: `portless teacher npx astro dev` → http://teacher.localhost
 - Prova: `npm run build`. Dopo modifiche a disegno o contenuti, controllare a 1440, 1280 e 390 px che i nomi non si sovrappongano.
-- Pubblicazione: Cloudflare Workers, `npm run deploy`. Solo se Davide lo chiede.
+- Pubblicazione: ogni versione nuova va online senza chiedere (deciso da Davide il 23 dicembre 2026): commit, push, `npm run deploy` (Cloudflare Workers), controllo dal vivo.
 - La versione precedente (mappa in pixel art con lezioni e progressi) è in git, fino al commit `8d7f124`.
