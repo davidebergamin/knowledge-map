@@ -33,7 +33,8 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 | `mappa/dettagli/<disciplina>.md` | Il terzo livello: cosa c'è dentro ogni argomento. Ci sono tutte le 93 discipline |
 | `mappa/percorsi/<disciplina>.md` | I prerequisiti di ogni argomento, divisi in Base, Intermedio e Avanzato. Ci sono per 33 discipline: dove l'ordine non è obbligato (storia, arti, mestieri) il percorso non si fa |
 | `dati/voci/<disciplina>.tsv` | Per ogni nome: nome inglese e voci di Wikipedia, da `strumenti/voci.mjs`; «ok» in fondo vuol dire rivista |
-| `dati/essenziali.json` | 7.678 voci: le essenziali di Wikipedia (livello 4 senza biografie, città e paesi; livello 5 per Fisica), con cui si misura cosa manca |
+| `dati/essenziali.json` | 32.497 voci: le essenziali di Wikipedia (livello 5, senza biografie, città e paesi), con cui si misura cosa manca |
+| `dati/scarti.tsv` | Le voci essenziali che non hanno un nome sulla mappa, ognuna con il motivo |
 | `src/lib/mappa.ts` | Legge i file e li controlla: un errore ferma il build con file e riga |
 | `src/lib/lingua.ts` | Le due lingue: testi del sito, indirizzi, link a Wikipedia |
 | `dati/icone.json` | Icone (Phosphor) di aree, materie e pulsanti |
@@ -46,7 +47,7 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 | `src/app/nodi.ts` | Dai dati ai nodi: colori dei rami, conteggi |
 | `src/app/cammino.ts` | Dove sta ogni argomento in «Dalle basi all'avanzato», e che strada fa ogni filo: solo conti. I fili dritti dove c'è posto, gli altri passano negli spazi liberi |
 | `src/app/strada.ts` | Disegna «Dalle basi all'avanzato»; passando su un argomento si accende quello che gli serve |
-| `public/_redirects` | I vecchi indirizzi di persone e linea del tempo |
+| `public/_redirects` | I vecchi indirizzi: persone, linea del tempo, argomenti divisi o spostati. Se un argomento cambia nome, il rimando va qui |
 | `src/components/Disciplina.astro`, `src/components/Elenco.astro` | Le pagine: gli stessi contenuti in parole, per i motori di ricerca e per chi non ha JavaScript |
 | `src/components/Cerca.astro` | La ricerca (tasto `/`), sull'indice `indice.json` |
 
@@ -91,7 +92,7 @@ Argomento: prerequisito, prerequisito, Altra disciplina/Argomento
 
 1. Scrivere `mappa/dettagli/<disciplina>.md` con tutti i suoi argomenti.
 2. `node strumenti/controlla.mjs mappa/dettagli/<disciplina>.md` trova argomenti mancanti, doppioni e rami fuori misura.
-3. `node strumenti/copertura.mjs <parola inglese della sezione>`: leggere cosa manca e aggiungere i buchi veri. Molte voci ci sono già con un altro nome: non si insegue il 100%.
+3. `node strumenti/copertura.mjs <parola inglese della sezione>`: ogni voce che manca o entra nella mappa o va in `dati/scarti.tsv` con un motivo (i motivi sono in testa allo script).
 4. `node strumenti/voci.mjs` per nomi inglesi e voci di Wikipedia. Vanno rivisti tutti, non solo i «?»: un titolo uguale può essere un'altra cosa («Campo»). Le correzioni si applicano con `node strumenti/voci.mjs correzioni.tsv`, che controlla che le voci esistano.
 5. Un'icona in `dati/icone.json` se la disciplina è nuova.
 6. `npm run build` e misura delle sovrapposizioni.

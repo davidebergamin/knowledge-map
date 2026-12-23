@@ -9,8 +9,6 @@ export interface Disegno {
   w: number; h: number;
   /** Dove sta ogni cosa a cui ci si può avvicinare, e quanto è rimpicciolito quello che contiene. */
   posti: Map<Nodo, Posto>;
-  /** Non serve più: ogni disegno si apre intero. Resta finché lo scrive `strada.ts`. */
-  avvio?: number | [number, number];
   /** Quanto si può ingrandire un disegno piccolo per riempire lo schermo. */
   massimo?: number;
 }

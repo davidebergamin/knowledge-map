@@ -19,7 +19,7 @@ export function strada(scena: HTMLElement, D: DatoDisciplina, R: Nodo, V: Nodo[]
   const livelli = D.tappe!.map((s) => (LINGUA === 'en' ? TAPPE[s] : s)), fatti = new Map<string, [Cammino, Corpi]>();
   let accendi: (i?: number) => void = () => {};
   tingi(R);
-  const F = mondo(scena, 'raggiera strada', ({ f, W, H, tel }): Disegno => {
+  const F = mondo(scena, 'raggiera strada', ({ f, W, H }): Disegno => {
     const forma = tra(W / H, 0.5, 2.3), chi = `${W}x${H}`;
     if (!fatti.has(chi)) {
       const c = corpi(R, W, H);
@@ -53,7 +53,7 @@ export function strada(scena: HTMLElement, D: DatoDisciplina, R: Nodo, V: Nodo[]
       for (const e of fili) { const z = V[Number(e.dataset.a)]; e.classList.toggle('si', !!x && (z === x || serve!.has(z)) && (!e.dataset.da || serve!.has(V[Number(e.dataset.da)]))); }
     };
     accendi(op.scelto());
-    return { w: P.w, h: P.h, posti, massimo: 1.45, avvio: tel ? [-x0, -y0] : undefined };
+    return { w: P.w, h: P.h, posti, massimo: 1.45 };
   }, op.quando);
 
   let ora: number | undefined;
