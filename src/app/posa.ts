@@ -8,7 +8,7 @@ export interface Corpi { d1: number; d2: number; rm: number; v: number }
 export interface Scritta { x: Nodo; l: 0 | 1 | 2 | 3 | 4; cx: number; cy: number; w: number; h: number; righe: string[]; lato: 1 | -1 }
 export interface Filo { l: 1 | 2 | 3 | 4; k: string; q: number; p: number[] }
 export interface Posa { scritte: Scritta[]; fili: Filo[]; x0: number; y0: number; w: number; h: number; gruppi: Map<Nodo, [number, number, number, number]> }
-type R4 = [number, number, number, number];
+export type R4 = [number, number, number, number];
 
 /** Un nome lungo su più righe, il più possibile pari. */
 export function dividi(s: string, righe: number, minimo = 13): string[] {
@@ -49,17 +49,17 @@ function ventaglio(x: Nodo, figli: Nodo[], lato: 1 | -1, c: Corpi, sotto = false
   rett.push([lato > 0 ? da : -a - 6 - wv, (-n * riga) / 2, passo + 6 + wv, n * riga]);
   return { w: a + 6 + wv, su: h, giu: h, scritte, fili, rett };
 }
-const sposta = (r: R4, x: number, y: number): R4 => [r[0] + x, r[1] + y, r[2], r[3]];
-const muovi = (s: Scritta, x: number, y: number): Scritta => ({ ...s, cx: s.cx + x, cy: s.cy + y });
-const trasla = (f: Filo, x: number, y: number): Filo => ({ ...f, p: f.p.map((v, i) => v + (i % 2 ? y : x)) });
-const tocca = (a: R4, b: R4, m: number) => a[0] < b[0] + b[2] + m && b[0] < a[0] + a[2] + m && a[1] < b[1] + b[3] + m && b[1] < a[1] + a[3] + m;
-const intorno = (R: R4[]): R4 => {
+export const sposta = (r: R4, x: number, y: number): R4 => [r[0] + x, r[1] + y, r[2], r[3]];
+export const muovi = (s: Scritta, x: number, y: number): Scritta => ({ ...s, cx: s.cx + x, cy: s.cy + y });
+export const trasla = (f: Filo, x: number, y: number): Filo => ({ ...f, p: f.p.map((v, i) => v + (i % 2 ? y : x)) });
+export const tocca = (a: R4, b: R4, m: number) => a[0] < b[0] + b[2] + m && b[0] < a[0] + a[2] + m && a[1] < b[1] + b[3] + m && b[1] < a[1] + a[3] + m;
+export const intorno = (R: R4[]): R4 => {
   let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity;
   for (const r of R) { a = Math.min(a, r[0]); b = Math.min(b, r[1]); c = Math.max(c, r[0] + r[2]); d = Math.max(d, r[1] + r[3]); }
   return [a, b, c - a, d - b];
 };
 /** Il tratto da `x0,y0` a `x1,y1` passa sopra al riquadro, allargato di `m`? */
-function passa(x0: number, y0: number, x1: number, y1: number, r: R4, m: number) {
+export function passa(x0: number, y0: number, x1: number, y1: number, r: R4, m: number) {
   let a = 0, b = 1;
   for (const [o, d, i, f] of [[x0, x1 - x0, r[0] - m, r[0] + r[2] + m], [y0, y1 - y0, r[1] - m, r[1] + r[3] + m]]) {
     if (Math.abs(d) < 1e-9) { if (o < i || o > f) return false; continue; }
@@ -71,7 +71,7 @@ function passa(x0: number, y0: number, x1: number, y1: number, r: R4, m: number)
 }
 
 /** Un nome con tutto quello che ha intorno. L'origine è il centro del nome. */
-interface Fiore { scritte: Scritta[]; fili: Filo[]; rett: R4[]; box: R4; gruppi: [Nodo, R4][] }
+export interface Fiore { scritte: Scritta[]; fili: Filo[]; rett: R4[]; box: R4; gruppi: [Nodo, R4][] }
 const GIRO = Math.PI * 2, VERSI = 36;
 const SPOSTA = [0, 0.1, 0.22, 0.36, 0.5, 0.7, 0.9, 1.2, 1.5, 1.9, 2.3, 2.7, 3.1].flatMap((d) => (d ? [d, -d] : [0]));
 
@@ -85,8 +85,8 @@ export function corpi(R: Nodo, W: number, H: number, fino = 9): Corpi {
 }
 const PIENO = 0.2;
 
-/** Mette ogni cosa al suo posto. `forma`: larghezza diviso altezza dello schermo; `fino`: l'ultimo livello che si disegna. */
-export function posa(R: Nodo, c: Corpi, forma: number, fino = 9): Posa {
+/** Compone un nome con tutto quello che contiene intorno. `forma`: larghezza diviso altezza dello schermo; `fino`: l'ultimo livello che si disegna. */
+export function officina(R: Nodo, c: Corpi, forma: number, fino = 9) {
   const figli = (x: Nodo) => (x.d < fino ? x.f : []), altezza = (x: Nodo): number => { const F = figli(x); return F.length ? 1 + Math.max(...F.map(altezza)) : 0; };
   const alta = altezza(R), fatti = new Map<string, Fiore>(), ventagli = new Map<Nodo, [Ventaglio, Ventaglio]>();
   const stretto = alta < 3 && forma < 0.9, corpo = [0, c.d1, c.d2, c.rm, c.v];
@@ -94,8 +94,8 @@ export function posa(R: Nodo, c: Corpi, forma: number, fino = 9): Posa {
   const nome = (x: Nodo, l: 1 | 2): Scritta => { const k = corpo[l], righe = dividi(x.n, 2, l === 1 ? 14 : 18); return { x, l, cx: 0, cy: 0, w: larga(righe, k) + k * (x.ic ? 2.75 : 1.3), h: k * (righe.length > 1 ? 2.75 : 1.85), righe, lato: 1 }; };
   const apri = (x: Nodo) => ventagli.get(x) ?? ventagli.set(x, [ventaglio(x, figli(x), 1, c, stretto), ventaglio(x, figli(x), -1, c, stretto)]).get(x)!;
 
-  /** `entra`: da che parte arriva il ramo. Lì resta un varco. */
-  function fiore(titolo: Scritta, entra: number | undefined, spinta = 0): Fiore {
+  /** `entra`: da che parte arriva il ramo; `esce`: da che parte se ne va. Lì resta un varco. */
+  function fiore(titolo: Scritta, entra: number | undefined, spinta = 0, esce?: number): Fiore {
     const F = figli(titolo.x), n = F.length, io: R4 = [-titolo.w / 2, -titolo.h / 2, titolo.w, titolo.h], sotto = n ? altezza(titolo.x) : 0;
     if (!n) return { scritte: [titolo], fili: [], rett: [io], box: io, gruppi: [] };
     const ultimi = sotto < 3, varco = entra === undefined ? 0 : ultimi ? 0.7 : 0.5, giro = GIRO - varco, aria = c.v * (ultimi ? 0.95 : 1.5), filo = ultimi ? c.v * 0.35 : c.v * 0.75;
@@ -111,7 +111,7 @@ export function posa(R: Nodo, c: Corpi, forma: number, fino = 9): Posa {
     const grandi = F.map((_, i) => i).sort((a, b) => S[b] - S[a]), pari = [...F.keys()].filter((i) => !(i % 2)).concat([...F.keys()].filter((i) => i % 2));
     type Messo = { i: number; t: number; x: number; y: number; rett: R4[]; box: R4 };
     let meglio: { voto: number; messi: Messo[] } | undefined;
-    const prove = entra !== undefined ? (ultimi ? 3 : 2) : ultimi ? 12 : 6, corridoio = entra === undefined ? undefined : [Math.cos(entra) * 1e5, Math.sin(entra) * 1e5];
+    const prove = entra !== undefined ? (ultimi ? 3 : 2) : ultimi ? 12 : 6, corridoi = [entra, esce].filter((a) => a !== undefined).map((a) => [Math.cos(a) * 1e5, Math.sin(a) * 1e5]);
     // Con `riserva` nessuno si mette sulla strada di chi deve ancora arrivare: così c'è sempre posto per tutti.
     for (const riserva of [false, true]) for (let p = 0; p < prove; p++) for (const ordine of [grandi, pari]) {
       if (meglio && riserva && ultimi) break;
@@ -137,7 +137,7 @@ export function posa(R: Nodo, c: Corpi, forma: number, fino = 9): Posa {
             if (ok && !ultimi && g.rett.some((q, w) => w && passa(-x, -y, 0, 0, q, filo * 0.8))) { ok = false; break; }
             for (const m of messi) { if (!ok) break; if (passa(0, 0, x, y, m.box, filo) && m.rett.some((q) => passa(0, 0, x, y, q, filo))) { ok = false; volte = 900; } }
             if (volte >= 900) break;
-            if (ok && corridoio) ok = !sul(corridoio[0], corridoio[1], filo * 1.6);
+            for (const [a, b] of corridoi) if (ok) ok = !sul(a, b, filo * 1.6);
             for (const m of messi) { if (!ok) break; ok = !sul(m.x, m.y, filo); }
             if (riserva) for (let j = 0; ok && j < n; j++) if (j !== i && !messi.some((m) => m.i === j)) ok = !sul(Math.cos(T[j]) * 1e5, Math.sin(T[j]) * 1e5, filo);
             if (!ok) { r += Math.max(avanti, passo * 0.5, r * 0.02); continue; }
@@ -179,6 +179,12 @@ export function posa(R: Nodo, c: Corpi, forma: number, fino = 9): Posa {
     return fatti.get(k) ?? fatti.set(k, fiore(nome(x, altezza(x) > 2 ? 1 : 2), (v / VERSI) * GIRO)).get(k)!;
   }
 
+  return { fiore, nome, raggio, alta, righe: dividi(R.n, 3) };
+}
+
+/** Mette ogni cosa al suo posto. */
+export function posa(R: Nodo, c: Corpi, forma: number, fino = 9): Posa {
+  const { fiore, raggio, alta } = officina(R, c, forma, fino);
   const E = fiore({ x: R, l: 0, cx: 0, cy: 0, w: raggio * 2, h: raggio * 2, righe: dividi(R.n, 3), lato: 1 }, undefined, alta < 3 ? raggio + c.v * 2.4 : raggio);
   // La strada dritta è sempre libera: se una curva sfiora un nome, il filo torna dritto.
   const nomi = E.scritte.map((s): R4 => [s.cx - s.w / 2 + 1, s.cy - s.h / 2 + 2, s.w - 2, s.h - 4]);

@@ -33,14 +33,14 @@ const it = {
   numeri: 'Quante cose ci sono',
   conta: { aree: ['area', 'aree'], materie: ['materia', 'materie'], rami: ['ramo', 'rami'], argomenti: ['argomento', 'argomenti'], concetti: ['concetto', 'concetti'] },
   viste: 'Viste',
-  titoloPercorso: (n: string) => `${n}, il percorso`,
+  titoloPercorso: (n: string) => `${n}, dalle basi all’avanzato`,
   descrizionePercorso: (n: string) => `Da dove si comincia in «${n}» e cosa serve prima di ogni argomento, dalle basi in poi.`,
   cerca: 'Cerca nella mappa',
   risultati: 'Risultati',
   altraLingua: 'English',
   // ——— Testi del disegno ———
   contieneVista: 'Cosa contiene',
-  stradaVista: 'Da dove inizio',
+  stradaVista: 'Dalle basi all’avanzato',
   wikipedia: 'Wikipedia',
 };
 const en: typeof it = {
@@ -55,13 +55,13 @@ const en: typeof it = {
   numeri: 'How much there is',
   conta: { aree: ['area', 'areas'], materie: ['subject', 'subjects'], rami: ['branch', 'branches'], argomenti: ['topic', 'topics'], concetti: ['concept', 'concepts'] },
   viste: 'Views',
-  titoloPercorso: (n) => `${n}, the path`,
+  titoloPercorso: (n) => `${n}, from basics to advanced`,
   descrizionePercorso: (n) => `Where to start in ${n} and what each topic requires first, from the basics onwards.`,
   cerca: 'Search the map',
   risultati: 'Results',
   altraLingua: 'Italiano',
   contieneVista: 'What it covers',
-  stradaVista: 'Where to start',
+  stradaVista: 'From basics to advanced',
   wikipedia: 'Wikipedia',
 };
 export const TESTI: Record<Lingua, typeof it> = { it, en };

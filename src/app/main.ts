@@ -116,6 +116,8 @@ function paginaDisciplina(D: DatoDisciplina) {
   }
   const mio = (p: string) => p === base || (p.startsWith(base));
   document.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest('a') ? null : (e.target as HTMLElement).closest<HTMLElement>('.passo');
+    if (b) return vaiA(V[Number(b.dataset.i)].href!);
     const a = nostro(e);
     if (a && mio(a.pathname)) { e.preventDefault(); return vaiA(a.pathname + a.hash); }
   });
