@@ -5,6 +5,7 @@
 	Scenografia	Scenography	Scenografia	Scenography	ok
 	Costumi	Costumes		Costume design	ok
 	Illuminotecnica	Stage lighting	Illuminotecnica	Stage lighting	ok
+	Vita teatrale	Theatre life	Teatro	Theatre	ok
 	Forme:	Forms			ok
 	Tragedia	Tragedy	Tragedia	Tragedy	ok
 	Commedia	Comedy	Commedia	Comedy	ok
@@ -12,21 +13,36 @@
 	Musical	Musical theatre	Musical	Musical theatre	ok
 	Teatro di figura	Puppetry	Teatro di figura	Puppetry	ok
 	Improvvisazione	Improvisation	Improvvisazione	Improvisation	ok
-	Tradizioni:	Traditions			ok
+	Storia del teatro:	History of theatre			ok
 	Teatro greco	Theatre of ancient Greece	Teatro greco	Theatre of ancient Greece	ok
+	Teatro romano	Roman theatre	Teatro nell'antica Roma	Theatre of ancient Rome	ok
+	Teatro medievale	Medieval theatre	Teatro medievale	Medieval theatre	ok
 	Teatro elisabettiano	English Renaissance theatre	Teatro elisabettiano	English Renaissance theatre	ok
+	Teatro barocco	Baroque theatre			ok
+	Teatro moderno	Modern theatre		Twentieth-century theatre	ok
+	Tradizioni:	Traditions			ok
 	Nō	Noh	Nō	Noh	ok
 	Kabuki	Kabuki	Kabuki	Kabuki	ok
 	Opera di Pechino	Peking opera	Opera di Pechino	Peking opera	ok
 	Teatro delle ombre	Shadow play	Teatro d'ombre	Shadow play	ok
 	Kathakali	Kathakali	Kathakali	Kathakali	ok
+	Teatro indiano	Indian theatre		Theatre of India	ok
+	Teatro del Sud-est asiatico	Southeast Asian theatre			ok
+	Teatro africano	African theatre			ok
+	Teatro mediorientale	Middle Eastern theatre			ok
 	Danza:	Dance			ok
 	Danza classica	Ballet	Balletto	Ballet	ok
 	Danza contemporanea	Contemporary dance	Danza contemporanea	Contemporary dance	ok
-	Danze popolari	Folk dances	Danza popolare	Folk dance	ok
-	Tango	Tango	Tango	Tango	ok
 	Breakdance	Breakdance	Break dance	Breakdancing	ok
 	Valzer e balli da sala	Ballroom dance	Ballo da sala	Ballroom dance	ok
+	Danze jazz e swing	Jazz and swing dances			ok
+	Danze del mondo:	Dances of the world			ok
+	Danze popolari	Folk dances	Danza popolare	Folk dance	ok
+	Tango	Tango	Tango	Tango	ok
+	Danze latinoamericane	Latin American dances	Danza latino-americana	Latin dance	ok
+	Danze africane	African dances	Danza africana	African dance	ok
+	Danze indiane	Indian dances		Dance in India	ok
+	Danze asiatiche	Asian dances			ok
 	Creare danza:	Making dance			ok
 	Coreografia	Choreography	Coreografia	Choreography	ok
 	Notazione della danza	Dance notation	Notazione della danza	Dance notation	ok
@@ -37,6 +53,7 @@
 	Mimo	Mime	Mimo	Mime artist	ok
 	Illusionismo	Stage magic	Illusionismo	Magic (illusion)	ok
 	Cabaret	Cabaret	Cabaret	Cabaret	ok
+	Varietà	Variety entertainment		Variety show	ok
 	Marionette	Marionettes	Marionetta	Marionette	ok
 	Stand-up comedy	Stand-up comedy	Stand-up comedy	Stand-up comedy	ok
 Recitazione	Costruire il personaggio:	Building a character			ok
@@ -75,6 +92,8 @@ Recitazione	Compagnia teatrale	Theatre company	Compagnia teatrale	Theatrical tro
 Recitazione	Capocomico	Actor-manager		Actor-manager	ok
 Recitazione	Sostituto	Understudy		Understudy	ok
 Recitazione	Suggeritore	Prompter	Suggeritore	Prompter (theatre)	ok
+Recitazione	Attore	Actor	Attore	Actor	ok
+Recitazione	Tournée	Tour	Tournée	Concert tour	ok
 Recitazione	Idee e trattati:	Ideas and treatises			ok
 Recitazione	Paradosso sull'attore	Paradox of the Actor	Paradosso sull'attore	Paradox of the Actor	ok
 Recitazione	Il lavoro dell'attore su se stesso	An Actor Prepares		An Actor Prepares	ok
@@ -146,6 +165,7 @@ Scenografia	Periaktoi	Periaktoi	Periaktos	Periaktos	ok
 Scenografia	Ekkyklema	Eccyclema	Ekkyklema	Ekkyklema	ok
 Scenografia	Macchina del fumo	Fog machine	Macchina del fumo	Fog machine	ok
 Scenografia	Macchina del tuono	Thunder machine		Thunder sheet	ok
+Scenografia	Scenotecnica	Stagecraft	Scenotecnica	Stagecraft	ok
 Scenografia	Progettare:	Designing			ok
 Scenografia	Bozzetto	Set sketch		Scenic design	ok
 Scenografia	Modellino di scena	Set model	Plastico (architettura)	Architectural model	ok
@@ -153,6 +173,8 @@ Scenografia	Prospettiva scenica	Stage perspective	Scenografia	Scenography	ok
 Scenografia	Oggetti di scena	Props	Materiale di scena	Prop	ok
 Scenografia	Videoproiezione	Projection design		Video design	ok
 Scenografia	Disegno del suono	Sound design	Progettazione del suono	Sound design	ok
+Scenografia	Projection mapping	Projection mapping	Video mapping	Projection mapping	ok
+Scenografia	Realtà aumentata in scena	Augmented reality	Realtà aumentata	Augmented reality	ok
 Scenografia	Storia:	History			ok
 Scenografia	Skenè	Skene		Skene (theatre)	ok
 Scenografia	Teatro Olimpico di Vicenza	Teatro Olimpico	Teatro Olimpico	Teatro Olimpico	ok
@@ -276,6 +298,8 @@ Tragedia	Tragicommedia	Tragicomedy	Tragicommedia	Tragicomedy	ok
 Tragedia	Dramma borghese	Bourgeois tragedy		Bourgeois tragedy	ok
 Tragedia	Tragedia di vendetta	Revenge tragedy	Tragedia di vendetta	Revenge tragedy	ok
 Tragedia	Trauerspiel	Trauerspiel		Bourgeois tragedy	ok
+Tragedia	Dramma	Drama	Dramma	Drama	ok
+Tragedia	Monodramma	Monodrama		Monodrama	ok
 Commedia	Tipi:	Types			ok
 Commedia	Farsa	Farce	Farsa (genere teatrale)	Farce	ok
 Commedia	Commedia degli equivoci	Comedy of errors	La commedia degli errori	The Comedy of Errors	ok
@@ -313,6 +337,8 @@ Commedia	Pigmalione	Pygmalion	Pigmalione (Shaw)	Pygmalion (play)	ok
 Commedia	Sei personaggi in cerca d'autore	Six Characters in Search of an Author	Sei personaggi in cerca d'autore	Six Characters in Search of an Author	ok
 Commedia	Filumena Marturano	Filumena Marturano	Filumena Marturano	Filumena Marturano	ok
 Commedia	Morte accidentale di un anarchico	Accidental Death of an Anarchist	Morte accidentale di un anarchico	Accidental Death of an Anarchist	ok
+Commedia	Il furfantello dell'ovest	The Playboy of the Western World		The Playboy of the Western World	ok
+Commedia	La strana coppia	The Odd Couple	La strana coppia (opera teatrale)	The Odd Couple (play)	ok
 Commedia	Commedia nel mondo:	Comedy around the world			ok
 Commedia	Kyōgen	Kyōgen	Kyōgen	Kyōgen	ok
 Commedia	Rakugo	Rakugo	Rakugo	Rakugo	ok
@@ -376,6 +402,8 @@ Musical	Rivista	Revue	Teatro di rivista	Revue	ok
 Musical	Minstrel show	Minstrel show	Minstrel show	Minstrel show	ok
 Musical	Burlesque	Burlesque	Burlesque	Burlesque	ok
 Musical	Ballad opera	Ballad opera	Ballad opera	Ballad opera	ok
+Musical	Orfeo all'inferno	Orpheus in the Underworld	Orfeo all'inferno (Offenbach)	Orpheus in the Underworld	ok
+Musical	The Pirates of Penzance	The Pirates of Penzance	The Pirates of Penzance	The Pirates of Penzance	ok
 Musical	Musical classici:	Classic musicals			ok
 Musical	Show Boat	Show Boat	Show Boat (musical)	Show Boat	ok
 Musical	Oklahoma!	Oklahoma!	Oklahoma!	Oklahoma!	ok
@@ -592,6 +620,7 @@ Nō	Scuola Kanze	Kanze school		Kanze (Noh school)	ok
 Nō	Scuola Hōshō	Hōshō school	Nō	Noh	ok
 Nō	Scuola Komparu	Komparu school	Nō	Noh	ok
 Nō	Takigi Nō	Takigi Noh	Nō	Noh	ok
+Nō	Teatro giapponese	Theatre of Japan	Teatro giapponese	Theatre of Japan	ok
 Kabuki	Scena:	Stage			ok
 Kabuki	Hanamichi	Hanamichi	Hanamichi	Hanamichi	ok
 Kabuki	Palcoscenico girevole	Revolving stage		Revolving stage	ok
@@ -681,6 +710,7 @@ Teatro delle ombre	Gunungan	Gunungan		Gunungan (wayang)	ok
 Teatro delle ombre	Punakawan	Punakawan		Panakawan	ok
 Teatro delle ombre	Gamelan	Gamelan	Gamelan	Gamelan	ok
 Teatro delle ombre	Semar	Semar		Semar	ok
+Teatro delle ombre	Wayang	Wayang		Wayang	ok
 Teatro delle ombre	Altre tradizioni asiatiche:	Other Asian traditions			ok
 Teatro delle ombre	Ombre cinesi	Chinese shadow puppetry	Teatro d'ombre	Shadow play	ok
 Teatro delle ombre	Tholu bommalata	Tholu bommalata		Tholu bommalata	ok
@@ -748,6 +778,7 @@ Danza classica	En dehors	Turnout		Turnout (ballet)	ok
 Danza classica	Sbarra	Barre		Barre (ballet)	ok
 Danza classica	Punte	Pointe work	En pointe	Pointe technique	ok
 Danza classica	Port de bras	Port de bras	Glossario della danza classica	Glossary of ballet	ok
+Danza classica	Tecnica del balletto	Ballet technique	Tecniche del balletto	Ballet technique	ok
 Danza classica	Passi:	Steps			ok
 Danza classica	Plié	Plié	Glossario della danza classica	Glossary of ballet	ok
 Danza classica	Arabesque	Arabesque	Arabesque (danza classica)	Arabesque (ballet position)	ok
@@ -780,6 +811,7 @@ Danza classica	La sagra della primavera	The Rite of Spring	La sagra della primav
 Danza classica	Apollon musagète	Apollo	Apollon musagète	Apollo (ballet)	ok
 Danza classica	Romeo e Giulietta	Romeo and Juliet	Romeo e Giulietta (Prokof'ev)	Romeo and Juliet (Prokofiev)	ok
 Danza classica	Distaccamento femminile rosso	Red Detachment of Women		Red Detachment of Women (ballet)	ok
+Danza classica	Cenerentola	Cinderella	Cenerentola (balletto)	Cinderella (Prokofiev)	ok
 Danza classica	Storia:	History			ok
 Danza classica	Balletto di corte	Ballet de cour	Ballet de cour	Ballet de cour	ok
 Danza classica	Ballet comique de la reine	Ballet comique de la reine	Ballet Comique de la Reine	Ballet Comique de la Reine	ok
@@ -787,6 +819,8 @@ Danza classica	Académie royale de danse	Académie royale de danse	Académie roy
 Danza classica	Balletto romantico	Romantic ballet	Balletto romantico	Romantic ballet	ok
 Danza classica	Balletti russi	Ballets Russes	Balletti russi	Ballets Russes	ok
 Danza classica	Balletto neoclassico	Neoclassical ballet	Danza neoclassica	Neoclassical ballet	ok
+Danza classica	Balletto russo	Russian ballet	Balletto russo	Russian ballet	ok
+Danza classica	Balletto contemporaneo	Contemporary ballet		Contemporary ballet	ok
 Danza classica	Compagnie:	Companies			ok
 Danza classica	Balletto dell'Opera di Parigi	Paris Opera Ballet	Balletto dell'Opéra di Parigi	Paris Opera Ballet	ok
 Danza classica	Balletto Bol'šoj	Bolshoi Ballet	Balletto Bol'šoj	Bolshoi Ballet	ok
@@ -880,6 +914,16 @@ Danze popolari	Contraddanza	Contra dance	Country dance	Country dance	ok
 Danze popolari	Quadriglia	Quadrille	Quadriglia	Quadrille	ok
 Danze popolari	Danza di coppia	Partner dance		Partner dance	ok
 Danze popolari	Danza rituale	Ritual dance		Ceremonial dance	ok
+Danze popolari	Danza sacra	Sacred dance		Sacred dance	ok
+Danze popolari	Danza di guerra	War dance		War dance	ok
+Danze popolari	Spagna e Portogallo:	Spain and Portugal			ok
+Danze popolari	Bolero spagnolo	Bolero	Bolero (musica)	Bolero (Spanish dance)	ok
+Danze popolari	Flamenco	Flamenco	Flamenco	Flamenco	ok
+Danze popolari	Fandango	Fandango	Fandango (danza)	Fandango	ok
+Danze popolari	Sevillanas	Sevillanas	Sevillana	Sevillanas	ok
+Danze popolari	Sardana	Sardana	Sardana	Sardana	ok
+Danze popolari	Muiñeira	Muiñeira		Muiñeira	ok
+Danze popolari	Vira	Vira		Vira (dance)	ok
 Tango	Ballo:	The dance			ok
 Tango	Abbraccio	Embrace		Argentine tango	ok
 Tango	Ocho	Ocho		Figures of Argentine tango	ok
@@ -963,6 +1007,15 @@ Breakdance	New York City Breakers	New York City Breakers	New York City Breakers	
 Breakdance	Block party	Block party	Block party (hip hop)	Block party	ok
 Breakdance	Flashdance	Flashdance	Flashdance	Flashdance	ok
 Breakdance	Beat Street	Beat Street	Beat Street	Beat Street	ok
+Breakdance	Stili di strada recenti:	Newer street styles			ok
+Breakdance	Street dance	Street dance	Street dance	Street dance	ok
+Breakdance	Danza hip hop	Hip-hop dance	Danza hip hop	Hip-hop dance	ok
+Breakdance	Tutting	Tutting		Finger-tutting	ok
+Breakdance	Turfing	Turfing		Turfing	ok
+Breakdance	Jerkin'	Jerkin'	Jerkin'	Jerkin'	ok
+Breakdance	Litefeet	Litefeet		Litefeet	ok
+Breakdance	Melbourne shuffle	Melbourne shuffle	Melbourne Shuffle	Melbourne shuffle	ok
+Breakdance	Electro dance	Electro dance	Electro dance	Electro dance	ok
 Valzer e balli da sala	Balli standard:	Standard dances			ok
 Valzer e balli da sala	Valzer lento	Slow waltz	Valzer lento	International standard waltz	ok
 Valzer e balli da sala	Valzer viennese	Viennese waltz		Viennese waltz	ok
@@ -1033,6 +1086,7 @@ Coreografia	Videoclip	Music video	Video musicale	Music video	ok
 Coreografia	Pattinaggio artistico	Figure skating	Pattinaggio di figura	Figure skating	ok
 Coreografia	Coreografia di massa	Mass choreography		Mass games	ok
 Coreografia	Flash mob	Flash mob	Flash mob	Flash mob	ok
+Coreografia	Danza teatrale	Concert dance		Concert dance	ok
 Coreografia	Mestiere:	Craft			ok
 Coreografia	Coreografo	Choreographer	Coreografia	Choreography	ok
 Coreografia	Maestro di ballo	Ballet master	Maestro di balletto	Ballet master	ok
@@ -1139,6 +1193,7 @@ Circo	Clown	Clown	Pagliaccio	Clown	ok
 Circo	Monociclo	Unicycle	Monociclo	Unicycle	ok
 Circo	Palo cinese	Chinese pole		Chinese pole	ok
 Circo	Diabolo	Diabolo	Diabolo	Diabolo	ok
+Circo	Hula hoop	Hula hoop	Hula hoop	Hula hoop	ok
 Circo	Arti aeree:	Aerial arts			ok
 Circo	Trapezio	Trapeze	Trapezio (circo)	Trapeze	ok
 Circo	Tessuti aerei	Aerial silk	Tessuti aerei	Aerial silk	ok
@@ -1310,6 +1365,7 @@ Stand-up comedy	Tempo comico	Comic timing		Comic timing	ok
 Stand-up comedy	Callback	Callback		Callback (comedy)	ok
 Stand-up comedy	Tormentone	Running gag		Running gag	ok
 Stand-up comedy	Autoironia	Self-deprecation		Self-deprecation	ok
+Stand-up comedy	Comico	Comedian	Comico	Comedian	ok
 Stand-up comedy	Stili:	Styles			ok
 Stand-up comedy	Umorismo di osservazione	Observational comedy		Observational comedy	ok
 Stand-up comedy	Satira	Satire	Satira	Satire	ok
@@ -1338,9 +1394,380 @@ Stand-up comedy	Manzai	Manzai	Manzai	Manzai	ok
 Stand-up comedy	Teatro di narrazione	Storytelling theatre	Storytelling	Storytelling	ok
 Stand-up comedy	Teatro canzone	Theatre song	Giorgio Gaber	Giorgio Gaber	ok
 Stand-up comedy	One-man show	One-man show		Solo performance	ok
+Stand-up comedy	Poesia performativa	Performance poetry		Performance poetry	ok
 Stand-up comedy	Opere e società:	Works and society			ok
 Stand-up comedy	Seven dirty words	Seven dirty words		Seven dirty words	ok
 Stand-up comedy	Libertà di parola	Freedom of speech	Libertà di parola	Freedom of speech	ok
 Stand-up comedy	Processo a Lenny Bruce	Trial of Lenny Bruce	Lenny Bruce	Lenny Bruce	ok
 Stand-up comedy	Nanette	Nanette	Nanette (show)	Hannah Gadsby: Nanette	ok
 Stand-up comedy	Live on the Sunset Strip	Live on the Sunset Strip	Live on the Sunset Strip	Richard Pryor: Live on the Sunset Strip	ok
+Vita teatrale	Tipi di teatro:	Kinds of theatre			ok
+Vita teatrale	Teatro amatoriale	Amateur theatre		Amateur theatre	ok
+Vita teatrale	Teatro di repertorio	Repertory theatre		Repertory theatre	ok
+Vita teatrale	Teatro per ragazzi	Theatre for young audiences	Teatro ragazzi	Theatre for Young Audiences	ok
+Vita teatrale	Off-Broadway	Off-Broadway	Off-Broadway	Off-Broadway	ok
+Vita teatrale	Cena con spettacolo	Dinner theatre		Dinner theater	ok
+Vita teatrale	Radiodramma	Radio drama	Radiodramma	Radio drama	ok
+Vita teatrale	Mestieri del teatro:	Theatre jobs			ok
+Vita teatrale	Impresario	Impresario	Impresario teatrale	Impresario	ok
+Vita teatrale	Produttore teatrale	Theatrical producer	Produttore teatrale	Theatrical producer	ok
+Vita teatrale	Macchinista teatrale	Stagehand		Stagehand	ok
+Vita teatrale	Direttore tecnico	Technical director		Technical director	ok
+Vita teatrale	Maschera di sala	Usher		Usher (occupation)	ok
+Vita teatrale	Critico teatrale	Theatre critic	Critica teatrale	Theatre criticism	ok
+Vita teatrale	Serata e pubblico:	Performance and audience			ok
+Vita teatrale	Rappresentazione	Performance		Performance	ok
+Vita teatrale	Intervallo	Intermission		Intermission	ok
+Vita teatrale	Applauso	Applause	Applauso	Applause	ok
+Vita teatrale	Bis	Encore	Bis (musica)	Encore	ok
+Vita teatrale	Claque	Claque	Claque	Claque	ok
+Vita teatrale	Standing ovation	Standing ovation	Standing ovation	Standing ovation	ok
+Vita teatrale	Programma di sala	Theatre programme		Programme (booklet)	ok
+Vita teatrale	Sopratitoli	Surtitles	Soprattitolo	Surtitles	ok
+Vita teatrale	Festival e premi:	Festivals and awards			ok
+Vita teatrale	Festival di Avignone	Festival d'Avignon	Festival d'Avignone	Festival d'Avignon	ok
+Vita teatrale	Fringe di Edimburgo	Edinburgh Festival Fringe	Edinburgh Fringe	Edinburgh Festival Fringe	ok
+Vita teatrale	Festival di Salisburgo	Salzburg Festival	Festival di Salisburgo	Salzburg Festival	ok
+Vita teatrale	Festival dei Due Mondi	Festival dei Due Mondi	Festival dei Due Mondi	Festival dei Due Mondi	ok
+Vita teatrale	Giornata mondiale del teatro	World Theatre Day	Giornata mondiale del teatro	World Theatre Day	ok
+Vita teatrale	Premio Molière	Molière Award	Premio Molière	Molière Award	ok
+Vita teatrale	Premio Ubu	Ubu Award	Premio Ubu		ok
+Teatro romano	Generi latini:	Latin genres			ok
+Teatro romano	Fabula palliata	Fabula palliata	Palliata	Fabula palliata	ok
+Teatro romano	Fabula togata	Fabula togata	Commedia togata	Fabula togata	ok
+Teatro romano	Fabula praetexta	Fabula praetexta	Praetexta	Praetexta	ok
+Teatro romano	Atellana	Atellan farce	Atellana	Atellan Farce	ok
+Teatro romano	Pantomimo romano	Roman pantomime		Pantomime	ok
+Teatro romano	Opere latine:	Latin plays			ok
+Teatro romano	Anfitrione	Amphitryon	Anfitrione (Plauto)	Amphitryon (Plautus play)	ok
+Teatro romano	Aulularia	Aulularia	Aulularia	Aulularia	ok
+Teatro romano	Pseudolus	Pseudolus	Pseudolus	Pseudolus	ok
+Teatro romano	Menecmi	Menaechmi	Menecmi	Menaechmi	ok
+Teatro romano	Adelphoe	Adelphoe	Adelphoe	Adelphoe	ok
+Teatro romano	Tieste	Thyestes	Tieste (Seneca)	Thyestes (Seneca)	ok
+Teatro romano	Edifici:	Buildings			ok
+Teatro romano	Edificio teatrale romano	Roman theatre building	Teatro romano (architettura)	Roman theatre (structure)	ok
+Teatro romano	Odeon	Odeon	Odeon (edificio)	Odeon (building)	ok
+Teatro romano	Teatro di Pompeo	Theatre of Pompey	Teatro di Pompeo	Theatre of Pompey	ok
+Teatro romano	Teatro di Marcello	Theatre of Marcellus	Teatro di Marcello	Theatre of Marcellus	ok
+Teatro romano	Teatro romano di Orange	Roman Theatre of Orange	Teatro romano di Orange	Roman Theatre of Orange	ok
+Teatro romano	Velarium	Velarium	Velarium	Velarium	ok
+Teatro medievale	Teatro religioso:	Religious drama			ok
+Teatro medievale	Dramma liturgico	Liturgical drama	Dramma liturgico	Liturgical drama	ok
+Teatro medievale	Quem quaeritis	Quem quaeritis	Visitatio sepulchri	Quem quaeritis?	ok
+Teatro medievale	Sacra rappresentazione	Sacra rappresentazione	Teatro in Italia	Theatre of Italy	ok
+Teatro medievale	Mistero medievale	Mystery play	Mistero (teatro)	Mystery play	ok
+Teatro medievale	Miracolo teatrale	Miracle play	Mistero (teatro)	Mystery play	ok
+Teatro medievale	Moralità	Morality play	Moralità (teatro)	Morality play	ok
+Teatro medievale	Passione	Passion play		Passion Play	ok
+Teatro medievale	Teatro profano:	Secular entertainment			ok
+Teatro medievale	Giullare	Jester	Giullare	Jester	ok
+Teatro medievale	Sottie	Sottie	Sotie	Sotie	ok
+Teatro medievale	Festa dei folli	Feast of Fools	Festa dei folli	Feast of Fools	ok
+Teatro medievale	Mummers' play	Mummers' play		Mummers' play	ok
+Teatro medievale	Farsa medievale	Medieval farce	Farsa (genere teatrale)	Farce	ok
+Teatro medievale	Opere e allestimenti:	Plays and staging			ok
+Teatro medievale	Everyman	Everyman	Everyman (moralità)	Everyman (15th-century play)	ok
+Teatro medievale	La farsa di Maître Pathelin	La Farce de maître Pathelin		La Farce de maître Pathelin	ok
+Teatro medievale	Ordo virtutum	Ordo Virtutum	Ordo Virtutum	Ordo Virtutum	ok
+Teatro medievale	Misteri di York	York Mystery Plays	Ciclo di York	York Mystery Plays	ok
+Teatro medievale	Mistero di Elche	Mystery Play of Elche		Mystery Play of Elche	ok
+Teatro medievale	Passione di Oberammergau	Oberammergau Passion Play		Oberammergau Passion Play	ok
+Teatro medievale	Carro scenico	Pageant wagon		Pageant wagon	ok
+Teatro barocco	Siglo de Oro:	Spanish Golden Age			ok
+Teatro barocco	Teatro del Siglo de Oro	Spanish Golden Age theatre		Spanish Golden Age theatre	ok
+Teatro barocco	Comedia nueva	Comedia		Comedia (play)	ok
+Teatro barocco	Auto sacramental	Auto sacramental	Auto sacramental	Auto sacramental	ok
+Teatro barocco	Entremés	Entremés		Entremés	ok
+Teatro barocco	Corral de comedias	Corral de comedias	Corral de comedias	Corral de comedias	ok
+Teatro barocco	Fuente Ovejuna	Fuenteovejuna	Fuente Ovejuna	Fuenteovejuna	ok
+Teatro barocco	L'ingannatore di Siviglia	The Trickster of Seville	L'ingannatore di Siviglia e il convitato di pietra	The Trickster of Seville and the Stone Guest	ok
+Teatro barocco	Francia:	France			ok
+Teatro barocco	Classicismo francese	French classicism		17th-century French literature	ok
+Teatro barocco	Hôtel de Bourgogne	Hôtel de Bourgogne	Hôtel de Bourgogne	Hôtel de Bourgogne (theatre)	ok
+Teatro barocco	Querelle du Cid	Querelle du Cid	Pierre Corneille	Pierre Corneille	ok
+Teatro barocco	Comédie-ballet	Comédie-ballet	Comédie-ballet	Comédie-ballet	ok
+Teatro barocco	Il misantropo	The Misanthrope	Il misantropo	The Misanthrope	ok
+Teatro barocco	L'avaro	The Miser	L'avaro	The Miser	ok
+Teatro barocco	Andromaca	Andromaque	Andromaca (Racine)	Andromaque	ok
+Teatro barocco	Inghilterra della Restaurazione:	Restoration England			ok
+Teatro barocco	Commedia della Restaurazione	Restoration comedy	Commedia della Restaurazione	Restoration comedy	ok
+Teatro barocco	Dramma eroico	Heroic drama		Heroic drama	ok
+Teatro barocco	Drury Lane	Theatre Royal, Drury Lane	Theatre Royal Drury Lane	Theatre Royal, Drury Lane	ok
+Teatro barocco	La sposa di campagna	The Country Wife	La moglie di campagna	The Country Wife	ok
+Teatro barocco	La scuola della maldicenza	The School for Scandal	La scuola della maldicenza	The School for Scandal	ok
+Teatro barocco	L'opera del mendicante	The Beggar's Opera	L'opera del mendicante	The Beggar's Opera	ok
+Teatro moderno	Correnti dell'Ottocento:	Nineteenth-century movements			ok
+Teatro moderno	Sturm und Drang	Sturm und Drang	Sturm und Drang	Sturm und Drang	ok
+Teatro moderno	Dramma romantico	Romantic drama	Romanticismo	Romanticism	ok
+Teatro moderno	Mélodrame	Melodrama	Melodramma	Melodrama	ok
+Teatro moderno	Pièce bien faite	Well-made play		Well-made play	ok
+Teatro moderno	Naturalismo teatrale	Naturalism	Naturalismo (teatro)	Naturalism (theatre)	ok
+Teatro moderno	Teatro simbolista	Symbolist theatre	Simbolismo	Symbolism (movement)	ok
+Teatro moderno	Drammi dell'Ottocento:	Nineteenth-century plays			ok
+Teatro moderno	Faust	Faust	Faust (Goethe)	Goethe's Faust	ok
+Teatro moderno	I masnadieri	The Robbers	I masnadieri (Schiller)	The Robbers	ok
+Teatro moderno	Ernani	Hernani	Hernani (dramma)	Hernani (drama)	ok
+Teatro moderno	Casa di bambola	A Doll's House	Casa di bambola	A Doll's House	ok
+Teatro moderno	La signorina Julie	Miss Julie	La signorina Julie	Miss Julie	ok
+Teatro moderno	Il gabbiano	The Seagull	Il gabbiano	The Seagull	ok
+Teatro moderno	Cyrano de Bergerac	Cyrano de Bergerac	Cyrano de Bergerac (Rostand)	Cyrano de Bergerac (play)	ok
+Teatro moderno	Woyzeck	Woyzeck	Woyzeck	Woyzeck	ok
+Teatro moderno	Correnti del Novecento:	Twentieth-century movements			ok
+Teatro moderno	Teatro espressionista	Expressionist theatre	Teatro espressionista	Expressionism (theatre)	ok
+Teatro moderno	Teatro futurista	Futurist theatre	Futurismo	Futurism	ok
+Teatro moderno	Teatro del grottesco	Theatre of the grotesque		Theatre of the Grotesque	ok
+Teatro moderno	Giovani arrabbiati	Angry young men	Giovani arrabbiati	Angry young men	ok
+Teatro moderno	In-yer-face theatre	In-yer-face theatre	In-yer-face theatre	In-yer-face theatre	ok
+Teatro moderno	Metateatro	Metatheatre	Teatro nel teatro	Metatheatre	ok
+Teatro moderno	Drammi del Novecento:	Twentieth-century plays			ok
+Teatro moderno	La casa di Bernarda Alba	The House of Bernarda Alba	La casa di Bernarda Alba	The House of Bernarda Alba	ok
+Teatro moderno	Un tram che si chiama Desiderio	A Streetcar Named Desire	Un tram che si chiama Desiderio (opera teatrale)	A Streetcar Named Desire	ok
+Teatro moderno	Lungo viaggio verso la notte	Long Day's Journey into Night	Lungo viaggio verso la notte	Long Day's Journey into Night	ok
+Teatro moderno	La cantatrice calva	The Bald Soprano	La cantatrice calva	The Bald Soprano	ok
+Teatro moderno	Finale di partita	Endgame	Finale di partita	Endgame (play)	ok
+Teatro moderno	A porte chiuse	No Exit	A porte chiuse (opera teatrale)	No Exit	ok
+Teatro moderno	Il crogiuolo	The Crucible	Il crogiuolo	The Crucible	ok
+Teatro moderno	Angels in America	Angels in America	Angels in America - Fantasia gay su temi nazionali	Angels in America	ok
+Teatro indiano	Dramma sanscrito:	Sanskrit drama			ok
+Teatro indiano	Teatro sanscrito	Sanskrit drama		Indian classical drama	ok
+Teatro indiano	Śakuntalā	Shakuntala	Abhijñānaśākuntalam	Shakuntala (play)	ok
+Teatro indiano	Mṛcchakaṭika	Mṛcchakatika		Mṛcchakatika	ok
+Teatro indiano	Mudrarakshasa	Mudrarakshasa		Mudrarakshasa	ok
+Teatro indiano	Rasa	Rasa	Rasa (estetica)	Rasa (aesthetics)	ok
+Teatro indiano	Svapnavāsavadattā	Svapnavasavadatta		Svapnavasavadattam	ok
+Teatro indiano	Teatro popolare:	Folk theatre			ok
+Teatro indiano	Jatra	Jatra		Jatra (theatre)	ok
+Teatro indiano	Nautanki	Nautanki		Nautanki	ok
+Teatro indiano	Tamasha	Tamasha		Tamasha	ok
+Teatro indiano	Therukoothu	Therukoothu		Koothu	ok
+Teatro indiano	Ramlila	Ramlila		Ramlila	ok
+Teatro indiano	Ankiya Naat	Ankiya Naat		Ankia Naat	ok
+Teatro indiano	Bhavai	Bhavai		Bhavai	ok
+Teatro indiano	Teatro moderno indiano:	Modern Indian theatre			ok
+Teatro indiano	Teatro parsi	Parsi theatre		Parsi theatre	ok
+Teatro indiano	Indian People's Theatre Association	Indian People's Theatre Association		Indian People's Theatre Association	ok
+Teatro indiano	National School of Drama	National School of Drama		National School of Drama	ok
+Teatro indiano	Prithvi Theatre	Prithvi Theatre		Prithvi Theatre	ok
+Teatro indiano	Nil Darpan	Nil Darpan		Nil Darpan	ok
+Teatro del Sud-est asiatico	Thailandia e Cambogia:	Thailand and Cambodia			ok
+Teatro del Sud-est asiatico	Khon	Khon		Khon	ok
+Teatro del Sud-est asiatico	Lakhon	Lakhon		Lakhon chatri	ok
+Teatro del Sud-est asiatico	Likay	Likay		Likay	ok
+Teatro del Sud-est asiatico	Lakhon khol	Lakhon Khol		Lakhon Khol	ok
+Teatro del Sud-est asiatico	Vietnam:	Vietnam			ok
+Teatro del Sud-est asiatico	Tuồng	Tuồng		Tuồng	ok
+Teatro del Sud-est asiatico	Chèo	Chèo		Chèo	ok
+Teatro del Sud-est asiatico	Cải lương	Cải lương		Cải lương	ok
+Teatro del Sud-est asiatico	Indonesia e Malaysia:	Indonesia and Malaysia			ok
+Teatro del Sud-est asiatico	Wayang wong	Wayang wong		Wayang wong	ok
+Teatro del Sud-est asiatico	Ludruk	Ludruk		Ludruk	ok
+Teatro del Sud-est asiatico	Ketoprak	Kethoprak		Ketoprak	ok
+Teatro del Sud-est asiatico	Lenong	Lenong		Lenong	ok
+Teatro del Sud-est asiatico	Randai	Randai		Randai	ok
+Teatro del Sud-est asiatico	Mak yong	Mak yong		Mak yong	ok
+Teatro del Sud-est asiatico	Bangsawan	Bangsawan		Bangsawan	ok
+Teatro del Sud-est asiatico	Filippine e Birmania:	Philippines and Burma			ok
+Teatro del Sud-est asiatico	Komedya	Komedya		Arts in the Philippines	ok
+Teatro del Sud-est asiatico	Senakulo	Senakulo		Holy Week in the Philippines	ok
+Teatro del Sud-est asiatico	Zat pwe	Zat pwe		Burmese dance	ok
+Teatro del Sud-est asiatico	Sarswela	Sarswela	Zarzuela	Zarzuela	ok
+Teatro africano	Forme tradizionali:	Traditional forms			ok
+Teatro africano	Griot	Griot	Griot	Griot	ok
+Teatro africano	Alarinjo	Alarinjo		Hubert Ogunde	ok
+Teatro africano	Egungun	Egungun		Egungun	ok
+Teatro africano	Gẹlẹdẹ	Gelede		Gẹlẹdẹ	ok
+Teatro africano	Koteba	Koteba		Kotéba National du Mali	ok
+Teatro africano	Danze mascherate	African masquerade	Maschere tradizionali africane	Traditional African masks	ok
+Teatro africano	Teatro moderno:	Modern theatre			ok
+Teatro africano	Concert party	Concert party		Ghana Concert Party Theater	ok
+Teatro africano	Baxter Theatre	Baxter Theatre		Baxter Theatre Centre	ok
+Teatro africano	Market Theatre	Market Theatre		Market Theatre (Johannesburg)	ok
+Teatro africano	Junction Avenue Theatre Company	Junction Avenue Theatre Company			ok
+Teatro africano	Teatro per lo sviluppo	Theatre for development		Theatre for development	ok
+Teatro africano	Opere:	Plays			ok
+Teatro africano	La morte e il cavaliere del re	Death and the King's Horseman		Death and the King's Horseman	ok
+Teatro africano	Danza della foresta	A Dance of the Forests		A Dance of the Forests	ok
+Teatro africano	Sizwe Banzi è morto	Sizwe Banzi Is Dead		Sizwe Banzi Is Dead	ok
+Teatro africano	Master Harold e i ragazzi	"Master Harold"...and the Boys	Master Harold... and the Boys (opera teatrale)	"Master Harold"...and the Boys	ok
+Teatro africano	Woza Albert!	Woza Albert!		Woza Albert!	ok
+Teatro africano	Ngaahika Ndeenda	Ngaahika Ndeenda		Ngaahika Ndeenda	ok
+Teatro mediorientale	Iran:	Iran			ok
+Teatro mediorientale	Ta'zieh	Ta'zieh	Ta'zieh	Ta'ziyeh	ok
+Teatro mediorientale	Naqqāli	Naqqali	Naqqāli	Naqqali	ok
+Teatro mediorientale	Siah-Bazi	Siah-Bazi	Teatro persiano	Persian theatre	ok
+Teatro mediorientale	Ru-howzi	Ru-howzi	Teatro persiano	Persian theatre	ok
+Teatro mediorientale	Mondo turco:	Turkish world			ok
+Teatro mediorientale	Orta oyunu	Orta oyunu		İsmail Dümbüllü	ok
+Teatro mediorientale	Meddah	Meddah	Meddah	Meddah	ok
+Teatro mediorientale	Karagöz e Hacivat	Karagöz and Hacivat	Karagöz	Karagöz and Hacivat	ok
+Teatro mediorientale	Darülbedayi	Istanbul City Theatre		Istanbul City Theatres	ok
+Teatro mediorientale	Mondo arabo ed ebraico:	Arab and Jewish worlds			ok
+Teatro mediorientale	Hakawati	Hakawati		Oral storytelling	ok
+Teatro mediorientale	Teatro yiddish	Yiddish theatre	Teatro yiddish	Yiddish theatre	ok
+Teatro mediorientale	Purimshpil	Purim spiel		Purim spiel	ok
+Teatro mediorientale	Il Dibbuk	The Dybbuk		The Dybbuk	ok
+Teatro mediorientale	Teatro Habima	Habima Theatre	Teatro Habimah	Habima Theatre	ok
+Danze jazz e swing	Swing:	Swing			ok
+Danze jazz e swing	Balli swing	Swing dance		Swing (dance)	ok
+Danze jazz e swing	Jitterbug	Jitterbug	Jitterbug	Jitterbug	ok
+Danze jazz e swing	Lindy hop	Lindy Hop	Lindy Hop	Lindy Hop	ok
+Danze jazz e swing	East Coast Swing	East Coast Swing		East Coast Swing	ok
+Danze jazz e swing	West Coast Swing	West Coast Swing		West Coast Swing	ok
+Danze jazz e swing	Boogie-woogie	Boogie-woogie	Boogie-woogie (ballo)	Boogie-woogie (dance)	ok
+Danze jazz e swing	Balboa	Balboa		Balboa (dance)	ok
+Danze jazz e swing	Collegiate shag	Collegiate shag	Shag (danza)	Collegiate shag	ok
+Danze jazz e swing	Anni Dieci e Venti:	1910s and 1920s			ok
+Danze jazz e swing	Cakewalk	Cakewalk	Cakewalk	Cakewalk	ok
+Danze jazz e swing	Charleston	Charleston	Charleston (ballo)	Charleston (dance)	ok
+Danze jazz e swing	Black Bottom	Black Bottom	Black bottom (danza)	Black Bottom (dance)	ok
+Danze jazz e swing	Shimmy	Shimmy		Shimmy	ok
+Danze jazz e swing	Turkey trot	Turkey trot		Turkey trot (dance)	ok
+Danze jazz e swing	Balli di moda:	Dance crazes			ok
+Danze jazz e swing	Balli di moda	Dance craze		Dance crazes	ok
+Danze jazz e swing	Twist	Twist	Twist	Twist (dance)	ok
+Danze jazz e swing	Rock and roll acrobatico	Acrobatic rock'n'roll	Rock and roll acrobatico	Rock and Roll (dance)	ok
+Danze jazz e swing	Hully Gully	Hully Gully	Hully gully	Hully Gully	ok
+Danze jazz e swing	Line dance	Line dance	Line dance	Line dance	ok
+Danze jazz e swing	Disco dance	Disco dance	Disco music	Disco	ok
+Danze jazz e swing	Hustle	Hustle		Hustle (dance)	ok
+Danze jazz e swing	Macarena	Macarena	Macarena	Macarena	ok
+Danze jazz e swing	Jazz di scena:	Theatrical jazz			ok
+Danze jazz e swing	Danza jazz	Jazz dance	Danza jazz	Jazz dance	ok
+Danze jazz e swing	Tip tap	Tap dance	Tip-tap	Tap dance	ok
+Danze jazz e swing	Tecnica Dunham	Dunham Technique		Katherine Dunham Technique	ok
+Danze jazz e swing	Jazz lirico	Lyrical dance	Danza lirica	Lyrical dance	ok
+Danze latinoamericane	Caraibi:	Caribbean			ok
+Danze latinoamericane	Balli latinoamericani	Latin dance	Danza latino-americana	Latin dance	ok
+Danze latinoamericane	Salsa	Salsa	Salsa (danza)	Salsa (dance)	ok
+Danze latinoamericane	Merengue	Merengue		Merengue (dance)	ok
+Danze latinoamericane	Bachata	Bachata		Bachata (dance)	ok
+Danze latinoamericane	Rumba cubana	Cuban rumba	Rumba cubana	Cuban rumba	ok
+Danze latinoamericane	Son cubano	Son cubano	Son cubano	Son cubano	ok
+Danze latinoamericane	Perreo	Perreo		Sandungueo	ok
+Danze latinoamericane	Limbo	Limbo	Limbo (ballo)	Limbo (dance)	ok
+Danze latinoamericane	Brasile:	Brazil			ok
+Danze latinoamericane	Samba	Samba		Samba (Brazilian dance)	ok
+Danze latinoamericane	Forró	Forró	Forró	Forró	ok
+Danze latinoamericane	Frevo	Frevo	Frevo	Frevo	ok
+Danze latinoamericane	Lambada	Lambada	Lambada (ballo)	Lambada (dance)	ok
+Danze latinoamericane	Zouk brasiliano	Brazilian Zouk		Brazilian Zouk	ok
+Danze latinoamericane	Maxixe	Maxixe		Maxixe (dance)	ok
+Danze latinoamericane	Passinho	Passinho		A Batalha do Passinho	ok
+Danze latinoamericane	Ande e Messico:	Andes and Mexico			ok
+Danze latinoamericane	Marinera	Marinera	Marinera	Marinera	ok
+Danze latinoamericane	Huayno	Huayno	Huayno	Huayno	ok
+Danze latinoamericane	Diablada	Diablada	Diablada	Diablada	ok
+Danze latinoamericane	Danza delle forbici	Scissors dance		Danza de tijeras	ok
+Danze latinoamericane	Danza dei voladores	Danza de los Voladores		Danza de los Voladores	ok
+Danze latinoamericane	Danza de los Viejitos	Danza de los Viejitos		Danza de los Viejitos	ok
+Danze latinoamericane	Caporales	Caporales	Caporales	Caporales	ok
+Danze latinoamericane	Joropo	Joropo	Joropo	Joropo	ok
+Danze africane	Africa occidentale:	West Africa			ok
+Danze africane	Adowa	Adowa		Adowa dance	ok
+Danze africane	Agbadza	Agbadza		Agbadza	ok
+Danze africane	Kpanlogo	Kpanlogo		Kpanlogo	ok
+Danze africane	Sabar	Sabar	Sabar	Sabar	ok
+Danze africane	Danza Zaouli	Zaouli	Zaouli	Zaouli	ok
+Danze africane	Coupé-décalé	Coupé-décalé		Coupé-décalé	ok
+Danze africane	Azonto	Azonto		Azonto	ok
+Danze africane	Africa centrale e orientale:	Central and East Africa			ok
+Danze africane	Tamburi e danze del Burundi	Royal Drummers of Burundi		Royal Drummers of Burundi	ok
+Danze africane	Intore	Intore		Intore	ok
+Danze africane	Soukous	Soukous	Rumba africana	Soukous	ok
+Danze africane	Isukuti	Isukuti		List of Intangible Cultural Heritage elements in Kenya	ok
+Danze africane	Gule Wamkulu	Gule Wamkulu		Nyau	ok
+Danze africane	Africa australe:	Southern Africa			ok
+Danze africane	Indlamu	Indlamu		Indlamu (dance)	ok
+Danze africane	Toyi-toyi	Toyi-toyi		Toyi-toyi	ok
+Danze africane	Pantsula	Pantsula		Pantsula	ok
+Danze africane	Kwassa kwassa	Kwassa kwassa		Kwassa kwassa	ok
+Danze africane	Danza delle canne	Umhlanga		Umhlanga (ceremony)	ok
+Danze africane	Amapiano	Amapiano	Amapiano	Amapiano	ok
+Danze africane	Mbende Jerusarema	Mbende Jerusarema		Mbende Jerusarema dance	ok
+Danze indiane	Danze classiche:	Classical dances			ok
+Danze indiane	Danza classica indiana	Indian classical dance	Danza classica indiana	Indian classical dance	ok
+Danze indiane	Bharatanatyam	Bharatanatyam	Bharatanatyam	Bharatanatyam	ok
+Danze indiane	Kathak	Kathak	Kathak	Kathak	ok
+Danze indiane	Kuchipudi	Kuchipudi	Kuchipudi	Kuchipudi	ok
+Danze indiane	Manipuri	Manipuri dance		Manipuri dance	ok
+Danze indiane	Odissi	Odissi		Odissi	ok
+Danze indiane	Sattriya	Sattriya		Sattriya	ok
+Danze indiane	Mohiniyattam	Mohiniyattam	Mohiniyattam	Mohiniyattam	ok
+Danze indiane	Danze popolari dell'India:	Folk dances of India			ok
+Danze indiane	Bhangra	Bhangra		Bhangra (dance)	ok
+Danze indiane	Garba	Garba		Garba (dance)	ok
+Danze indiane	Dandiya Raas	Dandiya Raas		Dandiya Raas	ok
+Danze indiane	Lavani	Lavani		Lavani	ok
+Danze indiane	Ghoomar	Ghoomar		Ghoomar	ok
+Danze indiane	Chhau	Chhau		Chhau	ok
+Danze indiane	Kalbelia	Kalbelia		Kalbelia	ok
+Danze indiane	Bihu	Bihu dance		Bihu dance	ok
+Danze indiane	Elementi della danza indiana:	Elements of Indian dance			ok
+Danze indiane	Nritta	Nritta	Danza classica indiana	Indian classical dance	ok
+Danze indiane	Abhinaya	Abhinaya		Abhinaya	ok
+Danze indiane	Tala	Tala		Tala (music)	ok
+Danze indiane	Ghungroo	Ghungroo		Ghungroo	ok
+Danze indiane	Arangetram	Arangetram		Arangetram (dance)	ok
+Danze indiane	Devadasi	Devadasi	Devadasi	Devadasi	ok
+Danze asiatiche	Giappone:	Japan			ok
+Danze asiatiche	Danza tradizionale giapponese	Japanese traditional dance		Japanese traditional dance	ok
+Danze asiatiche	Bugaku	Bugaku	Bugaku	Bugaku	ok
+Danze asiatiche	Kagura	Kagura	Kagura (danza)	Kagura	ok
+Danze asiatiche	Geisha	Geisha	Geisha	Geisha	ok
+Danze asiatiche	Awa Odori	Awa Dance Festival	Awa Odori	Awa Dance Festival	ok
+Danze asiatiche	Yosakoi	Yosakoi		Yosakoi	ok
+Danze asiatiche	Cina e Corea:	China and Korea			ok
+Danze asiatiche	Danza cinese	Chinese dance	Danza in Cina	Dance in China	ok
+Danze asiatiche	Yangge	Yangge		Yangge	ok
+Danze asiatiche	Danza del ventaglio coreana	Buchaechum	Buchaechum	Buchaechum	ok
+Danze asiatiche	Talchum	Talchum	Talchum	Talchum	ok
+Danze asiatiche	Salpuri	Salpuri	Danza in Corea	Korean dance	ok
+Danze asiatiche	Ganggangsullae	Ganggangsullae		Ganggangsullae	ok
+Danze asiatiche	Sud-est asiatico:	Southeast Asia			ok
+Danze asiatiche	Legong	Legong	Legong	Legong	ok
+Danze asiatiche	Barong	Barong	Barong (mitologia)	Barong (mythology)	ok
+Danze asiatiche	Kecak	Kecak		Kecak	ok
+Danze asiatiche	Saman	Saman	Saman (danza)	Saman (dance)	ok
+Danze asiatiche	Bedhaya	Bedhaya		Bedhaya	ok
+Danze asiatiche	Danza reale cambogiana	Royal Ballet of Cambodia		Royal Ballet of Cambodia	ok
+Danze asiatiche	Ramvong	Ramvong		Romvong	ok
+Danze asiatiche	Apsara	Apsara dance		Apsara Dance	ok
+Danze asiatiche	Medio Oriente e Caucaso:	Middle East and Caucasus			ok
+Danze asiatiche	Danze iraniane	Iranian dance	Danza in Iran	Iranian dance	ok
+Danze asiatiche	Kochari	Kochari		Kochari	ok
+Danze asiatiche	Danze popolari turche	Turkish folk dance		Turkish folk dance	ok
+Danze asiatiche	Halay	Halay		Halay	ok
+Danze asiatiche	Lezginka	Lezginka	Lezginka	Lezginka	ok
+Danze asiatiche	Balletto nazionale georgiano	Georgian National Ballet		Sukhishvili Georgian National Ballet	ok
+Danze asiatiche	Ardah	Ardah	Ardah	Ardah	ok
+Varietà	Forme storiche:	Historical forms			ok
+Varietà	Music-hall	Music hall	Music-hall	Music hall	ok
+Varietà	Vaudeville	Vaudeville		Vaudeville	ok
+Varietà	Rivista	Revue	Teatro di rivista	Revue	ok
+Varietà	Burlesque americano	American burlesque		American burlesque	ok
+Varietà	Burlesque vittoriano	Victorian burlesque		Victorian burlesque	ok
+Varietà	Minstrel show	Minstrel show	Minstrel show	Minstrel show	ok
+Varietà	Wild West Show	Wild West shows	Wild West Show	Wild West shows	ok
+Varietà	Sideshow	Sideshow	Sideshow	Sideshow	ok
+Varietà	Numeri:	Acts			ok
+Varietà	Imitatore	Impressionist	Imitatore	Impressionist (entertainment)	ok
+Varietà	Ipnosi da palcoscenico	Stage hypnosis		Stage hypnosis	ok
+Varietà	Mangiaspade	Sword swallowing	Mangiaspade	Sword swallowing	ok
+Varietà	Spettacolo con il fuoco	Fire performance		Fire performance	ok
+Varietà	Ventriloquio	Ventriloquism		Ventriloquism	ok
+Varietà	Trasformismo	Quick-change	Trasformismo (spettacolo)	Quick-change (performance)	ok
+Varietà	Uomo orchestra	One-man band	Uomo orchestra	One-man band	ok
+Varietà	Travestimento e caricatura:	Cross-dressing and caricature			ok
+Varietà	Arte drag	Drag	Arte drag	Drag (entertainment)	ok
+Varietà	Drag king	Drag king	Drag king	Drag king	ok
+Varietà	Drag queen	Drag queen	Drag queen	Drag queen	ok
+Varietà	Ruolo en travesti	Travesti role	Travesti	Travesti (theatre)	ok
+Varietà	Pantomime dame	Pantomime dame		Pantomime dame	ok
+Varietà	Blackface	Blackface	Blackface	Blackface	ok
+Varietà	Erotismo in scena:	Eroticism on stage			ok
+Varietà	Danza erotica	Erotic dance		Erotic dance	ok
+Varietà	Pole dance	Pole dance	Pole dance	Pole dance	ok
+Varietà	Spogliarello	Striptease	Spogliarello	Striptease	ok
+Varietà	Neo-burlesque	Neo-Burlesque		Neo-burlesque	ok
+Varietà	Lap dance	Lap dance	Lap dance	Lap dance	ok

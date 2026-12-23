@@ -1,5 +1,11 @@
 # Design
 
+## Comunicazione visiva
+Campi: Grafica, Progettazione grafica, Grafica ambientale, Orientamento nello spazio, Grafica editoriale, Motion graphics, Grafica pubblicitaria
+Linguaggio: Semiotica visiva, Alfabetismo visivo, Retorica visiva, Pittogramma, Ideogramma, Emoji, Emoticon
+Stampati: Biglietto da visita, Brochure, Francobollo, Banconota, Cartolina, Adesivo
+Strumenti: Adobe Illustrator, Inkscape, CorelDRAW, Canva, Letraset, Aerografo
+
 ## Tipografia
 Parti del carattere: Grazie, Linea di base, Occhio medio, Ascendente, Discendente, Corpo del carattere, Glifo
 Famiglie: Carattere graziato, Carattere senza grazie, Carattere calligrafico, Carattere monospaziato, Slab serif, Caratteri gotici, Classificazione Vox-ATypI
@@ -35,6 +41,17 @@ Sistemi di segni: Isotype, Pittogrammi olimpici, Segnaletica, Segnaletica strada
 Principi: Visualizzazione dei dati, Rapporto dati-inchiostro, Chartjunk, Grafici ingannevoli, Scala cromatica
 Esempi storici: Mappa di Minard, Diagramma della rosa, Mappa del colera di Snow, Mappa della metropolitana di Londra, Placca dei Pioneer
 
+## Manifesto
+Tipi: Manifesto politico, Manifesto cinematografico, Manifesto di viaggio, Cartellone pubblicitario, Manifesto di guerra, Manifesto da concerto
+Manifesti celebri: Lord Kitchener Wants You, Spezza i bianchi col cuneo rosso, Zio Sam, We Can Do It!, Keep Calm and Carry On, Hope, Chat Noir
+Scuole e stili: Scuola polacca del manifesto, Plakatstil, Manifesto psichedelico, Atelier Populaire, OSPAAAL, Manifesto svizzero, Art Nouveau
+
+## Sistemi di colore
+Modelli: RGB, CMYK, HSL e HSV, CIELAB, Oklab, sRGB
+Cataloghi: Pantone, Sistema Munsell, Natural Color System, RAL
+Uso: Schema cromatico, Colori web, Contrasto, Gestione del colore, Gamut, Daltonismo, Sovrastampa
+Significati: Psicologia del colore, Simbolismo dei colori, Colore aziendale, Colori liturgici, Colori nazionali
+
 ## Design industriale
 Prodotti: Elettrodomestici, Radio, Lampade, Automobili, Macchina per scrivere, Telefono, Penna a sfera
 Sviluppo del prodotto: Sviluppo di nuovi prodotti, Prototipo, Modello in clay, Prototipazione rapida, Progettazione per la fabbricazione, Brevetto di design
@@ -51,6 +68,11 @@ Stili storici: Mobili dell'antico Egitto, Mobili cinesi, Stile Luigi XV, Chippen
 Mobili moderni: Mobili componibili, Mobili in kit, Mobili in tubolare, Mobili gonfiabili, IKEA
 Pezzi celebri: Sedia n. 14, Poltrona Wassily, Sedia Barcellona, Eames Lounge Chair, Sedia rosso-blu, Superleggera, Panton Chair, Monobloc
 
+## Design d'interni
+Lavoro del progettista: Architettura d'interni, Illuminotecnica, Allestimento, Home staging, Feng shui
+Elementi: Carta da parati, Tappeto, Tenda, Pavimento, Lampadario, Boiserie, Specchio
+Stili: Shabby chic, Stile Bohème, Stile industriale, Minimalismo, Japandi, Stile vittoriano, Hygge
+
 ## Imballaggi
 Materiali: Cartone ondulato, Vetro, Banda stagnata, Alluminio, Pellicola di plastica, Pluriball, Polistirene espanso
 Contenitori: Scatola, Bottiglia, Lattina, Tetra Pak, Blister, Tubetto, Sacchetto, Cassa di legno
@@ -66,13 +88,19 @@ Oggetti ergonomici: Sedia ergonomica, Tastiera ergonomica, Impugnatura, Scrivani
 Disturbi da evitare: Lesioni da sforzo ripetuto, Sindrome del tunnel carpale, Mal di schiena, Affaticamento visivo
 Progettare per tutti: Progettazione universale, Tecnologie assistive, Mancini, Age simulation suit, Sicurezza del prodotto
 
+## Design automobilistico
+Processo: Concept car, Modello in clay, Galleria del vento, Disegno al computer, Facelift
+Forme: Carrozzeria, Pinna posteriore, Aerodinamica dell'automobile, Calandra, Cruscotto, Faro
+Icone: Citroën DS, Maggiolino, Mini, Jaguar E-Type, Fiat 500, Ford Mustang, Lamborghini Miura, Porsche 911
+
 ## Interfacce
-Tipi: Interfaccia a riga di comando, Interfaccia grafica, Interfaccia touch, Interfaccia vocale, Interfaccia tangibile, Realtà aumentata, Interfaccia neurale
+Tipi: Interfaccia a riga di comando, Interfaccia grafica, Interfaccia touch, Interfaccia vocale, Interfaccia tangibile, Realtà aumentata, Interfaccia neurale, Interfaccia conversazionale
 Componenti: Finestra, Icona, Menu, Pulsante, Barra di scorrimento, Finestra di dialogo, Casella di testo, Menu hamburger
 Metafore e paradigmi: Metafora della scrivania, WIMP, WYSIWYG, Drag and drop, Manipolazione diretta, Taglia copia e incolla
 Dispositivi: Mouse, Tastiera, Touchscreen, Penna ottica, Trackpad, Lettore di schermo
 Stile visivo: Scheuomorfismo, Flat design, Material Design, Tema scuro, Animazione di interfaccia, Web design
 Pietre miliari: Sketchpad, The Mother of All Demos, Xerox Alto, Xerox Star, Macintosh 128K, Windows 95, iPhone
+IA e calcolo nello spazio: Chatbot, Assistente virtuale, Prompt, Spatial computing, Riconoscimento dei gesti, Dispositivo indossabile, Realtà virtuale
 
 ## Esperienza utente
 Discipline: Interazione uomo-computer, Architettura dell'informazione, Design dell'interazione, Strategia dei contenuti, Design dei servizi, Scrittura per le interfacce
@@ -103,6 +131,16 @@ Strumenti digitali: Figma, Sketch, Adobe XD, HyperCard, Processing
 Strumenti fisici: Stampa 3D, Taglio laser, Arduino, Breadboard, Fab lab, Gommapiuma e cartone
 Metodi: Progettazione iterativa, Design sprint, Software prototyping, Sviluppo agile, Test A/B
 
+## Web design
+Approcci: Responsive web design, Mobile first, Miglioramento progressivo, Accessibilità web, Applicazione a pagina singola
+Elementi: Home page, Barra di navigazione, Collegamento ipertestuale, Favicon, Errore 404, Modulo web
+Storia e stili: GeoCities, Adobe Flash, CSS Zen Garden, Web 2.0, Web brutalism, Wix, WordPress
+
+## Motion design
+Principi: Dodici principi dell'animazione, Fotogramma chiave, Intercalazione, Storyboard
+Prodotti: Titoli di testa, Tipografia cinetica, Logo animato, GIF animata, Sottopancia, Bumper
+Strumenti: Adobe After Effects, Cinema 4D, Blender, Lottie, Animazione SVG, Rotoscopio
+
 ## Sartoria
 Misure e modelli: Cartamodello, Misure del corpo, Modellismo, Drappeggio, Taglie, Manichino
 Cucito: Punti a mano, Cucitura, Orlo, Pince, Imbastitura, Asola, Fodera
@@ -126,6 +164,7 @@ Novecento: Flapper, Tailleur Chanel, Little black dress, New Look, Minigonna, Bi
 Sottoculture: Teddy boy, Mod, Moda hippie, Moda punk, Moda hip hop, Moda goth, Harajuku, Sapeur
 Industria della moda: Rivista di moda, Vogue, Settimana della moda, Fast fashion, Streetwear, Moda sostenibile, Supermodella
 Teorie: Sociologia della moda, Trickle-down, Indice degli orli, Moda unisex, Appropriazione culturale, Uniforme
+Fuori dall'Europa: Moda giovanile giapponese, Wax africano, Moda indiana, Movimento hanfu, Moda modesta
 
 ## Alta moda
 Istituzioni: Chambre syndicale de la haute couture, Settimana della moda di Parigi, Settimana della moda di Milano, Sala Bianca di Palazzo Pitti, Met Gala
@@ -193,12 +232,37 @@ Sistemi digitali: Material Design, Human Interface Guidelines, Fluent Design Sys
 Sistemi storici: Manuale NASA, Segnaletica della metro di New York, Identità di Monaco 1972, Programma Olivetti, Programma IBM, Caratteri autostradali britannici
 Strumenti: Figma, Storybook, Controllo versione, Fogli di stile, Componenti web
 
+## Design dei servizi
+Strumenti: Service blueprint, Mappa degli stakeholder, Punto di contatto, Personas, Mappa del percorso utente
+Idee: Esperienza del cliente, Economia dell'esperienza, Sistema prodotto-servizio, Coproduzione, Logica dominante del servizio
+Erogazione: Qualità del servizio, Autoservizio, Livello di servizio, Servizi pubblici digitali, Gestione delle code
+
+## Design sostenibile
+Principi: Ecodesign, Cradle to cradle, Economia circolare, Biomimetica, Valutazione del ciclo di vita, Progettazione rigenerativa
+Pratiche: Upcycling, Slow design, Diritto alla riparazione, Progettare il disassemblaggio, Open design, Rigenerazione dei prodotti
+Marchi e regole: Etichetta ecologica, Ecolabel europeo, Energy Star, Forest Stewardship Council, Direttiva ecodesign
+
+## Design sociale
+Idee: Design for the Real World, Tecnologia appropriata, Innovazione frugale, Jugaad, Gambiarra, First Things First
+Oggetti: Q Drum, LifeStraw, OLPC XO, Jaipur Foot, Zeer, Stufa migliorata
+Istituzioni: National Institute of Design, Design Council, Rural Studio, Engineers Without Borders
+
+## Progettazione parametrica
+Programmi: AutoCAD, Rhinoceros, Grasshopper, SolidWorks, Fusion 360, OpenSCAD
+Metodi: Progettazione assistita dal computer, Design generativo, Ottimizzazione topologica, Diagramma di Voronoi, Modellazione solida, Design computazionale
+Dal file all'oggetto: Fabbricazione digitale, Controllo numerico, Stampa 3D, Taglio laser, Formato STL
+
 ## Arts and Crafts
 Idee: Critica della produzione industriale, Unità di arte e lavoro, Onestà dei materiali, Le pietre di Venezia, Arti decorative, Neogotico
 Gruppi: Morris & Co., Guild and School of Handicraft, Art Workers' Guild, Arts and Crafts Exhibition Society, Century Guild of Artists, Preraffaelliti
 Mestieri: Carta da parati, Tessuti stampati, Vetrate, Ceramica, Legatura dei libri, Arazzi, Argenteria
 Opere: Red House, Kelmscott Press, Strawberry Thief, Blackwell, Kelmscott Manor, Gamble House
 Diffusione nel mondo: American Craftsman, Roycroft, Mingei, Wiener Werkstätte, Santiniketan, Art Nouveau
+
+## Grafica modernista
+Correnti: Stile tipografico internazionale, La nuova tipografia, Bauhaus, De Stijl, Costruttivismo
+Caratteri: Akzidenz-Grotesk, Helvetica, Univers, Futura
+Riviste e luoghi: Neue Grafik, Merz, Typographische Mitteilungen, Schule für Gestaltung di Basilea, Studio Boggeri, Container Corporation of America
 
 ## Scuola di Ulm
 Insegnamento: Corso di base, Metodologia del progetto, Semiotica, Ergonomia, Cibernetica, Comunicazione visiva, Teoria dell'informazione
@@ -222,3 +286,18 @@ Aziende: IKEA, Marimekko, Iittala, Artek, Fritz Hansen, Louis Poulsen, Bang & Ol
 Mobili: Sedia Wegner a Y, Egg, Sedia Formica, Poltrona Paimio, Panton Chair, Ball Chair
 Vetro lampade e tessuti: Vaso Aalto, Lampada PH, Fantasia Unikko, Vetro di Orrefors, Porcellana Royal Copenhagen
 Istituzioni e mostre: Esposizione di Stoccolma del 1930, Premio Lunning, Design in Scandinavia, Designmuseum Danmark
+
+## Design americano
+Correnti: Streamline Moderne, Mid-century modern, Googie, American Craftsman
+Aziende e studi: Herman Miller, Knoll, Apple, IDEO, Tupperware
+Oggetti: Eames Lounge Chair, Sedia Tulip, Tavolino Noguchi, Telefono modello 500, Zippo, Barattolo Mason, Airstream, Chemex
+
+## Design giapponese
+Idee: Wabi-sabi, Ma, Shibui, Mingei, Kawaii
+Aziende: Muji, Sony, Nintendo, Sanrio, Uniqlo
+Oggetti: Walkman, Sgabello Butterfly, Lampade Akari, Bento, Shinkansen, Codice QR
+
+## Design postmoderno
+Correnti: Gruppo Memphis, Design radicale, New Wave, Decostruttivismo, Tipografia grunge, High-tech
+Oggetti: Libreria Carlton, Juicy Salif, Swatch, Poltrona di Proust, Bollitore Alessi 9093
+Nostalgia e futuro: Stile rétro, Kitsch, Retrofuturismo, Steampunk, Vaporwave, Estetica Y2K, Frutiger Aero, Vintage

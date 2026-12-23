@@ -5,7 +5,7 @@ Costruire il personaggio: Personaggio, Sottotesto, Memoria emotiva, Motivazione,
 Metodi: Metodo Stanislavskij, Method acting, Tecnica Meisner, Biomeccanica teatrale, Viewpoints, Teatro povero, Teatro fisico
 Voce e corpo: Dizione, Proiezione della voce, Gesto, Presenza scenica, Tecnica Alexander, Prossemica
 Parlare in scena: Monologo, Dialogo, Soliloquio, A parte, Quarta parete, Battuta
-Lavoro dell'attore: Provino, Prova, Compagnia teatrale, Capocomico, Sostituto, Suggeritore
+Lavoro dell'attore: Provino, Prova, Compagnia teatrale, Capocomico, Sostituto, Suggeritore, Attore, Tournée
 Idee e trattati: Paradosso sull'attore, Il lavoro dell'attore su se stesso, Natyashastra, Fūshikaden, Supermarionetta
 
 ## Regia
@@ -19,8 +19,8 @@ Spettacoli e testi celebri: Il Mahabharata di Brook, Arlecchino servitore di due
 ## Scenografia
 Palcoscenico: Arco di proscenio, Quinte, Fondale, Sipario, Graticcia, Botola, Ribalta
 Spazi teatrali: Teatro all'italiana, Teatro a pianta centrale, Palcoscenico elisabettiano, Black box, Anfiteatro, Teatro in un luogo reale
-Macchine: Palcoscenico girevole, Deus ex machina, Periaktoi, Ekkyklema, Macchina del fumo, Macchina del tuono
-Progettare: Bozzetto, Modellino di scena, Prospettiva scenica, Oggetti di scena, Videoproiezione, Disegno del suono
+Macchine: Palcoscenico girevole, Deus ex machina, Periaktoi, Ekkyklema, Macchina del fumo, Macchina del tuono, Scenotecnica
+Progettare: Bozzetto, Modellino di scena, Prospettiva scenica, Oggetti di scena, Videoproiezione, Disegno del suono, Projection mapping, Realtà aumentata in scena
 Storia: Skenè, Teatro Olimpico di Vicenza, Teatro Farnese, Scena a mansiones, Costruttivismo teatrale, Laterna magika
 
 ## Costumi
@@ -44,14 +44,14 @@ Parti: Prologo, Parodo, Episodio, Stasimo, Esodo, Coro
 Tragedie antiche: Orestea, Prometeo incatenato, Edipo re, Antigone, Medea, Le baccanti, Fedra di Seneca
 Tragedie di Shakespeare: Amleto, Macbeth, Re Lear, Otello, Romeo e Giulietta, Giulio Cesare
 Tragedie dal Seicento in poi: Il Cid, Phèdre, La vita è sogno, Doppio suicidio d'amore a Sonezaki, Saul di Alfieri, Maria Stuarda, Morte di un commesso viaggiatore
-Forme vicine: Dramma storico, Tragicommedia, Dramma borghese, Tragedia di vendetta, Trauerspiel
+Forme vicine: Dramma storico, Tragicommedia, Dramma borghese, Tragedia di vendetta, Trauerspiel, Dramma, Monodramma
 
 ## Commedia
 Tipi: Farsa, Commedia degli equivoci, Commedia di costume, Commedia di carattere, Vaudeville, Satira, Commedia nera
 Meccanismi: Equivoco, Travestimento, Colpo di scena, Tormentone, Battuta di spirito, Umorismo fisico
 Antichità: Commedia antica, Commedia nuova, Lisistrata, Le nuvole, Miles gloriosus, Atellana, Parassita
 Dal Rinascimento al Settecento: La mandragola, Sogno di una notte di mezza estate, Il malato immaginario, Tartufo, La locandiera, Il matrimonio di Figaro
-Ottocento e Novecento: L'ispettore generale, L'importanza di chiamarsi Ernesto, Pigmalione, Sei personaggi in cerca d'autore, Filumena Marturano, Morte accidentale di un anarchico
+Ottocento e Novecento: L'ispettore generale, L'importanza di chiamarsi Ernesto, Pigmalione, Sei personaggi in cerca d'autore, Filumena Marturano, Morte accidentale di un anarchico, Il furfantello dell'ovest, La strana coppia
 Commedia nel mondo: Kyōgen, Rakugo, Xiangsheng, Vidushaka, Karagöz e Hacivat, Teatro yoruba
 
 ## Commedia dell'arte
@@ -64,7 +64,7 @@ Eredità: Pierrot, Punch and Judy, Pantomima inglese, Arlecchino servitore di du
 ## Musical
 Elementi: Libretto di musical, Canzone di scena, Numero di apertura, Ensemble, Coreografia, Ouverture
 Luoghi: Broadway, West End, Off-Broadway, Tony Award, Laurence Olivier Award, Takarazuka
-Radici: Operetta, Vaudeville, Rivista, Minstrel show, Burlesque, Ballad opera
+Radici: Operetta, Vaudeville, Rivista, Minstrel show, Burlesque, Ballad opera, Orfeo all'inferno, The Pirates of Penzance
 Musical classici: Show Boat, Oklahoma!, My Fair Lady, West Side Story, The Sound of Music, Il violinista sul tetto, Cabaret, Chicago
 Musical dal 1968: Hair, Jesus Christ Superstar, Cats, Les Misérables, Il fantasma dell'Opera, Il re leone, Wicked, Hamilton
 Tipi: Commedia musicale, Opera rock, Jukebox musical, Concept musical, Film musicale, Commedia musicale italiana
@@ -105,7 +105,7 @@ Scena e maschere: Palco del Nō, Hashigakari, Maschere del Nō, Ko-omote, Hannya
 Estetica: Yūgen, Jo-ha-kyū, Monomane, Hana, Ma
 Musica e canto: Utai, Nohkan, Kotsuzumi, Ōtsuzumi, Taiko
 Opere: Atsumori, Aoi no Ue, Izutsu, Matsukaze, Dōjōji, Hagoromo, Takasago
-Origini e scuole: Sarugaku, Dengaku, Scuola Kanze, Scuola Hōshō, Scuola Komparu, Takigi Nō
+Origini e scuole: Sarugaku, Dengaku, Scuola Kanze, Scuola Hōshō, Scuola Komparu, Takigi Nō, Teatro giapponese
 
 ## Kabuki
 Scena: Hanamichi, Palcoscenico girevole, Seri, Keren, Chūnori, Kabuki-za
@@ -125,7 +125,7 @@ Altri teatri cinesi: Kunqu, Opera cantonese, Opera Yue, Opera del Sichuan, Zaju,
 
 ## Teatro delle ombre
 Come funziona: Schermo, Lampada a olio, Sagoma articolata, Cuoio traforato, Ombre con le mani
-Indonesia: Wayang kulit, Dalang, Gunungan, Punakawan, Gamelan, Semar
+Indonesia: Wayang kulit, Dalang, Gunungan, Punakawan, Gamelan, Semar, Wayang
 Altre tradizioni asiatiche: Ombre cinesi, Tholu bommalata, Tholpavakoothu, Nang yai, Nang talung, Sbek thom
 Mediterraneo: Karagöz e Hacivat, Karagiozis, Khayal al-zill, Ombre arabe di Ibn Daniyal
 Europa e cinema: Le Chat Noir, Ombres chinoises, Lanterna magica, Le avventure del principe Achmed, Teatro Gioco Vita, Fantasmagoria
@@ -140,12 +140,12 @@ Luoghi e formazione: Kerala, Kerala Kalamandalam, Kalari, Teatro dei templi
 Teatri e danze vicini: Kutiyattam, Krishnanattam, Mohiniyattam, Theyyam, Yakshagana, Ottamthullal, Bharatanatyam
 
 ## Danza classica
-Basi: Posizioni dei piedi, En dehors, Sbarra, Punte, Port de bras
+Basi: Posizioni dei piedi, En dehors, Sbarra, Punte, Port de bras, Tecnica del balletto
 Passi: Plié, Arabesque, Pirouette, Grand jeté, Fouetté, Entrechat, Pas de deux
 Metodi: Metodo Cecchetti, Metodo Vaganova, Metodo Bournonville, Scuola francese, Metodo Balanchine, Royal Academy of Dance
 Balletti dell'Ottocento: La Sylphide, Giselle, Coppélia, Il lago dei cigni, La bella addormentata, Lo schiaccianoci, La Bayadère, Don Chisciotte
-Balletti del Novecento: Les Sylphides, L'uccello di fuoco, Petruška, La sagra della primavera, Apollon musagète, Romeo e Giulietta, Distaccamento femminile rosso
-Storia: Balletto di corte, Ballet comique de la reine, Académie royale de danse, Balletto romantico, Balletti russi, Balletto neoclassico
+Balletti del Novecento: Les Sylphides, L'uccello di fuoco, Petruška, La sagra della primavera, Apollon musagète, Romeo e Giulietta, Distaccamento femminile rosso, Cenerentola
+Storia: Balletto di corte, Ballet comique de la reine, Académie royale de danse, Balletto romantico, Balletti russi, Balletto neoclassico, Balletto russo, Balletto contemporaneo
 Compagnie: Balletto dell'Opera di Parigi, Balletto Bol'šoj, Balletto Mariinskij, Royal Ballet, New York City Ballet, Ballet Nacional de Cuba
 
 ## Danza contemporanea
@@ -161,7 +161,8 @@ Europa: Sirtaki, Hora, Csárdás, Polka, Jota, Hopak, Morris dance, Danza irland
 Africa e Medio Oriente: Danza del ventre, Dabka, Adumu, Eskista, Gumboot dance, Sema, Raqs sharqi
 Asia e Oceania: Bhangra, Garba, Danza del leone, Danza del drago, Bon Odori, Tinikling, Haka, Hula
 Americhe: Samba, Cumbia, Jarabe tapatío, Cueca, Capoeira, Danza del sole, Square dance
-Forme: Danza in cerchio, Danza in catena, Contraddanza, Quadriglia, Danza di coppia, Danza rituale
+Forme: Danza in cerchio, Danza in catena, Contraddanza, Quadriglia, Danza di coppia, Danza rituale, Danza sacra, Danza di guerra
+Spagna e Portogallo: Bolero spagnolo, Flamenco, Fandango, Sevillanas, Sardana, Muiñeira, Vira
 
 ## Tango
 Ballo: Abbraccio, Ocho, Gancho, Sacada, Boleo, Camminata, Improvvisazione
@@ -178,6 +179,7 @@ Musica: Breakbeat, Apache, DJ, Funk, It's Just Begun
 Gare: Battle, Battle of the Year, Red Bull BC One, Freestyle Session, Breaking ai Giochi olimpici
 Altre danze di strada: Popping, Locking, Krumping, Waacking, Voguing, House dance, Uprock
 Storia: Bronx, Rock Steady Crew, New York City Breakers, Block party, Flashdance, Beat Street
+Stili di strada recenti: Street dance, Danza hip hop, Tutting, Turfing, Jerkin', Litefeet, Melbourne shuffle, Electro dance
 
 ## Valzer e balli da sala
 Balli standard: Valzer lento, Valzer viennese, Tango da sala, Foxtrot, Quickstep
@@ -191,7 +193,7 @@ Luoghi e musiche: Ballo dell'Opera di Vienna, Sala da ballo, Sul bel Danubio blu
 Composizione: Frase di movimento, Canone coreografico, Unisono, Spazio scenico, Motivo coreografico, Improvvisazione nella danza
 Formazioni: Assolo, Pas de deux, Corpo di ballo, Danza di gruppo, Divertissement
 Metodi: Procedure casuali, Coreografia narrativa, Danza astratta, Composizione in tempo reale, Coreografia digitale
-Contesti: Balletto, Musical, Videodanza, Videoclip, Pattinaggio artistico, Coreografia di massa, Flash mob
+Contesti: Balletto, Musical, Videodanza, Videoclip, Pattinaggio artistico, Coreografia di massa, Flash mob, Danza teatrale
 Mestiere: Coreografo, Maestro di ballo, Ripetitore, Diritto d'autore coreografico, Benois de la Danse
 
 ## Notazione della danza
@@ -216,7 +218,7 @@ Danza e cervello: Entrainment, Neuroni specchio, Memoria muscolare, Danzaterapia
 Spettacoli ritmici: Stomp, Riverdance, Tap Dogs, Blue Man Group
 
 ## Circo
-Arti a terra: Giocoleria, Acrobatica, Contorsionismo, Clown, Monociclo, Palo cinese, Diabolo
+Arti a terra: Giocoleria, Acrobatica, Contorsionismo, Clown, Monociclo, Palo cinese, Diabolo, Hula hoop
 Arti aeree: Trapezio, Tessuti aerei, Cerchio aereo, Corda molle, Funambolismo, Trapezio volante
 Numeri classici: Acrobazia equestre, Domatore, Mangiafuoco, Lancio dei coltelli, Uomo cannone
 Mestieri e luoghi: Tendone, Pista, Direttore di circo, Famiglia circense, Scuola di circo
@@ -252,9 +254,90 @@ Compagnie e luoghi: Compagnia Carlo Colla e Figli, Teatro delle marionette di Sa
 Storie e opere: Pinocchio, Orlando furioso, Chanson de Roland, Don Giovanni di Praga, Thunderbirds, La gatta Cenerentola
 
 ## Stand-up comedy
-Tecnica: Monologo comico, Punch line, Tempo comico, Callback, Tormentone, Autoironia
+Tecnica: Monologo comico, Punch line, Tempo comico, Callback, Tormentone, Autoironia, Comico
 Stili: Umorismo di osservazione, Satira, Umorismo nero, Comicità surreale, Commedia insultante, Comicità impassibile
 Serata: Open mic, Comedy club, Crowd work, Heckler, Roast, Speciale televisivo
 Luoghi e festival: The Comedy Store, Festival di Edimburgo, Just for Laughs, Borscht Belt, Chitlin' Circuit, Netflix Is a Joke
-Forme vicine: Rakugo, Xiangsheng, Manzai, Teatro di narrazione, Teatro canzone, One-man show
+Forme vicine: Rakugo, Xiangsheng, Manzai, Teatro di narrazione, Teatro canzone, One-man show, Poesia performativa
 Opere e società: Seven dirty words, Libertà di parola, Processo a Lenny Bruce, Nanette, Live on the Sunset Strip
+
+## Vita teatrale
+Tipi di teatro: Teatro amatoriale, Teatro di repertorio, Teatro per ragazzi, Off-Broadway, Cena con spettacolo, Radiodramma
+Mestieri del teatro: Impresario, Produttore teatrale, Macchinista teatrale, Direttore tecnico, Maschera di sala, Critico teatrale
+Serata e pubblico: Rappresentazione, Intervallo, Applauso, Bis, Claque, Standing ovation, Programma di sala, Sopratitoli
+Festival e premi: Festival di Avignone, Fringe di Edimburgo, Festival di Salisburgo, Festival dei Due Mondi, Giornata mondiale del teatro, Premio Molière, Premio Ubu
+
+## Teatro romano
+Generi latini: Fabula palliata, Fabula togata, Fabula praetexta, Atellana, Pantomimo romano
+Opere latine: Anfitrione, Aulularia, Pseudolus, Menecmi, Adelphoe, Tieste
+Edifici: Edificio teatrale romano, Odeon, Teatro di Pompeo, Teatro di Marcello, Teatro romano di Orange, Velarium
+
+## Teatro medievale
+Teatro religioso: Dramma liturgico, Quem quaeritis, Sacra rappresentazione, Mistero medievale, Miracolo teatrale, Moralità, Passione
+Teatro profano: Giullare, Sottie, Festa dei folli, Mummers' play, Farsa medievale
+Opere e allestimenti: Everyman, La farsa di Maître Pathelin, Ordo virtutum, Misteri di York, Mistero di Elche, Passione di Oberammergau, Carro scenico
+
+## Teatro barocco
+Siglo de Oro: Teatro del Siglo de Oro, Comedia nueva, Auto sacramental, Entremés, Corral de comedias, Fuente Ovejuna, L'ingannatore di Siviglia
+Francia: Classicismo francese, Hôtel de Bourgogne, Querelle du Cid, Comédie-ballet, Il misantropo, L'avaro, Andromaca
+Inghilterra della Restaurazione: Commedia della Restaurazione, Dramma eroico, Drury Lane, La sposa di campagna, La scuola della maldicenza, L'opera del mendicante
+
+## Teatro moderno
+Correnti dell'Ottocento: Sturm und Drang, Dramma romantico, Mélodrame, Pièce bien faite, Naturalismo teatrale, Teatro simbolista
+Drammi dell'Ottocento: Faust, I masnadieri, Ernani, Casa di bambola, La signorina Julie, Il gabbiano, Cyrano de Bergerac, Woyzeck
+Correnti del Novecento: Teatro espressionista, Teatro futurista, Teatro del grottesco, Giovani arrabbiati, In-yer-face theatre, Metateatro
+Drammi del Novecento: La casa di Bernarda Alba, Un tram che si chiama Desiderio, Lungo viaggio verso la notte, La cantatrice calva, Finale di partita, A porte chiuse, Il crogiuolo, Angels in America
+
+## Teatro indiano
+Dramma sanscrito: Teatro sanscrito, Śakuntalā, Mṛcchakaṭika, Mudrarakshasa, Rasa, Svapnavāsavadattā
+Teatro popolare: Jatra, Nautanki, Tamasha, Therukoothu, Ramlila, Ankiya Naat, Bhavai
+Teatro moderno indiano: Teatro parsi, Indian People's Theatre Association, National School of Drama, Prithvi Theatre, Nil Darpan
+
+## Teatro del Sud-est asiatico
+Thailandia e Cambogia: Khon, Lakhon, Likay, Lakhon khol
+Vietnam: Tuồng, Chèo, Cải lương
+Indonesia e Malaysia: Wayang wong, Ludruk, Ketoprak, Lenong, Randai, Mak yong, Bangsawan
+Filippine e Birmania: Komedya, Senakulo, Zat pwe, Sarswela
+
+## Teatro africano
+Forme tradizionali: Griot, Alarinjo, Egungun, Gẹlẹdẹ, Koteba, Danze mascherate
+Teatro moderno: Concert party, Baxter Theatre, Market Theatre, Junction Avenue Theatre Company, Teatro per lo sviluppo
+Opere: La morte e il cavaliere del re, Danza della foresta, Sizwe Banzi è morto, Master Harold e i ragazzi, Woza Albert!, Ngaahika Ndeenda
+
+## Teatro mediorientale
+Iran: Ta'zieh, Naqqāli, Siah-Bazi, Ru-howzi
+Mondo turco: Orta oyunu, Meddah, Karagöz e Hacivat, Darülbedayi
+Mondo arabo ed ebraico: Hakawati, Teatro yiddish, Purimshpil, Il Dibbuk, Teatro Habima
+
+## Danze jazz e swing
+Swing: Balli swing, Jitterbug, Lindy hop, East Coast Swing, West Coast Swing, Boogie-woogie, Balboa, Collegiate shag
+Anni Dieci e Venti: Cakewalk, Charleston, Black Bottom, Shimmy, Turkey trot
+Balli di moda: Balli di moda, Twist, Rock and roll acrobatico, Hully Gully, Line dance, Disco dance, Hustle, Macarena
+Jazz di scena: Danza jazz, Tip tap, Tecnica Dunham, Jazz lirico
+
+## Danze latinoamericane
+Caraibi: Balli latinoamericani, Salsa, Merengue, Bachata, Rumba cubana, Son cubano, Perreo, Limbo
+Brasile: Samba, Forró, Frevo, Lambada, Zouk brasiliano, Maxixe, Passinho
+Ande e Messico: Marinera, Huayno, Diablada, Danza delle forbici, Danza dei voladores, Danza de los Viejitos, Caporales, Joropo
+
+## Danze africane
+Africa occidentale: Adowa, Agbadza, Kpanlogo, Sabar, Danza Zaouli, Coupé-décalé, Azonto
+Africa centrale e orientale: Tamburi e danze del Burundi, Intore, Soukous, Isukuti, Gule Wamkulu
+Africa australe: Indlamu, Toyi-toyi, Pantsula, Kwassa kwassa, Danza delle canne, Amapiano, Mbende Jerusarema
+
+## Danze indiane
+Danze classiche: Danza classica indiana, Bharatanatyam, Kathak, Kuchipudi, Manipuri, Odissi, Sattriya, Mohiniyattam
+Danze popolari dell'India: Bhangra, Garba, Dandiya Raas, Lavani, Ghoomar, Chhau, Kalbelia, Bihu
+Elementi della danza indiana: Nritta, Abhinaya, Tala, Ghungroo, Arangetram, Devadasi
+
+## Danze asiatiche
+Giappone: Danza tradizionale giapponese, Bugaku, Kagura, Geisha, Awa Odori, Yosakoi
+Cina e Corea: Danza cinese, Yangge, Danza del ventaglio coreana, Talchum, Salpuri, Ganggangsullae
+Sud-est asiatico: Legong, Barong, Kecak, Saman, Bedhaya, Danza reale cambogiana, Ramvong, Apsara
+Medio Oriente e Caucaso: Danze iraniane, Kochari, Danze popolari turche, Halay, Lezginka, Balletto nazionale georgiano, Ardah
+
+## Varietà
+Forme storiche: Music-hall, Vaudeville, Rivista, Burlesque americano, Burlesque vittoriano, Minstrel show, Wild West Show, Sideshow
+Numeri: Imitatore, Ipnosi da palcoscenico, Mangiaspade, Spettacolo con il fuoco, Ventriloquio, Trasformismo, Uomo orchestra
+Travestimento e caricatura: Arte drag, Drag king, Drag queen, Ruolo en travesti, Pantomime dame, Blackface
+Erotismo in scena: Danza erotica, Pole dance, Spogliarello, Neo-burlesque, Lap dance
