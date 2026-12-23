@@ -13,12 +13,6 @@ export interface Disegno {
   avvio?: number | [number, number];
   /** Quanto si può ingrandire un disegno piccolo per riempire lo schermo. */
   massimo?: number;
-  /** Quanto ci si avvicina, al più, andando su un argomento. */
-  tetto?: number;
-  /** Un disegno più alto dello schermo, che si scorre come una pagina. */
-  lungo?: boolean;
-  /** Quello che resta fermo in alto mentre si scorre: da dove parte, di quanto può scendere, a che altezza si ferma. */
-  fermi?: { e: HTMLElement; da: number; a: number; su: number }[];
 }
 export interface Vista { vai(n: Nodo | undefined, subito?: boolean, segna?: Nodo): void; ingrandisci(k: number): void; scorri(dx: number, dy: number): void; ferma(): void; prova(): { k: number; k0: number; disegno: Disegno } }
 
@@ -128,7 +122,6 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
     if (!tel || Math.max(k / kFili, kFili / k) > 1.15) sfila();
     if (elastici.length) stira(1.15);
     f.classList.toggle('vicino', k >= leggo * 0.55);
-    for (const q of D.fermi ?? []) q.e.style.transform = `translateY(${tra(q.su - y / k - q.da, 0, Math.max(0, q.a))}px)`;
   }
   const sfila = () => { kFili = k; f.style.setProperty('--f', String(Math.min(1, (k0 / k) ** 0.75))); };
   /** I nomi grandi seguono lo zoom: a scatti mentre ci si muove, giusti quando ci si ferma. */
@@ -152,7 +145,7 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   }
   let libera = false;
   function qui(): Nodo | undefined {
-    if (k < k0 * 1.5 || D.lungo) return undefined;
+    if (k < k0 * 1.5) return undefined;
     const cx = (W / 2 - x) / k, cy = (H / 2 - y) / k;
     let meglio: Nodo | undefined, d = Infinity;
     for (const [n, { q: [a, b, w, h], s }] of D.posti) {
@@ -166,10 +159,9 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   /** Dove mettersi per vedere bene una cosa. */
   function inquadra(n?: Nodo): [number, number, number] {
     const p = n && D.posti.get(n);
-    if (D.lungo) return [k0, 0, p ? 62 - p.q[1] * k0 : 0];
     // Quello che si apre si vede sempre tutto intero, al centro.
     if (!p) return [k0, (W - D.w * k0) / 2, (H - D.h * k0) / 2];
-    const [a, b, w, h] = p.q, c = tra(Math.min((W * 0.94) / w, (H * 0.92) / h, p.s ? 15.5 / (CORPO * p.s) : Infinity, D.tetto ?? Infinity), kMin, kMax);
+    const [a, b, w, h] = p.q, c = tra(Math.min((W * 0.94) / w, (H * 0.92) / h, p.s ? 15.5 / (CORPO * p.s) : Infinity), kMin, kMax);
     return [c, W / 2 - (a + w / 2) * c, H / 2 - (b + h / 2) * c];
   }
   function vai(n: Nodo | undefined, subito = false) {
@@ -205,7 +197,6 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
     const box = scena.getBoundingClientRect(), d = e.deltaY * (e.deltaMode === 1 ? 16 : e.deltaMode ? H : 1);
     if (giro && !resta) ferma();
     libera = true;
-    if (D.lungo && !e.ctrlKey && !e.metaKey) { x -= e.deltaX * (e.deltaMode ? 16 : 1); y -= d; mostra(); return muove(); }
     if (e.shiftKey && !e.ctrlKey) { x -= e.deltaX || d; mostra(); return muove(); }
     rx = e.clientX - box.left; ry = e.clientY - box.top;
     resta += -tra(d, -160, 160) * (e.ctrlKey ? 0.011 : 0.0034);
@@ -309,7 +300,7 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   /** Quanto è piccolo il disegno quando si vede intero. */
   function misure() {
     const m = tel ? 12 : 0;
-    kMin = Math.min(D.massimo ?? 1, (W - m) / D.w, (H - m) / D.h); k0 = D.lungo ? 1 : kMin;
+    kMin = Math.min(D.massimo ?? 1, (W - m) / D.w, (H - m) / D.h); k0 = kMin;
   }
   function rifai() {
     W = scena.clientWidth; H = scena.clientHeight; tel = piccolo(W, H);
