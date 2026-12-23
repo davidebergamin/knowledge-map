@@ -10,6 +10,7 @@
 	Caccia e raccolta	Hunting and gathering	Cacciatori-raccoglitori	Hunter-gatherer	ok
 	Controllo del fuoco	Control of fire	Domesticazione del fuoco	Control of fire by early humans	ok
 	Strumenti di pietra	Stone tools	Manufatto litico	Stone tool	ok
+	Vesti e ornamenti	Clothing and ornaments			ok
 	Villaggi	Villages	Villaggio	Village	ok
 	Svolte:	Turning points			ok
 	Rivoluzione neolitica	Neolithic Revolution	Rivoluzione neolitica	Neolithic Revolution	ok
@@ -28,12 +29,22 @@
 	Popolamento dell'Europa	Peopling of Europe	Cro-Magnon	Cro-Magnon	ok
 	Popolamento dell'Oceania	Peopling of Oceania	Austronesiani	Austronesian peoples	ok
 	Popolamento delle Americhe	Peopling of the Americas	Popolamento delle Americhe	Peopling of the Americas	ok
+	Indoeuropei	Indo-Europeans	Protoindoeuropei	Proto-Indo-Europeans	ok
+	Regioni:	Regions			ok
+	Preistoria dell'Africa	Prehistoric Africa		Prehistoric Africa	ok
+	Egitto predinastico	Predynastic Egypt	Egitto preistorico	Prehistoric Egypt	ok
+	Preistoria dell'Asia	Prehistoric Asia		Prehistoric Asia	ok
+	Preistoria dell'Europa	Prehistoric Europe		Prehistoric Europe	ok
+	Preistoria d'Italia	Prehistoric Italy	Italia preistorica e protostorica	Prehistoric Italy	ok
+	Preistoria delle Americhe	Prehistory of the Americas			ok
+	Preistoria dell'Oceania	Prehistoric Oceania			ok
 Paleolitico	Fasi:	Phases			ok
 Paleolitico	Paleolitico inferiore	Lower Paleolithic	Paleolitico inferiore	Lower Paleolithic	ok
 Paleolitico	Paleolitico medio	Middle Paleolithic	Paleolitico medio	Middle Paleolithic	ok
 Paleolitico	Paleolitico superiore	Upper Paleolithic	Paleolitico superiore	Upper Paleolithic	ok
 Paleolitico	Middle Stone Age africana	African Middle Stone Age	Media età della pietra	Middle Stone Age	ok
 Paleolitico	Later Stone Age africana	African Later Stone Age		Late Stone Age	ok
+Paleolitico	Età della pietra	Stone Age	Età della pietra	Stone Age	ok
 Paleolitico	Culture antiche:	Early industries			ok
 Paleolitico	Olduvaiano	Oldowan	Olduvaiano	Oldowan	ok
 Paleolitico	Acheuleano	Acheulean	Acheuleano	Acheulean	ok
@@ -112,6 +123,7 @@ Neolitico	Neolitico preceramico A	Pre-Pottery Neolithic A		Pre-Pottery Neolithic
 Neolitico	Neolitico preceramico B	Pre-Pottery Neolithic B		Pre-Pottery Neolithic B	ok
 Neolitico	Neolitico ceramico	Pottery Neolithic		Late Neolithic	ok
 Neolitico	Neolitico europeo	Neolithic Europe		Neolithic Europe	ok
+Neolitico	Neolitico preceramico	Pre-Pottery Neolithic	Neolitico preceramico	Pre-Pottery Neolithic	ok
 Neolitico	Tecniche:	Technology			ok
 Neolitico	Pietra levigata	Polished stone		Ground stone	ok
 Neolitico	Ceramica	Pottery	Lavorazione della ceramica	Pottery	ok
@@ -284,6 +296,8 @@ Caccia e raccolta	Renna	Reindeer	Rangifer tarandus	Reindeer	ok
 Caccia e raccolta	Bisonte	Bison	Bison	Bison	ok
 Caccia e raccolta	Uro	Aurochs	Bos primigenius	Aurochs	ok
 Caccia e raccolta	Cavallo selvatico	Wild horse	Equus ferus	Wild horse	ok
+Caccia e raccolta	Bisonte delle steppe	Steppe bison	Bison priscus	Steppe bison	ok
+Caccia e raccolta	Tarpan	Tarpan	Equus ferus ferus	Tarpan	ok
 Caccia e raccolta	Società:	Society			ok
 Caccia e raccolta	Banda	Band	Banda (società)	Band society	ok
 Caccia e raccolta	Nomadismo	Nomadism	Nomadismo	Nomad	ok
@@ -358,6 +372,7 @@ Strumenti di pietra	Lama	Blade		Lithic blade	ok
 Strumenti di pietra	Débitage	Débitage		Debitage	ok
 Strumenti di pietra	Ritocco	Retouch		Retouch (lithics)	ok
 Strumenti di pietra	Bulbo di percussione	Bulb of percussion		Bulb of applied force	ok
+Strumenti di pietra	Lama prismatica	Prismatic blade		Prismatic blade	ok
 Strumenti di pietra	Utensili:	Tools			ok
 Strumenti di pietra	Chopper	Chopper	Chopper (utensile)	Chopper (archaeology)	ok
 Strumenti di pietra	Bifacciale	Hand axe	Bifacciale	Hand axe	ok
@@ -420,6 +435,7 @@ Villaggi	Magazzini collettivi	Communal storage	Granaio	Granary	ok
 Villaggi	Chiefdom	Chiefdom	Dominio (antropologia)	Chiefdom	ok
 Villaggi	Protocittà	Proto-city		Proto-city	ok
 Villaggi	Rivoluzione urbana	Urban revolution	Rivoluzione urbana	Urban revolution	ok
+Villaggi	Culla della civiltà	Cradle of civilization	Culla della civiltà	Cradle of civilization	ok
 Rivoluzione neolitica	Dove:	Where			ok
 Rivoluzione neolitica	Mezzaluna fertile	Fertile Crescent	Mezzaluna Fertile	Fertile Crescent	ok
 Rivoluzione neolitica	Valle del Fiume Azzurro	Yangtze valley	Fiume Azzurro	Yangtze	ok
@@ -471,6 +487,7 @@ Domesticazione	Tacchino	Turkey		Domestic turkey	ok
 Domesticazione	Dromedario	Dromedary	Camelus dromedarius	Dromedary	ok
 Domesticazione	Bufalo d'acqua	Water buffalo	Bubalus bubalis	Water buffalo	ok
 Domesticazione	Baco da seta	Silkworm	Bombyx mori	Bombyx mori	ok
+Domesticazione	Cammelli	Camels	Camelus	Camel	ok
 Domesticazione	Piante:	Plants			ok
 Domesticazione	Frumento	Wheat	Triticum	Wheat	ok
 Domesticazione	Riso	Rice	Riso (alimento)	Rice	ok
@@ -671,6 +688,7 @@ Megaliti	Avebury	Avebury	Avebury	Avebury	ok
 Megaliti	Cerchio di Brodgar	Ring of Brodgar	Cerchio di Brodgar	Ring of Brodgar	ok
 Megaliti	Dolmen di Menga	Dolmen of Menga	Dolmen di Menga	Dolmen of Menga	ok
 Megaliti	Cromlech di Almendres	Almendres Cromlech	Cromlech di Almendres	Almendres Cromlech	ok
+Megaliti	Pietre di Callanish	Callanish Stones		Callanish Stones	ok
 Megaliti	Mediterraneo:	Mediterranean			ok
 Megaliti	Templi megalitici di Malta	Megalithic Temples of Malta	Templi megalitici di Malta	Megalithic Temples of Malta	ok
 Megaliti	Tombe dei giganti	Giants' graves	Tomba dei giganti	Giants' grave	ok
@@ -943,6 +961,7 @@ Popolamento delle Americhe	Cultura pre-Clovis	Pre-Clovis cultures	Popolamento de
 Popolamento delle Americhe	Paleoindiani	Paleo-Indians	Paleoamericani	Paleo-Indians	ok
 Popolamento delle Americhe	Punte a coda di pesce	Fishtail points		Fishtail projectile point	ok
 Popolamento delle Americhe	Periodo arcaico	Archaic period		Archaic period (North America)	ok
+Popolamento delle Americhe	Punta di Clovis	Clovis point	Punta di Clovis	Clovis point	ok
 Popolamento delle Americhe	Siti del Nord:	Northern sites			ok
 Popolamento delle Americhe	Impronte di White Sands	White Sands footprints		White Sands footprints	ok
 Popolamento delle Americhe	Meadowcroft	Meadowcroft	Meadowcroft Rockshelter	Meadowcroft Rockshelter	ok
@@ -975,3 +994,329 @@ Popolamento delle Americhe	Mastodonte	Mastodon	Mammut (zoologia)	Mastodon	ok
 Popolamento delle Americhe	Bradipi giganti	Giant ground sloths	Bradipi terricoli	Ground sloth	ok
 Popolamento delle Americhe	Smilodon	Smilodon	Smilodon	Smilodon	ok
 Popolamento delle Americhe	Ipotesi overkill	Overkill hypothesis	Estinzione del Quaternario	Late Pleistocene extinctions	ok
+Vesti e ornamenti	Materiali:	Materials			ok
+Vesti e ornamenti	Pelle	Hide		Hide (skin)	ok
+Vesti e ornamenti	Pelliccia	Fur	Pelliccia	Fur	ok
+Vesti e ornamenti	Lino	Flax	Linum usitatissimum	Flax	ok
+Vesti e ornamenti	Fibre liberiane	Bast fibre		Bast fibre	ok
+Vesti e ornamenti	Lana	Wool	Lana	Wool	ok
+Vesti e ornamenti	Tecniche:	Techniques			ok
+Vesti e ornamenti	Concia	Tanning	Concia	Tanning (leather)	ok
+Vesti e ornamenti	Cucitura	Sewing	Cucito	Sewing	ok
+Vesti e ornamenti	Filatura	Spinning	Filatura	Spinning (textiles)	ok
+Vesti e ornamenti	Cesteria	Basket weaving	Cesteria	Basket weaving	ok
+Vesti e ornamenti	Nålebinding	Nålebinding	Nålebinding	Nålebinding	ok
+Vesti e ornamenti	Corda	Rope	Corda	Rope	ok
+Vesti e ornamenti	Attrezzi:	Tools			ok
+Vesti e ornamenti	Ago da cucito	Sewing needle	Ago (cucito)	Sewing needle	ok
+Vesti e ornamenti	Punteruolo	Stitching awl	Lesina (attrezzo)	Stitching awl	ok
+Vesti e ornamenti	Fusaiola	Spindle whorl		Spindle whorl	ok
+Vesti e ornamenti	Telaio a pesi	Warp-weighted loom	Telaio a pesi	Warp-weighted loom	ok
+Vesti e ornamenti	Ornamenti:	Ornaments			ok
+Vesti e ornamenti	Collana	Necklace	Collana	Necklace	ok
+Vesti e ornamenti	Bracciale	Bracelet	Braccialetto	Bracelet	ok
+Vesti e ornamenti	Pendente	Pendant		Pendant	ok
+Vesti e ornamenti	Torque	Torc	Torque	Torc	ok
+Vesti e ornamenti	Ambra	Amber	Ambra (resina)	Amber	ok
+Vesti e ornamenti	Spondilo	Spondylus	Spondylus	Spondylus	ok
+Vesti e ornamenti	Corpo:	Body			ok
+Vesti e ornamenti	Tatuaggio	Tattoo	Tatuaggio	Tattoo	ok
+Vesti e ornamenti	Pittura corporale	Body painting	Body painting	Body painting	ok
+Vesti e ornamenti	Scarificazione	Scarification	Scarificazione	Scarification	ok
+Vesti e ornamenti	Deformazione del cranio	Artificial cranial deformation	Deformazioni craniche artificiali	Artificial cranial deformation	ok
+Vesti e ornamenti	Ritrovamenti:	Finds			ok
+Vesti e ornamenti	Fanciulla di Egtved	Egtved Girl	Ragazza di Egtved	Egtved Girl	ok
+Vesti e ornamenti	Donna di Skrydstrup	Skrydstrup Woman		Skrydstrup Woman	ok
+Vesti e ornamenti	Donna di Huldremose	Huldremose Woman	Donna di Huldremose	Huldremose Woman	ok
+Vesti e ornamenti	Vestito di Tarkhan	Tarkhan dress		Tarkhan dress	ok
+Vesti e ornamenti	Scarpa di Areni	Areni-1 shoe		Areni-1 shoe	ok
+Indoeuropei	Origine:	Origin			ok
+Indoeuropei	Urheimat protoindoeuropea	Proto-Indo-European homeland	Urheimat protoindoeuropea	Proto-Indo-European homeland	ok
+Indoeuropei	Ipotesi kurganica	Kurgan hypothesis	Ipotesi kurganica	Steppe theory	ok
+Indoeuropei	Ipotesi anatolica	Anatolian hypothesis	Ipotesi anatolica	Anatolian hypothesis	ok
+Indoeuropei	Ipotesi armena	Armenian hypothesis	Ipotesi armena	Armenian hypothesis	ok
+Indoeuropei	Teoria della continuità paleolitica	Paleolithic continuity theory	Urheimat protoindoeuropea	Proto-Indo-European homeland	ok
+Indoeuropei	Migrazioni:	Migrations			ok
+Indoeuropei	Migrazioni indoeuropee	Indo-European migrations		Indo-European migrations	ok
+Indoeuropei	Pastori delle steppe occidentali	Western Steppe Herders	Pastori delle steppe occidentali	Western Steppe Herders	ok
+Indoeuropei	Migrazioni indoarie	Indo-Aryan migrations	Migrazione indoaria	Indo-Aryan migrations	ok
+Indoeuropei	Indoiranici	Indo-Iranians	Indoiranici	Indo-Iranians	ok
+Indoeuropei	Culture:	Cultures			ok
+Indoeuropei	Cultura di Chvalynsk	Khvalynsk culture	Cultura di Chvalynsk	Khvalynsk culture	ok
+Indoeuropei	Cultura di Srednij Stog	Sredny Stog culture	Cultura di Srednij Stog	Sredny Stog culture	ok
+Indoeuropei	Cultura di Jamna	Yamnaya culture	Cultura di Jamna	Yamnaya culture	ok
+Indoeuropei	Cultura di Majkop	Maykop culture	Cultura Majkop	Maykop culture	ok
+Indoeuropei	Cultura di Afanas'evo	Afanasievo culture	Cultura di Afanasevo	Afanasievo culture	ok
+Indoeuropei	Ceramica cordata	Corded Ware culture	Cultura della ceramica cordata	Corded Ware culture	ok
+Indoeuropei	Cultura di Sintashta	Sintashta culture	Cultura di Sintashta	Sintashta culture	ok
+Indoeuropei	Cultura di Andronovo	Andronovo culture	Cultura di Andronovo	Andronovo culture	ok
+Indoeuropei	Lingua:	Language			ok
+Indoeuropei	Protoindoeuropeo	Proto-Indo-European language	Lingua protoindoeuropea	Proto-Indo-European language	ok
+Indoeuropei	Radice protoindoeuropea	Proto-Indo-European root	Radice protoindoeuropea	Proto-Indo-European root	ok
+Indoeuropei	Lingue indoeuropee	Indo-European languages	Lingue indoeuropee	Indo-European languages	ok
+Indoeuropei	Linguistica comparativa	Comparative linguistics	Linguistica comparativa	Comparative linguistics	ok
+Indoeuropei	Società e religione:	Society and religion			ok
+Indoeuropei	Società protoindoeuropea	Proto-Indo-European society	Società protoindoeuropea	Proto-Indo-European society	ok
+Indoeuropei	Religione protoindoeuropea	Proto-Indo-European mythology	Religione protoindoeuropea	Proto-Indo-European mythology	ok
+Indoeuropei	Ipotesi trifunzionale	Trifunctional hypothesis		Trifunctional hypothesis	ok
+Indoeuropei	Kóryos	Kóryos		Männerbund	ok
+Indoeuropei	Domesticazione del cavallo	Domestication of the horse	Domesticazione del cavallo	Domestication of the horse	ok
+Preistoria dell'Africa	Umani:	Humans			ok
+Preistoria dell'Africa	Bambino di Taung	Taung Child	Bambino di Taung	Taung Child	ok
+Preistoria dell'Africa	Lucy	Lucy	Lucy (australopiteco)	Lucy (hominid)	ok
+Preistoria dell'Africa	Ardi	Ardi	ARA-VP-6/500	Ardi	ok
+Preistoria dell'Africa	Ragazzo del Turkana	Turkana Boy	Ragazzo di Turkana	Turkana Boy	ok
+Preistoria dell'Africa	Cranio di Kabwe	Kabwe 1	Kabwe 1	Kabwe 1	ok
+Preistoria dell'Africa	Homo naledi	Homo naledi	Homo naledi	Homo naledi	ok
+Preistoria dell'Africa	Epoche e clima:	Ages and climate			ok
+Preistoria dell'Africa	Middle Stone Age	Middle Stone Age	Media età della pietra	Middle Stone Age	ok
+Preistoria dell'Africa	Later Stone Age	Later Stone Age		Late Stone Age	ok
+Preistoria dell'Africa	Periodo umido africano	African humid period	Periodo umido africano	African humid period	ok
+Preistoria dell'Africa	Neolitico pastorale	Pastoral Neolithic		Pastoral Neolithic	ok
+Preistoria dell'Africa	Culture:	Cultures			ok
+Preistoria dell'Africa	Sangoano	Sangoan	Cultura sangoana	Sangoan	ok
+Preistoria dell'Africa	Lupembano	Lupemban culture	Cultura lupembana	Lupemban culture	ok
+Preistoria dell'Africa	Stillbay	Stillbay		Stillbay	ok
+Preistoria dell'Africa	Howiesons Poort	Howiesons Poort	Howiesons Poort	Howiesons Poort	ok
+Preistoria dell'Africa	Iberomaurusiano	Iberomaurusian	Cultura iberomaurusiana	Iberomaurusian	ok
+Preistoria dell'Africa	Capsiano	Capsian culture	Capsiano	Capsian	ok
+Preistoria dell'Africa	Wilton	Wilton culture	Cultura Wilton	Wilton culture	ok
+Preistoria dell'Africa	Complesso Kintampo	Kintampo Complex		Kintampo Complex	ok
+Preistoria dell'Africa	Siti:	Sites			ok
+Preistoria dell'Africa	Olorgesailie	Olorgesailie	Olorgesailie	Olorgesailie	ok
+Preistoria dell'Africa	Pinnacle Point	Pinnacle Point	Pinnacle Point	Pinnacle Point	ok
+Preistoria dell'Africa	Grotta di Sibudu	Sibudu Cave		Sibudu Cave	ok
+Preistoria dell'Africa	Grotta di Border	Border Cave	Border Cave	Border Cave	ok
+Preistoria dell'Africa	Enkapune ya Muto	Enkapune Ya Muto	Enkapune Ya Muto	Enkapune Ya Muto	ok
+Preistoria dell'Africa	Gobero	Gobero	Gobero	Gobero	ok
+Preistoria dell'Africa	Osso di Ishango	Ishango bone	Osso d'Ishango	Ishango bone	ok
+Preistoria dell'Africa	Arte rupestre:	Rock art			ok
+Preistoria dell'Africa	Tassili n'Ajjer	Tassili n'Ajjer	Tassili n'Ajjer	Tassili n'Ajjer	ok
+Preistoria dell'Africa	Tadrart Acacus	Acacus Mountains	Tadrart Acacus	Acacus Mountains	ok
+Preistoria dell'Africa	Grotta dei Nuotatori	Cave of Swimmers	Caverna dei Nuotatori	Cave of Swimmers	ok
+Preistoria dell'Africa	Giraffe di Dabous	Dabous Giraffes		Dabous Giraffes	ok
+Preistoria dell'Africa	Laas Geel	Laas Geel	Laas Gaal	Laas Geel	ok
+Preistoria dell'Africa	Tsodilo	Tsodilo	Tsodilo	Tsodilo	ok
+Preistoria dell'Africa	Grotta Apollo 11	Apollo 11 Cave		Apollo 11 Cave	ok
+Preistoria dell'Africa	Colture e bestiame:	Crops and livestock			ok
+Preistoria dell'Africa	Miglio perlato	Pearl millet	Cenchrus americanus	Pearl millet	ok
+Preistoria dell'Africa	Sorgo	Sorghum	Sorghum bicolor	Sorghum	ok
+Preistoria dell'Africa	Riso africano	Oryza glaberrima	Oryza glaberrima	Oryza glaberrima	ok
+Preistoria dell'Africa	Teff	Teff	Eragrostis tef	Teff	ok
+Preistoria dell'Africa	Igname	Yam	Igname	Yam (vegetable)	ok
+Preistoria dell'Africa	Bovini Sanga	Sanga cattle		Sanga cattle	ok
+Egitto predinastico	Culture del nord:	Northern cultures			ok
+Egitto predinastico	Cultura Faiyum A	Faiyum A culture		Faiyum A culture	ok
+Egitto predinastico	Cultura Merimde	Merimde culture	Cultura di Merimde	Merimde culture	ok
+Egitto predinastico	Buto	Buto	Buto	Buto	ok
+Egitto predinastico	Culture del sud:	Southern cultures			ok
+Egitto predinastico	Cultura tasiana	Tasian culture	Cultura tasiana	Tasian culture	ok
+Egitto predinastico	Cultura di Badari	Badarian culture	Cultura di Badari	Badarian culture	ok
+Egitto predinastico	Cultura di Naqada	Naqada culture		Naqada culture	ok
+Egitto predinastico	Naqada I	Naqada I	Naqada I	Naqada I	ok
+Egitto predinastico	Naqada II	Naqada II	Naqada II	Naqada II	ok
+Egitto predinastico	Naqada III	Naqada III	Naqada III	Naqada III	ok
+Egitto predinastico	Siti:	Sites			ok
+Egitto predinastico	Nabta Playa	Nabta Playa	Nabta Playa	Nabta Playa	ok
+Egitto predinastico	Hierakonpolis	Nekhen	Ieracompoli	Hierakonpolis	ok
+Egitto predinastico	Abido	Abydos, Egypt	Abido (Egitto)	Abydos, Egypt	ok
+Egitto predinastico	Umm el-Qa'ab	Umm El Qa'ab	Umm el-Qa'ab	Umm El Qa'ab	ok
+Egitto predinastico	Oggetti:	Objects			ok
+Egitto predinastico	Tavolozza cosmetica	Cosmetic palette	Tavolozza da cosmesi	Cosmetic palette	ok
+Egitto predinastico	Tavolozza dei cacciatori	Hunters Palette		Hunters Palette	ok
+Egitto predinastico	Tavoletta di Narmer	Narmer Palette	Tavoletta di Narmer	Narmer Palette	ok
+Egitto predinastico	Testa di mazza dello Scorpione	Scorpion Macehead	Mazza dello Scorpione	Scorpion Macehead	ok
+Egitto predinastico	Coltello di Gebel el-Arak	Gebel el-Arak Knife		Gebel el-Arak Knife	ok
+Egitto predinastico	Mummie di Gebelein	Gebelein predynastic mummies	Mummie predinastiche di Gebelein	Gebelein predynastic mummies	ok
+Egitto predinastico	Verso i faraoni:	Towards the pharaohs			ok
+Egitto predinastico	Thinis	Thinis	Tini (Egitto)	Thinis	ok
+Egitto predinastico	Serekh	Serekh	Serekht	Serekh	ok
+Egitto predinastico	Corona bianca	Hedjet		Hedjet	ok
+Egitto predinastico	Corona rossa	Deshret		Deshret	ok
+Preistoria dell'Asia	Asia occidentale:	West Asia			ok
+Preistoria dell'Asia	Zarziano	Zarzian culture		Zarzian culture	ok
+Preistoria dell'Asia	Natufiano	Natufian culture	Cultura natufiana	Natufian culture	ok
+Preistoria dell'Asia	Cultura di Hassuna	Hassuna culture	Cultura di Hassuna	Hassuna culture	ok
+Preistoria dell'Asia	Cultura di Samarra	Samarra culture	Cultura di Samarra	Samarra culture	ok
+Preistoria dell'Asia	Cultura di Shulaveri-Shomu	Shulaveri–Shomu culture		Shulaveri–Shomu culture	ok
+Preistoria dell'Asia	Cultura Kura-Araxes	Kura–Araxes culture	Cultura Kura-Araxes	Kura–Araxes culture	ok
+Preistoria dell'Asia	Asia centrale e Siberia:	Central Asia and Siberia			ok
+Preistoria dell'Asia	Grotta di Denisova	Denisova Cave	Grotta di Denisova	Denisova Cave	ok
+Preistoria dell'Asia	Cultura di Mal'ta-Buret'	Mal'ta–Buret' culture	Cultura di Mal'ta-Buret'	Mal'ta–Buret' culture	ok
+Preistoria dell'Asia	Cultura di Jeitun	Jeitun		Jeitun	ok
+Preistoria dell'Asia	Cultura di Kelteminar	Kelteminar culture		Kelteminar culture	ok
+Preistoria dell'Asia	Cultura di Botai	Botai culture	Cultura di Botai	Botai culture	ok
+Preistoria dell'Asia	Cultura di Okunev	Okunev culture		Okunev culture	ok
+Preistoria dell'Asia	Cultura di Karasuk	Karasuk culture	Cultura di Karasuk	Karasuk culture	ok
+Preistoria dell'Asia	Asia meridionale:	South Asia			ok
+Preistoria dell'Asia	Soaniano	Soanian		Soanian	ok
+Preistoria dell'Asia	Cultura Madrasiana	Madrasian culture		Madrasian culture	ok
+Preistoria dell'Asia	Bhimbetka	Bhimbetka rock shelters	Bhimbetka	Bhimbetka rock shelters	ok
+Preistoria dell'Asia	Uomo di Balangoda	Balangoda Man	Balangoda (popolo)	Balangoda Man	ok
+Preistoria dell'Asia	Bhirrana	Bhirrana		Bhirrana	ok
+Preistoria dell'Asia	Cina:	China			ok
+Preistoria dell'Asia	Uomo di Pechino	Peking Man	Homo erectus pekinensis	Peking Man	ok
+Preistoria dell'Asia	Cultura di Peiligang	Peiligang culture	Cultura di Peiligang	Peiligang culture	ok
+Preistoria dell'Asia	Cultura di Hongshan	Hongshan culture	Cultura di Hongshan	Hongshan culture	ok
+Preistoria dell'Asia	Cultura di Dawenkou	Dawenkou culture	Cultura di Dawenkou	Dawenkou culture	ok
+Preistoria dell'Asia	Cultura di Majiabang	Majiabang culture	Cultura di Majiabang	Majiabang culture	ok
+Preistoria dell'Asia	Cultura di Daxi	Daxi culture	Cultura di Daxi	Daxi culture	ok
+Preistoria dell'Asia	Cultura di Qujialing	Qujialing culture	Cultura di Qujialing	Qujialing culture	ok
+Preistoria dell'Asia	Cultura di Shijiahe	Shijiahe culture	Cultura di Shijiahe	Shijiahe culture	ok
+Preistoria dell'Asia	Corea e Giappone:	Korea and Japan			ok
+Preistoria dell'Asia	Paleolitico giapponese	Japanese Paleolithic	Periodo paleolitico del Giappone	Japanese Paleolithic	ok
+Preistoria dell'Asia	Periodo Jōmon	Jōmon period	Periodo Jōmon	Jōmon period	ok
+Preistoria dell'Asia	Periodo Jeulmun	Jeulmun pottery period	Periodo della ceramica Jeulmun	Jeulmun pottery period	ok
+Preistoria dell'Asia	Periodo Mumun	Mumun pottery period	Periodo della ceramica Mumun	Mumun pottery period	ok
+Preistoria dell'Asia	Cultura di Okhotsk	Okhotsk culture		Okhotsk culture	ok
+Preistoria dell'Asia	Sud-est asiatico:	Southeast Asia			ok
+Preistoria dell'Asia	Uomo di Giava	Java Man	Uomo di Giava	Java Man	ok
+Preistoria dell'Asia	Homo floresiensis	Homo floresiensis	Homo floresiensis	Homo floresiensis	ok
+Preistoria dell'Asia	Grotte di Tabon	Tabon Caves	Grotte di Tabon	Tabon Caves	ok
+Preistoria dell'Asia	Cultura Hoabinhiana	Hoabinhian		Hoabinhian	ok
+Preistoria dell'Asia	Cultura di Phùng Nguyên	Phùng Nguyên culture		Phùng Nguyên culture	ok
+Preistoria dell'Asia	Ban Chiang	Ban Chiang	Ban Chiang	Ban Chiang	ok
+Preistoria dell'Europa	Paleolitico:	Palaeolithic			ok
+Preistoria dell'Europa	Abbevilliano	Abbevillian	Abbevilliano	Abbevillian	ok
+Preistoria dell'Europa	Szeletiano	Szeletian		Szeletian	ok
+Preistoria dell'Europa	Uluzziano	Uluzzian	Uluzziano	Uluzzian	ok
+Preistoria dell'Europa	Amburghiano	Hamburg culture	Cultura di Amburgo	Hamburg culture	ok
+Preistoria dell'Europa	Ahrensburghiano	Ahrensburg culture	Cultura di Ahrensburg	Ahrensburg culture	ok
+Preistoria dell'Europa	Swideriano	Swiderian culture	Cultura swideriana	Swiderian culture	ok
+Preistoria dell'Europa	Neolitico:	Neolithic			ok
+Preistoria dell'Europa	Cultura di Starčevo	Starčevo culture	Cultura Starčevo	Starčevo culture	ok
+Preistoria dell'Europa	Cultura di Karanovo	Karanovo culture	Cultura di Karanovo	Karanovo culture	ok
+Preistoria dell'Europa	Cultura di Rössen	Rössen culture	Cultura di Rössen	Rössen culture	ok
+Preistoria dell'Europa	Cultura di Michelsberg	Michelsberg culture	Cultura di Michelsberg	Michelsberg culture	ok
+Preistoria dell'Europa	Cultura di Chassey	Chasséen culture	Cultura di Chassey	Chasséen culture	ok
+Preistoria dell'Europa	Cultura di Cortaillod	Cortaillod culture	Cultura di Cortaillod	Cortaillod culture	ok
+Preistoria dell'Europa	Cultura di Windmill Hill	Windmill Hill culture		Windmill Hill culture	ok
+Preistoria dell'Europa	Età del rame e del bronzo:	Copper and Bronze Age			ok
+Preistoria dell'Europa	Cultura di Hamangia	Hamangia culture	Cultura di Hamangia	Hamangia culture	ok
+Preistoria dell'Europa	Cultura di Baden	Baden culture	Cultura di Baden	Baden culture	ok
+Preistoria dell'Europa	Cultura delle anfore globulari	Globular Amphora culture	Cultura delle anfore globulari	Globular Amphora culture	ok
+Preistoria dell'Europa	Cultura di Vučedol	Vučedol culture	Cultura di Vučedol	Vučedol culture	ok
+Preistoria dell'Europa	Cultura di Ezero	Ezero culture	Cultura di Ezero	Ezero culture	ok
+Preistoria dell'Europa	Cultura di Trzciniec	Trzciniec culture	Cultura di Trzciniec	Trzciniec culture	ok
+Preistoria dell'Europa	Cultura lusaziana	Lusatian culture	Cultura lusaziana	Lusatian culture	ok
+Preistoria dell'Europa	Bronzo atlantico	Atlantic Bronze Age	Età del bronzo atlantico	Atlantic Bronze Age	ok
+Preistoria dell'Europa	Età del ferro:	Iron Age			ok
+Preistoria dell'Europa	Cultura di Hallstatt	Hallstatt culture	Cultura di Hallstatt	Hallstatt culture	ok
+Preistoria dell'Europa	Cultura dei castros	Castro culture	Castrocultura	Castro culture	ok
+Preistoria dell'Europa	Cultura pomeranica	Pomeranian culture	Cultura pomeranica	Pomeranian culture	ok
+Preistoria dell'Europa	Cultura di Przeworsk	Przeworsk culture	Cultura di Przeworsk	Przeworsk culture	ok
+Preistoria dell'Europa	Cultura di Zarubincy	Zarubintsy culture	Cultura di Zarubynci	Zarubintsy culture	ok
+Preistoria dell'Europa	Cultura di Wielbark	Wielbark culture	Cultura di Wielbark	Wielbark culture	ok
+Preistoria dell'Europa	Cultura di Černjachov	Chernyakhov culture	Cultura di Černjachov	Chernyakhov culture	ok
+Preistoria dell'Europa	Simboli e isole:	Symbols and islands			ok
+Preistoria dell'Europa	Europa antica di Gimbutas	Old Europe	Europa Antica	Old Europe (archaeology)	ok
+Preistoria dell'Europa	Simboli di Vinča	Vinča symbols	Scrittura Vinča	Vinča symbols	ok
+Preistoria dell'Europa	Tavolette di Tărtăria	Tărtăria tablets	Tavolette di Tărtăria	Tărtăria tablets	ok
+Preistoria dell'Europa	Civiltà cicladica	Cycladic culture	Civiltà cicladica	Cycladic culture	ok
+Preistoria dell'Europa	Civiltà torreana	Torrean civilization	Civiltà torreana	Torrean civilization	ok
+Preistoria dell'Europa	Siti:	Sites			ok
+Preistoria dell'Europa	Dolní Věstonice	Dolní Věstonice	Dolní Věstonice (sito archeologico)	Dolní Věstonice (archaeological site)	ok
+Preistoria dell'Europa	Grotta di Vogelherd	Vogelherd Cave		Vogelherd Cave	ok
+Preistoria dell'Europa	Solnitsata	Solnitsata	Solnitsata	Solnitsata	ok
+Preistoria dell'Europa	Cerchio di Goseck	Goseck Circle	Cerchio di Goseck	Goseck Circle	ok
+Preistoria dell'Europa	Ness of Brodgar	Ness of Brodgar	Ness of Brodgar	Ness of Brodgar	ok
+Preistoria dell'Europa	Must Farm	Must Farm Bronze Age settlement		Must Farm	ok
+Preistoria dell'Europa	Flag Fen	Flag Fen		Flag Fen	ok
+Preistoria dell'Europa	Tomba di Hochdorf	Hochdorf Chieftain's Grave	Tomba di Hochdorf	Hochdorf Chieftain's Grave	ok
+Preistoria d'Italia	Paleolitico:	Palaeolithic			ok
+Preistoria d'Italia	Uomo di Altamura	Altamura Man	Uomo di Altamura	Altamura Man	ok
+Preistoria d'Italia	Balzi Rossi	Balzi Rossi	Balzi Rossi	Balzi Rossi	ok
+Preistoria d'Italia	Grotta Paglicci	Paglicci Cave	Grotta Paglicci	Paglicci Cave	ok
+Preistoria d'Italia	Grotta dell'Addaura	Grotta dell'Addaura	Grotte dell'Addaura	Grotta dell'Addaura	ok
+Preistoria d'Italia	Neolitico:	Neolithic			ok
+Preistoria d'Italia	Cultura di Stentinello	Stentinello culture	Cultura di Stentinello	Stentinello culture	ok
+Preistoria d'Italia	Cultura di Ozieri	Ozieri culture	Cultura di Ozieri	Ozieri culture	ok
+Preistoria d'Italia	Cultura di Arzachena	Arzachena culture	Cultura di Arzachena	Arzachena culture	ok
+Preistoria d'Italia	Cultura della Lagozza	Lagozza culture			ok
+Preistoria d'Italia	Età del rame:	Copper Age			ok
+Preistoria d'Italia	Cultura di Remedello	Remedello culture	Cultura di Remedello	Remedello culture	ok
+Preistoria d'Italia	Cultura di Rinaldone	Rinaldone culture	Cultura di Rinaldone	Rinaldone culture	ok
+Preistoria d'Italia	Cultura del Gaudo	Gaudo culture	Cultura del Gaudo	Gaudo culture	ok
+Preistoria d'Italia	Cultura di Abealzu-Filigosa	Abealzu-Filigosa culture	Cultura di Abealzu-Filigosa	Abealzu-Filigosa culture	ok
+Preistoria d'Italia	Cultura di Monte Claro	Monte Claro culture	Cultura di Monte Claro	Monte Claro culture	ok
+Preistoria d'Italia	Monte d'Accoddi	Monte d'Accoddi	Monte d'Accoddi	Monte d'Accoddi	ok
+Preistoria d'Italia	Età del bronzo:	Bronze Age			ok
+Preistoria d'Italia	Cultura di Bonnanaro	Bonnanaro culture	Cultura di Bonnanaro	Bonnanaro culture	ok
+Preistoria d'Italia	Cultura dei castellieri	Castellieri culture	Cultura dei castellieri	Castellieri culture	ok
+Preistoria d'Italia	Terramare	Terramare culture	Terramare	Terramare culture	ok
+Preistoria d'Italia	Cultura di Canegrate	Canegrate culture	Cultura di Canegrate	Canegrate culture	ok
+Preistoria d'Italia	Thapsos	Thapsos	Thapsos	Thapsos	ok
+Preistoria d'Italia	Pantalica	Pantalica	Pantalica	Necropolis of Pantalica	ok
+Preistoria d'Italia	Su Nuraxi	Su Nuraxi	Su Nuraxi	Su Nuraxi (Barumini)	ok
+Preistoria d'Italia	Cultura protovillanoviana	Proto-Villanovan culture	Cultura protovillanoviana	Proto-Villanovan culture	ok
+Preistoria d'Italia	Età del ferro:	Iron Age			ok
+Preistoria d'Italia	Cultura laziale	Latial culture	Cultura laziale	Latial culture	ok
+Preistoria d'Italia	Cultura villanoviana	Villanovan culture	Cultura villanoviana	Villanovan culture	ok
+Preistoria d'Italia	Cultura di Golasecca	Golasecca culture	Cultura di Golasecca	Golasecca culture	ok
+Preistoria d'Italia	Cultura atestina	Este culture	Civiltà atestina	Este culture	ok
+Preistoria d'Italia	Cultura di Fritzens-Sanzeno	Fritzens-Sanzeno culture	Cultura di Fritzens-Sanzeno	Fritzens-Sanzeno culture	ok
+Preistoria d'Italia	Guerriero di Capestrano	Warrior of Capestrano	Guerriero di Capestrano	Warrior of Capestrano	ok
+Preistoria d'Italia	Giganti di Mont'e Prama	Giants of Mont'e Prama	Giganti di Mont'e Prama	Giants of Mont'e Prama	ok
+Preistoria delle Americhe	Periodi:	Periods			ok
+Preistoria delle Americhe	Stadio litico	Lithic stage		Lithic stage	ok
+Preistoria delle Americhe	Paleoindiani	Paleo-Indians	Paleoamericani	Paleo-Indians	ok
+Preistoria delle Americhe	Periodo arcaico	Archaic period		Archaic period (North America)	ok
+Preistoria delle Americhe	Stadio formativo	Formative stage		Formative stage	ok
+Preistoria delle Americhe	America del Nord:	North America			ok
+Preistoria delle Americhe	Cultura Plano	Plano cultures	Cultura delle grandi pianure	Plano cultures	ok
+Preistoria delle Americhe	Tradizione Dalton	Dalton tradition	Cultura Dalton	Dalton tradition	ok
+Preistoria delle Americhe	Tradizione Cochise	Cochise tradition		Cochise tradition	ok
+Preistoria delle Americhe	Watson Brake	Watson Brake	Watson Brake	Watson Brake	ok
+Preistoria delle Americhe	Cultura di Poverty Point	Poverty Point culture		Poverty Point culture	ok
+Preistoria delle Americhe	Cultura Adena	Adena culture	Cultura di Adena	Adena culture	ok
+Preistoria delle Americhe	Tradizione Hopewell	Hopewell tradition	Cultura Hopewell	Hopewell tradition	ok
+Preistoria delle Americhe	Artico:	Arctic			ok
+Preistoria delle Americhe	Cultura Saqqaq	Saqqaq culture	Cultura Saqqaq	Saqqaq culture	ok
+Preistoria delle Americhe	Cultura Independence I	Independence I culture	Cultura Indipendenza I	Independence I culture	ok
+Preistoria delle Americhe	Tradizione Norton	Norton tradition		Norton tradition	ok
+Preistoria delle Americhe	Cultura Dorset	Dorset culture	Cultura Dorset	Dorset culture	ok
+Preistoria delle Americhe	Dal Messico alle Ande:	From Mexico to the Andes			ok
+Preistoria delle Americhe	Grotta di Guilá Naquitz	Guilá Naquitz Cave		Guilá Naquitz Cave	ok
+Preistoria delle Americhe	Grotta di Coxcatlán	Coxcatlan Cave		Coxcatlan Cave	ok
+Preistoria delle Americhe	Grotta del Guitarrero	Guitarrero Cave	Cueva del Guitarrero	Guitarrero Cave	ok
+Preistoria delle Americhe	Cultura Paiján	Paiján culture		Paiján culture	ok
+Preistoria delle Americhe	Cultura Las Vegas	Las Vegas culture		Las Vegas culture (archaeology)	ok
+Preistoria delle Americhe	Cultura Chinchorro	Chinchorro culture	Cultura Chinchorro	Chinchorro culture	ok
+Preistoria delle Americhe	Cultura Valdivia	Valdivia culture	Cultura di Valdivia	Valdivia culture	ok
+Preistoria delle Americhe	Colture e animali:	Crops and animals			ok
+Preistoria delle Americhe	Teosinte	Zea	Zea	Zea (plant)	ok
+Preistoria delle Americhe	Mais	Maize	Zea mays	Maize	ok
+Preistoria delle Americhe	Zucca	Cucurbita	Cucurbita	Cucurbita	ok
+Preistoria delle Americhe	Quinoa	Quinoa	Chenopodium quinoa	Quinoa	ok
+Preistoria delle Americhe	Complesso agricolo orientale	Eastern Agricultural Complex		Eastern Agricultural Complex	ok
+Preistoria delle Americhe	Lama	Llama	Lama glama	Llama	ok
+Preistoria dell'Oceania	Australia:	Australia			ok
+Preistoria dell'Oceania	Devil's Lair	Devil's Lair		Devil's Lair	ok
+Preistoria dell'Oceania	Gola di Juukan	Juukan Gorge		Juukan Gorge	ok
+Preistoria dell'Oceania	Murujuga	Murujuga		Burrup Peninsula	ok
+Preistoria dell'Oceania	Pitture Gwion Gwion	Gwion Gwion rock paintings		Gwion Gwion rock paintings	ok
+Preistoria dell'Oceania	Trappole per pesci di Brewarrina	Brewarrina Aboriginal Fish Traps		Brewarrina Aboriginal Fish Traps	ok
+Preistoria dell'Oceania	Wurdi Youang	Wurdi Youang		Wurdi Youang	ok
+Preistoria dell'Oceania	Melanesia:	Melanesia			ok
+Preistoria dell'Oceania	Palude di Kuk	Kuk Swamp	Kuk (sito archeologico)	Kuk Swamp	ok
+Preistoria dell'Oceania	Grotta di Kilu	Kilu Cave		Kilu Cave	ok
+Preistoria dell'Oceania	Cultura Lapita	Lapita culture	Lapita	Lapita culture	ok
+Preistoria dell'Oceania	Teouma	Teouma		Teouma	ok
+Preistoria dell'Oceania	Tecniche:	Techniques			ok
+Preistoria dell'Oceania	Boomerang	Boomerang	Boomerang	Boomerang	ok
+Preistoria dell'Oceania	Woomera	Woomera		Woomera (spear-thrower)	ok
+Preistoria dell'Oceania	Agricoltura del fuoco	Fire-stick farming		Fire-stick farming	ok
+Preistoria dell'Oceania	Churinga	Tjurunga	Tjurunga	Tjurunga	ok
+Preistoria dell'Oceania	Animali:	Animals			ok
+Preistoria dell'Oceania	Megafauna australiana	Australian megafauna	Megafauna australiana	Australian megafauna	ok
+Preistoria dell'Oceania	Diprotodon	Diprotodon	Diprotodon	Diprotodon	ok
+Preistoria dell'Oceania	Moa	Moa	Dinornithiformes	Moa	ok
+Preistoria dell'Oceania	Dingo	Dingo	Canis lupus dingo	Dingo	ok
+Preistoria dell'Oceania	Ratto polinesiano	Polynesian rat	Rattus exulans	Polynesian rat	ok
+Preistoria dell'Oceania	Popoli:	Peoples			ok
+Preistoria dell'Oceania	Aborigeni australiani	Aboriginal Australians	Aborigeni australiani	Aboriginal Australians	ok
+Preistoria dell'Oceania	Tasmaniani	Aboriginal Tasmanians	Aborigeni della Tasmania	Aboriginal Tasmanians	ok
+Preistoria dell'Oceania	Isolani dello stretto di Torres	Torres Strait Islanders		Torres Strait Islanders	ok
+Preistoria dell'Oceania	Melanesiani	Melanesians		Melanesians	ok
+Preistoria dell'Oceania	Micronesiani	Micronesians		Micronesians	ok
+Preistoria dell'Oceania	Polinesiani	Polynesians	Popoli della Polinesia	Polynesians	ok

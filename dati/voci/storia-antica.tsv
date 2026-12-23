@@ -2,12 +2,16 @@
 	Vicino Oriente:	Near East			ok
 	Sumeri	Sumerians	Sumeri	Sumerians	ok
 	Babilonesi	Babylonians	Babilonia (regione storica)	Babylonia	ok
-	Ittiti	Hittites	Ittiti	Hittites	ok
 	Assiri	Assyrians	Assiria	Assyria	ok
+	Siria e Canaan	Syria and Canaan			ok
 	Fenici	Phoenicians	Fenici	Phoenicians	ok
 	Ebrei	Jews	Ebrei	Jews	ok
 	Persiani	Persians	Persiani	Persians	ok
 	Parti e Sasanidi	Parthians and Sasanians	Impero sasanide	Sasanian Empire	ok
+	Anatolia e Arabia:	Anatolia and Arabia			ok
+	Ittiti	Hittites	Ittiti	Hittites	ok
+	Anatolia e Caucaso antichi	Ancient Anatolia and the Caucasus			ok
+	Arabia antica	Ancient Arabia	Arabia preislamica	Pre-Islamic Arabia	ok
 	Egitto:	Egypt			ok
 	Faraoni	Pharaohs	Faraone	Pharaoh	ok
 	Piramidi	Pyramids	Piramidi egizie	Egyptian pyramids	ok
@@ -17,6 +21,7 @@
 	Civiltà minoica	Minoan civilization	Civiltà minoica	Minoan civilization	ok
 	Micenei	Mycenaeans	Civiltà micenea	Mycenaean Greece	ok
 	Polis	Polis	Polis	Polis	ok
+	Colonie greche	Greek colonies	Colonizzazione greca	Greek colonisation	ok
 	Guerre persiane	Greco-Persian Wars	Guerre persiane	Greco-Persian Wars	ok
 	Guerra del Peloponneso	Peloponnesian War	Guerra del Peloponneso	Peloponnesian War	ok
 	Alessandro Magno	Alexander the Great	Alessandro Magno	Alexander the Great	ok
@@ -28,21 +33,35 @@
 	Giulio Cesare	Julius Caesar	Gaio Giulio Cesare	Julius Caesar	ok
 	Augusto	Augustus	Augusto	Augustus	ok
 	Impero romano	Roman Empire	Impero romano	Roman Empire	ok
+	Province romane	Roman provinces	Provincia (storia romana)	Roman province	ok
 	Caduta dell'Impero romano	Fall of the Roman Empire	Caduta dell'Impero romano d'Occidente	Fall of the Western Roman Empire	ok
-	Asia:	Asia			ok
-	Civiltà della valle dell'Indo	Indus Valley Civilisation	Civiltà della valle dell'Indo	Indus Valley Civilisation	ok
+	Europa antica:	Ancient Europe			ok
+	Celti	Celts	Celti	Celts	ok
+	Germani	Germanic peoples	Germani	Germanic peoples	ok
+	Traci e Daci	Thracians and Dacians			ok
+	Asia orientale:	East Asia			ok
 	Dinastia Shang	Shang dynasty	Dinastia Shang	Shang dynasty	ok
-	Impero Maurya	Maurya Empire	Impero Maurya	Maurya Empire	ok
+	Dinastia Zhou	Zhou dynasty	Dinastia Zhou	Zhou dynasty	ok
 	Dinastia Qin	Qin dynasty	Dinastia Qin	Qin dynasty	ok
 	Dinastia Han	Han dynasty	Dinastia Han	Han dynasty	ok
-	Impero Gupta	Gupta Empire	Impero Gupta	Gupta Empire	ok
-	Via della seta	Silk Road	Via della seta	Silk Road	ok
+	Tre Regni e Sei dinastie	Three Kingdoms and Six Dynasties	Sei Dinastie	Six Dynasties	ok
 	Periodo Jōmon	Jōmon period	Periodo Jōmon	Jōmon period	ok
+	Corea e Giappone antichi	Ancient Korea and Japan			ok
+	Sud-est asiatico antico	Ancient Southeast Asia			ok
+	India e Asia centrale:	India and Central Asia			ok
+	Civiltà della valle dell'Indo	Indus Valley Civilisation	Civiltà della valle dell'Indo	Indus Valley Civilisation	ok
+	Regni dell'India antica	Kingdoms of ancient India			ok
+	Impero Maurya	Maurya Empire	Impero Maurya	Maurya Empire	ok
+	Impero Gupta	Gupta Empire	Impero Gupta	Gupta Empire	ok
+	Steppe e Asia centrale	Steppe and Central Asia			ok
+	Via della seta	Silk Road	Via della seta	Silk Road	ok
 	Africa e Americhe:	Africa and the Americas			ok
 	Regno di Kush	Kingdom of Kush	Kush	Kingdom of Kush	ok
 	Cartagine	Carthage	Cartagine	Carthage	ok
 	Regno di Axum	Kingdom of Aksum	Regno di Axum	Kingdom of Aksum	ok
+	Africa antica	Ancient Africa			ok
 	Olmechi	Olmecs	Olmechi	Olmecs	ok
+	Mesoamerica antica	Ancient Mesoamerica	Mesoamerica	Mesoamerica	ok
 	Civiltà andine antiche	Ancient Andean civilisations	Civiltà andine	Andean civilizations	ok
 Sumeri	Città:	Cities			ok
 Sumeri	Uruk	Uruk	Uruk	Uruk	ok
@@ -52,11 +71,13 @@ Sumeri	Lagash	Lagash	Lagash	Lagash	ok
 Sumeri	Nippur	Nippur	Nippur	Nippur	ok
 Sumeri	Kish	Kish	Kish (città antica)	Kish (Sumer)	ok
 Sumeri	Umma	Umma	Umma (città antica)	Umma	ok
+Sumeri	Akkad	Akkad	Akkad (città antica)	Akkad (city)	ok
 Sumeri	Epoche:	Periods			ok
 Sumeri	Periodo di Uruk	Uruk period	Periodo di Uruk	Uruk period	ok
 Sumeri	Periodo protodinastico	Early Dynastic period	Periodo Protodinastico (Mesopotamia)	Early Dynastic Period (Mesopotamia)	ok
 Sumeri	Impero di Akkad	Akkadian Empire	Impero di Akkad	Akkadian Empire	ok
 Sumeri	Terza dinastia di Ur	Third Dynasty of Ur	Terza dinastia di Ur	Third Dynasty of Ur	ok
+Sumeri	Gutei	Gutians	Gutei	Gutians	ok
 Sumeri	Scrittura e testi:	Writing and texts			ok
 Sumeri	Cuneiforme	Cuneiform	Scrittura cuneiforme	Cuneiform	ok
 Sumeri	Tavolette d'argilla	Clay tablets	Tavoletta d'argilla	Clay tablet	ok
@@ -90,6 +111,7 @@ Babilonesi	Prima dinastia di Babilonia	First Dynasty of Babylon	Età paleo-babil
 Babilonesi	Cassiti	Kassites	Cassiti	Kassites	ok
 Babilonesi	Impero neobabilonese	Neo-Babylonian Empire	Impero neo-babilonese	Neo-Babylonian Empire	ok
 Babilonesi	Caduta di Babilonia	Fall of Babylon	Caduta di Babilonia	Fall of Babylon	ok
+Babilonesi	Caldei	Chaldea	Caldei	Chaldea	ok
 Babilonesi	Legge e società:	Law and society			ok
 Babilonesi	Codice di Hammurabi	Code of Hammurabi	Codice di Hammurabi	Code of Hammurabi	ok
 Babilonesi	Legge del taglione	Law of retaliation	Legge del taglione	Eye for an eye	ok
@@ -236,6 +258,7 @@ Ebrei	Esilio babilonese	Babylonian exile	Cattività babilonese	Babylonian captiv
 Ebrei	Giudea persiana	Persian Judah	Yehud (provincia storica)	Yehud (Persian province)	ok
 Ebrei	Asmonei	Hasmoneans	Asmonei	Hasmonean dynasty	ok
 Ebrei	Giudea romana	Roman Judaea	Giudea romana	Judaea (Roman province)	ok
+Ebrei	Periodo del Secondo Tempio	Second Temple period	Periodo del Secondo Tempio	Second Temple period	ok
 Ebrei	Religione:	Religion			ok
 Ebrei	Monoteismo	Monotheism	Monoteismo	Monotheism	ok
 Ebrei	YHWH	YHWH	Yahweh	Yahweh	ok
@@ -249,18 +272,30 @@ Ebrei	Bibbia ebraica	Hebrew Bible	Bibbia ebraica	Hebrew Bible	ok
 Ebrei	Septuaginta	Septuaginta	Septuaginta	Septuagint	ok
 Ebrei	Rotoli del Mar Morto	Dead Sea Scrolls	Manoscritti del Mar Morto	Dead Sea Scrolls	ok
 Ebrei	Mishnah	Mishnah	Mishnah	Mishnah	ok
+Ebrei	Antichità giudaiche	Antiquities of the Jews	Antichità giudaiche	Antiquities of the Jews	ok
 Ebrei	Gruppi:	Groups			ok
 Ebrei	Farisei	Pharisees	Farisei	Pharisees	ok
 Ebrei	Sadducei	Sadducees	Sadducei	Sadducees	ok
 Ebrei	Esseni	Essenes	Esseni	Essenes	ok
 Ebrei	Zeloti	Zealots	Zelota	Zealots	ok
 Ebrei	Samaritani	Samaritans	Samaritani	Samaritans	ok
+Ebrei	Israeliti	Israelites	Israeliti	Israelites	ok
 Ebrei	Rivolte e diaspora:	Revolts and diaspora			ok
 Ebrei	Rivolta dei Maccabei	Maccabean Revolt	Rivolta maccabea	Maccabean Revolt	ok
 Ebrei	Prima guerra giudaica	First Jewish–Roman War	Prima guerra giudaica	First Jewish–Roman War	ok
 Ebrei	Masada	Masada	Masada	Masada	ok
 Ebrei	Rivolta di Bar Kokhba	Bar Kokhba revolt	Terza guerra giudaica	Bar Kokhba Revolt	ok
 Ebrei	Diaspora ebraica	Jewish diaspora	Diaspora ebraica	Jewish diaspora	ok
+Ebrei	Guerre giudaiche	Jewish–Roman wars	Guerre giudaiche	Jewish–Roman wars	ok
+Ebrei	Luoghi:	Places			ok
+Ebrei	Gerusalemme	Jerusalem	Gerusalemme	Jerusalem	ok
+Ebrei	Silo	Shiloh	Silo (città antica)	Shiloh (biblical city)	ok
+Ebrei	Hebron	Hebron	Hebron	Hebron	ok
+Ebrei	Lachiš	Tel Lachish	Lachis	Tel Lachish	ok
+Ebrei	Samaria	Samaria	Samaria (città antica)	Samaria (ancient city)	ok
+Ebrei	Ascalona	Ascalon		Ascalon	ok
+Ebrei	Cesarea marittima	Caesarea Maritima	Cesarea marittima	Caesarea Maritima	ok
+Ebrei	Qumran	Qumran	Qumran	Qumran	ok
 Persiani	Impero:	Empire			ok
 Persiani	Impero achemenide	Achaemenid Empire	Impero achemenide	Achaemenid Empire	ok
 Persiani	Medi	Medes	Medi	Medes	ok
@@ -298,6 +333,7 @@ Persiani	Rivolta ionica	Ionian Revolt	Rivolta ionica	Ionian Revolt	ok
 Persiani	Guerre persiane	Greco-Persian Wars	Guerre persiane	Greco-Persian Wars	ok
 Persiani	Battaglia di Gaugamela	Battle of Gaugamela	Battaglia di Gaugamela	Battle of Gaugamela	ok
 Persiani	Spedizione dei Diecimila	March of the Ten Thousand	Diecimila (Anabasi)	Ten Thousand	ok
+Persiani	Anabasi di Senofonte	Xenophon's Anabasis	Anabasi (Senofonte)	Anabasis (Xenophon)	ok
 Parti e Sasanidi	Parti:	Parthians			ok
 Parti e Sasanidi	Impero partico	Parthian Empire	Impero partico	Parthian Empire	ok
 Parti e Sasanidi	Arsacidi	Arsacids	Impero partico	Parthian Empire	ok
@@ -338,8 +374,10 @@ Faraoni	Periodo predinastico	Predynastic Egypt	Egitto preistorico	Prehistoric Eg
 Faraoni	Antico Regno	Old Kingdom	Antico Regno (Egitto)	Old Kingdom of Egypt	ok
 Faraoni	Medio Regno	Middle Kingdom	Medio Regno (Egitto)	Middle Kingdom of Egypt	ok
 Faraoni	Nuovo Regno	New Kingdom	Nuovo Regno (Egitto)	New Kingdom of Egypt	ok
-Faraoni	Periodi intermedi	Intermediate periods	Primo periodo intermedio	First Intermediate Period of Egypt	ok
 Faraoni	Periodo tardo	Late Period	Periodo tardo dell'Egitto	Late Period of Egypt	ok
+Faraoni	Periodo protodinastico	Early Dynastic Period of Egypt	Periodo Protodinastico (Egitto)	Early Dynastic Period of Egypt	ok
+Faraoni	Secondo periodo intermedio	Second Intermediate Period of Egypt	Secondo periodo intermedio	Second Intermediate Period of Egypt	ok
+Faraoni	Terzo periodo intermedio	Third Intermediate Period of Egypt	Terzo periodo intermedio	Third Intermediate Period of Egypt	ok
 Faraoni	Potere:	Power			ok
 Faraoni	Corona dell'Alto e Basso Egitto	Pschent		Pschent	ok
 Faraoni	Visir	Vizier	Visir (antico Egitto)	Vizier (Ancient Egypt)	ok
@@ -355,13 +393,22 @@ Faraoni	Amon	Amun	Amon	Amun	ok
 Faraoni	Maat	Maat	Maat	Maat	ok
 Faraoni	Atonismo	Atenism	Atonismo	Atenism	ok
 Faraoni	Libro dei morti	Book of the Dead	Libro dei morti	Book of the Dead	ok
-Faraoni	Luoghi:	Places			ok
+Faraoni	Terre e città:	Lands and cities			ok
 Faraoni	Menfi	Memphis	Menfi (Egitto)	Memphis, Egypt	ok
 Faraoni	Tebe	Thebes	Tebe (Egitto)	Thebes, Egypt	ok
+Faraoni	Amarna	Amarna	Amarna	Amarna	ok
+Faraoni	Alto Egitto	Upper Egypt	Alto Egitto	Upper Egypt	ok
+Faraoni	Basso Egitto	Lower Egypt	Basso Egitto	Lower Egypt	ok
+Faraoni	Eliopoli	Heliopolis	Eliopoli	Heliopolis (ancient Egypt)	ok
+Faraoni	Avaris	Avaris	Avaris	Avaris	ok
+Faraoni	Delta del Nilo	Nile Delta	Delta del Nilo	Nile Delta	ok
+Faraoni	Monumenti:	Monuments			ok
 Faraoni	Valle dei Re	Valley of the Kings	Valle dei Re	Valley of the Kings	ok
 Faraoni	Abu Simbel	Abu Simbel	Abu Simbel	Abu Simbel	ok
 Faraoni	Tempio di Karnak	Karnak	Complesso templare di Karnak	Karnak	ok
-Faraoni	Amarna	Amarna	Amarna	Amarna	ok
+Faraoni	Tempio di Luxor	Luxor Temple	Tempio di Luxor	Luxor Temple	ok
+Faraoni	Ramesseum	Ramesseum	Ramesseum	Ramesseum	ok
+Faraoni	Obelisco	Obelisk	Obelisco	Obelisk	ok
 Faraoni	Vicende:	Events			ok
 Faraoni	Unificazione dell'Egitto	Unification of Egypt		Upper and Lower Egypt	ok
 Faraoni	Hyksos	Hyksos	Hyksos	Hyksos	ok
@@ -369,6 +416,7 @@ Faraoni	Battaglia di Megiddo	Battle of Megiddo	Battaglia di Megiddo (XV secolo a
 Faraoni	Battaglia di Qadeš	Battle of Kadesh	Battaglia di Qadeš	Battle of Kadesh	ok
 Faraoni	Popoli del Mare	Sea Peoples	Popoli del mare	Sea Peoples	ok
 Faraoni	Faraoni neri	Black pharaohs	XXV dinastia egizia	Twenty-fifth Dynasty of Egypt	ok
+Faraoni	Primo periodo intermedio	First Intermediate Period of Egypt	Primo periodo intermedio	First Intermediate Period of Egypt	ok
 Faraoni	Vita quotidiana:	Daily life			ok
 Faraoni	Piena del Nilo	Flooding of the Nile		Flooding of the Nile	ok
 Faraoni	Papiro	Papyrus	Papiro	Papyrus	ok
@@ -692,6 +740,7 @@ Alessandro Magno	Assedio di Tiro	Siege of Tyre	Assedio di Tiro (332 a.C.)	Siege 
 Alessandro Magno	Battaglia di Gaugamela	Battle of Gaugamela	Battaglia di Gaugamela	Battle of Gaugamela	ok
 Alessandro Magno	Incendio di Persepoli	Burning of Persepolis	Persepoli	Persepolis	ok
 Alessandro Magno	Battaglia dell'Idaspe	Battle of the Hydaspes	Battaglia dell'Idaspe	Battle of the Hydaspes	ok
+Alessandro Magno	Guerre di Alessandro Magno	Wars of Alexander the Great		Wars of Alexander the Great	ok
 Alessandro Magno	Esercito:	Army			ok
 Alessandro Magno	Falange macedone	Macedonian phalanx	Falange macedone	Macedonian phalanx	ok
 Alessandro Magno	Sarissa	Sarissa	Sarissa	Sarissa	ok
@@ -716,6 +765,7 @@ Alessandro Magno	Tomba di Alessandro	Tomb of Alexander the Great	Tomba di Alessa
 Alessandro Magno	Romanzo di Alessandro	Alexander Romance	Romanzo di Alessandro	Alexander Romance	ok
 Alessandro Magno	Mosaico di Alessandro	Alexander Mosaic	Battaglia di Isso (mosaico)	Alexander Mosaic	ok
 Alessandro Magno	Ellenismo	Hellenistic period	Ellenismo	Hellenistic period	ok
+Alessandro Magno	Battaglia di Ipso	Battle of Ipsus	Battaglia di Ipso	Battle of Ipsus	ok
 Ellenismo	Regni:	Kingdoms			ok
 Ellenismo	Impero seleucide	Seleucid Empire	Impero seleucide	Seleucid Empire	ok
 Ellenismo	Regno tolemaico	Ptolemaic Kingdom	Egitto tolemaico	Ptolemaic Kingdom	ok
@@ -731,6 +781,8 @@ Ellenismo	Antiochia	Antioch	Antiochia di Siria	Antioch	ok
 Ellenismo	Rodi	Rhodes	Rodi	Rhodes	ok
 Ellenismo	Delo	Delos	Delo	Delos	ok
 Ellenismo	Ai Khanoum	Ai-Khanoum	Ai-Khanum	Ai-Khanoum	ok
+Ellenismo	Pergamo	Pergamon	Pergamo	Pergamon	ok
+Ellenismo	Nicomedia	Nicomedia	Nicomedia	Nicomedia	ok
 Ellenismo	Cultura:	Culture			ok
 Ellenismo	Koinè	Koine Greek	Koinè	Koine Greek	ok
 Ellenismo	Ellenizzazione	Hellenization	Ellenizzazione	Hellenization	ok
@@ -823,6 +875,7 @@ Repubblica romana	Guerre sannitiche	Samnite Wars	Guerre sannitiche	Samnite Wars	
 Repubblica romana	Guerra contro Pirro	War against Pyrrhus	Guerre pirriche	Pyrrhic War	ok
 Repubblica romana	Guerre macedoniche	Macedonian Wars	Guerre macedoniche	Macedonian Wars	ok
 Repubblica romana	Province romane	Roman provinces	Provincia (storia romana)	Roman province	ok
+Repubblica romana	Conquista romana dell'Italia	Roman expansion in Italy		Roman expansion in Italy	ok
 Repubblica romana	Esercito e strade:	Army and roads			ok
 Repubblica romana	Legione romana	Roman legion	Legione romana	Roman legion	ok
 Repubblica romana	Manipolo	Maniple	Manipolo (storia romana)	Maniple (military unit)	ok
@@ -835,6 +888,15 @@ Repubblica romana	Proscrizioni	Proscription	Proscrizione	Proscription	ok
 Repubblica romana	Congiura di Catilina	Catilinarian conspiracy	Congiura di Catilina	Catilinarian conspiracy	ok
 Repubblica romana	Primo triumvirato	First Triumvirate	Primo triumvirato	First Triumvirate	ok
 Repubblica romana	Secondo triumvirato	Second Triumvirate	Secondo triumvirato	Second Triumvirate	ok
+Repubblica romana	Crisi della Repubblica romana	Crisis of the Roman Republic		Crisis of the Roman Republic	ok
+Repubblica romana	Dai re alla Repubblica:	From the kings to the Republic			ok
+Repubblica romana	Fondazione di Roma	Founding of Rome	Fondazione di Roma	Founding of Rome	ok
+Repubblica romana	Latini	Latins	Latini	Latins (Italic tribe)	ok
+Repubblica romana	Sette colli di Roma	Seven hills of Rome	Sette colli di Roma	Seven hills of Rome	ok
+Repubblica romana	Età regia di Roma	Roman Kingdom	Età regia di Roma	Roman Kingdom	ok
+Repubblica romana	Re di Roma	King of Rome	Rex (storia romana)	King of Rome	ok
+Repubblica romana	Costituzione serviana	Servian constitution		Servian constitution	ok
+Repubblica romana	Cacciata dei Tarquini	Overthrow of the Roman monarchy		Overthrow of the Roman monarchy	ok
 Guerre puniche	Prima guerra:	First war			ok
 Guerre puniche	Mamertini	Mamertines	Mamertini	Mamertines	ok
 Guerre puniche	Battaglia di Milazzo	Battle of Mylae	Battaglia di Milazzo (260 a.C.)	Battle of Mylae	ok
@@ -888,6 +950,7 @@ Giulio Cesare	Battaglia di Tapso	Battle of Thapsus	Battaglia di Tapso	Battle of 
 Giulio Cesare	Battaglia di Munda	Battle of Munda	Battaglia di Munda (45 a.C.)	Battle of Munda	ok
 Giulio Cesare	Battaglia di Zela	Battle of Zela	Battaglia di Zela (47 a.C.)	Battle of Zela (47 BC)	ok
 Giulio Cesare	De bello civili	De bello civili	Commentarii de bello civili	Commentarii de Bello Civili	ok
+Giulio Cesare	Guerra civile tra Cesare e Pompeo	Caesar's civil war	Guerra civile romana (49-45 a.C.)	Caesar's civil war	ok
 Giulio Cesare	Governo:	Rule			ok
 Giulio Cesare	Dittatore perpetuo	Dictator perpetuo		Dictator perpetuo	ok
 Giulio Cesare	Calendario giuliano	Julian calendar	Calendario giuliano	Julian calendar	ok
@@ -906,6 +969,8 @@ Augusto	Battaglia di Filippi	Battle of Philippi	Battaglia di Filippi	Battle of P
 Augusto	Battaglia di Nauloco	Battle of Naulochus	Battaglia di Nauloco	Battle of Naulochus	ok
 Augusto	Battaglia di Azio	Battle of Actium	Battaglia di Azio	Battle of Actium	ok
 Augusto	Annessione dell'Egitto	Annexation of Egypt	Egitto (provincia romana)	Roman Egypt	ok
+Augusto	Guerra contro i cesaricidi	Liberators' civil war		Liberators' civil war	ok
+Augusto	Guerra di Azio	War of Actium	Guerra civile romana (44-31 a.C.)	War of Actium	ok
 Augusto	Principato:	Principate			ok
 Augusto	Princeps	Princeps	Princeps (storia romana)	Princeps	ok
 Augusto	Imperium proconsolare	Proconsular imperium	Imperium	Imperium	ok
@@ -944,6 +1009,7 @@ Impero romano	Imperatori adottivi	Five Good Emperors		Nerva–Antonine dynasty	o
 Impero romano	Dinastia severiana	Severan dynasty	Dinastia dei Severi	Severan dynasty	ok
 Impero romano	Anarchia militare	Military anarchy	Crisi del III secolo	Crisis of the Third Century	ok
 Impero romano	Tetrarchia	Tetrarchy	Tetrarchia di Diocleziano	Tetrarchy	ok
+Impero romano	Imperatore romano	Roman emperor	Imperatore romano	Roman emperor	ok
 Impero romano	Confini:	Frontiers			ok
 Impero romano	Limes	Limes	Limes (storia romana)	Limes (Roman Empire)	ok
 Impero romano	Vallo di Adriano	Hadrian's Wall	Vallo di Adriano	Hadrian's Wall	ok
@@ -977,6 +1043,14 @@ Impero romano	Nascita del cristianesimo	Rise of Christianity		Christianity in th
 Impero romano	Persecuzioni dei cristiani	Persecution of Christians	Persecuzione dei cristiani nell'Impero romano	Persecution of Christians in the Roman Empire	ok
 Impero romano	Editto di Milano	Edict of Milan	Editto di Milano	Edict of Milan	ok
 Impero romano	Primo concilio di Nicea	First Council of Nicaea	Concilio di Nicea I	First Council of Nicaea	ok
+Impero romano	Costantino e il cristianesimo	Constantine the Great and Christianity		Constantine the Great and Christianity	ok
+Impero romano	Eventi:	Events			ok
+Impero romano	Grande incendio di Roma	Great Fire of Rome	Grande incendio di Roma	Great Fire of Rome	ok
+Impero romano	Anno dei quattro imperatori	Year of the Four Emperors	Guerra civile romana (68-69)	Year of the Four Emperors	ok
+Impero romano	Eruzione del Vesuvio del 79	Eruption of Mount Vesuvius in 79 AD	Eruzione del Vesuvio del 79	Eruption of Mount Vesuvius in 79 AD	ok
+Impero romano	Guerre marcomanniche	Marcomannic Wars	Guerre marcomanniche	Marcomannic Wars	ok
+Impero romano	Impero delle Gallie	Gallic Empire	Impero delle Gallie	Gallic Empire	ok
+Impero romano	Regno di Palmira	Palmyrene Empire	Regno di Palmira	Palmyrene Empire	ok
 Caduta dell'Impero romano	Crisi interna:	Internal crisis			ok
 Caduta dell'Impero romano	Crisi del terzo secolo	Crisis of the Third Century	Crisi del III secolo	Crisis of the Third Century	ok
 Caduta dell'Impero romano	Inflazione	Inflation	Monetazione romana	Roman currency	ok
@@ -991,6 +1065,7 @@ Caduta dell'Impero romano	Unni	Huns	Unni	Huns	ok
 Caduta dell'Impero romano	Franchi	Franks	Franchi	Franks	ok
 Caduta dell'Impero romano	Burgundi	Burgundians	Burgundi	Burgundians	ok
 Caduta dell'Impero romano	Alani	Alans	Alani	Alans	ok
+Caduta dell'Impero romano	Barbari	Barbarian	Barbaro	Barbarian	ok
 Caduta dell'Impero romano	Battaglie e sacchi:	Battles and sacks			ok
 Caduta dell'Impero romano	Battaglia di Adrianopoli	Battle of Adrianople	Battaglia di Adrianopoli (378)	Battle of Adrianople	ok
 Caduta dell'Impero romano	Attraversamento del Reno	Crossing of the Rhine	Attraversamento del Reno	Crossing of the Rhine	ok
@@ -1003,6 +1078,7 @@ Caduta dell'Impero romano	Ravenna	Ravenna	Ravenna	Ravenna	ok
 Caduta dell'Impero romano	Deposizione di Romolo Augusto	Deposition of Romulus Augustulus		Deposition of Romulus Augustus	ok
 Caduta dell'Impero romano	Regni romano-barbarici	Barbarian kingdoms	Regni romano-barbarici	Barbarian kingdoms	ok
 Caduta dell'Impero romano	Regno di Odoacre	Kingdom of Odoacer	Odoacre	Odoacer	ok
+Caduta dell'Impero romano	Impero romano d'Occidente	Western Roman Empire	Impero romano d'Occidente	Western Roman Empire	ok
 Caduta dell'Impero romano	Continuità:	Continuity			ok
 Caduta dell'Impero romano	Impero romano d'Oriente	Eastern Roman Empire	Impero bizantino	Byzantine Empire	ok
 Caduta dell'Impero romano	Costantinopoli	Constantinople	Costantinopoli	Constantinople	ok
@@ -1169,6 +1245,7 @@ Dinastia Han	Missione di Zhang Qian	Zhang Qian's mission	Zhang Qian	Zhang Qian	o
 Dinastia Han	Regioni occidentali	Western Regions	Xiyu	Western Regions	ok
 Dinastia Han	Commanderie in Corea	Commanderies in Korea	Quattro comanderie di Han	Four Commanderies of Han	ok
 Dinastia Han	Nanyue	Nanyue	Nanyue	Nanyue	ok
+Dinastia Han	Espansione verso sud	Southward expansion of the Han dynasty		Southward expansion of the Han dynasty	ok
 Dinastia Han	Invenzioni:	Inventions			ok
 Dinastia Han	Carta	Paper		History of paper	ok
 Dinastia Han	Sismoscopio di Zhang Heng	Zhang Heng's seismoscope	Zhang Heng	Zhang Heng	ok
@@ -1188,6 +1265,8 @@ Dinastia Han	Rivolta dei Turbanti Gialli	Yellow Turban Rebellion	Rivolta dei Tur
 Dinastia Han	Battaglia delle Scogliere Rosse	Battle of Red Cliffs	Battaglia di Chibi	Battle of Red Cliffs	ok
 Dinastia Han	Tre Regni	Three Kingdoms	Tre Regni	Three Kingdoms	ok
 Dinastia Han	Sopracciglia rosse	Red Eyebrows		Red Eyebrows	ok
+Dinastia Han	Rivolta dei Sette Regni	Rebellion of the Seven States	Rivolta dei Sette Regni	Rebellion of the Seven States	ok
+Dinastia Han	Fine della dinastia Han	End of the Han dynasty		End of the Han dynasty	ok
 Impero Gupta	Governo:	Government			ok
 Impero Gupta	Pataliputra	Pataliputra	Pataliputra	Pataliputra	ok
 Impero Gupta	Pilastro di Allahabad	Allahabad Pillar		Allahabad Pillar	ok
@@ -1494,3 +1573,635 @@ Civiltà andine antiche	Foglia di coca	Coca leaf		Coca	ok
 Civiltà andine antiche	Dio dei bastoni	Staff God	Dio dei bastoni	Staff God	ok
 Civiltà andine antiche	Trapanazione del cranio	Skull trepanation	Trapanazione del cranio	Trepanning	ok
 Civiltà andine antiche	Ayllu	Ayllu	Ayllu	Ayllu	ok
+Civiltà andine antiche	Colombia ed Ecuador:	Colombia and Ecuador			ok
+Civiltà andine antiche	Cultura Chorrera	Chorrera culture		Chorrera culture	ok
+Civiltà andine antiche	Cultura Tumaco-La Tolita	Tumaco-La Tolita culture		Tumaco-La Tolita culture	ok
+Civiltà andine antiche	Cultura San Agustín	San Agustín culture		San Agustín culture	ok
+Civiltà andine antiche	Tierradentro	Tierradentro	Tierradentro	Tierradentro	ok
+Civiltà andine antiche	Cultura Calima	Calima culture		Calima culture	ok
+Civiltà andine antiche	Quimbaya	Quimbaya civilization		Quimbaya	ok
+Siria e Canaan	Città:	Cities			ok
+Siria e Canaan	Tell Brak	Tell Brak	Tell Brak	Tell Brak	ok
+Siria e Canaan	Ebla	Ebla	Ebla	Ebla	ok
+Siria e Canaan	Mari	Mari, Syria	Mari (città antica)	Mari, Syria	ok
+Siria e Canaan	Alalakh	Alalakh	Alalakh	Alalakh	ok
+Siria e Canaan	Qatna	Qatna	Qatna	Qatna	ok
+Siria e Canaan	Urkeš	Urkesh	Urkesh	Urkesh	ok
+Siria e Canaan	Emar	Emar	Emar	Emar	ok
+Siria e Canaan	Ugarit	Ugarit	Ugarit	Ugarit	ok
+Siria e Canaan	Popoli e terre:	Peoples and lands			ok
+Siria e Canaan	Canaan	Canaan	Canaan	Canaan	ok
+Siria e Canaan	Amorrei	Amorites	Amorrei	Amorites	ok
+Siria e Canaan	Aramei	Arameans	Aramei	Arameans	ok
+Siria e Canaan	Filistei	Philistines	Filistei	Philistines	ok
+Siria e Canaan	Moab	Moab	Moab	Moab	ok
+Siria e Canaan	Edom	Edom	Idumea	Edom	ok
+Siria e Canaan	Ammon	Ammon		Ammon	ok
+Siria e Canaan	Regni:	Kingdoms			ok
+Siria e Canaan	Yamhad	Yamhad	Yamkhad	Yamhad	ok
+Siria e Canaan	Amurru	Amurru kingdom	Regno di Amurru	Amurru kingdom	ok
+Siria e Canaan	Aram-Damasco	Aram-Damascus	Aram-Damasco	Aram-Damascus	ok
+Siria e Canaan	Sam'al	Samʾal		Samʾal	ok
+Siria e Canaan	Bit Adini	Bit Adini		Bit Adini	ok
+Siria e Canaan	Testi:	Texts			ok
+Siria e Canaan	Tavolette di Ebla	Ebla tablets	Archivi reali di Ebla	Ebla tablets	ok
+Siria e Canaan	Statua di Idrimi	Statue of Idrimi		Statue of Idrimi	ok
+Siria e Canaan	Alfabeto ugaritico	Ugaritic alphabet	Alfabeto ugaritico	Ugaritic alphabet	ok
+Siria e Canaan	Ciclo di Baal	Baal Cycle	Ciclo di Baal	Baal Cycle	ok
+Siria e Canaan	Stele di Mesha	Mesha Stele	Stele di Mesha	Mesha Stele	ok
+Siria e Canaan	Stele di Tel Dan	Tel Dan stele	Stele di Tel Dan	Tel Dan stele	ok
+Siria e Canaan	Alfabeto aramaico	Aramaic alphabet	Alfabeto aramaico	Aramaic alphabet	ok
+Siria e Canaan	Lingue:	Languages			ok
+Siria e Canaan	Lingua eblaita	Eblaite language	Lingua eblaita	Eblaite language	ok
+Siria e Canaan	Lingua amorrea	Amorite language	Lingua amorrea	Amorite language	ok
+Siria e Canaan	Lingua ugaritica	Ugaritic	Lingua ugaritica	Ugaritic	ok
+Siria e Canaan	Lingue cananaiche	Canaanite languages	Lingue cananaiche	Canaanite languages	ok
+Siria e Canaan	Lingua aramaica	Aramaic	Lingua aramaica	Aramaic	ok
+Siria e Canaan	Dei:	Gods			ok
+Siria e Canaan	El	El	El (divinità)	El (deity)	ok
+Siria e Canaan	Baal	Baal	Baal	Baal	ok
+Siria e Canaan	Hadad	Hadad	Hadad	Hadad	ok
+Siria e Canaan	Asherah	Asherah	Asherah	Asherah	ok
+Siria e Canaan	Anat	Anat	Anat	Anat	ok
+Siria e Canaan	Mot	Mot	Mot (divinità)	Mot (god)	ok
+Siria e Canaan	Yam	Yam	Yam (divinità)	Yam (god)	ok
+Anatolia e Caucaso antichi	Hurriti e Urartu:	Hurrians and Urartu			ok
+Anatolia e Caucaso antichi	Hurriti	Hurrians	Hurriti	Hurrians	ok
+Anatolia e Caucaso antichi	Mitanni	Mitanni	Mitanni	Mitanni	ok
+Anatolia e Caucaso antichi	Lingua hurrita	Hurrian language	Lingua hurrita	Hurrian language	ok
+Anatolia e Caucaso antichi	Nairi	Nairi	Nairi	Nairi	ok
+Anatolia e Caucaso antichi	Urartu	Urartu	Urartu	Urartu	ok
+Anatolia e Caucaso antichi	Tušpa	Tushpa		Tushpa	ok
+Anatolia e Caucaso antichi	Lingua urartea	Urartian language	Lingua urartea	Urartian language	ok
+Anatolia e Caucaso antichi	Regni anatolici:	Anatolian kingdoms			ok
+Anatolia e Caucaso antichi	Frigia	Phrygia	Frigia	Phrygia	ok
+Anatolia e Caucaso antichi	Lidia	Lydia	Lidia	Lydia	ok
+Anatolia e Caucaso antichi	Caria	Caria	Caria	Caria	ok
+Anatolia e Caucaso antichi	Licia	Lycia	Licia	Lycia	ok
+Anatolia e Caucaso antichi	Cilicia	Cilicia	Cilicia	Cilicia	ok
+Anatolia e Caucaso antichi	Bitinia	Bithynia	Bitinia	Bithynia	ok
+Anatolia e Caucaso antichi	Cappadocia	Kingdom of Cappadocia	Regno di Cappadocia	Kingdom of Cappadocia	ok
+Anatolia e Caucaso antichi	Galazia	Galatia	Galazia	Galatia	ok
+Anatolia e Caucaso antichi	Luoghi:	Places			ok
+Anatolia e Caucaso antichi	Gordio	Gordion	Gordio (città antica)	Gordion	ok
+Anatolia e Caucaso antichi	Sardi	Sardis	Sardi (città antica)	Sardis	ok
+Anatolia e Caucaso antichi	Xanto	Xanthos	Xanthos	Xanthos	ok
+Anatolia e Caucaso antichi	Alicarnasso	Halicarnassus	Alicarnasso	Halicarnassus	ok
+Anatolia e Caucaso antichi	Mausoleo di Alicarnasso	Mausoleum at Halicarnassus	Mausoleo di Alicarnasso	Mausoleum at Halicarnassus	ok
+Anatolia e Caucaso antichi	Nemrut Dağı	Mount Nemrut	Nemrut Dağı	Mount Nemrut	ok
+Anatolia e Caucaso antichi	Armenia:	Armenia			ok
+Anatolia e Caucaso antichi	Regno d'Armenia	Greater Armenia	Regno d'Armenia	Greater Armenia (kingdom)	ok
+Anatolia e Caucaso antichi	Dinastia artasside	Artaxiad dynasty	Dinastia artasside	Artaxiad dynasty	ok
+Anatolia e Caucaso antichi	Dinastia arsacide d'Armenia	Arsacid dynasty of Armenia	Arsacidi d'Armenia	Arsacid dynasty of Armenia	ok
+Anatolia e Caucaso antichi	Tigranocerta	Tigranocerta	Tigranocerta	Tigranocerta	ok
+Anatolia e Caucaso antichi	Sofene	Sophene		Sophene	ok
+Anatolia e Caucaso antichi	Gordiene	Gordyene	Gordiene	Gordyene	ok
+Anatolia e Caucaso antichi	Tempio di Garni	Temple of Garni	Tempio di Garni	Garni Temple	ok
+Anatolia e Caucaso antichi	Alfabeto armeno	Armenian alphabet	Alfabeto armeno	Armenian alphabet	ok
+Anatolia e Caucaso antichi	Caucaso:	Caucasus			ok
+Anatolia e Caucaso antichi	Cultura di Koban	Koban culture	Cultura di Koban	Koban culture	ok
+Anatolia e Caucaso antichi	Colchide	Colchis	Colchide	Colchis	ok
+Anatolia e Caucaso antichi	Regno di Iberia	Kingdom of Iberia	Regno di Iberia	Kingdom of Iberia	ok
+Anatolia e Caucaso antichi	Mtskheta	Mtskheta	Mtskheta	Mtskheta	ok
+Anatolia e Caucaso antichi	Albania caucasica	Caucasian Albania	Albania caucasica	Caucasian Albania	ok
+Anatolia e Caucaso antichi	Lazica	Lazica	Lazica	Lazica	ok
+Anatolia e Caucaso antichi	Culti e miti:	Cults and myths			ok
+Anatolia e Caucaso antichi	Cibele	Cybele	Cibele	Cybele	ok
+Anatolia e Caucaso antichi	Attis	Attis	Attis	Attis	ok
+Anatolia e Caucaso antichi	Mida	Midas	Mida	Midas	ok
+Anatolia e Caucaso antichi	Vello d'oro	Golden Fleece	Vello d'oro	Golden Fleece	ok
+Arabia antica	Regni del sud:	Southern kingdoms			ok
+Arabia antica	Regno di Saba	Sheba	Regno di Saba	Sheba	ok
+Arabia antica	Ma'in	Ma'in	Minei	Ma'in	ok
+Arabia antica	Qataban	Qataban	Qataban	Qataban	ok
+Arabia antica	Himyar	Himyarite Kingdom	Himyar	Himyar	ok
+Arabia antica	Regni del nord:	Northern kingdoms			ok
+Arabia antica	Qedariti	Qedarites	Kedariti	Qedarites	ok
+Arabia antica	Lihyan	Lihyan	Lihyaniti	Lihyan	ok
+Arabia antica	Regno nabateo	Nabataean Kingdom	Regno nabateo	Nabataean Kingdom	ok
+Arabia antica	Lakhmidi	Lakhmid kingdom	Lakhmidi	Lakhmid kingdom	ok
+Arabia antica	Ghassanidi	Ghassanids	Ghassanidi	Ghassanids	ok
+Arabia antica	Regno di Kinda	Kingdom of Kinda	Kinda	Kingdom of Kinda	ok
+Arabia antica	Golfo:	Gulf			ok
+Arabia antica	Dilmun	Dilmun	Dilmun	Dilmun	ok
+Arabia antica	Magan	Magan	Magan	Magan (civilization)	ok
+Arabia antica	Cultura Umm al-Nar	Umm Al Nar culture	Cultura di Umm Al Nar	Umm Al Nar culture	ok
+Arabia antica	Tumuli di Dilmun	Dilmun Burial Mounds	Tumuli sepolcrali della cultura Dilmun	Dilmun Burial Mounds	ok
+Arabia antica	Qal'at al-Bahrain	Qal'at al-Bahrain	Qal'at al-Bahrain	Qal'at al-Bahrain	ok
+Arabia antica	Gerrha	Gerrha	Gerrha	Gerrha	ok
+Arabia antica	Città:	Cities			ok
+Arabia antica	Petra	Petra	Petra (Giordania)	Petra	ok
+Arabia antica	Hegra	Hegra	Mada'in Salih	Hegra	ok
+Arabia antica	Tayma	Tayma	Tayma	Tayma	ok
+Arabia antica	Palmira	Palmyra	Palmira	Palmyra	ok
+Arabia antica	Ma'rib	Marib	Ma'rib	Marib	ok
+Arabia antica	Qaryat al-Faw	Qaryat al-Faw	Qaryat al-Faw	Qaryat al-Faw	ok
+Arabia antica	Commerci e acqua:	Trade and water			ok
+Arabia antica	Via dell'incenso	Incense trade route	Via dell'incenso	Incense trade route	ok
+Arabia antica	Franchincenso	Frankincense	Franchincenso	Frankincense	ok
+Arabia antica	Mirra	Myrrh	Mirra	Myrrh	ok
+Arabia antica	Dromedario	Dromedary	Camelus dromedarius	Dromedary	ok
+Arabia antica	Diga di Ma'rib	Marib Dam		Marib Dam	ok
+Arabia antica	Scritture e dei:	Scripts and gods			ok
+Arabia antica	Alfabeto sudarabico	Ancient South Arabian script	Alfabeto musnad	Ancient South Arabian script	ok
+Arabia antica	Alfabeto nabateo	Nabataean script	Alfabeto nabateo	Nabataean script	ok
+Arabia antica	Almaqah	Almaqah	Almaqah	Almaqah	ok
+Arabia antica	Dushara	Dushara	Dushara	Dushara	ok
+Arabia antica	Hubal	Hubal	Hubal	Hubal	ok
+Arabia antica	Al-Lat	Al-Lat	Allat	Al-Lat	ok
+Colonie greche	Istituzioni:	Institutions			ok
+Colonie greche	Ecista	Oikistes	Ecista	Oikistes	ok
+Colonie greche	Cleruchia	Cleruchy	Cleruchia	Cleruchy	ok
+Colonie greche	Emporio	Emporium	Emporio	Emporium (antiquity)	ok
+Colonie greche	Magna Grecia:	Magna Graecia			ok
+Colonie greche	Cuma	Cumae	Cuma	Cumae	ok
+Colonie greche	Parco archeologico di Sibari	Sybaris	Parco archeologico di Sibari	Sybaris	ok
+Colonie greche	Crotone	Crotone	Crotone	Crotone	ok
+Colonie greche	Metaponto	Metapontum	Metaponto (sito archeologico)	Metapontum	ok
+Colonie greche	Locri Epizefiri	Epizephyrian Locris	Locri Epizefiri	Epizephyrian Locris	ok
+Colonie greche	Poseidonia	Paestum	Paestum	Paestum	ok
+Colonie greche	Elea	Velia	Velia (città antica)	Velia	ok
+Colonie greche	Sicilia:	Sicily			ok
+Colonie greche	Naxos	Naxos	Naxos (Sicilia)	Naxos (Sicily)	ok
+Colonie greche	Siracusa	Syracuse, Sicily	Siracusa	Syracuse, Sicily	ok
+Colonie greche	Megara Iblea	Megara Hyblaea	Megara Iblea	Megara Hyblaea	ok
+Colonie greche	Gela	Gela	Gela	Gela	ok
+Colonie greche	Selinunte	Selinunte	Selinunte	Selinunte	ok
+Colonie greche	Imera	Himera	Imera (città antica)	Himera	ok
+Colonie greche	Agrigento	Agrigento	Agrigento	Agrigento	ok
+Colonie greche	Asia Minore:	Asia Minor			ok
+Colonie greche	Smirne	Smyrna		Smyrna	ok
+Colonie greche	Mileto	Miletus	Mileto (Asia Minore)	Miletus	ok
+Colonie greche	Efeso	Ephesus	Efeso	Ephesus	ok
+Colonie greche	Focea	Phocaea	Focea	Phocaea	ok
+Colonie greche	Priene	Priene	Priene	Priene	ok
+Colonie greche	Lega ionica	Ionian League	Lega ionica	Ionian League	ok
+Colonie greche	Mar Nero:	Black Sea			ok
+Colonie greche	Bisanzio	Byzantium	Bisanzio	Byzantium	ok
+Colonie greche	Olbia Pontica	Pontic Olbia	Olbia Pontica	Pontic Olbia	ok
+Colonie greche	Panticapeo	Panticapaeum	Panticapeo	Pantikapaion	ok
+Colonie greche	Chersoneso Taurica	Chersonesus	Chersoneso Taurica	Chersonesus	ok
+Colonie greche	Regno del Bosforo Cimmerio	Bosporan Kingdom	Regno del Bosforo Cimmerio	Bosporan Kingdom	ok
+Colonie greche	Africa e Occidente:	Africa and the West			ok
+Colonie greche	Cirene	Cyrene, Libya	Cirene	Cyrene, Libya	ok
+Colonie greche	Naucrati	Naucratis	Naucrati	Naucratis	ok
+Colonie greche	Massalia	Massalia	Massalia	Massalia	ok
+Colonie greche	Alalia	Aléria	Aleria	Aléria	ok
+Colonie greche	Ampurias	Empúries	Empúries	Empúries	ok
+Province romane	Conquista:	Conquest			ok
+Province romane	Conquista della penisola iberica	Roman conquest of the Iberian Peninsula	Conquista romana della penisola iberica	Roman conquest of the Iberian Peninsula	ok
+Province romane	Guerre galliche	Gallic Wars	Conquista della Gallia	Gallic Wars	ok
+Province romane	Conquista della Britannia	Roman conquest of Britain	Conquista della Britannia	Roman conquest of Britain	ok
+Province romane	Guerre daciche di Traiano	Trajan's Dacian Wars	Conquista della Dacia	Trajan's Dacian Wars	ok
+Province romane	Rivolta di Boudicca	Boudican revolt	Rivolta di Boudicca	Boudican revolt	ok
+Province romane	Rivolta batava	Revolt of the Batavi	Rivolta batava	Revolt of the Batavi	ok
+Province romane	Europa:	Europe			ok
+Province romane	Hispania	Hispania	Spagna romana	Hispania	ok
+Province romane	Gallia romana	Roman Gaul		Roman Gaul	ok
+Province romane	Britannia	Roman Britain	Britannia (provincia romana)	Roman Britain	ok
+Province romane	Germania inferiore	Germania Inferior	Germania inferiore	Germania Inferior	ok
+Province romane	Pannonia	Pannonia	Pannonia (provincia romana)	Pannonia	ok
+Province romane	Illirico	Illyricum	Illyricum	Illyricum (Roman province)	ok
+Province romane	Dacia romana	Roman Dacia	Dacia (provincia romana)	Roman Dacia	ok
+Province romane	Acaia	Achaia	Acaia (provincia romana)	Achaia (Roman province)	ok
+Province romane	Oriente:	East			ok
+Province romane	Asia	Asia	Asia (provincia romana)	Asia (Roman province)	ok
+Province romane	Bitinia e Ponto	Bithynia and Pontus	Bitinia e Ponto	Bithynia and Pontus	ok
+Province romane	Galazia romana	Galatia	Galazia (provincia romana)	Galatia (Roman province)	ok
+Province romane	Siria romana	Roman Syria	Siria (provincia romana)	Roman Syria	ok
+Province romane	Giudea	Judaea	Giudea romana	Judaea (Roman province)	ok
+Province romane	Arabia Petrea	Arabia Petraea	Arabia (provincia romana)	Arabia Petraea	ok
+Province romane	Africa:	Africa			ok
+Province romane	Africa proconsolare	Africa	Africa (provincia romana)	Africa (Roman province)	ok
+Province romane	Tunisia romana	Roman-era Tunisia		History of Roman-era Tunisia	ok
+Province romane	Numidia	Numidia		Numidia (Roman province)	ok
+Province romane	Mauretania	Mauretania	Mauretania	Mauretania	ok
+Province romane	Creta e Cirene	Crete and Cyrenaica	Creta e Cirenaica	Crete and Cyrenaica	ok
+Province romane	Egitto romano	Roman Egypt	Egitto (provincia romana)	Roman Egypt	ok
+Province romane	Città:	Cities			ok
+Province romane	Londinium	Londinium	Londinium	Londinium	ok
+Province romane	Lutezia	Lutetia	Lutezia	Lutetia	ok
+Province romane	Lugdunum	Lugdunum	Lugdunum	Lugdunum	ok
+Province romane	Augusta Treverorum	Augusta Treverorum	Augusta Treverorum	Augusta Treverorum	ok
+Province romane	Vindobona	Vindobona	Vindobona	Vindobona	ok
+Province romane	Tarraco	Tarraco	Tarraco	Tarraco	ok
+Province romane	Emerita Augusta	Emerita Augusta		Augusta Emerita	ok
+Province romane	Governo:	Government			ok
+Province romane	Governatore romano	Roman governor	Governatore provinciale romano	Roman governor	ok
+Province romane	Proconsole	Proconsul	Proconsole	Proconsul	ok
+Province romane	Legato	Legatus	Legatus	Legate (ancient Rome)	ok
+Province romane	Municipio	Municipium	Municipio (storia romana)	Municipium	ok
+Province romane	Cittadinanza romana	Roman citizenship	Cittadinanza romana	Roman citizenship	ok
+Province romane	Romanizzazione	Romanization	Romanizzazione (storia)	Romanization (cultural)	ok
+Province romane	Diocesi romana	Roman diocese	Diocesi (impero romano)	Roman diocese	ok
+Province romane	Prefettura del pretorio	Praetorian prefecture		Praetorian prefecture	ok
+Celti	Popoli:	Peoples			ok
+Celti	Galli	Gauls	Galli	Gauls	ok
+Celti	Belgi	Belgae	Belgi (popolo antico)	Belgae	ok
+Celti	Celtiberi	Celtiberians	Celtiberi	Celtiberians	ok
+Celti	Britanni	Celtic Britons	Britanni	Celtic Britons	ok
+Celti	Galati	Galatians	Galati	Galatians (people)	ok
+Celti	Elvezi	Helvetii	Elvezi	Helvetii	ok
+Celti	Boi	Boii	Boi		ok
+Celti	Arverni	Arverni	Arverni	Arverni	ok
+Celti	Insediamenti:	Settlements			ok
+Celti	Oppidum	Oppidum	Oppidum	Oppidum	ok
+Celti	Heuneburg	Heuneburg	Heuneburg	Heuneburg	ok
+Celti	Bibracte	Bibracte	Bibracte	Bibracte	ok
+Celti	Alesia	Alesia	Alesia	Alesia (city)	ok
+Celti	Gergovia	Gergovia		Gergovia	ok
+Celti	Oppidum di Manching	Oppidum of Manching	Oppidum di Manching	Oppidum of Manching	ok
+Celti	Numanzia	Numantia	Numanzia	Numantia	ok
+Celti	Società:	Society			ok
+Celti	Druidi	Druid	Druido	Druid	ok
+Celti	Bardi	Bard	Bardo	Bard	ok
+Celti	Vergobreto	Vergobret	Vergobret	Vergobret	ok
+Celti	Nemeton	Nemeton	Nemeton	Nemeton	ok
+Celti	Arte e oggetti:	Art and objects			ok
+Celti	Arte celtica	Celtic art	Arte celtica	Celtic art	ok
+Celti	Torque	Torc	Torque	Torc	ok
+Celti	Carnyx	Carnyx	Carnyx	Carnyx	ok
+Celti	Calderone di Gundestrup	Gundestrup cauldron	Calderone di Gundestrup	Gundestrup cauldron	ok
+Celti	Scudo di Battersea	Battersea Shield	Scudo di Battersea	Battersea Shield	ok
+Celti	Calendario di Coligny	Coligny calendar	Calendario di Coligny	Coligny calendar	ok
+Celti	Murus gallicus	Murus gallicus	Murus gallicus	Murus gallicus	ok
+Celti	Lingue:	Languages			ok
+Celti	Lingue celtiche	Celtic languages	Lingue celtiche	Celtic languages	ok
+Celti	Lepontico	Lepontic language	Lingua leponzia	Lepontic language	ok
+Celti	Lingua gallica	Gaulish	Lingua gallica	Gaulish	ok
+Celti	Lingua celtiberica	Celtiberian language	Lingua celtiberica	Celtiberian language	ok
+Celti	Ogham	Ogham	Alfabeto ogamico	Ogham	ok
+Celti	Dei:	Gods			ok
+Celti	Lúg	Lugus	Lugus (divinità)	Lugus	ok
+Celti	Cernunnos	Cernunnos	Cernunnos	Cernunnos	ok
+Celti	Epona	Epona	Epona	Epona	ok
+Celti	Taranis	Taranis	Taranis	Taranis	ok
+Celti	Belenos	Belenus	Beleno	Belenus	ok
+Celti	Toutatis	Toutatis	Toutatis	Teutates	ok
+Celti	Matronae	Matres and Matronae	Matres e Matronae	Matres and matronae	ok
+Celti	Guerre:	Wars			ok
+Celti	Battaglia dell'Allia	Battle of the Allia	Battaglia del fiume Allia	Battle of the Allia	ok
+Celti	Battaglia di Talamone	Battle of Telamon	Battaglia di Talamone	Battle of Telamon	ok
+Celti	Guerre celtibere	Celtiberian Wars	Guerre celtibere	Celtiberian Wars	ok
+Celti	Guerre galliche	Gallic Wars	Conquista della Gallia	Gallic Wars	ok
+Germani	Popoli occidentali:	Western peoples			ok
+Germani	Sassoni	Saxons	Sassoni	Saxons	ok
+Germani	Angli	Angles	Angli	Angles (tribe)	ok
+Germani	Juti	Jutes	Juti	Jutes	ok
+Germani	Frisoni	Frisii	Frisi	Frisii	ok
+Germani	Suebi	Suebi	Suebi	Suebi	ok
+Germani	Cherusci	Cherusci	Cherusci	Cherusci	ok
+Germani	Marcomanni	Marcomanni	Marcomanni	Marcomanni	ok
+Germani	Batavi	Batavi	Batavi	Batavi (Germanic tribe)	ok
+Germani	Popoli orientali:	Eastern peoples			ok
+Germani	Bastarni	Bastarnae	Bastarni	Bastarnae	ok
+Germani	Goti	Goths	Goti	Goths	ok
+Germani	Vandali	Vandals	Vandali	Vandals	ok
+Germani	Burgundi	Burgundians	Burgundi	Burgundians	ok
+Germani	Gepidi	Gepids	Gepidi	Gepids	ok
+Germani	Eruli	Heruli	Eruli	Heruli	ok
+Germani	Rugi	Rugii	Rugi	Rugii	ok
+Germani	Società:	Society			ok
+Germani	Thing	Thing	Thing	Thing (assembly)	ok
+Germani	Regalità germanica	Germanic kingship		Germanic kingship	ok
+Germani	Diritto germanico	Germanic law	Storia del diritto germanico	Germanic law	ok
+Germani	Guidrigildo	Weregild	Guidrigildo	Weregild	ok
+Germani	Lingua e scrittura:	Language and writing			ok
+Germani	Protogermanico	Proto-Germanic language	Lingua proto-germanica	Proto-Germanic language	ok
+Germani	Lingue germaniche	Germanic languages	Lingue germaniche	Germanic languages	ok
+Germani	Lingua gotica	Gothic language	Lingua gotica	Gothic language	ok
+Germani	Rune	Runes	Alfabeto runico	Runes	ok
+Germani	Fuþark antico	Elder Futhark	Fuþark antico	Elder Futhark	ok
+Germani	Germania di Tacito	Germania	De origine et situ Germanorum	Germania (book)	ok
+Germani	Religione:	Religion			ok
+Germani	Paganesimo germanico	Germanic paganism	Mitologia germanica	Germanic paganism	ok
+Germani	Wodan	Odin	Odino	Odin	ok
+Germani	Týr	Týr	Týr	Týr	ok
+Germani	Nerthus	Nerthus	Nerthus	Nerthus	ok
+Germani	Irminsul	Irminsul	Irminsul	Irminsul	ok
+Germani	Guerre contro Roma:	Wars against Rome			ok
+Germani	Guerra cimbrica	Cimbrian War	Guerre cimbriche	Cimbrian War	ok
+Germani	Battaglia di Teutoburgo	Battle of the Teutoburg Forest	Battaglia della foresta di Teutoburgo	Battle of the Teutoburg Forest	ok
+Germani	Guerre marcomanniche	Marcomannic Wars	Guerre marcomanniche	Marcomannic Wars	ok
+Germani	Battaglia di Strasburgo	Battle of Strasbourg	Battaglia di Strasburgo	Battle of Strasbourg	ok
+Traci e Daci	Popoli:	Peoples			ok
+Traci e Daci	Traci	Thracians	Traci	Thracians	ok
+Traci e Daci	Geti	Getae	Geti	Getae	ok
+Traci e Daci	Daci	Dacians	Daci	Dacians	ok
+Traci e Daci	Triballi	Triballi	Triballi	Triballi	ok
+Traci e Daci	Illiri	Illyrians	Illiri	Illyrians	ok
+Traci e Daci	Dardani	Dardani	Dardani (popolo dei Balcani)	Dardani	ok
+Traci e Daci	Terre e regni:	Lands and kingdoms			ok
+Traci e Daci	Tracia	Thrace	Tracia	Thrace	ok
+Traci e Daci	Regno degli Odrisi	Odrysian kingdom	Regno degli Odrisi	Odrysian kingdom	ok
+Traci e Daci	Dacia	Dacia	Dacia (regione storica)	Dacia	ok
+Traci e Daci	Mesia	Moesia	Mesia	Moesia	ok
+Traci e Daci	Peonia	Paeonia	Peonia (regione storica)	Paeonia (kingdom)	ok
+Traci e Daci	Epiro	Epirus	Regno d'Epiro	Epirus (ancient state)	ok
+Traci e Daci	Luoghi:	Places			ok
+Traci e Daci	Seuthopolis	Seuthopolis	Seutopoli	Seuthopolis	ok
+Traci e Daci	Perperikon	Perperikon	Perperikon	Perperikon	ok
+Traci e Daci	Sarmizegetusa Regia	Sarmizegetusa Regia	Sarmizegetusa Regia	Sarmizegetusa Regia	ok
+Traci e Daci	Butrinto	Butrint	Butrinto	Butrint	ok
+Traci e Daci	Tombe e tesori:	Tombs and treasures			ok
+Traci e Daci	Tesoro di Panagyurishte	Panagyurishte Treasure	Tesoro di Panagjurište	Panagyurishte Treasure	ok
+Traci e Daci	Tesoro di Rogozen	Rogozen Treasure		Rogozen Treasure	ok
+Traci e Daci	Tomba di Kazanlăk	Thracian Tomb of Kazanlak	Tomba trace di Kazanlăk	Thracian Tomb of Kazanlak	ok
+Traci e Daci	Tomba di Sveštari	Thracian Tomb of Sveshtari	Tomba trace di Sveštari	Thracian Tomb of Sveshtari	ok
+Traci e Daci	Elmo di Coțofenești	Helmet of Coțofenești		Helmet of Coțofenești	ok
+Traci e Daci	Bracciali dacici	Dacian bracelets		Dacian bracelets	ok
+Traci e Daci	Armi e culti:	Weapons and cults			ok
+Traci e Daci	Falce dacica	Falx	Falce dacica	Falx	ok
+Traci e Daci	Rhomphaia	Rhomphaia	Romfaia	Rhomphaia	ok
+Traci e Daci	Peltasta	Peltast	Peltasta	Peltast	ok
+Traci e Daci	Draco dacico	Dacian Draco		Dacian draco	ok
+Traci e Daci	Zalmoxis	Zalmoxis	Zalmoxis	Zalmoxis	ok
+Traci e Daci	Bendis	Bendis	Bendis	Bendis	ok
+Traci e Daci	Cavaliere trace	Thracian horseman	Cavaliere trace	Thracian horseman	ok
+Traci e Daci	Guerre:	Wars			ok
+Traci e Daci	Guerre illiriche	Illyrian Wars	Guerre illiriche	Illyrian Wars	ok
+Traci e Daci	Guerra dacica di Domiziano	Domitian's Dacian War	Campagne daciche di Domiziano	Domitian's Dacian War	ok
+Traci e Daci	Guerre daciche di Traiano	Trajan's Dacian Wars	Conquista della Dacia	Trajan's Dacian Wars	ok
+Traci e Daci	Colonna Traiana	Trajan's Column	Colonna Traiana	Trajan's Column	ok
+Traci e Daci	Tropaeum Traiani	Tropaeum Traiani	Tropaeum Traiani	Tropaeum Traiani	ok
+Dinastia Zhou	Periodi:	Periods			ok
+Dinastia Zhou	Zhou occidentali	Western Zhou	Dinastia Zhou occidentale	Western Zhou	ok
+Dinastia Zhou	Zhou orientali	Eastern Zhou	Dinastia Zhou orientale	Eastern Zhou	ok
+Dinastia Zhou	Primavere e autunni	Spring and Autumn period	Periodo delle primavere e degli autunni	Spring and Autumn period	ok
+Dinastia Zhou	Stati combattenti	Warring States period	Periodo degli Stati Combattenti	Warring States period	ok
+Dinastia Zhou	Stati:	States			ok
+Dinastia Zhou	Stato di Jin	Jin	Stato di Jin (Cina)	Jin (Chinese state)	ok
+Dinastia Zhou	Stato di Qi	Qi	Qi (stato)	Qi (state)	ok
+Dinastia Zhou	Stato di Chu	Chu	Chu (stato)	Chu (state)	ok
+Dinastia Zhou	Stato di Song	Song	Song (stato)	Song (state)	ok
+Dinastia Zhou	Stato di Yan	Yan	Yan (stato)	Yan (state)	ok
+Dinastia Zhou	Stato di Wu	Wu	Wu (stato)	Wu (state)	ok
+Dinastia Zhou	Stato di Yue	Yue	Yue (stato)	Yue (state)	ok
+Dinastia Zhou	Stato di Lu	Lu	Lu (stato)	Lu (state)	ok
+Dinastia Zhou	Vicende:	Events			ok
+Dinastia Zhou	Battaglia di Muye	Battle of Muye	Battaglia di Muye	Battle of Muye	ok
+Dinastia Zhou	Ribellione delle tre guardie	Rebellion of the Three Guards	Ribellione delle Tre Guardie	Rebellion of the Three Guards	ok
+Dinastia Zhou	Cinque egemoni	Five Hegemons	Cinque egemoni	Five Hegemons	ok
+Dinastia Zhou	Battaglia di Chengpu	Battle of Chengpu	Battaglia di Chengpu	Battle of Chengpu	ok
+Dinastia Zhou	Partizione di Jin	Partition of Jin	Partizione di Jin	Partition of Jin	ok
+Dinastia Zhou	Battaglia di Changping	Battle of Changping	Battaglia di Changping	Battle of Changping	ok
+Dinastia Zhou	Società:	Society			ok
+Dinastia Zhou	Mandato del Cielo	Mandate of Heaven	Mandato del cielo	Mandate of Heaven	ok
+Dinastia Zhou	Fengjian	Fengjian		Fengjian	ok
+Dinastia Zhou	Sistema dei campi a pozzo	Well-field system	Sistema dei campi a pozzo	Well-field system	ok
+Dinastia Zhou	Quattro occupazioni	Four occupations	Quattro occupazioni	Four occupations	ok
+Dinastia Zhou	Riti di Zhou	Rites of Zhou		Rites of Zhou	ok
+Dinastia Zhou	Pensiero:	Thought			ok
+Dinastia Zhou	Cento scuole di pensiero	Hundred Schools of Thought	Cento scuole di pensiero	Hundred Schools of Thought	ok
+Dinastia Zhou	Confucianesimo	Confucianism	Confucianesimo	Confucianism	ok
+Dinastia Zhou	Taoismo	Taoism	Taoismo	Taoism	ok
+Dinastia Zhou	Moismo	Mohism		Mohism	ok
+Dinastia Zhou	Legismo	Legalism	Legismo	Legalism (Chinese philosophy)	ok
+Dinastia Zhou	Scuola dei nomi	School of Names		School of Names	ok
+Dinastia Zhou	Scuola dello yin e yang	School of Naturalists		School of Naturalists	ok
+Dinastia Zhou	Testi e arte:	Texts and art			ok
+Dinastia Zhou	Libro dei mutamenti	I Ching	Il libro dei mutamenti	I Ching	ok
+Dinastia Zhou	Classico della poesia	Classic of Poetry	Shijing	Classic of Poetry	ok
+Dinastia Zhou	Annali delle primavere e degli autunni	Spring and Autumn Annals	Annali delle primavere e degli autunni	Spring and Autumn Annals	ok
+Dinastia Zhou	Dialoghi di Confucio	Analects	Dialoghi (Confucio)	Analects	ok
+Dinastia Zhou	L'arte della guerra	The Art of War	L'arte della guerra	The Art of War	ok
+Dinastia Zhou	Campane del marchese Yi di Zeng	Bianzhong of Marquis Yi of Zeng		Bianzhong of Marquis Yi of Zeng	ok
+Tre Regni e Sei dinastie	Tre Regni:	Three Kingdoms			ok
+Tre Regni e Sei dinastie	Battaglia di Guandu	Battle of Guandu	Battaglia di Guandu	Battle of Guandu	ok
+Tre Regni e Sei dinastie	Battaglia delle Scogliere Rosse	Battle of Red Cliffs	Battaglia di Chibi	Battle of Red Cliffs	ok
+Tre Regni e Sei dinastie	Cao Wei	Cao Wei	Cao Wei	Cao Wei	ok
+Tre Regni e Sei dinastie	Shu Han	Shu Han	Regno Shu	Shu Han	ok
+Tre Regni e Sei dinastie	Wu orientale	Eastern Wu	Regno Wu	Eastern Wu	ok
+Tre Regni e Sei dinastie	Romanzo dei Tre Regni	Romance of the Three Kingdoms	Il romanzo dei Tre Regni	Romance of the Three Kingdoms	ok
+Tre Regni e Sei dinastie	Dinastia Jin:	Jin dynasty			ok
+Tre Regni e Sei dinastie	Unificazione Jin	Jin dynasty	Dinastia Jìn	Jin dynasty (266–420)	ok
+Tre Regni e Sei dinastie	Guerra degli otto principi	War of the Eight Princes	Guerra degli otto principi	War of the Eight Princes	ok
+Tre Regni e Sei dinastie	Rivolta dei cinque barbari	Upheaval of the Five Barbarians		Upheaval of the Five Barbarians	ok
+Tre Regni e Sei dinastie	Disastro di Yongjia	Disaster of Yongjia	Disastro di Yongjia	Disaster of Yongjia	ok
+Tre Regni e Sei dinastie	Battaglia del fiume Fei	Battle of Fei River	Battaglia del fiume Fei	Battle of Fei River	ok
+Tre Regni e Sei dinastie	Regni del nord:	Northern kingdoms			ok
+Tre Regni e Sei dinastie	Sedici regni	Sixteen Kingdoms	Sedici regni	Sixteen Kingdoms	ok
+Tre Regni e Sei dinastie	Han Zhao	Han-Zhao		Han-Zhao	ok
+Tre Regni e Sei dinastie	Qin anteriori	Former Qin		Former Qin	ok
+Tre Regni e Sei dinastie	Wei settentrionali	Northern Wei	Wei del nord	Northern Wei	ok
+Tre Regni e Sei dinastie	Qi settentrionali	Northern Qi	Dinastia Qi Settentrionale	Northern Qi	ok
+Tre Regni e Sei dinastie	Zhou settentrionali	Northern Zhou	Dinastia Zhou Settentrionale	Northern Zhou	ok
+Tre Regni e Sei dinastie	Sinizzazione	Sinicization		Sinicization	ok
+Tre Regni e Sei dinastie	Dinastie del sud:	Southern dynasties			ok
+Tre Regni e Sei dinastie	Dinastie del Nord e del Sud	Northern and Southern dynasties	Dinastie del Nord e del Sud	Northern and Southern dynasties	ok
+Tre Regni e Sei dinastie	Jiankang	Jiankang		Jiankang	ok
+Tre Regni e Sei dinastie	Dinastia Liu Song	Liu Song dynasty	Dinastia Liu Song	Liu Song dynasty	ok
+Tre Regni e Sei dinastie	Qi meridionali	Southern Qi	Dinastia Qi meridionale	Southern Qi	ok
+Tre Regni e Sei dinastie	Dinastia Liang	Liang dynasty	Dinastia Liang	Liang dynasty	ok
+Tre Regni e Sei dinastie	Dinastia Chen	Chen dynasty	Dinastia Chen	Chen dynasty	ok
+Tre Regni e Sei dinastie	Governo:	Government			ok
+Tre Regni e Sei dinastie	Sistema dei nove ranghi	Nine-rank system	Sistema dei nove ranghi	Nine-rank system	ok
+Tre Regni e Sei dinastie	Sistema dei campi uguali	Equal-field system	Sistema dei campi uguali	Equal-field system	ok
+Tre Regni e Sei dinastie	Milizia fubing	Fubing system	Fubing	Fubing system	ok
+Tre Regni e Sei dinastie	Buddhismo e cultura:	Buddhism and culture			ok
+Tre Regni e Sei dinastie	Grotte di Yungang	Yungang Grottoes	Grotte di Yungang	Yungang Grottoes	ok
+Tre Regni e Sei dinastie	Grotte di Longmen	Longmen Grottoes	Grotte di Longmen	Longmen Grottoes	ok
+Tre Regni e Sei dinastie	Monastero di Shaolin	Shaolin Monastery	Shàolín-sì	Shaolin Monastery	ok
+Tre Regni e Sei dinastie	Xuanxue	Xuanxue		Xuanxue	ok
+Tre Regni e Sei dinastie	Sette saggi del boschetto di bambù	Seven Sages of the Bamboo Grove		Seven Sages of the Bamboo Grove	ok
+Corea e Giappone antichi	Prime entità coreane:	Early Korean polities			ok
+Corea e Giappone antichi	Gojoseon	Gojoseon	Gojoseon	Old Chosŏn	ok
+Corea e Giappone antichi	Commanderia di Lelang	Lelang Commandery		Lelang Commandery	ok
+Corea e Giappone antichi	Buyeo	Buyeo	Buyeo	Buyeo	ok
+Corea e Giappone antichi	Okjeo	Okjeo	Okjeo	Okjeo	ok
+Corea e Giappone antichi	Dongye	Dongye	Dongye	Eastern Ye	ok
+Corea e Giappone antichi	Samhan	Samhan	Samhan	Samhan	ok
+Corea e Giappone antichi	Periodo dei Proto-Tre Regni	Proto–Three Kingdoms period	Proto-Tre Regni di Corea	Proto–Three Kingdoms period	ok
+Corea e Giappone antichi	Confederazione di Gaya	Kaya confederacy	Confederazione di Gaya	Kaya confederacy	ok
+Corea e Giappone antichi	Tre Regni di Corea:	Three Kingdoms of Korea			ok
+Corea e Giappone antichi	Goguryeo	Goguryeo	Goguryeo	Goguryeo	ok
+Corea e Giappone antichi	Baekje	Baekje	Baekje	Paekche	ok
+Corea e Giappone antichi	Silla	Silla	Silla (Corea)	Silla	ok
+Corea e Giappone antichi	Stele di Gwanggaeto	Gwanggaeto Stele		Gwanggaeto Stele	ok
+Corea e Giappone antichi	Corone di Silla	Crowns of Silla	Corone di Silla	Crowns of Silla	ok
+Corea e Giappone antichi	Periodi giapponesi:	Japanese periods			ok
+Corea e Giappone antichi	Periodo Yayoi	Yayoi period	Periodo Yayoi	Yayoi period	ok
+Corea e Giappone antichi	Yamatai	Yamatai	Regno Yamatai	Yamatai	ok
+Corea e Giappone antichi	Periodo Yamato	Yamato period	Periodo Yamato	Yamato period	ok
+Corea e Giappone antichi	Periodo Kofun	Kofun period	Periodo Kofun	Kofun period	ok
+Corea e Giappone antichi	Periodo Asuka	Asuka period	Periodo Asuka	Asuka period	ok
+Corea e Giappone antichi	Periodo Nara	Nara period	Periodo Nara	Nara period	ok
+Corea e Giappone antichi	Capitali e riforme:	Capitals and reforms			ok
+Corea e Giappone antichi	Costituzione dei diciassette articoli	Seventeen-article constitution	Costituzione di 17 articoli	Seventeen-article constitution	ok
+Corea e Giappone antichi	Riforma Taika	Taika Reform	Editti di riforma di Taika	Taika Reform	ok
+Corea e Giappone antichi	Ritsuryō	Ritsuryō	Ritsuryō	Ritsuryō	ok
+Corea e Giappone antichi	Fujiwara-kyō	Fujiwara-kyō	Fujiwara-kyō	Fujiwara-kyō	ok
+Corea e Giappone antichi	Heijō-kyō	Heijō-kyō	Heijō-kyō	Heijō-kyō	ok
+Corea e Giappone antichi	Heian-kyō	Heian-kyō	Heian-kyō	Heian-kyō	ok
+Corea e Giappone antichi	Oggetti e testi giapponesi:	Japanese objects and texts			ok
+Corea e Giappone antichi	Dōtaku	Dōtaku	Dōtaku	Dōtaku	ok
+Corea e Giappone antichi	Haniwa	Haniwa	Haniwa	Haniwa	ok
+Corea e Giappone antichi	Magatama	Magatama	Magatama	Magatama	ok
+Corea e Giappone antichi	Sigillo d'oro del re di Na	King of Na gold seal		King of Na gold seal	ok
+Corea e Giappone antichi	Daisen Kofun	Daisen Kofun		Daisen Kofun	ok
+Corea e Giappone antichi	Hōryū-ji	Hōryū-ji	Hōryū-ji	Hōryū-ji	ok
+Corea e Giappone antichi	Kojiki	Kojiki	Kojiki	Kojiki	ok
+Corea e Giappone antichi	Nihon Shoki	Nihon Shoki	Nihon shoki	Nihon Shoki	ok
+Sud-est asiatico antico	Vietnam:	Vietnam			ok
+Sud-est asiatico antico	Baiyue	Baiyue	Yue (popolo)	Baiyue	ok
+Sud-est asiatico antico	Dinastia Hồng Bàng	Hồng Bàng dynasty	Dinastia Hồng Bàng	Hồng Bàng dynasty	ok
+Sud-est asiatico antico	Âu Lạc	Âu Lạc		Âu Lạc	ok
+Sud-est asiatico antico	Cittadella di Cổ Loa	Cổ Loa Citadel		Citadel of Cổ Loa	ok
+Sud-est asiatico antico	Nanyue	Nanyue	Nanyue	Nanyue	ok
+Sud-est asiatico antico	Rivolta delle sorelle Trưng	Trưng sisters' rebellion		Trưng sisters' rebellion	ok
+Sud-est asiatico antico	Lâm Ấp	Lâm Ấp		Lâm Ấp	ok
+Sud-est asiatico antico	Mekong e Birmania:	Mekong and Burma			ok
+Sud-est asiatico antico	Funan	Funan	Regno del Funan	Funan	ok
+Sud-est asiatico antico	Óc Eo	Óc Eo	Óc Eo	Óc Eo	ok
+Sud-est asiatico antico	Chenla	Chenla	Regno di Chenla	Chenla	ok
+Sud-est asiatico antico	Città-Stato pyu	Pyu city-states	Pyu	Pyu city-states	ok
+Sud-est asiatico antico	Sri Ksetra	Sri Ksetra Kingdom	Sri Ksetra	Sri Ksetra kingdom	ok
+Sud-est asiatico antico	Beikthano	Beikthano		Beikthano	ok
+Sud-est asiatico antico	Suvarnabhumi	Suvarnabhumi	Suvarnabhumi	Suvarnabhumi	ok
+Sud-est asiatico antico	Arcipelago malese:	Malay Archipelago			ok
+Sud-est asiatico antico	Cultura Buni	Buni culture		Buni culture	ok
+Sud-est asiatico antico	Salakanagara	Salakanagara		Salakanagara	ok
+Sud-est asiatico antico	Tarumanagara	Tarumanagara		Tarumanagara	ok
+Sud-est asiatico antico	Valle di Bujang	Bujang Valley		Bujang Valley	ok
+Sud-est asiatico antico	Scambi e cultura:	Exchange and culture			ok
+Sud-est asiatico antico	Tamburi di Dong Son	Dong Son drum		Dong Son drum	ok
+Sud-est asiatico antico	Cultura di Sa Huynh	Sa Huỳnh culture		Sa Huỳnh culture	ok
+Sud-est asiatico antico	Indianizzazione	Greater India		Greater India	ok
+Sud-est asiatico antico	Alfabeto pallava	Pallava script	Alfabeto Pallava	Pallava script	ok
+Sud-est asiatico antico	Iscrizione di Võ Cạnh	Võ Cạnh inscription		Võ Cạnh inscription	ok
+Regni dell'India antica	Età vedica:	Vedic age			ok
+Regni dell'India antica	Periodo vedico	Vedic period	Civiltà vedica	Vedic period	ok
+Regni dell'India antica	Battaglia dei dieci re	Battle of the Ten Kings		Battle of the Ten Kings	ok
+Regni dell'India antica	Regno Kuru	Kuru kingdom	Kuru (regno)	Kuru kingdom	ok
+Regni dell'India antica	Panchala	Panchala	Panchala	Panchala	ok
+Regni dell'India antica	Kosala	Kosala	Kosala	Kosala	ok
+Regni dell'India antica	Videha	Videha	Videha	Videha	ok
+Regni dell'India antica	Avanti	Avanti	Avanti (India)	Avanti (region)	ok
+Regni dell'India antica	Magadha	Magadha	Impero Magadha	Magadha	ok
+Regni dell'India antica	Nord-ovest:	Northwest			ok
+Regni dell'India antica	Gandhara	Gandhara	Regno di Gandhāra	Gandhara	ok
+Regni dell'India antica	Taxila	Taxila	Taxila	Taxila	ok
+Regni dell'India antica	Regno indo-greco	Indo-Greek Kingdom	Regno indo-greco	Indo-Greek Kingdom	ok
+Regni dell'India antica	Indo-sciti	Indo-Scythian Kingdom	Indo-sciti	Indo-Scythian Kingdom	ok
+Regni dell'India antica	Regno indo-parto	Indo-Parthian kingdom	Regno indo-parto	Indo-Parthian kingdom	ok
+Regni dell'India antica	Impero Kushan	Kushan Empire	Impero Kusana	Kushan Empire	ok
+Regni dell'India antica	Kshatrapa occidentali	Western Satraps	Satrapie occidentali	Western Satraps	ok
+Regni dell'India antica	Deccan:	Deccan			ok
+Regni dell'India antica	Satavahana	Satavahana dynasty	Impero sātavāhana	Satavahana dynasty	ok
+Regni dell'India antica	Mahameghavahana	Mahameghavahana dynasty		Mahameghavahana dynasty	ok
+Regni dell'India antica	Vakataka	Vakataka dynasty	Vakataka	Vakataka dynasty	ok
+Regni dell'India antica	Kadamba	Kadamba dynasty	Kadamba (famiglia)	Kadamba dynasty	ok
+Regni dell'India antica	Regni tamil:	Tamil kingdoms			ok
+Regni dell'India antica	Chera	Chera dynasty	Chera (famiglia)	Chera dynasty	ok
+Regni dell'India antica	Pandya	Pandya dynasty	Pandya	Pandya dynasty	ok
+Regni dell'India antica	Primi Chola	Early Cholas		Early Cholas	ok
+Regni dell'India antica	Periodo Sangam	Sangam period		Sangam period	ok
+Regni dell'India antica	Letteratura Sangam	Sangam literature	Letteratura Sangam	Sangam literature	ok
+Regni dell'India antica	Muziris	Muziris	Muziris (città)	Muziris	ok
+Regni dell'India antica	Arikamedu	Arikamedu		Arikamedu	ok
+Regni dell'India antica	Religione e società:	Religion and society			ok
+Regni dell'India antica	Veda	Vedas	Veda	Vedas	ok
+Regni dell'India antica	Upanishad	Upanishads	Upaniṣad	Upanishads	ok
+Regni dell'India antica	Varna	Varna	Varṇa	Varna (Hinduism)	ok
+Regni dell'India antica	Śramaṇa	Śramaṇa		Śramaṇa	ok
+Regni dell'India antica	Buddhismo	Buddhism	Buddismo	Buddhism	ok
+Regni dell'India antica	Giainismo	Jainism	Giainismo	Jainism	ok
+Steppe e Asia centrale	Steppe occidentali:	Western steppe			ok
+Steppe e Asia centrale	Cimmeri	Cimmerians	Cimmeri	Cimmerians	ok
+Steppe e Asia centrale	Scizia	Scythia	Scizia	Scythia	ok
+Steppe e Asia centrale	Saka	Saka	Saci	Saka	ok
+Steppe e Asia centrale	Massageti	Massagetae	Massageti	Massagetae	ok
+Steppe e Asia centrale	Sarmati	Sarmatians	Sarmati	Sarmatians	ok
+Steppe e Asia centrale	Alani	Alans	Alani	Alans	ok
+Steppe e Asia centrale	Unni	Huns	Unni	Huns	ok
+Steppe e Asia centrale	Steppe orientali:	Eastern steppe			ok
+Steppe e Asia centrale	Donghu	Donghu people		Donghu people	ok
+Steppe e Asia centrale	Xiongnu	Xiongnu	Xiongnu	Xiongnu	ok
+Steppe e Asia centrale	Yuezhi	Yuezhi	Yuezhi	Yuezhi	ok
+Steppe e Asia centrale	Wusun	Wusun	Wusun	Wusun	ok
+Steppe e Asia centrale	Dingling	Dingling	Dingling	Dingling	ok
+Steppe e Asia centrale	Xianbei	Xianbei	Xianbei	Xianbei	ok
+Steppe e Asia centrale	Rouran	Rouran Khaganate	Rouran	Rouran Khaganate	ok
+Steppe e Asia centrale	Regni e regioni:	Kingdoms and regions			ok
+Steppe e Asia centrale	Battriana	Bactria	Battriana	Bactria	ok
+Steppe e Asia centrale	Sogdiana	Sogdia	Sogdiana	Sogdia	ok
+Steppe e Asia centrale	Corasmia	Khwarazm	Corasmia	Khwarazm	ok
+Steppe e Asia centrale	Margiana	Margiana	Margiana	Margiana	ok
+Steppe e Asia centrale	Atropatene	Atropatene	Atropatene	Atropatene	ok
+Steppe e Asia centrale	Regno greco-battriano	Greco-Bactrian Kingdom	Regno greco-battriano	Greco-Bactrian Kingdom	ok
+Steppe e Asia centrale	Dayuan	Dayuan	Dayuan	Dayuan	ok
+Steppe e Asia centrale	Eftaliti	Hephthalites	Unni bianchi	Hephthalites	ok
+Steppe e Asia centrale	Bacino del Tarim:	Tarim Basin			ok
+Steppe e Asia centrale	Mummie del Tarim	Tarim mummies	Mummie del Tarim	Tarim mummies	ok
+Steppe e Asia centrale	Tocari	Tocharians	Tocari	Tocharians	ok
+Steppe e Asia centrale	Lingue tocarie	Tocharian languages	Lingue tocarie	Tocharian languages	ok
+Steppe e Asia centrale	Kucha	Kucha	Kucha	Kucha	ok
+Steppe e Asia centrale	Turfan	Turpan	Turfan	Turpan	ok
+Steppe e Asia centrale	Arte e tombe:	Art and tombs			ok
+Steppe e Asia centrale	Arte scita	Scythian art	Arte scitica	Scytho-Siberian art	ok
+Steppe e Asia centrale	Tombe di Pazyryk	Pazyryk burials	Sepolture di Pazyryk	Pazyryk burials	ok
+Steppe e Asia centrale	Principessa di Ukok	Siberian Ice Maiden	Mummia dell'Altai	Siberian Ice Maiden	ok
+Steppe e Asia centrale	Kurgan di Issyk	Issyk kurgan	Kurgan di Esik	Issyk kurgan	ok
+Steppe e Asia centrale	Tillya Tepe	Tillya Tepe	Tillia Tepe	Tillya Tepe	ok
+Steppe e Asia centrale	Amazzoni	Amazons	Amazzoni	Amazons	ok
+Africa antica	Nordafrica:	North Africa			ok
+Africa antica	Berberi	Berbers	Berberi	Berbers	ok
+Africa antica	Libu	Libu	Libu	Libu	ok
+Africa antica	Garamanti	Garamantes	Garamanti	Garamantes	ok
+Africa antica	Getuli	Gaetuli	Getuli	Gaetuli	ok
+Africa antica	Numidia	Numidia	Numidia	Numidia	ok
+Africa antica	Mauretania	Mauretania	Mauretania	Mauretania	ok
+Africa antica	Guerra giugurtina	Jugurthine War	Guerra giugurtina	Jugurthine War	ok
+Africa antica	Corno d'Africa:	Horn of Africa			ok
+Africa antica	Paese di Punt	Land of Punt	Paese di Punt	Land of Punt	ok
+Africa antica	Dʿmt	Dʿmt	D'mt	Dʿmt	ok
+Africa antica	Macrobi	Macrobians	Macrobia (regno)	Macrobians	ok
+Africa antica	Opone	Opone		Opone	ok
+Africa antica	Malao	Malao		Malao	ok
+Africa antica	Africa occidentale e centrale:	West and Central Africa			ok
+Africa antica	Dhar Tichitt	Dhar Tichitt		Dhar Tichitt	ok
+Africa antica	Cultura Nok	Nok culture	Cultura di Nok	Nok culture	ok
+Africa antica	Djenné-Djenno	Djenné-Djenno	Jenné-Jeno	Djenné-Djenno	ok
+Africa antica	Cerchi di pietre del Senegambia	Senegambian stone circles	Cerchi di pietra di Senegambia	Senegambian stone circles	ok
+Africa antica	Civiltà Sao	Sao civilisation		Sao civilisation	ok
+Africa antica	Africa orientale e australe:	East and Southern Africa			ok
+Africa antica	Khoisan	Khoisan	Khoisan	Khoisan	ok
+Africa antica	Espansione bantu	Bantu expansion		Bantu expansion	ok
+Africa antica	Urewe	Urewe		Urewe	ok
+Africa antica	Azania	Azania	Azania	Azania	ok
+Africa antica	Rhapta	Rhapta	Rhapta	Rhapta	ok
+Africa antica	Contatti:	Contacts			ok
+Africa antica	Periplo del Mar Eritreo	Periplus of the Erythraean Sea	Periplus Maris Erythraei	Periplus of the Erythraean Sea	ok
+Africa antica	Commercio transahariano	Trans-Saharan trade	Vie commerciali trans-sahariane	Trans-Saharan trade	ok
+Africa antica	Commercio nell'oceano Indiano	Indian Ocean trade	Rete commerciale dell'Oceano Indiano	Indian Ocean trade	ok
+Africa antica	Romani a sud del Sahara	Romans in sub-Saharan Africa	Spedizioni romane verso il Lago Ciad e il fiume Niger	Romans in sub-Saharan Africa	ok
+Mesoamerica antica	Teotihuacan:	Teotihuacan			ok
+Mesoamerica antica	Piramide del Sole	Pyramid of the Sun	Piramide del Sole di Teotihuacan	Pyramid of the Sun	ok
+Mesoamerica antica	Piramide della Luna	Pyramid of the Moon	Piramide della Luna	Pyramid of the Moon	ok
+Mesoamerica antica	Tempio del Serpente piumato	Temple of the Feathered Serpent, Teotihuacan		Temple of the Feathered Serpent, Teotihuacan	ok
+Mesoamerica antica	Viale dei Morti	Avenue of the Dead		Teotihuacan	ok
+Mesoamerica antica	Talud-tablero	Talud-tablero	Talud-tablero	Talud-tablero	ok
+Mesoamerica antica	Zapotechi:	Zapotecs			ok
+Mesoamerica antica	San José Mogote	San José Mogote	San José Mogote	San José Mogote	ok
+Mesoamerica antica	Monte Albán	Monte Albán	Monte Albán	Monte Albán	ok
+Mesoamerica antica	Mitla	Mitla	Mitla	Mitla	ok
+Mesoamerica antica	Scrittura zapoteca	Zapotec script		Zapotec script	ok
+Mesoamerica antica	Mixtechi:	Mixtecs			ok
+Mesoamerica antica	Civiltà mixteca	Mixtec culture		Mixtec culture	ok
+Mesoamerica antica	Tilantongo	Tilantongo		Tilantongo	ok
+Mesoamerica antica	Scrittura mixteca	Mixtec writing		Mixtec writing	ok
+Mesoamerica antica	Codice Zouche-Nuttall	Codex Zouche-Nuttall		Codex Zouche-Nuttall	ok
+Mesoamerica antica	Golfo e altri centri:	Gulf and other centres			ok
+Mesoamerica antica	Cuicuilco	Cuicuilco	Cuicuilco	Cuicuilco	ok
+Mesoamerica antica	Grande piramide di Cholula	Great Pyramid of Cholula	Piramide di Cholula	Great Pyramid of Cholula	ok
+Mesoamerica antica	Cultura di Veracruz	Classic Veracruz culture	Cultura classica di Veracruz	Classic Veracruz culture	ok
+Mesoamerica antica	El Tajín	El Tajín	El Tajín	El Tajín	ok
+Mesoamerica antica	Totonachi	Totonac	Totonachi	Totonac	ok
+Mesoamerica antica	Huastechi	Huastec civilization		Huastec civilization	ok
+Mesoamerica antica	Tombe a pozzo	Western Mexico shaft tomb tradition		Western Mexico shaft tomb tradition	ok
+Mesoamerica antica	Tratti comuni:	Shared traits			ok
+Mesoamerica antica	Cronologia mesoamericana	Mesoamerican chronology		Mesoamerican chronology	ok
+Mesoamerica antica	Calendari mesoamericani	Mesoamerican calendars	Calendario mesoamericano	Mesoamerican calendars	ok
+Mesoamerica antica	Scritture mesoamericane	Mesoamerican writing systems	Sistemi di scrittura mesoamericani	Mesoamerican writing systems	ok
+Mesoamerica antica	Piramidi mesoamericane	Mesoamerican pyramids	Piramidi mesoamericane	Mesoamerican pyramids	ok
+Mesoamerica antica	Gioco della palla	Mesoamerican ballgame	Gioco della palla centroamericano	Mesoamerican ballgame	ok
