@@ -278,7 +278,7 @@ Segni nel tessuto: Placche amiloidi, Grovigli neurofibrillari, Corpi di Lewy, At
 Meccanismi: Eccitotossicità, Stress ossidativo, Disfunzione mitocondriale, Neuroinfiammazione, Propagazione delle proteine
 Fattori di rischio: Età, Gene APOE, Traumi cranici ripetuti, Mutazioni familiari
 Diagnosi e cura: Biomarcatori, PET amiloide, Inibitori dell'acetilcolinesterasi, Anticorpi anti-amiloide, Oligonucleotidi antisenso
-Persone: James Parkinson, Jean-Martin Charcot, George Huntington, Alois Alzheimer, Friedrich Lewy, Daniel Carleton Gajdusek, Stanley Prusiner, Nancy Wexler, Virginia Lee, John Hardy, Maria Grazia Spillantini
+Persone: James Parkinson, Jean-Martin Charcot, George Huntington, Alois Alzheimer, Friedrich Lewy, Daniel Carleton Gajdusek, Stanley Prusiner, Nancy Wexler, Virginia Lee, John Hardy (geneticist), Maria Grazia Spillantini
 
 ## Elettroencefalografia
 Segnale: Potenziali postsinaptici, Cellule piramidali, Attività sincrona, Conduzione di volume

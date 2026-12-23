@@ -199,7 +199,7 @@ Vittime: Infanticidio, Parricidio, Femminicidio, Uxoricidio, Magnicidio, Genocid
 Contesti: Serial killer, Strage, Delitto d'onore, Omicidio su commissione, Esecuzione extragiudiziale
 Casi discussi: Eutanasia, Suicidio assistito, Omicidio del consenziente, Aiuto al suicidio, Aborto
 Risposte: Vendetta di sangue, Guidrigildo, Legge di Draconte, Tasso di omicidi
-Persone: Draconte, Raphael Lemkin, Marvin Wolfgang, Robert Ressler, Diana E. H. Russell, Marcela Lagarde
+Persone: Dracone (legislatore), Raphael Lemkin, Marvin Wolfgang, Robert Ressler, Diana E. H. Russell, Marcela Lagarde
 
 ## Furto e frode
 Furto: Furto semplice, Furto in abitazione, Borseggio, Taccheggio, Furto d'auto, Furto d'arte, Furto d'identità
