@@ -1,17 +1,17 @@
 # Chimica
 
-## Primaria e medie
+## Base
 Miscele
 Elementi chimici
 Atomo: Elementi chimici
-
-## Superiori
-Isotopi: Atomo
 Tavola periodica: Atomo
+Isotopi: Atomo
+Legame chimico: Tavola periodica
+Gas: Fisica/Temperatura e calore
+
+## Intermedio
 Orbitali: Atomo
 Mole: Atomo
-Gas: Fisica/Temperatura e calore
-Legame chimico: Tavola periodica
 Metalli: Legame chimico
 Solidi cristallini: Legame chimico
 Forze intermolecolari: Legame chimico
@@ -37,7 +37,7 @@ Polimeri: Gruppi funzionali
 Composti molecolari: Legame chimico
 Biomolecole: Gruppi funzionali
 
-## Università
+## Avanzato
 Sostanze naturali: Gruppi funzionali
 Composti eterociclici: Gruppi funzionali
 Metalli di transizione: Orbitali, Metalli

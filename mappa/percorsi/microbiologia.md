@@ -1,6 +1,6 @@
 # Microbiologia
 
-## Primaria e medie
+## Base
 Microscopia
 Funghi
 Struttura dei batteri: Microscopia
@@ -11,7 +11,7 @@ Lieviti: Funghi
 Licheni: Funghi
 Fermentazione: Lieviti, Struttura dei batteri
 
-## Superiori
+## Intermedio
 Cianobatteri: Struttura dei batteri, Botanica/Fotosintesi
 Microalghe: Protozoi, Botanica/Fotosintesi
 Sterilizzazione: Struttura dei batteri
@@ -31,7 +31,7 @@ Vettori di malattie: Parassitologia
 Malaria: Vettori di malattie
 Resistenza agli antibiotici: Struttura dei batteri, Genetica/Mutazioni
 
-## Università
+## Avanzato
 Archei: Colture batteriche, Biologia generale/Domini e regni
 Biofilm: Colture batteriche
 Produzione di antibiotici: Colture batteriche, Muffe

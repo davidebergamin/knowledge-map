@@ -1,6 +1,6 @@
 # Musica
 
-## Per cominciare
+## Base
 Ritmo
 Timbro
 Voce
@@ -33,7 +33,7 @@ Gamelan
 Flamenco
 Musica africana
 
-## Fondamenti
+## Intermedio
 Notazione musicale: Melodia
 Scale: Melodia
 Accordi: Scale
@@ -44,7 +44,7 @@ Musica da camera: Forma musicale
 Missaggio: Registrazione
 Acustica musicale: Timbro, Fisica/Acustica
 
-## Avanzati
+## Avanzato
 Armonia: Accordi, Notazione musicale
 Contrappunto: Scale, Notazione musicale
 Orchestrazione: Armonia, Timbro, Archi, Fiati, Percussioni

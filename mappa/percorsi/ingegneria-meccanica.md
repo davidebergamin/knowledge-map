@@ -1,6 +1,6 @@
 # Ingegneria meccanica
 
-## Per cominciare
+## Base
 Macchine semplici
 Serrature
 Utensili
@@ -10,7 +10,7 @@ Disegno tecnico: Matematica/Geometria euclidea
 Trasmissione del calore: Fisica/Temperatura e calore
 Motore a vapore: Fisica/Principi della termodinamica
 
-## Fondamenti
+## Intermedio
 Dinamica delle macchine: Statica, Fisica/Moto rotatorio
 Meccanica dei solidi: Statica, Matematica/Integrali
 Fluidodinamica: Fisica/Meccanica dei fluidi, Matematica/Equazioni differenziali
@@ -27,7 +27,7 @@ Fusione dei metalli: Materiali/Metallurgia
 Pompe: Fluidodinamica
 Motore a combustione interna: Dinamica delle macchine, Fisica/Principi della termodinamica
 
-## Avanzati
+## Avanzato
 Vibrazioni meccaniche: Dinamica delle macchine, Matematica/Equazioni differenziali
 Metodo degli elementi finiti: Meccanica dei solidi, Matematica/Matrici, Matematica/Equazioni differenziali
 Turbina: Fluidodinamica, Fisica/Principi della termodinamica

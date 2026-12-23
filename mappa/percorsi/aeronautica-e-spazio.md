@@ -1,13 +1,13 @@
 # Aeronautica e spazio
 
-## Per cominciare
+## Base
 Aerodinamica: Fisica/Meccanica dei fluidi
 Propulsione a razzo: Fisica/Quantità di moto
 Agenzie spaziali
 Portanza: Aerodinamica
 Alianti: Portanza
 
-## Fondamenti
+## Intermedio
 Stabilità del volo: Portanza
 Elicotteri: Portanza
 Strutture aeronautiche: Portanza
@@ -20,7 +20,7 @@ Lanciatori: Propellenti
 Meccanica orbitale: Propulsione a razzo, Fisica/Gravitazione
 Satelliti artificiali: Lanciatori, Meccanica orbitale
 
-## Avanzati
+## Avanzato
 Droni: Avionica
 Sicurezza del volo: Strutture aeronautiche, Controllo del traffico aereo
 Rientro atmosferico: Aerodinamica, Meccanica orbitale

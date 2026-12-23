@@ -1,6 +1,6 @@
 # Intelligenza artificiale
 
-## Per cominciare
+## Base
 Test di Turing
 Agenti intelligenti
 Intelligenza artificiale generale: Agenti intelligenti
@@ -9,7 +9,7 @@ Rappresentazione della conoscenza: Logica/Logica proposizionale
 Apprendimento supervisionato: Probabilità e statistica/Regressione lineare
 Apprendimento non supervisionato: Probabilità e statistica/Varianza
 
-## Fondamenti
+## Intermedio
 Sistemi esperti: Rappresentazione della conoscenza
 Pianificazione automatica: Ricerca nello spazio degli stati, Rappresentazione della conoscenza
 Etica dell'intelligenza artificiale: Apprendimento supervisionato
@@ -21,7 +21,7 @@ Percettrone: Apprendimento supervisionato, Matematica/Vettori
 Retropropagazione: Percettrone, Matematica/Derivate
 Apprendimento per rinforzo: Agenti intelligenti, Probabilità e statistica/Catene di Markov
 
-## Avanzati
+## Avanzato
 Reti convoluzionali: Retropropagazione
 Reti ricorrenti: Retropropagazione
 Interpretabilità: Retropropagazione

@@ -1,6 +1,6 @@
 # Contabilità
 
-## Per cominciare
+## Base
 Partita doppia
 Fatturazione
 Inventario
@@ -13,7 +13,7 @@ IVA: Fatturazione
 Dichiarazione dei redditi: Imposte sul reddito
 Regimi fiscali: IVA, Imposte sul reddito
 
-## Fondamenti
+## Intermedio
 Stato patrimoniale: Partita doppia, Inventario
 Conto economico: Partita doppia
 Rendiconto finanziario: Stato patrimoniale, Conto economico
@@ -22,6 +22,6 @@ Indicatori di prestazione: Stato patrimoniale, Conto economico
 Nota integrativa: Principi contabili
 Controlli interni: Libro giornale
 
-## Avanzati
+## Avanzato
 Revisione contabile: Principi contabili, Controlli interni
 Frodi contabili: Principi contabili

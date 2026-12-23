@@ -1,6 +1,6 @@
 # Medicina
 
-## Per cominciare
+## Base
 Anatomia umana
 Medicina generale
 Apparato locomotore: Anatomia umana
@@ -8,7 +8,7 @@ Apparato digerente: Anatomia umana
 Apparato respiratorio: Anatomia umana
 Apparato circolatorio: Anatomia umana
 
-## Fondamenti
+## Intermedio
 Istologia: Anatomia umana, Biologia generale/Organelli
 Fisiologia umana: Apparato digerente, Apparato respiratorio, Apparato circolatorio, Biologia generale/Potenziale d'azione
 Sistema immunitario: Apparato circolatorio, Biologia generale/Proteine
@@ -18,7 +18,7 @@ Esami del sangue: Fisiologia umana
 Diagnostica per immagini: Anatomia umana, Fisica/Onde elettromagnetiche
 Biopsia: Patologia
 
-## Specialità
+## Avanzato
 Medicina interna: Patologia, Semeiotica, Esami del sangue
 Cardiologia: Patologia, Semeiotica
 Pneumologia: Patologia, Semeiotica

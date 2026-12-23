@@ -1,6 +1,6 @@
 # Elettronica ed elettrotecnica
 
-## Per cominciare
+## Base
 Metrologia
 Legge di Ohm: Fisica/Carica elettrica
 Resistori: Legge di Ohm
@@ -9,7 +9,7 @@ Induttori: Legge di Ohm, Fisica/Induzione elettromagnetica
 Strumentazione: Resistori
 Sensori: Resistori
 
-## Fondamenti
+## Intermedio
 Corrente alternata: Condensatori, Induttori, Matematica/Numeri complessi
 Trasformatori: Corrente alternata
 Motori elettrici: Corrente alternata
@@ -22,7 +22,7 @@ Amplificatori: Transistor, Resistori
 Circuiti integrati: Transistor
 Trasformata di Fourier: Matematica/Analisi di Fourier
 
-## Avanzati
+## Avanzato
 Rete elettrica: Trasformatori
 Inverter: Transistor, Corrente alternata
 Rumore: Amplificatori, Trasformata di Fourier

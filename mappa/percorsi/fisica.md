@@ -1,20 +1,21 @@
 # Fisica
 
-## Primaria e medie
+## Base
 Temperatura e calore
 Carica elettrica
 Riflessione
 Colore
-
-## Superiori
 Cinematica: Matematica/Vettori
 Leggi di Newton: Cinematica
 Energia e lavoro: Leggi di Newton
+Transizioni di fase: Temperatura e calore
+Rifrazione: Riflessione
+
+## Intermedio
 Quantità di moto: Leggi di Newton
 Moto rotatorio: Energia e lavoro, Quantità di moto
 Gravitazione: Energia e lavoro
 Meccanica dei fluidi: Energia e lavoro
-Transizioni di fase: Temperatura e calore
 Principi della termodinamica: Temperatura e calore, Energia e lavoro
 Entropia: Principi della termodinamica
 Oscillazioni: Energia e lavoro
@@ -23,7 +24,6 @@ Risonanza: Oscillazioni
 Effetto Doppler: Oscillazioni
 Interferenza: Oscillazioni
 Diffrazione: Interferenza
-Rifrazione: Riflessione
 Lenti: Rifrazione
 Campo elettrico: Carica elettrica, Energia e lavoro
 Circuiti: Campo elettrico
@@ -38,7 +38,7 @@ Principio di indeterminazione: Dualismo onda-particella
 Radioattività: Energia e lavoro, Chimica/Atomo
 Fisica nucleare: Radioattività, Relatività ristretta
 
-## Università
+## Avanzato
 Meccanica statistica: Entropia, Probabilità e statistica/Distribuzioni
 Spaziotempo: Relatività ristretta
 Relatività generale: Spaziotempo, Gravitazione, Matematica/Geometria differenziale

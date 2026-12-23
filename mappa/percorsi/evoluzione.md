@@ -1,13 +1,13 @@
 # Evoluzione
 
-## Primaria e medie
+## Base
 Fossili
 Adattamento
 Primati
 Selezione naturale: Adattamento
 Darwinismo: Selezione naturale, Fossili
 
-## Superiori
+## Intermedio
 Mutazione: Genetica/Geni e alleli
 Anatomia comparata: Adattamento
 Omologia: Anatomia comparata, Darwinismo
@@ -27,7 +27,7 @@ Genere Homo: Australopitechi
 Neanderthal: Genere Homo
 Uscita dall'Africa: Genere Homo
 
-## Università
+## Avanzato
 Orologio molecolare: Omologia, Deriva genetica
 Biologia evolutiva dello sviluppo: Omologia, Sintesi moderna, Genetica/Espressione genica
 Selezione di parentela: Sintesi moderna

@@ -1,6 +1,6 @@
 # Scienza dei sistemi
 
-## Per cominciare
+## Base
 Teoria dei sistemi
 Automi cellulari
 Reti sociali
@@ -11,7 +11,7 @@ Emergenza: Teoria dei sistemi
 Omeostasi: Retroazione
 Auto-organizzazione: Emergenza
 
-## Fondamenti
+## Intermedio
 Cibernetica: Retroazione
 Dinamica dei sistemi: Retroazione
 Analisi del rischio: Probabilità e statistica/Valore atteso
@@ -23,7 +23,7 @@ Modelli ad agenti: Simulazione, Emergenza
 Modelli preda-predatore: Matematica/Equazioni differenziali
 Modelli epidemiologici: Matematica/Equazioni differenziali
 
-## Avanzati
+## Avanzato
 Punti di non ritorno: Dinamica dei sistemi
 Teoria del caos: Matematica/Equazioni differenziali
 Contagio nelle reti: Reti complesse, Modelli epidemiologici

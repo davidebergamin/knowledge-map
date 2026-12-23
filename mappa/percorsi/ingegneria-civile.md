@@ -1,6 +1,6 @@
 # Ingegneria civile
 
-## Per cominciare
+## Base
 Materiali da costruzione
 Topografia: Matematica/Trigonometria
 Scienza delle costruzioni: Ingegneria meccanica/Statica, Matematica/Integrali
@@ -12,7 +12,7 @@ Ascensori
 Tetti e pareti: Materiali da costruzione
 Isolamento termico: Materiali da costruzione, Fisica/Temperatura e calore
 
-## Fondamenti
+## Intermedio
 Travi e pilastri: Scienza delle costruzioni
 Cemento armato: Travi e pilastri, Materiali da costruzione
 Acciaio strutturale: Travi e pilastri
@@ -26,7 +26,7 @@ Strade: Topografia, Geotecnica
 Efficienza energetica: Isolamento termico, Impianti
 Manutenzione degli edifici: Tetti e pareti, Impianti
 
-## Avanzati
+## Avanzato
 Ingegneria sismica: Cemento armato, Fisica/Oscillazioni
 Ponti: Fondazioni, Acciaio strutturale
 Gallerie: Geotecnica

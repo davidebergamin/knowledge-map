@@ -1,6 +1,6 @@
 # Finanza
 
-## Per cominciare
+## Base
 Pagamenti
 Depositi
 Prestiti
@@ -15,7 +15,7 @@ Mutui: Prestiti, Interesse composto
 Obbligazioni: Prestiti, Interesse composto
 Borsa valori: Azioni
 
-## Fondamenti
+## Intermedio
 Rischio e rendimento: Azioni, Obbligazioni, Probabilità e statistica/Varianza
 Diversificazione: Rischio e rendimento
 Fondi comuni: Diversificazione
@@ -27,7 +27,7 @@ Bolle speculative: Borsa valori
 Crisi finanziarie: Bolle speculative, Depositi, Credito
 Criptovalute: Pagamenti, Informatica/Crittografia
 
-## Avanzati
+## Avanzato
 Derivati: Rischio e rendimento
 Costo del capitale: Rischio e rendimento
 Valutazione d'azienda: Costo del capitale, Flusso di cassa

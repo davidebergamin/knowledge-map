@@ -1,6 +1,6 @@
 # Metodo scientifico
 
-## Per cominciare
+## Base
 Ipotesi
 Sistema internazionale di unità
 Strumenti scientifici
@@ -11,7 +11,7 @@ Bias di conferma: Ipotesi
 Rasoio di Occam: Ipotesi
 Pseudoscienza: Esperimento
 
-## Fondamenti
+## Intermedio
 Falsificabilità: Ipotesi
 Studi osservazionali: Ipotesi
 Modelli scientifici: Ipotesi
@@ -22,7 +22,7 @@ Frodi scientifiche: Pubblicazione scientifica
 Incertezza di misura: Strumenti scientifici, Sistema internazionale di unità
 Correlazione e causalità: Probabilità e statistica/Correlazione
 
-## Avanzati
+## Avanzato
 Taratura: Incertezza di misura
 Studi randomizzati controllati: Gruppo di controllo
 Doppio cieco: Gruppo di controllo

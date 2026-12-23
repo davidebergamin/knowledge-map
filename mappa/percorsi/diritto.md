@@ -1,6 +1,6 @@
 # Diritto
 
-## Per cominciare
+## Base
 Legge
 Consuetudine
 Magna Carta
@@ -14,7 +14,7 @@ Proprietà: Legge
 Obbligazioni: Legge
 Reato: Legge
 
-## Fondamenti
+## Intermedio
 Diritto costituzionale: Stato di diritto
 Diritto amministrativo: Diritto costituzionale
 Contratti: Obbligazioni
@@ -36,7 +36,7 @@ Processo penale: Prova, Reato
 Common law: Giudici
 Diritto internazionale: Consuetudine
 
-## Avanzati
+## Avanzato
 Diritto tributario: Diritto amministrativo
 Diritto ambientale: Diritto amministrativo
 Diritto commerciale: Contratti

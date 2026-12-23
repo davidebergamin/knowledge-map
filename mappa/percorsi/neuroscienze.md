@@ -1,15 +1,15 @@
 # Neuroscienze
 
-## Primaria e medie
+## Base
 Vista
 Udito
 Tatto
 Olfatto
 Gusto
 Equilibrio
-
-## Superiori
 Neurone: Biologia generale/Membrana cellulare
+
+## Intermedio
 Sinapsi: Neurone, Biologia generale/Potenziale d'azione
 Neurotrasmettitori: Sinapsi
 Cellule gliali: Neurone
@@ -20,7 +20,7 @@ Cervelletto: Neurone
 Tronco encefalico: Neurone
 Talamo e ipotalamo: Neurone, Biologia generale/Ormoni
 
-## Università
+## Avanzato
 Ippocampo: Corteccia cerebrale
 Amigdala: Corteccia cerebrale, Talamo e ipotalamo
 Corteccia motoria: Corteccia cerebrale, Midollo spinale

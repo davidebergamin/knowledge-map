@@ -1,6 +1,6 @@
 # Biologia generale
 
-## Primaria e medie
+## Base
 Nucleo cellulare
 Respirazione
 Digestione
@@ -16,7 +16,7 @@ Fecondazione: Riproduzione
 Tassonomia: Specie
 Domini e regni: Tassonomia, Nucleo cellulare
 
-## Superiori
+## Intermedio
 Amminoacidi: Chimica/Gruppi funzionali
 Carboidrati: Chimica/Gruppi funzionali
 Lipidi: Chimica/Gruppi funzionali
@@ -44,7 +44,7 @@ Cellule staminali: Differenziamento cellulare
 Filogenesi: Tassonomia, Evoluzione/Omologia
 Origine della vita: RNA, Membrana cellulare
 
-## Università
+## Avanzato
 Morte cellulare: Mitocondri
 Invecchiamento: Ciclo cellulare, Mitocondri
 Biologia strutturale: Proteine, DNA, Fisica/Diffrazione

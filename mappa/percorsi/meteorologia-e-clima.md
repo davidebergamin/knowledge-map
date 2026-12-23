@@ -1,6 +1,6 @@
 # Meteorologia e clima
 
-## Primaria e medie
+## Base
 Strati dell'atmosfera
 Umidità
 Stagioni
@@ -17,7 +17,7 @@ Siccità: Precipitazioni
 Fasce climatiche: Precipitazioni, Stagioni
 Stazioni meteorologiche: Pressione atmosferica, Precipitazioni
 
-## Superiori
+## Intermedio
 Ozono: Strati dell'atmosfera
 Ciclo del carbonio: Botanica/Fotosintesi
 Arcobaleni: Fisica/Rifrazione
@@ -33,7 +33,7 @@ Cicloni tropicali: Temporali, Cicloni e anticicloni
 Circolazione atmosferica: Venti
 Monsoni: Circolazione atmosferica, Stagioni
 
-## Università
+## Avanzato
 El Niño: Circolazione atmosferica, Oceanografia/Correnti oceaniche
 Paleoclimatologia: Fasce climatiche, Chimica/Isotopi
 Satelliti meteorologici: Nuvole, Fisica/Onde elettromagnetiche

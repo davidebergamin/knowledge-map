@@ -62,118 +62,80 @@ header:not(:has(#dove)) .logo { margin-right: auto; }
 /* ——— La scena ——— */
 main { position: relative; flex: 1; min-height: 0; }
 #scena { position: absolute; inset: 0; overflow: hidden; }
-body:not([data-vista]) #scena, [data-vista=albero] #scena { touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
-body:not([data-vista]) #scena:active, [data-vista=albero] #scena:active { cursor: grabbing; }
-.azioni { display: flex; gap: 8px; }
-.azioni a { display: flex; align-items: center; border-radius: 99px; background: var(--velo); font-weight: 600; text-decoration: none; white-space: nowrap; }
-.azioni a:hover { background: #e3e6ee; }
-
+#scena { touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
+#scena:active { cursor: grabbing; }
 /* Le stesse cose in parole: si vedono solo se il disegno non parte */
 .js .testo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); visibility: hidden; }
 .testo { position: absolute; inset: 0; overflow: auto; padding: 8px 24px 24px; columns: 260px; }
 .testo section { break-inside: avoid; margin-bottom: 18px; }
 .testo h2 { font-size: 18px; }
 
+/* ——— La carta: tutto il disegno, che si ingrandisce ——— */
+.mondo { position: absolute; left: 0; top: 0; transform-origin: 0 0; --t: 1; --f: 1; --r: 1; }
+.mondo.moto { will-change: transform; }
+.fili { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+/* Quello che c'è dentro un argomento */
+.dentro { position: absolute; transform-origin: 0 0; cursor: pointer; font-size: 13px; line-height: 17px; color: color-mix(in oklab, var(--k) 40%, #0d0f16); }
+.dentro svg { position: absolute; left: 0; top: 0; overflow: visible; fill: none; stroke: var(--k); stroke-width: 1; opacity: .5; pointer-events: none; }
+.dentro > :not(svg) { position: absolute; white-space: nowrap; font-weight: 500; text-decoration: none; color: color-mix(in oklab, var(--k) 40%, #0d0f16); }
+.dentro > b { scale: max(var(--m), var(--r)); transform-origin: 0 100%; font-weight: 700; color: color-mix(in oklab, var(--k) 80%, #0d0f16); }
+.mondo:not(.vicino) .dentro > * { pointer-events: none; }
+.dentro > a:hover { text-decoration: underline; text-underline-offset: 2px; }
+.dentro > .segnato { border-radius: 4px; background: color-mix(in oklab, var(--k) 24%, #fff); box-shadow: 0 0 0 3px color-mix(in oklab, var(--k) 24%, #fff); }
+
 /* ——— L'albero ——— */
-.fili { position: absolute; inset: 0; pointer-events: none; }
-.nomi { position: absolute; inset: 0; overflow: hidden; }
-.n { position: absolute; left: 0; top: 0; display: flex; align-items: center; padding: 0 .25em; font-size: 16px; line-height: 1.32; white-space: nowrap; text-decoration: none; transform-origin: 0 50%; color: color-mix(in oklab, var(--k) 42%, #0d0f16); border-radius: 99px; text-rendering: geometricPrecision; }
+.sottili { fill: none; stroke-width: calc(1.5px * var(--f)); opacity: .75; }
+.n { position: absolute; display: flex; align-items: center; line-height: 1.25; white-space: nowrap; text-decoration: none; translate: 0 -50%; color: color-mix(in oklab, var(--k) 42%, #0d0f16); border-radius: 99px; }
 .n > svg { flex: none; fill: #fff; border-radius: 50%; background: var(--k); }
-.d1 { gap: .5em; height: 2.3em; padding: 0 .85em; font-weight: 700; background: color-mix(in oklab, var(--k) 14%, #fff); }
-.d1 > svg { width: 1.9em; height: 1.9em; padding: .38em; margin-left: -.85em; margin-left: calc(-.85em + .2em); }
+.d1 { gap: .5em; height: 2.2em; padding: 0 .85em; font-weight: 700; background: color-mix(in oklab, var(--k) 14%, #fff); }
+.d1 > svg { width: 1.9em; height: 1.9em; padding: .38em; margin-left: -.65em; }
 .due { height: auto; padding-block: .33em; line-height: 1.12; white-space: pre; }
-.d2 { gap: .4em; padding: 0 .65em; font-weight: 600; }
-.d2 > svg { width: 1.25em; height: 1.25em; padding: .22em; margin-left: -.15em; }
-.d2.p { height: 1.62em; background: color-mix(in oklab, var(--k) 11%, #fff); }
-.d3 { font-weight: 600; }
-.d4 { font-weight: 500; }
+.d2 { gap: .35em; padding: 0 4px; font-weight: 600; background: #fff; }
+.d2 > svg { width: 1.25em; height: 1.25em; padding: .22em; }
+.d1 { scale: var(--t); transform-origin: 100% 50%; }
 .n.sx { flex-direction: row-reverse; }
-.d1.sx > svg { margin-left: 0; margin-right: calc(-.85em + .2em); }
-.d2.sx > svg { margin-left: 0; margin-right: -.15em; }
-.n.d3, .n.d4, .n.d2:not(.p) { text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 5px #fff; }
-a.n:hover { box-shadow: 0 0 0 .16em var(--k); }
-a.n.d3:hover, a.n.d4:hover { box-shadow: none; text-decoration: underline; text-decoration-thickness: .12em; text-underline-offset: .22em; }
+.d1.sx { transform-origin: 0 50%; }
+.titolo { z-index: 1; transform-origin: 0 0; }
+.d1.sx > svg { margin-left: 0; margin-right: -.65em; }
+a.d1:hover { box-shadow: 0 0 0 .16em var(--k); }
+.carta:hover > a.d2 { text-decoration: underline; text-decoration-thickness: .12em; text-underline-offset: .2em; }
+.n.via { background: var(--k); color: #fff; }
 .n.via > svg { background: #ffffff33; }
-.n.via { background: var(--k); color: #fff; text-shadow: none; }
-.n.segnato { background: color-mix(in oklab, var(--k) 20%, #fff); }
-.radice { position: absolute; left: 0; top: 0; display: grid; place-items: center; border-radius: 50%; background: var(--k); color: #fff; font-weight: 700; line-height: 1.04; text-align: center; text-wrap: balance; pointer-events: none; }
-.radice > span { max-width: 88%; }
-.radice > svg { display: none; width: 58%; fill: #fff; }
-.radice.piccola > span { display: none; }
-.radice.piccola > svg { display: block; }
-/* ——— Il foglio di «Da dove inizio» e «Nel tempo» ——— */
-.scorri { position: absolute; inset: 0; overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #c3c8d6 transparent; }
-.telo { position: relative; }
-.foglio { position: relative; transform-origin: 0 0; transition: transform .32s cubic-bezier(.3, .8, .2, 1); }
-.foglio .fili { inset: 0 auto auto 0; fill: none; stroke: var(--k); stroke-width: 2.2; stroke-linecap: round; transition: opacity .15s; }
-.foglio .fili g { opacity: .42; }
-.foglio .fili .luce { opacity: 1; stroke-width: 3; }
+.via > .d2 { background: var(--k); color: #fff; box-shadow: 0 0 0 .22em var(--k); }
+.radice { position: absolute; display: grid; place-items: center; translate: -50% -50%; border-radius: 50%; background: var(--k); color: #fff; font-weight: 700; line-height: 1.06; text-align: center; white-space: pre; }
+
+/* ——— «Da dove inizio» ——— */
+.strada .fili { fill: none; stroke: var(--k); stroke-width: calc(2px * var(--f)); stroke-linecap: round; }
+.strada .fili g { opacity: .42; transition: opacity .15s; }
+.strada .fili .luce { opacity: 1; stroke-width: calc(3px * var(--f)); }
 .fascia { position: absolute; left: 12px; right: 12px; border-radius: 22px; background: color-mix(in oklab, var(--k) var(--q), #fff); color: color-mix(in oklab, var(--k) 55%, #0d0f16); }
-.fascia i { position: absolute; left: 14px; top: 13px; display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--k); color: #fff; font-style: normal; font-weight: 700; }
-.fascia h2 { position: absolute; left: 56px; top: 16px; width: 118px; font-size: 18px; line-height: 1.12; }
-.fascia p { position: absolute; left: 56px; bottom: 12px; font-size: 15px; }
+.fascia i { position: absolute; left: 12px; top: 12px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--k); color: #fff; font-style: normal; font-weight: 700; }
+.fascia h2 { position: absolute; left: 47px; top: 15px; width: 90px; font-size: 18px; line-height: 1.12; }
+.fascia p { position: absolute; left: 47px; bottom: 12px; font-size: 15px; }
 .bassa p { display: none; }
-.bassa h2 { top: 50%; translate: 0 -50%; }
-.bassa i { top: 50%; translate: 0 -50%; }
-.passo { position: absolute; z-index: 1; display: flex; align-items: center; gap: 8px; height: 30px; padding: 0 10px 0 12px; translate: 0 -50%; border-radius: 99px; background: #fff; color: color-mix(in oklab, var(--k) 50%, #0d0f16); font-size: 15.5px; font-weight: 600; white-space: nowrap; box-shadow: 0 0 0 1.5px color-mix(in oklab, var(--k) 26%, #fff); transition: opacity .15s, background-color .15s; }
-.passo > span { flex: 1; text-align: left; }
-.passo:hover { box-shadow: 0 0 0 3px var(--k); }
-.rametti { flex: none; fill: none; stroke: var(--k); stroke-width: .9; opacity: .75; }
-.rametti .punti { stroke-width: 2.1; stroke-linecap: round; }
-.inizio, .passo.lui { background: var(--k); color: #fff; }
-.inizio .rametti, .lui .rametti { stroke: #fff; opacity: .9; }
-.acceso .passo:not(.serve, .lui) { opacity: .42; }
-.acceso .fili g:not(.luce) { opacity: .07; }
-.passo.serve:not(.inizio) { background: color-mix(in oklab, var(--k) 20%, #fff); box-shadow: 0 0 0 2px var(--k); }
-.passo.lui { box-shadow: 0 0 0 4px color-mix(in oklab, var(--k) 35%, #fff); }
+.bassa :is(h2, i) { top: 50%; translate: 0 -50%; }
+.carta button { position: absolute; font-weight: 600; line-height: 1.25; white-space: nowrap; text-align: left; }
+.passo { position: absolute; z-index: 1; border-radius: calc(11px * var(--f)); background: #fff; box-shadow: 0 0 0 calc(1.4px * var(--f)) color-mix(in oklab, var(--k) 28%, #fff); color: color-mix(in oklab, var(--k) 50%, #0d0f16); cursor: pointer; transition: opacity .15s, background-color .15s; }
+.passo button { left: 4px; top: 3px; padding: 0 6px; border-radius: 8px; }
+.passo:hover { box-shadow: 0 0 0 calc(3px * var(--f)) var(--k); }
+.inizio button, .passo.lui button { background: var(--k); color: #fff; }
+.acceso .passo:not(.serve, .lui) { opacity: .5; }
+.acceso .fili g:not(.luce) { opacity: .1; }
+.passo.serve { background: color-mix(in oklab, var(--k) 13%, #fff); box-shadow: 0 0 0 calc(2px * var(--f)) var(--k); }
+.passo.lui { box-shadow: 0 0 0 calc(3px * var(--f)) var(--k); }
 
-.asse { position: sticky; top: 0; z-index: 3; height: 38px; background: #fff; font-size: 15px; font-weight: 600; color: var(--grigio); }
-.asse span { position: absolute; top: 8px; translate: -50% 0; white-space: nowrap; }
+/* ——— «Nel tempo» ——— */
+.asse { position: absolute; left: 0; top: 0; font-size: 15px; font-weight: 600; color: var(--grigio); }
+.asse span { position: absolute; top: 10px; translate: -50% 0; white-space: nowrap; }
 .asse .fine { translate: -82% 0; }
-.foglio u { position: absolute; z-index: 0; width: 2px; margin-left: -1px; background: color-mix(in oklab, var(--k) 16%, transparent); pointer-events: none; }
+.mondo u { position: absolute; z-index: 0; width: calc(2px * var(--f)); margin-left: -1px; background: color-mix(in oklab, var(--k) 16%, transparent); pointer-events: none; }
 .corsia { position: absolute; left: 12px; right: 12px; border-radius: 22px; background: color-mix(in oklab, var(--k) 6%, #fff); }
-.corsia h2 { position: absolute; left: 16px; top: 50%; width: 172px; translate: 0 -50%; font-size: 17px; line-height: 1.12; color: color-mix(in oklab, var(--k) 55%, #0d0f16); }
-.barra { position: absolute; z-index: 1; display: flex; align-items: center; height: 24px; padding: 0 10px 0 13px; translate: 0 -50%; font-size: 15px; font-weight: 600; white-space: nowrap; color: color-mix(in oklab, var(--k) 50%, #0d0f16); }
-.barra::before { content: ''; position: absolute; z-index: -1; left: 0; top: 0; width: var(--b); height: 100%; border-left: 6px solid var(--k); border-radius: 8px; background: color-mix(in oklab, var(--k) 26%, #fff); }
-.barra:is(.fuori, .fine) { text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 4px #fff; }
-.barra.fuori { padding-left: calc(var(--b) + 7px); }
-.barra.fine { justify-content: flex-end; padding: 0 calc(var(--b) + 7px) 0 0; }
-.barra.fine::before { left: auto; right: 0; }
-.barra:hover::before { background: color-mix(in oklab, var(--k) 42%, #fff); }
-.barra.lui::before { background: var(--k); }
-.barra.lui:not(.fuori, .fine) { color: #fff; }
-
-/* ——— La scheda di un argomento ——— */
-.scheda { position: absolute; z-index: 5; top: 4px; right: 12px; bottom: 12px; width: 400px; padding: 20px 22px 24px; overflow: auto; border-radius: 22px; background: #fff; box-shadow: 0 0 0 2px var(--riga), 0 14px 44px #171a2426; animation: entra .32s cubic-bezier(.3, .8, .2, 1); scrollbar-width: thin; }
-.scheda.ferma { animation: none; }
-@keyframes entra { from { transform: translateX(40px); opacity: 0; } }
-.chiudi { position: sticky; top: 0; float: right; z-index: 1; width: 40px; height: 40px; margin: -4px -6px 0 8px; border-radius: 50%; background: var(--velo); font-size: 24px; line-height: 1; }
-.chiudi:hover { background: #e3e6ee; }
-.scheda .briciole { white-space: normal; }
-.scheda h2 { font-size: 27px; line-height: 1.1; letter-spacing: -.01em; outline: 0; }
-.scheda h3 { margin: 22px 0 8px; font-size: 16px; font-weight: 600; color: var(--grigio); }
-.scheda .azioni { margin-top: 14px; flex-wrap: wrap; }
-.scheda .azioni a { height: 38px; padding: 0 15px; font-size: 16px; }
-.scheda .azioni a:first-child { background: var(--k); color: #fff; }
-.quando { margin-top: 6px; font-weight: 600; color: var(--k); }
-.subito { margin-top: 16px; font-weight: 600; color: var(--k); }
-.pillole { display: flex; flex-wrap: wrap; gap: 6px; }
-.pillole > * { display: inline-flex; align-items: center; gap: 7px; min-height: 34px; padding: 3px 13px; border-radius: 99px; background: color-mix(in oklab, var(--k) 13%, #fff); color: color-mix(in oklab, var(--k) 50%, #0d0f16); font-size: 16px; font-weight: 600; text-decoration: none; }
-.pillole > :hover { box-shadow: 0 0 0 2px var(--k); }
-.pillole small { font-size: 14px; font-weight: 500; opacity: .8; }
-/* Il ramo con i suoi rametti */
-.ramo { --g: 2.5px; margin-left: 5px; }
-.ramo li { position: relative; padding-left: 24px; }
-.ramo li::before { content: ''; position: absolute; left: 0; top: 0; width: 18px; height: 14px; border: solid var(--k); border-width: 0 0 var(--g) var(--g); border-bottom-left-radius: 14px; }
-.ramo li:not(:last-child)::after { content: ''; position: absolute; left: 0; top: 0; bottom: 0; border-left: var(--g) solid var(--k); }
-.ramo > li { padding-bottom: 10px; }
-.ramo b { display: block; font-weight: 600; line-height: 28px; }
-.ramo ul { --g: 1.5px; margin-left: 4px; }
-.ramo ul li { padding-left: 21px; font-size: 16px; line-height: 27px; }
-.ramo ul li::before, .ramo ul li::after { opacity: .5; }
-.ramo ul li::before { width: 15px; }
-.ramo ul a { text-decoration: none; }
-.ramo ul a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 2px; }
+.corsia h2 { position: absolute; left: 14px; top: 50%; width: 136px; translate: 0 -50%; font-size: 17px; line-height: 1.12; color: color-mix(in oklab, var(--k) 55%, #0d0f16); }
+.barra { position: absolute; z-index: 1; border-radius: calc(8px * var(--f)); color: color-mix(in oklab, var(--k) 50%, #0d0f16); cursor: pointer; }
+.barra::before { content: ''; position: absolute; left: var(--a); top: 0; width: var(--b); height: 100%; border-left: calc(6px * var(--f)) solid var(--k); border-radius: inherit; background: color-mix(in oklab, var(--k) 20%, #fff); }
+.barra button { left: 11px; top: 50%; margin-top: -9.4px; font-size: 15px; text-shadow: 0 0 3px #fff, 0 0 3px #fff; }
+.barra:hover::before { background: color-mix(in oklab, var(--k) 32%, #fff); }
+.barra.lui::before { background: color-mix(in oklab, var(--k) 13%, #fff); box-shadow: 0 0 0 calc(3px * var(--f)) var(--k); }
 
 .persa { min-height: calc(100svh - 68px); display: grid; place-content: center; gap: 14px; padding: 24px; text-align: center; }
 .persa h1 { font-size: 34px; line-height: 1.1; }
@@ -194,19 +156,18 @@ a.n.d3:hover, a.n.d4:hover { box-shadow: none; text-decoration: underline; text-
   .logo span { display: none; }
   #dove { flex: 1 0 100%; max-width: 100%; padding: 0 4px; }
   #dove h1 { font-size: 20px; }
+  /* Con i link accanto non c'è posto per il percorso di una materia: ci si torna dal simbolo. */
+  #dove:has(.altro + .altro) .briciole { display: none; }
   [data-tipo=elenco] #dove { flex-wrap: wrap; gap: 2px 14px; }
   [data-tipo=elenco] #dove p { flex-basis: 100%; order: 1; white-space: normal; }
   .viste { width: 100%; }
   .viste a { flex: 1; justify-content: center; padding: 0 6px; font-size: 16px; }
   .fascia { left: 4px; right: 4px; }
-  .fascia i { left: 10px; top: 8px; width: 26px; height: 26px; font-size: 15px; }
-  .fascia h2 { left: 46px; top: 10px; width: auto; }
-  .fascia p { left: auto; right: 14px; top: 11px; bottom: auto; }
-  .passo { font-size: 15px; }
+  .fascia i { left: 10px; top: 6px; width: 25px; height: 25px; font-size: 15px; }
+  .fascia h2 { left: 44px; top: 8px; width: auto; }
+  .fascia p { left: auto; right: 14px; top: 9px; bottom: auto; }
   .corsia { left: 4px; right: 4px; }
-  .corsia h2 { position: sticky; display: inline-block; left: 16px; top: auto; width: auto; margin: 6px 0 0 12px; translate: none; }
-  .scheda { top: auto; left: 0; right: 0; bottom: 0; width: auto; height: 58vh; max-height: 78%; border-radius: 22px 22px 0 0; }
-  @keyframes entra { from { transform: translateY(60px); opacity: 0; } }
+  .corsia h2 { top: 6px; width: auto; translate: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, ::before, ::after { transition: none !important; animation: none !important; }

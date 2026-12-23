@@ -1,6 +1,6 @@
 # Farmacologia
 
-## Per cominciare
+## Base
 Effetto placebo
 Effetti collaterali
 Compresse
@@ -10,7 +10,7 @@ Veleni
 Tossine: Veleni
 Antidoti: Veleni
 
-## Fondamenti
+## Intermedio
 Farmacocinetica: Biologia generale/Circolazione, Biologia generale/Enzimi
 Recettori: Biologia generale/Proteine
 Farmacodinamica: Recettori
@@ -28,7 +28,7 @@ Stimolanti: Farmacodinamica, Neuroscienze/Neurotrasmettitori
 Oppioidi: Farmacodinamica, Neuroscienze/Neurotrasmettitori
 Dipendenza: Stimolanti, Oppioidi
 
-## Sviluppo
+## Avanzato
 Scoperta dei farmaci: Dose e risposta, Farmacocinetica
 Farmaci biologici: Farmacodinamica, Genetica/Clonazione
 Studi clinici: Effetto placebo, Dose e risposta, Probabilità e statistica/Test di ipotesi

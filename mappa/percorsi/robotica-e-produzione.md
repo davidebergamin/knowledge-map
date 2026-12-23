@@ -1,6 +1,6 @@
 # Robotica e produzione
 
-## Per cominciare
+## Base
 Storia della tecnologia
 Prototipazione
 Collaudo
@@ -11,7 +11,7 @@ Gestione delle scorte
 Attuatori: Elettronica ed elettrotecnica/Motori elettrici
 PLC: Elettronica ed elettrotecnica/Sensori, Informatica/Porte logiche
 
-## Fondamenti
+## Intermedio
 Brevetti: Prototipazione
 Biomimetica: Prototipazione
 Controllo qualità: Collaudo, Probabilità e statistica/Distribuzioni
@@ -23,7 +23,7 @@ Percezione robotica: Elettronica ed elettrotecnica/Sensori, Matematica/Matrici
 Robot mobili: Attuatori, Percezione robotica
 Pianificazione del moto: Cinematica dei robot, Informatica/Grafi
 
-## Avanzati
+## Avanzato
 Manutenzione predittiva: Analisi dei guasti, Elettronica ed elettrotecnica/Sensori
 Fabbrica digitale: PLC, Catena di montaggio
 Localizzazione e mappatura: Robot mobili, Probabilità e statistica/Teorema di Bayes

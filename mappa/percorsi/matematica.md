@@ -1,6 +1,6 @@
 # Matematica
 
-## Primaria e medie
+## Base
 Numeri naturali
 Operazioni: Numeri naturali
 Frazioni e percentuali: Operazioni
@@ -10,11 +10,11 @@ Numeri razionali: Frazioni e percentuali
 Potenze e logaritmi: Frazioni e percentuali
 Solidi: Figure piane
 Simmetrie: Figure piane
-
-## Superiori
 Geometria euclidea: Figure piane
-Numeri reali: Numeri razionali, Potenze e logaritmi
 Equazioni: Potenze e logaritmi
+
+## Intermedio
+Numeri reali: Numeri razionali, Potenze e logaritmi
 Combinatoria: Potenze e logaritmi
 Polinomi: Equazioni
 Trigonometria: Geometria euclidea, Equazioni
@@ -28,7 +28,7 @@ Derivate: Limiti
 Integrali: Derivate
 Equazioni differenziali: Integrali
 
-## Università
+## Avanzato
 Aritmetica modulare: Numeri primi, Equazioni
 Teoria dei numeri: Aritmetica modulare
 Teoria dei grafi: Combinatoria, Logica/Teoria degli insiemi

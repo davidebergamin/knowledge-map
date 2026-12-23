@@ -1,6 +1,6 @@
 # Geologia
 
-## Primaria e medie
+## Base
 Minerali
 Erosione
 Vulcani
@@ -17,7 +17,7 @@ Pianure e altopiani: Fiumi
 Mantello: Crosta
 Nucleo: Mantello
 
-## Superiori
+## Intermedio
 Geomorfologia: Erosione
 Dune: Erosione
 Frane: Erosione
@@ -38,7 +38,7 @@ Subduzione: Tettonica delle placche
 Orogenesi: Tettonica delle placche, Faglie
 Punti caldi: Tettonica delle placche, Vulcani
 
-## Università
+## Avanzato
 Datazione radiometrica: Rocce magmatiche, Fisica/Radioattività
 Geochimica: Rocce magmatiche, Chimica/Isotopi
 Giacimenti minerari: Geochimica

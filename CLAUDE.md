@@ -10,11 +10,12 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 
 ## Regole
 
-- **Si capisce senza cliccare.** L'albero è già tutto aperto, fino all'ultimo rametto: si vede subito quanto è grande e profondo. I nomi compaiono avvicinandosi; quelli del livello in cui si è si leggono tutti, in orizzontale. Schemi, mai elenchi di testo.
-- **Non si viene mai buttati fuori da una vista.** In «Da dove inizio» e «Nel tempo» cliccare un argomento apre la sua scheda di fianco, con tutto il suo ramo. Cambiando vista si resta sullo stesso argomento.
+- **Tutti i nomi stanno dentro il disegno**, in ogni vista (Davide, 23 dicembre 2026): niente puntini al posto dei nomi e niente schede di fianco. Da lontano si leggono materie, argomenti e i loro rami; i concetti sono piccoli ma ci sono, e si leggono avvicinandosi, lì dove sono. Schemi, mai elenchi di testo.
+- **Avvicinandosi non si perde il nome**: ogni titolo si aggancia sopra a quello che contiene e resta sullo schermo.
+- **Non si viene mai buttati fuori da una vista.** Cliccare un argomento ci porta sopra, nella stessa vista. Cambiando vista si resta sullo stesso argomento.
 - **Si sa sempre su che ramo si è**: il percorso sta in testata, accanto al simbolo, e i rami attraversati sono accesi. Niente barra in basso, mappina o pulsanti di zoom (tolti da Davide il 23 dicembre 2026: ripetevano quello che si vede già).
-- **Tre disegni, non di più.** L'albero (vista generale, materie, persone); la strada, tre fasce di scuola dall'alto in basso, con la materia tutta insieme; la linea del tempo, una barra per argomento.
-- **Sul telefono c'è la stessa mappa**, non un elenco: un lato solo, si scorre con un dito e ci si avvicina con due (al computer con la rotella). Toccare un nome lo apre subito, sempre: mai due tocchi per entrare.
+- **Tre disegni, non di più.** L'albero (vista generale, materie, persone); la strada, tre fasce dall'alto in basso (Base, Intermedio, Avanzato; mai le scuole, tolte da Davide il 23 dicembre 2026), con la materia tutta insieme; la linea del tempo, una barra per argomento.
+- **Sul telefono c'è la stessa mappa**, non un elenco: un lato solo, si scorre con un dito e ci si avvicina con due (al computer con la rotella, e si trascina). Toccare un nome lo apre subito, sempre: mai due tocchi per entrare.
 - **Aree con nomi di materie** («Biologia», non «Vita»). Vale anche per i rami: niente nomi vaghi come «Temi» o «Oggi».
 - **Italiano e inglese, gli stessi indirizzi**: l'inglese sta sotto `/en/`. I contenuti si scrivono in italiano; nomi inglesi e voci di Wikipedia stanno in `dati/voci/`.
 - **Ogni punto ha la sua voce di Wikipedia**: i concetti la aprono direttamente, argomenti e persone hanno il link sotto il titolo. Se manca nella lingua della pagina si apre l'altra.
@@ -29,7 +30,7 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 |---|---|
 | `mappa/NN-area.md` | I contenuti: un file per area, l'ordine dei file è l'ordine sulla mappa |
 | `mappa/dettagli/<disciplina>.md` | Il terzo livello: cosa c'è dentro ogni argomento e le persone. Ci sono tutte le 93 discipline |
-| `mappa/percorsi/<disciplina>.md` | I prerequisiti di ogni argomento, divisi per scuola in cui si incontra (o per livello, dove la scuola non dice molto). Ci sono per 33 discipline: dove l'ordine non è obbligato (storia, arti, mestieri) il percorso non si fa |
+| `mappa/percorsi/<disciplina>.md` | I prerequisiti di ogni argomento, divisi in Base, Intermedio e Avanzato. Ci sono per 33 discipline: dove l'ordine non è obbligato (storia, arti, mestieri) il percorso non si fa |
 | `dati/persone.json` | Date e descrizioni da Wikidata, scritte da `strumenti/persone.mjs`; le correzioni a mano restano |
 | `dati/voci/<disciplina>.tsv` | Per ogni nome: nome inglese e voci di Wikipedia, da `strumenti/voci.mjs`; «ok» in fondo vuol dire rivista |
 | `dati/persone-inglese.json` | Nome, descrizione inglese e voci delle persone, da `strumenti/persone-inglese.mjs` |
@@ -42,8 +43,9 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 | `src/lib/dati.ts` | I dati che il browser scarica: `/albero.json` e `/<disciplina>/albero.json` |
 | `src/lib/percorso.ts` | Legge i percorsi e li controlla |
 | `src/app/main.ts` | Indirizzi, testata, passaggio da una vista all'altra, tastiera |
-| `src/app/albero.ts` | L'albero: rami su canvas, nomi in HTML, zoom e colonne |
-| `src/app/strada.ts`, `src/app/tempo.ts`, `src/app/scheda.ts`, `src/app/foglio.ts` | «Da dove inizio», «Nel tempo», la scheda di fianco e quello che hanno in comune |
+| `src/app/mondo.ts` | La carta su cui stanno tutti i disegni: zoom, trascinamento, volo su un argomento, e `riempi`, che mette tutti i nomi di un argomento nel suo spazio |
+| `src/app/albero.ts` | L'albero: dove stanno rami e argomenti |
+| `src/app/strada.ts`, `src/app/tempo.ts` | «Da dove inizio» e «Nel tempo» |
 | `src/components/Disciplina.astro`, `src/components/Elenco.astro` | Le pagine: gli stessi contenuti in parole, per i motori di ricerca e per chi non ha JavaScript |
 | `src/worker.js`, `src/pacchetti.js`, `strumenti/pacchetti.mjs` | Le pagine delle persone (27.000) superano i 20.000 file del piano gratuito di Cloudflare: dopo il build si raggruppano in pacchetti e il Worker le apre agli stessi indirizzi |
 | `src/components/Cerca.astro` | La ricerca (tasto `/`), sull'indice `indice.json` |
@@ -79,13 +81,13 @@ Percorsi, in `mappa/percorsi/<disciplina>.md`:
 ```md
 # Disciplina
 
-## Superiori
+## Intermedio
 Argomento: prerequisito, prerequisito, Altra disciplina/Argomento
 ```
 
 - Un prerequisito è una cosa **senza cui non si può cominciare** l'argomento, non una cosa utile o simile. Dove l'ordine non è obbligato non si inventa.
-- Si scrivono solo quelli diretti: il build si ferma se uno è già compreso in un altro, se c'è un giro a vuoto, se manca un argomento o se un prerequisito si incontra in una scuola successiva.
-- La scuola è quella in cui l'argomento si incontra la prima volta; per le superiori la fonte sono le Indicazioni nazionali del liceo scientifico (D.M. 211/2010).
+- Si scrivono solo quelli diretti: il build si ferma se uno è già compreso in un altro, se c'è un giro a vuoto, se manca un argomento o se un prerequisito sta in un livello successivo.
+- I livelli sono sempre tre, con questi nomi: Base (si capisce partendo da zero o quasi), Intermedio (servono le basi), Avanzato (serve l'intermedio).
 
 ### Aggiungere il dettaglio di una disciplina
 

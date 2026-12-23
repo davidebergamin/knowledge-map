@@ -1,6 +1,6 @@
 # Ingegneria chimica e biotecnologie
 
-## Per cominciare
+## Base
 Bilanci di massa
 Filtrazione
 Trattamento dei rifiuti
@@ -8,7 +8,7 @@ Riciclaggio
 Dispositivi medici
 Protesi
 
-## Fondamenti
+## Intermedio
 Fenomeni di trasporto: Bilanci di massa, Fisica/Meccanica dei fluidi
 Reattori chimici: Bilanci di massa, Chimica/Cinetica chimica
 Distillazione: Bilanci di massa, Chimica/Soluzioni
@@ -21,7 +21,7 @@ Esplosivi: Chimica/Ossidoriduzione
 Biotecnologie agrarie: Biologia generale/DNA
 Pacemaker: Fisica/Circuiti
 
-## Avanzati
+## Avanzato
 Controllo dei processi: Reattori chimici, Scienza dei sistemi/Retroazione
 Petrolchimica: Distillazione, Reattori chimici, Chimica/Idrocarburi
 Fertilizzanti: Reattori chimici, Chimica/Equilibrio chimico

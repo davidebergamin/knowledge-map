@@ -1,7 +1,7 @@
-// «Da dove inizio»: tutta la materia insieme, una fascia per scuola. Ogni argomento sta sotto a quello che gli serve.
+// «Da dove inizio»: tutta la materia insieme, una fascia per livello. Ogni argomento sta sotto a quello che gli serve, con dentro tutti i suoi nomi.
 import type { DatoDisciplina } from '../lib/dati';
 import { TAPPE, TESTI } from '../lib/lingua';
-import { crea, foglio, misura, rametti, type Vista } from './foglio';
+import { crea, misura, mondo, riempi, type Disegno, type Vista } from './mondo';
 import { LINGUA, type Nodo } from './nodi';
 
 export interface Legami { prima: Nodo[][]; dopo: Nodo[][]; tutti(i: number): Set<Nodo> }
@@ -14,16 +14,28 @@ export function legami(V: Nodo[]): Legami {
 type Passo = Nodo | { vuoto: true };
 const vuoto = (z: Passo): z is { vuoto: true } => 'vuoto' in z;
 
-export function strada(scena: HTMLElement, D: DatoDisciplina, V: Nodo[], G: Legami, op: { scelto(): number | undefined }): Vista {
+export function strada(scena: HTMLElement, D: DatoDisciplina, V: Nodo[], G: Legami, op: { scelto(): number | undefined; quando(n?: Nodo): void }): Vista {
   const t = TESTI[LINGUA];
   const pilloe: HTMLElement[] = [];
-  let accendi: (i?: number) => void = () => {};
-  const F = foglio(scena, 'strada', ({ foglio: f, W, H, stretto }) => {
+  let accendi: (i?: number) => void = () => {}, finisci: () => void = () => {}, salti = 0, trabocca = false;
+  const F = mondo(scena, 'strada', ({ f, W: W0, H, tel }): Disegno => {
+    // Se in altezza non ci sta, la carta si allarga: più argomenti per riga, meno righe.
+    let D1!: Disegno;
+    let m = 1;
+    for (; m < 3; m += 0.06) { D1 = stendi(f, W0 * m, H * m, tel, W0 < 900, 148); if (W0 < 900 || (D1.h <= H * m + 1 && !trabocca)) break; }
+    const minimi = salti;
+    // Dove avanza posto i riquadri si allargano, così i nomi che hanno dentro sono più grandi: ma senza allontanare un argomento da quello che gli serve.
+    if (W0 >= 900 && m < 3) for (const w of [330, 290, 255, 225, 200, 180, 164, 148]) { D1 = stendi(f, W0 * m, H * m, tel, false, w); if (D1.h <= H * m + 1 && !trabocca && salti <= minimi) break; }
+    finisci(); accendi(op.scelto());
+    return D1;
+  }, op.quando);
+
+  function stendi(f: HTMLElement, W: number, H: number, tel: boolean, stretto: boolean, largo: number): Disegno {
+    f.replaceChildren();
     f.style.setProperty('--k', D.k);
-    const LX = stretto ? 10 : 196, DX = stretto ? 10 : 26, av = W - LX - DX, gap = stretto ? 7 : 16, cap = stretto ? av : av * 0.96;
-    const corpo = stretto ? 15 : 15.5, disegni = V.map((x) => rametti(x));
-    const lar = (x: Nodo) => Math.ceil(misura(x.n, corpo) + 12 + 8 + disegni[x.i!].largo + 10);
-    const L = V.map(lar);
+    const LX = stretto ? 10 : 150, DX = stretto ? 10 : 24, av = W - LX - DX, gap = stretto ? 8 : 12, cap = av;
+    const corpo = tel ? 14.5 : 16.5, dentro = tel ? 62 : 32, alta = 24 + dentro + 4;
+    const L = V.map((x) => Math.min(av, Math.max(tel ? (av - gap) / 2 : largo, Math.ceil(misura(x.n, corpo) + 26))));
     const alt = new Map<Nodo, number>(), sotto = (x: Nodo): number => alt.get(x) ?? (alt.set(x, 0), alt.set(x, 1 + Math.max(0, ...G.dopo[x.i!].map(sotto))), alt.get(x)!);
 
     // Righe: prima di ogni argomento c'è sempre tutto quello che gli serve.
@@ -59,7 +71,9 @@ export function strada(scena: HTMLElement, D: DatoDisciplina, V: Nodo[], G: Lega
       lega(u, x);
       fili.push({ p, x, via });
     }
+    salti = fili.reduce((s, q) => s + q.via.length, 0);
     const w = (z: Passo) => (vuoto(z) ? 4 : L[z.i!]), X = new Map<Passo, number>(), aria = (a: Passo, b: Passo) => (vuoto(a) && vuoto(b) ? 7 : gap * (vuoto(a) || vuoto(b) ? 0.7 : 1));
+    trabocca = RR.some((r) => r.reduce((s, z, i) => s + w(z) + (i ? aria(r[i - 1], z) : 0), 0) > av);
     const media = (v: number[]) => v.reduce((a, b) => a + b, 0) / v.length;
     // Ognuno più vicino possibile a dove vorrebbe stare, senza toccarsi.
     const metti = (r: Passo[], voglia: (z: Passo) => number) => {
@@ -84,7 +98,7 @@ export function strada(scena: HTMLElement, D: DatoDisciplina, V: Nodo[], G: Lega
       metti(r, (z) => { const A = [padre(z), figli(z)].filter((q): q is number => q !== undefined); return A.length ? media(A) : X.get(z)!; });
     }
 
-    const tit = stretto ? 34 : 0, pad = 7, fissi = fasce.length * (tit + pad * 2 + 6), s = Math.max(stretto ? 43 : 41, Math.min(70, (H - fissi - 8) / RR.length)), alto = Math.max(H, fissi + RR.length * s + 8), Y: number[] = [];
+    const tit = stretto ? 34 : 0, pad = 3, fissi = fasce.length * (tit + pad * 2 + 6), minimo = alta + 12, s = Math.max(minimo, Math.min(alta * 1.7, (H - fissi - 8) / RR.length)), alto = Math.max(H, fissi + RR.length * s + 8), hc = stretto ? alta : Math.min(alta + (s - minimo) * 0.7, alta * 1.4), Y: number[] = [];
     let y = Math.max(4, (alto - fissi - RR.length * s) / 2);
     fasce.forEach((q, i) => {
       const h = tit + pad * 2 + (q.a - q.da) * s, sez = crea('section', `fascia${!stretto && h < 92 ? ' bassa' : ''}`, '', f, `top:${y}px;height:${h}px;--q:${[6, 11, 17][i] ?? 17}%`);
@@ -96,34 +110,40 @@ export function strada(scena: HTMLElement, D: DatoDisciplina, V: Nodo[], G: Lega
     RR.forEach((r, l) => r.forEach((z) => punto.set(z, [X.get(z)!, Y[l]])));
     const curva = (p: Nodo, x: Nodo, via: Passo[] = []) => {
       let [a, b] = punto.get(p)!;
-      b += 15;
+      b += hc / 2;
       let d = `M${a} ${b}`;
-      for (const [c, e] of [...via.flatMap((v) => { const [m, n] = punto.get(v)!; return [[m, n - s * 0.3], [m, n + s * 0.3]]; }), [punto.get(x)![0], punto.get(x)![1] - 15]]) { const m = (b + e) / 2; d += `C${a} ${m} ${c} ${m} ${c} ${e}`; a = c; b = e; }
+      for (const [c, e] of [...via.flatMap((v) => { const [m, n] = punto.get(v)!; return [[m, n - hc / 2], [m, n + hc / 2]]; }), [punto.get(x)![0], punto.get(x)![1] - hc / 2]]) { const m = (b + e) / 2; d += `C${a} ${m} ${c} ${m} ${c} ${e}`; a = c; b = e; }
       return d;
     };
     f.insertAdjacentHTML('beforeend', `<svg class="fili" width="${W}" height="${alto}" aria-hidden="true"><g>${fili.map((l) => `<path d="${curva(l.p, l.x, l.via)}"/>`).join('')}</g><g class="luce"></g></svg>`);
     const luce = f.querySelector('.luce')!;
     // Nell'ordine in cui si leggono, così anche con la tastiera si va dalle basi in poi.
     righe.forEach((r, l) => [...r].sort((a, b) => X.get(a)! - X.get(b)!).forEach((x) => {
-      const e = crea('button', `passo${(x.a!.pr ?? []).length ? '' : ' inizio'}`, '', f, `left:${X.get(x)! - L[x.i!] / 2}px;top:${Y[l]}px;width:${L[x.i!]}px`);
-      e.type = 'button'; e.dataset.i = String(x.i);
-      crea('span', '', x.n, e);
-      e.insertAdjacentHTML('beforeend', disegni[x.i!].svg);
+      const w = L[x.i!], e = crea('div', `carta passo${(x.a!.pr ?? []).length ? '' : ' inizio'}`, '', f, `left:${X.get(x)! - w / 2}px;top:${Y[l] - hc / 2}px;width:${w}px;height:${hc}px`);
+      e.dataset.i = String(x.i); e.dataset.n = `2-${x.id}`;
+      const b = crea('button', 'titolo', x.n, e, `font-size:${corpo}px`);
+      b.type = 'button';
       pilloe[x.i!] = e;
     }));
+    const posti: Disegno['posti'] = new Map(V.map((x) => [x, { q: [X.get(x)! - L[x.i!] / 2, Y[riga.get(x)!] - hc / 2, L[x.i!], hc] }]));
+    finisci = () => V.forEach((x) => {
+      // Quello che serve da altre materie non è sulla strada: sta dentro, per primo.
+      const altre = (x.a!.pr ?? []).filter((p): p is [string, string, string] => typeof p !== 'number');
+      const c = riempi(x, [8, 24, L[x.i!] - 16, hc - 28], pilloe[x.i!], altre.length ? [{ n: t.servePrima, voci: altre.map(([n, d, h]) => ({ n: `${n} (${d})`, href: h })) }] : []);
+      if (c) Object.assign(posti.get(x)!, { s: c.s, tit: { e: pilloe[x.i!].firstElementChild as HTMLElement, x: 4, y: 3, w: misura(x.n, corpo) + 12, h: corpo * 1.25, nx: 4, ny: 23, nw: L[x.i!] - 8, aria: 20, ox: X.get(x)! - L[x.i!] / 2 } });
+    });
     accendi = (i) => {
       const x = i === undefined ? undefined : V[i], serve = x && G.tutti(x.i!);
       f.classList.toggle('acceso', !!x);
       V.forEach((z) => { const c = pilloe[z.i!].classList; c.toggle('serve', !!serve?.has(z)); c.toggle('lui', z === x); });
       luce.innerHTML = x ? [x, ...serve!].flatMap((z) => G.prima[z.i!].map((p) => `<path d="${curva(p, z, fili.find((l) => l.p === p && l.x === z)?.via)}"/>`)).join('') : '';
     };
-    accendi(op.scelto());
-    return { altezza: alto, posto: (i) => punto.get(V[i]) };
-  }, op.scelto);
+    return { w: W, h: alto, posti };
+  }
 
   let ora: number | undefined;
   const sopra = (e: Event) => {
-    if (e instanceof PointerEvent && e.pointerType !== 'mouse') return;
+    if (e instanceof PointerEvent && (e.pointerType !== 'mouse' || e.buttons)) return;
     if (e.type === 'focusin' && !(e.target as HTMLElement).matches(':focus-visible')) return;
     const b = (e.target as HTMLElement).closest<HTMLElement>('.passo'), i = b ? Number(b.dataset.i) : undefined;
     if (i === ora) return;
@@ -131,7 +151,11 @@ export function strada(scena: HTMLElement, D: DatoDisciplina, V: Nodo[], G: Lega
     accendi(i ?? op.scelto());
   };
   const via = () => { ora = undefined; accendi(op.scelto()); };
-  F.foglio.addEventListener('pointerover', sopra); F.foglio.addEventListener('focusin', sopra);
-  F.foglio.addEventListener('pointerleave', via); F.foglio.addEventListener('focusout', via);
-  return { scegli(i) { ora = undefined; accendi(i); F.adatta(); }, ferma: F.ferma };
+  scena.addEventListener('pointerover', sopra); scena.addEventListener('focusin', sopra);
+  scena.addEventListener('pointerleave', via); scena.addEventListener('focusout', via);
+  return {
+    ...F,
+    vai(n, subito, segna) { ora = undefined; F.vai(n, subito, segna); accendi(op.scelto()); },
+    ferma() { F.ferma(); scena.removeEventListener('pointerover', sopra); scena.removeEventListener('focusin', sopra); scena.removeEventListener('pointerleave', via); scena.removeEventListener('focusout', via); },
+  };
 }

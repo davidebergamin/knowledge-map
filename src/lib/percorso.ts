@@ -1,5 +1,5 @@
 // Il percorso di una disciplina: quali argomenti servono prima di altri, scritto in `mappa/percorsi/<disciplina>.md`.
-// `# Disciplina`, `## Tappa` (la scuola in cui si incontra), `Argomento: prerequisito, Altra disciplina/Argomento`.
+// `# Disciplina`, `## Livello` (sempre Base, Intermedio, Avanzato), `Argomento: prerequisito, Altra disciplina/Argomento`.
 // Si scrivono solo i prerequisiti diretti. Il disegno lo fa src/app/strada.ts.
 import { DISCIPLINE, LUOGHI, type Luogo } from './mappa';
 
@@ -26,6 +26,7 @@ for (const [file, testo] of Object.entries(testi)) {
     }
   });
   const disciplina = DISCIPLINE.find((d) => d.disciplina.nome === titolo)?.disciplina;
+  if (tappe.join() !== 'Base,Intermedio,Avanzato') errori.push(`${corto}: i livelli devono essere Base, Intermedio e Avanzato`);
   if (!disciplina) { errori.push(`${corto}: la disciplina «${titolo}» non è sulla mappa`); continue; }
 
   const nodi = new Map<string, Nodo>();

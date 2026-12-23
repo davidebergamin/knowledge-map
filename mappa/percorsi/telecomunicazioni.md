@@ -1,6 +1,6 @@
 # Telecomunicazioni
 
-## Per cominciare
+## Base
 Segnale e canale
 Onde radio: Fisica/Onde elettromagnetiche
 Telefonia: Segnale e canale
@@ -9,7 +9,7 @@ Standard di comunicazione: Segnale e canale
 Antenne: Onde radio
 Spettro radio: Onde radio
 
-## Fondamenti
+## Intermedio
 Modulazione: Segnale e canale, Onde radio
 Radio: Modulazione, Antenne
 Televisione: Radio
@@ -20,7 +20,7 @@ Fibra ottica: Segnale e canale, Fisica/Rifrazione
 Codici correttori: Segnale e canale, Informatica/Codice binario
 Compressione audio e video: Segnale e canale, Informatica/Codice binario
 
-## Avanzati
+## Avanzato
 Satelliti per telecomunicazioni: Modulazione, Antenne
 Reti cellulari: Telefonia, Modulazione, Antenne
 5G: Reti cellulari

@@ -1,11 +1,13 @@
 # Genetica
 
-## Superiori
+## Base
 Leggi di Mendel
 Geni e alleli: Leggi di Mendel
 Dominanza: Geni e alleli
 Cromosomi: Biologia generale/Ciclo cellulare
 Eredità legata al sesso: Dominanza, Cromosomi
+
+## Intermedio
 Codice genetico: Biologia generale/RNA
 Mutazioni: Codice genetico
 Espressione genica: Geni e alleli, Biologia generale/Trascrizione
@@ -17,7 +19,7 @@ PCR: Biologia generale/DNA
 Clonazione: Biologia generale/DNA
 Organismi geneticamente modificati: Clonazione, Codice genetico
 
-## Università
+## Avanzato
 Sequenziamento: PCR
 DNA non codificante: Genoma umano, Espressione genica
 Interferenza a RNA: Espressione genica

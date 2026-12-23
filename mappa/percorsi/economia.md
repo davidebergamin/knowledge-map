@@ -1,6 +1,6 @@
 # Economia
 
-## Per cominciare
+## Base
 Prezzi
 Denaro
 Imprese
@@ -20,7 +20,7 @@ Storia della moneta: Denaro
 Spesa pubblica: Tasse
 Stato sociale: Spesa pubblica
 
-## Fondamenti
+## Intermedio
 Esternalità: Domanda e offerta
 Beni pubblici: Domanda e offerta
 Teoria dell'utilità: Domanda e offerta, Matematica/Funzioni
@@ -41,7 +41,7 @@ Economia ambientale: Esternalità
 Disuguaglianza economica: PIL
 Economia dello sviluppo: Crescita economica, Disuguaglianza economica
 
-## Avanzati
+## Avanzato
 Economia neoclassica: Economia classica, Teoria dell'utilità, Concorrenza
 Keynesismo: Cicli economici, Tassi di interesse
 Monetarismo: Keynesismo, Politica monetaria

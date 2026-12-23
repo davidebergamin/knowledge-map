@@ -1,6 +1,6 @@
 # Linguistica
 
-## Per cominciare
+## Base
 Parti del discorso
 Lessico
 Alfabeto
@@ -14,7 +14,7 @@ Punteggiatura: Alfabeto
 Braille: Alfabeto
 Alfabeto cirillico: Alfabeto
 
-## Fondamenti
+## Intermedio
 Fonetica
 Semiotica
 Fonologia: Fonetica
@@ -29,7 +29,7 @@ Sociolinguistica: Dialetti, Bilinguismo
 Lingue in pericolo: Bilinguismo
 Acquisizione del linguaggio: Fonologia, Grammatica, Lessico
 
-## Avanzati
+## Avanzato
 Pragmatica: Semantica, Sintassi
 Linguistica storica: Fonologia, Morfologia, Etimologia
 Famiglie linguistiche: Linguistica storica

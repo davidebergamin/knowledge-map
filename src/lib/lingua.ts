@@ -18,8 +18,7 @@ export function wiki(v: { wit: string; wen: string }, lingua: Lingua) {
 }
 
 export const TAPPE: Record<string, string> = {
-  'Primaria e medie': 'Primary and middle school', Superiori: 'High school', Università: 'University',
-  'Per cominciare': 'Getting started', Fondamenti: 'Fundamentals', Avanzati: 'Advanced',
+  Base: 'Basic', Intermedio: 'Intermediate', Avanzato: 'Advanced',
 };
 
 const it = {

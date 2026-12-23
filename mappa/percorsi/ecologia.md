@@ -1,6 +1,6 @@
 # Ecologia
 
-## Primaria e medie
+## Base
 Habitat
 Rifiuti
 Catena alimentare: Habitat
@@ -21,7 +21,7 @@ Estinzione: Habitat
 Specie a rischio: Estinzione
 Aree protette: Specie a rischio
 
-## Superiori
+## Intermedio
 Flusso di energia: Catena alimentare, Botanica/Fotosintesi
 Ciclo dei nutrienti: Catena alimentare, Chimica/Stechiometria
 Competizione: Habitat
@@ -34,7 +34,7 @@ Servizi ecosistemici: Ciclo dei nutrienti, Flusso di energia
 Sviluppo sostenibile: Inquinamento, Rifiuti
 Impronta ecologica: Sviluppo sostenibile
 
-## Università
+## Avanzato
 Reintroduzione: Dinamica delle popolazioni, Specie a rischio
 Corridoi ecologici: Dinamica delle popolazioni, Aree protette
 Restauro ecologico: Successione ecologica, Ciclo dei nutrienti

@@ -1,6 +1,6 @@
 # Astronomia
 
-## Primaria e medie
+## Base
 Costellazioni
 Sole
 Luna
@@ -16,7 +16,7 @@ Maree: Luna
 Calendari: Luna, Stagioni ed equinozi
 Via Lattea: Sole
 
-## Superiori
+## Intermedio
 Sfera celeste: Costellazioni, Stagioni ed equinozi
 Telescopi: Fisica/Lenti
 Osservatori: Telescopi
@@ -41,7 +41,7 @@ Esopianeti: Leggi di Keplero, Fisica/Effetto Doppler
 Zona abitabile: Esopianeti
 Paradosso di Fermi: Via Lattea, Zona abitabile
 
-## Università
+## Avanzato
 Vento solare: Sole, Fisica/Plasma
 Radioastronomia: Telescopi, Fisica/Onde elettromagnetiche
 Pulsar: Stelle di neutroni, Radioastronomia

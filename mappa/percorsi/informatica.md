@@ -1,6 +1,6 @@
 # Informatica
 
-## Per cominciare
+## Base
 Codice binario
 Internet
 Software applicativo
@@ -19,7 +19,7 @@ Programmazione funzionale: Linguaggi di programmazione
 Ricerca: Linguaggi di programmazione
 Ordinamento: Linguaggi di programmazione
 
-## Fondamenti
+## Intermedio
 Memoria: Porte logiche
 Processore: Memoria
 GPU: Processore
@@ -43,7 +43,7 @@ Automi: Linguaggi di programmazione, Logica/Teoria degli insiemi
 Teoria dell'informazione: Codice binario, Probabilità e statistica/Variabili casuali
 Computer grafica: Linguaggi di programmazione, Matematica/Matrici
 
-## Avanzati
+## Avanzato
 Compilatori: Automi, Processore, Alberi
 Complessità computazionale: Automi, Ordinamento
 P contro NP: Complessità computazionale, Grafi

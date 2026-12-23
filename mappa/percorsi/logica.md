@@ -1,6 +1,6 @@
 # Logica
 
-## Per cominciare
+## Base
 Deduzione
 Induzione
 Paradossi
@@ -11,7 +11,7 @@ Fallacie: Deduzione
 Logica proposizionale: Deduzione
 Tavole di verità: Logica proposizionale
 
-## Fondamenti
+## Intermedio
 Algebra booleana: Tavole di verità
 Logica dei predicati: Logica proposizionale, Teoria degli insiemi
 Assiomi: Deduzione
@@ -23,7 +23,7 @@ Macchina di Turing: Teoria degli insiemi
 Logica modale: Tavole di verità
 Logica fuzzy: Tavole di verità, Teoria degli insiemi
 
-## Avanzati
+## Avanzato
 Teoria della dimostrazione: Logica dei predicati, Assiomi, Induzione matematica
 Teoria dei modelli: Logica dei predicati, Assiomi, Infinito
 Teoremi di incompletezza: Logica dei predicati, Assiomi, Dimostrazione per assurdo, Funzioni ricorsive

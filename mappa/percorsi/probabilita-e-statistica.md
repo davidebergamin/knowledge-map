@@ -1,15 +1,15 @@
 # Probabilità e statistica
 
-## Primaria e medie
+## Base
 Tabelle di frequenza
 Media e mediana
 Eventi e spazio campionario: Matematica/Frazioni e percentuali
 Grafici statistici: Tabelle di frequenza
-
-## Superiori
-Varianza: Media e mediana
 Percentili: Media e mediana
 Visualizzazione dei dati: Grafici statistici
+
+## Intermedio
+Varianza: Media e mediana
 Correlazione: Varianza
 Regressione lineare: Correlazione, Matematica/Geometria analitica
 Probabilità condizionata: Eventi e spazio campionario
@@ -21,7 +21,7 @@ Valore atteso: Variabili casuali, Media e mediana
 Legge dei grandi numeri: Valore atteso
 Distribuzioni: Valore atteso, Varianza, Matematica/Integrali
 
-## Università
+## Avanzato
 Teorema del limite centrale: Distribuzioni
 Stima: Campionamento, Distribuzioni
 Intervalli di confidenza: Stima, Teorema del limite centrale
