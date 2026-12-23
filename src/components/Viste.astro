@@ -1,0 +1,10 @@
+---
+// Le due viste di una disciplina: com'è fatta e da dove si comincia.
+interface Props { id: string; attiva: 'struttura' | 'percorso' }
+const { id, attiva } = Astro.props;
+---
+
+<nav class="viste" aria-label="Viste">
+  <a href={`/${id}/`} aria-current={attiva === 'struttura' ? 'page' : undefined}>Struttura</a>
+  <a href={`/${id}/percorso/`} aria-current={attiva === 'percorso' ? 'page' : undefined}>Percorso</a>
+</nav>

@@ -1,7 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
 import Mappa from '../components/Mappa.astro';
+import Viste from '../components/Viste.astro';
 import { DISCIPLINE, sfuma, slug } from '../lib/mappa';
+import { PERCORSI } from '../lib/percorso';
 
 export const getStaticPaths = () => DISCIPLINE.map((d) => ({ params: { disciplina: d.disciplina.id }, props: d }));
 const { area, disciplina } = Astro.props;
@@ -19,6 +21,7 @@ const conPersone = rami.some((r) => r.voci.some((a) => a.persone.length));
   <nav slot="percorso" class="percorso" aria-label="Percorso">
     <a href="/">La conoscenza umana</a><a href={`/#${slug(area.nome)}`}>{area.nome}</a>
   </nav>
+  {PERCORSI.has(disciplina.id) && <Viste slot="viste" id={disciplina.id} attiva="struttura" />}
   <Mappa titolo={disciplina.nome} gruppi={gruppi} tinta={area.tinta} etichetta={`Rami e argomenti: ${disciplina.nome}`} su="/">
     {conPersone && <a href={`/${disciplina.id}/persone/`}>Le persone</a>}
   </Mappa>

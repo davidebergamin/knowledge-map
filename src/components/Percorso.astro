@@ -1,0 +1,113 @@
+---
+import { disegna, type Percorso } from '../lib/percorso';
+
+interface Props { percorso: Percorso; tinta: number; su: string }
+const { percorso, tinta, su } = Astro.props;
+const versi = [disegna(percorso, false), disegna(percorso, true)];
+const [oriz, vert] = versi;
+const rami = [...new Map(percorso.nodi.filter((n) => !n.altra).map((n) => [n.ramo, n.tinta]))];
+---
+
+<main class="mappa interna cammino" style={`--t:${tinta};--ol:${oriz.largo.toFixed(2)};--oa:${oriz.alto.toFixed(2)};--vl:${vert.largo.toFixed(2)};--va:${vert.alto.toFixed(2)}`} data-su={su}>
+  <div class="foglio">
+    {versi.map((v, i) => (
+      <div class={i ? 'verticale' : 'orizzontale'}>
+        {v.tappe.map((t, k) => <p class="tappa" style={`--da:${t.da}%`} data-prima={k === 0}>{t.nome}</p>)}
+        <svg class="fili" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          {v.fili.map((f) => <path d={f.d} style={`--t:${f.da.tinta}`} class:list={{ altra: f.da.altra }} data-da={f.da.id} data-a={f.a.id} />)}
+        </svg>
+      </div>
+    ))}
+    <ul>
+      {percorso.nodi.map((n) => {
+        const o = oriz.posti.get(n)!, v = vert.posti.get(n)!;
+        return (
+          <li id={n.id} class:list={{ altra: n.altra }} style={`--t:${n.tinta};--ox:${o.x}%;--oy:${o.y}%;--vx:${v.x}%;--vy:${v.y}%`} data-nodo data-prima={n.prima.map((p) => p.id).join(' ')} data-altra={n.altra}>
+            <a href={n.href} aria-label={n.nome}>
+              <span class="o">{o.righe.map((r) => <span>{r}</span>)}</span><span class="v">{v.righe.map((r) => <span>{r}</span>)}</span>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </div>
+</main>
+
+<aside class="guida" aria-live="polite">
+  <div class="spiega">
+    <p><b>Si parte dalle basi.</b> Scegli un argomento per vedere cosa serve prima.</p>
+    <ul>{rami.map(([nome, t]) => <li style={`--t:${t}`}>{nome}</li>)}</ul>
+  </div>
+  <div class="scelta" hidden>
+    <p><b data-nome></b> <span data-prima></span> <span data-dopo></span></p>
+    <a data-apri>Apri l'argomento</a>
+    <button type="button" data-chiudi>Mostra tutto</button>
+  </div>
+</aside>
+
+<script>
+  import { muovi } from '../lib/muovi';
+
+  const mappa = document.querySelector<HTMLElement>('.cammino')!;
+  const guida = document.querySelector<HTMLElement>('.guida')!;
+  const nodi = new Map([...mappa.querySelectorAll<HTMLElement>('[data-nodo]')].map((n) => [n.id, n]));
+  const fili = [...mappa.querySelectorAll<SVGPathElement>('path')];
+  const prima = new Map([...nodi].map(([id, n]) => [id, n.dataset.prima!.split(' ').filter(Boolean)]));
+  const dopo = new Map([...nodi.keys()].map((id) => [id, [...nodi.keys()].filter((x) => prima.get(x)!.includes(id))]));
+  const nome = (id: string) => nodi.get(id)!.querySelector('a')!.ariaLabel! + (nodi.get(id)!.dataset.altra ? ` (${nodi.get(id)!.dataset.altra})` : '');
+  const elenco = (ids: string[]) => ids.map(nome).join(', ');
+  const strada = (id: string, s = new Set<string>()) => { prima.get(id)!.forEach((p) => { if (!s.has(p)) { s.add(p); strada(p, s); } }); return s; };
+  let scelto = '';
+
+  // Resta accesa la strada dalle basi all'argomento, e quello che si apre subito dopo.
+  function mostra(id: string) {
+    const serve = id ? strada(id) : new Set<string>(), apre = id ? dopo.get(id)! : [];
+    mappa.classList.toggle('guarda', !!id);
+    nodi.forEach((n, k) => {
+      n.classList.toggle('scelto', k === id);
+      n.classList.toggle('serve', serve.has(k));
+      n.classList.toggle('apre', apre.includes(k));
+    });
+    fili.forEach((f) => {
+      const { da, a } = f.dataset as { da: string; a: string };
+      f.classList.toggle('serve', !!id && (a === id || serve.has(a)));
+      f.classList.toggle('apre', da === id);
+    });
+    guida.querySelector<HTMLElement>('.spiega')!.hidden = !!id;
+    const s = guida.querySelector<HTMLElement>('.scelta')!;
+    s.hidden = !id;
+    if (!id) return;
+    const subito = prima.get(id)!;
+    s.querySelector('[data-nome]')!.textContent = nome(id);
+    s.querySelector('[data-prima]')!.textContent = !subito.length ? 'Si parte da qui.' : `Subito prima: ${elenco(subito)}.${serve.size > subito.length ? ` Dalle basi sono ${serve.size} argomenti.` : ''}`;
+    s.querySelector('[data-dopo]')!.textContent = apre.length ? `Subito dopo: ${elenco(apre)}.` : '';
+    s.querySelector('a')!.href = nodi.get(id)!.querySelector('a')!.href;
+  }
+  const scegli = (id: string) => {
+    scelto = id;
+    mostra(id);
+    history.replaceState(null, '', id ? `#${id}` : location.pathname);
+  };
+  const cosa = (e: Event) => (e.target as HTMLElement).closest<HTMLElement>('[data-nodo]')?.id ?? '';
+
+  muovi(mappa, () => parseFloat(getComputedStyle(mappa.querySelector('li')!).fontSize));
+  mappa.addEventListener('pointerover', (e) => e.pointerType === 'mouse' && mostra(cosa(e) || scelto));
+  mappa.addEventListener('pointerleave', () => mostra(scelto));
+  mappa.addEventListener('focusin', (e) => (e.target as HTMLElement).matches(':focus-visible') && mostra(cosa(e)));
+  // Il primo clic sceglie l'argomento, il secondo lo apre.
+  mappa.addEventListener('click', (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+    const id = cosa(e);
+    if (id && id === scelto) return;
+    e.preventDefault();
+    scegli(id);
+  });
+  guida.querySelector('[data-chiudi]')!.addEventListener('click', () => scegli(''));
+  const arriva = () => { const id = decodeURIComponent(location.hash.slice(1)); if (nodi.has(id)) { scelto = id; mostra(id); } };
+  arriva();
+  addEventListener('hashchange', arriva);
+  addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || e.target instanceof HTMLInputElement) return;
+    if (scelto) scegli(''); else location.href = mappa.dataset.su!;
+  });
+</script>

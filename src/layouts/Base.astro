@@ -20,6 +20,7 @@ const { titolo, descrizione } = Astro.props;
   <body>
     <header>
       <slot name="percorso" />
+      <slot name="viste" />
       <Cerca />
       <div class="zoom" role="group" aria-label="Ingrandimento">
         <button type="button" data-zoom="2" aria-label="Ingrandisci"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12" /></svg></button>

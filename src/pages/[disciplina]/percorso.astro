@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import Percorso from '../../components/Percorso.astro';
+import Viste from '../../components/Viste.astro';
+import { DISCIPLINE, slug } from '../../lib/mappa';
+import { PERCORSI } from '../../lib/percorso';
+
+export const getStaticPaths = () => DISCIPLINE.filter((d) => PERCORSI.has(d.disciplina.id)).map((d) => ({ params: { disciplina: d.disciplina.id }, props: d }));
+const { area, disciplina } = Astro.props;
+---
+
+<Base titolo={`${disciplina.nome}, il percorso`} descrizione={`Da dove si comincia in «${disciplina.nome}» e cosa serve prima di ogni argomento, dalle basi all'università.`}>
+  <nav slot="percorso" class="percorso" aria-label="Percorso">
+    <a href="/">La conoscenza umana</a><a href={`/#${slug(area.nome)}`}>{area.nome}</a><a href={`/${disciplina.id}/`}>{disciplina.nome}</a>
+  </nav>
+  <Viste slot="viste" id={disciplina.id} attiva="percorso" />
+  <h1 class="nascosto">{disciplina.nome}, il percorso</h1>
+  <Percorso percorso={PERCORSI.get(disciplina.id)!} tinta={area.tinta} su={`/${disciplina.id}/`} />
+</Base>

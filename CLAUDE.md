@@ -6,12 +6,12 @@
 
 **Fare la mappa più completa, precisa e chiara di tutto quello che gli esseri umani sanno.** Chi apre il sito capisce in pochi secondi com'è fatto il sapere, quali discipline esistono e cosa c'è dentro ognuna. Oggi una cosa così manca.
 
-Il sito è **solo la mappa**. Niente lezioni, schede, prerequisiti, progressi, punti, account: per imparare ci sono i libri, internet e le AI. Prima di aggiungere qualsiasi cosa: rende la mappa più completa, più precisa o più chiara? Se no, non si aggiunge.
+Il sito è **solo la mappa**. Mostra com'è fatta una materia (vista Struttura) e da dove si comincia, con i prerequisiti (vista Percorso). Niente lezioni, schede, progressi, punti, lucchetti, account: per imparare ci sono i libri, internet e le AI. Prima di aggiungere qualsiasi cosa: rende la mappa più completa, più precisa o più chiara? Se no, non si aggiunge.
 
 ## Regole
 
 - **Si capisce senza cliccare.** Tutti i nomi di una vista sono visibili e orizzontali. Cliccare serve per scendere di livello, mai per capire.
-- **Un solo disegno.** Centro, gruppi, foglie: vista generale, discipline, argomenti e persone usano lo stesso componente. Niente viste speciali.
+- **Due disegni, non di più.** Struttura (centro, gruppi, foglie) per vista generale, discipline, argomenti e persone; Percorso (le basi a sinistra, o in alto sugli schermi stretti) per i prerequisiti di una disciplina.
 - **Sul telefono c'è la stessa mappa**, non un elenco: sta tutta nello schermo, si sposta con un dito e si ingrandisce con due (o con + e −). Da lontano il primo tocco avvicina, il secondo apre.
 - **Aree con nomi di materie** («Biologia», non «Vita»). Vale anche per i rami: niente nomi vaghi come «Temi» o «Oggi».
 - **Le persone sono in grigio** e si scrivono solo dentro gli argomenti: pagine e legami tra persone si calcolano da soli.
@@ -25,12 +25,16 @@ Il sito è **solo la mappa**. Niente lezioni, schede, prerequisiti, progressi, p
 |---|---|
 | `mappa/NN-area.md` | I contenuti: un file per area, l'ordine dei file è l'ordine sulla mappa |
 | `mappa/dettagli/<disciplina>.md` | Il terzo livello: cosa c'è dentro ogni argomento e le persone. Fatte due aree intere: Matematica e informatica; Fisica, chimica e scienze della Terra |
+| `mappa/percorsi/<disciplina>.md` | I prerequisiti di ogni argomento, divisi per scuola in cui si incontra. Fatta Matematica |
 | `dati/persone.json` | Date e descrizioni da Wikidata, scritte da `strumenti/persone.mjs`; le correzioni a mano restano |
 | `dati/voci.json` | Titolo della voce inglese per le persone senza voce italiana, con un altro nome o con omonimi |
 | `dati/essenziali.json` | 7.678 voci: le essenziali di Wikipedia (livello 4 senza biografie, città e paesi; livello 5 per Fisica), con cui si misura cosa manca |
 | `src/lib/mappa.ts` | Legge i file e li controlla: un errore ferma il build con file e riga |
 | `src/lib/disposizione.ts` | Calcola posizioni e fili, in percentuale |
 | `src/components/Mappa.astro` | Il disegno, uguale per tutte le viste |
+| `src/lib/percorso.ts` | Legge i percorsi, li controlla e calcola il disegno a strati |
+| `src/components/Percorso.astro` | Il disegno del Percorso, orizzontale e verticale |
+| `src/lib/muovi.ts` | Spostare e ingrandire con le dita, per entrambi i disegni |
 | `src/components/Cerca.astro` | La ricerca (tasto `/`), sull'indice `indice.json` |
 
 ### Formato dei contenuti
@@ -58,6 +62,19 @@ Persone: Nome Cognome, Nome Cognome
 - Niente virgole nei nomi; nomi brevi. Lo stesso argomento può stare in discipline diverse, non due volte nella stessa.
 - Dove c'è un ordine naturale (tempo, dal semplice al complesso) gli argomenti lo seguono.
 - Le discipline sono 93: aggiungerne altre rimpicciolisce la vista generale. Prima si valuta se è un ramo di una che c'è già.
+
+Percorsi, in `mappa/percorsi/<disciplina>.md`:
+
+```md
+# Disciplina
+
+## Superiori
+Argomento: prerequisito, prerequisito, Altra disciplina/Argomento
+```
+
+- Un prerequisito è una cosa **senza cui non si può cominciare** l'argomento, non una cosa utile o simile. Dove l'ordine non è obbligato non si inventa.
+- Si scrivono solo quelli diretti: il build si ferma se uno è già compreso in un altro, se c'è un giro a vuoto, se manca un argomento o se un prerequisito si incontra in una scuola successiva.
+- La scuola è quella in cui l'argomento si incontra la prima volta; per le superiori la fonte sono le Indicazioni nazionali del liceo scientifico (D.M. 211/2010).
 
 ### Aggiungere il dettaglio di una disciplina
 
