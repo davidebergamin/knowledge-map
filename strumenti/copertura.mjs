@@ -1,5 +1,5 @@
 // Confronta la mappa con le voci essenziali di Wikipedia (dati/essenziali.json) e dice cosa manca.
-// Il confronto è per nome: una parte delle voci «mancanti» c'è già con un nome diverso, quindi la lista va letta.
+// Il confronto è sul nome e sul titolo della voce italiana (dati/voci); la lista va comunque letta.
 // Uso: node strumenti/copertura.mjs            percentuali
 //      node strumenti/copertura.mjs Physics    voci mancanti nelle sezioni che contengono quella parola
 import { readFileSync, readdirSync } from 'node:fs';
@@ -14,6 +14,7 @@ for (const f of readdirSync('mappa', { recursive: true }).filter((n) => n.endsWi
     if (riga.startsWith('#')) nomi.add(chiave(riga));
     else if (riga.includes(':')) for (const n of riga.split(/[:,]/)) nomi.add(chiave(n));
   }
+for (const f of readdirSync('dati/voci')) for (const r of readFileSync(`dati/voci/${f}`, 'utf8').split('\n')) if (r.split('\t')[3]) nomi.add(chiave(r.split('\t')[3]));
 
 const filtro = process.argv[2]?.toLowerCase();
 for (const [pagina, sezioni] of Object.entries(JSON.parse(readFileSync('dati/essenziali.json', 'utf8')))) {

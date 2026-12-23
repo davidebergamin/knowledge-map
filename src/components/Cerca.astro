@@ -24,7 +24,8 @@ const t = TESTI[lingua];
 
   const carica = () => (voci ??= fetch(campo.dataset.indice!)
     .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-    .then((dati: [string, string, string, number][]) => dati.map(([nome, dove, href, peso]) => ({ nome, dove, href, peso, piano: piano(nome) })))
+    .then((dati: [string, string, number, ...string[]][]) => dati.flatMap(([dove, inizio, peso, ...nomi]) =>
+      Array.from({ length: nomi.length / 2 }, (_, i) => ({ nome: nomi[2 * i], dove, href: inizio + nomi[2 * i + 1], peso, piano: piano(nomi[2 * i]) }))))
     .catch((e) => { voci = undefined; throw e; }));
 
   function chiudi() { lista.hidden = true; campo.setAttribute('aria-expanded', 'false'); campo.removeAttribute('aria-activedescendant'); }

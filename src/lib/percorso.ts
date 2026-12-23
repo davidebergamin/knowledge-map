@@ -75,17 +75,17 @@ for (const [file, testo] of Object.entries(testi)) {
   }
   if (errori.length) continue;
 
-  // Livello: un gradino dopo il prerequisito più lontano, e mai prima che cominci la sua tappa.
+  // Livello: un gradino dopo il prerequisito più lontano, e mai prima che cominci la sua tappa. Chi parte da un'altra disciplina le lascia il primo posto.
   let inizio = 0;
   tappe.forEach((_, t) => {
     const suoi = tutti.filter((n) => n.tappa === t && !n.altra);
-    const livello = (n: Nodo): number => (n.livello >= 0 ? n.livello : (n.livello = Math.max(inizio, ...n.prima.filter((p) => !p.altra).map((p) => livello(p) + 1))));
+    const livello = (n: Nodo): number => (n.livello >= 0 ? n.livello : (n.livello = Math.max(inizio, n.prima.some((p) => p.altra) ? 1 : 0, ...n.prima.filter((p) => !p.altra).map((p) => livello(p) + 1))));
     inizio = Math.max(inizio, ...suoi.map(livello)) + 1;
   });
   for (const n of tutti) if (n.altra) {
     const dopo = tutti.filter((x) => x.prima.includes(n));
     n.livello = Math.max(0, Math.min(...dopo.map((x) => x.livello)) - 1);
-    n.tappa = tutti.find((x) => !x.altra && x.livello === n.livello)!.tappa;
+    n.tappa = tutti.find((x) => !x.altra && x.livello === n.livello)?.tappa ?? 0;
   }
   PERCORSI.set(disciplina.id, { disciplina: titolo, tappe, nodi: tutti });
 }
