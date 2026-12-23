@@ -59,7 +59,7 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   function mostra() {
     limita();
     f.style.transform = `translate(${x}px,${y}px) scale(${k})`;
-    f.style.setProperty('--f', String(Math.max(1, k) ** -0.75));
+    f.style.setProperty('--f', String(Math.min(1, (k0 / k) ** 0.75)));
     f.classList.toggle('vicino', k >= leggo * 0.55);
     for (const q of D.fermi ?? []) q.e.style.transform = `translateY(${tra(q.su - y / k - q.da, 0, Math.max(0, q.a))}px)`;
   }

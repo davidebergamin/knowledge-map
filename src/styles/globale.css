@@ -102,15 +102,14 @@ a.v:hover, a.rm:hover { text-decoration: underline; text-underline-offset: 2px; 
 
 /* ——— «Dalle basi all'avanzato» ——— */
 .livello { position: absolute; display: flex; align-items: center; justify-content: center; font-weight: 700; line-height: 1; white-space: nowrap; }
-.strada .via { fill: none; stroke-linecap: round; stroke-linejoin: round; opacity: .6; }
-.strada .luce { display: none; opacity: 1; }
+.strada .via { stroke-width: calc(var(--forte) * var(--f)); fill: none; stroke-linecap: round; stroke-linejoin: round; opacity: .6; }
 .strada .rm { cursor: pointer; }
 .strada .rm:hover { text-decoration: underline; text-underline-offset: 2px; }
 .strada .inizio { background: var(--k); color: #fff; }
 .acceso .passo:not(.serve, .lui) { opacity: .2; }
-.acceso .via:not(.luce) { opacity: .1; }
-.acceso .luce.si { display: inline; }
-.lui .nodo { box-shadow: 0 0 0 .1em #fff, 0 0 0 .24em var(--k); }
+.acceso .via { opacity: .1; }
+.acceso .via.si { opacity: 1; }
+.lui .nodo { box-shadow: 0 0 0 .05em #fff, 0 0 0 .11em var(--k); }
 
 .persa { min-height: calc(100svh - 68px); display: grid; place-content: center; gap: 14px; padding: 24px; text-align: center; }
 .persa h1 { font-size: 34px; line-height: 1.1; }

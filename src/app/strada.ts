@@ -2,7 +2,7 @@
 // Ogni argomento è aperto per intero, come nella mappa, e parte da quello che gli serve.
 import type { DatoDisciplina } from '../lib/dati';
 import { TAPPE } from '../lib/lingua';
-import { cammino, contorno, type Cammino } from './cammino';
+import { cammino, contorno, type Cammino, type Legame } from './cammino';
 import { misura, mondo, tra, type Disegno, type Vista } from './mondo';
 import { LINGUA, tingi, type Nodo } from './nodi';
 import { corpi, muovi, trasla, type Corpi } from './posa';
@@ -23,13 +23,18 @@ export function strada(scena: HTMLElement, D: DatoDisciplina, R: Nodo, V: Nodo[]
     const forma = tra(W / H, 0.5, 2.3), chi = `${W}x${H}`;
     if (!fatti.has(chi)) {
       const c = corpi(R, W, H);
+      c.d2 *= 1.6; // qui conta leggere subito gli argomenti
       fatti.set(chi, [cammino(R, V, G.prima, G.dopo, livelli.length, c, forma, livelli.map((s) => misura(s, 1, 700))), c]);
     }
     const [P, c] = fatti.get(chi)!, { x0, y0 } = P, posti: Disegno['posti'] = new Map(), forte = c.d2 * 0.17;
     const zone = [...P.zone].reverse().map((z) => `<path fill="${['#fff', '#f1f3f8', '#e4e8f1'][z.s]}" stroke="#d3d9e6" stroke-width="${n1(c.v * 0.25)}" d="M${contorno(z.confine, P.forma).map((p) => p.map(n1).join(' ')).join('L')}Z"/>`).join('');
-    const via = (p: number[][]) => `M${p[0].map(n1).join(' ')}L${p[1].map(n1).join(' ')}C${p.slice(2, 5).map((q) => q.map(n1).join(' ')).join(' ')}L${p[5].map(n1).join(' ')}`;
-    const vie = P.legami.map((l) => `<path class="via" data-a="${l.a.i}" stroke="${(l.da ?? l.a).t}" stroke-width="${n1(forte)}" d="${via(l.p)}"/>`).join('');
-    const dove = new Map(P.fermate.map((q) => [q.x, q]));
+    const pt = (p: number[]) => `${n1(p[0])} ${n1(p[1])}`;
+    /** Il disegno di un filo: le svolte sono sempre tonde. */
+    const via = ({ p, giro }: Legame) => (p ? `M${pt(p[0])}L${pt(p[1])}C${p.slice(2, 5).map(pt).join(' ')}L${pt(p[5])}` : `M${pt(giro![0])}${giro!.slice(1, -1).map((q, i) => {
+      const verso = (o: number[]) => { const l = Math.hypot(o[0] - q[0], o[1] - q[1]) || 1, r = Math.min(l / 2, c.v * 4) / l; return [q[0] + (o[0] - q[0]) * r, q[1] + (o[1] - q[1]) * r]; };
+      return `L${pt(verso(giro![i]))}Q${pt(q)} ${pt(verso(giro![i + 2]))}`;
+    }).join('')}L${pt(giro!.at(-1)!)}`);
+    const vie = P.legami.map((l) => `<path class="via" data-a="${l.a.i}" stroke="${(l.da ?? l.a).t}" data-da="${l.da?.i ?? ''}" d="${via(l)}"/>`).join('');
     let fiori = '', html = '';
     for (const q of P.fermate) {
       const E = traccia({ scritte: q.fiore.scritte.map((s) => muovi(s, q.X, q.Y)), fili: q.fiore.fili.map((l) => trasla(l, q.X, q.Y)), x0, y0 }, c, R), i = q.x.i!;
@@ -37,17 +42,15 @@ export function strada(scena: HTMLElement, D: DatoDisciplina, R: Nodo, V: Nodo[]
       html += `<div class="passo" data-i="${i}">${G.prima[i].length || (q.x.a!.pr ?? []).length ? E.html : E.html.replace('class="nodo', 'class="inizio nodo')}</div>`;
       posti.set(q.x, { q: [q.box[0] - x0, q.box[1] - y0, q.box[2], q.box[3]], s: 1 });
     }
-    // Quello che serve ma non ha un filo suo si vede passando sul nome.
-    const luci = V.flatMap((x) => G.prima[x.i!].map((p) => { const l = P.legami.find((q) => q.a === x && q.da === p), a = dove.get(p)!, b = dove.get(x)!; return `<path class="via luce" data-a="${x.i}" stroke="${p.t}" stroke-width="${n1(forte * 1.5)}" d="${l ? via(l.p) : `M${n1(a.X)} ${n1(a.Y)}L${n1(b.X)} ${n1(b.Y)}`}"/>`; })).join('');
     const centro = traccia({ scritte: [{ x: R, l: 0, cx: 0, cy: 0, w: P.raggio * 2, h: P.raggio * 2, righe: P.righe, lato: 1 }], fili: [], x0, y0 }, c, R).html;
     const nomi = P.zone.map((z) => `<h2 class="livello" style="left:${n1(z.titolo[0] - x0)}px;top:${n1(z.titolo[1] - y0)}px;width:${n1(z.titolo[2])}px;height:${n1(z.titolo[3])}px;font-size:${n1(c.d1)}px">${pulito(livelli[z.s])}</h2>`).join('');
-    f.innerHTML = `<svg class="fili" width="${n1(P.w)}" height="${n1(P.h)}" viewBox="${n1(x0)} ${n1(y0)} ${n1(P.w)} ${n1(P.h)}" aria-hidden="true">${zone}${vie}${luci}${fiori}</svg>${nomi}${centro}${html}`;
-    const passi = [...f.querySelectorAll<HTMLElement>('.passo')], accese = [...f.querySelectorAll('.luce')];
+    f.innerHTML = `<svg class="fili" width="${n1(P.w)}" height="${n1(P.h)}" viewBox="${n1(x0)} ${n1(y0)} ${n1(P.w)} ${n1(P.h)}" aria-hidden="true" style="--forte:${n1(forte)}px">${zone}${vie}${fiori}</svg>${nomi}${centro}${html}`;
+    const passi = [...f.querySelectorAll<HTMLElement>('.passo')], fili = [...f.querySelectorAll<SVGElement>('.via')];
     accendi = (i) => {
       const x = i === undefined ? undefined : V[i], serve = x && G.tutti(x.i!);
       f.classList.toggle('acceso', !!x);
       for (const e of passi) { const z = V[Number(e.dataset.i)]; e.classList.toggle('serve', !!serve?.has(z)); e.classList.toggle('lui', z === x); }
-      for (const e of accese) { const z = V[Number((e as HTMLElement).dataset.a)]; e.classList.toggle('si', !!x && (z === x || serve!.has(z))); }
+      for (const e of fili) { const z = V[Number(e.dataset.a)]; e.classList.toggle('si', !!x && (z === x || serve!.has(z)) && (!e.dataset.da || serve!.has(V[Number(e.dataset.da)]))); }
     };
     accendi(op.scelto());
     return { w: P.w, h: P.h, posti, massimo: 1.45, avvio: tel ? [-x0, -y0] : undefined };
