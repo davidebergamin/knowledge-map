@@ -1,6 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
-import Piede from '../../components/Piede.astro';
+import Dove from '../../components/Dove.astro';
 import { TESTI, inOgniLingua, nome, numero, via } from '../../lib/lingua';
 import { AREE, DISCIPLINE, VOCI, slug } from '../../lib/mappa';
 
@@ -11,5 +11,5 @@ const t = TESTI[lingua];
 
 <Base lingua={lingua} titolo={t.titoloHome} descrizione={t.descrizioneHome(DISCIPLINE.length, numero(VOCI, lingua))} mappa={{ tipo: 'inizio', dati: via(lingua, '/albero.json') }}>
   {AREE.map((a) => <section id={slug(a.nome)}><h2>{nome(a, lingua)}</h2><ul>{a.discipline.map((d) => <li><a href={via(lingua, `/${d.id}/`)}>{nome(d, lingua)}</a></li>)}</ul></section>)}
-  <Piede slot="piede" lingua={lingua} titolo={t.mappa} testo={t.piedeInizio} />
+  <Dove slot="dove" lingua={lingua} titolo={t.mappa} muto />
 </Base>

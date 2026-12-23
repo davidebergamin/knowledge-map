@@ -11,7 +11,7 @@ export interface Albero {
   ferma(): void;
   prova(): unknown;
 }
-interface Opzioni { inizio: boolean; quando(n: Nodo): void; sopra(n?: Nodo): void }
+interface Opzioni { inizio: boolean; quando(n: Nodo): void }
 
 const quieto = matchMedia('(prefers-reduced-motion: reduce)');
 const penna = document.createElement('canvas').getContext('2d')!;
@@ -51,7 +51,7 @@ const colonneDi = (v: Nodo[]) => [0, 1, 2].map((c) => massimo(v.filter((n) => n.
 
 export function albero(scena: HTMLElement, R: Nodo, op: Opzioni): Albero {
   scena.innerHTML = '<canvas class="fili" aria-hidden="true"></canvas><div class="nomi"></div>';
-  const tela = scena.querySelector('canvas')!, mini = document.querySelector<HTMLCanvasElement>('.mini')!;
+  const tela = scena.querySelector('canvas')!;
   const nomi = scena.querySelector<HTMLElement>('.nomi')!;
   const g = tela.getContext('2d')!;
   let W = 0, H = 0, M = 0, stretto = false, tel = false, pillole = false, dpr = 1;
@@ -62,7 +62,7 @@ export function albero(scena: HTMLElement, R: Nodo, op: Opzioni): Albero {
   // ——— Il disegno intero: a ogni nodo la sua fetta di altezza ———
   function disponi() {
     W = scena.clientWidth; H = scena.clientHeight; dpr = Math.min(devicePixelRatio || 1, 2);
-    stretto = W < (profondo ? 1180 : 900); tel = W < 700;
+    stretto = W < 1180; tel = W < 700;
     if (op.inizio || tel || R.f[0]?.due) R.f.forEach((a) => { const r = op.inizio || tel ? dividi(a.n) : undefined; a.due = r && tel && r[1].length > 16 ? [r[0], ...(dividi(r[1]) ?? [r[1]])] : r; });
     for (const c of [tela]) { c.width = W * dpr; c.height = H * dpr; c.style.width = `${W}px`; c.style.height = `${H}px`; }
     // Due lati che pesano uguale; sugli schermi stretti uno solo.
@@ -118,7 +118,6 @@ export function albero(scena: HTMLElement, R: Nodo, op: Opzioni): Albero {
     }
     // Da lontano la pillola ce l'hanno tutti gli argomenti o nessuno.
     pillole = Math.min(...R.f.flatMap((b) => b.f.map((t) => t.y1 - t.y0))) > 25;
-    disegnaMini();
   }
 
   // ——— Dove si guarda ———
@@ -170,7 +169,7 @@ export function albero(scena: HTMLElement, R: Nodo, op: Opzioni): Albero {
         const ampio = W >= 600, x = [0, 8, ampio ? 220 : op.inizio ? 132 : 128, 200, W - 8];
         if (ampio) { f[1] = 16; f[2] = 15.5; }
         const uno = { x, v: 1, o: 1 };
-        return { l: [uno, { ...uno, x: [...x] }], x0: -40, r: 0, f, arco: 0, m: 0, w: [0, ampio ? 190 : op.inizio ? 114 : 110, profondo ? (ampio ? 300 : 172) : W - 146, 0, 0], s2: 0, s3: 0 };
+        return { l: [uno, { ...uno, x: [...x] }], x0: -40, r: 0, f, arco: 0, m: 0, w: [0, ampio ? 190 : op.inizio ? 114 : 110, profondo ? (ampio ? 300 : W * 0.5) : W - 146, 0, 0], s2: 0, s3: 0 };
       }
       const primi = massimo(R.f) * f[1], x1 = r + tra(W * (op.inizio ? 0.028 : 0.055), 32, 90), x2 = x1 + primi + tra(W * 0.03, 26, 50), x4 = c - 14;
       const w2 = x4 - x2 - (profondo ? tra(W * (op.inizio ? 0.03 : 0.05), 36, 120) : 0);
@@ -294,7 +293,7 @@ export function albero(scena: HTMLElement, R: Nodo, op: Opzioni): Albero {
         const C2 = spazi(b.c2!, S.s2, S.f[2], S.w[2] + manca), C3 = spazi(b.c3!, S.s3, S.f[3], S.w[3]);
         for (const t of b.f) {
           if (Y(t.y1) < -30 || Y(t.y0) > H + 30) continue;
-          const o2 = L.o * (dentroLuce(t) ? 1 : 0.16), f2 = Math.max(corpo(t, 2, S.w[2], S.s2, C2.tetto), 0), si2 = f2 >= MINIMO - 0.8;
+          const o2 = L.o * (dentroLuce(t) ? 1 : 0.16), f2 = Math.max(corpo(t, 2, S.w[2], S.s2, C2.tetto), 0), si2 = f2 >= MINIMO - (op.inizio ? 1.8 : 0.8);
           const y2 = verso(y1, ferma(t, f2 * 1.7), giu), x2b = verso(x1, L.x[2] - L.v * dietro + arco * 1.2, giu), x2 = x2b + L.v * C2.x[t.col ?? 0] * giu;
           const w2 = si2 ? scrivi(t, x2, y2, f2, o2 * giu, S.m > 0.5 ? (t.y1 - t.y0) * z >= f2 * 1.62 : pillole) : 0;
           const f = Math.sqrt(t.q / Math.max(1, b.q));
@@ -359,7 +358,7 @@ export function albero(scena: HTMLElement, R: Nodo, op: Opzioni): Albero {
     anima = resta ? requestAnimationFrame(passo) : 0;
     if (!anima) prima = 0;
   }
-  function muovi() { mira = colonne(); segnaMini(); if (!anima) anima = requestAnimationFrame(passo); }
+  function muovi() { mira = colonne(); if (!anima) anima = requestAnimationFrame(passo); }
   const copia = (s: Stato): Stato => ({ ...s, l: s.l.map((l) => ({ ...l, x: [...l.x] })) as [Lato, Lato], f: [...s.f], w: [...s.w] });
   function subitoLi() { Object.assign(finestra, meta); mira = colonne(); ora = copia(mira); }
 
@@ -425,49 +424,16 @@ export function albero(scena: HTMLElement, R: Nodo, op: Opzioni): Albero {
     if (e.pointerType !== 'mouse' || dita.size) return;
     const n = ((e.target as HTMLElement).closest?.('.n') as (HTMLElement & { nodo?: Nodo }) | null)?.nodo;
     if (n === accesa) return;
-    accesa = n; op.sopra(n); muovi();
+    accesa = n; muovi();
   };
-  const fuori = () => { if (accesa) { accesa = undefined; op.sopra(); muovi(); } };
+  const fuori = () => { if (accesa) { accesa = undefined; muovi(); } };
   const ascolti: [string, (e: never) => void, AddEventListenerOptions?][] = [['pointerdown', giu], ['wheel', rotella, { passive: false }], ['click', clic, { capture: true }], ['pointerover', sopra], ['pointerleave', fuori], ['dragstart', (e: Event) => e.preventDefault()]];
   for (const [t, f, o] of ascolti) scena.addEventListener(t, f as EventListener, o);
   addEventListener('pointermove', sposta); addEventListener('pointerup', su); addEventListener('pointercancel', su);
-  const largoTasto = (e: FocusEvent) => { const n = (e.target as HTMLElement & { nodo?: Nodo }).nodo; if (n && (e.target as HTMLElement).matches(':focus-visible')) { accesa = n; op.sopra(n); muovi(); } };
+  const largoTasto = (e: FocusEvent) => { const n = (e.target as HTMLElement & { nodo?: Nodo }).nodo; if (n && (e.target as HTMLElement).matches(':focus-visible')) { accesa = n; muovi(); } };
   nomi.addEventListener('focusin', largoTasto); nomi.addEventListener('focusout', fuori);
   // Il browser non deve spostare da solo il riquadro per mostrare un nome.
   scena.addEventListener('scroll', () => { scena.scrollTop = scena.scrollLeft = 0; });
-
-  // ——— L'albero intero in piccolo: dice dove siamo ———
-  const LM = 128, HM = 72;
-  let fondo: HTMLCanvasElement;
-  function disegnaMini() {
-    mini.width = LM * dpr; mini.height = HM * dpr;
-    fondo = document.createElement('canvas'); fondo.width = mini.width; fondo.height = mini.height;
-    const c = fondo.getContext('2d')!;
-    c.scale(dpr, dpr);
-    lati.forEach((l, i) => l.forEach((b) => {
-      const v = i ? -1 : 1, x = LM / 2, y = (n: Nodo) => 5 + (n.y / M) * (HM - 10);
-      c.strokeStyle = c.fillStyle = b.k; c.lineWidth = 1.6; c.beginPath(); c.moveTo(x, HM / 2); c.bezierCurveTo(x + v * 11, HM / 2, x + v * 9, y(b), x + v * 21, y(b)); c.stroke();
-      c.lineWidth = 0.8;
-      for (const t of b.f) { c.beginPath(); c.moveTo(x + v * 21, y(b)); c.bezierCurveTo(x + v * 31, y(b), x + v * 29, y(t), x + v * 40, y(t)); c.lineTo(x + v * 58, y(t)); c.stroke(); }
-    }));
-    c.fillStyle = R.k; c.beginPath(); c.arc(LM / 2, HM / 2, 4.5, 0, 7); c.fill();
-    segnaMini();
-  }
-  function segnaMini() {
-    if (!fondo) return;
-    const c = mini.getContext('2d')!;
-    c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, mini.width, mini.height); c.globalAlpha = dove().q ? 0.32 : 1; c.drawImage(fondo, 0, 0); c.globalAlpha = 1;
-    if (!dove().q) return;
-    const y = (v: number) => 5 + (v / M) * (HM - 10), a = y(meta.a), b = Math.max(a + 5, y(meta.b)), x = lato ? 2 : LM / 2 + 3;
-    c.save(); c.scale(dpr, dpr); c.beginPath(); c.roundRect(x, a, LM / 2 - 5, b - a, 3); c.clip(); c.clearRect(0, 0, LM, HM); c.setTransform(1, 0, 0, 1, 0, 0); c.drawImage(fondo, 0, 0); c.restore();
-    c.scale(dpr, dpr); c.strokeStyle = '#171a24'; c.lineWidth = 1.5; c.beginPath(); c.roundRect(x, a, LM / 2 - 5, b - a, 3); c.stroke();
-  }
-  mini.onclick = (e) => {
-    const box = mini.getBoundingClientRect(), x = (e.clientX - box.left) / box.width, y = (((e.clientY - box.top) / box.height) * HM - 5) / (HM - 10) * M;
-    const l = lati[x < 0.5 ? 1 : 0];
-    if (Math.abs(x - 0.5) < 0.05 || !l.length) return op.quando(vai(R));
-    op.quando(vai(dentro(l, y)));
-  };
 
   function vai(n: Nodo, subito = false, segna?: Nodo) {
     clearTimeout(attesa);

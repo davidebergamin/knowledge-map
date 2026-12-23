@@ -9,7 +9,7 @@ const OGGI = new Date().getFullYear();
 const TACCHE = [-3.5e6, -1e6, -1e5, -2e4, -1e4, -5000, -3000, -2000, -1000, -500, 1, 500, 1000, 1300, 1500, 1600, 1700, 1800, 1850, 1900, 1950, OGGI];
 export const periodo = ([a, b]: [number, number]) => (a === b ? t.anno(a) : b >= OGGI ? t.dalOggi(t.anno(a)) : t.dalAl(t.anno(a), t.anno(b)));
 
-export function tempo(scena: HTMLElement, D: DatoDisciplina, rami: Nodo[], op: { scelto(): number | undefined; sopra(i?: number): void }): Vista {
+export function tempo(scena: HTMLElement, D: DatoDisciplina, rami: Nodo[], op: { scelto(): number | undefined }): Vista {
   let barre = new Map<number, HTMLElement>();
   const segna = (i?: number) => barre.forEach((b, j) => b.classList.toggle('lui', j === i));
   const F = foglio(scena, 'tempo', ({ scorri, foglio: f, W: W0, H, stretto }) => {
@@ -58,7 +58,5 @@ export function tempo(scena: HTMLElement, D: DatoDisciplina, rami: Nodo[], op: {
     segna(op.scelto());
     return { altezza: alto, largo: W, posto: (i) => posti.get(i) };
   }, op.scelto);
-  const sopra = (e: Event) => { if (e instanceof PointerEvent && e.pointerType !== 'mouse') return; const b = (e.target as HTMLElement).closest<HTMLElement>('.barra'); op.sopra(b ? Number(b.dataset.i) : undefined); };
-  F.foglio.addEventListener('pointerover', sopra); F.foglio.addEventListener('focusin', sopra); F.foglio.addEventListener('pointerleave', () => op.sopra());
   return { scegli(i) { segna(i); F.adatta(); }, ferma: F.ferma };
 }

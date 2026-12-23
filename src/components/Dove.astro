@@ -1,0 +1,11 @@
+---
+// In testata: su che ramo siamo. Qui com'è appena si apre la pagina; poi lo tiene aggiornato src/app/main.ts.
+import { TESTI, type Lingua } from '../lib/lingua';
+interface Props { lingua: Lingua; passi?: [string, string][]; titolo: string; nota?: string; azioni?: [string, string, string?][]; muto?: boolean }
+const { lingua, passi = [], titolo, nota, azioni = [], muto } = Astro.props;
+---
+
+{passi.length > 0 && <nav class="briciole" aria-label={TESTI[lingua].dove}>{passi.map(([n, h]) => <a href={h}>{n}</a>)}</nav>}
+<h1 class:list={{ muto }}>{titolo}</h1>
+{nota && <p>{nota}</p>}
+{azioni.map(([n, h, l]) => (l ? <a class="altro" href={h} target="_blank" rel="noopener" hreflang={l}>{n}</a> : <a class="altro" href={h}>{n}</a>))}

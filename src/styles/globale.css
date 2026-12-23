@@ -26,12 +26,26 @@ body.conmappa { display: flex; flex-direction: column; height: 100svh; overflow:
 /* ——— Testata ——— */
 header { flex: none; display: flex; align-items: center; gap: 12px; height: 68px; padding: 0 24px; }
 header svg { width: 1.3em; height: 1.3em; fill: currentColor; flex: none; }
-.logo { display: flex; align-items: center; gap: 10px; margin-right: auto; font-size: 21px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap; text-decoration: none; }
+.logo { display: flex; align-items: center; gap: 10px; font-size: 21px; font-weight: 700; letter-spacing: -.01em; white-space: nowrap; text-decoration: none; }
+[data-tipo=disciplina] .logo span, [data-tipo=elenco] .logo span { display: none; }
+header:not(:has(#dove)) .logo { margin-right: auto; }
+#dove { flex: 1; min-width: 0; display: flex; align-items: baseline; gap: 14px; white-space: nowrap; }
+.briciole { color: var(--grigio); }
+#dove .briciole { flex: 0 1 auto; min-width: 0; display: flex; margin-right: -14px; }
+.briciole a { text-decoration: none; }
+.briciole a:hover { color: var(--inchiostro); text-decoration: underline; text-underline-offset: 3px; }
+#dove .briciole a { position: relative; min-width: 34px; padding-right: 24px; overflow: hidden; text-overflow: ellipsis; }
+#dove .briciole a::after { content: '›'; position: absolute; right: 8px; }
+#dove h1 { flex: 0 .05 auto; min-width: 60px; overflow: hidden; text-overflow: ellipsis; font-size: 21px; font-weight: 700; letter-spacing: -.01em; }
+#dove h1.muto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+#dove p { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 16px; color: var(--grigio); }
+.altro { flex: none; font-size: 16px; font-weight: 600; color: var(--grigio); text-decoration: underline; text-decoration-color: #c3c8d6; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.altro:hover { color: var(--inchiostro); text-decoration-color: currentColor; }
 .viste { display: flex; gap: 4px; padding: 4px; border-radius: 99px; background: var(--velo); }
 .viste a { display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 17px; border-radius: 99px; font-weight: 600; color: var(--grigio); text-decoration: none; white-space: nowrap; }
 .viste a:hover { color: var(--inchiostro); }
 .viste a[aria-current] { background: var(--k); color: #fff; }
-.cerca { position: relative; width: 262px; margin-left: auto; }
+.cerca { position: relative; width: 262px; }
 .cerca > svg { position: absolute; left: 15px; top: 12px; color: var(--grigio); pointer-events: none; }
 .cerca input { width: 100%; height: 46px; padding: 0 16px 0 45px; border: 2px solid #8d93a5; border-radius: 99px; background: var(--carta); outline: 0; }
 .cerca input:focus { border-color: var(--inchiostro); }
@@ -45,31 +59,14 @@ header svg { width: 1.3em; height: 1.3em; fill: currentColor; flex: none; }
 .lingua { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--velo); color: var(--grigio); font-size: 15px; font-weight: 600; text-decoration: none; }
 .lingua:hover { color: var(--inchiostro); }
 
-/* ——— La scena e il piede ——— */
+/* ——— La scena ——— */
 main { position: relative; flex: 1; min-height: 0; }
 #scena { position: absolute; inset: 0; overflow: hidden; }
 body:not([data-vista]) #scena, [data-vista=albero] #scena { touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
 body:not([data-vista]) #scena:active, [data-vista=albero] #scena:active { cursor: grabbing; }
-footer { flex: none; display: flex; align-items: center; gap: 20px; height: 92px; padding: 0 24px; border-top: 2px solid var(--riga); }
-#piede { flex: 1; min-width: 0; display: flex; align-items: center; gap: 20px; }
-.su { display: grid; place-items: center; flex: none; width: 46px; height: 46px; border-radius: 50%; background: var(--velo); }
-.su svg { width: 22px; fill: currentColor; }
-.su:hover, .azioni a:hover { background: #e3e6ee; }
-.parole { flex: 1; min-width: 0; }
-.briciole { overflow: hidden; font-size: 15px; line-height: 1.3; color: var(--grigio); white-space: nowrap; text-overflow: ellipsis; }
-.briciole a { text-decoration: none; }
-.briciole a:hover { color: var(--inchiostro); text-decoration: underline; text-underline-offset: 3px; }
-.briciole a:not(:last-child)::after { content: '›'; display: inline-block; padding: 0 7px; text-decoration: none; }
-#piede h1 { font-size: 23px; font-weight: 700; line-height: 1.15; letter-spacing: -.01em; }
-#piede p { overflow: hidden; font-size: 16px; line-height: 1.3; color: var(--grigio); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; }
-.azioni { display: flex; flex: none; gap: 8px; }
-.azioni a { display: flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 99px; background: var(--velo); font-weight: 600; text-decoration: none; white-space: nowrap; }
-#piede .azioni a:first-child:not(:only-child) { background: var(--k); color: #fff; }
-.zoom { display: flex; flex: none; border-radius: 99px; background: var(--velo); }
-.zoom button { width: 42px; height: 42px; padding: 13px; border-radius: 99px; }
-.zoom button:hover { background: #e3e6ee; }
-.zoom svg { display: block; width: 100%; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
-[data-vista=strada] .zoom, [data-vista=tempo] .zoom, [data-vista=strada] .mini, [data-vista=tempo] .mini, body:has(#scena[data-tipo=elenco]) :is(.zoom, .mini) { display: none; }
+.azioni { display: flex; gap: 8px; }
+.azioni a { display: flex; align-items: center; border-radius: 99px; background: var(--velo); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.azioni a:hover { background: #e3e6ee; }
 
 /* Le stesse cose in parole: si vedono solo se il disegno non parte */
 .js .testo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); visibility: hidden; }
@@ -104,8 +101,6 @@ a.n.d3:hover, a.n.d4:hover { box-shadow: none; text-decoration: underline; text-
 .radice > svg { display: none; width: 58%; fill: #fff; }
 .radice.piccola > span { display: none; }
 .radice.piccola > svg { display: block; }
-.mini { flex: none; width: 128px; height: 72px; cursor: pointer; }
-
 /* ——— Il foglio di «Da dove inizio» e «Nel tempo» ——— */
 .scorri { position: absolute; inset: 0; overflow: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #c3c8d6 transparent; }
 .telo { position: relative; }
@@ -183,25 +178,26 @@ a.n.d3:hover, a.n.d4:hover { box-shadow: none; text-decoration: underline; text-
 .persa { min-height: calc(100svh - 68px); display: grid; place-content: center; gap: 14px; padding: 24px; text-align: center; }
 .persa h1 { font-size: 34px; line-height: 1.1; }
 
+@media (max-width: 1599px) { .viste svg { display: none; } [data-tipo=disciplina] .cerca { width: 226px; } }
+@media (min-width: 1200px) and (max-width: 1399px) { #dove .briciole a:not(:last-child) { display: none; } }
 @media (max-width: 1199px) {
-  .logo span { display: none; }
-  .cerca { width: 220px; }
+  header { flex-wrap: wrap; gap: 8px 12px; height: auto; padding: 10px 24px 8px; }
+  header .cerca { flex: 1 1 60%; width: auto; }
+  .lingua { order: 1; }
+  #dove, .viste { order: 2; }
+  [data-tipo=inizio] #dove { display: none; }
+  #dove { flex: 1 1 300px; }
 }
 @media (max-width: 899px) {
-  header { flex-wrap: wrap; gap: 8px; height: auto; padding: 10px 12px 8px; }
-  .logo { order: 0; margin: 0 4px; }
-  .cerca { order: 1; flex: 1; width: auto; margin: 0; }
-  .lingua { order: 2; }
-  .viste { order: 3; width: 100%; }
+  header { gap: 8px; padding: 10px 12px 8px; }
+  .logo { margin: 0 4px; }
+  .logo span { display: none; }
+  #dove { flex: 1 0 100%; max-width: 100%; padding: 0 4px; }
+  #dove h1 { font-size: 20px; }
+  [data-tipo=elenco] #dove { flex-wrap: wrap; gap: 2px 14px; }
+  [data-tipo=elenco] #dove p { flex-basis: 100%; order: 1; white-space: normal; }
+  .viste { width: 100%; }
   .viste a { flex: 1; justify-content: center; padding: 0 6px; font-size: 16px; }
-  .viste svg { display: none; }
-  footer { align-items: flex-start; gap: 10px; height: auto; min-height: 92px; padding: 10px 12px; }
-  #piede { flex-wrap: wrap; gap: 8px 12px; }
-  .mini { display: none; }
-  #piede .azioni { width: 100%; }
-  #piede .azioni a { flex: 1; justify-content: center; height: 42px; padding: 0 10px; font-size: 16px; }
-  #piede h1 { font-size: 20px; }
-  #piede p { font-size: 15px; -webkit-line-clamp: 2; }
   .fascia { left: 4px; right: 4px; }
   .fascia i { left: 10px; top: 8px; width: 26px; height: 26px; font-size: 15px; }
   .fascia h2 { left: 46px; top: 10px; width: auto; }

@@ -10,7 +10,7 @@ interface Props {
   /** La pagina non esiste nell'altra lingua. */
   sola?: boolean;
   colore?: string;
-  /** Una pagina con il disegno: che dati usa e cosa dice il piede. */
+  /** Una pagina con il disegno: che dati usa e come si disegna. */
   mappa?: { tipo: 'inizio' | 'disciplina' | 'elenco'; dati?: string };
   viste?: { id: string; attiva: 'albero' | 'strada' | 'tempo'; strada: boolean };
 }
@@ -40,9 +40,10 @@ const schede = viste && [
     <style is:inline>@view-transition { navigation: auto; }</style>
     {mappa && <script is:inline>document.documentElement.classList.add('js');</script>}
   </head>
-  <body class:list={{ conmappa: mappa }} data-vista={viste?.attiva}>
+  <body class:list={{ conmappa: mappa }} data-vista={viste?.attiva} data-tipo={mappa?.tipo}>
     <header>
       <a class="logo" href={via(lingua, '/')} aria-label={t.inizio}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno['tree-structure']} /><span>{t.mappa}</span></a>
+      {mappa && <div id="dove"><slot name="dove" /></div>}
       {schede && <nav class="viste" aria-label={t.viste}>{schede.map((s) => <a href={s.href} data-v={s.v} aria-current={s.v === viste!.attiva ? 'page' : undefined}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno[s.icona]} />{s.nome}</a>)}</nav>}
       <Cerca lingua={lingua} />
       {!sola && <a class="lingua" href={lingua === 'it' ? inInglese : inItaliano} hreflang={lingua === 'it' ? 'en' : 'it'} aria-label={t.altraLingua}>{lingua === 'it' ? 'EN' : 'IT'}</a>}
@@ -53,14 +54,6 @@ const schede = viste && [
           <div id="scena" data-tipo={mappa.tipo} data-dati={mappa.dati} />
           <div class="testo"><slot /></div>
         </main>
-        <footer>
-          <div id="piede"><slot name="piede" /></div>
-          <canvas class="mini" aria-hidden="true"></canvas>
-          <div class="zoom" role="group" aria-label={t.ingrandimento}>
-            <button type="button" data-zoom="1.8" aria-label={t.ingrandisci}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12" /></svg></button>
-            <button type="button" data-zoom="0.5" aria-label={t.rimpicciolisci}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12" /></svg></button>
-          </div>
-        </footer>
         <script>import '../app/main';</script>
       </>
     ) : <slot />}

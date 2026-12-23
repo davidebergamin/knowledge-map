@@ -23,5 +23,4 @@ const base = via(lingua, `/${disciplina.id}/`), titolo = t.titoloPersone(nome(di
 ---
 
 <Elenco lingua={lingua} titolo={titolo} descrizione={t.descrizionePersone(nome(disciplina, lingua))} elenco={{ n: titolo, k: area.colore, g }}
-  piede={{ briciole: [[t.inizio, via(lingua, '/')], [nome(area, lingua), via(lingua, `/#${slug(area.nome)}`)], [nome(disciplina, lingua), base]], titolo, su: base,
-    testo: scelte.length < tutte.length ? t.scelte(scelte.length, tutte.length - scelte.length) : t.descrizionePersone(nome(disciplina, lingua)) }} />
+  dove={{ passi: [[nome(disciplina, lingua), base]], titolo: t.lePersone, nota: scelte.length < tutte.length ? t.scelte(scelte.length, tutte.length - scelte.length) : undefined }} />

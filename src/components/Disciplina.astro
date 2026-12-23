@@ -1,7 +1,7 @@
 ---
 // Una disciplina in una delle sue tre viste, intera o ferma su un argomento. Il disegno lo fa il browser: qui c'è lo stesso contenuto in parole.
 import Base from '../layouts/Base.astro';
-import Piede from './Piede.astro';
+import Dove from './Dove.astro';
 import { TESTI, nome, via, wiki, type Lingua } from '../lib/lingua';
 import { persona, slug, type Area, type Argomento, type Disciplina } from '../lib/mappa';
 import { PERCORSI } from '../lib/percorso';
@@ -14,7 +14,8 @@ const base = via(lingua, `/${d.id}/`);
 const titolo = vista === 'strada' ? t.titoloPercorso(n(d)) : vista === 'tempo' ? t.titoloTempo(n(d)) : t.titolo(n(a ?? d));
 const descrizione = vista === 'strada' ? t.descrizionePercorso(n(d)) : vista === 'tempo' ? t.descrizioneTempo(n(d))
   : a ? t.descrizioneArgomento(n(a), n(d), a.rami.map(n).join(', ')) : t.descrizioneDisciplina(n(d), d.rami.map(n).join(', '));
-const briciole: [string, string][] = [[t.inizio, via(lingua, '/')], [n(area), via(lingua, `/#${slug(area.nome)}`)], ...(a || vista !== 'albero' ? [[n(d), base] as [string, string]] : [])];
+const ramo = a && d.rami.find((r) => r.voci.some((v) => v.id === a.id));
+const passi: [string, string][] = a ? [[n(d), base], [n(ramo!), `${base}#${ramo!.id}`]] : [[n(area), via(lingua, `/#${slug(area.nome)}`)]];
 const percorso = vista === 'strada' ? PERCORSI.get(d.id) : undefined;
 ---
 
@@ -26,5 +27,5 @@ const percorso = vista === 'strada' ? PERCORSI.get(d.id) : undefined;
     </>
   ) : percorso ? percorso.tappe.map((tappa, i) => <section><h2>{tappa}</h2><ul>{percorso.nodi.filter((x) => x.tappa === i && !x.altra).map((x) => <li><a href={via(lingua, `/${d.id}/${x.luogo.argomento.id}/`)}>{n(x.luogo.argomento)}</a></li>)}</ul></section>)
     : d.rami.map((r) => <section id={r.id}><h2>{n(r)}</h2><ul>{r.voci.map((v) => <li><a href={via(lingua, `/${d.id}/${v.id}/`)}>{n(v)}</a></li>)}</ul></section>)}
-  <Piede slot="piede" lingua={lingua} briciole={briciole} titolo={vista === 'strada' ? t.titoloStrada(n(d)) : vista === 'tempo' ? t.titoloTempo(n(d)) : n(a ?? d)} testo={vista === 'strada' ? t.piedeStradaDito : a ? `${a.rami.map(n).join(', ')}.` : ''} su={a || vista !== 'albero' ? base : via(lingua, `/#${slug(area.nome)}`)} />
+  <Dove slot="dove" lingua={lingua} passi={passi} titolo={n(a ?? d)} />
 </Base>

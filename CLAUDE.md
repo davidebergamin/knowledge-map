@@ -12,9 +12,9 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 
 - **Si capisce senza cliccare.** L'albero è già tutto aperto, fino all'ultimo rametto: si vede subito quanto è grande e profondo. I nomi compaiono avvicinandosi; quelli del livello in cui si è si leggono tutti, in orizzontale. Schemi, mai elenchi di testo.
 - **Non si viene mai buttati fuori da una vista.** In «Da dove inizio» e «Nel tempo» cliccare un argomento apre la sua scheda di fianco, con tutto il suo ramo. Cambiando vista si resta sullo stesso argomento.
-- **Si sa sempre su che ramo si è**: briciole e mappina nel piede, rami attraversati accesi.
+- **Si sa sempre su che ramo si è**: il percorso sta in testata, accanto al simbolo, e i rami attraversati sono accesi. Niente barra in basso, mappina o pulsanti di zoom (tolti da Davide il 23 dicembre 2026: ripetevano quello che si vede già).
 - **Tre disegni, non di più.** L'albero (vista generale, materie, persone); la strada, tre fasce di scuola dall'alto in basso, con la materia tutta insieme; la linea del tempo, una barra per argomento.
-- **Sul telefono c'è la stessa mappa**, non un elenco: un lato solo, si scorre con un dito e ci si avvicina con due (o con + e −). Toccare un nome lo apre subito, sempre: mai due tocchi per entrare.
+- **Sul telefono c'è la stessa mappa**, non un elenco: un lato solo, si scorre con un dito e ci si avvicina con due (al computer con la rotella). Toccare un nome lo apre subito, sempre: mai due tocchi per entrare.
 - **Aree con nomi di materie** («Biologia», non «Vita»). Vale anche per i rami: niente nomi vaghi come «Temi» o «Oggi».
 - **Italiano e inglese, gli stessi indirizzi**: l'inglese sta sotto `/en/`. I contenuti si scrivono in italiano; nomi inglesi e voci di Wikipedia stanno in `dati/voci/`.
 - **Ogni punto ha la sua voce di Wikipedia**: i concetti la aprono direttamente, argomenti e persone hanno il link sotto il titolo. Se manca nella lingua della pagina si apre l'altra.
@@ -41,7 +41,7 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 | `dati/icone.json` | Icone (Phosphor) di aree, materie e pulsanti |
 | `src/lib/dati.ts` | I dati che il browser scarica: `/albero.json` e `/<disciplina>/albero.json` |
 | `src/lib/percorso.ts` | Legge i percorsi e li controlla |
-| `src/app/main.ts` | Indirizzi, piede, passaggio da una vista all'altra, tastiera |
+| `src/app/main.ts` | Indirizzi, testata, passaggio da una vista all'altra, tastiera |
 | `src/app/albero.ts` | L'albero: rami su canvas, nomi in HTML, zoom e colonne |
 | `src/app/strada.ts`, `src/app/tempo.ts`, `src/app/scheda.ts`, `src/app/foglio.ts` | «Da dove inizio», «Nel tempo», la scheda di fianco e quello che hanno in comune |
 | `src/components/Disciplina.astro`, `src/components/Elenco.astro` | Le pagine: gli stessi contenuti in parole, per i motori di ricerca e per chi non ha JavaScript |

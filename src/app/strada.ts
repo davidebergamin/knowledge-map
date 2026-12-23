@@ -14,7 +14,7 @@ export function legami(V: Nodo[]): Legami {
 type Passo = Nodo | { vuoto: true };
 const vuoto = (z: Passo): z is { vuoto: true } => 'vuoto' in z;
 
-export function strada(scena: HTMLElement, D: DatoDisciplina, V: Nodo[], G: Legami, op: { scelto(): number | undefined; sopra(i?: number): void }): Vista {
+export function strada(scena: HTMLElement, D: DatoDisciplina, V: Nodo[], G: Legami, op: { scelto(): number | undefined }): Vista {
   const t = TESTI[LINGUA];
   const pilloe: HTMLElement[] = [];
   let accendi: (i?: number) => void = () => {};
@@ -128,9 +128,9 @@ export function strada(scena: HTMLElement, D: DatoDisciplina, V: Nodo[], G: Lega
     const b = (e.target as HTMLElement).closest<HTMLElement>('.passo'), i = b ? Number(b.dataset.i) : undefined;
     if (i === ora) return;
     ora = i;
-    accendi(i ?? op.scelto()); op.sopra(i);
+    accendi(i ?? op.scelto());
   };
-  const via = () => { ora = undefined; accendi(op.scelto()); op.sopra(); };
+  const via = () => { ora = undefined; accendi(op.scelto()); };
   F.foglio.addEventListener('pointerover', sopra); F.foglio.addEventListener('focusin', sopra);
   F.foglio.addEventListener('pointerleave', via); F.foglio.addEventListener('focusout', via);
   return { scegli(i) { ora = undefined; accendi(i); F.adatta(); }, ferma: F.ferma };

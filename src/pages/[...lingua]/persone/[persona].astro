@@ -23,5 +23,5 @@ const w = wiki(p, lingua), sola = discipline.length === 1 ? discipline[0] : unde
 ---
 
 <Elenco lingua={lingua} titolo={t.titolo(nome(p, lingua))} descrizione={t.descrizionePersona([nome(p, lingua), vita, chi].filter(Boolean).join(', '))} elenco={{ n: nome(p, lingua), k: '#3b4152', g: gruppi }}
-  piede={{ briciole: [[t.inizio, via(lingua, '/')], ...(sola ? [[nome(sola, lingua), via(lingua, `/${sola.id}/`)], [t.lePersone, via(lingua, `/${sola.id}/persone/`)]] as [string, string][] : [])], titolo: nome(p, lingua),
-    testo: [vita, chi].filter(Boolean).join(', '), azioni: w ? [[t.wikipedia, w.href, w.lingua]] : [], su: via(lingua, `/${discipline[0].id}/`) }} />
+  dove={{ passi: sola ? [[nome(sola, lingua), via(lingua, `/${sola.id}/`)], [t.lePersone, via(lingua, `/${sola.id}/persone/`)]] : [], titolo: nome(p, lingua),
+    nota: [vita, chi].filter(Boolean).join(', '), azioni: w ? [[t.wikipedia, w.href, w.lingua]] : [] }} />
