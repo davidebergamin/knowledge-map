@@ -36,6 +36,7 @@
 	Identità	Identity	Identità (scienze sociali)	Identity (social science)	ok
 	Autostima	Self-esteem	Autostima	Self-esteem	ok
 	Inconscio	Unconscious mind	Inconscio	Unconscious mind	ok
+	Carattere	Character		Moral character	ok
 	Psicologia sociale:	Social psychology			ok
 	Conformismo	Conformity	Conformismo	Conformity	ok
 	Persuasione	Persuasion	Persuasione	Persuasion	ok
@@ -44,6 +45,7 @@
 	Relazioni affettive	Romantic relationships		Intimate relationship	ok
 	Aggressività	Aggression	Aggressione	Aggression	ok
 	Altruismo	Altruism	Altruismo	Altruism	ok
+	Fiducia e tradimento	Trust and betrayal	Fiducia	Trust (sentiment)	ok
 	Apprendimento e scelte:	Learning and choices			ok
 	Condizionamento	Conditioning	Riflesso condizionato	Classical conditioning	ok
 	Abitudini	Habits	Abito (filosofia)	Habit	ok
@@ -55,6 +57,7 @@
 	Psicologia dello sport	Sport psychology	Psicologia dello sport	Sport psychology	ok
 	Neuropsicologia	Neuropsychology	Neuropsicologia	Neuropsychology	ok
 	Psicologia ambientale	Environmental psychology	Psicologia ambientale	Environmental psychology	ok
+	Campi della psicologia	Fields of psychology	Psicologia	Psychology	ok
 	Metodo:	Method			ok
 	Esperimenti psicologici	Psychological experiments	Psicologia sperimentale	Experimental psychology	ok
 	Psicometria	Psychometrics	Psicometria	Psychometrics	ok
@@ -67,6 +70,7 @@ Psicoanalisi	Super-io	Superego		Id, ego and superego	ok
 Psicoanalisi	Inconscio	Unconscious	Inconscio	Unconscious mind	ok
 Psicoanalisi	Preconscio	Preconscious	Preconscio	Preconscious	ok
 Psicoanalisi	Libido	Libido	Libido	Libido	ok
+Psicoanalisi	Teoria psicoanalitica	Psychoanalytic theory		Psychoanalytic theory	ok
 Psicoanalisi	Sviluppo psicosessuale:	Psychosexual development			ok
 Psicoanalisi	Fase orale	Oral stage	Fase orale	Oral stage	ok
 Psicoanalisi	Fase anale	Anal stage	Fase anale	Anal stage	ok
@@ -74,6 +78,7 @@ Psicoanalisi	Fase fallica	Phallic stage	Fase fallica	Phallic stage	ok
 Psicoanalisi	Fase di latenza	Latency stage	Fase latente	Latency stage	ok
 Psicoanalisi	Fase genitale	Genital stage	Fase genitale	Genital stage	ok
 Psicoanalisi	Complesso di Edipo	Oedipus complex	Complesso di Edipo	Oedipus complex	ok
+Psicoanalisi	Tre saggi sulla teoria sessuale	Three Essays on the Theory of Sexuality	Tre saggi sulla teoria sessuale	Three Essays on the Theory of Sexuality	ok
 Psicoanalisi	Meccanismi di difesa:	Defence mechanisms			ok
 Psicoanalisi	Rimozione	Repression	Rimozione	Repression (psychoanalysis)	ok
 Psicoanalisi	Proiezione	Projection	Proiezione (psicologia)	Psychological projection	ok
@@ -231,6 +236,7 @@ Psicologia umanistica	Fenomenologia	Phenomenology	Fenomenologia	Phenomenology (p
 Psicologia umanistica	Psicologia transpersonale	Transpersonal psychology	Psicologia transpersonale	Transpersonal psychology	ok
 Psicologia umanistica	Psicologia positiva	Positive psychology	Psicologia positiva	Positive psychology	ok
 Psicologia umanistica	Counseling	Counseling		Counseling psychology	ok
+Psicologia umanistica	Uno psicologo nei lager	Man's Search for Meaning	Uno psicologo nei lager	Man's Search for Meaning	ok
 Percezione	Sensi:	Senses			ok
 Percezione	Percezione visiva	Visual perception	Vista	Visual perception	ok
 Percezione	Percezione uditiva	Auditory perception	Udito	Hearing	ok
@@ -378,6 +384,7 @@ Pensiero	Razionalità limitata	Bounded rationality	Razionalità limitata	Bounded
 Pensiero	Teoria del prospetto	Prospect theory	Teoria del prospetto	Prospect theory	ok
 Pensiero	Intuizione	Intuition	Intuizione	Intuition	ok
 Pensiero	Paradosso della scelta	Paradox of choice		The Paradox of Choice	ok
+Pensiero	Irrazionalità	Irrationality		Irrationality	ok
 Pensiero	Stili:	Styles			ok
 Pensiero	Pensiero critico	Critical thinking	Pensiero critico	Critical thinking	ok
 Pensiero	Pensiero laterale	Lateral thinking	Pensiero laterale	Lateral thinking	ok
@@ -583,6 +590,15 @@ Emozioni	Rivalutazione cognitiva	Cognitive reappraisal		Cognitive appraisal	ok
 Emozioni	Soppressione espressiva	Expressive suppression		Expressive suppression	ok
 Emozioni	Alessitimia	Alexithymia	Alessitimia	Alexithymia	ok
 Emozioni	Contagio emotivo	Emotional contagion	Contagio emotivo	Emotional contagion	ok
+Emozioni	Sentimenti:	Feelings			ok
+Emozioni	Sentimento	Feeling	Sentimento	Feeling	ok
+Emozioni	Fastidio	Annoyance	Fastidio	Annoyance	ok
+Emozioni	Desiderio	Desire		Desire	ok
+Emozioni	Delusione	Disappointment	Delusione	Disappointment	ok
+Emozioni	Dubbio	Doubt	Dubbio	Doubt	ok
+Emozioni	Dispiacere	Sorrow		Sorrow (emotion)	ok
+Emozioni	Pietà	Pity	Pietà (sentimento)	Pity	ok
+Emozioni	Rimpianto	Regret	Rimpianto	Regret	ok
 Motivazione	Tipi:	Types			ok
 Motivazione	Motivazione intrinseca	Intrinsic motivation	Motivazione (psicologia)	Motivation	ok
 Motivazione	Motivazione estrinseca	Extrinsic motivation	Motivazione (psicologia)	Motivation	ok
@@ -804,6 +820,7 @@ Amore	Amore materno	Maternal love		Maternal bond	ok
 Amore	Amore non corrisposto	Unrequited love	Amore non corrisposto	Unrequited love	ok
 Amore	Limerenza	Limerence	Limerenza	Limerence	ok
 Amore	Amore di sé	Self-love	Amor proprio	Self-love	ok
+Amore	Amore incondizionato	Unconditional love		Unconditional love	ok
 Amore	Teorie:	Theories			ok
 Amore	Teoria triangolare dell'amore	Triangular theory of love		Triangular theory of love	ok
 Amore	Colori dell'amore	Colour wheel of love		Colour wheel theory of love	ok
@@ -1142,6 +1159,7 @@ Identità	Depersonalizzazione	Depersonalization	Depersonalizzazione	Depersonaliz
 Identità	Deindividuazione	Deindividuation	Deindividuazione	Deindividuation	ok
 Identità	Diffusione dell'identità	Identity diffusion		Identity disturbance	ok
 Identità	Sindrome dell'impostore	Impostor syndrome	Sindrome dell'impostore	Impostor syndrome	ok
+Identità	Crisi esistenziale	Existential crisis		Existential crisis	ok
 Identità	Culture:	Cultures			ok
 Identità	Individualismo	Individualism	Individualismo	Individualism	ok
 Identità	Collettivismo	Collectivism		Collectivism and individualism	ok
@@ -1211,6 +1229,7 @@ Inconscio	Filosofia dell'inconscio	Philosophy of the unconscious		Philosophy of 
 Inconscio	Mesmerismo	Mesmerism	Mesmerismo	Animal magnetism	ok
 Inconscio	Dissociazione	Dissociation	Dissociazione (psicologia)	Dissociation (psychology)	ok
 Inconscio	Ideomotricità	Ideomotor effect	Effetto ideomotorio	Ideomotor phenomenon	ok
+Inconscio	Subconscio	Subconscious	Subconscio	Subconscious	ok
 Conformismo	Influenza sociale:	Social influence			ok
 Conformismo	Influenza normativa	Normative influence		Normative social influence	ok
 Conformismo	Influenza informativa	Informational influence		Social proof	ok
@@ -1282,6 +1301,8 @@ Persuasione	Manipolazione psicologica	Psychological manipulation	Manipolazione	M
 Persuasione	Lavaggio del cervello	Brainwashing	Lavaggio del cervello	Brainwashing	ok
 Persuasione	Spinta gentile	Nudge	Teoria dei nudge	Nudge theory	ok
 Persuasione	Gaslighting	Gaslighting	Gaslighting	Gaslighting	ok
+Persuasione	Come trattare gli altri	How to Win Friends and Influence People	Come trattare gli altri e farseli amici	How to Win Friends and Influence People	ok
+Persuasione	Indottrinamento	Indoctrination		Indoctrination	ok
 Pregiudizio	Componenti:	Components			ok
 Pregiudizio	Stereotipo	Stereotype	Stereotipo	Stereotype	ok
 Pregiudizio	Categorizzazione sociale	Social categorization		Self-categorization theory	ok
@@ -1317,6 +1338,7 @@ Pregiudizio	Profezia che si autoavvera	Self-fulfilling prophecy	Profezia che si 
 Pregiudizio	Stigma sociale	Social stigma	Stigmatizzazione (scienze sociali)	Social stigma	ok
 Pregiudizio	Microaggressioni	Microaggressions	Microaggressione	Microaggression	ok
 Pregiudizio	Colpevolizzazione della vittima	Victim blaming	Colpevolizzazione della vittima	Victim blaming	ok
+Pregiudizio	Tokenismo	Tokenism	Tokenismo	Tokenism	ok
 Pregiudizio	Ridurlo:	Reducing it			ok
 Pregiudizio	Ipotesi del contatto	Contact hypothesis		Contact hypothesis	ok
 Pregiudizio	Classe a puzzle	Jigsaw classroom		Jigsaw (teaching technique)	ok
@@ -1352,6 +1374,7 @@ Dinamiche di gruppo	Psicologia delle folle	Crowd psychology	Psicologia delle mas
 Dinamiche di gruppo	Deindividuazione	Deindividuation	Deindividuazione	Deindividuation	ok
 Dinamiche di gruppo	Panico collettivo	Collective panic	Panico	Panic	ok
 Dinamiche di gruppo	Comportamento collettivo	Collective behavior	Comportamento collettivo	Collective behavior	ok
+Dinamiche di gruppo	Suggestionabilità	Suggestibility		Suggestibility	ok
 Dinamiche di gruppo	Gruppi e lavoro terapeutico:	Groups and therapeutic work			ok
 Dinamiche di gruppo	Terapia di gruppo	Group psychotherapy	Terapia di gruppo	Group psychotherapy	ok
 Dinamiche di gruppo	T-group	T-groups	T-Group	T-groups	ok
@@ -1622,6 +1645,7 @@ Psicologia clinica	Terapia dialettico-comportamentale	Dialectical behavior thera
 Psicologia clinica	EMDR	EMDR	Desensibilizzazione e rielaborazione attraverso i movimenti oculari	Eye movement desensitization and reprocessing	ok
 Psicologia clinica	Terapia di accettazione e impegno	Acceptance and commitment therapy	Acceptance and Commitment Therapy	Acceptance and commitment therapy	ok
 Psicologia clinica	Terapia di gruppo	Group therapy	Terapia di gruppo	Group psychotherapy	ok
+Psicologia clinica	Terapia cognitiva con mindfulness	Mindfulness-based cognitive therapy		Mindfulness-based cognitive therapy	ok
 Psicologia clinica	Disturbi trattati:	Disorders treated			ok
 Psicologia clinica	Disturbi d'ansia	Anxiety disorders	Disturbo d'ansia	Anxiety disorder	ok
 Psicologia clinica	Depressione	Depression	Disturbo depressivo	Major depressive disorder	ok
@@ -1655,6 +1679,7 @@ Psicologia del lavoro	Analisi del lavoro	Job analysis	Analisi di posizione	Job a
 Psicologia del lavoro	Valutazione delle prestazioni	Performance appraisal	Valutazione del personale	Performance appraisal	ok
 Psicologia del lavoro	Formazione	Training		Training and development	ok
 Psicologia del lavoro	Orientamento professionale	Career guidance	Orientamento professionale	Career counseling	ok
+Psicologia del lavoro	Assessment center	Assessment centre		Assessment centre	ok
 Psicologia del lavoro	Motivazione e soddisfazione:	Motivation and satisfaction			ok
 Psicologia del lavoro	Soddisfazione lavorativa	Job satisfaction		Job satisfaction	ok
 Psicologia del lavoro	Teoria dei due fattori	Two-factor theory		Two-factor theory	ok
@@ -1681,6 +1706,7 @@ Psicologia del lavoro	Esperimenti di Hawthorne	Hawthorne experiments	Effetto Haw
 Psicologia del lavoro	Relazioni umane	Human relations movement	Human Relations Movement	Human relations movement	ok
 Psicologia del lavoro	Test Army Alpha	Army Alpha		Army Alpha	ok
 Psicologia del lavoro	Psicotecnica	Psychotechnics	Psicologia del lavoro e delle organizzazioni	Industrial and organizational psychology	ok
+Psicologia del lavoro	Principio di Peter	Peter principle	Principio di Peter	Peter principle	ok
 Psicologia dello sport	Abilità mentali:	Mental skills			ok
 Psicologia dello sport	Concentrazione	Concentration	Attenzione	Attention	ok
 Psicologia dello sport	Visualizzazione	Visualization		Motor imagery	ok
@@ -1719,6 +1745,8 @@ Neuropsicologia	Afasia di Wernicke	Wernicke's aphasia		Receptive aphasia	ok
 Neuropsicologia	Afasia di conduzione	Conduction aphasia	Afasia di conduzione	Conduction aphasia	ok
 Neuropsicologia	Alessia	Alexia	Dislessia	Dyslexia	ok
 Neuropsicologia	Agrafia	Agraphia	Agrafia	Agraphia	ok
+Neuropsicologia	Afasia globale	Global aphasia		Global aphasia	ok
+Neuropsicologia	Anomia	Anomic aphasia	Disnomia (disturbo del linguaggio)	Anomic aphasia	ok
 Neuropsicologia	Percezione e movimento:	Perception and movement			ok
 Neuropsicologia	Agnosia	Agnosia	Agnosia	Agnosia	ok
 Neuropsicologia	Prosopagnosia	Prosopagnosia	Prosopagnosia	Prosopagnosia	ok
@@ -1853,6 +1881,7 @@ Psicometria	Test attitudinali	Aptitude tests	Attitudine	Aptitude	ok
 Psicometria	Test proiettivi	Projective tests	Test proiettivo	Projective test	ok
 Psicometria	Test di profitto	Achievement tests		Achievement test	ok
 Psicometria	Test adattivi	Adaptive tests		Computerized adaptive testing	ok
+Psicometria	Test di Rorschach	Rorschach test	Test di Rorschach	Rorschach test	ok
 Psicometria	Punteggi:	Scores			ok
 Psicometria	Punteggio standard	Standard score	Standardizzazione (statistica)	Standard score	ok
 Psicometria	Percentile	Percentile	Centile	Percentile	ok
@@ -1929,3 +1958,116 @@ Crisi della replicazione	Dati aperti	Open data	Dati aperti	Open data	ok
 Crisi della replicazione	Scienza aperta	Open science	Open science	Open science	ok
 Crisi della replicazione	Center for Open Science	Center for Open Science		Center for Open Science	ok
 Crisi della replicazione	Statistica bayesiana	Bayesian statistics	Statistica bayesiana	Bayesian statistics	ok
+Campi della psicologia	Psicologia di base:	Basic psychology			ok
+Campi della psicologia	Psicologia cognitiva	Cognitive psychology	Psicologia cognitiva	Cognitive psychology	ok
+Campi della psicologia	Psicologia dello sviluppo	Developmental psychology	Psicologia dello sviluppo	Developmental psychology	ok
+Campi della psicologia	Psicologia sociale	Social psychology	Psicologia sociale	Social psychology	ok
+Campi della psicologia	Psicologia della personalità	Personality psychology	Struttura di personalità	Personality psychology	ok
+Campi della psicologia	Psicobiologia	Behavioral neuroscience	Psicobiologia	Behavioral neuroscience	ok
+Campi della psicologia	Genetica del comportamento	Behavioural genetics		Behavioural genetics	ok
+Campi della psicologia	Psicologia evoluzionista	Evolutionary psychology	Psicologia evoluzionista	Evolutionary psychology	ok
+Campi della psicologia	Psicologia matematica	Mathematical psychology		Mathematical psychology	ok
+Campi della psicologia	Psicologia applicata:	Applied psychology			ok
+Campi della psicologia	Psicologia applicata	Applied psychology	Psicologia applicata	Applied psychology	ok
+Campi della psicologia	Psicologia dell'educazione	Educational psychology	Psicologia dell'educazione	Educational psychology	ok
+Campi della psicologia	Psicologia scolastica	School psychology	Psicologia scolastica	School psychology	ok
+Campi della psicologia	Psicologia della salute	Health psychology	Psicologia della salute	Health psychology	ok
+Campi della psicologia	Psicologia forense	Forensic psychology	Psicologia forense	Forensic psychology	ok
+Campi della psicologia	Psicologia del traffico	Traffic psychology	Psicologia del traffico	Traffic psychology	ok
+Campi della psicologia	Psicologia militare	Military psychology	Psicologia militare	Military psychology	ok
+Campi della psicologia	Comportamento del consumatore	Consumer behaviour	Comportamento d'acquisto	Consumer behaviour	ok
+Campi della psicologia	Società e cultura:	Society and culture			ok
+Campi della psicologia	Psicologia politica	Political psychology	Psicologia politica	Political psychology	ok
+Campi della psicologia	Psicologia morale	Moral psychology	Psicologia morale	Moral psychology	ok
+Campi della psicologia	Psicologia culturale	Cultural psychology	Psicologia culturale	Cultural psychology	ok
+Campi della psicologia	Psicologia transculturale	Cross-cultural psychology		Cross-cultural psychology	ok
+Campi della psicologia	Psicologia della religione	Psychology of religion	Psicologia della religione	Psychology of religion	ok
+Campi della psicologia	Psicologia di comunità	Community psychology	Psicologia di comunità	Community psychology	ok
+Campi della psicologia	Psicologia della musica	Psychology of music		Psychology of music	ok
+Campi della psicologia	Psicologia dell'arte	Psychology of art	Psicologia dell'arte	Psychology of art	ok
+Campi della psicologia	Tradizioni non occidentali:	Non-Western traditions			ok
+Campi della psicologia	Psicologia indigena	Indigenous psychology		Indigenous psychology	ok
+Campi della psicologia	Psicologia indiana	Indian psychology		Indian psychology	ok
+Campi della psicologia	Psicologia buddhista	Buddhist psychology	Psicologia buddista	Buddhism and psychology	ok
+Campi della psicologia	Psicologia della liberazione	Liberation psychology	Psicologia della liberazione	Liberation psychology	ok
+Campi della psicologia	Black psychology	Black psychology		Black psychology	ok
+Campi della psicologia	Radici storiche:	Historical roots			ok
+Campi della psicologia	Funzionalismo	Functional psychology	Funzionalismo (psicologia)	Functional psychology	ok
+Campi della psicologia	Strutturalismo	Structuralism	Strutturalismo (psicologia)	Structuralism (psychology)	ok
+Campi della psicologia	Associazionismo	Associationism	Associazionismo	Associationism	ok
+Campi della psicologia	Frenologia	Phrenology	Frenologia	Phrenology	ok
+Campi della psicologia	Fisiognomica	Physiognomy	Fisiognomica	Physiognomy	ok
+Campi della psicologia	Psicologia dei popoli	Völkerpsychologie		Völkerpsychologie	ok
+Campi della psicologia	Psicologia del profondo	Depth psychology	Psicologia del profondo	Depth psychology	ok
+Campi della psicologia	Oggetti di studio:	Objects of study			ok
+Campi della psicologia	Comportamento umano	Human behavior		Human behavior	ok
+Campi della psicologia	Stato mentale	Mental state	Stato mentale	Mental state	ok
+Campi della psicologia	Mente	Mind	Mente	Mind	ok
+Campi della psicologia	Psiche	Psyche	Psiche	Psyche (psychology)	ok
+Campi della psicologia	Cognizione	Cognition	Cognizione	Cognition	ok
+Campi della psicologia	Differenze di genere	Sex differences in psychology		Sex differences in psychology	ok
+Campi della psicologia	Professione e ricerca:	Profession and research			ok
+Campi della psicologia	Psicologo	Psychologist	Psicologo	Psychologist	ok
+Campi della psicologia	Ricerca psicologica	Psychological research		Psychological research	ok
+Campi della psicologia	Associazione americana di psicologia	American Psychological Association	American Psychological Association	American Psychological Association	ok
+Campi della psicologia	Codice etico degli psicologi	APA Ethics Code		APA Ethics Code	ok
+Campi della psicologia	Consulenza psicologica	Counseling psychology		Counseling psychology	ok
+Carattere	Tipi e temperamenti:	Types and temperaments			ok
+Carattere	Tipi di personalità	Personality type		Personality type	ok
+Carattere	Temperamento	Temperament	Temperamento (psicologia)	Temperament	ok
+Carattere	Personalità di tipo A e B	Type A and Type B personalities		Type A and Type B personality theory	ok
+Carattere	Quattro temperamenti	Four temperaments	Quattro temperamenti	Four temperaments	ok
+Carattere	Enneagramma	Enneagram	Enneagramma della personalità	Enneagram of Personality	ok
+Carattere	Qualità:	Strengths			ok
+Carattere	Gentilezza	Kindness	Gentilezza	Kindness	ok
+Carattere	Pazienza	Patience	Pazienza	Patience	ok
+Carattere	Umiltà	Humility	Umiltà	Humility	ok
+Carattere	Onestà	Honesty	Onestà	Honesty	ok
+Carattere	Coraggio	Courage	Coraggio	Courage	ok
+Carattere	Prudenza	Prudence	Prudenza	Prudence	ok
+Carattere	Perseveranza	Persistence		Persistence (psychology)	ok
+Carattere	Integrità	Integrity	Integrità (etica)	Integrity	ok
+Carattere	Difetti:	Weaknesses			ok
+Carattere	Avidità	Greed	Avidità	Greed	ok
+Carattere	Pigrizia	Laziness	Pigrizia	Laziness	ok
+Carattere	Golosità	Gluttony	Gola (ingordigia)	Gluttony	ok
+Carattere	Lussuria	Lust	Lussuria	Lust	ok
+Carattere	Egoismo	Selfishness		Selfishness	ok
+Carattere	Vanità	Vanity	Vanità	Vanity	ok
+Carattere	Arroganza	Arrogance	Hybris	Hubris	ok
+Carattere	Crudeltà	Cruelty	Crudeltà	Cruelty	ok
+Carattere	Atteggiamenti:	Attitudes			ok
+Carattere	Ottimismo	Optimism	Ottimismo	Optimism	ok
+Carattere	Pessimismo	Pessimism	Pessimismo	Pessimism	ok
+Carattere	Cinismo	Cynicism		Cynicism (contemporary)	ok
+Carattere	Umorismo	Humour	Umorismo	Humour	ok
+Carattere	Timidezza	Shyness	Timidezza	Shyness	ok
+Carattere	Alta sensibilità	High sensitivity	Ipersensibilità (psicologia)	Sensory processing sensitivity	ok
+Fiducia e tradimento	Fiducia:	Trust			ok
+Fiducia e tradimento	Fiducia negli altri	Trust	Fiducia	Trust (sentiment)	ok
+Fiducia e tradimento	Sfiducia	Distrust		Distrust	ok
+Fiducia e tradimento	Lealtà	Loyalty	Lealtà	Loyalty	ok
+Fiducia e tradimento	Promessa	Promise	Promessa	Promise	ok
+Fiducia e tradimento	Segretezza	Secrecy		Secrecy	ok
+Fiducia e tradimento	Inganno:	Deception			ok
+Fiducia e tradimento	Tradimento	Betrayal	Tradimento	Betrayal	ok
+Fiducia e tradimento	Barare	Cheating		Cheating	ok
+Fiducia e tradimento	Bugia	Lie	Bugia	Lie	ok
+Fiducia e tradimento	Ipocrisia	Hypocrisy	Ipocrisia	Hypocrisy	ok
+Fiducia e tradimento	Riconoscere le bugie	Lie detection		Lie detection	ok
+Fiducia e tradimento	Offese:	Offences			ok
+Fiducia e tradimento	Insulto	Insult	Insulto	Insult	ok
+Fiducia e tradimento	Violenza psicologica	Psychological abuse	Violenza psicologica	Psychological abuse	ok
+Fiducia e tradimento	Umiliazione	Humiliation	Umiliazione	Humiliation	ok
+Fiducia e tradimento	Derisione	Ridicule	Derisione	Mockery	ok
+Fiducia e tradimento	Pettegolezzo	Gossip	Pettegolezzo	Gossip	ok
+Fiducia e tradimento	Esclusione:	Exclusion			ok
+Fiducia e tradimento	Rifiuto sociale	Social rejection	Ostracismo (sociologia)	Social rejection	ok
+Fiducia e tradimento	Ostracismo	Shunning		Shunning	ok
+Fiducia e tradimento	Trattamento del silenzio	Silent treatment	Trattamento del silenzio	Silent treatment	ok
+Fiducia e tradimento	Isolamento sociale	Social isolation		Social isolation	ok
+Fiducia e tradimento	Colpa e riparazione:	Blame and repair			ok
+Fiducia e tradimento	Biasimo	Blame		Blame	ok
+Fiducia e tradimento	Rimorso	Remorse	Rimorso	Remorse	ok
+Fiducia e tradimento	Scuse	Apology		Apology (act)	ok
+Fiducia e tradimento	Perdono	Forgiveness	Perdono	Forgiveness	ok

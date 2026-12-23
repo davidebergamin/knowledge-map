@@ -2,7 +2,7 @@
 
 ## Pedagogia
 Idee di base: Educazione, Istruzione, Formazione dell'uomo, Paideia, Curricolo, Curricolo nascosto
-Correnti: Pedagogia tradizionale, Attivismo pedagogico, Pedagogia critica, Pedagogia istituzionale, Descolarizzazione, Pedagogia popolare
+Correnti: Pedagogia tradizionale, Attivismo pedagogico, Pedagogia critica, Pedagogia istituzionale, Descolarizzazione, Pedagogia popolare, La pedagogia degli oppressi
 Metodi e scuole: Metodo Montessori, Pedagogia Waldorf, Reggio Emilia Approach, Tecniche Freinet, Scuole democratiche, Metodo Dalton
 Campi: Filosofia dell'educazione, Psicologia dell'educazione, Sociologia dell'educazione, Educazione comparata, Pedagogia sociale, Andragogia
 Formazione della persona: Educazione morale, Educazione affettiva, Educazione all'aperto, Educazione fisica, Educazione artistica
@@ -40,7 +40,7 @@ Impostazioni: Didattica generale, Didattica disciplinare, Didattica per competen
 Metodi: Lezione frontale, Metodo socratico, Discussione in classe, Classe capovolta, Studio di caso, Dimostrazione
 Lavoro di gruppo: Apprendimento cooperativo, Jigsaw classroom, Tutoraggio tra pari, Apprendimento a squadre, Insegnamento reciproco
 Adattare l'insegnamento: Insegnamento differenziato, Apprendimento personalizzato, Intelligenze multiple, Apprendimento centrato sullo studente, Tutoraggio individuale
-Didattica delle materie: Didattica della matematica, Didattica delle scienze, Didattica delle lingue, Didattica della storia, Educazione musicale
+Didattica delle materie: Didattica della matematica, Didattica delle scienze, Didattica delle lingue, Didattica della storia, Educazione musicale, Studi sociali
 Strumenti: Libro di testo, Lavagna, Compiti a casa, Quaderno, Domande in classe
 
 ## Valutazione
@@ -54,7 +54,7 @@ Distorsioni: Effetto alone, Effetto Pigmalione, Ansia da esame, Insegnare per il
 ## Progettazione didattica
 Modelli: Modello ADDIE, Modello di Dick e Carey, Progettazione a ritroso, Modello di Tyler, Prototipazione rapida
 Obiettivi: Tassonomia di Bloom, Obiettivi di apprendimento, Risultati di apprendimento, Competenze, Tassonomia SOLO
-Piani di lavoro: Piano di lezione, Unità di apprendimento, Programma del corso, Curricolo verticale, Interdisciplinarità
+Piani di lavoro: Piano di lezione, Unità di apprendimento, Programma del corso, Curricolo verticale, Interdisciplinarità, Corso
 Teorie dell'istruzione: Condizioni dell'apprendimento, Carico cognitivo, Apprendimento multimediale, Effetto dell'esempio svolto, Allineamento costruttivo
 Accessibilità e verifica: Progettazione universale, Modello di Kirkpatrick, Analisi dei bisogni formativi, Valutazione dei programmi
 
@@ -62,7 +62,7 @@ Accessibilità e verifica: Progettazione universale, Modello di Kirkpatrick, Ana
 Regole e disciplina: Disciplina scolastica, Regolamento di classe, Sospensione, Espulsione, Punizione corporale a scuola, Trattenimento a scuola
 Clima: Clima scolastico, Relazione educativa, Coinvolgimento degli studenti, Senso di appartenenza, Ascolto attivo
 Approcci: Disciplina assertiva, Disciplina positiva, Giustizia riparativa a scuola, Supporto al comportamento positivo, Gestione dei conflitti
-Organizzazione dell'aula: Aula, Disposizione dei banchi, Numero di alunni per classe, Transizioni e routine, Orario scolastico
+Organizzazione dell'aula: Aula, Disposizione dei banchi, Numero di alunni per classe, Transizioni e routine, Orario scolastico, Classe
 Comportamenti difficili: Bullismo, Cyberbullismo, Violenza scolastica, Assenteismo scolastico
 
 ## Metacognizione
@@ -121,7 +121,7 @@ Struttura: Facoltà, Dipartimento universitario, Campus universitario, Rettore, 
 Studiare: Lezione universitaria, Seminario, Credito formativo, Tesi, Sessione d'esami, Tutorato
 Persone dell'università: Professore, Ricercatore, Dottorando, Studente, Assistente, Professore emerito
 Storia: Università medievali, Università di Bologna, Al-Qarawiyyin, Nalanda, Libertà accademica, Modello humboldtiano
-Tipi: Politecnico, Università statale, Università privata, Università di ricerca, Grande école, Università telematica, Ivy League
+Tipi: Politecnico, Università statale, Università privata, Università di ricerca, Grande école, Università telematica, Ivy League, Accademia
 Reti e classifiche: Processo di Bologna, Programma Erasmus, Classifiche delle università, Test d'ingresso, Tasse universitarie, Associazioni studentesche
 
 ## Formazione professionale
@@ -193,7 +193,7 @@ Ottocento: Istruzione di massa, Mutuo insegnamento, Sistema prussiano, Scuole ru
 Novecento: Scuole nuove, Riforma Gentile, Scuola di Barbiana, Coeducazione, Contestazione studentesca, Fine della segregazione razziale
 
 ## Tecnologie educative
-Aula: Lavagna, Lavagna interattiva, Lavagna luminosa, Proiettore di diapositive, Laboratorio linguistico, Calcolatrice
+Aula: Lavagna, Lavagna interattiva, Lavagna luminosa, Proiettore di diapositive, Laboratorio linguistico, Calcolatrice, Lavagna bianca
 Computer a scuola: PLATO, Istruzione assistita dal computer, Logo, Scratch, Un laptop per ogni bambino, Robotica educativa
 Piattaforme: Sistemi di gestione dell'apprendimento, Moodle, Google Classroom, Blackboard Learn, Registro elettronico, Standard SCORM
 Contenuti: Risorse educative aperte, Oggetti di apprendimento, Libri di testo digitali, Videogiochi educativi, Realtà virtuale educativa, Televisione per bambini
@@ -202,7 +202,7 @@ Modelli: TPACK, Modello SAMR, Tecnologia dell'istruzione, Pensiero computazional
 
 ## Titoli di studio
 Scolastici: Licenza elementare, Licenza media, Diploma di maturità, Qualifica professionale, Certificato di equivalenza
-Universitari: Laurea, Bachelor, Laurea magistrale, Laurea a ciclo unico, Dottorato di ricerca, Associate degree
+Universitari: Laurea, Bachelor, Laurea magistrale, Laurea a ciclo unico, Dottorato di ricerca, Associate degree, Laurea di primo livello, Licentiate
 Dopo la laurea: Master universitario, MBA, Specializzazione medica, Abilitazione alla libera docenza, Post-dottorato
 Titoli onorifici: Laurea honoris causa, Cum laude, Dottore, Magister artium
 Riconoscimento: Valore legale del titolo, Accreditamento, Processo di Bologna, Equipollenza dei titoli, Quadro europeo delle qualifiche, Crediti ECTS
@@ -214,3 +214,51 @@ Formazione: Formazione degli insegnanti, Scuola normale, Tirocinio didattico, Ab
 Saper insegnare: Conoscenza pedagogica dei contenuti, Valutazione degli insegnanti, Insegnamento in coppia, Mentoring, Apprendimento visibile, Effetto Pigmalione
 Condizioni di lavoro: Rapporto alunni-insegnanti, Burnout degli insegnanti, Sindacati degli insegnanti, Ruolo e cattedra, Retribuzione per merito, Fuga dei cervelli
 Nella cultura: Giornata mondiale degli insegnanti, Sensei, Guru, Lettera a una professoressa, Cuore, Maestri di strada
+
+## Scuole alternative
+Principi: Istruzione alternativa, Educazione progressiva, Educazione libertaria, Scuola senza voti
+Scuole: Scuola Waldorf, Summerhill, Sudbury Valley School, Scuola nel bosco, Collegi del Mondo Unito
+Fuori dalla scuola: Istruzione parentale, Unschooling, Microscuola, Comunità di apprendimento
+Esperienze nel mondo: Shantiniketan, Nai Talim, Escuela Nueva, Barefoot College, Kōhanga reo
+
+## Didattica delle lingue
+Contesti: Inglese come lingua straniera, Acquisizione della seconda lingua, Lingua straniera, Lingua d'origine, Lingua madre
+Metodi: Metodo grammaticale-traduttivo, Metodo diretto, Metodo audio-orale, Approccio comunicativo, Apprendimento basato su compiti, Total physical response
+Livelli e certificazioni: Quadro europeo per le lingue, TOEFL, IELTS, Hanyu Shuiping Kaoshi, JLPT, CILS
+Concetti: Interlingua, Input comprensibile, Transfer linguistico, Scambio linguistico
+
+## Educazione scientifica
+Ambiti: STEM, STEAM, Didattica della fisica, Didattica della chimica, Didattica della biologia, Didattica dell'informatica
+Pratiche: Laboratorio scolastico, Esperimento dimostrativo, Fiera della scienza, Museo della scienza, Coding a scuola
+Gare e olimpiadi: Olimpiadi della matematica, Olimpiadi della fisica, Olimpiadi dell'informatica, FIRST Lego League
+Dibattiti: Concezioni ingenue, Creazionismo a scuola, Nuova matematica, Ragazze e STEM
+
+## Istruzione superiore
+Livelli: Istruzione superiore, Istruzione terziaria, Studi di primo livello, Studi post-laurea
+Tipi di istituto: College di arti liberali, College femminile, Università afroamericane, Conservatorio, Accademia di belle arti, Scuola di specializzazione, Seminario teologico, Accademia militare
+Vita accademica: Corso di laurea, Anno accademico, Anno sabbatico, Confraternite studentesche, Alma mater, Settore di studi principale
+Governo e lavoro: Cattedra di ruolo, Autonomia universitaria, Terza missione, Precariato accademico, Mercificazione dell'istruzione
+Accesso: Ammissione all'università, Numero chiuso, Borsa di studio, Ammissioni per eredità familiare
+
+## Campi di studio
+Discipline umanistiche: Discipline umanistiche, Informatica umanistica, Scienze umane ambientali, Medical humanities, Studi classici, Studi culturali, Studi d'area
+Economia e diritto: Formazione economica, Business school, Formazione giuridica, Scuola di giurisprudenza, Clinica legale
+Medicina e salute: Scuola di medicina, Formazione medica, Formazione infermieristica, Tirocinio medico, Facoltà di farmacia
+Tecnica e arti: Formazione ingegneristica, Formazione in architettura, Formazione artistica, Istruzione agraria
+Organizzazione del sapere: Disciplina accademica, Interdisciplinarità, Classificazione ISCED, Le due culture
+
+## Sistemi scolastici nel mondo
+Asia: Istruzione in Cina, Istruzione in India, Istruzione in Giappone, Istruzione in Corea del Sud, Istruzione a Singapore, Istruzione in Iran, Istruzione in Indonesia
+Americhe: Istruzione negli Stati Uniti, Istruzione in Canada, Istruzione in Brasile, Istruzione in Messico, Istruzione a Cuba
+Europa: Istruzione in Italia, Istruzione in Finlandia, Istruzione in Francia, Istruzione in Germania, Istruzione nel Regno Unito, Istruzione in Russia
+Africa e Oceania: Istruzione in Africa, Istruzione in Nigeria, Istruzione in Sudafrica, Istruzione in Egitto, Istruzione in Australia
+Scuole ed enti: Istituzione educativa, Scuola cattolica, Scuola parrocchiale, Madrasa, Pesantren, Juku, Harambee school, Public school inglese
+
+## Storia delle università
+Prima delle università: Università di Costantinopoli, Università di Nalanda, Taixue, Casa della Saggezza, Accademia di Gondeshapur, Al-Azhar, Sankoré, Guozijian
+Medioevo: Università di Parigi, Università di Oxford, Università di Cambridge, Università di Salamanca, Università di Padova, Università di Coimbra, Università di Napoli, Sapienza di Roma
+Europa centrale e del Nord: Università Carolina, Università Jagellonica, Università di Vienna, Università di Heidelberg, Università di Lipsia, Università di Lovanio, Università di Uppsala, Università di Copenaghen
+Età moderna e riforme: Università di Leida, Università di Edimburgo, Università di Gottinga, Università Humboldt di Berlino, Collège de France, École normale supérieure, École polytechnique, Università statale di Mosca
+Americhe: Università di San Marcos, Università del Messico, Università di Córdoba, Università Harvard, Università Yale, Università Johns Hopkins, Riforma universitaria del 1918
+Asia e Africa: Università di Sungkyunkwan, Università di Tokyo, Università di Pechino, Università di Calcutta, Università del Cairo, Università di Makerere
+Istituzioni medievali: Studium generale, Nationes, Licentia docendi, Goliardi, Collegio universitario, Authentica habita

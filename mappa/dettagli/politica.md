@@ -5,10 +5,10 @@ Forme: Democrazia diretta, Democrazia rappresentativa, Democrazia liberale, Demo
 Principi: Sovranità popolare, Regola della maggioranza, Suffragio universale, Stato di diritto, Pluralismo, Diritti delle minoranze
 Esperienze storiche: Democrazia ateniese, Repubblica romana, Lega irochese, Landsgemeinde, Comune medievale, Panchayat
 Democratizzazione: Transizione democratica, Ondate di democratizzazione, Consolidamento democratico, Regresso democratico
-Critiche e limiti: Tirannia della maggioranza, Paradosso della tolleranza, Legge ferrea dell'oligarchia, Teoria delle élite, Epistocrazia, Demagogia
+Critiche e limiti: Tirannia della maggioranza, Paradosso della tolleranza, Legge ferrea dell'oligarchia, Teoria delle élite, Epistocrazia, Demagogia, La democrazia in America
 
 ## Libertà
-Concetti: Libertà negativa, Libertà positiva, Libertà repubblicana, Autonomia, Autodeterminazione
+Concetti: Libertà negativa, Libertà positiva, Libertà repubblicana, Autonomia, Autodeterminazione, Libertà politica
 Libertà civili: Libertà di parola, Libertà di stampa, Libertà di riunione, Libertà di associazione, Libertà di religione, Libertà di circolazione, Libertà di coscienza
 Garanzie: Habeas corpus, Diritti naturali, Diritti civili e politici, Diritto alla riservatezza, Diritto di resistenza
 Limiti: Principio del danno, Contratto sociale, Paternalismo, Censura, Stato di eccezione
@@ -37,7 +37,7 @@ Sovranità in discussione: Stato a riconoscimento limitato, Governo in esilio, S
 
 ## Liberalismo
 Idee: Individualismo, Diritti individuali, Stato di diritto, Governo limitato, Proprietà privata, Tolleranza
-Correnti: Liberalismo classico, Liberalismo sociale, Liberismo, Ordoliberalismo, Neoliberismo, Liberalsocialismo, Liberalismo conservatore
+Correnti: Liberalismo classico, Liberalismo sociale, Liberismo, Ordoliberalismo, Neoliberismo, Liberalsocialismo, Liberalismo conservatore, Progressismo
 Radici storiche: Illuminismo, Gloriosa rivoluzione, Rivoluzione americana, Costituzione di Cadice, Whig, Moti del 1848
 Economia: Laissez-faire, Libero scambio, Libero mercato, Mano invisibile
 Opere: Due trattati sul governo, La ricchezza delle nazioni, Saggio sulla libertà, Una teoria della giustizia
@@ -45,18 +45,18 @@ Opere: Due trattati sul governo, La ricchezza delle nazioni, Saggio sulla libert
 ## Conservatorismo
 Idee: Tradizione, Ordine sociale, Autorità, Gradualismo, Società organica, Valori familiari, Sussidiarietà
 Correnti: Conservatorismo liberale, Conservatorismo sociale, Conservatorismo nazionale, Neoconservatorismo, Paleoconservatorismo, Conservatorismo fiscale, Conservatorismo verde
-Correnti affini: Tradizionalismo, Cristianesimo democratico, Legittimismo, Conservatorismo compassionevole, Destra religiosa
+Correnti affini: Tradizionalismo, Cristianesimo democratico, Legittimismo, Conservatorismo compassionevole, Destra religiosa, Reazione, Distributismo, Ruralismo
 Storia: Controilluminismo, Restaurazione, Congresso di Vienna, Tory, Conservatorismo one-nation, Thatcherismo, Reaganismo
 Opere: Riflessioni sulla Rivoluzione francese, La mentalità conservatrice, Razionalismo in politica
 
 ## Socialismo
 Idee: Proprietà collettiva, Uguaglianza sociale, Lotta di classe, Solidarietà, Economia pianificata, Autogestione
-Correnti: Socialismo utopistico, Socialismo scientifico, Socialismo democratico, Socialismo di mercato, Socialismo libertario, Socialismo cristiano, Socialismo riformista
+Correnti: Socialismo utopistico, Socialismo scientifico, Socialismo democratico, Socialismo di mercato, Socialismo libertario, Socialismo cristiano, Socialismo riformista, Sindacalismo rivoluzionario
 Movimento operaio: Sindacato, Cooperativa, Prima Internazionale, Seconda Internazionale, Comune di Parigi, Festa dei lavoratori
-Nel mondo: Socialismo africano, Socialismo arabo, Socialismo indiano, Socialismo del XXI secolo, Fabianesimo, Kibbutz
+Nel mondo: Socialismo africano, Socialismo arabo, Socialismo indiano, Socialismo del XXI secolo, Fabianesimo, Kibbutz, Socialismo islamico
 
 ## Comunismo
-Teoria marxista: Materialismo storico, Lotta di classe, Plusvalore, Dittatura del proletariato, Società senza classi, Alienazione
+Teoria marxista: Materialismo storico, Lotta di classe, Plusvalore, Dittatura del proletariato, Società senza classi, Alienazione, Internazionalismo proletario
 Correnti: Marxismo, Leninismo, Stalinismo, Trockismo, Maoismo, Eurocomunismo, Consiliarismo
 Storia: Lega dei Comunisti, Rivoluzione d'ottobre, Internazionale Comunista, Rivoluzione cinese, Rivoluzione cubana, Dissoluzione dell'Unione Sovietica
 Pratica di governo: Stato socialista, Partito unico, Collettivizzazione, Piano quinquennale, Centralismo democratico, Gulag
@@ -67,10 +67,10 @@ Caratteri: Ultranazionalismo, Culto del capo, Corporativismo, Militarismo, Stato
 Regimi e movimenti: Fascismo italiano, Nazionalsocialismo, Falangismo, Guardia di Ferro, Croci Frecciate, Ustascia, Integralismo brasiliano
 Ventennio fascista: Marcia su Roma, Leggi fascistissime, Patti Lateranensi, Leggi razziali fasciste, Repubblica Sociale Italiana
 Interpretazioni: Fascismo generico, Ur-Fascismo, Ultranazionalismo palingenetico, Religione politica, Personalità autoritaria
-Opposizione ed eredità: Antifascismo, Resistenza italiana, Denazificazione, Neofascismo, Neonazismo
+Opposizione ed eredità: Antifascismo, Resistenza italiana, Denazificazione, Neofascismo, Neonazismo, Alt-right, Teoria della grande sostituzione
 
 ## Anarchismo
-Idee: Antistatalismo, Mutuo appoggio, Azione diretta, Libera associazione, Autogestione, Antiautoritarismo
+Idee: Antistatalismo, Mutuo appoggio, Azione diretta, Libera associazione, Autogestione, Antiautoritarismo, La conquista del pane
 Correnti: Mutualismo, Anarchismo collettivista, Anarco-comunismo, Anarco-sindacalismo, Anarchismo individualista, Anarco-femminismo, Ecologia sociale
 Storia: Rivolta di Haymarket, Machnovščina, Rivoluzione spagnola del 1936, Rivolta di Kronštadt, Internazionale di Saint-Imier
 Pratiche: Propaganda del fatto, Sciopero generale, Centro sociale autogestito, Comune, Gruppi di affinità, Scuola libertaria
@@ -79,13 +79,13 @@ Esperienze vicine: Zapatismo, Confederalismo democratico, Pacifismo anarchico, T
 ## Nazionalismo
 Concetti: Nazione, Stato-nazione, Identità nazionale, Patriottismo, Comunità immaginate, Autodeterminazione
 Forme: Nazionalismo civico, Nazionalismo etnico, Nazionalismo romantico, Nazionalismo religioso, Nazionalismo di sinistra, Irredentismo, Regionalismo
-Movimenti panetnici: Panslavismo, Panarabismo, Panafricanismo, Pangermanismo, Panturchismo
+Movimenti panetnici: Panslavismo, Panarabismo, Panafricanismo, Pangermanismo, Panturchismo, Pannazionalismo
 Storia: Risorgimento, Unificazione tedesca, Sionismo, Movimento d'indipendenza indiano, Decolonizzazione, Guerre d'indipendenza ispanoamericane
 Forme estreme: Sciovinismo, Xenofobia, Pulizia etnica, Suprematismo, Ultranazionalismo
 
 ## Populismo
 Caratteri: Popolo contro élite, Leader carismatico, Antipolitica, Demagogia, Disintermediazione, Democrazia diretta
-Forme: Populismo di destra, Populismo di sinistra, Tecnopopulismo, Populismo penale, Telepopulismo
+Forme: Populismo di destra, Populismo di sinistra, Tecnopopulismo, Populismo penale, Telepopulismo, Trumpismo
 Origini storiche: Narodničestvo, People's Party, Boulangismo, Qualunquismo
 America Latina: Peronismo, Varguismo, Chavismo, Aprismo, Cardenismo
 Temi ricorrenti: Euroscetticismo, Protezionismo, Antiglobalismo, Opposizione all'immigrazione, Sfiducia nelle istituzioni
@@ -117,27 +117,28 @@ Origini: Formazione dello Stato, Città-Stato, Impero, Feudalesimo, Pace di Vest
 Tipi: Stato assoluto, Stato di diritto, Stato sociale, Stato di polizia, Stato confessionale, Stato laico, Stato fallito
 Struttura: Stato unitario, Stato federale, Confederazione, Unione personale, Decentramento, Regione autonoma
 Funzioni e simboli: Capo di Stato, Forze armate, Polizia, Fiscalità, Bandiera nazionale, Inno nazionale, Capitale
+Teorie dello Stato: Statalismo, Contrattualismo, Stato minimo, Stato organico, Teoria marxista dello Stato, Ragion di Stato
 
 ## Parlamento
 Struttura: Monocameralismo, Bicameralismo, Camera bassa, Camera alta, Commissione parlamentare, Gruppo parlamentare
-Funzioni: Potere legislativo, Voto di fiducia, Interrogazione parlamentare, Commissione d'inchiesta, Legge di bilancio, Impeachment
+Funzioni: Potere legislativo, Voto di fiducia, Interrogazione parlamentare, Commissione d'inchiesta, Legge di bilancio, Impeachment, Risoluzione
 Vita parlamentare: Disegno di legge, Emendamento, Ostruzionismo, Quorum, Opposizione, Presidente dell'assemblea
-Parlamentari: Mandato imperativo, Immunità parlamentare, Trasformismo, Cambio di partito, Disciplina di partito
+Parlamentari: Mandato imperativo, Immunità parlamentare, Trasformismo, Cambio di partito, Disciplina di partito, Legislatore
 Assemblee storiche: Althing, Cortes di León, Stati generali, Parlamento inglese, Senato romano, Sejm
 Assemblee di oggi: Parlamento italiano, Parlamento del Regno Unito, Congresso degli Stati Uniti, Parlamento europeo, Assemblea nazionale del popolo, Parlamento indiano, Bundestag
 
 ## Governo
 Composizione: Capo del governo, Primo ministro, Consiglio dei ministri, Ministro, Ministero, Governo ombra
 Sistemi: Sistema parlamentare, Sistema presidenziale, Sistema semipresidenziale, Sistema direttoriale, Cancellierato
-Formazione e crisi: Governo di coalizione, Governo di minoranza, Governo tecnico, Governo di unità nazionale, Crisi di governo, Sfiducia costruttiva, Governo provvisorio
-Atti: Potere esecutivo, Decreto-legge, Ordine esecutivo, Stato di emergenza, Programma di governo
+Formazione e crisi: Governo di coalizione, Governo di minoranza, Governo tecnico, Governo di unità nazionale, Crisi di governo, Sfiducia costruttiva, Governo provvisorio, Giuramento
+Atti: Potere esecutivo, Decreto-legge, Ordine esecutivo, Stato di emergenza, Programma di governo, Legge marziale
 Livelli: Governo locale, Comune, Sindaco, Governatore, Governance
 
 ## Costituzione
 Tipi: Costituzione rigida, Costituzione flessibile, Costituzione non scritta, Costituzione concessa, Leggi fondamentali
 Contenuti: Diritti fondamentali, Preambolo, Principi fondamentali, Separazione dei poteri, Emergenza costituzionale
 Vita della costituzione: Assemblea costituente, Revisione costituzionale, Controllo di costituzionalità, Corte costituzionale, Convenzione costituzionale, Gerarchia delle fonti
-Costituzioni nel mondo: Costituzione degli Stati Uniti, Costituzione italiana, Legge fondamentale tedesca, Costituzione dell'India, Costituzione del Giappone, Costituzione del Sudafrica
+Costituzioni nel mondo: Costituzione degli Stati Uniti, Costituzione italiana, Legge fondamentale tedesca, Costituzione dell'India, Costituzione del Giappone, Costituzione del Sudafrica, Costituzione della Cina, Costituzione francese
 Storia: Costituzionalismo, Magna Carta, Statuto Albertino, Costituzione di Weimar, Costituzione corsa, Costituzione polacca del 1791
 
 ## Separazione dei poteri
@@ -148,7 +149,7 @@ Modelli: Governo misto, Fusione dei poteri, Potere moderatore, Cinque poteri di 
 Testi e casi: Lo spirito delle leggi, Il Federalista, Marbury contro Madison
 
 ## Federalismo
-Forme: Federazione, Confederazione, Federalismo asimmetrico, Federalismo fiscale, Federalismo cooperativo, Federalismo duale
+Forme: Federazione, Confederazione, Federalismo asimmetrico, Federalismo fiscale, Federalismo cooperativo, Federalismo duale, Stato federato
 Principi: Sussidiarietà, Competenza concorrente, Poteri residui, Autonomia, Rappresentanza degli Stati
 Processi: Devoluzione, Decentramento, Secessione, Federalizzazione
 Stati federali: Stati Uniti d'America, Svizzera, Germania, India, Brasile, Canada, Nigeria, Australia
@@ -173,7 +174,7 @@ Teoria del voto: Teoria della scelta sociale, Paradosso di Condorcet, Teorema de
 Tipi di partito: Partito di massa, Partito di quadri, Partito pigliatutto, Partito di cartello, Partito personale, Partito monotematico
 Sistemi di partito: Sistema monopartitico, Bipartitismo, Multipartitismo, Partito dominante, Bipolarismo, Pluralismo polarizzato
 Spettro politico: Sinistra, Centro, Destra, Estrema sinistra, Estrema destra, Centrosinistra, Centrodestra
-Organizzazione: Segretario di partito, Congresso di partito, Correnti di partito, Militanza, Finanziamento ai partiti, Organizzazione giovanile
+Organizzazione: Segretario di partito, Congresso di partito, Correnti di partito, Militanza, Finanziamento ai partiti, Organizzazione giovanile, Macchina politica
 Famiglie di partiti: Partiti liberali, Partiti conservatori, Partiti socialisti, Partiti democristiani, Partiti comunisti, Partiti verdi, Partiti regionalisti
 Origini: Whig, Tory, Giacobini, Partito Democratico-Repubblicano, Fratture sociali
 
@@ -181,7 +182,7 @@ Origini: Whig, Tory, Giacobini, Partito Democratico-Repubblicano, Fratture socia
 Formazione: Sfera pubblica, Socializzazione politica, Leader d'opinione, Agenda setting, Framing, Spirale del silenzio
 Misura: Sondaggio d'opinione, Campionamento, Margine di errore, Exit poll, Indice di gradimento, Finestra di Overton
 Distorsioni: Effetto carrozzone, Desiderabilità sociale, Camera dell'eco, Polarizzazione politica, Sondaggio tendenzioso
-Influenza: Propaganda, Comunicazione politica, Disinformazione, Astroturfing, Fabbrica del consenso
+Influenza: Propaganda, Comunicazione politica, Disinformazione, Astroturfing, Fabbrica del consenso, Correttezza politica
 Cultura politica: Fiducia sociale, Capitale sociale, Ideologia, Identificazione di partito, Cultura civica
 
 ## Gruppi di pressione
@@ -193,7 +194,7 @@ Settori: Lobby delle armi, Lobby del tabacco, Lobby dei combustibili fossili, Co
 
 ## Cittadinanza
 Acquisizione: Ius sanguinis, Ius soli, Naturalizzazione, Matrimonio, Cittadinanza per investimento, Diritto al ritorno
-Condizioni: Doppia cittadinanza, Apolidia, Cittadinanza dell'Unione europea, Residenza permanente, Straniero, Rinuncia alla cittadinanza
+Condizioni: Doppia cittadinanza, Apolidia, Cittadinanza dell'Unione europea, Residenza permanente, Straniero, Rinuncia alla cittadinanza, Revoca della cittadinanza, Nazionalità
 Diritti e doveri: Diritti civili, Diritti politici, Diritti sociali, Servizio militare, Servizio civile, Dovere tributario
 Partecipazione civica: Educazione civica, Società civile, Impegno civico, Cittadinanza attiva, Cittadinanza digitale
 Storia: Polis, Meteco, Cittadinanza romana, Constitutio Antoniniana, Sudditanza, Cosmopolitismo
@@ -211,6 +212,7 @@ Nonviolenza: Disobbedienza civile, Resistenza nonviolenta, Satyagraha, Sciopero 
 Organizzazione: Movimento sociale, Movimento dal basso, Organizzazione di comunità, Mobilitazione delle risorse, Volontariato
 Attivismo in rete: Attivismo digitale, Hacktivismo, Attivismo degli hashtag, Slacktivism, Denuncia di irregolarità
 Movimenti: Movimento per i diritti civili, Movimento femminista, Movimento LGBT, Movimento anti-apartheid, Movimento per i diritti animali, Movimento per la pace, Madri di Plaza de Mayo
+Disordini: Sommossa, Disordine civile, Barricata, Black bloc, Saccheggio, Coprifuoco, Reparti antisommossa
 
 ## Rivoluzioni
 Concetti: Colpo di Stato, Insurrezione, Guerra civile, Controrivoluzione, Avanguardia rivoluzionaria, Guerriglia, Rivoluzione permanente
@@ -221,9 +223,9 @@ Teorie: Privazione relativa, Teoria della curva a J, Rivoluzione sociale, Rivolu
 
 ## Monarchia
 Tipi: Monarchia assoluta, Monarchia costituzionale, Monarchia parlamentare, Monarchia elettiva, Monarchia ereditaria, Diarchia, Monarchia composita
-Successione: Primogenitura, Legge salica, Dinastia, Reggenza, Abdicazione, Pretendente al trono, Crisi di successione
+Successione: Primogenitura, Legge salica, Dinastia, Reggenza, Abdicazione, Pretendente al trono, Crisi di successione, Interregno
 Titoli: Re, Imperatore, Sultano, Faraone, Scià, Mansa, Principe
-Legittimazione: Diritto divino dei re, Mandato del Cielo, Incoronazione, Regalità sacra, Insegne regali, Corte
+Legittimazione: Diritto divino dei re, Mandato del Cielo, Incoronazione, Regalità sacra, Insegne regali, Corte, Monarchismo
 Monarchie attuali: Monarchia britannica, Famiglia imperiale giapponese, Arabia Saudita, Monarchia spagnola, Eswatini, Monarchia thailandese, Città del Vaticano
 
 ## Repubblica
@@ -245,12 +247,12 @@ Caratteri: Ideologia ufficiale, Partito unico, Terrore di Stato, Culto della per
 Regimi studiati: Germania nazista, Stalinismo, Italia fascista, Cina maoista, Kampuchea Democratica, Corea del Nord
 Repressione: Gestapo, NKVD, Lager, Gulag, Grandi purghe, Rivoluzione culturale, Shoah
 Studio: Le origini del totalitarismo, Banalità del male, La società aperta e i suoi nemici, Religione politica, Totalitarismo rovesciato
-Nella letteratura: 1984, La fattoria degli animali, Noi, Il mondo nuovo, Buio a mezzogiorno, Arcipelago Gulag
+Nella letteratura: 1984, La fattoria degli animali, Noi, Il mondo nuovo, Buio a mezzogiorno, Arcipelago Gulag, Grande Fratello
 
 ## Autoritarismo
 Caratteri: Pluralismo limitato, Culto dell'autorità, Restrizione delle libertà, Clientelismo, Assenza di alternanza
 Tipi di regime: Regime ibrido, Autoritarismo competitivo, Autoritarismo burocratico, Autoritarismo elettorale, Sultanismo, Stato di polizia
-Strumenti: Cooptazione, Elezioni non competitive, Propaganda, Censura di Internet, Repressione politica, Democrazia controllata
+Strumenti: Cooptazione, Elezioni non competitive, Propaganda, Censura di Internet, Repressione politica, Democrazia controllata, Censura in Cina
 Durata e crisi: Resilienza autoritaria, Maledizione delle risorse, Regresso democratico, Autocratizzazione, Rivoluzioni colorate
 Misura e psicologia: Indice di democrazia, Freedom House, V-Dem, Personalità autoritaria, Autoritarismo di destra, Esperimento di Milgram
 
@@ -288,3 +290,90 @@ Sistemi corrotti: Cleptocrazia, Cattura dello Stato, Grande corruzione, Riciclag
 Contrasto: Autorità anticorruzione, Convenzione ONU contro la corruzione, Denuncia di irregolarità, Dichiarazione patrimoniale, Trasparenza, Conflitto di interessi
 Misura: Indice di percezione della corruzione, Transparency International, Barometro globale della corruzione, Indicatori mondiali di governance
 Casi storici: Mani pulite, Scandalo Watergate, Panama Papers, Operação Lava Jato, Scandalo 1MDB, Tammany Hall, Scandalo di Panama
+
+## Scienza politica
+Settori: Politica comparata, Relazioni internazionali, Economia politica, Sociologia politica, Psicologia politica, Geografia politica, Antropologia politica, Filosofia politica
+Concetti: Sistema politico, Regime, Cultura politica, Rappresentanza politica, Legittimità politica, Frattura politica
+Approcci: Comportamentismo politico, Teoria della scelta razionale, Teoria della scelta pubblica, Neoistituzionalismo, Elitismo
+Metodi: Studio di caso, Process tracing, Analisi comparativa qualitativa, Esperimento naturale, Polity
+Opere: Politica di Aristotele, Il Principe, La democrazia in America, Economia e società, Ordine politico e cambiamento sociale
+
+## Governo locale
+Enti: Comune, Provincia, Contea, Distretto, Prefettura, Area metropolitana
+Organi: Sindaco, Consiglio comunale, City manager, Prefetto, Governatore
+Autonomia: Autogoverno, Home rule, Devoluzione, Municipalismo, Localismo
+Legami tra città e regioni: Gemellaggio, Paradiplomazia, Euroregione, Comitato europeo delle regioni, C40
+Modelli storici: Municipio romano, Comune medievale, Podestà, Città libera imperiale, Obščina
+
+## Classificazione dei governi
+Chi governa: Autocrazia, Aristocrazia, Oligarchia, Plutocrazia, Timocrazia, Gerontocrazia, Meritocrazia, Tecnocrazia
+Società senza Stato: Anarchia, Società acefala, Banda, Chefferie
+Degenerazioni: Oclocrazia, Tirannide, Cleptocrazia, Cachistocrazia, Corporatocrazia, Stratocrazia
+Teorie classiche: Cinque regimi di Platone, Politia, Anaciclosi, Governo misto, Dispotismo idraulico
+Proposte moderne: Democrazia liquida, Sorteggio, Noocrazia, Futarchia, Governo tramite algoritmi
+
+## Titoli nobiliari e onorifici
+Nobiltà europea: Duca, Marchese, Conte, Visconte, Barone, Margravio, Graf, Knjaz
+Case regnanti: Zar, Regina regnante, Regina consorte, Principessa, Principe ereditario, Arciduca, Infante, Delfino di Francia
+Titoli di cortesia: Lord, Lady, Sir, Dame, Gentiluomo, Cavaliere, Don
+Mondo islamico: Emiro, Bey, Califfo, Visir, Pascià, Sceicco, Khan, Chedivè
+Asia: Rāja, Maharaja, Nawab, Tennō, Daimyō, Nobiltà cinese
+Africa e Americhe: Negus, Oba, Asantehene, Sapa Inca, Tlatoani, Cacicco
+Nobiltà: Ceto nobiliare, Araldica, Ordine cavalleresco, Paria del Regno Unito
+
+## Politiche di settore
+Economia: Politica economica, Politica fiscale, Politica monetaria, Politica industriale, Politica commerciale, Politica agricola, Politica dei redditi
+Società: Politica sociale, Politica sanitaria, Politica dell'istruzione, Politica familiare, Politica giovanile, Politica sulle droghe, Edilizia popolare
+Cultura e scienza: Politica culturale, Politica linguistica, Politica della ricerca, Politica della memoria, Politica spaziale
+Ambiente e territorio: Politica ambientale, Politica energetica, Politica del clima, Politica regionale
+Sicurezza ed estero: Politica estera, Politica militare, Sicurezza nazionale, Controllo delle armi
+
+## Islam politico
+Concetti: Umma, Califfato, Shura, Panislamismo, Democrazia islamica
+Correnti: Fondamentalismo islamico, Modernismo islamico, Salafismo, Qutbismo, Khomeinismo, Jihadismo
+Movimenti: Fratelli Musulmani, Hizb al-Tahrir, Jamaat-e-Islami, Movimento Deobandi, Nahdlatul Ulama, Ennahda
+
+## Pensiero politico cinese
+Età classica: Mandato del Cielo, Confucianesimo, Legismo, Moismo, Rettificazione dei nomi, Tianxia
+Novecento: Tre principi del popolo, Movimento del 4 maggio, Nuova democrazia, Linea di massa, Maoismo
+Dopo il 1978: Socialismo con caratteristiche cinesi, Teoria di Deng Xiaoping, Riforme e apertura, Un paese due sistemi, Tre rappresentanze, Società armoniosa, Sogno cinese, Pensiero di Xi Jinping
+
+## Pensiero politico indiano
+India antica: Dharma, Arthaśāstra, Chakravartin, Editti di Ashoka
+Lotta per l'indipendenza: Swaraj, Movimento swadeshi, Gandhismo, Satyagraha, Sarvodaya
+India moderna: Hindutva, Secolarismo indiano, Buddhismo dalit, Naxalismo, Comunalismo
+
+## Pensiero politico africano
+Unità e identità: Panafricanismo, Négritude, Garveismo, Afrocentrismo, Rinascimento africano
+Socialismi: Socialismo africano, Ujamaa, Nkrumaismo, Nasserismo, Terza teoria universale
+Liberazione: I dannati della terra, Carta della libertà, Coscienza nera, Ubuntu
+
+## Pensiero politico latinoamericano
+Indipendenza e identità: Lettera dalla Giamaica, Bolivarismo, Caudillismo, Panamericanismo, Indigenismo
+Novecento: Peronismo, Teoria della dipendenza, Teologia della liberazione, Guevarismo, Sandinismo
+Duemila: Marea rosa, Buen vivir, Stato plurinazionale, Neozapatismo, Correismo
+
+## Sistemi politici nazionali
+Europa: Politica dell'Italia, Politica della Francia, Politica della Germania, Politica del Regno Unito, Politica della Spagna, Politica della Svezia, Politica della Russia, Politica della Polonia
+Americhe: Politica degli Stati Uniti, Politica del Canada, Politica del Messico, Politica del Brasile, Politica dell'Argentina, Politica della Colombia
+Asia: Politica della Cina, Politica dell'India, Politica del Giappone, Politica della Corea del Sud, Politica di Taiwan, Politica del Pakistan, Politica dell'Indonesia
+Medio Oriente: Politica dell'Egitto, Politica di Israele, Politica della Turchia, Politica dell'Iran, Politica del Libano, Politica dell'Arabia Saudita
+Africa: Politica della Nigeria, Politica del Sudafrica, Politica del Kenya, Politica dell'Etiopia, Politica del Ghana
+Oceania: Politica dell'Australia, Politica della Nuova Zelanda, Politica della Papua Nuova Guinea
+
+## Istituzioni nazionali
+Governi: Governo italiano, Governo britannico, Governo degli Stati Uniti, Governo francese, Governo tedesco, Governo russo, Governo giapponese, Governo indiano
+Stati Uniti: Presidente degli Stati Uniti, Senato degli Stati Uniti, Camera dei rappresentanti, Dipartimento di Stato, Dipartimento della Difesa, Dipartimento della Giustizia, Agenzia per l'ambiente EPA, Casa Bianca
+Regno Unito: Camera dei comuni, Camera dei lord, Primo ministro britannico, Parlamento scozzese
+Italia: Presidente della Repubblica Italiana, Presidente del Consiglio, Camera dei deputati, Senato della Repubblica, CNEL
+Europa continentale: Presidente francese, Assemblea nazionale francese, Cancelliere tedesco, Bundesrat tedesco, Presidente russo, Duma di Stato
+Asia: Politburo cinese, Consiglio di Stato cinese, Lok Sabha, Rajya Sabha, Dieta giapponese, Knesset, Guida suprema dell'Iran
+
+## Partiti nel mondo
+Europa: Unione Cristiano-Democratica, Partito Conservatore britannico, Partito Socialista Operaio Spagnolo, Rassemblement National, Russia Unita, Partito Popolare Europeo
+Italia: Democrazia Cristiana, Partito Comunista Italiano, Partito Socialista Italiano, Forza Italia, Lega Nord, Movimento 5 Stelle, Partito Democratico, Fratelli d'Italia
+Americhe: Partito Democratico statunitense, Partito Repubblicano statunitense, Partito Liberale del Canada, Partito Rivoluzionario Istituzionale, Partito Comunista di Cuba, Partito dei Lavoratori brasiliano, Partito Giustizialista
+Asia orientale: Partito Comunista Cinese, Kuomintang, Partito Liberal Democratico, Partito del Lavoro di Corea, Partito Comunista del Vietnam, Partito d'Azione Popolare, UMNO
+Asia meridionale: Congresso Nazionale Indiano, Bharatiya Janata Party, Rashtriya Swayamsevak Sangh, Lega Musulmana del Pakistan, Lega Popolare Bangladese
+Medio Oriente: Partito Popolare Repubblicano, AKP, Likud, Partito Ba'th, Fatah, Hezbollah
+Africa: African National Congress, Chama Cha Mapinduzi, MPLA, FRELIMO, SWAPO, ZANU-PF, FLN algerino

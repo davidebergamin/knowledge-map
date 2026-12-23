@@ -5,6 +5,7 @@
 	Uguaglianza	Equality	Uguaglianza sociale	Social equality	ok
 	Giustizia	Justice	Giustizia	Justice	ok
 	Sovranità	Sovereignty	Sovranità	Sovereignty	ok
+	Scienza politica	Political science	Scienza politica	Political science	ok
 	Ideologie:	Ideologies			ok
 	Liberalismo	Liberalism	Liberalismo	Liberalism	ok
 	Conservatorismo	Conservatism	Conservatorismo	Conservatism	ok
@@ -17,6 +18,12 @@
 	Socialdemocrazia	Social democracy	Socialdemocrazia	Social democracy	ok
 	Ambientalismo	Environmentalism	Ambientalismo	Environmentalism	ok
 	Libertarismo	Libertarianism	Libertarismo	Libertarianism	ok
+	Ideologie nel mondo:	Ideologies around the world			ok
+	Islam politico	Political Islam	Islamismo	Islamism	ok
+	Pensiero politico cinese	Chinese political thought			ok
+	Pensiero politico indiano	Indian political thought			ok
+	Pensiero politico africano	African political thought			ok
+	Pensiero politico latinoamericano	Latin American political thought			ok
 	Istituzioni:	Institutions			ok
 	Stato	State	Stato	State (polity)	ok
 	Parlamento	Parliament	Parlamento	Parliament	ok
@@ -24,6 +31,7 @@
 	Costituzione	Constitution	Costituzione	Constitution	ok
 	Separazione dei poteri	Separation of powers	Separazione dei poteri	Separation of powers	ok
 	Federalismo	Federalism	Federalismo	Federalism	ok
+	Governo locale	Local government	Ente locale	Local government	ok
 	Partecipazione:	Participation			ok
 	Elezioni	Elections	Elezione	Election	ok
 	Sistemi elettorali	Electoral systems	Sistema elettorale	Electoral system	ok
@@ -41,11 +49,18 @@
 	Totalitarismo	Totalitarianism	Totalitarismo	Totalitarianism	ok
 	Autoritarismo	Authoritarianism	Stato autoritario	Authoritarianism	ok
 	Teocrazia	Theocracy	Teocrazia	Theocracy	ok
+	Classificazione dei governi	Classification of governments		List of forms of government	ok
+	Titoli nobiliari e onorifici	Noble and honorific titles	Titolo (onomastica)	Title	ok
 	Politiche pubbliche:	Public policy			ok
 	Pubblica amministrazione	Public administration	Pubblica amministrazione	Public administration	ok
 	Valutazione delle politiche	Policy evaluation	Valutazione delle politiche pubbliche	Program evaluation	ok
 	Burocrazia	Bureaucracy	Burocrazia	Bureaucracy	ok
 	Corruzione	Corruption	Corruzione	Corruption	ok
+	Politiche di settore	Policy areas	Politica pubblica	Public policy	ok
+	Politica nel mondo:	Politics around the world			ok
+	Sistemi politici nazionali	National political systems	Stati per forma di governo	List of countries by system of government	ok
+	Istituzioni nazionali	National institutions			ok
+	Partiti nel mondo	Parties around the world		Lists of political parties	ok
 Democrazia	Forme:	Forms			ok
 Democrazia	Democrazia diretta	Direct democracy	Democrazia diretta	Direct democracy	ok
 Democrazia	Democrazia rappresentativa	Representative democracy	Democrazia rappresentativa	Representative democracy	ok
@@ -80,12 +95,14 @@ Democrazia	Legge ferrea dell'oligarchia	Iron law of oligarchy	Legge ferrea dell'
 Democrazia	Teoria delle élite	Elite theory		Elite theory	ok
 Democrazia	Epistocrazia	Epistocracy		Epistemic democracy	ok
 Democrazia	Demagogia	Demagogy		Demagogue	ok
+Democrazia	La democrazia in America	Democracy in America	La democrazia in America	Democracy in America	ok
 Libertà	Concetti:	Concepts			ok
 Libertà	Libertà negativa	Negative liberty	Libertà negativa	Negative liberty	ok
 Libertà	Libertà positiva	Positive liberty		Positive liberty	ok
 Libertà	Libertà repubblicana	Republican liberty	Repubblicanesimo	Republicanism	ok
 Libertà	Autonomia	Autonomy		Autonomy	ok
 Libertà	Autodeterminazione	Self-determination	Autodeterminazione dei popoli	Self-determination	ok
+Libertà	Libertà politica	Political freedom		Political freedom	ok
 Libertà	Libertà civili:	Civil liberties			ok
 Libertà	Libertà di parola	Freedom of speech	Libertà di parola	Freedom of speech	ok
 Libertà	Libertà di stampa	Freedom of the press	Libertà di stampa	Freedom of the press	ok
@@ -220,6 +237,7 @@ Liberalismo	Ordoliberalismo	Ordoliberalism	Ordoliberalismo	Ordoliberalism	ok
 Liberalismo	Neoliberismo	Neoliberalism	Neoliberalismo	Neoliberalism	ok
 Liberalismo	Liberalsocialismo	Liberal socialism	Socialismo liberale	Liberal socialism	ok
 Liberalismo	Liberalismo conservatore	Conservative liberalism	Liberalismo conservatore	Conservative liberalism	ok
+Liberalismo	Progressismo	Progressivism	Progressismo	Progressivism	ok
 Liberalismo	Radici storiche:	Historical roots			ok
 Liberalismo	Illuminismo	Age of Enlightenment	Illuminismo	Age of Enlightenment	ok
 Liberalismo	Gloriosa rivoluzione	Glorious Revolution	Gloriosa rivoluzione	Glorious Revolution	ok
@@ -259,6 +277,9 @@ Conservatorismo	Cristianesimo democratico	Christian democracy	Cristianesimo demo
 Conservatorismo	Legittimismo	Legitimism	Legittimismo	Legitimists	ok
 Conservatorismo	Conservatorismo compassionevole	Compassionate conservatism		Compassionate conservatism	ok
 Conservatorismo	Destra religiosa	Religious right		Christian right	ok
+Conservatorismo	Reazione	Reactionary	Reazione (politica)	Reactionary	ok
+Conservatorismo	Distributismo	Distributism	Distributismo	Distributism	ok
+Conservatorismo	Ruralismo	Agrarianism	Ruralismo	Agrarianism	ok
 Conservatorismo	Storia:	History			ok
 Conservatorismo	Controilluminismo	Counter-Enlightenment		Counter-Enlightenment	ok
 Conservatorismo	Restaurazione	Restoration	Regno di Francia (1814-1830)	Bourbon Restoration in France	ok
@@ -286,6 +307,7 @@ Socialismo	Socialismo di mercato	Market socialism	Socialismo di mercato	Market s
 Socialismo	Socialismo libertario	Libertarian socialism	Socialismo libertario	Libertarian socialism	ok
 Socialismo	Socialismo cristiano	Christian socialism	Socialismo cristiano	Christian socialism	ok
 Socialismo	Socialismo riformista	Reformist socialism	Riformismo	Reformism	ok
+Socialismo	Sindacalismo rivoluzionario	Syndicalism	Sindacalismo rivoluzionario	Syndicalism	ok
 Socialismo	Movimento operaio:	Labour movement			ok
 Socialismo	Sindacato	Trade union	Sindacato	Trade union	ok
 Socialismo	Cooperativa	Cooperative	Società cooperativa	Cooperative	ok
@@ -300,6 +322,7 @@ Socialismo	Socialismo indiano	Indian socialism		Socialism in India	ok
 Socialismo	Socialismo del XXI secolo	Socialism of the 21st century	Socialismo del XXI secolo	Socialism of the 21st century	ok
 Socialismo	Fabianesimo	Fabianism	Fabianesimo	Fabian Society	ok
 Socialismo	Kibbutz	Kibbutz	Kibbutz	Kibbutz	ok
+Socialismo	Socialismo islamico	Islamic socialism	Socialismo islamico	Islamic socialism	ok
 Comunismo	Teoria marxista:	Marxist theory			ok
 Comunismo	Materialismo storico	Historical materialism	Materialismo storico	Historical materialism	ok
 Comunismo	Lotta di classe	Class conflict	Prospettiva del conflitto	Class struggle	ok
@@ -307,6 +330,7 @@ Comunismo	Plusvalore	Surplus value	Plusvalore	Surplus value	ok
 Comunismo	Dittatura del proletariato	Dictatorship of the proletariat	Dittatura del proletariato	Dictatorship of the proletariat	ok
 Comunismo	Società senza classi	Classless society		Classless society	ok
 Comunismo	Alienazione	Alienation		Marx's theory of alienation	ok
+Comunismo	Internazionalismo proletario	Proletarian internationalism	Internazionalismo proletario	Proletarian internationalism	ok
 Comunismo	Correnti:	Currents			ok
 Comunismo	Marxismo	Marxism	Marxismo	Marxism	ok
 Comunismo	Leninismo	Leninism	Leninismo	Leninism	ok
@@ -369,6 +393,8 @@ Fascismo	Resistenza italiana	Italian resistance	Resistenza italiana	Italian resi
 Fascismo	Denazificazione	Denazification	Denazificazione	Denazification	ok
 Fascismo	Neofascismo	Neo-fascism	Neofascismo	Neo-fascism	ok
 Fascismo	Neonazismo	Neo-Nazism	Neonazismo	Neo-Nazism	ok
+Fascismo	Alt-right	Alt-right	Alt-right	Alt-right	ok
+Fascismo	Teoria della grande sostituzione	Great Replacement	Grande sostituzione	Great Replacement conspiracy theory	ok
 Anarchismo	Idee:	Ideas			ok
 Anarchismo	Antistatalismo	Anti-statism	Anti-statalismo	Anti-statism	ok
 Anarchismo	Mutuo appoggio	Mutual aid		Mutual aid	ok
@@ -376,6 +402,7 @@ Anarchismo	Azione diretta	Direct action	Azione diretta (attivismo)	Direct action
 Anarchismo	Libera associazione	Free association		Free association of producers	ok
 Anarchismo	Autogestione	Self-management	Autogestione dei lavoratori	Workers' self-management	ok
 Anarchismo	Antiautoritarismo	Anti-authoritarianism	Anti-autoritarismo	Anti-authoritarianism	ok
+Anarchismo	La conquista del pane	The Conquest of Bread		The Conquest of Bread	ok
 Anarchismo	Correnti:	Currents			ok
 Anarchismo	Mutualismo	Mutualism	Mutualismo (economia)	Mutualism (economic theory)	ok
 Anarchismo	Anarchismo collettivista	Collectivist anarchism	Anarchismo collettivista	Collectivist anarchism	ok
@@ -423,6 +450,7 @@ Nazionalismo	Panarabismo	Pan-Arabism	Panarabismo	Pan-Arabism	ok
 Nazionalismo	Panafricanismo	Pan-Africanism	Panafricanismo	Pan-Africanism	ok
 Nazionalismo	Pangermanismo	Pan-Germanism	Pangermanismo	Pan-Germanism	ok
 Nazionalismo	Panturchismo	Pan-Turkism	Panturchismo	Pan-Turkism	ok
+Nazionalismo	Pannazionalismo	Pan-nationalism	Pannazionalismo	Pan-nationalism	ok
 Nazionalismo	Storia:	History			ok
 Nazionalismo	Risorgimento	Risorgimento	Risorgimento	Unification of Italy	ok
 Nazionalismo	Unificazione tedesca	Unification of Germany	Unificazione tedesca	Unification of Germany	ok
@@ -449,6 +477,7 @@ Populismo	Populismo di sinistra	Left-wing populism	Populismo di sinistra	Left-wi
 Populismo	Tecnopopulismo	Technopopulism		Techno-populism	ok
 Populismo	Populismo penale	Penal populism	Populismo penale	Penal populism	ok
 Populismo	Telepopulismo	Media populism	Populismo	Populism	ok
+Populismo	Trumpismo	Trumpism	Trumpismo	Trumpism	ok
 Populismo	Origini storiche:	Historical origins			ok
 Populismo	Narodničestvo	Narodniks	Populismo russo	Narodniks	ok
 Populismo	People's Party	People's Party	Partito del Popolo (Stati Uniti d'America)	Populist Party (United States)	ok
@@ -601,6 +630,13 @@ Stato	Fiscalità	Taxation	Imposta	Tax	ok
 Stato	Bandiera nazionale	National flag	Bandiera nazionale	National flag	ok
 Stato	Inno nazionale	National anthem	Inno nazionale	National anthem	ok
 Stato	Capitale	Capital city	Capitale (città)	Capital city	ok
+Stato	Teorie dello Stato:	Theories of the state			ok
+Stato	Statalismo	Statism	Statalismo	Statism	ok
+Stato	Contrattualismo	Social contract theory	Contratto sociale	Social contract	ok
+Stato	Stato minimo	Night-watchman state	Stato minimo	Night-watchman state	ok
+Stato	Stato organico	Organic theory of the state		Organic theory of the state	ok
+Stato	Teoria marxista dello Stato	Marxist theory of the state		Marx's theory of the state	ok
+Stato	Ragion di Stato	Reason of state	Ragion di Stato	National interest	ok
 Parlamento	Struttura:	Structure			ok
 Parlamento	Monocameralismo	Unicameralism	Monocameralismo	Unicameralism	ok
 Parlamento	Bicameralismo	Bicameralism	Bicameralismo	Bicameralism	ok
@@ -615,6 +651,7 @@ Parlamento	Interrogazione parlamentare	Parliamentary question	Question time	Ques
 Parlamento	Commissione d'inchiesta	Parliamentary inquiry		Public inquiry	ok
 Parlamento	Legge di bilancio	Budget act	Bilancio dello Stato	Government budget	ok
 Parlamento	Impeachment	Impeachment	Impeachment	Impeachment	ok
+Parlamento	Risoluzione	Resolution		Resolution (law)	ok
 Parlamento	Vita parlamentare:	Parliamentary life			ok
 Parlamento	Disegno di legge	Bill	Disegno di legge	Bill (law)	ok
 Parlamento	Emendamento	Amendment	Emendamento	Amendment	ok
@@ -628,6 +665,7 @@ Parlamento	Immunità parlamentare	Parliamentary immunity		Parliamentary immunity
 Parlamento	Trasformismo	Trasformismo	Trasformismo (politica)	Trasformismo	ok
 Parlamento	Cambio di partito	Party switching		Party switching	ok
 Parlamento	Disciplina di partito	Party discipline		Party discipline	ok
+Parlamento	Legislatore	Legislator	Legislatore	Legislator	ok
 Parlamento	Assemblee storiche:	Historical assemblies			ok
 Parlamento	Althing	Althing	Alþingi	Althing	ok
 Parlamento	Cortes di León	Cortes of León		Cortes of León of 1188	ok
@@ -664,12 +702,14 @@ Governo	Governo di unità nazionale	National unity government	Governo di unità 
 Governo	Crisi di governo	Cabinet crisis	Crisi di governo	Cabinet crisis	ok
 Governo	Sfiducia costruttiva	Constructive vote of no confidence	Sfiducia costruttiva	Constructive vote of no confidence	ok
 Governo	Governo provvisorio	Provisional government	Governo provvisorio	Provisional government	ok
+Governo	Giuramento	Oath of office		Oath of office	ok
 Governo	Atti:	Acts			ok
 Governo	Potere esecutivo	Executive power	Potere esecutivo	Executive (government)	ok
 Governo	Decreto-legge	Decree-law	Decreto	Decree	ok
 Governo	Ordine esecutivo	Executive order	Ordinanza	Executive order	ok
 Governo	Stato di emergenza	State of emergency	Stato di emergenza	State of emergency	ok
 Governo	Programma di governo	Government programme		Coalition agreement	ok
+Governo	Legge marziale	Martial law	Legge marziale	Martial law	ok
 Governo	Livelli:	Levels			ok
 Governo	Governo locale	Local government	Ente locale	Local government	ok
 Governo	Comune	Municipality	Comune	Municipality	ok
@@ -702,6 +742,8 @@ Costituzione	Legge fondamentale tedesca	German Basic Law	Legge fondamentale dell
 Costituzione	Costituzione dell'India	Constitution of India	Costituzione dell'India	Constitution of India	ok
 Costituzione	Costituzione del Giappone	Constitution of Japan	Costituzione del Giappone	Constitution of Japan	ok
 Costituzione	Costituzione del Sudafrica	Constitution of South Africa	Costituzione del Sudafrica	Constitution of South Africa	ok
+Costituzione	Costituzione della Cina	Constitution of China	Costituzione della Repubblica Popolare Cinese	Constitution of China	ok
+Costituzione	Costituzione francese	Constitution of France	Costituzione francese del 1958	Constitution of France	ok
 Costituzione	Storia:	History			ok
 Costituzione	Costituzionalismo	Constitutionalism	Costituzionalismo	Constitutionalism	ok
 Costituzione	Magna Carta	Magna Carta	Magna Carta	Magna Carta	ok
@@ -744,6 +786,7 @@ Federalismo	Federalismo asimmetrico	Asymmetric federalism	Federalismo asimmetric
 Federalismo	Federalismo fiscale	Fiscal federalism	Federalismo fiscale	Fiscal federalism	ok
 Federalismo	Federalismo cooperativo	Cooperative federalism		Cooperative federalism	ok
 Federalismo	Federalismo duale	Dual federalism		Dual federalism	ok
+Federalismo	Stato federato	Federated state	Stato federato	Federated state	ok
 Federalismo	Principi:	Principles			ok
 Federalismo	Sussidiarietà	Subsidiarity	Principio di sussidiarietà	Subsidiarity	ok
 Federalismo	Competenza concorrente	Concurrent powers		Concurrent powers	ok
@@ -872,6 +915,7 @@ Partiti politici	Correnti di partito	Factions	Corrente politica	Faction	ok
 Partiti politici	Militanza	Party membership	Partito politico	Political party	ok
 Partiti politici	Finanziamento ai partiti	Party funding		Political finance	ok
 Partiti politici	Organizzazione giovanile	Youth wing		Youth wing	ok
+Partiti politici	Macchina politica	Political machine		Political machine	ok
 Partiti politici	Famiglie di partiti:	Party families			ok
 Partiti politici	Partiti liberali	Liberal parties		List of liberal parties by country	ok
 Partiti politici	Partiti conservatori	Conservative parties		List of conservative parties by country	ok
@@ -912,6 +956,7 @@ Opinione pubblica	Comunicazione politica	Political communication	Comunicazione p
 Opinione pubblica	Disinformazione	Disinformation	Disinformazione	Disinformation	ok
 Opinione pubblica	Astroturfing	Astroturfing	Astroturfing	Astroturfing	ok
 Opinione pubblica	Fabbrica del consenso	Manufacturing consent	La fabbrica del consenso	Manufacturing Consent	ok
+Opinione pubblica	Correttezza politica	Political correctness	Correttezza politica	Political correctness	ok
 Opinione pubblica	Cultura politica:	Political culture			ok
 Opinione pubblica	Fiducia sociale	Social trust	Fiducia	Trust (sentiment)	ok
 Opinione pubblica	Capitale sociale	Social capital	Capitale sociale (scienze sociali)	Social capital	ok
@@ -965,6 +1010,8 @@ Cittadinanza	Cittadinanza dell'Unione europea	EU citizenship	Cittadinanza dell'U
 Cittadinanza	Residenza permanente	Permanent residency		Permanent residency	ok
 Cittadinanza	Straniero	Alien		Alien (law)	ok
 Cittadinanza	Rinuncia alla cittadinanza	Renunciation of citizenship		Renunciation of citizenship	ok
+Cittadinanza	Revoca della cittadinanza	Denaturalization		Denaturalization	ok
+Cittadinanza	Nazionalità	Nationality	Nazionalità	Nationality	ok
 Cittadinanza	Diritti e doveri:	Rights and duties			ok
 Cittadinanza	Diritti civili	Civil rights		Civil and political rights	ok
 Cittadinanza	Diritti politici	Political rights		Civil and political rights	ok
@@ -1051,6 +1098,14 @@ Attivismo	Movimento anti-apartheid	Anti-apartheid movement		Anti-Apartheid Movem
 Attivismo	Movimento per i diritti animali	Animal rights movement	Movimento per i diritti degli animali	Animal rights movement	ok
 Attivismo	Movimento per la pace	Peace movement	Movimento pacifista	Peace movement	ok
 Attivismo	Madri di Plaza de Mayo	Mothers of the Plaza de Mayo	Madri di Plaza de Mayo	Mothers of Plaza de Mayo	ok
+Attivismo	Disordini:	Unrest			ok
+Attivismo	Sommossa	Riot	Sommossa	Riot	ok
+Attivismo	Disordine civile	Civil disorder		Civil disorder	ok
+Attivismo	Barricata	Barricade	Barricata	Barricade	ok
+Attivismo	Black bloc	Black bloc	Black bloc	Black bloc	ok
+Attivismo	Saccheggio	Looting	Saccheggio	Looting	ok
+Attivismo	Coprifuoco	Curfew	Coprifuoco	Curfew	ok
+Attivismo	Reparti antisommossa	Riot police	Polizia antisommossa	Riot police	ok
 Rivoluzioni	Concetti:	Concepts			ok
 Rivoluzioni	Colpo di Stato	Coup d'état	Colpo di Stato	Coup d'état	ok
 Rivoluzioni	Insurrezione	Insurgency	Ribellione	Rebellion	ok
@@ -1101,6 +1156,7 @@ Monarchia	Reggenza	Regency		Regent	ok
 Monarchia	Abdicazione	Abdication	Abdicazione	Abdication	ok
 Monarchia	Pretendente al trono	Pretender	Pretendente al trono	Pretender	ok
 Monarchia	Crisi di successione	Succession crisis	Ordine di successione	Order of succession	ok
+Monarchia	Interregno	Interregnum		Interregnum	ok
 Monarchia	Titoli:	Titles			ok
 Monarchia	Re	King	Re	King	ok
 Monarchia	Imperatore	Emperor	Imperatore	Emperor	ok
@@ -1116,6 +1172,7 @@ Monarchia	Incoronazione	Coronation	Incoronazione	Coronation	ok
 Monarchia	Regalità sacra	Sacred kingship	Re sacro	Sacred king	ok
 Monarchia	Insegne regali	Regalia	Regalia	Regalia	ok
 Monarchia	Corte	Royal court	Corte regia	Royal court	ok
+Monarchia	Monarchismo	Monarchism	Monarchismo	Monarchism	ok
 Monarchia	Monarchie attuali:	Present-day monarchies			ok
 Monarchia	Monarchia britannica	British monarchy	Monarchia del Regno Unito	Monarchy of the United Kingdom	ok
 Monarchia	Famiglia imperiale giapponese	Imperial House of Japan	Famiglia imperiale del Giappone	Imperial House of Japan	ok
@@ -1230,6 +1287,7 @@ Totalitarismo	Noi	We	Noi (Zamjatin)	We (novel)	ok
 Totalitarismo	Il mondo nuovo	Brave New World	Il mondo nuovo	Brave New World	ok
 Totalitarismo	Buio a mezzogiorno	Darkness at Noon	Buio a mezzogiorno	Darkness at Noon	ok
 Totalitarismo	Arcipelago Gulag	The Gulag Archipelago	Arcipelago Gulag	The Gulag Archipelago	ok
+Totalitarismo	Grande Fratello	Big Brother	Grande Fratello (1984)	Big Brother (Nineteen Eighty-Four)	ok
 Autoritarismo	Caratteri:	Features			ok
 Autoritarismo	Pluralismo limitato	Limited pluralism	Stato autoritario	Authoritarianism	ok
 Autoritarismo	Culto dell'autorità	Deference to authority	Autorità	Authority	ok
@@ -1250,6 +1308,7 @@ Autoritarismo	Propaganda	Propaganda	Propaganda	Propaganda	ok
 Autoritarismo	Censura di Internet	Internet censorship	Censura di Internet	Internet censorship	ok
 Autoritarismo	Repressione politica	Political repression	Repressione	Political repression	ok
 Autoritarismo	Democrazia controllata	Managed democracy		Guided democracy	ok
+Autoritarismo	Censura in Cina	Censorship in China	Censura in Cina	Censorship in China	ok
 Autoritarismo	Durata e crisi:	Durability and crisis			ok
 Autoritarismo	Resilienza autoritaria	Authoritarian resilience	Stato autoritario	Authoritarianism	ok
 Autoritarismo	Maledizione delle risorse	Resource curse	Maledizione delle risorse	Resource curse	ok
@@ -1430,3 +1489,419 @@ Corruzione	Operação Lava Jato	Operation Car Wash	Operação Lava Jato	Operatio
 Corruzione	Scandalo 1MDB	1MDB scandal		1MDB scandal	ok
 Corruzione	Tammany Hall	Tammany Hall	Tammany Hall	Tammany Hall	ok
 Corruzione	Scandalo di Panama	Panama scandals	Scandalo di Panama	Panama scandals	ok
+Scienza politica	Settori:	Fields			ok
+Scienza politica	Politica comparata	Comparative politics	Politica comparata	Comparative politics	ok
+Scienza politica	Relazioni internazionali	International relations	Relazioni internazionali	International relations	ok
+Scienza politica	Economia politica	Political economy	Economia politica	Political economy	ok
+Scienza politica	Sociologia politica	Political sociology	Sociologia politica	Political sociology	ok
+Scienza politica	Psicologia politica	Political psychology	Psicologia politica	Political psychology	ok
+Scienza politica	Geografia politica	Political geography	Geografia politica	Political geography	ok
+Scienza politica	Antropologia politica	Political anthropology	Antropologia politica	Political anthropology	ok
+Scienza politica	Filosofia politica	Political philosophy	Filosofia politica	Political philosophy	ok
+Scienza politica	Concetti:	Concepts			ok
+Scienza politica	Sistema politico	Political system	Sistema politico	Political system	ok
+Scienza politica	Regime	Regime	Regime (politica)	Regime	ok
+Scienza politica	Cultura politica	Political culture		Political culture	ok
+Scienza politica	Rappresentanza politica	Political representation	Rappresentanza politica	Political representation	ok
+Scienza politica	Legittimità politica	Political legitimacy		Political legitimacy	ok
+Scienza politica	Frattura politica	Cleavage		Cleavage (politics)	ok
+Scienza politica	Approcci:	Approaches			ok
+Scienza politica	Comportamentismo politico	Behaviouralism		Behavioralism	ok
+Scienza politica	Teoria della scelta razionale	Rational choice theory	Teoria della scelta razionale	Rational choice model	ok
+Scienza politica	Teoria della scelta pubblica	Public choice	Teoria della scelta pubblica	Public choice	ok
+Scienza politica	Neoistituzionalismo	New institutionalism	Neoistituzionalismo	New institutionalism	ok
+Scienza politica	Elitismo	Elite theory		Elite theory	ok
+Scienza politica	Metodi:	Methods			ok
+Scienza politica	Studio di caso	Case study	Caso di studio	Case study	ok
+Scienza politica	Process tracing	Process tracing		Process tracing	ok
+Scienza politica	Analisi comparativa qualitativa	Qualitative comparative analysis	Qualitative Comparative Analysis	Qualitative comparative analysis	ok
+Scienza politica	Esperimento naturale	Natural experiment	Esperimento naturale	Natural experiment	ok
+Scienza politica	Polity	Polity		Polity data series	ok
+Scienza politica	Opere:	Works			ok
+Scienza politica	Politica di Aristotele	Aristotle's Politics	Politica (Aristotele)	Politics (Aristotle)	ok
+Scienza politica	Il Principe	The Prince	Il principe	The Prince	ok
+Scienza politica	La democrazia in America	Democracy in America	La democrazia in America	Democracy in America	ok
+Scienza politica	Economia e società	Economy and Society	Economia e società	Economy and Society	ok
+Scienza politica	Ordine politico e cambiamento sociale	Political Order in Changing Societies		Political Order in Changing Societies	ok
+Governo locale	Enti:	Units			ok
+Governo locale	Comune	Municipality	Comune	Municipality	ok
+Governo locale	Provincia	Province	Provincia	Province	ok
+Governo locale	Contea	County	Contea (suddivisione amministrativa)	County	ok
+Governo locale	Distretto	District		District	ok
+Governo locale	Prefettura	Prefecture		Prefecture	ok
+Governo locale	Area metropolitana	Metropolitan area	Area metropolitana	Metropolitan area	ok
+Governo locale	Organi:	Offices			ok
+Governo locale	Sindaco	Mayor	Sindaco	Mayor	ok
+Governo locale	Consiglio comunale	Municipal council	Consiglio comunale	Municipal council	ok
+Governo locale	City manager	City manager	City manager	City manager	ok
+Governo locale	Prefetto	Prefect	Prefetto	Prefect	ok
+Governo locale	Governatore	Governor	Governatore	Governor	ok
+Governo locale	Autonomia:	Autonomy			ok
+Governo locale	Autogoverno	Self-governance	Autogoverno	Self-governance	ok
+Governo locale	Home rule	Home rule	Home rule	Home rule	ok
+Governo locale	Devoluzione	Devolution	Devoluzione (politica)	Devolution	ok
+Governo locale	Municipalismo	Municipalism		Municipalism	ok
+Governo locale	Localismo	Localism	Localizzazione (economia)	Localism (politics)	ok
+Governo locale	Legami tra città e regioni:	Links between cities and regions			ok
+Governo locale	Gemellaggio	Sister city	Gemellaggio	Sister city	ok
+Governo locale	Paradiplomazia	Paradiplomacy		Paradiplomacy	ok
+Governo locale	Euroregione	Euroregion	Euroregione	Euroregion	ok
+Governo locale	Comitato europeo delle regioni	European Committee of the Regions	Comitato europeo delle regioni	European Committee of the Regions	ok
+Governo locale	C40	C40 Cities		C40 Cities Climate Leadership Group	ok
+Governo locale	Modelli storici:	Historical models			ok
+Governo locale	Municipio romano	Municipium	Municipio (storia romana)	Municipium	ok
+Governo locale	Comune medievale	Medieval commune	Comune medievale	Medieval commune	ok
+Governo locale	Podestà	Podestà	Podestà (medioevo)	Podestà	ok
+Governo locale	Città libera imperiale	Free imperial city	Città libera dell'Impero	Free imperial city	ok
+Governo locale	Obščina	Obshchina	Obščina	Obshchina	ok
+Classificazione dei governi	Chi governa:	Who rules			ok
+Classificazione dei governi	Autocrazia	Autocracy	Autocrazia	Autocracy	ok
+Classificazione dei governi	Aristocrazia	Aristocracy	Aristocrazia	Aristocracy	ok
+Classificazione dei governi	Oligarchia	Oligarchy	Oligarchia	Oligarchy	ok
+Classificazione dei governi	Plutocrazia	Plutocracy	Plutocrazia	Plutocracy	ok
+Classificazione dei governi	Timocrazia	Timocracy	Timocrazia	Timocracy	ok
+Classificazione dei governi	Gerontocrazia	Gerontocracy	Gerontocrazia	Gerontocracy	ok
+Classificazione dei governi	Meritocrazia	Meritocracy	Meritocrazia	Meritocracy	ok
+Classificazione dei governi	Tecnocrazia	Technocracy	Tecnocrazia	Technocracy	ok
+Classificazione dei governi	Società senza Stato:	Stateless societies			ok
+Classificazione dei governi	Anarchia	Anarchy	Anarchia	Anarchy	ok
+Classificazione dei governi	Società acefala	Acephalous society		Stateless society	ok
+Classificazione dei governi	Banda	Band society	Banda (società)	Band society	ok
+Classificazione dei governi	Chefferie	Chiefdom	Dominio (antropologia)	Chiefdom	ok
+Classificazione dei governi	Degenerazioni:	Corrupt forms			ok
+Classificazione dei governi	Oclocrazia	Mob rule	Oclocrazia	Mob rule	ok
+Classificazione dei governi	Tirannide	Tyranny	Tiranno	Tyrant	ok
+Classificazione dei governi	Cleptocrazia	Kleptocracy	Cleptocrazia	Kleptocracy	ok
+Classificazione dei governi	Cachistocrazia	Kakistocracy	Cachistocrazia	Kakistocracy	ok
+Classificazione dei governi	Corporatocrazia	Corporatocracy	Corporatocrazia	Corporatocracy	ok
+Classificazione dei governi	Stratocrazia	Stratocracy	Stratocrazia	Stratocracy	ok
+Classificazione dei governi	Teorie classiche:	Classical theories			ok
+Classificazione dei governi	Cinque regimi di Platone	Plato's five regimes		Plato's five regimes	ok
+Classificazione dei governi	Politia	Polity	Politeia	Politeia	ok
+Classificazione dei governi	Anaciclosi	Anacyclosis	Anaciclosi	Anacyclosis	ok
+Classificazione dei governi	Governo misto	Mixed government	Costituzione mista	Mixed government	ok
+Classificazione dei governi	Dispotismo idraulico	Hydraulic empire		Hydraulic empire	ok
+Classificazione dei governi	Proposte moderne:	Modern proposals			ok
+Classificazione dei governi	Democrazia liquida	Liquid democracy	Democrazia liquida	Liquid democracy	ok
+Classificazione dei governi	Sorteggio	Sortition	Sorteggio	Sortition	ok
+Classificazione dei governi	Noocrazia	Noocracy		Noosphere	ok
+Classificazione dei governi	Futarchia	Futarchy	Futarchia	Futarchy	ok
+Classificazione dei governi	Governo tramite algoritmi	Government by algorithm	Algocrazia	Government by algorithm	ok
+Titoli nobiliari e onorifici	Nobiltà europea:	European nobility			ok
+Titoli nobiliari e onorifici	Duca	Duke	Duca	Duke	ok
+Titoli nobiliari e onorifici	Marchese	Marquess	Marchese	Marquess	ok
+Titoli nobiliari e onorifici	Conte	Count	Conte	Count	ok
+Titoli nobiliari e onorifici	Visconte	Viscount	Visconte	Viscount	ok
+Titoli nobiliari e onorifici	Barone	Baron	Barone	Baron	ok
+Titoli nobiliari e onorifici	Margravio	Margrave	Margravio	Margrave	ok
+Titoli nobiliari e onorifici	Graf	Graf	Graf (titolo nobiliare)	Graf	ok
+Titoli nobiliari e onorifici	Knjaz	Knyaz	Knjaz	Knyaz	ok
+Titoli nobiliari e onorifici	Case regnanti:	Royal houses			ok
+Titoli nobiliari e onorifici	Zar	Tsar	Zar	Tsar	ok
+Titoli nobiliari e onorifici	Regina regnante	Queen regnant	Regina regnante	Queen regnant	ok
+Titoli nobiliari e onorifici	Regina consorte	Queen consort	Regina consorte	Queen consort	ok
+Titoli nobiliari e onorifici	Principessa	Princess	Principessa	Princess	ok
+Titoli nobiliari e onorifici	Principe ereditario	Crown prince	Principe ereditario	Crown prince	ok
+Titoli nobiliari e onorifici	Arciduca	Archduke	Arciduca	Archduke	ok
+Titoli nobiliari e onorifici	Infante	Infante	Infante	Infante	ok
+Titoli nobiliari e onorifici	Delfino di Francia	Dauphin of France	Delfino (onorificenza)	Dauphin of France	ok
+Titoli nobiliari e onorifici	Titoli di cortesia:	Courtesy titles			ok
+Titoli nobiliari e onorifici	Lord	Lord		Lord	ok
+Titoli nobiliari e onorifici	Lady	Lady	Lady	Lady	ok
+Titoli nobiliari e onorifici	Sir	Sir	Sir	Sir	ok
+Titoli nobiliari e onorifici	Dame	Dame	Dame	Dame	ok
+Titoli nobiliari e onorifici	Gentiluomo	Gentleman	Gentiluomo	Gentleman	ok
+Titoli nobiliari e onorifici	Cavaliere	Knight	Cavaliere	Knight	ok
+Titoli nobiliari e onorifici	Don	Don	Don (trattamento)	Don (honorific)	ok
+Titoli nobiliari e onorifici	Mondo islamico:	Islamic world			ok
+Titoli nobiliari e onorifici	Emiro	Emir	Emiro	Emir	ok
+Titoli nobiliari e onorifici	Bey	Bey	Bey (carica)	Bey	ok
+Titoli nobiliari e onorifici	Califfo	Caliph	Califfato	Caliphate	ok
+Titoli nobiliari e onorifici	Visir	Vizier	Visir	Vizier	ok
+Titoli nobiliari e onorifici	Pascià	Pasha	Pascià	Pasha	ok
+Titoli nobiliari e onorifici	Sceicco	Sheikh	Sceicco	Sheikh	ok
+Titoli nobiliari e onorifici	Khan	Khan	Khan	Khan (title)	ok
+Titoli nobiliari e onorifici	Chedivè	Khedive	Chedivè	Khedive	ok
+Titoli nobiliari e onorifici	Asia:	Asia			ok
+Titoli nobiliari e onorifici	Rāja	Raja	Ragià	Raja	ok
+Titoli nobiliari e onorifici	Maharaja	Maharaja	Maragià	Maharaja	ok
+Titoli nobiliari e onorifici	Nawab	Nawab	Nababbo	Nawab	ok
+Titoli nobiliari e onorifici	Tennō	Emperor of Japan	Imperatore del Giappone	Emperor of Japan	ok
+Titoli nobiliari e onorifici	Daimyō	Daimyo	Daimyō	Daimyo	ok
+Titoli nobiliari e onorifici	Nobiltà cinese	Chinese nobility	Nobiltà cinese	Chinese nobility	ok
+Titoli nobiliari e onorifici	Africa e Americhe:	Africa and the Americas			ok
+Titoli nobiliari e onorifici	Negus	Negus	Negus	Negus	ok
+Titoli nobiliari e onorifici	Oba	Oba	Oba (cultura edo)	Oba (ruler)	ok
+Titoli nobiliari e onorifici	Asantehene	Asantehene		List of rulers of Asante	ok
+Titoli nobiliari e onorifici	Sapa Inca	Sapa Inca	Qhapaq Inca	Sapa Inca	ok
+Titoli nobiliari e onorifici	Tlatoani	Tlatoani	Tlatoani	Tlatoani	ok
+Titoli nobiliari e onorifici	Cacicco	Cacique	Cacicco	Cacique	ok
+Titoli nobiliari e onorifici	Nobiltà:	Nobility			ok
+Titoli nobiliari e onorifici	Ceto nobiliare	Nobility	Nobiltà	Nobility	ok
+Titoli nobiliari e onorifici	Araldica	Heraldry	Araldica	Heraldry	ok
+Titoli nobiliari e onorifici	Ordine cavalleresco	Order of chivalry	Ordine cavalleresco	Order of chivalry	ok
+Titoli nobiliari e onorifici	Paria del Regno Unito	British peerage	Paria britannica	Peerages in the United Kingdom	ok
+Politiche di settore	Economia:	Economy			ok
+Politiche di settore	Politica economica	Economic policy	Politica economica	Economic policy	ok
+Politiche di settore	Politica fiscale	Fiscal policy	Politica fiscale	Fiscal policy	ok
+Politiche di settore	Politica monetaria	Monetary policy	Politica monetaria	Monetary policy	ok
+Politiche di settore	Politica industriale	Industrial policy	Politica industriale	Industrial policy	ok
+Politiche di settore	Politica commerciale	Commercial policy		Commercial policy	ok
+Politiche di settore	Politica agricola	Agricultural policy	Politica agraria	Agricultural policy	ok
+Politiche di settore	Politica dei redditi	Incomes policy	Politica dei redditi	Incomes policy	ok
+Politiche di settore	Società:	Society			ok
+Politiche di settore	Politica sociale	Social policy		Social policy	ok
+Politiche di settore	Politica sanitaria	Health policy		Health policy	ok
+Politiche di settore	Politica dell'istruzione	Education policy		Education policy	ok
+Politiche di settore	Politica familiare	Family policy		Family policy	ok
+Politiche di settore	Politica giovanile	Youth policy		Youth rights	ok
+Politiche di settore	Politica sulle droghe	Drug policy		Drug policy	ok
+Politiche di settore	Edilizia popolare	Public housing	Edilizia residenziale pubblica	Public housing	ok
+Politiche di settore	Cultura e scienza:	Culture and science			ok
+Politiche di settore	Politica culturale	Cultural policy		Cultural policy	ok
+Politiche di settore	Politica linguistica	Language policy	Politica linguistica	Language policy	ok
+Politiche di settore	Politica della ricerca	Science policy		Science policy	ok
+Politiche di settore	Politica della memoria	Politics of memory		Politics of memory	ok
+Politiche di settore	Politica spaziale	Space policy		Space policy	ok
+Politiche di settore	Ambiente e territorio:	Environment and territory			ok
+Politiche di settore	Politica ambientale	Environmental policy		Environmental policy	ok
+Politiche di settore	Politica energetica	Energy policy		Energy policy	ok
+Politiche di settore	Politica del clima	Politics of climate change		Politics of climate change	ok
+Politiche di settore	Politica regionale	Regional policy		Regional policy	ok
+Politiche di settore	Sicurezza ed estero:	Security and foreign affairs			ok
+Politiche di settore	Politica estera	Foreign policy	Politica estera	Foreign policy	ok
+Politiche di settore	Politica militare	Military policy		Military policy	ok
+Politiche di settore	Sicurezza nazionale	National security		National security	ok
+Politiche di settore	Controllo delle armi	Gun control		Gun control	ok
+Islam politico	Concetti:	Concepts			ok
+Islam politico	Umma	Ummah	Umma (islam)	Ummah	ok
+Islam politico	Califfato	Caliphate	Califfato	Caliphate	ok
+Islam politico	Shura	Shura	Shura	Shura	ok
+Islam politico	Panislamismo	Pan-Islamism	Panislamismo	Pan-Islamism	ok
+Islam politico	Democrazia islamica	Islamic democracy		Islam and democracy	ok
+Islam politico	Correnti:	Currents			ok
+Islam politico	Fondamentalismo islamico	Islamic fundamentalism	Fondamentalismo islamico	Islamic fundamentalism	ok
+Islam politico	Modernismo islamico	Islamic modernism	Riformismo islamico	Islamic modernism	ok
+Islam politico	Salafismo	Salafism	Salafismo	Salafi movement	ok
+Islam politico	Qutbismo	Qutbism	Qutbiyya	Qutbism	ok
+Islam politico	Khomeinismo	Khomeinism		Khomeinism	ok
+Islam politico	Jihadismo	Jihadism	Jihādismo	Jihadism	ok
+Islam politico	Movimenti:	Movements			ok
+Islam politico	Fratelli Musulmani	Muslim Brotherhood	Fratelli Musulmani	Muslim Brotherhood	ok
+Islam politico	Hizb al-Tahrir	Hizb ut-Tahrir	Hizb al-Tahrir	Hizb ut-Tahrir	ok
+Islam politico	Jamaat-e-Islami	Jamaat-e-Islami		Jamaat-e-Islami	ok
+Islam politico	Movimento Deobandi	Deobandi movement	Deobandi	Deobandi movement	ok
+Islam politico	Nahdlatul Ulama	Nahdlatul Ulama	Nahdlatul Ulama	Nahdlatul Ulama	ok
+Islam politico	Ennahda	Ennahda	Ennahda	Ennahda	ok
+Pensiero politico cinese	Età classica:	Classical age			ok
+Pensiero politico cinese	Mandato del Cielo	Mandate of Heaven	Mandato del cielo	Mandate of Heaven	ok
+Pensiero politico cinese	Confucianesimo	Confucianism	Confucianesimo	Confucianism	ok
+Pensiero politico cinese	Legismo	Legalism	Legismo	Legalism (Chinese philosophy)	ok
+Pensiero politico cinese	Moismo	Mohism		Mohism	ok
+Pensiero politico cinese	Rettificazione dei nomi	Rectification of names		Rectification of names	ok
+Pensiero politico cinese	Tianxia	Tianxia		Tianxia	ok
+Pensiero politico cinese	Novecento:	Twentieth century			ok
+Pensiero politico cinese	Tre principi del popolo	Three Principles of the People	Tre Principi del Popolo	Three Principles of the People	ok
+Pensiero politico cinese	Movimento del 4 maggio	May Fourth Movement	Movimento del 4 maggio 1919	May Fourth Movement	ok
+Pensiero politico cinese	Nuova democrazia	New Democracy	Nuova democrazia (maoismo)	New Democracy	ok
+Pensiero politico cinese	Linea di massa	Mass line		Mass line	ok
+Pensiero politico cinese	Maoismo	Maoism	Maoismo	Maoism	ok
+Pensiero politico cinese	Dopo il 1978:	After 1978			ok
+Pensiero politico cinese	Socialismo con caratteristiche cinesi	Socialism with Chinese characteristics	Socialismo con caratteristiche cinesi	Socialism with Chinese characteristics	ok
+Pensiero politico cinese	Teoria di Deng Xiaoping	Deng Xiaoping Theory	Teoria di Deng Xiaoping	Deng Xiaoping Theory	ok
+Pensiero politico cinese	Riforme e apertura	Reform and opening up	Riforma economica cinese	Reform and opening up	ok
+Pensiero politico cinese	Un paese due sistemi	One country two systems	Una Cina, due sistemi	One country, two systems	ok
+Pensiero politico cinese	Tre rappresentanze	Three Represents	Teoria delle tre rappresentanze	Three Represents	ok
+Pensiero politico cinese	Società armoniosa	Harmonious Society		Harmonious Society	ok
+Pensiero politico cinese	Sogno cinese	Chinese Dream	Sogno cinese	Chinese Dream	ok
+Pensiero politico cinese	Pensiero di Xi Jinping	Xi Jinping Thought	Pensiero di Xi Jinping	Xi Jinping Thought	ok
+Pensiero politico indiano	India antica:	Ancient India			ok
+Pensiero politico indiano	Dharma	Dharma	Dharma	Dharma	ok
+Pensiero politico indiano	Arthaśāstra	Arthashastra	Arthaśāstra	Arthashastra	ok
+Pensiero politico indiano	Chakravartin	Chakravarti	Cakravartin	Chakravarti (Sanskrit term)	ok
+Pensiero politico indiano	Editti di Ashoka	Edicts of Ashoka	Editti di Aśoka	Edicts of Ashoka	ok
+Pensiero politico indiano	Lotta per l'indipendenza:	Independence struggle			ok
+Pensiero politico indiano	Swaraj	Swaraj		Swaraj	ok
+Pensiero politico indiano	Movimento swadeshi	Swadeshi movement	Movimento Swadeshi	Swadeshi movement	ok
+Pensiero politico indiano	Gandhismo	Gandhism	Gandhismo	Gandhism	ok
+Pensiero politico indiano	Satyagraha	Satyagraha	Satyāgraha	Satyagraha	ok
+Pensiero politico indiano	Sarvodaya	Sarvodaya		Sarvodaya	ok
+Pensiero politico indiano	India moderna:	Modern India			ok
+Pensiero politico indiano	Hindutva	Hindutva		Hindutva	ok
+Pensiero politico indiano	Secolarismo indiano	Secularism in India		Secularism in India	ok
+Pensiero politico indiano	Buddhismo dalit	Dalit Buddhist movement	Movimento Buddista Dalit	Dalit Buddhist movement	ok
+Pensiero politico indiano	Naxalismo	Naxalism	Naxaliti	Naxalism	ok
+Pensiero politico indiano	Comunalismo	Communalism		Communal violence	ok
+Pensiero politico africano	Unità e identità:	Unity and identity			ok
+Pensiero politico africano	Panafricanismo	Pan-Africanism	Panafricanismo	Pan-Africanism	ok
+Pensiero politico africano	Négritude	Négritude	Negritudine	Négritude	ok
+Pensiero politico africano	Garveismo	Garveyism		Garveyism	ok
+Pensiero politico africano	Afrocentrismo	Afrocentrism	Afrocentrismo	Afrocentrism	ok
+Pensiero politico africano	Rinascimento africano	African Renaissance		African Renaissance	ok
+Pensiero politico africano	Socialismi:	Socialisms			ok
+Pensiero politico africano	Socialismo africano	African socialism	Socialismo africano	African socialism	ok
+Pensiero politico africano	Ujamaa	Ujamaa	Ujamaa	Ujamaa	ok
+Pensiero politico africano	Nkrumaismo	Nkrumaism		Nkrumaism	ok
+Pensiero politico africano	Nasserismo	Nasserism	Nasserismo	Nasserism	ok
+Pensiero politico africano	Terza teoria universale	Third International Theory		Third International Theory	ok
+Pensiero politico africano	Liberazione:	Liberation			ok
+Pensiero politico africano	I dannati della terra	The Wretched of the Earth	I dannati della terra	The Wretched of the Earth	ok
+Pensiero politico africano	Carta della libertà	Freedom Charter	Carta della Libertà	Freedom Charter	ok
+Pensiero politico africano	Coscienza nera	Black Consciousness	Black Consciousness Movement	Black Consciousness Movement	ok
+Pensiero politico africano	Ubuntu	Ubuntu	Ubuntu (filosofia)	Ubuntu philosophy	ok
+Pensiero politico latinoamericano	Indipendenza e identità:	Independence and identity			ok
+Pensiero politico latinoamericano	Lettera dalla Giamaica	Jamaica Letter	Carta di Giamaica	Jamaica Letter	ok
+Pensiero politico latinoamericano	Bolivarismo	Bolivarianism	Bolivarismo	Bolivarianism	ok
+Pensiero politico latinoamericano	Caudillismo	Caudillismo	Caudillo	Caudillo	ok
+Pensiero politico latinoamericano	Panamericanismo	Pan-Americanism	Panamericanismo	Pan-Americanism	ok
+Pensiero politico latinoamericano	Indigenismo	Indigenismo	Indigenismo	Indigenismo	ok
+Pensiero politico latinoamericano	Novecento:	Twentieth century			ok
+Pensiero politico latinoamericano	Peronismo	Peronism	Peronismo	Peronism	ok
+Pensiero politico latinoamericano	Teoria della dipendenza	Dependency theory	Teoria della dipendenza	Dependency theory	ok
+Pensiero politico latinoamericano	Teologia della liberazione	Liberation theology	Teologia della liberazione	Liberation theology	ok
+Pensiero politico latinoamericano	Guevarismo	Guevarism	Guevarismo	Guevarism	ok
+Pensiero politico latinoamericano	Sandinismo	Sandinismo	Fronte Sandinista di Liberazione Nazionale	Sandinista National Liberation Front	ok
+Pensiero politico latinoamericano	Duemila:	Twenty-first century			ok
+Pensiero politico latinoamericano	Marea rosa	Pink tide		Pink tide	ok
+Pensiero politico latinoamericano	Buen vivir	Buen vivir		Sumak kawsay	ok
+Pensiero politico latinoamericano	Stato plurinazionale	Plurinational state	Plurinazionalismo	Plurinationalism	ok
+Pensiero politico latinoamericano	Neozapatismo	Neozapatismo		Neozapatismo	ok
+Pensiero politico latinoamericano	Correismo	Correism	Rafael Correa	Rafael Correa	ok
+Sistemi politici nazionali	Europa:	Europe			ok
+Sistemi politici nazionali	Politica dell'Italia	Politics of Italy	Sistema politico della Repubblica Italiana	Politics of Italy	ok
+Sistemi politici nazionali	Politica della Francia	Politics of France	Politica della Francia	Politics of France	ok
+Sistemi politici nazionali	Politica della Germania	Politics of Germany	Politica della Germania	Politics of Germany	ok
+Sistemi politici nazionali	Politica del Regno Unito	Politics of the United Kingdom	Politica del Regno Unito	Politics of the United Kingdom	ok
+Sistemi politici nazionali	Politica della Spagna	Politics of Spain	Politica della Spagna	Politics of Spain	ok
+Sistemi politici nazionali	Politica della Svezia	Politics of Sweden	Politica della Svezia	Politics of Sweden	ok
+Sistemi politici nazionali	Politica della Russia	Politics of Russia	Politica della Federazione Russa	Politics of Russia	ok
+Sistemi politici nazionali	Politica della Polonia	Politics of Poland	Politica della Polonia	Politics of Poland	ok
+Sistemi politici nazionali	Americhe:	Americas			ok
+Sistemi politici nazionali	Politica degli Stati Uniti	Politics of the United States	Sistema politico degli Stati Uniti d'America	Politics of the United States	ok
+Sistemi politici nazionali	Politica del Canada	Politics of Canada	Politica del Canada	Politics of Canada	ok
+Sistemi politici nazionali	Politica del Messico	Politics of Mexico		Politics of Mexico	ok
+Sistemi politici nazionali	Politica del Brasile	Politics of Brazil		Politics of Brazil	ok
+Sistemi politici nazionali	Politica dell'Argentina	Politics of Argentina		Politics of Argentina	ok
+Sistemi politici nazionali	Politica della Colombia	Politics of Colombia	Politica della Colombia	Politics of Colombia	ok
+Sistemi politici nazionali	Asia:	Asia			ok
+Sistemi politici nazionali	Politica della Cina	Politics of China		Politics of China	ok
+Sistemi politici nazionali	Politica dell'India	Politics of India	Politica dell'India	Politics of India	ok
+Sistemi politici nazionali	Politica del Giappone	Politics of Japan	Politica del Giappone	Politics of Japan	ok
+Sistemi politici nazionali	Politica della Corea del Sud	Politics of South Korea	Politica della Corea del Sud	Politics of South Korea	ok
+Sistemi politici nazionali	Politica di Taiwan	Politics of Taiwan		Politics of Taiwan	ok
+Sistemi politici nazionali	Politica del Pakistan	Politics of Pakistan		Politics of Pakistan	ok
+Sistemi politici nazionali	Politica dell'Indonesia	Politics of Indonesia	Politica dell'Indonesia	Politics of Indonesia	ok
+Sistemi politici nazionali	Medio Oriente:	Middle East			ok
+Sistemi politici nazionali	Politica dell'Egitto	Politics of Egypt		Politics of Egypt	ok
+Sistemi politici nazionali	Politica di Israele	Politics of Israel	Politica di Israele	Politics of Israel	ok
+Sistemi politici nazionali	Politica della Turchia	Politics of Turkey	Politica della Turchia	Politics of Turkey	ok
+Sistemi politici nazionali	Politica dell'Iran	Politics of Iran	Politica dell'Iran	Politics of Iran	ok
+Sistemi politici nazionali	Politica del Libano	Politics of Lebanon		Politics of Lebanon	ok
+Sistemi politici nazionali	Politica dell'Arabia Saudita	Politics of Saudi Arabia		Politics of Saudi Arabia	ok
+Sistemi politici nazionali	Africa:	Africa			ok
+Sistemi politici nazionali	Politica della Nigeria	Politics of Nigeria	Politica della Nigeria	Politics of Nigeria	ok
+Sistemi politici nazionali	Politica del Sudafrica	Politics of South Africa		Politics of South Africa	ok
+Sistemi politici nazionali	Politica del Kenya	Politics of Kenya		Politics of Kenya	ok
+Sistemi politici nazionali	Politica dell'Etiopia	Politics of Ethiopia		Politics of Ethiopia	ok
+Sistemi politici nazionali	Politica del Ghana	Politics of Ghana		Politics of Ghana	ok
+Sistemi politici nazionali	Oceania:	Oceania			ok
+Sistemi politici nazionali	Politica dell'Australia	Politics of Australia	Politica dell'Australia	Politics of Australia	ok
+Sistemi politici nazionali	Politica della Nuova Zelanda	Politics of New Zealand	Politica della Nuova Zelanda	Politics of New Zealand	ok
+Sistemi politici nazionali	Politica della Papua Nuova Guinea	Politics of Papua New Guinea		Politics of Papua New Guinea	ok
+Istituzioni nazionali	Governi:	Governments			ok
+Istituzioni nazionali	Governo italiano	Government of Italy	Governo della Repubblica Italiana	Government of Italy	ok
+Istituzioni nazionali	Governo britannico	Government of the United Kingdom	Governo del Regno Unito	Government of the United Kingdom	ok
+Istituzioni nazionali	Governo degli Stati Uniti	US federal government	Governo federale degli Stati Uniti d'America	Federal government of the United States	ok
+Istituzioni nazionali	Governo francese	Government of France	Governo della Francia	Government of France	ok
+Istituzioni nazionali	Governo tedesco	Government of Germany	Governo federale della Germania	Federal Government of Germany	ok
+Istituzioni nazionali	Governo russo	Government of Russia	Governo della Federazione Russa	Government of Russia	ok
+Istituzioni nazionali	Governo giapponese	Government of Japan		Government of Japan	ok
+Istituzioni nazionali	Governo indiano	Government of India		Government of India	ok
+Istituzioni nazionali	Stati Uniti:	United States			ok
+Istituzioni nazionali	Presidente degli Stati Uniti	President of the United States	Presidente degli Stati Uniti d'America	President of the United States	ok
+Istituzioni nazionali	Senato degli Stati Uniti	United States Senate	Senato degli Stati Uniti	United States Senate	ok
+Istituzioni nazionali	Camera dei rappresentanti	United States House of Representatives	Camera dei rappresentanti degli Stati Uniti d'America	United States House of Representatives	ok
+Istituzioni nazionali	Dipartimento di Stato	United States Department of State	Dipartimento di Stato degli Stati Uniti d'America	United States Department of State	ok
+Istituzioni nazionali	Dipartimento della Difesa	United States Department of Defense	Dipartimento della difesa degli Stati Uniti d'America	United States Department of Defense	ok
+Istituzioni nazionali	Dipartimento della Giustizia	United States Department of Justice	Dipartimento della giustizia degli Stati Uniti d'America	United States Department of Justice	ok
+Istituzioni nazionali	Agenzia per l'ambiente EPA	Environmental Protection Agency	Agenzia statunitense per la protezione dell'ambiente	United States Environmental Protection Agency	ok
+Istituzioni nazionali	Casa Bianca	White House	Casa Bianca	White House	ok
+Istituzioni nazionali	Regno Unito:	United Kingdom			ok
+Istituzioni nazionali	Camera dei comuni	House of Commons of the United Kingdom	Camera dei comuni (Regno Unito)	House of Commons of the United Kingdom	ok
+Istituzioni nazionali	Camera dei lord	House of Lords	Camera dei lord	House of Lords	ok
+Istituzioni nazionali	Primo ministro britannico	British prime minister	Primo ministro del Regno Unito	Prime Minister of the United Kingdom	ok
+Istituzioni nazionali	Parlamento scozzese	Scottish Parliament	Parlamento scozzese	Scottish Parliament	ok
+Istituzioni nazionali	Italia:	Italy			ok
+Istituzioni nazionali	Presidente della Repubblica Italiana	President of Italy	Presidente della Repubblica Italiana	President of Italy	ok
+Istituzioni nazionali	Presidente del Consiglio	Prime Minister of Italy	Presidente del Consiglio dei ministri della Repubblica Italiana	Prime Minister of Italy	ok
+Istituzioni nazionali	Camera dei deputati	Chamber of Deputies	Camera dei deputati (Italia)	Chamber of Deputies (Italy)	ok
+Istituzioni nazionali	Senato della Repubblica	Senate of the Republic	Senato della Repubblica	Senate of the Republic (Italy)	ok
+Istituzioni nazionali	CNEL	CNEL	Consiglio nazionale dell'economia e del lavoro	National Council for Economics and Labour	ok
+Istituzioni nazionali	Europa continentale:	Continental Europe			ok
+Istituzioni nazionali	Presidente francese	President of France	Presidente della Repubblica francese	President of France	ok
+Istituzioni nazionali	Assemblea nazionale francese	French National Assembly	Assemblea nazionale (Francia)	National Assembly (France)	ok
+Istituzioni nazionali	Cancelliere tedesco	Chancellor of Germany		Chancellor of Germany	ok
+Istituzioni nazionali	Bundesrat tedesco	German Bundesrat	Bundesrat (Germania)	German Bundesrat	ok
+Istituzioni nazionali	Presidente russo	President of Russia	Presidente della Federazione Russa	President of Russia	ok
+Istituzioni nazionali	Duma di Stato	State Duma	Duma di Stato (Federazione Russa)	State Duma	ok
+Istituzioni nazionali	Asia:	Asia			ok
+Istituzioni nazionali	Politburo cinese	Chinese Politburo	Ufficio politico del Partito Comunista Cinese	Politburo of the Chinese Communist Party	ok
+Istituzioni nazionali	Consiglio di Stato cinese	Chinese State Council	Consiglio di Stato della Repubblica Popolare Cinese	State Council of China	ok
+Istituzioni nazionali	Lok Sabha	Lok Sabha	Lok Sabha	Lok Sabha	ok
+Istituzioni nazionali	Rajya Sabha	Rajya Sabha	Rajya Sabha	Rajya Sabha	ok
+Istituzioni nazionali	Dieta giapponese	National Diet	Dieta nazionale del Giappone	National Diet	ok
+Istituzioni nazionali	Knesset	Knesset	Knesset	Knesset	ok
+Istituzioni nazionali	Guida suprema dell'Iran	Supreme Leader of Iran	Guida suprema dell'Iran	Supreme Leader of Iran	ok
+Partiti nel mondo	Europa:	Europe			ok
+Partiti nel mondo	Unione Cristiano-Democratica	Christian Democratic Union	Unione Cristiano-Democratica di Germania	Christian Democratic Union of Germany	ok
+Partiti nel mondo	Partito Conservatore britannico	Conservative Party	Partito Conservatore (Regno Unito)	Conservative Party (UK)	ok
+Partiti nel mondo	Partito Socialista Operaio Spagnolo	Spanish Socialist Workers' Party	Partito Socialista Operaio Spagnolo	Spanish Socialist Workers' Party	ok
+Partiti nel mondo	Rassemblement National	National Rally	Rassemblement National	National Rally	ok
+Partiti nel mondo	Russia Unita	United Russia	Russia Unita	United Russia	ok
+Partiti nel mondo	Partito Popolare Europeo	European People's Party	Partito Popolare Europeo	European People's Party	ok
+Partiti nel mondo	Italia:	Italy			ok
+Partiti nel mondo	Democrazia Cristiana	Christian Democracy	Democrazia Cristiana	Christian Democracy (Italy)	ok
+Partiti nel mondo	Partito Comunista Italiano	Italian Communist Party	Partito Comunista Italiano	Italian Communist Party	ok
+Partiti nel mondo	Partito Socialista Italiano	Italian Socialist Party	Partito Socialista Italiano	Italian Socialist Party	ok
+Partiti nel mondo	Forza Italia	Forza Italia	Forza Italia (2013)	Forza Italia (2013)	ok
+Partiti nel mondo	Lega Nord	Lega Nord	Lega Nord	Lega Nord	ok
+Partiti nel mondo	Movimento 5 Stelle	Five Star Movement	Movimento 5 Stelle	Five Star Movement	ok
+Partiti nel mondo	Partito Democratico	Democratic Party	Partito Democratico (Italia)	Democratic Party (Italy)	ok
+Partiti nel mondo	Fratelli d'Italia	Brothers of Italy	Fratelli d'Italia (partito politico)	Brothers of Italy	ok
+Partiti nel mondo	Americhe:	Americas			ok
+Partiti nel mondo	Partito Democratico statunitense	US Democratic Party	Partito Democratico (Stati Uniti d'America)	Democratic Party (United States)	ok
+Partiti nel mondo	Partito Repubblicano statunitense	US Republican Party	Partito Repubblicano (Stati Uniti d'America)	Republican Party (United States)	ok
+Partiti nel mondo	Partito Liberale del Canada	Liberal Party of Canada	Partito Liberale del Canada	Liberal Party of Canada	ok
+Partiti nel mondo	Partito Rivoluzionario Istituzionale	Institutional Revolutionary Party	Partito Rivoluzionario Istituzionale	Institutional Revolutionary Party	ok
+Partiti nel mondo	Partito Comunista di Cuba	Communist Party of Cuba	Partito Comunista di Cuba	Communist Party of Cuba	ok
+Partiti nel mondo	Partito dei Lavoratori brasiliano	Workers' Party	Partito dei Lavoratori (Brasile)	Workers' Party (Brazil)	ok
+Partiti nel mondo	Partito Giustizialista	Justicialist Party	Partito Giustizialista	Justicialist Party	ok
+Partiti nel mondo	Asia orientale:	East Asia			ok
+Partiti nel mondo	Partito Comunista Cinese	Chinese Communist Party	Partito Comunista Cinese	Chinese Communist Party	ok
+Partiti nel mondo	Kuomintang	Kuomintang	Kuomintang	Kuomintang	ok
+Partiti nel mondo	Partito Liberal Democratico	Liberal Democratic Party	Partito Liberal Democratico (Giappone)	Liberal Democratic Party (Japan)	ok
+Partiti nel mondo	Partito del Lavoro di Corea	Workers' Party of Korea	Partito del Lavoro di Corea	Workers' Party of Korea	ok
+Partiti nel mondo	Partito Comunista del Vietnam	Communist Party of Vietnam	Partito Comunista del Vietnam	Communist Party of Vietnam	ok
+Partiti nel mondo	Partito d'Azione Popolare	People's Action Party	Partito d'Azione Popolare	People's Action Party	ok
+Partiti nel mondo	UMNO	UMNO		UMNO	ok
+Partiti nel mondo	Asia meridionale:	South Asia			ok
+Partiti nel mondo	Congresso Nazionale Indiano	Indian National Congress	Congresso Nazionale Indiano	Indian National Congress	ok
+Partiti nel mondo	Bharatiya Janata Party	Bharatiya Janata Party	Bharatiya Janata Party	Bharatiya Janata Party	ok
+Partiti nel mondo	Rashtriya Swayamsevak Sangh	Rashtriya Swayamsevak Sangh		Rashtriya Swayamsevak Sangh	ok
+Partiti nel mondo	Lega Musulmana del Pakistan	Pakistan Muslim League	Lega Musulmana del Pakistan (N)	Pakistan Muslim League – Nawaz	ok
+Partiti nel mondo	Lega Popolare Bangladese	Awami League	Lega Popolare Bangladese	Awami League	ok
+Partiti nel mondo	Medio Oriente:	Middle East			ok
+Partiti nel mondo	Partito Popolare Repubblicano	Republican People's Party	Partito Popolare Repubblicano	Republican People's Party	ok
+Partiti nel mondo	AKP	AKP	Partito della Giustizia e dello Sviluppo (Turchia)	Justice and Development Party	ok
+Partiti nel mondo	Likud	Likud	Likud	Likud	ok
+Partiti nel mondo	Partito Ba'th	Ba'ath Party	Partito Ba'th	Ba'ath Party	ok
+Partiti nel mondo	Fatah	Fatah	Fatah	Fatah	ok
+Partiti nel mondo	Hezbollah	Hezbollah	Hezbollah	Hezbollah	ok
+Partiti nel mondo	Africa:	Africa			ok
+Partiti nel mondo	African National Congress	African National Congress	Congresso Nazionale Africano	African National Congress	ok
+Partiti nel mondo	Chama Cha Mapinduzi	Chama Cha Mapinduzi	Chama Cha Mapinduzi	Chama Cha Mapinduzi	ok
+Partiti nel mondo	MPLA	MPLA	Movimento Popolare di Liberazione dell'Angola	MPLA	ok
+Partiti nel mondo	FRELIMO	FRELIMO	Fronte di Liberazione del Mozambico	FRELIMO	ok
+Partiti nel mondo	SWAPO	SWAPO	Organizzazione Popolare dell'Africa del Sud-Ovest	SWAPO	ok
+Partiti nel mondo	ZANU-PF	ZANU-PF	Unione Nazionale Africana di Zimbabwe - Fronte Patriottico	ZANU–PF	ok
+Partiti nel mondo	FLN algerino	National Liberation Front	Fronte di Liberazione Nazionale (Algeria)	National Liberation Front (Algeria)	ok

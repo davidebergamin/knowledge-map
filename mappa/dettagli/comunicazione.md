@@ -9,7 +9,7 @@ Teorie: Teoria dell'informazione, Cibernetica, Semiotica, Pragmatica della comun
 
 ## Comunicazione non verbale
 Corpo: Linguaggio del corpo, Gesti, Postura, Cinesica, Stretta di mano, Inchino
-Volto: Espressioni facciali, Microespressioni, Contatto visivo, Sorriso, Sistema FACS, Dilatazione delle pupille
+Volto: Espressioni facciali, Microespressioni, Contatto visivo, Sorriso, Sistema FACS, Dilatazione delle pupille, Rossore, Cipiglio
 Voce: Paralinguaggio, Intonazione, Prosodia, Silenzio, Risata
 Spazio e tempo: Prossemica, Spazio personale, Comunicazione tattile, Cronemica, Territorialità
 Oggetti e aspetto: Abbigliamento, Uniforme, Tatuaggi, Profumo, Emoji
@@ -21,7 +21,7 @@ Parti dell'arte: Inventio, Dispositio, Elocutio, Memoria, Actio
 Generi: Genere giudiziario, Genere deliberativo, Genere epidittico, Panegirico, Invettiva
 Figure: Metafora, Metonimia, Anafora, Antitesi, Iperbole, Ironia, Chiasmo, Domanda retorica
 Argomentazione: Entimema, Sillogismo, Fallacie, Argomento ad hominem, Argomento d'autorità, Nuova retorica
-Tradizioni: Sofistica, Asianesimo e atticismo, Trivio, Retorica araba, Ars dictaminis
+Tradizioni: Sofistica, Asianesimo e atticismo, Trivio, Retorica araba, Ars dictaminis, De oratore
 
 ## Ascolto
 Forme: Ascolto attivo, Ascolto riflessivo, Ascolto empatico, Ascolto critico, Ascolto profondo, Ascolto dialogico
@@ -75,6 +75,7 @@ Storia: Acta Diurna, Gazzette cinesi di corte, Avvisi veneziani, Relation di Str
 Testate: The Times, Le Monde, Corriere della Sera, The New York Times, Asahi Shimbun, The Times of India, Al-Ahram, El País
 Economia: Tiratura, Abbonamento, Pubblicità sui giornali, Paywall, Edicola, Declino dei quotidiani
 Libertà: Libertà di stampa, Quarto potere, Primo emendamento, Areopagitica, Samizdat
+Stampa popolare e alternativa: National Enquirer, The Onion, The Village Voice, Stampa alternativa, Giornale satirico, Giornale di strada
 
 ## Radio
 Tecnica: Onde radio, Modulazione di ampiezza, Modulazione di frequenza, Onde corte, Radio digitale, Radio a transistor, Radio a galena
@@ -82,13 +83,15 @@ Programmi: Giornale radio, Radiodramma, Talk radio, Radiocronaca, Radio musicale
 Mestieri: Conduttore radiofonico, Disc jockey, Produttore radiofonico, Tecnico del suono, Rumorista, Radioamatore
 Emittenti: BBC, Rai Radio, Radio pubblica, Radio libere, Radio comunitaria, Voice of America, Radio Londra, All India Radio
 Storia: Telegrafia senza fili, Epoca d'oro della radio, La guerra dei mondi, Discorsi al caminetto, Radio delle mille colline, Volksempfänger
+Formati radiofonici: Rete radiofonica, Radio all news, Radio sportiva, Radio meteorologica, Radio pirata, Radio universitaria
+Trasmissioni storiche: All Things Considered, The Archers, Democracy Now!, The Goon Show, Guida galattica per gli autostoppisti, The Howard Stern Show, I'm Sorry I Haven't a Clue, The Shadow
 
 ## Televisione
 Tecnica: Tubo catodico, Disco di Nipkow, Televisione a colori, Televisione digitale, Alta definizione, Telecamera, Telecomando
-Trasmissione: Televisione terrestre, Televisione satellitare, Televisione via cavo, Streaming, Video su richiesta, Smart TV
+Trasmissione: Televisione terrestre, Televisione satellitare, Televisione via cavo, Streaming, Video su richiesta, Smart TV, Rete televisiva, Emittente televisiva
 Generi: Telegiornale, Serie televisiva, Telenovela, Reality show, Quiz televisivo, Talk show, Varietà, Documentario
 Industria: Televisione pubblica, Televisione commerciale, Canone televisivo, Dati di ascolto, Palinsesto, Spot televisivo, Format televisivo
-Reti: BBC, Rai, CNN, Al Jazeera, NHK, TV Globo, Netflix
+Reti: BBC, Rai, CNN, Al Jazeera, NHK, TV Globo, Netflix, Nickelodeon
 Effetti sociali: Evento mediatico, Dibattito televisivo, Teoria della coltivazione, Dipendenza dalla televisione, Paleotelevisione e neotelevisione
 
 ## Social media
@@ -109,10 +112,10 @@ Forme affini: Audiolibro, Radio online, Audioblog, Audioguida, Storia orale
 
 ## Libri
 Parti: Copertina, Frontespizio, Indice, Prefazione, Capitolo, Note a piè di pagina, Indice analitico, Colophon
-Formati: Libro tascabile, Copertina rigida, Libro elettronico, Audiolibro, Libro illustrato, Libro animato, Codice
-Generi: Romanzo, Saggio, Manuale, Biografia, Fumetto, Libro per bambini, Libro di testo
+Formati: Libro tascabile, Copertina rigida, Libro elettronico, Audiolibro, Libro illustrato, Libro animato, Codice, Lettore di ebook
+Generi: Romanzo, Saggio, Manuale, Biografia, Fumetto, Libro per bambini, Libro di testo, Manuale di auto-aiuto
 Lettori: Lettura, Club del libro, Biblioteca, Bibliofilia, Lettura ad alta voce, Bookcrossing, Tsundoku
-Commercio: Libreria, Bestseller, Codice ISBN, Fiera del libro, Premio letterario, Diritto d'autore, Libri usati
+Commercio: Libreria, Bestseller, Codice ISBN, Fiera del libro, Premio letterario, Diritto d'autore, Libri usati, Amazon Kindle
 Divieti e distruzioni: Indice dei libri proibiti, Roghi di libri, Censura dei libri, Pirateria editoriale
 
 ## Riviste
@@ -121,6 +124,7 @@ Testate: The New Yorker, Time, Vogue, L'Espresso, Der Spiegel, National Geograph
 Storia: The Gentleman's Magazine, The Spectator, Il Caffè, Pulp magazine, Riviste d'avanguardia, Rotocalco
 Realizzazione: Periodicità, Copertina, Impaginazione, Direttore artistico, Stampa rotocalco, Codice ISSN
 Contenuti: Rubrica, Servizio fotografico, Inserto, Posta dei lettori, Pubblicità, Fumetto a strisce
+Riviste di settore: Rivista musicale, Rivista online, Rivista pornografica, Rivista professionale, Rivista maschile, Rivista per adolescenti, Rivista di informatica
 
 ## Propaganda
 Tecniche: Ripetizione, Grande bugia, Appello alla paura, Capro espiatorio, Demonizzazione del nemico, Effetto carrozzone, Slogan, Eufemismo
@@ -160,7 +164,7 @@ Limiti discussi: Incitamento all'odio, Oscenità, Blasfemia, Segreto di Stato, P
 
 ## Teorie del complotto
 Politica: Assassinio di Kennedy, Undici settembre, Nuovo ordine mondiale, Stato profondo, QAnon, Grande sostituzione
-Società segrete: Illuminati, Complotto massonico, Protocolli dei Savi di Sion, Gruppo Bilderberg, Rettiliani
+Società segrete: Illuminati, Complotto massonico, Protocolli dei Savi di Sion, Gruppo Bilderberg, Rettiliani, Complotto giudaico
 Scienza e salute: Complotto lunare, Scie chimiche, Teorie sui vaccini, Terra piatta, Teorie sul 5G, Negazionismo dell'AIDS
 Misteri: Incidente di Roswell, Area 51, Morte di Paul McCartney, Elvis è vivo, Triangolo delle Bermuda
 Psicologia: Apofenia, Bias di proporzionalità, Mentalità paranoica, Bias di intenzionalità, Locus of control
@@ -190,7 +194,7 @@ Organizzazione: Unità di crisi, Portavoce, Gestione della crisi, Ascolto della 
 
 ## Divulgazione scientifica
 Forme: Museo della scienza, Festival della scienza, Conferenze di Natale, Caffè scientifico, Giornalismo scientifico, Planetario, Citizen science
-Libri e riviste: Dialogo sui due massimi sistemi, Storia di una candela, Dal big bang ai buchi neri, Scientific American, Primavera silenziosa, Libro di divulgazione
+Libri e riviste: Dialogo sui due massimi sistemi, Storia di una candela, Dal big bang ai buchi neri, Scientific American, Primavera silenziosa, Libro di divulgazione, La fisica di Feynman, Gödel Escher Bach
 Televisione e rete: Cosmos, Quark, Documentario naturalistico, Edutainment, TED, Kurzgesagt
 Concetti: Alfabetizzazione scientifica, Modello del deficit, Coinvolgimento del pubblico, Comprensione pubblica della scienza, Terza cultura, Due culture
 Strumenti: Infografica, Analogia, Illustrazione scientifica, Esperimento dimostrativo, Visualizzazione dei dati
@@ -225,3 +229,120 @@ Grafica: Gerarchia visiva, Spazio bianco, Grafico, Tipografia, Contrasto, Elenco
 Formati: PechaKucha, Ignite, Discorso da ascensore, Poster scientifico, Lightning talk, Conferenza, Webinar
 Regole pratiche: Regola del tre, Regola 10/20/30, Effetto primacy e recency, Un'idea per diapositiva, Domande e risposte
 Critiche: Morte da PowerPoint, Sovraccarico cognitivo, Sovraccarico informativo, Decorazione inutile
+
+## Gesti
+Saluti: Agitare la mano, Dare il cinque, Riverenza, Stretta di mano, Baciamano, Pugno contro pugno, Saluto militare
+Cenni del corpo: Annuire, Scuotere la testa, Alzata di spalle, Indicare, Inginocchiarsi, Occhiolino, Facepalm
+Segni con le dita: Pollice alzato, Gesto dell'okay, Dita a V, Dita incrociate, Gesto delle corna, Gesto shaka, Cuore con le dita
+Gesti offensivi: Gesti osceni, Gesto del dito medio, Gesto dell'ombrello, Gesto della fica
+Reazioni del pubblico: Applauso, Battito delle mani, Fischi di disapprovazione, Ovazione in piedi, Ululazione, Ola
+Gesti religiosi e politici: Segno della croce, Mudra, Prostrazione, Pugno alzato, Saluto romano
+
+## Conversazione
+Forme: Chiacchiere di circostanza, Dialogo, Pettegolezzo, Monologo, Intervista, Barzelletta
+Regole: Principio di cooperazione, Turni di parola, Cortesia linguistica, Netiquette, Regola di Chatham House
+Sottintesi: Insinuazione, Metacomunicazione, Doppio senso, Sarcasmo, Sottotesto, Implicatura
+Riunioni e assemblee: Assemblea popolare, Vertice, Assemblea cittadina, Audioconferenza, Riunione, Regole d'ordine di Robert, Kgotla, Majlis
+Studio: Analisi della conversazione, Analisi del discorso, Etnografia della comunicazione, Interazionismo simbolico
+
+## Simboli
+Simboli grafici: Cuore, Teschio e tibie incrociate, Simbolo della pace, Segno di spunta, Freccia, Simbolo del riciclaggio, Simbolo di accessibilità
+Faccine: Smiley, Emoticon, Emoji, Kaomoji, Sticker
+Simboli di avvertimento: Simboli di rischio, Simbolo di rischio biologico, Segnale di divieto, Segnale di pericolo, Emblemi della Croce Rossa
+Emblemi: Bandiera, Stemma, Mon giapponesi, Simboli adinkra, Totem, Logo
+Simboli politici e religiosi: Falce e martello, Fascio littorio, Svastica, Croce cristiana, Stella di David, Mezzaluna e stella, Bandiera arcobaleno, Taijitu
+
+## Studi sulla comunicazione
+Oggetti di studio: Comunicazione umana, Mezzi di comunicazione, Mass media, Pubblico dei media, Cultura di massa, Comunicazione animale
+Discipline: Psicologia dei media, Studi televisivi, Studi sui media, Ecologia dei media, Economia politica della comunicazione, Archeologia dei media, Studi su Internet
+Scuole: Scuola di Francoforte, Scuola di Toronto, Studi culturali, Scuola di Palo Alto
+Idee chiave: Il medium è il messaggio, Villaggio globale, Industria culturale, Determinismo tecnologico, Imperialismo culturale, Interazione parasociale
+Campi applicati: Comunicazione tecnica, Comunicazione visiva, Comunicazione sanitaria, Comunicazione ambientale, Comunicazione per lo sviluppo, Comunicazione aumentativa
+Metodi: Analisi del contenuto, Analisi critica del discorso, Netnografia, Focus group, Analisi delle reti sociali
+
+## Tipi di giornalismo
+Per argomento: Giornalismo culturale, Giornalismo economico, Giornalismo di spettacolo, Giornalismo politico, Esteri, Giornalismo ambientale, Giornalismo scientifico, Giornalismo sportivo
+Per approccio: Giornalismo militante, Giornalismo scandalistico, Giornalismo gonzo, Giornalismo di pace, Giornalismo civico, Giornalismo narrativo, Giornalismo lento
+Per mezzo: Giornalismo radiotelevisivo, Giornalismo digitale, Videogiornalismo, Giornalismo con lo smartphone, Giornalismo automatico, Giornalismo a fumetti
+Professionisti: Giornalista, Conduttore di telegiornale, Editorialista, Corrispondente di guerra, Freelance, Stringer, Vignettista
+Proprietà e comunità: Media etnici, Media indipendenti, Media di Stato, Media alternativi, Media comunitari, Stampa studentesca, Giornalismo senza scopo di lucro
+
+## Agenzie di stampa
+Agenzie internazionali: Agence France-Presse, Bloomberg News, United Press International, UN News, Reuters, Associated Press, Inter Press Service
+Europa e Russia: EFE, TASS, ANSA, Deutsche Presse-Agentur, Interfax, Tanjug, Ukrinform
+Asia: Kyodo News, Press Trust of India, Agenzia Nuova Cina, Yonhap, KCNA, Antara, Agenzia Anadolu, IRNA
+Africa e America Latina: Middle East News Agency, Panapress, News Agency of Nigeria, Prensa Latina, Agência Brasil
+Funzionamento: Syndication giornalistica, Telescrivente, Corrispondente, Embargo giornalistico
+
+## Nuovi media
+Concetti: Comunicazione mediata dal computer, Media elettronici, Multimedialità, Media tradizionali, Ipertesto, Convergenza tecnologica, Interattività, Realtà virtuale
+Distribuzione: Distribuzione digitale, Web syndication, Newsletter, Web TV, Aggregatore di notizie, Contenuti generati dagli utenti
+Cultura di Internet: Avatar, Rickrolling, Meme di Internet, Gergo di Internet, Copypasta, Cultura partecipativa, Lurker
+Comunità storiche: BBS, Usenet, Mailing list, Internet Relay Chat, GeoCities, Minitel
+Media e intelligenza artificiale: Media sintetici, AI slop, Chatbot, Teoria dell'Internet morto, Filigrana digitale, Content Authenticity Initiative
+Uso e accesso: Divario digitale, Alfabetizzazione digitale, Nativi digitali, Tempo davanti allo schermo, Doomscrolling, Disintossicazione digitale
+
+## Quotidiani europei
+Regno Unito e Irlanda: The Daily Telegraph, Financial Times, The Guardian, The Times, The Independent, The Irish Times
+Francia e Belgio: Le Figaro, Libération, Le Monde, L'Équipe, Le Soir
+Italia Spagna e Portogallo: El Mundo, El País, Corriere della Sera, la Repubblica, Il Sole 24 Ore, L'Osservatore Romano, Público
+Paesi di lingua tedesca: Die Welt, Die Zeit, Frankfurter Allgemeine Zeitung, Süddeutsche Zeitung, Neue Zürcher Zeitung, Der Standard
+Paesi nordici: Aftenposten, Dagens Nyheter, Helsingin Sanomat, Politiken, Morgunblaðið
+Europa orientale e Russia: Gazeta Wyborcza, Izvestija, Kommersant, Novaja Gazeta, Pravda, Ukraïns'ka Pravda
+Giornali popolari: Bild, Fakt, Daily Mail, News of the World, The Sun, Daily Mirror, Kronen Zeitung
+
+## Quotidiani extraeuropei
+Stati Uniti: Chicago Tribune, The Christian Science Monitor, Los Angeles Times, New York Post, USA Today, The Wall Street Journal, The Washington Post, The New York Times
+Canada e America Latina: Clarín, El Universal, Folha de S. Paulo, The Globe and Mail, La Nación, O Globo, El Tiempo, El Mercurio
+Cina e Corea: The Chosun Ilbo, Global Times, Quotidiano del Popolo, South China Morning Post, The Dong-a Ilbo, Rodong Sinmun
+Giappone: Mainichi Shinbun, Nihon Keizai Shinbun, Sankei Shimbun, Yomiuri Shinbun, Asahi Shimbun
+India e Sud-est asiatico: Kompas, The Straits Times, Dainik Bhaskar, Dainik Jagran, The Economic Times, The Hindu, The Times of India, Dawn
+Medio Oriente e Africa: Cumhuriyet, Haaretz, Al-Ahram, Asharq al-Awsat, An-Nahar, Mail and Guardian, Daily Nation
+Oceania: The Sydney Morning Herald, The Age, The Australian, The New Zealand Herald
+
+## Riviste nel mondo
+Attualità: The Atlantic, India Today, National Review, New Statesman, Newsweek, Stern, Time, Jeune Afrique
+Cultura e idee: Foreign Affairs, Harper's Magazine, The New York Review of Books, Reader's Digest, The New Yorker, Granta, Les Temps modernes
+Economia e consumi: Bloomberg Businessweek, Consumer Reports, Forbes, Fortune, The Economist, Harvard Business Review
+Moda e costume: Cosmopolitan, Elle, Esquire, GQ, Marie Claire, Penthouse, Playboy, Vogue
+Spettacolo e musica: The Hollywood Reporter, NME, People, Rolling Stone, TV Guide, Variety, Billboard, Cahiers du cinéma
+Scienza tecnologia e sport: New Scientist, Sports Illustrated, Wired, Scientific American, National Geographic, Popular Science
+Fumetto e satira: Action Comics, Mad, Weekly Shōnen Magazine, Punch, Charlie Hebdo, Le Canard enchaîné, Private Eye, Krokodil
+
+## Emittenti nel mondo
+Servizio pubblico: CBC, RTÉ, PBS, Australian Broadcasting Corporation, ARD, ZDF, BBC, NHK
+Reti commerciali: ABC, CBS, The CW, Nine Network, ITV, NBC, Fox, TV Globo
+Canali di notizie: Euronews, Fox News, Deutsche Welle, CNN, Al Jazeera, France 24, TeleSUR
+Emittenti di Stato: CCTV, Doordarshan, Press TV, Pervyj kanal, Rossija 1, RT
+Canali tematici: Cartoon Network, Adult Swim, Discovery Channel, Disney Channel, ESPN, HBO, MTV, Arte
+Emittenti radiofoniche: NPR, RTHK, BBC World Service, Radio France internationale, Radio Free Europe, Radio Vaticana
+Organismi e premi: Nielsen Media Research, Unione europea di radiodiffusione, Peabody Award, Asia-Pacific Broadcasting Union, Premi Emmy
+
+## Piattaforme digitali
+Reti sociali: LinkedIn, Myspace, VKontakte, REDnote, Facebook, Orkut, Mixi
+Messaggistica: Discord, Line, Skype, Snapchat, Telegram, QQ, WhatsApp, Signal
+Blog e microblog: Blogger, Tumblr, Sina Weibo, Bluesky, Mastodon, Threads, Medium, Substack
+Immagini e video: Pornhub, DeviantArt, Pinterest, YouTube, TikTok, Twitch, Flickr, Bilibili
+Forum e domande: 2channel, 4chan, Reddit, Quora, Stack Overflow, Zhihu
+Portali e banche dati: MSN, Naver, IMDb, Rotten Tomatoes, Yahoo!, Google News, Craigslist
+Funzionamento e regole: Effetto di rete, Economia delle piattaforme, Moderazione dei contenuti, Shadow ban, Fediverso, Enshittification
+
+## Posta
+Servizio: Servizio postale, Ufficio postale, Postino, Cassetta delle lettere, Codice postale, Unione postale universale, Corriere espresso
+Che cosa si spedisce: Lettera, Cartolina, Busta, Biglietto di auguri, Pacco, Francobollo
+Reti storiche: Posta con i piccioni, Via reale persiana, Cursus publicus, Chasqui, Yam mongolo, Pony Express, Posta pneumatica
+Avvisi e cancelleria: Bacheca, Cancelleria, Volantino, Post-it, Carta intestata
+Posta digitale: Posta elettronica, Allegato, Spam, Filtro antispam
+
+## Segnali a distanza
+Segnali visivi: Segnali di fumo, Fuochi di segnalazione, Telegrafo ottico, Eliografo, Alfabeto semaforico, Bandiere nautiche, Lampada di segnalazione
+Segnali sonori: Tamburi parlanti, Lingue fischiate, Campana, Sirena d'allarme, Corno da nebbia
+Telegrafo: Telegrafo elettrico, Telegramma, Codice Morse, Telex, Cavo telegrafico transatlantico, Pantelegrafo
+Messaggi personali: Telefonata, SMS, Cercapersone, Segreteria telefonica, Messaggio in bottiglia
+
+## Apparecchi audio e video
+Ascolto: Alta fedeltà, Altoparlante, Subwoofer, Connettore jack, Cuffie, Amplificatore audio, Suono surround, Altoparlante intelligente
+Riproduttori: Lettore CD, Lettore multimediale portatile, IPod, Grammofono, Giradischi, Walkman, Registratore a nastro, Lettore DVD
+Ripresa e registrazione: Videocamera, Video digitale, Videoregistratore, Videoregistratore digitale, Webcam, Action cam
+Schermi: Schermo piatto, Schermo di proiezione, Display a segmenti, Schermo a cristalli liquidi, Schermo OLED, Schermo al plasma, Carta elettronica
+Supporti: Disco in vinile, Musicassetta, Compact disc, VHS, DVD, Blu-ray
