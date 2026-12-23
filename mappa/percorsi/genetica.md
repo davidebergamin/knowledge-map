@@ -18,6 +18,8 @@ Equilibrio di Hardy-Weinberg: Dominanza, Probabilità e statistica/Eventi e spaz
 PCR: Biologia generale/DNA
 Clonazione: Biologia generale/DNA
 Organismi geneticamente modificati: Clonazione, Codice genetico
+Organismi modello: Mutazioni
+Tecniche di biologia molecolare: Biologia generale/DNA, Biologia generale/Proteine
 
 ## Avanzato
 Sequenziamento: PCR
@@ -32,3 +34,8 @@ Terapia genica: Clonazione, Malattie genetiche
 Test genetici: Malattie genetiche, PCR
 Consulenza genetica: Test genetici
 Farmacogenetica: Genoma umano, Biologia generale/Enzimi
+Genetica quantitativa: Equilibrio di Hardy-Weinberg, Probabilità e statistica/Variabili casuali
+Omiche: Sequenziamento, Espressione genica
+Analisi di singole cellule: Omiche
+Architettura del genoma: Epigenetica
+Genetica dei tumori: Mutazioni, Espressione genica, Biologia generale/Ciclo cellulare

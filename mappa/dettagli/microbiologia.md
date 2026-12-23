@@ -3,10 +3,10 @@
 ## Struttura dei batteri
 Involucro: Parete cellulare batterica, Peptidoglicano, Membrana plasmatica, Membrana esterna, Lipopolisaccaride, Acidi teicoici, Capsula
 Interno: Nucleoide, Plasmidi, Ribosomi 70S, Granuli di riserva, Citoscheletro procariotico, Carbossisomi
-Appendici: Flagelli batterici, Pili, Fimbrie, Sistemi di secrezione
+Appendici: Flagelli batterici, Pili, Fimbrie, Sistemi di secrezione, Strato S, Nanofili batterici
 Forme: Cocchi, Bacilli, Spirilli, Spirochete, Vibrioni, Stafilococchi, Streptococchi
-Sopravvivere e dividersi: Endospore, Scissione binaria, Quorum sensing, Chemiotassi, Cellule persistenti
-Scambio di geni: Coniugazione batterica, Trasformazione batterica, Trasduzione, Trasposoni
+Sopravvivere e dividersi: Endospore, Scissione binaria, Quorum sensing, Chemiotassi, Cellule persistenti, Forma L
+Scambio di geni: Coniugazione batterica, Trasformazione batterica, Trasduzione, Trasposoni, Competenza naturale, Plasmide F
 Gruppi: Gram-positivi, Gram-negativi, Micoplasmi, Actinobatteri, Proteobatteri, Clamidie, Batteri patogeni
 
 ## Biofilm
@@ -54,7 +54,7 @@ Fermare i virus: Farmaci antivirali, Interferoni, Anticorpi neutralizzanti, Vacc
 Struttura: Testa icosaedrica, Coda contrattile, Fibre della coda, Piastra basale, Fagi filamentosi
 Cicli: Ciclo litico, Ciclo lisogeno, Profago, Induzione, Conversione lisogenica
 Fagi noti: Fago T4, Fago lambda, Fago M13, Fago phi X 174, Fago T7, CrAssphage
-Difese dei batteri: Enzimi di restrizione, CRISPR, Infezione abortiva, Mutazione dei recettori
+Difese dei batteri: Enzimi di restrizione, CRISPR, Infezione abortiva, Mutazione dei recettori, Sistema tossina-antitossina
 Esperimenti: Esperimento di Hershey-Chase, Esperimento di Luria-Delbrück, Saggio delle placche, Trasduzione
 Usi: Terapia fagica, Phage display, Vettori di clonaggio, Controllo dei batteri nei cibi, Tipizzazione fagica
 
@@ -76,11 +76,12 @@ Oltre la malattia: Prioni dei lieviti, Resistenza alla sterilizzazione, Proteine
 
 ## Archei
 Cellula: Lipidi con legami etere, Pseudopeptidoglicano, Strato S, Istoni degli archei, Archaellum
-Gruppi: Euryarchaeota, Crenarchaeota, Thaumarchaeota, Archei di Asgard, Nanoarchaeota, Korarchaeota
+Gruppi: Euryarchaeota, Crenarchaeota, Thaumarchaeota, Archei di Asgard, Nanoarchaeota, Korarchaeota, Nitrososphaeria
 Estremofili: Termofili, Ipertermofili, Alofili, Acidofili, Metanogeni
 Dove vivono: Sorgenti termali, Bocche idrotermali, Saline, Intestino dei ruminanti, Plancton oceanico
-Specie note: Sulfolobus, Pyrococcus furiosus, Halobacterium salinarum, Methanocaldococcus jannaschii, Haloquadratum walsbyi
+Specie note: Sulfolobus, Pyrococcus furiosus, Halobacterium salinarum, Methanocaldococcus jannaschii, Haloquadratum walsbyi, Methanobacterium, Halobacterium, Thermoplasma
 Scoperta e usi: RNA ribosomiale 16S, Sistema a tre domini, Enzimi termostabili, Batteriorodopsina, Biogas
+Regni: Nanobdellati, Methanobacteriati, Thermoproteati
 
 ## Protozoi
 Movimento: Flagelli, Ciglia, Pseudopodi, Movimento ameboide
@@ -110,7 +111,7 @@ Usi: Biocarburanti da alghe, Integratori, Acquacoltura, Fotobioreattore, Farina 
 ## Funghi
 Struttura: Ife, Micelio, Chitina, Corpo fruttifero, Setti, Sclerozi
 Riproduzione: Spore, Conidi, Basidi, Aschi, Dicarion, Sporangi
-Gruppi: Basidiomiceti, Ascomiceti, Mucoromiceti, Chitridiomiceti, Glomeromiceti, Microsporidi
+Gruppi: Basidiomiceti, Ascomiceti, Mucoromiceti, Chitridiomiceti, Glomeromiceti, Microsporidi, Deuteromiceti
 Nutrizione: Saprotrofi, Funghi parassiti, Funghi simbionti, Decomposizione del legno, Digestione esterna
 Funghi commestibili: Porcino, Champignon, Tartufo, Finferlo, Shiitake, Ovolo buono, Orecchione
 Funghi velenosi: Amanita phalloides, Amanita muscaria, Cortinarius orellanus, Amatossine, Ergot
@@ -192,7 +193,7 @@ Lotta: Ivermectina, Praziquantel, Albendazolo, Acqua pulita, Trattamenti di mass
 
 ## Vettori di malattie
 Zanzare: Anopheles, Aedes aegypti, Zanzara tigre, Culex pipiens, Malattie da zanzare
-Altri insetti: Pulci, Pidocchi, Flebotomi, Mosca tse-tse, Cimici triatomine, Simulidi
+Altri insetti: Pulci, Pidocchi, Flebotomi, Mosca tse-tse, Cimici triatomine, Simulidi, Pulce del ratto
 Aracnidi: Zecche, Zecca dei boschi, Acari trombiculidi, Malattie da zecche
 Malattie trasmesse: Dengue, Febbre gialla, Zika, Chikungunya, Malattia di Lyme, Peste, Tifo esantematico, Febbre del Nilo occidentale
 Come trasmettono: Trasmissione biologica, Trasmissione meccanica, Capacità vettoriale, Arbovirus, Periodo di incubazione estrinseco
@@ -235,7 +236,7 @@ Alimenti: Appertizzazione, Trattamento UHT, Alta pressione, Conservazione sotto 
 ## Fermentazione
 Tipi: Fermentazione alcolica, Fermentazione lattica, Fermentazione propionica, Fermentazione butirrica, Fermentazione acetica, Fermentazione malolattica
 Chimica: Glicolisi, Piruvato, NADH, Etanolo, Acido lattico, Anidride carbonica
-Microbi: Saccharomyces cerevisiae, Lactobacillus, Streptococcus thermophilus, Acetobacter, Aspergillus oryzae, Leuconostoc
+Microbi: Saccharomyces cerevisiae, Lactobacillus, Streptococcus thermophilus, Acetobacter, Aspergillus oryzae, Leuconostoc, Lactococcus lactis, Lactobacillus bulgaricus
 Bevande: Vino, Birra, Sakè, Kombucha, Kefir, Idromele
 Cibi: Pane, Yogurt, Formaggio, Crauti, Kimchi, Miso, Salsa di soia, Aceto
 Condizioni: Assenza di ossigeno, Temperatura di fermentazione, Colture starter, Salamoia, Fermentazione spontanea
@@ -261,5 +262,76 @@ Impianti: Bioreattore, Fermentatore continuo, Coltura batch, Coltura fed-batch, 
 Prodotti chimici: Acido citrico, Acido glutammico, Bioetanolo, Acetone e butanolo, Acido lattico, Bioplastiche
 Enzimi: Amilasi, Proteasi, Lipasi, Caglio microbico, Cellulasi, Taq polimerasi
 Farmaci: Insulina ricombinante, Vaccini, Vitamina B12, Statine, Ormone della crescita
-Ceppi: Escherichia coli ricombinante, Corynebacterium glutamicum, Aspergillus niger, Ingegneria metabolica, Collezioni di ceppi
+Ceppi: Escherichia coli ricombinante, Corynebacterium glutamicum, Aspergillus niger, Ingegneria metabolica, Collezioni di ceppi, Bacillus subtilis
 Alimenti e ambiente: Proteine unicellulari, Biogas, Fanghi attivi, Biolisciviazione, Microbiologia degli alimenti
+
+## Batteri patogeni
+Vie respiratorie: Streptococcus pneumoniae, Streptococcus pyogenes, Mycobacterium tuberculosis, Bordetella pertussis, Legionella pneumophila, Corynebacterium diphtheriae, Mycoplasma pneumoniae, Chlamydia pneumoniae
+Intestino: Campylobacter jejuni, Shigella, Bacteroides fragilis, Salmonella, Vibrio cholerae, Listeria monocytogenes, Yersinia enterocolitica
+Trasmissione sessuale: Neisseria gonorrhoeae, Chlamydia trachomatis, Treponema pallidum, Haemophilus ducreyi, Mycoplasma genitalium
+Spore e tossine: Bacillus anthracis, Clostridium perfringens, Clostridium tetani, Clostridium botulinum
+Nervi e sangue: Neisseria meningitidis, Mycobacterium leprae, Borrelia, Yersinia pestis, Rickettsia, Brucella, Leptospira
+Armi dei batteri: Fattori di virulenza, Esotossine, Adesine batteriche, Superantigeni, Isole di patogenicità, Siderofori
+
+## Gruppi di batteri
+Phyla: Acidobatteri, Aquificota, Chloroflexota, Fibrobacterota, Pseudomonadota, Bacillota, Planctomycetota, Deinococcota
+Generi: Bacteroides, Chlamydia, Mycobacterium, Staphylococcus, Pseudomonas, Lactobacillus, Caulobacter
+Specie particolari: Thermus aquaticus, Aliivibrio fischeri, Thiomargarita namibiensis, Thiomargarita magnifica, Batteri magnetotattici, Bdellovibrio, Myxococcus xanthus
+Classificare i batteri: Evoluzione dei batteri, Tassonomia batterica, Ceppo, Sierotipo, Candidatus, Candidate phyla radiation
+
+## Metabolismo dei microbi
+Energia dalla chimica: Chemiolitotrofi, Batteri idrogeno-ossidanti, Batteri ferro-ossidanti, Metanotrofi, Batteri nitrificanti
+Respirare senza ossigeno: Batteri solfato-riduttori, Batteri denitrificanti, Batteri esoelettrogeni, Acetogenesi, Sintrofia
+Energia dalla luce: Batteri purpurei, Batteri verdi sulfurei, Eliobatteri, Proteorodopsina
+Fissare il carbonio: Ciclo di Calvin, Ciclo di Krebs inverso, Via di Wood-Ljungdahl
+Rapporto con l'ossigeno: Aerobi obbligati, Anaerobi facoltativi, Microaerofili, Anaerobi obbligati
+
+## Classificazione dei virus
+Regni ICTV: Riboviria, Duplodnaviria, Monodnaviria, Varidnaviria, Ribozyviria, Adnaviria
+Gruppi di Baltimore: Virus a DNA a doppio filamento, Virus a DNA a filamento singolo, Virus a RNA a doppio filamento, Virus a RNA positivo, Virus a RNA negativo, Pararetrovirus
+Famiglie: Paramyxoviridae, Rhabdoviridae, Reovirales, Papillomaviridae, Parvoviridae, Caliciviridae, Togaviridae, Baculoviridae
+Virus delle piante: Fitovirus, Geminiviridae, Virus del mosaico del cavolfiore, Virus Y della patata
+Virus degli animali: Virus dell'afta epizootica, Virus della peste suina africana, Virus del cimurro, Virus del mixoma
+Studiare i virus: Viroma, Metagenomica virale, Specie virale
+
+## Virus umani
+Respiratori: Virus dell'influenza A, H5N1, Virus dell'influenza B, Virus respiratorio sinciziale, SARS-CoV-2, MERS-CoV, Rhinovirus, Metapneumovirus umano
+Herpesvirus: Virus dell'herpes simplex, Virus della varicella-zoster, Virus di Epstein-Barr, Citomegalovirus umano, Herpesvirus del sarcoma di Kaposi
+Epatite: Virus dell'epatite C, Virus dell'epatite A, Virus dell'epatite B, Virus dell'epatite D, Virus dell'epatite E
+Portati da zanzare e zecche: Virus dengue, Virus Zika, Virus della febbre gialla, Virus del Nilo occidentale, Virus Chikungunya
+Febbri emorragiche e zoonosi: Virus Ebola, Virus Marburg, Virus Lassa, Hantavirus, Virus Nipah, Virus della rabbia
+Infanzia e intestino: Virus del morbillo, Virus della rosolia, Poliovirus, Rotavirus, Norovirus
+Pelle e tumori: Papillomavirus umano, Virus del vaiolo, Virus mpox, Poliomavirus delle cellule di Merkel
+
+## Protisti
+Amebe e parenti degli animali: Amebozoi, Mixogastri, Dictyostelium discoideum, Olozoi, Coanoflagellati, Ittiosporei
+Diaphoretickes: Diaforetichi, Cercozoi, Stramenopili, Alveolati, Criptisti
+Alghe: Macroalghe, Glaucofite, Porphyra, Desmidiali, Aptofite, Alghe dorate, Alghe giallo-verdi
+Flagellati e parassiti: Cinetoplastidi, Trypanosoma cruzi, Giardia lamblia, Cryptosporidium, Diplomonadi, Cinetoplasto
+Gruppi discussi: Biconti, Cromalveolati, Parakaryon, Uniconti, Hemimastigophora
+
+## Studio del microbioma
+Concetti: Microbioma umano, Olobionte, Micobioma, Commensalismo, Ecologia microbica
+Leggere le comunità: Gene 16S, Metagenomica, Metatrascrittomica, Metaproteomica, Culturomica, Unità tassonomica operativa
+Misurare la diversità: Diversità alfa, Diversità beta, Indice di Shannon, UniFrac
+Altri microbiomi: Microbioma delle piante, Microbioma delle radici, Microbi degli edifici, Earth Microbiome Project
+
+## Microbi marini
+Abitanti: Pelagibacter ubique, Batterioplancton, Picoplancton, Procarioti marini, Virus marini, Funghi marini
+Processi: Ciclo microbico, Shunt virale, Cicli biogeochimici marini, Ossidazione anaerobica del metano
+Ambienti e spedizioni: Biosfera profonda, Infiltrazioni fredde, Mare di latte
+
+## Identificazione dei microbi
+Prove biochimiche: Prova della catalasi, Prova dell'ossidasi, Prova della coagulasi, Test rapido dell'ureasi, Prova dell'indolo
+Prove sierologiche: Sierologia, ELISA, Agglutinazione, Emoagglutinazione, Test rapido antigenico
+Prove genetiche: Tipizzazione MLST, Sequenziamento dell'intero genoma, PCR in tempo reale
+Prove sui virus: Coltura virale, Saggio delle placche, Quantificazione dei virus
+Sicurezza: Livelli di biosicurezza, Cappa biologica, Tecnica asettica, Infezioni di laboratorio
+
+## Specie di funghi e licheni
+Corpi fruttiferi: Fungo epigeo, Cappello, Lamelle, Volva, Anello, Vescia, Fungo a mensola, Cerchio delle streghe
+Classificazione: Evoluzione dei funghi, Zigomiceti, Mucoromicotini, Blastocladiomiceti, Neocallimastigomiceti, Aphelida, Deuteromiceti, Funghi dimorfi
+Funghi commestibili: Porcino, Agaricus, Finferlo, Spugnola, Pleurotus, Shimeji, Shiitake, Tuber
+Funghi velenosi: Amanita falloide, Ovolo malefico, Falsa spugnola, Galerina marginata, Cortinarius orellanus
+Funghi medicinali e parassiti: Cordyceps, Ophiocordyceps sinensis, Ophiocordyceps unilateralis, Psilocybe, Chiodino, Chaga
+Licheni: Lecanorali, Parmeliacee, Muschio quercino, Parmotrema perlatum, Pseudevernia furfuracea, Usnea, Lichene polmonario, Lichene delle renne

@@ -44,7 +44,7 @@ Minacce: Perdita di habitat, Frammentazione degli habitat, Effetto margine, Degr
 Tipi: Successione primaria, Successione secondaria, Successione autogena, Successione allogena, Successione degradativa
 Fasi: Specie pioniere, Stadi intermedi, Climax, Policlimax
 Meccanismi: Facilitazione, Tolleranza, Inibizione, Sostituzione delle specie
-Disturbi: Incendi, Tempeste, Eruzioni vulcaniche, Alluvioni, Ipotesi del disturbo intermedio, Dinamica dei vuoti
+Disturbi: Incendi, Tempeste, Eruzioni vulcaniche, Alluvioni, Ipotesi del disturbo intermedio, Dinamica dei vuoti, Disturbo ecologico
 Casi studiati: Krakatoa, Surtsey, Dune del lago Michigan, Baia dei Ghiacciai, Monte Sant'Elena, Campi abbandonati
 Stabilità: Resilienza ecologica, Resistenza, Stati stabili alternativi, Memoria ecologica
 
@@ -77,7 +77,7 @@ Casi studiati: Lince e lepre, Lupi di Yellowstone, Stella marina Pisaster, Lontr
 Tipi: Mutualismo, Commensalismo, Parassitismo, Amensalismo, Foresia, Inquilinismo
 Grado: Simbiosi obbligata, Simbiosi facoltativa, Ectosimbiosi, Endosimbiosi, Olobionte
 Con le piante: Micorrize, Rizobi, Impollinazione, Dispersione dei semi, Formiche e acacie, Endofiti
-Tra animali: Pesce pagliaccio e anemone, Pesci pulitori, Paguro e attinia, Bufaghe, Formiche e afidi
+Tra animali: Pesce pagliaccio e anemone, Pesci pulitori, Paguro e attinia, Bufaghe, Formiche e afidi, Ghiozzi pulitori, Carapidi
 Con i microbi: Coralli e zooxantelle, Licheni, Batteri del rumine, Termiti e protozoi, Vermi tubo giganti, Calamaro hawaiano e Vibrio
 Rotture: Sbiancamento dei coralli, Declino degli impollinatori, Ladri di nettare, Coestinzione
 
@@ -91,11 +91,11 @@ Perché vincono: Assenza di nemici naturali, Pressione di propaguli, Resistenza 
 Risposte: Prevenzione, Eradicazione, Controllo biologico, Allerta precoce, Lista delle specie invasive
 
 ## Foresta pluviale
-Dove: Amazzonia, Bacino del Congo, Sud-est asiatico, Nuova Guinea, Madagascar, Foresta pluviale temperata
+Tipi e luoghi: Amazzonia, Bacino del Congo, Sud-est asiatico, Nuova Guinea, Madagascar, Foresta pluviale temperata, Foresta pluviale tropicale
 Strati: Strato emergente, Volta arborea, Sottobosco, Suolo della foresta
 Clima e suolo: Clima equatoriale, Piogge convettive, Suoli lateritici, Riciclo rapido dei nutrienti, Fiumi volanti
 Piante: Epifite, Liane, Radici tabulari, Bromelie, Orchidee, Strangolatori, Mangrovie
-Animali: Giaguaro, Bradipo, Tucano, Orango, Rane velenose, Formiche tagliafoglie, Gorilla
+Animali: Giaguaro, Bradipo, Tucano, Orango, Rane velenose, Formiche tagliafoglie, Gorilla, Tapiro della Malesia
 Perché tante specie: Ipotesi di Janzen-Connell, Gradiente latitudinale di diversità, Rifugi pleistocenici, Disturbo intermedio
 Popoli e minacce: Popoli indigeni, Terra preta, Deforestazione, Miniere illegali, Punto di non ritorno dell'Amazzonia
 
@@ -109,11 +109,11 @@ Cosa la mantiene: Incendi, Pascolamento, Termiti, Equilibrio tra alberi ed erba,
 Minacce: Bracconaggio, Sovrapascolo, Desertificazione, Conversione in campi
 
 ## Deserto
-Tipi: Deserti caldi, Deserti freddi, Deserti costieri, Deserti di ombra pluviometrica, Deserti polari
+Tipi: Deserti caldi, Deserti freddi, Deserti costieri, Deserti di ombra pluviometrica, Deserti polari, Deserti e macchia xerofila
 Luoghi: Sahara, Gobi, Atacama, Namib, Kalahari, Sonora, Deserto Arabico, Antartide
 Condizioni: Aridità, Escursione termica, Evaporazione, Piogge irregolari, Suoli salini
 Piante: Succulente, Cactus, Piante effimere, Radici profonde, Welwitschia, Metabolismo CAM
-Animali: Dromedario, Fennec, Scorpioni, Ratti canguro, Coleottero del Namib, Vipera della sabbia, Cammello battriano
+Animali: Dromedario, Fennec, Scorpioni, Ratti canguro, Coleottero del Namib, Vipera della sabbia, Cammello battriano, Addax
 Paesaggi e vita: Oasi, Dune, Wadi, Croste biologiche, Fioritura del deserto
 Rischi: Desertificazione, Prelievo di falda, Tempeste di polvere, Grande muraglia verde
 
@@ -187,7 +187,7 @@ Dibattiti: Obiettivo 30x30, Parchi sulla carta, Conservazione-fortezza, Land spa
 Tipi: Reintroduzione in natura, Ripopolamento, Traslocazione, Colonizzazione assistita, Rewilding
 Preparazione: Allevamento in cattività, Studio di fattibilità, Scelta dei fondatori, Quarantena, Addestramento al rilascio
 Rilascio: Rilascio duro, Rilascio graduale, Radiocollari, Monitoraggio dopo il rilascio, Fedeltà al sito
-Animali tornati: Lupi a Yellowstone, Castoro europeo, Bisonte europeo, Orso bruno in Trentino, Gipeto, Cavallo di Przewalski, Orice d'Arabia
+Animali tornati: Lupi a Yellowstone, Castoro europeo, Bisonte europeo, Orso bruno in Trentino, Gipeto, Cavallo di Przewalski, Orice d'Arabia, Cervo di padre David
 Convivenza: Conflitto uomo-fauna, Indennizzi agli allevatori, Cani da guardiania, Accettazione sociale
 
 ## Restauro ecologico
@@ -208,7 +208,7 @@ Progetti: Da Yellowstone allo Yukon, Cintura verde europea, Corridoio mesoameric
 
 ## Inquinamento
 Aria: Particolato, Ossidi di azoto, Ozono troposferico, Anidride solforosa, Smog, Monossido di carbonio
-Acqua: Nitrati, Metalli pesanti, Petrolio in mare, Residui di farmaci, Microplastiche, Acque reflue
+Acqua: Nitrati, Metalli pesanti, Petrolio in mare, Residui di farmaci, Microplastiche, Acque reflue, Inquinamento idrico
 Suolo: Pesticidi, Diossine, PFAS, Amianto, Siti contaminati
 Altre forme: Inquinamento acustico, Inquinamento luminoso, Inquinamento termico, Inquinamento radioattivo, Odori
 Effetti: Buco dell'ozono, Piogge acide, Eutrofizzazione, Biomagnificazione, Malattie respiratorie, Interferenti endocrini
@@ -252,16 +252,28 @@ Critiche: Peso del carbonio nel calcolo, Limiti dell'indicatore, Responsabilità
 Tipi: Foresta decidua temperata, Foresta di conifere, Foresta mista, Foresta pluviale temperata, Foresta mediterranea
 Foreste tropicali: Foresta tropicale umida, Foresta tropicale secca, Conifere tropicali
 Struttura: Volta arborea, Sottobosco, Lettiera, Boschetto, Foresta vetusta
-Vita: Querce, Faggio, Cervo, Cinghiale, Picchi
+Vita: Querce, Faggio, Cervo, Cinghiale, Picchi, Cervo dalla coda bianca, Cervo sika
 
 ## Prateria
 Tipi: Prateria temperata, Savana tropicale, Prateria montana, Prateria allagata, Steppa
 Arbusteti: Arbusteto, Chaparral, Fynbos, Brughiera, Zone aride
-Animali: Bisonte americano, Saiga, Cane della prateria, Antilocapra
+Animali: Bisonte americano, Saiga, Cane della prateria, Antilocapra, Onagro, Guanaco, Mara
 Cosa la mantiene: Pascolamento, Incendi, Siccità, Suoli neri
 
 ## Ecosistemi marini
-Ambienti: Zona neritica, Oceano aperto, Zona intertidale, Abissi, Superficie oceanica
+Ambienti: Zona neritica, Oceano aperto, Zona intertidale, Abissi, Superficie oceanica, Ecosistema acquatico
 Coste: Ecosistema costiero, Foresta di mangrovie, Barriera corallina, Praterie marine, Palude salmastra
-Vita: Plancton, Necton, Benthos, Neuston
+Vita: Plancton, Necton, Benthos, Neuston, Animali acquatici
 Condizioni: Habitat marino, Microstrato superficiale, Salinità, Luce
+
+## Fondamenti dell'ecologia
+Livelli di organizzazione: Popolazione, Comunità ecologica, Ecosistema, Bioma, Biosfera
+Discipline: Ecologia microbica, Ecologia urbana, Ecologia del paesaggio, Ecologia comportamentale, Ecologia teorica, Macroecologia, Ecologia umana, Agroecologia
+Ambiente e relazioni: Ambiente naturale, Interazioni biologiche, Fattori abiotici, Fattori biotici
+Studio e conservazione: Studi ambientali, Biologia della conservazione, Fitosociologia, Biogeografia, Ricerca ecologica a lungo termine
+Grandi idee: Ipotesi Gaia, Equilibrio della natura, Superorganismo
+
+## Regioni biogeografiche
+Ecozone: Ecozona paleartica, Ecozona neartica, Ecozona neotropicale, Ecozona afrotropicale, Ecozona indomalese, Ecozona australasiana, Ecozona oceaniana, Ecozona antartica
+Confini e suddivisioni: Linea di Wallace, Wallacea, Ecoregione, Regni floristici
+Distribuzione delle specie: Endemismo, Specie cosmopolite, Areale disgiunto, Specie relitte, Dispersione biologica

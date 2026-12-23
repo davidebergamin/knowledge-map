@@ -1,5 +1,6 @@
 	Ecologia	Ecology	Ecologia	Ecology	ok
 	Ecosistemi:	Ecosystems			ok
+	Fondamenti dell'ecologia	Foundations of ecology	Ecologia	Ecology	ok
 	Catena alimentare	Food chain	Catena alimentare	Food chain	ok
 	Ciclo dei nutrienti	Nutrient cycle		Nutrient cycle	ok
 	Flusso di energia	Energy flow	Energetica degli ecosistemi	Energy flow (ecology)	ok
@@ -23,6 +24,7 @@
 	Prateria	Grassland	Prateria	Grassland	ok
 	Ecosistemi marini	Marine ecosystem		Marine ecosystem	ok
 	Biodiversità:	Biodiversity			ok
+	Regioni biogeografiche	Biogeographic realms	Ecozona	Biogeographic realm	ok
 	Punti caldi di biodiversità	Biodiversity hotspots	Punto caldo di biodiversità	Biodiversity hotspot	ok
 	Specie a rischio	Threatened species	Specie a rischio	Threatened species	ok
 	Estinzione	Extinction	Estinzione	Extinction	ok
@@ -241,6 +243,7 @@ Successione ecologica	Eruzioni vulcaniche	Volcanic eruptions	Eruzione vulcanica	
 Successione ecologica	Alluvioni	Floods	Inondazione	Flood	ok
 Successione ecologica	Ipotesi del disturbo intermedio	Intermediate disturbance hypothesis		Intermediate disturbance hypothesis	ok
 Successione ecologica	Dinamica dei vuoti	Gap dynamics		Gap dynamics	ok
+Successione ecologica	Disturbo ecologico	Disturbance	Disturbo (ecologia)	Disturbance (ecology)	ok
 Successione ecologica	Casi studiati:	Case studies			ok
 Successione ecologica	Krakatoa	Krakatoa	Krakatoa	Krakatoa	ok
 Successione ecologica	Surtsey	Surtsey	Surtsey	Surtsey	ok
@@ -392,6 +395,8 @@ Simbiosi	Pesci pulitori	Cleaner fish		Cleaner fish	ok
 Simbiosi	Paguro e attinia	Hermit crab and sea anemone	Paguroidea	Hermit crab	ok
 Simbiosi	Bufaghe	Oxpeckers	Buphagus	Oxpecker	ok
 Simbiosi	Formiche e afidi	Ants and aphids	Mirmecofilia	Myrmecophily	ok
+Simbiosi	Ghiozzi pulitori	Cleaner gobies		Elacatinus	ok
+Simbiosi	Carapidi	Pearlfish	Carapidae	Pearlfish	ok
 Simbiosi	Con i microbi:	With microbes			ok
 Simbiosi	Coralli e zooxantelle	Corals and zooxanthellae	Zooxantelle	Zooxanthellae	ok
 Simbiosi	Licheni	Lichens	Lichene	Lichen	ok
@@ -449,13 +454,14 @@ Specie invasive	Eradicazione	Eradication		Eradication of suffering	ok
 Specie invasive	Controllo biologico	Biological control	Lotta biologica	Biological pest control	ok
 Specie invasive	Allerta precoce	Early warning	Sistema preventivo di allerta	Early warning system	ok
 Specie invasive	Lista delle specie invasive	Invasive species list	Cento specie invasive più dannose al mondo	100 of the World's Worst Invasive Alien Species	ok
-Foresta pluviale	Dove:	Where			ok
+Foresta pluviale	Tipi e luoghi:	Types and places			ok
 Foresta pluviale	Amazzonia	Amazon		Amazon rainforest	ok
 Foresta pluviale	Bacino del Congo	Congo Basin	Bacino del fiume Congo	Congo Basin	ok
 Foresta pluviale	Sud-est asiatico	Southeast Asia	Sud-est asiatico	Southeast Asia	ok
 Foresta pluviale	Nuova Guinea	New Guinea	Nuova Guinea	New Guinea	ok
 Foresta pluviale	Madagascar	Madagascar	Madagascar	Madagascar	ok
 Foresta pluviale	Foresta pluviale temperata	Temperate rainforest	Foresta pluviale temperata	Temperate rainforest	ok
+Foresta pluviale	Foresta pluviale tropicale	Tropical rainforest	Foresta pluviale tropicale	Tropical rainforest	ok
 Foresta pluviale	Strati:	Layers			ok
 Foresta pluviale	Strato emergente	Emergent layer	Foresta pluviale	Rainforest	ok
 Foresta pluviale	Volta arborea	Canopy	Canopia	Canopy (botany)	ok
@@ -483,6 +489,7 @@ Foresta pluviale	Orango	Orangutan	Pongo (zoologia)	Orangutan	ok
 Foresta pluviale	Rane velenose	Poison frogs	Dendrobatidae	Poison dart frog	ok
 Foresta pluviale	Formiche tagliafoglie	Leafcutter ants		Leafcutter ant	ok
 Foresta pluviale	Gorilla	Gorilla	Gorilla	Gorilla	ok
+Foresta pluviale	Tapiro della Malesia	Malayan tapir	Acrocodia indica	Malayan tapir	ok
 Foresta pluviale	Perché tante specie:	Why so many species			ok
 Foresta pluviale	Ipotesi di Janzen-Connell	Janzen-Connell hypothesis		Janzen–Connell hypothesis	ok
 Foresta pluviale	Gradiente latitudinale di diversità	Latitudinal diversity gradient		Latitudinal gradients in species diversity	ok
@@ -546,6 +553,7 @@ Deserto	Deserti freddi	Cold deserts	Clima desertico	Desert climate	ok
 Deserto	Deserti costieri	Coastal deserts	Deserto	Desert	ok
 Deserto	Deserti di ombra pluviometrica	Rain shadow deserts	Ombra pluviometrica	Rain shadow	ok
 Deserto	Deserti polari	Polar deserts	Deserto polare	Polar desert	ok
+Deserto	Deserti e macchia xerofila	Deserts and xeric shrublands	Deserti e macchia xerofila	Deserts and xeric shrublands	ok
 Deserto	Luoghi:	Places			ok
 Deserto	Sahara	Sahara	Deserto del Sahara	Sahara	ok
 Deserto	Gobi	Gobi	Deserto del Gobi	Gobi Desert	ok
@@ -576,6 +584,7 @@ Deserto	Ratti canguro	Kangaroo rats		Kangaroo rat	ok
 Deserto	Coleottero del Namib	Namib beetle		Stenocara gracilipes	ok
 Deserto	Vipera della sabbia	Horned viper		Cerastes	ok
 Deserto	Cammello battriano	Bactrian camel	Camelus bactrianus	Bactrian camel	ok
+Deserto	Addax	Addax	Addax nasomaculatus	Addax	ok
 Deserto	Paesaggi e vita:	Landscapes and life			ok
 Deserto	Oasi	Oasis	Oasi	Oasis	ok
 Deserto	Dune	Dunes	Duna	Dune	ok
@@ -937,6 +946,7 @@ Reintroduzione	Orso bruno in Trentino	Brown bear in Trentino	Ursus arctos	Brown 
 Reintroduzione	Gipeto	Bearded vulture	Gypaetus barbatus	Bearded vulture	ok
 Reintroduzione	Cavallo di Przewalski	Przewalski's horse	Equus ferus przewalskii	Przewalski's horse	ok
 Reintroduzione	Orice d'Arabia	Arabian oryx	Oryx leucoryx	Arabian oryx	ok
+Reintroduzione	Cervo di padre David	Père David's deer	Elaphurus davidianus	Père David's deer	ok
 Reintroduzione	Convivenza:	Coexistence			ok
 Reintroduzione	Conflitto uomo-fauna	Human-wildlife conflict		Human–wildlife conflict	ok
 Reintroduzione	Indennizzi agli allevatori	Compensation for farmers		Human–wildlife conflict	ok
@@ -1027,6 +1037,7 @@ Inquinamento	Petrolio in mare	Oil at sea	Disastro petrolifero	Oil spill	ok
 Inquinamento	Residui di farmaci	Drug residues		Environmental impact of pharmaceuticals and personal care products	ok
 Inquinamento	Microplastiche	Microplastics	Microplastica	Microplastics	ok
 Inquinamento	Acque reflue	Wastewater	Acque reflue	Wastewater	ok
+Inquinamento	Inquinamento idrico	Water pollution	Inquinamento idrico	Water pollution	ok
 Inquinamento	Suolo:	Soil			ok
 Inquinamento	Pesticidi	Pesticides	Pesticida	Pesticide	ok
 Inquinamento	Diossine	Dioxins	Diossine	Dioxins and dioxin-like compounds	ok
@@ -1251,6 +1262,8 @@ Foresta temperata	Faggio	Beech	Fagus	Beech	ok
 Foresta temperata	Cervo	Red deer	Cervus elaphus	Red deer	ok
 Foresta temperata	Cinghiale	Wild boar	Sus scrofa	Wild boar	ok
 Foresta temperata	Picchi	Woodpecker	Picidae	Woodpecker	ok
+Foresta temperata	Cervo dalla coda bianca	White-tailed deer	Odocoileus virginianus	White-tailed deer	ok
+Foresta temperata	Cervo sika	Sika deer	Cervus nippon	Sika deer	ok
 Prateria	Tipi:	Types			ok
 Prateria	Prateria temperata	Temperate grasslands, savannas, and shrublands	Praterie, savane e macchie temperate	Temperate grasslands, savannas, and shrublands	ok
 Prateria	Savana tropicale	Tropical and subtropical grasslands, savannas, and shrublands	Praterie, savane e macchie tropicali e subtropicali	Tropical and subtropical grasslands, savannas, and shrublands	ok
@@ -1268,6 +1281,9 @@ Prateria	Bisonte americano	American bison	Bison bison	American bison	ok
 Prateria	Saiga	Saiga antelope	Saiga tatarica	Saiga antelope	ok
 Prateria	Cane della prateria	Prairie dog	Cynomys	Prairie dog	ok
 Prateria	Antilocapra	Pronghorn	Antilocapra americana	Pronghorn	ok
+Prateria	Onagro	Onager	Equus hemionus	Onager	ok
+Prateria	Guanaco	Guanaco	Lama guanicoe	Guanaco	ok
+Prateria	Mara	Mara		Mara (mammal)	ok
 Prateria	Cosa la mantiene:	What maintains it			ok
 Prateria	Pascolamento	Grazing		Grazing	ok
 Prateria	Incendi	Wildfire	Incendio boschivo	Wildfire	ok
@@ -1279,6 +1295,7 @@ Ecosistemi marini	Oceano aperto	Pelagic zone	Dominio pelagico	Pelagic zone	ok
 Ecosistemi marini	Zona intertidale	Intertidal zone	Piano mesolitorale	Intertidal zone	ok
 Ecosistemi marini	Abissi	Deep sea		Deep sea	ok
 Ecosistemi marini	Superficie oceanica	Ocean surface ecosystem		Ocean surface ecosystem	ok
+Ecosistemi marini	Ecosistema acquatico	Aquatic ecosystem		Aquatic ecosystem	ok
 Ecosistemi marini	Coste:	Coasts			ok
 Ecosistemi marini	Ecosistema costiero	Marine coastal ecosystem	Ecosistema marino costiero	Marine coastal ecosystem	ok
 Ecosistemi marini	Foresta di mangrovie	Mangrove forest		Mangrove forest	ok
@@ -1290,8 +1307,59 @@ Ecosistemi marini	Plancton	Plankton	Plancton	Plankton	ok
 Ecosistemi marini	Necton	Nekton	Necton	Nekton	ok
 Ecosistemi marini	Benthos	Benthos	Benthos	Benthos	ok
 Ecosistemi marini	Neuston	Neuston	Neuston	Neuston	ok
+Ecosistemi marini	Animali acquatici	Aquatic animals		Aquatic animal	ok
 Ecosistemi marini	Condizioni:	Conditions			ok
 Ecosistemi marini	Habitat marino	Marine habitat		Marine habitat	ok
 Ecosistemi marini	Microstrato superficiale	Sea surface microlayer		Sea surface microlayer	ok
 Ecosistemi marini	Salinità	Salinity	Salinità	Salinity	ok
 Ecosistemi marini	Luce	Sunlight		Sunlight	ok
+Fondamenti dell'ecologia	Livelli di organizzazione:	Levels of organization			ok
+Fondamenti dell'ecologia	Popolazione	Population	Popolazione biologica	Population (biology)	ok
+Fondamenti dell'ecologia	Comunità ecologica	Community		Community (ecology)	ok
+Fondamenti dell'ecologia	Ecosistema	Ecosystem	Ecosistema	Ecosystem	ok
+Fondamenti dell'ecologia	Bioma	Biome	Bioma	Biome	ok
+Fondamenti dell'ecologia	Biosfera	Biosphere	Biosfera	Biosphere	ok
+Fondamenti dell'ecologia	Discipline:	Disciplines			ok
+Fondamenti dell'ecologia	Ecologia microbica	Microbial ecology	Ecologia microbica	Microbial ecology	ok
+Fondamenti dell'ecologia	Ecologia urbana	Urban ecology	Ecologia urbana e sociale	Urban ecology	ok
+Fondamenti dell'ecologia	Ecologia del paesaggio	Landscape ecology	Ecologia del paesaggio	Landscape ecology	ok
+Fondamenti dell'ecologia	Ecologia comportamentale	Behavioral ecology	Ecologia comportamentale	Behavioral ecology	ok
+Fondamenti dell'ecologia	Ecologia teorica	Theoretical ecology		Theoretical ecology	ok
+Fondamenti dell'ecologia	Macroecologia	Macroecology		Macroecology	ok
+Fondamenti dell'ecologia	Ecologia umana	Human ecology	Ecologia umana	Human ecology	ok
+Fondamenti dell'ecologia	Agroecologia	Agroecology	Agroecologia	Agroecology	ok
+Fondamenti dell'ecologia	Ambiente e relazioni:	Environment and relationships			ok
+Fondamenti dell'ecologia	Ambiente naturale	Natural environment	Ambiente (ecologia)	Natural environment	ok
+Fondamenti dell'ecologia	Interazioni biologiche	Biological interactions	Interazione biologica	Biological interaction	ok
+Fondamenti dell'ecologia	Fattori abiotici	Abiotic factors		Abiotic component	ok
+Fondamenti dell'ecologia	Fattori biotici	Biotic factors		Biotic material	ok
+Fondamenti dell'ecologia	Studio e conservazione:	Study and conservation			ok
+Fondamenti dell'ecologia	Studi ambientali	Environmental studies		Environmental studies	ok
+Fondamenti dell'ecologia	Biologia della conservazione	Conservation biology	Biologia della conservazione	Conservation biology	ok
+Fondamenti dell'ecologia	Fitosociologia	Phytosociology	Fitosociologia	Phytosociology	ok
+Fondamenti dell'ecologia	Biogeografia	Biogeography	Biogeografia	Biogeography	ok
+Fondamenti dell'ecologia	Ricerca ecologica a lungo termine	Long-term ecological research		Long Term Ecological Research Network	ok
+Fondamenti dell'ecologia	Grandi idee:	Big ideas			ok
+Fondamenti dell'ecologia	Ipotesi Gaia	Gaia hypothesis	Ipotesi Gaia	Gaia hypothesis	ok
+Fondamenti dell'ecologia	Equilibrio della natura	Balance of nature	Equilibrio naturale	Balance of nature	ok
+Fondamenti dell'ecologia	Superorganismo	Superorganism	Superorganismo	Superorganism	ok
+Regioni biogeografiche	Ecozone:	Realms			ok
+Regioni biogeografiche	Ecozona paleartica	Palearctic realm	Ecozona paleartica	Palearctic realm	ok
+Regioni biogeografiche	Ecozona neartica	Nearctic realm	Ecozona neartica	Nearctic realm	ok
+Regioni biogeografiche	Ecozona neotropicale	Neotropical realm	Ecozona neotropicale	Neotropical realm	ok
+Regioni biogeografiche	Ecozona afrotropicale	Afrotropical realm	Ecozona afrotropicale	Afrotropical realm	ok
+Regioni biogeografiche	Ecozona indomalese	Indomalayan realm	Ecozona indomalese	Indomalayan realm	ok
+Regioni biogeografiche	Ecozona australasiana	Australasian realm	Ecozona australasiana	Australasian realm	ok
+Regioni biogeografiche	Ecozona oceaniana	Oceanian realm	Ecozona oceaniana	Oceanian realm	ok
+Regioni biogeografiche	Ecozona antartica	Antarctic realm	Ecozona antartica	Antarctic realm	ok
+Regioni biogeografiche	Confini e suddivisioni:	Boundaries and subdivisions			ok
+Regioni biogeografiche	Linea di Wallace	Wallace Line	Linea di Wallace	Wallace Line	ok
+Regioni biogeografiche	Wallacea	Wallacea	Wallacea	Wallacea	ok
+Regioni biogeografiche	Ecoregione	Ecoregion	Ecoregione	Ecoregion	ok
+Regioni biogeografiche	Regni floristici	Floristic kingdoms	Regno floristico	Phytochorion	ok
+Regioni biogeografiche	Distribuzione delle specie:	Species distribution			ok
+Regioni biogeografiche	Endemismo	Endemism	Endemismo	Endemism	ok
+Regioni biogeografiche	Specie cosmopolite	Cosmopolitan species	Distribuzione cosmopolita	Cosmopolitan distribution	ok
+Regioni biogeografiche	Areale disgiunto	Disjunct distribution	Distribuzione disgiunta	Disjunct distribution	ok
+Regioni biogeografiche	Specie relitte	Relict species	Specie relitta	Relict (biology)	ok
+Regioni biogeografiche	Dispersione biologica	Biological dispersal	Dispersione (biologia)	Biological dispersal	ok

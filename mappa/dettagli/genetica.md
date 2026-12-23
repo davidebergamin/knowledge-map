@@ -20,8 +20,8 @@ Famiglie di geni: Geni ortologhi, Geni paraloghi, Pseudogeni, Geni housekeeping,
 Struttura: Centromero, Telomero, Cromatidi fratelli, Braccio corto, Braccio lungo, Cinetocore
 Forme: Metacentrico, Submetacentrico, Acrocentrico, Telocentrico
 Corredo: Cariotipo, Cromosomi omologhi, Autosomi, Cromosomi sessuali, Diploidia, Aploidia, Poliploidia
-Ricombinazione: Crossing-over, Associazione genica, Mappa genetica, Centimorgan, Giunzione di Holliday
-Anomalie: Trisomia, Monosomia, Delezione, Duplicazione, Inversione, Traslocazione
+Ricombinazione: Crossing-over, Associazione genica, Mappa genetica, Centimorgan, Giunzione di Holliday, Ricombinazione genetica, Conversione genica
+Anomalie: Trisomia, Monosomia, Delezione, Duplicazione, Inversione, Traslocazione, Aberrazione cromosomica, Traslocazione robertsoniana
 Cromosomi particolari: Cromosomi politenici, Cromosomi a spazzola, Corpo di Barr, Cromosoma batterico, Cromosomi B, Cromosoma Philadelphia
 Osservarli: Bandeggio cromosomico, Ibridazione fluorescente in situ, Citogenetica, Cariotipo spettrale
 
@@ -89,14 +89,15 @@ Negli eucarioti: Fattori di trascrizione, Enhancer, Silencer, Complesso mediator
 Dopo la trascrizione: Stabilità dell'mRNA, MicroRNA, Decadimento mediato da nonsenso, Controllo della traduzione, Degradazione delle proteine
 Schemi: Geni housekeeping, Espressione tessuto-specifica, Geni Hox, Rete di regolazione genica, Rumore dell'espressione genica
 Misurarla: Northern blot, RT-PCR, Microarray, RNA-Seq, Gene reporter, Ibridazione in situ
+Modifiche dell'RNA: Epitrascrittoma, N6-metiladenosina, Editing dell'RNA, Cappuccio al 5'
 
 ## Epigenetica
 Metilazione del DNA: 5-metilcitosina, Isole CpG, DNA metiltransferasi, Demetilazione, Enzimi TET
-Istoni: Acetilazione degli istoni, Metilazione degli istoni, Istone deacetilasi, Codice istonico, Varianti istoniche
+Istoni: Acetilazione degli istoni, Metilazione degli istoni, Istone deacetilasi, Codice istonico, Varianti istoniche, Metiltransferasi degli istoni, Acetiltransferasi degli istoni
 Cromatina: Eucromatina, Eterocromatina, Rimodellamento della cromatina, Proteine Polycomb, Proteine Trithorax, Epigenoma, Epigenomica
 Fenomeni: Inattivazione del cromosoma X, Imprinting genomico, Paramutazione, Variegazione per effetto di posizione, Eredità epigenetica transgenerazionale
 Ambiente: Alimentazione, Stress, Studi sui gemelli, Carestia olandese del 1944, Vernalizzazione
-Usi medici: Epigenetica dei tumori, Orologio epigenetico, Farmaci epigenetici, Riprogrammazione cellulare
+Usi medici: Epigenetica dei tumori, Orologio epigenetico, Farmaci epigenetici, Riprogrammazione cellulare, Inibitori delle istone deacetilasi, Azacitidina
 
 ## Interferenza a RNA
 Molecole: Small interfering RNA, MicroRNA, Piwi-interacting RNA, RNA a doppio filamento, Short hairpin RNA
@@ -135,6 +136,7 @@ Modelli: Modello a isola, Modello stepping stone, Metapopolazione, Cline
 Misure: Indice di fissazione, Tasso di migrazione, Struttura di popolazione, Test di assegnazione
 Effetti: Omogeneizzazione delle popolazioni, Salvataggio genetico, Inquinamento genetico, Zona ibrida, Mescolanza genetica
 Esempi: Geni neanderthaliani, Lupo e cane, Colture e piante selvatiche, Trasferimento di plasmidi
+Conservazione: Genetica della conservazione, Filogeografia, Vortice di estinzione, Genetica del paesaggio
 
 ## Genetica delle popolazioni umane
 Migrazioni: Uscita dall'Africa, Popolamento delle Americhe, Popolamento del Pacifico, Espansione neolitica, Espansione bantu
@@ -154,11 +156,11 @@ Limiti e regole: Riprogrammazione incompleta, Invecchiamento dei cloni, Divieto 
 
 ## CRISPR
 Origine batterica: Sequenze CRISPR, Spaziatori, Geni cas, Immunità dei batteri, Batteriofagi
-Componenti: Cas9, RNA guida, Sequenza PAM, Cas12, Cas13, TracrRNA
+Componenti: Cas9, RNA guida, Sequenza PAM, Cas12, Cas13, TracrRNA, RNA guida singolo
 Riparazione del taglio: Rottura a doppio filamento, Unione delle estremità non omologhe, Riparazione diretta da omologia, Knockout genico, Inserimento mirato
-Varianti: Editing di basi, Prime editing, Cas9 disattivata, Editing epigenetico, Interferenza CRISPR
-Altri strumenti di editing: Nucleasi a dita di zinco, TALEN, Meganucleasi, Ricombinasi Cre
-Applicazioni: Cura dell'anemia falciforme, Colture modificate, Diagnostica CRISPR, Gene drive, Screening genetici
+Varianti: Editing di basi, Prime editing, Cas9 disattivata, Editing epigenetico, Interferenza CRISPR, Attivazione CRISPR, Trasposoni guidati da CRISPR
+Altri strumenti di editing: Nucleasi a dita di zinco, TALEN, Meganucleasi, Ricombinasi Cre, Integrasi, Trasposone Sleeping Beauty
+Applicazioni: Cura dell'anemia falciforme, Colture modificate, Diagnostica CRISPR, Gene drive, Screening genetici, Perturb-seq
 Rischi e regole: Effetti fuori bersaglio, Editing della linea germinale, Caso He Jiankui, Mosaicismo
 
 ## Organismi geneticamente modificati
@@ -173,8 +175,8 @@ Società e regole: Etichettatura, Protocollo di Cartagena, Coesistenza delle col
 Approcci: Terapia genica in vivo, Terapia genica ex vivo, Terapia genica somatica, Terapia genica germinale, Aggiunta di un gene
 Vettori virali: Virus adeno-associati, Lentivirus, Adenovirus, Retrovirus
 Altri vettori: Nanoparticelle lipidiche, Elettroporazione, DNA nudo, Trasposoni
-Malattie trattate: ADA-SCID, Atrofia muscolare spinale, Emofilia, Amaurosi congenita di Leber, Beta-talassemia, Epidermolisi bollosa
-Terapie: Cellule CAR-T, Zolgensma, Luxturna, Strimvelis, Casgevy
+Malattie trattate: ADA-SCID, Atrofia muscolare spinale, Emofilia, Amaurosi congenita di Leber, Beta-talassemia, Epidermolisi bollosa, Distrofia muscolare di Duchenne
+Terapie: Cellule CAR-T, Zolgensma, Luxturna, Strimvelis, Casgevy, Hemgenix
 Difficoltà: Risposta immunitaria, Mutagenesi inserzionale, Caso Jesse Gelsinger, Costo delle terapie
 
 ## PCR
@@ -219,3 +221,48 @@ Farmaci: Warfarin, Codeina, Clopidogrel, Abacavir, Tamoxifene, Primachina, Isoni
 Bersagli e trasportatori: VKORC1, HLA-B*5701, SLCO1B1, G6PD, DPYD
 Farmaci mirati ai tumori: Trastuzumab, Imatinib, Inibitori di EGFR, Inibitori di PARP
 Pratica: Medicina di precisione, Reazioni avverse ai farmaci, Dose personalizzata, Linee guida CPIC, Farmacogenomica
+
+## Genetica quantitativa
+Basi: Carattere complesso, Modello infinitesimale, Ereditabilità, Correlazione genetica, Interazione gene-ambiente
+Trovare i geni: Locus di un carattere quantitativo, Analisi di linkage, Linkage disequilibrium, Randomizzazione mendeliana, Ereditabilità mancante
+Selezionare: Selezione artificiale, Selezione assistita da marcatori, BLUP
+Comportamento: Genetica del comportamento, Studi sui gemelli, Natura e cultura, Ereditabilità del QI
+
+## Organismi modello
+Microbi: Escherichia coli, Lievito di birra, Neurospora crassa, Bacillus subtilis
+Invertebrati: Drosophila melanogaster, Caenorhabditis elegans, Planarie, Tribolium castaneum
+Vertebrati: Topo da laboratorio, Ratto da laboratorio, Pesce zebra, Xenopus, Macaco rhesus
+Piante: Arabidopsis thaliana, Mais, Tabacco australiano, Physcomitrella patens
+Strumenti genetici: Ceppo consanguineo, Genetica diretta, Sistema GAL4/UAS, Ricombinazione Cre-Lox, Cromosomi bilanciatori
+
+## Omiche
+Genomica: Genomica funzionale, Genomica comparata, Genomica strutturale, Pangenoma, Sintenia, Dimensione del genoma
+Le altre omiche: Trascrittomica, Proteomica, Metabolomica, Lipidomica, Glicomica, Interattomica, Fenomica
+Mappare la regolazione: ATAC-Seq, DNasi-Seq, CUT&RUN, CLIP, Sequenziamento con bisolfito, Profilo dei ribosomi
+Analisi: Gene Ontology, Analisi di arricchimento, Integrazione multi-omica, Browser genomico
+Grandi progetti: Earth BioGenome Project, Progetto GTEx, UK Biobank, The Cancer Genome Atlas, Human Protein Atlas
+
+## Analisi di singole cellule
+Isolare le cellule: Citometria a flusso, Separazione cellulare, Microfluidica a goccioline, Microdissezione laser
+Leggere le molecole: Trascrittomica a singola cellula, Epigenomica a singola cellula, Citometria di massa, Trascrittomica spaziale, Identificatori molecolari unici
+Interpretare i dati: Tipo cellulare, Inferenza di traiettorie, t-SNE, Riduzione della dimensionalità, Human Cell Atlas
+
+## Architettura del genoma
+Livelli: Domini topologici, Cattura della conformazione, Territori cromosomici, Domini associati alla lamina
+Protagonisti: CTCF, Coesina, Condensina, Proteine SMC, Istone H1
+Elementi regolatori: Elementi cis-regolatori, Super-enhancer, Isolatori, Isole CpG
+Fattori di trascrizione: Dito di zinco, Cerniera di leucine, Elica-ansa-elica, Elica-giro-elica, Omeodominio, Fattori pionieri
+
+## Tecniche di biologia molecolare
+Preparare: Estrazione del DNA, Estrazione dell'RNA, Lisi cellulare, Centrifugazione, Precipitazione con etanolo
+Separare: Elettroforesi su gel di agarosio, SDS-PAGE, Elettroforesi in campo pulsato, Cromatografia di affinità
+Trasferire e sondare: Southern blot, Northern blot, Western blot, Sonda di ibridazione
+Interazioni: Immunoprecipitazione, Immunoprecipitazione della cromatina, Saggio del doppio ibrido, Phage display, Saggio di ritardo su gel
+Portare geni nelle cellule: Trasfezione, Elettroporazione, Trasduzione, Coltura cellulare, Cellule HeLa
+Raccolte e librerie: Libreria genomica, Libreria di cDNA, Cromosoma artificiale batterico, Mutagenesi sito-diretta
+
+## Genetica dei tumori
+Geni coinvolti: Oncogeni, Geni oncosoppressori, TP53, KRAS, MYC, Gene RB1
+Come nasce: Cancerogenesi, Ipotesi dei due colpi, Instabilità genomica, Evoluzione clonale, Cromotripsi, Perdita di eterozigosi
+Tumori ereditari: Sindrome di Lynch, Sindrome di Li-Fraumeni, Poliposi adenomatosa familiare, Retinoblastoma, Tumore ereditario di seno e ovaio
+Leggere il tumore: Firme mutazionali, Biopsia liquida, DNA tumorale circolante, Instabilità dei microsatelliti, Letalità sintetica

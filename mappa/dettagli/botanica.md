@@ -9,7 +9,7 @@ Radici di riserva: Radici tuberizzate, Carota, Barbabietola, Rapa, Manioca, Bata
 Alleanze nel suolo: Micorrize, Noduli radicali, Rizosfera, Essudati radicali, Austori
 
 ## Fusto
-Parti: Nodo, Internodo, Gemma apicale, Gemme ascellari, Ramo, Lenticelle
+Parti: Nodo, Internodo, Gemma apicale, Gemme ascellari, Ramo, Lenticelle, Ramoscello
 Struttura interna: Epidermide, Corteccia, Fasci vascolari, Midollo, Stele, Raggi midollari
 Fusto legnoso: Tronco, Alburno, Durame, Sughero, Ritidoma, Anelli di accrescimento
 Forme: Fusto erbaceo, Stipite, Culmo, Scapo, Portamento
@@ -17,7 +17,7 @@ Fusti trasformati: Rizoma, Tubero, Bulbo, Bulbo-tubero, Stolone, Cladodio, Spine
 Come cresce: Crescita primaria, Crescita secondaria, Dominanza apicale, Ramificazione, Piante rampicanti
 
 ## Foglie
-Parti: Lamina fogliare, Picciolo, Guaina fogliare, Stipole, Nervature, Margine fogliare
+Parti: Lamina fogliare, Picciolo, Guaina fogliare, Stipole, Nervature, Margine fogliare, Nervatura principale
 Struttura interna: Cuticola, Mesofillo, Parenchima a palizzata, Parenchima lacunoso, Stomi, Cellule di guardia, Tricomi
 Forme: Foglia semplice, Foglia composta, Foglia lobata, Foglia aghiforme, Squame, Macrofille e microfille
 Disposizione sul fusto: Fillotassi, Foglie alterne, Foglie opposte, Foglie verticillate, Rosetta basale
@@ -33,10 +33,10 @@ Forma e sesso: Simmetria raggiata, Simmetria bilaterale, Fiori ermafroditi, Pian
 Fioritura: Fotoperiodismo, Vernalizzazione, Florigeno, Modello ABC, Antesi
 
 ## Semi
-Parti: Embrione, Cotiledoni, Endosperma, Tegumento seminale, Radichetta, Plumula, Ilo
+Parti: Embrione, Cotiledoni, Endosperma, Tegumento seminale, Radichetta, Plumula, Ilo, Ipocotile
 Come nascono: Ovulo, Doppia fecondazione, Embriogenesi, Maturazione del seme
 Germinazione: Dormienza, Imbibizione, Germinazione epigea, Germinazione ipogea, Scarificazione, Stratificazione, Plantula
-Dispersione: Anemocoria, Zoocoria, Mirmecocoria, Idrocoria, Autocoria, Barocoria
+Dispersione: Anemocoria, Zoocoria, Mirmecocoria, Idrocoria, Autocoria, Barocoria, Rotolacampo
 Riserve: Amido, Oli, Proteine di riserva, Cereali, Legumi
 Conservazione: Banca dei semi, Banca del suolo, Longevità dei semi, Deposito globale di sementi
 
@@ -152,10 +152,10 @@ Ciclo vitale: Sori, Sporangi, Indusio, Spore, Protallo, Anteridi, Archegoni
 Specie note: Felce aquilina, Capelvenere, Felce maschio, Lingua cervina, Felce florida, Salvinia, Azolla, Licopodio
 Storia: Foreste del Carbonifero, Felci con semi, Lepidodendron, Calamites, Formazione del carbone, Progimnosperme, Archaeopteris, Wattieza
 Con l'uomo: Febbre delle felci, Felci ornamentali, Azolla nelle risaie, Germogli commestibili, Polvere di licopodio
-Famiglie: Licopodiacee, Aspleniacee, Driopteridacee, Marattiacee, Salviniali, Ciateali
+Famiglie e generi: Licopodiacee, Aspleniacee, Driopteridacee, Marattiacee, Salviniali, Ciateali, Lygodium, Tempskya
 
 ## Conifere
-Famiglie: Pinacee, Cupressacee, Taxacee, Araucariacee, Podocarpacee
+Famiglie e generi: Pinacee, Cupressacee, Taxacee, Araucariacee, Podocarpacee, Sciadopitys
 Alberi noti: Pino, Abete, Larice, Cedro, Cipresso, Ginepro, Tasso, Sequoia
 Altre gimnosperme: Ginkgo biloba, Cicadee, Gnetofite, Welwitschia, Efedra, Melinjo
 Riproduzione: Coni maschili, Coni femminili, Strobilo, Semi nudi, Polline con sacche aeree, Arillo
@@ -170,7 +170,7 @@ Altre famiglie: Liliacee, Iridacee, Amarillidacee, Ranuncolacee, Fagacee, Betula
 Fiori noti: Tulipano, Giglio, Narciso, Iris, Girasole, Margherita, Viola, Lavanda
 Durata della vita: Piante annuali, Piante biennali, Piante perenni, Arbusti, Alberi
 Origine: Abominevole mistero, Archaefructus, Radiazione del Cretaceo, Coevoluzione con gli insetti
-Classificazione: Sistema di Linneo, Sistema di Cronquist, Classificazione APG, Nomenclatura botanica
+Classificazione: Sistema di Linneo, Sistema di Cronquist, Classificazione APG, Nomenclatura botanica, Embriofite, Spermatofite
 
 ## Orchidee
 Sottofamiglie: Apostasioideae, Vanilloideae, Cypripedioideae, Orchidoideae, Epidendroideae
@@ -184,32 +184,33 @@ Con l'uomo: Vaniglia, Salep, Febbre delle orchidee, Ibridi, Germinazione in vitr
 ## Graminacee
 Cereali: Grano, Riso, Mais, Orzo, Avena, Segale, Sorgo, Miglio
 Altre graminacee: Bambù, Canna da zucchero, Canna comune, Erba mazzolina, Festuca, Loglio, Gramigna, Lacrime di Giobbe
-Struttura: Culmo, Nodi, Guaina fogliare, Ligula, Radice fascicolata, Accestimento
+Struttura: Culmo, Nodi, Guaina fogliare, Ligula, Radice fascicolata, Accestimento, Silice nelle foglie
 Fiore e frutto: Spighetta, Glume, Glumette, Arista, Cariosside, Impollinazione anemofila
-Adattamenti: Fotosintesi C4, Ricrescita dopo il pascolo, Silice nelle foglie, Resistenza al fuoco
-Ambienti: Praterie, Savane, Steppe, Tappeti erbosi, Dune costiere
+Adattamenti e ambienti: Fotosintesi C4, Ricrescita dopo il pascolo, Resistenza al fuoco, Praterie, Savane, Steppe, Tappeti erbosi, Dune costiere
 Domesticazione: Mezzaluna fertile, Teosinte, Perdita della disarticolazione, Grano tenero, Rivoluzione verde
+Generi di graminacee: Oryza, Aristida, Cymbopogon, Miscanthus, Poa, Setaria, Stipa
 
 ## Palme
-Specie note: Palma da cocco, Palma da dattero, Palma da olio, Palma nana, Washingtonia, Areca, Palma da zucchero, Palma reale
+Palme americane: Washingtonia, Palma reale, Palma da cera del Quindío, Roystonea oleracea, Palma regina, Sabal, Serenoa, Washingtonia filifera
+Palme d'Asia e d'Oceania: Palma da cocco, Areca, Palma da zucchero, Palma di Palmira, Palma talipot, Palma da sago, Palma nipa, Salak
+Palme d'Africa e del Mediterraneo: Palma da dattero, Palma da olio, Palma nana, Palma dum, Palma delle Canarie
 Struttura: Stipite, Corona di foglie, Foglie pennate, Foglie palmate, Gemma apicale, Spata, Spadice
 Frutti: Cocco, Dattero, Noce di areca, Açaí, Coco de mer
-Ambienti: Foreste tropicali, Oasi, Coste tropicali, Mangrovie, Macchia mediterranea
 Usi: Olio di palma, Rafia, Rattan, Cuore di palma, Sago, Copra, Vino di palma, Avorio vegetale
-Problemi: Punteruolo rosso, Deforestazione, Ingiallimento letale
+Ambienti e problemi: Foreste tropicali, Oasi, Coste tropicali, Mangrovie, Macchia mediterranea, Punteruolo rosso, Deforestazione, Ingiallimento letale
 
 ## Leguminose
 Legumi alimentari: Fagiolo, Cece, Lenticchia, Pisello, Fava, Soia, Arachide, Lupino
 Foraggere: Erba medica, Trifoglio, Veccia, Lupinella, Sulla
 Alberi e arbusti: Acacia, Robinia, Carrubo, Mimosa, Glicine, Ginestra, Tamarindo, Albero di Giuda
-Struttura: Baccello, Fiore papilionaceo, Foglie composte, Viticci, Cotiledoni di riserva
-Azoto: Rizobi, Noduli radicali, Fissazione dell'azoto, Leghemoglobina, Nitrogenasi
-Usi: Proteine vegetali, Rotazione delle colture, Sovescio, Gomma arabica, Indaco, Liquirizia
-Rischi: Favismo, Lectine, Allergia alle arachidi
+Classificazione e struttura: Baccello, Fiore papilionaceo, Foglie composte, Viticci, Cotiledoni di riserva, Fabali, Papilionoidee, Cesalpinioidee
+Azoto: Rizobi, Noduli radicali, Fissazione dell'azoto, Leghemoglobina, Nitrogenasi, Rotazione delle colture, Sovescio
+Usi e rischi: Proteine vegetali, Gomma arabica, Indaco, Liquirizia, Favismo, Lectine, Allergia alle arachidi, Indigofera
+Acacie: Acacia decurrens, Acacia melanoxylon, Acacia pycnantha, Semi di acacia australiana, Vachellia, Acacia ombrello, Senegalia senegal
 
 ## Rosacee
 Alberi da frutto: Melo, Pero, Pesco, Albicocco, Ciliegio, Susino, Mandorlo, Cotogno
-Piccoli frutti: Fragola, Lampone, Mora di rovo, Camemoro, Rosa canina
+Piccoli frutti: Fragola, Lampone, Mora di rovo, Camemoro, Rosa canina, Dewberry
 Ornamentali: Rosa, Biancospino, Sorbo, Spirea, Cotoneaster, Ciliegio giapponese
 Erbe spontanee: Potentilla, Agrimonia, Alchemilla, Pimpinella, Cariofillata, Olmaria
 Struttura: Ipanzio, Cinque petali, Stami numerosi, Stipole, Aculei
@@ -263,7 +264,7 @@ Trappole ad ascidio: Nepenthes, Sarracenia, Cephalotus follicularis, Darlingtoni
 Trappole adesive: Drosera, Pinguicula, Drosophyllum, Byblis
 Trappole a scatto e a vescica: Dionaea muscipula, Aldrovanda vesiculosa, Utricularia, Genlisea
 Cattura: Nettare, Mucillagine, Peli sensibili, Potenziali d'azione, Pareti scivolose
-Digestione: Enzimi digestivi, Assorbimento dell'azoto, Batteri simbionti, Larve ospiti
+Digestione: Enzimi digestivi, Assorbimento dell'azoto, Batteri simbionti, Larve ospiti, Piante protocarnivore
 Ambienti: Torbiere, Suoli poveri di azoto, Paludi, Montagne tropicali
 Con l'uomo: Coltivazione, Raccolta illegale, Specie minacciate, Piante carnivore nella fantasia
 
@@ -272,7 +273,7 @@ Latifoglie: Quercia, Faggio, Castagno, Betulla, Acero, Frassino, Tiglio, Carpino
 Alberi dei fiumi: Salice, Pioppo, Ontano, Olmo, Platano, Cipresso calvo, Pioppo tremulo, Salice bianco
 Conifere: Pino, Abete bianco, Abete rosso, Larice, Cedro, Cipresso, Abete di Douglas, Podocarpo
 Alberi tropicali: Mogano, Teak, Ebano, Kapok, Baobab, Albero della gomma, Baniano, Palissandro
-Alberi australi: Eucalipto, Araucaria, Faggi australi, Banksia, Casuarina
+Alberi australi: Eucalipto, Araucaria, Faggi australi, Banksia, Casuarina, Afrocarpus
 Parti: Tronco, Corteccia, Chioma, Radici, Anelli di accrescimento
 Con l'uomo: Legname, Arboricoltura, Bonsai, Alberi monumentali, Grafiosi dell'olmo, Quercia da sughero, Acero da zucchero
 
@@ -353,6 +354,7 @@ Parti: Serra, Arboreto, Collezioni sistematiche, Giardino dei semplici, Palmeto,
 Lavoro: Conservazione ex situ, Banca del germoplasma, Scambio di semi, Ricerca tassonomica, Educazione ambientale
 Storia: Orti monastici, Giardini islamici, Cacciatori di piante, Acclimatazione, Cassa di Ward
 Tipi: Giardino alpino, Giardino roccioso, Giardino tropicale, Giardino dei sensi
+Studi botanici: Anatomia vegetale, Morfologia vegetale, Fisiologia vegetale, Fitogeografia, Palinologia, Dendrologia, Paleobotanica, Geobotanica
 
 ## Erbari
 Fare un erbario: Raccolta, Pressatura, Essiccazione, Montaggio sul foglio, Etichetta, Determinazione
@@ -362,3 +364,95 @@ Usi: Tassonomia vegetale, Flore regionali, Studio dei climi passati, DNA antico,
 Grandi raccolte: Erbario di Kew, Erbario di Parigi, Erbario centrale italiano, Erbario di New York, Erbario di Linneo
 Libri illustrati: De materia medica, Herbarium vivae eicones, Erbario di Dürer, Illustrazione botanica, Flora Danica
 Oggi: Erbari digitali, Index Herbariorum, Conservazione dagli insetti, Citizen science
+
+## Specie di conifere
+Pini americani: Pino strobo, Pino ponderosa, Pinus lambertiana, Pinus taeda, Pinus palustris, Pinus elliottii, Pinus longaeva, Pinus contorta
+Pini eurasiatici: Pino d'Aleppo, Pino marittimo, Pino domestico, Pino silvestre, Pino nero, Pino cembro, Pino mugo, Pino loricato
+Abeti: Abete bianco, Abete del Caucaso, Abete balsamico, Abete di Fraser, Abies grandis, Abies concolor, Abete di Spagna, Abete dei Nebrodi
+Pecci: Abete rosso, Peccio di Serbia, Abete di Sitka, Picea engelmannii, Picea glauca, Picea mariana, Picea rubens, Picea pungens
+Cedri larici e tsughe: Cedro del Libano, Cedro dell'Atlante, Cedro dell'Himalaya, Larice europeo, Larice siberiano, Abete di Douglas, Tsuga
+Ginepri: Ginepro comune, Ginepro rosso, Ginepro fenicio, Ginepro della Virginia, Juniperus scopulorum, Ginepro sabina
+Cipressi e sequoie: Cipresso mediterraneo, Cipresso di Monterey, Cipresso di Nootka, Libocedro, Criptomeria, Tuia gigante, Metasequoia, Sequoioidee
+
+## Magnoliidi e ranuncolali
+Ninfeali: Nymphaea, Loto bianco d'Egitto, Loto blu d'Egitto, Nymphaea thermarum, Victoria, Nannufaro
+Laurali: Lauracee, Lauro, Foglia di alloro, Sassofrasso, Albero della canfora, Cannella di Ceylon, Avocado Hass
+Magnoliali: Magnoliacee, Magnolia, Liriodendro, Annonacee, Graviola, Annona squamosa, Ylang-ylang, Albero della noce moscata
+Piperali: Piper, Pepe lungo, Peperomia, Aristolochia
+Ranuncolacee: Cumino nero, Aconito, Aquilegia, Elleboro, Delphinium, Clematide
+Papaveracee e berberidacee: Papaveracee, Papavero da oppio, Celidonia, Berberidacee, Crespino
+Proteali: Proteacee, Protea, Grevillea, Banksia, Nelumbo, Platano
+
+## Famiglie di monocotiledoni
+Asparagali: Asparagacee, Iridacee, Asfodelacee, Allium, Galanthus, Narciso dei poeti, Phalaenopsis amabilis
+Liliali e ordini vicini: Liliacee, Colchico, Melantiacee, Smilax, Dioscoreacee, Pandanacee
+Alismatali e acorali: Acorus, Aracee, Aro titano, Gigaro, Zantedeschia, Alismatacee
+Poali: Poali, Ciperacee, Giuncacee, Bromeliacee, Puya, Tillandsia usneoides, Lisca maggiore
+Commelinali: Commelinali, Commelinacee, Commelina, Tradescantia, Pontederiacee
+Zingiberali: Zingiberacee, Musacee, Marantacee, Eliconia, Cardamomo verde, Grani del paradiso, Alligator pepper
+Banane: Musa acuminata, Musa balbisiana, Banana fe'i, Banana Cavendish, Gros Michel, Banana rossa, Banana saba, Banana Blue Java
+
+## Cariofillali
+Amarantacee: Amarantacee, Quinoa, Beta vulgaris, Salicornia, Celosia
+Poligonacee: Poligonacee, Acetosa, Romice, Grano saraceno, Rabarbaro
+Cariofillacee: Cariofillacee, Dianthus, Saponaria, Silene, Gypsophila
+Cactacee e aizoacee: Cactacee, Aizoacee, Portulaca, Fico degli Ottentotti
+Droseracee e nepenti: Droseracee, Drosera, Nepenthes
+Fitolaccacee e nictaginacee: Fitolacca, Nictaginacee, Bella di notte, Bougainvillea
+
+## Rosali
+Rosacee selvatiche e coltivate: Prunus, Malus, Pyrus, Sorbus, Crataegus, Rubus, Polylepis
+Moracee: Moracee, Ficus, Ficus benghalensis, Ficus religiosa, Gelso bianco, Artocarpus, Noce maya, Arancio degli Osagi
+Olmi: Olmacee, Olmo campestre, Olmo montano, Olmo bianco, Olmo americano, Olmo siberiano, Zelkova
+Cannabacee: Cannabacee, Cannabis sativa, Cannabis indica, Cannabis ruderalis, Luppolo comune, Bagolaro
+Urticacee: Urticacee, Ortica comune, Parietaria, Ramiè, Cecropia
+Ramnacee ed eleagnacee: Ramnacee, Giuggiolo, Ceanothus, Eleagnacee, Olivello spinoso
+
+## Malpighiali e mirtali
+Salicacee: Salicacee, Pioppo nero, Pioppo bianco, Pioppo tremulo americano, Populus trichocarpa, Salice piangente, Salice nero americano
+Euforbiacee: Euforbiacee, Euphorbia, Ricino, Hevea brasiliensis, Jatropha, Mancinella
+Passiflore iperici e violacee: Malpighiali, Hypericum, Passiflora, Violacee, Linacee, Rizoforacee, Pianta della coca, Rafflesia arnoldii
+Mirtacee: Mirtacee, Mirto, Eucalyptus, Melaleuca, Metrosideros, Feijoa, Jabuticaba
+Onagracee e melastomatacee: Melastomatacee, Onagracee, Fuchsia, Enotera, Litracee, Combretacee
+
+## Sapindali
+Sapindacee: Sapindacee, Ippocastano, Rambutan, Longan, Ackee, Guaranà, Sapindus
+Aceri: Acero di monte, Acero riccio, Acero campestre, Acero rosso, Acero saccarino, Acero da zucchero, Acero palmato, Acero negundo
+Rutacee: Rutacee, Citrus, Ruta, Frassinella, Zanthoxylum, Sansho
+Anacardiacee: Anacardiacee, Pistacia, Lentisco, Terebinto, Sommacco, Schinus, Toxicodendron, Marula
+Meliacee e simarubacee: Meliacee, Swietenia, Neem, Albero dei rosari, Simarubacee, Ailanto
+Burseracee: Burseracee, Boswellia, Commiphora, Palo santo
+
+## Brassicali e malvali
+Brassicacee: Brassica oleracea, Brassica rapa, Choy sum, Bomdong, Piante di senape, Crescione inglese, Crescione d'acqua, Arabetta comune
+Capperi papaie e nasturzi: Capparacee, Caricacee, Moringa, Tropaeolum, Reseda
+Malvacee: Malvacee, Hibiscus, Tiglio, Baobab africano, Kapok, Albero del cacao, Noce di cola
+Cotoni: Gossypium, Gossypium arboreum, Gossypium hirsutum, Gossypium barbadense, Gossypium herbaceum
+Dipterocarpacee e cistacee: Dipterocarpacee, Sal, Cistacee, Cisto, Timeleacee
+
+## Lamiali e solanali
+Lamiacee: Lamiali, Menta piperita, Menta verde, Maggiorana, Issopo, Chia, Melissa, Patchouli
+Oleacee: Oleacee, Fraxinus, Ligustro, Forsythia, Gelsomino comune, Gelsomino d'Arabia, Osmanto odoroso
+Scrofulariacee e affini: Plantaginacee, Scrofulariacee, Orobancacee, Verbenacee, Bignoniacee, Acantacee, Gesneriacee, Pedaliacee
+Boraginacee: Boraginacee, Consolida maggiore, Eliotropio, Echium
+Genzianali: Genzianacee, Rubiacee, Coffea, Cinchona, Ixora, Apocinacee, Loganiacee
+Solanacee: Solanacee, Solanum, Nicotiana, Mandragora, Stramonio, Capsicum, Petunia, Goji
+Convolvulacee: Convolvulacee, Ipomoea, Vilucchio, Cuscuta
+
+## Asterali ed ericali
+Asteracee: Asterali, Helianthus, Calendula, Zinnia, Artemisia, Centaurea, Cynara, Cosmos
+Campanulacee e affini: Campanulacee, Lobelia, Goodeniacee, Trifoglio fibrino
+Ericacee: Ericali, Erica, Brugo, Rhododendron, Corbezzolo, Vaccinium, Huckleberry, Uva ursina
+Sapotacee: Sapotacee, Canistel, Mamey sapote, Argania, Caimito, Karité
+Primulacee teacee e affini: Primulacee, Teacee, Camellia sinensis, Diospyros, Balsaminacee, Lecitidacee, Actinidiacee
+Agrifogli e dipsacali: Ilex, Yerba mate, Caprifoliacee, Viburno, Valeriana
+Apiali: Apiacee, Araliacee, Ajowan, Cerfoglio, Levistico, Asafetida, Cicuta maggiore
+
+## Querce e betulle
+Querce d'Europa e d'Asia: Farnia, Rovere, Roverella, Cerro, Leccio, Sughera, Quercus acutissima
+Querce americane: Quercia bianca americana, Quercia rossa, Quercus velutina, Quercus macrocarpa, Quercia della Virginia
+Faggi e castagni: Fagali, Faggio europeo, Faggio americano, Castagno europeo, Castagno americano, Lithocarpus
+Faggi australi: Nothofagus, Nothofagus fusca, Nothofagus menziesii, Lenga
+Betulle e ontani: Betulla bianca, Betulla da carta, Betulla nera, Betulla pubescente, Ontano nero, Ontano rosso, Ontano bianco
+Carpini e noccioli: Carpinus, Carpino nero, Nocciolo comune, Corylus maxima
+Noci e hickory: Juglandacee, Noce comune, Noce nero, Carya ovata, Carya tomentosa

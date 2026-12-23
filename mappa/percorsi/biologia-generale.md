@@ -15,6 +15,11 @@ Escrezione: Circolazione
 Fecondazione: Riproduzione
 Tassonomia: Specie
 Domini e regni: Tassonomia, Nucleo cellulare
+Vita
+Corpo e apparati
+Pelle e annessi
+Ossa
+Organi di senso: Sistema nervoso
 
 ## Intermedio
 Amminoacidi: Chimica/Gruppi funzionali
@@ -43,6 +48,7 @@ Differenziamento cellulare: Embrione, Trascrizione
 Cellule staminali: Differenziamento cellulare
 Filogenesi: Tassonomia, Evoluzione/Omologia
 Origine della vita: RNA, Membrana cellulare
+Comunicazione cellulare: Membrana cellulare
 
 ## Avanzato
 Morte cellulare: Mitocondri

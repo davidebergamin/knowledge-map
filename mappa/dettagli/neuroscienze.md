@@ -6,14 +6,14 @@ Forme: Neurone multipolare, Neurone bipolare, Neurone pseudounipolare, Neurone a
 Funzioni: Neuroni sensitivi, Motoneuroni, Interneuroni, Neuroni specchio, Neuroni di proiezione
 Tipi famosi: Cellule piramidali, Cellule di Purkinje, Cellule dei granuli, Neuroni di von Economo, Cellule a candelabro
 Attività elettrica: Potenziale di riposo, Potenziale d'azione, Guaina mielinica, Nodi di Ranvier, Conduzione saltatoria, Potenziali graduati
-Osservarlo: Colorazione di Golgi, Colorazione di Nissl, Brainbow, Patch clamp, Connettoma
+Osservarlo: Colorazione di Golgi, Colorazione di Nissl, Brainbow, Patch clamp, Connettoma, Dottrina del neurone
 Modelli: Modello di Hodgkin-Huxley, Neurone di McCulloch-Pitts, Modello integra e spara, Teoria del cavo
 
 ## Sinapsi
 Tipi: Sinapsi chimica, Sinapsi elettrica, Sinapsi eccitatoria, Sinapsi inibitoria, Giunzione neuromuscolare
 Parti: Terminale presinaptico, Fessura sinaptica, Densità postsinaptica, Vescicole sinaptiche, Zona attiva
 Trasmissione: Ingresso di calcio, Complesso SNARE, Rilascio quantale, Ricaptazione, Degradazione enzimatica
-Recettori: Recettori ionotropici, Recettori metabotropici, Recettori NMDA, Recettori AMPA, Recettori nicotinici, Recettori muscarinici
+Recettori: Recettori ionotropici, Recettori metabotropici, Recettori NMDA, Recettori AMPA, Recettori nicotinici, Recettori muscarinici, Recettori GABA
 Integrazione: Potenziale postsinaptico eccitatorio, Potenziale postsinaptico inibitorio, Sommazione spaziale, Sommazione temporale
 Plasticità: Potenziamento a lungo termine, Depressione a lungo termine, Facilitazione, Potatura sinaptica
 Sostanze che agiscono: Curaro, Tossina botulinica, Tossina tetanica, Alfa-latrotossina, Gas nervini
@@ -38,8 +38,8 @@ Malattie: Sclerosi multipla, Glioblastoma, Gliosi, Malattia di Alexander, Leucod
 ## Corteccia cerebrale
 Lobi: Lobo frontale, Lobo parietale, Lobo temporale, Lobo occipitale, Insula, Lobo limbico
 Superficie: Circonvoluzioni, Solchi, Solco centrale, Scissura di Silvio, Emisferi cerebrali, Corpo calloso, Telencefalo
-Strati: Neocorteccia, Allocorteccia, Sei strati corticali, Colonne corticali, Cellule piramidali
-Aree: Aree di Brodmann, Corteccia prefrontale, Corteccia visiva primaria, Corteccia uditiva, Corteccia somatosensoriale, Aree associative
+Strati: Neocorteccia, Allocorteccia, Sei strati corticali, Colonne corticali, Cellule piramidali, Claustro
+Aree: Aree di Brodmann, Corteccia prefrontale, Corteccia visiva primaria, Corteccia uditiva, Corteccia somatosensoriale, Aree associative, Corteccia cingolata
 Organizzazione: Lateralizzazione, Homunculus corticale, Via dorsale, Via ventrale, Rete di default, Connettoma
 Lesioni: Agnosia, Aprassia, Negligenza spaziale unilaterale, Caso Phineas Gage, Cervello diviso, Prosopagnosia
 
@@ -69,7 +69,7 @@ Lesioni: Atassia, Dismetria, Tremore intenzionale, Disartria, Atassie spinocereb
 ## Tronco encefalico
 Parti: Mesencefalo, Ponte, Bulbo, Quarto ventricolo, Collicoli
 Nuclei: Locus coeruleus, Nuclei del rafe, Substantia nigra, Nucleo rosso, Grigio periacqueduttale, Nucleo del tratto solitario
-Nervi cranici: Nervo oculomotore, Nervo trigemino, Nervo facciale, Nervo vestibolococleare, Nervo glossofaringeo, Nervo vago
+Nervi cranici: Nervo oculomotore, Nervo trigemino, Nervo facciale, Nervo vestibolococleare, Nervo glossofaringeo, Nervo vago, Nervi cranici, Nervo ipoglosso
 Funzioni vitali: Respirazione, Battito cardiaco, Pressione arteriosa, Deglutizione, Vomito
 Veglia: Formazione reticolare, Sistema reticolare attivante, Sonno REM, Livello di coscienza
 Danni: Coma, Morte cerebrale, Sindrome locked-in, Rigidità decerebrata, Ictus del tronco
@@ -205,7 +205,7 @@ Contenuti: Qualia, Autocoscienza, Senso di agentività, Percezione subliminale, 
 Teorie: Spazio di lavoro globale, Teoria dell'informazione integrata, Teorie di ordine superiore, Elaborazione ricorrente, Teoria Orch-OR
 Problemi: Problema difficile della coscienza, Correlati neurali della coscienza, Problema dell'unificazione, Libero arbitrio, Coscienza negli animali
 Esperimenti: Esperimento di Libet, Rivalità binoculare, Visione cieca, Cervello diviso, Illusione della mano di gomma
-Misure e stati alterati: Indice di complessità perturbazionale, Scala del coma di Glasgow, Esperienze extracorporee, Psichedelici, Meditazione
+Misure e stati alterati: Indice di complessità perturbazionale, Scala del coma di Glasgow, Esperienze extracorporee, Psichedelici, Meditazione, Ipnosi
 
 ## Sonno
 Fasi: Sonno N1, Sonno N2, Sonno a onde lente, Sonno REM, Ciclo del sonno
@@ -227,7 +227,7 @@ Fattori: BDNF, Ambiente arricchito, Esercizio fisico, Sonno, Stress
 ## Sviluppo del cervello
 Prime fasi: Placca neurale, Tubo neurale, Cresta neurale, Vescicole cerebrali, Induzione neurale
 Nascita dei neuroni: Neurogenesi, Glia radiale, Zona ventricolare, Migrazione neuronale, Strati corticali
-Collegamenti: Cono di accrescimento, Guida assonale, Netrine, Sinaptogenesi, Ipotesi della chemioaffinità
+Collegamenti: Cono di accrescimento, Guida assonale, Netrine, Sinaptogenesi, Ipotesi della chemioaffinità, Efrine
 Rifinitura: Potatura sinaptica, Morte neuronale programmata, Mielinizzazione, Fattori neurotrofici, NGF
 Tappe della vita: Cervello fetale, Cervello del neonato, Cervello dell'adolescente, Maturazione dei lobi frontali, Invecchiamento cerebrale
 Disturbi: Spina bifida, Anencefalia, Microcefalia, Lissencefalia, Autismo, Sindrome alcolica fetale
@@ -278,7 +278,56 @@ Origini: Alghe verdi, Chlamydomonas reinhardtii, Archei alofili, Fototassi
 ## Interfacce cervello-computer
 Registrare: Elettrodi intracorticali, Utah array, Elettrocorticografia, EEG, Sonde Neuropixels, Elettrodi endovascolari
 Decodificare: Decodifica del movimento, Decodifica del parlato, Immaginazione motoria, Tastiera P300, Apprendimento automatico
-Stimolare: Impianto cocleare, Protesi retinica, Stimolazione cerebrale profonda, Microstimolazione corticale, Ritorno tattile artificiale
+Stimolare: Impianto cocleare, Protesi retinica, Stimolazione cerebrale profonda, Microstimolazione corticale, Ritorno tattile artificiale, Stimolazione transcranica a corrente
 Usi: Protesi robotiche, Comunicazione per persone paralizzate, Cursore del computer, Esoscheletri, Stimolazione del midollo spinale
-Progetti: BrainGate, Neuralink, Synchron, Blackrock Neurotech
+Progetti: BrainGate, Neuralink, Synchron, Blackrock Neurotech, Iniziativa BRAIN
 Problemi: Biocompatibilità, Durata degli impianti, Rischio chirurgico, Privacy mentale, Neurodiritti
+
+## Meningi e circolazione
+Meningi: Dura madre, Aracnoide, Pia madre, Spazio subaracnoideo, Falce cerebrale
+Liquido e ventricoli: Liquido cerebrospinale, Ventricoli cerebrali, Plesso corioideo, Idrocefalo, Pressione intracranica
+Vasi del cervello: Circolazione cerebrale, Poligono di Willis, Arteria carotide interna, Arteria cerebrale media, Arteria basilare, Seni venosi della dura madre, Barriera ematoencefalica
+
+## Sistema nervoso autonomo
+Divisioni: Sistema simpatico, Sistema parasimpatico, Sistema nervoso enterico
+Struttura: Gangli autonomi, Tronco simpatico, Nervo vago, Nervi splancnici, Fibre pregangliari, Plesso celiaco
+Recettori: Recettori adrenergici, Recettori muscarinici, Recettori nicotinici
+Riflessi e risposte: Reazione di attacco o fuga, Barocettori, Variabilità cardiaca, Asse intestino-cervello
+Disturbi: Disautonomia, Tachicardia posturale ortostatica, Sincope vasovagale, Sindrome di Horner
+
+## Nervi periferici
+Struttura: Nervo, Endonevrio, Perinevrio, Epinevrio, Cellule di Schwann
+Nervi degli arti: Nervo radiale, Nervo ulnare, Nervo mediano, Nervo femorale, Nervo ischiatico, Nervo tibiale
+Plessi: Plesso cervicale, Plesso brachiale, Plesso lombare, Plesso sacrale
+Lesioni e recupero: Lesione nervosa, Degenerazione walleriana, Rigenerazione dei nervi, Neuropatia periferica, Malattia di Charcot-Marie-Tooth
+Misure: Elettromiografia, Studio della conduzione nervosa, Velocità di conduzione
+
+## Dolore
+Segnale: Nocicettori, Nocicezione, Sostanza P, Canale TRPV1, Canale Nav1.7
+Vie e controllo: Tratto spinotalamico, Teoria del cancello, Grigio periacqueduttale, Recettori oppioidi
+Tipi: Dolore neuropatico, Dolore cronico, Dolore riferito, Arto fantasma, Allodinia, Iperalgesia
+Fenomeni particolari: Insensibilità congenita al dolore, Asimbolia per il dolore, Analgesia da placebo, Dolore negli animali
+
+## Elettrofisiologia
+Registrare un neurone: Patch clamp, Voltage clamp, Registrazione di singola unità, Microelettrodi
+Registrare molti neuroni: Potenziale di campo locale, Matrice di microelettrodi, Spike sorting, Tetrodo
+Preparati: Assone gigante del calamaro, Fettine di cervello, Colture di neuroni, Organoidi cerebrali
+Tracciare le connessioni: Traccianti neuronali, Tracciamento anterogrado, Tracciamento retrogrado, Connettomica
+
+## Neuroscienze computazionali
+Modelli di neurone: Modello di Hodgkin-Huxley, Modello di FitzHugh-Nagumo, Modello integra e spara, Modelli a compartimenti
+Codice neurale: Codifica neurale, Decodifica neurale, Codifica predittiva, Cervello bayesiano
+Reti: Rete di Hopfield, Reti a impulsi, Reti ad attrattore, Oscillazioni neurali
+Grandi simulazioni: Blue Brain Project, Human Brain Project, Emulazione del cervello, Calcolo neuromorfico
+
+## Decisioni e ricompensa
+Circuiti: Sistema di ricompensa, Area tegmentale ventrale, Nucleo accumbens, Corteccia orbitofrontale, Corteccia cingolata anteriore
+Processi: Processo decisionale, Funzioni esecutive, Sconto temporale, Salienza motivazionale
+Applicazioni: Neuroeconomia, Neuromarketing, Neuroetica, Neurodiritto
+Prove: Iowa Gambling Task, Autostimolazione cerebrale, Compito go no-go
+
+## Cervello sociale
+Capire gli altri: Neuroni specchio, Teoria della mente, Riconoscimento dei volti, Giunzione temporo-parietale, Solco temporale superiore
+Legami: Ossitocina, Vasopressina, Legame di coppia, Comportamento materno
+Evoluzione: Ipotesi del cervello sociale, Encefalizzazione, Evoluzione del cervello, Neuroetologia
+Arte e cultura: Neuroestetica, Neuroscienze della musica, Neuroscienze culturali, Neuroscienze della religione

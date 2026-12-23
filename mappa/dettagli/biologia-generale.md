@@ -1,7 +1,7 @@
 # Biologia generale
 
 ## Membrana cellulare
-Struttura: Doppio strato fosfolipidico, Modello a mosaico fluido, Fosfolipidi, Colesterolo, Zattere lipidiche, Glicocalice, Membrana biologica
+Struttura e funzioni: Doppio strato fosfolipidico, Modello a mosaico fluido, Fosfolipidi, Colesterolo, Zattere lipidiche, Glicocalice, Membrana biologica, Trasporto di membrana
 Proteine di membrana: Proteine integrali di membrana, Proteine periferiche di membrana, Canali ionici, Acquaporine, Trasportatori, Recettori di membrana, ATPasi
 Trasporto passivo: Permeabilità selettiva, Diffusione semplice, Diffusione facilitata, Osmosi, Tonicità
 Trasporto attivo: Trasporto attivo primario, Trasporto attivo secondario, Pompa sodio-potassio, Pompa del calcio, Trasportatori ABC
@@ -13,9 +13,9 @@ Segnalazione: Recettori accoppiati a proteine G, Recettori tirosin-chinasici, Se
 Struttura: Involucro nucleare, Lamina nucleare, Nucleoplasma, Nucleolo, Territori cromosomici
 Pori nucleari: Complesso del poro nucleare, Nucleoporine, Segnale di localizzazione nucleare, Importine, Esportine
 Cromatina: Eucromatina, Eterocromatina, Nucleosoma, Istoni, Fibra cromatinica
-Corpi nucleari: Corpi di Cajal, Speckle nucleari, Corpi PML, Fabbriche di trascrizione
+Corpi nucleari: Corpi di Cajal, Speckle nucleari, Corpi PML, Fabbriche di trascrizione, Paraspeckle, Condensati biomolecolari
 Funzioni: Conservazione del DNA, Replicazione del DNA, Trascrizione, Maturazione dell'RNA, Assemblaggio dei ribosomi
-Cellule e nuclei: Cellula eucariote, Nucleoide dei procarioti, Cellule plurinucleate, Sincizio, Cellule senza nucleo, Citoplasma
+Cellule e nuclei: Cellula eucariote, Nucleoide dei procarioti, Cellule plurinucleate, Sincizio, Cellule senza nucleo, Citoplasma, Citosol
 
 ## Mitocondri
 Struttura: Membrana mitocondriale esterna, Membrana mitocondriale interna, Creste mitocondriali, Matrice mitocondriale, Spazio intermembrana
@@ -32,7 +32,7 @@ Mitosi: Profase, Prometafase, Metafase, Anafase, Telofase, Citodieresi
 Meiosi: Meiosi I, Meiosi II, Crossing-over, Chiasma, Sinapsi dei cromosomi omologhi, Cellule aploidi
 Fuso mitotico: Centrosoma, Cinetocore, Microtubuli del fuso, Piastra metafasica, Coesina
 Controllo: Cicline, Chinasi ciclina-dipendenti, Punti di controllo, Complesso promotore dell'anafase, p53, Proteina del retinoblastoma
-Altre divisioni: Scissione binaria, Gemmazione, Endoreplicazione, Divisione asimmetrica
+Modi di dividersi: Scissione binaria, Gemmazione, Endoreplicazione, Divisione asimmetrica, Divisione cellulare, Amitosi
 Errori: Non disgiunzione, Aneuploidia, Tumore, Oncogeni, Oncosoppressori
 
 ## Cellule staminali
@@ -45,7 +45,7 @@ Questioni aperte: Cellule staminali tumorali, Bioetica degli embrioni, Teratoma,
 
 ## Morte cellulare
 Apoptosi: Caspasi, Via intrinseca, Via estrinseca, Citocromo c, Apoptosoma, Proteine Bcl-2, Recettori di morte
-Altre morti programmate: Necroptosi, Piroptosi, Ferroptosi, Anoikis, Morte cellulare immunogenica
+Altre morti programmate: Necroptosi, Piroptosi, Ferroptosi, Anoikis, Morte cellulare immunogenica, NETosi, Entosi, Partanatos
 Necrosi: Necrosi coagulativa, Necrosi colliquativa, Necrosi caseosa, Gangrena, Infiammazione
 Autofagia: Macroautofagia, Microautofagia, Autofagosoma, Autofagia mediata da chaperoni
 Quando serve: Sviluppo delle dita, Selezione dei linfociti, Eliminazione di cellule danneggiate, Risposta ipersensibile nelle piante
@@ -67,16 +67,16 @@ Filamenti intermedi: Cheratina, Vimentina, Desmina, Neurofilamenti, Lamine
 Motori molecolari: Chinesina, Dineina, Miosina V, Trasporto intracellulare
 Movimento: Ciglia, Flagelli, Lamellipodi, Filopodi, Pseudopodi, Movimento ameboide, Migrazione cellulare
 Farmaci e tossine: Colchicina, Taxolo, Falloidina, Citocalasina
-Nei procarioti: FtsZ, MreB, Crescentina
+Nei procarioti: FtsZ, MreB, Crescentina, ParM
 
 ## Proteine
 Struttura: Struttura primaria, Struttura secondaria, Struttura terziaria, Struttura quaternaria, Dominio proteico, Legame peptidico, Peptide
-Forme ricorrenti: Alfa elica, Foglietto beta, Coiled coil, Dito di zinco, Ponte disolfuro
+Forme ricorrenti: Alfa elica, Foglietto beta, Coiled coil, Dito di zinco, Ponte disolfuro, Botte beta, Ripiegamento di Rossmann, Fascio di eliche
 Ripiegamento: Paradosso di Levinthal, Chaperoni molecolari, Denaturazione, Proteine disordinate, Prioni, Fibrille amiloidi
 Funzioni: Enzimi, Proteine strutturali, Proteine di trasporto, Anticorpi, Recettori, Proteine di riserva
 Esempi: Emoglobina, Mioglobina, Collagene, Cheratina, Albumina, Insulina, Proteina fluorescente verde
-Modificazioni: Fosforilazione, Glicosilazione, Ubiquitinazione, Acetilazione, Proteolisi
-Studiarle: Elettroforesi, Western blot, Sequenziamento delle proteine, Proteomica, Predizione della struttura
+Modificazioni: Fosforilazione, Glicosilazione, Ubiquitinazione, Acetilazione, Proteolisi, Metilazione delle proteine, SUMOilazione, Palmitoilazione
+Studiarle: Elettroforesi, Western blot, Sequenziamento delle proteine, Proteomica, Predizione della struttura, Purificazione delle proteine, ELISA
 
 ## Enzimi
 Funzionamento: Sito attivo, Substrato, Complesso enzima-substrato, Modello chiave-serratura, Adattamento indotto, Energia di attivazione
@@ -185,8 +185,8 @@ Antibiotici che la bloccano: Tetracicline, Streptomicina, Cloramfenicolo, Macrol
 ## Biologia strutturale
 Cristallografia: Cristallizzazione delle proteine, Diffrazione dei raggi X, Problema della fase, Mappa di densità elettronica, Luce di sincrotrone
 Microscopia elettronica: Crio-microscopia elettronica, Analisi di singole particelle, Crio-tomografia elettronica, Microscopio elettronico a trasmissione
-In soluzione: Risonanza magnetica nucleare, Diffusione di raggi X a piccolo angolo, Dicroismo circolare, FRET
-Predizione: AlphaFold, Modellazione per omologia, Dinamica molecolare, CASP, Progettazione di proteine
+In soluzione: Risonanza magnetica nucleare, Diffusione di raggi X a piccolo angolo, Dicroismo circolare, FRET, Scambio idrogeno-deuterio, Risonanza plasmonica di superficie
+Predizione: AlphaFold, Modellazione per omologia, Dinamica molecolare, CASP, Progettazione di proteine, Rosetta@home, Grafico di Ramachandran
 Archivi: Protein Data Bank, Classificazione CATH, Classificazione SCOP, Diagramma a nastro
 Strutture celebri: Struttura della mioglobina, Struttura del DNA, Struttura del ribosoma, Struttura dell'insulina, Canale del potassio
 
@@ -195,7 +195,7 @@ Sistema nervoso centrale: Encefalo, Midollo spinale, Meningi, Liquido cefalorach
 Sistema nervoso periferico: Nervi cranici, Nervi spinali, Gangli, Nervi sensitivi, Nervi motori, Nervo, Sistema sensoriale
 Sistema autonomo: Sistema simpatico, Sistema parasimpatico, Sistema nervoso enterico, Nervo vago, Reazione di attacco o fuga
 Cellule: Neuroni, Astrociti, Oligodendrociti, Cellule di Schwann, Microglia
-Segnali: Impulso nervoso, Sinapsi, Neurotrasmettitori, Arco riflesso
+Segnali: Impulso nervoso, Sinapsi, Neurotrasmettitori, Arco riflesso, Rete neurale biologica
 Negli animali: Rete nervosa, Gangli cerebrali, Cordone nervoso ventrale, Cefalizzazione, Tubo neurale
 
 ## Circolazione
@@ -226,7 +226,7 @@ Negli animali: Ruminazione, Ventriglio, Ingluvie, Cavità gastrovascolare, Diges
 
 ## Ormoni
 Ghiandole: Ipofisi, Ipotalamo, Tiroide, Paratiroidi, Surrene, Isole di Langerhans, Epifisi
-Tipi: Ormoni peptidici, Ormoni steroidei, Ormoni amminici, Eicosanoidi
+Tipi: Ormoni peptidici, Ormoni steroidei, Ormoni amminici, Eicosanoidi, Progestageni, Corticosteroidi
 Metabolismo e crescita: Insulina, Glucagone, Tiroxina, Ormone della crescita, Leptina, Paratormone
 Stress: Cortisolo, Adrenalina, Noradrenalina, Aldosterone, Asse ipotalamo-ipofisi-surrene, Glucocorticoidi, Catecolamine
 Sessuali e riproduttivi: Testosterone, Estrogeni, Progesterone, Ossitocina, Prolattina, Gonadotropine, Androgeni, Estradiolo
@@ -239,8 +239,8 @@ Sessuata: Gameti, Meiosi, Isogamia, Anisogamia, Ermafroditismo, Alternanza di ge
 Apparato maschile: Testicoli, Spermatogenesi, Prostata, Pene, Epididimo, Sperma
 Apparato femminile: Ovaie, Oogenesi, Tube di Falloppio, Utero, Vagina, Clitoride, Mammella, Capezzolo
 Ciclo mestruale: Follicolo ovarico, Ovulazione, Corpo luteo, Endometrio, Mestruazione, Menopausa
-Gravidanza: Placenta, Cordone ombelicale, Parto, Allattamento, Gestazione, Feto
-Strategie: Oviparità, Viviparità, Ovoviviparità, Cure parentali, Strategia r e K
+Gravidanza: Placenta, Cordone ombelicale, Parto, Allattamento, Gestazione, Feto, Gestazione dei mammiferi, Gravidanza nei pesci
+Strategie: Oviparità, Viviparità, Ovoviviparità, Cure parentali, Strategia r e K, Riproduzione delle piante, Semelparità e iteroparità
 
 ## Sistema immunitario
 Immunità innata: Barriere fisiche, Macrofagi, Neutrofili, Cellule natural killer, Sistema del complemento, Infiammazione, Recettori Toll-like, Eosinofili
@@ -267,6 +267,7 @@ Contro il caldo: Sudorazione, Vasodilatazione, Ansimare, Estivazione, Comportame
 Contro il freddo: Brivido, Vasocostrizione, Tessuto adiposo bruno, Piloerezione, Isolamento termico, Proteine antigelo, Cleptotermia, Gigantotermia
 Controllo: Ipotalamo, Termocettori, Febbre, Temperatura corporea, Pirogeni
 Limiti: Ipotermia, Colpo di calore, Ibernazione, Torpore, Regola di Bergmann, Regola di Allen, Ipertermia
+Ritmo metabolico: Animali a sangue caldo, Bradimetabolismo, Metabolismo basale, Coefficiente Q10
 
 ## Muscoli
 Tipi: Muscolo scheletrico, Muscolo liscio, Muscolo cardiaco, Muscoli striati, Sistema muscolare
@@ -277,7 +278,7 @@ Energia e fatica: Fosfocreatina, Glicogeno muscolare, Acido lattico, Fibre lente
 Cambiamenti: Ipertrofia, Atrofia, Tono muscolare, Rigor mortis, Cellule satellite
 
 ## Fecondazione
-Gameti: Spermatozoo, Cellula uovo, Acrosoma, Zona pellucida, Corona radiata
+Gameti: Spermatozoo, Cellula uovo, Acrosoma, Zona pellucida, Corona radiata, Ovogonio, Oocita
 Incontro: Capacitazione, Chemiotassi degli spermatozoi, Reazione acrosomiale, Fusione dei gameti, Anfimissi, Inseminazione, Eiaculazione
 Blocco della polispermia: Reazione corticale, Blocco rapido, Blocco lento, Onda di calcio
 Risultato: Zigote, Pronuclei, Attivazione dell'uovo, Segmentazione
@@ -285,13 +286,13 @@ Modalità: Fecondazione esterna, Fecondazione interna, Autofecondazione, Doppia 
 Fecondazione assistita: Fecondazione in vitro, Iniezione intracitoplasmatica, Inseminazione artificiale, Congelamento degli ovociti
 
 ## Embrione
-Prime fasi: Segmentazione, Morula, Blastula, Blastocisti, Impianto
+Prime fasi: Segmentazione, Morula, Blastula, Blastocisti, Impianto, Sviluppo embrionale degli animali, Blastulazione
 Gastrulazione: Ectoderma, Mesoderma, Endoderma, Linea primitiva, Blastoporo
 Organogenesi: Neurulazione, Tubo neurale, Notocorda, Somiti, Cresta neurale, Abbozzi degli arti
 Annessi embrionali: Amnios, Corion, Sacco vitellino, Allantoide, Placenta
 Piano corporeo: Geni Hox, Morfogeni, Organizzatore di Spemann, Assi corporei, Simmetria bilaterale, Induzione embrionale
 Organismi modello: Drosophila melanogaster, Pesce zebra, Xenopus, Embrione di pollo, Topo, Caenorhabditis elegans, Riccio di mare
-Problemi: Teratogeni, Gravidanza ectopica, Gemelli, Malformazioni congenite, Gemelli siamesi
+Problemi: Teratogeni, Gravidanza ectopica, Gemelli, Malformazioni congenite, Gemelli siamesi, Parto plurimo
 
 ## Differenziamento cellulare
 Meccanismi: Espressione genica differenziale, Determinazione, Induzione, Inibizione laterale, Memoria epigenetica, Polarità cellulare
@@ -323,6 +324,7 @@ Codici: Codice di nomenclatura zoologica, Codice di nomenclatura botanica, Codic
 Metodi: Chiave dicotomica, Descrizione delle specie, Fenetica, Cladistica, DNA barcoding, Specie tipo, Genere tipo
 Collezioni: Musei di storia naturale, Erbari, Collezioni zoologiche, Catalogue of Life
 Classificazioni storiche: Scala naturae, Systema Naturae, Classificazione di Aristotele, Tassonomie popolari
+Ranghi intermedi: Tribù, Taxon infraspecifico, Sottogenere, Sezione botanica, Forma botanica, Rango tassonomico
 
 ## Specie
 Definizioni: Concetto biologico di specie, Concetto morfologico di specie, Concetto filogenetico di specie, Concetto ecologico di specie, Problema della specie
@@ -387,21 +389,21 @@ Sequenze: Allineamento di sequenze, BLAST, Algoritmo di Needleman-Wunsch, Algori
 Genomi: Assemblaggio del genoma, Annotazione del genoma, Predizione dei geni, Genomica comparata, Chiamata delle varianti
 Banche dati: GenBank, UniProt, Protein Data Bank, Ensembl, Gene Ontology, KEGG
 Espressione: RNA-Seq, Microarray, Trascrittomica a singola cellula, Analisi dell'espressione differenziale
-Strutture: Predizione della struttura, Docking molecolare, Dinamica molecolare, AlphaFold
+Strutture: Predizione della struttura, Docking molecolare, Dinamica molecolare, AlphaFold, Modelli linguistici per proteine
 Metodi: Modelli di Markov nascosti, Apprendimento automatico, Clustering, Algoritmi di allineamento multiplo, Grafi di de Bruijn
 
 ## Biologia sintetica
-Costruire: Sintesi del DNA, Assemblaggio di Gibson, BioBrick, Genoma sintetico, Ingegneria metabolica
+Costruire: Sintesi del DNA, Assemblaggio di Gibson, BioBrick, Genoma sintetico, Ingegneria metabolica, Evoluzione diretta, Golden Gate
 Circuiti genetici: Interruttore genetico, Repressilator, Porte logiche genetiche, Biosensori, Oscillatori genetici
-Cellule minime: Genoma minimo, Mycoplasma laboratorium, Protocellula, Sistemi senza cellule
+Cellule minime: Genoma minimo, Mycoplasma laboratorium, Protocellula, Sistemi senza cellule, Xenobot
 Alfabeti nuovi: Basi artificiali, Amminoacidi non naturali, Acidi xenonucleici, Codice genetico espanso, Vita speculare
-Applicazioni: Artemisinina sintetica, Biocarburanti, Insulina ricombinante, Cellule CAR-T, Bioplastiche
+Applicazioni: Artemisinina sintetica, Biocarburanti, Insulina ricombinante, Cellule CAR-T, Bioplastiche, Agricoltura cellulare, Archiviazione dati nel DNA
 Comunità e regole: iGEM, Biosicurezza, Biohacking, Bioetica
 
 ## Biologia dei sistemi
 Reti: Rete di regolazione genica, Rete metabolica, Rete di interazioni proteiche, Vie di segnalazione, Motivi di rete
 Proprietà: Robustezza, Proprietà emergenti, Omeostasi, Bistabilità, Oscillazioni biologiche, Retroazione
-Dati omici: Genomica, Trascrittomica, Proteomica, Metabolomica, Integrazione multi-omica, Trascrittoma, Proteoma
+Dati omici: Genomica, Trascrittomica, Proteomica, Metabolomica, Integrazione multi-omica, Trascrittoma, Proteoma, Interattoma
 Modelli: Equazioni differenziali, Analisi del bilancio dei flussi, Reti booleane, Modelli stocastici, Modelli ad agenti
 Modelli di forme: Modello di Turing, Fillotassi, Reazione-diffusione, L-system
 Progetti: Cellula virtuale, Physiome Project, Human Cell Atlas, SBML
@@ -414,3 +416,51 @@ Prime cellule: Protocellula, Coacervati, Vescicole lipidiche, LUCA, Eucariogenes
 Tracce antiche: Stromatoliti, Microfossili, Grafite biogenica, Grande evento ossidativo
 Idee storiche: Generazione spontanea, Esperimento di Redi, Esperimento di Pasteur, Biogenesi, Abiogenesi
 Vita altrove: Astrobiologia, Esopianeti abitabili, Biofirme, Definizione di vita, Vita basata sul carbonio
+
+## Vita
+Caratteri dei viventi: Organismo vivente, Metabolismo, Omeostasi, Crescita cellulare, Riproduzione, Risposta agli stimoli, Ciclo vitale
+Composizione: Materia organica, Biopolimeri, Biomolecole, Acqua, Oligoelementi, Protoplasma
+Livelli di organizzazione: Organizzazione biologica, Cellula, Tessuto, Organo, Popolazione, Comunità biologica, Ecosistema, Biosfera
+Modi di vivere: Microrganismi, Vita marina, Colonia di organismi, Simbiosi, Dormienza, Criptobiosi
+Rami della biologia: Biologia cellulare, Biologia evolutiva, Biologia umana, Biologia marina, Fisiologia vegetale, Biologia dello sviluppo, Biologia molecolare, Cronobiologia
+Studio dei gruppi di viventi: Virologia, Micologia, Batteriologia, Ficologia, Entomologia, Ittiologia, Erpetologia, Ornitologia
+Discipline di confine: Biologia chimica, Biologia computazionale, Etnobiologia, Biomatematica, Biologia quantistica, Biosemiotica, Filosofia della biologia
+
+## Corpo e apparati
+Corpo: Corpo di un organismo, Tronco, Testa, Collo, Addome, Coda, Torace degli insetti
+Apparati: Apparato tegumentario, Apparato urogenitale, Sistema linfatico, Apparato genitale, Tratto gastrointestinale, Apparato respiratorio, Apparato circolatorio, Sistema endocrino
+Ghiandole e fluidi: Ghiandola, Fluidi corporei, Ghiandole esocrine, Secrezione, Muco, Membrana sierosa, Mucosa
+Bocca e gola: Gola, Labbra, Zanne, Apparato boccale degli insetti, Becco dei cefalopodi, Becco degli uccelli, Lingua, Mandibole degli artropodi
+Organi genitali: Organi sessuali, Apparato genitale femminile, Apparato genitale maschile, Grandi e piccole labbra, Imene, Gonadi, Scroto
+Arti e appendici: Pinne, Arto, Mano, Piede, Ala, Antenne, Tentacoli
+Studio della forma: Morfologia, Anatomia, Istologia, Dissezione, Simmetria in biologia
+
+## Pelle e annessi
+Strati della pelle: Epidermide, Derma, Ipoderma, Strato corneo, Cheratinociti
+Peli e capelli: Peli pubici, Capelli, Pelliccia, Follicolo pilifero, Vibrisse, Barba, Aculei
+Formazioni cornee: Unghie, Artigli, Zoccoli, Corna, Squame dei rettili, Penne e piume
+Ghiandole della pelle: Ghiandole sudoripare, Ghiandole sebacee, Ghiandole mammarie, Ghiandole odorifere
+Coperture degli invertebrati: Pungiglione, Cuticola degli artropodi, Mantello dei molluschi, Setole, Muta
+
+## Ossa
+Tessuto osseo: Osteone, Osteociti, Osteoclasti, Periostio, Idrossiapatite, Midollo osseo, Ossificazione
+Cranio: Neurocranio, Mandibola, Osso temporale, Osso occipitale, Osso sfenoide, Osso ioide
+Colonna e torace: Vertebre, Coste, Colonna vertebrale, Sterno, Coccige, Atlante
+Braccio e mano: Radio, Carpo, Metacarpo, Falangi, Omero, Ulna
+Gamba e piede: Tarso, Metatarso, Femore, Tibia, Perone, Calcagno, Pelvi
+Scheletri degli animali: Conchiglia dei molluschi, Endoscheletro, Esoscheletro, Scheletro idrostatico, Carapace, Furcula
+
+## Organi di senso
+Apparati sensoriali: Apparato visivo, Sistema uditivo, Sistema olfattivo, Sistema gustativo, Sistema somatosensoriale, Sistema vestibolare
+Recettori: Fotorecettori, Meccanocettori, Chemocettori, Termocettori, Nocicettori, Cellule ciliate
+Occhi degli animali: Occhio composto, Ocelli, Tapetum lucidum, Membrana nittitante, Terzo occhio
+Visione dei colori: Dicromatismo, Tricromatismo, Tetracromatismo, Evoluzione della visione dei colori
+Sapori: Amaro, Acido, Evoluzione del gusto amaro, Dolce, Umami
+Sensi di altri animali: Ecolocalizzazione, Elettrorecezione, Magnetorecezione, Linea laterale, Percezione degli infrarossi, Organo vomeronasale, Sensilli
+
+## Comunicazione cellulare
+Modi di comunicare: Segnalazione autocrina, Segnalazione paracrina, Segnalazione iuxtacrina, Vescicole extracellulari, Esosomi, Nanotubi di membrana
+Molecole segnale: Ligandi, Fattore di crescita epidermico, VEGF, Ossido nitrico, TGF-beta
+Recettori: Recettori intracellulari, Recettori nucleari, Canali ligando-dipendenti, Recettori delle citochine, Recettori accoppiati a proteine G
+Trasmettere il segnale: Proteine G, Protein-chinasi, Fosfatasi, Adenilato ciclasi, Calmodulina, Inositolo trifosfato, Proteina Ras, Segnale del calcio
+Vie di segnalazione: Via delle MAP chinasi, Via PI3K-Akt-mTOR, Via JAK-STAT, Via NF-kB, Via Hippo, Via cGAS-STING

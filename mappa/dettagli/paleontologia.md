@@ -7,6 +7,7 @@ Tipi: Modello interno, Calco, Compressione, Impronta, Mummificazione naturale, F
 Trappole naturali: Ambra, Pozzi di catrame, Permafrost, Torbiere, Grotte, Ceneri vulcaniche
 Tafonomia: Biostratinomia, Diagenesi, Trasporto, Disarticolazione, Bone bed
 Giacimenti eccezionali: Konservat-Lagerstätte, Argillite di Burgess, Solnhofen, Messel, Bolca, Jehol, La Brea
+Falsi e pseudofossili: Pseudofossili, Dendriti, Pietre di Beringer, Gigante di Cardiff, Archaeoraptor
 
 ## Fossili guida
 Requisiti: Ampia diffusione geografica, Breve durata, Abbondanza, Facile riconoscimento
@@ -45,25 +46,25 @@ Fauna di Ediacara: Dickinsonia, Charnia, Spriggina, Kimberella, Tribrachidium, C
 Periodi: Cambriano, Ordoviciano, Siluriano, Devoniano, Carbonifero, Permiano
 Mari: Trilobiti, Brachiopodi, Crinoidi, Euripteridi, Graptoliti, Coralli tabulati e rugosi, Ortoceratidi
 Pesci: Ostracodermi, Placodermi, Dunkleosteus, Acantodi, Primi squali, Sarcopterigi, Bothriolepis, Helicoprion
-Sulla terraferma: Cooksonia, Foreste carbonifere, Lepidodendron, Meganeura, Arthropleura, Tiktaalik
-Vertebrati terrestri: Ichthyostega, Hylonomus, Dimetrodon, Terapsidi, Temnospondili, Gorgonopsidi, Sinapsidi
+Sulla terraferma: Cooksonia, Foreste carbonifere, Lepidodendron, Meganeura, Arthropleura, Tiktaalik, Trigonotarbidi, Falangiotarbidi
+Vertebrati terrestri: Ichthyostega, Hylonomus, Dimetrodon, Terapsidi, Temnospondili, Gorgonopsidi, Sinapsidi, Dinocefali
 Continenti e clima: Gondwana, Laurussia, Pangea, Orogenesi ercinica, Glaciazione del Carbonifero-Permiano
 Crisi: Esplosione cambriana, Grande biodiversificazione ordoviciana, Estinzione dell'Ordoviciano, Estinzione del Devoniano, Estinzione del Permiano
 
 ## Mesozoico
 Periodi: Triassico, Giurassico, Cretaceo
-Terraferma: Dinosauri, Pseudosuchi, Primi mammiferi, Cinodonti, Primi uccelli
+Terraferma: Dinosauri, Pseudosuchi, Primi mammiferi, Cinodonti, Primi uccelli, Euharamiyidi, Dromeosauridi, Troodontidi
 Mari: Ittiosauri, Plesiosauri, Mosasauri, Ammoniti, Belemniti, Rudiste
-Cielo: Pterosauri, Archaeopteryx, Enantiorniti, Insetti impollinatori
+Cielo: Pterosauri, Archaeopteryx, Enantiorniti, Insetti impollinatori, Scansoriopterigidi
 Piante: Cicadee, Bennettitali, Conifere, Ginkgoali, Prime angiosperme
 Continenti e clima: Rottura della Pangea, Tetide, Apertura dell'Atlantico, Clima serra, Mari epicontinentali
 Giacimenti: Solnhofen, Jehol, Hell Creek, Monte San Giorgio, Formazione Morrison, Pietraroja, Besano
 
 ## Cenozoico
 Epoche: Paleocene, Eocene, Oligocene, Miocene, Pliocene, Pleistocene, Olocene
-Mammiferi estinti: Paraceratherium, Uintatherium, Andrewsarchus, Megatherium, Glyptodon, Smilodon, Thylacoleo
+Mammiferi estinti: Paraceratherium, Uintatherium, Andrewsarchus, Megatherium, Glyptodon, Smilodon, Thylacoleo, Ceratogaulus
 Linee evolutive: Evoluzione del cavallo, Evoluzione dei cetacei, Evoluzione dei proboscidati, Evoluzione dei primati, Uccelli del terrore
-Mari: Megalodonte, Basilosaurus, Nummuliti, Livyatan, Diffusione delle balene
+Mari: Megalodonte, Basilosaurus, Nummuliti, Livyatan, Diffusione delle balene, Plotopteridi
 Ambienti: Massimo termico Paleocene-Eocene, Espansione delle praterie, Crisi di salinità messiniana, Glaciazioni quaternarie, Grande scambio americano
 Continenti: Orogenesi alpina, Formazione dell'Himalaya, Istmo di Panama, Isolamento dell'Antartide
 Giacimenti: Messel, La Brea, Bolca, Fayum, Riversleigh, John Day, Valdarno superiore
@@ -86,7 +87,7 @@ Storia: Origine dai nautiloidi, Radiazione giurassica, Rosso Ammonitico, Estinzi
 Parenti: Nautilus, Belemniti, Coleoidei, Ortoceratidi
 
 ## Dinosauri
-Teropodi: Tyrannosaurus rex, Velociraptor, Allosaurus, Spinosaurus, Carnotaurus, Scipionyx, Therizinosaurus
+Teropodi: Tyrannosaurus rex, Velociraptor, Allosaurus, Spinosaurus, Carnotaurus, Scipionyx, Therizinosaurus, Alvarezsauridi
 Sauropodomorfi: Brachiosaurus, Diplodocus, Argentinosaurus, Plateosaurus, Brontosaurus, Patagotitan, Sauropodi
 Ornitischi: Triceratops, Stegosaurus, Ankylosaurus, Iguanodon, Parasaurolophus, Pachycephalosaurus, Psittacosaurus
 Corpo: Bacino saurischio, Bacino ornitischio, Piume, Sangue caldo, Sacchi aerei, Gigantismo
@@ -131,13 +132,13 @@ Dopo: Picco delle felci, Paleocene, Radiazione dei mammiferi, Corral Bluffs
 Megafauna eurasiatica: Mammut lanoso, Rinoceronte lanoso, Megaloceros, Orso delle caverne, Leone delle caverne, Uro
 Megafauna americana: Smilodon, Megatherium, Glyptodon, Mastodonte, Orso dal muso corto, Toxodon, Cavalli americani
 Megafauna australiana: Diprotodon, Thylacoleo, Megalania, Procoptodon, Genyornis
-Isole: Moa, Uccello elefante, Lemuri giganti, Elefanti nani, Ippopotami nani, Dodo
+Isole: Moa, Uccello elefante, Lemuri giganti, Elefanti nani, Ippopotami nani, Dodo, Moa-nalo, Voay
 Cause: Ipotesi della caccia eccessiva, Cambiamento climatico, Dryas recente, Incendi, Nuove malattie
 Conseguenze: Cascate ecologiche, Fine della steppa dei mammut, Semi senza dispersori, Rewilding pleistocenico
 
 ## Paleobotanica
 Resti: Compressioni, Legno pietrificato, Pollini fossili, Cuticole, Semi fossili, Carbone fossile, Coal ball
-Prime piante: Cooksonia, Rhynia, Selce di Rhynie, Asteroxylon, Psilophyton
+Prime piante: Cooksonia, Rhynia, Selce di Rhynie, Asteroxylon, Psilophyton, Prototaxites, Wattieza, Archaeopteris
 Foreste carbonifere: Lepidodendron, Sigillaria, Calamites, Cordaites, Felci arboree
 Piante a seme: Pteridosperme, Glossopteris, Bennettitali, Ginkgo, Archaefructus, Williamsonia
 Metodi: Palinologia, Dendrocronologia, Densità degli stomi, Analisi dei margini fogliari, Sezioni sottili
@@ -154,7 +155,7 @@ Usi: Biostratigrafia, Ricerca petrolifera, Temperature degli oceani antichi, Pal
 ## Paleoantropologia
 Primi ominini: Sahelanthropus, Orrorin, Ardipithecus, Kenyanthropus, Ardipithecus kadabba, Graecopithecus
 Australopitechi: Australopithecus afarensis, Australopithecus africanus, Australopithecus sediba, Paranthropus, Australopithecus deyiremeda
-Genere Homo: Homo habilis, Homo erectus, Homo heidelbergensis, Homo neanderthalensis, Homo floresiensis, Homo naledi, Homo sapiens
+Genere Homo: Homo habilis, Homo erectus, Homo heidelbergensis, Homo neanderthalensis, Homo floresiensis, Homo naledi, Homo sapiens, Homo gautengensis
 Siti: Gola di Olduvai, Hadar, Sterkfontein, Zhoukoudian, Dmanisi, Atapuerca, Denisova
 Metodi: Antropometria, Paleogenetica, Usura dei denti, Endocast, Isotopi della dieta, Paleoproteomica
 Domande: Origine del bipedismo, Crescita del cervello, Origine del linguaggio, Origine africana, Uomo di Piltdown
@@ -196,24 +197,73 @@ Biologia: Istologia ossea, Anelli di crescita, Endocast, DNA antico, Proteine fo
 ## Famiglie di dinosauri
 Grandi teropodi: Carnosauri, Abelisauridi, Ceratosaurus, Dilophosaurus, Giganotosaurus, Spinosauridi, Baryonyx, Coelophysis
 Celurosauri: Compsognathus, Deinonychus, Microraptor, Utahraptor, Oviraptor, Deinocheirus, Yutyrannus, Anchiornis
-Sauropodi: Apatosaurus, Camarasaurus, Amargasaurus, Europasaurus, Titanosauri, Mamenchisauridi
-Ornitopodi: Adrosauridi, Edmontosaurus, Corythosaurus, Lambeosaurus, Hypsilophodon, Leaellynasaura, Heterodontosaurus
+Sauropodi: Apatosaurus, Camarasaurus, Amargasaurus, Europasaurus, Titanosauri, Mamenchisauridi, Saltasauridi
+Ornitopodi: Adrosauridi, Edmontosaurus, Corythosaurus, Lambeosaurus, Hypsilophodon, Leaellynasaura, Heterodontosaurus, Thescelosaurus
 Marginocefali: Ceratopsi, Protoceratops, Styracosaurus, Pachyrhinosaurus, Yinlong, Pachicefalosauri, Stegoceras
 Tireofori: Stegosauri, Kentrosaurus, Anchilosauri, Nodosauridi, Euoplocephalus, Scelidosaurus
-Uccelli estinti: Confuciusornis, Hesperornis, Ichthyornis, Asteriornis, Gastornis, Phorusrhacos, Argentavis, Pelagornis
 
 ## Rettili e anfibi preistorici
 Rettili marini: Ichthyosaurus, Shonisaurus, Nothosaurus, Placodonti, Plesiosaurus, Elasmosaurus, Liopleurodon, Kronosaurus
-Serpenti e lucertole estinti: Mosasaurus, Tylosaurus, Dallasaurus, Najash, Titanoboa
-Coccodrilli antichi: Notosuchi, Simosuchus, Kaprosuchus, Baurusuchidi, Metriorinchidi, Teleosauridi, Mekosuchus
+Serpenti e lucertole estinti: Mosasaurus, Tylosaurus, Dallasaurus, Najash, Titanoboa, Madtsoiidi
+Coccodrilli antichi: Notosuchi, Simosuchus, Kaprosuchus, Baurusuchidi, Metriorinchidi, Teleosauridi, Mekosuchus, Stomatosuchidi
 Arcosauri del Triassico: Aetosauri, Fitosauri, Postosuchus, Silesauridi, Scleromochlus, Euparkeria, Effigia, Proterosuchus
-Forme bizzarre: Tanystropheus, Sharovipteryx, Longisquama, Rincosauri, Drepanosauri, Coristoderi
-Anfibi e pararettili: Scutosaurus, Mesosaurus, Seymouria, Diadectes, Koolasuchus, Triadobatrachus
+Forme bizzarre: Tanystropheus, Sharovipteryx, Longisquama, Rincosauri, Drepanosauri, Coristoderi, Shringasaurus
+Anfibi e pararettili: Scutosaurus, Mesosaurus, Seymouria, Diadectes, Koolasuchus, Triadobatrachus, Pararettili
 
 ## Mammiferi preistorici
 Antenati sinapsidi: Pelicosauri, Edaphosaurus, Cotylorhynchus, Moschops, Gorgonops, Dicinodonti, Thrinaxodon, Inostrancevia
-Primi mammiferi: Mammaliaformi, Megazostrodon, Castorocauda, Multitubercolati, Eomaia, Repenomamus, Purgatorius
-Predatori estinti: Hyaenodon, Mesonichidi, Amphicyon, Nimravidi, Borophagus, Enocione, Iena delle caverne
-Ungulati estinti: Brontoteri, Calicoteri, Macrauchenia, Notoungulati, Coryphodon, Entelodontidi, Sivatherium
-Cavalli rinoceronti e cammelli: Eohippus, Hipparion, Palaeotherium, Elasmotherium, Teleoceras, Aepycamelus
-Proboscidati e altri giganti: Moeritherium, Platybelodon, Gonfoteri, Stegodon, Arsinoitherium, Desmostili, Megalonyx
+Primi mammiferi: Mammaliaformi, Megazostrodon, Castorocauda, Multitubercolati, Eomaia, Repenomamus, Purgatorius, Teniodonti
+Predatori estinti: Hyaenodon, Mesonichidi, Amphicyon, Nimravidi, Borophagus, Enocione, Iena delle caverne, Oxienidi
+Ungulati estinti: Brontoteri, Calicoteri, Macrauchenia, Notoungulati, Coryphodon, Entelodontidi, Sivatherium, Anoploteridi
+Cavalli rinoceronti e cammelli: Eohippus, Hipparion, Palaeotherium, Elasmotherium, Teleoceras, Aepycamelus, Rinocerotoidei, Oreodonti
+Proboscidati e altri giganti: Moeritherium, Platybelodon, Gonfoteri, Stegodon, Arsinoitherium, Desmostili, Megalonyx, Antracoteridi
+
+## Giacimenti fossiliferi
+Cambriani: Argillite di Burgess, Scisti di Maotianshan, Biota di Qingjiang, Sirius Passet, Emu Bay Shale
+Paleozoici: Selce di Rhynie, Ardesia di Hunsrück, Formazione Gogo, Joggins, Mazon Creek, Bear Gulch
+Mesozoici: Scisti a Posidonia, Calcare di Solnhofen, Formazione Yixian, Formazione Santana, Formazione Crato, Letti di Tendaguru, Dinosaur Provincial Park, Jurassic Coast
+Cenozoici: Formazione Green River, Pozzo di Messel, Wadi al-Hitan, Colline Siwalik, Ashfall Fossil Beds, Naracoorte
+
+## Animali del Cambriano
+Lobopodi: Lobopodi, Hallucigenia, Aysheaia, Microdictyon, Kerygmachela
+Primi cordati: Pikaia, Haikouichthys, Myllokunmingia, Metaspriggina, Vetulicolia
+Molluschi e vermi: Wiwaxia, Odontogriphus, Halkieria, Ottoia
+Forme enigmatiche: Amiskwia, Nectocaris, Dinomischus, Eldonia
+Mondo cambriano: Esplosione cambriana, Rivoluzione del substrato, Piccola fauna conchifera
+
+## Artropodi fossili
+Radiodonti e affini: Dinocarida, Radiodonta, Tamisiocarididae, Anomalocaris, Hurdia, Peytoia, Aegirocassis, Opabinia
+Artropodi del Cambriano: Canadaspis, Leanchoilia, Sidneyia, Marrella, Waptia, Yohoia, Habelia
+Scorpioni di mare: Eurypterus, Jaekelopterus, Megarachne, Pterygotus, Hibbertopterus
+Mandibolati estinti: Thylacocephala, Euthycarcinoidea, Bradoriida, Arthropleura
+Insetti fossili: Rhyniognatha, Meganeura, Meganisoptera, Palaeodictyoptera, Titanoptera
+Aracnidi fossili: Trigonotarbida, Attercopus, Chimerarachne, Pulmonoscorpius
+
+## Invertebrati fossili
+Cefalopodi: Nautiloidi, Orthoceras, Cameroceras, Belemniti, Tusoteuthis
+Bivalvi: Rudiste, Inoceramus, Gryphaea, Exogyra
+Brachiopodi e graptoliti: Brachiopodi, Spiriferida, Graptoliti, Didymograptus, Monograptus
+Echinodermi: Crinoidi, Blastoidi, Cistoidi, Edrioasteroidi
+Costruttori di scogliere: Archeociati, Coralli rugosi, Coralli tabulati, Stromatoporoidi
+Gruppi incerti: Ioliti, Conulari, Tentaculiti, Tullimonstrum
+
+## Pesci preistorici
+Senza mascelle: Ostracodermi, Cephalaspis, Drepanaspis, Anaspida, Thelodonti
+Placodermi e acantodi: Placodermi, Dunkleosteus, Bothriolepis, Coccosteus, Titanichthys, Acantodi
+Squali estinti: Cladoselache, Stethacanthus, Xenacanthus, Helicoprion, Hybodus, Ptychodus, Megalodonte
+Pesci ossei: Cheirolepis, Lepidotes, Dapedium, Leedsichthys, Xiphactinus
+Verso la terraferma: Celacanti, Rhizodus, Eusthenopteron, Panderichthys, Tiktaalik, Acanthostega
+
+## Uccelli preistorici
+Uccelli del Mesozoico: Archaeopteryx, Jeholornis, Confuciusornis, Enantiorniti, Hesperornis, Ichthyornis, Asteriornis
+Uccelli del terrore: Phorusrhacidae, Phorusrhacos, Kelenken, Titanis
+Corridori giganti: Gastornis, Dromornis, Genyornis, Uccello elefante, Moa
+Volatori giganti: Argentavis, Pelagornis, Teratornis, Aquila di Haast
+Pinguini giganti: Kumimanu, Icadyptes, Palaeeudyptes, Waimanu
+
+## Evoluzione nei fossili
+Forme di transizione: Fossili di transizione, Tiktaalik, Archaeopteryx, Pakicetus, Ambulocetus, Odontochelys
+Ritmo dell'evoluzione: Equilibri punteggiati, Gradualismo filetico, Radiazione adattativa
+Leggi evolutive: Regola di Cope, Legge di Dollo, Effetto Signor-Lipps
+Lacune e ritorni: Fossili viventi, Taxon Lazzaro, Taxon Elvis, Lignaggio fantasma
+Classificare i fossili: Gruppo corona, Cronospecie, Cladistica, Wastebasket taxon

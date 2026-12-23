@@ -112,7 +112,7 @@ Eucarioti: Teoria endosimbiontica, Origine dei mitocondri, Origine dei cloroplas
 ## Esplosione cambriana
 Prima del Cambriano: Fauna di Ediacara, Dickinsonia, Charnia, Kimberella, Piccola fauna conchigliare, Origine degli animali
 Giacimenti: Argillite di Burgess, Chengjiang, Sirius Passet, Orsten, Emu Bay, Qingjiang
-Animali: Trilobiti, Anomalocaris, Opabinia, Hallucigenia, Marrella, Pikaia, Wiwaxia
+Animali: Trilobiti, Anomalocaris, Opabinia, Hallucigenia, Marrella, Pikaia, Wiwaxia, Ottoia
 Novità: Simmetria bilaterale, Esoscheletro, Occhi composti, Phyla animali, Primi cordati, Predazione
 Cause proposte: Aumento dell'ossigeno, Geni Hox, Corsa agli armamenti tra animali, Fine delle glaciazioni globali, Rivoluzione dei substrati
 Dibattito: Dilemma di Darwin, Gruppi staminali, Disparità e diversità, Contingenza evolutiva
@@ -123,7 +123,7 @@ Funghi e microbi: Croste biologiche, Prototaxites, Micorrize arbuscolari, Formaz
 Artropodi: Pneumodesmus, Miriapodi, Aracnidi, Primi insetti, Origine del volo degli insetti
 Verso i tetrapodi: Sarcopterigi, Eusthenopteron, Tiktaalik, Acanthostega, Ichthyostega, Tetrapodi
 Vivere all'aria: Polmoni, Arti, Uovo amniotico, Pelle impermeabile, Respirazione tracheale, Cuticola
-Ritorno all'acqua: Cetacei, Ittiosauri, Plesiosauri, Tartarughe marine, Sirenii, Pinnipedi
+Ritorno all'acqua: Cetacei, Ittiosauri, Plesiosauri, Tartarughe marine, Sirenii, Pinnipedi, Talattosauri
 
 ## Estinzioni di massa
 Le cinque grandi: Estinzione dell'Ordoviciano-Siluriano, Estinzione del Devoniano superiore, Estinzione del Permiano-Triassico, Estinzione del Triassico-Giurassico, Estinzione del Cretaceo-Paleogene
@@ -135,11 +135,11 @@ Misurare: Tasso di estinzione di fondo, Curva di Sepkoski, Selettività delle es
 
 ## Primati
 Caratteri: Mano prensile, Pollice opponibile, Visione binoculare, Cervello grande, Infanzia lunga, Unghie piatte
-Strepsirrini: Lemuri, Lori, Galagoni, Aye-aye, Lori lenti
-Aplorrini: Tarsi, Scimmie del Nuovo Mondo, Scimmie del Vecchio Mondo, Gibboni, Scimmie ragno, Macachi
+Strepsirrini: Lemuri, Lori, Galagoni, Aye-aye, Lori lenti, Indri, Vari, Sifaka
+Aplorrini: Tarsi, Scimmie del Nuovo Mondo, Scimmie del Vecchio Mondo, Gibboni, Scimmie ragno, Macachi, Siamango
 Ominidi: Orango, Gorilla, Scimpanzé, Bonobo, Homo sapiens
-Primati fossili: Plesiadapis, Darwinius, Aegyptopithecus, Proconsul, Sivapithecus, Gigantopithecus, Oreopithecus
-Verso gli ominini: Antenato comune con lo scimpanzé, Sahelanthropus, Orrorin, Ardipithecus, Origine del bipedismo
+Primati fossili: Plesiadapis, Darwinius, Aegyptopithecus, Proconsul, Sivapithecus, Gigantopithecus, Oreopithecus, Dryopithecus
+Verso gli ominini: Antenato comune con lo scimpanzé, Sahelanthropus, Orrorin, Ardipithecus, Origine del bipedismo, Homininae, Hominini
 
 ## Australopitechi
 Specie: Australopithecus anamensis, Australopithecus afarensis, Australopithecus africanus, Australopithecus garhi, Australopithecus sediba, Australopithecus bahrelghazali
@@ -151,7 +151,7 @@ Vita: Dieta di foglie e tuberi, Savana e bosco, Primi strumenti di pietra, Lomek
 
 ## Genere Homo
 Primi Homo: Homo habilis, Homo rudolfensis, Homo ergaster, Homo erectus, Homo georgicus
-Specie più recenti: Homo antecessor, Homo heidelbergensis, Homo naledi, Homo floresiensis, Homo luzonensis, Denisova, Homo sapiens
+Specie più recenti: Homo antecessor, Homo heidelbergensis, Homo naledi, Homo floresiensis, Homo luzonensis, Denisova, Homo sapiens, Homo rhodesiensis
 Reperti celebri: Uomo di Giava, Uomo di Pechino, Ragazzo del Turkana, Crani di Dmanisi, Uomo di Ceprano, Jebel Irhoud
 Culture della pietra: Olduvaiano, Acheuleano, Musteriano, Paleolitico superiore, Bifacciale
 Corpo e cervello: Encefalizzazione, Corsa di resistenza, Riduzione dei denti, Laringe e linguaggio, Perdita del pelo
@@ -197,9 +197,51 @@ Teorie: Canalizzazione, Assimilazione genetica, Plasticità fenotipica, Evolvibi
 Modelli animali: Drosophila melanogaster, Topo, Zebrafish, Spinarello, Farfalle Bicyclus, Anfiosso
 
 ## Selezione di parentela
-Teoria: Fitness inclusiva, Regola di Hamilton, Coefficiente di parentela, Punto di vista del gene, Equazione di Price
+Teoria: Fitness inclusiva, Regola di Hamilton, Coefficiente di parentela, Punto di vista del gene, Equazione di Price, Il gene egoista
 Altruismo: Altruismo biologico, Altruismo reciproco, Mutualismo, Segnali di allarme, Effetto barba verde
 Società: Eusocialità, Aplodiploidia, Caste degli insetti sociali, Allevamento cooperativo, Eterocefalo glabro
 Riconoscere i parenti: Riconoscimento dei parenti, Odori familiari, Imprinting, Evitamento dell'incesto
 Conflitti: Conflitto genitore-prole, Rivalità tra fratelli, Conflitto regina-operaie, Infanticidio animale
 Strumenti: Teoria dei giochi evolutiva, Strategia evolutivamente stabile, Dilemma del prigioniero, Falchi e colombe
+
+## Evoluzione molecolare
+Evoluzione dei geni: Subfunzionalizzazione, Rimescolamento degli esoni, Fusione genica, Ridondanza genica, Evoluzione concertata
+Evoluzione dei genomi: Duplicazione dell'intero genoma, Ipotesi 2R, Riduzione del genoma, Elementi genetici egoisti, Deriva meiotica
+Test sulle sequenze: Test di McDonald-Kreitman, Test HKA, Rapporto Ka/Ks, Selezione di fondo
+Evoluzione delle proteine: Ricostruzione di sequenze ancestrali, Superfamiglia di proteine, Sequenze conservate, Statistical coupling analysis
+
+## Evoluzione sperimentale
+Esperimenti in laboratorio: Esperimento di Lenski, Volpi domestiche di Novosibirsk, Evoluzione diretta
+Esperimenti in natura: Guppy di Trinidad, Lucertole di Pod Mrčaru, Fringuelli di Daphne Major, Evoluzione urbana
+Evoluzione al computer: Vita artificiale, Avida, Tierra, Algoritmo genetico, Weasel program
+
+## Biogeografia
+Regioni: Ecozone, Linea di Wallace, Wallacea, Paleartico, Neotropici, Regno capense
+Processi: Dispersione biologica, Vicarianza, Deriva dei continenti, Ponti continentali, Dispersione oceanica, Rifugi glaciali
+Isole: Biogeografia insulare, Sindrome insulare, Relazione specie-area, Isole Galápagos
+Casi studiati: Grande scambio americano, Flora antartica, Fauna del Madagascar, Fauna australiana
+
+## Pluricellularità
+Origine: Biota francevilliano, Bangiomorpha, Grypania
+Passi necessari: Adesione cellulare, Differenziamento cellulare, Linea germinale, Morte cellulare programmata
+Grandi transizioni: Grandi transizioni evolutive, Simbiogenesi, Origine del sesso, Evoluzione della complessità, Superorganismo
+
+## Evoluzione delle piante
+Tappe: Origine delle embriofite, Evoluzione delle radici, Fotosintesi C4, Fotosintesi CAM
+Meccanismi: Alternanza di generazioni, Poliploidia nelle piante, Modello ABC del fiore, Sindromi di impollinazione
+Piante coltivate: Domesticazione delle piante, Sindrome da domesticazione, Teosinte, Farro, Mimetismo vaviloviano
+
+## Evoluzione culturale
+Teorie: Teoria della doppia eredità, Memetica, Meme, Psicologia evoluzionistica, Sociobiologia
+Trasmettere la cultura: Apprendimento sociale, Apprendimento culturale, Origine del linguaggio
+Geni e abitudini: Evoluzione umana recente, Autodomesticazione, Evoluzione dell'intelligenza umana, Numero di Dunbar, Ipotesi della nonna
+
+## Pensiero evoluzionistico
+Prima di Darwin: Fissismo, Trasmutazione delle specie, Grande catena dell'essere, Evoluzione nel pensiero islamico
+Teorie alternative: Alternative al darwinismo, Ortogenesi, Saltazionismo, Vitalismo, Neolamarckismo, Evoluzionismo teista
+Dibattiti: Unità di selezione, Adattazionismo, Ipotesi Gaia, Evoluzione come fatto e teoria
+
+## Medicina evoluzionistica
+Perché ci ammaliamo: Discordanza evolutiva, Ipotesi dell'igiene, Gene risparmiatore, Vantaggio dell'eterozigote
+Patogeni che cambiano: Resistenza agli antimicrobici, Virulenza ottimale, Evoluzione dei virus, Fuga antigenica, Filodinamica virale
+Tumori e invecchiamento: Evoluzione dell'invecchiamento, Paradosso di Peto, Evoluzione somatica nei tumori

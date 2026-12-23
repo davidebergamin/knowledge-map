@@ -5,17 +5,22 @@
 	Cromosomi	Chromosomes	Cromosoma	Chromosome	ok
 	Dominanza	Dominance		Dominance (genetics)	ok
 	Eredità legata al sesso	Sex-linked inheritance	Caratteri legati al sesso	Sex linkage	ok
+	Genetica quantitativa	Quantitative genetics	Genetica quantitativa	Quantitative genetics	ok
+	Organismi modello	Model organisms	Organismo modello	Model organism	ok
 	Genoma:	Genome			ok
 	Codice genetico	Genetic code	Codice genetico	Genetic code	ok
 	Mutazioni	Mutations	Mutazione genetica	Mutation	ok
 	Genoma umano	Human genome	Genoma umano	Human genome	ok
 	DNA non codificante	Non-coding DNA	DNA non codificante	Non-coding DNA	ok
 	Sequenziamento	Sequencing	Sequenziamento del DNA	DNA sequencing	ok
+	Omiche	Omics	-omica	Omics	ok
+	Analisi di singole cellule	Single-cell analysis		Single-cell analysis	ok
 	Regolazione genica:	Gene regulation			ok
 	Espressione genica	Gene expression	Espressione genica	Gene expression	ok
 	Epigenetica	Epigenetics	Epigenetica	Epigenetics	ok
 	Interferenza a RNA	RNA interference	RNA interference	RNA interference	ok
 	Imprinting genomico	Genomic imprinting	Imprinting (genetica)	Genomic imprinting	ok
+	Architettura del genoma	Genome architecture		Nuclear organization	ok
 	Genetica delle popolazioni:	Population genetics			ok
 	Equilibrio di Hardy-Weinberg	Hardy–Weinberg principle	Equilibrio di Hardy-Weinberg	Hardy–Weinberg principle	ok
 	Deriva genetica	Genetic drift	Deriva genetica	Genetic drift	ok
@@ -27,11 +32,13 @@
 	Organismi geneticamente modificati	Genetically modified organisms	Organismo geneticamente modificato	Genetically modified organism	ok
 	Terapia genica	Gene therapy	Terapia genica	Gene therapy	ok
 	PCR	PCR	Reazione a catena della polimerasi	Polymerase chain reaction	ok
+	Tecniche di biologia molecolare	Molecular biology techniques	Biologia molecolare	Molecular biology	ok
 	Genetica medica:	Medical genetics			ok
 	Malattie genetiche	Genetic diseases	Malattia genetica	Genetic disorder	ok
 	Test genetici	Genetic testing		Genetic testing	ok
 	Consulenza genetica	Genetic counseling	Consulenza genetica	Genetic counseling	ok
 	Farmacogenetica	Pharmacogenetics	Farmacogenetica	Pharmacogenetics	ok
+	Genetica dei tumori	Cancer genetics		Oncogenomics	ok
 Leggi di Mendel	Le tre leggi:	The three laws			ok
 Leggi di Mendel	Legge della dominanza	Law of dominance		Dominance (genetics)	ok
 Leggi di Mendel	Legge della segregazione	Law of segregation	Legge della segregazione	Mendelian inheritance	ok
@@ -132,6 +139,8 @@ Cromosomi	Associazione genica	Genetic linkage	Geni associati	Genetic linkage	ok
 Cromosomi	Mappa genetica	Genetic map		Gene mapping	ok
 Cromosomi	Centimorgan	Centimorgan	Centimorgan	Centimorgan	ok
 Cromosomi	Giunzione di Holliday	Holliday junction	Giunzione di Holliday	Holliday junction	ok
+Cromosomi	Ricombinazione genetica	Genetic recombination	Ricombinazione genetica	Genetic recombination	ok
+Cromosomi	Conversione genica	Gene conversion		Gene conversion	ok
 Cromosomi	Anomalie:	Abnormalities			ok
 Cromosomi	Trisomia	Trisomy	Trisomia	Trisomy	ok
 Cromosomi	Monosomia	Monosomy	Monosomia	Monosomy	ok
@@ -139,6 +148,8 @@ Cromosomi	Delezione	Deletion	Delezione	Deletion (genetics)	ok
 Cromosomi	Duplicazione	Duplication	Duplicazione (cromosoma)	Gene duplication	ok
 Cromosomi	Inversione	Inversion	Inversione (cromosoma)	Chromosomal inversion	ok
 Cromosomi	Traslocazione	Chromosomal translocation	Traslocazione	Chromosomal translocation	ok
+Cromosomi	Aberrazione cromosomica	Chromosome abnormality	Aberrazione cromosomica	Chromosome abnormality	ok
+Cromosomi	Traslocazione robertsoniana	Robertsonian translocation		Robertsonian translocation	ok
 Cromosomi	Cromosomi particolari:	Special chromosomes			ok
 Cromosomi	Cromosomi politenici	Polytene chromosomes	Cromosoma politenico	Polytene chromosome	ok
 Cromosomi	Cromosomi a spazzola	Lampbrush chromosomes	Cromosoma a spazzola	Lampbrush chromosome	ok
@@ -442,6 +453,11 @@ Espressione genica	Microarray	Microarray	Microarray di DNA	DNA microarray	ok
 Espressione genica	RNA-Seq	RNA-Seq		RNA-Seq	ok
 Espressione genica	Gene reporter	Reporter gene	Gene reporter	Reporter gene	ok
 Espressione genica	Ibridazione in situ	In situ hybridisation		In situ hybridization	ok
+Espressione genica	Modifiche dell'RNA:	RNA modifications			ok
+Espressione genica	Epitrascrittoma	Epitranscriptome		Epitranscriptome	ok
+Espressione genica	N6-metiladenosina	N6-methyladenosine		N6-Methyladenosine	ok
+Espressione genica	Editing dell'RNA	RNA editing	Editing dell'RNA	RNA editing	ok
+Espressione genica	Cappuccio al 5'	Five-prime cap	Rivestimento in 5'	Five-prime cap	ok
 Epigenetica	Metilazione del DNA:	DNA methylation			ok
 Epigenetica	5-metilcitosina	5-Methylcytosine	5-metilcitosina	5-Methylcytosine	ok
 Epigenetica	Isole CpG	CpG islands	Sito CpG	CpG site	ok
@@ -454,6 +470,8 @@ Epigenetica	Metilazione degli istoni	Histone methylation		Histone methylation	ok
 Epigenetica	Istone deacetilasi	Histone deacetylases		Histone deacetylase	ok
 Epigenetica	Codice istonico	Histone code	Codice istonico	Histone code	ok
 Epigenetica	Varianti istoniche	Histone variants		Histone variants	ok
+Epigenetica	Metiltransferasi degli istoni	Histone methyltransferases	Istone-lisina N-metiltransferasi	Histone methyltransferase	ok
+Epigenetica	Acetiltransferasi degli istoni	Histone acetyltransferases	Istone acetiltransferasi	Histone acetyltransferase	ok
 Epigenetica	Cromatina:	Chromatin			ok
 Epigenetica	Eucromatina	Euchromatin	Eucromatina	Euchromatin	ok
 Epigenetica	Eterocromatina	Heterochromatin		Heterochromatin	ok
@@ -479,6 +497,8 @@ Epigenetica	Epigenetica dei tumori	Cancer epigenetics		Cancer epigenetics	ok
 Epigenetica	Orologio epigenetico	Epigenetic clock		Epigenetic clock	ok
 Epigenetica	Farmaci epigenetici	Epigenetic drugs		Epigenetic therapy	ok
 Epigenetica	Riprogrammazione cellulare	Cell reprogramming	Riprogrammazione epigenetica	Epigenetic reprogramming	ok
+Epigenetica	Inibitori delle istone deacetilasi	Histone deacetylase inhibitors		Histone deacetylase inhibitor	ok
+Epigenetica	Azacitidina	Azacitidine	Azacitidina	Azacitidine	ok
 Interferenza a RNA	Molecole:	Molecules			ok
 Interferenza a RNA	Small interfering RNA	Small interfering RNA	Short interfering RNA	Small interfering RNA	ok
 Interferenza a RNA	MicroRNA	MicroRNA	MicroRNA	MicroRNA	ok
@@ -631,6 +651,11 @@ Flusso genico	Geni neanderthaliani	Neanderthal genes	Ibridazioni tra esseri uman
 Flusso genico	Lupo e cane	Wolf and dog		Canid hybrid	ok
 Flusso genico	Colture e piante selvatiche	Crops and wild plants	Parenti selvatici delle colture	Crop wild relative	ok
 Flusso genico	Trasferimento di plasmidi	Plasmid transfer	Coniugazione batterica	Bacterial conjugation	ok
+Flusso genico	Conservazione:	Conservation			ok
+Flusso genico	Genetica della conservazione	Conservation genetics		Conservation genetics	ok
+Flusso genico	Filogeografia	Phylogeography		Phylogeography	ok
+Flusso genico	Vortice di estinzione	Extinction vortex		Extinction vortex	ok
+Flusso genico	Genetica del paesaggio	Landscape genetics		Landscape genetics	ok
 Genetica delle popolazioni umane	Migrazioni:	Migrations			ok
 Genetica delle popolazioni umane	Uscita dall'Africa	Out of Africa	Origine africana dell'Homo sapiens	Recent African origin of modern humans	ok
 Genetica delle popolazioni umane	Popolamento delle Americhe	Peopling of the Americas	Popolamento delle Americhe	Peopling of the Americas	ok
@@ -711,6 +736,7 @@ CRISPR	Sequenza PAM	PAM sequence	Motivo adiacente al Protospacer	Protospacer adj
 CRISPR	Cas12	Cas12		Cas12a	ok
 CRISPR	Cas13	Cas13		Cas13	ok
 CRISPR	TracrRNA	TracrRNA	CrRNA trans-attivatore	Trans-activating crRNA	ok
+CRISPR	RNA guida singolo	Single guide RNA	RNA guida	Guide RNA	ok
 CRISPR	Riparazione del taglio:	Repairing the cut			ok
 CRISPR	Rottura a doppio filamento	Double-strand break	Riparazione del DNA	DNA repair	ok
 CRISPR	Unione delle estremità non omologhe	Non-homologous end joining		Non-homologous end joining	ok
@@ -723,17 +749,22 @@ CRISPR	Prime editing	Prime editing	Prime editing	Prime editing	ok
 CRISPR	Cas9 disattivata	Dead Cas9	Cas9	Cas9	ok
 CRISPR	Editing epigenetico	Epigenome editing		Epigenome editing	ok
 CRISPR	Interferenza CRISPR	CRISPR interference		CRISPR interference	ok
+CRISPR	Attivazione CRISPR	CRISPR activation		CRISPR activation	ok
+CRISPR	Trasposoni guidati da CRISPR	CRISPR-associated transposons		CRISPR-associated transposons	ok
 CRISPR	Altri strumenti di editing:	Other editing tools			ok
 CRISPR	Nucleasi a dita di zinco	Zinc finger nucleases		Zinc-finger nuclease	ok
 CRISPR	TALEN	TALEN		Transcription activator-like effector nuclease	ok
 CRISPR	Meganucleasi	Meganucleases		Meganuclease	ok
 CRISPR	Ricombinasi Cre	Cre recombinase		Cre recombinase	ok
+CRISPR	Integrasi	Integrases	Integrasi	Integrase	ok
+CRISPR	Trasposone Sleeping Beauty	Sleeping Beauty transposon		Sleeping Beauty transposon system	ok
 CRISPR	Applicazioni:	Applications			ok
 CRISPR	Cura dell'anemia falciforme	Curing sickle cell disease		Exagamglogene autotemcel	ok
 CRISPR	Colture modificate	Edited crops	Piante transgeniche	Genetically modified crops	ok
 CRISPR	Diagnostica CRISPR	CRISPR diagnostics	CRISPR	CRISPR	ok
 CRISPR	Gene drive	Gene drive		Gene drive	ok
 CRISPR	Screening genetici	Genetic screens	Tecnica CRISPR	CRISPR gene editing	ok
+CRISPR	Perturb-seq	Perturb-seq		Perturb-seq	ok
 CRISPR	Rischi e regole:	Risks and rules			ok
 CRISPR	Effetti fuori bersaglio	Off-target effects		Off-target genome editing	ok
 CRISPR	Editing della linea germinale	Germline editing		Human germline engineering	ok
@@ -799,12 +830,14 @@ Terapia genica	Emofilia	Haemophilia	Emofilia	Haemophilia	ok
 Terapia genica	Amaurosi congenita di Leber	Leber congenital amaurosis	Amaurosi congenita di Leber	Leber congenital amaurosis	ok
 Terapia genica	Beta-talassemia	Beta thalassaemia	Anemia mediterranea	Beta thalassemia	ok
 Terapia genica	Epidermolisi bollosa	Epidermolysis bullosa	Epidermolisi bollosa	Epidermolysis bullosa	ok
+Terapia genica	Distrofia muscolare di Duchenne	Duchenne muscular dystrophy	Distrofia di Duchenne	Duchenne muscular dystrophy	ok
 Terapia genica	Terapie:	Therapies			ok
 Terapia genica	Cellule CAR-T	CAR-T cells	CAR-T	CAR T cell	ok
 Terapia genica	Zolgensma	Zolgensma	Onasemnogene abeparvovec	Onasemnogene abeparvovec	ok
 Terapia genica	Luxturna	Luxturna		Voretigene neparvovec	ok
 Terapia genica	Strimvelis	Strimvelis	Deficit di adenosina deaminasi	Adenosine deaminase deficiency	ok
 Terapia genica	Casgevy	Casgevy		Exagamglogene autotemcel	ok
+Terapia genica	Hemgenix	Hemgenix	Etranacogene dezaparvovec	Etranacogene dezaparvovec	ok
 Terapia genica	Difficoltà:	Difficulties			ok
 Terapia genica	Risposta immunitaria	Immune response	Risposta immunitaria	Immune response	ok
 Terapia genica	Mutagenesi inserzionale	Insertional mutagenesis		Insertional mutagenesis	ok
@@ -1001,3 +1034,183 @@ Farmacogenetica	Reazioni avverse ai farmaci	Adverse drug reactions	Reazione avve
 Farmacogenetica	Dose personalizzata	Personalised dosing		Dose (biochemistry)	ok
 Farmacogenetica	Linee guida CPIC	CPIC guidelines		Clinical Pharmacogenetics Implementation Consortium	ok
 Farmacogenetica	Farmacogenomica	Pharmacogenomics	Farmacogenomica	Pharmacogenomics	ok
+Genetica quantitativa	Basi:	Foundations			ok
+Genetica quantitativa	Carattere complesso	Complex trait		Complex traits	ok
+Genetica quantitativa	Modello infinitesimale	Infinitesimal model		Infinitesimal model	ok
+Genetica quantitativa	Ereditabilità	Heritability	Ereditabilità	Heritability	ok
+Genetica quantitativa	Correlazione genetica	Genetic correlation		Genetic correlation	ok
+Genetica quantitativa	Interazione gene-ambiente	Gene–environment interaction		Gene–environment interaction	ok
+Genetica quantitativa	Trovare i geni:	Finding the genes			ok
+Genetica quantitativa	Locus di un carattere quantitativo	Quantitative trait locus	Tratto quantitativo	Quantitative trait locus	ok
+Genetica quantitativa	Analisi di linkage	Linkage analysis	Geni associati	Genetic linkage	ok
+Genetica quantitativa	Linkage disequilibrium	Linkage disequilibrium	Linkage disequilibrium	Linkage disequilibrium	ok
+Genetica quantitativa	Randomizzazione mendeliana	Mendelian randomization	Randomizzazione mendeliana	Mendelian randomization	ok
+Genetica quantitativa	Ereditabilità mancante	Missing heritability		Missing heritability problem	ok
+Genetica quantitativa	Selezionare:	Selective breeding			ok
+Genetica quantitativa	Selezione artificiale	Selective breeding	Selezione artificiale	Selective breeding	ok
+Genetica quantitativa	Selezione assistita da marcatori	Marker-assisted selection	Selezione assistita da marcatori	Marker-assisted selection	ok
+Genetica quantitativa	BLUP	BLUP		Best linear unbiased prediction	ok
+Genetica quantitativa	Comportamento:	Behaviour			ok
+Genetica quantitativa	Genetica del comportamento	Behavioural genetics		Behavioural genetics	ok
+Genetica quantitativa	Studi sui gemelli	Twin studies		Twin study	ok
+Genetica quantitativa	Natura e cultura	Nature versus nurture		Nature versus nurture	ok
+Genetica quantitativa	Ereditabilità del QI	Heritability of IQ		Heritability of IQ	ok
+Organismi modello	Microbi:	Microbes			ok
+Organismi modello	Escherichia coli	Escherichia coli	Escherichia coli	Escherichia coli	ok
+Organismi modello	Lievito di birra	Baker's yeast	Saccharomyces cerevisiae	Saccharomyces cerevisiae	ok
+Organismi modello	Neurospora crassa	Neurospora crassa	Neurospora crassa	Neurospora crassa	ok
+Organismi modello	Bacillus subtilis	Bacillus subtilis	Bacillus subtilis	Bacillus subtilis	ok
+Organismi modello	Invertebrati:	Invertebrates			ok
+Organismi modello	Drosophila melanogaster	Drosophila melanogaster	Drosophila melanogaster	Drosophila melanogaster	ok
+Organismi modello	Caenorhabditis elegans	Caenorhabditis elegans	Caenorhabditis elegans	Caenorhabditis elegans	ok
+Organismi modello	Planarie	Planarians	Planaria	Planarian	ok
+Organismi modello	Tribolium castaneum	Red flour beetle	Tribolium castaneum	Red flour beetle	ok
+Organismi modello	Vertebrati:	Vertebrates			ok
+Organismi modello	Topo da laboratorio	Laboratory mouse		Laboratory mouse	ok
+Organismi modello	Ratto da laboratorio	Laboratory rat	Ratto da laboratorio	Laboratory rat	ok
+Organismi modello	Pesce zebra	Zebrafish	Danio rerio	Zebrafish	ok
+Organismi modello	Xenopus	Xenopus	Xenopus	Xenopus	ok
+Organismi modello	Macaco rhesus	Rhesus macaque	Macaca mulatta	Rhesus macaque	ok
+Organismi modello	Piante:	Plants			ok
+Organismi modello	Arabidopsis thaliana	Arabidopsis thaliana	Arabidopsis thaliana	Arabidopsis thaliana	ok
+Organismi modello	Mais	Maize	Zea mays	Maize	ok
+Organismi modello	Tabacco australiano	Nicotiana benthamiana		Nicotiana benthamiana	ok
+Organismi modello	Physcomitrella patens	Physcomitrella patens		Physcomitrella patens	ok
+Organismi modello	Strumenti genetici:	Genetic tools			ok
+Organismi modello	Ceppo consanguineo	Inbred strain		Inbred strain	ok
+Organismi modello	Genetica diretta	Forward genetics		Forward genetics	ok
+Organismi modello	Sistema GAL4/UAS	GAL4/UAS system	Sistema GAL4/UAS	GAL4/UAS system	ok
+Organismi modello	Ricombinazione Cre-Lox	Cre-Lox recombination		Cre-Lox recombination	ok
+Organismi modello	Cromosomi bilanciatori	Balancer chromosomes		Balancer chromosome	ok
+Omiche	Genomica:	Genomics			ok
+Omiche	Genomica funzionale	Functional genomics		Functional genomics	ok
+Omiche	Genomica comparata	Comparative genomics	Genomica comparativa	Comparative genomics	ok
+Omiche	Genomica strutturale	Structural genomics	Genomica strutturale	Structural genomics	ok
+Omiche	Pangenoma	Pan-genome		Pan-genome	ok
+Omiche	Sintenia	Synteny	Sintenia	Synteny	ok
+Omiche	Dimensione del genoma	Genome size		Genome size	ok
+Omiche	Le altre omiche:	The other omics			ok
+Omiche	Trascrittomica	Transcriptomics	Trascrittomica	Transcriptomics technologies	ok
+Omiche	Proteomica	Proteomics	Proteomica	Proteomics	ok
+Omiche	Metabolomica	Metabolomics	Metabolomica	Metabolomics	ok
+Omiche	Lipidomica	Lipidomics		Lipidomics	ok
+Omiche	Glicomica	Glycomics		Glycomics	ok
+Omiche	Interattomica	Interactomics	Interattoma	Interactome	ok
+Omiche	Fenomica	Phenomics		Phenomics	ok
+Omiche	Mappare la regolazione:	Mapping regulation			ok
+Omiche	ATAC-Seq	ATAC-seq		ATAC-seq	ok
+Omiche	DNasi-Seq	DNase-Seq		DNase-Seq	ok
+Omiche	CUT&RUN	CUT&RUN		CUT&RUN sequencing	ok
+Omiche	CLIP	CLIP		Cross-linking immunoprecipitation	ok
+Omiche	Sequenziamento con bisolfito	Bisulfite sequencing		Bisulfite sequencing	ok
+Omiche	Profilo dei ribosomi	Ribosome profiling		Ribosome profiling	ok
+Omiche	Analisi:	Analysis			ok
+Omiche	Gene Ontology	Gene Ontology	Gene Ontology	Gene Ontology	ok
+Omiche	Analisi di arricchimento	Gene set enrichment analysis		Gene set enrichment analysis	ok
+Omiche	Integrazione multi-omica	Multiomics		Multiomics	ok
+Omiche	Browser genomico	Genome browser		Genome browser	ok
+Omiche	Grandi progetti:	Large projects			ok
+Omiche	Earth BioGenome Project	Earth BioGenome Project		Earth BioGenome Project	ok
+Omiche	Progetto GTEx	GTEx project	Espressione genica	Gene expression	ok
+Omiche	UK Biobank	UK Biobank		UK Biobank	ok
+Omiche	The Cancer Genome Atlas	The Cancer Genome Atlas	The Cancer Genome Atlas	The Cancer Genome Atlas	ok
+Omiche	Human Protein Atlas	Human Protein Atlas	Human Protein Atlas	Human Protein Atlas	ok
+Analisi di singole cellule	Isolare le cellule:	Isolating cells			ok
+Analisi di singole cellule	Citometria a flusso	Flow cytometry	Citometria a flusso	Flow cytometry	ok
+Analisi di singole cellule	Separazione cellulare	Cell sorting	Smistamento cellulare	Cell sorting	ok
+Analisi di singole cellule	Microfluidica a goccioline	Droplet-based microfluidics		Droplet-based microfluidics	ok
+Analisi di singole cellule	Microdissezione laser	Laser capture microdissection		Laser capture microdissection	ok
+Analisi di singole cellule	Leggere le molecole:	Reading the molecules			ok
+Analisi di singole cellule	Trascrittomica a singola cellula	Single-cell transcriptomics		Single-cell transcriptomics	ok
+Analisi di singole cellule	Epigenomica a singola cellula	Single-cell epigenomics		Single cell epigenomics	ok
+Analisi di singole cellule	Citometria di massa	Mass cytometry		Mass cytometry	ok
+Analisi di singole cellule	Trascrittomica spaziale	Spatial transcriptomics	Trascrittomica spaziale	Spatial transcriptomics	ok
+Analisi di singole cellule	Identificatori molecolari unici	Unique molecular identifiers		Unique molecular identifier	ok
+Analisi di singole cellule	Interpretare i dati:	Interpreting the data			ok
+Analisi di singole cellule	Tipo cellulare	Cell type		Cell type	ok
+Analisi di singole cellule	Inferenza di traiettorie	Trajectory inference		Trajectory inference	ok
+Analisi di singole cellule	t-SNE	t-SNE	T-distributed stochastic neighbor embedding	T-distributed stochastic neighbor embedding	ok
+Analisi di singole cellule	Riduzione della dimensionalità	Dimensionality reduction	Riduzione della dimensionalità	Dimensionality reduction	ok
+Analisi di singole cellule	Human Cell Atlas	Human Cell Atlas		Human Cell Atlas	ok
+Architettura del genoma	Livelli:	Levels			ok
+Architettura del genoma	Domini topologici	Topologically associating domains		Topologically associating domain	ok
+Architettura del genoma	Cattura della conformazione	Chromosome conformation capture		Chromosome conformation capture	ok
+Architettura del genoma	Territori cromosomici	Chromosome territories	Territori cromosomici	Chromosome territories	ok
+Architettura del genoma	Domini associati alla lamina	Lamina-associated domains	Lamina nucleare	Nuclear lamina	ok
+Architettura del genoma	Protagonisti:	Key players			ok
+Architettura del genoma	CTCF	CTCF		CTCF	ok
+Architettura del genoma	Coesina	Cohesin	Coesina	Cohesin	ok
+Architettura del genoma	Condensina	Condensin	Condensina	Condensin	ok
+Architettura del genoma	Proteine SMC	SMC proteins	Proteine SMC	SMC protein	ok
+Architettura del genoma	Istone H1	Histone H1	Istone H1	Histone H1	ok
+Architettura del genoma	Elementi regolatori:	Regulatory elements			ok
+Architettura del genoma	Elementi cis-regolatori	Cis-regulatory elements		Cis-regulatory element	ok
+Architettura del genoma	Super-enhancer	Super-enhancers		Super-enhancer	ok
+Architettura del genoma	Isolatori	Insulators		Insulator (genetics)	ok
+Architettura del genoma	Isole CpG	CpG islands	Sito CpG	CpG site	ok
+Architettura del genoma	Fattori di trascrizione:	Transcription factors			ok
+Architettura del genoma	Dito di zinco	Zinc finger	Dito di zinco	Zinc finger	ok
+Architettura del genoma	Cerniera di leucine	Leucine zipper	Cerniera di leucine	Leucine zipper	ok
+Architettura del genoma	Elica-ansa-elica	Basic helix–loop–helix	Elica-ansa-elica	Basic helix–loop–helix	ok
+Architettura del genoma	Elica-giro-elica	Helix-turn-helix	Elica-giro-elica	Helix-turn-helix	ok
+Architettura del genoma	Omeodominio	Homeodomain	Omeobox	Homeobox	ok
+Architettura del genoma	Fattori pionieri	Pioneer factors		Pioneer factor	ok
+Tecniche di biologia molecolare	Preparare:	Preparing samples			ok
+Tecniche di biologia molecolare	Estrazione del DNA	DNA extraction		DNA extraction	ok
+Tecniche di biologia molecolare	Estrazione dell'RNA	RNA extraction		RNA extraction	ok
+Tecniche di biologia molecolare	Lisi cellulare	Cell lysis	Lisi	Lysis	ok
+Tecniche di biologia molecolare	Centrifugazione	Centrifugation		Centrifugation	ok
+Tecniche di biologia molecolare	Precipitazione con etanolo	Ethanol precipitation		Ethanol precipitation	ok
+Tecniche di biologia molecolare	Separare:	Separating molecules			ok
+Tecniche di biologia molecolare	Elettroforesi su gel di agarosio	Agarose gel electrophoresis	Elettroforesi su gel di agarosio	Agarose gel electrophoresis	ok
+Tecniche di biologia molecolare	SDS-PAGE	SDS-PAGE	SDS-PAGE	SDS-PAGE	ok
+Tecniche di biologia molecolare	Elettroforesi in campo pulsato	Pulsed-field gel electrophoresis		Pulsed-field gel electrophoresis	ok
+Tecniche di biologia molecolare	Cromatografia di affinità	Affinity chromatography	Cromatografia di affinità	Affinity chromatography	ok
+Tecniche di biologia molecolare	Trasferire e sondare:	Blotting and probing			ok
+Tecniche di biologia molecolare	Southern blot	Southern blot	Southern blot	Southern blot	ok
+Tecniche di biologia molecolare	Northern blot	Northern blot	Northern blot	Northern blot	ok
+Tecniche di biologia molecolare	Western blot	Western blot	Western blot	Western blot	ok
+Tecniche di biologia molecolare	Sonda di ibridazione	Hybridization probe	Probe	Hybridization probe	ok
+Tecniche di biologia molecolare	Interazioni:	Interactions			ok
+Tecniche di biologia molecolare	Immunoprecipitazione	Immunoprecipitation	Immunoprecipitazione	Immunoprecipitation	ok
+Tecniche di biologia molecolare	Immunoprecipitazione della cromatina	Chromatin immunoprecipitation	Immunoprecipitazione della cromatina	Chromatin immunoprecipitation	ok
+Tecniche di biologia molecolare	Saggio del doppio ibrido	Two-hybrid screening		Two-hybrid screening	ok
+Tecniche di biologia molecolare	Phage display	Phage display	Phage display	Phage display	ok
+Tecniche di biologia molecolare	Saggio di ritardo su gel	Electrophoretic mobility shift assay		Electrophoretic mobility shift assay	ok
+Tecniche di biologia molecolare	Portare geni nelle cellule:	Delivering genes into cells			ok
+Tecniche di biologia molecolare	Trasfezione	Transfection	Trasfezione	Transfection	ok
+Tecniche di biologia molecolare	Elettroporazione	Electroporation	Elettroporazione	Electroporation	ok
+Tecniche di biologia molecolare	Trasduzione	Transduction	Trasduzione genetica	Transduction (genetics)	ok
+Tecniche di biologia molecolare	Coltura cellulare	Cell culture	Coltura cellulare	Cell culture	ok
+Tecniche di biologia molecolare	Cellule HeLa	HeLa cells	HeLa	HeLa	ok
+Tecniche di biologia molecolare	Raccolte e librerie:	Collections and libraries			ok
+Tecniche di biologia molecolare	Libreria genomica	Genomic library	Genoteca	Genomic library	ok
+Tecniche di biologia molecolare	Libreria di cDNA	cDNA library	Libreria di DNA complementare	CDNA library	ok
+Tecniche di biologia molecolare	Cromosoma artificiale batterico	Bacterial artificial chromosome	Bacterial artificial chromosome	Bacterial artificial chromosome	ok
+Tecniche di biologia molecolare	Mutagenesi sito-diretta	Site-directed mutagenesis	Mutagenesi sito specifica	Site-directed mutagenesis	ok
+Genetica dei tumori	Geni coinvolti:	Genes involved			ok
+Genetica dei tumori	Oncogeni	Oncogenes	Oncogene	Oncogene	ok
+Genetica dei tumori	Geni oncosoppressori	Tumour suppressor genes	Gene oncosoppressore	Tumor suppressor gene	ok
+Genetica dei tumori	TP53	TP53	P53	P53	ok
+Genetica dei tumori	KRAS	KRAS	KRAS	KRAS	ok
+Genetica dei tumori	MYC	MYC	Myc (biologia)	Myc	ok
+Genetica dei tumori	Gene RB1	RB1	Proteina del retinoblastoma	Retinoblastoma protein	ok
+Genetica dei tumori	Come nasce:	How it arises			ok
+Genetica dei tumori	Cancerogenesi	Carcinogenesis	Cancerogenesi	Carcinogenesis	ok
+Genetica dei tumori	Ipotesi dei due colpi	Two-hit hypothesis	Ipotesi dei due colpi	Two-hit hypothesis	ok
+Genetica dei tumori	Instabilità genomica	Genome instability		Genome instability	ok
+Genetica dei tumori	Evoluzione clonale	Somatic evolution		Somatic evolution in cancer	ok
+Genetica dei tumori	Cromotripsi	Chromothripsis	Cromotripsi	Chromothripsis	ok
+Genetica dei tumori	Perdita di eterozigosi	Loss of heterozygosity	Perdita di eterozigosi	Loss of heterozygosity	ok
+Genetica dei tumori	Tumori ereditari:	Hereditary cancers			ok
+Genetica dei tumori	Sindrome di Lynch	Lynch syndrome	Cancro colorettale ereditario non poliposico	Hereditary nonpolyposis colorectal cancer	ok
+Genetica dei tumori	Sindrome di Li-Fraumeni	Li–Fraumeni syndrome	Sindrome di Li-Fraumeni	Li–Fraumeni syndrome	ok
+Genetica dei tumori	Poliposi adenomatosa familiare	Familial adenomatous polyposis	Poliposi adenomatosa familiare	Familial adenomatous polyposis	ok
+Genetica dei tumori	Retinoblastoma	Retinoblastoma	Retinoblastoma	Retinoblastoma	ok
+Genetica dei tumori	Tumore ereditario di seno e ovaio	Hereditary breast–ovarian cancer		Hereditary breast–ovarian cancer syndrome	ok
+Genetica dei tumori	Leggere il tumore:	Reading the tumour			ok
+Genetica dei tumori	Firme mutazionali	Mutational signatures		Mutational signatures	ok
+Genetica dei tumori	Biopsia liquida	Liquid biopsy		Liquid biopsy	ok
+Genetica dei tumori	DNA tumorale circolante	Circulating tumor DNA		Circulating tumor DNA	ok
+Genetica dei tumori	Instabilità dei microsatelliti	Microsatellite instability	Instabilità dei microsatelliti	Microsatellite instability	ok
+Genetica dei tumori	Letalità sintetica	Synthetic lethality		Synthetic lethality	ok
