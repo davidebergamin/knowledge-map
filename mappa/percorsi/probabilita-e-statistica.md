@@ -7,6 +7,8 @@ Eventi e spazio campionario: Matematica/Frazioni e percentuali
 Grafici statistici: Tabelle di frequenza
 Percentili: Media e mediana
 Visualizzazione dei dati: Grafici statistici
+Statistica ufficiale: Tabelle di frequenza
+Storia della statistica
 
 ## Intermedio
 Varianza: Media e mediana
@@ -20,6 +22,8 @@ Variabili casuali: Eventi e spazio campionario, Matematica/Funzioni
 Valore atteso: Variabili casuali, Media e mediana
 Legge dei grandi numeri: Valore atteso
 Distribuzioni: Valore atteso, Varianza, Matematica/Integrali
+Interpretazioni della probabilità: Eventi e spazio campionario
+Analisi dei dati: Percentili, Visualizzazione dei dati
 
 ## Avanzato
 Teorema del limite centrale: Distribuzioni
@@ -38,3 +42,14 @@ Moto browniano: Teorema del limite centrale
 Metodo Monte Carlo: Legge dei grandi numeri, Distribuzioni
 Pulizia dei dati: Percentili, Tabelle di frequenza
 Data mining: Pulizia dei dati, Informatica/Linguaggi di programmazione
+Valori estremi: Teorema del limite centrale
+Statistica non parametrica: Test di ipotesi
+Decisioni statistiche: Statistica bayesiana
+Modelli lineari generalizzati: Regressione lineare, Stima
+Modelli a variabili latenti: Analisi multivariata
+Analisi di sopravvivenza: Stima
+Statistica spaziale: Regressione lineare, Stima
+Processo di Poisson: Distribuzioni
+Martingale: Valore atteso, Probabilità condizionata
+Statistica robusta: Stima
+Equazioni stocastiche: Moto browniano, Matematica/Equazioni differenziali

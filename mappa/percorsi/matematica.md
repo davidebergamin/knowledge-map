@@ -12,6 +12,9 @@ Solidi: Figure piane
 Simmetrie: Figure piane
 Geometria euclidea: Figure piane
 Equazioni: Potenze e logaritmi
+Storia della matematica
+Matematica ricreativa: Operazioni
+Didattica della matematica: Operazioni
 
 ## Intermedio
 Numeri reali: Numeri razionali, Potenze e logaritmi
@@ -55,3 +58,5 @@ Teoria dei giochi: Matrici, Probabilità e statistica/Valore atteso
 Ricerca operativa: Algebra lineare, Teoria dei grafi
 Sistemi dinamici: Algebra lineare, Equazioni differenziali
 Fisica matematica: Algebra lineare, Equazioni differenziali, Analisi di Fourier
+Teoria della misura: Integrali, Serie, Logica/Teoria degli insiemi
+Calcolo delle variazioni: Equazioni differenziali
