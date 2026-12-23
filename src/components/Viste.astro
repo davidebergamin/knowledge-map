@@ -1,10 +1,13 @@
 ---
 // Le due viste di una disciplina: com'è fatta e da dove si comincia.
-interface Props { id: string; attiva: 'struttura' | 'percorso' }
-const { id, attiva } = Astro.props;
+import { TESTI, via, type Lingua } from '../lib/lingua';
+
+interface Props { id: string; attiva: 'struttura' | 'percorso'; lingua: Lingua }
+const { id, attiva, lingua } = Astro.props;
+const t = TESTI[lingua];
 ---
 
-<nav class="viste" aria-label="Viste">
-  <a href={`/${id}/`} aria-current={attiva === 'struttura' ? 'page' : undefined}>Struttura</a>
-  <a href={`/${id}/percorso/`} aria-current={attiva === 'percorso' ? 'page' : undefined}>Percorso</a>
+<nav class="viste" aria-label={t.viste}>
+  <a href={via(lingua, `/${id}/`)} aria-current={attiva === 'struttura' ? 'page' : undefined}>{t.struttura}</a>
+  <a href={via(lingua, `/${id}/percorso/`)} aria-current={attiva === 'percorso' ? 'page' : undefined}>{t.percorso}</a>
 </nav>

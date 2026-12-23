@@ -1,18 +1,20 @@
 ---
+import { TESTI, nome, via, wiki, type Lingua } from '../lib/lingua';
 import { disegna, type Percorso } from '../lib/percorso';
 
-interface Props { percorso: Percorso; tinta: number; su: string }
-const { percorso, tinta, su } = Astro.props;
-const versi = [disegna(percorso, false), disegna(percorso, true)];
+interface Props { percorso: Percorso; tinta: number; su: string; lingua: Lingua }
+const { percorso, tinta, su, lingua } = Astro.props;
+const t = TESTI[lingua];
+const versi = [disegna(percorso, false, lingua), disegna(percorso, true, lingua)];
 const [oriz, vert] = versi;
-const rami = [...new Map(percorso.nodi.filter((n) => !n.altra).map((n) => [n.ramo, n.tinta]))];
+const rami = [...new Map(percorso.nodi.filter((n) => !n.altra).map((n) => [nome(n.luogo.ramo, lingua), n.tinta]))];
 ---
 
 <main class="mappa interna cammino" style={`--t:${tinta};--ol:${oriz.largo.toFixed(2)};--oa:${oriz.alto.toFixed(2)};--vl:${vert.largo.toFixed(2)};--va:${vert.alto.toFixed(2)}`} data-su={su}>
   <div class="foglio">
     {versi.map((v, i) => (
       <div class={i ? 'verticale' : 'orizzontale'}>
-        {v.tappe.map((t, k) => <p class="tappa" style={`--da:${t.da}%`} data-prima={k === 0}>{t.nome}</p>)}
+        {v.tappe.map((x, k) => <p class="tappa" style={`--da:${x.da}%`} data-prima={k === 0}>{x.nome}</p>)}
         <svg class="fili" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
           {v.fili.map((f) => <path d={f.d} style={`--t:${f.da.tinta}`} class:list={{ altra: f.da.altra }} data-da={f.da.id} data-a={f.a.id} />)}
         </svg>
@@ -22,8 +24,8 @@ const rami = [...new Map(percorso.nodi.filter((n) => !n.altra).map((n) => [n.ram
       {percorso.nodi.map((n) => {
         const o = oriz.posti.get(n)!, v = vert.posti.get(n)!;
         return (
-          <li id={n.id} class:list={{ altra: n.altra }} style={`--t:${n.tinta};--ox:${o.x}%;--oy:${o.y}%;--vx:${v.x}%;--vy:${v.y}%`} data-nodo data-prima={n.prima.map((p) => p.id).join(' ')} data-altra={n.altra}>
-            <a href={n.href} aria-label={n.nome}>
+          <li id={n.id} class:list={{ altra: n.altra }} style={`--t:${n.tinta};--ox:${o.x}%;--oy:${o.y}%;--vx:${v.x}%;--vy:${v.y}%`} data-nodo data-prima={n.prima.map((p) => p.id).join(' ')} data-altra={n.altra && nome(n.luogo.disciplina, lingua)} data-wiki={wiki(n.luogo.argomento, lingua)?.href}>
+            <a href={via(lingua, n.href)} aria-label={nome(n.luogo.argomento, lingua)}>
               <span class="o">{o.righe.map((r) => <span>{r}</span>)}</span><span class="v">{v.righe.map((r) => <span>{r}</span>)}</span>
             </a>
           </li>
@@ -35,13 +37,14 @@ const rami = [...new Map(percorso.nodi.filter((n) => !n.altra).map((n) => [n.ram
 
 <aside class="guida" aria-live="polite">
   <div class="spiega">
-    <p><b>Si parte dalle basi.</b> Scegli un argomento per vedere cosa serve prima.</p>
-    <ul>{rami.map(([nome, t]) => <li style={`--t:${t}`}>{nome}</li>)}</ul>
+    <p><b>{t.basi}</b> {t.scegli}</p>
+    <ul>{rami.map(([ramo, tinta]) => <li style={`--t:${tinta}`}>{ramo}</li>)}</ul>
   </div>
   <div class="scelta" hidden>
     <p><b data-nome></b> <span data-prima></span> <span data-dopo></span></p>
-    <a data-apri>Apri l'argomento</a>
-    <button type="button" data-chiudi>Mostra tutto</button>
+    <a data-wikipedia target="_blank" rel="noopener">Wikipedia</a>
+    <a data-apri>{t.apriArgomento}</a>
+    <button type="button" data-chiudi>{t.mostraTutto}</button>
   </div>
 </aside>
 
@@ -58,6 +61,9 @@ const rami = [...new Map(percorso.nodi.filter((n) => !n.altra).map((n) => [n.ram
   const elenco = (ids: string[]) => ids.map(nome).join(', ');
   const strada = (id: string, s = new Set<string>()) => { prima.get(id)!.forEach((p) => { if (!s.has(p)) { s.add(p); strada(p, s); } }); return s; };
   let scelto = '';
+  const frasi = document.documentElement.lang === 'en'
+    ? { inizio: 'You can start here.', prima: (e: string) => `Just before: ${e}.`, tutti: (n: number) => ` ${n} topics in all from the basics.`, dopo: (e: string) => `Just after: ${e}.` }
+    : { inizio: 'Si parte da qui.', prima: (e: string) => `Subito prima: ${e}.`, tutti: (n: number) => ` Dalle basi sono ${n} argomenti.`, dopo: (e: string) => `Subito dopo: ${e}.` };
 
   // Resta accesa la strada dalle basi all'argomento, e quello che si apre subito dopo.
   function mostra(id: string) {
@@ -79,9 +85,12 @@ const rami = [...new Map(percorso.nodi.filter((n) => !n.altra).map((n) => [n.ram
     if (!id) return;
     const subito = prima.get(id)!;
     s.querySelector('[data-nome]')!.textContent = nome(id);
-    s.querySelector('[data-prima]')!.textContent = !subito.length ? 'Si parte da qui.' : `Subito prima: ${elenco(subito)}.${serve.size > subito.length ? ` Dalle basi sono ${serve.size} argomenti.` : ''}`;
-    s.querySelector('[data-dopo]')!.textContent = apre.length ? `Subito dopo: ${elenco(apre)}.` : '';
-    s.querySelector('a')!.href = nodi.get(id)!.querySelector('a')!.href;
+    s.querySelector('[data-prima]')!.textContent = !subito.length ? frasi.inizio : frasi.prima(elenco(subito)) + (serve.size > subito.length ? frasi.tutti(serve.size) : '');
+    s.querySelector('[data-dopo]')!.textContent = apre.length ? frasi.dopo(elenco(apre)) : '';
+    s.querySelector<HTMLAnchorElement>('[data-apri]')!.href = nodi.get(id)!.querySelector('a')!.href;
+    const w = s.querySelector<HTMLAnchorElement>('[data-wikipedia]')!, voce = nodi.get(id)!.dataset.wiki;
+    w.hidden = !voce;
+    if (voce) w.href = voce;
   }
   const scegli = (id: string) => {
     scelto = id;

@@ -1,8 +1,16 @@
+---
+import { TESTI, via, type Lingua } from '../lib/lingua';
+
+interface Props { lingua: Lingua }
+const { lingua } = Astro.props;
+const t = TESTI[lingua];
+---
+
 <search class="cerca">
-  <input type="search" id="cerca" placeholder="Cerca un argomento" aria-label="Cerca un argomento nella mappa" autocomplete="off" spellcheck="false"
+  <input type="search" id="cerca" placeholder={t.cerca} aria-label={t.cerca} data-indice={via(lingua, '/indice.json')} autocomplete="off" spellcheck="false"
     role="combobox" aria-expanded="false" aria-controls="risultati" aria-autocomplete="list" />
   <kbd aria-hidden="true">/</kbd>
-  <ul id="risultati" role="listbox" aria-label="Risultati" hidden></ul>
+  <ul id="risultati" role="listbox" aria-label={t.risultati} hidden></ul>
 </search>
 
 <script>
@@ -10,10 +18,11 @@
   const campo = document.querySelector<HTMLInputElement>('#cerca')!;
   const lista = document.querySelector<HTMLElement>('#risultati')!;
   const piano = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const inglese = document.documentElement.lang === 'en';
   let voci: Promise<Voce[]> | undefined;
   let scelta = 0;
 
-  const carica = () => (voci ??= fetch('/indice.json')
+  const carica = () => (voci ??= fetch(campo.dataset.indice!)
     .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
     .then((dati: [string, string, string, number][]) => dati.map(([nome, dove, href, peso]) => ({ nome, dove, href, peso, piano: piano(nome) })))
     .catch((e) => { voci = undefined; throw e; }));
@@ -35,11 +44,11 @@
     const q = piano(campo.value.trim());
     if (!q) return chiudi();
     let tutte: Voce[];
-    try { tutte = await carica(); } catch { return messaggio('La ricerca non si è caricata. Riprova a scrivere.'); }
+    try { tutte = await carica(); } catch { return messaggio(inglese ? 'The search did not load. Try typing again.' : 'La ricerca non si è caricata. Riprova a scrivere.'); }
     if (piano(campo.value.trim()) !== q) return;
     const voto = (v: Voce) => (v.piano === q ? 0 : v.piano.startsWith(q) ? 10 : v.piano.includes(` ${q}`) ? 20 : v.piano.includes(q) ? 30 : 99) + v.peso;
     const trovate = tutte.map((v) => [voto(v), v] as const).filter(([n]) => n < 90).sort((a, b) => a[0] - b[0] || a[1].nome.length - b[1].nome.length).slice(0, 9);
-    if (!trovate.length) return messaggio(`«${campo.value.trim()}» non è ancora sulla mappa.`);
+    if (!trovate.length) return messaggio(inglese ? `“${campo.value.trim()}” is not on the map yet.` : `«${campo.value.trim()}» non è ancora sulla mappa.`);
     lista.replaceChildren(...trovate.map(([, v], i) => {
       const li = Object.assign(document.createElement('li'), { id: `risultato-${i}`, role: 'option' });
       const a = Object.assign(document.createElement('a'), { href: v.href, tabIndex: -1, textContent: v.nome });

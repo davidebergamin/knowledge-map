@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import Mappa from '../../components/Mappa.astro';
+import Viste from '../../components/Viste.astro';
+import { TESTI, inOgniLingua, nome, via, wiki } from '../../lib/lingua';
+import { DISCIPLINE, sfuma, slug } from '../../lib/mappa';
+import { PERCORSI } from '../../lib/percorso';
+
+export const getStaticPaths = () => inOgniLingua(DISCIPLINE.map((d) => ({ params: { disciplina: d.disciplina.id }, props: d })));
+const { area, disciplina, lingua } = Astro.props;
+const t = TESTI[lingua];
+const { rami } = disciplina;
+const gruppi = rami.map((r, i) => ({
+  nome: nome(r, lingua),
+  id: r.id,
+  tinta: sfuma(area.tinta, i, rami.length),
+  foglie: r.voci.map((a) => ({
+    nome: nome(a, lingua), id: a.id, fuori: wiki(a, lingua),
+    ...(a.rami.length && { href: via(lingua, `/${disciplina.id}/${a.id}/`), anteprima: a.rami.map((s) => nome(s, lingua)) }),
+  })),
+}));
+const conPersone = rami.some((r) => r.voci.some((a) => a.persone.length));
+---
+
+<Base lingua={lingua} titolo={t.titolo(nome(disciplina, lingua))} descrizione={t.descrizioneDisciplina(nome(disciplina, lingua), rami.map((r) => nome(r, lingua)).join(', '))}>
+  <nav slot="percorso" class="percorso" aria-label={t.dove}>
+    <a href={via(lingua, '/')}>{t.mappa}</a><a href={via(lingua, `/#${slug(area.nome)}`)}>{nome(area, lingua)}</a>
+  </nav>
+  {PERCORSI.has(disciplina.id) && <Viste slot="viste" id={disciplina.id} attiva="struttura" lingua={lingua} />}
+  <Mappa titolo={nome(disciplina, lingua)} gruppi={gruppi} tinta={area.tinta} etichetta={t.rami(nome(disciplina, lingua))} su={via(lingua, '/')} wiki={wiki(disciplina, lingua)}>
+    {conPersone && <p><a href={via(lingua, `/${disciplina.id}/persone/`)}>{t.lePersone}</a></p>}
+  </Mappa>
+</Base>

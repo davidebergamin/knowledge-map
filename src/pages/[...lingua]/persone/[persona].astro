@@ -1,0 +1,37 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Mappa from '../../../components/Mappa.astro';
+import { TESTI, inOgniLingua, nome, via, wiki } from '../../../lib/lingua';
+import { PERSONE } from '../../../lib/mappa';
+import type { Gruppo } from '../../../lib/disposizione';
+
+export const getStaticPaths = () => inOgniLingua(PERSONE.map((p) => ({ params: { persona: p.id }, props: { p } })));
+const { p, lingua } = Astro.props;
+const t = TESTI[lingua];
+const [vita, chi] = lingua === 'it' ? [p.vita, p.chi] : [p.vitaEn, p.chiEn];
+
+const discipline = [...new Map(p.luoghi.map((l) => [l.disciplina.id, l.disciplina])).values()];
+// A sinistra gli argomenti, per ramo o, se sono di più discipline, per disciplina; a destra chi compare negli stessi argomenti.
+const gruppi: Gruppo[] = [];
+for (const { disciplina, ramo, argomento, tinta } of p.luoghi) {
+  const casa = discipline.length > 1 ? disciplina : ramo;
+  let g = gruppi.find((x) => x.id === casa.id);
+  if (!g) gruppi.push(g = { nome: nome(casa, lingua), id: casa.id, tinta, foglie: [] });
+  g.foglie.push({ nome: nome(argomento, lingua), id: argomento.id, href: via(lingua, `/${disciplina.id}/${argomento.id}/`), anteprima: argomento.rami.map((r) => nome(r, lingua)) });
+}
+if (p.vicine.length) gruppi.push({
+  nome: t.stessi, id: 'vicine', tinta: 0, persone: true,
+  foglie: p.vicine.map((q) => ({ nome: nome(q, lingua), id: q.id, href: via(lingua, `/persone/${q.id}/`), anteprima: q.luoghi.filter((l) => p.luoghi.includes(l)).map((l) => nome(l.argomento, lingua)) })),
+});
+---
+
+<Base lingua={lingua} titolo={t.titolo(nome(p, lingua))} descrizione={t.descrizionePersona([nome(p, lingua), vita, chi].filter(Boolean).join(', '))}>
+  <nav slot="percorso" class="percorso" aria-label={t.dove}>
+    <a href={via(lingua, '/')}>{t.mappa}</a>{discipline.length === 1 && <><a href={via(lingua, `/${discipline[0].id}/`)}>{nome(discipline[0], lingua)}</a><a href={via(lingua, `/${discipline[0].id}/persone/`)}>{t.lePersone}</a></>}
+  </nav>
+  <div class="persona">
+    <Mappa titolo={nome(p, lingua)} gruppi={gruppi} tinta={0} etichetta={t.collegate(nome(p, lingua))} su={via(lingua, `/${discipline[0].id}/`)} wiki={wiki(p, lingua)} divisi>
+      {vita && <p>{vita}</p>}{chi && <p>{chi}</p>}
+    </Mappa>
+  </div>
+</Base>

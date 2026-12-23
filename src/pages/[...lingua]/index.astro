@@ -1,0 +1,22 @@
+---
+import Base from '../../layouts/Base.astro';
+import Mappa from '../../components/Mappa.astro';
+import { TESTI, inOgniLingua, nome, numero, via } from '../../lib/lingua';
+import { AREE, DISCIPLINE, PERSONE, VOCI, slug } from '../../lib/mappa';
+
+export const getStaticPaths = () => inOgniLingua([{}]);
+const { lingua } = Astro.props;
+const t = TESTI[lingua];
+const gruppi = AREE.map((a) => ({
+  nome: nome(a, lingua),
+  id: slug(a.nome),
+  tinta: a.tinta,
+  foglie: a.discipline.map((d) => ({ nome: nome(d, lingua), id: d.id, href: via(lingua, `/${d.id}/`), anteprima: d.rami.map((r) => nome(r, lingua)) })),
+}));
+---
+
+<Base lingua={lingua} titolo={t.titoloHome} descrizione={t.descrizioneHome(DISCIPLINE.length, numero(VOCI, lingua))}>
+  <Mappa titolo={t.mappa} gruppi={gruppi} etichetta={t.tutte}>
+    <p>{t.conta(DISCIPLINE.length, numero(VOCI, lingua), numero(PERSONE.length, lingua))}<br />{t.apri}</p>
+  </Mappa>
+</Base>

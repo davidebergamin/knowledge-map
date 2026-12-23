@@ -2,18 +2,25 @@
 import '@fontsource-variable/instrument-sans/wdth.css';
 import '../styles/globale.css';
 import Cerca from '../components/Cerca.astro';
+import { TESTI, type Lingua } from '../lib/lingua';
 
-interface Props { titolo: string; descrizione: string }
-const { titolo, descrizione } = Astro.props;
+interface Props { titolo: string; descrizione: string; lingua?: Lingua; sola?: boolean }
+// `sola`: la pagina non esiste nell'altra lingua.
+const { titolo, descrizione, lingua = 'it', sola } = Astro.props;
+const t = TESTI[lingua];
+const qui = Astro.url.pathname;
+const inItaliano = lingua === 'it' ? qui : qui.replace(/^\/en/, ''), inInglese = lingua === 'it' ? `/en${qui}` : qui;
+const SITO = 'https://universal-teacher.davidebergamin.workers.dev';
 ---
 
 <!doctype html>
-<html lang="it">
+<html lang={lingua}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{titolo}</title>
     <meta name="description" content={descrizione} />
+    {!sola && <><link rel="alternate" hreflang="it" href={SITO + inItaliano} /><link rel="alternate" hreflang="en" href={SITO + inInglese} /></>}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <style is:inline>@view-transition { navigation: auto; }</style>
   </head>
@@ -21,12 +28,17 @@ const { titolo, descrizione } = Astro.props;
     <header>
       <slot name="percorso" />
       <slot name="viste" />
-      <Cerca />
-      <div class="zoom" role="group" aria-label="Ingrandimento">
-        <button type="button" data-zoom="2" aria-label="Ingrandisci"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12" /></svg></button>
-        <button type="button" data-zoom="0.5" aria-label="Rimpicciolisci" disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12" /></svg></button>
+      <Cerca lingua={lingua} />
+      {!sola && <a class="lingua" href={lingua === 'it' ? inInglese : inItaliano} hreflang={lingua === 'it' ? 'en' : 'it'} aria-label={t.altraLingua}>{lingua === 'it' ? 'EN' : 'IT'}</a>}
+      <div class="zoom" role="group" aria-label={t.ingrandimento}>
+        <button type="button" data-zoom="2" aria-label={t.ingrandisci}><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v12M2 8h12" /></svg></button>
+        <button type="button" data-zoom="0.5" aria-label={t.rimpicciolisci} disabled><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h12" /></svg></button>
       </div>
     </header>
     <slot />
+    <script>
+      // Cambiando lingua si resta nello stesso punto della pagina.
+      document.querySelector('.lingua')?.addEventListener('click', (e) => { (e.currentTarget as HTMLAnchorElement).hash = location.hash; });
+    </script>
   </body>
 </html>

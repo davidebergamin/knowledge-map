@@ -14,6 +14,8 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia (vista Struttura) 
 - **Due disegni, non di più.** Struttura (centro, gruppi, foglie) per vista generale, discipline, argomenti e persone; Percorso (le basi a sinistra, o in alto sugli schermi stretti) per i prerequisiti di una disciplina.
 - **Sul telefono c'è la stessa mappa**, non un elenco: sta tutta nello schermo, si sposta con un dito e si ingrandisce con due (o con + e −). Da lontano il primo tocco avvicina, il secondo apre.
 - **Aree con nomi di materie** («Biologia», non «Vita»). Vale anche per i rami: niente nomi vaghi come «Temi» o «Oggi».
+- **Italiano e inglese, gli stessi indirizzi**: l'inglese sta sotto `/en/`. I contenuti si scrivono in italiano; nomi inglesi e voci di Wikipedia stanno in `dati/voci/`.
+- **Ogni punto ha la sua voce di Wikipedia**: i concetti la aprono direttamente, argomenti e persone hanno il link sotto il titolo. Se manca nella lingua della pagina si apre l'altra.
 - **Le persone sono in grigio** e si scrivono solo dentro gli argomenti: pagine e legami tra persone si calcolano da soli.
 - **Design minimalista e moderno**: fondo bianco, un solo carattere (Instrument Sans), il colore dice a quale area appartiene una cosa. Niente decorazioni.
 - **Precisione**: nomi italiani in uso, ogni voce nel posto giusto. Nel dubbio si verifica su una fonte, non si inventa.
@@ -27,9 +29,12 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia (vista Struttura) 
 | `mappa/dettagli/<disciplina>.md` | Il terzo livello: cosa c'è dentro ogni argomento e le persone. Fatte due aree intere: Matematica e informatica; Fisica, chimica e scienze della Terra |
 | `mappa/percorsi/<disciplina>.md` | I prerequisiti di ogni argomento, divisi per scuola in cui si incontra (o per livello, dove la scuola non dice molto) |
 | `dati/persone.json` | Date e descrizioni da Wikidata, scritte da `strumenti/persone.mjs`; le correzioni a mano restano |
+| `dati/voci/<disciplina>.tsv` | Per ogni nome: nome inglese e voci di Wikipedia, da `strumenti/voci.mjs`; «ok» in fondo vuol dire rivista |
+| `dati/persone-inglese.json` | Nome, descrizione inglese e voci delle persone, da `strumenti/persone-inglese.mjs` |
 | `dati/voci.json` | Titolo della voce inglese per le persone senza voce italiana, con un altro nome o con omonimi |
 | `dati/essenziali.json` | 7.678 voci: le essenziali di Wikipedia (livello 4 senza biografie, città e paesi; livello 5 per Fisica), con cui si misura cosa manca |
 | `src/lib/mappa.ts` | Legge i file e li controlla: un errore ferma il build con file e riga |
+| `src/lib/lingua.ts` | Le due lingue: testi del sito, indirizzi, link a Wikipedia |
 | `src/lib/disposizione.ts` | Calcola posizioni e fili, in percentuale |
 | `src/components/Mappa.astro` | Il disegno, uguale per tutte le viste |
 | `src/lib/percorso.ts` | Legge i percorsi, li controlla e calcola il disegno a strati |
@@ -82,7 +87,8 @@ Argomento: prerequisito, prerequisito, Altra disciplina/Argomento
 2. `node strumenti/persone.mjs` (circa 2 persone al secondo; se Wikidata rallenta si aspetta, mai in parallelo): ogni persona deve esistere; guardare gli avvisi e le descrizioni, perché un omonimo passa facilmente («Hans Geiger» era un calciatore) e Wikidata a volte sbaglia le date: lo script le confronta con Wikipedia e segnala anche la stessa persona scritta in due modi. Le descrizioni che mancano in italiano si scrivono a mano in `dati/persone.json`.
    Prima ancora: `node strumenti/controlla.mjs mappa/dettagli/<disciplina>.md` trova argomenti mancanti, doppioni e rami fuori misura.
 3. `node strumenti/copertura.mjs <parola inglese della sezione>`: leggere cosa manca e aggiungere i buchi veri. Molte voci ci sono già con un altro nome: non si insegue il 100%.
-4. `npm run build` e misura delle sovrapposizioni.
+4. `node strumenti/persone-inglese.mjs` e `node strumenti/voci.mjs` per nomi inglesi e voci di Wikipedia. Vanno rivisti tutti, non solo i «?»: un titolo uguale può essere un'altra cosa («Campo»). Le correzioni si applicano con `node strumenti/voci.mjs correzioni.tsv`, che controlla che le voci esistano.
+5. `npm run build` e misura delle sovrapposizioni.
 
 ## Sviluppo e pubblicazione
 

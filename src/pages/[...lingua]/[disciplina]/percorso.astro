@@ -1,0 +1,21 @@
+---
+import Base from '../../../layouts/Base.astro';
+import Percorso from '../../../components/Percorso.astro';
+import Viste from '../../../components/Viste.astro';
+import { TESTI, inOgniLingua, nome, via } from '../../../lib/lingua';
+import { DISCIPLINE, slug } from '../../../lib/mappa';
+import { PERCORSI } from '../../../lib/percorso';
+
+export const getStaticPaths = () => inOgniLingua(DISCIPLINE.filter((d) => PERCORSI.has(d.disciplina.id)).map((d) => ({ params: { disciplina: d.disciplina.id }, props: d })));
+const { area, disciplina, lingua } = Astro.props;
+const t = TESTI[lingua];
+---
+
+<Base lingua={lingua} titolo={t.titoloPercorso(nome(disciplina, lingua))} descrizione={t.descrizionePercorso(nome(disciplina, lingua))}>
+  <nav slot="percorso" class="percorso" aria-label={t.dove}>
+    <a href={via(lingua, '/')}>{t.mappa}</a><a href={via(lingua, `/#${slug(area.nome)}`)}>{nome(area, lingua)}</a><a href={via(lingua, `/${disciplina.id}/`)}>{nome(disciplina, lingua)}</a>
+  </nav>
+  <Viste slot="viste" id={disciplina.id} attiva="percorso" lingua={lingua} />
+  <h1 class="nascosto">{t.titoloPercorso(nome(disciplina, lingua))}</h1>
+  <Percorso percorso={PERCORSI.get(disciplina.id)!} tinta={area.tinta} su={via(lingua, `/${disciplina.id}/`)} lingua={lingua} />
+</Base>

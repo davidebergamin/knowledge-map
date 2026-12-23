@@ -1,0 +1,627 @@
+	Intelligenza artificiale	Artificial intelligence	Intelligenza artificiale	Artificial intelligence	ok
+	IA classica:	Classical AI			ok
+	Agenti intelligenti	Intelligent agents	Agente intelligente	Intelligent agent	ok
+	Ricerca nello spazio degli stati	State space search		State-space search	ok
+	Rappresentazione della conoscenza	Knowledge representation	Rappresentazione della conoscenza	Knowledge representation	ok
+	Sistemi esperti	Expert systems	Sistema esperto	Expert system	ok
+	Pianificazione automatica	Automated planning	Pianificazione automatica	Automated planning and scheduling	ok
+	Apprendimento automatico:	Machine learning			ok
+	Apprendimento supervisionato	Supervised learning	Apprendimento supervisionato	Supervised learning	ok
+	Apprendimento non supervisionato	Unsupervised learning	Apprendimento non supervisionato	Unsupervised learning	ok
+	Apprendimento per rinforzo	Reinforcement learning	Apprendimento per rinforzo	Reinforcement learning	ok
+	Alberi di decisione	Decision trees		Decision tree learning	ok
+	Sovradattamento	Overfitting	Overfitting	Overfitting	ok
+	Reti neurali:	Neural networks			ok
+	Percettrone	Perceptron	Percettrone	Perceptron	ok
+	Retropropagazione	Backpropagation	Retropropagazione dell'errore	Backpropagation	ok
+	Reti convoluzionali	Convolutional networks	Rete neurale convoluzionale	Convolutional neural network	ok
+	Reti ricorrenti	Recurrent networks	Rete neurale ricorrente	Recurrent neural network	ok
+	Transformer	Transformer	Trasformatore (informatica)	Transformer (deep learning)	ok
+	Linguaggio:	Language			ok
+	Elaborazione del linguaggio naturale	Natural language processing	Elaborazione del linguaggio naturale	Natural language processing	ok
+	Modelli linguistici di grandi dimensioni	Large language models	Modello linguistico di grandi dimensioni	Large language model	ok
+	Traduzione automatica	Machine translation	Traduzione automatica	Machine translation	ok
+	Riconoscimento vocale	Speech recognition	Riconoscimento vocale	Speech recognition	ok
+	Visione:	Vision			ok
+	Visione artificiale	Computer vision	Visione artificiale	Computer vision	ok
+	Riconoscimento di immagini	Image recognition	Visione artificiale	Computer vision	ok
+	Generazione di immagini	Image generation		Text-to-image model	ok
+	Modelli di diffusione	Diffusion models	Modello di diffusione	Diffusion model	ok
+	Etica e sicurezza:	Ethics and safety			ok
+	Allineamento	Alignment		AI alignment	ok
+	Interpretabilità	Interpretability	Intelligenza artificiale spiegabile	Explainable artificial intelligence	ok
+	Etica dell'intelligenza artificiale	Ethics of artificial intelligence	Etica dell'intelligenza artificiale	Ethics of artificial intelligence	ok
+	Test di Turing	Turing test	Test di Turing	Turing test	ok
+	Intelligenza artificiale generale	Artificial general intelligence	Intelligenza artificiale forte	Artificial general intelligence	ok
+Agenti intelligenti	Struttura:	Structure			ok
+Agenti intelligenti	Sensori	Sensors	Sensore	Sensor	ok
+Agenti intelligenti	Attuatori	Actuators	Attuatore	Actuator	ok
+Agenti intelligenti	Ambiente	Environment	Agente intelligente	Intelligent agent	ok
+Agenti intelligenti	Funzione di utilità	Utility function	Utilità (economia)	Utility	ok
+Agenti intelligenti	Tipi:	Types			ok
+Agenti intelligenti	Agente reattivo	Reflex agent	Agente intelligente	Intelligent agent	ok
+Agenti intelligenti	Agente con modello	Model-based agent	Agente intelligente	Intelligent agent	ok
+Agenti intelligenti	Agente con obiettivi	Goal-based agent	Agente intelligente	Intelligent agent	ok
+Agenti intelligenti	Agente che apprende	Learning agent	Agente intelligente	Intelligent agent	ok
+Agenti intelligenti	Ambienti:	Environments			ok
+Agenti intelligenti	Osservabile	Observable	Osservabilità	Observability	ok
+Agenti intelligenti	Parzialmente osservabile	Partially observable		Partially observable system	ok
+Agenti intelligenti	Deterministico	Deterministic		Deterministic system	ok
+Agenti intelligenti	Stocastico	Stochastic	Stocastica	Stochastic	ok
+Agenti intelligenti	Più agenti:	Multiple agents			ok
+Agenti intelligenti	Sistemi multiagente	Multi-agent systems	Sistema multiagente	Multi-agent system	ok
+Agenti intelligenti	Cooperazione	Cooperation	Cooperazione	Cooperation	ok
+Agenti intelligenti	Negoziazione	Negotiation	Negoziato	Negotiation	ok
+Agenti intelligenti	Intelligenza di sciame	Swarm intelligence	Swarm intelligence	Swarm intelligence	ok
+Agenti intelligenti	Oggi:	Today			ok
+Agenti intelligenti	Agenti basati su modelli linguistici	Language model agents	Agente IA	AI agent	ok
+Agenti intelligenti	Uso di strumenti	Tool use	Modello linguistico di grandi dimensioni	Large language model	ok
+Agenti intelligenti	Assistenti virtuali	Virtual assistants	Assistente virtuale	Virtual assistant	ok
+Agenti intelligenti	Guida autonoma	Autonomous driving	Autovettura autonoma	Self-driving car	ok
+Ricerca nello spazio degli stati	Basi:	Basics			ok
+Ricerca nello spazio degli stati	Stato iniziale	Initial state		State-space search	ok
+Ricerca nello spazio degli stati	Stato obiettivo	Goal state		State-space search	ok
+Ricerca nello spazio degli stati	Azioni	Actions	Pianificazione automatica	Automated planning and scheduling	ok
+Ricerca nello spazio degli stati	Albero di ricerca	Search tree		Search tree	ok
+Ricerca nello spazio degli stati	Non informata:	Uninformed			ok
+Ricerca nello spazio degli stati	Ricerca in ampiezza	Breadth-first search	Ricerca in ampiezza	Breadth-first search	ok
+Ricerca nello spazio degli stati	Ricerca in profondità	Depth-first search	Ricerca in profondità	Depth-first search	ok
+Ricerca nello spazio degli stati	Approfondimento iterativo	Iterative deepening	Iterative deepening depth-first search	Iterative deepening depth-first search	ok
+Ricerca nello spazio degli stati	Costo uniforme	Uniform cost	Algoritmo di Dijkstra	Dijkstra's algorithm	ok
+Ricerca nello spazio degli stati	Informata:	Informed			ok
+Ricerca nello spazio degli stati	Euristica	Heuristic	Algoritmo euristico	Heuristic (computer science)	ok
+Ricerca nello spazio degli stati	A*	A*	Algoritmo A*	A* search algorithm	ok
+Ricerca nello spazio degli stati	Ricerca golosa	Greedy search	Best-first search	Best-first search	ok
+Ricerca nello spazio degli stati	Salita in collina	Hill climbing		Hill climbing	ok
+Ricerca nello spazio degli stati	Giochi:	Games			ok
+Ricerca nello spazio degli stati	Minimax	Minimax	Minimax	Minimax	ok
+Ricerca nello spazio degli stati	Potatura alfa-beta	Alpha–beta pruning	Potatura alfa-beta	Alpha–beta pruning	ok
+Ricerca nello spazio degli stati	Ricerca ad albero Monte Carlo	Monte Carlo tree search	Ricerca ad albero Monte Carlo	Monte Carlo tree search	ok
+Ricerca nello spazio degli stati	Deep Blue	Deep Blue	IBM Deep Blue	Deep Blue (chess computer)	ok
+Ricerca nello spazio degli stati	AlphaGo	AlphaGo	AlphaGo	AlphaGo	ok
+Ricerca nello spazio degli stati	Vincoli:	Constraints			ok
+Ricerca nello spazio degli stati	Soddisfacimento di vincoli	Constraint satisfaction	Problema di soddisfacimento di vincoli	Constraint satisfaction problem	ok
+Ricerca nello spazio degli stati	Backtracking	Backtracking	Backtracking	Backtracking	ok
+Ricerca nello spazio degli stati	Propagazione dei vincoli	Constraint propagation		Local consistency	ok
+Rappresentazione della conoscenza	Forme:	Forms			ok
+Rappresentazione della conoscenza	Reti semantiche	Semantic networks	Rete semantica	Semantic network	ok
+Rappresentazione della conoscenza	Frame	Frames	Frame (intelligenza artificiale)	Frame (artificial intelligence)	ok
+Rappresentazione della conoscenza	Regole	Rules	Regola (informatica)	Rule-based system	ok
+Rappresentazione della conoscenza	Logica descrittiva	Description logic	Logica descrittiva	Description logic	ok
+Rappresentazione della conoscenza	Ontologie:	Ontologies			ok
+Rappresentazione della conoscenza	Ontologia	Ontology	Ontologia	Ontology	ok
+Rappresentazione della conoscenza	Tassonomia	Taxonomy	Tassonomia	Taxonomy	ok
+Rappresentazione della conoscenza	Grafo di conoscenza	Knowledge graph	Knowledge graph	Knowledge graph	ok
+Rappresentazione della conoscenza	Web semantico	Semantic Web	Web semantico	Semantic Web	ok
+Rappresentazione della conoscenza	Ragionamento:	Reasoning			ok
+Rappresentazione della conoscenza	Inferenza	Inference	Inferenza	Inference	ok
+Rappresentazione della conoscenza	Ragionamento non monotono	Non-monotonic reasoning		Non-monotonic logic	ok
+Rappresentazione della conoscenza	Ragionamento temporale	Temporal reasoning		Spatial–temporal reasoning	ok
+Rappresentazione della conoscenza	Unificazione	Unification	Unificazione (logica)	Unification (computer science)	ok
+Rappresentazione della conoscenza	Incertezza:	Uncertainty			ok
+Rappresentazione della conoscenza	Reti bayesiane	Bayesian networks	Rete bayesiana	Bayesian network	ok
+Rappresentazione della conoscenza	Logica fuzzy	Fuzzy logic	Logica fuzzy	Fuzzy logic	ok
+Rappresentazione della conoscenza	Fattori di certezza	Certainty factors		Mycin	ok
+Rappresentazione della conoscenza	Problemi:	Problems			ok
+Rappresentazione della conoscenza	Senso comune	Common sense		Commonsense knowledge (artificial intelligence)	ok
+Rappresentazione della conoscenza	Problema della cornice	Frame problem		Frame problem	ok
+Rappresentazione della conoscenza	Acquisizione della conoscenza	Knowledge acquisition	Acquisizione della conoscenza	Knowledge acquisition	ok
+Sistemi esperti	Parti:	Parts			ok
+Sistemi esperti	Base di conoscenza	Knowledge base	Base di conoscenza	Knowledge base	ok
+Sistemi esperti	Motore inferenziale	Inference engine	Motore inferenziale	Inference engine	ok
+Sistemi esperti	Interfaccia	Interface	Interfaccia utente	User interface	ok
+Sistemi esperti	Modulo di spiegazione	Explanation module	Sistema esperto	Expert system	ok
+Sistemi esperti	Inferenza:	Inference			ok
+Sistemi esperti	Concatenazione in avanti	Forward chaining	Forward chaining	Forward chaining	ok
+Sistemi esperti	Concatenazione all'indietro	Backward chaining	Backward chaining	Backward chaining	ok
+Sistemi esperti	Regole se-allora	If-then rules	Regola (informatica)	Rule-based system	ok
+Sistemi esperti	Esempi:	Examples			ok
+Sistemi esperti	DENDRAL	DENDRAL		Dendral	ok
+Sistemi esperti	MYCIN	MYCIN		Mycin	ok
+Sistemi esperti	XCON	XCON		Xcon	ok
+Sistemi esperti	Prolog	Prolog	Prolog	Prolog	ok
+Sistemi esperti	Limiti:	Limits			ok
+Sistemi esperti	Acquisizione della conoscenza	Knowledge acquisition	Acquisizione della conoscenza	Knowledge acquisition	ok
+Sistemi esperti	Fragilità	Brittleness		Software brittleness	ok
+Sistemi esperti	Manutenzione delle regole	Rule maintenance	Sistema esperto	Expert system	ok
+Sistemi esperti	Inverno dell'IA	AI winter		AI winter	ok
+Pianificazione automatica	Basi:	Basics			ok
+Pianificazione automatica	Azioni	Actions		Action model learning	ok
+Pianificazione automatica	Precondizioni	Preconditions	Precondizione	Precondition	ok
+Pianificazione automatica	Effetti	Effects	STRIPS	Stanford Research Institute Problem Solver	ok
+Pianificazione automatica	Obiettivi	Goals	Obiettivo (psicologia)	Goal	ok
+Pianificazione automatica	Metodi:	Methods			ok
+Pianificazione automatica	STRIPS	STRIPS	STRIPS	Stanford Research Institute Problem Solver	ok
+Pianificazione automatica	Pianificazione gerarchica	Hierarchical planning		Hierarchical task network	ok
+Pianificazione automatica	Pianificazione a ordine parziale	Partial-order planning		Partial-order planning	ok
+Pianificazione automatica	Grafo di pianificazione	Planning graph		Graphplan	ok
+Pianificazione automatica	Incertezza:	Uncertainty			ok
+Pianificazione automatica	Processi decisionali di Markov	Markov decision processes	Processo decisionale di Markov	Markov decision process	ok
+Pianificazione automatica	Pianificazione condizionale	Conditional planning	Pianificazione automatica	Automated planning and scheduling	ok
+Pianificazione automatica	Ripianificazione	Replanning	Pianificazione automatica	Automated planning and scheduling	ok
+Pianificazione automatica	Usi:	Uses			ok
+Pianificazione automatica	Robotica	Robotics	Robotica	Robotics	ok
+Pianificazione automatica	Logistica	Logistics	Logistica	Logistics	ok
+Pianificazione automatica	Missioni spaziali	Space missions	Deep Space 1	Deep Space 1	ok
+Pianificazione automatica	Pianificazione del moto	Motion planning		Motion planning	ok
+Apprendimento supervisionato	Basi:	Basics			ok
+Apprendimento supervisionato	Esempi etichettati	Labeled examples		Labeled data	ok
+Apprendimento supervisionato	Caratteristiche	Features	Caratteristica (apprendimento automatico)	Feature (machine learning)	ok
+Apprendimento supervisionato	Insieme di addestramento	Training set	Training e test set	Training, validation, and test data sets	ok
+Apprendimento supervisionato	Insieme di test	Test set	Training e test set	Training, validation, and test data sets	ok
+Apprendimento supervisionato	Compiti:	Tasks			ok
+Apprendimento supervisionato	Classificazione	Classification	Classificazione statistica	Statistical classification	ok
+Apprendimento supervisionato	Regressione	Regression	Analisi della regressione	Regression analysis	ok
+Apprendimento supervisionato	Ordinamento	Ranking	Apprendimento di ranking	Learning to rank	ok
+Apprendimento supervisionato	Algoritmi:	Algorithms			ok
+Apprendimento supervisionato	Regressione logistica	Logistic regression	Modello logit	Logistic regression	ok
+Apprendimento supervisionato	Macchine a vettori di supporto	Support vector machine	Macchine a vettori di supporto	Support vector machine	ok
+Apprendimento supervisionato	K vicini più prossimi	K-nearest neighbors	Algoritmo k-NN	K-nearest neighbors algorithm	ok
+Apprendimento supervisionato	Classificatore bayesiano ingenuo	Naive Bayes classifier		Naive Bayes classifier	ok
+Apprendimento supervisionato	Reti neurali	Neural networks	Rete neurale artificiale	Neural network (machine learning)	ok
+Apprendimento supervisionato	Valutazione:	Evaluation			ok
+Apprendimento supervisionato	Accuratezza	Accuracy		Accuracy and precision	ok
+Apprendimento supervisionato	Precisione e richiamo	Precision and recall	Precisione e recupero	Precision and recall	ok
+Apprendimento supervisionato	Matrice di confusione	Confusion matrix	Matrice di confusione	Confusion matrix	ok
+Apprendimento supervisionato	Curva ROC	ROC curve	Receiver operating characteristic	Receiver operating characteristic	ok
+Apprendimento supervisionato	Convalida incrociata	Cross-validation	Convalida incrociata	Cross-validation (statistics)	ok
+Apprendimento supervisionato	Teoria:	Theory			ok
+Apprendimento supervisionato	Funzione di perdita	Loss function	Funzione obiettivo	Loss function	ok
+Apprendimento supervisionato	Discesa del gradiente	Gradient descent	Discesa del gradiente	Gradient descent	ok
+Apprendimento supervisionato	Dimensione VC	VC dimension	Dimensione Vapnik-Chervonenkis	Vapnik–Chervonenkis dimension	ok
+Apprendimento supervisionato	Apprendimento PAC	PAC learning	Apprendimento probabilmente approssimativamente corretto	Probably approximately correct learning	ok
+Apprendimento non supervisionato	Raggruppamento:	Clustering			ok
+Apprendimento non supervisionato	K-means	K-means clustering	K-means	K-means clustering	ok
+Apprendimento non supervisionato	Raggruppamento gerarchico	Hierarchical clustering	Clustering gerarchico	Hierarchical clustering	ok
+Apprendimento non supervisionato	DBSCAN	DBSCAN	DBSCAN	DBSCAN	ok
+Apprendimento non supervisionato	Misture di gaussiane	Gaussian mixtures	Modello di mistura	Mixture model	ok
+Apprendimento non supervisionato	Ridurre le dimensioni:	Dimensionality reduction			ok
+Apprendimento non supervisionato	Analisi delle componenti principali	Principal component analysis	Analisi delle componenti principali	Principal component analysis	ok
+Apprendimento non supervisionato	t-SNE	T-SNE	T-distributed stochastic neighbor embedding	T-distributed stochastic neighbor embedding	ok
+Apprendimento non supervisionato	UMAP	UMAP	Riduzione non lineare della dimensionalità	Nonlinear dimensionality reduction	ok
+Apprendimento non supervisionato	Autoencoder	Autoencoder	Autocodificatore	Autoencoder	ok
+Apprendimento non supervisionato	Altri compiti:	Other tasks			ok
+Apprendimento non supervisionato	Rilevamento di anomalie	Anomaly detection	Rilevamento delle anomalie	Anomaly detection	ok
+Apprendimento non supervisionato	Stima della densità	Density estimation		Density estimation	ok
+Apprendimento non supervisionato	Regole di associazione	Association rule learning	Regole di associazione	Association rule learning	ok
+Apprendimento non supervisionato	Rappresentazioni:	Representations			ok
+Apprendimento non supervisionato	Apprendimento auto-supervisionato	Self-supervised learning	Apprendimento auto-supervisionato	Self-supervised learning	ok
+Apprendimento non supervisionato	Apprendimento contrastivo	Contrastive learning	Apprendimento auto-supervisionato	Self-supervised learning	ok
+Apprendimento non supervisionato	Mappe auto-organizzanti	Self-organizing maps	Mappa auto-organizzata	Self-organizing map	ok
+Apprendimento per rinforzo	Basi:	Basics			ok
+Apprendimento per rinforzo	Agente	Agent	Agente intelligente	Intelligent agent	ok
+Apprendimento per rinforzo	Ambiente	Environment	Apprendimento per rinforzo	Reinforcement learning	ok
+Apprendimento per rinforzo	Ricompensa	Reward	Sistema di ricompensa	Reward system	ok
+Apprendimento per rinforzo	Stato	State		State (computer science)	ok
+Apprendimento per rinforzo	Azione	Action	Apprendimento per rinforzo	Reinforcement learning	ok
+Apprendimento per rinforzo	Concetti:	Concepts			ok
+Apprendimento per rinforzo	Politica	Policy	Apprendimento per rinforzo	Reinforcement learning	ok
+Apprendimento per rinforzo	Funzione valore	Value function		Bellman equation	ok
+Apprendimento per rinforzo	Equazione di Bellman	Bellman equation		Bellman equation	ok
+Apprendimento per rinforzo	Esplorazione e sfruttamento	Exploration and exploitation		Exploration–exploitation dilemma	ok
+Apprendimento per rinforzo	Algoritmi:	Algorithms			ok
+Apprendimento per rinforzo	Q-learning	Q-learning	Q-learning	Q-learning	ok
+Apprendimento per rinforzo	Differenze temporali	Temporal differences	Temporal difference learning	Temporal difference learning	ok
+Apprendimento per rinforzo	Gradiente della politica	Policy gradient		Policy gradient method	ok
+Apprendimento per rinforzo	Metodi attore-critico	Actor-critic methods		Actor-critic algorithm	ok
+Apprendimento per rinforzo	Successi:	Successes			ok
+Apprendimento per rinforzo	TD-Gammon	TD-Gammon		TD-Gammon	ok
+Apprendimento per rinforzo	Giochi Atari	Atari games	Q-learning	Q-learning	ok
+Apprendimento per rinforzo	AlphaGo	AlphaGo	AlphaGo	AlphaGo	ok
+Apprendimento per rinforzo	AlphaZero	AlphaZero	AlphaZero	AlphaZero	ok
+Apprendimento per rinforzo	Estensioni:	Extensions			ok
+Apprendimento per rinforzo	Apprendimento per imitazione	Imitation learning		Imitation learning	ok
+Apprendimento per rinforzo	Rinforzo da riscontri umani	Human feedback		Reinforcement learning from human feedback	ok
+Apprendimento per rinforzo	Modellazione della ricompensa	Reward shaping	Apprendimento per rinforzo	Reinforcement learning	ok
+Alberi di decisione	Struttura:	Structure			ok
+Alberi di decisione	Nodo di decisione	Decision node	Albero di decisione	Decision tree	ok
+Alberi di decisione	Ramo	Branch	Albero di decisione	Decision tree	ok
+Alberi di decisione	Foglia	Leaf	Albero di decisione	Decision tree	ok
+Alberi di decisione	Profondità	Depth	Albero di decisione	Decision tree	ok
+Alberi di decisione	Costruzione:	Building			ok
+Alberi di decisione	Guadagno di informazione	Information gain		Information gain (decision tree)	ok
+Alberi di decisione	Impurità di Gini	Gini impurity		Decision tree learning	ok
+Alberi di decisione	Entropia	Entropy	Entropia	Entropy	ok
+Alberi di decisione	Potatura	Pruning	Potatura di alberi di decisione	Decision tree pruning	ok
+Alberi di decisione	Algoritmi:	Algorithms			ok
+Alberi di decisione	ID3	ID3	Algoritmo ID3	ID3 algorithm	ok
+Alberi di decisione	C4.5	C4.5	C4.5	C4.5 algorithm	ok
+Alberi di decisione	CART	CART		Decision tree learning	ok
+Alberi di decisione	Insiemi di alberi:	Tree ensembles			ok
+Alberi di decisione	Foreste casuali	Random forests	Foresta casuale	Random forest	ok
+Alberi di decisione	Bagging	Bagging	Bagging	Bootstrap aggregating	ok
+Alberi di decisione	Boosting	Boosting	Boosting	Boosting (machine learning)	ok
+Alberi di decisione	AdaBoost	AdaBoost		AdaBoost	ok
+Alberi di decisione	Gradient boosting	Gradient boosting	Gradient boosting	Gradient boosting	ok
+Sovradattamento	Cause:	Causes			ok
+Sovradattamento	Troppi parametri	Too many parameters	Overfitting	Overfitting	ok
+Sovradattamento	Pochi dati	Too little data	Overfitting	Overfitting	ok
+Sovradattamento	Rumore	Noise		Noisy data	ok
+Sovradattamento	Fuga di dati	Data leakage		Leakage (machine learning)	ok
+Sovradattamento	Diagnosi:	Diagnosis			ok
+Sovradattamento	Errore di addestramento	Training error	Training e test set	Training, validation, and test data sets	ok
+Sovradattamento	Errore di generalizzazione	Generalization error	Errore di generalizzazione	Generalization error	ok
+Sovradattamento	Curva di apprendimento	Learning curve	Curva di apprendimento	Learning curve	ok
+Sovradattamento	Insieme di convalida	Validation set	Training e test set	Training, validation, and test data sets	ok
+Sovradattamento	Rimedi:	Remedies			ok
+Sovradattamento	Regolarizzazione	Regularization	Regolarizzazione (matematica)	Regularization (mathematics)	ok
+Sovradattamento	Dropout	Dropout		Dropout (neural networks)	ok
+Sovradattamento	Arresto anticipato	Early stopping	Arresto anticipato	Early stopping	ok
+Sovradattamento	Aumento dei dati	Data augmentation	Data augmentation	Data augmentation	ok
+Sovradattamento	Convalida incrociata	Cross-validation	Convalida incrociata	Cross-validation (statistics)	ok
+Sovradattamento	Teoria:	Theory			ok
+Sovradattamento	Distorsione e varianza	Bias and variance	Compromesso bias-varianza	Bias–variance tradeoff	ok
+Sovradattamento	Sottoadattamento	Underfitting	Overfitting	Overfitting	ok
+Sovradattamento	Doppia discesa	Double descent		Double descent	ok
+Sovradattamento	Rasoio di Occam	Occam's razor	Rasoio di Occam	Occam's razor	ok
+Percettrone	Parti:	Parts			ok
+Percettrone	Ingressi	Inputs		Artificial neuron	ok
+Percettrone	Pesi	Weights		Artificial neuron	ok
+Percettrone	Soglia	Threshold		Artificial neuron	ok
+Percettrone	Funzione di attivazione	Activation function	Funzioni di attivazione	Activation function	ok
+Percettrone	Origini:	Origins			ok
+Percettrone	Neurone di McCulloch-Pitts	McCulloch-Pitts neuron		Artificial neuron	ok
+Percettrone	Regola di Hebb	Hebb's rule		Hebbian theory	ok
+Percettrone	Mark I Perceptron	Mark I Perceptron	Percettrone	Perceptron	ok
+Percettrone	Apprendere:	Learning			ok
+Percettrone	Regola di aggiornamento	Update rule	Percettrone	Perceptron	ok
+Percettrone	Tasso di apprendimento	Learning rate		Learning rate	ok
+Percettrone	Convergenza	Convergence	Convergenza	Convergence (mathematics)	ok
+Percettrone	Limiti:	Limits			ok
+Percettrone	Separabilità lineare	Linear separability		Linear separability	ok
+Percettrone	Problema dello XOR	XOR problem		Perceptrons (book)	ok
+Percettrone	Inverno dell'IA	AI winter		AI winter	ok
+Percettrone	Sviluppi:	Developments			ok
+Percettrone	Percettrone multistrato	Multilayer perceptron	Percettrone multistrato	Multilayer perceptron	ok
+Percettrone	Teorema di approssimazione universale	Universal approximation theorem		Universal approximation theorem	ok
+Percettrone	ADALINE	ADALINE		ADALINE	ok
+Retropropagazione	Basi:	Basics			ok
+Retropropagazione	Funzione di perdita	Loss function	Funzione obiettivo	Loss function	ok
+Retropropagazione	Gradiente	Gradient	Gradiente	Gradient	ok
+Retropropagazione	Regola della catena	Chain rule	Regola della catena	Chain rule	ok
+Retropropagazione	Grafo computazionale	Computational graph	Differenziazione automatica	Automatic differentiation	ok
+Retropropagazione	Passi:	Steps			ok
+Retropropagazione	Passo in avanti	Forward pass	Rete neurale feed-forward	Feedforward neural network	ok
+Retropropagazione	Passo all'indietro	Backward pass	Retropropagazione dell'errore	Backpropagation	ok
+Retropropagazione	Aggiornamento dei pesi	Weight update	Discesa del gradiente	Gradient descent	ok
+Retropropagazione	Epoca	Epoch	Discesa stocastica del gradiente	Stochastic gradient descent	ok
+Retropropagazione	Ottimizzatori:	Optimizers			ok
+Retropropagazione	Discesa stocastica del gradiente	Stochastic gradient descent	Discesa stocastica del gradiente	Stochastic gradient descent	ok
+Retropropagazione	Momento	Momentum	Discesa stocastica del gradiente	Stochastic gradient descent	ok
+Retropropagazione	Adam	Adam	Discesa stocastica del gradiente	Stochastic gradient descent	ok
+Retropropagazione	Mini-lotti	Mini-batches	Discesa stocastica del gradiente	Stochastic gradient descent	ok
+Retropropagazione	Problemi:	Problems			ok
+Retropropagazione	Scomparsa del gradiente	Vanishing gradient	Problema della scomparsa del gradiente	Vanishing gradient problem	ok
+Retropropagazione	Esplosione del gradiente	Exploding gradient	Problema della scomparsa del gradiente	Vanishing gradient problem	ok
+Retropropagazione	Minimi locali	Local minima	Massimo e minimo di una funzione	Maximum and minimum	ok
+Retropropagazione	Inizializzazione dei pesi	Weight initialization		Weight initialization	ok
+Retropropagazione	Rimedi:	Remedies			ok
+Retropropagazione	ReLU	ReLU	Rettificatore (reti neurali)	Rectified linear unit	ok
+Retropropagazione	Normalizzazione per lotti	Batch normalization		Batch normalization	ok
+Retropropagazione	Connessioni residue	Residual connections	Rete neurale residuale	Residual neural network	ok
+Reti convoluzionali	Parti:	Parts			ok
+Reti convoluzionali	Convoluzione	Convolution	Convoluzione	Convolution	ok
+Reti convoluzionali	Filtro	Filter	Matrice di convoluzione	Kernel (image processing)	ok
+Reti convoluzionali	Mappa di caratteristiche	Feature map	Rete neurale convoluzionale	Convolutional neural network	ok
+Reti convoluzionali	Pooling	Pooling		Pooling layer	ok
+Reti convoluzionali	Strato completamente connesso	Fully connected layer	Rete neurale convoluzionale	Convolutional neural network	ok
+Reti convoluzionali	Idee:	Ideas			ok
+Reti convoluzionali	Condivisione dei pesi	Weight sharing	Rete neurale convoluzionale	Convolutional neural network	ok
+Reti convoluzionali	Campo recettivo	Receptive field		Receptive field	ok
+Reti convoluzionali	Invarianza alla traslazione	Translation invariance		Translational symmetry	ok
+Reti convoluzionali	Gerarchia di caratteristiche	Feature hierarchy	Apprendimento di rappresentazioni	Representation learning	ok
+Reti convoluzionali	Modelli:	Models			ok
+Reti convoluzionali	Neocognitron	Neocognitron		Neocognitron	ok
+Reti convoluzionali	LeNet	LeNet		LeNet	ok
+Reti convoluzionali	AlexNet	AlexNet	AlexNet	AlexNet	ok
+Reti convoluzionali	VGG	VGG		VGGNet	ok
+Reti convoluzionali	ResNet	ResNet	Rete neurale residuale	Residual neural network	ok
+Reti convoluzionali	Usi:	Uses			ok
+Reti convoluzionali	Riconoscimento di immagini	Image recognition	Visione artificiale	Computer vision	ok
+Reti convoluzionali	Segmentazione	Segmentation	Segmentazione di immagini	Image segmentation	ok
+Reti convoluzionali	Immagini mediche	Medical images		Medical image computing	ok
+Reti convoluzionali	Riconoscimento della scrittura	Handwriting recognition	Riconoscimento della scrittura	Handwriting recognition	ok
+Reti ricorrenti	Basi:	Basics			ok
+Reti ricorrenti	Stato nascosto	Hidden state	Rete neurale ricorrente	Recurrent neural network	ok
+Reti ricorrenti	Sequenze	Sequences	Successione (matematica)	Sequence	ok
+Reti ricorrenti	Srotolamento nel tempo	Unrolling in time		Backpropagation through time	ok
+Reti ricorrenti	Memoria	Memory	Rete neurale ricorrente	Recurrent neural network	ok
+Reti ricorrenti	Varianti:	Variants			ok
+Reti ricorrenti	LSTM	LSTM	Memoria a lungo e breve termine	Long short-term memory	ok
+Reti ricorrenti	GRU	GRU		Gated recurrent unit	ok
+Reti ricorrenti	Reti bidirezionali	Bidirectional networks		Bidirectional recurrent neural networks	ok
+Reti ricorrenti	Reti di Hopfield	Hopfield networks	Rete di Hopfield	Hopfield network	ok
+Reti ricorrenti	Macchina di Boltzmann	Boltzmann machine		Boltzmann machine	ok
+Reti ricorrenti	Problemi:	Problems			ok
+Reti ricorrenti	Scomparsa del gradiente	Vanishing gradient	Problema della scomparsa del gradiente	Vanishing gradient problem	ok
+Reti ricorrenti	Dipendenze a lungo termine	Long-term dependencies	Memoria a lungo e breve termine	Long short-term memory	ok
+Reti ricorrenti	Lentezza sequenziale	Sequential slowness	Rete neurale ricorrente	Recurrent neural network	ok
+Reti ricorrenti	Usi:	Uses			ok
+Reti ricorrenti	Traduzione	Translation		Neural machine translation	ok
+Reti ricorrenti	Riconoscimento vocale	Speech recognition	Riconoscimento vocale	Speech recognition	ok
+Reti ricorrenti	Generazione di testo	Text generation		Natural language generation	ok
+Reti ricorrenti	Previsione di serie	Time series forecasting	Serie storica	Time series	ok
+Transformer	Parti:	Parts			ok
+Transformer	Auto-attenzione	Self-attention		Attention (machine learning)	ok
+Transformer	Attenzione a più teste	Multi-head attention		Attention (machine learning)	ok
+Transformer	Codifica posizionale	Positional encoding	Trasformatore (informatica)	Transformer (deep learning)	ok
+Transformer	Codificatore	Encoder	Autocodificatore	Autoencoder	ok
+Transformer	Decodificatore	Decoder	Trasformatore (informatica)	Transformer (deep learning)	ok
+Transformer	Meccanismo:	Mechanism			ok
+Transformer	Query chiave e valore	Query key and value		Attention (machine learning)	ok
+Transformer	Punteggi di attenzione	Attention scores		Attention (machine learning)	ok
+Transformer	Softmax	Softmax	Funzione softmax	Softmax function	ok
+Transformer	Connessioni residue	Residual connections	Rete neurale residuale	Residual neural network	ok
+Transformer	Modelli:	Models			ok
+Transformer	BERT	BERT	BERT	BERT (language model)	ok
+Transformer	GPT	GPT	Generative pre-trained transformer	Generative pre-trained transformer	ok
+Transformer	T5	T5		T5 (language model)	ok
+Transformer	Vision Transformer	Vision Transformer		Vision transformer	ok
+Transformer	Efficienza:	Efficiency			ok
+Transformer	Finestra di contesto	Context window		Context window	ok
+Transformer	Cache delle chiavi	Key-value cache	Trasformatore (informatica)	Transformer (deep learning)	ok
+Transformer	Attenzione sparsa	Sparse attention		Attention (machine learning)	ok
+Transformer	Mistura di esperti	Mixture of experts	Mistura di esperti	Mixture of experts	ok
+Elaborazione del linguaggio naturale	Analisi:	Analysis			ok
+Elaborazione del linguaggio naturale	Tokenizzazione	Tokenization	Analisi lessicale	Lexical analysis	ok
+Elaborazione del linguaggio naturale	Analisi grammaticale	Part-of-speech tagging	Analisi grammaticale	Part-of-speech tagging	ok
+Elaborazione del linguaggio naturale	Analisi sintattica	Parsing	Parsing	Parsing	ok
+Elaborazione del linguaggio naturale	Riconoscimento di entità	Entity recognition		Named-entity recognition	ok
+Elaborazione del linguaggio naturale	Disambiguazione	Word-sense disambiguation	Disambiguazione	Word-sense disambiguation	ok
+Elaborazione del linguaggio naturale	Rappresentare le parole:	Word representation			ok
+Elaborazione del linguaggio naturale	Sacco di parole	Bag of words	Modello della borsa di parole	Bag-of-words model	ok
+Elaborazione del linguaggio naturale	TF-IDF	TF-IDF	Tf-idf	Tf–idf	ok
+Elaborazione del linguaggio naturale	Vettori di parole	Word vectors	Word embedding	Word embedding	ok
+Elaborazione del linguaggio naturale	Word2vec	Word2Vec	Word2vec	Word2Vec	ok
+Elaborazione del linguaggio naturale	Compiti:	Tasks			ok
+Elaborazione del linguaggio naturale	Analisi del sentimento	Sentiment analysis	Analisi del sentiment	Sentiment analysis	ok
+Elaborazione del linguaggio naturale	Riassunto automatico	Automatic summarization		Automatic summarization	ok
+Elaborazione del linguaggio naturale	Risposta a domande	Question answering	Question answering	Question answering	ok
+Elaborazione del linguaggio naturale	Classificazione di testi	Text classification	Text categorization	Document classification	ok
+Elaborazione del linguaggio naturale	Dialogo:	Dialogue			ok
+Elaborazione del linguaggio naturale	ELIZA	ELIZA	ELIZA (chat bot)	ELIZA	ok
+Elaborazione del linguaggio naturale	SHRDLU	SHRDLU	SHRDLU	SHRDLU	ok
+Elaborazione del linguaggio naturale	Chatbot	Chatbot	Chat bot	Chatbot	ok
+Elaborazione del linguaggio naturale	Assistenti vocali	Voice assistants	Assistente virtuale	Virtual assistant	ok
+Modelli linguistici di grandi dimensioni	Addestramento:	Training			ok
+Modelli linguistici di grandi dimensioni	Preaddestramento	Pretraining	Generative pre-trained transformer	Generative pre-trained transformer	ok
+Modelli linguistici di grandi dimensioni	Previsione del token successivo	Next-token prediction		Language model	ok
+Modelli linguistici di grandi dimensioni	Regolazione fine	Fine-tuning	Fine-tuning (deep learning)	Fine-tuning (deep learning)	ok
+Modelli linguistici di grandi dimensioni	Rinforzo da riscontri umani	Learning from human feedback		Reinforcement learning from human feedback	ok
+Modelli linguistici di grandi dimensioni	Proprietà:	Properties			ok
+Modelli linguistici di grandi dimensioni	Leggi di scala	Scaling laws		Neural scaling law	ok
+Modelli linguistici di grandi dimensioni	Parametri	Parameters	Parametro (matematica)	Parameter	ok
+Modelli linguistici di grandi dimensioni	Finestra di contesto	Context window		Context window	ok
+Modelli linguistici di grandi dimensioni	Capacità emergenti	Emergent abilities	Modello linguistico di grandi dimensioni	Large language model	ok
+Modelli linguistici di grandi dimensioni	Uso:	Usage			ok
+Modelli linguistici di grandi dimensioni	Prompt	Prompts	Prompt engineering	Prompt engineering	ok
+Modelli linguistici di grandi dimensioni	Esempi nel contesto	In-context examples	Prompt engineering	Prompt engineering	ok
+Modelli linguistici di grandi dimensioni	Catena di ragionamento	Chain of thought	Prompt engineering	Prompt engineering	ok
+Modelli linguistici di grandi dimensioni	Generazione aumentata dal recupero	Retrieval-augmented generation	Retrieval augmented generation	Retrieval-augmented generation	ok
+Modelli linguistici di grandi dimensioni	Agenti	Agents	Agente IA	AI agent	ok
+Modelli linguistici di grandi dimensioni	Limiti:	Limits			ok
+Modelli linguistici di grandi dimensioni	Allucinazioni	Hallucinations	Allucinazione (intelligenza artificiale)	Hallucination (artificial intelligence)	ok
+Modelli linguistici di grandi dimensioni	Pregiudizi	Biases		Algorithmic bias	ok
+Modelli linguistici di grandi dimensioni	Data di aggiornamento	Knowledge cutoff		Knowledge cutoff	ok
+Modelli linguistici di grandi dimensioni	Costo energetico	Energy cost		Environmental impact of AI	ok
+Modelli linguistici di grandi dimensioni	Modelli:	Models			ok
+Modelli linguistici di grandi dimensioni	GPT	GPT	Generative pre-trained transformer	Generative pre-trained transformer	ok
+Modelli linguistici di grandi dimensioni	Claude	Claude	Claude (intelligenza artificiale)	Claude (AI)	ok
+Modelli linguistici di grandi dimensioni	Gemini	Gemini	Gemini (modello linguistico)	Gemini (language model)	ok
+Modelli linguistici di grandi dimensioni	Llama	Llama	Llama (modello linguistico)	Llama (language model)	ok
+Traduzione automatica	Approcci:	Approaches			ok
+Traduzione automatica	Traduzione a regole	Rule-based translation		Rule-based machine translation	ok
+Traduzione automatica	Traduzione statistica	Statistical translation		Statistical machine translation	ok
+Traduzione automatica	Traduzione neurale	Neural translation		Neural machine translation	ok
+Traduzione automatica	Traduzione basata su esempi	Example-based translation		Example-based machine translation	ok
+Traduzione automatica	Tecniche:	Techniques			ok
+Traduzione automatica	Corpora paralleli	Parallel corpora		Parallel text	ok
+Traduzione automatica	Allineamento delle parole	Word alignment		Bitext word alignment	ok
+Traduzione automatica	Codificatore-decodificatore	Encoder-decoder		Seq2seq	ok
+Traduzione automatica	Attenzione	Attention		Attention (machine learning)	ok
+Traduzione automatica	Valutazione:	Evaluation			ok
+Traduzione automatica	BLEU	BLEU	BLEU	BLEU	ok
+Traduzione automatica	Valutazione umana	Human evaluation		Evaluation of machine translation	ok
+Traduzione automatica	Post-editing	Post-editing		Postediting	ok
+Traduzione automatica	Storia:	History			ok
+Traduzione automatica	Memorandum di Weaver	Weaver memorandum	Warren Weaver	Warren Weaver	ok
+Traduzione automatica	Esperimento Georgetown-IBM	Georgetown-IBM experiment		Georgetown–IBM experiment	ok
+Traduzione automatica	Rapporto ALPAC	ALPAC report		ALPAC	ok
+Traduzione automatica	Google Traduttore	Google Translate	Google Traduttore	Google Translate	ok
+Riconoscimento vocale	Segnale:	Signal			ok
+Riconoscimento vocale	Campionamento	Sampling	Campionamento (teoria dei segnali)	Sampling (signal processing)	ok
+Riconoscimento vocale	Spettrogramma	Spectrogram	Spettrogramma	Spectrogram	ok
+Riconoscimento vocale	Coefficienti cepstrali	Cepstral coefficients		Mel-frequency cepstrum	ok
+Riconoscimento vocale	Rumore di fondo	Background noise		Background noise	ok
+Riconoscimento vocale	Modelli:	Models			ok
+Riconoscimento vocale	Modelli di Markov nascosti	Hidden Markov models	Modello di Markov nascosto	Hidden Markov model	ok
+Riconoscimento vocale	Modello acustico	Acoustic model		Acoustic model	ok
+Riconoscimento vocale	Modello linguistico	Language model		Language model	ok
+Riconoscimento vocale	Reti neurali	Neural networks	Rete neurale artificiale	Neural network (machine learning)	ok
+Riconoscimento vocale	Compiti:	Tasks			ok
+Riconoscimento vocale	Trascrizione	Transcription	Trascrizione	Transcription (linguistics)	ok
+Riconoscimento vocale	Riconoscimento del parlante	Speaker recognition	Riconoscimento del parlatore	Speaker recognition	ok
+Riconoscimento vocale	Parola di attivazione	Wake word	Assistente virtuale	Virtual assistant	ok
+Riconoscimento vocale	Sottotitoli	Captions		Closed captioning	ok
+Riconoscimento vocale	Direzione opposta:	Opposite direction			ok
+Riconoscimento vocale	Sintesi vocale	Speech synthesis	Sintesi vocale	Speech synthesis	ok
+Riconoscimento vocale	Clonazione della voce	Voice cloning		Audio deepfake	ok
+Riconoscimento vocale	WaveNet	WaveNet		WaveNet	ok
+Riconoscimento vocale	Misura:	Measurement			ok
+Riconoscimento vocale	Tasso di errore sulle parole	Word error rate		Word error rate	ok
+Riconoscimento vocale	Accenti	Accents	Accento (sociolinguistica)	Accent (sociolinguistics)	ok
+Riconoscimento vocale	Vocabolario	Vocabulary		Vocabulary	ok
+Visione artificiale	Elaborazione:	Processing			ok
+Visione artificiale	Filtri	Filters		Filter (signal processing)	ok
+Visione artificiale	Rilevamento dei bordi	Edge detection	Riconoscimento dei contorni	Edge detection	ok
+Visione artificiale	Segmentazione	Segmentation	Segmentazione di immagini	Image segmentation	ok
+Visione artificiale	Punti caratteristici	Keypoints	Rilevamento di punti di interesse	Interest point detection	ok
+Visione artificiale	Spazio:	Space			ok
+Visione artificiale	Visione stereoscopica	Stereo vision		Computer stereo vision	ok
+Visione artificiale	Stima della profondità	Depth estimation		Depth perception	ok
+Visione artificiale	Ricostruzione 3D	3D reconstruction		3D reconstruction	ok
+Visione artificiale	Flusso ottico	Optical flow	Flusso ottico	Optical flow	ok
+Visione artificiale	Compiti:	Tasks			ok
+Visione artificiale	Rilevamento di oggetti	Object detection	Rilevamento di oggetti	Object detection	ok
+Visione artificiale	Tracciamento	Tracking	Video tracking	Video tracking	ok
+Visione artificiale	Stima della posa	Pose estimation		Pose (computer vision)	ok
+Visione artificiale	Riconoscimento ottico dei caratteri	Optical character recognition	Riconoscimento ottico dei caratteri	Optical character recognition	ok
+Visione artificiale	Usi:	Uses			ok
+Visione artificiale	Guida autonoma	Self-driving	Autovettura autonoma	Self-driving car	ok
+Visione artificiale	Controllo di qualità	Quality control	Controllo della qualità	Quality control	ok
+Visione artificiale	Immagini mediche	Medical imaging	Diagnostica per immagini	Medical imaging	ok
+Visione artificiale	Videosorveglianza	Video surveillance	Televisione a circuito chiuso	Closed-circuit television	ok
+Riconoscimento di immagini	Compiti:	Tasks			ok
+Riconoscimento di immagini	Classificazione	Classification	Classificazione statistica	Statistical classification	ok
+Riconoscimento di immagini	Localizzazione	Localization	Rilevamento di oggetti	Object detection	ok
+Riconoscimento di immagini	Segmentazione semantica	Semantic segmentation	Segmentazione di immagini	Image segmentation	ok
+Riconoscimento di immagini	Didascalie automatiche	Image captioning		Natural language generation	ok
+Riconoscimento di immagini	Dati:	Data			ok
+Riconoscimento di immagini	ImageNet	ImageNet	ImageNet	ImageNet	ok
+Riconoscimento di immagini	MNIST	MNIST	MNIST database	MNIST database	ok
+Riconoscimento di immagini	Etichettatura	Labeling		Labeled data	ok
+Riconoscimento di immagini	Aumento dei dati	Data augmentation	Data augmentation	Data augmentation	ok
+Riconoscimento di immagini	Volti:	Faces			ok
+Riconoscimento di immagini	Rilevamento dei volti	Face detection	Riconoscimento facciale	Face detection	ok
+Riconoscimento di immagini	Riconoscimento facciale	Facial recognition		Facial recognition system	ok
+Riconoscimento di immagini	Autovolti	Eigenfaces		Eigenface	ok
+Riconoscimento di immagini	Riconoscimento delle espressioni	Expression recognition		Emotion recognition	ok
+Riconoscimento di immagini	Problemi:	Problems			ok
+Riconoscimento di immagini	Esempi avversari	Adversarial examples	Adversarial machine learning	Adversarial machine learning	ok
+Riconoscimento di immagini	Pregiudizi nei dati	Data bias		Algorithmic bias	ok
+Riconoscimento di immagini	Sorveglianza	Surveillance	Sorveglianza	Surveillance	ok
+Generazione di immagini	Modelli:	Models			ok
+Generazione di immagini	Reti generative avversarie	Generative adversarial networks	Rete generativa avversaria	Generative adversarial network	ok
+Generazione di immagini	Autoencoder variazionali	Variational autoencoders		Variational autoencoder	ok
+Generazione di immagini	Modelli di diffusione	Diffusion models	Modello di diffusione	Diffusion model	ok
+Generazione di immagini	Modelli autoregressivi	Autoregressive models	Modello autoregressivo	Autoregressive model	ok
+Generazione di immagini	Uso:	Usage			ok
+Generazione di immagini	Da testo a immagine	Text-to-image		Text-to-image model	ok
+Generazione di immagini	Da immagine a immagine	Image-to-image		Image translation	ok
+Generazione di immagini	Riempimento	Inpainting	Inpainting	Inpainting	ok
+Generazione di immagini	Trasferimento di stile	Style transfer		Neural style transfer	ok
+Generazione di immagini	Generazione di video	Video generation		Text-to-video model	ok
+Generazione di immagini	Strumenti:	Tools			ok
+Generazione di immagini	DALL-E	DALL-E	DALL-E	DALL-E	ok
+Generazione di immagini	Midjourney	Midjourney	Midjourney	Midjourney	ok
+Generazione di immagini	Stable Diffusion	Stable Diffusion	Stable Diffusion	Stable Diffusion	ok
+Generazione di immagini	Questioni:	Issues			ok
+Generazione di immagini	Deepfake	Deepfake	Deepfake	Deepfake	ok
+Generazione di immagini	Diritto d'autore	Copyright	Copyright	Copyright	ok
+Generazione di immagini	Filigrana	Watermarking	Watermark (informatica)	Digital watermarking	ok
+Generazione di immagini	Dati di addestramento	Training data	Training e test set	Training, validation, and test data sets	ok
+Modelli di diffusione	Processo:	Process			ok
+Modelli di diffusione	Aggiunta di rumore	Adding noise	Modello di diffusione	Diffusion model	ok
+Modelli di diffusione	Rimozione del rumore	Denoising	Riduzione del rumore	Noise reduction	ok
+Modelli di diffusione	Passi temporali	Time steps		Diffusion process	ok
+Modelli di diffusione	Programma del rumore	Noise schedule	Modello di diffusione	Diffusion model	ok
+Modelli di diffusione	Guida:	Guidance			ok
+Modelli di diffusione	Condizionamento sul testo	Text conditioning		Text-to-image model	ok
+Modelli di diffusione	Guida senza classificatore	Classifier-free guidance	Modello di diffusione	Diffusion model	ok
+Modelli di diffusione	Prompt negativo	Negative prompt	Prompt engineering	Prompt engineering	ok
+Modelli di diffusione	Architetture:	Architectures			ok
+Modelli di diffusione	U-Net	U-Net		U-Net	ok
+Modelli di diffusione	Diffusione latente	Latent diffusion		Latent diffusion model	ok
+Modelli di diffusione	Diffusion Transformer	Diffusion transformer	Modello di diffusione	Diffusion model	ok
+Modelli di diffusione	Autoencoder	Autoencoder	Autocodificatore	Autoencoder	ok
+Modelli di diffusione	Usi:	Uses			ok
+Modelli di diffusione	Immagini	Images	Immagine	Image	ok
+Modelli di diffusione	Video	Video	Video	Video	ok
+Modelli di diffusione	Audio	Audio	Suono	Sound	ok
+Modelli di diffusione	Struttura delle proteine	Protein structure	Struttura proteica	Protein structure	ok
+Allineamento	Problemi:	Problems			ok
+Allineamento	Specificare gli obiettivi	Goal specification		AI alignment	ok
+Allineamento	Ricompensa aggirata	Reward hacking		Reward hacking	ok
+Allineamento	Generalizzazione errata	Goal misgeneralization		AI alignment	ok
+Allineamento	Inganno	Deception		AI alignment	ok
+Allineamento	Tecniche:	Techniques			ok
+Allineamento	Rinforzo da riscontri umani	Learning from human feedback		Reinforcement learning from human feedback	ok
+Allineamento	IA costituzionale	Constitutional AI	Claude (intelligenza artificiale)	Claude (AI)	ok
+Allineamento	Supervisione scalabile	Scalable oversight		AI alignment	ok
+Allineamento	Prove di attacco	Red teaming	Red team	Red team	ok
+Allineamento	Idee:	Ideas			ok
+Allineamento	Convergenza strumentale	Instrumental convergence		Instrumental convergence	ok
+Allineamento	Tesi dell'ortogonalità	Orthogonality thesis		Existential risk from artificial intelligence	ok
+Allineamento	Problema del controllo	Control problem		AI alignment	ok
+Allineamento	Correggibilità	Corrigibility		AI alignment	ok
+Allineamento	Governo:	Governance			ok
+Allineamento	Valutazioni di sicurezza	Safety evaluations		AI safety	ok
+Allineamento	Regolamentazione	Regulation		Regulation of artificial intelligence	ok
+Allineamento	Trasparenza	Transparency	Trasparenza (diritto)	Transparency (behavior)	ok
+Interpretabilità	Domande:	Questions			ok
+Interpretabilità	Modelli a scatola nera	Black box models	Modello black box	Black box	ok
+Interpretabilità	Spiegazione locale	Local explanation	Intelligenza artificiale spiegabile	Explainable artificial intelligence	ok
+Interpretabilità	Spiegazione globale	Global explanation	Intelligenza artificiale spiegabile	Explainable artificial intelligence	ok
+Interpretabilità	Fiducia	Trust	Fiducia	Trust (sentiment)	ok
+Interpretabilità	Metodi:	Methods			ok
+Interpretabilità	Importanza delle caratteristiche	Feature importance	Selezione delle caratteristiche	Feature selection	ok
+Interpretabilità	Valori di Shapley	Shapley values	Valore di Shapley	Shapley value	ok
+Interpretabilità	LIME	LIME	Intelligenza artificiale spiegabile	Explainable artificial intelligence	ok
+Interpretabilità	Mappe di salienza	Saliency maps		Saliency map	ok
+Interpretabilità	Dentro la rete:	Inside the network			ok
+Interpretabilità	Interpretabilità meccanicistica	Mechanistic interpretability		Mechanistic interpretability	ok
+Interpretabilità	Circuiti	Circuits		Mechanistic interpretability	ok
+Interpretabilità	Sovrapposizione	Superposition		Mechanistic interpretability	ok
+Interpretabilità	Autoencoder sparsi	Sparse autoencoders	Autocodificatore	Autoencoder	ok
+Interpretabilità	Modelli chiari:	Transparent models			ok
+Interpretabilità	Alberi di decisione	Decision trees		Decision tree learning	ok
+Interpretabilità	Regressione lineare	Linear regression	Regressione lineare	Linear regression	ok
+Interpretabilità	Regole	Rules		Rule-based machine learning	ok
+Etica dell'intelligenza artificiale	Equità:	Fairness			ok
+Etica dell'intelligenza artificiale	Pregiudizi algoritmici	Algorithmic bias		Algorithmic bias	ok
+Etica dell'intelligenza artificiale	Discriminazione	Discrimination	Discriminazione	Discrimination	ok
+Etica dell'intelligenza artificiale	Rappresentatività dei dati	Data representativeness	Bias di campionamento	Sampling bias	ok
+Etica dell'intelligenza artificiale	Metriche di equità	Fairness metrics		Fairness (machine learning)	ok
+Etica dell'intelligenza artificiale	Persone e diritti:	People and rights			ok
+Etica dell'intelligenza artificiale	Privacy	Privacy	Privacy	Privacy	ok
+Etica dell'intelligenza artificiale	Consenso	Consent		Consent	ok
+Etica dell'intelligenza artificiale	Sorveglianza	Surveillance	Sorveglianza	Surveillance	ok
+Etica dell'intelligenza artificiale	Diritto alla spiegazione	Right to explanation		Right to explanation	ok
+Etica dell'intelligenza artificiale	Società:	Society			ok
+Etica dell'intelligenza artificiale	Lavoro e automazione	Work and automation	Disoccupazione tecnologica	Technological unemployment	ok
+Etica dell'intelligenza artificiale	Disinformazione	Disinformation	Disinformazione	Disinformation	ok
+Etica dell'intelligenza artificiale	Concentrazione di potere	Concentration of power	Etica dell'intelligenza artificiale	Ethics of artificial intelligence	ok
+Etica dell'intelligenza artificiale	Impatto ambientale	Environmental impact	Impatto ambientale	Environmental impact of AI	ok
+Etica dell'intelligenza artificiale	Responsabilità:	Accountability			ok
+Etica dell'intelligenza artificiale	Armi autonome	Autonomous weapons		Lethal autonomous weapon	ok
+Etica dell'intelligenza artificiale	Incidenti	Incidents		AI safety	ok
+Etica dell'intelligenza artificiale	Regolamento europeo sull'IA	EU AI Act	Legge sull'intelligenza artificiale	Artificial Intelligence Act	ok
+Etica dell'intelligenza artificiale	Supervisione umana	Human oversight		Human-in-the-loop	ok
+Test di Turing	Gioco:	Game			ok
+Test di Turing	Gioco dell'imitazione	Imitation game	Test di Turing	Turing test	ok
+Test di Turing	Giudice	Interrogator	Test di Turing	Turing test	ok
+Test di Turing	Conversazione scritta	Written conversation	Test di Turing	Turing test	ok
+Test di Turing	Inganno	Deception	Mistificazione	Deception	ok
+Test di Turing	Obiezioni:	Objections			ok
+Test di Turing	Stanza cinese	Chinese room	Stanza cinese	Chinese room	ok
+Test di Turing	Obiezione di Lady Lovelace	Lady Lovelace's objection		Computing Machinery and Intelligence	ok
+Test di Turing	Coscienza	Consciousness	Coscienza	Consciousness	ok
+Test di Turing	Comportamento e comprensione	Behavior and understanding	Filosofia dell'intelligenza artificiale	Philosophy of artificial intelligence	ok
+Test di Turing	Programmi:	Programs			ok
+Test di Turing	ELIZA	ELIZA	ELIZA (chat bot)	ELIZA	ok
+Test di Turing	PARRY	PARRY		PARRY	ok
+Test di Turing	Eugene Goostman	Eugene Goostman	Eugene Goostman	Eugene Goostman	ok
+Test di Turing	Modelli linguistici	Language models		Language model	ok
+Test di Turing	Alternative:	Alternatives			ok
+Test di Turing	Schemi di Winograd	Winograd schemas	Sfida dello schema di Winograd	Winograd schema challenge	ok
+Test di Turing	CAPTCHA	CAPTCHA	CAPTCHA	CAPTCHA	ok
+Test di Turing	Premio Loebner	Loebner Prize	Premio Loebner	Loebner Prize	ok
+Intelligenza artificiale generale	Definizioni:	Definitions			ok
+Intelligenza artificiale generale	IA ristretta	Narrow AI	Intelligenza artificiale debole	Weak artificial intelligence	ok
+Intelligenza artificiale generale	IA generale	General AI	Intelligenza artificiale forte	Artificial general intelligence	ok
+Intelligenza artificiale generale	Superintelligenza	Superintelligence		Superintelligence	ok
+Intelligenza artificiale generale	IA forte e debole	Strong and weak AI	Stanza cinese	Chinese room	ok
+Intelligenza artificiale generale	Strade:	Paths			ok
+Intelligenza artificiale generale	Aumento di scala	Scaling		Neural scaling law	ok
+Intelligenza artificiale generale	Architetture cognitive	Cognitive architectures		Cognitive architecture	ok
+Intelligenza artificiale generale	Emulazione del cervello	Brain emulation	Mind uploading	Mind uploading	ok
+Intelligenza artificiale generale	Apprendimento continuo	Continual learning	Apprendimento incrementale	Incremental learning	ok
+Intelligenza artificiale generale	Misure:	Measures			ok
+Intelligenza artificiale generale	Test di riferimento	Benchmarks	Benchmark (informatica)	Benchmark (computing)	ok
+Intelligenza artificiale generale	ARC	ARC		François Chollet	ok
+Intelligenza artificiale generale	Capacità di trasferimento	Transfer ability	Apprendimento per trasferimento	Transfer learning	ok
+Intelligenza artificiale generale	Scenari:	Scenarios			ok
+Intelligenza artificiale generale	Esplosione dell'intelligenza	Intelligence explosion	Singolarità tecnologica	Technological singularity	ok
+Intelligenza artificiale generale	Singolarità tecnologica	Technological singularity	Singolarità tecnologica	Technological singularity	ok
+Intelligenza artificiale generale	Rischio esistenziale	Existential risk		Existential risk from artificial intelligence	ok
+Intelligenza artificiale generale	Automazione della ricerca	Research automation		Recursive self-improvement	ok

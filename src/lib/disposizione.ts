@@ -1,7 +1,7 @@
 // Dispone un centro, i suoi gruppi e le loro foglie su due lati, con un filo dal centro a ogni foglia.
 // Tutte le misure sono percentuali del riquadro: il disegno si adatta allo schermo senza ricalcoli.
 
-export interface Foglia { nome: string; id: string; href?: string; anteprima?: string[] }
+export interface Foglia { nome: string; id: string; href?: string; fuori?: { href: string; lingua: string }; anteprima?: string[] }
 export interface Gruppo { nome: string; id: string; tinta: number; persone?: boolean; foglie: Foglia[] }
 
 const SPAZIO = 0.7; // aria tra un gruppo e l'altro, in righe

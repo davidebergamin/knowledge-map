@@ -2,13 +2,14 @@
 // `# Disciplina`, `## Tappa` (la scuola in cui si incontra), `Argomento: prerequisito, Altra disciplina/Argomento`.
 // Si scrivono solo i prerequisiti diretti: la posizione di ogni argomento si calcola da lì.
 import { DISCIPLINE, LUOGHI, slug, type Luogo } from './mappa';
+import { TAPPE, nome as nomeIn, type Lingua } from './lingua';
 
 const testi = import.meta.glob<string>('../../mappa/percorsi/*.md', { query: '?raw', import: 'default', eager: true });
 // Qui il colore distingue i rami: le tinte sono più lontane tra loro che nella vista Struttura.
 const tinta = (l: Luogo) => l.area.tinta + (l.disciplina.rami.indexOf(l.ramo) - (l.disciplina.rami.length - 1) / 2) * 36;
 const errori: string[] = [];
 
-export interface Nodo { nome: string; id: string; tinta: number; ramo: string; tappa: number; livello: number; prima: Nodo[]; altra?: string; href: string }
+export interface Nodo { nome: string; luogo: Luogo; id: string; tinta: number; tappa: number; livello: number; prima: Nodo[]; altra?: string; href: string }
 export interface Percorso { disciplina: string; tappe: string[]; nodi: Nodo[] }
 
 export const PERCORSI = new Map<string, Percorso>();
@@ -37,7 +38,7 @@ for (const [file, testo] of Object.entries(testi)) {
     const l = LUOGHI.find((x) => x.disciplina.nome === casa && x.argomento.nome === nome);
     if (!l) return void errori.push(`${dove}: «${chiave}» non è sulla mappa`);
     const n: Nodo = {
-      nome, id: taglio < 0 ? slug(nome) : `${l.disciplina.id}-${slug(nome)}`, tinta: tinta(l), ramo: l.ramo.nome, tappa, livello: -1, prima: [],
+      nome, luogo: l, id: taglio < 0 ? slug(nome) : `${l.disciplina.id}-${slug(nome)}`, tinta: tinta(l), tappa, livello: -1, prima: [],
       href: l.argomento.rami.length ? `/${l.disciplina.id}/${l.argomento.id}/` : `/${l.disciplina.id}/#${l.argomento.id}`, ...(taglio >= 0 && { altra: casa }),
     };
     nodi.set(chiave, n);
@@ -113,8 +114,9 @@ export function aCapo(nome: string, massimo = 12): string[] {
 
 interface Posto { nodo?: Nodo; da?: Nodo; strato: number; lato: number; lungo: number; y: number; catena?: Posto[]; prec: Posto[]; succ: Posto[] }
 
-export function disegna(p: Percorso, verticale: boolean) {
-  const righe = new Map(p.nodi.map((n) => [n, aCapo(n.nome, verticale ? 11 : 12)]));
+export function disegna(p: Percorso, verticale: boolean, lingua: Lingua) {
+  const tappe = p.tappe.map((t) => (lingua === 'en' && TAPPE[t]) || t);
+  const righe = new Map(p.nodi.map((n) => [n, aCapo(nomeIn(n.luogo.argomento, lingua), verticale ? 11 : 12)]));
   const quanti = Math.max(...p.nodi.map((n) => n.livello)) + 1;
   const strati: Posto[][] = [], tappaDi: number[] = [];
   const posti = new Map<Nodo, Posto>();
@@ -218,7 +220,7 @@ export function disegna(p: Percorso, verticale: boolean) {
     const w = Math.max(...s.map((q) => q.lungo));
     if (tappaDi[i] !== tappaDi[i - 1]) {
       // Il titolo di una tappa corta deve starci tutto.
-      if (inizi.length && !verticale) o = Math.max(o, inizi.at(-1)! + p.tappe[inizi.length - 1].length * 0.52 + 0.8);
+      if (inizi.length && !verticale) o = Math.max(o, inizi.at(-1)! + tappe[inizi.length - 1].length * 0.52 + 0.8);
       inizi.push(o); o += TITOLO;
     }
     centri.push(o + w / 2); spessi.push(w);
@@ -243,7 +245,7 @@ export function disegna(p: Percorso, verticale: boolean) {
     largo: verticale ? larghezza : lunghezza,
     alto: verticale ? lunghezza : larghezza,
     incroci: minimo,
-    tappe: p.tappe.map((nome, i) => ({ nome, da: L(inizi[i]) })),
+    tappe: tappe.map((nome, i) => ({ nome, da: L(inizi[i]) })),
     posti: new Map(p.nodi.map((n) => { const q = posti.get(n)!; return [n, { righe: righe.get(n)!, x: verticale ? T(q.y) : L(centri[q.strato]), y: verticale ? L(centri[q.strato]) : T(q.y) }]; })),
     fili: fili.map((f) => ({ da: f.da, a: f.a, d: tratto(f.passi) })),
   };

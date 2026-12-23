@@ -1,0 +1,580 @@
+	Logica	Logic	Logica	Logic	ok
+	Logica classica:	Classical logic			ok
+	Sillogismo	Syllogism	Sillogismo	Syllogism	ok
+	Logica proposizionale	Propositional logic	Logica proposizionale	Propositional logic	ok
+	Logica dei predicati	Predicate logic	Teoria del primo ordine	First-order logic	ok
+	Tavole di verità	Truth tables	Tavola di verità	Truth table	ok
+	Algebra booleana	Boolean algebra	Algebra di Boole	Boolean algebra	ok
+	Fondamenti:	Foundations			ok
+	Teoria degli insiemi	Set theory	Teoria degli insiemi	Set theory	ok
+	Assiomi	Axioms	Assioma (matematica)	Axiom	ok
+	Teoria delle categorie	Category theory	Teoria delle categorie	Category theory	ok
+	Teoria dei tipi	Type theory	Teoria dei tipi	Type theory	ok
+	Infinito	Infinity	Infinito (matematica)	Infinity	ok
+	Teoria dei modelli	Model theory	Teoria dei modelli	Model theory	ok
+	Dimostrazione:	Proof			ok
+	Teoria della dimostrazione	Proof theory	Teoria della dimostrazione	Proof theory	ok
+	Induzione matematica	Mathematical induction	Principio d'induzione	Mathematical induction	ok
+	Dimostrazione per assurdo	Reductio ad absurdum	Dimostrazione per assurdo	Reductio ad absurdum	ok
+	Teoremi di incompletezza	Incompleteness theorems	Teoremi di incompletezza di Gödel	Gödel's incompleteness theorems	ok
+	Calcolabilità:	Computability			ok
+	Macchina di Turing	Turing machine	Macchina di Turing	Turing machine	ok
+	Lambda calcolo	Lambda calculus	Lambda calcolo	Lambda calculus	ok
+	Problema della fermata	Halting problem	Problema della terminazione	Halting problem	ok
+	Funzioni ricorsive	Recursive functions	Funzione ricorsiva	General recursive function	ok
+	Logiche non classiche:	Non-classical logics			ok
+	Logica modale	Modal logic	Logica modale	Modal logic	ok
+	Logica fuzzy	Fuzzy logic	Logica fuzzy	Fuzzy logic	ok
+	Logica intuizionista	Intuitionistic logic	Logica intuizionista	Intuitionistic logic	ok
+	Logica temporale	Temporal logic		Temporal logic	ok
+	Argomentazione:	Argumentation			ok
+	Deduzione	Deductive reasoning	Deduzione	Deductive reasoning	ok
+	Induzione	Inductive reasoning	Induzione	Inductive reasoning	ok
+	Abduzione	Abductive reasoning	Abduzione	Abductive reasoning	ok
+	Fallacie	Fallacies	Fallacia	Fallacy	ok
+	Paradossi	Paradoxes	Paradosso	Paradox	ok
+Sillogismo	Struttura:	Structure			ok
+Sillogismo	Premessa maggiore	Major premise	Sillogismo	Syllogism	ok
+Sillogismo	Premessa minore	Minor premise	Sillogismo	Syllogism	ok
+Sillogismo	Conclusione	Conclusion		Logical consequence	ok
+Sillogismo	Termine medio	Middle term		Middle term	ok
+Sillogismo	Proposizioni:	Propositions			ok
+Sillogismo	Universale affermativa	Universal affirmative	Proposizione categoriale	Categorical proposition	ok
+Sillogismo	Universale negativa	Universal negative	Proposizione categoriale	Categorical proposition	ok
+Sillogismo	Particolare affermativa	Particular affirmative	Proposizione categoriale	Categorical proposition	ok
+Sillogismo	Particolare negativa	Particular negative	Proposizione categoriale	Categorical proposition	ok
+Sillogismo	Relazioni:	Relations			ok
+Sillogismo	Quadrato delle opposizioni	Square of opposition	Quadrato delle opposizioni	Square of opposition	ok
+Sillogismo	Conversione	Conversion	Implicazione inversa	Converse (logic)	ok
+Sillogismo	Contraddizione	Contradiction	Contraddizione	Contradiction	ok
+Sillogismo	Contrarietà	Contrariety	Quadrato delle opposizioni	Square of opposition	ok
+Sillogismo	Forme:	Forms			ok
+Sillogismo	Figure del sillogismo	Syllogistic figures	Sillogismo	Syllogism	ok
+Sillogismo	Barbara	Barbara	Sillogismo	Syllogism	ok
+Sillogismo	Celarent	Celarent	Sillogismo	Syllogism	ok
+Sillogismo	Sillogismo ipotetico	Hypothetical syllogism	Sillogismo ipotetico	Hypothetical syllogism	ok
+Sillogismo	Sillogismo disgiuntivo	Disjunctive syllogism	Sillogismo disgiuntivo	Disjunctive syllogism	ok
+Sillogismo	Verifica:	Checking			ok
+Sillogismo	Diagrammi di Venn	Venn diagrams	Diagramma di Venn	Venn diagram	ok
+Sillogismo	Validità	Validity	Validità (logica)	Validity (logic)	ok
+Sillogismo	Diagrammi di Eulero	Euler diagrams	Diagramma di Eulero	Euler diagram	ok
+Logica proposizionale	Elementi:	Elements			ok
+Logica proposizionale	Proposizione	Proposition	Proposizione (logica)	Proposition	ok
+Logica proposizionale	Variabile proposizionale	Propositional variable	Variabile proposizionale	Propositional variable	ok
+Logica proposizionale	Valore di verità	Truth value	Valore di verità	Truth value	ok
+Logica proposizionale	Formula ben formata	Well-formed formula	Formula ben formata	Well-formed formula	ok
+Logica proposizionale	Connettivi:	Connectives			ok
+Logica proposizionale	Negazione	Negation	Negazione (matematica)	Negation	ok
+Logica proposizionale	Congiunzione	Conjunction	Congiunzione logica	Logical conjunction	ok
+Logica proposizionale	Disgiunzione	Disjunction	Disgiunzione logica	Logical disjunction	ok
+Logica proposizionale	Implicazione	Implication	Implicazione logica	Material conditional	ok
+Logica proposizionale	Doppia implicazione	Biconditional		Logical biconditional	ok
+Logica proposizionale	Leggi:	Laws			ok
+Logica proposizionale	Leggi di De Morgan	De Morgan's laws	Leggi di De Morgan	De Morgan's laws	ok
+Logica proposizionale	Terzo escluso	Excluded middle	Tertium non datur	Law of excluded middle	ok
+Logica proposizionale	Non contraddizione	Non-contradiction	Principio di non contraddizione	Law of noncontradiction	ok
+Logica proposizionale	Doppia negazione	Double negation	Doppia negazione	Double negation	ok
+Logica proposizionale	Regole:	Rules			ok
+Logica proposizionale	Modus ponens	Modus ponens	Modus ponens	Modus ponens	ok
+Logica proposizionale	Modus tollens	Modus tollens	Modus tollens	Modus tollens	ok
+Logica proposizionale	Risoluzione	Resolution	Risoluzione (logica)	Resolution (logic)	ok
+Logica proposizionale	Deduzione naturale	Natural deduction	Deduzione naturale	Natural deduction	ok
+Logica proposizionale	Proprietà:	Properties			ok
+Logica proposizionale	Tautologia	Tautology	Tautologia	Tautology (logic)	ok
+Logica proposizionale	Soddisfacibilità	Satisfiability	Teoria soddisfacibile	Satisfiability	ok
+Logica proposizionale	Completezza	Completeness	Completezza (logica matematica)	Completeness (logic)	ok
+Logica proposizionale	Decidibilità	Decidability	Decidibilità	Decidability (logic)	ok
+Logica dei predicati	Elementi:	Elements			ok
+Logica dei predicati	Predicato	Predicate	Predicato (logica)	Predicate (logic)	ok
+Logica dei predicati	Costanti e variabili	Constants and variables	Teoria del primo ordine	First-order logic	ok
+Logica dei predicati	Funzioni	Functions	Teoria del primo ordine	First-order logic	ok
+Logica dei predicati	Dominio del discorso	Domain of discourse	Dominio del discorso	Domain of discourse	ok
+Logica dei predicati	Quantificatori:	Quantifiers			ok
+Logica dei predicati	Quantificatore universale	Universal quantifier	Quantificatore universale (simbolo)	Universal quantification	ok
+Logica dei predicati	Quantificatore esistenziale	Existential quantifier	Quantificatore esistenziale (simbolo)	Existential quantification	ok
+Logica dei predicati	Variabili libere e vincolate	Free and bound variables		Free variables and bound variables	ok
+Logica dei predicati	Unicità	Uniqueness quantification	Unicità	Uniqueness quantification	ok
+Logica dei predicati	Ordini:	Orders			ok
+Logica dei predicati	Logica del primo ordine	First-order logic	Teoria del primo ordine	First-order logic	ok
+Logica dei predicati	Logica del secondo ordine	Second-order logic		Second-order logic	ok
+Logica dei predicati	Logica di ordine superiore	Higher-order logic	Logica di ordine superiore	Higher-order logic	ok
+Logica dei predicati	Risultati:	Results			ok
+Logica dei predicati	Teorema di completezza	Completeness theorem	Teorema di completezza di Gödel	Gödel's completeness theorem	ok
+Logica dei predicati	Teorema di compattezza	Compactness theorem	Teorema di compattezza (logica matematica)	Compactness theorem	ok
+Logica dei predicati	Indecidibilità	Undecidability		Undecidable problem	ok
+Logica dei predicati	Teorema di Löwenheim-Skolem	Löwenheim–Skolem theorem	Teorema di Löwenheim-Skolem	Löwenheim–Skolem theorem	ok
+Tavole di verità	Costruzione:	Construction			ok
+Tavole di verità	Righe e combinazioni	Rows and combinations	Tavola di verità	Truth table	ok
+Tavole di verità	Vero e falso	True and false	Valore di verità	Truth value	ok
+Tavole di verità	Connettivi logici	Logical connectives	Connettivo logico	Logical connective	ok
+Tavole di verità	Risultati:	Results			ok
+Tavole di verità	Tautologia	Tautology	Tautologia	Tautology (logic)	ok
+Tavole di verità	Contraddizione	Contradiction	Contraddizione	Contradiction	ok
+Tavole di verità	Contingenza	Contingency	Contingenza	Contingency (philosophy)	ok
+Tavole di verità	Equivalenza logica	Logical equivalence	Equivalenza logica	Logical equivalence	ok
+Tavole di verità	Operatori:	Operators			ok
+Tavole di verità	NAND	NAND	Operatore di Sheffer	Sheffer stroke	ok
+Tavole di verità	NOR	NOR	Non-disgiunzione inclusiva	Logical NOR	ok
+Tavole di verità	XOR	XOR	Disgiunzione esclusiva	Exclusive or	ok
+Tavole di verità	Completezza funzionale	Functional completeness	Base di connettivi	Functional completeness	ok
+Tavole di verità	Usi:	Uses			ok
+Tavole di verità	Porte logiche	Logic gates	Porta logica	Logic gate	ok
+Tavole di verità	Mappa di Karnaugh	Karnaugh map	Mappa di Karnaugh	Karnaugh map	ok
+Tavole di verità	Forma normale disgiuntiva	Disjunctive normal form	Forma normale disgiuntiva	Disjunctive normal form	ok
+Tavole di verità	Forma normale congiuntiva	Conjunctive normal form	Forma normale congiuntiva	Conjunctive normal form	ok
+Algebra booleana	Operazioni:	Operations			ok
+Algebra booleana	AND	AND	Congiunzione logica	Logical conjunction	ok
+Algebra booleana	OR	OR	Disgiunzione logica	Logical disjunction	ok
+Algebra booleana	NOT	NOT	Negazione (matematica)	Negation	ok
+Algebra booleana	Complemento	Complement	Algebra di Boole	Boolean algebra	ok
+Algebra booleana	Leggi:	Laws			ok
+Algebra booleana	Leggi di De Morgan	De Morgan's laws	Leggi di De Morgan	De Morgan's laws	ok
+Algebra booleana	Idempotenza	Idempotence	Idempotenza	Idempotence	ok
+Algebra booleana	Assorbimento	Absorption		Absorption law	ok
+Algebra booleana	Distributività	Distributive property	Distributività	Distributive property	ok
+Algebra booleana	Strutture:	Structures			ok
+Algebra booleana	Reticoli	Lattices	Reticolo (teoria degli ordini)	Lattice (order)	ok
+Algebra booleana	Algebra degli insiemi	Algebra of sets		Algebra of sets	ok
+Algebra booleana	Teorema di Stone	Stone's theorem	Teorema di Stone	Stone's representation theorem for Boolean algebras	ok
+Algebra booleana	Filtri e ultrafiltri	Filters and ultrafilters	Ultrafiltro	Ultrafilter	ok
+Algebra booleana	Usi:	Uses			ok
+Algebra booleana	Circuiti digitali	Digital circuits	Elettronica digitale	Digital electronics	ok
+Algebra booleana	Ricerche booleane	Boolean searches	Modello booleano standard	Boolean model of information retrieval	ok
+Algebra booleana	Semplificazione di funzioni	Function simplification		Logic optimization	ok
+Algebra booleana	Funzioni booleane	Boolean functions	Funzione booleana	Boolean function	ok
+Teoria degli insiemi	Basi:	Basics			ok
+Teoria degli insiemi	Appartenenza	Membership	Elemento (insiemistica)	Element of a set	ok
+Teoria degli insiemi	Insieme vuoto	Empty set	Insieme vuoto	Empty set	ok
+Teoria degli insiemi	Sottoinsieme	Subset	Inclusione (matematica)	Subset	ok
+Teoria degli insiemi	Insieme delle parti	Power set	Insieme delle parti	Power set	ok
+Teoria degli insiemi	Operazioni:	Operations			ok
+Teoria degli insiemi	Unione	Union	Unione (insiemistica)	Union (set theory)	ok
+Teoria degli insiemi	Intersezione	Intersection	Intersezione (insiemistica)	Intersection (set theory)	ok
+Teoria degli insiemi	Differenza	Difference	Insieme complemento	Complement (set theory)	ok
+Teoria degli insiemi	Prodotto cartesiano	Cartesian product	Prodotto cartesiano	Cartesian product	ok
+Teoria degli insiemi	Complementare	Complement	Insieme complemento	Complement (set theory)	ok
+Teoria degli insiemi	Relazioni:	Relations			ok
+Teoria degli insiemi	Relazione di equivalenza	Equivalence relation	Relazione di equivalenza	Equivalence relation	ok
+Teoria degli insiemi	Relazione d'ordine	Order relation		Partially ordered set	ok
+Teoria degli insiemi	Funzione	Function	Funzione (matematica)	Function (mathematics)	ok
+Teoria degli insiemi	Partizione	Partition	Partizione (teoria degli insiemi)	Partition of a set	ok
+Teoria degli insiemi	Assiomi:	Axioms			ok
+Teoria degli insiemi	Assiomi di Zermelo-Fraenkel	Zermelo-Fraenkel axioms	Teoria degli insiemi di Zermelo-Fraenkel	Zermelo–Fraenkel set theory	ok
+Teoria degli insiemi	Assioma della scelta	Axiom of choice	Assioma della scelta	Axiom of choice	ok
+Teoria degli insiemi	Lemma di Zorn	Zorn's lemma	Lemma di Zorn	Zorn's lemma	ok
+Teoria degli insiemi	Teorema del buon ordinamento	Well-ordering theorem	Teorema del buon ordinamento	Well-ordering theorem	ok
+Teoria degli insiemi	Risultati:	Results			ok
+Teoria degli insiemi	Teorema di Cantor	Cantor's theorem	Teorema di Cantor	Cantor's theorem	ok
+Teoria degli insiemi	Ipotesi del continuo	Continuum hypothesis	Ipotesi del continuo	Continuum hypothesis	ok
+Teoria degli insiemi	Forcing	Forcing		Forcing (mathematics)	ok
+Teoria degli insiemi	Universo costruibile	Constructible universe		Constructible universe	ok
+Assiomi	Metodo:	Method			ok
+Assiomi	Sistema assiomatico	Axiomatic system	Sistema assiomatico	Axiomatic system	ok
+Assiomi	Termini primitivi	Primitive notions		Primitive notion	ok
+Assiomi	Regole di inferenza	Rules of inference	Regola di inferenza	Rule of inference	ok
+Assiomi	Teorema	Theorem	Teorema	Theorem	ok
+Assiomi	Proprietà:	Properties			ok
+Assiomi	Coerenza	Consistency	Coerenza (logica matematica)	Consistency	ok
+Assiomi	Indipendenza	Independence		Independence (mathematical logic)	ok
+Assiomi	Completezza	Completeness	Completezza (logica matematica)	Completeness (logic)	ok
+Assiomi	Sistemi:	Systems			ok
+Assiomi	Postulati di Euclide	Euclid's postulates	Geometria euclidea	Euclidean geometry	ok
+Assiomi	Assiomi di Peano	Peano axioms	Assiomi di Peano	Peano axioms	ok
+Assiomi	Assiomi di Zermelo-Fraenkel	Zermelo-Fraenkel axioms	Teoria degli insiemi di Zermelo-Fraenkel	Zermelo–Fraenkel set theory	ok
+Assiomi	Assiomi di Kolmogorov	Kolmogorov axioms	Assiomi di Kolmogorov	Probability axioms	ok
+Assiomi	Correnti:	Schools of thought			ok
+Assiomi	Formalismo	Formalism		Formalism (philosophy of mathematics)	ok
+Assiomi	Logicismo	Logicism	Logicismo	Logicism	ok
+Assiomi	Intuizionismo	Intuitionism	Intuizionismo	Intuitionism	ok
+Assiomi	Programma di Hilbert	Hilbert's program	Programma di Hilbert	Hilbert's program	ok
+Assiomi	Gruppo Bourbaki	Bourbaki group	Nicolas Bourbaki	Nicolas Bourbaki	ok
+Teoria delle categorie	Basi:	Basics			ok
+Teoria delle categorie	Oggetti	Objects		Category (mathematics)	ok
+Teoria delle categorie	Morfismi	Morphisms	Morfismo	Morphism	ok
+Teoria delle categorie	Composizione	Composition	Composizione di funzioni	Function composition	ok
+Teoria delle categorie	Isomorfismo	Isomorphism	Isomorfismo	Isomorphism	ok
+Teoria delle categorie	Funtori:	Functors			ok
+Teoria delle categorie	Funtore	Functor	Funtore (matematica)	Functor	ok
+Teoria delle categorie	Trasformazione naturale	Natural transformation	Trasformazione naturale	Natural transformation	ok
+Teoria delle categorie	Equivalenza di categorie	Equivalence of categories		Equivalence of categories	ok
+Teoria delle categorie	Funtori aggiunti	Adjoint functors	Funtore aggiunto	Adjoint functors	ok
+Teoria delle categorie	Costruzioni:	Constructions			ok
+Teoria delle categorie	Limiti e colimiti	Limits and colimits		Limit (category theory)	ok
+Teoria delle categorie	Prodotto	Product		Product (category theory)	ok
+Teoria delle categorie	Coprodotto	Coproduct		Coproduct	ok
+Teoria delle categorie	Proprietà universale	Universal property		Universal property	ok
+Teoria delle categorie	Risultati:	Results			ok
+Teoria delle categorie	Lemma di Yoneda	Yoneda lemma	Lemma di Yoneda	Yoneda lemma	ok
+Teoria delle categorie	Topos	Topos	Topos (matematica)	Topos	ok
+Teoria delle categorie	Monadi	Monads		Monad (category theory)	ok
+Teoria delle categorie	Categorie superiori	Higher categories		Higher category theory	ok
+Teoria dei tipi	Origini:	Origins			ok
+Teoria dei tipi	Paradosso di Russell	Russell's paradox	Paradosso di Russell	Russell's paradox	ok
+Teoria dei tipi	Tipi semplici	Simple types		Simply typed lambda calculus	ok
+Teoria dei tipi	Tipi ramificati	Ramified types		History of type theory	ok
+Teoria dei tipi	Tipi:	Types			ok
+Teoria dei tipi	Tipi funzione	Function types		Function type	ok
+Teoria dei tipi	Tipi prodotto	Product types		Product type	ok
+Teoria dei tipi	Tipi dipendenti	Dependent types		Dependent type	ok
+Teoria dei tipi	Tipi induttivi	Inductive types		Inductive type	ok
+Teoria dei tipi	Polimorfismo	Polymorphism	Polimorfismo (informatica)	Polymorphism (computer science)	ok
+Teoria dei tipi	Sistemi:	Systems			ok
+Teoria dei tipi	Lambda calcolo tipato	Typed lambda calculus		Typed lambda calculus	ok
+Teoria dei tipi	Teoria dei tipi intuizionista	Intuitionistic type theory	Teoria dei tipi intuizionista	Intuitionistic type theory	ok
+Teoria dei tipi	Calcolo delle costruzioni	Calculus of constructions		Calculus of constructions	ok
+Teoria dei tipi	Teoria omotopica dei tipi	Homotopy type theory		Homotopy type theory	ok
+Teoria dei tipi	Collegamenti:	Connections			ok
+Teoria dei tipi	Corrispondenza di Curry-Howard	Curry-Howard correspondence		Curry–Howard correspondence	ok
+Teoria dei tipi	Assistenti di dimostrazione	Proof assistants		Proof assistant	ok
+Teoria dei tipi	Coq	Coq		Rocq	ok
+Teoria dei tipi	Lean	Lean	Lean (assistente di prova)	Lean (proof assistant)	ok
+Infinito	Idee:	Ideas			ok
+Infinito	Infinito potenziale	Potential infinity		Actual and potential infinity	ok
+Infinito	Infinito attuale	Actual infinity		Actual and potential infinity	ok
+Infinito	Infinitesimi	Infinitesimals	Infinitesimo	Infinitesimal	ok
+Infinito	Regresso all'infinito	Infinite regress	Regressus in infinitum	Infinite regress	ok
+Infinito	Cardinalità:	Cardinality			ok
+Infinito	Insiemi numerabili	Countable sets	Insieme numerabile	Countable set	ok
+Infinito	Insiemi non numerabili	Uncountable sets	Insieme non numerabile	Uncountable set	ok
+Infinito	Alef-zero	Aleph-zero	Aleph (cardinalità)	Aleph number	ok
+Infinito	Cardinalità del continuo	Cardinality of the continuum	Cardinalità del continuo	Cardinality of the continuum	ok
+Infinito	Argomento diagonale	Diagonal argument	Argomento diagonale di Cantor	Cantor's diagonal argument	ok
+Infinito	Ordinali:	Ordinals			ok
+Infinito	Numeri ordinali	Ordinal numbers	Numero ordinale (teoria degli insiemi)	Ordinal number	ok
+Infinito	Omega	Omega	Numero ordinale (teoria degli insiemi)	Ordinal number	ok
+Infinito	Induzione transfinita	Transfinite induction	Induzione transfinita	Transfinite induction	ok
+Infinito	Grandi cardinali	Large cardinals		Large cardinal	ok
+Infinito	Paradossi:	Paradoxes			ok
+Infinito	Albergo di Hilbert	Hilbert's hotel	Paradosso del Grand Hotel di Hilbert	Hilbert's paradox of the Grand Hotel	ok
+Infinito	Paradossi di Zenone	Zeno's paradoxes	Paradossi di Zenone	Zeno's paradoxes	ok
+Infinito	Paradosso di Galileo	Galileo's paradox		Galileo's paradox	ok
+Teoria dei modelli	Basi:	Basics			ok
+Teoria dei modelli	Struttura	Structure		Structure (mathematical logic)	ok
+Teoria dei modelli	Interpretazione	Interpretation	Interpretazione (logica)	Interpretation (logic)	ok
+Teoria dei modelli	Soddisfacibilità	Satisfiability	Teoria soddisfacibile	Satisfiability	ok
+Teoria dei modelli	Modello di una teoria	Model of a theory		Structure (mathematical logic)	ok
+Teoria dei modelli	Risultati:	Results			ok
+Teoria dei modelli	Teorema di compattezza	Compactness theorem	Teorema di compattezza (logica matematica)	Compactness theorem	ok
+Teoria dei modelli	Teorema di completezza	Completeness theorem	Teorema di completezza di Gödel	Gödel's completeness theorem	ok
+Teoria dei modelli	Teorema di Löwenheim-Skolem	Löwenheim–Skolem theorem	Teorema di Löwenheim-Skolem	Löwenheim–Skolem theorem	ok
+Teoria dei modelli	Categoricità	Categoricity		Categorical theory	ok
+Teoria dei modelli	Verità:	Truth			ok
+Teoria dei modelli	Definizione di verità di Tarski	Tarski's definition of truth		Semantic theory of truth	ok
+Teoria dei modelli	Definibilità	Definability		Definable set	ok
+Teoria dei modelli	Equivalenza elementare	Elementary equivalence	Equivalenza elementare	Elementary equivalence	ok
+Teoria dei modelli	Usi:	Uses			ok
+Teoria dei modelli	Analisi non standard	Nonstandard analysis	Analisi non standard	Nonstandard analysis	ok
+Teoria dei modelli	Modelli non standard	Non-standard models		Non-standard model	ok
+Teoria dei modelli	Eliminazione dei quantificatori	Quantifier elimination		Quantifier elimination	ok
+Teoria della dimostrazione	Sistemi:	Systems			ok
+Teoria della dimostrazione	Sistemi alla Hilbert	Hilbert-style systems		Hilbert system	ok
+Teoria della dimostrazione	Deduzione naturale	Natural deduction	Deduzione naturale	Natural deduction	ok
+Teoria della dimostrazione	Calcolo dei sequenti	Sequent calculus		Sequent calculus	ok
+Teoria della dimostrazione	Risultati:	Results			ok
+Teoria della dimostrazione	Eliminazione del taglio	Cut elimination	Teorema di eliminazione del taglio	Cut-elimination theorem	ok
+Teoria della dimostrazione	Dimostrazioni di coerenza	Consistency proofs	Coerenza (logica matematica)	Consistency	ok
+Teoria della dimostrazione	Analisi ordinale	Ordinal analysis		Ordinal analysis	ok
+Teoria della dimostrazione	Tipi di prova:	Types of proof			ok
+Teoria della dimostrazione	Dimostrazione diretta	Direct proof		Direct proof	ok
+Teoria della dimostrazione	Dimostrazione costruttiva	Constructive proof		Constructive proof	ok
+Teoria della dimostrazione	Dimostrazione per casi	Proof by cases		Proof by exhaustion	ok
+Teoria della dimostrazione	Controesempio	Counterexample	Controesempio	Counterexample	ok
+Teoria della dimostrazione	Al computer:	By computer			ok
+Teoria della dimostrazione	Dimostrazione automatica	Automated proving	Dimostrazione automatica di teoremi	Automated theorem proving	ok
+Teoria della dimostrazione	Assistenti di dimostrazione	Proof assistants		Proof assistant	ok
+Teoria della dimostrazione	Verifica formale	Formal verification	Verifica formale	Formal verification	ok
+Teoria della dimostrazione	Lessico:	Vocabulary			ok
+Teoria della dimostrazione	Congettura	Conjecture	Congettura	Conjecture	ok
+Teoria della dimostrazione	Lemma	Lemma	Lemma (matematica)	Lemma (mathematics)	ok
+Teoria della dimostrazione	Corollario	Corollary	Corollario	Corollary	ok
+Teoria della dimostrazione	Teorema	Theorem	Teorema	Theorem	ok
+Induzione matematica	Struttura:	Structure			ok
+Induzione matematica	Passo base	Base case	Principio d'induzione	Mathematical induction	ok
+Induzione matematica	Passo induttivo	Induction step	Principio d'induzione	Mathematical induction	ok
+Induzione matematica	Ipotesi induttiva	Induction hypothesis	Principio d'induzione	Mathematical induction	ok
+Induzione matematica	Varianti:	Variants			ok
+Induzione matematica	Induzione forte	Strong induction	Principio d'induzione	Mathematical induction	ok
+Induzione matematica	Induzione strutturale	Structural induction		Structural induction	ok
+Induzione matematica	Induzione transfinita	Transfinite induction	Induzione transfinita	Transfinite induction	ok
+Induzione matematica	Discesa infinita	Proof by infinite descent	Discesa infinita	Proof by infinite descent	ok
+Induzione matematica	Fondamento:	Foundation			ok
+Induzione matematica	Assiomi di Peano	Peano axioms	Assiomi di Peano	Peano axioms	ok
+Induzione matematica	Principio del buon ordinamento	Well-ordering principle	Principio del buon ordinamento	Well-ordering principle	ok
+Induzione matematica	Definizioni ricorsive	Recursive definitions	Definizione ricorsiva	Recursive definition	ok
+Induzione matematica	Esempi:	Examples			ok
+Induzione matematica	Somma dei primi n numeri	Sum of the first n numbers	1 + 2 + 3 + 4 + · · ·	1 + 2 + 3 + 4 + ⋯	ok
+Induzione matematica	Disuguaglianza di Bernoulli	Bernoulli's inequality	Disuguaglianza di Bernoulli	Bernoulli's inequality	ok
+Induzione matematica	Torre di Hanoi	Tower of Hanoi	Torre di Hanoi	Tower of Hanoi	ok
+Dimostrazione per assurdo	Struttura:	Structure			ok
+Dimostrazione per assurdo	Negazione della tesi	Negating the thesis	Dimostrazione per contraddizione	Proof by contradiction	ok
+Dimostrazione per assurdo	Contraddizione	Contradiction	Contraddizione	Contradiction	ok
+Dimostrazione per assurdo	Reductio ad absurdum	Reductio ad absurdum	Dimostrazione per assurdo	Reductio ad absurdum	ok
+Dimostrazione per assurdo	Principi:	Principles			ok
+Dimostrazione per assurdo	Terzo escluso	Excluded middle	Tertium non datur	Law of excluded middle	ok
+Dimostrazione per assurdo	Non contraddizione	Non-contradiction	Principio di non contraddizione	Law of noncontradiction	ok
+Dimostrazione per assurdo	Contronominale	Contrapositive	Contrapposizione	Contraposition	ok
+Dimostrazione per assurdo	Esempi classici:	Classic examples			ok
+Dimostrazione per assurdo	Irrazionalità della radice di due	Irrationality of root two	Radice quadrata di 2	Square root of 2	ok
+Dimostrazione per assurdo	Infinità dei numeri primi	Infinitude of primes	Teorema dell'infinità dei numeri primi	Euclid's theorem	ok
+Dimostrazione per assurdo	Argomento diagonale di Cantor	Cantor's diagonal argument	Argomento diagonale di Cantor	Cantor's diagonal argument	ok
+Dimostrazione per assurdo	Critiche:	Criticisms			ok
+Dimostrazione per assurdo	Intuizionismo	Intuitionism	Intuizionismo	Intuitionism	ok
+Dimostrazione per assurdo	Dimostrazioni non costruttive	Non-constructive proofs		Constructive proof	ok
+Dimostrazione per assurdo	Esistenza senza esempio	Existence without example		Existence theorem	ok
+Teoremi di incompletezza	Enunciati:	Statements			ok
+Teoremi di incompletezza	Primo teorema di incompletezza	First incompleteness theorem	Teoremi di incompletezza di Gödel	Gödel's incompleteness theorems	ok
+Teoremi di incompletezza	Secondo teorema di incompletezza	Second incompleteness theorem	Teoremi di incompletezza di Gödel	Gödel's incompleteness theorems	ok
+Teoremi di incompletezza	Enunciati indecidibili	Undecidable statements		Independence (mathematical logic)	ok
+Teoremi di incompletezza	Tecniche:	Techniques			ok
+Teoremi di incompletezza	Numerazione di Gödel	Gödel numbering	Numero di Gödel	Gödel numbering	ok
+Teoremi di incompletezza	Autoriferimento	Self-reference	Autoreferenza	Self-reference	ok
+Teoremi di incompletezza	Lemma di diagonalizzazione	Diagonal lemma		Diagonal lemma	ok
+Teoremi di incompletezza	Contesto:	Context			ok
+Teoremi di incompletezza	Programma di Hilbert	Hilbert's program	Programma di Hilbert	Hilbert's program	ok
+Teoremi di incompletezza	Aritmetica di Peano	Peano arithmetic	Aritmetica di Peano	Peano arithmetic	ok
+Teoremi di incompletezza	Principia Mathematica	Principia Mathematica	Principia Mathematica	Principia Mathematica	ok
+Teoremi di incompletezza	Conseguenze:	Consequences			ok
+Teoremi di incompletezza	Limiti dei sistemi formali	Limits of formal systems	Teoremi di incompletezza di Gödel	Gödel's incompleteness theorems	ok
+Teoremi di incompletezza	Teorema di Tarski	Tarski's theorem	Teorema di indefinibilità di Tarski	Tarski's undefinability theorem	ok
+Teoremi di incompletezza	Ipotesi del continuo	Continuum hypothesis	Ipotesi del continuo	Continuum hypothesis	ok
+Teoremi di incompletezza	Teorema di Goodstein	Goodstein's theorem	Teorema di Goodstein	Goodstein's theorem	ok
+Macchina di Turing	Parti:	Parts			ok
+Macchina di Turing	Nastro	Tape	Macchina di Turing	Turing machine	ok
+Macchina di Turing	Testina	Head	Macchina di Turing	Turing machine	ok
+Macchina di Turing	Stati	States	Automa a stati finiti	Finite-state machine	ok
+Macchina di Turing	Tabella di transizione	Transition table	Tabella di transizione di stato	State-transition table	ok
+Macchina di Turing	Varianti:	Variants			ok
+Macchina di Turing	Macchina universale	Universal machine	Macchina di Turing universale	Universal Turing machine	ok
+Macchina di Turing	Macchina non deterministica	Non-deterministic machine		Nondeterministic Turing machine	ok
+Macchina di Turing	Macchina con oracolo	Oracle machine		Oracle machine	ok
+Macchina di Turing	Macchina multinastro	Multitape machine		Multitape Turing machine	ok
+Macchina di Turing	Idee:	Ideas			ok
+Macchina di Turing	Tesi di Church-Turing	Church–Turing thesis	Tesi di Church-Turing	Church–Turing thesis	ok
+Macchina di Turing	Turing-completezza	Turing completeness	Turing equivalenza	Turing completeness	ok
+Macchina di Turing	Computabilità	Computability	Computabilità	Computability	ok
+Macchina di Turing	Esempi:	Examples			ok
+Macchina di Turing	Alacre castoro	Busy beaver	Alacre castoro	Busy beaver	ok
+Macchina di Turing	Regola 110	Rule 110		Rule 110	ok
+Macchina di Turing	Macchina a registri	Register machine	Macchina URM	Register machine	ok
+Lambda calcolo	Sintassi:	Syntax			ok
+Lambda calcolo	Astrazione	Abstraction	Lambda calcolo	Lambda calculus	ok
+Lambda calcolo	Applicazione	Application		Function application	ok
+Lambda calcolo	Variabili libere	Free variables		Free variables and bound variables	ok
+Lambda calcolo	Variabili vincolate	Bound variables		Free variables and bound variables	ok
+Lambda calcolo	Riduzioni:	Reductions			ok
+Lambda calcolo	Alfa-conversione	Alpha conversion	Lambda calcolo	Lambda calculus	ok
+Lambda calcolo	Beta-riduzione	Beta reduction	Lambda calcolo	Lambda calculus	ok
+Lambda calcolo	Eta-conversione	Eta conversion	Lambda calcolo	Lambda calculus	ok
+Lambda calcolo	Forma normale	Normal form		Normal form (abstract rewriting)	ok
+Lambda calcolo	Codifiche:	Encodings			ok
+Lambda calcolo	Numerali di Church	Church numerals	Booleano di Church	Church encoding	ok
+Lambda calcolo	Combinatore di punto fisso	Fixed-point combinator		Fixed-point combinator	ok
+Lambda calcolo	Booleani di Church	Church booleans	Booleano di Church	Church encoding	ok
+Lambda calcolo	Currying	Currying	Applicazione parziale	Currying	ok
+Lambda calcolo	Sviluppi:	Developments			ok
+Lambda calcolo	Lambda calcolo tipato	Typed lambda calculus		Typed lambda calculus	ok
+Lambda calcolo	Logica combinatoria	Combinatory logic	Logica combinatoria	Combinatory logic	ok
+Lambda calcolo	Programmazione funzionale	Functional programming	Programmazione funzionale	Functional programming	ok
+Problema della fermata	Enunciato:	Statement			ok
+Problema della fermata	Terminazione	Termination		Termination analysis	ok
+Problema della fermata	Decidibilità	Decidability	Decidibilità	Decidability (logic)	ok
+Problema della fermata	Semidecidibilità	Semi-decidability	Insieme ricorsivamente enumerabile	Computably enumerable set	ok
+Problema della fermata	Dimostrazione:	Proof			ok
+Problema della fermata	Diagonalizzazione	Diagonalization	Argomento diagonale di Cantor	Cantor's diagonal argument	ok
+Problema della fermata	Autoriferimento	Self-reference	Autoreferenza	Self-reference	ok
+Problema della fermata	Riduzione	Reduction		Reduction (computability theory)	ok
+Problema della fermata	Conseguenze:	Consequences			ok
+Problema della fermata	Teorema di Rice	Rice's theorem	Teorema di Rice	Rice's theorem	ok
+Problema della fermata	Entscheidungsproblem	Entscheidungsproblem	Entscheidungsproblem	Entscheidungsproblem	ok
+Problema della fermata	Decimo problema di Hilbert	Hilbert's tenth problem		Hilbert's tenth problem	ok
+Problema della fermata	Costante di Chaitin	Chaitin's constant	Costante di Chaitin	Chaitin's constant	ok
+Problema della fermata	Problemi indecidibili:	Undecidable problems			ok
+Problema della fermata	Problema della corrispondenza di Post	Post correspondence problem		Post correspondence problem	ok
+Problema della fermata	Problema della parola	Word problem		Word problem for groups	ok
+Problema della fermata	Tassellatura del piano	Tiling the plane	Tasselli di Wang	Wang tile	ok
+Funzioni ricorsive	Funzioni base:	Basic functions			ok
+Funzioni ricorsive	Funzione zero	Zero function	Funzione ricorsiva primitiva	Primitive recursive function	ok
+Funzioni ricorsive	Funzione successore	Successor function		Successor function	ok
+Funzioni ricorsive	Proiezione	Projection		Projection (mathematics)	ok
+Funzioni ricorsive	Composizione	Composition	Composizione di funzioni	Function composition	ok
+Funzioni ricorsive	Classi:	Classes			ok
+Funzioni ricorsive	Funzioni ricorsive primitive	Primitive recursive functions	Funzione ricorsiva primitiva	Primitive recursive function	ok
+Funzioni ricorsive	Funzioni ricorsive parziali	Partial recursive functions	Funzione calcolabile	Computable function	ok
+Funzioni ricorsive	Funzioni ricorsive generali	General recursive functions	Funzione ricorsiva	General recursive function	ok
+Funzioni ricorsive	Minimizzazione	Minimization	Minimalizzazione	Mu operator	ok
+Funzioni ricorsive	Esempi:	Examples			ok
+Funzioni ricorsive	Funzione di Ackermann	Ackermann function	Funzione di Ackermann	Ackermann function	ok
+Funzioni ricorsive	Fattoriale	Factorial	Fattoriale	Factorial	ok
+Funzioni ricorsive	Fibonacci	Fibonacci	Successione di Fibonacci	Fibonacci sequence	ok
+Funzioni ricorsive	Insiemi:	Sets			ok
+Funzioni ricorsive	Insiemi ricorsivi	Recursive sets	Insieme ricorsivo	Computable set	ok
+Funzioni ricorsive	Insiemi ricorsivamente enumerabili	Recursively enumerable sets	Insieme ricorsivamente enumerabile	Computably enumerable set	ok
+Funzioni ricorsive	Gradi di Turing	Turing degrees		Turing degree	ok
+Funzioni ricorsive	Gerarchia aritmetica	Arithmetical hierarchy		Arithmetical hierarchy	ok
+Logica modale	Modalità:	Modalities			ok
+Logica modale	Necessità	Necessity	Logica modale	Modal logic	ok
+Logica modale	Possibilità	Possibility	Logica modale	Modal logic	ok
+Logica modale	Contingenza	Contingency	Contingenza	Contingency (philosophy)	ok
+Logica modale	Impossibilità	Impossibility	Logica modale	Modal logic	ok
+Logica modale	Semantica:	Semantics			ok
+Logica modale	Mondi possibili	Possible worlds	Mondo possibile	Possible world	ok
+Logica modale	Relazione di accessibilità	Accessibility relation	Relazione di accessibilità	Accessibility relation	ok
+Logica modale	Semantica di Kripke	Kripke semantics		Kripke semantics	ok
+Logica modale	Sistemi:	Systems			ok
+Logica modale	Sistema K	System K	Logica modale	Modal logic	ok
+Logica modale	Sistema T	System T	Logica modale	Modal logic	ok
+Logica modale	Sistema S4	System S4	Logica modale normale	Normal modal logic	ok
+Logica modale	Sistema S5	System S5	S5 (logica modale)	S5 (modal logic)	ok
+Logica modale	Rami:	Branches			ok
+Logica modale	Logica deontica	Deontic logic	Logica deontica	Deontic logic	ok
+Logica modale	Logica epistemica	Epistemic logic	Logica modale epistemica	Epistemic modal logic	ok
+Logica modale	Logica dinamica	Dynamic logic	Logica dinamica	Dynamic logic (modal logic)	ok
+Logica modale	Logica della dimostrabilità	Provability logic	Logica dimostrativa	Provability logic	ok
+Logica fuzzy	Basi:	Basics			ok
+Logica fuzzy	Gradi di verità	Degrees of truth		Degree of truth	ok
+Logica fuzzy	Insiemi fuzzy	Fuzzy sets	Insieme sfocato	Fuzzy set	ok
+Logica fuzzy	Funzione di appartenenza	Membership function		Membership function (mathematics)	ok
+Logica fuzzy	Variabili linguistiche	Linguistic variables	Logica fuzzy	Fuzzy logic	ok
+Logica fuzzy	Operazioni:	Operations			ok
+Logica fuzzy	Norme triangolari	Triangular norms		T-norm	ok
+Logica fuzzy	Unione fuzzy	Fuzzy union		Fuzzy set operations	ok
+Logica fuzzy	Negazione fuzzy	Fuzzy negation		Fuzzy set operations	ok
+Logica fuzzy	Defuzzificazione	Defuzzification		Defuzzification	ok
+Logica fuzzy	Contesto:	Context			ok
+Logica fuzzy	Logiche polivalenti	Many-valued logics	Logica polivalente	Many-valued logic	ok
+Logica fuzzy	Vaghezza	Vagueness		Vagueness	ok
+Logica fuzzy	Paradosso del sorite	Sorites paradox	Paradosso del sorite	Sorites paradox	ok
+Logica fuzzy	Usi:	Uses			ok
+Logica fuzzy	Controllo fuzzy	Fuzzy control		Fuzzy control system	ok
+Logica fuzzy	Elettrodomestici	Household appliances	Elettrodomestico	Home appliance	ok
+Logica fuzzy	Sistemi di decisione	Decision systems	Decision support system	Decision support system	ok
+Logica intuizionista	Idee:	Ideas			ok
+Logica intuizionista	Costruttivismo	Constructivism	Costruttivismo matematico	Constructivism (philosophy of mathematics)	ok
+Logica intuizionista	Rifiuto del terzo escluso	Rejecting excluded middle	Tertium non datur	Law of excluded middle	ok
+Logica intuizionista	Verità come dimostrazione	Truth as proof		Brouwer–Heyting–Kolmogorov interpretation	ok
+Logica intuizionista	Semantica:	Semantics			ok
+Logica intuizionista	Interpretazione BHK	BHK interpretation		Brouwer–Heyting–Kolmogorov interpretation	ok
+Logica intuizionista	Modelli di Kripke	Kripke models		Kripke semantics	ok
+Logica intuizionista	Algebre di Heyting	Heyting algebras	Algebra di Heyting	Heyting algebra	ok
+Logica intuizionista	Sistemi:	Systems			ok
+Logica intuizionista	Aritmetica di Heyting	Heyting arithmetic		Heyting arithmetic	ok
+Logica intuizionista	Analisi costruttiva	Constructive analysis		Constructive analysis	ok
+Logica intuizionista	Teoria dei tipi intuizionista	Intuitionistic type theory	Teoria dei tipi intuizionista	Intuitionistic type theory	ok
+Logica intuizionista	Collegamenti:	Connections			ok
+Logica intuizionista	Corrispondenza di Curry-Howard	Curry-Howard correspondence		Curry–Howard correspondence	ok
+Logica intuizionista	Traduzione di Gödel-Gentzen	Gödel-Gentzen translation		Double-negation translation	ok
+Logica intuizionista	Topos	Topos	Topos (matematica)	Topos	ok
+Logica temporale	Operatori:	Operators			ok
+Logica temporale	Sempre	Always		Temporal logic	ok
+Logica temporale	Prima o poi	Eventually		Temporal logic	ok
+Logica temporale	Finché	Until		Temporal logic	ok
+Logica temporale	Prossimo istante	Next instant		Temporal logic	ok
+Logica temporale	Tempo:	Time			ok
+Logica temporale	Tempo lineare	Linear time	Logica temporale lineare	Linear temporal logic	ok
+Logica temporale	Tempo ramificato	Branching time		Computation tree logic	ok
+Logica temporale	Tempo discreto	Discrete time		Discrete time and continuous time	ok
+Logica temporale	Sistemi:	Systems			ok
+Logica temporale	LTL	LTL	Logica temporale lineare	Linear temporal logic	ok
+Logica temporale	CTL	CTL		Computation tree logic	ok
+Logica temporale	Logica degli intervalli	Interval logic		Interval temporal logic	ok
+Logica temporale	Usi:	Uses			ok
+Logica temporale	Model checking	Model checking	Model checking	Model checking	ok
+Logica temporale	Verifica dei sistemi	System verification	Verifica formale	Formal verification	ok
+Logica temporale	Sicurezza e vitalità	Safety and liveness		Safety and liveness properties	ok
+Deduzione	Struttura:	Structure			ok
+Deduzione	Premesse	Premises	Premessa	Premise	ok
+Deduzione	Conclusione	Conclusion		Logical consequence	ok
+Deduzione	Validità	Validity	Validità (logica)	Validity (logic)	ok
+Deduzione	Correttezza	Soundness	Correttezza (logica matematica)	Soundness	ok
+Deduzione	Regole:	Rules			ok
+Deduzione	Modus ponens	Modus ponens	Modus ponens	Modus ponens	ok
+Deduzione	Modus tollens	Modus tollens	Modus tollens	Modus tollens	ok
+Deduzione	Sillogismo ipotetico	Hypothetical syllogism	Sillogismo ipotetico	Hypothetical syllogism	ok
+Deduzione	Dilemma costruttivo	Constructive dilemma		Constructive dilemma	ok
+Deduzione	Sistemi:	Systems			ok
+Deduzione	Deduzione naturale	Natural deduction	Deduzione naturale	Natural deduction	ok
+Deduzione	Metodo assiomatico	Axiomatic method	Sistema assiomatico	Axiomatic system	ok
+Deduzione	Alberi di refutazione	Refutation trees		Method of analytic tableaux	ok
+Deduzione	Errori:	Errors			ok
+Deduzione	Affermazione del conseguente	Affirming the consequent	Affermazione del conseguente	Affirming the consequent	ok
+Deduzione	Negazione dell'antecedente	Denying the antecedent	Negazione dell'antecedente	Denying the antecedent	ok
+Deduzione	Non sequitur	Non sequitur		Formal fallacy	ok
+Induzione	Tipi:	Types			ok
+Induzione	Generalizzazione	Generalization	Generalizzazione	Generalization	ok
+Induzione	Induzione per enumerazione	Enumerative induction	Induzione	Inductive reasoning	ok
+Induzione	Analogia	Analogy	Analogia (semantica)	Analogy	ok
+Induzione	Previsione	Prediction	Predizione	Prediction	ok
+Induzione	Problemi:	Problems			ok
+Induzione	Problema dell'induzione	Problem of induction		Problem of induction	ok
+Induzione	Paradosso dei corvi	Raven paradox	Paradosso dei corvi	Raven paradox	ok
+Induzione	Nuovo enigma dell'induzione	New riddle of induction		New riddle of induction	ok
+Induzione	Metodi:	Methods			ok
+Induzione	Metodi di Mill	Mill's methods		Mill's methods	ok
+Induzione	Conferma	Confirmation	Inferenza bayesiana	Bayesian inference	ok
+Induzione	Inferenza bayesiana	Bayesian inference	Inferenza bayesiana	Bayesian inference	ok
+Induzione	Induzione eliminatoria	Eliminative induction	Induzione	Inductive reasoning	ok
+Induzione	Critiche:	Criticisms			ok
+Induzione	Falsificabilità	Falsifiability	Principio di falsificabilità	Falsifiability	ok
+Induzione	Generalizzazione indebita	Hasty generalization		Faulty generalization	ok
+Induzione	Cigno nero	Black swan	Teoria del cigno nero	Black swan theory	ok
+Abduzione	Struttura:	Structure			ok
+Abduzione	Fatto sorprendente	Surprising fact	Abduzione	Abductive reasoning	ok
+Abduzione	Ipotesi	Hypothesis	Ipotesi	Hypothesis	ok
+Abduzione	Migliore spiegazione	Best explanation	Abduzione	Abductive reasoning	ok
+Abduzione	Criteri:	Criteria			ok
+Abduzione	Semplicità	Simplicity	Semplicità	Simplicity	ok
+Abduzione	Rasoio di Occam	Occam's razor	Rasoio di Occam	Occam's razor	ok
+Abduzione	Potere esplicativo	Explanatory power		Explanatory power	ok
+Abduzione	Plausibilità	Plausibility		Plausibility structure	ok
+Abduzione	Usi:	Uses			ok
+Abduzione	Diagnosi medica	Medical diagnosis		Medical diagnosis	ok
+Abduzione	Indagini	Investigations	Investigazione	Criminal investigation	ok
+Abduzione	Scoperta scientifica	Scientific discovery		Discovery (observation)	ok
+Abduzione	Paradigma indiziario	Evidential paradigm	Carlo Ginzburg	Carlo Ginzburg	ok
+Fallacie	Formali:	Formal			ok
+Fallacie	Affermazione del conseguente	Affirming the consequent	Affermazione del conseguente	Affirming the consequent	ok
+Fallacie	Negazione dell'antecedente	Denying the antecedent	Negazione dell'antecedente	Denying the antecedent	ok
+Fallacie	Termine medio non distribuito	Undistributed middle	Errore nella distribuzione del termine medio	Fallacy of the undistributed middle	ok
+Fallacie	Attaccare la persona:	Attacking the person			ok
+Fallacie	Argumentum ad hominem	Ad hominem	Argumentum ad hominem	Ad hominem	ok
+Fallacie	Tu quoque	Tu quoque	Tu quoque (fallacia)	Tu quoque	ok
+Fallacie	Avvelenamento del pozzo	Poisoning the well	Avvelenamento del pozzo	Poisoning the well	ok
+Fallacie	Fantoccio	Straw man	Argomento fantoccio	Straw man	ok
+Fallacie	Appelli:	Appeals			ok
+Fallacie	Appello all'autorità	Appeal to authority	Argumentum ab auctoritate	Argument from authority	ok
+Fallacie	Appello alla maggioranza	Appeal to the majority	Argumentum ad judicium	Argumentum ad populum	ok
+Fallacie	Appello alla paura	Appeal to fear		Appeal to fear	ok
+Fallacie	Appello alla tradizione	Appeal to tradition	Argumentum ad antiquitatem	Appeal to tradition	ok
+Fallacie	Cause sbagliate:	False causes			ok
+Fallacie	Post hoc ergo propter hoc	Post hoc ergo propter hoc	Post hoc ergo propter hoc	Post hoc ergo propter hoc	ok
+Fallacie	Correlazione e causalità	Correlation and causation		Correlation does not imply causation	ok
+Fallacie	Causa unica	Single cause		Fallacy of the single cause	ok
+Fallacie	China scivolosa	Slippery slope	Fallacia della brutta china	Slippery slope	ok
+Fallacie	Struttura:	Structure			ok
+Fallacie	Petizione di principio	Begging the question	Petitio principii	Begging the question	ok
+Fallacie	Falsa dicotomia	False dilemma	Falsa dicotomia	False dilemma	ok
+Fallacie	Generalizzazione indebita	Hasty generalization		Faulty generalization	ok
+Fallacie	Equivocazione	Equivocation		Equivocation	ok
+Fallacie	Onere della prova	Burden of proof		Burden of proof (philosophy)	ok
+Paradossi	Logici:	Logical			ok
+Paradossi	Paradosso del mentitore	Liar paradox	Paradosso del mentitore	Liar paradox	ok
+Paradossi	Paradosso di Russell	Russell's paradox	Paradosso di Russell	Russell's paradox	ok
+Paradossi	Paradosso del barbiere	Barber paradox	Paradosso del barbiere	Barber paradox	ok
+Paradossi	Paradosso di Curry	Curry's paradox	Paradosso di Curry	Curry's paradox	ok
+Paradossi	Infinito:	Infinity			ok
+Paradossi	Paradossi di Zenone	Zeno's paradoxes	Paradossi di Zenone	Zeno's paradoxes	ok
+Paradossi	Albergo di Hilbert	Hilbert's hotel	Paradosso del Grand Hotel di Hilbert	Hilbert's paradox of the Grand Hotel	ok
+Paradossi	Paradosso di Banach-Tarski	Banach–Tarski paradox	Paradosso di Banach-Tarski	Banach–Tarski paradox	ok
+Paradossi	Vaghezza e identità:	Vagueness and identity			ok
+Paradossi	Paradosso del sorite	Sorites paradox	Paradosso del sorite	Sorites paradox	ok
+Paradossi	Nave di Teseo	Ship of Theseus	Paradosso della nave di Teseo	Ship of Theseus	ok
+Paradossi	Paradosso dei corvi	Raven paradox	Paradosso dei corvi	Raven paradox	ok
+Paradossi	Probabilità:	Probability			ok
+Paradossi	Paradosso di San Pietroburgo	St. Petersburg paradox	Paradosso di San Pietroburgo	St. Petersburg paradox	ok
+Paradossi	Paradosso di Monty Hall	Monty Hall paradox	Problema di Monty Hall	Monty Hall problem	ok
+Paradossi	Paradosso del compleanno	Birthday problem	Paradosso del compleanno	Birthday problem	ok
+Paradossi	Paradosso dei due bambini	Boy or girl paradox	Paradosso dei due bambini	Boy or girl paradox	ok
+Paradossi	Sapere:	Knowledge			ok
+Paradossi	Paradosso dell'impiccagione imprevista	Unexpected hanging paradox	Paradosso dell'impiccagione imprevedibile	Unexpected hanging paradox	ok
+Paradossi	Paradosso di Newcomb	Newcomb's paradox		Newcomb's problem	ok
+Paradossi	Paradosso di Moore	Moore's paradox	Paradosso di Moore	Moore's paradox	ok
