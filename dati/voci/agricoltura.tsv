@@ -1,12 +1,20 @@
 	Agricoltura	Agriculture	Agricoltura	Agriculture	ok
-	Coltivazioni:	Crops			ok
+	Colture dei campi:	Field crops			ok
 	Cereali	Cereal	Cereali	Cereal	ok
+	Legumi da granella	Pulses	Legumi	Legume	ok
+	Piante industriali	Industrial crops	Piante industriali	Nonfood crop	ok
+	Colture tropicali	Tropical crops	Agricoltura tropicale	Tropical agriculture	ok
+	Ortaggi e frutta:	Vegetables and fruit			ok
 	Ortaggi	Vegetables	Verdura	Vegetable	ok
+	Varietà di ortaggi	Vegetable varieties	Verdura	Vegetable	ok
 	Frutticoltura	Fruit growing	Albero da frutto	Fruit tree	ok
+	Varietà di frutta	Fruit varieties	Frutta	Fruit	ok
 	Viticoltura	Viticulture	Viticoltura	Viticulture	ok
 	Olivicoltura	Olive growing	Oliva	Olive	ok
+	Attrezzi ed edifici:	Tools and buildings			ok
 	Attrezzi agricoli	Farm tools	Macchina agricola	Agricultural machinery	ok
 	Macchine agricole	Farm machinery	Macchina agricola	Agricultural machinery	ok
+	Edifici rurali	Farm buildings	Fattoria	Farm	ok
 	Terreno:	Soil			ok
 	Fertilità del suolo	Soil fertility	Fertilità (agricoltura)	Soil fertility	ok
 	Concimazione	Fertilisation	Fertilizzante	Fertilizer	ok
@@ -17,24 +25,36 @@
 	Malattie delle piante	Plant diseases	Patologia vegetale	Plant pathology	ok
 	Insetti nocivi	Insect pests		Pest (organism)	ok
 	Erbe infestanti	Weeds	Piante infestanti	Weed	ok
+	Fitofarmaci	Pesticides	Pesticida	Pesticide	ok
 	Lotta integrata	Integrated pest management	Lotta integrata	Integrated pest management	ok
 	Allevamento:	Livestock farming			ok
 	Zootecnia	Animal husbandry	Allevamento	Animal husbandry	ok
+	Allevamenti specializzati	Specialised livestock farming	Allevamento	Animal husbandry	ok
+	Animali da lavoro	Working animals		Working animal	ok
 	Pascolo	Pasture	Pascolo	Pasture	ok
+	Pastorizia	Pastoralism	Pastorizia	Pastoralism	ok
 	Apicoltura	Beekeeping	Apicoltura	Beekeeping	ok
 	Acquacoltura	Aquaculture	Acquacoltura	Aquaculture	ok
 	Pesca	Fishing	Pesca (attività)	Fishing	ok
-	Pastorizia	Pastoralism	Pastorizia	Pastoralism	ok
 	Bosco:	Forestry			ok
 	Selvicoltura	Silviculture	Selvicoltura	Silviculture	ok
 	Gestione forestale	Forest management		Forest management	ok
 	Incendi boschivi	Wildfires	Incendio boschivo	Wildfire	ok
 	Agroforestazione	Agroforestry	Agroforestazione	Agroforestry	ok
 	Modelli:	Models			ok
+	Sistemi agricoli	Farming systems			ok
+	Agricolture tradizionali	Traditional farming			ok
 	Agricoltura biologica	Organic farming	Agricoltura biologica	Organic farming	ok
+	Permacultura	Permaculture	Permacultura	Permaculture	ok
 	Agricoltura di precisione	Precision agriculture	Agricoltura di precisione	Precision agriculture	ok
 	Idroponica	Hydroponics	Idroponica	Hydroponics	ok
-	Permacultura	Permaculture	Permacultura	Permaculture	ok
+	Impatto dell'agricoltura	Impact of agriculture		Environmental impact of agriculture	ok
+	Scienza ed economia:	Science and economics			ok
+	Agronomia	Agronomy	Agronomia	Agronomy	ok
+	Miglioramento genetico	Plant breeding		Plant breeding	ok
+	Storia dell'agricoltura	History of agriculture	Storia dell'agricoltura	History of agriculture	ok
+	Economia agraria	Agricultural economics	Economia e politica agraria	Agricultural economics	ok
+	Aziende agricole	Farms and farm work	Fattoria	Farm	ok
 	Politica agricola	Agricultural policy	Politica agraria	Agricultural policy	ok
 Cereali	Cereali principali:	Main cereals			ok
 Cereali	Frumento	Wheat	Triticum	Wheat	ok
@@ -82,6 +102,12 @@ Cereali	IR8	IR8		IR8	ok
 Cereali	Riso ibrido	Hybrid rice		Hybrid rice	ok
 Cereali	Semi ibridi	Hybrid seed		Hybrid seed	ok
 Cereali	Battaglia del grano	Battle for Grain	Battaglia del grano	Battle for Grain	ok
+Cereali	Migli:	Millets			ok
+Cereali	Miglio comune	Proso millet	Panicum miliaceum	Proso millet	ok
+Cereali	Panìco	Foxtail millet	Setaria italica	Foxtail millet	ok
+Cereali	Miglio perlato	Pearl millet	Cenchrus americanus	Pearl millet	ok
+Cereali	Eleusine	Finger millet	Eleusine coracana	Finger millet	ok
+Cereali	Miglio giapponese	Japanese millet		Echinochloa esculenta	ok
 Ortaggi	Da frutto:	Fruiting vegetables			ok
 Ortaggi	Pomodoro	Tomato	Solanum lycopersicum	Tomato	ok
 Ortaggi	Peperone	Sweet pepper	Peperone	Bell pepper	ok
@@ -177,6 +203,7 @@ Frutticoltura	Talea	Cutting	Talea	Cutting (plant)	ok
 Frutticoltura	Potatura	Pruning	Potatura	Pruning	ok
 Frutticoltura	Spalliera	Espalier	Palmetta	Espalier	ok
 Frutticoltura	Impollinazione	Pollination	Impollinazione	Pollination	ok
+Frutticoltura	Stufa antigelo	Smudge pot		Smudge pot	ok
 Frutticoltura	Dopo il raccolto:	Postharvest			ok
 Frutticoltura	Maturazione	Ripening	Maturazione dei frutti	Ripening	ok
 Frutticoltura	Etilene	Ethylene		Ethylene (plant hormone)	ok
@@ -313,6 +340,7 @@ Macchine agricole	Seminatrice	Seed drill	Seminatrice	Seed drill	ok
 Macchine agricole	Trapiantatrice	Transplanter	Trapiantatrice	Transplanter	ok
 Macchine agricole	Spandiconcime	Fertiliser spreader		Broadcast spreader	ok
 Macchine agricole	Spandiletame	Manure spreader	Spandiletame	Manure spreader	ok
+Macchine agricole	Seminatrice di precisione	Planter		Planter (farm implement)	ok
 Macchine agricole	Raccolta:	Harvesting			ok
 Macchine agricole	Mietitrice	Reaper		Reaper	ok
 Macchine agricole	Trebbiatrice	Threshing machine	Trebbiatrice	Threshing machine	ok
@@ -399,6 +427,7 @@ Concimazione	Nutrizione delle piante	Plant nutrition		Plant nutrition	ok
 Concimazione	Titolo NPK	NPK rating		Labeling of fertilizer	ok
 Concimazione	Clorosi	Chlorosis	Clorosi	Chlorosis	ok
 Concimazione	Rendimenti decrescenti	Diminishing returns	Legge dei rendimenti decrescenti	Diminishing returns	ok
+Concimazione	Gestione dei nutrienti	Nutrient management		Nutrient management	ok
 Concimazione	Rischi:	Risks			ok
 Concimazione	Lisciviazione	Leaching		Leaching (agriculture)	ok
 Concimazione	Eutrofizzazione	Eutrophication	Eutrofizzazione	Eutrophication	ok
@@ -439,6 +468,7 @@ Irrigazione	Salinizzazione	Soil salinisation	Suolo salino	Soil salinity	ok
 Irrigazione	Impronta idrica	Water footprint	Impronta idrica	Water footprint	ok
 Irrigazione	Diritti sull'acqua	Water rights		Water right	ok
 Irrigazione	Efficienza idrica	Water efficiency		Water efficiency	ok
+Irrigazione	Controllo della salinità	Soil salinity control		Soil salinity control	ok
 Rotazione delle colture	Sistemi:	Systems			ok
 Rotazione delle colture	Rotazione biennale	Two-field system	Rotazione delle colture	Crop rotation	ok
 Rotazione delle colture	Rotazione triennale	Three-field system	Rotazione triennale delle colture	Three-field system	ok
@@ -644,6 +674,11 @@ Lotta integrata	Olio di neem	Neem oil	Olio di neem	Neem oil	ok
 Lotta integrata	Piretrine	Pyrethrins		Pyrethrin	ok
 Lotta integrata	Residui di pesticidi	Pesticide residue		Pesticide residue	ok
 Lotta integrata	Limite massimo di residui	Maximum residue limit		Maximum residue limit	ok
+Lotta integrata	Mezzi fisici:	Physical control			ok
+Lotta integrata	Spaventapasseri	Scarecrow	Spaventapasseri	Scarecrow	ok
+Lotta integrata	Trappola per topi	Mousetrap	Trappola per topi	Mousetrap	ok
+Lotta integrata	Rete antiuccelli	Bird netting		Bird netting	ok
+Lotta integrata	Dissuasore acustico per uccelli	Bird scarer		Bird scarer	ok
 Zootecnia	Animali:	Animals			ok
 Zootecnia	Bovini	Cattle	Bos taurus	Cattle	ok
 Zootecnia	Bufali	Water buffalo	Bubalus bubalis	Water buffalo	ok
@@ -767,6 +802,7 @@ Acquacoltura	Tilapia	Tilapia		Tilapia	ok
 Acquacoltura	Orata	Gilt-head bream	Sparus aurata	Gilt-head bream	ok
 Acquacoltura	Branzino	European seabass	Dicentrarchus labrax	European seabass	ok
 Acquacoltura	Pangasio	Pangasius	Pangasius	Pangasius	ok
+Acquacoltura	Carpa erbivora	Grass carp	Ctenopharyngodon idella	Grass carp	ok
 Acquacoltura	Molluschi crostacei e alghe:	Shellfish and algae			ok
 Acquacoltura	Ostricoltura	Oyster farming	Ostricoltura	Oyster farming	ok
 Acquacoltura	Mitili	Mussels		Mussel	ok
@@ -774,6 +810,8 @@ Acquacoltura	Allevamento di gamberi	Shrimp farming		Marine shrimp farming	ok
 Acquacoltura	Perle coltivate	Cultured pearls		Cultured pearl	ok
 Acquacoltura	Alghicoltura	Seaweed farming		Seaweed farming	ok
 Acquacoltura	Spirulina	Spirulina	Spirulina	Spirulina (dietary supplement)	ok
+Acquacoltura	Gambero gigante indopacifico	Giant tiger prawn	Penaeus monodon	Penaeus monodon	ok
+Acquacoltura	Gambero gigante d'acqua dolce	Giant freshwater prawn		Macrobrachium rosenbergii	ok
 Acquacoltura	Impianti:	Facilities			ok
 Acquacoltura	Piscicoltura	Fish farming	Itticoltura	Fish farming	ok
 Acquacoltura	Stagno da pesci	Fish pond	Peschiera (architettura)	Fish pond	ok
@@ -796,6 +834,11 @@ Acquacoltura	Tradizioni:	Traditions			ok
 Acquacoltura	Peschiere hawaiane	Hawaiian fishponds		Ancient Hawaiian aquaculture	ok
 Acquacoltura	Budj Bim	Budj Bim	Budj Bim	Budj Bim	ok
 Acquacoltura	Carpe koi	Koi	Carpa koi	Koi	ok
+Acquacoltura	Crostacei:	Crustaceans			ok
+Acquacoltura	Gamberi d'acqua dolce	Freshwater prawns		Freshwater prawn farming	ok
+Acquacoltura	Mazzancolla tropicale	Whiteleg shrimp	Penaeus vannamei	Whiteleg shrimp	ok
+Acquacoltura	Gambero della Louisiana	Red swamp crayfish	Procambarus clarkii	Procambarus clarkii	ok
+Acquacoltura	Granchio cinese	Chinese mitten crab	Eriocheir sinensis	Chinese mitten crab	ok
 Pesca	Attrezzi:	Gear			ok
 Pesca	Amo	Fish hook	Amo (pesca)	Fish hook	ok
 Pesca	Nassa	Fish trap	Nassa (pesca)	Fish trap	ok
@@ -842,6 +885,14 @@ Pesca	Catture accessorie	Bycatch	Bycatch	Bycatch	ok
 Pesca	Zona economica esclusiva	Exclusive economic zone	Zona economica esclusiva	Exclusive economic zone	ok
 Pesca	Area marina protetta	Marine protected area	Area marina protetta	Marine protected area	ok
 Pesca	Politica comune della pesca	Common Fisheries Policy	Politica comune della pesca	Common Fisheries Policy	ok
+Pesca	Pesca a strascico	Bottom trawling		Bottom trawling	ok
+Pesca	Esche e trappole:	Bait and traps			ok
+Pesca	Esca	Bait		Bait	ok
+Pesca	Esca artificiale	Fishing lure		Fishing lure	ok
+Pesca	Mosca artificiale	Artificial fly	Mosca artificiale	Artificial fly	ok
+Pesca	Nassa per aragoste	Lobster trap		Lobster trap	ok
+Pesca	Nassa per granchi	Crab trap		Crab trap	ok
+Pesca	Sbarramento da pesca	Fishing weir		Fishing weir	ok
 Pastorizia	Forme:	Forms			ok
 Pastorizia	Transumanza	Transhumance	Transumanza	Transhumance	ok
 Pastorizia	Nomadismo pastorale	Nomadic pastoralism		Nomadic pastoralism	ok
@@ -921,6 +972,12 @@ Selvicoltura	Carbone di legna	Charcoal	Carbone vegetale	Charcoal	ok
 Selvicoltura	Sughero	Cork	Sughero	Cork (material)	ok
 Selvicoltura	Resina	Resin		Resin	ok
 Selvicoltura	Tartufo	Truffle	Tartufo	Truffle	ok
+Selvicoltura	Scienze forestali:	Forest sciences			ok
+Selvicoltura	Scienze forestali	Forestry	Scienze forestali	Forestry	ok
+Selvicoltura	Dendrologia	Dendrology	Dendrologia	Dendrology	ok
+Selvicoltura	Patologia forestale	Forest pathology		Forest pathology	ok
+Selvicoltura	Ecologia forestale	Forest ecology		Forest ecology	ok
+Selvicoltura	Foresta analoga	Analog forestry		Analog forestry	ok
 Gestione forestale	Misure e piani:	Measures and plans			ok
 Gestione forestale	Inventario forestale	Forest inventory		Forest inventory	ok
 Gestione forestale	Dendrometria	Dendrometry	Dendrometria	Dendrometry	ok
@@ -956,6 +1013,10 @@ Gestione forestale	REDD+	REDD+		REDD+	ok
 Gestione forestale	Movimento Chipko	Chipko movement		Chipko movement	ok
 Gestione forestale	Green Belt Movement	Green Belt Movement	Green Belt Movement	Green Belt Movement	ok
 Gestione forestale	Grande muraglia verde	Great Green Wall	Grande Muraglia Verde	Great Green Wall (Africa)	ok
+Gestione forestale	Usi del bosco:	Forest uses			ok
+Gestione forestale	Prodotti forestali non legnosi	Non-timber forest products		Non-timber forest product	ok
+Gestione forestale	Foresta urbana	Urban forest	Foresta urbana	Urban forest	ok
+Gestione forestale	Bagno di foresta	Shinrin-yoku	Shinrin yoku	Shinrin-yoku	ok
 Incendi boschivi	Fuoco:	Fire			ok
 Incendi boschivi	Triangolo del fuoco	Fire triangle	Triangolo del fuoco	Fire triangle	ok
 Incendi boschivi	Incendio di chioma	Crown fire	Incendio boschivo	Wildfire	ok
@@ -1012,6 +1073,8 @@ Agroforestazione	Leucaena leucocephala	Leucaena leucocephala		Leucaena leucoceph
 Agroforestazione	Robinia	Black locust	Robinia pseudoacacia	Robinia pseudoacacia	ok
 Agroforestazione	Karité	Shea tree	Vitellaria paradoxa	Vitellaria	ok
 Agroforestazione	Moringa oleifera	Moringa oleifera	Moringa oleifera	Moringa oleifera	ok
+Agroforestazione	Albero della pioggia	Rain tree		Samanea saman	ok
+Agroforestazione	Pterocarpus indicus	Narra		Pterocarpus indicus	ok
 Agroforestazione	Benefici:	Benefits			ok
 Agroforestazione	Fissazione dell'azoto	Nitrogen fixation	Azotofissazione	Nitrogen fixation	ok
 Agroforestazione	Sequestro del carbonio	Carbon sequestration		Carbon sequestration	ok
@@ -1043,6 +1106,7 @@ Agricoltura biologica	Piretro	Pyrethrum		Pyrethrum	ok
 Agricoltura biologica	Olio di neem	Neem oil	Olio di neem	Neem oil	ok
 Agricoltura biologica	Spinosad	Spinosad	Spinosad	Spinosad	ok
 Agricoltura biologica	Sapone insetticida	Insecticidal soap	Sapone molle	Insecticidal soap	ok
+Agricoltura biologica	Polisolfuro di calcio	Lime sulfur		Lime sulfur	ok
 Agricoltura biologica	Correnti:	Movements			ok
 Agricoltura biologica	Agricoltura biodinamica	Biodynamic agriculture	Agricoltura biodinamica	Biodynamic agriculture	ok
 Agricoltura biologica	Agricoltura naturale	Natural farming	Agricoltura naturale	Natural farming	ok
@@ -1067,6 +1131,7 @@ Agricoltura di precisione	Drone agricolo	Agricultural drone		Agricultural drone	
 Agricoltura di precisione	Sensore di umidità del suolo	Soil moisture sensor		Soil moisture sensor	ok
 Agricoltura di precisione	Imaging iperspettrale	Hyperspectral imaging		Hyperspectral imaging	ok
 Agricoltura di precisione	Stazione meteorologica	Weather station	Stazione meteorologica	Weather station	ok
+Agricoltura di precisione	Mappatura del suolo	Digital soil mapping		Digital soil mapping	ok
 Agricoltura di precisione	Interventi mirati:	Targeted action			ok
 Agricoltura di precisione	Dose variabile	Variable rate application		Variable rate application	ok
 Agricoltura di precisione	Irrigazione a goccia	Drip irrigation	Irrigazione a goccia	Drip irrigation	ok
@@ -1077,6 +1142,8 @@ Agricoltura di precisione	Modello colturale	Crop simulation model		Crop simulati
 Agricoltura di precisione	Sistema di supporto alle decisioni	Decision support system	Decision support system	Decision support system	ok
 Agricoltura di precisione	Internet delle cose	Internet of things	Internet delle cose	Internet of things	ok
 Agricoltura di precisione	Apprendimento automatico	Machine learning	Apprendimento automatico	Machine learning	ok
+Agricoltura di precisione	Agricoltura digitale	Digital agriculture		Digital agriculture	ok
+Agricoltura di precisione	Gemello digitale	Digital twin	Gemello digitale	Digital twin	ok
 Agricoltura di precisione	Allevamento di precisione:	Precision livestock farming			ok
 Agricoltura di precisione	Identificazione a radiofrequenza	Radio-frequency identification	Identificazione a radiofrequenza	Radio-frequency identification	ok
 Agricoltura di precisione	Mungitura automatica	Automatic milking		Automatic milking	ok
@@ -1177,3 +1244,421 @@ Politica agricola	IFAD	IFAD	Fondo internazionale per lo sviluppo agricolo	Intern
 Politica agricola	Via Campesina	Via Campesina	Via Campesina	Via Campesina	ok
 Politica agricola	CGIAR	CGIAR	CGIAR	CGIAR	ok
 Politica agricola	Accordo sull'agricoltura	Agreement on Agriculture		Agreement on Agriculture	ok
+Legumi da granella	Fagioli:	Beans			ok
+Legumi da granella	Fagiolo comune	Common bean	Phaseolus vulgaris	Phaseolus vulgaris	ok
+Legumi da granella	Fagiolo tondino	Navy bean		Navy bean	ok
+Legumi da granella	Fagiolo pinto	Pinto bean		Pinto bean	ok
+Legumi da granella	Fagiolo borlotto	Borlotti bean		Cranberry bean	ok
+Legumi da granella	Fagiolo nero	Black turtle bean		Black turtle bean	ok
+Legumi da granella	Fagiolo di Lima	Lima bean	Phaseolus lunatus	Lima bean	ok
+Legumi da granella	Fagiolo di Spagna	Runner bean	Phaseolus coccineus	Phaseolus coccineus	ok
+Legumi da granella	Fagiolo tepary	Tepary bean	Phaseolus acutifolius	Phaseolus acutifolius	ok
+Legumi da granella	Fagioli africani e asiatici:	African and Asian beans			ok
+Legumi da granella	Vigna	Vigna	Vigna (botanica)	Vigna	ok
+Legumi da granella	Fagiolo dall'occhio	Cowpea	Vigna unguiculata	Cowpea	ok
+Legumi da granella	Fagiolo mungo	Mung bean	Vigna radiata	Mung bean	ok
+Legumi da granella	Azuki	Adzuki bean	Vigna angularis	Adzuki bean	ok
+Legumi da granella	Urad	Black gram	Vigna mungo	Vigna mungo	ok
+Legumi da granella	Fagiolo moth	Moth bean		Vigna aconitifolia	ok
+Legumi da granella	Arachide di Bambara	Bambara groundnut	Vigna subterranea	Vigna subterranea	ok
+Legumi da granella	Lablab	Hyacinth bean	Lablab	Lablab	ok
+Legumi da granella	Legumi tropicali:	Tropical legumes			ok
+Legumi da granella	Caiano	Pigeon pea	Cajanus cajan	Pigeon pea	ok
+Legumi da granella	Fagiolo alato	Winged bean	Psophocarpus tetragonolobus	Winged bean	ok
+Legumi da granella	Guar	Guar	Cyamopsis tetragonoloba	Guar	ok
+Legumi da granella	Fagiolo di velluto	Velvet bean	Mucuna pruriens	Mucuna pruriens	ok
+Legumi da granella	Legumi temperati:	Cool-season legumes			ok
+Legumi da granella	Cece	Chickpea	Cicer arietinum	Chickpea	ok
+Legumi da granella	Lenticchia	Lentil	Vicia lens	Lentil	ok
+Legumi da granella	Pisello	Pea		Pea	ok
+Legumi da granella	Fava	Broad bean	Vicia faba	Vicia faba	ok
+Legumi da granella	Cicerchia	Grass pea	Lathyrus sativus	Lathyrus sativus	ok
+Legumi da granella	Lupino bianco	White lupin	Lupinus albus	Lupinus albus	ok
+Piante industriali	Fibre:	Fibre crops			ok
+Piante industriali	Cotone	Cotton	Cotone (fibra)	Cotton	ok
+Piante industriali	Lino	Flax	Linum usitatissimum	Flax	ok
+Piante industriali	Canapa industriale	Hemp		Hemp	ok
+Piante industriali	Juta	Jute	Juta	Jute	ok
+Piante industriali	Sisal	Sisal	Agave sisalana	Sisal	ok
+Piante industriali	Kenaf	Kenaf	Hibiscus cannabinus	Kenaf	ok
+Piante industriali	Ramiè	Ramie	Ramia	Ramie	ok
+Piante industriali	Abacá	Abacá	Musa textilis	Abacá	ok
+Piante industriali	Oleaginose:	Oil crops			ok
+Piante industriali	Girasole	Common sunflower	Helianthus annuus	Common sunflower	ok
+Piante industriali	Colza	Rapeseed	Brassica napus	Rapeseed	ok
+Piante industriali	Soia	Soybean	Glycine max	Soybean	ok
+Piante industriali	Sesamo	Sesame	Sesamum indicum	Sesame	ok
+Piante industriali	Cartamo	Safflower	Carthamus tinctorius	Safflower	ok
+Piante industriali	Palma da olio	Oil palm	Elaeis guineensis	Elaeis guineensis	ok
+Piante industriali	Ricino	Castor bean	Ricinus communis	Ricinus	ok
+Piante industriali	Arachide	Peanut	Arachis hypogaea	Peanut	ok
+Piante industriali	Zucchero e dolcificanti:	Sugar and sweeteners			ok
+Piante industriali	Canna da zucchero	Sugarcane		Sugarcane	ok
+Piante industriali	Barbabietola da zucchero	Sugar beet	Beta vulgaris var. saccharifera	Sugar beet	ok
+Piante industriali	Stevia	Stevia rebaudiana	Stevia rebaudiana	Stevia rebaudiana	ok
+Piante industriali	Colture energetiche:	Energy crops			ok
+Piante industriali	Coltura energetica	Energy crop		Energy crop	ok
+Piante industriali	Biocarburanti	Biofuels	Biocombustibile	Biofuel	ok
+Piante industriali	Miscanto gigante	Giant miscanthus		Miscanthus × giganteus	ok
+Piante industriali	Panico verga	Switchgrass	Panicum virgatum	Panicum virgatum	ok
+Piante industriali	Gomme e tabacco:	Rubber, gums and tobacco			ok
+Piante industriali	Caucciù	Natural rubber	Caucciù	Natural rubber	ok
+Piante industriali	Guayule	Parthenium argentatum	Parthenium argentatum	Parthenium argentatum	ok
+Piante industriali	Gomma arabica	Gum arabic	Gomma arabica	Gum arabic	ok
+Piante industriali	Coltivazione del tabacco	Tobacco cultivation		Cultivation of tobacco	ok
+Colture tropicali	Bevande e stimolanti:	Beverages and stimulants			ok
+Colture tropicali	Caffè arabica	Arabica coffee	Coffea arabica	Coffea arabica	ok
+Colture tropicali	Caffè robusta	Robusta coffee	Coffea canephora	Coffea canephora	ok
+Colture tropicali	Pianta del tè	Tea plant	Camellia sinensis	Camellia sinensis	ok
+Colture tropicali	Cacao	Theobroma cacao	Theobroma cacao	Theobroma cacao	ok
+Colture tropicali	Yerba mate	Yerba mate	Ilex paraguariensis	Yerba mate	ok
+Colture tropicali	Noce di cola	Kola nut	Noce di cola	Kola nut	ok
+Colture tropicali	Radici e tuberi:	Roots and tubers			ok
+Colture tropicali	Manioca	Cassava	Manihot esculenta	Cassava	ok
+Colture tropicali	Igname	Yam	Igname	Yam (vegetable)	ok
+Colture tropicali	Taro	Taro	Colocasia esculenta	Taro	ok
+Colture tropicali	Batata	Sweet potato	Ipomoea batatas	Sweet potato	ok
+Colture tropicali	Xanthosoma	Malanga		Xanthosoma	ok
+Colture tropicali	Maranta	Arrowroot	Maranta arundinacea	Maranta arundinacea	ok
+Colture tropicali	Ensete	Ensete ventricosum	Ensete ventricosum	Ensete ventricosum	ok
+Colture tropicali	Spezie:	Spices			ok
+Colture tropicali	Pepe nero	Black pepper	Piper nigrum	Black pepper	ok
+Colture tropicali	Cannella	Cinnamon	Cannella	Cinnamon	ok
+Colture tropicali	Chiodi di garofano	Clove	Syzygium aromaticum	Clove	ok
+Colture tropicali	Noce moscata	Nutmeg		Nutmeg	ok
+Colture tropicali	Cardamomo	Cardamom	Cardamomo	Cardamom	ok
+Colture tropicali	Vaniglia	Vanilla	Vanilla planifolia	Vanilla planifolia	ok
+Colture tropicali	Zenzero	Ginger	Zingiber officinale	Ginger	ok
+Colture tropicali	Curcuma	Turmeric	Curcuma longa	Turmeric	ok
+Colture tropicali	Colture andine:	Andean crops			ok
+Colture tropicali	Oca	Oxalis tuberosa	Oxalis tuberosa	Oxalis tuberosa	ok
+Colture tropicali	Ulluco	Ullucus	Ullucus tuberosus	Ullucus	ok
+Colture tropicali	Mashua	Tropaeolum tuberosum	Tropaeolum tuberosum	Tropaeolum tuberosum	ok
+Colture tropicali	Maca	Lepidium meyenii	Lepidium meyenii	Lepidium meyenii	ok
+Colture tropicali	Lupino andino	Andean lupin	Lupinus mutabilis	Lupinus mutabilis	ok
+Colture tropicali	Cañahua	Chenopodium pallidicaule	Chenopodium pallidicaule	Chenopodium pallidicaule	ok
+Colture tropicali	Organizzazione:	Organisation			ok
+Colture tropicali	Orticoltura tropicale	Tropical horticulture		Tropical horticulture	ok
+Colture tropicali	Coltura da reddito	Cash crop	Coltura da reddito	Cash crop	ok
+Colture tropicali	Piantagione	Plantation	Piantagione	Plantation	ok
+Varietà di ortaggi	Zucche e meloni:	Squashes and melons			ok
+Varietà di ortaggi	Cucurbitacee	Cucurbitaceae	Cucurbitaceae	Cucurbitaceae	ok
+Varietà di ortaggi	Zucche estive	Summer squash		Summer squash	ok
+Varietà di ortaggi	Zucche invernali	Winter squash		Winter squash	ok
+Varietà di ortaggi	Kabocha	Kabocha		Kabocha	ok
+Varietà di ortaggi	Zucca spaghetti	Spaghetti squash		Spaghetti squash	ok
+Varietà di ortaggi	Melone cantalupo	Cantaloupe	Cantalupo (botanica)	Cantaloupe	ok
+Varietà di ortaggi	Melone verde	Honeydew	Melone verde	Honeydew (melon)	ok
+Varietà di ortaggi	Kiwano	Horned melon	Cucumis metuliferus	Cucumis metuliferus	ok
+Varietà di ortaggi	Peperoncini:	Chili peppers			ok
+Varietà di ortaggi	Banana pepper	Banana pepper		Banana pepper	ok
+Varietà di ortaggi	Tabasco	Tabasco pepper	Tabasco (peperoncino)	Tabasco pepper	ok
+Varietà di ortaggi	Jalapeño	Jalapeño	Jalapeño	Jalapeño	ok
+Varietà di ortaggi	Habanero	Habanero	Habanero	Habanero	ok
+Varietà di ortaggi	Bhut jolokia	Ghost pepper	Bhut jolokia	Ghost pepper	ok
+Varietà di ortaggi	Carolina Reaper	Carolina Reaper	Carolina reaper	Carolina Reaper	ok
+Varietà di ortaggi	Trinidad Scorpion	Trinidad moruga scorpion	Trinidad Scorpion	Trinidad Moruga scorpion	ok
+Varietà di ortaggi	Patate:	Potatoes			ok
+Varietà di ortaggi	Russet Burbank	Russet Burbank		Russet Burbank	ok
+Varietà di ortaggi	Yukon Gold	Yukon Gold potato		Yukon Gold potato	ok
+Varietà di ortaggi	King Edward	King Edward potato		King Edward potato	ok
+Varietà di ortaggi	Bintje	Bintje		Bintje	ok
+Varietà di ortaggi	Vitelotte	Vitelotte	Vitelotte	Vitelotte	ok
+Varietà di ortaggi	Pomodori:	Tomatoes			ok
+Varietà di ortaggi	Pomodoro San Marzano	San Marzano tomato	Pomodoro di San Marzano dell'agro sarnese-nocerino	San Marzano tomato	ok
+Varietà di ortaggi	Pomodoro ciliegino	Cherry tomato		Cherry tomato	ok
+Varietà di ortaggi	Pomodoro perino	Plum tomato	Pomodoro datterino	Plum tomato	ok
+Varietà di ortaggi	Pomodoro Roma	Roma tomato		Roma tomato	ok
+Varietà di ortaggi	Insalate:	Salad greens			ok
+Varietà di ortaggi	Lattuga romana	Romaine lettuce		Romaine lettuce	ok
+Varietà di ortaggi	Lattuga iceberg	Iceberg lettuce		Iceberg lettuce	ok
+Varietà di ortaggi	Indivia	Endive		Endive	ok
+Varietà di ortaggi	Valerianella	Corn salad	Valeriana locusta	Valeriana locusta	ok
+Varietà di frutta	Mele:	Apples			ok
+Varietà di frutta	Fuji	Fuji	Fuji (mela)	Fuji (apple)	ok
+Varietà di frutta	Gala	Gala	Gala (mela)	Gala (apple)	ok
+Varietà di frutta	Golden Delicious	Golden Delicious	Golden Delicious	Golden Delicious	ok
+Varietà di frutta	Red Delicious	Red Delicious	Red Delicious	Red Delicious	ok
+Varietà di frutta	Granny Smith	Granny Smith	Granny Smith	Granny Smith	ok
+Varietà di frutta	McIntosh	McIntosh	McIntosh (mela)	McIntosh (apple)	ok
+Varietà di frutta	Mela da sidro	Cider apple		Cider apple	ok
+Varietà di frutta	Mela da cuocere	Cooking apple		Cooking apple	ok
+Varietà di frutta	Pere e drupe:	Pears and stone fruits			ok
+Varietà di frutta	Pera Williams	Williams pear	Pera Williams	Williams pear	ok
+Varietà di frutta	Pera Conference	Conference pear	Pera conference	Conference pear	ok
+Varietà di frutta	Pera Abate Fetel	Abate Fetel	Abate Fétel	Abate Fetel	ok
+Varietà di frutta	Pero cinese bianco	Chinese white pear		Pyrus × bretschneideri	ok
+Varietà di frutta	Pera nashi	Asian pear	Pyrus pyrifolia	Pyrus pyrifolia	ok
+Varietà di frutta	Nettarina	Nectarine		Nectarine	ok
+Varietà di frutta	Regina Claudia	Greengage		Greengage	ok
+Varietà di frutta	Agrumi:	Citrus fruits			ok
+Varietà di frutta	Arancia rossa	Blood orange		Blood orange	ok
+Varietà di frutta	Arancia navel	Navel orange	Arancia navel	Navel orange	ok
+Varietà di frutta	Tangerino	Tangerine	Citrus × tangerina	Tangerine	ok
+Varietà di frutta	Lime messicano	Key lime	Citrus × aurantiifolia	Key lime	ok
+Varietà di frutta	Pomelo	Pomelo	Citrus maxima	Pomelo	ok
+Varietà di frutta	Yuzu	Yuzu	Citrus × junos	Yuzu	ok
+Varietà di frutta	Chinotto	Myrtle-leaved orange	Citrus × myrtifolia	Citrus myrtifolia	ok
+Edifici rurali	Fattoria e fabbricati:	Farmstead			ok
+Edifici rurali	Fattoria	Farm	Fattoria	Farm	ok
+Edifici rurali	Casa colonica	Farmhouse		Farmhouse	ok
+Edifici rurali	Fienile	Barn	Fienile	Barn	ok
+Edifici rurali	Stalla	Stable	Stalla	Stable	ok
+Edifici rurali	Porcilaia	Pigsty	Porcile	Sty	ok
+Edifici rurali	Pollaio	Chicken coop	Pollaio	Chicken coop	ok
+Edifici rurali	Capanno degli attrezzi	Shed		Shed	ok
+Edifici rurali	Apiario	Apiary	Apiario	Apiary	ok
+Edifici rurali	Conservazione e lavorazione:	Storage and processing			ok
+Edifici rurali	Elevatore per cereali	Grain elevator		Grain elevator	ok
+Edifici rurali	Silo	Silo	Silo	Silo	ok
+Edifici rurali	Granaio	Granary	Granaio	Granary	ok
+Edifici rurali	Hórreo	Hórreo	Hórreo	Hórreo	ok
+Edifici rurali	Caseificio	Dairy	Caseificio	Dairy	ok
+Edifici rurali	Cantina vinicola	Winery	Casa vinicola	Winery	ok
+Edifici rurali	Mulini:	Mills			ok
+Edifici rurali	Mulino ad acqua	Watermill	Mulino ad acqua	Watermill	ok
+Edifici rurali	Mulino a vento	Windmill	Mulino a vento	Windmill	ok
+Edifici rurali	Mulino per cereali	Gristmill		Gristmill	ok
+Edifici rurali	Campi e confini:	Fields and boundaries			ok
+Edifici rurali	Terreno arabile	Arable land		Arable land	ok
+Edifici rurali	Recinzione agricola	Agricultural fencing		Agricultural fencing	ok
+Edifici rurali	Muro a secco	Dry stone	Muro a secco	Dry stone	ok
+Edifici rurali	Terrazzamento	Terrace	Terrazzamento	Terrace (earthworks)	ok
+Edifici rurali	Terrazze di Banaue	Banaue Rice Terraces	Terrazzamenti di Banaue	Banaue Rice Terraces	ok
+Edifici rurali	Risaia	Paddy field	Risaia	Paddy field	ok
+Fitofarmaci	Categorie:	Categories			ok
+Fitofarmaci	Prodotti agrochimici	Agrochemicals		Agrochemical	ok
+Fitofarmaci	Insetticidi	Insecticides	Insetticida	Insecticide	ok
+Fitofarmaci	Fungicidi	Fungicides	Fungicida	Fungicide	ok
+Fitofarmaci	Acaricidi	Acaricides	Acaricida	Acaricide	ok
+Fitofarmaci	Nematocidi	Nematicides	Nematocida	Nematicide	ok
+Fitofarmaci	Rodenticidi	Rodenticides	Rodenticida	Rodenticide	ok
+Fitofarmaci	Molluschicidi	Molluscicides	Molluschicida	Molluscicide	ok
+Fitofarmaci	Defoglianti	Defoliants		Defoliant	ok
+Fitofarmaci	Organoclorurati:	Organochlorines			ok
+Fitofarmaci	DDT	DDT	DDT (insetticida)	DDT	ok
+Fitofarmaci	Aldrina	Aldrin	Aldrina	Aldrin	ok
+Fitofarmaci	Dieldrina	Dieldrin	Dieldrina	Dieldrin	ok
+Fitofarmaci	Lindano	Lindane	Lindano	Lindane	ok
+Fitofarmaci	Clordano	Chlordane		Chlordane	ok
+Fitofarmaci	Toxafene	Toxaphene	Toxafene	Toxaphene	ok
+Fitofarmaci	Metossicloro	Methoxychlor		Methoxychlor	ok
+Fitofarmaci	Endosulfan	Endosulfan	Endosulfano	Endosulfan	ok
+Fitofarmaci	Organofosforici:	Organophosphates			ok
+Fitofarmaci	Malathion	Malathion	Malatione	Malathion	ok
+Fitofarmaci	Parathion	Parathion	Parathion	Parathion	ok
+Fitofarmaci	Clorpirifos	Chlorpyrifos	Clorpirifos	Chlorpyrifos	ok
+Fitofarmaci	Diazinone	Diazinon	Diazinone	Diazinon	ok
+Fitofarmaci	Tetraetilpirofosfato	Tetraethyl pyrophosphate		Tetraethyl pyrophosphate	ok
+Fitofarmaci	Applicazione:	Application			ok
+Fitofarmaci	Aviazione agricola	Aerial application		Aerial application	ok
+Fitofarmaci	Fumigazione	Fumigation	Fumigazione	Fumigation	ok
+Fitofarmaci	Concia delle sementi	Seed treatment		Seed treatment	ok
+Fitofarmaci	Deriva dei pesticidi	Pesticide drift		Pesticide drift	ok
+Fitofarmaci	Effetti e regole:	Effects and rules			ok
+Fitofarmaci	Intossicazione da pesticidi	Pesticide poisoning		Pesticide poisoning	ok
+Fitofarmaci	Primavera silenziosa	Silent Spring	Primavera silenziosa	Silent Spring	ok
+Fitofarmaci	Convenzione di Stoccolma	Stockholm Convention	Convenzione di Stoccolma sugli inquinanti organici persistenti	Stockholm Convention on Persistent Organic Pollutants	ok
+Fitofarmaci	Convenzione di Rotterdam	Rotterdam Convention	Convenzione di Rotterdam	Rotterdam Convention	ok
+Allevamenti specializzati	Bestiame:	Livestock			ok
+Allevamenti specializzati	Bestiame	Livestock	Bestiame	Livestock	ok
+Allevamenti specializzati	Bovini da latte	Dairy farming		Dairy farming	ok
+Allevamenti specializzati	Suinicoltura	Pig farming	Suinicoltura	Pig farming	ok
+Allevamenti specializzati	Ovinicoltura	Sheep farming	Ovinicoltura	Sheep farming	ok
+Allevamenti specializzati	Caprinicoltura	Goat farming	Caprinicoltura	Goat farming	ok
+Allevamenti specializzati	Avicoltura	Poultry farming	Pollicoltura	Poultry farming	ok
+Allevamenti specializzati	Cunicoltura	Cuniculture	Coniglicoltura	Cuniculture	ok
+Allevamenti specializzati	Allevamento equino	Horse breeding	Ippicoltura	Horse breeding	ok
+Allevamenti specializzati	Piccoli allevamenti:	Small-scale farming			ok
+Allevamenti specializzati	Bachicoltura	Sericulture	Bachicoltura	Sericulture	ok
+Allevamenti specializzati	Elicicoltura	Heliciculture	Elicicoltura	Heliciculture	ok
+Allevamenti specializzati	Allevamento di insetti	Insect farming		Insect farming	ok
+Allevamenti specializzati	Allevamento da pelliccia	Fur farming		Fur farming	ok
+Allevamenti specializzati	Selezione:	Breeding			ok
+Allevamenti specializzati	Miglioramento genetico animale	Animal breeding		Animal breeding	ok
+Allevamenti specializzati	Razza pura	Purebred	Pedigree	Purebred	ok
+Allevamenti specializzati	Incrocio	Crossbreed		Crossbreed	ok
+Allevamenti specializzati	Pedigree	Pedigree		Pedigree chart	ok
+Animali da lavoro	Cani:	Dogs			ok
+Animali da lavoro	Cane da pastore	Herding dog	Cane da pastore	Herding dog	ok
+Animali da lavoro	Cane da guardia	Guard dog		Guard dog	ok
+Animali da lavoro	Cane da slitta	Sled dog	Cane da slitta	Sled dog	ok
+Animali da lavoro	Cane da caccia	Hunting dog	Cane da caccia	Hunting dog	ok
+Animali da lavoro	Cane poliziotto	Police dog	Unità cinofila	Police dog	ok
+Animali da lavoro	Cane da ricerca	Detection dog		Detection dog	ok
+Animali da lavoro	Assistenza:	Assistance			ok
+Animali da lavoro	Animale di servizio	Service animal	Animale di servizio	Service animal	ok
+Animali da lavoro	Cane guida	Guide dog	Cane guida	Guide dog	ok
+Animali da lavoro	Cane da terapia	Therapy dog	Cane da terapia	Therapy dog	ok
+Animali da lavoro	Tiro e soma:	Draught and pack animals			ok
+Animali da lavoro	Bue	Ox		Ox	ok
+Animali da lavoro	Cavallo da tiro	Draft horse		Draft horse	ok
+Animali da lavoro	Asino	Donkey	Equus africanus asinus	Donkey	ok
+Animali da lavoro	Mulo	Mule	Mulo	Mule	ok
+Animali da lavoro	Animale da soma	Pack animal	Animale da soma	Pack animal	ok
+Animali da lavoro	Finimenti:	Harness			ok
+Animali da lavoro	Giogo	Yoke	Giogo	Yoke	ok
+Animali da lavoro	Collare da cavallo	Horse collar	Collare (cavallo)	Horse collar	ok
+Animali da lavoro	Finimenti da cavallo	Horse harness		Horse harness	ok
+Animali da lavoro	Basto	Packsaddle		Pack saddle	ok
+Animali da lavoro	Aiutanti particolari:	Specialist helpers			ok
+Animali da lavoro	Piccione viaggiatore	Homing pigeon	Piccione viaggiatore	Homing pigeon	ok
+Animali da lavoro	Maiale da tartufo	Truffle hog		Truffle pig	ok
+Animali da lavoro	Ratti sminatori	Mine-detecting rats	APOPO	APOPO	ok
+Sistemi agricoli	Intensità:	Intensity			ok
+Sistemi agricoli	Agricoltura intensiva	Intensive farming	Agricoltura intensiva	Intensive farming	ok
+Sistemi agricoli	Agricoltura estensiva	Extensive farming	Agricoltura estensiva	Extensive farming	ok
+Sistemi agricoli	Agricoltura mista	Mixed farming		Mixed farming	ok
+Sistemi agricoli	Agricoltura di sussistenza	Subsistence agriculture	Agricoltura di sussistenza	Subsistence agriculture	ok
+Sistemi agricoli	Monocoltura	Monoculture	Monocoltura	Monoculture	ok
+Sistemi agricoli	Policoltura	Polyculture		Polyculture	ok
+Sistemi agricoli	Acqua e clima:	Water and climate			ok
+Sistemi agricoli	Agricoltura pluviale	Rainfed agriculture		Rainfed agriculture	ok
+Sistemi agricoli	Aridocoltura	Dryland farming	Aridocoltura	Dryland farming	ok
+Sistemi agricoli	Agricoltura nel deserto	Desert farming		Desert farming	ok
+Sistemi agricoli	Città e ambienti chiusi:	Cities and indoor spaces			ok
+Sistemi agricoli	Agricoltura urbana	Urban agriculture	Agricoltura urbana	Urban agriculture	ok
+Sistemi agricoli	Agricoltura periurbana	Peri-urban agriculture		Peri-urban agriculture	ok
+Sistemi agricoli	Agricoltura verticale	Vertical farming	Skyfarming	Vertical farming	ok
+Sistemi agricoli	Agricoltura cellulare	Cellular agriculture		Cellular agriculture	ok
+Agricolture tradizionali	Americhe:	Americas			ok
+Agricolture tradizionali	Chinampa	Chinampa	Chinampa	Chinampa	ok
+Agricolture tradizionali	Milpa	Milpa	Milpa	Milpa	ok
+Agricolture tradizionali	Waru Waru	Waru Waru		Waru Waru	ok
+Agricolture tradizionali	Andenes	Andean terraces		Andén	ok
+Agricolture tradizionali	Terra preta	Terra preta	Terra preta	Terra preta	ok
+Agricolture tradizionali	Tre sorelle	Three Sisters	Tre sorelle (agricoltura)	Three Sisters (agriculture)	ok
+Agricolture tradizionali	Asia:	Asia			ok
+Agricolture tradizionali	Satoyama	Satoyama		Satoyama	ok
+Agricolture tradizionali	Subak	Subak	Subak (Bali)	Subak (irrigation)	ok
+Agricolture tradizionali	Terrazze di riso degli Hani	Honghe Hani Rice Terraces		Honghe Hani Rice Terraces	ok
+Agricolture tradizionali	Jhum	Jhum		Jhum	ok
+Agricolture tradizionali	Orto galleggiante	Floating gardens		Floating raft system	ok
+Agricolture tradizionali	Africa:	Africa			ok
+Agricolture tradizionali	Zaï	Zaï		Zaï	ok
+Agricolture tradizionali	Fanya juu	Fanya juu	Terrazzamento	Terrace (earthworks)	ok
+Agricolture tradizionali	Chitemene	Chitemene		Chitemene	ok
+Agricolture tradizionali	Mediterraneo e Oceania:	Mediterranean and Oceania			ok
+Agricolture tradizionali	Coltura promiscua	Mixed cultivation	Consociazione	Intercropping	ok
+Agricolture tradizionali	Huerta	Huerta		Huerta	ok
+Agricolture tradizionali	Oasi	Oasis	Oasi	Oasis	ok
+Agricolture tradizionali	Agricoltura del fuoco	Fire-stick farming		Fire-stick farming	ok
+Agricolture tradizionali	Ahupuaʻa	Ahupuaʻa	Ahupua'a	Ahupuaʻa	ok
+Impatto dell'agricoltura	Terra:	Land			ok
+Impatto dell'agricoltura	Espansione agricola	Agricultural expansion		Agricultural expansion	ok
+Impatto dell'agricoltura	Deforestazione	Deforestation	Diboscamento	Deforestation	ok
+Impatto dell'agricoltura	Erosione del suolo	Soil erosion		Soil erosion	ok
+Impatto dell'agricoltura	Perdita di habitat	Habitat loss	Distruzione dell'habitat	Habitat destruction	ok
+Impatto dell'agricoltura	Acqua e aria:	Water and air			ok
+Impatto dell'agricoltura	Inquinamento agricolo	Agricultural pollution		Agricultural pollution	ok
+Impatto dell'agricoltura	Inquinamento da nutrienti	Nutrient pollution		Nutrient pollution	ok
+Impatto dell'agricoltura	Emissioni agricole di gas serra	Greenhouse gas emissions from agriculture		Greenhouse gas emissions from agriculture	ok
+Impatto dell'agricoltura	Impronta idrica	Water footprint	Impronta idrica	Water footprint	ok
+Impatto dell'agricoltura	Rimedi:	Remedies			ok
+Impatto dell'agricoltura	Agricoltura sostenibile	Sustainable agriculture	Agricoltura sostenibile	Sustainable agriculture	ok
+Impatto dell'agricoltura	Climate-smart agriculture	Climate-smart agriculture		Climate-smart agriculture	ok
+Impatto dell'agricoltura	Carbon farming	Carbon farming		Carbon farming	ok
+Impatto dell'agricoltura	Fascia tampone	Buffer strip		Buffer strip	ok
+Impatto dell'agricoltura	Agrivoltaico	Agrivoltaics	Agrivoltaico	Agrivoltaics	ok
+Agronomia	Scienze agrarie:	Agricultural sciences			ok
+Agronomia	Scienze agrarie	Agricultural science	Agraria	Agricultural science	ok
+Agronomia	Chimica agraria	Agricultural chemistry	Agrochimica	Agricultural chemistry	ok
+Agronomia	Ingegneria agraria	Agricultural engineering	Ingegneria agraria	Agricultural engineering	ok
+Agronomia	Agrometeorologia	Agrometeorology	Agrometeorologia	Agrometeorology	ok
+Agronomia	Geografia agraria	Agricultural geography		Agricultural geography	ok
+Agronomia	Pedologia	Soil science	Scienza del suolo	Soil science	ok
+Agronomia	Fitopatologia	Plant pathology	Patologia vegetale	Plant pathology	ok
+Agronomia	Entomologia agraria	Economic entomology		Economic entomology	ok
+Agronomia	Ciclo colturale:	Crop cycle			ok
+Agronomia	Ciclo agricolo	Agricultural cycle		Agricultural cycle	ok
+Agronomia	Stagione di crescita	Growing season		Growing season	ok
+Agronomia	Lavorazione del terreno	Tillage	Lavorazione del terreno	Tillage	ok
+Agronomia	Semina su sodo	No-till farming	Sod seeding	No-till farming	ok
+Agronomia	Resa agricola	Crop yield	Resa agricola	Crop yield	ok
+Agronomia	Agricoltura conservativa	Conservation agriculture	Agricoltura conservativa	Conservation agriculture	ok
+Agronomia	Rami della coltivazione:	Branches of cultivation			ok
+Agronomia	Orticoltura	Horticulture	Orticoltura	Horticulture	ok
+Agronomia	Olericoltura	Olericulture		Olericulture	ok
+Agronomia	Pomologia	Pomology	Pomologia	Pomology	ok
+Agronomia	Floricoltura	Floriculture	Floricoltura	Floriculture	ok
+Agronomia	Formazione e ricerca:	Education and research			ok
+Agronomia	Divulgazione agricola	Agricultural extension		Agricultural extension	ok
+Agronomia	Istruzione agraria	Agricultural education		Agricultural education	ok
+Agronomia	Stazione sperimentale agraria	Agricultural experiment station	Stazione agraria sperimentale	Agricultural experiment station	ok
+Agronomia	Rothamsted	Rothamsted	Rothamsted Experimental Station	Rothamsted Research	ok
+Miglioramento genetico	Metodi:	Methods			ok
+Miglioramento genetico	Selezione artificiale	Selective breeding	Selezione artificiale	Selective breeding	ok
+Miglioramento genetico	Eterosi	Heterosis	Eterosi	Heterosis	ok
+Miglioramento genetico	Retroincrocio	Backcrossing		Backcrossing	ok
+Miglioramento genetico	Mutagenesi per la selezione	Mutation breeding		Mutation breeding	ok
+Miglioramento genetico	Doppi aploidi	Doubled haploids		Doubled haploidy	ok
+Miglioramento genetico	Selezione assistita da marcatori	Marker-assisted selection	Selezione assistita da marcatori	Marker-assisted selection	ok
+Miglioramento genetico	Seme ibrido	Hybrid seed		Hybrid seed	ok
+Miglioramento genetico	Biotecnologie:	Biotechnology			ok
+Miglioramento genetico	Colture geneticamente modificate	Genetically modified crops	Piante transgeniche	Genetically modified crops	ok
+Miglioramento genetico	Alberi geneticamente modificati	Genetically modified trees		Genetically modified tree	ok
+Miglioramento genetico	Golden rice	Golden rice	Golden Rice	Golden rice	ok
+Miglioramento genetico	Cotone Bt	Bt cotton		Bt cotton	ok
+Miglioramento genetico	Editing genomico	Genome editing	Editing genomico	Genome editing	ok
+Miglioramento genetico	Risorse genetiche:	Genetic resources			ok
+Miglioramento genetico	Cultivar	Cultivar	Cultivar	Cultivar	ok
+Miglioramento genetico	Varietà locali	Landraces	Specie locale	Landrace	ok
+Miglioramento genetico	Parenti selvatici delle colture	Crop wild relatives	Parenti selvatici delle colture	Crop wild relative	ok
+Miglioramento genetico	Banca del germoplasma	Gene bank		Gene bank	ok
+Miglioramento genetico	Centri di origine	Centers of origin	Centri di Vavilov	Vavilov center	ok
+Miglioramento genetico	Diritti sulle sementi:	Seed rights			ok
+Miglioramento genetico	Privativa per ritrovati vegetali	Plant breeders' rights		Plant breeders' rights	ok
+Miglioramento genetico	UPOV	UPOV		International Union for the Protection of New Varieties of Plants	ok
+Miglioramento genetico	Tecnologia terminator	Terminator technology	Genetic Use Restriction Technology	Genetic use restriction technology	ok
+Miglioramento genetico	Trattato FAO sulle risorse genetiche	Plant Treaty	Trattato internazionale sulle risorse fitogenetiche per l'alimentazione e l'agricoltura	International Treaty on Plant Genetic Resources for Food and Agriculture	ok
+Storia dell'agricoltura	Origini:	Origins			ok
+Storia dell'agricoltura	Rivoluzione neolitica	Neolithic Revolution	Rivoluzione neolitica	Neolithic Revolution	ok
+Storia dell'agricoltura	Mezzaluna Fertile	Fertile Crescent	Mezzaluna Fertile	Fertile Crescent	ok
+Storia dell'agricoltura	Complesso agricolo orientale	Eastern Agricultural Complex		Eastern Agricultural Complex	ok
+Storia dell'agricoltura	Kuk	Kuk Swamp	Kuk (sito archeologico)	Kuk Swamp	ok
+Storia dell'agricoltura	Antichità e Medioevo:	Antiquity and Middle Ages			ok
+Storia dell'agricoltura	Agricoltura nell'antico Egitto	Ancient Egyptian agriculture	Agricoltura dell'antico Egitto	Ancient Egyptian agriculture	ok
+Storia dell'agricoltura	Agricoltura in Mesopotamia	Agriculture in Mesopotamia		Agriculture in Mesopotamia	ok
+Storia dell'agricoltura	Agricoltura nell'antica Grecia	Agriculture in ancient Greece	Agricoltura nell'antica Grecia	Agriculture in ancient Greece	ok
+Storia dell'agricoltura	Agricoltura romana	Agriculture in ancient Rome	Agricoltura della civiltà romana	Agriculture in ancient Rome	ok
+Storia dell'agricoltura	Rivoluzione agricola araba	Arab Agricultural Revolution		Arab Agricultural Revolution	ok
+Storia dell'agricoltura	Sistema curtense	Manorialism	Curtis	Manorialism	ok
+Storia dell'agricoltura	Età moderna e contemporanea:	Modern era			ok
+Storia dell'agricoltura	Scambio colombiano	Columbian exchange	Scambio colombiano	Columbian exchange	ok
+Storia dell'agricoltura	Rivoluzione agricola inglese	British Agricultural Revolution	Rivoluzione agricola britannica	British Agricultural Revolution	ok
+Storia dell'agricoltura	Recinzioni	Enclosures	Campi recintati	Enclosure	ok
+Storia dell'agricoltura	Meccanizzazione agricola	Mechanised agriculture	Meccanizzazione agraria	Mechanised agriculture	ok
+Storia dell'agricoltura	Rivoluzione verde	Green Revolution	Rivoluzione verde	Green Revolution	ok
+Economia agraria	Filiera:	Supply chain			ok
+Economia agraria	Agribusiness	Agribusiness		Agribusiness	ok
+Economia agraria	Commercializzazione agricola	Agricultural marketing		Agricultural marketing	ok
+Economia agraria	Industria alimentare	Food industry	Industria alimentare	Food industry	ok
+Economia agraria	Agricoltura a contratto	Contract farming		Contract farming	ok
+Economia agraria	Mercato all'ingrosso	Wholesale food market		Wholesale marketing of food	ok
+Economia agraria	Vendita diretta:	Direct sales			ok
+Economia agraria	Agricoltura civica	Community-supported agriculture	Agricoltura civica	Community-supported agriculture	ok
+Economia agraria	Teikei	Teikei		Teikei	ok
+Economia agraria	Mercato contadino	Farmers' market	Mercato degli agricoltori	Farmers' market	ok
+Economia agraria	Cibo locale	Local food		Local food	ok
+Economia agraria	Concetti economici:	Economic concepts			ok
+Economia agraria	Legge di Engel	Engel's law	Legge di Engel	Engel's law	ok
+Economia agraria	Modello della ragnatela	Cobweb model	Modello della ragnatela	Cobweb model	ok
+Economia agraria	Rendita fondiaria	Land rent		Law of rent	ok
+Economia agraria	Rendimenti decrescenti	Diminishing returns	Legge dei rendimenti decrescenti	Diminishing returns	ok
+Aziende agricole	Tipi di azienda:	Farm types			ok
+Aziende agricole	Azienda agricola familiare	Family farm		Family farm	ok
+Aziende agricole	Agricoltura societaria	Corporate farming		Corporate farming	ok
+Aziende agricole	Cooperativa agricola	Agricultural cooperative		Agricultural cooperative	ok
+Aziende agricole	Kibbutz	Kibbutz	Kibbutz	Kibbutz	ok
+Aziende agricole	Kolchoz	Kolkhoz	Kolchoz	Kolkhoz	ok
+Aziende agricole	Ranch	Ranch	Ranch	Ranch	ok
+Aziende agricole	Lavoratori:	Workers			ok
+Aziende agricole	Contadino	Peasant		Peasant	ok
+Aziende agricole	Bracciante	Farmworker	Bracciante	Farmworker	ok
+Aziende agricole	Affittuario agricolo	Tenant farmer		Tenant farmer	ok
+Aziende agricole	Mezzadro	Sharecropper		Sharecropping	ok
+Aziende agricole	Servo della gleba	Serf	Servitù della gleba	Serfdom	ok
+Aziende agricole	Attività connesse:	Related activities			ok
+Aziende agricole	Agriturismo	Agritourism	Agriturismo	Agritourism	ok
+Aziende agricole	Agricoltura sociale	Care farming	Agricoltura sociale	Care farming	ok
+Aziende agricole	Fattoria didattica	Educational farm	Fattoria didattica		ok

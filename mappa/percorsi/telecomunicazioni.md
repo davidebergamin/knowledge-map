@@ -8,6 +8,7 @@ Larghezza di banda: Segnale e canale
 Standard di comunicazione: Segnale e canale
 Antenne: Onde radio
 Spettro radio: Onde radio
+Telegrafia: Segnale e canale
 
 ## Intermedio
 Modulazione: Segnale e canale, Onde radio
@@ -28,3 +29,6 @@ Bluetooth: Modulazione
 Wi-Fi: Modulazione, Informatica/Protocolli di rete
 Streaming: Compressione audio e video, Larghezza di banda, Informatica/Protocolli di rete
 Neutralità della rete: Larghezza di banda, Informatica/Internet
+6G: 5G
+Internet delle cose: Modulazione, Informatica/Protocolli di rete
+Dorsali di rete: Fibra ottica, Informatica/Protocolli di rete

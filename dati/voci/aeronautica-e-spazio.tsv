@@ -5,11 +5,14 @@
 	Stabilità del volo	Flight stability		Aircraft flight dynamics	ok
 	Elicotteri	Helicopters	Elicottero	Helicopter	ok
 	Alianti	Gliders	Aliante	Glider (aircraft)	ok
+	Storia dell'aviazione	History of aviation	Storia dell'aviazione	History of aviation	ok
 	Aerei:	Aircraft			ok
 	Strutture aeronautiche	Aircraft structures		Airframe	ok
 	Motori a reazione	Jet engines	Esoreattore	Jet engine	ok
 	Avionica	Avionics	Avionica	Avionics	ok
 	Droni	Drones	Aeromobile a pilotaggio remoto	Unmanned aerial vehicle	ok
+	Tipi di aeromobili	Types of aircraft	Aeromobile	Aircraft	ok
+	Aeromobili celebri	Famous aircraft	Aeroplano	Airplane	ok
 	Razzi:	Rockets			ok
 	Propulsione a razzo	Rocket propulsion	Motore a razzo	Rocket engine	ok
 	Propellenti	Propellants	Ergol	Rocket propellant	ok
@@ -29,6 +32,7 @@
 	Medicina spaziale	Space medicine	Medicina spaziale	Space medicine	ok
 	Programma Apollo	Apollo program	Programma Apollo	Apollo program	ok
 	Agenzie spaziali	Space agencies		Space agency	ok
+	Volo spaziale	Spaceflight	Volo spaziale	Spaceflight	ok
 	Traffico aereo:	Air traffic			ok
 	Controllo del traffico aereo	Air traffic control	Controllo del traffico aereo	Air traffic control	ok
 	Navigazione aerea	Air navigation	Navigazione aerea	Air navigation	ok
@@ -125,6 +129,8 @@ Stabilità del volo	Equilibratore	Elevator	Equilibratore (aeronautica)	Elevator 
 Stabilità del volo	Timone	Rudder	Timone	Rudder	ok
 Stabilità del volo	Alette compensatrici	Trim tabs	Compensatore (aeronautica)	Trim tab	ok
 Stabilità del volo	Barra di comando	Control stick	Joystick	Joystick	ok
+Stabilità del volo	Aerofreni	Air brakes	Aerofreno	Air brake (aeronautics)	ok
+Stabilità del volo	Elevoni	Elevons	Elevone	Elevon	ok
 Stabilità del volo	Moti oscillatori:	Oscillatory motions			ok
 Stabilità del volo	Fugoide	Phugoid	Modo di fugoide	Phugoid	ok
 Stabilità del volo	Corto periodo	Short period		Aircraft dynamic modes	ok
@@ -168,6 +174,12 @@ Elicotteri	Elisoccorso	Air ambulance	Aeroambulanza	Air ambulance	ok
 Elicotteri	Elicottero d'attacco	Attack helicopter	Elicottero d'attacco	Attack helicopter	ok
 Elicotteri	Antincendio aereo	Aerial firefighting	Lotta aerea antincendio	Aerial firefighting	ok
 Elicotteri	Eliporto	Heliport	Eliporto	Heliport	ok
+Elicotteri	Elicotteri celebri:	Famous helicopters			ok
+Elicotteri	Mil Mi-8	Mil Mi-8	Mil Mi-8	Mil Mi-8	ok
+Elicotteri	Bell UH-1	Bell UH-1	Bell UH-1 Iroquois	Bell UH-1 Iroquois	ok
+Elicotteri	UH-60 Black Hawk	UH-60 Black Hawk	Sikorsky UH-60 Black Hawk	Sikorsky UH-60 Black Hawk	ok
+Elicotteri	Boeing CH-47 Chinook	Boeing CH-47 Chinook	Boeing CH-47 Chinook	Boeing CH-47 Chinook	ok
+Elicotteri	Robinson R44	Robinson R44	Robinson R44	Robinson R44	ok
 Alianti	Tipi:	Types			ok
 Alianti	Aliante veleggiatore	Sailplane		Glider (sailplane)	ok
 Alianti	Motoaliante	Motor glider	Motoaliante	Motor glider	ok
@@ -194,12 +206,31 @@ Alianti	Variometro	Variometer	Variometro	Variometer	ok
 Alianti	Teoria di MacCready	MacCready theory		Speed to fly	ok
 Alianti	Gare di volo a vela	Gliding competitions		Gliding competition	ok
 Alianti	Atterraggio senza motore	Deadstick landing		Deadstick landing	ok
+Storia dell'aviazione	Precursori:	Forerunners			ok
+Storia dell'aviazione	Aquilone	Kite	Aquilone	Kite	ok
+Storia dell'aviazione	Ornitottero	Ornithopter	Ornitottero	Ornithopter	ok
+Storia dell'aviazione	Vite aerea di Leonardo	Leonardo's aerial screw	Vite aerea	Leonardo's aerial screw	ok
+Storia dell'aviazione	Mongolfiera	Hot air balloon	Mongolfiera	Hot air balloon	ok
+Storia dell'aviazione	Primi alianti	Early gliders	Aliante	Glider (aircraft)	ok
+Storia dell'aviazione	Epoche:	Eras			ok
+Storia dell'aviazione	Era dei pionieri	Pioneer era		Aviation in the pioneer era	ok
+Storia dell'aviazione	Aviazione nella Grande Guerra	Aviation in World War I	Aviazione nella prima guerra mondiale	Aviation in World War I	ok
+Storia dell'aviazione	Aviazione tra le due guerre	Aviation between the World Wars		Aviation in the interwar period	ok
+Storia dell'aviazione	Guerra aerea 1939-1945	Air warfare of World War II	Aviazione nella seconda guerra mondiale	Air warfare of World War II	ok
+Storia dell'aviazione	Età dei jet	Jet Age		Jet Age	ok
+Storia dell'aviazione	Prime imprese:	Firsts			ok
+Storia dell'aviazione	Wright Flyer	Wright Flyer	Wright Flyer	Wright Flyer	ok
+Storia dell'aviazione	Trasvolata atlantica	Transatlantic flight		Transatlantic flight	ok
+Storia dell'aviazione	Bell X-1	Bell X-1	Bell X-1	Bell X-1	ok
+Storia dell'aviazione	Rutan Voyager	Rutan Voyager	Rutan Voyager	Rutan Voyager	ok
+Storia dell'aviazione	Solar Impulse	Solar Impulse	Solar Impulse	Solar Impulse	ok
 Strutture aeronautiche	Parti dell'aereo:	Parts of the aircraft			ok
 Strutture aeronautiche	Fusoliera	Fuselage	Fusoliera	Fuselage	ok
 Strutture aeronautiche	Ala	Wing		Wing	ok
 Strutture aeronautiche	Impennaggi	Empennage	Impennaggio	Empennage	ok
 Strutture aeronautiche	Carrello d'atterraggio	Landing gear	Carrello d'atterraggio	Landing gear	ok
 Strutture aeronautiche	Gondola motore	Engine nacelle		Nacelle	ok
+Strutture aeronautiche	Carenatura	Aircraft fairing	Carenatura (aeronautica)	Aircraft fairing	ok
 Strutture aeronautiche	Elementi interni:	Internal elements			ok
 Strutture aeronautiche	Longheroni	Spars	Longherone (aeronautica)	Spar (aeronautics)	ok
 Strutture aeronautiche	Centine	Ribs	Centina (aeronautica)	Rib (aeronautics)	ok
@@ -212,6 +243,7 @@ Strutture aeronautiche	Monoscocca	Monocoque	Scocca	Monocoque	ok
 Strutture aeronautiche	Semimonoscocca	Semi-monocoque		Semi-monocoque	ok
 Strutture aeronautiche	Pannelli a nido d'ape	Honeycomb panels	Pannello a sandwich	Sandwich-structured composite	ok
 Strutture aeronautiche	Ala a sbalzo	Cantilever wing		Cantilever	ok
+Strutture aeronautiche	Struttura geodetica	Geodetic airframe		Geodetic airframe	ok
 Strutture aeronautiche	Materiali:	Materials			ok
 Strutture aeronautiche	Duralluminio	Duralumin	Duralluminio	Duralumin	ok
 Strutture aeronautiche	Leghe di titanio	Titanium alloys	Leghe di titanio	Titanium alloys	ok
@@ -229,6 +261,10 @@ Strutture aeronautiche	Prove statiche	Static testing	Carico strutturale	Structur
 Strutture aeronautiche	Controlli non distruttivi	Non-destructive testing	Controllo non distruttivo	Nondestructive testing	ok
 Strutture aeronautiche	Aeronavigabilità	Airworthiness	Aeronavigabilità	Airworthiness	ok
 Strutture aeronautiche	Tolleranza al danno	Damage tolerance		Damage tolerance	ok
+Strutture aeronautiche	Progettazione:	Design			ok
+Strutture aeronautiche	Ingegneria aerospaziale	Aerospace engineering	Ingegneria aerospaziale	Aerospace engineering	ok
+Strutture aeronautiche	Progettazione degli aeromobili	Aircraft design process		Aircraft design process	ok
+Strutture aeronautiche	Collaudo in volo	Flight test	Prove di volo	Flight test	ok
 Motori a reazione	Tipi:	Types			ok
 Motori a reazione	Turbogetto	Turbojet	Turbogetto	Turbojet	ok
 Motori a reazione	Turboventola	Turbofan	Turboventola	Turbofan	ok
@@ -237,6 +273,7 @@ Motori a reazione	Turboalbero	Turboshaft	Turboalbero	Turboshaft	ok
 Motori a reazione	Statoreattore	Ramjet	Statoreattore	Ramjet	ok
 Motori a reazione	Scramjet	Scramjet	Scramjet	Scramjet	ok
 Motori a reazione	Pulsoreattore	Pulsejet	Pulsoreattore	Pulsejet	ok
+Motori a reazione	Propfan	Propfan	Motore propfan	Propfan	ok
 Motori a reazione	Parti:	Parts			ok
 Motori a reazione	Presa d'aria	Air intake	Presa d'aria	Intake	ok
 Motori a reazione	Compressore assiale	Axial compressor	Compressore assiale	Axial compressor	ok
@@ -244,6 +281,8 @@ Motori a reazione	Camera di combustione	Combustor	Combustore	Combustor	ok
 Motori a reazione	Turbina a gas	Gas turbine	Turbina a gas	Gas-turbine engine	ok
 Motori a reazione	Ugello di scarico	Exhaust nozzle	Ugello di scarico	Propelling nozzle	ok
 Motori a reazione	Ventola	Fan	Turboventola	Turbofan	ok
+Motori a reazione	FADEC	FADEC	FADEC	FADEC	ok
+Motori a reazione	Unità di potenza ausiliaria	Auxiliary power unit	Auxiliary power unit	Auxiliary power unit	ok
 Motori a reazione	Principi:	Principles			ok
 Motori a reazione	Terza legge di Newton	Newton's third law	Principi della dinamica	Newton's laws of motion	ok
 Motori a reazione	Ciclo di Brayton	Brayton cycle	Ciclo di Brayton-Joule	Brayton cycle	ok
@@ -255,6 +294,7 @@ Motori a reazione	Consumo specifico	Specific fuel consumption		Thrust-specific f
 Motori a reazione	Postbruciatore	Afterburner	Postbruciatore	Afterburner	ok
 Motori a reazione	Inversore di spinta	Thrust reverser	Inversori di spinta	Thrust reversal	ok
 Motori a reazione	Rendimento propulsivo	Propulsive efficiency		Propulsive efficiency	ok
+Motori a reazione	Spinta vettoriale	Thrust vectoring	Spinta direzionale	Thrust vectoring	ok
 Motori a reazione	Problemi:	Problems			ok
 Motori a reazione	Stallo del compressore	Compressor stall		Compressor stall	ok
 Motori a reazione	Impatto con volatili	Bird strike	Impatto con volatili	Bird strike	ok
@@ -286,9 +326,11 @@ Avionica	Atterraggio automatico	Autoland	Autoland	Autoland	ok
 Avionica	Fly-by-wire	Fly-by-wire	Fly-by-wire	Fly-by-wire	ok
 Avionica	Sensori e allarmi:	Sensors and warnings			ok
 Avionica	Radar meteorologico	Weather radar	Radar meteorologico	Weather radar	ok
-Avionica	Sistema anticollisione	Collision avoidance system	Traffic Collision Avoidance System	Traffic collision avoidance system	ok
+Avionica	Sistema anticollisione	Airborne collision avoidance system	ACAS	Airborne collision avoidance system	ok
 Avionica	Allarme di prossimità al terreno	Ground proximity warning	Ground Proximity Warning System	Ground proximity warning system	ok
 Avionica	Avviso di stallo	Stall warning	Stick shaker	Stick shaker	ok
+Avionica	TCAS	TCAS	Traffic Collision Avoidance System	Traffic collision avoidance system	ok
+Avionica	Radioaltimetro	Radar altimeter	Radioaltimetro	Radar altimeter	ok
 Avionica	Comunicazione:	Communication			ok
 Avionica	Radio di bordo	Airband radio		Airband	ok
 Avionica	Trasponditore	Transponder	Transponder code	Transponder (aeronautics)	ok
@@ -332,17 +374,78 @@ Droni	Patentino	Remote pilot certificate		Regulation of unmanned aerial vehicles
 Droni	Identificazione a distanza	Remote ID		Remote ID	ok
 Droni	Zone vietate al volo	No-fly zones	Zona d'interdizione al volo	No-fly zone	ok
 Droni	Difesa antidrone	Counter-drone systems	Aeromobile a pilotaggio remoto	Unmanned aerial vehicle	ok
+Tipi di aeromobili	Famiglie:	Families			ok
+Tipi di aeromobili	Aerostato	Aerostat	Aerostato	Aerostat	ok
+Tipi di aeromobili	Aereo ad ala fissa	Fixed-wing aircraft		Fixed-wing aircraft	ok
+Tipi di aeromobili	Aerogiro	Rotorcraft	Aerogiro	Rotorcraft	ok
+Tipi di aeromobili	Convertiplano	Tiltrotor		Tiltrotor	ok
+Tipi di aeromobili	Impiego:	Use			ok
+Tipi di aeromobili	Aereo di linea	Airliner	Aereo di linea	Airliner	ok
+Tipi di aeromobili	Aereo regionale	Regional airliner	Aereo di linea regionale	Regional airliner	ok
+Tipi di aeromobili	Business jet	Business jet	Business jet	Business jet	ok
+Tipi di aeromobili	Aereo da carico	Cargo aircraft		Cargo aircraft	ok
+Tipi di aeromobili	Aereo militare	Military aircraft	Aeromobile militare	Military aircraft	ok
+Tipi di aeromobili	Aereo da addestramento	Trainer aircraft	Aereo da addestramento	Trainer aircraft	ok
+Tipi di aeromobili	Aereo sperimentale	Experimental aircraft		Experimental aircraft	ok
+Tipi di aeromobili	Velocità e fusoliera:	Speed and fuselage			ok
+Tipi di aeromobili	Aereo supersonico	Supersonic aircraft		Supersonic aircraft	ok
+Tipi di aeromobili	Aereo a fusoliera larga	Wide-body aircraft	Aereo a fusoliera larga	Wide-body aircraft	ok
+Tipi di aeromobili	Aereo a fusoliera stretta	Narrow-body aircraft	Aereo a fusoliera stretta	Narrow-body aircraft	ok
+Tipi di aeromobili	Trimotore a getto	Trijet		Trijet	ok
+Tipi di aeromobili	Decollo e atterraggio:	Take-off and landing			ok
+Tipi di aeromobili	Decollo e atterraggio verticale	VTOL	VTOL	VTOL	ok
+Tipi di aeromobili	V/STOL	V/STOL	V/STOL	V/STOL	ok
+Tipi di aeromobili	STOL	STOL	STOL	STOL	ok
+Tipi di aeromobili	eVTOL	eVTOL		EVTOL	ok
+Tipi di aeromobili	Idrovolante	Seaplane	Idrovolante	Seaplane	ok
+Tipi di aeromobili	Mobilità aerea urbana:	Urban air mobility			ok
+Tipi di aeromobili	Aerotaxi	Air taxi	Aerotaxi	Air taxi	ok
+Tipi di aeromobili	Mobilità aerea avanzata	Advanced air mobility		Advanced air mobility	ok
+Tipi di aeromobili	Vertiporto	Vertiport	Vertiporto	Vertiport	ok
+Aeromobili celebri	A fusoliera larga:	Wide-body			ok
+Aeromobili celebri	Boeing 747	Boeing 747	Boeing 747	Boeing 747	ok
+Aeromobili celebri	Airbus A300	Airbus A300	Airbus A300	Airbus A300	ok
+Aeromobili celebri	Boeing 777	Boeing 777	Boeing 777	Boeing 777	ok
+Aeromobili celebri	Boeing 787	Boeing 787	Boeing 787 Dreamliner	Boeing 787 Dreamliner	ok
+Aeromobili celebri	Airbus A350	Airbus A350	Airbus A350 XWB	Airbus A350	ok
+Aeromobili celebri	Airbus A380	Airbus A380	Airbus A380	Airbus A380	ok
+Aeromobili celebri	A fusoliera stretta:	Narrow-body			ok
+Aeromobili celebri	Lockheed Constellation	Lockheed Constellation	Lockheed L-049 Constellation	Lockheed Constellation	ok
+Aeromobili celebri	McDonnell Douglas DC-9	McDonnell Douglas DC-9	Douglas DC-9	McDonnell Douglas DC-9	ok
+Aeromobili celebri	Boeing 737	Boeing 737	Boeing 737	Boeing 737	ok
+Aeromobili celebri	Tupolev Tu-154	Tupolev Tu-154	Tupolev Tu-154	Tupolev Tu-154	ok
+Aeromobili celebri	Concorde	Concorde	Concorde	Concorde	ok
+Aeromobili celebri	Airbus A320	Airbus A320	Famiglia Airbus A320	Airbus A320 family	ok
+Aeromobili celebri	Per voli regionali:	For regional flights			ok
+Aeromobili celebri	Dash 8	Dash 8	Bombardier Q-Series	De Havilland Canada Dash 8	ok
+Aeromobili celebri	ATR 72	ATR 72	ATR 72	ATR 72	ok
+Aeromobili celebri	Embraer E-Jet	Embraer E-Jet	Embraer E-Jets	Embraer E-Jet family	ok
+Aeromobili celebri	Da trasporto:	Transport aircraft			ok
+Aeromobili celebri	Antonov An-225	Antonov An-225	Antonov An-225 Mriya	Antonov An-225 Mriya	ok
+Aeromobili celebri	Ilyushin Il-76	Ilyushin Il-76	Ilyushin Il-76	Ilyushin Il-76	ok
+Aeromobili celebri	Lockheed C-130 Hercules	Lockheed C-130 Hercules	Lockheed C-130 Hercules	Lockheed C-130 Hercules	ok
+Aeromobili celebri	Boeing C-17	Boeing C-17	Boeing C-17 Globemaster III	Boeing C-17 Globemaster III	ok
+Aeromobili celebri	Militari e sperimentali:	Military and experimental			ok
+Aeromobili celebri	Lockheed SR-71	Lockheed SR-71	Lockheed SR-71	Lockheed SR-71 Blackbird	ok
+Aeromobili celebri	North American X-15	North American X-15	North American X-15	North American X-15	ok
+Aeromobili celebri	Lockheed U-2	Lockheed U-2	Lockheed U-2	Lockheed U-2	ok
+Aeromobili celebri	F-35	F-35	Lockheed Martin F-35 Lightning II	Lockheed Martin F-35 Lightning II	ok
+Aeromobili celebri	Eurofighter Typhoon	Eurofighter Typhoon	Eurofighter Typhoon	Eurofighter Typhoon	ok
+Aeromobili celebri	MiG-21	MiG-21	Mikoyan-Gurevich MiG-21	Mikoyan-Gurevich MiG-21	ok
+Aeromobili celebri	X-59	X-59	Lockheed Martin X-59 QueSST	Lockheed Martin X-59 Quesst	ok
 Propulsione a razzo	Principi:	Principles			ok
 Propulsione a razzo	Conservazione della quantità di moto	Conservation of momentum	Quantità di moto	Momentum	ok
 Propulsione a razzo	Equazione del razzo	Rocket equation	Equazione del razzo di Ciolkovskij	Tsiolkovsky rocket equation	ok
 Propulsione a razzo	Impulso specifico	Specific impulse	Impulso specifico	Specific impulse	ok
 Propulsione a razzo	Delta-v	Delta-v	Delta-v (astrodinamica)	Delta-v	ok
 Propulsione a razzo	Velocità di scarico	Exhaust velocity	Impulso specifico	Specific impulse	ok
+Propulsione a razzo	Razzo	Rocket	Razzo	Rocket	ok
 Propulsione a razzo	Motori chimici:	Chemical engines			ok
 Propulsione a razzo	Motore a propellente solido	Solid-propellant rocket	Razzo a propellente solido	Solid-propellant rocket	ok
 Propulsione a razzo	Motore a propellente liquido	Liquid-propellant rocket	Razzo a propellente liquido	Liquid-propellant rocket	ok
 Propulsione a razzo	Motore ibrido	Hybrid rocket	Razzo a propellenti ibridi	Hybrid-propellant rocket	ok
 Propulsione a razzo	Monopropellente	Monopropellant rocket		Monopropellant rocket	ok
+Propulsione a razzo	Motore a detonazione rotante	Rotating detonation engine		Rotating detonation engine	ok
 Propulsione a razzo	Parti del motore:	Engine parts			ok
 Propulsione a razzo	Camera di spinta	Thrust chamber		Rocket engine nozzle	ok
 Propulsione a razzo	Ugello de Laval	De Laval nozzle	Ugello de Laval	De Laval nozzle	ok
@@ -365,6 +468,13 @@ Propulsione a razzo	Razzo nucleare termico	Nuclear thermal rocket	Razzo termico 
 Propulsione a razzo	Vela solare	Solar sail	Vela solare	Solar sail	ok
 Propulsione a razzo	Progetto Orione	Project Orion	Progetto Orione	Project Orion (nuclear propulsion)	ok
 Propulsione a razzo	Razzo ad antimateria	Antimatter rocket		Antimatter propulsion spacecraft	ok
+Propulsione a razzo	Motori celebri:	Famous engines			ok
+Propulsione a razzo	F-1	F-1	F-1	Rocketdyne F-1	ok
+Propulsione a razzo	RS-25	RS-25	Space Shuttle main engine	RS-25	ok
+Propulsione a razzo	RD-180	RD-180	RD-180	RD-180	ok
+Propulsione a razzo	Merlin	Merlin	Merlin (motore a razzo)	SpaceX Merlin	ok
+Propulsione a razzo	Raptor	Raptor	Raptor (motore a razzo)	SpaceX Raptor	ok
+Propulsione a razzo	Vinci	Vinci	Vinci (motore a razzo)	Vinci (rocket engine)	ok
 Propellenti	Combustibili liquidi:	Liquid fuels			ok
 Propellenti	Cherosene RP-1	RP-1	RP-1	RP-1	ok
 Propellenti	Idrogeno liquido	Liquid hydrogen		Liquid hydrogen	ok
@@ -428,6 +538,8 @@ Lanciatori	Lanciatore riutilizzabile	Reusable launch vehicle	Sistema di lancio r
 Lanciatori	Atterraggio verticale	Vertical landing	VTVL	VTVL	ok
 Lanciatori	Lancio aereo	Air launch		Air-launch-to-orbit	ok
 Lanciatori	Spazioplano	Spaceplane	Spazioplano	Spaceplane	ok
+Lanciatori	Nave per il recupero dei razzi	Autonomous spaceport drone ship	Autonomous spaceport drone ship	Autonomous spaceport drone ship	ok
+Lanciatori	New Shepard	New Shepard	New Shepard	New Shepard	ok
 Lanciatori	Basi spaziali:	Spaceports			ok
 Lanciatori	Cosmodromo di Bajkonur	Baikonur Cosmodrome	Cosmodromo di Bajkonur	Baikonur Cosmodrome	ok
 Lanciatori	Cape Canaveral	Cape Canaveral	Cape Canaveral Space Force Station	Cape Canaveral Space Force Station	ok
@@ -435,6 +547,67 @@ Lanciatori	Centro spaziale di Kourou	Guiana Space Centre	Centro spaziale guyanes
 Lanciatori	Jiuquan	Jiuquan	Centro spaziale di Jiuquan	Jiuquan Satellite Launch Center	ok
 Lanciatori	Centro spaziale Satish Dhawan	Satish Dhawan Space Centre	Centro spaziale Satish Dhawan	Satish Dhawan Space Centre	ok
 Lanciatori	Tanegashima	Tanegashima	Centro spaziale di Tanegashima	Tanegashima Space Center	ok
+Lanciatori	Kennedy Space Center	Kennedy Space Center	John F. Kennedy Space Center	Kennedy Space Center	ok
+Lanciatori	Wenchang	Wenchang	Centro spaziale di Wenchang	Wenchang Space Launch Site	ok
+Lanciatori	Lanciatori recenti:	Recent launchers			ok
+Lanciatori	Falcon Heavy	Falcon Heavy	Falcon Heavy	Falcon Heavy	ok
+Lanciatori	New Glenn	New Glenn	New Glenn	New Glenn	ok
+Lanciatori	Vulcan Centaur	Vulcan Centaur	Vulcan (lanciatore)	Vulcan Centaur	ok
+Lanciatori	Space Launch System	Space Launch System	Space Launch System	Space Launch System	ok
+Lanciatori	Electron	Electron	Electron (lanciatore)	Rocket Lab Electron	ok
+Lanciatori	LVM3	LVM3	Launch Vehicle Mark III	LVM3	ok
+Lanciatori	Zhuque-2	Zhuque-2		Zhuque-2	ok
+Volo spaziale	Fondamenti:	Foundations			ok
+Volo spaziale	Astronautica	Astronautics	Astronautica	Astronautics	ok
+Volo spaziale	Spazio	Outer space	Spazio (astronomia)	Outer space	ok
+Volo spaziale	Linea di Kármán	Kármán line	Linea di Kármán	Kármán line	ok
+Volo spaziale	Volo suborbitale	Sub-orbital spaceflight	Volo suborbitale	Sub-orbital spaceflight	ok
+Volo spaziale	Volo orbitale	Orbital spaceflight		Orbital spaceflight	ok
+Volo spaziale	Veicolo spaziale	Spacecraft	Veicolo spaziale	Spacecraft	ok
+Volo spaziale	Veicolo senza equipaggio	Uncrewed spacecraft	Veicolo spaziale senza equipaggio	Uncrewed spacecraft	ok
+Volo spaziale	Programmi con equipaggio:	Crewed programmes			ok
+Volo spaziale	Programma spaziale sovietico	Soviet space program	Programma spaziale sovietico	Soviet space program	ok
+Volo spaziale	Programma Vostok	Vostok programme	Programma Vostok	Vostok programme	ok
+Volo spaziale	Programma Voschod	Voskhod programme	Programma Voschod	Voskhod programme	ok
+Volo spaziale	Programma Sojuz	Soyuz programme	Programma Sojuz	Soyuz programme	ok
+Volo spaziale	Programma Space Shuttle	Space Shuttle program	Programma Space Shuttle	Space Shuttle program	ok
+Volo spaziale	Programma Shenzhou	Shenzhou program	Shenzhou	Shenzhou (spacecraft)	ok
+Volo spaziale	Programma Gaganyaan	Gaganyaan	Gaganyaan	Gaganyaan	ok
+Volo spaziale	Programmi senza equipaggio:	Uncrewed programmes			ok
+Volo spaziale	Programma Sputnik	Sputnik program	Programma Sputnik	List of spacecraft called Sputnik	ok
+Volo spaziale	Programma Pioneer	Pioneer program	Programma Pioneer	Pioneer program	ok
+Volo spaziale	Programma Mariner	Mariner program	Programma Mariner	Mariner program	ok
+Volo spaziale	Programma Voyager	Voyager program	Programma Voyager	Voyager program	ok
+Volo spaziale	Programma Discovery	Discovery Program	Programma Discovery	Discovery Program	ok
+Volo spaziale	New Frontiers	New Frontiers	Programma New Frontiers	New Frontiers program	ok
+Volo spaziale	Cosmic Vision	Cosmic Vision	Cosmic Vision	Cosmic Vision	ok
+Volo spaziale	Veicoli con equipaggio:	Crewed vehicles			ok
+Volo spaziale	Space Shuttle orbiter	Space Shuttle orbiter		Space Shuttle orbiter	ok
+Volo spaziale	Crew Dragon	Crew Dragon	Dragon 2	SpaceX Dragon 2	ok
+Volo spaziale	Boeing Starliner	Boeing Starliner	CST-100 Starliner	Boeing Starliner	ok
+Volo spaziale	SpaceShipTwo	SpaceShipTwo	Scaled Composites SpaceShipTwo	SpaceShipTwo	ok
+Volo spaziale	SpaceShipOne	SpaceShipOne	Scaled Composites SpaceShipOne	SpaceShipOne	ok
+Volo spaziale	Voli storici:	Historic flights			ok
+Volo spaziale	Vostok 1	Vostok 1	Vostok 1	Vostok 1	ok
+Volo spaziale	Vostok 6	Vostok 6	Vostok 6	Vostok 6	ok
+Volo spaziale	Voschod 2	Voskhod 2	Voschod 2	Voskhod 2	ok
+Volo spaziale	Shenzhou 5	Shenzhou 5	Shenzhou 5	Shenzhou 5	ok
+Volo spaziale	Disastro del Challenger	Challenger disaster	Disastro dello Space Shuttle Challenger	Space Shuttle Challenger disaster	ok
+Volo spaziale	Inspiration4	Inspiration4	Inspiration4	Inspiration4	ok
+Volo spaziale	Polaris Dawn	Polaris Dawn	Polaris Dawn	Polaris Dawn	ok
+Volo spaziale	Economia dello spazio:	Space economy			ok
+Volo spaziale	Industria spaziale	Space industry		Space industry	ok
+Volo spaziale	Estrazione mineraria spaziale	Asteroid mining	Industria mineraria spaziale	Asteroid mining	ok
+Volo spaziale	Habitat spaziale	Space settlement		Space settlement	ok
+Volo spaziale	Produzione in orbita	Space manufacturing	Produzione nello spazio	Space manufacturing	ok
+Volo spaziale	Energia solare spaziale	Space-based solar power		Space-based solar power	ok
+Volo spaziale	Volo spaziale privato	Private spaceflight		Private spaceflight	ok
+Volo spaziale	Viaggi del futuro:	Future travel			ok
+Volo spaziale	Ascensore spaziale	Space elevator	Ascensore spaziale	Space elevator	ok
+Volo spaziale	Viaggio interstellare	Interstellar travel	Viaggio interstellare	Interstellar travel	ok
+Volo spaziale	Nave generazionale	Generation ship	Nave generazionale	Generation ship	ok
+Volo spaziale	Breakthrough Starshot	Breakthrough Starshot		Breakthrough Starshot	ok
+Volo spaziale	Progetto Daedalus	Project Daedalus	Progetto Daedalus	Project Daedalus	ok
 Rientro atmosferico	Fisica:	Physics			ok
 Rientro atmosferico	Riscaldamento aerodinamico	Aerodynamic heating		Aerodynamic heating	ok
 Rientro atmosferico	Onda d'urto staccata	Bow shock		Bow shock (aerodynamics)	ok
@@ -542,6 +715,8 @@ Satelliti artificiali	Meteosat	Meteosat	Meteosat	Meteosat	ok
 Satelliti artificiali	Galileo	Galileo	Sistema di posizionamento Galileo	Galileo (satellite navigation system)	ok
 Satelliti artificiali	GPS	GPS	GPS	Global Positioning System	ok
 Satelliti artificiali	Starlink	Starlink	Starlink	Starlink	ok
+Satelliti artificiali	GLONASS	GLONASS	GLONASS	GLONASS	ok
+Satelliti artificiali	BeiDou	BeiDou	Sistema di posizionamento BeiDou	BeiDou	ok
 Stazioni spaziali	Stazioni:	Stations			ok
 Stazioni spaziali	Saljut	Salyut	Programma Saljut	Salyut programme	ok
 Stazioni spaziali	Skylab	Skylab	Skylab	Skylab	ok
@@ -549,6 +724,7 @@ Stazioni spaziali	Mir	Mir	Mir (stazione spaziale)	Mir	ok
 Stazioni spaziali	Stazione spaziale internazionale	International Space Station	Stazione spaziale internazionale	International Space Station	ok
 Stazioni spaziali	Tiangong	Tiangong	Stazione spaziale Tiangong	Tiangong space station	ok
 Stazioni spaziali	Lunar Gateway	Lunar Gateway	Lunar Gateway	Lunar Gateway	ok
+Stazioni spaziali	Saljut 1	Salyut 1	Saljut 1	Salyut 1	ok
 Stazioni spaziali	Moduli della ISS:	ISS modules			ok
 Stazioni spaziali	Zarja	Zarya	Zarja	Zarya (ISS module)	ok
 Stazioni spaziali	Zvezda	Zvezda	Zvezda (ISS)	Zvezda (ISS module)	ok
@@ -617,14 +793,24 @@ Telescopi spaziali	Spitzer	Spitzer	Telescopio spaziale Spitzer	Spitzer Space Tel
 Telescopi spaziali	Herschel	Herschel	Herschel Space Observatory	Herschel Space Observatory	ok
 Telescopi spaziali	Euclid	Euclid	Euclid (telescopio spaziale)	Euclid (space telescope)	ok
 Telescopi spaziali	Telescopio spaziale Roman	Roman Space Telescope	Telescopio spaziale Nancy Grace Roman	Nancy Grace Roman Space Telescope	ok
-Telescopi spaziali	Alte energie:	High energies			ok
+Telescopi spaziali	IRAS	IRAS	IRAS	IRAS	ok
+Telescopi spaziali	WISE	WISE	Wide-field Infrared Survey Explorer	Wide-field Infrared Survey Explorer	ok
+Telescopi spaziali	Raggi X:	X-rays			ok
+Telescopi spaziali	Uhuru	Uhuru	Uhuru	Uhuru (satellite)	ok
+Telescopi spaziali	ROSAT	ROSAT	ROSAT	ROSAT	ok
+Telescopi spaziali	BeppoSAX	BeppoSAX	Beppo-SAX	BeppoSAX	ok
 Telescopi spaziali	Chandra	Chandra	Chandra X-ray Observatory	Chandra X-ray Observatory	ok
 Telescopi spaziali	XMM-Newton	XMM-Newton	XMM-Newton	XMM-Newton	ok
+Telescopi spaziali	IXPE	IXPE	Imaging X-ray Polarimetry Explorer	IXPE	ok
+Telescopi spaziali	NuSTAR	NuSTAR	NuSTAR	NuSTAR	ok
+Telescopi spaziali	XRISM	XRISM	X-ray Imaging and Spectroscopy Mission	X-Ray Imaging and Spectroscopy Mission	ok
+Telescopi spaziali	Raggi gamma e ultravioletto:	Gamma rays and ultraviolet			ok
 Telescopi spaziali	Fermi	Fermi	Fermi Gamma-ray Space Telescope	Fermi Gamma-ray Space Telescope	ok
 Telescopi spaziali	INTEGRAL	INTEGRAL	INTEGRAL	INTEGRAL	ok
-Telescopi spaziali	Uhuru	Uhuru	Uhuru	Uhuru (satellite)	ok
-Telescopi spaziali	BeppoSAX	BeppoSAX	Beppo-SAX	BeppoSAX	ok
-Telescopi spaziali	IXPE	IXPE	Imaging X-ray Polarimetry Explorer	IXPE	ok
+Telescopi spaziali	Osservatorio Compton	Compton Observatory	Compton Gamma Ray Observatory	Compton Gamma Ray Observatory	ok
+Telescopi spaziali	Swift	Swift	Swift Gamma Ray Burst Explorer	Neil Gehrels Swift Observatory	ok
+Telescopi spaziali	GALEX	GALEX	Galaxy Evolution Explorer	GALEX	ok
+Telescopi spaziali	IUE	IUE	International Ultraviolet Explorer	International Ultraviolet Explorer	ok
 Telescopi spaziali	Microonde:	Microwaves			ok
 Telescopi spaziali	COBE	COBE	Cosmic Background Explorer	Cosmic Background Explorer	ok
 Telescopi spaziali	WMAP	WMAP	Wilkinson Microwave Anisotropy Probe	Wilkinson Microwave Anisotropy Probe	ok
@@ -635,6 +821,8 @@ Telescopi spaziali	TESS	TESS	Transiting Exoplanet Survey Satellite	Transiting Ex
 Telescopi spaziali	CHEOPS	CHEOPS	CHEOPS	CHEOPS	ok
 Telescopi spaziali	Gaia	Gaia	Gaia (satellite)	Gaia (spacecraft)	ok
 Telescopi spaziali	Hipparcos	Hipparcos	Hipparcos	Hipparcos	ok
+Telescopi spaziali	CoRoT	CoRoT	CoRoT	CoRoT	ok
+Telescopi spaziali	PLATO	PLATO	PLATO (sonda spaziale)	PLATO (spacecraft)	ok
 Telescopi spaziali	Tecnica:	Technology			ok
 Telescopi spaziali	Specchio segmentato	Segmented mirror		Segmented mirror	ok
 Telescopi spaziali	Schermo solare	Sunshield		James Webb Space Telescope sunshield	ok
@@ -648,6 +836,7 @@ Missioni lunari	Luna 9	Luna 9	Luna 9	Luna 9	ok
 Missioni lunari	Luna 16	Luna 16	Luna 16	Luna 16	ok
 Missioni lunari	Lunochod 1	Lunokhod 1		Lunokhod 1	ok
 Missioni lunari	Zond 5	Zond 5	Zond 5	Zond 5	ok
+Missioni lunari	Programma Luna	Luna programme	Programma Luna	Luna programme	ok
 Missioni lunari	Preparazione americana:	American groundwork			ok
 Missioni lunari	Programma Ranger	Ranger program	Programma Ranger	Ranger program	ok
 Missioni lunari	Programma Surveyor	Surveyor program	Programma Surveyor	Surveyor program	ok
@@ -661,12 +850,16 @@ Missioni lunari	Chandrayaan-3	Chandrayaan-3	Chandrayaan-3	Chandrayaan-3	ok
 Missioni lunari	SLIM	SLIM	Smart Lander for Investigating Moon	Smart Lander for Investigating Moon	ok
 Missioni lunari	Chang'e 4	Chang'e 4	Chang'e 4	Chang'e 4	ok
 Missioni lunari	Chang'e 6	Chang'e 6	Chang'e 6	Chang'e 6	ok
+Missioni lunari	Chang'e 5	Chang'e 5	Chang'e 5	Chang'e 5	ok
+Missioni lunari	Blue Ghost	Blue Ghost		Blue Ghost Mission 1	ok
 Missioni lunari	Programma Artemis:	Artemis program			ok
 Missioni lunari	Space Launch System	Space Launch System	Space Launch System	Space Launch System	ok
 Missioni lunari	Orion	Orion	Orion (veicolo spaziale)	Orion (spacecraft)	ok
 Missioni lunari	Artemis I	Artemis I	Artemis I	Artemis I	ok
 Missioni lunari	Artemis II	Artemis II	Artemis II	Artemis II	ok
 Missioni lunari	Accordi Artemis	Artemis Accords		Artemis Accords	ok
+Missioni lunari	Human Landing System	Human Landing System		Human Landing System	ok
+Missioni lunari	CLPS	CLPS	Commercial Lunar Payload Services	Commercial Lunar Payload Services	ok
 Missioni lunari	Obiettivi scientifici:	Scientific goals			ok
 Missioni lunari	Rocce lunari	Moon rocks	Campioni lunari	Moon rock	ok
 Missioni lunari	Regolite lunare	Lunar regolith	Superficie della Luna	Lunar regolith	ok
@@ -689,13 +882,18 @@ Sonde interplanetarie	BepiColombo	BepiColombo	BepiColombo	BepiColombo	ok
 Sonde interplanetarie	Akatsuki	Akatsuki	Akatsuki (sonda spaziale)	Akatsuki (spacecraft)	ok
 Sonde interplanetarie	Pianeti esterni:	Outer planets			ok
 Sonde interplanetarie	Pioneer 10	Pioneer 10	Pioneer 10	Pioneer 10	ok
+Sonde interplanetarie	Pioneer 11	Pioneer 11	Pioneer 11	Pioneer 11	ok
 Sonde interplanetarie	Voyager 1	Voyager 1	Voyager 1	Voyager 1	ok
 Sonde interplanetarie	Voyager 2	Voyager 2	Voyager 2	Voyager 2	ok
 Sonde interplanetarie	Galileo	Galileo		Galileo (spacecraft)	ok
 Sonde interplanetarie	Cassini-Huygens	Cassini–Huygens	Cassini-Huygens	Cassini–Huygens	ok
 Sonde interplanetarie	Juno	Juno	Juno (sonda spaziale)	Juno (spacecraft)	ok
 Sonde interplanetarie	New Horizons	New Horizons	New Horizons	New Horizons	ok
+Sonde interplanetarie	Lune ghiacciate:	Icy moons			ok
 Sonde interplanetarie	JUICE	JUICE	Jupiter Icy Moons Explorer	Jupiter Icy Moons Explorer	ok
+Sonde interplanetarie	Europa Clipper	Europa Clipper	Europa Clipper	Europa Clipper	ok
+Sonde interplanetarie	Dragonfly	Dragonfly	Dragonfly (sonda spaziale)	Dragonfly (Titan space probe)	ok
+Sonde interplanetarie	Huygens	Huygens	Huygens (sonda spaziale)	Huygens (spacecraft)	ok
 Sonde interplanetarie	Asteroidi e comete:	Asteroids and comets			ok
 Sonde interplanetarie	Giotto	Giotto	Missione Giotto	Giotto (spacecraft)	ok
 Sonde interplanetarie	Rosetta	Rosetta	Rosetta (sonda spaziale)	Rosetta (spacecraft)	ok
@@ -703,11 +901,15 @@ Sonde interplanetarie	Hayabusa2	Hayabusa2	Hayabusa 2	Hayabusa2	ok
 Sonde interplanetarie	OSIRIS-REx	OSIRIS-REx	OSIRIS-REx	OSIRIS-REx	ok
 Sonde interplanetarie	Dawn	Dawn	Missione Dawn	Dawn (spacecraft)	ok
 Sonde interplanetarie	DART	DART	Double Asteroid Redirection Test	Double Asteroid Redirection Test	ok
+Sonde interplanetarie	Lucy	Lucy	Lucy (missione spaziale)	Lucy (spacecraft)	ok
+Sonde interplanetarie	Psyche	Psyche	Psyche (missione spaziale)	Psyche (spacecraft)	ok
 Sonde interplanetarie	Sole:	Sun			ok
 Sonde interplanetarie	Ulysses	Ulysses	Ulysses (sonda spaziale)	Ulysses (spacecraft)	ok
 Sonde interplanetarie	SOHO	SOHO	Solar and Heliospheric Observatory	Solar and Heliospheric Observatory	ok
 Sonde interplanetarie	Parker Solar Probe	Parker Solar Probe	Parker Solar Probe	Parker Solar Probe	ok
 Sonde interplanetarie	Solar Orbiter	Solar Orbiter	Solar Orbiter	Solar Orbiter	ok
+Sonde interplanetarie	Aditya-L1	Aditya-L1		Aditya-L1	ok
+Sonde interplanetarie	Proba-3	Proba-3	PROBA-3	PROBA-3	ok
 Sonde interplanetarie	Modi di esplorare:	Ways to explore			ok
 Sonde interplanetarie	Sorvolo ravvicinato	Flyby		Planetary flyby	ok
 Sonde interplanetarie	Orbiter	Orbiters	Orbiter	Orbiter	ok
@@ -771,6 +973,7 @@ Esplorazione di Marte	MAVEN	MAVEN	MAVEN	MAVEN	ok
 Esplorazione di Marte	Mars Orbiter Mission	Mars Orbiter Mission	Mars Orbiter Mission	Mars Orbiter Mission	ok
 Esplorazione di Marte	Emirates Mars Mission	Emirates Mars Mission	Emirates Mars Mission	Emirates Mars Mission	ok
 Esplorazione di Marte	Tianwen-1	Tianwen-1	Tianwen-1	Tianwen-1	ok
+Esplorazione di Marte	2001 Mars Odyssey	2001 Mars Odyssey	2001 Mars Odyssey	2001 Mars Odyssey	ok
 Esplorazione di Marte	Sulla superficie:	On the surface			ok
 Esplorazione di Marte	Mars Pathfinder	Mars Pathfinder	Mars Pathfinder	Mars Pathfinder	ok
 Esplorazione di Marte	Phoenix	Phoenix	Phoenix Mars Lander	Phoenix (spacecraft)	ok
@@ -778,6 +981,7 @@ Esplorazione di Marte	InSight	InSight	InSight	InSight	ok
 Esplorazione di Marte	Mars Exploration Rover	Mars Exploration Rover	Mars Exploration Rover	Mars Exploration Rover	ok
 Esplorazione di Marte	Mars Science Laboratory	Mars Science Laboratory	Mars Science Laboratory	Mars Science Laboratory	ok
 Esplorazione di Marte	Mars 2020	Mars 2020	Mars 2020	Mars 2020	ok
+Esplorazione di Marte	Mars Sample Return	Mars Sample Return	Mars Sample Return	Mars sample-return mission	ok
 Esplorazione di Marte	Domande scientifiche:	Scientific questions			ok
 Esplorazione di Marte	Acqua su Marte	Water on Mars		Water on Mars	ok
 Esplorazione di Marte	Vita su Marte	Life on Mars	Vita su Marte	Life on Mars	ok
@@ -934,6 +1138,7 @@ Controllo del traffico aereo	Alfabeto fonetico NATO	NATO phonetic alphabet	Alfab
 Controllo del traffico aereo	Nominativo radio	Call sign		Aviation call sign	ok
 Controllo del traffico aereo	Mayday	Mayday	Mayday	Mayday	ok
 Controllo del traffico aereo	Autorizzazione	Clearance	Controllo del traffico aereo	Air traffic control	ok
+Controllo del traffico aereo	Marche di immatricolazione	Aircraft registration	Marche di nazionalità e di immatricolazione degli aeromobili	Aircraft registration	ok
 Controllo del traffico aereo	Organizzazione:	Organisation			ok
 Controllo del traffico aereo	ICAO	ICAO	Organizzazione internazionale dell'aviazione civile	International Civil Aviation Organization	ok
 Controllo del traffico aereo	Eurocontrol	Eurocontrol	EUROCONTROL	Eurocontrol	ok

@@ -3,7 +3,7 @@
 ## Bilanci di massa
 Conservazione: Conservazione della massa, Bilancio di materia, Bilancio di energia, Volume di controllo, Stato stazionario
 Grandezze: Portata massica, Portata volumetrica, Frazione molare, Concentrazione, Entalpia, Calore latente
-Tipi di processo: Operazioni unitarie, Processo continuo, Processo discontinuo, Processo industriale, Ingegneria di processo, Impianto chimico
+Tipi di processo: Operazioni unitarie, Processo continuo, Processo discontinuo, Processo industriale, Ingegneria di processo, Impianto chimico, Processo chimico
 Rendimento: Conversione, Resa, Reagente limitante, Economia atomica
 Schemi e calcolo: Schema di processo, Schema di tubazioni e strumenti, Simulazione di processo, Analisi pinch, Impianto pilota, Progettazione di processo
 
@@ -45,7 +45,7 @@ Separazioni meccaniche: Sedimentazione, Decantazione, Centrifugazione, Flottazio
 ## Estrazione
 Principi: Solubilità, Solvente, Coefficiente di ripartizione, Scambio in controcorrente, Fluido supercritico
 Metodi: Estrazione liquido-liquido, Lisciviazione, Estrazione supercritica, Estrazione in fase solida, Infusione
-Apparecchi: Imbuto separatore, Estrattore Soxhlet, Mescolatore-decantatore, Estrattore centrifugo
+Apparecchi: Imbuto separatore, Estrattore Soxhlet, Mescolatore-decantatore, Estrattore centrifugo, Imbuto
 Separazioni affini: Assorbimento, Adsorbimento, Strippaggio, Scambio ionico, Cromatografia, Scrubber
 Usi: Decaffeinizzazione, Oli vegetali, Idrometallurgia, Cianurazione dell'oro, Processo PUREX, Profumi
 
@@ -74,7 +74,7 @@ Effetti: Rivoluzione verde, Eutrofizzazione, Protossido d'azoto, Picco del fosfo
 ## Coloranti
 Naturali: Indaco, Porpora di Tiro, Robbia, Cocciniglia, Guado, Zafferano, Henné, Campeggio
 Sintetici: Anilina, Mauveina, Fucsina, Alizarina, Coloranti azoici, Blu di metilene, Ftalocianine
-Pigmenti: Ocra, Biacca, Cinabro, Oltremare, Blu di Prussia, Nerofumo, Biossido di titanio
+Pigmenti: Ocra, Biacca, Cinabro, Oltremare, Blu di Prussia, Nerofumo, Biossido di titanio, Giallo cromo
 Chimica del colore: Cromoforo, Auxocromo, Sistema coniugato, Fluorescenza
 Tintura: Mordente, Coloranti al tino, Coloranti reattivi, Coloranti dispersi, Solidità del colore, Batik
 Usi: Coloranti alimentari, Colorazione istologica, Inchiostro, Vernice, Cella di Grätzel
@@ -96,11 +96,11 @@ Usi civili: ANFO, Scavo con esplosivi, Demolizione controllata, Fuochi d'artific
 Sicurezza: Sminamento, Disinnesco, Rilevamento degli esplosivi, Esplosione di Halifax, Esplosione di Oppau, Esplosione di Beirut
 
 ## Bioreattori
-Tipi: Fermentatore, Colonna a bolle, Fotobioreattore, Bioreattore a membrana, Bioreattore monouso, Digestore anaerobico
-Coltura: Fermentazione industriale, Coltura fed-batch, Chemostato, Coltura cellulare, Terreno di coltura
+Tipi: Fermentatore, Colonna a bolle, Fotobioreattore, Bioreattore a membrana, Bioreattore monouso, Digestore anaerobico, Bioreattore air-lift
+Coltura: Fermentazione industriale, Coltura fed-batch, Chemostato, Coltura cellulare, Terreno di coltura, Bioprocesso
 Cinetica: Crescita batterica, Equazione di Monod, Cinetica di Michaelis-Menten, Trasferimento di massa
-Gestione: Sterilizzazione, Aerazione, Girante, Schiuma, Biofilm
-Purificazione: Recupero del prodotto, Lisi cellulare, Centrifugazione, Ultrafiltrazione, Cromatografia di affinità
+Gestione: Sterilizzazione, Aerazione, Girante, Schiuma, Biofilm, Ingegneria biochimica
+Purificazione: Recupero del prodotto, Lisi cellulare, Centrifugazione, Ultrafiltrazione, Cromatografia di affinità, Lavorazioni a valle
 Prodotti: Penicillina, Acido citrico, Etanolo, Enzimi industriali, Glutammato monosodico, Carne coltivata, Lievito di birra
 
 ## Biotecnologie farmaceutiche
@@ -143,7 +143,7 @@ Altri stimolatori: Stimolazione cerebrale profonda, Stimolazione del nervo vago,
 ## Ingegneria dei tessuti
 Cellule: Cellule staminali, Staminali pluripotenti indotte, Staminali mesenchimali, Condrociti, Fibroblasti, Cheratinociti
 Impalcature: Matrice extracellulare, Collagene, Idrogel, Acido polilattico, Elettrofilatura, Decellularizzazione
-Tecniche: Biostampa 3D, Coltura cellulare, Bioreattore, Fattori di crescita, Organoidi, Organo su chip
+Tecniche: Biostampa 3D, Coltura cellulare, Bioreattore, Fattori di crescita, Organoidi, Organo su chip, Stampa di organi
 Tessuti: Pelle artificiale, Cartilagine, Innesto osseo, Cornea artificiale, Angiogenesi, Organo artificiale
 Trapianti: Medicina rigenerativa, Trapianto di organi, Rigetto, Xenotrapianto, Autotrapianto
 
@@ -158,7 +158,7 @@ Norme: Marcatura CE, ISO 13485, Food and Drug Administration, Biocompatibilità,
 ## Trattamento dei rifiuti
 Tipi di rifiuti: Rifiuti solidi urbani, Rifiuti organici, Rifiuti industriali, Rifiuti pericolosi, Rifiuti sanitari, Rifiuti elettronici, Rifiuti da costruzione
 Raccolta: Raccolta differenziata, Raccolta porta a porta, Autocompattatore, Isola ecologica
-Trattamenti: Incenerimento, Termovalorizzazione, Trattamento meccanico-biologico, Compostaggio, Digestione anaerobica, Gassificazione al plasma
+Trattamenti: Incenerimento, Termovalorizzazione, Trattamento meccanico-biologico, Compostaggio, Digestione anaerobica, Gassificazione al plasma, Ossidazione con acqua supercritica
 Discarica: Discarica controllata, Percolato, Gas di discarica, Geomembrana
 Residui ed emissioni: Diossine, Ceneri volanti, Ceneri pesanti, Fumi di combustione
 Politiche: Gerarchia dei rifiuti, Rifiuti zero, Responsabilità estesa del produttore, Principio chi inquina paga, Convenzione di Basilea
@@ -184,3 +184,64 @@ Tecniche biologiche: Biorisanamento, Fitorisanamento, Micorisanamento, Bioventin
 Tecniche fisico-chimiche: Estrazione dei vapori dal suolo, Air sparging, Ossidazione chimica in situ, Desorbimento termico, Barriera permeabile reattiva, Trattamento della falda
 Casi: Love Canal, Disastro di Seveso, Disastro di Černobyl', Porto Marghera, Terra dei fuochi
 Recupero: Superfund, Area dismessa, Recupero delle miniere, Bonifica ambientale
+
+## Miscelazione e macinazione
+Miscelazione: Miscelatore statico, Girante, Omogeneizzatore, Agitatore magnetico, Numero di potenza
+Riduzione di dimensione: Comminuzione, Frantoio, Mulino a palle, Mulino a martelli, Micronizzazione
+Polveri: Granulometria, Analisi per setacciatura, Pellettizzazione, Esplosione di polveri
+
+## Assorbimento e adsorbimento
+Assorbimento: Assorbimento, Legge di Henry, Colonna a riempimento, Torre a spruzzo, Lavaggio con ammine
+Adsorbimento: Adsorbimento, Carbone attivo, Zeoliti, Gel di silice, Strutture metallo-organiche, Isoterma di Langmuir, Teoria BET, Adsorbimento a pressione oscillante
+Scambio ionico: Scambio ionico, Resina a scambio ionico, Addolcimento dell'acqua, Elettrodeionizzazione
+
+## Chimica inorganica di base
+Acidi: Acido solforico, Acido nitrico, Acido cloridrico, Acido fluoridrico, Processo a contatto, Processo delle camere di piombo, Processo Ostwald
+Alcali e cloro: Soda caustica, Carbonato di sodio, Cloro, Processo cloro-soda, Processo Solvay, Processo Leblanc, Ipoclorito di sodio
+Altri prodotti: Perossido di idrogeno, Processo all'antrachinone, Silicato di sodio, Carburo di calcio, Biossido di titanio, Nerofumo
+
+## Gas industriali
+Gas: Ossigeno, Azoto, Argon, Elio, Anidride carbonica, Acetilene
+Separazione dell'aria: Separazione dell'aria, Ciclo Linde, Separazione a membrana, Adsorbimento a vuoto oscillante, Concentratore di ossigeno
+Conservazione: Bombola, Vaso Dewar, Gasometro, Riduttore di pressione
+
+## Adesivi e vernici
+Adesivi: Resina epossidica, Cianoacrilato, Acetato di polivinile, Colla animale, Adesivo termofusibile, Adesivo sensibile alla pressione, Sigillante
+Vernici: Pittura, Pittura acrilica, Resina alchidica, Lacca, Primer, Verniciatura a polvere, Vernice antivegetativa
+Ingredienti: Legante, Pigmento, Solvente, Diluente, Gommalacca, Olio di lino, Composti organici volatili
+
+## Ingegneria genetica
+Strumenti: Clonaggio molecolare, Enzimi di restrizione, DNA ligasi, Plasmide, Vettore di espressione, Vettore virale, Elettroporazione, Trasfezione
+Modifica del genoma: Cas9, TALEN, Nucleasi a dita di zinco, Prime editing, Knockout genico, Knock-in genico, Gene drive
+Organismi modificati: Pharming, Batteri geneticamente modificati, Animali geneticamente modificati, Topo knockout, GloFish
+Sicurezza: Conferenza di Asilomar, Biosicurezza, Livello di biosicurezza
+
+## Ingegneria delle proteine
+Metodi: Evoluzione diretta, Progettazione di proteine, Mutagenesi sito-specifica, Phage display, DNA shuffling
+Calcolo: Previsione della struttura, AlphaFold, Rosetta@home, Foldit
+Prodotti: Proteina di fusione, Proteina fluorescente verde, Anticorpo bispecifico, Nanocorpo, Enzima artificiale
+
+## Biotecnologie industriali
+Settori: Biotecnologia, Biotecnologia blu, Biologia sintetica, Bioeconomia
+Enzimi e processi: Biocatalisi, Enzima immobilizzato, Enzimi industriali, Fermentazione di precisione, Ingegneria metabolica, Biomining, Bioraffineria
+Prodotti: Acido lattico, Acido polilattico, Poliidrossialcanoati, Gomma xantano, Proteine unicellulari, Sciroppo di glucosio-fruttosio
+
+## Microfluidica e biochip
+Dispositivi: Biochip, Lab-on-a-chip, Microarray di DNA, Organo su chip, Test a flusso laterale, Microfluidica su carta
+Fisica: Capillarità, Elettroosmosi, Flusso laminare, Microfluidica a gocce, Microfluidica digitale
+Tecniche: Litografia soffice, Polidimetilsilossano, PCR digitale, Elettroforesi capillare, Citometria a flusso
+
+## Bionica
+Potenziamento: Cyborg, Potenziamento umano, Esoscheletro, Microchip sottocutaneo
+Interfacce neurali: Interfaccia cervello-computer, Matrice di microelettrodi, Elettrocorticografia, Impianto retinico, Impianto cocleare, Stimolazione elettrica funzionale
+Organi artificiali: Cuore artificiale, Dispositivo di assistenza ventricolare, Rene artificiale, Pancreas artificiale, Ossigenazione extracorporea
+
+## Trattamento dei fumi
+Polveri: Precipitatore elettrostatico, Filtro a maniche, Separatore a ciclone, Scrubber Venturi, Filtro antiparticolato
+Zolfo e azoto: Desolforazione dei fumi, Riduzione catalitica selettiva, Riduzione selettiva non catalitica, Bruciatore a basso NOx
+Solventi e odori: Ossidatore termico, Ossidazione catalitica, Biofiltro, Scrubber
+
+## Biotecnologie ambientali
+Microbi: Biorisanamento, Biodegradazione, Bioaugmentation, Biosorbimento, Cella a combustibile microbica, Ideonella sakaiensis
+Piante: Fitorisanamento, Piante iperaccumulatrici, Zona umida costruita, Rizofiltrazione
+Controllo: Biosensore, Bioindicatore, Biosensore a cellule intere

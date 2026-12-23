@@ -4,28 +4,35 @@
 	Petrolio	Petroleum	Petrolio	Petroleum	ok
 	Gas naturale	Natural gas	Gas naturale	Natural gas	ok
 	Raffinazione	Oil refining	Raffineria di petrolio	Oil refinery	ok
+	Combustibili	Fuels	Combustibile	Fuel	ok
 	Fonti rinnovabili:	Renewable sources			ok
 	Energia solare	Solar energy	Energia solare	Solar energy	ok
 	Energia eolica	Wind power	Energia eolica	Wind power	ok
 	Energia idroelettrica	Hydroelectricity	Energia idroelettrica	Hydroelectricity	ok
 	Energia geotermica	Geothermal energy	Energia geotermica	Geothermal energy	ok
 	Biomasse	Biomass	Biomassa	Biomass	ok
+	Fotovoltaico	Photovoltaics		Photovoltaics	ok
+	Energia marina	Marine energy	Energia marina	Marine energy	ok
 	Nucleare:	Nuclear			ok
 	Fissione nucleare	Nuclear fission	Fissione nucleare	Nuclear fission	ok
 	Reattori nucleari	Nuclear reactors	Reattore nucleare	Nuclear reactor	ok
 	Fusione nucleare	Nuclear fusion	Fusione nucleare	Nuclear fusion	ok
 	Scorie radioattive	Radioactive waste	Rifiuto radioattivo	Radioactive waste	ok
+	Reattori avanzati	Advanced reactors	Reattore nucleare di IV generazione	Generation IV reactor	ok
 	Accumulo:	Storage			ok
 	Batterie	Batteries	Pila (elettrotecnica)	Electric battery	ok
 	Idrogeno	Hydrogen	Idrogeno	Hydrogen	ok
 	Pompaggio idroelettrico	Pumped hydro		Pumped-storage hydroelectricity	ok
 	Accumulo termico	Thermal storage	Accumulatore termico	Thermal energy storage	ok
+	Accumulo in rete	Grid energy storage		Grid energy storage	ok
 	Produzione e distribuzione:	Production and distribution			ok
 	Centrali elettriche	Power stations	Centrale elettrica	Power station	ok
 	Reti intelligenti	Smart grids	Smart grid	Smart grid	ok
 	Alta tensione	High voltage	Alta tensione	High voltage	ok
 	Mercato dell'energia	Energy market		Energy market	ok
 	Illuminazione	Lighting	Illuminazione	Lighting	ok
+	Fonti di energia	Energy sources		Energy development	ok
+	Cogenerazione	Cogeneration	Cogenerazione	Cogeneration	ok
 	Transizione:	Transition			ok
 	Efficienza energetica	Energy efficiency		Efficient energy use	ok
 	Decarbonizzazione	Decarbonisation	Decarbonizzazione	Low-carbon economy	ok
@@ -97,6 +104,7 @@ Petrolio	Fratturazione idraulica	Hydraulic fracturing	Fratturazione idraulica	Fr
 Petrolio	Sabbie bituminose	Oil sands	Sabbie bituminose	Oil sands	ok
 Petrolio	Scisti bituminosi	Oil shale	Scisto bituminoso	Oil shale	ok
 Petrolio	Petrolio di scisto	Tight oil		Tight oil	ok
+Petrolio	Estrazione dell'olio di scisto	Shale oil extraction		Shale oil extraction	ok
 Petrolio	Trasporto:	Transport			ok
 Petrolio	Oleodotto	Oil pipeline	Conduttura	Pipeline transport	ok
 Petrolio	Petroliera	Oil tanker	Petroliera	Oil tanker	ok
@@ -317,13 +325,6 @@ Energia idroelettrica	Portata	Flow rate	Portata volumetrica	Volumetric flow rate
 Energia idroelettrica	Energia potenziale	Potential energy	Energia potenziale	Potential energy	ok
 Energia idroelettrica	Cavitazione	Cavitation	Cavitazione	Cavitation	ok
 Energia idroelettrica	Colpo d'ariete	Water hammer	Colpo d'ariete	Hydraulic shock	ok
-Energia idroelettrica	Energia del mare:	Marine energy			ok
-Energia idroelettrica	Energia mareomotrice	Tidal power	Energia mareomotrice	Tidal power	ok
-Energia idroelettrica	Moto ondoso	Wave power	Energia del moto ondoso	Wave power	ok
-Energia idroelettrica	Correnti marine	Marine currents	Energia delle correnti marine	Marine current power	ok
-Energia idroelettrica	Energia talassotermica	Ocean thermal energy conversion	Energia talassotermica	Ocean thermal energy conversion	ok
-Energia idroelettrica	Gradiente salino	Salinity gradient	Energia a gradiente salino	Osmotic power	ok
-Energia idroelettrica	Centrale della Rance	Rance power station		Rance Tidal Power Station	ok
 Energia idroelettrica	Grandi impianti:	Large plants			ok
 Energia idroelettrica	Diga delle Tre Gole	Three Gorges Dam	Diga delle Tre Gole	Three Gorges Dam	ok
 Energia idroelettrica	Itaipú	Itaipu	Diga di Itaipú	Itaipu Dam	ok
@@ -458,6 +459,7 @@ Reattori nucleari	Reattore RBMK	RBMK	Reattore nucleare RBMK	RBMK	ok
 Reattori nucleari	Reattore a gas	Gas-cooled reactor	Reattore nucleare a gas	Gas-cooled reactor	ok
 Reattori nucleari	Reattore veloce autofertilizzante	Fast breeder reactor	Reattore nucleare autofertilizzante	Breeder reactor	ok
 Reattori nucleari	Reattore di ricerca	Research reactor		Research reactor	ok
+Reattori nucleari	Reattore ad acqua pesante	Pressurized heavy-water reactor	Reattore nucleare ad acqua pesante pressurizzata	Pressurized heavy-water reactor	ok
 Reattori nucleari	Componenti:	Components			ok
 Reattori nucleari	Nocciolo	Core	Nocciolo del reattore	Nuclear reactor core	ok
 Reattori nucleari	Barre di combustibile	Fuel rods	Combustibile nucleare	Nuclear fuel	ok
@@ -494,6 +496,7 @@ Reattori nucleari	Produzione di radioisotopi	Radioisotope production	Radionuclid
 Reattori nucleari	Centrale di Obninsk	Obninsk plant	Centrale nucleare di Obninsk	Obninsk Nuclear Power Plant	ok
 Reattori nucleari	Centrale di Calder Hall	Calder Hall	Centrale nucleare di Calder Hall	Calder Hall nuclear power station	ok
 Reattori nucleari	Ingegneria nucleare	Nuclear engineering	Ingegneria nucleare	Nuclear engineering	ok
+Reattori nucleari	Tecnologia nucleare	Nuclear technology	Tecnologia nucleare	Nuclear technology	ok
 Reattori nucleari	Istituzioni:	Institutions			ok
 Reattori nucleari	AIEA	IAEA	Agenzia internazionale per l'energia atomica	International Atomic Energy Agency	ok
 Reattori nucleari	Trattato di non proliferazione	Non-Proliferation Treaty	Trattato di non proliferazione nucleare	Treaty on the Non-Proliferation of Nuclear Weapons	ok
@@ -534,6 +537,7 @@ Fusione nucleare	Guadagno di fusione	Fusion gain	Fattore di guadagno energetico 
 Fusione nucleare	Ignizione	Ignition		Fusion ignition	ok
 Fusione nucleare	Riscaldamento a fasci neutri	Neutral beam heating	Iniettore di neutri per fusione	Neutral-beam injection	ok
 Fusione nucleare	Instabilità del plasma	Plasma instability		Plasma stability	ok
+Fusione nucleare	Energia da fusione	Fusion power	Energia da fusione	Fusion power	ok
 Fusione nucleare	Esperimenti:	Experiments			ok
 Fusione nucleare	ITER	ITER	ITER	ITER	ok
 Fusione nucleare	JET	JET	Joint European Torus	Joint European Torus	ok
@@ -704,11 +708,6 @@ Pompaggio idroelettrico	Centrale di Dinorwig	Dinorwig plant		Dinorwig Power Stat
 Pompaggio idroelettrico	Centrale di Entracque	Entracque plant	Centrale idroelettrica Luigi Einaudi	Entracque Power Plant	ok
 Pompaggio idroelettrico	Centrale di Presenzano	Presenzano plant		Presenzano Hydroelectric Plant	ok
 Pompaggio idroelettrico	Centrale di Okinawa	Okinawa plant		Okinawa Yanbaru Seawater Pumped Storage Power Station	ok
-Pompaggio idroelettrico	Altri accumuli meccanici:	Other mechanical storage			ok
-Pompaggio idroelettrico	Aria compressa	Compressed air		Compressed-air energy storage	ok
-Pompaggio idroelettrico	Aria liquida	Liquid air		Cryogenic energy storage	ok
-Pompaggio idroelettrico	Volano	Flywheel	Volano (batteria)	Flywheel energy storage	ok
-Pompaggio idroelettrico	Accumulo a gravità	Gravity storage		Gravity battery	ok
 Accumulo termico	Calore sensibile:	Sensible heat			ok
 Accumulo termico	Capacità termica	Heat capacity	Capacità termica	Heat capacity	ok
 Accumulo termico	Serbatoio d'acqua calda	Hot water tank	Puffer	Hot water storage tank	ok
@@ -755,6 +754,7 @@ Centrali elettriche	Centrale nucleare	Nuclear power plant	Centrale nucleare	Nucl
 Centrali elettriche	Centrale geotermica	Geothermal plant		Geothermal power	ok
 Centrali elettriche	Gruppo elettrogeno	Diesel generator		Diesel generator	ok
 Centrali elettriche	Centrale termoelettrica	Thermal power station	Centrale termoelettrica	Thermal power station	ok
+Centrali elettriche	Centrale a combustibili fossili	Fossil fuel power station		Fossil fuel power station	ok
 Centrali elettriche	Rinnovabili:	Renewable			ok
 Centrali elettriche	Centrale idroelettrica	Hydroelectric plant	Energia idroelettrica	Hydroelectricity	ok
 Centrali elettriche	Parco eolico	Wind farm	Parco eolico	Wind farm	ok
@@ -816,6 +816,7 @@ Reti intelligenti	Aggregatore	Aggregator		Virtual power plant	ok
 Reti intelligenti	Domotica	Home automation	Domotica	Home automation	ok
 Reti intelligenti	Ricarica intelligente	Smart charging		Smart charging	ok
 Reti intelligenti	Dal veicolo alla rete	Vehicle-to-grid		Vehicle-to-grid	ok
+Reti intelligenti	Domanda dinamica	Dynamic demand		Dynamic demand (electric power)	ok
 Reti intelligenti	Attori:	Actors			ok
 Reti intelligenti	Prosumatore	Prosumer	Prosumer	Prosumer	ok
 Reti intelligenti	Comunità energetica	Energy community		Energy community	ok
@@ -972,6 +973,11 @@ Illuminazione	Ritmo circadiano	Circadian rhythm	Ritmo circadiano	Circadian rhyth
 Illuminazione	Sfarfallio	Flicker		Flicker (light)	ok
 Illuminazione	Fine delle lampade a incandescenza	Phase-out of incandescent light bulbs		Incandescent light bulb ban	ok
 Illuminazione	Cartello Phoebus	Phoebus cartel	Cartello Phoebus	Phoebus cartel	ok
+Illuminazione	Luce del giorno:	Daylighting			ok
+Illuminazione	Illuminazione a prismi	Prism lighting		Prism lighting	ok
+Illuminazione	Prisma da ponte	Deck prism		Deck prism	ok
+Illuminazione	Lucernario	Skylight	Lucernario	Skylight	ok
+Illuminazione	Mensola di luce	Light shelf		Architectural light shelf	ok
 Efficienza energetica	Concetti:	Concepts			ok
 Efficienza energetica	Rendimento	Efficiency	Efficienza energetica	Energy conversion efficiency	ok
 Efficienza energetica	Intensità energetica	Energy intensity	Intensità energetica	Energy intensity	ok
@@ -1138,3 +1144,170 @@ Elettrificazione	Potenziamento della rete	Grid reinforcement	Rete elettrica	Elec
 Elettrificazione	Accumulo di energia	Energy storage	Immagazzinamento dell'energia	Energy storage	ok
 Elettrificazione	Accoppiamento dei settori	Sector coupling		Sector coupling	ok
 Elettrificazione	Gestione della domanda	Demand response		Demand response	ok
+Combustibili	Tipi:	Types			ok
+Combustibili	Combustibile fossile	Fossil fuel	Combustibile fossile	Fossil fuel	ok
+Combustibili	Combustibile solido	Solid fuel	Combustibile solido	Solid fuel	ok
+Combustibili	Combustibile liquido	Liquid fuel		Liquid fuel	ok
+Combustibili	Gas combustibile	Fuel gas		Fuel gas	ok
+Combustibili	Combustibile sintetico	Synthetic fuel	Combustibile sintetico	Synthetic fuel	ok
+Combustibili	Metanolo combustibile	Methanol fuel		Methanol fuel	ok
+Combustibili	Propellente	Propellant	Propellente	Propellant	ok
+Combustibili	Proprietà:	Properties			ok
+Combustibili	Potere calorifico	Heat of combustion	Potere calorifico	Heat of combustion	ok
+Combustibili	Punto di infiammabilità	Flash point	Punto di infiammabilità	Flash point	ok
+Combustibili	Temperatura di autoaccensione	Autoignition temperature	Temperatura di autoignizione	Autoignition temperature	ok
+Combustibili	Limiti di infiammabilità	Flammability limit	Limiti di esplosione	Flammability limit	ok
+Combustibili	Densità di energia	Energy density	Densità energetica	Energy density	ok
+Combustibili	Combustione:	Combustion			ok
+Combustibili	Fiamma	Flame	Fiamma	Flame	ok
+Combustibili	Rapporto aria-combustibile	Air–fuel ratio	Aria teorica di combustione	Air–fuel ratio	ok
+Combustibili	Ossidi di azoto	NOx	NOx	NOx	ok
+Combustibili	Monossido di carbonio	Carbon monoxide	Monossido di carbonio	Carbon monoxide	ok
+Combustibili	Fuliggine	Soot	Particolato carbonioso	Soot	ok
+Combustibili	Particolato	Particulate matter	Particolato	Particulate matter	ok
+Fotovoltaico	Celle:	Cells			ok
+Fotovoltaico	Silicio cristallino	Crystalline silicon		Crystalline silicon	ok
+Fotovoltaico	Cella a eterogiunzione	Heterojunction solar cell		Heterojunction solar cell	ok
+Fotovoltaico	Cella bifacciale	Bifacial solar cells		Bifacial solar cells	ok
+Fotovoltaico	Cella a perovskite	Perovskite solar cell	Cella fotovoltaica perovskitica	Perovskite solar cell	ok
+Fotovoltaico	Cella a multigiunzione	Multi-junction solar cell	Celle fotovoltaiche multigiunzione	Multi-junction solar cell	ok
+Fotovoltaico	Cella organica	Organic solar cell		Organic solar cell	ok
+Fotovoltaico	Cella CIGS	Copper indium gallium selenide solar cell	Modulo fotovoltaico CIGS	Copper indium gallium selenide solar cell	ok
+Fotovoltaico	Cella a film sottile	Thin-film solar cell		Thin-film solar cell	ok
+Fotovoltaico	Impianto:	System			ok
+Fotovoltaico	Pannello solare	Solar panel	Pannello fotovoltaico	Solar panel	ok
+Fotovoltaico	Inverter solare	Solar inverter		Solar inverter	ok
+Fotovoltaico	Microinverter	Solar micro-inverter		Solar micro-inverter	ok
+Fotovoltaico	Inseguimento della massima potenza	Maximum power point tracking		Maximum power point tracking	ok
+Fotovoltaico	Inseguitore solare	Solar tracker	Inseguitore solare	Solar tracker	ok
+Fotovoltaico	Balance of system	Balance of system	Balance of system	Balance of system	ok
+Fotovoltaico	Regolatore di carica	Charge controller		Charge controller	ok
+Fotovoltaico	Installazioni:	Installations			ok
+Fotovoltaico	Fotovoltaico su tetto	Rooftop solar power		Rooftop solar power	ok
+Fotovoltaico	Fotovoltaico galleggiante	Floating solar	Fotovoltaico galleggiante	Floating solar	ok
+Fotovoltaico	Agrivoltaico	Agrivoltaics	Agrivoltaico	Agrivoltaics	ok
+Fotovoltaico	Fotovoltaico integrato	Building-integrated photovoltaics	Fotovoltaico architettonicamente integrato	Building-integrated photovoltaics	ok
+Fotovoltaico	Impianto isolato dalla rete	Stand-alone power system		Stand-alone power system	ok
+Fotovoltaico	Parco solare di Bhadla	Bhadla Solar Park		Bhadla Solar Park	ok
+Fotovoltaico	Energia solare spaziale	Space-based solar power		Space-based solar power	ok
+Fotovoltaico	Prestazioni e costi:	Performance and costs			ok
+Fotovoltaico	Efficienza della cella solare	Solar-cell efficiency		Solar cell efficiency	ok
+Fotovoltaico	Potenza di picco	Nominal power	Watt picco	Nominal power (photovoltaic)	ok
+Fotovoltaico	Degradazione indotta dal potenziale	Potential-induced degradation		Potential-induced degradation	ok
+Fotovoltaico	Legge di Swanson	Swanson's law		Swanson's law	ok
+Fotovoltaico	Grid parity	Grid parity	Grid parity	Grid parity	ok
+Fotovoltaico	Filiera:	Supply chain			ok
+Fotovoltaico	Silicio policristallino	Polycrystalline silicon	Silicio policristallino	Polycrystalline silicon	ok
+Fotovoltaico	Processo Czochralski	Czochralski method	Processo Czochralski	Czochralski method	ok
+Fotovoltaico	Wafer	Wafer	Wafer (elettronica)	Wafer (electronics)	ok
+Fotovoltaico	Etilene vinil acetato	Ethylene-vinyl acetate	Etilene vinil acetato	Ethylene-vinyl acetate	ok
+Energia marina	Fonti:	Sources			ok
+Energia marina	Energia mareomotrice	Tidal power	Energia mareomotrice	Tidal power	ok
+Energia marina	Moto ondoso	Wave power	Energia del moto ondoso	Wave power	ok
+Energia marina	Correnti marine	Marine currents	Energia delle correnti marine	Marine current power	ok
+Energia marina	Energia talassotermica	Ocean thermal energy conversion	Energia talassotermica	Ocean thermal energy conversion	ok
+Energia marina	Gradiente salino	Salinity gradient	Energia a gradiente salino	Osmotic power	ok
+Energia marina	Maree e correnti:	Tides and currents			ok
+Energia marina	Sbarramento mareale	Tidal barrage		Tidal barrage	ok
+Energia marina	Turbina mareale	Tidal stream generator	Generatore a flusso di marea	Tidal stream generator	ok
+Energia marina	Mulino a marea	Tide mill	Mulino a marea	Tide mill	ok
+Energia marina	Centrale della Rance	Rance power station		Rance Tidal Power Station	ok
+Energia marina	Centrale del lago Sihwa	Sihwa Lake Tidal Power Station		Sihwa Lake Tidal Power Station	ok
+Energia marina	MeyGen	MeyGen		MeyGen	ok
+Energia marina	Onde:	Waves			ok
+Energia marina	Colonna d'acqua oscillante	Oscillating water column	Colonna d'acqua oscillante	Oscillating water column	ok
+Energia marina	Pelamis	Pelamis	Progetto Pelamis	Pelamis Wave Energy Converter	ok
+Energia marina	Anatra di Salter	Salter's duck		Salter's duck	ok
+Energia marina	Islay LIMPET	Islay LIMPET		Islay LIMPET	ok
+Reattori avanzati	Reattori modulari:	Modular reactors			ok
+Reattori avanzati	Piccolo reattore modulare	Small modular reactor	Piccolo reattore modulare	Small modular reactor	ok
+Reattori avanzati	Microreattore nucleare	Nuclear microreactor		Nuclear microreactor	ok
+Reattori avanzati	Centrale nucleare galleggiante	Floating nuclear power plant		Floating nuclear power plant	ok
+Reattori avanzati	Akademik Lomonosov	Akademik Lomonosov	Centrale nucleare Akademik Lomonosov	Akademik Lomonosov	ok
+Reattori avanzati	ACP100	ACP100	China National Nuclear Corporation	China National Nuclear Corporation	ok
+Reattori avanzati	HTR-PM	HTR-PM		HTR-PM	ok
+Reattori avanzati	Quarta generazione:	Generation IV			ok
+Reattori avanzati	Reattore a gas ad alta temperatura	High-temperature gas-cooled reactor	Reattore nucleare ad alta temperatura	High-temperature gas-cooled reactor	ok
+Reattori avanzati	Reattore a sali fusi	Molten-salt reactor	Reattore nucleare a sali fusi	Molten-salt reactor	ok
+Reattori avanzati	Reattore veloce al sodio	Sodium-cooled fast reactor	Reattore nucleare veloce al sodio	Sodium-cooled fast reactor	ok
+Reattori avanzati	Reattore veloce al piombo	Lead-cooled fast reactor	Reattore nucleare veloce al piombo	Lead-cooled fast reactor	ok
+Reattori avanzati	Reattore veloce a gas	Gas-cooled fast reactor	Reattore nucleare veloce a gas	Gas-cooled fast reactor	ok
+Reattori avanzati	Reattore ad acqua supercritica	Supercritical water reactor	Reattore nucleare ad acqua supercritica	Supercritical water reactor	ok
+Reattori avanzati	Altri schemi:	Other concepts			ok
+Reattori avanzati	Reattore autofertilizzante	Breeder reactor	Reattore nucleare autofertilizzante	Breeder reactor	ok
+Reattori avanzati	Reattore subcritico	Subcritical reactor	Reattore subcritico	Subcritical reactor	ok
+Reattori avanzati	Reattore a onda viaggiante	Traveling wave reactor		Traveling wave reactor	ok
+Reattori avanzati	Reattore ibrido fusione-fissione	Nuclear fusion–fission hybrid	Reattore nucleare ibrido a fissione-fusione	Nuclear fusion–fission hybrid	ok
+Reattori avanzati	Combustibili:	Fuels			ok
+Reattori avanzati	Uranio a basso arricchimento HALEU	High-assay low-enriched uranium	Uranio arricchito	Enriched uranium	ok
+Reattori avanzati	Ciclo del torio	Thorium fuel cycle		Thorium fuel cycle	ok
+Reattori avanzati	Combustibile TRISO	TRISO fuel	Combustibile nucleare	Nuclear fuel	ok
+Reattori avanzati	Impianti sperimentali:	Experimental plants			ok
+Reattori avanzati	Superphénix	Superphénix	Centrale elettronucleare Super-Phénix	Superphénix	ok
+Reattori avanzati	Reattore di Monju	Monju Nuclear Power Plant	Centrale nucleare di Monju	Monju Nuclear Power Plant	ok
+Reattori avanzati	BN-800	BN-800 reactor		BN-800 reactor	ok
+Reattori avanzati	Esperimento MSRE	Molten-Salt Reactor Experiment		Molten-Salt Reactor Experiment	ok
+Accumulo in rete	Accumuli meccanici:	Mechanical storage			ok
+Accumulo in rete	Aria compressa	Compressed air		Compressed-air energy storage	ok
+Accumulo in rete	Aria liquida	Liquid air		Cryogenic energy storage	ok
+Accumulo in rete	Volano	Flywheel	Volano (batteria)	Flywheel energy storage	ok
+Accumulo in rete	Accumulo a gravità	Gravity storage		Gravity battery	ok
+Accumulo in rete	Pompaggio idroelettrico	Pumped-storage hydroelectricity		Pumped-storage hydroelectricity	ok
+Accumulo in rete	Accumuli elettrochimici:	Electrochemical storage			ok
+Accumulo in rete	Centrale a batterie	Battery energy storage system		Battery energy storage system	ok
+Accumulo in rete	Batteria al vanadio	Vanadium redox battery	Batterie redox al vanadio	Vanadium redox battery	ok
+Accumulo in rete	Batteria sodio-zolfo	Sodium–sulfur battery		Sodium–sulfur battery	ok
+Accumulo in rete	Batteria metallo-aria	Metal–air electrochemical cell	Cella elettrochimica metallo-aria	Metal–air electrochemical cell	ok
+Accumulo in rete	Hornsdale Power Reserve	Hornsdale Power Reserve		Hornsdale Power Reserve	ok
+Accumulo in rete	Moss Landing	Moss Landing Power Plant		Moss Landing Power Plant	ok
+Accumulo in rete	Accumuli elettrici:	Electrical storage			ok
+Accumulo in rete	Supercondensatore	Supercapacitor	Supercondensatore	Supercapacitor	ok
+Accumulo in rete	Accumulo magnetico superconduttore	Superconducting magnetic energy storage		Superconducting magnetic energy storage	ok
+Accumulo in rete	Condensatore agli ioni di litio	Lithium-ion capacitor		Lithium-ion capacitor	ok
+Accumulo in rete	Servizi alla rete:	Grid services			ok
+Accumulo in rete	Regolazione automatica di generazione	Automatic generation control		Automatic generation control	ok
+Accumulo in rete	Riserva operativa	Operating reserve		Operating reserve	ok
+Accumulo in rete	Spostamento del carico	Load management		Load management	ok
+Accumulo in rete	Avviamento da zero	Black start		Black start	ok
+Fonti di energia	Classificazione:	Classification			ok
+Fonti di energia	Energia primaria	Primary energy	Fonte di energia primaria	Primary energy	ok
+Fonti di energia	Vettore energetico	Energy carrier	Vettore energetico	Energy carrier	ok
+Fonti di energia	Energia rinnovabile	Renewable energy	Energia rinnovabile	Renewable energy	ok
+Fonti di energia	Risorsa non rinnovabile	Non-renewable resource		Non-renewable resource	ok
+Fonti di energia	Energia sostenibile	Sustainable energy	Energia sostenibile	Sustainable energy	ok
+Fonti di energia	Energia nucleare	Nuclear power	Energia nucleare	Nuclear power	ok
+Fonti di energia	Conversione:	Conversion			ok
+Fonti di energia	Produzione di energia elettrica	Electricity generation	Produzione di energia elettrica	Electricity generation	ok
+Fonti di energia	Energia idraulica	Hydropower	Energia idraulica	Hydropower	ok
+Fonti di energia	Conversione dell'energia	Energy transformation		Energy transformation	ok
+Fonti di energia	Generatore termoelettrico	Thermoelectric generator		Thermoelectric generator	ok
+Fonti di energia	Generatore magnetoidrodinamico	Magnetohydrodynamic generator		Magnetohydrodynamic generator	ok
+Fonti di energia	Generatore a radioisotopi	Radioisotope thermoelectric generator	Generatore termoelettrico a radioisotopi	Radioisotope thermoelectric generator	ok
+Fonti di energia	Unità:	Units			ok
+Fonti di energia	Joule	Joule	Joule	Joule	ok
+Fonti di energia	Chilowattora	Kilowatt-hour		Kilowatt-hour	ok
+Fonti di energia	Tonnellata equivalente di petrolio	Tonne of oil equivalent	Tonnellata equivalente di petrolio	Tonne of oil equivalent	ok
+Fonti di energia	British thermal unit	British thermal unit	British thermal unit	British thermal unit	ok
+Fonti di energia	Barile equivalente di petrolio	Barrel of oil equivalent	Barile equivalente di petrolio	Barrel of oil equivalent	ok
+Fonti di energia	Bilanci:	Balances			ok
+Fonti di energia	Ritorno energetico	Energy return on investment	Ritorno energetico sull'investimento energetico	Energy return on investment	ok
+Fonti di energia	Consumo mondiale di energia	World energy supply and consumption	Consumo di energia nel mondo	World energy supply and consumption	ok
+Fonti di energia	Transizione energetica	Energy transition	Transizione energetica	Energy transition	ok
+Fonti di energia	Densità di potenza superficiale	Surface power density	Potenza specifica	Surface power density	ok
+Fonti di energia	Scala di Kardašëv	Kardashev scale	Scala di Kardašëv	Kardashev scale	ok
+Cogenerazione	Forme:	Forms			ok
+Cogenerazione	Microcogenerazione	Micro combined heat and power	Microcogenerazione	Micro combined heat and power	ok
+Cogenerazione	Teleriscaldamento	District heating	Teleriscaldamento	District heating	ok
+Cogenerazione	Teleraffrescamento	District cooling		District cooling	ok
+Cogenerazione	Trigenerazione	Trigeneration	Cogenerazione	Cogeneration	ok
+Cogenerazione	Macchine:	Machines			ok
+Cogenerazione	Motore Stirling	Stirling engine	Motore Stirling	Stirling engine	ok
+Cogenerazione	Motore a gas	Gas engine		Gas engine	ok
+Cogenerazione	Ciclo Rankine organico	Organic Rankine cycle	Organic Rankine Cycle	Organic Rankine cycle	ok
+Cogenerazione	Cella a combustibile	Fuel cell	Pila a combustibile	Fuel cell	ok
+Cogenerazione	Turbina a vapore	Steam turbine	Turbina a vapore	Steam turbine	ok
+Cogenerazione	Recupero di calore:	Heat recovery			ok
+Cogenerazione	Calore di scarto	Waste heat		Waste heat	ok
+Cogenerazione	Recuperatore di calore	Waste heat recovery unit		Waste heat recovery unit	ok
+Cogenerazione	Frigorifero ad assorbimento	Absorption refrigerator		Absorption refrigerator	ok
+Cogenerazione	Scambiatore di calore	Heat exchanger	Scambiatore di calore	Heat exchanger	ok

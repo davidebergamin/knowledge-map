@@ -5,23 +5,32 @@
 	Cemento armato	Reinforced concrete	Calcestruzzo armato	Reinforced concrete	ok
 	Acciaio strutturale	Structural steel	Acciaio strutturale	Structural steel	ok
 	Ingegneria sismica	Earthquake engineering	Ingegneria sismica	Earthquake engineering	ok
+	Strutture in muratura	Masonry structures	Muratura	Masonry	ok
+	Strutture in legno	Timber structures	Costruzione a graticcio	Timber framing	ok
+	Tensostrutture e gusci	Tensile and shell structures	Tensostruttura	Tensile structure	ok
+	Costruzioni tradizionali	Traditional construction	Architettura spontanea	Vernacular architecture	ok
 	Terreno:	Ground			ok
 	Geotecnica	Geotechnical engineering	Geotecnica	Geotechnical engineering	ok
 	Fondazioni	Foundations	Fondazione (edilizia)	Foundation (engineering)	ok
 	Gallerie	Tunnels	Galleria (ingegneria)	Tunnel	ok
 	Dighe	Dams	Diga	Dam	ok
+	Dighe famose	Famous dams			ok
+	Miniere	Mines	Estrazione mineraria	Mining	ok
 	Acqua:	Water			ok
 	Idraulica	Hydraulics	Idraulica	Hydraulics	ok
 	Acquedotti	Aqueducts	Acquedotto	Aqueduct (water supply)	ok
 	Fognature	Sewers	Fognatura	Sewerage	ok
 	Depurazione	Water treatment	Trattamento delle acque reflue	Wastewater treatment	ok
 	Opere marittime	Marine works		Coastal engineering	ok
+	Difesa dalle alluvioni	Flood control		Flood management	ok
 	Infrastrutture:	Infrastructure			ok
 	Strade	Roads	Strada	Road	ok
 	Ponti	Bridges	Ponte	Bridge	ok
 	Ferrovie	Railways	Trasporto ferroviario	Rail transport	ok
 	Aeroporti	Airports	Aeroporto	Airport	ok
 	Porti	Ports	Porto	Port	ok
+	Ponti storici	Historic bridges			ok
+	Grandi ponti moderni	Great modern bridges			ok
 	Cantiere:	Construction site			ok
 	Topografia	Surveying	Agrimensura	Surveying	ok
 	Progettazione	Design	Progettazione	Engineering design process	ok
@@ -29,6 +38,7 @@
 	Direzione dei lavori	Construction supervision		Construction management	ok
 	Materiali da costruzione	Building materials	Materiale da costruzione	Building material	ok
 	Gru e macchine	Cranes and machinery		Heavy equipment	ok
+	BIM	Building information modelling	Building Information Modeling	Building information modeling	ok
 	Edifici:	Buildings			ok
 	Isolamento termico	Thermal insulation	Isolante termico in edilizia	Building insulation	ok
 	Impianti	Building services		Building services engineering	ok
@@ -36,6 +46,9 @@
 	Manutenzione degli edifici	Building maintenance	Facility management	Facility management	ok
 	Tetti e pareti	Roofs and walls	Involucro edilizio	Building envelope	ok
 	Ascensori	Lifts	Ascensore	Elevator	ok
+	Edilizia prefabbricata	Prefabricated building	Prefabbricato	Prefabricated building	ok
+	Protezione antincendio	Fire protection		Fire protection	ok
+	Acustica edilizia	Building acoustics	Acustica architettonica	Architectural acoustics	ok
 Scienza delle costruzioni	Azioni interne:	Internal forces			ok
 Scienza delle costruzioni	Sforzo normale	Axial force		Stress resultants	ok
 Scienza delle costruzioni	Taglio	Shear force		Shear force	ok
@@ -280,6 +293,7 @@ Gallerie	Scudo	Tunnelling shield		Tunnelling shield	ok
 Gallerie	Nuovo metodo austriaco	New Austrian tunnelling method		New Austrian tunneling method	ok
 Gallerie	Galleria artificiale	Cut-and-cover tunnel	Galleria (ingegneria)	Tunnel	ok
 Gallerie	Tubo immerso	Immersed tube		Immersed tube	ok
+Gallerie	Tunnel sottomarino	Underwater tunnel	Tunnel sottomarino	Underwater tunnel	ok
 Gallerie	Sostegno:	Support			ok
 Gallerie	Centine	Steel ribs	Galleria (ingegneria)	Tunnel	ok
 Gallerie	Calcestruzzo proiettato	Shotcrete	Calcestruzzo proiettato	Shotcrete	ok
@@ -338,15 +352,6 @@ Dighe	Scala di risalita per pesci	Fish ladder		Fish ladder	ok
 Dighe	Deflusso minimo vitale	Environmental flow	Minimo deflusso vitale	Environmental flow	ok
 Dighe	Spostamento di popolazioni	Displacement of people		Development-induced displacement	ok
 Dighe	Rimozione delle dighe	Dam removal		Dam removal	ok
-Dighe	Opere famose:	Famous dams			ok
-Dighe	Sadd el-Kafara	Sadd el-Kafara		Sadd el-Kafara	ok
-Dighe	Diga di Hoover	Hoover Dam	Diga di Hoover	Hoover Dam	ok
-Dighe	Diga di Assuan	Aswan Dam	Diga di Assuan	Aswan High Dam	ok
-Dighe	Diga di Itaipú	Itaipu Dam	Diga di Itaipú	Itaipu Dam	ok
-Dighe	Diga delle Tre Gole	Three Gorges Dam	Diga delle Tre Gole	Three Gorges Dam	ok
-Dighe	Dujiangyan	Dujiangyan	Sistema di irrigazione del Dujiangyan	Dujiangyan	ok
-Dighe	Diga di Kariba	Kariba Dam	Diga di Kariba	Kariba Dam	ok
-Dighe	Diga della Grande Dixence	Grande Dixence Dam	Grande Dixence	Grande Dixence Dam	ok
 Idraulica	Idrostatica:	Hydrostatics			ok
 Idraulica	Pressione idrostatica	Hydrostatic pressure	Fluidostatica	Hydrostatics	ok
 Idraulica	Legge di Stevino	Stevin's law	Fluidostatica	Hydrostatics	ok
@@ -450,6 +455,7 @@ Fognature	Acque meteoriche	Stormwater		Stormwater	ok
 Fognature	Scarichi industriali	Industrial wastewater		Industrial wastewater treatment	ok
 Fognature	Fatberg	Fatberg		Fatberg	ok
 Fognature	Liquami fognari	Sewage		Sewage	ok
+Fognature	Ingegneria sanitaria	Sanitary engineering		Sanitary engineering	ok
 Fognature	Manutenzione:	Maintenance			ok
 Fognature	Videoispezione	Pipe inspection		Pipeline video inspection	ok
 Fognature	Relining	Relining	Cured in Place Pipe	Cured-in-place pipe	ok
@@ -557,6 +563,7 @@ Strade	Via urbana	Street	Strada urbana	Street	ok
 Strade	Tangenziale	Bypass	Circonvallazione	Ring road	ok
 Strade	Pista ciclabile	Cycle path		Bike path	ok
 Strade	Strada bianca	Gravel road		Gravel road	ok
+Strade	Strada rialzata	Causeway		Causeway	ok
 Strade	Intersezioni:	Junctions			ok
 Strade	Incrocio	Intersection	Intersezione a raso	Intersection (road)	ok
 Strade	Rotatoria	Roundabout	Rotatoria	Roundabout	ok
@@ -615,24 +622,6 @@ Ponti	Q'eswachaka	Queshuachaca		Queshuachaca	ok
 Ponti	Ponti di radici viventi	Living root bridges		Living root bridge	ok
 Ponti	Ponte coperto	Covered bridge	Ponte coperto	Covered bridge	ok
 Ponti	Ponte di barche	Pontoon bridge	Ponte di barche	Pontoon bridge	ok
-Ponti	Ponti famosi:	Famous bridges			ok
-Ponti	Ponte di Anji	Anji Bridge	Ponte di Zhaozhou	Anji Bridge	ok
-Ponti	Iron Bridge	The Iron Bridge	Iron Bridge	The Iron Bridge	ok
-Ponti	Ponte di Brooklyn	Brooklyn Bridge	Ponte di Brooklyn	Brooklyn Bridge	ok
-Ponti	Golden Gate Bridge	Golden Gate Bridge	Golden Gate Bridge	Golden Gate Bridge	ok
-Ponti	Ponte di Tacoma	Tacoma Narrows Bridge		Tacoma Narrows Bridge (1940)	ok
-Ponti	Ponte di Akashi Kaikyō	Akashi Kaikyo Bridge	Ponte dello stretto di Akashi	Akashi Kaikyo Bridge	ok
-Ponti	Viadotto di Millau	Millau Viaduct	Viadotto di Millau	Millau Viaduct	ok
-Ponti	Ponte Morandi	Morandi Bridge	Viadotto Polcevera	Ponte Morandi	ok
-Ponti	Altri ponti famosi:	Other famous bridges			ok
-Ponti	Ponte di Alcántara	Alcántara Bridge	Ponte di Alcántara	Alcántara Bridge	ok
-Ponti	Ponte di Rialto	Rialto Bridge	Ponte di Rialto	Rialto Bridge	ok
-Ponti	Ponte Carlo	Charles Bridge	Ponte Carlo	Charles Bridge	ok
-Ponti	Ponte di Mehmed Paša Sokolović	Mehmed Paša Bridge	Ponte di Mehmed Paša Sokolović	Mehmed Paša Sokolović Bridge	ok
-Ponti	Forth Bridge	Forth Bridge	Forth Bridge	Forth Bridge	ok
-Ponti	Tower Bridge	Tower Bridge	Tower Bridge	Tower Bridge	ok
-Ponti	Sydney Harbour Bridge	Sydney Harbour Bridge	Sydney Harbour Bridge	Sydney Harbour Bridge	ok
-Ponti	Ponte di Øresund	Øresund Bridge	Ponte di Øresund	Øresund Bridge	ok
 Ferrovie	Binario:	Track			ok
 Ferrovie	Rotaia	Rail		Rail profile	ok
 Ferrovie	Traversine	Sleepers	Traversa (ferrovia)	Railroad tie	ok
@@ -661,6 +650,7 @@ Ferrovie	Scalo di smistamento	Marshalling yard	Stazione di smistamento	Classific
 Ferrovie	Passaggio a livello	Level crossing	Passaggio a livello	Level crossing	ok
 Ferrovie	Deposito locomotive	Motive power depot	Deposito locomotive	Motive power depot	ok
 Ferrovie	Viadotto ferroviario	Railway viaduct	Viadotto	Viaduct	ok
+Ferrovie	Salto di montone	Flying junction		Flying junction	ok
 Ferrovie	Manutenzione:	Maintenance			ok
 Ferrovie	Rincalzatrice	Tamping machine	Rincalzatrice ferroviaria	Tamping machine	ok
 Ferrovie	Molatura delle rotaie	Rail grinding	Treno molatore	Railgrinder	ok
@@ -794,6 +784,7 @@ Topografia	Catena di Gunter	Gunter's chain	Catena di Gunter	Gunter's chain	ok
 Topografia	Ruota metrica	Surveyor's wheel	Odometro	Surveyor's wheel	ok
 Topografia	Inclinometro	Inclinometer	Clinometro	Inclinometer	ok
 Topografia	Tiltmetro	Tiltmeter		Tiltmeter	ok
+Topografia	Odometro	Odometer	Odometro (veicoli)	Odometer	ok
 Progettazione	Fasi:	Stages			ok
 Progettazione	Studio di fattibilità	Feasibility study	Studio di fattibilità	Feasibility study	ok
 Progettazione	Progetto preliminare	Preliminary design		Engineering design process	ok
@@ -832,6 +823,11 @@ Progettazione	Valutazione di impatto ambientale	Environmental impact assessment	
 Progettazione	Analisi costi-benefici	Cost–benefit analysis	Analisi costi-benefici	Cost–benefit analysis	ok
 Progettazione	Ciclo di vita	Life-cycle assessment	Analisi del ciclo di vita	Life-cycle assessment	ok
 Progettazione	Sostenibilità edilizia	Green building	Edificio ecosostenibile	Green building	ok
+Progettazione	Tipi di opera:	Types of structure			ok
+Progettazione	Edificio	Building	Edificio	Building	ok
+Progettazione	Infrastruttura	Infrastructure	Infrastruttura	Infrastructure	ok
+Progettazione	Opera pubblica	Public works	Opere pubbliche	Public works	ok
+Progettazione	Struttura non edilizia	Nonbuilding structure		List of non-building structure types	ok
 Sicurezza in cantiere	Pericoli:	Hazards			ok
 Sicurezza in cantiere	Caduta dall'alto	Fall from height	Caduta (incidente)	Falling (accident)	ok
 Sicurezza in cantiere	Seppellimento	Trench collapse	Trincea	Trench	ok
@@ -866,6 +862,10 @@ Sicurezza in cantiere	Coordinatore per la sicurezza	Safety coordinator		Construc
 Sicurezza in cantiere	Formazione dei lavoratori	Safety training	Salute e sicurezza sul lavoro	Occupational safety and health	ok
 Sicurezza in cantiere	Primo soccorso	First aid	Primo soccorso	First aid	ok
 Sicurezza in cantiere	Quasi incidente	Near miss		Near miss	ok
+Sicurezza in cantiere	Area di cantiere:	Construction site			ok
+Sicurezza in cantiere	Cantiere	Construction site	Cantiere	Construction site	ok
+Sicurezza in cantiere	Bagno chimico	Portable toilet		Portable toilet	ok
+Sicurezza in cantiere	Recinzione di cantiere	Temporary fencing	Transenna (trasporti)	Temporary fencing	ok
 Direzione dei lavori	Figure:	Roles			ok
 Direzione dei lavori	Committente	Client		Construction management	ok
 Direzione dei lavori	Direttore dei lavori	Works supervisor		Construction management	ok
@@ -925,6 +925,9 @@ Materiali da costruzione	Calcestruzzo romano	Roman concrete	Opera cementizia	Rom
 Materiali da costruzione	Calcestruzzo aerato autoclavato	Autoclaved aerated concrete	Calcestruzzo aerato autoclavato	Autoclaved aerated concrete	ok
 Materiali da costruzione	Calcestruzzo fibrorinforzato	Fibre-reinforced concrete	Calcestruzzo fibrorinforzato	Fiber-reinforced concrete	ok
 Materiali da costruzione	Calcestruzzo autocompattante	Self-compacting concrete	Calcestruzzo autocompattante	Self-consolidating concrete	ok
+Materiali da costruzione	Calcestruzzo rullato	Roller-compacted concrete		Roller-compacted concrete	ok
+Materiali da costruzione	Geopolimero	Geopolymer cement		Geopolymer cement	ok
+Materiali da costruzione	Calcestruzzo autoriparante	Self-healing concrete		Self-healing concrete	ok
 Materiali da costruzione	Legno e fibre:	Wood and fibres			ok
 Materiali da costruzione	Legno lamellare	Glued laminated timber	Legno lamellare	Glued laminated timber	ok
 Materiali da costruzione	X-Lam	Cross-laminated timber		Cross-laminated timber	ok
@@ -1042,6 +1045,7 @@ Impianti	Ipocausto	Hypocaust	Ipocausto	Hypocaust	ok
 Impianti	Ondol	Ondol	Ondol	Ondol	ok
 Impianti	Teleriscaldamento	District heating	Teleriscaldamento	District heating	ok
 Impianti	Termostato	Thermostat	Termostato	Thermostat	ok
+Impianti	Generatore di aria calda	Furnace		Furnace (central heating)	ok
 Impianti	Aria:	Air			ok
 Impianti	Ventilazione meccanica controllata	Mechanical ventilation	Aerazione	Ventilation (architecture)	ok
 Impianti	Climatizzatore	Air conditioner		Air conditioning	ok
@@ -1069,6 +1073,13 @@ Impianti	Gestione dell'edificio	Building management system		Building management 
 Impianti	Videocitofono	Video door-phone	Videocitofono	Video door-phone	ok
 Impianti	Impianto antintrusione	Burglar alarm	Antifurto	Security alarm	ok
 Impianti	Cablaggio strutturato	Structured cabling		Structured cabling	ok
+Impianti	Stufe e camini:	Stoves and fireplaces			ok
+Impianti	Stufa	Stove	Stufa	Stove	ok
+Impianti	Caminetto	Fireplace	Camino (edilizia)	Fireplace	ok
+Impianti	Stufa a legna	Wood-burning stove	Stufa a legna	Wood-burning stove	ok
+Impianti	Stufa a pellet	Pellet stove	Stufa a pellet	Pellet stove	ok
+Impianti	Stufa ad accumulo in muratura	Masonry heater	Stufa in maiolica	Masonry heater	ok
+Impianti	Kang	Kang bed-stove		Kang (heated platform)	ok
 Efficienza energetica	Bilancio dell'edificio:	Building energy balance			ok
 Efficienza energetica	Dispersioni termiche	Heat loss	Trasmissione del calore	Heat transfer	ok
 Efficienza energetica	Apporti solari	Solar gain		Solar gain	ok
@@ -1237,3 +1248,374 @@ Ascensori	Ascensore del Colosseo	Colosseum lifts	Ipogeo	Hypogeum	ok
 Ascensori	Ascensore di Santa Justa	Santa Justa Lift	Elevador de Santa Justa	Santa Justa Lift	ok
 Ascensori	Ascensore dell'Equitable Building	Equitable Building elevator		Equitable Life Building (Manhattan)	ok
 Ascensori	Ascensore spaziale	Space elevator	Ascensore spaziale	Space elevator	ok
+Strutture in muratura	Murature antiche:	Ancient masonry			ok
+Strutture in muratura	Muratura poligonale	Polygonal masonry	Opera poligonale	Polygonal masonry	ok
+Strutture in muratura	Muratura ciclopica	Cyclopean masonry	Mura poligonali	Cyclopean masonry	ok
+Strutture in muratura	Opera quadrata	Opus quadratum	Opera quadrata	Opus quadratum	ok
+Strutture in muratura	Opera incerta	Opus incertum	Opera incerta	Opus incertum	ok
+Strutture in muratura	Opera reticolata	Opus reticulatum	Opera reticolata	Opus reticulatum	ok
+Strutture in muratura	Opera laterizia	Opus latericium	Opera laterizia	Opus latericium	ok
+Strutture in muratura	Murature moderne:	Modern masonry			ok
+Strutture in muratura	Blocco di calcestruzzo	Concrete masonry unit		Concrete block	ok
+Strutture in muratura	Muratura armata	Reinforced masonry	Muratura	Masonry	ok
+Strutture in muratura	Muro a intercapedine	Cavity wall	Intercapedine	Cavity wall	ok
+Strutture in muratura	Pietra da taglio	Ashlar	Concio (architettura)	Ashlar	ok
+Strutture in muratura	Mattone forato	Hollow brick	Mattone	Brick	ok
+Strutture in muratura	Elementi resistenti:	Load-bearing elements			ok
+Strutture in muratura	Arco	Arch	Arco (architettura)	Arch	ok
+Strutture in muratura	Volta a crociera	Groin vault		Groin vault	ok
+Strutture in muratura	Cupola	Dome	Cupola	Dome	ok
+Strutture in muratura	Contrafforte	Buttress	Contrafforte	Buttress	ok
+Strutture in muratura	Arco rampante	Flying buttress	Arco rampante	Flying buttress	ok
+Strutture in muratura	Volta catalana	Catalan vault		Catalan vault	ok
+Strutture in muratura	Falsa cupola	Corbelling	Arco a mensola	Corbel arch	ok
+Strutture in muratura	Architrave	Lintel		Lintel	ok
+Strutture in muratura	Posa:	Laying			ok
+Strutture in muratura	Apparecchio murario	Brickwork	Apparecchiatura muraria	Brickwork	ok
+Strutture in muratura	Corso	Course		Course (architecture)	ok
+Strutture in muratura	Malta	Mortar	Malta (materiale)	Mortar (masonry)	ok
+Strutture in muratura	Stilatura dei giunti	Repointing		Repointing	ok
+Strutture in muratura	Centina	Centring	Centina	Centring	ok
+Strutture in legno	Sistemi costruttivi:	Building systems			ok
+Strutture in legno	Telaio leggero	Light-frame construction		Framing (construction)	ok
+Strutture in legno	Travi e pilastri in legno	Timber framing	Costruzione a graticcio	Timber framing	ok
+Strutture in legno	Pannelli X-Lam	Cross-laminated timber		Cross-laminated timber	ok
+Strutture in legno	Legno lamellare	Glued laminated timber	Legno lamellare	Glued laminated timber	ok
+Strutture in legno	Casa di tronchi	Log house	Blockhaus	Log house	ok
+Strutture in legno	Gridshell	Gridshell		Gridshell	ok
+Strutture in legno	Giunti:	Joints			ok
+Strutture in legno	Mortasa e tenone	Mortise and tenon	Tenone e mortasa	Mortise and tenon	ok
+Strutture in legno	Coda di rondine	Dovetail joint		Dovetail joint	ok
+Strutture in legno	Dougong	Dougong		Dougong	ok
+Strutture in legno	Incastro a mezzo legno	Half-lap joint	Calettatura	Lap joint	ok
+Strutture in legno	Piastra dentata	Truss connector plate		Truss connector plate	ok
+Strutture in legno	Carpenteria giapponese	Japanese carpentry		Japanese carpentry	ok
+Strutture in legno	Durata:	Durability			ok
+Strutture in legno	Preservazione del legno	Wood preservation		Wood preservation	ok
+Strutture in legno	Funghi del legno	Wood-decay fungus	Carie del legno	Wood-decay fungus	ok
+Strutture in legno	Termiti	Termite	Isoptera	Termite	ok
+Strutture in legno	Essiccazione del legno	Wood drying		Wood drying	ok
+Strutture in legno	Resistenza al fuoco	Fire-resistance rating	Resistenza al fuoco	Fire-resistance rating	ok
+Strutture in legno	Opere:	Works			ok
+Strutture in legno	Stavkirke	Stave church	Stavkirke	Stave church	ok
+Strutture in legno	Pagoda di Yingxian	Pagoda of Fogong Temple		Pagoda of Fogong Temple	ok
+Strutture in legno	Hōryū-ji	Hōryū-ji	Hōryū-ji	Hōryū-ji	ok
+Strutture in legno	Mjøstårnet	Mjøstårnet	Mjøstårnet	Mjøstårnet	ok
+Strutture in legno	Metropol Parasol	Metropol Parasol	Setas de Sevilla	Metropol Parasol	ok
+Strutture in legno	Grattacielo in legno	Plyscraper		Plyscraper	ok
+Tensostrutture e gusci	Strutture tese:	Tensile structures			ok
+Tensostrutture e gusci	Membrana tesa	Tensile membrane structure	Tensostruttura	Tensile structure	ok
+Tensostrutture e gusci	Tensegrità	Tensegrity	Tensegrità	Tensegrity	ok
+Tensostrutture e gusci	ETFE	ETFE	Etilene tetrafluoroetilene	ETFE	ok
+Tensostrutture e gusci	Fune d'acciaio	Wire rope	Fune	Wire rope	ok
+Tensostrutture e gusci	Vela ombreggiante	Shade sail		Shade sail	ok
+Tensostrutture e gusci	Strutture gonfiabili:	Inflatable structures			ok
+Tensostrutture e gusci	Gonfiabile	Inflatable		Inflatable	ok
+Tensostrutture e gusci	Struttura pressostatica	Air-supported structure		Air-supported structure	ok
+Tensostrutture e gusci	Edificio gonfiabile	Inflatable building		Inflatable building	ok
+Tensostrutture e gusci	Castello gonfiabile	Inflatable castle	Gioco gonfiabile	Inflatable castle	ok
+Tensostrutture e gusci	Diga gonfiabile	Rubber dam		Dam	ok
+Tensostrutture e gusci	Gusci e reticoli:	Shells and lattices			ok
+Tensostrutture e gusci	Guscio in calcestruzzo	Concrete shell		Concrete shell	ok
+Tensostrutture e gusci	Guscio sottile	Thin-shell structure	Guscio (struttura)	Thin-shell structure	ok
+Tensostrutture e gusci	Struttura a iperboloide	Hyperboloid structure	Struttura iperboloide	Hyperboloid structure	ok
+Tensostrutture e gusci	Struttura reticolare spaziale	Space frame	Struttura reticolare	Space frame	ok
+Tensostrutture e gusci	Cupola geodetica	Geodesic dome	Cupola geodetica	Geodesic dome	ok
+Tensostrutture e gusci	Opere:	Works			ok
+Tensostrutture e gusci	Torre Šuchov	Shukhov Tower	Torre Šuchov	Shukhov Tower	ok
+Tensostrutture e gusci	Stadio Olimpico di Monaco	Olympic Stadium, Munich	Stadio Olimpico (Monaco di Baviera)	Olympiastadion (Munich)	ok
+Tensostrutture e gusci	Millennium Dome	Millennium Dome	Millennium Dome	Millennium Dome	ok
+Tensostrutture e gusci	Eden Project	Eden Project	Eden Project	Eden Project	ok
+Tensostrutture e gusci	Khan Shatyr	Khan Shatyr	Khan Shatyr	Khan Shatyr Entertainment Center	ok
+Costruzioni tradizionali	Terra cruda:	Earth construction			ok
+Costruzioni tradizionali	Adobe	Adobe	Adobe (mattone)	Adobe	ok
+Costruzioni tradizionali	Pisé	Rammed earth	Pisé	Rammed earth	ok
+Costruzioni tradizionali	Canniccio e argilla	Wattle and daub	Torchis	Wattle and daub	ok
+Costruzioni tradizionali	Quincha	Quincha		Quincha	ok
+Costruzioni tradizionali	Tulou	Tulou	Yuan lou	Fujian tulou	ok
+Costruzioni tradizionali	Yaodong	Yaodong	Yaodong	Yaodong	ok
+Costruzioni tradizionali	Architettura sudano-saheliana	Sudano-Sahelian architecture	Architettura del Sahel	Sudano-Sahelian architecture	ok
+Costruzioni tradizionali	Pietra a secco:	Dry stone			ok
+Costruzioni tradizionali	Muro a secco	Dry stone wall	Muro a secco	Dry stone	ok
+Costruzioni tradizionali	Trullo	Trullo	Trullo	Trullo	ok
+Costruzioni tradizionali	Nuraghe	Nuraghe	Nuraghe	Nuraghe	ok
+Costruzioni tradizionali	Clochán	Clochán	Clochán	Clochán	ok
+Costruzioni tradizionali	Terrazzamento	Terrace	Terrazzamento	Terrace (earthworks)	ok
+Costruzioni tradizionali	Muratura inca	Inca architecture	Architettura inca	Inca architecture	ok
+Costruzioni tradizionali	Legno e fibre vegetali:	Wood and plant fibres			ok
+Costruzioni tradizionali	Casa su palafitte	Stilt house	Palafitta	Stilt house	ok
+Costruzioni tradizionali	Mudhif	Mudhif		Mudhif	ok
+Costruzioni tradizionali	Minka	Minka	Minka (architettura)	Minka	ok
+Costruzioni tradizionali	Bahay kubo	Bahay kubo		Bahay kubo	ok
+Costruzioni tradizionali	Tetto di paglia	Thatched roof	Tetto di paglia	Thatching	ok
+Costruzioni tradizionali	Tetto in zolle	Sod roof		Sod roof	ok
+Costruzioni tradizionali	Costruzione in bambù	Bamboo construction	Ingegneria del bambù	Bamboo construction	ok
+Costruzioni tradizionali	Ripari smontabili:	Portable shelters			ok
+Costruzioni tradizionali	Iurta	Yurt	Iurta	Yurt	ok
+Costruzioni tradizionali	Tipi	Tipi	Tipì	Tipi	ok
+Costruzioni tradizionali	Lavvu	Lavvu	Lavvu	Lavvu	ok
+Costruzioni tradizionali	Wigwam	Wigwam	Wigwam	Wigwam	ok
+Costruzioni tradizionali	Igloo	Igloo	Iglù	Igloo	ok
+Costruzioni tradizionali	Tenda beduina	Bedouin tent	Tenda (abitazione)	Tent	ok
+Dighe famose	Africa e Medio Oriente:	Africa and the Middle East			ok
+Dighe famose	Sadd el-Kafara	Sadd el-Kafara		Sadd el-Kafara	ok
+Dighe famose	Diga di Assuan	Aswan Dam	Diga di Assuan	Aswan High Dam	ok
+Dighe famose	Diga di Kariba	Kariba Dam	Diga di Kariba	Kariba Dam	ok
+Dighe famose	Diga di Akosombo	Akosombo Dam	Diga di Akosombo	Akosombo Dam	ok
+Dighe famose	Diga di Atatürk	Atatürk Dam	Diga di Atatürk	Atatürk Dam	ok
+Dighe famose	Diga di Tabqa	Euphrates Dam	Diga di Tabqa	Euphrates Dam	ok
+Dighe famose	Diga della Rinascita etiope	Grand Ethiopian Renaissance Dam	Grand Ethiopian Renaissance Dam	Grand Ethiopian Renaissance Dam	ok
+Dighe famose	Diga di Mosul	Mosul Dam	Diga di Mosul	Mosul Dam	ok
+Dighe famose	Asia orientale e meridionale:	East and South Asia			ok
+Dighe famose	Dujiangyan	Dujiangyan	Sistema di irrigazione del Dujiangyan	Dujiangyan	ok
+Dighe famose	Diga delle Tre Gole	Three Gorges Dam	Diga delle Tre Gole	Three Gorges Dam	ok
+Dighe famose	Diga di Mangla	Mangla Dam		Mangla Dam	ok
+Dighe famose	Diga di Tarbela	Tarbela Dam	Diga di Tarbela	Tarbela Dam	ok
+Dighe famose	Diga di Sup'ung	Sup'ung Dam		Sup'ung Dam	ok
+Dighe famose	Diga di Baihetan	Baihetan Dam		Baihetan Dam	ok
+Dighe famose	Kallanai	Kallanai Dam		Kallanai Dam	ok
+Dighe famose	Asia centrale e Russia:	Central Asia and Russia			ok
+Dighe famose	Diga di Nurek	Nurek Dam	Diga di Nurek	Nurek Dam	ok
+Dighe famose	Diga di Rogun	Rogun Dam	Diga di Rogun	Rogun Dam	ok
+Dighe famose	Diga di Inguri	Enguri Dam	Diga di Inguri	Enguri Dam	ok
+Dighe famose	Diga di Kokaral	Dike Kokaral	Kokaral	Dike Kokaral	ok
+Dighe famose	Diga di Bratsk	Bratsk Dam		Bratsk Hydroelectric Power Station	ok
+Dighe famose	Americhe:	The Americas			ok
+Dighe famose	Diga di Hoover	Hoover Dam	Diga di Hoover	Hoover Dam	ok
+Dighe famose	Diga di Itaipú	Itaipu Dam	Diga di Itaipú	Itaipu Dam	ok
+Dighe famose	Diga di Grand Coulee	Grand Coulee Dam	Diga Grand Coulee	Grand Coulee Dam	ok
+Dighe famose	Diga di New Croton	New Croton Dam		New Croton Dam	ok
+Dighe famose	Diga di Fort Peck	Fort Peck Dam	Fort Peck Dam	Fort Peck Dam	ok
+Dighe famose	Diga di Oroville	Oroville Dam	Diga di Oroville	Oroville Dam	ok
+Dighe famose	Diga di Guri	Guri Dam	Diga di Guri	Guri Dam	ok
+Dighe famose	Europa e Oceania:	Europe and Oceania			ok
+Dighe famose	Diga della Grande Dixence	Grande Dixence Dam	Grande Dixence	Grande Dixence Dam	ok
+Dighe famose	Diga del Vajont	Vajont Dam	Diga del Vajont	Vajont Dam	ok
+Dighe famose	Diga di Contra	Contra Dam	Diga di Contra	Contra Dam	ok
+Dighe famose	Diga di Möhne	Möhne Dam		Möhne Reservoir	ok
+Dighe famose	Diga di Gordon	Gordon Dam		Gordon Dam	ok
+Miniere	Metodi di coltivazione:	Mining methods			ok
+Miniere	Miniera a cielo aperto	Open-pit mining		Open-pit mining	ok
+Miniere	Miniera sotterranea	Underground mining		Underground hard-rock mining	ok
+Miniere	Camere e pilastri	Room and pillar mining		Room and pillar mining	ok
+Miniere	Coltivazione a fronte lunga	Longwall mining		Longwall mining	ok
+Miniere	Lisciviazione in situ	In situ leaching		In situ leach	ok
+Miniere	Abbattimento idraulico	Hydraulic mining		Hydraulic mining	ok
+Miniere	Miniere in acque profonde	Deep sea mining	Attività mineraria in acque profonde	Deep sea mining	ok
+Miniere	Cava	Quarry	Cava	Quarry	ok
+Miniere	Opere e macchine:	Workings and machines			ok
+Miniere	Pozzo minerario	Mine shaft		Shaft sinking	ok
+Miniere	Galleria di accesso	Adit	Galleria a giorno	Adit	ok
+Miniere	Castelletto di estrazione	Headframe		Headframe	ok
+Miniere	Ventilazione della miniera	Underground mine ventilation		Underground mine ventilation	ok
+Miniere	Escavatore a ruota di tazze	Bucket-wheel excavator		Bucket-wheel excavator	ok
+Miniere	Escavatore a benna trascinata	Dragline excavator		Dragline excavator	ok
+Miniere	Autocarro da miniera	Haul truck		Haul truck	ok
+Miniere	Ferrovia mineraria	Mine railway		Mine railway	ok
+Miniere	Pericoli e danni:	Hazards and damage			ok
+Miniere	Grisù	Firedamp	Grisù	Firedamp	ok
+Miniere	Esplosione di polveri	Dust explosion	Esplosione di polveri	Dust explosion	ok
+Miniere	Incidente minerario	Mining accident		Mining accident	ok
+Miniere	Drenaggio acido	Acid mine drainage		Acid mine drainage	ok
+Miniere	Bacino di sterili	Tailings dam		Tailings dam	ok
+Miniere	Disastro di Brumadinho	Brumadinho dam disaster	Disastro ambientale di Brumadinho	Brumadinho dam disaster	ok
+Miniere	Subsidenza	Subsidence		Subsidence	ok
+Miniere	Storia e lavoro:	History and labour			ok
+Miniere	Las Médulas	Las Médulas	Las Médulas	Las Médulas	ok
+Miniere	Cerro Rico	Cerro Rico	Cerro Rico	Cerro Rico	ok
+Miniere	De re metallica	De re metallica	De re metallica	De re metallica	ok
+Miniere	Miniera artigianale	Artisanal mining		Artisanal mining	ok
+Miniere	Minerali insanguinati	Conflict minerals		Resource war	ok
+Difesa dalle alluvioni	Opere:	Works			ok
+Difesa dalle alluvioni	Argine	Levee	Argine	Levee	ok
+Difesa dalle alluvioni	Vasca di laminazione	Detention basin	Bacino di espansione	Detention basin	ok
+Difesa dalle alluvioni	Canale scolmatore	Flood bypass		Flood bypass	ok
+Difesa dalle alluvioni	Barriera mobile	Flood barrier		Flood barrier	ok
+Difesa dalle alluvioni	Briglia	Check dam		Check dam	ok
+Difesa dalle alluvioni	Sacchi di sabbia	Sandbag	Sacco di sabbia	Sandbag	ok
+Difesa dalle alluvioni	Golena	Floodplain	Golena	Floodplain	ok
+Difesa dalle alluvioni	Paesi Bassi:	Netherlands			ok
+Difesa dalle alluvioni	Difesa idraulica dei Paesi Bassi	Flood control in the Netherlands		Flood control in the Netherlands	ok
+Difesa dalle alluvioni	Polder	Polder	Polder	Polder	ok
+Difesa dalle alluvioni	Afsluitdijk	Afsluitdijk	Afsluitdijk	Afsluitdijk	ok
+Difesa dalle alluvioni	Maeslantkering	Maeslantkering	Maeslantkering	Maeslantkering	ok
+Difesa dalle alluvioni	Enti olandesi delle acque	Dutch water boards		Water board (Netherlands)	ok
+Difesa dalle alluvioni	Mulini di Kinderdijk	Kinderdijk windmills	Kinderdijk	Kinderdijk	ok
+Difesa dalle alluvioni	Alluvione del 1953	North Sea flood of 1953	Inondazione causata dal Mare del Nord nel 1953	North Sea flood of 1953	ok
+Difesa dalle alluvioni	Previsione:	Forecasting			ok
+Difesa dalle alluvioni	Tempo di ritorno	Return period	Tempo di ritorno	Return period	ok
+Difesa dalle alluvioni	Piena centenaria	100-year flood		100-year flood	ok
+Difesa dalle alluvioni	Idrogramma	Hydrograph	Idrogramma	Hydrograph	ok
+Difesa dalle alluvioni	Previsione delle piene	Flood forecasting		Flood forecasting	ok
+Difesa dalle alluvioni	Mappa del rischio alluvionale	Flood risk map		Flood risk assessment	ok
+Difesa dalle alluvioni	Città e pioggia:	Cities and rain			ok
+Difesa dalle alluvioni	Città spugna	Sponge city		Sponge city	ok
+Difesa dalle alluvioni	Pavimentazione permeabile	Permeable paving		Permeable paving	ok
+Difesa dalle alluvioni	Giardino pluviale	Rain garden	Giardino di pioggia	Rain garden	ok
+Difesa dalle alluvioni	Trincea drenante	Bioswale		Bioswale	ok
+Difesa dalle alluvioni	Serbatoio sotterraneo di Tokyo	Tokyo flood tunnels	G-Cans	Metropolitan Area Outer Underground Discharge Channel	ok
+Ponti storici	Antichi:	Ancient			ok
+Ponti storici	Ponte di Alcántara	Alcántara Bridge	Ponte di Alcántara	Alcántara Bridge	ok
+Ponti storici	Ponte di Traiano	Trajan's Bridge	Ponte di Traiano	Trajan's Bridge	ok
+Ponti storici	Ponte Sant'Angelo	Ponte Sant'Angelo	Ponte Sant'Angelo	Ponte Sant'Angelo	ok
+Ponti storici	Ponte Milvio	Ponte Milvio	Ponte Milvio	Ponte Milvio	ok
+Ponti storici	Ponte di Arkadiko	Arkadiko bridge	Ponte di Kazarma	Arkadiko Bridge	ok
+Ponti storici	Ponte di Anji	Anji Bridge	Ponte di Zhaozhou	Anji Bridge	ok
+Ponti storici	Medievali:	Medieval			ok
+Ponti storici	Ponte Carlo	Charles Bridge	Ponte Carlo	Charles Bridge	ok
+Ponti storici	Kapellbrücke	Kapellbrücke	Kapellbrücke	Kapellbrücke	ok
+Ponti storici	Ponte Vecchio	Ponte Vecchio	Ponte Vecchio	Ponte Vecchio	ok
+Ponti storici	Ponte di Avignone	Pont Saint-Bénézet	Ponte di Avignone	Pont Saint-Bénézet	ok
+Ponti storici	Ponte di Marco Polo	Marco Polo Bridge	Ponte di Marco Polo	Marco Polo Bridge	ok
+Ponti storici	Dal Cinquecento al Settecento:	16th to 18th century			ok
+Ponti storici	Ponte di Rialto	Rialto Bridge	Ponte di Rialto	Rialto Bridge	ok
+Ponti storici	Ponte dei Sospiri	Bridge of Sighs	Ponte dei Sospiri	Bridge of Sighs	ok
+Ponti storici	Pont Neuf	Pont Neuf	Pont Neuf (Parigi)	Pont Neuf	ok
+Ponti storici	Ponte di Mehmed Paša Sokolović	Mehmed Paša Bridge	Ponte di Mehmed Paša Sokolović	Mehmed Paša Sokolović Bridge	ok
+Ponti storici	Stari Most	Stari Most	Stari Most	Stari Most	ok
+Ponti storici	Si-o-se-pol	Si-o-se-pol	Si-o-se Pol	Si-o-se-pol	ok
+Ponti storici	Ponte Khaju	Khaju Bridge	Ponte Khaju	Khaju Bridge	ok
+Ponti storici	Iron Bridge	The Iron Bridge	Iron Bridge	The Iron Bridge	ok
+Ponti storici	Ottocento:	19th century			ok
+Ponti storici	Ponte di Menai	Menai Suspension Bridge	Ponte sospeso sul Menai	Menai Suspension Bridge	ok
+Ponti storici	Ponte Britannia	Britannia Bridge	Ponte Britannia	Britannia Bridge	ok
+Ponti storici	Ponte di Brooklyn	Brooklyn Bridge	Ponte di Brooklyn	Brooklyn Bridge	ok
+Ponti storici	Forth Bridge	Forth Bridge	Forth Bridge	Forth Bridge	ok
+Ponti storici	Tower Bridge	Tower Bridge	Tower Bridge	Tower Bridge	ok
+Ponti storici	Ponte Alessandro III	Pont Alexandre III	Ponte Alessandro III	Pont Alexandre III	ok
+Ponti storici	Viadotto di Garabit	Garabit viaduct	Viadotto di Garabit	Garabit viaduct	ok
+Grandi ponti moderni	Ponti sospesi americani:	American suspension bridges			ok
+Grandi ponti moderni	Golden Gate Bridge	Golden Gate Bridge	Golden Gate Bridge	Golden Gate Bridge	ok
+Grandi ponti moderni	Ponte di Tacoma	Tacoma Narrows Bridge		Tacoma Narrows Bridge (1940)	ok
+Grandi ponti moderni	Bay Bridge	San Francisco–Oakland Bay Bridge	Bay Bridge	San Francisco–Oakland Bay Bridge	ok
+Grandi ponti moderni	Ponte George Washington	George Washington Bridge	Ponte George Washington	George Washington Bridge	ok
+Grandi ponti moderni	Ponte di Manhattan	Manhattan Bridge	Ponte di Manhattan	Manhattan Bridge	ok
+Grandi ponti moderni	Ponte di Verrazzano	Verrazzano–Narrows Bridge	Ponte di Verrazzano	Verrazzano–Narrows Bridge	ok
+Grandi ponti moderni	Mackinac Bridge	Mackinac Bridge	Mackinac Bridge	Mackinac Bridge	ok
+Grandi ponti moderni	Altri ponti americani:	Other American bridges			ok
+Grandi ponti moderni	Ponte Astoria-Megler	Astoria–Megler Bridge	Ponte Astoria-Megler	Astoria–Megler Bridge	ok
+Grandi ponti moderni	Confederation Bridge	Confederation Bridge	Confederation Bridge	Confederation Bridge	ok
+Grandi ponti moderni	Ponte delle Americhe	Bridge of the Americas	Ponte delle Americhe	Bridge of the Americas	ok
+Grandi ponti moderni	Ponte-tunnel della baia di Chesapeake	Chesapeake Bay Bridge–Tunnel		Chesapeake Bay Bridge–Tunnel	ok
+Grandi ponti moderni	Rainbow Bridge del Niagara	Rainbow Bridge	Rainbow Bridge (Niagara Falls)	Rainbow Bridge (Niagara Falls)	ok
+Grandi ponti moderni	Europa:	Europe			ok
+Grandi ponti moderni	Viadotto di Millau	Millau Viaduct	Viadotto di Millau	Millau Viaduct	ok
+Grandi ponti moderni	Ponte Morandi	Morandi Bridge	Viadotto Polcevera	Ponte Morandi	ok
+Grandi ponti moderni	Ponte di Øresund	Øresund Bridge	Ponte di Øresund	Øresund Bridge	ok
+Grandi ponti moderni	Ponte del Grande Belt	Great Belt Bridge	Storebæltsforbindelsen	Great Belt Bridge	ok
+Grandi ponti moderni	Ponte Vasco da Gama	Vasco da Gama Bridge	Ponte Vasco da Gama	Vasco da Gama Bridge	ok
+Grandi ponti moderni	Humber Bridge	Humber Bridge	Humber Bridge	Humber Bridge	ok
+Grandi ponti moderni	Gateshead Millennium Bridge	Gateshead Millennium Bridge	Gateshead Millennium Bridge	Gateshead Millennium Bridge	ok
+Grandi ponti moderni	London Bridge	London Bridge	London Bridge	London Bridge	ok
+Grandi ponti moderni	Turchia e Medio Oriente:	Turkey and the Middle East			ok
+Grandi ponti moderni	Ponte sul Bosforo	Bosphorus Bridge	Ponte dei Martiri del 15 luglio	Bosphorus Bridge	ok
+Grandi ponti moderni	Ponte dei Dardanelli	1915 Çanakkale Bridge	Ponte dei Dardanelli	1915 Çanakkale Bridge	ok
+Grandi ponti moderni	Ponte Yavuz Sultan Selim	Yavuz Sultan Selim Bridge	Ponte Yavuz Sultan Selim	Yavuz Sultan Selim Bridge	ok
+Grandi ponti moderni	Ponte El Ferdan	El Ferdan Railway Bridge	Ponte El Ferdan	El Ferdan Railway Bridge	ok
+Grandi ponti moderni	Ponte Re Fahd	King Fahd Causeway	Ponte Re Fahd	King Fahd Causeway	ok
+Grandi ponti moderni	Cina e Corea:	China and Korea			ok
+Grandi ponti moderni	Ponte Hong Kong-Zhuhai-Macao	Hong Kong–Zhuhai–Macau Bridge	Ponte Hong Kong-Zhuhai-Macao	Hong Kong–Zhuhai–Macau Bridge	ok
+Grandi ponti moderni	Viadotto Danyang-Kunshan	Danyang–Kunshan Grand Bridge	Viadotto Danyang-Kunshan	Danyang–Kunshan Grand Bridge	ok
+Grandi ponti moderni	Ponte della Baia di Qingdao	Qingdao Jiaozhou Bay Bridge	Ponte della Baia di Qingdao	Qingdao Jiaozhou Bay Bridge	ok
+Grandi ponti moderni	Ponte Banpo	Banpo Bridge		Banpo Bridge	ok
+Grandi ponti moderni	Ponte Duge	Duge Bridge	Ponte del Beipanjiang	Duge Bridge	ok
+Grandi ponti moderni	Giappone:	Japan			ok
+Grandi ponti moderni	Ponte di Akashi Kaikyō	Akashi Kaikyo Bridge	Ponte dello stretto di Akashi	Akashi Kaikyo Bridge	ok
+Grandi ponti moderni	Grande ponte di Seto	Great Seto Bridge	Grande ponte di Seto	Great Seto Bridge	ok
+Grandi ponti moderni	Rainbow Bridge di Tokyo	Rainbow Bridge	Rainbow Bridge	Rainbow Bridge (Tokyo)	ok
+Grandi ponti moderni	Aqua-Line della baia di Tokyo	Tokyo Bay Aqua-Line	Aqua-Line Baia di Tokyo	Tokyo Bay Aqua-Line	ok
+Grandi ponti moderni	Oceania:	Oceania			ok
+Grandi ponti moderni	Sydney Harbour Bridge	Sydney Harbour Bridge	Sydney Harbour Bridge	Sydney Harbour Bridge	ok
+Grandi ponti moderni	Ponte del Porto di Auckland	Auckland Harbour Bridge	Ponte del Porto di Auckland	Auckland Harbour Bridge	ok
+Grandi ponti moderni	Gladesville Bridge	Gladesville Bridge		Gladesville Bridge	ok
+BIM	Modello:	Model			ok
+BIM	Formato IFC	Industry Foundation Classes		Industry Foundation Classes	ok
+BIM	COBie	COBie		COBie	ok
+BIM	Gemello digitale	Digital twin	Gemello digitale	Digital twin	ok
+BIM	Modello 3D di città	3D city model		3D city model	ok
+BIM	CityGML	CityGML		CityGML	ok
+BIM	Usi:	Uses			ok
+BIM	Rilevamento delle interferenze	Clash detection		Building information modeling	ok
+BIM	BIM 4D per i tempi	4D BIM		4D BIM	ok
+BIM	BIM 5D per i costi	5D BIM		5D BIM	ok
+BIM	BIM 6D per l'esercizio	6D BIM		6D BIM	ok
+BIM	Programmi e norme:	Software and standards			ok
+BIM	Revit	Autodesk Revit	Revit	Autodesk Revit	ok
+BIM	Archicad	Archicad	ArchiCAD	Archicad	ok
+BIM	Tekla Structures	Tekla Structures		Tekla Structures	ok
+BIM	buildingSMART	BuildingSMART		BuildingSMART	ok
+BIM	ISO 19650	ISO 19650		ISO 19650	ok
+BIM	Cantiere digitale:	Digital construction site			ok
+BIM	Stampa 3D in edilizia	Construction 3D printing		Construction 3D printing	ok
+BIM	Scansione 3D	3D scanning		3D scanning	ok
+BIM	Realtà aumentata	Augmented reality	Realtà aumentata	Augmented reality	ok
+BIM	Costruzione snella	Lean construction	Costruzione lean	Lean construction	ok
+BIM	Guida automatica delle macchine	Machine guidance		Machine guidance	ok
+Edilizia prefabbricata	Sistemi:	Systems			ok
+Edilizia prefabbricata	Calcestruzzo prefabbricato	Precast concrete		Precast concrete	ok
+Edilizia prefabbricata	Edificio modulare	Modular building		Modular building	ok
+Edilizia prefabbricata	Tilt-up	Tilt up		Tilt up	ok
+Edilizia prefabbricata	Solaio alveolare	Hollow-core slab		Hollow-core slab	ok
+Edilizia prefabbricata	Pannello SIP	Structural insulated panel		Structural insulated panel	ok
+Edilizia prefabbricata	Edilizia a grandi pannelli	Large panel system building	Plattenbau	Large-panel-system building	ok
+Edilizia prefabbricata	Esempi storici:	Historic examples			ok
+Edilizia prefabbricata	Crystal Palace	The Crystal Palace	Crystal Palace (palazzo)	The Crystal Palace	ok
+Edilizia prefabbricata	Case per corrispondenza Sears	Sears Modern Homes		Sears Modern Homes	ok
+Edilizia prefabbricata	Baracca Nissen	Nissen hut	Capanno Nissen	Nissen hut	ok
+Edilizia prefabbricata	Plattenbau	Plattenbau	Plattenbau	Large-panel-system building	ok
+Edilizia prefabbricata	Chruščëvka	Khrushchyovka	Chruščëvka	Khrushchevka	ok
+Edilizia prefabbricata	Torre Nakagin	Nakagin Capsule Tower	Nakagin Capsule Tower	Nakagin Capsule Tower	ok
+Edilizia prefabbricata	Habitat 67	Habitat 67	Habitat 67	Habitat 67	ok
+Edilizia prefabbricata	Unità trasportabili:	Transportable units			ok
+Edilizia prefabbricata	Casa prefabbricata	Prefabricated home		Prefabricated home	ok
+Edilizia prefabbricata	Casa container	Shipping container architecture		Shipping container architecture	ok
+Edilizia prefabbricata	Casa mobile	Mobile home	Casa mobile	Mobile home	ok
+Edilizia prefabbricata	Monoblocco da cantiere	Portable building		Portable building	ok
+Protezione antincendio	Incendio:	Fire			ok
+Protezione antincendio	Triangolo del fuoco	Fire triangle	Triangolo del fuoco	Fire triangle	ok
+Protezione antincendio	Classi di fuoco	Fire class		Fire classification	ok
+Protezione antincendio	Flashover	Flashover	Flashover	Flashover	ok
+Protezione antincendio	Backdraft	Backdraft	Backdraft	Backdraft	ok
+Protezione antincendio	Carico d'incendio	Fire loading		Fire loading	ok
+Protezione antincendio	Protezione passiva:	Passive protection			ok
+Protezione antincendio	Compartimentazione	Compartmentalization		Firewall (construction)	ok
+Protezione antincendio	Resistenza al fuoco	Fire-resistance rating	Resistenza al fuoco	Fire-resistance rating	ok
+Protezione antincendio	Muro tagliafuoco	Firewall		Firewall (construction)	ok
+Protezione antincendio	Porta tagliafuoco	Fire door	Porta tagliafuoco	Fire door	ok
+Protezione antincendio	Vernice intumescente	Intumescent paint		Intumescent	ok
+Protezione antincendio	Protezione attiva:	Active protection			ok
+Protezione antincendio	Sprinkler	Fire sprinkler		Fire sprinkler	ok
+Protezione antincendio	Rivelatore di fumo	Smoke detector	Impianto di rivelamento incendi	Smoke detector	ok
+Protezione antincendio	Estintore	Fire extinguisher	Estintore	Fire extinguisher	ok
+Protezione antincendio	Spegnimento a gas	Gaseous fire suppression		Gaseous fire suppression	ok
+Protezione antincendio	Idrante	Fire hydrant	Idrante	Fire hydrant	ok
+Protezione antincendio	Colonna secca	Dry riser		Dry riser	ok
+Protezione antincendio	Esodo:	Evacuation			ok
+Protezione antincendio	Uscita di emergenza	Emergency exit	Uscita di sicurezza	Emergency exit	ok
+Protezione antincendio	Scala antincendio	Fire escape	Scala antincendio	Fire escape	ok
+Protezione antincendio	Maniglione antipanico	Crash bar	Maniglione antipanico	Crash bar	ok
+Protezione antincendio	Illuminazione di emergenza	Emergency light	Lampada di emergenza	Emergency light	ok
+Protezione antincendio	Evacuazione	Emergency evacuation		Emergency evacuation	ok
+Protezione antincendio	Incendi famosi:	Famous fires			ok
+Protezione antincendio	Grande incendio di Londra	Great Fire of London	Grande incendio di Londra	Great Fire of London	ok
+Protezione antincendio	Incendio della Triangle	Triangle Shirtwaist Factory fire	Incendio della fabbrica Triangle	Triangle Shirtwaist Factory fire	ok
+Protezione antincendio	Incendio del teatro Iroquois	Iroquois Theatre fire	Incendio del teatro Iroquois	Iroquois Theatre fire	ok
+Protezione antincendio	Incendio della Grenfell Tower	Grenfell Tower fire	Incendio della Grenfell Tower	Grenfell Tower fire	ok
+Acustica edilizia	Isolamento:	Sound insulation			ok
+Acustica edilizia	Isolamento acustico	Soundproofing	Isolamento acustico	Soundproofing	ok
+Acustica edilizia	Potere fonoisolante	Sound reduction index		Sound reduction index	ok
+Acustica edilizia	Classe di trasmissione sonora	Sound transmission class		Sound transmission class	ok
+Acustica edilizia	Pavimento galleggiante	Floating floor		Floating floor	ok
+Acustica edilizia	Doppi vetri	Insulated glazing	Vetro camera	Insulated glazing	ok
+Acustica edilizia	Sale:	Rooms			ok
+Acustica edilizia	Riverbero	Reverberation	Riverbero	Reverberation	ok
+Acustica edilizia	Assorbimento acustico	Sound absorption	Assorbimento acustico	Absorption (acoustics)	ok
+Acustica edilizia	Diffusione acustica	Sound diffusion		Diffusion (acoustics)	ok
+Acustica edilizia	Eco	Echo	Eco	Echo	ok
+Acustica edilizia	Galleria dei sussurri	Whispering gallery	Camera a sussurro	Whispering gallery	ok
+Acustica edilizia	Misure e norme:	Measurement and rules			ok
+Acustica edilizia	Decibel	Decibel	Decibel	Decibel	ok
+Acustica edilizia	Fonometro	Sound level meter	Fonometro	Sound level meter	ok
+Acustica edilizia	Camera anecoica	Anechoic chamber	Camera anecoica	Anechoic chamber	ok
+Acustica edilizia	Camera riverberante	Reverberation room		Reverberation room	ok
+Acustica edilizia	Norme sul rumore	Noise regulation		Noise regulation	ok

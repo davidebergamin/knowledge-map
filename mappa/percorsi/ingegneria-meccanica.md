@@ -9,6 +9,8 @@ Statica: Fisica/Leggi di Newton
 Disegno tecnico: Matematica/Geometria euclidea
 Trasmissione del calore: Fisica/Temperatura e calore
 Motore a vapore: Fisica/Principi della termodinamica
+Apparecchi di sollevamento: Macchine semplici
+Collegamenti meccanici
 
 ## Intermedio
 Dinamica delle macchine: Statica, Fisica/Moto rotatorio
@@ -26,6 +28,11 @@ Saldatura: Materiali/Metallurgia
 Fusione dei metalli: Materiali/Metallurgia
 Pompe: Fluidodinamica
 Motore a combustione interna: Dinamica delle macchine, Fisica/Principi della termodinamica
+Oleodinamica e pneumatica: Pompe, Molle e valvole
+Caldaie: Trasmissione del calore
+Deformazione plastica: Materiali/Metallurgia
+Stampaggio delle plastiche: Materiali/Termoplastici
+Rettifica e finitura: Fresatura
 
 ## Avanzato
 Vibrazioni meccaniche: Dinamica delle macchine, Matematica/Equazioni differenziali
@@ -37,3 +44,4 @@ Pompe di calore: Refrigerazione
 Climatizzazione: Refrigerazione
 Stampa 3D: CAD
 Robotica industriale: Trasmissioni, Dinamica delle macchine, Scienza dei sistemi/Controlli automatici
+Micromeccanica: Fresatura

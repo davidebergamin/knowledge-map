@@ -33,7 +33,7 @@ Storia e immaginario: Automa, Cavaliere meccanico di Leonardo, Karakuri ningyō,
 
 ## Robot mobili
 Su ruote e cingoli: Guida differenziale, Ruota omnidirezionale, Ruota Mecanum, Sterzo di Ackermann, Cingoli, Vincoli anolonomi
-Su zampe: Robot quadrupede, Robot esapode, BigDog, Generatore centrale di ritmo, Andature
+Su zampe: Robot quadrupede, Robot esapode, BigDog, Generatore centrale di ritmo, Andature, Meccanismo a zampe, Meccanismo di Jansen, Meccanismo di Klann
 In acqua e in aria: Drone, Veicolo sottomarino autonomo, Veicolo filoguidato, Aliante sottomarino, Ornitottero
 Altre forme: Robot serpente, Robot sferico, Robot modulare, Sciame di robot, Microrobot
 Impieghi: Robot domestico, Robot aspirapolvere, Robot tagliaerba, Robot di soccorso, Veicolo a guida automatica, Robot agricolo
@@ -72,7 +72,7 @@ Apprendimento: Rilevamento della presa, Apprendimento per rinforzo, Modelli visi
 Hardware: Controllore logico programmabile, Moduli di ingresso e uscita, Relè, Relè di sicurezza, PC industriale
 Funzionamento: Ciclo di scansione, Temporizzatori, Contatori, Sistema in tempo reale, Watchdog
 Linguaggi: IEC 61131-3, Ladder, Blocchi funzionali, Testo strutturato, Lista istruzioni, Diagramma funzionale sequenziale
-Comunicazione: Bus di campo, Modbus, PROFIBUS, PROFINET, EtherCAT, OPC UA, CAN bus
+Comunicazione: Bus di campo, Modbus, PROFIBUS, PROFINET, EtherCAT, OPC UA, CAN bus, IO-Link
 Sistemi di controllo: SCADA, Sistema di controllo distribuito, Interfaccia uomo-macchina, Regolatore PID, Controllo numerico
 Sicurezza informatica: Stuxnet, Sicurezza dei sistemi industriali, Segmentazione della rete, Isolamento fisico
 
@@ -86,7 +86,7 @@ Lavoro: Lavoro ripetitivo, Alienazione, Lavoro a turni, Sindacato, Rotazione del
 
 ## Fabbrica digitale
 Idea: Industria 4.0, Sistema ciberfisico, Gemello digitale, Fabbrica a luci spente, Industria 5.0
-Progetto e produzione: CAD, CAM, Controllo numerico, Produzione additiva, Simulazione a eventi discreti, Messa in servizio virtuale
+Progetto e produzione: CAD, CAM, Controllo numerico, Produzione additiva, Simulazione a eventi discreti, Messa in servizio virtuale, Progettazione generativa
 Software gestionali: MES, ERP, Ciclo di vita del prodotto, Pianificazione avanzata
 Dati e reti: Internet delle cose industriale, Edge computing, Reti 5G private, Big data, Sensori intelligenti
 Persone e macchine: Realtà aumentata, Assistente digitale dell'operatore, Apprendimento automatico, Ispezione visiva automatica, Disoccupazione tecnologica
@@ -111,7 +111,7 @@ Statistica: Controllo statistico di processo, Carta di controllo, Capacità di p
 Sette strumenti: Diagramma di Ishikawa, Diagramma di Pareto, Istogramma, Foglio di raccolta dati, Diagramma di dispersione, Diagramma di flusso, Stratificazione
 Metodi: Sei Sigma, Gestione della qualità totale, Metodi Taguchi, Quality Function Deployment, Circolo di qualità, Ciclo di Deming
 Ispezione: Metrologia, Macchina di misura a coordinate, Tolleranza, Controlli non distruttivi, Calibro
-Norme: ISO 9001, Certificazione, Audit di qualità, Marcatura CE, Tracciabilità, Richiamo di prodotto
+Norme: ISO 9001, Certificazione, Audit di qualità, Marcatura CE, Tracciabilità, Richiamo di prodotto, Ente di normazione
 
 ## Ergonomia
 Ergonomia fisica: Antropometria, Biomeccanica, Postura, Movimentazione manuale dei carichi, Posto di lavoro al computer, Lavoro in piedi
@@ -165,7 +165,7 @@ Tecniche additive: Modellazione a deposizione fusa, Stereolitografia, Sinterizza
 Altre lavorazioni: Fresatura CNC, Taglio laser, Taglio a getto d'acqua, Stampi in silicone, Termoformatura, Modellazione in argilla
 Elettronica: Breadboard, Arduino, Raspberry Pi, Circuito stampato, Saldatura a stagno
 Metodo: Design thinking, Progettazione iterativa, Test con gli utenti, Ingegneria inversa, Livello di maturità tecnologica
-Luoghi: Fab lab, Hackerspace, Cultura maker, Skunk Works, Hardware libero
+Luoghi: Fab lab, Hackerspace, Cultura maker, Skunk Works, Hardware libero, Repair café
 
 ## Brevetti
 Requisiti: Novità, Attività inventiva, Applicazione industriale, Stato della tecnica, Materia brevettabile
@@ -180,8 +180,8 @@ Preistoria e antichità: Industria litica, Controllo del fuoco, Ruota, Metallurg
 Asia e mondo islamico: Quattro grandi invenzioni, Carta, Bussola, Polvere da sparo, Congegni dei Banū Mūsā, Qanat, Acciaio wootz
 Medioevo e Rinascimento: Mulino a vento, Orologio meccanico, Stampa a caratteri mobili, Staffa, Occhiali, Macchine di Leonardo
 Rivoluzioni industriali: Prima rivoluzione industriale, Seconda rivoluzione industriale, Rivoluzione digitale, Macchina a vapore, Telaio jacquard, Elettrificazione
-Come cambia la tecnica: Innovazione, Diffusione delle innovazioni, Trasferimento tecnologico, Scoperte multiple, Distruzione creatrice, Legge di Moore, Tecnologie emergenti, Ciclo di adozione
-Idee sulla tecnica: Determinismo tecnologico, Costruzione sociale della tecnologia, Luddismo, Filosofia della tecnologia, Tecnologia appropriata, Archeologia industriale, Valutazione delle tecnologie
+Africa Americhe e Oceania: Metallurgia del ferro in Africa, Quipu, Chinampa, Terra preta, Navigazione polinesiana, Boomerang
+Novecento e Duemila: Era atomica, Era spaziale, Era dell'informazione, Rivoluzione verde, Storia di Internet
 
 ## Biomimetica
 Superfici: Effetto loto, Adesione del geco, Velcro, Pelle di squalo, Colorazione strutturale, Occhio di falena
@@ -190,3 +190,33 @@ Forme e movimento: Volo degli uccelli, Ornitottero, Shinkansen e martin pescator
 Robotica bioispirata: Robot quadrupede, Robot insetto, Robot pesce, RoboBee, Robotica morbida, Biorobotica
 Algoritmi: Algoritmo genetico, Intelligenza di sciame, Algoritmo delle colonie di formiche, Reti neurali artificiali
 Edifici e sistemi: Eastgate Centre, Architettura biomimetica, Fotosintesi artificiale, Raccolta dell'acqua dalla nebbia, Ecologia industriale
+
+## Robot medici e di servizio
+Medicina e cura: Robot chirurgico, Da Vinci, Esoscheletro, Robotica riabilitativa, Paro, Robot di telepresenza
+Città e casa: Robot per consegne, Robot sociale, Aibo, Pepper, Robot tagliaerba
+Ambienti estremi: Robot sottomarino filoguidato, Canadarm, Robot di soccorso, Robonaut, Robot militare
+Regole ed etica: Etica dei robot, Tassa sui robot, Arma autonoma, Disoccupazione tecnologica
+
+## Apprendimento dei robot
+Metodi: Apprendimento per rinforzo, Apprendimento per imitazione, Metodi del gradiente della politica, Q-learning, Robotica evolutiva, Robotica dello sviluppo
+Modelli: Modello visione-linguaggio-azione, Modello fondazionale, Modello di diffusione, Transformer
+Simulazione e dati: Simulatore robotico, Gazebo, MuJoCo, Cattura del movimento
+
+## Movimentazione dei materiali
+Trasportatori: Trasportatore, Nastro trasportatore, Trasportatore a coclea, Elevatore a tazze, Trasportatore a rulli, Trasportatore a catena, Trasportatore vibrante
+Veicoli: Veicolo a guida automatica, Robot mobile autonomo, Carrello elevatore, Transpallet
+Unità di carico: Pallet, Cassa, Big bag, Cassetta Euro, Pellicola estensibile
+Materiali sfusi: Silo, Tramoggia, Angolo di riposo, Flusso granulare
+
+## Tecnologia e società
+Come cambia la tecnica: Innovazione, Diffusione delle innovazioni, Trasferimento tecnologico, Scoperte multiple, Distruzione creatrice, Legge di Moore, Tecnologie emergenti, Ciclo di adozione
+Idee sulla tecnica: Determinismo tecnologico, Costruzione sociale della tecnologia, Luddismo, Filosofia della tecnologia, Tecnologia appropriata, Archeologia industriale, Valutazione delle tecnologie
+Dalla ricerca all'uso: Scienza applicata, Ciclo di vita di una tecnologia, Convergenza tecnologica, Livello di maturità tecnologica, Ciclo dell'hype, Obsolescenza
+Effetti e rischi: Divario digitale, Singolarità tecnologica, Tecnofobia, Principio di precauzione, Dilemma di Collingridge, Conseguenze inattese
+
+## Professione dell'ingegnere
+Costruzioni e ambiente: Ingegneria edile, Ingegneria delle costruzioni, Ingegneria ambientale, Ingegneria idraulica, Ingegneria mineraria, Ingegneria dei trasporti, Ingegneria stradale, Ingegneria geotecnica
+Industria e materia: Ingegneria industriale, Ingegneria della produzione, Ingegneria della sicurezza, Ingegneria fisica, Ingegneria biologica, Ingegneria meccanica, Ingegneria chimica, Ingegneria aerospaziale
+Elettricità e informazione: Ingegneria elettrica, Ingegneria energetica, Ingegneria elettronica, Ingegneria delle telecomunicazioni, Ingegneria dell'automazione, Radiotecnica, Ingegneria informatica, Ingegneria del software
+Metodo: Processo di progettazione, Specifica tecnica, Norma tecnica, Fattore di sicurezza, Ottimizzazione ingegneristica, Ingegneria concorrente, Problema di Fermi
+Gestione e responsabilità: Etica dell'ingegneria, Ingegneria gestionale, Economia applicata all'ingegneria, Abilitazione professionale, Iron Ring

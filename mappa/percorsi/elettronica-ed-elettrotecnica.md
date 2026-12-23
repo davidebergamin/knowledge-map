@@ -8,6 +8,9 @@ Condensatori: Legge di Ohm
 Induttori: Legge di Ohm, Fisica/Induzione elettromagnetica
 Strumentazione: Resistori
 Sensori: Resistori
+Interruttori e connettori: Legge di Ohm
+Elettronica di consumo
+Impianti elettrici: Legge di Ohm
 
 ## Intermedio
 Corrente alternata: Condensatori, Induttori, Matematica/Numeri complessi
@@ -21,6 +24,12 @@ Transistor: Diodi
 Amplificatori: Transistor, Resistori
 Circuiti integrati: Transistor
 Trasformata di Fourier: Matematica/Analisi di Fourier
+Progettazione dei circuiti: Resistori, Condensatori
+Oscillatori: Amplificatori
+Tubi elettronici: Legge di Ohm
+Optoelettronica: Diodi
+Logica digitale: Transistor, Informatica/Porte logiche
+Protezioni elettriche: Corrente alternata
 
 ## Avanzato
 Rete elettrica: Trasformatori
@@ -32,3 +41,7 @@ Fotolitografia: Circuiti integrati, Fisica/Diffrazione
 Microcontrollori: Circuiti integrati, Informatica/Linguaggi di programmazione
 FPGA: Circuiti integrati, Informatica/Porte logiche
 Sistemi embedded: Microcontrollori, Sensori
+Memorie a semiconduttore: Circuiti integrati
+Elettronica di potenza: Transistor, Corrente alternata
+Linee di trasmissione: Corrente alternata
+Compatibilità elettromagnetica: Rumore
