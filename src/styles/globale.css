@@ -111,6 +111,11 @@ header > * { pointer-events: auto; }
 .scelta a, .scelta button { flex: none; font: inherit; font-weight: 560; padding: 8px 14px; border: 1px solid #8d93a5; border-radius: 8px; background: none; color: inherit; text-decoration: none; cursor: pointer; }
 .scelta a { background: var(--inchiostro); border-color: var(--inchiostro); color: var(--carta); }
 
+/* Un percorso molto lungo scorre di lato, piuttosto che diventare illeggibile */
+@media (min-width: 1200px) {
+  .cammino { overflow-x: auto; }
+  .cammino .foglio { right: auto; width: max(100% - 40px, var(--ol) * 10.8px); }
+}
 @media (max-width: 1199px) {
   .cammino { height: max(calc(100svh - var(--testata) - var(--guida)), calc(var(--va) * 13px)); }
   .cammino .foglio > * { font-size: min(100cqw / var(--vl), 100cqh / var(--va), 17px); }

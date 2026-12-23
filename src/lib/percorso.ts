@@ -211,12 +211,16 @@ export function disegna(p: Percorso, verticale: boolean) {
     }));
 
   // Lungo il percorso: ogni strato è spesso quanto il suo nome più lungo, e prima di una tappa c'è il posto per il titolo.
-  const ARIA = verticale ? 1.9 : 1.8, TITOLO = verticale ? 1.9 : 0.5, TESTA = verticale ? 0 : 2.6;
+  const ARIA = verticale ? 1.9 : strati.length > 13 ? 1.4 : 1.8, TITOLO = verticale ? 1.9 : 0.5, TESTA = verticale ? 0 : 2.6;
   let o = 0;
   const centri: number[] = [], spessi: number[] = [], inizi: number[] = [];
   strati.forEach((s, i) => {
     const w = Math.max(...s.map((q) => q.lungo));
-    if (tappaDi[i] !== tappaDi[i - 1]) { inizi.push(o); o += TITOLO; }
+    if (tappaDi[i] !== tappaDi[i - 1]) {
+      // Il titolo di una tappa corta deve starci tutto.
+      if (inizi.length && !verticale) o = Math.max(o, inizi.at(-1)! + p.tappe[inizi.length - 1].length * 0.52 + 0.8);
+      inizi.push(o); o += TITOLO;
+    }
     centri.push(o + w / 2); spessi.push(w);
     o += w + ARIA;
   });
