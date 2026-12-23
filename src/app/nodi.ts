@@ -1,23 +1,35 @@
 // Dai dati scaricati ai nodi dell'albero.
-import type { DatoArgomento, DatoDisciplina, DatoInizio, DatoVoce, Dove } from '../lib/dati';
+import type { Conti, DatoArgomento, DatoDisciplina, DatoInizio, DatoVoce, Dove } from '../lib/dati';
+import { TESTI } from '../lib/lingua';
 import { slug } from '../lib/slug';
 
 export interface Nodo {
-  n: string; id: string; d: number; k: string; su?: Nodo; f: Nodo[];
+  n: string; id: string; d: number; k: string;
+  /** Il colore nel disegno di adesso: ogni ramo di quello che sta al centro ha il suo. */
+  t?: string;
+  su?: Nodo; f: Nodo[];
   ic?: string; href?: string; lingua?: string; grigio?: boolean;
   /** Solo per gli argomenti di una disciplina. */
   a?: DatoArgomento; i?: number;
-  /** Posto nel disegno: foglie sotto di sé, lato, estremi e centro. */
-  q: number; lato: 0 | 1; y0: number; y1: number; y: number;
-  /** Nome su due righe; colonna e altezza quando i nomi si alternano; larghezze delle colonne sotto un ramo. */
-  due?: string[]; col?: number; alt?: number; c2?: number[]; c3?: number[];
+  /** Solo per l'inizio e le aree. */
+  c?: Conti;
+  /** Quante foglie ha sotto di sé. */
+  q: number;
 }
 export const LINGUA = document.documentElement.lang === 'en' ? 'en' : 'it';
 export const via = (h: string) => (LINGUA === 'en' ? `/en${h}` : h);
 export const GRIGIO = '#5a6072';
+/** I colori dei rami, in modo che due vicini non si somiglino. */
+const COLORI = ['#2463d6', '#d5385c', '#2f8a2b', '#b06a00', '#8649cc', '#0b8290', '#c94a10', '#bd3192', '#4b5f86', '#0a855a', '#4f4bc6', '#ad4a2c'];
+export const colore = (i: number) => COLORI[i % COLORI.length];
+export function tingi(centro: Nodo) {
+  const g = (x: Nodo, t: string) => { x.t = x.grigio ? GRIGIO : t; x.f.forEach((f) => g(f, x.t!)); };
+  centro.t = centro.k;
+  centro.f.forEach((f, i) => g(f, f.d === 1 ? f.k : colore(i)));
+}
 
 export const nodo = (su: Nodo | undefined, n: string, id: string, altro: Partial<Nodo> = {}): Nodo => {
-  const x: Nodo = { n, id, d: su ? su.d + 1 : 0, k: su?.k ?? '#171a24', su, f: [], q: 1, lato: 0, y0: 0, y1: 0, y: 0, ...altro };
+  const x: Nodo = { n, id, d: su ? su.d + 1 : 0, k: su?.k ?? '#171a24', su, f: [], q: 1, ...altro };
   su?.f.push(x);
   return x;
 };
@@ -40,7 +52,7 @@ export function daDisciplina(D: DatoDisciplina, persone: string) {
   const R = nodo(undefined, D.n, '', { k: D.k, ic: D.ic });
   const argomenti: Nodo[] = [];
   for (const [n, id, voci] of D.r) {
-    const ramo = nodo(R, n, id, { href: via(`/${D.id}/#${id}`) });
+    const ramo = nodo(R, n, id, { k: colore(R.f.length), href: via(`/${D.id}/#${id}`) });
     for (const a of voci) {
       const x = nodo(ramo, a.n, a.id, { a, i: argomenti.length, href: via(`/${D.id}/${a.id}/`) });
       argomenti.push(x);
@@ -58,10 +70,19 @@ export function daDisciplina(D: DatoDisciplina, persone: string) {
   return { R, argomenti };
 }
 
+/** Quante cose ci sono sotto un nodo, ognuna contata una volta sola. */
+export function quanti(x: Nodo): [keyof typeof TESTI.it.conta, number][] {
+  if (x.c) return [...(x.d ? [] : [['aree', x.f.length]]) as [], ['materie', x.d ? x.f.length : x.f.reduce((s, a) => s + a.f.length, 0)], ['argomenti', x.c[0]], ['concetti', x.c[1]], ['persone', x.c[2]]];
+  let livello = [x];
+  while (livello[0].d < 2) livello = livello.flatMap((n) => n.f);
+  const rami = livello.flatMap((n) => n.f), diversi = (g: boolean) => new Set(rami.filter((r) => !!r.grigio === g).flatMap((r) => r.f.map((v) => v.id))).size;
+  return [...(x.d === 1 ? [] : [['rami', x.f.filter((r) => !r.grigio).length]]) as [], ...(x.d === 2 ? [] : [['argomenti', livello.length]]) as [], ['concetti', diversi(false)], ['persone', diversi(true)]];
+}
+
 export function daInizio(M: DatoInizio, titolo: string) {
-  const R = nodo(undefined, titolo, '');
-  for (const [n, id, k, ic, discipline] of M) {
-    const A = nodo(R, n, id, { k, ic, href: via(`/#${id}`) });
+  const R = nodo(undefined, titolo, '', { k: '', c: M.c });
+  for (const [n, id, k, ic, discipline, c] of M.a) {
+    const A = nodo(R, n, id, { k, ic, c, href: via(`/#${id}`) });
     for (const [d, did, dic, rami] of discipline) {
       const D = nodo(A, d, did, { ic: dic, href: via(`/${did}/`) });
       for (const [r, rid, voci] of rami) {
@@ -79,7 +100,7 @@ export type DatoElenco = { n: string; k: string; g: { n: string; k?: string; hre
 export function daElenco(E: DatoElenco) {
   const R = nodo(undefined, E.n, '', { k: E.k });
   E.g.forEach((g, i) => {
-    const G = nodo(R, g.n, `g${i}`, { k: g.grigio ? GRIGIO : g.k ?? E.k, grigio: g.grigio, href: g.href });
+    const G = nodo(R, g.n, `g${i}`, { k: g.grigio ? GRIGIO : g.k ?? colore(i), grigio: g.grigio, href: g.href });
     for (const [n, href] of g.f) nodo(G, n, href, { grigio: g.grigio, href });
   });
   conta(R);

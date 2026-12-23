@@ -1,9 +1,9 @@
 // Mette insieme le viste di una pagina: legge l'indirizzo, disegna, e tiene in pari testata e indirizzo.
 import type { DatoDisciplina, DatoInizio } from '../lib/dati';
-import { TESTI } from '../lib/lingua';
-import { albero } from './albero';
+import { TESTI, numero } from '../lib/lingua';
 import { crea, type Vista } from './mondo';
-import { LINGUA, antenati, daDisciplina, daElenco, daInizio, via, wiki, type DatoElenco, type Nodo } from './nodi';
+import { LINGUA, antenati, daDisciplina, daElenco, daInizio, quanti, via, wiki, type DatoElenco, type Nodo } from './nodi';
+import { raggiera } from './raggiera';
 import { legami, strada, type Legami } from './strada';
 import { tempo } from './tempo';
 
@@ -21,6 +21,14 @@ function scriviDove(passi: [string, string][], titolo: string, { nota = '', azio
   for (const [n, h, l] of azioni) { const a = crea('a', 'altro', n); a.href = h; if (l) Object.assign(a, { target: '_blank', rel: 'noopener', hreflang: l }); nuovo.append(a); }
   dove.replaceChildren(nuovo);
 }
+/** In alto: quante cose contiene quello che sta al centro. */
+function scriviNumeri(x: Nodo) {
+  $('#numeri').replaceChildren(...quanti(x).filter(([, n]) => n).map(([cosa, n]) => {
+    const e = document.createElement('li');
+    crea('b', '', numero(n, LINGUA), e); e.append(` ${t.conta[cosa][n === 1 ? 0 : 1]}`);
+    return e;
+  }));
+}
 /** Un clic semplice su un collegamento interno: gli altri (nuova scheda, eccetera) restano al browser. */
 const nostro = (e: MouseEvent) => {
   if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return undefined;
@@ -31,14 +39,11 @@ const altraLingua = () => { const a = document.querySelector<HTMLAnchorElement>(
 
 function paginaInizio(M: DatoInizio) {
   const R = daInizio(M, t.mappa);
-  const parla = (n: Nodo) => (n.d ? scriviDove(n.d > 1 ? [[antenati(n)[1].n, antenati(n)[1].href!]] : [], n.d > 1 ? antenati(n)[2].n : n.n) : scriviDove([], t.mappa, { muto: true }));
+  const parla = (n: Nodo) => (n.d ? scriviDove([[t.mappa, via('/')], ...(n.d > 1 ? [[antenati(n)[1].n, antenati(n)[1].href!]] : []) as [string, string][]], n.d > 1 ? antenati(n)[2].n : n.n) : scriviDove([], t.mappa, { muto: true }));
   const quale = () => R.f.find((a) => a.id === decodeURIComponent(location.hash.slice(1))) ?? R;
-  let detto = R;
-  const A = albero(scena, R, {
-    inizio: true,
-    quando(n) { detto = n; parla(n); history.replaceState(null, '', n.d ? antenati(n)[1].href! : via('/')); altraLingua(); },
-  });
-  const vai = (subito = false) => { detto = quale(); A.vai(detto.d ? detto : undefined, subito); parla(detto); altraLingua(); };
+  let detto = quale();
+  const A = raggiera(scena, R, { centro: detto, fino: 3, quando: parla });
+  const vai = (subito = false) => { detto = quale(); A.vai(detto.d ? detto : undefined, subito); parla(detto); scriviNumeri(detto); altraLingua(); };
   document.addEventListener('click', (e) => {
     const a = nostro(e);
     if (!a || a.pathname !== via('/') || a.closest('.cerca')) return;
@@ -48,7 +53,7 @@ function paginaInizio(M: DatoInizio) {
     vai();
   });
   addEventListener('popstate', () => vai()); addEventListener('hashchange', () => vai());
-  vai(!location.hash);
+  vai(true);
   return { su: () => { if (detto.d) { history.pushState(null, '', detto.d > 1 ? antenati(detto)[1].href! : via('/')); vai(); } }, A: () => A, R };
 }
 
@@ -96,13 +101,13 @@ function paginaDisciplina(D: DatoDisciplina) {
     document.body.dataset.vista = v;
     scelto = v !== 'albero' && n.d === 2 ? n.i : undefined;
     if (cambia) {
-      // Muovendosi sulla mappa la testata dice su che ramo si è; nell'albero anche l'indirizzo.
-      const quando = (m: Nodo = R) => { detto = m; if (v === 'albero') { history.replaceState(null, '', m.d ? m.href! : base); intesta(m); } parla(m); }, op = { scelto: () => scelto, quando };
-      A = v === 'albero' ? albero(scena, R, { inizio: false, quando }) : v === 'strada' ? strada(scena, D, V, G!, op) : tempo(scena, D, R.f, op);
+      // Muovendosi sulla mappa la testata dice su che ramo si è.
+      const op = { scelto: () => scelto, quando: (m: Nodo = R) => parla(m) };
+      A = v === 'albero' ? raggiera(scena, R, { centro: n, quando: op.quando }) : v === 'strada' ? strada(scena, D, V, G!, op) : tempo(scena, D, R.f, op);
       if (!subito && n.d) A.vai(n, true, segna);
     }
     if (!cambia || (subito && n.d)) A!.vai(n.d ? n : undefined, subito, segna);
-    parla(n); intesta(n);
+    parla(n); intesta(n); scriviNumeri(n);
   }
   function vaiA(h: string) {
     if (h !== location.pathname + location.hash) history.pushState(null, '', h);
@@ -112,7 +117,7 @@ function paginaDisciplina(D: DatoDisciplina) {
   }
   const mio = (p: string) => p === base || (p.startsWith(base) && p !== `${base}persone/`);
   document.addEventListener('click', (e) => {
-    const b = (e.target as HTMLElement).closest('a') ? null : (e.target as HTMLElement).closest<HTMLElement>('.passo, .barra');
+    const b = (e.target as HTMLElement).closest('a') ? null : (e.target as HTMLElement).closest<HTMLElement>('.passo, .blocco');
     if (b) return vaiA(`${base}${vista === 'strada' ? 'percorso' : 'tempo'}/${Number(b.dataset.i) === scelto ? '' : `#${V[Number(b.dataset.i)].id}`}`);
     const a = nostro(e);
     if (a && mio(a.pathname)) { e.preventDefault(); return vaiA(a.pathname + a.hash); }
@@ -133,12 +138,14 @@ async function parti() {
   if (tipo === 'inizio') P = paginaInizio(D);
   else if (tipo === 'disciplina') P = paginaDisciplina(D);
   else {
-    const R = daElenco(D as DatoElenco), A = albero(scena, R, { inizio: false, quando() {} });
+    const R = daElenco(D as DatoElenco), A = raggiera(scena, R, { quando() {} });
     P = { su: () => { [...dove.querySelectorAll<HTMLAnchorElement>('.briciole a')].at(-1)?.click(); }, A: () => A, R };
   }
   addEventListener('keydown', (e) => {
     if (e.target instanceof HTMLInputElement || e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.key === 'Escape') P.su();
+    const v = ({ ArrowUp: [0, -0.15], ArrowDown: [0, 0.15], ArrowLeft: [-0.15, 0], ArrowRight: [0.15, 0], PageUp: [0, -0.85], PageDown: [0, 0.85], Home: [0, -999], End: [0, 999] } as Record<string, [number, number]>)[e.key];
+    if (v) { e.preventDefault(); P.A()?.scorri(...v); }
     if (e.key === '+' || e.key === '-') P.A()?.ingrandisci(e.key === '+' ? 1.6 : 1 / 1.6);
   });
   (window as unknown as { prova: unknown }).prova = P;

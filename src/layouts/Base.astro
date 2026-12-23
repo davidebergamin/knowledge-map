@@ -50,6 +50,7 @@ const schede = viste && [
     </header>
     {mappa ? (
       <>
+        {mappa.tipo !== 'elenco' && <ul id="numeri" aria-label={t.numeri}><slot name="numeri" /></ul>}
         <main>
           <div id="scena" data-tipo={mappa.tipo} data-dati={mappa.dati} />
           <div class="testo"><slot /></div>

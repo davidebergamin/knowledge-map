@@ -22,7 +22,9 @@ export interface DatoArgomento {
   s?: number; pr?: (number | [string, string, string])[];
 }
 export interface DatoDisciplina { n: string; id: string; a: string; aid: string; k: string; ic: string; w: Dove; persone: boolean; vere: boolean; tappe?: string[]; r: [string, string, DatoArgomento[]][] }
-export type DatoInizio = [string, string, string, string, [string, string, string, [string, string, [string, string][]][]][]][];
+/** Quanti argomenti, concetti e persone, ognuno contato una volta sola anche se sta in più posti. */
+export type Conti = [number, number, number];
+export interface DatoInizio { c: Conti; a: [string, string, string, string, [string, string, string, [string, string, [string, string][]][]][], Conti][] }
 
 export const icona = (n: string) => (icone.disegni as Record<string, string>)[(icone.di as Record<string, string>)[n] ?? n] ?? '';
 
@@ -65,8 +67,14 @@ export function datiDisciplina(d: Disciplina, lingua: Lingua): DatoDisciplina {
   };
 }
 
-export const datiInizio = (lingua: Lingua): DatoInizio => AREE.map((a) => [nome(a, lingua), slug(a.nome), a.colore, icona(a.nome),
-  a.discipline.map((d) => [nome(d, lingua), d.id, icona(d.nome), d.rami.map((r) => [nome(r, lingua), r.id, r.voci.map((x) => [nome(x, lingua), x.id])])])]);
+const quale = (v: Voce) => v.wit || v.wen || v.id;
+function conti(discipline: Disciplina[]): Conti {
+  const V = discipline.flatMap((d) => d.rami.flatMap((r) => r.voci)), argomenti = new Set(V.map(quale));
+  const concetti = new Set(V.flatMap((a) => a.rami.flatMap((r) => r.voci.map(quale))).filter((v) => !argomenti.has(v)));
+  return [argomenti.size, concetti.size, new Set(V.flatMap((a) => a.persone)).size];
+}
+export const datiInizio = (lingua: Lingua): DatoInizio => ({ c: conti(AREE.flatMap((a) => a.discipline)), a: AREE.map((a) => [nome(a, lingua), slug(a.nome), a.colore, icona(a.nome),
+  a.discipline.map((d) => [nome(d, lingua), d.id, icona(d.nome), d.rami.map((r) => [nome(r, lingua), r.id, r.voci.map((x) => [nome(x, lingua), x.id])])]), conti(a.discipline)]) });
 
 // Le date scritte a mano devono stare al passo con la mappa.
 for (const [id, voci] of Object.entries(date)) {
