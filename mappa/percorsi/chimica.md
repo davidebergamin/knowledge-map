@@ -8,6 +8,7 @@ Tavola periodica: Atomo
 Isotopi: Atomo
 Legame chimico: Tavola periodica
 Gas: Fisica/Temperatura e calore
+Laboratorio di chimica: Miscele
 
 ## Intermedio
 Orbitali: Atomo
@@ -36,6 +37,8 @@ Gruppi funzionali: Idrocarburi
 Polimeri: Gruppi funzionali
 Composti molecolari: Legame chimico
 Biomolecole: Gruppi funzionali
+Sali degli ossoacidi: Sali
+Analisi chimica: Stechiometria, Soluzioni
 
 ## Avanzato
 Sostanze naturali: Gruppi funzionali

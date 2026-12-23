@@ -1,10 +1,21 @@
 	Geologia	Geology	Geologia	Geology	ok
-	Materiali:	Materials			ok
+	Studio della Terra:	Studying the Earth			ok
+	Discipline della geologia	Branches of geology		Outline of geology	ok
+	Storia della geologia	History of geology	Storia della geologia	History of geology	ok
+	Rilevamento geologico	Geological surveying	Sondaggio geognostico	Geological survey	ok
+	Mineralogia:	Mineralogy			ok
 	Minerali	Minerals	Minerale	Mineral	ok
+	Silicati	Silicates	Silicato	Silicate mineral	ok
+	Feldspati miche e argille	Feldspars micas and clays	Feldspato	Feldspar	ok
+	Ossidi e idrossidi	Oxides and hydroxides		Oxide mineral	ok
+	Solfuri	Sulfides		Sulfide mineral	ok
+	Carbonati solfati e fosfati	Carbonates sulfates and phosphates		Carbonate mineral	ok
+	Gemme	Gemstones	Gemma (mineralogia)	Gemstone	ok
+	Rocce e geochimica:	Rocks and geochemistry			ok
 	Rocce magmatiche	Igneous rocks	Roccia magmatica	Igneous rock	ok
 	Rocce sedimentarie	Sedimentary rocks	Roccia sedimentaria	Sedimentary rock	ok
 	Rocce metamorfiche	Metamorphic rocks	Roccia metamorfica	Metamorphic rock	ok
-	Gemme	Gemstones	Gemma (mineralogia)	Gemstone	ok
+	Sedimentologia	Sedimentology	Sedimentologia	Sedimentology	ok
 	Geochimica	Geochemistry	Geochimica	Geochemistry	ok
 	Interno della Terra:	Earth's interior			ok
 	Crosta	Crust	Crosta (esogeologia)	Crust (geology)	ok
@@ -17,9 +28,12 @@
 	Deriva dei continenti	Continental drift	Deriva dei continenti	Continental drift	ok
 	Orogenesi	Orogeny	Orogenesi	Orogeny	ok
 	Faglie	Faults	Faglia	Fault (geology)	ok
+	Geologia strutturale	Structural geology	Geologia strutturale	Structural geology	ok
 	Subduzione	Subduction	Subduzione	Subduction	ok
+	Cratoni e province geologiche	Cratons and geologic provinces	Cratone	Craton	ok
 	Vulcani e terremoti:	Volcanoes and earthquakes			ok
 	Vulcani	Volcanoes	Vulcano	Volcano	ok
+	Eruzioni vulcaniche	Volcanic eruptions	Eruzione vulcanica	Volcanic eruption	ok
 	Terremoti	Earthquakes	Terremoto	Earthquake	ok
 	Onde sismiche	Seismic wave	Onde sismiche	Seismic wave	ok
 	Tsunami	Tsunami	Maremoto	Tsunami	ok
@@ -27,6 +41,7 @@
 	Punti caldi	Hotspots	Punto caldo	Hotspot (geology)	ok
 	Superficie:	Surface			ok
 	Geomorfologia	Geomorphology	Geomorfologia	Geomorphology	ok
+	Rilievi	Landforms and relief		Terrain	ok
 	Erosione	Erosion	Erosione	Erosion	ok
 	Fiumi	Rivers	Fiume	River	ok
 	Ghiacciai	Glaciers	Ghiacciaio	Glacier	ok
@@ -43,17 +58,17 @@
 	Risorse:	Resources			ok
 	Idrogeologia	Hydrogeology	Idrogeologia	Hydrogeology	ok
 	Giacimenti minerari	Ore deposits	Minerale grezzo	Ore	ok
+	Rocce e minerali industriali	Industrial rocks and minerals		Industrial mineral	ok
 	Petrolio e gas	Oil and gas	Petrolio	Petroleum	ok
 	Suolo	Soil	Suolo	Soil	ok
-Minerali	Silicati:	Silicates			ok
+	Geologia applicata	Applied geology	Geologia applicata	Engineering geology	ok
+Minerali	Minerali delle rocce:	Rock-forming minerals			ok
 Minerali	Quarzo	Quartz	Quarzo	Quartz	ok
 Minerali	Feldspati	Feldspars	Feldspato	Feldspar	ok
 Minerali	Miche	Micas	Mica	Mica	ok
 Minerali	Pirosseni	Pyroxenes	Pirosseno	Pyroxene	ok
 Minerali	Anfiboli	Amphiboles	Anfibolo	Amphibole	ok
 Minerali	Olivina	Olivine	Olivina	Olivine	ok
-Minerali	Caolinite	Kaolinite	Caolinite	Kaolinite	ok
-Minerali	Amianto	Asbestos	Amianto	Asbestos	ok
 Minerali	Altri gruppi:	Other groups			ok
 Minerali	Calcite	Calcite	Calcite	Calcite	ok
 Minerali	Gesso	Gypsum	Gesso (minerale)	Gypsum	ok
@@ -62,7 +77,6 @@ Minerali	Pirite	Pyrite	Pirite	Pyrite	ok
 Minerali	Ematite	Hematite	Ematite	Hematite	ok
 Minerali	Magnetite	Magnetite	Magnetite	Magnetite	ok
 Minerali	Fluorite	Fluorite	Fluorite	Fluorite	ok
-Minerali	Talco	Talc	Talco	Talc	ok
 Minerali	Elementi nativi:	Native elements			ok
 Minerali	Oro nativo	Native gold	Oro	Gold	ok
 Minerali	Argento nativo	Native silver	Argento nativo	Native silver	ok
@@ -71,41 +85,44 @@ Minerali	Zolfo	Sulfur	Zolfo	Sulfur	ok
 Minerali	Diamante	Diamond	Diamante	Diamond	ok
 Minerali	Grafite	Graphite	Grafite	Graphite	ok
 Minerali	Ferro tellurico	Telluric iron	Ferro nativo	Telluric iron	ok
+Minerali	Metalli nativi	Native metals	Metallo nativo	Native metal	ok
 Minerali	Riconoscerli:	Identifying them			ok
 Minerali	Scala di Mohs	Mohs scale	Scala di Mohs	Mohs scale	ok
 Minerali	Sfaldatura	Cleavage	Sfaldatura	Cleavage (crystal)	ok
 Minerali	Lucentezza	Luster	Lucentezza dei minerali	Lustre (mineralogy)	ok
 Minerali	Colore della polvere	Streak	Striscio	Streak (mineralogy)	ok
 Minerali	Abito cristallino	Crystal habit	Abito cristallino	Crystal habit	ok
+Minerali	Frattura	Fracture	Frattura (mineralogia)	Fracture (mineralogy)	ok
+Minerali	Geminazione cristallina	Crystal twinning	Geminato	Crystal twinning	ok
+Minerali	Pleocroismo	Pleochroism	Pleocroismo	Pleochroism	ok
 Minerali	Struttura:	Structure			ok
 Minerali	Reticolo cristallino	Crystal lattice		Crystal structure	ok
 Minerali	Sistemi cristallini	Crystal systems	Sistema cristallino	Crystal system	ok
 Minerali	Polimorfi	Polymorphs	Polimorfismo (chimica)	Crystal polymorphism	ok
 Minerali	Classificazione di Strunz	Strunz classification	Classificazione Strunz	Nickel–Strunz classification	ok
-Minerali	Feldspati e miche:	Feldspars and micas			ok
-Minerali	Plagioclasio	Plagioclase	Plagioclasio	Plagioclase	ok
-Minerali	Albite	Albite	Albite	Albite	ok
-Minerali	Anortite	Anorthite	Anortite	Anorthite	ok
-Minerali	Ortoclasio	Orthoclase	Ortoclasio	Orthoclase	ok
-Minerali	Microclino	Microcline	Microclino	Microcline	ok
-Minerali	Biotite	Biotite	Biotite	Biotite	ok
-Minerali	Muscovite	Muscovite	Muscovite	Muscovite	ok
-Minerali	Clorite	Chlorite group	Gruppo della clorite	Chlorite group	ok
-Minerali	Ossidi e solfuri:	Oxides and sulfides			ok
-Minerali	Corindone	Corundum	Corindone	Corundum	ok
-Minerali	Rutilo	Rutile	Rutilo	Rutile	ok
-Minerali	Spinello	Spinel	Spinello (mineralogia)	Spinel	ok
-Minerali	Ilmenite	Ilmenite	Ilmenite	Ilmenite	ok
-Minerali	Uraninite	Uraninite	Uraninite	Uraninite	ok
-Minerali	Sfalerite	Sphalerite	Sfalerite	Sphalerite	ok
-Minerali	Arsenopirite	Arsenopyrite	Arsenopirite	Arsenopyrite	ok
-Minerali	Stibnite	Stibnite	Stibnite	Stibnite	ok
+Minerali	Classificazione di Dana	Dana classification		Dana classification system	ok
+Minerali	Soluzione solida	Solid solution	Soluzione solida	Solid solution	ok
+Minerali	Alogenuri:	Halides			ok
+Minerali	Silvite	Sylvite	Sylvite	Sylvite	ok
+Minerali	Criolite	Cryolite	Criolite	Cryolite	ok
+Minerali	Atacamite	Atacamite	Atacamite	Atacamite	ok
+Minerali	Clorargirite	Chlorargyrite	Clorargirite	Chlorargyrite	ok
+Minerali	Crescita e aggregati:	Growth and aggregates			ok
+Minerali	Paragenesi	Paragenesis	Paragenesi	Paragenesis	ok
+Minerali	Pseudomorfosi	Pseudomorph		Pseudomorph	ok
+Minerali	Geode	Geode	Geode	Geode	ok
+Minerali	Drusa	Druse	Drusa (mineralogia)	Druse (geology)	ok
+Minerali	Mineraloide	Mineraloid	Mineraloide	Mineraloid	ok
+Minerali	Biomineralizzazione	Biomineralization		Biomineralization	ok
 Rocce magmatiche	Intrusive:	Intrusive			ok
 Rocce magmatiche	Granito	Granite	Granito	Granite	ok
 Rocce magmatiche	Diorite	Diorite	Diorite	Diorite	ok
 Rocce magmatiche	Gabbro	Gabbro	Gabbro	Gabbro	ok
 Rocce magmatiche	Peridotite	Peridotite	Peridotite	Peridotite	ok
 Rocce magmatiche	Granodiorite	Granodiorite	Granodiorite	Granodiorite	ok
+Rocce magmatiche	Sienite	Syenite	Sienite	Syenite	ok
+Rocce magmatiche	Monzonite	Monzonite	Monzonite	Monzonite	ok
+Rocce magmatiche	Tonalite	Tonalite	Tonalite	Tonalite	ok
 Rocce magmatiche	Effusive:	Extrusive			ok
 Rocce magmatiche	Basalto	Basalt	Basalto	Basalt	ok
 Rocce magmatiche	Andesite	Andesite	Andesite	Andesite	ok
@@ -114,15 +131,13 @@ Rocce magmatiche	Ossidiana	Obsidian	Ossidiana	Obsidian	ok
 Rocce magmatiche	Pomice	Pumice	Pomice	Pumice	ok
 Rocce magmatiche	Porfido	Porphyry	Porfido	Porphyry (geology)	ok
 Rocce magmatiche	Dacite	Dacite	Dacite	Dacite	ok
-Rocce magmatiche	Komatiite	Komatiite	Komatiite	Komatiite	ok
 Rocce magmatiche	Origine:	Origin			ok
 Rocce magmatiche	Magma	Magma	Magma	Magma	ok
 Rocce magmatiche	Cristallizzazione frazionata	Fractional crystallization		Fractional crystallization (geology)	ok
 Rocce magmatiche	Serie di Bowen	Bowen's reaction series	Serie di Bowen	Bowen's reaction series	ok
-Rocce magmatiche	Batoliti	Batholiths	Batolite	Batholith	ok
-Rocce magmatiche	Filoni	Dikes	Dicco	Dike (geology)	ok
-Rocce magmatiche	Intrusione ignea	Igneous intrusion		Igneous intrusion	ok
 Rocce magmatiche	Differenziazione magmatica	Igneous differentiation		Igneous differentiation	ok
+Rocce magmatiche	Fusione parziale	Partial melting	Fusione parziale	Partial melting	ok
+Rocce magmatiche	Cumuliti	Cumulate rocks	Roccia cumulitica	Cumulate rock	ok
 Rocce magmatiche	Classificazione:	Classification			ok
 Rocce magmatiche	Contenuto di silice	Silica content	Roccia magmatica	Igneous rock	ok
 Rocce magmatiche	Tessitura	Texture		Rock microstructure	ok
@@ -130,28 +145,54 @@ Rocce magmatiche	Diagramma QAPF	QAPF diagram	Diagramma QAPF	QAPF diagram	ok
 Rocce magmatiche	Rocce acide	Felsic rocks	Felsico	Felsic	ok
 Rocce magmatiche	Rocce basiche	Mafic rocks	Femico	Mafic	ok
 Rocce magmatiche	Vetro vulcanico	Volcanic glass		Volcanic glass	ok
+Rocce magmatiche	Tessitura porfirica	Porphyritic texture		Porphyritic	ok
+Rocce magmatiche	Fenocristallo	Phenocryst	Fenocristallo	Phenocryst	ok
+Rocce magmatiche	Rocce alcaline:	Alkaline rocks			ok
+Rocce magmatiche	Trachite	Trachyte	Trachite	Trachyte	ok
+Rocce magmatiche	Fonolite	Phonolite	Fonolite	Phonolite	ok
+Rocce magmatiche	Tefrite	Tephrite	Tefrite	Tephrite	ok
+Rocce magmatiche	Basanite	Basanite	Basanite	Basanite	ok
+Rocce magmatiche	Latite	Latite	Latite	Latite	ok
+Rocce magmatiche	Rocce ultrabasiche e rare:	Ultramafic and rare rocks			ok
+Rocce magmatiche	Komatiite	Komatiite	Komatiite	Komatiite	ok
+Rocce magmatiche	Boninite	Boninite	Boninite	Boninite	ok
+Rocce magmatiche	Dunite	Dunite	Dunite	Dunite	ok
+Rocce magmatiche	Anortosite	Anorthosite	Anortosite	Anorthosite	ok
+Rocce magmatiche	Carbonatite	Carbonatite	Carbonatite	Carbonatite	ok
+Rocce magmatiche	Lamproite	Lamproite	Lamproite	Lamproite	ok
+Rocce magmatiche	Lamprofiro	Lamprophyre	Lamprofiri	Lamprophyre	ok
+Rocce magmatiche	Corpi intrusivi:	Intrusive bodies			ok
+Rocce magmatiche	Intrusione ignea	Igneous intrusion		Igneous intrusion	ok
+Rocce magmatiche	Plutone	Pluton		Igneous intrusion	ok
+Rocce magmatiche	Batoliti	Batholiths	Batolite	Batholith	ok
+Rocce magmatiche	Filoni	Dikes	Dicco	Dike (geology)	ok
+Rocce magmatiche	Filone-strato	Sill	Filone-strato	Sill (geology)	ok
+Rocce magmatiche	Laccolite	Laccolith	Laccolite	Laccolith	ok
+Rocce magmatiche	Lopolite	Lopolith	Lopoliti	Lopolith	ok
 Rocce sedimentarie	Clastiche:	Clastic			ok
 Rocce sedimentarie	Arenaria	Sandstone	Arenaria	Sandstone	ok
-Rocce sedimentarie	Argillite	Argillite	Argillite	Argillite	ok
 Rocce sedimentarie	Conglomerato	Conglomerate		Conglomerate (geology)	ok
 Rocce sedimentarie	Breccia	Breccia		Breccia	ok
 Rocce sedimentarie	Tufo	Tuff	Tufo	Tuff	ok
-Rocce sedimentarie	Siltite	Siltstone	Siltite	Siltstone	ok
 Rocce sedimentarie	Grovacca	Greywacke	Grovacca	Greywacke	ok
+Rocce sedimentarie	Arcose	Arkose	Arcose	Arkose	ok
+Rocce sedimentarie	Diamictite	Diamictite	Diamictite	Diamictite	ok
 Rocce sedimentarie	Chimiche:	Chemical			ok
 Rocce sedimentarie	Travertino	Travertine	Travertino	Travertine	ok
-Rocce sedimentarie	Gesso	Gypsum	Gesso (minerale)	Gypsum	ok
-Rocce sedimentarie	Salgemma	Rock salt	Halite	Halite	ok
 Rocce sedimentarie	Selce	Flint	Selce	Flint	ok
-Rocce sedimentarie	Evaporite	Evaporite	Evaporite	Evaporite	ok
 Rocce sedimentarie	Oolite	Oolite	Ooliti	Oolite	ok
-Rocce sedimentarie	Carnallite	Carnallite	Carnallite	Carnallite	ok
+Rocce sedimentarie	Chert	Chert		Chert	ok
+Rocce sedimentarie	Rocce ferrifere	Ironstone		Ironstone	ok
+Rocce sedimentarie	Fosforite	Phosphorite	Fosforite	Phosphorite	ok
 Rocce sedimentarie	Organogene:	Organic			ok
 Rocce sedimentarie	Calcare	Limestone	Calcare	Limestone	ok
 Rocce sedimentarie	Dolomia	Dolomite	Dolomia	Dolomite (rock)	ok
 Rocce sedimentarie	Gesso di Dover	Chalk of Dover	Scogliere di Dover	White Cliffs of Dover	ok
 Rocce sedimentarie	Carbone	Coal	Carbone	Coal	ok
 Rocce sedimentarie	Scisti bituminosi	Oil shales	Scisto bituminoso	Oil shale	ok
+Rocce sedimentarie	Rocce carbonatiche	Carbonate rocks	Roccia carbonatica	Carbonate rock	ok
+Rocce sedimentarie	Radiolarite	Radiolarite	Radiolarite	Radiolarite	ok
+Rocce sedimentarie	Diatomite	Diatomite	Farina fossile	Diatomaceous earth	ok
 Rocce sedimentarie	Formazione:	Formation			ok
 Rocce sedimentarie	Trasporto	Transport		Sediment transport	ok
 Rocce sedimentarie	Deposizione	Deposition		Deposition (geology)	ok
@@ -160,6 +201,7 @@ Rocce sedimentarie	Compattazione	Compaction		Compaction (geology)	ok
 Rocce sedimentarie	Cementazione	Cementation	Cementazione (geologia)	Cementation (geology)	ok
 Rocce sedimentarie	Diagenesi	Diagenesis	Diagenesi	Diagenesis	ok
 Rocce sedimentarie	Concrezione	Concretion	Concrezione	Concretion	ok
+Rocce sedimentarie	Noduli	Nodules		Nodule (geology)	ok
 Rocce sedimentarie	Indizi:	Clues			ok
 Rocce sedimentarie	Strati	Strata	Strato (geologia)	Stratum	ok
 Rocce sedimentarie	Fossili	Fossils	Fossile	Fossil	ok
@@ -168,6 +210,20 @@ Rocce sedimentarie	Bacino sedimentario	Sedimentary basin	Bacino sedimentario	Sed
 Rocce sedimentarie	Stratificazione incrociata	Cross-bedding		Cross-bedding	ok
 Rocce sedimentarie	Fratture da disseccamento	Mudcrack	Fessure di disseccamento	Mudcrack	ok
 Rocce sedimentarie	Strutture sedimentarie	Sedimentary structures	Strutture sedimentarie	Sedimentary structures	ok
+Rocce sedimentarie	Laminazione	Lamination		Lamination (geology)	ok
+Rocce sedimentarie	Rocce a grana fine:	Fine-grained rocks			ok
+Rocce sedimentarie	Peliti	Mudrocks		Mudrock	ok
+Rocce sedimentarie	Argillite	Argillite	Argillite	Argillite	ok
+Rocce sedimentarie	Siltite	Siltstone	Siltite	Siltstone	ok
+Rocce sedimentarie	Shale	Shale	Shale (roccia)	Shale	ok
+Rocce sedimentarie	Marna	Marl	Marna (roccia)	Marl	ok
+Rocce sedimentarie	Evaporiti:	Evaporites			ok
+Rocce sedimentarie	Evaporite	Evaporite	Evaporite	Evaporite	ok
+Rocce sedimentarie	Gesso	Gypsum	Gesso (minerale)	Gypsum	ok
+Rocce sedimentarie	Salgemma	Rock salt	Halite	Halite	ok
+Rocce sedimentarie	Carnallite	Carnallite	Carnallite	Carnallite	ok
+Rocce sedimentarie	Kainite	Kainite	Kainite	Kainite	ok
+Rocce sedimentarie	Polialite	Polyhalite	Polialite	Polyhalite	ok
 Rocce metamorfiche	Rocce:	Rocks			ok
 Rocce metamorfiche	Marmo	Marble	Marmo	Marble	ok
 Rocce metamorfiche	Ardesia	Slate	Ardesia	Slate	ok
@@ -182,6 +238,7 @@ Rocce metamorfiche	Metamorfismo di contatto	Contact metamorphism	Metamorfismo	Me
 Rocce metamorfiche	Metamorfismo regionale	Regional metamorphism	Metamorfismo	Metamorphism	ok
 Rocce metamorfiche	Metamorfismo da impatto	Impact metamorphism		Shock metamorphism	ok
 Rocce metamorfiche	Metasomatismo	Metasomatism	Metasomatismo	Metasomatism	ok
+Rocce metamorfiche	Serpentinizzazione	Serpentinization	Serpentinizzazione	Serpentinization	ok
 Rocce metamorfiche	Struttura:	Structure			ok
 Rocce metamorfiche	Foliazione	Foliation	Foliazione (geologia)	Foliation (geology)	ok
 Rocce metamorfiche	Scistosità	Schistosity	Scistosità	Schistosity	ok
@@ -207,6 +264,11 @@ Rocce metamorfiche	Cianite	Kyanite	Cianite	Kyanite	ok
 Rocce metamorfiche	Sillimanite	Sillimanite	Sillimanite	Sillimanite	ok
 Rocce metamorfiche	Staurolite	Staurolite	Staurolite	Staurolite	ok
 Rocce metamorfiche	Epidoto	Epidote	Epidoto	Epidote	ok
+Rocce metamorfiche	Rocce metasomatiche:	Metasomatic rocks			ok
+Rocce metamorfiche	Greisen	Greisen	Greisen	Greisen	ok
+Rocce metamorfiche	Skarn	Skarn	Skarn	Skarn	ok
+Rocce metamorfiche	Fenite	Fenite	Fenite	Fenite	ok
+Rocce metamorfiche	Steatite	Soapstone	Steatite	Soapstone	ok
 Gemme	Preziose:	Precious			ok
 Gemme	Diamante	Diamond	Diamante	Diamond	ok
 Gemme	Rubino	Ruby	Rubino	Ruby	ok
@@ -253,11 +315,15 @@ Geochimica	Terre rare	Rare-earth element	Terre rare	Rare-earth element	ok
 Geochimica	Composizione della crosta	Composition of the crust	Abbondanza di elementi nella crosta terrestre	Abundance of elements in Earth's crust	ok
 Geochimica	Classificazione di Goldschmidt	Goldschmidt classification	Classificazione Goldschmidt	Goldschmidt classification	ok
 Geochimica	Nuclidi primordiali	Primordial nuclide	Elementi primordiali	Primordial nuclide	ok
+Geochimica	Elementi incompatibili	Incompatible elements	Elementi incompatibili	Incompatible element	ok
 Geochimica	Isotopi:	Isotopes			ok
 Geochimica	Isotopi stabili	Stable isotopes		Stable isotope ratio	ok
 Geochimica	Isotopi radiogenici	Radiogenic isotopes		Radiogenic nuclide	ok
 Geochimica	Rapporti isotopici	Isotope ratios		Isotope analysis	ok
 Geochimica	Geocronologia	Geochronology		Geochronology	ok
+Geochimica	Geochimica isotopica	Isotope geochemistry	Geochimica isotopica	Isotope geochemistry	ok
+Geochimica	δ13C	δ13C	Δ13C	Δ13C	ok
+Geochimica	δ18O	δ18O	Delta-O-18	Δ18O	ok
 Geochimica	Cicli:	Cycles			ok
 Geochimica	Ciclo delle rocce	Rock cycle	Ciclo litogenetico	Rock cycle	ok
 Geochimica	Ciclo del carbonio	Carbon cycle	Ciclo del carbonio	Carbon cycle	ok
@@ -266,12 +332,14 @@ Geochimica	Ciclo del fosforo	Phosphorus cycle	Ciclo del fosforo	Phosphorus cycle
 Geochimica	Ciclo dello zolfo	Sulfur cycle	Ciclo dello zolfo	Sulfur cycle	ok
 Geochimica	Ciclo biogeochimico	Biogeochemical cycle	Ciclo biogeochimico	Biogeochemical cycle	ok
 Geochimica	Ciclo del calcio	Calcium cycle		Calcium cycle	ok
+Geochimica	Ciclo geochimico	Geochemical cycle		Geochemical cycle	ok
 Geochimica	Applicazioni:	Applications			ok
 Geochimica	Prospezione	Prospecting		Prospecting	ok
 Geochimica	Inquinamento	Pollution	Inquinamento	Pollution	ok
 Geochimica	Cosmochimica	Cosmochemistry	Cosmochimica	Cosmochemistry	ok
 Geochimica	Biogeochimica	Biogeochemistry	Biogeochimica	Biogeochemistry	ok
 Geochimica	Geochimica organica	Organic geochemistry	Geochimica organica	Organic geochemistry	ok
+Geochimica	Radio e radon nell'ambiente	Radium and radon in the environment		Radium and radon in the environment	ok
 Crosta	Tipi:	Types			ok
 Crosta	Crosta continentale	Continental crust	Crosta continentale	Continental crust	ok
 Crosta	Crosta oceanica	Oceanic crust	Crosta oceanica	Oceanic crust	ok
@@ -281,6 +349,7 @@ Crosta	Limiti:	Boundaries			ok
 Crosta	Discontinuità di Mohorovičić	Mohorovičić discontinuity	Discontinuità di Mohorovičić	Mohorovičić discontinuity	ok
 Crosta	Litosfera	Lithosphere	Litosfera	Lithosphere	ok
 Crosta	Isostasia	Isostasy	Isostasia	Isostasy	ok
+Crosta	Transizione fragile-duttile	Brittle–ductile transition		Brittle–ductile transition zone	ok
 Crosta	Composizione:	Composition			ok
 Crosta	Sial	Sial	Sial	Sial	ok
 Crosta	Sima	Sima	Sima (geologia)	Sima (geology)	ok
@@ -301,11 +370,15 @@ Mantello	Peridotite	Peridotite	Peridotite	Peridotite	ok
 Mantello	Olivina	Olivine	Olivina	Olivine	ok
 Mantello	Bridgmanite	Bridgmanite	Bridgmanite	Bridgmanite	ok
 Mantello	Ringwoodite	Ringwoodite	Ringwoodite	Ringwoodite	ok
+Mantello	Wadsleyite	Wadsleyite	Wadsleyite	Wadsleyite	ok
+Mantello	Ferropericlasio	Ferropericlase		Ferropericlase	ok
+Mantello	Post-perovskite	Post-perovskite		Post-perovskite	ok
 Mantello	Movimento:	Motion			ok
 Mantello	Convezione	Convection	Convezione	Convection	ok
 Mantello	Pennacchi del mantello	Mantle plumes	Pennacchio del mantello	Mantle plume	ok
 Mantello	Subduzione delle placche	Slab subduction		Slab (geology)	ok
 Mantello	Viscosità	Viscosity	Viscosità	Viscosity	ok
+Mantello	Grandi province a bassa velocità	Large low-velocity provinces	Superplume	Large low-shear-velocity provinces	ok
 Mantello	Conoscerlo:	Studying it			ok
 Mantello	Tomografia sismica	Seismic tomography	Tomografia sismica	Seismic tomography	ok
 Mantello	Xenoliti	Xenoliths	Xenolite	Xenolith	ok
@@ -315,6 +388,7 @@ Nucleo	Nucleo esterno liquido	Liquid outer core	Nucleo esterno	Earth's outer cor
 Nucleo	Nucleo interno solido	Solid inner core	Nucleo interno	Earth's inner core	ok
 Nucleo	Discontinuità di Gutenberg	Core–mantle boundary	Discontinuità di Gutenberg	Core–mantle boundary	ok
 Nucleo	Discontinuità di Lehmann	Lehmann discontinuity	Discontinuità di Lehmann	Lehmann discontinuity	ok
+Nucleo	Confine tra nucleo e mantello	Core–mantle boundary	Discontinuità di Gutenberg	Core–mantle boundary	ok
 Nucleo	Composizione:	Composition			ok
 Nucleo	Ferro	Iron	Ferro	Iron	ok
 Nucleo	Nichel	Nickel	Nichel	Nickel	ok
@@ -333,6 +407,8 @@ Campo magnetico terrestre	Dipolo	Dipole	Dipolo magnetico	Magnetic dipole	ok
 Campo magnetico terrestre	Poli magnetici	Magnetic poles		Geomagnetic pole	ok
 Campo magnetico terrestre	Declinazione magnetica	Magnetic declination	Declinazione magnetica	Magnetic declination	ok
 Campo magnetico terrestre	Inclinazione magnetica	Magnetic dip	Inclinazione magnetica	Magnetic dip	ok
+Campo magnetico terrestre	Polo nord magnetico	North magnetic pole		North magnetic pole	ok
+Campo magnetico terrestre	Polo sud magnetico	South magnetic pole	Polo Sud Magnetico	South magnetic pole	ok
 Campo magnetico terrestre	Origine:	Origin			ok
 Campo magnetico terrestre	Geodinamo	Geodynamo		Dynamo theory	ok
 Campo magnetico terrestre	Nucleo esterno	Earth's outer core	Nucleo esterno	Earth's outer core	ok
@@ -342,10 +418,16 @@ Campo magnetico terrestre	Inversione dei poli	Pole reversals		Geomagnetic revers
 Campo magnetico terrestre	Deriva dei poli	Polar drift		Polar wander	ok
 Campo magnetico terrestre	Paleomagnetismo	Paleomagnetism	Paleomagnetismo	Paleomagnetism	ok
 Campo magnetico terrestre	Anomalie magnetiche	Magnetic anomalies	Anomalia magnetica	Magnetic anomaly	ok
+Campo magnetico terrestre	Escursione geomagnetica	Geomagnetic excursion		Geomagnetic excursion	ok
+Campo magnetico terrestre	Evento di Laschamp	Laschamp event	Escursione di Laschamp	Laschamp event	ok
+Campo magnetico terrestre	Variazione secolare	Secular variation		Geomagnetic secular variation	ok
+Campo magnetico terrestre	Magnetismo delle rocce	Rock magnetism		Rock magnetism	ok
 Campo magnetico terrestre	Attorno alla Terra:	Around the Earth			ok
 Campo magnetico terrestre	Magnetosfera	Magnetosphere	Magnetosfera	Magnetosphere	ok
 Campo magnetico terrestre	Fasce di Van Allen	Van Allen radiation belt	Fasce di Van Allen	Van Allen radiation belt	ok
 Campo magnetico terrestre	Aurore	Auroras	Aurora polare	Aurora	ok
+Campo magnetico terrestre	Tempesta geomagnetica	Geomagnetic storm	Tempesta solare	Geomagnetic storm	ok
+Campo magnetico terrestre	Anomalia del Sud Atlantico	South Atlantic Anomaly	Anomalia del Sud Atlantico	South Atlantic Anomaly	ok
 Campo magnetico terrestre	Usi:	Uses			ok
 Campo magnetico terrestre	Bussola	Compass	Bussola	Compass	ok
 Campo magnetico terrestre	Orientamento degli animali	Animal orientation	Magnetoricezione	Magnetoreception	ok
@@ -356,11 +438,18 @@ Geofisica	Gravimetria	Gravimetry	Gravimetria	Gravimetry	ok
 Geofisica	Geomagnetismo	Geomagnetism	Geomagnetismo	Geomagnetism	ok
 Geofisica	Geotermia	Geothermics	Gradiente geotermico	Geothermal gradient	ok
 Geofisica	Geodesia	Geodesy	Geodesia	Geodesy	ok
+Geofisica	Fluidodinamica geofisica	Geophysical fluid dynamics		Geophysical fluid dynamics	ok
+Geofisica	Geofisica superficiale	Near-surface geophysics		Near-surface geophysics	ok
+Geofisica	Geofisica forense	Forensic geophysics		Forensic geophysics	ok
 Geofisica	Metodi:	Methods			ok
 Geofisica	Prospezione sismica	Seismic prospecting	Sismica a riflessione	Reflection seismology	ok
 Geofisica	Georadar	Ground-penetrating radar	Georadar	Ground-penetrating radar	ok
 Geofisica	Magnetometria	Magnetometry	Magnetometro	Magnetometer	ok
 Geofisica	Tomografia elettrica	Electrical tomography		Electrical resistivity tomography	ok
+Geofisica	Sismica a rifrazione	Seismic refraction	Sismica a rifrazione	Seismic refraction	ok
+Geofisica	Magnetotellurica	Magnetotellurics		Magnetotellurics	ok
+Geofisica	Polarizzazione indotta	Induced polarization		Induced polarization	ok
+Geofisica	Diagrafia di pozzo	Well logging	Logging	Well logging	ok
 Geofisica	Forma della Terra:	Shape of the Earth			ok
 Geofisica	Geoide	Geoid	Geoide	Geoid	ok
 Geofisica	Ellissoide	Ellipsoid	Ellissoide	Ellipsoid	ok
@@ -375,6 +464,11 @@ Geofisica	Ricerca di risorse	Resource exploration		Exploration geophysics	ok
 Geofisica	Rischio sismico	Seismic risk	Rischio sismico	Seismic risk	ok
 Geofisica	Archeologia	Archaeology	Archeologia	Archaeology	ok
 Geofisica	Studio di altri pianeti	Study of other planets	Planetologia	Planetary science	ok
+Geofisica	Struttura e calore interno:	Internal structure and heat			ok
+Geofisica	Struttura interna della Terra	Internal structure of Earth	Struttura interna della Terra	Internal structure of Earth	ok
+Geofisica	Modello PREM	Preliminary reference Earth model		Preliminary reference Earth model	ok
+Geofisica	Flusso di calore terrestre	Earth's internal heat budget		Earth's internal heat budget	ok
+Geofisica	Fisica dei minerali	Mineral physics		Mineral physics	ok
 Tettonica delle placche	Placche:	Plates			ok
 Tettonica delle placche	Placca pacifica	Pacific plate	Placca pacifica	Pacific plate	ok
 Tettonica delle placche	Placca africana	African plate	Placca africana	African plate	ok
@@ -413,6 +507,15 @@ Tettonica delle placche	Placca di Juan de Fuca	Juan de Fuca plate	Placca di Juan
 Tettonica delle placche	Placca delle Filippine	Philippine Sea plate	Placca delle Filippine	Philippine Sea plate	ok
 Tettonica delle placche	Placca di Scotia	Scotia plate	Placca di Scotia	Scotia plate	ok
 Tettonica delle placche	Placca somala	Somali plate	Placca somala	Somali plate	ok
+Tettonica delle placche	Microplacche e placche scomparse:	Microplates and vanished plates			ok
+Tettonica delle placche	Placca dell'Amur	Amur plate	Placca dell'Amur	Amur plate	ok
+Tettonica delle placche	Placca di Ochotsk	Okhotsk plate	Placca di Ochotsk	Okhotsk plate	ok
+Tettonica delle placche	Placca della Sonda	Sunda plate	Placca della Sonda	Sunda plate	ok
+Tettonica delle placche	Placca adriatica	Adriatic plate	Placca adriatica	Adriatic plate	ok
+Tettonica delle placche	Placca egea	Aegean Sea plate	Placca del Mar Egeo	Aegean Sea plate	ok
+Tettonica delle placche	Placca Farallon	Farallon plate	Placca Farallon	Farallon plate	ok
+Tettonica delle placche	Placca Kula	Kula plate	Placca di Kula	Kula plate	ok
+Tettonica delle placche	Placca Izanagi	Izanagi plate	Placca Izanagi	Izanagi plate	ok
 Deriva dei continenti	Supercontinenti:	Supercontinents			ok
 Deriva dei continenti	Pangea	Pangaea	Pangea	Pangaea	ok
 Deriva dei continenti	Gondwana	Gondwana	Gondwana	Gondwana	ok
@@ -428,6 +531,7 @@ Deriva dei continenti	Panthalassa	Panthalassa	Pantalassa	Panthalassa	ok
 Deriva dei continenti	Giapeto	Iapetus	Oceano Giapeto	Iapetus Ocean	ok
 Deriva dei continenti	Paleotetide	Paleo-Tethys Ocean	Paleotetide	Paleo-Tethys Ocean	ok
 Deriva dei continenti	Oceano Reico	Rheic Ocean	Oceano Reico	Rheic Ocean	ok
+Deriva dei continenti	Mare interno occidentale	Western Interior Seaway	Mare interno occidentale	Western Interior Seaway	ok
 Deriva dei continenti	Prove:	Evidence			ok
 Deriva dei continenti	Incastro delle coste	Fit of the coastlines	Deriva dei continenti	Continental drift	ok
 Deriva dei continenti	Fossili comuni	Shared fossils	Fossile	Fossil	ok
@@ -442,6 +546,10 @@ Deriva dei continenti	Continenti antichi:	Ancient continents			ok
 Deriva dei continenti	Laurentia	Laurentia	Laurentia	Laurentia	ok
 Deriva dei continenti	Baltica	Baltica	Baltica	Baltica	ok
 Deriva dei continenti	Paleocontinente	Paleocontinent	Paleocontinente	Paleocontinent	ok
+Deriva dei continenti	Supercontinente	Supercontinent	Supercontinente	Supercontinent	ok
+Deriva dei continenti	Ur	Ur	Ur (continente)	Ur (continent)	ok
+Deriva dei continenti	Avalonia	Avalonia	Avalonia	Avalonia	ok
+Deriva dei continenti	Siberia	Siberia	Siberia (continente)	Siberia (continent)	ok
 Orogenesi	Come nascono:	How they arise			ok
 Orogenesi	Collisione continentale	Continental collision	Collisione continentale	Continental collision	ok
 Orogenesi	Subduzione	Subduction	Subduzione	Subduction	ok
@@ -463,11 +571,17 @@ Orogenesi	Orogenesi caledoniana	Caledonian orogeny	Orogenesi caledoniana	Caledon
 Orogenesi	Orogenesi andina	Andean orogeny	Orogenesi andina	Andean orogeny	ok
 Orogenesi	Orogenesi laramide	Laramide orogeny	Orogenesi laramide	Laramide orogeny	ok
 Orogenesi	Orogenesi algomana	Algoman orogeny		Algoman orogeny	ok
+Orogenesi	Cintura dell'Asia centrale	Central Asian Orogenic Belt	Cintura orogenetica dell'Asia centrale	Central Asian Orogenic Belt	ok
+Orogenesi	Sistema alpino-himalayano	Alpide belt		Alpide belt	ok
 Orogenesi	Catene:	Mountain ranges			ok
 Orogenesi	Alpi	Alps	Alpi	Alps	ok
 Orogenesi	Himalaya	Himalayas	Himalaya	Himalayas	ok
 Orogenesi	Ande	Andes	Ande	Andes	ok
 Orogenesi	Appalachi	Appalachian Mountains	Appalachi	Appalachian Mountains	ok
+Orogenesi	Catene a pieghe	Fold mountains		Fold mountains	ok
+Orogenesi	Urali	Ural Mountains	Urali	Ural Mountains	ok
+Orogenesi	Montagne Rocciose	Rocky Mountains	Montagne Rocciose	Rocky Mountains	ok
+Orogenesi	Atlante	Atlas Mountains	Atlante (catena montuosa)	Atlas Mountains	ok
 Faglie	Tipi:	Types			ok
 Faglie	Faglia normale	Normal fault	Faglia	Fault (geology)	ok
 Faglie	Faglia inversa	Reverse fault	Faglia inversa	Thrust fault	ok
@@ -481,6 +595,7 @@ Faglie	Tetto e letto	Hanging wall and footwall	Faglia	Fault (geology)	ok
 Faglie	Rigetto	Fault throw	Faglia	Fault (geology)	ok
 Faglie	Specchio di faglia	Slickenside		Slickenside	ok
 Faglie	Direzione e immersione	Strike and dip		Strike and dip	ok
+Faglie	Blocchi di faglia	Fault blocks		Fault block	ok
 Faglie	Strutture:	Structures			ok
 Faglie	Fossa tettonica	Rift valley	Fossa tettonica	Rift valley	ok
 Faglie	Horst	Horst	Horst (geologia)	Horst (geology)	ok
@@ -492,6 +607,7 @@ Faglie	Faglie note:	Known faults			ok
 Faglie	Faglia di Sant'Andrea	San Andreas Fault	Faglia di Sant'Andrea	San Andreas Fault	ok
 Faglie	Faglia nord-anatolica	North Anatolian Fault	Faglia anatolica settentrionale	North Anatolian Fault	ok
 Faglie	Rift dell'Africa orientale	East African Rift	Rift dell'Africa orientale	East African Rift	ok
+Faglie	Linea tettonica mediana giapponese	Japan Median Tectonic Line	Linea tettonica mediana giapponese	Japan Median Tectonic Line	ok
 Subduzione	Elementi:	Elements			ok
 Subduzione	Fossa oceanica	Oceanic trench	Fossa oceanica	Oceanic trench	ok
 Subduzione	Placca in discesa	Subducting plate		Slab (geology)	ok
@@ -513,20 +629,22 @@ Subduzione	Fossa delle Marianne	Mariana Trench	Fossa delle Marianne	Mariana Tren
 Subduzione	Ande	Andes	Ande	Andes	ok
 Subduzione	Giappone	Japan	Giappone	Japan	ok
 Subduzione	Arco calabro	Calabrian Arc			ok
+Subduzione	Arco vulcanico delle Cascate	Cascade Volcanoes	Arco vulcanico delle Cascate	Cascade Volcanoes	ok
 Vulcani	Parti:	Parts			ok
 Vulcani	Camera magmatica	Magma chamber	Camera magmatica	Magma chamber	ok
 Vulcani	Camino	Volcanic conduit	Camino kimberlitico	Volcanic pipe	ok
 Vulcani	Cratere	Crater	Cratere vulcanico	Volcanic crater	ok
 Vulcani	Caldera	Caldera	Caldera	Caldera	ok
+Vulcani	Cono vulcanico	Volcanic cone		Volcanic cone	ok
 Vulcani	Tipi:	Types			ok
 Vulcani	Vulcano a scudo	Shield volcano	Vulcano a scudo	Shield volcano	ok
 Vulcani	Stratovulcano	Stratovolcano	Stratovulcano	Stratovolcano	ok
 Vulcani	Cono di scorie	Cinder cone	Cono di scorie	Cinder cone	ok
 Vulcani	Supervulcano	Supervolcano	Supervulcano	Supervolcano	ok
 Vulcani	Vulcano sottomarino	Submarine volcano	Vulcano sottomarino	Submarine volcano	ok
-Vulcani	Duomo di lava	Lava dome	Duomo di lava	Lava dome	ok
-Vulcani	Neck vulcanico	Volcanic plug	Neck	Volcanic plug	ok
-Vulcani	Maar	Maar	Maar	Maar	ok
+Vulcani	Vulcano complesso	Complex volcano	Vulcano complesso	Complex volcano	ok
+Vulcani	Vulcano subglaciale	Subglacial volcano	Vulcano subglaciale	Subglacial volcano	ok
+Vulcani	Vulcano di fango	Mud volcano	Vulcano di fango	Mud volcano	ok
 Vulcani	Eruzioni:	Eruptions			ok
 Vulcani	Eruzione hawaiana	Hawaiian eruption	Eruzione di tipo hawaiano	Hawaiian eruption	ok
 Vulcani	Eruzione stromboliana	Strombolian eruption	Eruzione di tipo stromboliano	Strombolian eruption	ok
@@ -547,41 +665,62 @@ Vulcani	Krakatoa	Krakatoa	Krakatoa	Krakatoa	ok
 Vulcani	Fuji	Fuji	Fuji (monte)	Mount Fuji	ok
 Vulcani	Mauna Loa	Mauna Loa	Mauna Loa	Mauna Loa	ok
 Vulcani	Yellowstone	Yellowstone	Caldera di Yellowstone	Yellowstone Caldera	ok
+Vulcani	Forme vulcaniche:	Volcanic landforms			ok
+Vulcani	Duomo di lava	Lava dome	Duomo di lava	Lava dome	ok
+Vulcani	Neck vulcanico	Volcanic plug	Neck	Volcanic plug	ok
+Vulcani	Maar	Maar	Maar	Maar	ok
+Vulcani	Vulcano a recinto	Somma volcano	Vulcano somma	Somma volcano	ok
+Vulcani	Tuya	Tuya	Tuya (vulcano)	Tuya	ok
+Vulcani	Fessura eruttiva	Fissure vent		Fissure vent	ok
+Vulcani	Campo vulcanico	Volcanic field		Volcanic field	ok
 Terremoti	Parti:	Parts			ok
 Terremoti	Ipocentro	Hypocenter	Ipocentro	Hypocenter	ok
 Terremoti	Epicentro	Epicenter	Epicentro	Epicenter	ok
 Terremoti	Faglia	Fault	Faglia	Fault (geology)	ok
 Terremoti	Rimbalzo elastico	Elastic rebound	Teoria del rimbalzo elastico	Elastic-rebound theory	ok
 Terremoti	Meccanismo focale	Focal mechanism	Meccanismo focale	Focal mechanism	ok
+Terremoti	Zona sismica	Seismic zone		Seismic zone	ok
 Terremoti	Misura:	Measurement			ok
 Terremoti	Scala Richter	Richter scale	Scala Richter	Richter scale	ok
 Terremoti	Magnitudo momento	Moment magnitude	Scala di magnitudo del momento sismico	Moment magnitude scale	ok
 Terremoti	Scala Mercalli	Modified Mercalli intensity scale	Scala Mercalli	Modified Mercalli intensity scale	ok
 Terremoti	Sismografo	Seismograph	Sismometro	Seismometer	ok
+Terremoti	Scale di intensità sismica	Seismic intensity scales		Seismic intensity scales	ok
+Terremoti	Scale di magnitudo	Magnitude scales	Magnitudo	Seismic magnitude scales	ok
 Terremoti	Sequenza:	Sequence			ok
-Terremoti	Scossa principale	Mainshock		Foreshock	ok
+Terremoti	Scossa principale	Mainshock		Mainshock	ok
 Terremoti	Repliche	Aftershocks		Aftershock	ok
 Terremoti	Sciame sismico	Earthquake swarm	Sciame sismico	Earthquake swarm	ok
 Terremoti	Liquefazione del terreno	Soil liquefaction	Liquefazione delle sabbie	Soil liquefaction	ok
+Terremoti	Scosse premonitrici	Foreshocks		Foreshock	ok
 Terremoti	Prevenzione:	Prevention			ok
 Terremoti	Costruzioni antisismiche	Earthquake-resistant buildings		Earthquake-resistant structures	ok
 Terremoti	Pericolosità sismica	Seismic hazard	Pericolo sismico	Seismic hazard	ok
 Terremoti	Allerta precoce	Early warning	Sistema di allerta precoce dei terremoti	Earthquake early warning system	ok
 Terremoti	Paleosismologia	Paleoseismology	Paleosismologia	Paleoseismology	ok
 Terremoti	Previsione dei terremoti	Earthquake prediction	Precursore sismico	Earthquake prediction	ok
+Terremoti	Preparazione ai terremoti	Earthquake preparedness		Earthquake preparedness	ok
 Terremoti	Terremoti storici:	Historic earthquakes			ok
 Terremoti	Lisbona 1755	Lisbon 1755	Terremoto di Lisbona del 1755	1755 Lisbon earthquake	ok
 Terremoti	Messina 1908	Messina 1908	Terremoto di Messina del 1908	1908 Messina earthquake	ok
 Terremoti	Valdivia 1960	Valdivia 1960	Terremoto di Valdivia del 1960	1960 Valdivia earthquake	ok
 Terremoti	Tōhoku 2011	Tōhoku 2011	Terremoto e maremoto del Tōhoku del 2011	2011 Tōhoku earthquake and tsunami	ok
+Terremoti	San Francisco 1906	San Francisco 1906	Terremoto di San Francisco del 1906	1906 San Francisco earthquake	ok
+Terremoti	Kantō 1923	Kantō 1923	Grande terremoto del Kantō del 1923	Great Kantō Earthquake	ok
+Terremoti	Tangshan 1976	Tangshan 1976	Terremoto di Tangshan del 1976	1976 Tangshan earthquake	ok
+Terremoti	Kobe 1995	Kobe earthquake	Terremoto di Kobe del 1995	Kobe earthquake	ok
 Terremoti	Tipi:	Types			ok
 Terremoti	Terremoto interplacca	Interplate earthquake	Terremoto interplacca	Interplate earthquake	ok
 Terremoti	Terremoto intraplacca	Intraplate earthquake	Terremoto intraplacca	Intraplate earthquake	ok
 Terremoti	Terremoto lento	Slow earthquake		Slow earthquake	ok
-Onde sismiche	Di volume:	Body waves			ok
+Terremoti	Terremoto profondo	Deep-focus earthquake		Deep-focus earthquake	ok
+Terremoti	Terremoto vulcano-tettonico	Volcano tectonic earthquake		Volcano tectonic earthquake	ok
+Terremoti	Sismicità indotta	Induced seismicity		Induced seismicity	ok
+Onde sismiche	Tipi:	Types			ok
+Onde sismiche	Onde di volume	Body waves	Onde sismiche	Seismic wave	ok
 Onde sismiche	Onde P	P waves		P wave	ok
 Onde sismiche	Onde S	S waves		S wave	ok
-Onde sismiche	Di superficie:	Surface waves			ok
+Onde sismiche	Onde di superficie	Surface waves	Onda superficiale	Surface wave	ok
 Onde sismiche	Onde di Rayleigh	Rayleigh wave	Onde di Rayleigh	Rayleigh wave	ok
 Onde sismiche	Onde di Love	Love wave	Onde di Love	Love wave	ok
 Onde sismiche	Propagazione:	Propagation			ok
@@ -594,6 +733,8 @@ Onde sismiche	Sismografo	Seismograph	Sismometro	Seismometer	ok
 Onde sismiche	Sismogramma	Seismogram	Sismogramma	Seismogram	ok
 Onde sismiche	Triangolazione	Triangulation	Triangolazione	Triangulation	ok
 Onde sismiche	Rete sismica	Seismic network		Seismic array	ok
+Onde sismiche	Geofono	Geophone	Geofono	Geophone	ok
+Onde sismiche	Rumore sismico	Seismic noise	Rumore sismico	Seismic noise	ok
 Tsunami	Cause:	Causes			ok
 Tsunami	Terremoto sottomarino	Undersea earthquake		Submarine earthquake	ok
 Tsunami	Frana sottomarina	Submarine landslide		Submarine landslide	ok
@@ -630,6 +771,10 @@ Geyser	Yellowstone	Yellowstone	Parco nazionale di Yellowstone	Yellowstone Nation
 Geyser	Islanda	Iceland	Islanda	Iceland	ok
 Geyser	Kamčatka	Kamchatka Peninsula	Kamčatka	Kamchatka Peninsula	ok
 Geyser	Nuova Zelanda	New Zealand	Nuova Zelanda	New Zealand	ok
+Geyser	Geysir	Geysir	Geysir	Geysir	ok
+Geyser	Old Faithful	Old Faithful	Old Faithful	Old Faithful	ok
+Geyser	Strokkur	Strokkur	Strokkur	Strokkur	ok
+Geyser	Waiotapu	Waiotapu		Waiotapu	ok
 Geyser	Usi:	Uses			ok
 Geyser	Energia geotermica	Geothermal energy	Energia geotermica	Geothermal energy	ok
 Geyser	Terme	Thermal baths	Terme	Spa	ok
@@ -640,11 +785,12 @@ Punti caldi	Vulcanismo intraplacca	Intraplate volcanism		Intraplate volcanism	ok
 Punti caldi	Catena di vulcani	Volcano chains	Punto caldo	Hotspot (geology)	ok
 Punti caldi	Traccia del punto caldo	Hotspot track	Punto caldo	Hotspot (geology)	ok
 Punti caldi	Esempi:	Examples			ok
-Punti caldi	Hawaii	Hawaii	Hawaii	Hawaii	ok
+Punti caldi	Hawaii	Hawaii	Punto caldo delle Hawaii	Hawaii hotspot	ok
 Punti caldi	Yellowstone	Yellowstone	Punto caldo di Yellowstone	Yellowstone hotspot	ok
 Punti caldi	Islanda	Iceland	Islanda	Iceland	ok
 Punti caldi	Riunione	Réunion	La Riunione	Réunion	ok
 Punti caldi	Galápagos	Galápagos Islands	Galápagos	Galápagos Islands	ok
+Punti caldi	Linea del Camerun	Cameroon line	Linea vulcanica del Camerun	Cameroon line	ok
 Punti caldi	Grandi eruzioni:	Great eruptions			ok
 Punti caldi	Trappi del Deccan	Deccan Traps	Trappi del Deccan	Deccan Traps	ok
 Punti caldi	Trappi siberiani	Siberian Traps	Trappo siberiano	Siberian Traps	ok
@@ -673,11 +819,20 @@ Geomorfologia	Modelli:	Models			ok
 Geomorfologia	Ciclo di Davis	Davis cycle		Cycle of erosion	ok
 Geomorfologia	Equilibrio dinamico	Dynamic equilibrium	Equilibrio dinamico	Dynamic equilibrium	ok
 Geomorfologia	Evoluzione dei versanti	Hillslope evolution		Hillslope evolution	ok
+Geomorfologia	Impatti:	Impacts			ok
+Geomorfologia	Cratere meteoritico	Impact crater	Cratere meteoritico	Impact crater	ok
+Geomorfologia	Meteor Crater	Meteor Crater	Meteor Crater	Meteor Crater	ok
+Geomorfologia	Cratere di Vredefort	Vredefort crater	Cratere di Vredefort	Vredefort impact structure	ok
+Geomorfologia	Bacino di Sudbury	Sudbury Basin	Cratere di Sudbury	Sudbury Basin	ok
+Geomorfologia	Nördlinger Ries	Nördlinger Ries	Cratere di Nördlingen	Nördlinger Ries	ok
+Geomorfologia	Impattite	Impactite	Impattite	Impactite	ok
+Geomorfologia	Coni di frattura	Shatter cones	Fratture a cuneo	Shatter cone	ok
 Erosione	Agenti:	Agents			ok
 Erosione	Erosione idrica	Water erosion	Erosione	Erosion	ok
 Erosione	Erosione eolica	Wind erosion		Aeolian processes	ok
 Erosione	Erosione glaciale	Glacial erosion	Erosione	Erosion	ok
 Erosione	Erosione marina	Coastal erosion		Coastal erosion	ok
+Erosione	Abrasione	Abrasion	Abrasione (geologia)	Abrasion (geology)	ok
 Erosione	Degradazione:	Weathering			ok
 Erosione	Termoclastismo	Thermal weathering	Degradazione meteorica	Weathering	ok
 Erosione	Crioclastismo	Frost weathering	Crioclastismo	Frost weathering	ok
@@ -709,7 +864,6 @@ Fiumi	Gole	Gorges	Gola (geografia)	Canyon	ok
 Fiumi	Terrazzi fluviali	River terraces	Terrazzo fluviale	Fluvial terrace	ok
 Fiumi	Golena	Floodplain	Golena	Floodplain	ok
 Fiumi	Sponda erosa	Cut bank		Cut bank	ok
-Fiumi	Barra di meandro	Point bar		Point bar	ok
 Fiumi	Foci:	River mouths			ok
 Fiumi	Delta	Deltas	Delta fluviale	River delta	ok
 Fiumi	Estuario	Estuary	Estuario	Estuary	ok
@@ -726,6 +880,13 @@ Fiumi	Tipi di alveo:	Channel types			ok
 Fiumi	Fiume a canali intrecciati	Braided river	Fiume a canali intrecciati	Braided river	ok
 Fiumi	Fiume alluvionale	Alluvial river		Alluvial river	ok
 Fiumi	Fiume in roccia	Bedrock river		Bedrock river	ok
+Fiumi	Morfologia fluviale	River morphology		River morphology	ok
+Fiumi	Depositi fluviali:	River deposits			ok
+Fiumi	Barre fluviali	River bars		Bar (river morphology)	ok
+Fiumi	Barra di meandro	Point bar		Point bar	ok
+Fiumi	Isole fluviali	River islands		River island	ok
+Fiumi	Argine naturale	Natural levee	Argine	Levee	ok
+Fiumi	Ventaglio di rotta	Crevasse splay		Crevasse splay	ok
 Ghiacciai	Tipi:	Types			ok
 Ghiacciai	Ghiacciaio alpino	Alpine glacier	Ghiacciaio	Glacier	ok
 Ghiacciai	Calotta glaciale	Ice sheet	Calotta di ghiaccio	Ice sheet	ok
@@ -747,24 +908,36 @@ Ghiacciai	Massi erratici	Glacial erratics	Masso erratico	Glacial erratic	ok
 Ghiacciai	Drumlin	Drumlin	Drumlin	Drumlin	ok
 Ghiacciai	Esker	Esker	Esker	Esker	ok
 Ghiacciai	Till	Till	Tillite	Till	ok
-Ghiacciai	Oggi:	Today			ok
+Ghiacciai	Ghiaccio e clima:	Ice and climate			ok
 Ghiacciai	Ritiro dei ghiacciai	Glacier retreat	Ritiro dei ghiacciai	Retreat of glaciers since 1850	ok
 Ghiacciai	Bilancio di massa	Mass balance	Bilancio di massa del ghiacciaio	Glacier mass balance	ok
 Ghiacciai	Permafrost	Permafrost	Permafrost	Permafrost	ok
 Ghiacciai	Iceberg	Iceberg	Iceberg	Iceberg	ok
 Ghiacciai	Glaciologia	Glaciology	Glaciologia	Glaciology	ok
 Ghiacciai	Sollevamento postglaciale	Post-glacial rebound	Rimbalzo post glaciale	Post-glacial rebound	ok
+Ghiacciai	Creste e acque di fusione:	Ridges and meltwater forms			ok
+Ghiacciai	Rocce montonate	Roches moutonnées	Roccia montonata	Roche moutonnée	ok
+Ghiacciai	Nunatak	Nunatak	Nunatak	Nunatak	ok
+Ghiacciai	Arête	Arête	Arête	Arête	ok
+Ghiacciai	Picco piramidale	Pyramidal peak	Picco piramidale	Pyramidal peak	ok
+Ghiacciai	Sandur	Outwash plain		Outwash plain	ok
+Ghiacciai	Kame	Kame	Kame	Kame	ok
+Ghiacciai	Kettle	Kettle	Kettle	Kettle (landform)	ok
+Ghiacciai	Mulino glaciale	Moulin	Mulino glaciale	Moulin (geomorphology)	ok
 Carsismo	In superficie:	On the surface			ok
 Carsismo	Doline	Sinkholes	Dolina carsica	Sinkhole	ok
 Carsismo	Polje	Polje	Polje	Polje	ok
 Carsismo	Campi solcati	Limestone pavements	Campo solcato	Limestone pavement	ok
 Carsismo	Inghiottitoi	Swallow holes	Inghiottitoio	Ponor	ok
+Carsismo	Cenote	Cenotes	Cenote	Cenote	ok
+Carsismo	Uvala	Uvala		Uvala (landform)	ok
 Carsismo	Sottoterra:	Underground			ok
 Carsismo	Grotte	Caves	Grotta	Cave	ok
 Carsismo	Stalattiti	Stalactites	Stalattite	Stalactite	ok
 Carsismo	Stalagmiti	Stalagmites	Stalagmite	Stalagmite	ok
 Carsismo	Fiumi sotterranei	Underground rivers		Subterranean river	ok
 Carsismo	Pozzi carsici	Karst shafts		Pit cave	ok
+Carsismo	Speleotemi	Speleothems	Speleotema	Speleothem	ok
 Carsismo	Chimica:	Chemistry			ok
 Carsismo	Dissoluzione del calcare	Limestone dissolution	Carsismo	Karst	ok
 Carsismo	Acido carbonico	Carbonic acid	Acido carbonico	Carbonic acid	ok
@@ -780,6 +953,9 @@ Frane	Scivolamento	Slide	Frana	Landslide	ok
 Frane	Colata	Flow		Mass wasting	ok
 Frane	Colata di fango	Mudflow	Colata detritica	Mudflow	ok
 Frane	Valanga di detriti	Debris avalanche		Debris flow	ok
+Frane	Scivolamento di roccia	Rockslide	Caduta massi	Rockslide	ok
+Frane	Soliflusso	Solifluction	Soliflussione	Solifluction	ok
+Frane	Reptazione	Downhill creep	Reptazione	Downhill creep	ok
 Frane	Cause:	Causes			ok
 Frane	Piogge intense	Heavy rain	Pioggia	Rain	ok
 Frane	Terremoti	Earthquakes	Terremoto	Earthquake	ok
@@ -834,11 +1010,17 @@ Dune	Fenomeni:	Phenomena			ok
 Dune	Migrazione delle dune	Dune migration	Duna	Dune	ok
 Dune	Dune cantanti	Singing dunes		Singing sand	ok
 Dune	Vegetazione pioniera	Pioneer vegetation	Specie pioniera	Pioneer species	ok
+Dune	Altre forme del vento:	Other wind landforms			ok
+Dune	Yardang	Yardang	Yardang	Yardang	ok
+Dune	Ventifatti	Ventifacts		Ventifact	ok
+Dune	Pavimento desertico	Desert pavement	Serir	Desert pavement	ok
+Dune	Conca di deflazione	Blowout		Blowout (geomorphology)	ok
 Stratigrafia	Principi:	Principles			ok
 Stratigrafia	Sovrapposizione	Superposition	Legge della sovrapposizione	Law of superposition	ok
 Stratigrafia	Orizzontalità originaria	Original horizontality	Principio dell'orizzontalità originaria	Principle of original horizontality	ok
 Stratigrafia	Intersezione	Cross-cutting relationships		Cross-cutting relationships	ok
 Stratigrafia	Successione faunistica	Faunal succession	Principio della successione faunistica	Principle of faunal succession	ok
+Stratigrafia	Record geologico	Geologic record		Geologic record	ok
 Stratigrafia	Unità:	Units			ok
 Stratigrafia	Strato	Stratum	Strato (geologia)	Stratum	ok
 Stratigrafia	Formazione	Formation	Formazione (stratigrafia)	Geological formation	ok
@@ -858,6 +1040,15 @@ Stratigrafia	Fossili guida	Index fossils	Biostratigrafia	Biostratigraphy	ok
 Stratigrafia	Livelli di cenere	Ash layers	Tefrocronologia	Tephrochronology	ok
 Stratigrafia	Magnetostratigrafia	Magnetostratigraphy	Magnetostratigrafia	Magnetostratigraphy	ok
 Stratigrafia	Limite K-Pg	K-Pg boundary	Limite K-T	Cretaceous–Paleogene boundary	ok
+Stratigrafia	Biostratigrafia	Biostratigraphy	Biostratigrafia	Biostratigraphy	ok
+Stratigrafia	Chemiostratigrafia	Chemostratigraphy		Chemostratigraphy	ok
+Stratigrafia	Ciclostratigrafia	Cyclostratigraphy		Cyclostratigraphy	ok
+Stratigrafia	Gerarchia delle unità:	Hierarchy of units			ok
+Stratigrafia	Gruppo	Group	Gruppo (stratigrafia)	Group (stratigraphy)	ok
+Stratigrafia	Piano	Stage	Piano (geologia)	Stage (stratigraphy)	ok
+Stratigrafia	Serie	Series		Series (stratigraphy)	ok
+Stratigrafia	Sistema	System		System (stratigraphy)	ok
+Stratigrafia	Eratema	Erathem		Erathem	ok
 Scala dei tempi geologici	Eoni:	Eons			ok
 Scala dei tempi geologici	Adeano	Hadean	Adeano	Hadean	ok
 Scala dei tempi geologici	Archeano	Archean	Archeano	Archean	ok
@@ -878,12 +1069,12 @@ Scala dei tempi geologici	Cenozoico:	Cenozoic			ok
 Scala dei tempi geologici	Paleogene	Paleogene	Paleogene	Paleogene	ok
 Scala dei tempi geologici	Neogene	Neogene	Neogene	Neogene	ok
 Scala dei tempi geologici	Quaternario	Quaternary	Quaternario	Quaternary	ok
-Scala dei tempi geologici	Pleistocene	Pleistocene	Pleistocene	Pleistocene	ok
-Scala dei tempi geologici	Olocene	Holocene	Olocene	Holocene	ok
 Scala dei tempi geologici	Definirli:	Defining them			ok
 Scala dei tempi geologici	Chiodo d'oro	Golden spike	GSSP	Global Boundary Stratotype Section and Point	ok
 Scala dei tempi geologici	Antropocene	Anthropocene	Antropocene	Anthropocene	ok
 Scala dei tempi geologici	Cronostratigrafia	Chronostratigraphy	Cronostratigrafia	Chronostratigraphy	ok
+Scala dei tempi geologici	Commissione di stratigrafia	Commission on Stratigraphy	Commissione internazionale di stratigrafia	International Commission on Stratigraphy	ok
+Scala dei tempi geologici	Era	Era	Era (tempo)	Era	ok
 Scala dei tempi geologici	Precambriano:	Precambrian			ok
 Scala dei tempi geologici	Eoarcheano	Eoarchean	Eoarcheano	Eoarchean	ok
 Scala dei tempi geologici	Paleoarcheano	Paleoarchean	Paleoarcheano	Paleoarchean	ok
@@ -893,12 +1084,23 @@ Scala dei tempi geologici	Paleoproterozoico	Paleoproterozoic	Paleoproterozoico	P
 Scala dei tempi geologici	Mesoproterozoico	Mesoproterozoic	Mesoproterozoico	Mesoproterozoic	ok
 Scala dei tempi geologici	Neoproterozoico	Neoproterozoic	Neoproterozoico	Neoproterozoic	ok
 Scala dei tempi geologici	Ediacarano	Ediacaran	Ediacarano	Ediacaran	ok
+Scala dei tempi geologici	Epoche del Cenozoico:	Cenozoic epochs			ok
+Scala dei tempi geologici	Paleocene	Paleocene	Paleocene	Paleocene	ok
+Scala dei tempi geologici	Eocene	Eocene	Eocene	Eocene	ok
+Scala dei tempi geologici	Oligocene	Oligocene	Oligocene	Oligocene	ok
+Scala dei tempi geologici	Miocene	Miocene	Miocene	Miocene	ok
+Scala dei tempi geologici	Pliocene	Pliocene	Pliocene	Pliocene	ok
+Scala dei tempi geologici	Pleistocene	Pleistocene	Pleistocene	Pleistocene	ok
+Scala dei tempi geologici	Olocene	Holocene	Olocene	Holocene	ok
 Datazione radiometrica	Metodi:	Methods			ok
 Datazione radiometrica	Uranio-piombo	Uranium-lead	Metodo di datazione uranio-piombo	Uranium–lead dating	ok
 Datazione radiometrica	Potassio-argon	Potassium-argon	Datazione al potassio-argon	K–Ar dating	ok
 Datazione radiometrica	Rubidio-stronzio	Rubidium-strontium	Datazione rubidio-stronzio	Rubidium–strontium dating	ok
 Datazione radiometrica	Radiocarbonio	Radiocarbon	Metodo del carbonio-14	Radiocarbon dating	ok
 Datazione radiometrica	Tracce di fissione	Fission tracks		Fission track dating	ok
+Datazione radiometrica	Datazione della monazite	Monazite geochronology		Monazite geochronology	ok
+Datazione radiometrica	Argon-argon	Argon–argon	Datazione argon-argon	Argon–argon dating	ok
+Datazione radiometrica	Samario-neodimio	Samarium–neodymium	Datazione samario-neodimio	Samarium–neodymium dating	ok
 Datazione radiometrica	Basi:	Basics			ok
 Datazione radiometrica	Emivita	Half-life	Emivita (fisica)	Half-life	ok
 Datazione radiometrica	Isotopo padre	Parent isotope		Decay product	ok
@@ -910,6 +1112,7 @@ Datazione radiometrica	Dendrocronologia	Dendrochronology	Dendrocronologia	Dendro
 Datazione radiometrica	Varve	Varves	Varva	Varve	ok
 Datazione radiometrica	Archeomagnetismo	Archaeomagnetic dating	Archeomagnetismo	Archaeomagnetic dating	ok
 Datazione radiometrica	Termocronologia	Thermochronology		Thermochronology	ok
+Datazione radiometrica	Datazione da esposizione	Surface exposure dating		Surface exposure dating	ok
 Datazione radiometrica	Risultati:	Results			ok
 Datazione radiometrica	Età della Terra	Age of Earth	Età della Terra	Age of Earth	ok
 Datazione radiometrica	Zirconi antichi	Ancient zircons	Zircone	Zircon	ok
@@ -919,6 +1122,8 @@ Glaciazioni	Terra a palla di neve	Snowball Earth	Terra a palla di neve	Snowball 
 Glaciazioni	Glaciazione permo-carbonifera	Permo-Carboniferous glaciation	Glaciazione del Karoo	Late Paleozoic icehouse	ok
 Glaciazioni	Ultima era glaciale	Last ice age		Last Glacial Period	ok
 Glaciazioni	Piccola era glaciale	Little Ice Age	Piccola era glaciale	Little Ice Age	ok
+Glaciazioni	Glaciazione andino-sahariana	Hirnantian glaciation	Glaciazione andino-sahariana	Hirnantian glaciation	ok
+Glaciazioni	Glaciazione huroniana	Huronian glaciation	Glaciazione uroniana	Huronian glaciation	ok
 Glaciazioni	Cause:	Causes			ok
 Glaciazioni	Cicli di Milanković	Milankovitch cycles	Cicli di Milanković	Milankovitch cycles	ok
 Glaciazioni	Anidride carbonica	Carbon dioxide	Anidride carbonica	Carbon dioxide	ok
@@ -929,6 +1134,7 @@ Glaciazioni	Periodo glaciale	Glacial period	Periodo glaciale	Glacial period	ok
 Glaciazioni	Periodo interglaciale	Interglacial	Periodo interglaciale	Interglacial	ok
 Glaciazioni	Ultimo massimo glaciale	Last Glacial Maximum	Ultimo massimo glaciale	Last Glacial Maximum	ok
 Glaciazioni	Dryas recente	Younger Dryas	Dryas recente	Younger Dryas	ok
+Glaciazioni	Era glaciale	Ice age	Era glaciale	Ice age	ok
 Glaciazioni	Tracce:	Traces			ok
 Glaciazioni	Morene	Moraines	Morena	Moraine	ok
 Glaciazioni	Carote di ghiaccio	Ice cores	Carota di ghiaccio	Ice core	ok
@@ -939,11 +1145,13 @@ Storia della Terra	Formazione della Terra	Formation of the Earth	Formazione dell
 Storia della Terra	Impatto gigante	Giant impact		Giant-impact hypothesis	ok
 Storia della Terra	Oceani primitivi	Early oceans	Origine dell'acqua sulla Terra	Origin of water on Earth	ok
 Storia della Terra	Intenso bombardamento tardivo	Late Heavy Bombardment	Intenso bombardamento tardivo	Late Heavy Bombardment	ok
+Storia della Terra	Terra primordiale	Early Earth	Terra primordiale	Early Earth	ok
 Storia della Terra	Vita:	Life			ok
 Storia della Terra	Stromatoliti	Stromatolite	Stromatoliti	Stromatolite	ok
 Storia della Terra	Catastrofe dell'ossigeno	Great Oxidation Event	Catastrofe dell'ossigeno	Great Oxidation Event	ok
 Storia della Terra	Esplosione cambriana	Cambrian explosion	Esplosione cambriana	Cambrian explosion	ok
 Storia della Terra	Conquista delle terre emerse	Colonization of land		Evolutionary history of plants	ok
+Storia della Terra	Storia dell'ossigeno	Geological history of oxygen		Geological history of oxygen	ok
 Storia della Terra	Estinzioni di massa:	Mass extinctions			ok
 Storia della Terra	Estinzione dell'Ordoviciano	Ordovician extinction	Estinzione di massa del tardo Ordoviciano	Late Ordovician mass extinction	ok
 Storia della Terra	Estinzione del Devoniano	Devonian extinction		Late Devonian mass extinction	ok
@@ -956,16 +1164,23 @@ Storia della Terra	Catastrofismo	Catastrophism	Catastrofismo	Catastrophism	ok
 Storia della Terra	Tempo profondo	Deep time	Tempo profondo	Deep time	ok
 Storia della Terra	Geologia storica	Historical geology	Geologia storica	Historical geology	ok
 Storia della Terra	Paleogeografia	Palaeogeography	Paleogeografia	Palaeogeography	ok
+Storia della Terra	Grandi crisi ambientali:	Major environmental crises			ok
+Storia della Terra	Eventi anossici	Anoxic events	Evento anossico	Anoxic event	ok
+Storia della Terra	Evento pluviale carnico	Carnian pluvial episode	Episodio pluviale Carnico	Carnian pluvial episode	ok
+Storia della Terra	Massimo termico Paleocene-Eocene	Paleocene–Eocene Thermal Maximum	Massimo termico del Paleocene-Eocene	Paleocene–Eocene thermal maximum	ok
+Storia della Terra	Crisi di salinità del Messiniano	Messinian salinity crisis	Crisi di salinità del Messiniano	Messinian salinity crisis	ok
 Idrogeologia	Acqua sotterranea:	Groundwater			ok
 Idrogeologia	Falda freatica	Phreatic zone	Falda freatica	Phreatic zone	ok
 Idrogeologia	Falda artesiana	Artesian aquifer	Pozzo artesiano	Artesian well	ok
 Idrogeologia	Acquifero	Aquifer	Falda acquifera	Aquifer	ok
 Idrogeologia	Zona satura	Saturated zone	Falda freatica	Phreatic zone	ok
+Idrogeologia	Superficie freatica	Water table		Water table	ok
 Idrogeologia	Proprietà:	Properties			ok
 Idrogeologia	Porosità	Porosity	Porosità	Porosity	ok
 Idrogeologia	Permeabilità	Permeability	Permeabilità	Permeability (porous media)	ok
 Idrogeologia	Legge di Darcy	Darcy's law	Legge di Darcy	Darcy's law	ok
 Idrogeologia	Ricarica	Recharge		Groundwater recharge	ok
+Idrogeologia	Conducibilità idraulica	Hydraulic conductivity		Hydraulic conductivity	ok
 Idrogeologia	Uscite:	Outflows			ok
 Idrogeologia	Sorgenti	Springs	Sorgente	Spring (hydrology)	ok
 Idrogeologia	Pozzi	Wells	Pozzo	Well	ok
@@ -1004,6 +1219,7 @@ Giacimenti minerari	Cobalto	Cobalt	Cobalto	Cobalt	ok
 Giacimenti minerari	Fosfati	Phosphates	Fosforite	Phosphorite	ok
 Giacimenti minerari	Coltan	Coltan	Columbite-tantalite	Coltan	ok
 Giacimenti minerari	Scheelite	Scheelite	Scheelite	Scheelite	ok
+Giacimenti minerari	Minerali dei conflitti	Conflict minerals		Conflict minerals law	ok
 Petrolio e gas	Origine:	Origin			ok
 Petrolio e gas	Roccia madre	Source rock	Roccia madre	Source rock	ok
 Petrolio e gas	Kerogene	Kerogen	Cherogene	Kerogen	ok
@@ -1019,6 +1235,7 @@ Petrolio e gas	Trivellazione	Drilling		Well drilling	ok
 Petrolio e gas	Fratturazione idraulica	Fracking	Fratturazione idraulica	Fracking	ok
 Petrolio e gas	Piattaforma petrolifera	Oil platform	Piattaforma petrolifera	Oil platform	ok
 Petrolio e gas	Sabbie bituminose	Oil sands	Sabbie bituminose	Oil sands	ok
+Petrolio e gas	Gas di scisto	Shale gas	Gas da argille	Shale gas	ok
 Petrolio e gas	Limiti:	Limits			ok
 Petrolio e gas	Riserve	Reserves		Oil reserves	ok
 Petrolio e gas	Picco del petrolio	Peak oil		Peak oil	ok
@@ -1029,6 +1246,7 @@ Suolo	Lettiera	Litter	Lettiera	Plant litter	ok
 Suolo	Humus	Humus	Humus	Humus	ok
 Suolo	Roccia madre del suolo	Parent material		Parent material	ok
 Suolo	Strato superficiale	Topsoil	Soprassuolo	Topsoil	ok
+Suolo	Substrato roccioso	Bedrock	Substrato (geologia)	Bedrock	ok
 Suolo	Composizione:	Composition			ok
 Suolo	Sabbia	Sand	Sabbia	Sand	ok
 Suolo	Limo	Silt	Limo	Silt	ok
@@ -1042,12 +1260,16 @@ Suolo	Fertilità	Soil fertility	Fertilità (agricoltura)	Soil fertility	ok
 Suolo	pH del suolo	Soil pH	Reazione del terreno	Soil pH	ok
 Suolo	Ritenzione idrica	Water retention		Available water capacity	ok
 Suolo	Salute del suolo	Soil health		Soil health	ok
+Suolo	Lavorabilità del suolo	Tilth		Tilth	ok
 Suolo	Tipi:	Types			ok
 Suolo	Černozëm	Chernozem	Černozëm	Chernozem	ok
 Suolo	Podzol	Podzol	Podzol	Podzol	ok
 Suolo	Terra rossa	Terra rossa	Terra rossa	Terra rossa (soil)	ok
 Suolo	Laterite	Laterite	Laterite	Laterite	ok
 Suolo	Permafrost	Permafrost	Permafrost	Permafrost	ok
+Suolo	Vertisuolo	Vertisol	Vertisol	Vertisol	ok
+Suolo	Andosuolo	Andosol		Andosol	ok
+Suolo	Rendzina	Rendzina	Rendzina	Rendzina	ok
 Suolo	Problemi:	Problems			ok
 Suolo	Erosione del suolo	Soil erosion		Soil erosion	ok
 Suolo	Desertificazione	Desertification	Desertificazione	Desertification	ok
@@ -1063,3 +1285,516 @@ Suolo	Classificazione dei suoli	Soil classification	Classificazione dei suoli	So
 Suolo	Fisica del suolo	Soil physics		Soil physics	ok
 Suolo	Chimica del suolo	Soil chemistry	Chimica del suolo	Soil chemistry	ok
 Suolo	Morfologia del suolo	Soil morphology		Soil morphology	ok
+Discipline della geologia	Scienze della Terra:	Earth sciences			ok
+Discipline della geologia	Scienze della Terra	Earth science	Scienze della Terra	Earth science	ok
+Discipline della geologia	Geologo	Geologist	Geologo	Geologist	ok
+Discipline della geologia	Geomatematica	Geomathematics		Geomathematics	ok
+Discipline della geologia	Geostatistica	Geostatistics	Geostatistica	Geostatistics	ok
+Discipline della geologia	Geobiologia	Geobiology		Geobiology	ok
+Discipline della geologia	Geologia planetaria	Planetary geology	Esogeologia	Planetary geology	ok
+Discipline della geologia	Scienza del sistema Terra	Earth system science	Scienza del sistema Terra	Earth system science	ok
+Discipline della geologia	Studio dei materiali:	Study of materials			ok
+Discipline della geologia	Mineralogia	Mineralogy	Mineralogia	Mineralogy	ok
+Discipline della geologia	Petrologia	Petrology	Petrologia	Petrology	ok
+Discipline della geologia	Petrografia	Petrography	Petrografia	Petrography	ok
+Discipline della geologia	Cristallografia	Crystallography	Cristallografia	Crystallography	ok
+Discipline della geologia	Litologia	Lithology		Lithology	ok
+Discipline della geologia	Gemmologia	Gemology	Gemmologia	Gemology	ok
+Discipline della geologia	Studio dei processi:	Study of processes			ok
+Discipline della geologia	Vulcanologia	Volcanology	Vulcanologia	Volcanology	ok
+Discipline della geologia	Tettonica	Tectonics		Tectonics	ok
+Discipline della geologia	Geodinamica	Geodynamics	Geodinamica	Geodynamics	ok
+Discipline della geologia	Tettonofisica	Tectonophysics	Tettonofisica	Tectonophysics	ok
+Discipline della geologia	Neotettonica	Neotectonics		Neotectonics	ok
+Discipline della geologia	Studio della superficie:	Study of the surface			ok
+Discipline della geologia	Geografia litorale	Coastal geography	Geografia litorale	Coastal geography	ok
+Discipline della geologia	Geologia marina	Marine geology	Geologia marina	Marine geology	ok
+Discipline della geologia	Geologia del Quaternario	Quaternary geology		Quaternary geology	ok
+Discipline della geologia	Speleologia	Speleology	Speleologia	Speleology	ok
+Storia della geologia	Teorie superate:	Superseded theories			ok
+Storia della geologia	Nettunismo	Neptunism	Nettunismo	Neptunism	ok
+Storia della geologia	Plutonismo	Plutonism	Plutonismo	Plutonism	ok
+Storia della geologia	Geosinclinale	Geosyncline	Geosinclinale	Geosyncline	ok
+Storia della geologia	Terra in contrazione	Contracting Earth		Geophysical global cooling	ok
+Storia della geologia	Terra in espansione	Expanding Earth	Espansione della Terra	Expanding Earth	ok
+Storia della geologia	Geologia diluviana	Flood geology		Flood geology	ok
+Storia della geologia	Opere:	Works			ok
+Storia della geologia	De re metallica	De re metallica	De re metallica	De re metallica	ok
+Storia della geologia	Saggi dal ruscello dei sogni	Dream Pool Essays		Dream Pool Essays	ok
+Storia della geologia	Libro della guarigione	The Book of Healing	Il libro della guarigione	The Book of Healing	ok
+Storia della geologia	Principi di geologia	Principles of Geology	Principi di geologia	Principles of Geology	ok
+Storia della geologia	Quanto è vecchia la Terra:	How old the Earth is			ok
+Storia della geologia	Cronologia di Ussher	Ussher chronology	Calendario di Ussher-Lightfoot	Ussher chronology	ok
+Storia della geologia	Siccar Point	Siccar Point	Siccar Point	Siccar Point	ok
+Storia della geologia	Età della Terra	Age of the Earth	Età della Terra	Age of Earth	ok
+Storia della geologia	Svolte del Novecento:	Twentieth-century breakthroughs			ok
+Storia della geologia	Anno geofisico internazionale	International Geophysical Year	Anno geofisico internazionale	International Geophysical Year	ok
+Storia della geologia	Progetto Mohole	Project Mohole		Project Mohole	ok
+Storia della geologia	Ipotesi di Vine-Matthews-Morley	Vine–Matthews–Morley hypothesis		Vine–Matthews–Morley hypothesis	ok
+Storia della geologia	Ipotesi Alvarez	Alvarez hypothesis	Ipotesi Alvarez	Alvarez hypothesis	ok
+Rilevamento geologico	Carte e modelli:	Maps and models			ok
+Rilevamento geologico	Carta geologica	Geological map	Carta geologica	Geological map	ok
+Rilevamento geologico	Colonna stratigrafica	Stratigraphic column		Stratigraphic column	ok
+Rilevamento geologico	Modellazione geologica	Geologic modelling		Geological modelling	ok
+Rilevamento geologico	Carta topografica	Topographic map	Carta topografica	Topographic map	ok
+Rilevamento geologico	Strumenti da campo:	Field tools			ok
+Rilevamento geologico	Bussola da geologo	Brunton compass		Brunton compass	ok
+Rilevamento geologico	Martello da geologo	Geologist's hammer		Geologist's hammer	ok
+Rilevamento geologico	Lente contafili	Loupe		Loupe	ok
+Rilevamento geologico	Clinometro	Inclinometer	Clinometro	Inclinometer	ok
+Rilevamento geologico	Scala dei colori di Munsell	Munsell color system	Sistema Munsell dei colori	Munsell color system	ok
+Rilevamento geologico	Campioni:	Samples			ok
+Rilevamento geologico	Affioramento	Outcrop	Affioramento roccioso	Outcrop	ok
+Rilevamento geologico	Carota	Core sample	Carotaggio	Core sample	ok
+Rilevamento geologico	Pozzo di sondaggio	Borehole		Borehole	ok
+Rilevamento geologico	Sezione sottile	Thin section	Sezione sottile	Thin section	ok
+Rilevamento geologico	Analisi di laboratorio:	Laboratory analysis			ok
+Rilevamento geologico	Microscopio petrografico	Petrographic microscope	Microscopio polarizzatore	Petrographic microscope	ok
+Rilevamento geologico	Diffrazione dei raggi X	X-ray diffraction		X-ray diffraction	ok
+Rilevamento geologico	Fluorescenza a raggi X	X-ray fluorescence	Fluorescenza X	X-ray fluorescence	ok
+Rilevamento geologico	Microsonda elettronica	Electron microprobe	Microsonda elettronica	Electron probe microanalysis	ok
+Rilevamento geologico	Mineralogia ottica	Optical mineralogy	Mineralogia ottica	Optical mineralogy	ok
+Rilevamento geologico	Dall'alto:	From above			ok
+Rilevamento geologico	Telerilevamento geologico	Remote sensing in geology		Remote sensing in geology	ok
+Rilevamento geologico	Lidar	Lidar	Lidar	Lidar	ok
+Rilevamento geologico	Interferometria radar	Interferometric synthetic-aperture radar		Interferometric synthetic-aperture radar	ok
+Rilevamento geologico	Immagini iperspettrali	Hyperspectral imaging		Hyperspectral imaging	ok
+Silicati	Gruppi di silicati:	Silicate groups			ok
+Silicati	Alluminosilicati	Aluminosilicates		Aluminosilicate	ok
+Silicati	Nesosilicati	Nesosilicates	Silicato	Silicate mineral	ok
+Silicati	Sorosilicati	Sorosilicates	Silicato	Silicate mineral	ok
+Silicati	Ciclosilicati	Cyclosilicates	Silicato	Silicate mineral	ok
+Silicati	Inosilicati	Inosilicates	Inosilicato	Inosilicate	ok
+Silicati	Fillosilicati	Phyllosilicates	Fillosilicato	Phyllosilicate	ok
+Silicati	Tettosilicati	Tectosilicates	Silicato	Silicate mineral	ok
+Silicati	Olivine granati e zircone:	Olivines garnets and zircon			ok
+Silicati	Fayalite	Fayalite	Fayalite	Fayalite	ok
+Silicati	Forsterite	Forsterite	Forsterite	Forsterite	ok
+Silicati	Titanite	Titanite	Titanite	Titanite	ok
+Silicati	Zircone	Zircon	Zircone	Zircon	ok
+Silicati	Almandino	Almandine	Almandino	Almandine	ok
+Silicati	Piropo	Pyrope	Piropo	Pyrope	ok
+Silicati	Grossularia	Grossular	Grossularia	Grossular	ok
+Silicati	Sorosilicati e ciclosilicati:	Sorosilicates and cyclosilicates			ok
+Silicati	Allanite	Allanite	Allanite	Allanite	ok
+Silicati	Emimorfite	Hemimorphite	Emimorfite	Hemimorphite	ok
+Silicati	Zoisite	Zoisite	Zoisite	Zoisite	ok
+Silicati	Vesuvianite	Vesuvianite	Vesuvianite	Vesuvianite	ok
+Silicati	Cordierite	Cordierite	Cordierite	Cordierite	ok
+Silicati	Dioptasio	Dioptase	Dioptasio	Dioptase	ok
+Silicati	Pirosseni:	Pyroxenes			ok
+Silicati	Augite	Augite	Augite	Augite	ok
+Silicati	Diopside	Diopside	Diopside	Diopside	ok
+Silicati	Enstatite	Enstatite	Enstatite	Enstatite	ok
+Silicati	Hedenbergite	Hedenbergite	Hedenbergite	Hedenbergite	ok
+Silicati	Pigeonite	Pigeonite	Pigeonite	Pigeonite	ok
+Silicati	Spodumene	Spodumene	Spodumene	Spodumene	ok
+Silicati	Egirina	Aegirine	Egirina	Aegirine	ok
+Silicati	Giadeite	Jadeite	Giadeite	Jadeite	ok
+Silicati	Pirossenoidi:	Pyroxenoids			ok
+Silicati	Wollastonite	Wollastonite	Wollastonite	Wollastonite	ok
+Silicati	Rodonite	Rhodonite	Rodonite	Rhodonite	ok
+Silicati	Pectolite	Pectolite	Pectolite	Pectolite	ok
+Silicati	Anfiboli:	Amphiboles			ok
+Silicati	Cummingtonite	Cummingtonite	Cummingtonite	Cummingtonite	ok
+Silicati	Orneblenda	Hornblende	Orneblenda	Hornblende	ok
+Silicati	Tremolite	Tremolite	Tremolite	Tremolite	ok
+Silicati	Actinolite	Actinolite	Actinolite	Actinolite	ok
+Silicati	Glaucofane	Glaucophane	Glaucofane	Glaucophane	ok
+Silicati	Riebeckite	Riebeckite	Riebeckite	Riebeckite	ok
+Silicati	Antofillite	Anthophyllite	Antofillite	Anthophyllite	ok
+Feldspati miche e argille	Feldspati:	Feldspars			ok
+Feldspati miche e argille	Plagioclasio	Plagioclase	Plagioclasio	Plagioclase	ok
+Feldspati miche e argille	Albite	Albite	Albite	Albite	ok
+Feldspati miche e argille	Oligoclasio	Oligoclase	Oligoclasio	Oligoclase	ok
+Feldspati miche e argille	Labradorite	Labradorite	Labradorite	Labradorite	ok
+Feldspati miche e argille	Anortite	Anorthite	Anortite	Anorthite	ok
+Feldspati miche e argille	Ortoclasio	Orthoclase	Ortoclasio	Orthoclase	ok
+Feldspati miche e argille	Sanidino	Sanidine	Sanidino	Sanidine	ok
+Feldspati miche e argille	Microclino	Microcline	Microclino	Microcline	ok
+Feldspati miche e argille	Feldspatoidi e affini:	Feldspathoids and related minerals			ok
+Feldspati miche e argille	Feldspatoidi	Feldspathoids	Feldspatoide	Feldspathoid	ok
+Feldspati miche e argille	Nefelina	Nepheline	Nefelina	Nepheline	ok
+Feldspati miche e argille	Leucite	Leucite	Leucite	Leucite	ok
+Feldspati miche e argille	Sodalite	Sodalite	Sodalite	Sodalite	ok
+Feldspati miche e argille	Haüyna	Hauyne	Haüyne	Hauyne	ok
+Feldspati miche e argille	Lazurite	Lazurite	Lazurite	Lazurite	ok
+Feldspati miche e argille	Petalite	Petalite	Petalite	Petalite	ok
+Feldspati miche e argille	Scapolite	Scapolite	Scapolite	Scapolite	ok
+Feldspati miche e argille	Zeoliti:	Zeolites			ok
+Feldspati miche e argille	Stilbite	Stilbite		Stilbite	ok
+Feldspati miche e argille	Pollucite	Pollucite	Pollucite	Pollucite	ok
+Feldspati miche e argille	Analcime	Analcime	Analcime	Analcime	ok
+Feldspati miche e argille	Cabasite	Chabazite	Cabasite	Chabazite	ok
+Feldspati miche e argille	Heulandite	Heulandite	Sottogruppo dell'heulandite	Heulandite	ok
+Feldspati miche e argille	Natrolite	Natrolite	Natrolite	Natrolite	ok
+Feldspati miche e argille	Clinoptilolite	Clinoptilolite	Clinoptilolite	Clinoptilolite	ok
+Feldspati miche e argille	Forme della silice:	Forms of silica			ok
+Feldspati miche e argille	Tridimite	Tridymite	Tridimite	Tridymite	ok
+Feldspati miche e argille	Cristobalite	Cristobalite	Cristobalite	Cristobalite	ok
+Feldspati miche e argille	Coesite	Coesite	Coesite	Coesite	ok
+Feldspati miche e argille	Stishovite	Stishovite	Stishovite	Stishovite	ok
+Feldspati miche e argille	Miche e cloriti:	Micas and chlorites			ok
+Feldspati miche e argille	Biotite	Biotite	Biotite	Biotite	ok
+Feldspati miche e argille	Muscovite	Muscovite	Muscovite	Muscovite	ok
+Feldspati miche e argille	Flogopite	Phlogopite	Flogopite	Phlogopite	ok
+Feldspati miche e argille	Lepidolite	Lepidolite	Lepidolite	Lepidolite	ok
+Feldspati miche e argille	Glauconite	Glauconite	Glauconite	Glauconite	ok
+Feldspati miche e argille	Clorite	Chlorite group	Gruppo della clorite	Chlorite group	ok
+Feldspati miche e argille	Argille e serpentini:	Clays and serpentines			ok
+Feldspati miche e argille	Minerali argillosi	Clay minerals	Minerali argillosi	Clay mineral	ok
+Feldspati miche e argille	Caolinite	Kaolinite	Caolinite	Kaolinite	ok
+Feldspati miche e argille	Montmorillonite	Montmorillonite	Montmorillonite	Montmorillonite	ok
+Feldspati miche e argille	Illite	Illite	Illite	Illite	ok
+Feldspati miche e argille	Talco	Talc	Talco	Talc	ok
+Feldspati miche e argille	Serpentino	Serpentine	Serpentino	Serpentine subgroup	ok
+Feldspati miche e argille	Amianto	Asbestos	Amianto	Asbestos	ok
+Ossidi e idrossidi	Ossidi di ferro e titanio:	Iron and titanium oxides			ok
+Ossidi e idrossidi	Ematite	Hematite	Ematite	Hematite	ok
+Ossidi e idrossidi	Magnetite	Magnetite	Magnetite	Magnetite	ok
+Ossidi e idrossidi	Ilmenite	Ilmenite	Ilmenite	Ilmenite	ok
+Ossidi e idrossidi	Rutilo	Rutile	Rutilo	Rutile	ok
+Ossidi e idrossidi	Anatasio	Anatase	Anatasio	Anatase	ok
+Ossidi e idrossidi	Brookite	Brookite	Brookite	Brookite	ok
+Ossidi e idrossidi	Perovskite	Perovskite	Perovskite	Perovskite	ok
+Ossidi e idrossidi	Spinelli:	Spinels			ok
+Ossidi e idrossidi	Gruppo dello spinello	Spinel group	Supergruppo dello spinello	Spinel group	ok
+Ossidi e idrossidi	Spinello	Spinel	Spinello (mineralogia)	Spinel	ok
+Ossidi e idrossidi	Cromite	Chromite	Cromite	Chromite	ok
+Ossidi e idrossidi	Franklinite	Franklinite	Franklinite	Franklinite	ok
+Ossidi e idrossidi	Gahnite	Gahnite	Gahnite	Gahnite	ok
+Ossidi e idrossidi	Ossidi di manganese:	Manganese oxides			ok
+Ossidi e idrossidi	Pirolusite	Pyrolusite	Pirolusite	Pyrolusite	ok
+Ossidi e idrossidi	Psilomelano	Psilomelane	Psilomelano	Psilomelane	ok
+Ossidi e idrossidi	Manganite	Manganite	Manganite	Manganite	ok
+Ossidi e idrossidi	Hausmannite	Hausmannite	Hausmannite	Hausmannite	ok
+Ossidi e idrossidi	Ossidi di altri metalli:	Oxides of other metals			ok
+Ossidi e idrossidi	Corindone	Corundum	Corindone	Corundum	ok
+Ossidi e idrossidi	Crisoberillo	Chrysoberyl	Crisoberillo	Chrysoberyl	ok
+Ossidi e idrossidi	Cuprite	Cuprite	Cuprite	Cuprite	ok
+Ossidi e idrossidi	Zincite	Zincite	Zincite	Zincite	ok
+Ossidi e idrossidi	Cassiterite	Cassiterite	Cassiterite	Cassiterite	ok
+Ossidi e idrossidi	Ossidi radioattivi e rari:	Radioactive and rare oxides			ok
+Ossidi e idrossidi	Uraninite	Uraninite	Uraninite	Uraninite	ok
+Ossidi e idrossidi	Thorianite	Thorianite	Thorianite	Thorianite	ok
+Ossidi e idrossidi	Tantalite	Tantalite		Tantalite	ok
+Ossidi e idrossidi	Columbite	Columbite	Columbite	Columbite	ok
+Ossidi e idrossidi	Pirocloro	Pyrochlore	Pirocloro	Pyrochlore	ok
+Ossidi e idrossidi	Idrossidi:	Hydroxides			ok
+Ossidi e idrossidi	Brucite	Brucite	Brucite	Brucite	ok
+Ossidi e idrossidi	Limonite	Limonite	Limonite	Limonite	ok
+Ossidi e idrossidi	Goethite	Goethite	Goethite	Goethite	ok
+Ossidi e idrossidi	Lepidocrocite	Lepidocrocite	Lepidocrocite	Lepidocrocite	ok
+Ossidi e idrossidi	Gibbsite	Gibbsite	Gibbsite	Gibbsite	ok
+Ossidi e idrossidi	Diasporo	Diaspore	Diasporo	Diaspore	ok
+Solfuri	Solfuri di ferro e rame:	Iron and copper sulfides			ok
+Solfuri	Pirite	Pyrite	Pirite	Pyrite	ok
+Solfuri	Marcasite	Marcasite	Marcasite	Marcasite	ok
+Solfuri	Pirrotite	Pyrrhotite	Pirrotite	Pyrrhotite	ok
+Solfuri	Troilite	Troilite	Troilite	Troilite	ok
+Solfuri	Calcopirite	Chalcopyrite	Calcopirite	Chalcopyrite	ok
+Solfuri	Bornite	Bornite	Bornite	Bornite	ok
+Solfuri	Calcocite	Chalcocite	Calcocite	Chalcocite	ok
+Solfuri	Covellite	Covellite	Covellite	Covellite	ok
+Solfuri	Solfuri di altri metalli:	Sulfides of other metals			ok
+Solfuri	Sfalerite	Sphalerite	Sfalerite	Sphalerite	ok
+Solfuri	Galena	Galena	Galena	Galena	ok
+Solfuri	Greenockite	Greenockite	Greenockite	Greenockite	ok
+Solfuri	Pentlandite	Pentlandite	Pentlandite	Pentlandite	ok
+Solfuri	Molibdenite	Molybdenite	Molibdenite	Molybdenite	ok
+Solfuri	Argentite	Argentite	Argentite	Argentite	ok
+Solfuri	Stibnite	Stibnite	Stibnite	Stibnite	ok
+Solfuri	Cinabro	Cinnabar	Cinabro	Cinnabar	ok
+Solfuri	Solfuri di arsenico:	Arsenic sulfides			ok
+Solfuri	Orpimento	Orpiment	Orpimento	Orpiment	ok
+Solfuri	Realgar	Realgar	Realgar	Realgar	ok
+Solfuri	Cobaltite	Cobaltite	Cobaltite	Cobaltite	ok
+Solfuri	Arsenopirite	Arsenopyrite	Arsenopirite	Arsenopyrite	ok
+Solfuri	Arseniuri:	Arsenides			ok
+Solfuri	Skutterudite	Skutterudite	Skutterudite	Skutterudite	ok
+Solfuri	Sperrylite	Sperrylite	Sperrylite	Sperrylite	ok
+Solfuri	Niccolite	Nickeline	Niccolite	Nickeline	ok
+Solfuri	Solfosali:	Sulfosalts			ok
+Solfuri	Tetraedrite	Tetrahedrite		Tetrahedrite	ok
+Solfuri	Tennantite	Tennantite	Sottogruppo della tennantite	Tennantite	ok
+Solfuri	Enargite	Enargite	Enargite	Enargite	ok
+Solfuri	Proustite	Proustite	Proustite	Proustite	ok
+Solfuri	Pirargirite	Pyrargyrite	Pirargirite	Pyrargyrite	ok
+Solfuri	Bournonite	Bournonite	Bournonite	Bournonite	ok
+Solfuri	Tellururi:	Tellurides			ok
+Solfuri	Calaverite	Calaverite	Calaverite	Calaverite	ok
+Solfuri	Silvanite	Sylvanite	Silvanite	Sylvanite	ok
+Solfuri	Krennerite	Krennerite	Krennerite	Krennerite	ok
+Carbonati solfati e fosfati	Carbonati:	Carbonates			ok
+Carbonati solfati e fosfati	Calcite	Calcite	Calcite	Calcite	ok
+Carbonati solfati e fosfati	Spato d'Islanda	Iceland spar		Iceland spar	ok
+Carbonati solfati e fosfati	Aragonite	Aragonite	Aragonite	Aragonite	ok
+Carbonati solfati e fosfati	Siderite	Siderite	Siderite	Siderite	ok
+Carbonati solfati e fosfati	Rodocrosite	Rhodochrosite	Rodocrosite	Rhodochrosite	ok
+Carbonati solfati e fosfati	Smithsonite	Smithsonite	Smithsonite	Smithsonite	ok
+Carbonati solfati e fosfati	Magnesite	Magnesite	Magnesite (minerale)	Magnesite	ok
+Carbonati solfati e fosfati	Dolomite	Dolomite	Dolomite	Dolomite (mineral)	ok
+Carbonati solfati e fosfati	Carbonati di rame e di metalli rari:	Copper and rare metal carbonates			ok
+Carbonati solfati e fosfati	Malachite	Malachite	Malachite	Malachite	ok
+Carbonati solfati e fosfati	Azzurrite	Azurite	Azzurrite	Azurite	ok
+Carbonati solfati e fosfati	Cerussite	Cerussite	Cerussite	Cerussite	ok
+Carbonati solfati e fosfati	Bastnäsite	Bastnäsite		Bastnäsite	ok
+Carbonati solfati e fosfati	Stronzianite	Strontianite	Stronzianite	Strontianite	ok
+Carbonati solfati e fosfati	Borati:	Borates			ok
+Carbonati solfati e fosfati	Borace	Borax	Borace	Borax	ok
+Carbonati solfati e fosfati	Kernite	Kernite	Kernite	Kernite	ok
+Carbonati solfati e fosfati	Ulexite	Ulexite	Ulexite	Ulexite	ok
+Carbonati solfati e fosfati	Painite	Painite	Painite	Painite	ok
+Carbonati solfati e fosfati	Colemanite	Colemanite	Colemanite	Colemanite	ok
+Carbonati solfati e fosfati	Solfati:	Sulfates			ok
+Carbonati solfati e fosfati	Gesso	Gypsum	Gesso (minerale)	Gypsum	ok
+Carbonati solfati e fosfati	Anidrite	Anhydrite	Anidrite	Anhydrite	ok
+Carbonati solfati e fosfati	Barite	Baryte	Barite	Baryte	ok
+Carbonati solfati e fosfati	Alunite	Alunite	Alunite	Alunite	ok
+Carbonati solfati e fosfati	Jarosite	Jarosite	Jarosite	Jarosite	ok
+Carbonati solfati e fosfati	Celestina	Celestine	Celestina	Celestine (mineral)	ok
+Carbonati solfati e fosfati	Anglesite	Anglesite	Anglesite	Anglesite	ok
+Carbonati solfati e fosfati	Epsomite	Epsomite	Epsomite	Epsomite	ok
+Carbonati solfati e fosfati	Fosfati:	Phosphates			ok
+Carbonati solfati e fosfati	Fluorapatite	Fluorapatite	Fluorapatite	Fluorapatite	ok
+Carbonati solfati e fosfati	Monazite	Monazite	Monazite	Monazite	ok
+Carbonati solfati e fosfati	Vivianite	Vivianite	Vivianite	Vivianite	ok
+Carbonati solfati e fosfati	Piromorfite	Pyromorphite	Piromorfite	Pyromorphite	ok
+Carbonati solfati e fosfati	Xenotime	Xenotime		Xenotime	ok
+Carbonati solfati e fosfati	Autunite	Autunite	Autunite	Autunite	ok
+Carbonati solfati e fosfati	Wavellite	Wavellite	Wavellite	Wavellite	ok
+Carbonati solfati e fosfati	Arseniati e vanadati:	Arsenates and vanadates			ok
+Carbonati solfati e fosfati	Eritrite	Erythrite	Eritrite	Erythrite	ok
+Carbonati solfati e fosfati	Annabergite	Annabergite	Annabergite	Annabergite	ok
+Carbonati solfati e fosfati	Mimetite	Mimetite	Mimetite	Mimetite	ok
+Carbonati solfati e fosfati	Vanadinite	Vanadinite	Vanadinite	Vanadinite	ok
+Carbonati solfati e fosfati	Carnotite	Carnotite	Carnotite	Carnotite	ok
+Carbonati solfati e fosfati	Cromati e tungstati:	Chromates and tungstates			ok
+Carbonati solfati e fosfati	Crocoite	Crocoite	Crocoite	Crocoite	ok
+Carbonati solfati e fosfati	Wulfenite	Wulfenite	Wulfenite	Wulfenite	ok
+Carbonati solfati e fosfati	Ferberite	Ferberite	Ferberite	Ferberite	ok
+Carbonati solfati e fosfati	Hübnerite	Hübnerite	Hübnerite	Hübnerite	ok
+Sedimentologia	Granuli:	Grains			ok
+Sedimentologia	Granulometria	Grain size		Grain size	ok
+Sedimentologia	Argilla	Clay	Argilla	Clay	ok
+Sedimentologia	Limo	Silt	Limo	Silt	ok
+Sedimentologia	Sabbia	Sand	Sabbia	Sand	ok
+Sedimentologia	Ghiaia	Gravel	Ghiaia	Gravel	ok
+Sedimentologia	Ciottoli	Pebbles	Ciottolo	Pebble	ok
+Sedimentologia	Ciottoli grossi	Cobbles		Cobble (geology)	ok
+Sedimentologia	Arrotondamento dei clasti	Roundness		Roundness (geology)	ok
+Sedimentologia	Trasporto:	Transport			ok
+Sedimentologia	Flussi gravitativi di sedimenti	Sediment gravity flows		Sediment gravity flow	ok
+Sedimentologia	Correnti di torbida	Turbidity currents	Corrente torbida	Turbidity current	ok
+Sedimentologia	Colate detritiche	Debris flows		Debris flow	ok
+Sedimentologia	Curva di Hjulström	Hjulström curve	Curva di Hjulström	Hjulström curve	ok
+Sedimentologia	Forme di fondo	Bedforms	Forme di fondo	Bedform	ok
+Sedimentologia	Accumulo:	Accumulation			ok
+Sedimentologia	Sedimentazione	Sedimentation	Sedimentazione	Sedimentation	ok
+Sedimentologia	Aggradazione	Aggradation	Aggradazione	Aggradation	ok
+Sedimentologia	Degradazione	Degradation		Degradation (geology)	ok
+Sedimentologia	Progradazione	Progradation	Progradazione	Progradation	ok
+Sedimentologia	Depositi:	Deposits			ok
+Sedimentologia	Fanghi silicei	Siliceous ooze		Siliceous ooze	ok
+Sedimentologia	Fanghi di baia	Bay mud		Bay mud	ok
+Sedimentologia	Torbiditi	Turbidites	Torbiditi	Turbidite	ok
+Sedimentologia	Tempestiti	Tempestites		Tempestite	ok
+Sedimentologia	Flysch	Flysch	Flysch	Flysch	ok
+Sedimentologia	Molassa	Molasse	Molassa	Molasse	ok
+Sedimentologia	Olistostroma	Olistostrome	Olistostroma	Olistostrome	ok
+Sedimentologia	Fango	Mud	Fango	Mud	ok
+Sedimentologia	Strutture sedimentarie:	Sedimentary structures			ok
+Sedimentologia	Deformazioni di sedimenti soffici	Soft-sediment deformation		Soft-sediment deformation structures	ok
+Sedimentologia	Gradazione	Graded bedding		Graded bedding	ok
+Sedimentologia	Impronte di fondo	Sole markings		Sole markings	ok
+Sedimentologia	Sequenza di Bouma	Bouma sequence	Sequenza di Bouma	Bouma sequence	ok
+Sedimentologia	Embricazione	Imbrication		Imbrication (sedimentology)	ok
+Sedimentologia	Bioturbazione	Bioturbation	Bioturbazione	Bioturbation	ok
+Geologia strutturale	Deformazione:	Deformation			ok
+Geologia strutturale	Deformazione di taglio	Shear		Shear (geology)	ok
+Geologia strutturale	Duttilità delle rocce	Ductility		Ductility (Earth science)	ok
+Geologia strutturale	Legge di Byerlee	Byerlee's law		Byerlee's law	ok
+Geologia strutturale	Compressione	Compression		Compression (geology)	ok
+Geologia strutturale	Tettonica distensiva	Extensional tectonics		Extensional tectonics	ok
+Geologia strutturale	Reologia	Rheology	Reologia	Rheology	ok
+Geologia strutturale	Cerchio di Mohr	Mohr's circle	Cerchio di Mohr	Mohr's circle	ok
+Geologia strutturale	Fratture:	Fractures			ok
+Geologia strutturale	Fratture nelle rocce	Rock fractures	Frattura (geologia)	Fracture (geology)	ok
+Geologia strutturale	Diaclasi	Joints	Diaclasi	Joint (geology)	ok
+Geologia strutturale	Vene minerali	Mineral veins	Filone (geologia)	Vein (geology)	ok
+Geologia strutturale	Fessurazione colonnare	Columnar jointing	Fessurazione colonnare	Columnar jointing	ok
+Geologia strutturale	Stiloliti	Stylolites	Stilolite	Stylolite	ok
+Geologia strutturale	Pieghe:	Folds			ok
+Geologia strutturale	Piega	Fold	Piega (geologia)	Fold (geology)	ok
+Geologia strutturale	Monoclinale	Monocline	Monoclinale	Monocline	ok
+Geologia strutturale	Duomo strutturale	Structural dome	Duomo (geologia)	Dome (geology)	ok
+Geologia strutturale	Pieghe a chevron	Chevron folds		Chevron (geology)	ok
+Geologia strutturale	Tessitura deformata:	Deformed fabric			ok
+Geologia strutturale	Fabric	Fabric	Fabric (geologia)	Fabric (geology)	ok
+Geologia strutturale	Lineazione	Lineation	Lineazione	Lineation (geology)	ok
+Geologia strutturale	Clivaggio	Cleavage	Clivaggio (geologia)	Cleavage (geology)	ok
+Geologia strutturale	Crenulazione	Crenulation		Crenulation	ok
+Geologia strutturale	Boudinage	Boudinage		Boudinage	ok
+Geologia strutturale	Rapporti tra le rocce:	Relations between rocks			ok
+Geologia strutturale	Contatto geologico	Geological contact		Contact (geology)	ok
+Geologia strutturale	Klippe	Klippe	Klippe	Klippe	ok
+Geologia strutturale	Finestra tettonica	Tectonic window	Finestra tettonica	Window (geology)	ok
+Geologia strutturale	Mélange	Mélange	Melange tettonico	Mélange	ok
+Cratoni e province geologiche	Strutture della crosta:	Crustal structures			ok
+Cratoni e province geologiche	Basamento cristallino	Crystalline basement	Basamento cristallino	Basement (geology)	ok
+Cratoni e province geologiche	Cinture di rocce verdi	Greenstone belts	Cintura di rocce verdi	Greenstone belt	ok
+Cratoni e province geologiche	Microcontinenti	Continental fragments		Continental fragment	ok
+Cratoni e province geologiche	Province geologiche	Geologic provinces	Provincia geologica	Geologic province	ok
+Cratoni e province geologiche	Terrane	Terrane	Terrane	Terrane	ok
+Cratoni e province geologiche	Piattaforma stabile	Platform	Tavolato	Platform (geology)	ok
+Cratoni e province geologiche	Cratoni noti:	Notable cratons			ok
+Cratoni e province geologiche	Cratone Slave	Slave Craton	Cratone Slave	Slave Craton	ok
+Cratoni e province geologiche	Cratone del Kaapvaal	Kaapvaal Craton	Cratone del Kaapvaal	Kaapvaal Craton	ok
+Cratoni e province geologiche	Cratone di Pilbara	Pilbara Craton	Cratone Pilbara	Pilbara Craton	ok
+Cratoni e province geologiche	Cratone Superior	Superior Craton	Cratone Superiore	Superior Craton	ok
+Cratoni e province geologiche	Cratone di Dharwar	Dharwar Craton	Cratone del Dharwar	Dharwar Craton	ok
+Cratoni e province geologiche	Cratone amazzonico	Amazonian Craton	Cratone Amazzonico	Amazonian Craton	ok
+Cratoni e province geologiche	Cratone della Cina settentrionale	North China Craton	Cratone della Cina del Nord	North China Craton	ok
+Cratoni e province geologiche	Scudi noti:	Notable shields			ok
+Cratoni e province geologiche	Scudo canadese	Canadian Shield	Scudo canadese	Canadian Shield	ok
+Cratoni e province geologiche	Scudo baltico	Baltic Shield	Scudo baltico	Baltic Shield	ok
+Cratoni e province geologiche	Scudo ucraino	Ukrainian Shield	Scudo ucraino	Ukrainian Shield	ok
+Cratoni e province geologiche	Scudo arabo-nubiano	Arabian-Nubian Shield	Scudo arabo-nubiano	Arabian-Nubian Shield	ok
+Cratoni e province geologiche	Scudo della Guiana	Guiana Shield	Scudo della Guiana	Guiana Shield	ok
+Cratoni e province geologiche	Rocce più antiche:	Oldest rocks			ok
+Cratoni e province geologiche	Gneiss di Acasta	Acasta Gneiss	Gneiss di Acasta	Acasta Gneiss	ok
+Cratoni e province geologiche	Cintura di Isua	Isua Greenstone Belt	Cintura di rocce verdi di Isua	Isua Greenstone Belt	ok
+Cratoni e province geologiche	Cintura di Nuvvuagittuq	Nuvvuagittuq Greenstone Belt	Cintura di rocce verdi di Nuvvuagittuq	Nuvvuagittuq Greenstone Belt	ok
+Cratoni e province geologiche	Cintura di Barberton	Barberton Greenstone Belt	Cintura di rocce verdi di Barberton	Barberton Greenstone Belt	ok
+Cratoni e province geologiche	Jack Hills	Jack Hills	Jack Hills	Jack Hills	ok
+Cratoni e province geologiche	Regioni studiate:	Well-studied regions			ok
+Cratoni e province geologiche	Geologia degli Appalachi	Geology of the Appalachians	Bacino degli Appalachi	Geology of the Appalachians	ok
+Cratoni e province geologiche	Basin and Range	Basin and Range Province	Provincia di Basin and Range	Basin and Range Province	ok
+Cratoni e province geologiche	Bacino di Parigi	Paris Basin	Bacino parigino	Paris Basin	ok
+Cratoni e province geologiche	Bacino Permiano	Permian Basin	Bacino Permiano	Permian Basin (North America)	ok
+Eruzioni vulcaniche	Stili eruttivi:	Eruptive styles			ok
+Eruzioni vulcaniche	Eruzione effusiva	Effusive eruption	Eruzione effusiva	Effusive eruption	ok
+Eruzioni vulcaniche	Eruzione esplosiva	Explosive eruption	Eruzione esplosiva	Explosive eruption	ok
+Eruzioni vulcaniche	Eruzione freatica	Phreatic eruption	Eruzione di tipo freatico	Phreatic eruption	ok
+Eruzioni vulcaniche	Eruzione freatomagmatica	Phreatomagmatic eruption	Eruzione di tipo freatico-magmatico	Phreatomagmatic eruption	ok
+Eruzioni vulcaniche	Eruzione surtseyana	Surtseyan eruption	Eruzione di tipo surtseiano	Surtseyan eruption	ok
+Eruzioni vulcaniche	Eruzione peleana	Peléan eruption	Eruzione di tipo peleano	Peléan eruption	ok
+Eruzioni vulcaniche	Eruzione limnica	Limnic eruption	Eruzione di tipo limnico	Limnic eruption	ok
+Eruzioni vulcaniche	Lave:	Lavas			ok
+Eruzioni vulcaniche	Tubo di lava	Lava tube	Tunnel di lava	Lava tube	ok
+Eruzioni vulcaniche	Lago di lava	Lava lake	Lago di lava	Lava lake	ok
+Eruzioni vulcaniche	Fontana di lava	Lava fountain		Lava fountain	ok
+Eruzioni vulcaniche	Lava a cuscino	Pillow lava	Lava a cuscino	Pillow lava	ok
+Eruzioni vulcaniche	Hornito	Hornito	Hornito (vulcanologia)	Hornito	ok
+Eruzioni vulcaniche	Materiali esplosi:	Ejected materials			ok
+Eruzioni vulcaniche	Tefra	Tephra	Tefra	Tephra	ok
+Eruzioni vulcaniche	Bombe vulcaniche	Volcanic bombs	Bomba vulcanica	Volcanic bomb	ok
+Eruzioni vulcaniche	Scorie	Scoria	Scoria	Scoria	ok
+Eruzioni vulcaniche	Ignimbrite	Ignimbrite	Ignimbrite	Ignimbrite	ok
+Eruzioni vulcaniche	Capelli di Pele	Pele's hair		Pele's hair	ok
+Eruzioni vulcaniche	Dinamica eruttiva:	Eruption dynamics			ok
+Eruzioni vulcaniche	Volatili	Volatiles		Volatile (astrogeology)	ok
+Eruzioni vulcaniche	Colonna eruttiva	Eruption column	Colonna eruttiva	Eruption column	ok
+Eruzioni vulcaniche	Fulmini vulcanici	Volcanic lightning	Temporale eruttivo	Volcanic lightning	ok
+Eruzioni vulcaniche	Inverno vulcanico	Volcanic winter		Volcanic winter	ok
+Eruzioni vulcaniche	Misura e sorveglianza:	Measuring and monitoring			ok
+Eruzioni vulcaniche	Indice di esplosività vulcanica	Volcanic explosivity index	Indice di esplosività vulcanica	Volcanic explosivity index	ok
+Eruzioni vulcaniche	Tremore vulcanico	Harmonic tremor	Tremore armonico	Harmonic tremor	ok
+Eruzioni vulcaniche	Clinometro	Tiltmeter		Tiltmeter	ok
+Eruzioni vulcaniche	Previsione delle eruzioni	Prediction of volcanic activity		Prediction of volcanic activity	ok
+Eruzioni vulcaniche	Eruzioni storiche:	Historic eruptions			ok
+Eruzioni vulcaniche	Toba	Toba		Youngest Toba eruption	ok
+Eruzioni vulcaniche	Vesuvio 79 d.C.	Vesuvius AD 79	Eruzione del Vesuvio del 79	Eruption of Mount Vesuvius in 79 AD	ok
+Eruzioni vulcaniche	Laki 1783	Laki 1783	Laki	Laki	ok
+Eruzioni vulcaniche	Tambora 1815	Tambora 1815	Eruzione del Tambora del 1815	1815 eruption of Mount Tambora	ok
+Eruzioni vulcaniche	Krakatoa 1883	Krakatoa 1883	Eruzione del Krakatoa del 1883	1883 eruption of Krakatoa	ok
+Eruzioni vulcaniche	Pelée 1902	Pelée 1902		1902 eruption of Mount Pelée	ok
+Eruzioni vulcaniche	Sant'Elena 1980	St. Helens 1980	Eruzione del monte Saint Helens del 1980	1980 eruption of Mount St. Helens	ok
+Eruzioni vulcaniche	Pinatubo 1991	Pinatubo 1991	Eruzione del Pinatubo del 1991	1991 eruption of Mount Pinatubo	ok
+Rilievi	Montagne:	Mountains			ok
+Rilievi	Catene montuose	Mountain ranges	Catena montuosa	Mountain range	ok
+Rilievi	Vette	Summits	Vetta	Summit	ok
+Rilievi	Valichi	Mountain passes	Valico	Mountain pass	ok
+Rilievi	Crinali	Ridges	Cresta (geologia)	Ridge	ok
+Rilievi	Speroni	Spurs		Spur (topography)	ok
+Rilievi	Terre alte e basse:	High and low lands			ok
+Rilievi	Terre emerse	Land		Land	ok
+Rilievi	Zone montuose	Highlands		Highland	ok
+Rilievi	Altopiani e bassopiani	Uplands and lowlands		Upland and lowland	ok
+Rilievi	Pedemonte	Foothills		Foothills	ok
+Rilievi	Rilievi isolati:	Isolated landforms			ok
+Rilievi	Butte	Butte	Butte	Butte	ok
+Rilievi	Tor	Tor	Tor (geologia)	Tor (rock formation)	ok
+Rilievi	Hummock	Hummock		Hummock	ok
+Rilievi	Inselberg	Inselberg	Monadnock	Inselberg	ok
+Rilievi	Cuesta	Cuesta	Cuesta	Cuesta	ok
+Rilievi	Hogback	Hogback		Hogback (geology)	ok
+Rilievi	Rocce in bilico	Balancing rocks		Balancing rock	ok
+Rilievi	Valli e incisioni:	Valleys and incisions			ok
+Rilievi	Gravine	Ravines	Gravina (geologia)	Ravine	ok
+Rilievi	Fossi di erosione	Gullies		Gully	ok
+Rilievi	Slot canyon	Slot canyons	Slot canyon	Slot canyon	ok
+Rilievi	Valle cieca	Blind valley		Steephead valley	ok
+Rilievi	Valle secca	Dry valley		Dry valley	ok
+Rilievi	Chiusa	Water gap		Water gap	ok
+Rilievi	Wadi	Wadi	Uadi	Wadi	ok
+Rilievi	Depressioni:	Depressions			ok
+Rilievi	Depressione	Depression	Depressione (geografia)	Depression (geology)	ok
+Rilievi	Depressione isostatica	Isostatic depression		Isostatic depression	ok
+Rilievi	Bacino endoreico	Endorheic basin	Bacino endoreico	Endorheic basin	ok
+Rilievi	Bacino strutturale	Structural basin	Bacino strutturale	Structural basin	ok
+Rocce e minerali industriali	Minerali industriali:	Industrial minerals			ok
+Rocce e minerali industriali	Bentonite	Bentonite	Bentonite	Bentonite	ok
+Rocce e minerali industriali	Caolino	Kaolin	Caolinite	Kaolinite	ok
+Rocce e minerali industriali	Farina fossile	Diatomaceous earth	Farina fossile	Diatomaceous earth	ok
+Rocce e minerali industriali	Perlite	Perlite	Perlite (edilizia)	Perlite	ok
+Rocce e minerali industriali	Vermiculite	Vermiculite	Vermiculite	Vermiculite	ok
+Rocce e minerali industriali	Zeoliti	Zeolites	Zeolite	Zeolite	ok
+Rocce e minerali industriali	Pietre ornamentali:	Decorative stones			ok
+Rocce e minerali industriali	Marmo di Carrara	Carrara marble	Marmo di Carrara	Carrara marble	ok
+Rocce e minerali industriali	Alabastro	Alabaster	Alabastro	Alabaster	ok
+Rocce e minerali industriali	Pietra serena	Pietra serena	Pietra serena	Pietra serena	ok
+Rocce e minerali industriali	Pietra leccese	Lecce stone	Pietra leccese		ok
+Rocce e minerali industriali	Pietra di Portland	Portland stone	Pietra di Portland	Portland stone	ok
+Rocce e minerali industriali	Materiali da costruzione:	Building materials			ok
+Rocce e minerali industriali	Pietra da taglio	Dimension stone		Dimension stone	ok
+Rocce e minerali industriali	Aggregati	Construction aggregate		Construction aggregate	ok
+Rocce e minerali industriali	Pozzolana	Pozzolana		Pozzolana	ok
+Rocce e minerali industriali	Calce	Lime	Calce	Lime (material)	ok
+Rocce e minerali industriali	Terre coloranti:	Earth pigments			ok
+Rocce e minerali industriali	Pigmenti di terra	Earth pigments		Earth pigment	ok
+Rocce e minerali industriali	Terra di Siena	Sienna	Terra di Siena	Sienna	ok
+Rocce e minerali industriali	Terra d'ombra	Umber	Terra d'ombra	Umber	ok
+Rocce e minerali industriali	Ocra	Ochre		Ochre	ok
+Rocce e minerali industriali	Terra verde	Green earth	Terra verde	Green earth	ok
+Rocce e minerali industriali	Estrazione:	Extraction			ok
+Rocce e minerali industriali	Cava	Quarry	Cava	Quarry	ok
+Rocce e minerali industriali	Miniera di sale	Salt mine		Salt mining	ok
+Rocce e minerali industriali	Salina	Salt evaporation pond	Salina	Salt evaporation pond	ok
+Geologia applicata	Settori:	Fields			ok
+Geologia applicata	Geologia ambientale	Environmental geology	Geologia ambientale	Environmental geology	ok
+Geologia applicata	Geologia mineraria	Economic geology		Economic geology	ok
+Geologia applicata	Geologia del petrolio	Petroleum geology	Geologia degli idrocarburi	Petroleum geology	ok
+Geologia applicata	Geologia forense	Forensic geology	Geologia forense	Forensic geology	ok
+Geologia applicata	Geologia medica	Medical geology		Medical geology	ok
+Geologia applicata	Geologia urbana	Urban geology	Geologia applicata	Engineering geology	ok
+Geologia applicata	Pericoli geologici:	Geological hazards			ok
+Geologia applicata	Pericolosità geologica	Geological hazard		Geological hazard	ok
+Geologia applicata	Subsidenza	Subsidence		Subsidence	ok
+Geologia applicata	Sprofondamenti	Sinkholes	Dolina carsica	Sinkhole	ok
+Geologia applicata	Pericolosità vulcanica	Volcanic hazard		Volcanic hazard	ok
+Geologia applicata	Geotecnica:	Geotechnics			ok
+Geologia applicata	Meccanica delle rocce	Rock mechanics		Rock mechanics	ok
+Geologia applicata	Meccanica delle terre	Soil mechanics		Soil mechanics	ok
+Geologia applicata	Prova penetrometrica	Penetration test	Prova penetrometrica standard	Standard penetration test	ok
+Geologia applicata	Classificazione RMR	Rock mass rating	Rock mass rating	Rock mass rating	ok
+Geologia applicata	Energia e stoccaggio:	Energy and storage			ok
+Geologia applicata	Energia geotermica	Geothermal energy	Energia geotermica	Geothermal energy	ok
+Geologia applicata	Sistemi geotermici stimolati	Enhanced geothermal systems	Sistemi geotermici migliorati	Enhanced geothermal system	ok
+Geologia applicata	Deposito geologico profondo	Deep geological repository	Deposito geologico profondo	Deep geological repository	ok
+Geologia applicata	Idrogeno naturale	Natural hydrogen		Natural hydrogen	ok
+Geologia applicata	Patrimonio geologico:	Geological heritage			ok
+Geologia applicata	Geodiversità	Geodiversity	Geodiversità	Geodiversity	ok
+Geologia applicata	Geoparco	Geopark	Geoparco	Geopark	ok
+Geologia applicata	Geoturismo	Geotourism		Geotourism	ok
+Geologia applicata	Geoconservazione	Geoconservation	Geoconservazione	Geoconservation	ok

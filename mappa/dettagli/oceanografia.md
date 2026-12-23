@@ -5,6 +5,7 @@ Sali: Cloruro di sodio, Magnesio, Solfati, Calcio, Potassio
 Variazioni: Evaporazione, Piogge, Apporto dei fiumi, Fusione dei ghiacci, Aloclino
 Misura: Grammi per litro, Conducibilità, Sonda CTD
 Mari diversi: Mar Morto, Mar Baltico, Mar Rosso, Mediterraneo
+Tipi di acqua: Acqua salata, Acqua di mare, Salamoia, Acqua salmastra, Acqua dolce
 
 ## Temperatura del mare
 Strati: Strato rimescolato, Termoclino, Acque profonde
@@ -19,14 +20,14 @@ Effetti: Galleggiamento, Affondamento delle acque fredde, Onde interne, Acqua mo
 
 ## Ghiaccio marino
 Forme: Banchisa, Ghiaccio a frittella, Ghiaccio pluriennale, Polynya
-Ghiaccio di terra in mare: Iceberg, Piattaforme di ghiaccio, Distacco
+Ghiaccio di terra in mare: Iceberg, Piattaforme di ghiaccio, Distacco, Barriera di Filchner-Ronne
 Ruolo: Albedo, Formazione di acqua densa, Habitat, Isolamento
 Luoghi e rotte: Artico, Antartide, Passaggio a nord-ovest, Passaggio a nord-est
 
 ## Correnti oceaniche
 Calde: Corrente del Golfo, Corrente del Brasile, Kuroshio, Corrente nord atlantica
 Fredde: Corrente di Humboldt, Corrente della California, Corrente del Labrador, Corrente del Benguela
-Altre: Corrente circumpolare antartica, Correnti di marea, Correnti di ritorno
+Altre: Corrente circumpolare antartica, Correnti di marea, Correnti di ritorno, Mulinelli
 Cause: Vento, Forza di Coriolis, Spirale di Ekman, Vortici oceanici
 Effetti: Clima, Pesca, Isole di plastica, Navigazione
 
@@ -75,27 +76,27 @@ Diritto: Zona economica esclusiva, Acque territoriali, Acque internazionali
 ## Sorgenti idrotermali
 Tipi: Fumarole nere, Fumarole bianche, Sorgenti fredde, Lost City
 Chimica: Solfuri, Acqua surriscaldata, Metalli, Idrogeno solforato
-Vita: Chemiosintesi, Vermi tubo giganti, Batteri termofili, Gamberi ciechi
+Vita: Chemiosintesi, Vermi tubo giganti, Batteri termofili, Gamberi ciechi, Granchio yeti
 Importanza: Origine della vita, Giacimenti minerari, Vita su altri mondi
 
 ## Plancton
 Tipi: Fitoplancton, Zooplancton, Batterioplancton, Meroplancton
-Organismi: Diatomee, Dinoflagellati, Krill, Copepodi, Meduse, Coccolitofori
+Organismi: Diatomee, Dinoflagellati, Krill, Copepodi, Meduse, Coccolitofori, Angelo di mare
 Ruolo: Produzione di ossigeno, Base della catena alimentare, Pompa biologica
 Fenomeni: Fioritura algale, Marea rossa, Bioluminescenza, Migrazione verticale
 
 ## Barriere coralline
 Tipi: Barriera a frangia, Barriera corallina, Atollo
 Coralli: Polipi, Zooxantelle, Scheletro di calcare, Riproduzione dei coralli
-Abitanti: Pesci pagliaccio, Squali di barriera, Tartarughe marine, Spugne, Stelle marine
+Abitanti: Pesci pagliaccio, Squali di barriera, Tartarughe marine, Spugne, Stelle marine, Gamberi pulitori, Pesci farfalla, Pesci pappagallo
 Minacce: Sbiancamento, Acidificazione, Pesca distruttiva, Corona di spine
 Luoghi: Grande barriera corallina, Triangolo dei coralli, Mar Rosso, Belize
 
 ## Ecosistemi abissali
-Zone: Zona mesopelagica, Zona batipelagica, Zona abissale, Zona adale, Zona fotica
 Adattamenti: Bioluminescenza, Gigantismo abissale, Occhi enormi, Resistenza alla pressione
-Animali: Rana pescatrice, Calamaro gigante, Isopode gigante, Squalo goblin
+Animali: Rana pescatrice, Calamaro gigante, Isopode gigante, Squalo goblin, Pesci vipera, Anguilla pellicano, Pesce treppiede, Vampiro degli abissi
 Nutrimento: Neve marina, Carcasse di balena, Chemiosintesi
+Ambienti abissali: Coralli di acque profonde, Emissioni fredde, Laghi di salamoia, Montagne sottomarine
 
 ## Foreste di alghe
 Alghe: Kelp gigante, Laminarie, Alghe brune, Sargassi
@@ -126,11 +127,11 @@ Forme: Spiagge, Falesie, Baie, Promontori, Penisole, Faraglioni, Capo, Istmo
 Depositi: Lagune, Cordoni litoranei, Tomboli, Dune costiere, Spiaggia di ciottoli, Secca
 Coste particolari: Fiordi, Rias, Coste dalmate, Mangrovie, Costa a falesie, Costa piatta
 Uomo e mare: Erosione costiera, Frangiflutti, Ripascimento, Polder, Isole artificiali
-Isole: Arcipelago, Isola barriera, Isola corallina, Isola vulcanica, Isola di marea, Isolotto
+Isole: Arcipelago, Isola barriera, Isola corallina, Isola vulcanica, Isola di marea, Isolotto, Isola lacustre
 
 ## Estuari
 Tipi: Estuario a cuneo salino, Estuario misto, Fiordo, Ria
-Vita: Acqua salmastra, Vivai di pesci, Uccelli migratori, Ostriche
+Vita: Acqua salmastra, Vivai di pesci, Uccelli migratori, Ostriche, Perioftalmi, Beccacce di mare, Voltapietre
 Dinamica: Maree, Sedimenti, Punto di torbidità
 Esempi: Tamigi, Río de la Plata, San Lorenzo, Chesapeake
 
@@ -138,8 +139,8 @@ Esempi: Tamigi, Río de la Plata, San Lorenzo, Chesapeake
 Origine: Lago glaciale, Lago tettonico, Lago vulcanico, Lago di sbarramento, Lago artificiale, Oxbow, Lago proglaciale, Lago pluviale
 Struttura: Epilimnio, Metalimnio, Ipolimnio, Rimescolamento stagionale, Limnologia
 Stato: Lago oligotrofico, Lago eutrofico, Lago salato, Stagno
-Laghi particolari: Bajkal, Lago Vittoria, Mar Caspio, Lago Vostok, Garda
-Altri tipi: Lago alpino, Lago sotterraneo, Lago effimero, Salar, Pozzanghera
+Laghi particolari: Bajkal, Lago Vittoria, Mar Caspio, Lago Vostok, Garda, Lago Bonneville, Lago Missoula
+Altri tipi: Lago alpino, Lago sotterraneo, Lago effimero, Salar, Pozzanghera, Lago craterico
 
 ## Zone umide
 Tipi: Palude, Torbiera, Acquitrino, Mangrovia, Delta, Torbiera alcalina
@@ -157,7 +158,7 @@ Uomo: Dighe, Irrigazione, Impronta idrica, Dissalazione
 Tipi: Ecoscandaglio, Sonar multifascio, Sonar a scansione laterale, Sonar passivo
 Principio: Eco, Velocità del suono in acqua, Canale SOFAR, Frequenza
 Usi: Profondità, Relitti, Banchi di pesci, Sottomarini
-Effetti: Rumore sottomarino, Disturbo ai cetacei
+Effetti: Rumore sottomarino, Disturbo ai cetacei, Spiaggiamento dei cetacei
 
 ## Batiscafi
 Mezzi: Batisfera, Batiscafo Trieste, Alvin, Mir, Shinkai 6500
@@ -176,3 +177,34 @@ Metodi: Scandaglio a piombo, Ecoscandaglio, Multifascio, Altimetria satellitare
 Carte: Carta batimetrica, GEBCO, Mappa di Tharp e Heezen, Seabed 2030
 Spedizioni: Challenger, Meteor, Glomar Challenger
 Usi: Cavi sottomarini, Navigazione, Geologia, Pesca
+
+## Livello del mare
+Misurarlo: Topografia della superficie marina, Mareografo, Altimetria satellitare, Geoide
+Variazioni: Eustatismo, Innalzamento del livello del mare, Trasgressione marina, Regressione marina, Impulso di fusione 1A
+Terre sommerse: Doggerland, Beringia, Sundaland, Sahul
+
+## Sedimenti marini
+Origine: Sedimenti pelagici, Sedimenti terrigeni, Argilla rossa abissale, Trasporto glaciale marino
+Forme di accumulo: Conoide sottomarina, Contouriti, Frana di Storegga
+Chimica e risorse: Profondità di compensazione, Noduli di manganese, Idrati di metano, Estrazione mineraria abissale
+
+## Zone dell'oceano
+Dalla riva al largo: Zona intertidale, Zona litorale, Zona neritica, Zona oceanica
+Dalla superficie agli abissi: Zona fotica, Zona afotica, Zona mesopelagica, Zona batipelagica, Zona abissale, Zona adale
+Vicino al fondo: Zona bentonica, Zona demersale, Strato limite bentonico
+
+## Corsi d'acqua
+Portata e piene: Deflusso fluviale, Portata, Idrogramma, Piena, Stramazzo
+Rete: Bacino idrografico, Spartiacque, Numero di Strahler, Affluente
+Alveo: Avulsione fluviale, Letto del fiume, Zona riparia, Zona iporreica
+Tipi: Fiume, Torrente, Wadi, Canale
+
+## Discipline oceanografiche
+Settori: Chimica marina, Oceanografia fisica, Biologia marina, Geologia marina, Paleoceanografia, Acustica subacquea
+Programmi: World Ocean Circulation Experiment, Deep Sea Drilling Project, International Ocean Discovery Program
+Satelliti per il mare: Seasat, TOPEX/Poseidon, SWOT
+
+## Strumenti oceanografici
+Prelevare campioni: Bottiglia di Niskin, Rete da plancton, Carotiere, Draga oceanografica
+Misurare: Sonda CTD, Correntometro, Profilatore acustico ADCP, Idrofono, Disco di Secchi
+Lavorare in mare: Nave oceanografica, Habitat subacqueo, Immersione scientifica, Osservatorio sottomarino

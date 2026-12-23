@@ -1,7 +1,7 @@
 # Misure e tempo
 
 ## Metro
-Definizioni: Decimilionesima parte del quarto di meridiano, Metro campione, Lunghezza d'onda del kripton, Velocità della luce
+Definizioni: Frazione del meridiano terrestre, Metro campione, Lunghezza d'onda del kripton, Velocità della luce
 Multipli: Chilometro, Ettometro, Decametro
 Sottomultipli: Centimetro, Millimetro, Micrometro, Nanometro
 Storia: Spedizione del meridiano, Rivoluzione francese, Convenzione del Metro
@@ -13,11 +13,10 @@ Misura di precisione: Bilancia di Kibble, Sfera di silicio, Copie nazionali
 Non è il peso: Massa, Forza peso, Newton
 
 ## Secondo
-Definizioni: Frazione del giorno solare, Secondo delle effemeridi, Transizione del cesio-133
+Definizioni: Frazione del giorno solare, Secondo delle effemeridi, Transizione del cesio-133, Orologi ottici, Nuova definizione
 Parti: Millisecondo, Microsecondo, Nanosecondo, Femtosecondo, Shake
 Origine: Sistema sessagesimale, Minuti primi, Minuti secondi
-Futuro: Orologi ottici, Nuova definizione
-Multipli: Ora, Decennio, Millennio, Eone
+Multipli: Ora, Decennio, Millennio, Eone, Momento, Giorno, Anno, Secolo
 
 ## Ampere
 Definizioni: Forza tra due fili, Carica elementare, Elettroni al secondo
@@ -39,34 +38,30 @@ Misurare: Fotometro, Luxmetro, Esposimetro
 ## Mole
 Definizioni: Numero di Avogadro, Dodici grammi di carbonio-12, Quantità di sostanza
 Usi: Massa molare, Volume molare, Concentrazione, Katal, Unità enzimatica
-Curiosità: Giorno della mole, Quanto è grande il numero
+Il numero: Numero di Loschmidt, Quanto è grande il numero, Giorno della mole
 
 ## Newton
-Definizione: Massa per accelerazione, Chilogrammo per metro al secondo quadrato
-Altre unità: Chilogrammo-forza, Dina, Libbra-forza, Gravità standard, Newton secondo
+Definizione e altre unità: Massa per accelerazione, Chilogrammo metro al secondo quadrato, Chilogrammo-forza, Dina, Libbra-forza, Gravità standard, Newton secondo
 Misurare: Dinamometro, Cella di carico, Legge di Hooke
 Esempi: Peso di una mela, Spinta di un razzo, Forza di presa
 
 ## Joule
-Definizione: Newton per metro, Watt per secondo
-Altre unità: Caloria, Chilowattora, Elettronvolt, BTU, Tonnellata di TNT, Joule secondo
+Definizione e altre unità: Newton per metro, Watt per secondo, Caloria, Chilowattora, Elettronvolt, BTU, Tonnellata di TNT, Joule secondo
 Misurare: Calorimetro, Contatore elettrico, Mulinello di Joule
 Esempi: Energia di un pasto, Benzina, Fulmine, Bomba atomica
 
 ## Watt
-Definizione: Joule al secondo, Volt per ampere
-Altre unità: Cavallo vapore, Chilowatt, Megawatt, Gigawatt, Luminosità solare
+Definizione e altre unità: Joule al secondo, Volt per ampere, Cavallo vapore, Chilowatt, Megawatt, Gigawatt, Luminosità solare
 Misurare: Wattmetro, Contatore, Freno Prony
 Esempi: Lampadina a LED, Ciclista, Centrale elettrica, Sole
 
 ## Pascal
-Definizione: Newton per metro quadrato
-Altre unità: Bar, Atmosfera, Millimetro di mercurio, PSI, Torr
+Definizione e altre unità: Newton per metro quadrato, Bar, Atmosfera, Millimetro di mercurio, PSI, Torr
 Misurare: Manometro, Barometro, Sfigmomanometro, Vacuometro
 Esempi: Pressione atmosferica, Pneumatico, Pressione del sangue, Fondo dell'oceano
 
 ## Volt
-Definizione: Joule per coulomb, Differenza di potenziale
+Definizione: Joule per coulomb, Differenza di potenziale, Forza elettromotrice
 Misurare: Voltmetro, Oscilloscopio, Effetto Josephson, Pila campione
 Esempi: Pila stilo, Presa di casa, Alta tensione, Neurone
 
@@ -77,30 +72,42 @@ Misurare: Frequenzimetro, Diapason, Oscilloscopio, Stroboscopio
 Esempi: Rete elettrica, La a 440, Radio FM, Processore, Luce visibile
 
 ## Becquerel
-Definizione: Decadimenti al secondo, Attività di una sorgente
-Unità legate: Curie, Gray, Sievert, Rem, Roentgen, Rad
+Definizione e unità legate: Decadimenti al secondo, Attività di una sorgente, Curie, Gray, Sievert, Rem, Roentgen, Rad
 Misurare: Contatore Geiger, Scintillatore, Dosimetro
 Esempi: Banana, Radon, Radiografia, Corpo umano
 
+## Ohm
+Grandezze legate: Resistenza elettrica, Resistività, Impedenza
+Altre unità elettriche: Siemens, Farad, Henry
+Misurare: Ohmmetro, Ponte di Wheatstone, Effetto Hall quantistico
+
+## Tesla
+Grandezze e unità legate: Campo magnetico, Flusso magnetico, Weber, Gauss, Maxwell
+Misurare: Magnetometro, Sensore a effetto Hall, SQUID
+Esempi: Campo magnetico terrestre, Magnete al neodimio, Risonanza magnetica, Magnetar
+
 ## Sistema internazionale
 Unità di base: Metro, Chilogrammo, Secondo, Ampere, Kelvin, Mole, Candela
-Prefissi: Kilo, Mega, Giga, Milli, Micro, Nano
-Costanti che definiscono: Velocità della luce, Costante di Planck, Carica elementare, Costante di Boltzmann, Numero di Avogadro
-Chi lo gestisce: Ufficio internazionale dei pesi e delle misure, Conferenza generale, Istituti metrologici nazionali
+Prefissi: Kilo, Mega, Giga, Milli, Micro, Nano, Tera, Pico
+Costanti che definiscono: Velocità della luce, Costante di Planck, Carica elementare, Costante di Boltzmann, Numero di Avogadro, Frequenza del cesio, Efficacia luminosa
+Chi lo gestisce: Ufficio dei pesi e delle misure, Conferenza generale, Istituti metrologici nazionali, Metrologia legale, INRIM, NIST
 Storia: Sistema metrico decimale, Convenzione del Metro, Nascita del SI nel 1960, Ridefinizione del 2019, Sistema MKS
+Struttura: Unità fondamentali, Unità derivate, Prefissi del SI, Coerenza delle unità, Unità non SI accettate
 
 ## Sistema imperiale
-Lunghezza: Pollice, Piede, Iarda, Miglio, Braccio marino, Furlong
+Lunghezza: Pollice, Piede, Iarda, Miglio, Braccio marino, Furlong, Mano, Catena
 Peso: Oncia, Libbra, Stone, Tonnellata corta, Sistema avoirdupois, Peso troy, Grano, Hundredweight
 Volume: Pinta, Gallone, Oncia fluida, Barile, Bushel, Quarto, Cucchiaio da tavola, Tazza
 Uso: Stati Uniti, Regno Unito, Aviazione, Schermi, Unità consuetudinarie statunitensi, Iarda e libbra internazionali, Sistema piede-libbra-secondo
-Errori famosi: Mars Climate Orbiter, Volo Air Canada 143
+Errori famosi: Mars Climate Orbiter, Volo Air Canada 143, Volo Korean Air Cargo 6316
+Altre unità di peso: Tonnellata lunga, Ton, Slug, Pennyweight, Dramma
+Storia e varianti: Unità di misura inglesi, Misure di Winchester, Sistema degli speziali, Misure imperiali e statunitensi
 
 ## Sistema CGS
 Unità di base: Centimetro, Grammo, Secondo
 Unità derivate: Dina, Erg, Poise, Stokes
 Elettromagnetismo: Gauss, Oersted, Maxwell, Unità elettrostatiche, Unità di Heaviside-Lorentz
-Dove resta: Astrofisica, Fisica teorica
+Dove resta: Astrofisica, Fisica teorica, Gravimetria
 
 ## Unità naturali
 Unità di Planck: Lunghezza di Planck, Tempo di Planck, Massa di Planck, Temperatura di Planck
@@ -114,11 +121,18 @@ Distanze: Stadio, Lega, Miglio romano, Li, Parasanga
 Pesi: Talento, Mina, Siclo, Libbra romana, Dracma
 Volumi e terre: Anfora, Staio, Moggio, Iugero, Pertica
 Standard antichi: Cubito reale, Pesi di Harappa, Unificazione di Qin
-Asia orientale: Chi, Cun, Shaku, Ken, Jin, Picul
+Bibbia e Talmud: Misure bibliche e talmudiche, Miglio biblico, Omer, Cammino di un sabato
+
+## Misure tradizionali del mondo
+Cina: Unità di misura cinesi, Chi, Cun, Jin, Mu, Ge, Tael
+Giappone e Corea: Unità di misura giapponesi, Shaku, Ken, Koku, Unità di misura coreane
+India e Sud-est asiatico: Yojana, Tola, Seer, Unità di misura thailandesi, Catty, Picul
+Mondo islamico: Unità di misura arabe, Unità di misura ottomane, Feddan, Dunum, Oka
+Europa prima del metro: Unità di misura francesi, Tesa, Unità di misura italiane, Unità di misura spagnole, Unità di misura russe, Versta, Pud
 
 ## Lunghezza
 Scale: Atomo, Virus, Capello, Essere umano, Terra, Galassia
-Strumenti: Righello, Metro a nastro, Calibro, Micrometro, Telemetro laser
+Strumenti: Righello, Metro a nastro, Calibro, Micrometro, Telemetro laser, Odometro
 Tecniche: Triangolazione, Interferometria, Parallasse, Sonar
 Unità speciali: Ångström, Miglio nautico, Anno luce, Parsec, Sistema astronomico di unità, Raggio solare, Unità X
 
@@ -127,16 +141,19 @@ Scale: Elettrone, Granello di sabbia, Elefante, Terra, Sole
 Strumenti: Bilancia a bracci uguali, Bilancia elettronica, Spettrometro di massa
 Unità speciali: Unità di massa atomica, Carato, Massa solare, Oncia troy, Massa terrestre, Massa gioviana
 Idee: Massa e peso, Massa inerziale, Conservazione della massa
+Densità: Densità, Chilogrammo al metro cubo, Grammo al centimetro cubo, Peso specifico, Densimetro, Scala Baumé
 
 ## Area e volume
 Area: Metro quadrato, Ettaro, Acro, Chilometro quadrato, Miglio quadrato, Barn, Pyeong
-Volume: Metro cubo, Litro, Millilitro, Barile
+Volume: Metro cubo, Litro, Millilitro, Barile, Piede acro, Misure per aridi
 Misurare: Planimetro, Cilindro graduato, Spostamento dell'acqua, Flussometro
 Formule: Area del cerchio, Volume della sfera, Metodo di esaustione, Integrali
+Portata: Portata volumetrica, Metro cubo al secondo, Sverdrup
+In cucina: Pesi e misure in cucina, Misure approssimate, Cucchiaino, Goccia
 
 ## Velocità
-Unità: Metri al secondo, Chilometri orari, Nodo, Mach, Miglia orarie
-Strumenti: Tachimetro, Autovelox, Tubo di Pitot, Solcometro
+Unità: Metri al secondo, Chilometri orari, Nodo, Mach, Miglia orarie, Metro al secondo quadrato
+Strumenti: Tachimetro, Autovelox, Tubo di Pitot, Solcometro, Anemometro, Accelerometro
 Velocità note: Luce, Suono, Ghepardo, Terra attorno al Sole
 Misura della luce: Lune di Giove, Ruota dentata, Specchio rotante
 
@@ -153,10 +170,16 @@ Strumenti: Calorimetro, Contatore elettrico, Contatore del gas
 Scale: Fotone, Barretta di cioccolato, Fulmine, Supernova
 
 ## Analisi dimensionale
-Idee: Dimensioni fisiche, Omogeneità, Grandezze adimensionali, Conversione di unità, Grandezza fisica, Costante fisica, Sistema internazionale delle grandezze
+Idee: Dimensioni fisiche, Omogeneità, Grandezze adimensionali, Conversione di unità, Grandezza fisica, Costante fisica, Sistema internazionale delle grandezze, Sistema di unità di misura
 Strumenti: Teorema di Buckingham, Leggi di scala, Modelli in scala
 Numeri puri: Numero di Reynolds, Numero di Mach, Numero di Froude, Neper, Frazione in volume, Parti per milione, Densità relativa
-Incertezza: Errore di misura, Cifre significative, Precisione e accuratezza, Taratura
+Incertezza: Errore di misura, Cifre significative, Precisione e accuratezza, Taratura, Incertezza di misura, Propagazione degli errori
+
+## Quantità di informazione
+Unità: Bit, Byte, Nibble, Qubit, Shannon, Nat, Hartley
+Multipli: Kilobyte, Megabyte, Gigabyte, Terabyte, Petabyte, Prefissi binari
+Velocità e calcolo: Bit al secondo, Baud, FLOPS
+Immagini: Punti per pollice, Densità di pixel, Risoluzione dello schermo, Linee per pollice
 
 ## Meridiana
 Parti: Gnomone, Quadrante, Linee orarie
@@ -177,7 +200,7 @@ Usi: Orologi, Misura della gravità, Metronomo, Rotazione della Terra
 
 ## Orologio meccanico
 Parti: Molla, Bariletto, Scappamento, Bilanciere, Ruotismi, Lancette
-Tipi: Orologio da torre, Orologio a pendolo, Orologio da tasca, Orologio da polso, Cronometro marino
+Tipi: Orologio da torre, Orologio a pendolo, Orologio da tasca, Orologio da polso, Cronometro marino, Sveglia
 Complicazioni: Calendario perpetuo, Fasi lunari, Tourbillon, Cronografo, Ripetizione minuti
 Storia: Orologi dei monasteri, Astrario, Manifattura svizzera, Orologio di Praga
 
@@ -195,7 +218,7 @@ Usi: GPS, Tempo universale, Reti di telecomunicazione, Prove della relatività
 Struttura: Dodici mesi, 365 giorni, Anno bisestile, Settimana di sette giorni
 Riforma: Bolla Inter gravissimas, Dieci giorni saltati, Data della Pasqua, Regola dei secoli
 Diffusione: Paesi cattolici, Paesi protestanti, Russia 1918, Uso civile mondiale
-Conteggio: Avanti Cristo, Dopo Cristo, Anno zero mancante, ISO 8601
+Conteggio: Avanti Cristo, Dopo Cristo, Anno zero mancante, ISO 8601, Era volgare, Numerazione astronomica degli anni, Epoca di un calendario
 
 ## Calendario giuliano
 Struttura: Anno di 365 giorni e un quarto, Bisestile ogni quattro anni, Nomi dei mesi
@@ -218,7 +241,8 @@ Conteggio: Anno del mondo, Shabbat, Anno sabbatico, Giubileo
 
 ## Calendario cinese
 Struttura: Calendario lunisolare, 24 termini solari, Mese intercalare, Ciclo sessantennale
-Zodiaco: Topo, Bue, Tigre, Coniglio, Drago, Serpente, Cavallo, Capra, Scimmia, Gallo, Cane, Maiale
+Primi segni dello zodiaco: Topo, Bue, Tigre, Coniglio, Drago, Serpente
+Ultimi segni dello zodiaco: Cavallo, Capra, Scimmia, Gallo, Cane, Maiale
 Feste: Capodanno cinese, Festa di metà autunno, Festa delle barche drago, Festa delle lanterne
 Astronomia: Astronomi imperiali, Calendario Shoushi, Tronchi celesti, Rami terrestri
 
@@ -234,11 +258,27 @@ Perché: Anno tropico, Quarto di giorno, Spostamento delle stagioni
 Altri aggiustamenti: Secondo intercalare, Mese intercalare, Giorni epagomeni
 Usanze e problemi: 29 febbraio, Compleanni, Errori nei programmi
 
+## Calendari del mondo
+India e Tibet: Calendario induista, Calendario nazionale indiano, Vikram Samvat, Era Shaka, Panchangam, Calendario tibetano
+Sud-est asiatico: Calendario buddista, Calendario birmano, Calendario lunare thailandese, Calendario giavanese, Calendario pawukon
+Asia orientale: Calendario giapponese, Calendario coreano, Calendario vietnamita
+Iran e Caucaso: Calendario zoroastriano, Calendario armeno, Calendario bahai
+Africa: Calendario etiope, Calendario copto, Calendario igbo, Calendario akan
+Antichi e aztechi: Calendario egizio, Calendario babilonese, Calendario attico, Calendario celtico, Calendario azteco
+Riforme moderne: Calendario rivoluzionario francese, Calendario sovietico, Calendario fisso internazionale, Calendario mondiale
+
+## Mesi e settimana
+Da gennaio a giugno: Gennaio, Febbraio, Marzo, Aprile, Maggio, Giugno
+Da luglio a dicembre: Luglio, Agosto, Settembre, Ottobre, Novembre, Dicembre
+Giorni della settimana: Lunedì, Martedì, Mercoledì, Giovedì, Venerdì, Sabato, Domenica, Origine dei nomi dei giorni
+Dividere l'anno: Mese lunare, Settimana, Fine settimana, Anno fiscale
+
 ## Fusi orari
-Struttura: Ventiquattro fusi, Meridiano di Greenwich, Quindici gradi di longitudine, Fusi di mezz'ora
+Struttura: Ventiquattro fusi, Meridiano di Greenwich, Quindici gradi di longitudine, Fusi di mezz'ora, Ora standard
 Storia: Ora locale, Orari ferroviari, Conferenza di Washington 1884, Telegrafo
 Casi: Cina con un solo fuso, Russia con undici, Nepal, India
 Effetti: Jet lag, Borse mondiali, Lavoro a distanza
+Leggere l'ora: Sistema orario a 12 ore, Sistema orario a 24 ore, Mezzogiorno, Mezzanotte, Ora decimale
 
 ## Tempo coordinato universale
 Scale di tempo: UTC, Tempo atomico internazionale, UT1, Tempo medio di Greenwich, Tempo GPS
@@ -255,7 +295,7 @@ Paesi: Unione europea, Stati Uniti, Paesi tropicali senza cambio
 Dove passa: Antimeridiano, Pacifico, Deviazioni, Isole Diomede
 Effetti: Giorno guadagnato, Giorno perso, Primo capodanno del mondo
 Casi: Samoa 2011, Kiribati 1995, Filippine 1844
-Storia: Diario di Pigafetta, Il giro del mondo in 80 giorni
+Storia: Diario di Pigafetta, Acquisto dell'Alaska, Il giro del mondo in 80 giorni
 
 ## Bilancia
 Tipi: Bilancia a due piatti, Stadera, Bilancia a molla, Bilancia elettronica, Bilancia analitica
@@ -281,7 +321,7 @@ Misure: Diametro esterno, Diametro interno, Profondità, Spessore
 ## Cronometro
 Tipi: Cronometro meccanico, Cronometro digitale, Cronometro marino, Fotofinish
 Usi: Sport, Navigazione, Esperimenti, Lavoro in fabbrica
-Precisione: Tempo di reazione, Centesimo di secondo, Certificazione COSC
+Precisione: Tempo di reazione, Centesimo di secondo, Certificazione COSC, Cronometria
 
 ## Spettrometro
 Tipi: Spettrometro ottico, Spettrometro di massa, Spettrometro a raggi X, Spettrometro gamma
