@@ -13,7 +13,7 @@ const t = TESTI[lingua];
 
 <Base lingua={lingua} titolo={t.titoloPercorso(nome(disciplina, lingua))} descrizione={t.descrizionePercorso(nome(disciplina, lingua))}>
   <nav slot="percorso" class="percorso" aria-label={t.dove}>
-    <a href={via(lingua, '/')}>{t.mappa}</a><a href={via(lingua, `/#${slug(area.nome)}`)}>{nome(area, lingua)}</a><a href={via(lingua, `/${disciplina.id}/`)}>{nome(disciplina, lingua)}</a>
+    <a href={via(lingua, '/')}>{t.inizio}</a><a href={via(lingua, `/#${slug(area.nome)}`)}>{nome(area, lingua)}</a><a href={via(lingua, `/${disciplina.id}/`)}>{nome(disciplina, lingua)}</a>
   </nav>
   <Viste slot="viste" id={disciplina.id} attiva="percorso" lingua={lingua} />
   <h1 class="nascosto">{t.titoloPercorso(nome(disciplina, lingua))}</h1>

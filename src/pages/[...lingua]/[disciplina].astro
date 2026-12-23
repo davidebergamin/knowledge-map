@@ -24,7 +24,7 @@ const conPersone = rami.some((r) => r.voci.some((a) => a.persone.length));
 
 <Base lingua={lingua} titolo={t.titolo(nome(disciplina, lingua))} descrizione={t.descrizioneDisciplina(nome(disciplina, lingua), rami.map((r) => nome(r, lingua)).join(', '))}>
   <nav slot="percorso" class="percorso" aria-label={t.dove}>
-    <a href={via(lingua, '/')}>{t.mappa}</a><a href={via(lingua, `/#${slug(area.nome)}`)}>{nome(area, lingua)}</a>
+    <a href={via(lingua, '/')}>{t.inizio}</a><a href={via(lingua, `/#${slug(area.nome)}`)}>{nome(area, lingua)}</a>
   </nav>
   {PERCORSI.has(disciplina.id) && <Viste slot="viste" id={disciplina.id} attiva="struttura" lingua={lingua} />}
   <Mappa titolo={nome(disciplina, lingua)} gruppi={gruppi} tinta={area.tinta} etichetta={t.rami(nome(disciplina, lingua))} su={via(lingua, '/')} wiki={wiki(disciplina, lingua)}>

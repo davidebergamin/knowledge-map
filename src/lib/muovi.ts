@@ -60,14 +60,19 @@ export function muovi(mappa: HTMLElement, corpo: () => number) {
   addEventListener('pointercancel', alza);
   mappa.addEventListener('dragstart', (e) => stretto.matches && e.preventDefault());
 
-  // Da lontano i nomi sono piccoli: il primo tocco avvicina, il secondo apre. La tastiera apre sempre.
+  // Un nome si apre al primo tocco. Da lontano i nomi sono piccoli: vale anche toccare lì accanto, e nel vuoto si avvicina.
+  const accanto = (e: MouseEvent) => [...foglio.querySelectorAll<HTMLElement>('li a')].map((a) => {
+    const r = a.getBoundingClientRect();
+    return { a, d: Math.hypot(Math.max(r.left - e.clientX, 0, e.clientX - r.right), Math.max(r.top - e.clientY, 0, e.clientY - r.bottom)) };
+  }).sort((p, q) => p.d - q.d)[0];
   mappa.addEventListener('click', (e) => {
-    if (!stretto.matches || !e.detail || (e.target as HTMLElement).closest('.centro a')) return;
+    if (!stretto.matches || !e.detail) return;
     const ferma = () => { e.preventDefault(); e.stopImmediatePropagation(); };
     if (mosso) return ferma();
-    const p = punto(e), link = (e.target as HTMLElement).closest('a');
-    if (corpo() * z < 11) { ferma(); return ingrandisci(vicino(), p.x, p.y, true); }
-    if (link) return;
+    if ((e.target as HTMLElement).closest('a')) return;
+    const p = punto(e), v = accanto(e);
+    if (v && v.d < 16) return v.a.click();
+    if (corpo() * z < 11) return ingrandisci(vicino(), p.x, p.y, true);
     if (e.timeStamp - ultimo.quando < 350 && Math.hypot(p.x - ultimo.x, p.y - ultimo.y) < 30) ingrandisci(z >= MASSIMO ? 1 : z * 2, p.x, p.y, true);
     ultimo = { quando: e.timeStamp, ...p };
   }, true);

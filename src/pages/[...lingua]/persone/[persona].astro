@@ -27,7 +27,7 @@ if (p.vicine.length) gruppi.push({
 
 <Base lingua={lingua} titolo={t.titolo(nome(p, lingua))} descrizione={t.descrizionePersona([nome(p, lingua), vita, chi].filter(Boolean).join(', '))}>
   <nav slot="percorso" class="percorso" aria-label={t.dove}>
-    <a href={via(lingua, '/')}>{t.mappa}</a>{discipline.length === 1 && <><a href={via(lingua, `/${discipline[0].id}/`)}>{nome(discipline[0], lingua)}</a><a href={via(lingua, `/${discipline[0].id}/persone/`)}>{t.lePersone}</a></>}
+    <a href={via(lingua, '/')}>{t.inizio}</a>{discipline.length === 1 && <><a href={via(lingua, `/${discipline[0].id}/`)}>{nome(discipline[0], lingua)}</a><a href={via(lingua, `/${discipline[0].id}/persone/`)}>{t.lePersone}</a></>}
   </nav>
   <div class="persona">
     <Mappa titolo={nome(p, lingua)} gruppi={gruppi} tinta={0} etichetta={t.collegate(nome(p, lingua))} su={via(lingua, `/${discipline[0].id}/`)} wiki={wiki(p, lingua)} divisi>

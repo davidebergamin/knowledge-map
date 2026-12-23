@@ -1,5 +1,5 @@
 ---
-import { TESTI, nome, via, wiki, type Lingua } from '../lib/lingua';
+import { TESTI, nome, via, type Lingua } from '../lib/lingua';
 import { disegna, type Percorso } from '../lib/percorso';
 
 interface Props { percorso: Percorso; tinta: number; su: string; lingua: Lingua }
@@ -24,7 +24,7 @@ const rami = [...new Map(percorso.nodi.filter((n) => !n.altra).map((n) => [nome(
       {percorso.nodi.map((n) => {
         const o = oriz.posti.get(n)!, v = vert.posti.get(n)!;
         return (
-          <li id={n.id} class:list={{ altra: n.altra }} style={`--t:${n.tinta};--ox:${o.x}%;--oy:${o.y}%;--vx:${v.x}%;--vy:${v.y}%`} data-nodo data-prima={n.prima.map((p) => p.id).join(' ')} data-altra={n.altra && nome(n.luogo.disciplina, lingua)} data-wiki={wiki(n.luogo.argomento, lingua)?.href}>
+          <li id={n.id} class:list={{ altra: n.altra }} style={`--t:${n.tinta};--ox:${o.x}%;--oy:${o.y}%;--vx:${v.x}%;--vy:${v.y}%`} data-nodo data-prima={n.prima.map((p) => p.id).join(' ')} data-altra={n.altra && nome(n.luogo.disciplina, lingua)}>
             <a href={via(lingua, n.href)} aria-label={nome(n.luogo.argomento, lingua)}>
               <span class="o">{o.righe.map((r) => <span>{r}</span>)}</span><span class="v">{v.righe.map((r) => <span>{r}</span>)}</span>
             </a>
@@ -37,14 +37,11 @@ const rami = [...new Map(percorso.nodi.filter((n) => !n.altra).map((n) => [nome(
 
 <aside class="guida" aria-live="polite">
   <div class="spiega">
-    <p><b>{t.basi}</b> {t.scegli}</p>
+    <p><b>{t.basi}</b> <span class="mouse">{t.passa}</span><span class="dito">{t.tocca}</span></p>
     <ul>{rami.map(([ramo, tinta]) => <li style={`--t:${tinta}`}>{ramo}</li>)}</ul>
   </div>
   <div class="scelta" hidden>
     <p><b data-nome></b> <span data-prima></span> <span data-dopo></span></p>
-    <a data-wikipedia target="_blank" rel="noopener">Wikipedia</a>
-    <a data-apri>{t.apriArgomento}</a>
-    <button type="button" data-chiudi>{t.mostraTutto}</button>
   </div>
 </aside>
 
@@ -60,7 +57,6 @@ const rami = [...new Map(percorso.nodi.filter((n) => !n.altra).map((n) => [nome(
   const nome = (id: string) => nodi.get(id)!.querySelector('a')!.ariaLabel! + (nodi.get(id)!.dataset.altra ? ` (${nodi.get(id)!.dataset.altra})` : '');
   const elenco = (ids: string[]) => ids.map(nome).join(', ');
   const strada = (id: string, s = new Set<string>()) => { prima.get(id)!.forEach((p) => { if (!s.has(p)) { s.add(p); strada(p, s); } }); return s; };
-  let scelto = '';
   const frasi = document.documentElement.lang === 'en'
     ? { inizio: 'You can start here.', prima: (e: string) => `Just before: ${e}.`, tutti: (n: number) => ` ${n} topics in all from the basics.`, dopo: (e: string) => `Just after: ${e}.` }
     : { inizio: 'Si parte da qui.', prima: (e: string) => `Subito prima: ${e}.`, tutti: (n: number) => ` Dalle basi sono ${n} argomenti.`, dopo: (e: string) => `Subito dopo: ${e}.` };
@@ -87,36 +83,16 @@ const rami = [...new Map(percorso.nodi.filter((n) => !n.altra).map((n) => [nome(
     s.querySelector('[data-nome]')!.textContent = nome(id);
     s.querySelector('[data-prima]')!.textContent = !subito.length ? frasi.inizio : frasi.prima(elenco(subito)) + (serve.size > subito.length ? frasi.tutti(serve.size) : '');
     s.querySelector('[data-dopo]')!.textContent = apre.length ? frasi.dopo(elenco(apre)) : '';
-    s.querySelector<HTMLAnchorElement>('[data-apri]')!.href = nodi.get(id)!.querySelector('a')!.href;
-    const w = s.querySelector<HTMLAnchorElement>('[data-wikipedia]')!, voce = nodi.get(id)!.dataset.wiki;
-    w.hidden = !voce;
-    if (voce) w.href = voce;
   }
-  const scegli = (id: string) => {
-    scelto = id;
-    mostra(id);
-    history.replaceState(null, '', id ? `#${id}` : location.pathname);
-  };
   const cosa = (e: Event) => (e.target as HTMLElement).closest<HTMLElement>('[data-nodo]')?.id ?? '';
 
   muovi(mappa, () => parseFloat(getComputedStyle(mappa.querySelector('li')!).fontSize));
-  mappa.addEventListener('pointerover', (e) => e.pointerType === 'mouse' && mostra(cosa(e) || scelto));
-  mappa.addEventListener('pointerleave', () => mostra(scelto));
+  mappa.addEventListener('pointerover', (e) => e.pointerType === 'mouse' && mostra(cosa(e)));
+  mappa.addEventListener('pointerleave', () => mostra(''));
   mappa.addEventListener('focusin', (e) => (e.target as HTMLElement).matches(':focus-visible') && mostra(cosa(e)));
-  // Il primo clic sceglie l'argomento, il secondo lo apre.
-  mappa.addEventListener('click', (e) => {
-    if (e.metaKey || e.ctrlKey || e.shiftKey) return;
-    const id = cosa(e);
-    if (id && id === scelto) return;
-    e.preventDefault();
-    scegli(id);
-  });
-  guida.querySelector('[data-chiudi]')!.addEventListener('click', () => scegli(''));
-  const arriva = () => { const id = decodeURIComponent(location.hash.slice(1)); if (nodi.has(id)) { scelto = id; mostra(id); } };
-  arriva();
-  addEventListener('hashchange', arriva);
+  mappa.addEventListener('focusout', () => mostra(''));
   addEventListener('keydown', (e) => {
     if (e.key !== 'Escape' || e.target instanceof HTMLInputElement) return;
-    if (scelto) scegli(''); else location.href = mappa.dataset.su!;
+    location.href = mappa.dataset.su!;
   });
 </script>

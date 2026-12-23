@@ -6,13 +6,13 @@
 
 **Fare la mappa più completa, precisa e chiara di tutto quello che gli esseri umani sanno.** Chi apre il sito capisce in pochi secondi com'è fatto il sapere, quali discipline esistono e cosa c'è dentro ognuna. Oggi una cosa così manca.
 
-Il sito è **solo la mappa**. Mostra com'è fatta una materia (vista Struttura) e da dove si comincia, con i prerequisiti (vista Percorso). Niente lezioni, schede, progressi, punti, lucchetti, account: per imparare ci sono i libri, internet e le AI. Prima di aggiungere qualsiasi cosa: rende la mappa più completa, più precisa o più chiara? Se no, non si aggiunge.
+Il sito è **solo la mappa**. Mostra com'è fatta una materia (vista Struttura, sul sito «Argomenti») e da dove si comincia, con i prerequisiti (vista Percorso, sul sito «Da dove iniziare»). Niente lezioni, schede, progressi, punti, lucchetti, account: per imparare ci sono i libri, internet e le AI. Prima di aggiungere qualsiasi cosa: rende la mappa più completa, più precisa o più chiara? Se no, non si aggiunge.
 
 ## Regole
 
 - **Si capisce senza cliccare.** Tutti i nomi di una vista sono visibili e orizzontali. Cliccare serve per scendere di livello, mai per capire.
 - **Due disegni, non di più.** Struttura (centro, gruppi, foglie) per vista generale, discipline, argomenti e persone; Percorso (le basi a sinistra, o in alto sugli schermi stretti) per i prerequisiti di una disciplina.
-- **Sul telefono c'è la stessa mappa**, non un elenco: sta tutta nello schermo, si sposta con un dito e si ingrandisce con due (o con + e −). Da lontano il primo tocco avvicina, il secondo apre.
+- **Sul telefono c'è la stessa mappa**, non un elenco: sta tutta nello schermo, si sposta con un dito e si ingrandisce con due (o con + e −). Toccare un nome lo apre subito, sempre: mai due tocchi per entrare.
 - **Aree con nomi di materie** («Biologia», non «Vita»). Vale anche per i rami: niente nomi vaghi come «Temi» o «Oggi».
 - **Italiano e inglese, gli stessi indirizzi**: l'inglese sta sotto `/en/`. I contenuti si scrivono in italiano; nomi inglesi e voci di Wikipedia stanno in `dati/voci/`.
 - **Ogni punto ha la sua voce di Wikipedia**: i concetti la aprono direttamente, argomenti e persone hanno il link sotto il titolo. Se manca nella lingua della pagina si apre l'altra.

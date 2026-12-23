@@ -25,7 +25,7 @@ const gruppi = EPOCHE.map((fine, i) => ({
 
 <Base lingua={lingua} titolo={t.titoloPersone(nome(disciplina, lingua))} descrizione={t.descrizionePersone(nome(disciplina, lingua))}>
   <nav slot="percorso" class="percorso" aria-label={t.dove}>
-    <a href={via(lingua, '/')}>{t.mappa}</a><a href={via(lingua, `/#${slug(area.nome)}`)}>{nome(area, lingua)}</a><a href={via(lingua, `/${disciplina.id}/`)}>{nome(disciplina, lingua)}</a>
+    <a href={via(lingua, '/')}>{t.inizio}</a><a href={via(lingua, `/#${slug(area.nome)}`)}>{nome(area, lingua)}</a><a href={via(lingua, `/${disciplina.id}/`)}>{nome(disciplina, lingua)}</a>
   </nav>
   <Mappa titolo={t.titoloPersone(nome(disciplina, lingua))} gruppi={gruppi} tinta={area.tinta} etichetta={t.titoloPersone(nome(disciplina, lingua))} su={via(lingua, `/${disciplina.id}/`)}>
     {scelte.length < tutte.length && <p>{t.scelte(scelte.length, tutte.length - scelte.length)}</p>}

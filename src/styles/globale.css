@@ -20,16 +20,14 @@ a { color: inherit; }
 header { position: absolute; inset: 0 0 auto; z-index: 2; display: flex; padding: 20px 24px; pointer-events: none; }
 header > * { pointer-events: auto; }
 .percorso { display: flex; flex-wrap: wrap; align-items: center; font-size: 15px; }
-.percorso a + a::before { content: '/'; display: inline-block; padding: 0 9px; color: #a3a8b8; }
+.percorso a + a::before { content: '›'; display: inline-block; padding: 0 9px; color: #a3a8b8; }
 .percorso a { color: var(--grigio); text-decoration: none; padding: 2px 0; }
 .percorso a:hover { color: var(--inchiostro); text-decoration: underline; text-underline-offset: 3px; }
 
 .cerca { position: relative; width: 215px; margin-left: auto; }
-.cerca input { width: 100%; font: inherit; font-size: 15px; padding: 9px 34px 9px 13px; border: 1px solid #8d93a5; border-radius: 8px; background: var(--carta); color: inherit; }
+.cerca input { width: 100%; font: inherit; font-size: 15px; padding: 9px 13px; border: 1px solid #8d93a5; border-radius: 8px; background: var(--carta); color: inherit; }
 .cerca input::placeholder { color: var(--grigio); }
 .cerca input::-webkit-search-cancel-button { display: none; }
-.cerca kbd { position: absolute; right: 13px; top: 9px; font: inherit; font-size: 15px; color: var(--grigio); }
-.cerca input:focus + kbd { visibility: hidden; }
 #risultati { position: absolute; right: 0; top: calc(100% + 6px); width: min(360px, calc(100vw - 32px)); padding: 6px; background: var(--carta); border: 1px solid var(--riga); border-radius: 10px; box-shadow: 0 14px 40px rgb(20 22 31 / .16); }
 #risultati a { display: block; padding: 7px 10px; border-radius: 6px; text-decoration: none; font-size: 15px; font-weight: 550; }
 #risultati small { display: block; font-size: 13px; font-weight: 400; color: var(--grigio); }
@@ -76,6 +74,7 @@ header > * { pointer-events: auto; }
 /* Dentro una disciplina si riconosce cosa si può aprire */
 .interna li a:not(.fuori) { font-weight: 560; }
 .sotto a { text-underline-offset: 3px; }
+.sotto p + p { margin-top: .35em; }
 .sotto a:hover { color: var(--inchiostro); }
 .mappa li.acceso a { text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 2px; text-decoration-color: oklch(.62 calc(.18 * var(--c, 1)) var(--t)); }
 .guarda .fili path:not(.acceso) { opacity: .16; }
@@ -111,8 +110,8 @@ header > * { pointer-events: auto; }
 .guida ul { display: flex; flex-wrap: wrap; gap: 2px 16px; font-size: 14px; color: var(--grigio); }
 .guida li::before { content: ''; display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 50%; background: oklch(.66 .17 var(--t)); }
 .scelta p { flex: 1; }
-.scelta a, .scelta button { flex: none; font: inherit; font-weight: 560; padding: 8px 14px; border: 1px solid #8d93a5; border-radius: 8px; background: none; color: inherit; text-decoration: none; cursor: pointer; }
-.scelta [data-apri] { background: var(--inchiostro); border-color: var(--inchiostro); color: var(--carta); }
+.guida .dito { display: none; }
+@media (hover: none) { .guida .mouse { display: none; } .guida .dito { display: inline; } }
 
 /* Un percorso molto lungo scorre di lato, piuttosto che diventare illeggibile */
 @media (min-width: 1200px) {
@@ -146,7 +145,7 @@ header > * { pointer-events: auto; }
   .cerca { flex: 1; width: auto; min-width: 0; }
   .lingua { margin: 0; padding: 11px 12px; line-height: 1.25; }
   .cerca input { font-size: 16px; }
-  .cerca kbd, .anteprima, .apri { display: none; }
+  .anteprima, .apri { display: none; }
   .mappa { flex: 1; width: 100%; height: auto; min-height: 0; margin: 0; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
   .foglio { --k: .8; --corpo: min(100cqw / 44, 100cqh / var(--righe) / 1.8); transform-origin: 0 0; }
   .foglio.dolce { transition: transform .3s cubic-bezier(.3, .8, .2, 1); }
@@ -182,8 +181,6 @@ header > * { pointer-events: auto; }
   .guida > div { flex-wrap: wrap; }
   .guida .spiega { display: block; }
   .guida .spiega ul { flex-wrap: nowrap; overflow-x: auto; margin-top: 6px; font-size: 13px; gap: 0 12px; white-space: nowrap; scrollbar-width: none; }
-  .scelta p { flex: 0 0 100%; max-height: 2.7em; overflow: auto; }
-  .scelta a, .scelta button { flex: 1; padding: 5px 10px; text-align: center; }
   .zoom { border: 1px solid #8d93a5; border-radius: 8px; background: var(--carta); overflow: hidden; }
   .zoom button { width: 44px; height: 100%; padding: 0 14px; border: 0; background: none; color: inherit; }
   .zoom button + button { border-left: 1px solid var(--riga); }
