@@ -1,0 +1,1412 @@
+	Mechanical engineering	Ingegneria meccanica	Mechanical engineering	Ingegneria meccanica	ok
+	Applied mechanics:	Meccanica applicata:			ok
+	Statics	Statica	Statics	Statica	ok
+	Machine dynamics	Dinamica delle macchine	Dynamics (mechanics)	Dinamica	ok
+	Solid mechanics	Meccanica dei solidi	Solid mechanics	Meccanica dei solidi	ok
+	Fluid dynamics	Fluidodinamica	Fluid dynamics	Fluidodinamica	ok
+	Lubrication	Lubrificazione	Lubrication		ok
+	Hydraulics and pneumatics	Oleodinamica e pneumatica	Fluid power		ok
+	Machines:	Macchine:			ok
+	Simple machines	Macchine semplici	Simple machine	Macchina semplice	ok
+	Gears	Ingranaggi	Gear	Ingranaggio	ok
+	Bearings	Cuscinetti	Bearing (mechanical)	Cuscinetto	ok
+	Transmissions	Trasmissioni	Transmission (mechanical device)	Trasmissione (meccanica)	ok
+	Industrial robotics	Robotica industriale	Industrial robot	Robot industriale	ok
+	Tools	Utensili	Tool	Attrezzo	ok
+	Springs and valves	Molle e valvole	Spring (device)	Molla	ok
+	Locks	Serrature	Lock and key	Serratura	ok
+	Lifting equipment	Apparecchi di sollevamento	Lifting equipment		ok
+	Engines:	Motori:			ok
+	Internal combustion engine	Motore a combustione interna	Internal combustion engine	Motore a combustione interna	ok
+	Turbine	Turbina	Turbine	Turbina	ok
+	Steam engine	Motore a vapore	Steam engine	Motore a vapore	ok
+	Pumps	Pompe	Pump	Pompa	ok
+	Compressors	Compressori	Compressor	Compressore	ok
+	Heat:	Calore:			ok
+	Heat transfer	Trasmissione del calore	Heat transfer	Trasmissione del calore	ok
+	Refrigeration	Refrigerazione	Refrigeration	Refrigerazione	ok
+	Heat pumps	Pompe di calore	Heat pump	Pompa di calore	ok
+	Air conditioning	Climatizzazione	Air conditioning	Climatizzazione	ok
+	Boilers	Caldaie	Boiler	Caldaia (riscaldamento)	ok
+	Design:	Progetto:			ok
+	Technical drawing	Disegno tecnico	Technical drawing	Disegno tecnico	ok
+	CAD	CAD	Computer-aided design	Computer-aided design	ok
+	Tolerances	Tolleranze	Engineering tolerance	Tolleranza (ingegneria)	ok
+	Mechanical vibrations	Vibrazioni meccaniche	Vibration	Vibrazione	ok
+	Finite element method	Metodo degli elementi finiti	Finite element method	Metodo degli elementi finiti	ok
+	Mechanical fastening	Collegamenti meccanici	Fastener		ok
+	Manufacturing:	Produzione:			ok
+	Turning	Tornitura	Turning	Tornitura	ok
+	Milling	Fresatura	Milling (machining)	Fresatura	ok
+	Welding	Saldatura	Welding	Saldatura	ok
+	Metal casting	Fusione dei metalli	Metal casting		ok
+	3D printing	Stampa 3D	3D printing	Stampa 3D	ok
+	Metal forming	Deformazione plastica	Forming (metalworking)		ok
+	Plastics moulding	Stampaggio delle plastiche	Molding (process)	Stampaggio	ok
+	Grinding and finishing	Rettifica e finitura	Surface finishing	Trattamento superficiale	ok
+	Micromechanics	Micromeccanica	Microfabrication		ok
+Statics	Forces:	Forze:			ok
+Statics	Force	Forza	Force	Forza	ok
+Statics	Resultant force	Risultante	Resultant force		ok
+Statics	Composition of forces	Composizione delle forze	Parallelogram of force		ok
+Statics	Weight	Forza peso	Weight	Forza peso	ok
+Statics	Normal force	Forza normale	Normal force		ok
+Statics	Distributed load	Carico distribuito	Structural load	Carico strutturale	ok
+Statics	Moments:	Momenti:			ok
+Statics	Moment of a force	Momento di una forza	Torque	Momento meccanico	ok
+Statics	Lever arm	Braccio	Torque	Momento meccanico	ok
+Statics	Couple	Coppia di forze	Couple (mechanics)	Momento torcente	ok
+Statics	Varignon's theorem	Teorema di Varignon	Varignon's theorem (mechanics)	Teorema di Varignon	ok
+Statics	Equilibrium:	Equilibrio:			ok
+Statics	Equations of static equilibrium	Equazioni cardinali della statica	Mechanical equilibrium	Equilibrio meccanico	ok
+Statics	Free body diagram	Diagramma di corpo libero	Free body diagram	Diagramma di corpo libero	ok
+Statics	Support reactions	Reazioni vincolari	Reaction (physics)		ok
+Statics	Stable and unstable equilibrium	Equilibrio stabile e instabile	Mechanical equilibrium	Equilibrio meccanico	ok
+Statics	Principle of virtual work	Principio dei lavori virtuali	Virtual work	Teorema dei lavori virtuali	ok
+Statics	Mass geometry:	Geometria delle masse:			ok
+Statics	Centre of gravity	Baricentro	Center of mass	Centro di massa	ok
+Statics	First moment of area	Momento statico	First moment of area	Momento statico	ok
+Statics	Second moment of area	Momento d'inerzia di area	Second moment of area		ok
+Statics	Parallel axis theorem	Teorema di Huygens-Steiner	Parallel axis theorem	Teorema di Huygens-Steiner	ok
+Statics	Pappus's centroid theorem	Teoremi di Pappo-Guldino	Pappus's centroid theorem	Teoremi di Pappo-Guldino	ok
+Statics	Graphic statics:	Statica grafica:			ok
+Statics	Force polygon	Poligono delle forze	Parallelogram of force		ok
+Statics	Funicular polygon	Poligono funicolare	Graphic statics		ok
+Statics	Cremona diagram	Cremoniano	Cremona diagram		ok
+Statics	Method of sections	Metodo delle sezioni di Ritter	Truss	Travatura reticolare	ok
+Statics	Systems:	Sistemi:			ok
+Statics	Rigid body	Corpo rigido	Rigid body	Corpo rigido	ok
+Statics	Truss	Travatura reticolare	Truss	Travatura reticolare	ok
+Statics	Cable and catenary	Fune e catenaria	Catenary	Catenaria	ok
+Statics	Static friction	Attrito statico	Friction	Attrito	ok
+Statics	Arch	Arco	Arch	Arco (architettura)	ok
+Machine dynamics	Kinematics:	Cinematica:			ok
+Machine dynamics	Kinematic pairs	Coppie cinematiche	Kinematic pair	Coppia cinematica	ok
+Machine dynamics	Kinematic chain	Catena cinematica	Kinematic chain	Catena cinematica	ok
+Machine dynamics	Degrees of freedom	Gradi di libertà	Degrees of freedom (mechanics)	Grado di libertà (meccanica classica)	ok
+Machine dynamics	Grübler's formula	Formula di Grübler	Chebychev–Grübler–Kutzbach criterion	Criterio di Chebychev–Grübler–Kutzbach	ok
+Machine dynamics	Instant centre of rotation	Centro di istantanea rotazione	Instant centre of rotation		ok
+Machine dynamics	Coriolis acceleration	Accelerazione di Coriolis	Coriolis force	Forza di Coriolis	ok
+Machine dynamics	Mechanisms:	Meccanismi:			ok
+Machine dynamics	Four-bar linkage	Quadrilatero articolato	Four-bar linkage		ok
+Machine dynamics	Slider-crank	Biella-manovella	Slider-crank linkage		ok
+Machine dynamics	Cam	Camma	Cam (mechanism)	Camma	ok
+Machine dynamics	Geneva drive	Croce di Malta	Geneva drive	Croce di Malta (meccanismo)	ok
+Machine dynamics	Scotch yoke	Glifo	Scotch yoke	Giogo scozzese	ok
+Machine dynamics	Pantograph	Pantografo	Pantograph	Pantografo (grafica)	ok
+Machine dynamics	Peaucellier linkage	Inversore di Peaucellier	Peaucellier–Lipkin linkage		ok
+Machine dynamics	Forces and motion:	Forze e moto:			ok
+Machine dynamics	Inertial forces	Forze d'inerzia	Fictitious force	Interazione apparente	ok
+Machine dynamics	D'Alembert's principle	Principio di d'Alembert	D'Alembert's principle	Principio di d'Alembert	ok
+Machine dynamics	Lagrangian mechanics	Meccanica lagrangiana	Lagrangian mechanics	Meccanica lagrangiana	ok
+Machine dynamics	Moment of inertia	Momento d'inerzia	Moment of inertia	Momento di inerzia	ok
+Machine dynamics	Gyroscopic effect	Effetto giroscopico	Gyroscope	Giroscopio	ok
+Machine dynamics	Speed control:	Regolazione:			ok
+Machine dynamics	Flywheel	Volano	Flywheel	Volano (meccanica)	ok
+Machine dynamics	Centrifugal governor	Regolatore di Watt	Centrifugal governor	Regolatore centrifugo	ok
+Machine dynamics	Brake	Freno	Brake	Freno	ok
+Machine dynamics	Mechanical efficiency	Rendimento meccanico	Mechanical efficiency	Rendimento meccanico	ok
+Machine dynamics	Power	Potenza	Power (physics)	Potenza (fisica)	ok
+Machine dynamics	Balancing:	Equilibratura:			ok
+Machine dynamics	Rotor balancing	Equilibratura dei rotori	Balancing machine		ok
+Machine dynamics	Static balancing	Equilibratura statica	Balancing machine		ok
+Machine dynamics	Counterweight	Contrappeso	Counterweight	Contrappeso	ok
+Machine dynamics	Balance shaft	Contralbero di equilibratura	Balance shaft	Contralbero	ok
+Machine dynamics	Critical speed	Velocità critica	Critical speed	Velocità critica flessionale	ok
+Machine dynamics	Mechanism elements:	Elementi dei meccanismi:			ok
+Machine dynamics	Crank	Manovella	Crank (mechanism)	Manovella	ok
+Machine dynamics	Ratchet	Arpionismo	Ratchet (device)	Cricco	ok
+Machine dynamics	Tappet	Punteria	Tappet	Punteria	ok
+Machine dynamics	Mechanical linkage	Sistema articolato	Linkage (mechanical)		ok
+Machine dynamics	Dashpot	Smorzatore viscoso	Dashpot	Dissipatore viscoso	ok
+Machine dynamics	Whippletree	Bilancino di trazione	Whippletree (mechanism)		ok
+Machine dynamics	Capstan	Cabestano	Capstan (nautical)	Cabestano	ok
+Machine dynamics	Windlass	Verricello	Windlass		ok
+Solid mechanics	Stress:	Tensioni:			ok
+Solid mechanics	Stress	Tensione interna	Stress (mechanics)	Tensione interna	ok
+Solid mechanics	Stress tensor	Tensore degli sforzi	Cauchy stress tensor		ok
+Solid mechanics	Principal stresses	Tensioni principali	Cauchy stress tensor		ok
+Solid mechanics	Mohr's circle	Cerchio di Mohr	Mohr's circle	Cerchio di Mohr	ok
+Solid mechanics	Stress concentration	Concentrazione delle tensioni	Stress concentration	Effetto intaglio	ok
+Solid mechanics	Residual stress	Tensioni residue	Residual stress	Tensione residua	ok
+Solid mechanics	Strain:	Deformazioni:			ok
+Solid mechanics	Strain	Deformazione	Strain (mechanics)		ok
+Solid mechanics	Elastic deformation	Deformazione elastica	Deformation (engineering)		ok
+Solid mechanics	Plastic deformation	Deformazione plastica	Plasticity (physics)	Plasticità (fisica)	ok
+Solid mechanics	Strain gauge	Estensimetro	Strain gauge	Estensimetro	ok
+Solid mechanics	Compatibility	Congruenza	Compatibility (mechanics)		ok
+Solid mechanics	Elasticity:	Elasticità:			ok
+Solid mechanics	Hooke's law	Legge di Hooke	Hooke's law	Legge di Hooke	ok
+Solid mechanics	Young's modulus	Modulo di Young	Young's modulus		ok
+Solid mechanics	Shear modulus	Modulo di taglio	Shear modulus	Modulo di taglio	ok
+Solid mechanics	Poisson's ratio	Coefficiente di Poisson	Poisson's ratio	Coefficiente di Poisson	ok
+Solid mechanics	Lamé parameters	Costanti di Lamé	Lamé parameters	Costanti di Lamé	ok
+Solid mechanics	Strain energy	Energia di deformazione	Strain energy		ok
+Solid mechanics	Loading modes:	Sollecitazioni:			ok
+Solid mechanics	Tension	Trazione	Tension (physics)	Tensione (meccanica)	ok
+Solid mechanics	Compression	Compressione	Compression (physics)	Compressione (fisica)	ok
+Solid mechanics	Bending	Flessione	Bending	Flessione (meccanica)	ok
+Solid mechanics	Torsion	Torsione	Torsion (mechanics)	Torsione	ok
+Solid mechanics	Shear	Taglio	Shear stress	Sforzo di taglio	ok
+Solid mechanics	Failure:	Cedimento:			ok
+Solid mechanics	Yielding	Snervamento	Yield (engineering)		ok
+Solid mechanics	Von Mises yield criterion	Criterio di von Mises	Von Mises yield criterion	Criterio di von Mises	ok
+Solid mechanics	Tresca criterion	Criterio di Tresca	Yield surface	Criteri di resistenza	ok
+Solid mechanics	Buckling	Instabilità a carico di punta	Buckling	Instabilità a carico di punta	ok
+Solid mechanics	Creep	Scorrimento viscoso	Creep (deformation)	Scorrimento viscoso	ok
+Solid mechanics	Models:	Modelli:			ok
+Solid mechanics	Continuum	Mezzo continuo	Continuum mechanics	Meccanica del continuo	ok
+Solid mechanics	Viscoelasticity	Viscoelasticità	Viscoelasticity	Viscoelasticità	ok
+Solid mechanics	Hyperelasticity	Iperelasticità	Hyperelastic material	Iperelasticità	ok
+Solid mechanics	Plate theory	Teoria delle piastre	Plate theory		ok
+Solid mechanics	Shells	Gusci	Thin-shell structure	Guscio (struttura)	ok
+Solid mechanics	Contact mechanics	Meccanica del contatto	Contact mechanics	Meccanica del contatto	ok
+Fluid dynamics	Fluids:	Fluidi:			ok
+Fluid dynamics	Density	Densità	Density	Densità	ok
+Fluid dynamics	Viscosity	Viscosità	Viscosity	Viscosità	ok
+Fluid dynamics	Newtonian fluid	Fluido newtoniano	Newtonian fluid	Fluido newtoniano	ok
+Fluid dynamics	Non-Newtonian fluid	Fluido non newtoniano	Non-Newtonian fluid	Fluido non newtoniano	ok
+Fluid dynamics	Compressibility	Comprimibilità	Compressibility	Coefficiente di comprimibilità cubica	ok
+Fluid dynamics	Pressure	Pressione	Pressure	Pressione	ok
+Fluid dynamics	Equations:	Equazioni:			ok
+Fluid dynamics	Continuity equation	Equazione di continuità	Continuity equation	Equazione di continuità	ok
+Fluid dynamics	Euler equations	Equazioni di Eulero	Euler equations (fluid dynamics)	Equazioni di Eulero (fluidodinamica)	ok
+Fluid dynamics	Navier–Stokes equations	Equazioni di Navier-Stokes	Navier–Stokes equations	Equazioni di Navier-Stokes	ok
+Fluid dynamics	Bernoulli's principle	Principio di Bernoulli	Bernoulli's principle	Equazione di Bernoulli	ok
+Fluid dynamics	Hagen–Poiseuille equation	Legge di Hagen-Poiseuille	Hagen–Poiseuille equation	Legge di Poiseuille	ok
+Fluid dynamics	Flow regimes:	Regimi:			ok
+Fluid dynamics	Laminar flow	Moto laminare	Laminar flow	Regime laminare	ok
+Fluid dynamics	Turbulence	Turbolenza	Turbulence	Regime turbolento	ok
+Fluid dynamics	Boundary layer	Strato limite	Boundary layer	Strato limite di quantità di moto	ok
+Fluid dynamics	Potential flow	Flusso potenziale	Potential flow	Flusso potenziale	ok
+Fluid dynamics	Supersonic flow	Flusso supersonico	Supersonic speed	Regime supersonico	ok
+Fluid dynamics	Two-phase flow	Flusso bifase	Two-phase flow		ok
+Fluid dynamics	Dimensionless numbers:	Numeri adimensionali:			ok
+Fluid dynamics	Reynolds number	Numero di Reynolds	Reynolds number	Numero di Reynolds	ok
+Fluid dynamics	Mach number	Numero di Mach	Mach number	Numero di Mach	ok
+Fluid dynamics	Froude number	Numero di Froude	Froude number	Numero di Froude	ok
+Fluid dynamics	Buckingham π theorem	Teorema di Buckingham	Buckingham pi theorem	Teorema di Buckingham	ok
+Fluid dynamics	Similitude	Similitudine	Similitude	Similitudine (ingegneria)	ok
+Fluid dynamics	Forces and effects:	Forze ed effetti:			ok
+Fluid dynamics	Drag	Resistenza fluidodinamica	Drag (physics)	Resistenza fluidodinamica	ok
+Fluid dynamics	Lift	Portanza	Lift (force)	Portanza	ok
+Fluid dynamics	Magnus effect	Effetto Magnus	Magnus effect	Effetto Magnus	ok
+Fluid dynamics	Shock wave	Onda d'urto	Shock wave	Onda d'urto	ok
+Fluid dynamics	Kármán vortex street	Scia di von Kármán	Kármán vortex street	Scia di von Kármán	ok
+Fluid dynamics	Cavitation	Cavitazione	Cavitation	Cavitazione	ok
+Fluid dynamics	Testing and computation:	Prove e calcolo:			ok
+Fluid dynamics	Wind tunnel	Galleria del vento	Wind tunnel	Galleria del vento	ok
+Fluid dynamics	Computational fluid dynamics	Fluidodinamica computazionale	Computational fluid dynamics	Fluidodinamica computazionale	ok
+Fluid dynamics	Hot-wire anemometer	Anemometro a filo caldo	Anemometer	Anemometro	ok
+Fluid dynamics	Particle image velocimetry	Velocimetria a immagini di particelle	Particle image velocimetry	Particle Image Velocimetry	ok
+Fluid dynamics	Turbulence models	Modelli di turbolenza	Turbulence modeling	Modellazione della turbolenza	ok
+Lubrication	Lubricants:	Lubrificanti:			ok
+Lubrication	Lubricating oil	Olio lubrificante	Lubricant	Lubrificante	ok
+Lubrication	Mineral oil	Olio minerale	Mineral oil	Olio minerale	ok
+Lubrication	Synthetic oil	Olio sintetico	Synthetic oil	Petrolio sintetico	ok
+Lubrication	Grease	Grasso lubrificante	Grease (lubricant)	Grasso (lubrificante)	ok
+Lubrication	Graphite	Grafite	Graphite	Grafite	ok
+Lubrication	Molybdenum disulphide	Disolfuro di molibdeno	Molybdenum disulfide	Solfuro di molibdeno	ok
+Lubrication	PTFE	PTFE	Polytetrafluoroethylene	Politetrafluoroetilene	ok
+Lubrication	Regimes:	Regimi:			ok
+Lubrication	Hydrodynamic lubrication	Lubrificazione idrodinamica	Fluid bearing		ok
+Lubrication	Hydrostatic lubrication	Lubrificazione idrostatica	Fluid bearing		ok
+Lubrication	Elastohydrodynamic lubrication	Lubrificazione elastoidrodinamica	Lubrication		ok
+Lubrication	Boundary lubrication	Lubrificazione limite	Lubrication		ok
+Lubrication	Stribeck curve	Curva di Stribeck	Stribeck curve	Curva di Stribeck	ok
+Lubrication	Properties:	Proprietà:			ok
+Lubrication	Viscosity	Viscosità	Viscosity	Viscosità	ok
+Lubrication	Viscosity index	Indice di viscosità	Viscosity index		ok
+Lubrication	SAE viscosity grade	Gradazione SAE	Motor oil	Olio lubrificante	ok
+Lubrication	Pour point	Punto di scorrimento	Pour point	Punto di scorrimento	ok
+Lubrication	Additives	Additivi	Oil additive		ok
+Lubrication	Wear:	Usura:			ok
+Lubrication	Abrasive wear	Usura abrasiva	Wear	Usura (metallurgia)	ok
+Lubrication	Adhesive wear	Usura adesiva	Wear	Usura (metallurgia)	ok
+Lubrication	Seizure	Grippaggio	Galling	Grippaggio	ok
+Lubrication	Fretting	Fretting	Fretting		ok
+Lubrication	Oil analysis	Analisi dell'olio	Oil analysis	Analisi dell'olio lubrificante	ok
+Lubrication	Systems:	Sistemi:			ok
+Lubrication	Splash lubrication	Lubrificazione a sbattimento	Splash lubrication		ok
+Lubrication	Pressure lubrication	Lubrificazione forzata	Oil pump (internal combustion engine)	Pompa dell'olio	ok
+Lubrication	Dry sump	Carter secco	Dry sump		ok
+Lubrication	Oil filter	Filtro dell'olio	Oil filter	Filtro dell'olio	ok
+Lubrication	Seals	Guarnizioni e paraolio	Radial shaft seal	Paraolio	ok
+Lubrication	Grease nipple	Ingrassatore	Grease fitting	Punto d'ingrassaggio	ok
+Simple machines	Lever:	Leva:			ok
+Simple machines	First-class lever	Leva di primo genere	Lever	Leva (fisica)	ok
+Simple machines	Second-class lever	Leva di secondo genere	Lever	Leva (fisica)	ok
+Simple machines	Third-class lever	Leva di terzo genere	Lever	Leva (fisica)	ok
+Simple machines	Fulcrum	Fulcro	Lever	Leva (fisica)	ok
+Simple machines	Law of the lever	Legge della leva	Lever	Leva (fisica)	ok
+Simple machines	Balance	Bilancia	Weighing scale	Bilancia	ok
+Simple machines	Wheel and pulley:	Ruota e carrucola:			ok
+Simple machines	Wheel	Ruota	Wheel	Ruota	ok
+Simple machines	Wheel and axle	Asse nella ruota	Wheel and axle	Asse della ruota	ok
+Simple machines	Pulley	Carrucola	Pulley	Carrucola	ok
+Simple machines	Block and tackle	Paranco	Block and tackle	Paranco	ok
+Simple machines	Winch	Argano	Winch	Verricello	ok
+Simple machines	Inclined plane:	Piano inclinato:			ok
+Simple machines	Inclined plane	Piano inclinato	Inclined plane	Piano inclinato	ok
+Simple machines	Wedge	Cuneo	Wedge	Cuneo (fisica)	ok
+Simple machines	Screw	Vite	Screw mechanism		ok
+Simple machines	Archimedes' screw	Vite di Archimede	Archimedes' screw	Vite di Archimede	ok
+Simple machines	Principles:	Principi:			ok
+Simple machines	Mechanical advantage	Vantaggio meccanico	Mechanical advantage	Guadagno meccanico	ok
+Simple machines	Work	Lavoro	Work (physics)	Lavoro (fisica)	ok
+Simple machines	Conservation of energy	Conservazione dell'energia	Conservation of energy	Legge di conservazione dell'energia	ok
+Simple machines	Golden rule of mechanics	Regola aurea della meccanica	Simple machine	Macchina semplice	ok
+Simple machines	Mechanical efficiency	Rendimento meccanico	Mechanical efficiency	Rendimento meccanico	ok
+Simple machines	Machine	Macchina	Machine	Macchina	ok
+Simple machines	Applications:	Applicazioni:			ok
+Simple machines	Shadoof	Shaduf	Shadoof	Shaduf	ok
+Simple machines	Screw press	Torchio	Screw press	Pressa a bilanciere	ok
+Simple machines	Scissors	Forbici	Scissors	Forbici	ok
+Simple machines	Wheelbarrow	Carriola	Wheelbarrow	Carriola	ok
+Simple machines	Catapult	Catapulta	Catapult	Catapulta	ok
+Simple machines	Jack	Cric	Jack (device)	Cric	ok
+Simple machines	Machine press	Pressa	Machine press	Pressa	ok
+Gears	Types:	Tipi:			ok
+Gears	Spur gears	Ruote a denti dritti	Spur gear		ok
+Gears	Helical gears	Ruote elicoidali	Gear	Ingranaggio	ok
+Gears	Herringbone gears	Ruote a doppia elica	Herringbone gear		ok
+Gears	Bevel gears	Ruote coniche	Bevel gear	Coppia conica	ok
+Gears	Worm drive	Vite senza fine	Worm drive		ok
+Gears	Rack and pinion	Cremagliera e pignone	Rack and pinion	Cremagliera	ok
+Gears	Hypoid gears	Ingranaggi ipoidi	Spiral bevel gear		ok
+Gears	Geometry:	Geometria:			ok
+Gears	Involute gear	Evolvente	Involute gear		ok
+Gears	Cycloidal profile	Profilo cicloidale	Cycloid gear		ok
+Gears	Gear module	Modulo	Gear	Ingranaggio	ok
+Gears	Pitch circle	Circonferenza primitiva	Gear	Ingranaggio	ok
+Gears	Pressure angle	Angolo di pressione	Pressure angle		ok
+Gears	Backlash	Gioco	Backlash (engineering)	Gioco (meccanica)	ok
+Gears	Gear trains:	Rotismi:			ok
+Gears	Gear ratio	Rapporto di trasmissione	Gear train	Riduttore di velocità	ok
+Gears	Ordinary gear train	Rotismo ordinario	Gear train	Riduttore di velocità	ok
+Gears	Epicyclic gearing	Rotismo epicicloidale	Epicyclic gearing		ok
+Gears	Differential	Differenziale	Differential (mechanical device)	Differenziale (meccanica)	ok
+Gears	Harmonic drive	Riduttore armonico	Strain wave gearing		ok
+Gears	Cycloidal drive	Riduttore cicloidale	Cycloidal drive		ok
+Gears	Manufacture:	Fabbricazione:			ok
+Gears	Gear hobbing	Dentatura a creatore	Hobbing	Dentatrice	ok
+Gears	Gear shaping	Stozzatura	Gear shaper		ok
+Gears	Gear grinding	Rettifica	Gear cutting		ok
+Gears	Case hardening	Cementazione	Case-hardening	Carbocementazione	ok
+Gears	Failure:	Danni:			ok
+Gears	Pitting	Pitting	Wear	Usura (metallurgia)	ok
+Gears	Tooth breakage	Rottura del dente	Fatigue (material)	Fatica (scienza dei materiali)	ok
+Gears	Undercutting	Interferenza	Undercut (manufacturing)		ok
+Gears	Gear noise	Rumorosità	Noise, vibration, and harshness	Noise Vibration Harshness	ok
+Gears	History:	Storia:			ok
+Gears	Antikythera mechanism	Macchina di Anticitera	Antikythera mechanism	Macchina di Anticitera	ok
+Gears	South-pointing chariot	Carro che indica il sud	South-pointing chariot	Carro che punta a sud	ok
+Gears	Watermill	Mulino ad acqua	Watermill	Mulino ad acqua	ok
+Gears	Mechanical clock	Orologio meccanico	Clock	Orologio	ok
+Bearings	Rolling bearings:	Volventi:			ok
+Bearings	Ball bearing	Cuscinetto a sfere	Ball bearing		ok
+Bearings	Cylindrical roller bearing	Cuscinetto a rulli cilindrici	Rolling-element bearing		ok
+Bearings	Tapered roller bearing	Cuscinetto a rulli conici	Tapered roller bearing		ok
+Bearings	Needle roller bearing	Cuscinetto a rullini	Needle roller bearing		ok
+Bearings	Self-aligning ball bearing	Cuscinetto orientabile a sfere	Ball bearing		ok
+Bearings	Spherical roller bearing	Cuscinetto orientabile a rulli	Spherical roller bearing		ok
+Bearings	Plain bearings:	Radenti:			ok
+Bearings	Plain bearing	Bronzina	Plain bearing	Bronzina	ok
+Bearings	Hydrodynamic bearing	Cuscinetto idrodinamico	Fluid bearing		ok
+Bearings	Hydrostatic bearing	Cuscinetto idrostatico	Fluid bearing		ok
+Bearings	Gas bearing	Cuscinetto a gas	Air bearing		ok
+Bearings	Babbitt metal	Metallo Babbitt	Babbitt (alloy)	Babbitt (lega)	ok
+Bearings	Jewel bearing	Cuscinetto di pietra	Jewel bearing		ok
+Bearings	Special bearings:	Speciali:			ok
+Bearings	Thrust bearing	Cuscinetto assiale	Thrust bearing		ok
+Bearings	Magnetic bearing	Cuscinetto magnetico	Magnetic bearing		ok
+Bearings	Linear bearing	Cuscinetto lineare	Linear-motion bearing		ok
+Bearings	Spherical plain bearing	Snodo sferico	Spherical bearing		ok
+Bearings	Slewing bearing	Ralla	Slewing bearing	Ralla (meccanica)	ok
+Bearings	Parts:	Parti:			ok
+Bearings	Inner ring	Anello interno	Rolling-element bearing		ok
+Bearings	Outer ring	Anello esterno	Rolling-element bearing		ok
+Bearings	Cage	Gabbia	Rolling-element bearing		ok
+Bearings	Rolling elements	Corpi volventi	Rolling-element bearing		ok
+Bearings	Seals	Tenute	Seal (mechanical)	Tenuta meccanica	ok
+Bearings	Selection and life:	Scelta e durata:			ok
+Bearings	L10 life	Durata L10	Rolling-element bearing		ok
+Bearings	Dynamic load rating	Carico dinamico	Rolling-element bearing		ok
+Bearings	Preload	Precarico	Preload (engineering)		ok
+Bearings	Hertzian contact stress	Pressione hertziana	Contact mechanics	Meccanica del contatto	ok
+Bearings	Brinelling	Brinellatura	Brinelling		ok
+Transmissions	Belts and chains:	Cinghie e catene:			ok
+Transmissions	Flat belt	Cinghia piatta	Belt (mechanical)	Cinghia (meccanica)	ok
+Transmissions	V-belt	Cinghia trapezoidale	Belt (mechanical)	Cinghia (meccanica)	ok
+Transmissions	Toothed belt	Cinghia dentata	Toothed belt		ok
+Transmissions	Pulley	Puleggia	Pulley	Carrucola	ok
+Transmissions	Roller chain	Catena a rulli	Roller chain	Catena articolata Galle	ok
+Transmissions	Rope drive	Trasmissione a fune	Belt (mechanical)	Cinghia (meccanica)	ok
+Transmissions	Shafts and couplings:	Alberi e giunti:			ok
+Transmissions	Drive shaft	Albero di trasmissione	Drive shaft	Albero di trasmissione	ok
+Transmissions	Universal joint	Giunto cardanico	Universal joint	Giunto cardanico	ok
+Transmissions	Constant-velocity joint	Giunto omocinetico	Constant-velocity joint	Giunto omocinetico	ok
+Transmissions	Flexible coupling	Giunto elastico	Coupling		ok
+Transmissions	Key	Linguetta e chiavetta	Key (engineering)	Chiavetta (meccanica)	ok
+Transmissions	Splined shaft	Albero scanalato	Spline (mechanical)	Profilo scanalato	ok
+Transmissions	Clutches:	Innesti:			ok
+Transmissions	Clutch	Frizione	Clutch	Frizione (meccanica)	ok
+Transmissions	Disc clutch	Frizione a disco	Clutch	Frizione (meccanica)	ok
+Transmissions	Freewheel	Ruota libera	Freewheel	Ruota libera	ok
+Transmissions	Dog clutch	Innesto a denti	Dog clutch		ok
+Transmissions	Torque converter	Convertitore di coppia	Torque converter	Convertitore di coppia	ok
+Transmissions	Viscous coupling	Giunto viscoso	Viscous coupling unit	Giunto viscoso	ok
+Transmissions	Gearboxes:	Cambi:			ok
+Transmissions	Manual transmission	Cambio manuale	Manual transmission		ok
+Transmissions	Automatic transmission	Cambio automatico	Automatic transmission	Cambio automatico	ok
+Transmissions	Dual-clutch transmission	Cambio a doppia frizione	Dual-clutch transmission	Cambio a doppia frizione	ok
+Transmissions	Continuously variable transmission	Variatore continuo	Continuously variable transmission	Cambio a variazione continua	ok
+Transmissions	Synchromesh	Sincronizzatore	Manual transmission		ok
+Transmissions	Sequential gearbox	Cambio sequenziale	Sequential manual transmission		ok
+Transmissions	Fluid and electric drives:	Fluidi ed elettriche:			ok
+Transmissions	Hydrostatic transmission	Trasmissione idrostatica	Hydraulic machinery	Macchina idraulica	ok
+Transmissions	Hydraulics	Oleodinamica	Hydraulics	Idraulica	ok
+Transmissions	Pneumatics	Pneumatica	Pneumatics	Pneumatica (scienza)	ok
+Transmissions	Diesel-electric transmission	Trasmissione diesel-elettrica	Diesel–electric powertrain		ok
+Transmissions	Hydraulic manifold	Collettore idraulico	Hydraulic manifold		ok
+Transmissions	Power screws:	Viti di manovra:			ok
+Transmissions	Trapezoidal screw	Vite trapezoidale	Leadscrew		ok
+Transmissions	Ball screw	Vite a ricircolo di sfere	Ball screw	Vite a ricircolo di sfere	ok
+Transmissions	Self-locking	Irreversibilità del moto	Leadscrew		ok
+Industrial robotics	Robot types:	Architetture:			ok
+Industrial robotics	Articulated robot	Robot antropomorfo	Articulated robot		ok
+Industrial robotics	Cartesian robot	Robot cartesiano	Cartesian coordinate robot	Robot a coordinate cartesiane	ok
+Industrial robotics	SCARA robot	Robot SCARA	SCARA	SCARA	ok
+Industrial robotics	Delta robot	Robot delta	Delta robot	Robot Delta	ok
+Industrial robotics	Parallel robot	Robot parallelo	Parallel manipulator	Robot parallelo	ok
+Industrial robotics	Cobot	Robot collaborativo	Cobot	Cobot	ok
+Industrial robotics	Components:	Componenti:			ok
+Industrial robotics	Robotic arm	Braccio robotico	Robotic arm		ok
+Industrial robotics	Joints and links	Giunti e bracci	Kinematic chain	Catena cinematica	ok
+Industrial robotics	Gripper	Pinza	Robot end effector		ok
+Industrial robotics	Servomotor	Servomotore	Servomotor	Servomotore	ok
+Industrial robotics	Encoder	Encoder	Rotary encoder	Trasduttore di posizione angolare	ok
+Industrial robotics	Robot controller	Controllore del robot	Robot control		ok
+Industrial robotics	Motion:	Movimento:			ok
+Industrial robotics	Forward kinematics	Cinematica diretta	Forward kinematics		ok
+Industrial robotics	Inverse kinematics	Cinematica inversa	Inverse kinematics	Cinematica inversa	ok
+Industrial robotics	Denavit–Hartenberg parameters	Parametri di Denavit-Hartenberg	Denavit–Hartenberg parameters	Convenzione di Denavit-Hartenberg	ok
+Industrial robotics	Workspace	Area di lavoro	Robot kinematics		ok
+Industrial robotics	Repeatability	Ripetibilità	Accuracy and precision		ok
+Industrial robotics	Trajectory planning	Generazione della traiettoria	Motion planning		ok
+Industrial robotics	Applications:	Applicazioni:			ok
+Industrial robotics	Robot welding	Saldatura robotizzata	Robot welding		ok
+Industrial robotics	Robotic painting	Verniciatura robotizzata	Paint robot		ok
+Industrial robotics	Palletising	Pallettizzazione	Palletizer		ok
+Industrial robotics	Pick and place	Pick and place	Pick-and-place machine		ok
+Industrial robotics	Machine tending	Asservimento macchine	Machine tending		ok
+Industrial robotics	Assembly	Assemblaggio	Assembly line	Catena di montaggio	ok
+Industrial robotics	Programming and safety:	Programmazione e sicurezza:			ok
+Industrial robotics	Teach pendant	Teach pendant	Industrial robot	Robot industriale	ok
+Industrial robotics	Off-line programming	Programmazione fuori linea	Off-line programming (robotics)		ok
+Industrial robotics	Robot vision	Visione robotica	Machine vision		ok
+Industrial robotics	Light curtain	Barriera fotoelettrica	Light curtain		ok
+Industrial robotics	Emergency stop	Arresto di emergenza	Kill switch	Comando di emergenza	ok
+Tools	Hand tools:	A mano:			ok
+Tools	Hammer	Martello	Hammer	Martello	ok
+Tools	Screwdriver	Cacciavite	Screwdriver	Cacciavite	ok
+Tools	Adjustable spanner	Chiave inglese	Adjustable spanner		ok
+Tools	Hex key	Chiave a brugola	Hex key	Chiave esagonale	ok
+Tools	Pliers	Pinza	Pliers	Pinza	ok
+Tools	File	Lima	File (tool)	Lima (strumento)	ok
+Tools	Vise	Morsa	Vise	Morsa (meccanica)	ok
+Tools	Hacksaw	Seghetto	Hacksaw		ok
+Tools	Power tools:	Elettrici:			ok
+Tools	Drill	Trapano	Drill	Trapano	ok
+Tools	Angle grinder	Smerigliatrice angolare	Angle grinder	Smerigliatrice	ok
+Tools	Electric screwdriver	Avvitatore	Screw gun		ok
+Tools	Circular saw	Sega circolare	Circular saw	Sega circolare	ok
+Tools	Sander	Levigatrice	Sander	Levigatrice	ok
+Tools	Impact wrench	Chiave a impulsi	Impact wrench		ok
+Tools	Nail gun	Sparachiodi	Nail gun	Pistola sparachiodi	ok
+Tools	Rivet gun	Rivettatrice	Rivet gun		ok
+Tools	Cutting tools:	Da taglio:			ok
+Tools	Drill bit	Punta da trapano	Drill bit	Punta da trapano	ok
+Tools	Tap and die	Maschio e filiera	Tap and die		ok
+Tools	Reamer	Alesatore	Reamer	Alesatore	ok
+Tools	Milling cutter	Fresa	Milling cutter		ok
+Tools	Indexable inserts	Inserti	Tipped tool		ok
+Tools	Broach	Brocca	Broaching (metalworking)	Brocciatrice	ok
+Tools	Tool materials:	Materiali da taglio:			ok
+Tools	High-speed steel	Acciaio rapido	High-speed steel	Acciaio super rapido	ok
+Tools	Tungsten carbide	Carburo di tungsteno	Tungsten carbide	Carburo di tungsteno	ok
+Tools	Ceramic cutting tool	Ceramica da taglio	Cutting tool (machining)		ok
+Tools	Cubic boron nitride	Nitruro di boro cubico	Boron nitride	Nitruro di boro	ok
+Tools	Synthetic diamond	Diamante sintetico	Synthetic diamond	Diamante sintetico	ok
+Tools	Grinding wheel	Mola	Grinding wheel		ok
+Tools	Abrasive	Abrasivo	Abrasive	Abrasivo	ok
+Tools	Measuring tools:	Di misura:			ok
+Tools	Vernier caliper	Calibro a corsoio	Calipers	Calibro	ok
+Tools	Micrometer	Micrometro	Micrometer (device)	Micrometro (strumento)	ok
+Tools	Dial indicator	Comparatore	Indicator (distance amplifying instrument)	Comparatore	ok
+Tools	Gauge blocks	Blocchetti di riscontro	Gauge block	Blocchetto pianparallelo	ok
+Tools	Torque wrench	Chiave dinamometrica	Torque wrench	Chiave dinamometrica	ok
+Tools	Folding ruler	Metro pieghevole	Metre-stick	Metro ripiegabile	ok
+Tools	Marking and prying:	Per tracciare e fare leva:			ok
+Tools	Crowbar	Piede di porco	Crowbar	Piede di porco	ok
+Tools	Nail puller	Levachiodi	Crowbar		ok
+Tools	Chalk line	Tracciatore a filo	Chalk line		ok
+Tools	Scriber	Punta a tracciare	Scriber		ok
+Tools	Punch	Punzone	Punch (tool)	Fustella	ok
+Tools	Cargo hook	Gancio da carico	Hook (hand tool)		ok
+Springs and valves	Springs:	Molle:			ok
+Springs and valves	Coil spring	Molla elicoidale	Coil spring		ok
+Springs and valves	Leaf spring	Molla a balestra	Leaf spring	Balestra (meccanica)	ok
+Springs and valves	Torsion bar	Barra di torsione	Torsion bar suspension		ok
+Springs and valves	Belleville washer	Molla a tazza	Belleville washer	Molla a tazza	ok
+Springs and valves	Spiral spring	Molla a spirale	Spring (device)	Molla	ok
+Springs and valves	Gas spring	Molla a gas	Gas spring		ok
+Springs and valves	Behaviour:	Comportamento:			ok
+Springs and valves	Hooke's law	Legge di Hooke	Hooke's law	Legge di Hooke	ok
+Springs and valves	Spring constant	Costante elastica	Hooke's law	Legge di Hooke	ok
+Springs and valves	Elastic energy	Energia elastica	Elastic energy	Energia elastica	ok
+Springs and valves	Hysteresis	Isteresi	Hysteresis	Isteresi	ok
+Springs and valves	Spring steel	Acciaio per molle	Spring steel	Acciaio armonico	ok
+Springs and valves	Damper	Ammortizzatore	Shock absorber	Ammortizzatore	ok
+Springs and valves	Shut-off valves:	Valvole di intercettazione:			ok
+Springs and valves	Ball valve	Valvola a sfera	Ball valve	Valvola a sfera	ok
+Springs and valves	Butterfly valve	Valvola a farfalla	Butterfly valve	Valvola a farfalla	ok
+Springs and valves	Gate valve	Saracinesca	Gate valve	Valvola a saracinesca	ok
+Springs and valves	Globe valve	Valvola a globo	Globe valve	Valvola a globo	ok
+Springs and valves	Diaphragm valve	Valvola a membrana	Diaphragm valve	Valvola a membrana	ok
+Springs and valves	Plug valve	Rubinetto a maschio	Plug valve	Valvola a maschio	ok
+Springs and valves	Automatic valves:	Valvole automatiche:			ok
+Springs and valves	Check valve	Valvola di ritegno	Check valve	Valvola di ritegno	ok
+Springs and valves	Safety valve	Valvola di sicurezza	Safety valve	Valvola di sicurezza	ok
+Springs and valves	Pressure regulator	Riduttore di pressione	Pressure regulator	Regolatore di pressione	ok
+Springs and valves	Thermostatic valve	Valvola termostatica	Thermostatic radiator valve	Valvola termostatica	ok
+Springs and valves	Tesla valve	Valvola di Tesla	Tesla valve	Valvola di Tesla	ok
+Springs and valves	Actuation:	Comando:			ok
+Springs and valves	Solenoid valve	Elettrovalvola	Solenoid valve	Elettrovalvola	ok
+Springs and valves	Control valve	Valvola di controllo	Control valve	Valvola di controllo	ok
+Springs and valves	Directional control valve	Distributore	Valve	Valvola (idraulica)	ok
+Springs and valves	Poppet valves	Valvole a fungo	Poppet valve	Valvola a fungo	ok
+Springs and valves	Desmodromic valve	Distribuzione desmodromica	Desmodromic valve	Distribuzione desmodromica	ok
+Springs and valves	Actuator	Attuatore	Valve actuator		ok
+Internal combustion engine	Cycles:	Cicli:			ok
+Internal combustion engine	Otto cycle	Ciclo Otto	Otto cycle	Ciclo Otto	ok
+Internal combustion engine	Diesel cycle	Ciclo Diesel	Diesel cycle	Ciclo Diesel	ok
+Internal combustion engine	Atkinson cycle	Ciclo Atkinson	Atkinson cycle	Ciclo Atkinson	ok
+Internal combustion engine	Miller cycle	Ciclo Miller	Miller cycle	Ciclo Miller	ok
+Internal combustion engine	Four-stroke engine	Motore a quattro tempi	Four-stroke engine	Motore a quattro tempi	ok
+Internal combustion engine	Two-stroke engine	Motore a due tempi	Two-stroke engine	Motore a due tempi	ok
+Internal combustion engine	Parts:	Parti:			ok
+Internal combustion engine	Cylinder	Cilindro	Cylinder (engine)	Cilindro (meccanica)	ok
+Internal combustion engine	Piston	Pistone	Piston	Pistone (meccanica)	ok
+Internal combustion engine	Connecting rod	Biella	Connecting rod	Biella (meccanica)	ok
+Internal combustion engine	Crankshaft	Albero motore	Crankshaft	Albero a gomiti	ok
+Internal combustion engine	Camshaft	Albero a camme	Camshaft	Albero a camme	ok
+Internal combustion engine	Cylinder head	Testata	Cylinder head	Testata (meccanica)	ok
+Internal combustion engine	Piston rings	Fasce elastiche	Piston ring	Fascia elastica	ok
+Internal combustion engine	Fuel and air:	Alimentazione:			ok
+Internal combustion engine	Carburetor	Carburatore	Carburetor	Carburatore	ok
+Internal combustion engine	Electronic fuel injection	Iniezione elettronica	Fuel injection	Iniezione (motore)	ok
+Internal combustion engine	Common rail	Common rail	Common rail	Common rail	ok
+Internal combustion engine	Turbocharger	Turbocompressore	Turbocharger	Turbocompressore	ok
+Internal combustion engine	Supercharger	Compressore volumetrico	Supercharger	Sovralimentazione tramite compressore volumetrico	ok
+Internal combustion engine	Intake manifold	Collettore di aspirazione	Inlet manifold		ok
+Internal combustion engine	Direct injection	Iniezione diretta	Gasoline direct injection		ok
+Internal combustion engine	Ignition and combustion:	Accensione e combustione:			ok
+Internal combustion engine	Spark plug	Candela	Spark plug	Candela di accensione	ok
+Internal combustion engine	Ignition coil	Bobina d'accensione	Ignition coil	Bobina d'accensione	ok
+Internal combustion engine	Compression ratio	Rapporto di compressione	Compression ratio	Rapporto di compressione	ok
+Internal combustion engine	Engine knocking	Battito in testa	Engine knocking	Battito in testa	ok
+Internal combustion engine	Octane rating	Numero di ottano	Octane rating	Numero di ottano	ok
+Internal combustion engine	Cetane number	Numero di cetano	Cetane number	Numero di cetano	ok
+Internal combustion engine	Layouts:	Architetture:			ok
+Internal combustion engine	Straight engine	Motore in linea	Straight engine	Motore in linea	ok
+Internal combustion engine	V engine	Motore a V	V engine	Motore a V	ok
+Internal combustion engine	Boxer engine	Motore boxer	Flat engine	Motore a cilindri contrapposti	ok
+Internal combustion engine	Wankel engine	Motore Wankel	Wankel engine	Motore Wankel	ok
+Internal combustion engine	Radial engine	Motore stellare	Radial engine	Motore radiale	ok
+Internal combustion engine	Reciprocating engine	Motore alternativo	Reciprocating engine	Motore a movimento alternativo	ok
+Internal combustion engine	Pistonless rotary engine	Motore a pistone rotante	Pistonless rotary engine	Motore rotativo senza pistoni	ok
+Internal combustion engine	Performance and exhaust:	Prestazioni e scarico:			ok
+Internal combustion engine	Engine displacement	Cilindrata	Engine displacement	Cilindrata	ok
+Internal combustion engine	Engine torque	Coppia motrice	Torque	Momento meccanico	ok
+Internal combustion engine	Catalytic converter	Marmitta catalitica	Catalytic converter	Convertitore catalitico	ok
+Internal combustion engine	Diesel particulate filter	Filtro antiparticolato	Diesel particulate filter	Filtro antiparticolato	ok
+Internal combustion engine	Exhaust gas recirculation	Ricircolo dei gas di scarico	Exhaust gas recirculation	Ricircolo dei gas esausti	ok
+Internal combustion engine	Engine cooling	Raffreddamento del motore	Internal combustion engine cooling	Impianto di raffreddamento	ok
+Turbine	Water turbines:	Idrauliche:			ok
+Turbine	Pelton wheel	Turbina Pelton	Pelton wheel	Turbina Pelton	ok
+Turbine	Francis turbine	Turbina Francis	Francis turbine	Turbina Francis	ok
+Turbine	Kaplan turbine	Turbina Kaplan	Kaplan turbine	Turbina Kaplan	ok
+Turbine	Cross-flow turbine	Turbina Banki	Cross-flow turbine	Turbina Banki	ok
+Turbine	Water wheel	Ruota idraulica	Water wheel	Ruota idraulica	ok
+Turbine	Reversible pump-turbine	Turbina reversibile	Pumped-storage hydroelectricity		ok
+Turbine	Steam turbines:	A vapore:			ok
+Turbine	Impulse turbine	Turbina ad azione	Turbine	Turbina	ok
+Turbine	Reaction turbine	Turbina a reazione	Turbine	Turbina	ok
+Turbine	De Laval turbine	Turbina de Laval	Steam turbine	Turbina a vapore	ok
+Turbine	Parsons turbine	Turbina Parsons	Steam turbine	Turbina a vapore	ok
+Turbine	Condenser	Condensatore	Surface condenser		ok
+Turbine	Rankine cycle	Ciclo Rankine	Rankine cycle	Ciclo di Rankine	ok
+Turbine	Gas turbines:	A gas:			ok
+Turbine	Gas turbine	Turbina a gas	Gas-turbine engine	Turbina a gas	ok
+Turbine	Brayton cycle	Ciclo Brayton	Brayton cycle	Ciclo di Brayton-Joule	ok
+Turbine	Combustor	Camera di combustione	Combustor	Combustore	ok
+Turbine	Combined cycle	Ciclo combinato	Combined-cycle power plant	Centrale termoelettrica a ciclo combinato	ok
+Turbine	Turbojet	Turboreattore	Turbojet	Turbogetto	ok
+Turbine	Microturbine	Microturbina	Microturbine		ok
+Turbine	Wind turbines:	Eoliche:			ok
+Turbine	Wind turbine	Aerogeneratore	Wind turbine	Turbina eolica	ok
+Turbine	Darrieus wind turbine	Turbina Darrieus	Darrieus wind turbine	Turbina eolica di Darrieus	ok
+Turbine	Savonius wind turbine	Turbina Savonius	Savonius wind turbine	Turbina eolica Savonius	ok
+Turbine	Betz's law	Limite di Betz	Betz's law	Legge di Betz	ok
+Turbine	Parts:	Parti:			ok
+Turbine	Rotor	Rotore	Turbine	Turbina	ok
+Turbine	Stator	Statore	Turbine	Turbina	ok
+Turbine	Blades	Palette	Turbine blade		ok
+Turbine	De Laval nozzle	Ugello de Laval	De Laval nozzle	Ugello de Laval	ok
+Turbine	Labyrinth seal	Tenuta a labirinto	Labyrinth seal	Tenuta a labirinto	ok
+Turbine	Theory:	Teoria:			ok
+Turbine	Euler's turbomachine equation	Equazione di Eulero per turbomacchine	Euler's pump and turbine equation		ok
+Turbine	Velocity triangles	Triangoli di velocità	Velocity triangle		ok
+Turbine	Degree of reaction	Grado di reazione	Degree of reaction	Grado di reazione	ok
+Turbine	Specific speed	Numero di giri specifico	Specific speed		ok
+Turbine	Enthalpy	Entalpia	Enthalpy	Entalpia	ok
+Steam engine	Forerunners:	Precursori:			ok
+Steam engine	Aeolipile	Eolipila	Aeolipile	Eolipila	ok
+Steam engine	Papin's steam digester	Pentola a pressione di Papin	Steam digester		ok
+Steam engine	Savery engine	Macchina di Savery	Thomas Savery	Thomas Savery	ok
+Steam engine	Newcomen atmospheric engine	Macchina di Newcomen	Newcomen atmospheric engine	Macchina a vapore di Thomas Newcomen	ok
+Steam engine	Watt engine:	Macchina di Watt:			ok
+Steam engine	Separate condenser	Condensatore separato	Watt steam engine	Macchina a vapore di James Watt	ok
+Steam engine	Double-acting engine	Motore a doppio effetto	Single- and double-acting cylinders		ok
+Steam engine	Centrifugal governor	Regolatore di Watt	Centrifugal governor	Regolatore centrifugo	ok
+Steam engine	Watt's parallel motion	Parallelogramma di Watt	Parallel motion linkage		ok
+Steam engine	Horsepower	Cavallo vapore	Horsepower	Cavallo vapore	ok
+Steam engine	Parts:	Parti:			ok
+Steam engine	Boiler	Caldaia	Boiler	Caldaia (riscaldamento)	ok
+Steam engine	Steam cylinder	Cilindro a vapore	Cylinder (engine)	Cilindro (meccanica)	ok
+Steam engine	Slide valve	Cassetto di distribuzione	Slide valve		ok
+Steam engine	Beam	Bilanciere	Beam engine		ok
+Steam engine	Flywheel	Volano	Flywheel	Volano (meccanica)	ok
+Steam engine	Safety valve	Valvola di sicurezza	Safety valve	Valvola di sicurezza	ok
+Steam engine	Thermodynamics:	Termodinamica:			ok
+Steam engine	Rankine cycle	Ciclo Rankine	Rankine cycle	Ciclo di Rankine	ok
+Steam engine	Latent heat	Calore latente	Latent heat	Calore latente	ok
+Steam engine	Superheated steam	Vapore surriscaldato	Superheated steam	Vapore surriscaldato	ok
+Steam engine	Indicator diagram	Diagramma indicatore	Indicator diagram		ok
+Steam engine	Carnot cycle	Ciclo di Carnot	Carnot cycle	Ciclo di Carnot	ok
+Steam engine	Later engines:	Sviluppi:			ok
+Steam engine	High-pressure engine	Motore ad alta pressione	Steam engine	Motore a vapore	ok
+Steam engine	Compound engine	Motore a espansione multipla	Compound steam engine	Motrice alternativa	ok
+Steam engine	Corliss steam engine	Motore Corliss	Corliss steam engine		ok
+Steam engine	Water-tube boiler	Caldaia a tubi d'acqua	Water-tube boiler	Caldaia a tubi d'acqua	ok
+Steam engine	Uniflow steam engine	Motore uniflow	Uniflow steam engine		ok
+Steam engine	Uses:	Impieghi:			ok
+Steam engine	Mine pumps	Pompe da miniera	Beam engine		ok
+Steam engine	Steam locomotive	Locomotiva a vapore	Steam locomotive	Locomotiva a vapore	ok
+Steam engine	Steamship	Nave a vapore	Steamship	SS (marina)	ok
+Steam engine	Power loom	Telaio meccanico	Power loom		ok
+Steam engine	Traction engine	Trattore a vapore	Traction engine		ok
+Steam engine	Industrial Revolution	Rivoluzione industriale	Industrial Revolution	Rivoluzione industriale	ok
+Pumps	Positive displacement:	Volumetriche:			ok
+Pumps	Piston pump	Pompa a pistoni	Piston pump		ok
+Pumps	Gear pump	Pompa a ingranaggi	Gear pump		ok
+Pumps	Diaphragm pump	Pompa a membrana	Diaphragm pump	Pompa a membrana	ok
+Pumps	Rotary vane pump	Pompa a palette	Rotary vane pump	Pompa per vuoto rotativa	ok
+Pumps	Peristaltic pump	Pompa peristaltica	Peristaltic pump	Pompa peristaltica	ok
+Pumps	Progressing cavity pump	Pompa a vite eccentrica	Progressing cavity pump		ok
+Pumps	Lobe pump	Pompa a lobi	Lobe pump		ok
+Pumps	Dynamic pumps:	Dinamiche:			ok
+Pumps	Centrifugal pump	Pompa centrifuga	Centrifugal pump		ok
+Pumps	Axial-flow pump	Pompa assiale	Axial-flow pump		ok
+Pumps	Submersible pump	Pompa sommersa	Submersible pump	Pompa a immersione	ok
+Pumps	Multistage pump	Pompa multistadio	Centrifugal pump		ok
+Pumps	Injector	Eiettore	Injector	Iniettore	ok
+Pumps	Pumps without motors:	Senza motore:			ok
+Pumps	Hand pump	Pompa a mano	Hand pump		ok
+Pumps	Hydraulic ram	Ariete idraulico	Hydraulic ram		ok
+Pumps	Archimedes' screw	Vite di Archimede	Archimedes' screw	Vite di Archimede	ok
+Pumps	Noria	Noria	Noria	Noria	ok
+Pumps	Rope pump	Pompa a corda	Rope pump		ok
+Pumps	Performance:	Prestazioni:			ok
+Pumps	Pump head	Prevalenza	Hydraulic head	Quota piezometrica	ok
+Pumps	Flow rate	Portata	Volumetric flow rate	Portata volumetrica	ok
+Pumps	NPSH	NPSH	Net positive suction head	NPSH	ok
+Pumps	Cavitation	Cavitazione	Cavitation	Cavitazione	ok
+Pumps	Pump curve	Curva caratteristica	Centrifugal pump		ok
+Pumps	Priming	Adescamento	Pump	Pompa	ok
+Pumps	Vacuum pumps:	Da vuoto:			ok
+Pumps	Vacuum pump	Pompa da vuoto	Vacuum pump	Pompa a vuoto	ok
+Pumps	Turbomolecular pump	Pompa turbomolecolare	Turbomolecular pump	Pompa turbomolecolare	ok
+Pumps	Diffusion pump	Pompa a diffusione	Diffusion pump	Pompa a diffusione	ok
+Pumps	Magdeburg hemispheres	Emisferi di Magdeburgo	Magdeburg hemispheres	Emisferi di Magdeburgo	ok
+Compressors	Positive displacement:	Volumetrici:			ok
+Compressors	Reciprocating compressor	Compressore alternativo	Reciprocating compressor	Compressore alternativo	ok
+Compressors	Rotary-screw compressor	Compressore a vite	Rotary-screw compressor		ok
+Compressors	Rotary vane compressor	Compressore a palette	Rotary vane pump	Pompa per vuoto rotativa	ok
+Compressors	Scroll compressor	Compressore scroll	Scroll compressor	Pompa scroll	ok
+Compressors	Roots blower	Compressore Roots	Roots blower	Roots (pompa da vuoto)	ok
+Compressors	Dynamic compressors:	Dinamici:			ok
+Compressors	Centrifugal compressor	Compressore centrifugo	Centrifugal compressor	Compressore centrifugo	ok
+Compressors	Axial compressor	Compressore assiale	Axial compressor	Compressore assiale	ok
+Compressors	Fan	Ventilatore	Fan (machine)	Ventilatore	ok
+Compressors	Blower	Soffiante	Centrifugal fan		ok
+Compressors	Thermodynamics:	Termodinamica:			ok
+Compressors	Adiabatic compression	Compressione adiabatica	Adiabatic process	Trasformazione adiabatica	ok
+Compressors	Isothermal compression	Compressione isoterma	Isothermal process	Isoterma (termodinamica)	ok
+Compressors	Polytropic process	Trasformazione politropica	Polytropic process	Trasformazione politropica	ok
+Compressors	Pressure ratio	Rapporto di compressione	Overall pressure ratio		ok
+Compressors	Intercooling	Interrefrigerazione	Intercooler	Intercooler	ok
+Compressors	Operation:	Funzionamento:			ok
+Compressors	Surge	Pompaggio	Compressor stall		ok
+Compressors	Stall	Stallo	Compressor stall		ok
+Compressors	Compressor map	Mappa del compressore	Compressor map		ok
+Compressors	Moisture separator	Separatore di condensa	Vapor–liquid separator		ok
+Compressors	Air dryer	Essiccatore d'aria	Compressed air dryer		ok
+Compressors	Uses:	Usi:			ok
+Compressors	Compressed air	Aria compressa	Compressed air	Aria compressa	ok
+Compressors	Pneumatic tools	Utensili pneumatici	Pneumatic tool		ok
+Compressors	Turbocharger	Turbocompressore	Turbocharger	Turbocompressore	ok
+Compressors	Gas pipeline	Gasdotto	Pipeline transport	Conduttura	ok
+Compressors	Diving cylinder	Bombola subacquea	Diving cylinder	Bombola (subacquea)	ok
+Compressors	Bellows	Mantice	Bellows	Mantice	ok
+Heat transfer	Conduction:	Conduzione:			ok
+Heat transfer	Fourier's law	Legge di Fourier	Thermal conduction	Conduzione termica	ok
+Heat transfer	Thermal conductivity	Conducibilità termica	Thermal conductivity and resistivity	Conducibilità termica	ok
+Heat transfer	Heat equation	Equazione del calore	Heat equation	Equazione del calore	ok
+Heat transfer	Thermal resistance	Resistenza termica	Thermal conductance and resistance	Resistenza termica	ok
+Heat transfer	Thermal diffusivity	Diffusività termica	Thermal diffusivity	Diffusività termica	ok
+Heat transfer	Convection:	Convezione:			ok
+Heat transfer	Natural convection	Convezione naturale	Natural convection	Convezione naturale	ok
+Heat transfer	Forced convection	Convezione forzata	Forced convection		ok
+Heat transfer	Newton's law of cooling	Legge di Newton del raffreddamento	Newton's law of cooling	Legge del raffreddamento di Newton	ok
+Heat transfer	Heat transfer coefficient	Coefficiente di scambio termico	Heat transfer coefficient	Coefficiente di scambio termico	ok
+Heat transfer	Thermal boundary layer	Strato limite termico	Thermal boundary layer thickness and shape		ok
+Heat transfer	Radiation:	Irraggiamento:			ok
+Heat transfer	Black body	Corpo nero	Black body	Corpo nero	ok
+Heat transfer	Stefan–Boltzmann law	Legge di Stefan-Boltzmann	Stefan–Boltzmann law	Legge di Stefan-Boltzmann	ok
+Heat transfer	Emissivity	Emissività	Emissivity	Emissività	ok
+Heat transfer	Wien's law	Legge di Wien	Wien's displacement law	Legge di Wien	ok
+Heat transfer	View factor	Fattore di vista	View factor		ok
+Heat transfer	Kirchhoff's law	Legge di Kirchhoff	Kirchhoff's law of thermal radiation	Legge di Kirchhoff	ok
+Heat transfer	Phase change:	Cambi di fase:			ok
+Heat transfer	Boiling	Ebollizione	Boiling	Ebollizione	ok
+Heat transfer	Condensation	Condensazione	Condensation	Condensazione	ok
+Heat transfer	Leidenfrost effect	Effetto Leidenfrost	Leidenfrost effect	Effetto Leidenfrost	ok
+Heat transfer	Critical heat flux	Flusso termico critico	Critical heat flux		ok
+Heat transfer	Latent heat	Calore latente	Latent heat	Calore latente	ok
+Heat transfer	Dimensionless numbers:	Numeri adimensionali:			ok
+Heat transfer	Nusselt number	Numero di Nusselt	Nusselt number	Numero di Nusselt	ok
+Heat transfer	Prandtl number	Numero di Prandtl	Prandtl number	Numero di Prandtl	ok
+Heat transfer	Grashof number	Numero di Grashof	Grashof number	Numero di Grashof	ok
+Heat transfer	Rayleigh number	Numero di Rayleigh	Rayleigh number	Numero di Rayleigh	ok
+Heat transfer	Biot number	Numero di Biot	Biot number	Numero di Biot	ok
+Heat transfer	Fourier number	Numero di Fourier	Fourier number	Numero di Fourier	ok
+Heat transfer	Heat exchangers:	Scambiatori:			ok
+Heat transfer	Shell-and-tube heat exchanger	Scambiatore a fascio tubiero	Shell-and-tube heat exchanger	Scambiatore a fascio tubiero e mantello	ok
+Heat transfer	Plate heat exchanger	Scambiatore a piastre	Plate heat exchanger	Scambiatore a piastre	ok
+Heat transfer	Counterflow	Controcorrente	Countercurrent exchange	Scambio in controcorrente	ok
+Heat transfer	Fins	Alette di raffreddamento	Fin (extended surface)	Superficie alettata	ok
+Heat transfer	Heat pipe	Tubo di calore	Heat pipe	Tubo di calore	ok
+Heat transfer	Heat sink	Dissipatore	Heat sink	Dissipatore (elettronica)	ok
+Heat transfer	Cooling tower	Torre di raffreddamento	Cooling tower	Torre di raffreddamento	ok
+Refrigeration	Cycles:	Cicli:			ok
+Refrigeration	Refrigeration cycle	Ciclo frigorifero	Heat pump and refrigeration cycle	Ciclo frigorifero	ok
+Refrigeration	Vapour-compression refrigeration	Ciclo a compressione di vapore	Vapor-compression refrigeration		ok
+Refrigeration	Absorption refrigeration	Ciclo ad assorbimento	Absorption refrigerator		ok
+Refrigeration	Reversed Carnot cycle	Ciclo di Carnot inverso	Carnot cycle	Ciclo di Carnot	ok
+Refrigeration	Coefficient of performance	Coefficiente di prestazione	Coefficient of performance	Coefficiente di prestazione	ok
+Refrigeration	Parts:	Parti:			ok
+Refrigeration	Compressor	Compressore	Compressor	Compressore	ok
+Refrigeration	Condenser	Condensatore	Condenser (heat transfer)	Condensatore (termotecnica)	ok
+Refrigeration	Expansion valve	Valvola di espansione	Thermal expansion valve	Valvola di laminazione	ok
+Refrigeration	Evaporator	Evaporatore	Evaporator	Evaporatore	ok
+Refrigeration	Refrigerants:	Refrigeranti:			ok
+Refrigeration	Ammonia	Ammoniaca	Ammonia	Ammoniaca	ok
+Refrigeration	Chlorofluorocarbons	Clorofluorocarburi	Chlorofluorocarbon		ok
+Refrigeration	Hydrofluorocarbons	Idrofluorocarburi	Hydrofluorocarbon		ok
+Refrigeration	Carbon dioxide	Anidride carbonica	Carbon dioxide	Anidride carbonica	ok
+Refrigeration	Montreal Protocol	Protocollo di Montréal	Montreal Protocol	Protocollo di Montréal	ok
+Refrigeration	Isobutane	Isobutano	Isobutane	Isobutano	ok
+Refrigeration	Hydrofluoroolefin	Idrofluoroolefine	Hydrofluoroolefin		ok
+Refrigeration	Other methods:	Altri metodi:			ok
+Refrigeration	Peltier effect	Effetto Peltier	Thermoelectric effect		ok
+Refrigeration	Magnetic refrigeration	Refrigerazione magnetica	Magnetocaloric effect	Demagnetizzazione adiabatica	ok
+Refrigeration	Evaporative cooling	Raffreddamento evaporativo	Evaporative cooler	Refrigeratore evaporativo	ok
+Refrigeration	Joule–Thomson effect	Effetto Joule-Thomson	Joule–Thomson effect	Effetto Joule-Thomson	ok
+Refrigeration	Freezing mixture	Miscela frigorifera	Cooling bath		ok
+Refrigeration	Cryogenics:	Criogenia:			ok
+Refrigeration	Liquefaction of gases	Liquefazione dei gas	Liquefaction of gases		ok
+Refrigeration	Hampson–Linde cycle	Ciclo Linde	Hampson–Linde cycle	Processo Linde	ok
+Refrigeration	Liquid nitrogen	Azoto liquido	Liquid nitrogen	Azoto liquido	ok
+Refrigeration	Liquid helium	Elio liquido	Liquid helium		ok
+Refrigeration	Dilution refrigerator	Refrigeratore a diluizione	Dilution refrigerator	Refrigeratore a diluizione	ok
+Refrigeration	Cryocooler	Criorefrigeratore	Cryocooler		ok
+Refrigeration	Uses and history:	Usi e storia:			ok
+Refrigeration	Refrigerator	Frigorifero	Refrigerator	Frigorifero	ok
+Refrigeration	Cold chain	Catena del freddo	Cold chain	Catena del freddo	ok
+Refrigeration	Flash freezing	Surgelazione	Flash freezing	Surgelazione	ok
+Refrigeration	Reefer ship	Nave frigorifera	Reefer ship	Nave frigorifera	ok
+Refrigeration	Ice house	Ghiacciaia	Ice house (building)	Ghiacciaia	ok
+Refrigeration	Yakhchāl	Yakhchāl	Yakhchāl	Yakhchal	ok
+Refrigeration	Ice trade	Commercio del ghiaccio	Ice trade		ok
+Heat pumps	Principle:	Principio:			ok
+Heat pumps	Reverse thermodynamic cycle	Ciclo termodinamico inverso	Heat pump and refrigeration cycle	Ciclo frigorifero	ok
+Heat pumps	Second law of thermodynamics	Secondo principio della termodinamica	Second law of thermodynamics	Secondo principio della termodinamica	ok
+Heat pumps	Coefficient of performance	Coefficiente di prestazione	Coefficient of performance	Coefficiente di prestazione	ok
+Heat pumps	Seasonal efficiency	Rendimento stagionale	Seasonal energy efficiency ratio	Indice di efficienza energetica	ok
+Heat pumps	Temperature lift	Salto termico	Coefficient of performance	Coefficiente di prestazione	ok
+Heat pumps	Heat sources:	Sorgenti:			ok
+Heat pumps	Air-to-air heat pump	Pompa di calore aria-aria	Air source heat pump		ok
+Heat pumps	Air-to-water heat pump	Pompa di calore aria-acqua	Air source heat pump		ok
+Heat pumps	Ground source heat pump	Pompa di calore geotermica	Ground source heat pump		ok
+Heat pumps	Borehole heat exchangers	Sonde geotermiche	Ground source heat pump		ok
+Heat pumps	Groundwater	Acqua di falda	Groundwater		ok
+Heat pumps	Technologies:	Tecnologie:			ok
+Heat pumps	Absorption heat pump	Pompa di calore ad assorbimento	Absorption heat pump		ok
+Heat pumps	Thermoelectric heat pump	Pompa di calore termoelettrica	Thermoelectric cooling	Cella di Peltier	ok
+Heat pumps	Inverter compressor	Inverter	Inverter compressor		ok
+Heat pumps	Reversing valve	Valvola di inversione	Reversing valve		ok
+Heat pumps	CO2 heat pump	Pompa di calore a CO2	Transcritical cycle	Ciclo transcritico	ok
+Heat pumps	Defrosting	Sbrinamento	Defrosting (refrigeration)		ok
+Heat pumps	Applications:	Impiego:			ok
+Heat pumps	Low-temperature heating	Riscaldamento a bassa temperatura	Underfloor heating	Pannelli radianti	ok
+Heat pumps	Domestic hot water	Acqua calda sanitaria	Water heating		ok
+Heat pumps	District heating	Teleriscaldamento	District heating	Teleriscaldamento	ok
+Heat pumps	Heat pump dryer	Asciugatrice a pompa di calore	Clothes dryer	Asciugatrice	ok
+Heat pumps	Seasonal thermal energy storage	Accumulo stagionale	Seasonal thermal energy storage		ok
+Air conditioning	Moist air:	Aria umida:			ok
+Air conditioning	Psychrometrics	Psicrometria	Psychrometrics	Psicrometria	ok
+Air conditioning	Mollier diagram	Diagramma di Mollier	Enthalpy–entropy chart	Diagramma di Mollier	ok
+Air conditioning	Relative humidity	Umidità relativa	Humidity	Umidità	ok
+Air conditioning	Dew point	Punto di rugiada	Dew point	Punto di rugiada	ok
+Air conditioning	Wet-bulb temperature	Temperatura di bulbo umido	Wet-bulb temperature	Temperatura di bulbo umido	ok
+Air conditioning	Enthalpy	Entalpia	Enthalpy	Entalpia	ok
+Air conditioning	Comfort:	Comfort:			ok
+Air conditioning	Thermal comfort	Comfort termico	Thermal comfort		ok
+Air conditioning	Operative temperature	Temperatura operante	Operative temperature		ok
+Air conditioning	Indoor air quality	Qualità dell'aria interna	Indoor air quality	Qualità dell'aria interna	ok
+Air conditioning	Sick building syndrome	Sindrome dell'edificio malato	Sick building syndrome	Sick building syndrome	ok
+Air conditioning	Air change	Ricambio d'aria	Air changes per hour		ok
+Air conditioning	Air treatment:	Trattamento dell'aria:			ok
+Air conditioning	Dehumidification	Deumidificazione	Dehumidifier	Deumidificatore	ok
+Air conditioning	Humidification	Umidificazione	Humidifier	Umidificatore	ok
+Air conditioning	HEPA filter	Filtro HEPA	HEPA	Filtro HEPA	ok
+Air conditioning	Air handling unit	Unità di trattamento aria	Air handler	Unità trattamento aria	ok
+Air conditioning	Heat recovery unit	Recuperatore di calore	Heat recovery ventilation		ok
+Air conditioning	Desiccant wheel	Ruota essiccante	Thermal wheel		ok
+Air conditioning	Systems:	Sistemi:			ok
+Air conditioning	Split air conditioner	Condizionatore split	Air conditioning		ok
+Air conditioning	Chiller	Refrigeratore d'acqua	Chiller	Chiller (refrigeratore)	ok
+Air conditioning	Fan coil unit	Ventilconvettore	Fan coil unit	Ventilconvettore	ok
+Air conditioning	Variable air volume	Sistema a portata variabile	Variable air volume		ok
+Air conditioning	Chilled beam	Trave fredda	Chilled beam		ok
+Air conditioning	Automobile air conditioning	Climatizzazione dell'auto	Automotive air conditioning	Climatizzatore (veicoli)	ok
+Air conditioning	Ceiling fan	Ventilatore a soffitto	Ceiling fan	Ventilatore a soffitto	ok
+Air conditioning	Traditional systems:	Sistemi tradizionali:			ok
+Air conditioning	Windcatcher	Torre del vento	Windcatcher	Torre del vento	ok
+Air conditioning	Punkah	Punkah	Punkah	Punkah	ok
+Air conditioning	Hypocaust	Ipocausto	Hypocaust	Ipocausto	ok
+Air conditioning	Mashrabiya	Mashrabiya	Mashrabiya	Musciarabia	ok
+Air conditioning	Ondol	Ondol	Ondol	Ondol	ok
+Air conditioning	Design:	Progetto:			ok
+Air conditioning	Cooling load	Carico termico	Cooling load		ok
+Air conditioning	Cleanroom	Camera bianca	Cleanroom	Camera bianca	ok
+Air conditioning	Natural ventilation	Ventilazione naturale	Passive ventilation		ok
+Air conditioning	Legionella prevention	Legionella	Legionella	Legionella	ok
+Air conditioning	Urban heat island	Isola di calore	Urban heat island	Isola di calore	ok
+Technical drawing	Projections:	Proiezioni:			ok
+Technical drawing	Orthographic projection	Proiezione ortogonale	Orthographic projection		ok
+Technical drawing	Isometric projection	Proiezione isometrica	Isometric projection		ok
+Technical drawing	Axonometry	Assonometria	Axonometry	Assonometria	ok
+Technical drawing	Perspective	Prospettiva	Perspective (graphical)	Prospettiva	ok
+Technical drawing	Descriptive geometry	Geometria descrittiva	Descriptive geometry	Geometria descrittiva	ok
+Technical drawing	First and third angle projection	Metodo europeo e americano	Multiview orthographic projection	Proiezioni ortogonali	ok
+Technical drawing	Representation:	Rappresentazione:			ok
+Technical drawing	View	Vista	Multiview orthographic projection	Proiezioni ortogonali	ok
+Technical drawing	Section	Sezione	Cross section (geometry)	Sezione (geometria descrittiva)	ok
+Technical drawing	Exploded view	Vista esplosa	Exploded-view drawing	Esploso	ok
+Technical drawing	Sketch	Schizzo	Technical drawing	Disegno tecnico	ok
+Technical drawing	Blueprint	Cianografia	Blueprint		ok
+Technical drawing	Bill of materials	Distinta base	Bill of materials	Distinta base	ok
+Technical drawing	Conventions:	Convenzioni:			ok
+Technical drawing	Dimensioning	Quotatura	Engineering drawing		ok
+Technical drawing	Line types	Tipi di linea	Engineering drawing		ok
+Technical drawing	Hatching	Tratteggio	Hatching		ok
+Technical drawing	Scale	Scala	Scale (ratio)	Scala di riduzione	ok
+Technical drawing	Title block	Cartiglio	Engineering drawing		ok
+Technical drawing	Paper sizes	Formati della carta	Paper size	Formato carta	ok
+Technical drawing	Symbols:	Simboli:			ok
+Technical drawing	Surface roughness	Rugosità	Surface roughness	Rugosità	ok
+Technical drawing	Geometric tolerances	Tolleranze geometriche	Geometric dimensioning and tolerancing		ok
+Technical drawing	Welding symbols	Simboli di saldatura	Welding	Saldatura	ok
+Technical drawing	Thread representation	Rappresentazione delle filettature	Screw thread	Filettatura	ok
+Technical drawing	ISO standards	Norme ISO	International Organization for Standardization	Organizzazione internazionale per la normazione	ok
+Technical drawing	Instruments:	Strumenti:			ok
+Technical drawing	Drafting machine	Tecnigrafo	Drafting machine	Tecnigrafo	ok
+Technical drawing	T-square	Riga a T	T-square		ok
+Technical drawing	Set square	Squadra	Set square	Squadra (strumento)	ok
+Technical drawing	Compass	Compasso	Compass (drawing tool)	Compasso	ok
+Technical drawing	Protractor	Goniometro	Protractor	Protrattore	ok
+Technical drawing	French curves	Curvilinee	French curve	Curvilineo	ok
+Technical drawing	Drawing board	Tavolo da disegno	Drawing board	Tavolo da disegno	ok
+CAD	Modelling:	Modellazione:			ok
+CAD	2D drafting	Disegno 2D	Computer-aided design	Computer-aided design	ok
+CAD	Solid modelling	Modellazione solida	Solid modeling		ok
+CAD	Surface modelling	Modellazione di superfici	Freeform surface modelling	Superficie di classe A	ok
+CAD	Parametric modelling	Modellazione parametrica	Solid modeling		ok
+CAD	Wire-frame model	Modello a fil di ferro	Wire-frame model	Wireframe	ok
+CAD	Direct modelling	Modellazione diretta	Computer-aided design	Computer-aided design	ok
+CAD	Geometry:	Geometria:			ok
+CAD	Bézier curves	Curve di Bézier	Bézier curve	Curva di Bézier	ok
+CAD	Spline	Spline	Spline (mathematics)	Funzione spline	ok
+CAD	NURBS	NURBS	Non-uniform rational B-spline	NURBS	ok
+CAD	Constructive solid geometry	Geometria solida costruttiva	Constructive solid geometry	Geometria solida costruttiva	ok
+CAD	Boundary representation	Rappresentazione dei contorni	Boundary representation	B-Rep	ok
+CAD	Coons patch	Superficie di Coons	Coons patch		ok
+CAD	File formats:	Formati:			ok
+CAD	DXF	DXF	AutoCAD DXF	AutoCAD DXF	ok
+CAD	DWG	DWG	.dwg	AutoCAD DWG	ok
+CAD	STEP	STEP	ISO 10303-21		ok
+CAD	IGES	IGES	IGES	IGES	ok
+CAD	STL	STL	STL (file format)	STL (formato di file)	ok
+CAD	Related technologies:	Tecnologie collegate:			ok
+CAD	CAM	CAM	Computer-aided manufacturing	Computer-aided manufacturing	ok
+CAD	CAE	CAE	Computer-aided engineering	Computer-aided engineering	ok
+CAD	Numerical control	Controllo numerico	Computer numerical control	Controllo numerico computerizzato	ok
+CAD	PLM	PLM	Product lifecycle management	Gestione del ciclo di vita del prodotto	ok
+CAD	Reverse engineering	Reverse engineering	Reverse engineering	Reverse engineering	ok
+CAD	Topology optimization	Ottimizzazione topologica	Topology optimization		ok
+CAD	Software:	Programmi:			ok
+CAD	Sketchpad	Sketchpad	Sketchpad	Sketchpad	ok
+CAD	AutoCAD	AutoCAD	AutoCAD	AutoCAD	ok
+CAD	CATIA	CATIA	CATIA	CATIA	ok
+CAD	SolidWorks	SolidWorks	SolidWorks	SolidWorks	ok
+CAD	FreeCAD	FreeCAD	FreeCAD	FreeCAD	ok
+CAD	OpenSCAD	OpenSCAD	OpenSCAD	OpenSCAD	ok
+Tolerances	Dimensional:	Dimensionali:			ok
+Tolerances	Nominal size	Dimensione nominale	Real versus nominal value (metrology)		ok
+Tolerances	Deviations	Scostamenti	Engineering tolerance	Tolleranza (ingegneria)	ok
+Tolerances	IT grades	Gradi di tolleranza IT	IT Grade		ok
+Tolerances	Dimensional tolerance	Tolleranza dimensionale	Engineering tolerance	Tolleranza (ingegneria)	ok
+Tolerances	Tolerance stack-up	Catena di tolleranze	Tolerance analysis		ok
+Tolerances	Fits:	Accoppiamenti:			ok
+Tolerances	Clearance fit	Accoppiamento con gioco	Engineering fit		ok
+Tolerances	Transition fit	Accoppiamento incerto	Engineering fit		ok
+Tolerances	Interference fit	Accoppiamento con interferenza	Interference fit	Frettage	ok
+Tolerances	Hole-basis system	Sistema foro base	Engineering fit		ok
+Tolerances	Shaft-basis system	Sistema albero base	Engineering fit		ok
+Tolerances	Geometric:	Geometriche:			ok
+Tolerances	Straightness	Rettilineità	Geometric dimensioning and tolerancing		ok
+Tolerances	Flatness	Planarità	Flatness (manufacturing)		ok
+Tolerances	Cylindricity	Cilindricità	Roundness		ok
+Tolerances	Perpendicularity	Perpendicolarità	Perpendicular	Perpendicolarità	ok
+Tolerances	Concentricity	Concentricità	Concentric objects		ok
+Tolerances	Run-out	Oscillazione	Run-out		ok
+Tolerances	Datums	Riferimenti	Datum reference		ok
+Tolerances	Surfaces:	Superfici:			ok
+Tolerances	Surface roughness	Rugosità	Surface roughness	Rugosità	ok
+Tolerances	Waviness	Ondulazione	Waviness		ok
+Tolerances	Profilometer	Rugosimetro	Profilometer	Profilometro	ok
+Tolerances	Surface finishing	Finitura superficiale	Surface finishing	Trattamento superficiale	ok
+Tolerances	Inspection:	Verifica:			ok
+Tolerances	Go/no go gauge	Calibro passa non passa	Go/no-go gauge		ok
+Tolerances	Gauge blocks	Blocchetti di riscontro	Gauge block	Blocchetto pianparallelo	ok
+Tolerances	Coordinate-measuring machine	Macchina di misura a coordinate	Coordinate-measuring machine	Macchina di misura a coordinate	ok
+Tolerances	Measurement uncertainty	Incertezza di misura	Measurement uncertainty	Incertezza di misura	ok
+Tolerances	Process capability	Capacità di processo	Process capability	Capacità di un processo	ok
+Tolerances	Six Sigma	Sei sigma	Six Sigma	Sei Sigma	ok
+Tolerances	History:	Storia:			ok
+Tolerances	Interchangeable parts	Parti intercambiabili	Interchangeable parts		ok
+Tolerances	American system of manufacturing	Sistema americano di produzione	American system of manufacturing		ok
+Tolerances	Gribeauval system	Sistema Gribeauval	Gribeauval system		ok
+Tolerances	Whitworth thread	Filettatura Whitworth	British Standard Whitworth	Filettatura Whitworth	ok
+Mechanical vibrations	Basics:	Basi:			ok
+Mechanical vibrations	Mass–spring system	Sistema massa-molla	Mass-spring-damper model		ok
+Mechanical vibrations	Natural frequency	Frequenza naturale	Natural frequency		ok
+Mechanical vibrations	Damping	Smorzamento	Damping		ok
+Mechanical vibrations	Harmonic motion	Moto armonico	Simple harmonic motion		ok
+Mechanical vibrations	Free vibration	Vibrazioni libere	Vibration	Vibrazione	ok
+Mechanical vibrations	Forced vibration	Vibrazioni forzate	Vibration	Vibrazione	ok
+Mechanical vibrations	Resonance:	Risonanza:			ok
+Mechanical vibrations	Mechanical resonance	Risonanza meccanica	Mechanical resonance		ok
+Mechanical vibrations	Amplification factor	Fattore di amplificazione	Q factor	Fattore di merito	ok
+Mechanical vibrations	Transfer function	Funzione di trasferimento	Transfer function	Funzione di trasferimento	ok
+Mechanical vibrations	Critical speed	Velocità critica	Critical speed	Velocità critica flessionale	ok
+Mechanical vibrations	Beats	Battimenti	Beat (acoustics)	Battimento (fisica)	ok
+Mechanical vibrations	Complex systems:	Sistemi complessi:			ok
+Mechanical vibrations	Normal modes	Modi normali	Normal mode		ok
+Mechanical vibrations	Modal analysis	Analisi modale	Modal analysis	Analisi modale	ok
+Mechanical vibrations	Beam vibration	Vibrazione delle travi	Euler–Bernoulli beam theory	Teoria della trave	ok
+Mechanical vibrations	Membrane vibration	Vibrazione delle membrane	Vibration of a circular membrane		ok
+Mechanical vibrations	Self-excited vibration	Vibrazioni autoeccitate	Self-oscillation		ok
+Mechanical vibrations	Duffing oscillator	Oscillatore di Duffing	Duffing equation		ok
+Mechanical vibrations	Flutter	Flutter	Aeroelasticity	Aeroelasticità	ok
+Mechanical vibrations	Control:	Controllo:			ok
+Mechanical vibrations	Vibration isolation	Isolamento dalle vibrazioni	Vibration isolation		ok
+Mechanical vibrations	Tuned mass damper	Smorzatore dinamico	Tuned mass damper	Mass damper	ok
+Mechanical vibrations	Shock absorber	Ammortizzatore	Shock absorber	Ammortizzatore	ok
+Mechanical vibrations	Rubber bushing	Silent block	Bushing (isolator)		ok
+Mechanical vibrations	Active vibration control	Controllo attivo	Active vibration control		ok
+Mechanical vibrations	Measurement:	Misura:			ok
+Mechanical vibrations	Accelerometer	Accelerometro	Accelerometer	Accelerometro	ok
+Mechanical vibrations	Laser Doppler vibrometer	Vibrometro laser	Laser Doppler vibrometer		ok
+Mechanical vibrations	Fourier transform	Trasformata di Fourier	Fourier transform	Trasformata di Fourier	ok
+Mechanical vibrations	Chladni figures	Figure di Chladni	Ernst Chladni	Ernst Chladni	ok
+Mechanical vibrations	Condition monitoring	Monitoraggio delle condizioni	Condition monitoring	Manutenzione secondo condizione	ok
+Mechanical vibrations	Electrodynamic shaker	Shaker elettrodinamico	Shaker (testing device)		ok
+Finite element method	Discretisation:	Discretizzazione:			ok
+Finite element method	Mesh	Mesh	Mesh generation		ok
+Finite element method	Nodes	Nodi	Finite element method	Metodo degli elementi finiti	ok
+Finite element method	Shape functions	Funzioni di forma	Finite element method	Metodo degli elementi finiti	ok
+Finite element method	Triangular elements	Elementi triangolari	Types of mesh		ok
+Finite element method	Tetrahedral elements	Elementi tetraedrici	Types of mesh		ok
+Finite element method	Mesh refinement	Raffinamento della mesh	Adaptive mesh refinement		ok
+Finite element method	Formulation:	Formulazione:			ok
+Finite element method	Weak formulation	Formulazione debole	Weak formulation	Formulazione debole	ok
+Finite element method	Galerkin method	Metodo di Galërkin	Galerkin method	Metodo di Galërkin	ok
+Finite element method	Ritz method	Metodo di Ritz	Ritz method		ok
+Finite element method	Stiffness matrix	Matrice di rigidezza	Stiffness matrix	Matrice di rigidezza	ok
+Finite element method	Boundary conditions	Condizioni al contorno	Boundary value problem		ok
+Finite element method	Principle of virtual work	Principio dei lavori virtuali	Virtual work	Teorema dei lavori virtuali	ok
+Finite element method	Solution:	Soluzione:			ok
+Finite element method	Sparse matrices	Matrici sparse	Sparse matrix	Matrice sparsa	ok
+Finite element method	Conjugate gradient method	Gradiente coniugato	Conjugate gradient method	Metodo del gradiente coniugato	ok
+Finite element method	Newton's method	Metodo di Newton	Newton's method	Metodo delle tangenti	ok
+Finite element method	Gaussian quadrature	Integrazione di Gauss	Gaussian quadrature	Quadratura di Gauss	ok
+Finite element method	Newmark method	Metodo di Newmark	Newmark-beta method		ok
+Finite element method	Types of analysis:	Analisi:			ok
+Finite element method	Structural analysis	Analisi strutturale	Structural analysis	Analisi strutturale	ok
+Finite element method	Nonlinear analysis	Analisi non lineare	Nonlinear system	Sistema non lineare	ok
+Finite element method	Modal analysis	Analisi modale	Modal analysis using FEM		ok
+Finite element method	Thermal analysis	Analisi termica	Heat transfer	Trasmissione del calore	ok
+Finite element method	Crash simulation	Simulazione di impatto	Crash simulation		ok
+Finite element method	Multiphysics simulation	Analisi multifisica	Multiphysics simulation		ok
+Finite element method	Reliability:	Affidabilità:			ok
+Finite element method	Convergence	Convergenza	Convergent series	Serie convergente	ok
+Finite element method	Error estimation	Stima dell'errore	Discretization error		ok
+Finite element method	Locking	Locking	Finite element method	Metodo degli elementi finiti	ok
+Finite element method	Verification and validation	Verifica e validazione	Verification and validation		ok
+Finite element method	Patch test	Patch test	Patch test (finite elements)		ok
+Finite element method	Related methods:	Metodi affini:			ok
+Finite element method	Finite differences	Differenze finite	Finite difference method	Metodo delle differenze finite	ok
+Finite element method	Finite volumes	Volumi finiti	Finite volume method	Metodo dei volumi finiti	ok
+Finite element method	Boundary elements	Elementi al contorno	Boundary element method		ok
+Finite element method	Isogeometric analysis	Analisi isogeometrica	Isogeometric analysis		ok
+Finite element method	Meshfree methods	Metodi senza mesh	Meshfree methods		ok
+Turning	Lathes:	Torni:			ok
+Turning	Engine lathe	Tornio parallelo	Metal lathe		ok
+Turning	Vertical lathe	Tornio verticale	Lathe	Tornio	ok
+Turning	Turret lathe	Tornio a revolver	Turret lathe		ok
+Turning	CNC lathe	Tornio CNC	Lathe	Tornio	ok
+Turning	Automatic lathe	Tornio automatico	Automatic lathe		ok
+Turning	Woodturning lathe	Tornio da legno	Woodturning		ok
+Turning	Operations:	Operazioni:			ok
+Turning	Cylindrical turning	Cilindratura	Turning	Tornitura	ok
+Turning	Facing	Sfacciatura	Facing (machining)		ok
+Turning	Threading	Filettatura	Threading (manufacturing)		ok
+Turning	Parting	Troncatura	Turning	Tornitura	ok
+Turning	Boring	Alesatura	Boring (manufacturing)	Barenatura	ok
+Turning	Knurling	Zigrinatura	Knurling	Godronatura	ok
+Turning	Taper turning	Tornitura conica	Turning	Tornitura	ok
+Turning	Parts:	Parti:			ok
+Turning	Chuck	Mandrino	Chuck (engineering)	Mandrino	ok
+Turning	Tailstock	Contropunta	Metal lathe		ok
+Turning	Carriage	Carro	Metal lathe		ok
+Turning	Leadscrew	Vite madre	Leadscrew		ok
+Turning	Bed	Bancale	Metal lathe		ok
+Turning	Steady rest	Lunetta	Metal lathe		ok
+Turning	Parameters:	Parametri:			ok
+Turning	Cutting speed	Velocità di taglio	Speeds and feeds	Velocità di taglio	ok
+Turning	Feed rate	Avanzamento	Speeds and feeds	Velocità di taglio	ok
+Turning	Depth of cut	Profondità di passata	Speeds and feeds	Velocità di taglio	ok
+Turning	Chip	Truciolo	Swarf	Truciolo	ok
+Turning	Taylor's tool life equation	Equazione di Taylor	Tool wear		ok
+Turning	Cutting fluid	Fluido da taglio	Cutting fluid	Olio da taglio	ok
+Turning	History:	Storia:			ok
+Turning	Bow lathe	Tornio ad arco	Lathe	Tornio	ok
+Turning	Pole lathe	Tornio a pertica	Pole lathe		ok
+Turning	Maudslay's lathe	Tornio di Maudslay	Screw-cutting lathe		ok
+Turning	Ornamental turning	Tornitura ornamentale	Ornamental turning		ok
+Milling	Machines:	Macchine:			ok
+Milling	Vertical milling machine	Fresatrice verticale	Milling (machining)	Fresatura	ok
+Milling	Horizontal milling machine	Fresatrice orizzontale	Milling (machining)	Fresatura	ok
+Milling	Machining centre	Centro di lavoro	Milling (machining)	Fresatura	ok
+Milling	Five-axis machine	Fresatrice a cinque assi	Multiaxis machining		ok
+Milling	Bridgeport milling machine	Fresatrice Bridgeport	Bridgeport (machine tool brand)		ok
+Milling	Operations:	Operazioni:			ok
+Milling	Face milling	Spianatura	Milling (machining)	Fresatura	ok
+Milling	Profile milling	Contornatura	Milling (machining)	Fresatura	ok
+Milling	Slot milling	Scanalatura	Milling (machining)	Fresatura	ok
+Milling	Pocket milling	Svuotamento di tasche	Milling (machining)	Fresatura	ok
+Milling	Gear cutting	Dentatura	Gear cutting		ok
+Milling	Drilling	Foratura	Drilling	Perforazione (ingegneria)	ok
+Milling	Cutters:	Frese:			ok
+Milling	End mill	Fresa a candela	End mill		ok
+Milling	Face mill	Fresa a spianare	Milling cutter		ok
+Milling	Side-and-face cutter	Fresa a disco	Milling cutter		ok
+Milling	Ball nose cutter	Fresa sferica	End mill		ok
+Milling	Dovetail cutter	Fresa a coda di rondine	Milling cutter		ok
+Milling	Technique:	Tecnica:			ok
+Milling	Climb milling	Fresatura concorde	Milling cutter		ok
+Milling	Conventional milling	Fresatura discorde	Milling cutter		ok
+Milling	Feed per tooth	Avanzamento per dente	Speeds and feeds	Velocità di taglio	ok
+Milling	Chatter	Vibrazioni di lavorazione	Machining vibrations		ok
+Milling	High-speed machining	Fresatura ad alta velocità	Milling (machining)	Fresatura	ok
+Milling	Workholding fixtures	Attrezzature di bloccaggio	Fixture (tool)		ok
+Milling	Numerical control:	Controllo numerico:			ok
+Milling	G-code	Codice G	G-code	Codice G	ok
+Milling	Toolpath	Percorso utensile	Machine tool	Macchina utensile	ok
+Milling	CAM	CAM	Computer-aided manufacturing	Computer-aided manufacturing	ok
+Milling	Automatic tool changer	Cambio utensile automatico	Automatic tool changer	Cambio automatico dell'utensile	ok
+Milling	Postprocessor	Post-processore	Computer-aided manufacturing	Computer-aided manufacturing	ok
+Milling	Other machining processes:	Altre lavorazioni:			ok
+Milling	Grinding	Rettifica	Grinding (abrasive cutting)	Rettifica (lavorazione meccanica)	ok
+Milling	Electrical discharge machining	Elettroerosione	Electrical discharge machining	Elettroerosione	ok
+Milling	Broaching	Brocciatura	Broaching (metalworking)	Brocciatrice	ok
+Milling	Laser cutting	Taglio laser	Laser cutting		ok
+Milling	Waterjet cutting	Taglio a getto d'acqua	Water jet cutter	Taglio ad acqua	ok
+Milling	Planing	Piallatura	Planer (metalworking)	Piallatrice	ok
+Milling	Machining	Asportazione di truciolo	Machining		ok
+Welding	Arc welding:	Ad arco:			ok
+Welding	Stick welding	Saldatura a elettrodo rivestito	Shielded metal arc welding	Saldatura a elettrodo rivestito	ok
+Welding	MIG/MAG welding	Saldatura MIG/MAG	Gas metal arc welding	Saldatura MIG/MAG	ok
+Welding	TIG welding	Saldatura TIG	Gas tungsten arc welding	Saldatura TIG	ok
+Welding	Submerged arc welding	Saldatura ad arco sommerso	Submerged arc welding	Saldatura ad arco sommerso	ok
+Welding	Plasma welding	Saldatura al plasma	Plasma arc welding	Saldatura a plasma	ok
+Welding	Gas and brazing:	A gas e brasatura:			ok
+Welding	Oxyacetylene welding	Saldatura ossiacetilenica	Oxy–fuel welding and cutting	Saldatura ossiacetilenica	ok
+Welding	Brazing	Brasatura forte	Brazing		ok
+Welding	Soldering	Brasatura dolce	Soldering	Brasatura	ok
+Welding	Thermite welding	Saldatura alluminotermica	Exothermic welding		ok
+Welding	Blowtorch	Cannello	Blowtorch		ok
+Welding	Resistance and pressure welding:	A resistenza e a pressione:			ok
+Welding	Spot welding	Saldatura a punti	Spot welding		ok
+Welding	Friction welding	Saldatura per attrito	Friction welding	Saldatura ad attrito	ok
+Welding	Friction stir welding	Friction stir welding	Friction stir welding	Friction Stir Welding	ok
+Welding	Ultrasonic welding	Saldatura a ultrasuoni	Ultrasonic welding	Saldatura a ultrasuoni	ok
+Welding	Forge welding	Bollitura	Forge welding		ok
+Welding	Explosion welding	Saldatura per esplosione	Explosion welding		ok
+Welding	High-energy welding:	Ad alta energia:			ok
+Welding	Laser welding	Saldatura laser	Laser beam welding	Saldatura laser	ok
+Welding	Electron-beam welding	Saldatura a fascio di elettroni	Electron-beam welding	Saldatura a fascio elettronico	ok
+Welding	Underwater welding	Saldatura subacquea	Hyperbaric welding	Saldatura subacquea	ok
+Welding	Joint:	Giunto:			ok
+Welding	Weld bead	Cordone di saldatura	Welding	Saldatura	ok
+Welding	Heat-affected zone	Zona termicamente alterata	Heat-affected zone		ok
+Welding	Weld pool	Bagno di fusione	Weld pool		ok
+Welding	Shielding gas	Gas di protezione	Shielding gas		ok
+Welding	Residual stress	Tensioni residue	Residual stress	Tensione residua	ok
+Welding	Preheating	Preriscaldo	Welding	Saldatura	ok
+Welding	Defects and testing:	Difetti e controlli:			ok
+Welding	Cracks	Cricche	Welding defect	Difetti di saldatura	ok
+Welding	Porosity	Porosità	Welding defect	Difetti di saldatura	ok
+Welding	Lack of penetration	Mancanza di penetrazione	Welding defect	Difetti di saldatura	ok
+Welding	Industrial radiography	Radiografia industriale	Industrial radiography	Radiografia industriale	ok
+Welding	Dye penetrant inspection	Liquidi penetranti	Dye penetrant inspection	Liquidi penetranti	ok
+Welding	Ultrasonic testing	Controllo a ultrasuoni	Ultrasonic testing	Controllo ultrasonico	ok
+Metal casting	Expendable moulds:	Forma persa:			ok
+Metal casting	Sand casting	Fusione in sabbia	Sand casting	Colata in sabbia	ok
+Metal casting	Lost-wax casting	Fusione a cera persa	Lost-wax casting	Cera persa	ok
+Metal casting	Investment casting	Microfusione	Investment casting		ok
+Metal casting	Lost-foam casting	Fusione a schiuma persa	Lost-foam casting		ok
+Metal casting	Shell moulding	Formatura a guscio	Shell molding		ok
+Metal casting	Permanent moulds:	Forma permanente:			ok
+Metal casting	Permanent mould casting	Fusione in conchiglia	Permanent mold casting		ok
+Metal casting	Die casting	Pressofusione	Die casting	Pressofusione	ok
+Metal casting	Centrifugal casting	Colata centrifuga	Centrifugal casting (industrial)	Colata centrifuga	ok
+Metal casting	Continuous casting	Colata continua	Continuous casting	Colata continua	ok
+Metal casting	Semi-solid metal casting	Tixofusione	Semi-solid metal casting		ok
+Metal casting	Equipment:	Attrezzature:			ok
+Metal casting	Pattern	Modello	Pattern (casting)		ok
+Metal casting	Core	Anima	Core (manufacturing)		ok
+Metal casting	Flask	Staffa	Flask (metal casting)		ok
+Metal casting	Crucible	Crogiolo	Crucible	Crogiolo	ok
+Metal casting	Cupola furnace	Cubilotto	Cupola furnace	Cubilotto	ok
+Metal casting	Induction furnace	Forno a induzione	Induction furnace	Forno a induzione	ok
+Metal casting	Ladle	Siviera	Ladle (metallurgy)	Siviera	ok
+Metal casting	Solidification:	Solidificazione:			ok
+Metal casting	Gating system	Sistema di colata	Metal casting		ok
+Metal casting	Riser	Materozza	Riser (casting)	Materozza	ok
+Metal casting	Shrinkage	Ritiro	Metal casting		ok
+Metal casting	Nucleation	Nucleazione	Nucleation	Nucleazione	ok
+Metal casting	Dendrites	Dendriti	Dendrite (metal)	Dendrite (metallurgia)	ok
+Metal casting	Chvorinov's rule	Regola di Chvorinov	Chvorinov's rule	Regola di Chvorinov	ok
+Metal casting	Defects:	Difetti:			ok
+Metal casting	Porosity	Porosità	Casting defect		ok
+Metal casting	Shrinkage cavity	Cavità di ritiro	Casting defect		ok
+Metal casting	Inclusions	Inclusioni	Non-metallic inclusions		ok
+Metal casting	Cold shut	Giunto freddo	Casting defect		ok
+Metal casting	Alloys and works:	Leghe e opere:			ok
+Metal casting	Cast iron	Ghisa	Cast iron	Ghisa	ok
+Metal casting	Bronze	Bronzo	Bronze	Bronzo	ok
+Metal casting	Zamak	Zama	Zamak	Zamak	ok
+Metal casting	Bells	Campane	Bellfounding	Fusione delle campane	ok
+Metal casting	Chinese ritual bronzes	Bronzi rituali cinesi	Chinese ritual bronzes	Bronzi rituali cinesi	ok
+Metal casting	Benin Bronzes	Bronzi del Benin	Benin Bronzes	Bronzi del Benin	ok
+Metal casting	Movable type	Caratteri mobili	Movable type	Stampa a caratteri mobili	ok
+3D printing	Technologies:	Tecnologie:			ok
+3D printing	Fused deposition modelling	Modellazione a deposizione fusa	Fused filament fabrication	Modellazione a deposizione fusa	ok
+3D printing	Stereolithography	Stereolitografia	Stereolithography	Stereolitografia	ok
+3D printing	Selective laser sintering	Sinterizzazione laser selettiva	Selective laser sintering	Selective Laser Sintering	ok
+3D printing	Selective laser melting	Fusione laser selettiva	Selective laser melting	Fusione laser selettiva di metalli	ok
+3D printing	Electron-beam melting	Fusione a fascio di elettroni	Electron-beam additive manufacturing	Electron beam melting	ok
+3D printing	Binder jetting	Binder jetting	3D printing	Stampa 3D	ok
+3D printing	Digital light processing	Digital light processing	Digital light processing	Digital Light Processing	ok
+3D printing	Directed energy deposition	Deposizione a energia diretta	Laser metal deposition		ok
+3D printing	Materials:	Materiali:			ok
+3D printing	PLA	PLA	Polylactic acid	Acido polilattico	ok
+3D printing	ABS	ABS	Acrylonitrile butadiene styrene	Acrilonitrile butadiene stirene	ok
+3D printing	Photopolymer resins	Resine fotopolimeriche	Photopolymer		ok
+3D printing	Nylon	Nylon	Nylon	Nylon	ok
+3D printing	Metal powders	Polveri metalliche	Powder metallurgy	Metallurgia delle polveri	ok
+3D printing	Filament	Filamento	3D printing filament		ok
+3D printing	Thermoplastic polyurethane	Poliuretano termoplastico	Thermoplastic polyurethane		ok
+3D printing	PETG	PETG	Polyethylene terephthalate	Polietilene tereftalato	ok
+3D printing	Printer:	Stampante:			ok
+3D printing	Extruder	Estrusore	Fused filament fabrication	Modellazione a deposizione fusa	ok
+3D printing	Hot end	Ugello	Fused filament fabrication	Modellazione a deposizione fusa	ok
+3D printing	Heated bed	Piatto riscaldato	Fused filament fabrication	Modellazione a deposizione fusa	ok
+3D printing	Delta printer	Stampante delta	Delta robot	Robot Delta	ok
+3D printing	RepRap	RepRap	RepRap	Progetto RepRap	ok
+3D printing	Preparation:	Preparazione:			ok
+3D printing	STL model	Modello STL	STL (file format)	STL (formato di file)	ok
+3D printing	Slicing	Slicing	Slicer (3D printing)		ok
+3D printing	Infill	Riempimento	3D printing	Stampa 3D	ok
+3D printing	Support structures	Supporti	3D printing	Stampa 3D	ok
+3D printing	Part orientation	Orientamento del pezzo	3D printing processes		ok
+3D printing	Post-processing	Post-lavorazione	3D printing	Stampa 3D	ok
+3D printing	Applications:	Applicazioni:			ok
+3D printing	Rapid prototyping	Prototipazione rapida	Rapid prototyping	Prototipazione rapida	ok
+3D printing	Bioprinting	Biostampa	3D bioprinting	Biostampa tridimensionale	ok
+3D printing	Construction 3D printing	Stampa 3D in edilizia	Construction 3D printing		ok
+3D printing	Printed prostheses	Protesi stampate	Applications of 3D printing		ok
+3D printing	3D food printing	Stampa 3D di alimenti	3D food printing	Stampa alimentare 3D	ok
+3D printing	4D printing	Stampa 4D	4D printing		ok
+Locks	Mechanisms:	Meccanismi:			ok
+Locks	Pin tumbler lock	Serratura a pistoncini	Pin tumbler lock		ok
+Locks	Disc tumbler lock	Serratura a dischi	Disc tumbler lock		ok
+Locks	Lever tumbler lock	Serratura a leve	Lever tumbler lock		ok
+Locks	Warded lock	Serratura a mappa	Warded lock		ok
+Locks	Combination lock	Serratura a combinazione	Combination lock	Serratura a combinazione	ok
+Locks	Closures:	Chiusure:			ok
+Locks	Padlock	Lucchetto	Padlock	Lucchetto	ok
+Locks	Deadbolt	Catenaccio	Deadbolt		ok
+Locks	Latch	Scrocco	Latch	Chiavistello	ok
+Locks	Electronic lock	Serratura elettronica	Electronic lock		ok
+Locks	Time lock	Serratura a tempo	Time lock		ok
+Locks	Combination padlock	Lucchetto a combinazione	Combination lock	Serratura a combinazione	ok
+Locks	Keys and security:	Chiavi e sicurezza:			ok
+Locks	Key	Chiave	Key (lock)	Chiave (serratura)	ok
+Locks	Skeleton key	Passe-partout	Skeleton key		ok
+Locks	Lock picking	Grimaldello	Lock picking		ok
+Locks	Lock bumping	Chiave a percussione	Lock bumping	Key bumping	ok
+Locks	Safe	Cassaforte	Safe	Cassaforte	ok
+Locks	Bank vault	Caveau	Bank vault	Caveau	ok
+Lifting equipment	Machines:	Macchine:			ok
+Lifting equipment	Overhead crane	Gru a ponte	Overhead crane	Carroponte	ok
+Lifting equipment	Hoist	Paranco	Hoist (device)	Argano	ok
+Lifting equipment	Winch	Argano	Winch	Verricello	ok
+Lifting equipment	Jack	Martinetto	Jack (device)	Cric	ok
+Lifting equipment	Mobile crane	Autogru	Mobile crane	Autogrù	ok
+Lifting equipment	Aerial work platform	Piattaforma aerea	Aerial work platform	Piattaforma di lavoro aerea	ok
+Lifting equipment	Forklift	Carrello elevatore	Forklift	Carrello elevatore	ok
+Lifting equipment	Accessories:	Accessori:			ok
+Lifting equipment	Lifting hook	Gancio di sollevamento	Lifting hook		ok
+Lifting equipment	Shackle	Grillo	Shackle	Grillo (meccanica)	ok
+Lifting equipment	Eye bolt	Golfare	Eye bolt	Vite ad anello	ok
+Lifting equipment	Carabiner	Moschettone	Carabiner	Moschettone	ok
+Lifting equipment	Turnbuckle	Tenditore	Turnbuckle		ok
+Lifting equipment	Block	Bozzello	Block (sailing)		ok
+Lifting equipment	Lifting magnet	Elettromagnete di sollevamento	Electromagnet	Elettromagnete	ok
+Lifting equipment	Chains and ropes:	Catene e funi:			ok
+Lifting equipment	Chain	Catena	Chain	Catena (meccanica)	ok
+Lifting equipment	String	Spago	String		ok
+Lifting equipment	Rope	Corda	Rope	Corda	ok
+Lifting equipment	Wire rope	Fune metallica	Wire rope	Fune	ok
+Lifting equipment	Knot	Nodo	Knot	Nodo	ok
+Lifting equipment	Tie-down strap	Cinghia a cricchetto	Web lashing assembly		ok
+Mechanical fastening	Screws and bolts:	Viti e bulloni:			ok
+Mechanical fastening	Screw	Vite	Screw	Vite (meccanica)	ok
+Mechanical fastening	Bolt	Bullone	Bolt (fastener)	Bullone	ok
+Mechanical fastening	Nut	Dado	Nut (hardware)	Dado (meccanica)	ok
+Mechanical fastening	Washer	Rondella	Washer (hardware)	Rondella (meccanica)	ok
+Mechanical fastening	ISO metric screw thread	Filettatura metrica	ISO metric screw thread	Filettatura metrica ISO	ok
+Mechanical fastening	Rivet	Rivetto	Rivet	Rivetto	ok
+Mechanical fastening	Cross recess	Impronta a croce	List of screw drives		ok
+Mechanical fastening	Locknut	Dado autobloccante	Locknut		ok
+Mechanical fastening	Fasteners:	Elementi di fissaggio:			ok
+Mechanical fastening	Fastener	Organo di collegamento	Fastener		ok
+Mechanical fastening	Staple	Punto metallico	Staple (fastener)	Agrafes	ok
+Mechanical fastening	Nail	Chiodo	Nail (fastener)	Chiodo	ok
+Mechanical fastening	Wall plug	Tassello	Wall plug	Tassello	ok
+Mechanical fastening	Split pin	Coppiglia	Split pin	Copiglia	ok
+Mechanical fastening	Dowel	Spina	Dowel	Spina Dowel	ok
+Mechanical fastening	Cable tie	Fascetta stringicavo	Cable tie	Fascetta (meccanica)	ok
+Mechanical fastening	Retaining ring	Anello elastico	Retaining ring	Anello d'arresto	ok
+Mechanical fastening	Hinges and joints:	Cerniere e snodi:			ok
+Mechanical fastening	Hinge	Cerniera	Hinge	Cerniera (meccanica)	ok
+Mechanical fastening	Ball joint	Giunto sferico	Ball joint		ok
+Mechanical fastening	Universal joint	Giunto cardanico	Universal joint	Giunto cardanico	ok
+Mechanical fastening	Piano hinge	Cerniera a pianoforte	Hinge	Cerniera (meccanica)	ok
+Mechanical fastening	Permanent joints:	Unioni permanenti:			ok
+Mechanical fastening	Welding	Saldatura	Welding	Saldatura	ok
+Mechanical fastening	Brazing	Brasatura	Brazing		ok
+Mechanical fastening	Adhesive bonding	Incollaggio	Adhesive bonding		ok
+Mechanical fastening	Interference fit	Accoppiamento forzato	Interference fit	Frettage	ok
+Mechanical fastening	Crimping	Crimpatura	Crimp (joining)	Crimpatura	ok
+Mechanical fastening	Quick connections:	Unioni rapide:			ok
+Mechanical fastening	Bayonet mount	Innesto a baionetta	Bayonet mount	Innesto a baionetta	ok
+Mechanical fastening	Snap-fit	Incastro a scatto	Snap-fit		ok
+Mechanical fastening	Hook-and-loop fastener	Velcro	Velcro	Chiusura a strappo	ok
+Mechanical fastening	Snap fastener	Bottone a pressione	Snap fastener	Bottone a pressione	ok
+Hydraulics and pneumatics	Hydraulics:	Oleodinamica:			ok
+Hydraulics and pneumatics	Hydraulic fluid	Fluido idraulico	Hydraulic fluid	Fluido idraulico	ok
+Hydraulics and pneumatics	Hydraulic cylinder	Cilindro idraulico	Hydraulic cylinder	Pistone (idraulica)	ok
+Hydraulics and pneumatics	Hydraulic motor	Motore idraulico	Hydraulic motor		ok
+Hydraulics and pneumatics	Hydraulic press	Pressa idraulica	Hydraulic press	Pressa idraulica	ok
+Hydraulics and pneumatics	Hydraulic accumulator	Accumulatore idraulico	Hydraulic accumulator	Accumulatore idraulico	ok
+Hydraulics and pneumatics	Servo valve	Servovalvola	Electrohydraulic servo valve		ok
+Hydraulics and pneumatics	Pneumatics:	Pneumatica:			ok
+Hydraulics and pneumatics	Compressed air	Aria compressa	Compressed air	Aria compressa	ok
+Hydraulics and pneumatics	Pneumatic cylinder	Cilindro pneumatico	Pneumatic cylinder		ok
+Hydraulics and pneumatics	Pneumatic motor	Motore pneumatico	Pneumatic motor	Motore pneumatico	ok
+Hydraulics and pneumatics	Jackhammer	Martello pneumatico	Jackhammer	Martello pneumatico	ok
+Hydraulics and pneumatics	Pneumatic tube	Posta pneumatica	Pneumatic tube	Posta pneumatica	ok
+Hydraulics and pneumatics	Fluidics	Fluidica	Fluidics		ok
+Hydraulics and pneumatics	Circuits:	Circuiti:			ok
+Hydraulics and pneumatics	Pascal's law	Principio di Pascal	Pascal's law	Legge di Pascal	ok
+Hydraulics and pneumatics	Hose	Tubo flessibile	Hose		ok
+Hydraulics and pneumatics	Directional control valve	Valvola direzionale	Control valve		ok
+Hydraulics and pneumatics	O-ring	O-ring	O-ring	O-ring	ok
+Hydraulics and pneumatics	Quick connect fitting	Innesto rapido	Quick connect fitting		ok
+Boilers	Types:	Tipi:			ok
+Boilers	Fire-tube boiler	Caldaia a tubi di fumo	Fire-tube boiler	Caldaia a tubi di fumo	ok
+Boilers	Water-tube boiler	Caldaia a tubi d'acqua	Water-tube boiler	Caldaia a tubi d'acqua	ok
+Boilers	Condensing boiler	Caldaia a condensazione	Condensing boiler	Caldaia a condensazione	ok
+Boilers	Fluidized bed combustion	Combustione a letto fluido	Fluidized bed combustion	Combustore a letto fluido	ok
+Boilers	Heat recovery steam generator	Caldaia a recupero	Heat recovery steam generator		ok
+Boilers	Supercritical steam generator	Caldaia supercritica	Supercritical steam generator		ok
+Boilers	Parts:	Parti:			ok
+Boilers	Superheater	Surriscaldatore	Superheater		ok
+Boilers	Economizer	Economizzatore	Economizer	Economizzatore	ok
+Boilers	Steam drum	Corpo cilindrico	Steam drum		ok
+Boilers	Gas burner	Bruciatore	Gas burner		ok
+Boilers	Air preheater	Preriscaldatore d'aria	Air preheater		ok
+Boilers	Steam trap	Scaricatore di condensa	Steam trap	Trappola vapore	ok
+Boilers	Combustion:	Combustione:			ok
+Boilers	Air–fuel ratio	Rapporto aria-combustibile	Air–fuel ratio	Aria teorica di combustione	ok
+Boilers	Draft	Tiraggio	Draft (boiler)		ok
+Boilers	Flue gas	Fumi	Flue gas		ok
+Boilers	Fouling	Incrostazioni	Fouling	Incrostazione	ok
+Boilers	Firebox	Camera di combustione	Firebox (steam engine)		ok
+Boilers	Safety:	Sicurezza:			ok
+Boilers	Pressure vessel	Recipiente a pressione	Pressure vessel	Recipiente in pressione	ok
+Boilers	Boiler explosion	Esplosione della caldaia	Boiler explosion		ok
+Boilers	Safety valve	Valvola di sicurezza	Safety valve	Valvola di sicurezza	ok
+Boilers	ASME Boiler and Pressure Vessel Code	Codice ASME	ASME Boiler and Pressure Vessel Code		ok
+Boilers	Boiler feedwater	Acqua di alimento	Boiler feedwater		ok
+Metal forming	Bulk forming:	Massiva:			ok
+Metal forming	Forging	Forgiatura	Forging	Forgiatura	ok
+Metal forming	Rolling	Laminazione	Rolling (metalworking)	Laminazione	ok
+Metal forming	Extrusion	Estrusione	Extrusion	Estrusione	ok
+Metal forming	Wire drawing	Trafilatura	Wire drawing	Trafilatura	ok
+Metal forming	Coining	Coniatura	Coining (metalworking)		ok
+Metal forming	Impact extrusion	Estrusione a impatto	Impact extrusion		ok
+Metal forming	Sheet metal:	Lamiera:			ok
+Metal forming	Sheet metal	Lamiera	Sheet metal	Lamiera	ok
+Metal forming	Bending	Piegatura	Bending (metalworking)	Piegatura	ok
+Metal forming	Deep drawing	Imbutitura	Deep drawing	Imbutitura	ok
+Metal forming	Punching	Punzonatura	Punching	Punzonatura	ok
+Metal forming	Blanking	Tranciatura	Blanking and piercing	Roditura	ok
+Metal forming	Hydroforming	Idroformatura	Hydroforming	Idroformatura	ok
+Metal forming	Metal spinning	Tornitura in lastra	Metal spinning	Tornitura in lastra	ok
+Metal forming	Roll forming	Profilatura a rulli	Roll forming		ok
+Metal forming	Machines:	Macchine:			ok
+Metal forming	Machine press	Pressa	Machine press	Pressa	ok
+Metal forming	Press brake	Pressa piegatrice	Press brake		ok
+Metal forming	Power hammer	Maglio	Power hammer		ok
+Metal forming	Punch press	Punzonatrice	Punch press		ok
+Metal forming	Die	Stampo	Die (manufacturing)	Matrice (incisione)	ok
+Metal forming	Metal behaviour:	Comportamento del metallo:			ok
+Metal forming	Work hardening	Incrudimento	Work hardening	Incrudimento	ok
+Metal forming	Hot working	Lavorazione a caldo	Hot working		ok
+Metal forming	Cold working	Lavorazione a freddo	Cold working	Stampaggio a freddo	ok
+Metal forming	Superplasticity	Superplasticità	Superplasticity	Superplasticità	ok
+Metal forming	Yielding	Snervamento	Yield (engineering)		ok
+Plastics moulding	Processes:	Processi:			ok
+Plastics moulding	Injection moulding	Stampaggio a iniezione	Injection moulding	Stampaggio a iniezione	ok
+Plastics moulding	Plastics extrusion	Estrusione di plastica	Plastic extrusion		ok
+Plastics moulding	Blow moulding	Soffiaggio	Blow molding	Stampaggio per soffiaggio	ok
+Plastics moulding	Rotational moulding	Rotostampaggio	Rotational molding	Rotostampaggio	ok
+Plastics moulding	Thermoforming	Termoformatura	Thermoforming	Termoformatura	ok
+Plastics moulding	Compression molding	Stampaggio a compressione	Compression molding	Stampaggio a compressione	ok
+Plastics moulding	Transfer molding	Stampaggio a trasferimento	Transfer molding		ok
+Plastics moulding	Reaction injection molding	Stampaggio a iniezione reattiva	Reaction injection molding	Stampaggio a iniezione con reazione	ok
+Plastics moulding	Mould:	Stampo:			ok
+Plastics moulding	Sprue	Canale di colata	Sprue (manufacturing)		ok
+Plastics moulding	Ejector pin	Estrattore	Injection moulding		ok
+Plastics moulding	Draft	Angolo di sformo	Draft (engineering)		ok
+Plastics moulding	Parting line	Linea di giunzione	Parting line		ok
+Plastics moulding	Flash	Bava	Flash (manufacturing)		ok
+Plastics moulding	Hot runner	Canali caldi	Hot runner		ok
+Plastics moulding	Composites:	Compositi:			ok
+Plastics moulding	Pultrusion	Pultrusione	Pultrusion	Pultrusione	ok
+Plastics moulding	Filament winding	Avvolgimento di filamenti	Filament winding		ok
+Plastics moulding	Autoclave	Autoclave	Autoclave (industrial)		ok
+Plastics moulding	Vacuum infusion	Infusione sottovuoto	Vacuum assisted resin transfer molding		ok
+Plastics moulding	Pre-preg	Preimpregnato	Pre-preg	Pre-preg	ok
+Plastics moulding	Joining plastics:	Unione delle plastiche:			ok
+Plastics moulding	Plastic welding	Saldatura delle plastiche	Plastic welding		ok
+Plastics moulding	Ultrasonic welding	Saldatura a ultrasuoni	Ultrasonic welding	Saldatura a ultrasuoni	ok
+Plastics moulding	Overmolding	Sovrastampaggio	Injection moulding	Stampaggio a iniezione	ok
+Grinding and finishing	Grinding:	Rettifica:			ok
+Grinding and finishing	Surface grinding	Rettifica in piano	Surface grinding		ok
+Grinding and finishing	Cylindrical grinding	Rettifica cilindrica	Cylindrical grinder		ok
+Grinding and finishing	Centerless grinding	Rettifica senza centri	Centerless grinding		ok
+Grinding and finishing	Grinding wheel	Mola abrasiva	Grinding wheel		ok
+Grinding and finishing	Honing	Levigatura	Honing (metalworking)		ok
+Grinding and finishing	Lapping	Lappatura	Lapping	Lappatura	ok
+Grinding and finishing	Superfinishing	Superfinitura	Superfinishing		ok
+Grinding and finishing	Finishing:	Finitura:			ok
+Grinding and finishing	Sandblasting	Sabbiatura	Sandblasting	Sabbiatura (tecnologia)	ok
+Grinding and finishing	Shot peening	Pallinatura	Shot peening	Pallinatura	ok
+Grinding and finishing	Tumble finishing	Burattatura	Tumble finishing	Burattatura	ok
+Grinding and finishing	Polishing	Lucidatura	Polishing	Lucidatura	ok
+Grinding and finishing	Deburring	Sbavatura	Burr (edge)		ok
+Grinding and finishing	Electropolishing	Elettrolucidatura	Electropolishing		ok
+Grinding and finishing	Coatings:	Rivestimenti:			ok
+Grinding and finishing	Chrome plating	Cromatura	Chrome plating	Cromatura	ok
+Grinding and finishing	Anodizing	Anodizzazione	Anodizing	Anodizzazione	ok
+Grinding and finishing	Electroless nickel plating	Nichelatura chimica	Electroless nickel-phosphorus plating		ok
+Grinding and finishing	Thermal spraying	Spruzzatura termica	Thermal spraying	Spruzzatura termica	ok
+Grinding and finishing	Physical vapor deposition	Deposizione fisica da vapore	Physical vapor deposition	Deposizione fisica da vapore	ok
+Grinding and finishing	Phosphating	Fosfatazione	Phosphate conversion coating	Fosfatazione	ok
+Grinding and finishing	Bluing	Brunitura	Bluing (steel)	Brunitura (colorazione su metallo)	ok
+Grinding and finishing	Heat treatments:	Trattamenti termici:			ok
+Grinding and finishing	Quenching	Tempra	Quenching	Trattamento di tempra	ok
+Grinding and finishing	Tempering	Rinvenimento	Tempering (metallurgy)	Rinvenimento	ok
+Grinding and finishing	Annealing	Ricottura	Annealing (materials science)	Ricottura	ok
+Grinding and finishing	Case-hardening	Cementazione	Case-hardening	Carbocementazione	ok
+Grinding and finishing	Nitriding	Nitrurazione	Nitriding	Nitrurazione	ok
+Grinding and finishing	Induction hardening	Tempra a induzione	Induction hardening		ok
+Micromechanics	Devices:	Dispositivi:			ok
+Micromechanics	Micromachinery	Micromacchina	Micromachinery		ok
+Micromechanics	MEMS	MEMS	MEMS	MEMS	ok
+Micromechanics	Micropump	Micropompa	Micropump		ok
+Micromechanics	Digital micromirror device	Microspecchi	Digital micromirror device	Digital Micromirror Device	ok
+Micromechanics	Microelectromechanical system oscillator	Risonatore MEMS	Microelectromechanical system oscillator		ok
+Micromechanics	Nanorobotics	Nanorobotica	Nanorobotics		ok
+Micromechanics	Processes:	Processi:			ok
+Micromechanics	Bulk micromachining	Microlavorazione di massa	Bulk micromachining		ok
+Micromechanics	Surface micromachining	Microlavorazione superficiale	Surface micromachining		ok
+Micromechanics	LIGA	LIGA	LIGA		ok
+Micromechanics	Deep reactive-ion etching	Incisione ionica profonda	Deep reactive-ion etching		ok
+Micromechanics	Photochemical machining	Fotoincisione dei metalli	Photochemical machining		ok
+Micromechanics	Laser ablation	Ablazione laser	Laser ablation	Ablazione laser	ok
+Micromechanics	Precision:	Precisione:			ok
+Micromechanics	Precision engineering	Meccanica di precisione	Precision engineering		ok
+Micromechanics	Diamond turning	Tornitura a diamante	Diamond turning		ok
+Micromechanics	Micromanipulator	Micromanipolatore	Micromanipulator	Micromanipolatore	ok
+Micromechanics	Flexure	Giunto a flessione	Flexure		ok
+Micromechanics	Thermal expansion	Dilatazione termica	Thermal expansion	Dilatazione termica	ok

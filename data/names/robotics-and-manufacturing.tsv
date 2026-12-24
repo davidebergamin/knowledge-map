@@ -1,0 +1,1076 @@
+	Robotics and manufacturing	Robotica e produzione	Robotics	Robotica	ok
+	Robots:	Robot:			ok
+	Robot kinematics	Cinematica dei robot	Robot kinematics		ok
+	Actuators	Attuatori	Actuator	Attuatore	ok
+	Robot perception	Percezione robotica	Machine perception		ok
+	Humanoid robots	Robot umanoidi	Humanoid robot		ok
+	Mobile robots	Robot mobili	Mobile robot		ok
+	Medical and service robots	Robot medici e di servizio	Service robot		ok
+	Robot control:	Controllo dei robot:			ok
+	Motion planning	Pianificazione del moto	Motion planning		ok
+	Localisation and mapping	Localizzazione e mappatura	Simultaneous localization and mapping	SLAM (robotica)	ok
+	Collaborative robots	Robot collaborativi	Cobot	Cobot	ok
+	Manipulation	Manipolazione	Robotic arm		ok
+	Robot learning	Apprendimento dei robot	Robot learning		ok
+	Automation:	Automazione:			ok
+	PLC	PLC	Programmable logic controller	Controllore logico programmabile	ok
+	Assembly line	Catena di montaggio	Assembly line	Catena di montaggio	ok
+	Digital factory	Fabbrica digitale	Digital manufacturing	Digital manufacturing	ok
+	Predictive maintenance	Manutenzione predittiva	Predictive maintenance	Manutenzione predittiva	ok
+	Material handling	Movimentazione dei materiali	Material handling	Movimentazione dei materiali	ok
+	Organisation:	Organizzazione:			ok
+	Lean manufacturing	Produzione snella	Lean manufacturing	Produzione snella	ok
+	Quality control	Controllo qualità	Quality control	Controllo della qualità	ok
+	Ergonomics	Ergonomia	Ergonomics	Ergonomia	ok
+	Inventory management	Gestione delle scorte	Inventory management (business)	Gestione delle scorte	ok
+	Reliability:	Affidabilità:			ok
+	Industrial safety	Sicurezza industriale	Occupational safety and health	Salute e sicurezza sul lavoro	ok
+	Failure analysis	Analisi dei guasti	Failure analysis	Analisi dei guasti	ok
+	Redundancy	Ridondanza	Redundancy (engineering)	Ridondanza (ingegneria)	ok
+	Acceptance testing	Collaudo	Acceptance testing	Collaudo	ok
+	Invention:	Invenzione:			ok
+	Prototyping	Prototipazione	Prototype	Prototipo	ok
+	Patents	Brevetti	Patent	Brevetto	ok
+	History of technology	Storia della tecnologia	History of technology	Storia della tecnologia	ok
+	Biomimicry	Biomimetica	Biomimetics	Biomimesi	ok
+	Technology and society	Tecnologia e società	Technology and society		ok
+	The engineering profession	Professione dell'ingegnere	Engineer	Ingegnere	ok
+Robot kinematics	Structure:	Struttura:			ok
+Robot kinematics	Kinematic chain	Catena cinematica	Kinematic chain	Catena cinematica	ok
+Robot kinematics	Kinematic pair	Coppia cinematica	Kinematic pair	Coppia cinematica	ok
+Robot kinematics	Degrees of freedom	Gradi di libertà	Degrees of freedom (mechanics)	Grado di libertà (meccanica classica)	ok
+Robot kinematics	Revolute joint	Giunto rotoidale	Revolute joint		ok
+Robot kinematics	Prismatic joint	Giunto prismatico	Prismatic joint		ok
+Robot kinematics	End effector	Organo terminale	Robot end effector		ok
+Robot kinematics	Architectures:	Architetture:			ok
+Robot kinematics	Serial robot	Robot seriale	Serial manipulator	Robot seriale	ok
+Robot kinematics	Parallel robot	Robot parallelo	Parallel manipulator	Robot parallelo	ok
+Robot kinematics	Articulated robot	Robot antropomorfo	Articulated robot		ok
+Robot kinematics	SCARA robot	Robot SCARA	SCARA	SCARA	ok
+Robot kinematics	Cartesian robot	Robot cartesiano	Cartesian coordinate robot	Robot a coordinate cartesiane	ok
+Robot kinematics	Delta robot	Robot delta	Delta robot	Robot Delta	ok
+Robot kinematics	Stewart platform	Piattaforma di Stewart	Stewart platform		ok
+Robot kinematics	Position and orientation:	Posizione e orientamento:			ok
+Robot kinematics	Rotation matrix	Matrice di rotazione	Rotation matrix	Matrice di rotazione	ok
+Robot kinematics	Euler angles	Angoli di Eulero	Euler angles	Angoli di Eulero	ok
+Robot kinematics	Quaternions	Quaternioni	Quaternions and spatial rotation	Rotazioni spaziali con i quaternioni	ok
+Robot kinematics	Homogeneous transformations	Trasformazioni omogenee	Transformation matrix	Matrice di trasformazione	ok
+Robot kinematics	Screw theory	Teoria delle viti	Screw theory		ok
+Robot kinematics	Reference frames	Sistemi di riferimento	Frame of reference	Sistema di riferimento	ok
+Robot kinematics	Kinematics:	Cinematica:			ok
+Robot kinematics	Forward kinematics	Cinematica diretta	Forward kinematics		ok
+Robot kinematics	Inverse kinematics	Cinematica inversa	Inverse kinematics	Cinematica inversa	ok
+Robot kinematics	Denavit–Hartenberg parameters	Parametri di Denavit-Hartenberg	Denavit–Hartenberg parameters	Convenzione di Denavit-Hartenberg	ok
+Robot kinematics	Workspace	Spazio di lavoro	Robot kinematics		ok
+Robot kinematics	Differential kinematics	Cinematica differenziale	Robot kinematics		ok
+Robot kinematics	Limits:	Limiti:			ok
+Robot kinematics	Jacobian	Jacobiano	Jacobian matrix and determinant	Matrice jacobiana	ok
+Robot kinematics	Singularity	Singolarità	Mechanical singularity		ok
+Robot kinematics	Kinematic redundancy	Ridondanza cinematica	Redundancy (engineering)	Ridondanza (ingegneria)	ok
+Robot kinematics	Manipulability ellipsoid	Ellissoide di manipolabilità	Manipulability ellipsoid		ok
+Robot kinematics	Accuracy and repeatability	Precisione e ripetibilità	Accuracy and precision		ok
+Robot kinematics	Dynamics:	Dinamica:			ok
+Robot kinematics	Forward dynamics	Dinamica diretta	Multibody system	Multibody system	ok
+Robot kinematics	Inverse dynamics	Dinamica inversa	Inverse dynamics		ok
+Robot kinematics	Lagrange's equations	Equazioni di Lagrange	Lagrangian mechanics	Meccanica lagrangiana	ok
+Robot kinematics	Newton–Euler equations	Equazioni di Newton-Eulero	Newton–Euler equations		ok
+Robot kinematics	Robot calibration	Calibrazione del robot	Robot calibration		ok
+Actuators	Electric:	Elettrici:			ok
+Actuators	Electric motor	Motore elettrico	Electric motor	Motore elettrico	ok
+Actuators	Servomotor	Servomotore	Servomotor	Servomotore	ok
+Actuators	Stepper motor	Motore passo-passo	Stepper motor	Motore passo-passo	ok
+Actuators	Brushless motor	Motore brushless	Brushless DC electric motor		ok
+Actuators	Linear motor	Motore lineare	Linear motor	Motore lineare	ok
+Actuators	Solenoid	Solenoide	Solenoid	Solenoide	ok
+Actuators	Fluid:	A fluido:			ok
+Actuators	Hydraulic cylinder	Cilindro idraulico	Hydraulic cylinder	Pistone (idraulica)	ok
+Actuators	Pneumatic cylinder	Cilindro pneumatico	Pneumatic cylinder		ok
+Actuators	Hydraulic motor	Motore idraulico	Hydraulic motor		ok
+Actuators	Control valve	Valvola di controllo	Control valve	Valvola di controllo	ok
+Actuators	Pneumatic muscle	Muscolo pneumatico	Pneumatic artificial muscles	Muscolo pneumatico artificiale	ok
+Actuators	Transmission:	Trasmissione:			ok
+Actuators	Harmonic drive	Riduttore armonico	Strain wave gearing		ok
+Actuators	Planetary gearbox	Riduttore epicicloidale	Epicyclic gearing		ok
+Actuators	Ball screw	Vite a ricircolo di sfere	Ball screw	Vite a ricircolo di sfere	ok
+Actuators	Toothed belt	Cinghia dentata	Toothed belt		ok
+Actuators	Cable drive	Trasmissione a cavo	Bowden cable	Guaina (meccanica)	ok
+Actuators	Active materials:	Materiali attivi:			ok
+Actuators	Piezoelectric actuator	Attuatore piezoelettrico	Piezoelectric motor		ok
+Actuators	Shape-memory alloy	Lega a memoria di forma	Shape-memory alloy	Lega a memoria di forma	ok
+Actuators	Electroactive polymers	Polimeri elettroattivi	Electroactive polymer		ok
+Actuators	Artificial muscle	Muscolo artificiale	Artificial muscle	Muscolo artificiale	ok
+Actuators	Magnetostriction	Magnetostrizione	Magnetostriction	Magnetostrizione	ok
+Actuators	Control:	Controllo:			ok
+Actuators	Encoder	Encoder	Rotary encoder	Trasduttore di posizione angolare	ok
+Actuators	PID control	Controllo PID	PID controller	Controllo PID	ok
+Actuators	Pulse-width modulation	Modulazione di larghezza d'impulso	Pulse-width modulation	Modulazione di larghezza d'impulso	ok
+Actuators	H-bridge	Ponte H	H-bridge	H-bridge	ok
+Actuators	Torque control	Controllo di coppia	Direct torque control		ok
+Actuators	Mechatronics	Meccatronica	Mechatronics	Ingegneria meccatronica	ok
+Actuators	Soft and small:	Morbidi e piccoli:			ok
+Actuators	Soft robotics	Robotica morbida	Soft robotics		ok
+Actuators	Series elastic actuator	Attuatore elastico in serie	Actuator	Attuatore	ok
+Actuators	Microactuators	Microattuatori	Microactuator		ok
+Actuators	Electroadhesive gripper	Pinza elettroadesiva	Electroadhesion		ok
+Robot perception	Internal sensors:	Sensori interni:			ok
+Robot perception	Encoder	Encoder	Rotary encoder	Trasduttore di posizione angolare	ok
+Robot perception	Accelerometer	Accelerometro	Accelerometer	Accelerometro	ok
+Robot perception	Gyroscope	Giroscopio	Gyroscope	Giroscopio	ok
+Robot perception	Inertial measurement unit	Unità inerziale	Inertial measurement unit	Unità di misura inerziale	ok
+Robot perception	Torque sensor	Sensore di coppia	Dynamic torque sensor		ok
+Robot perception	Proprioception	Propriocezione	Proprioception	Propriocezione	ok
+Robot perception	Distance sensors:	Sensori di distanza:			ok
+Robot perception	Lidar	Lidar	Lidar	Lidar	ok
+Robot perception	Sonar	Sonar	Sonar	Sonar	ok
+Robot perception	Time-of-flight camera	Telecamera a tempo di volo	Time-of-flight camera	Telecamera a tempo di volo	ok
+Robot perception	Structured light	Luce strutturata	Structured light	Luce strutturata	ok
+Robot perception	Proximity sensor	Sensore di prossimità	Proximity sensor	Sensore di prossimità	ok
+Robot perception	Vision:	Visione:			ok
+Robot perception	Computer vision	Visione artificiale	Computer vision	Visione artificiale	ok
+Robot perception	Stereo vision	Visione stereoscopica	Computer stereo vision		ok
+Robot perception	Camera calibration	Calibrazione della telecamera	Camera resectioning		ok
+Robot perception	Object recognition	Riconoscimento di oggetti	Outline of object recognition	Object recognition	ok
+Robot perception	Image segmentation	Segmentazione di immagini	Image segmentation	Segmentazione di immagini	ok
+Robot perception	Pose estimation	Stima della posa	3D pose estimation		ok
+Robot perception	Event camera	Telecamera a eventi	Event camera		ok
+Robot perception	Touch and other senses:	Tatto e altri sensi:			ok
+Robot perception	Tactile sensor	Sensore tattile	Tactile sensor		ok
+Robot perception	Force sensor	Sensore di forza	Load cell	Cella di carico	ok
+Robot perception	Electronic skin	Pelle elettronica	Electronic skin		ok
+Robot perception	Robot hearing	Udito robotico	Computer audition		ok
+Robot perception	Electronic nose	Naso elettronico	Electronic nose	Naso elettronico	ok
+Robot perception	Processing:	Elaborazione:			ok
+Robot perception	Sensor fusion	Fusione dei sensori	Sensor fusion		ok
+Robot perception	Kalman filter	Filtro di Kalman	Kalman filter	Filtro di Kalman	ok
+Robot perception	Particle filter	Filtro particellare	Particle filter		ok
+Robot perception	Point cloud	Nuvola di punti	Point cloud	Nuvola di punti	ok
+Robot perception	Convolutional neural networks	Reti neurali convoluzionali	Convolutional neural network	Rete neurale convoluzionale	ok
+Humanoid robots	Locomotion:	Locomozione:			ok
+Humanoid robots	Bipedal walking	Bipedismo	Bipedalism		ok
+Humanoid robots	Zero moment point	Punto di momento nullo	Zero moment point		ok
+Humanoid robots	Passive walking	Camminata passiva	Passive dynamics		ok
+Humanoid robots	Inverted pendulum model	Modello a pendolo inverso	Inverted pendulum		ok
+Humanoid robots	Balance recovery	Recupero dell'equilibrio	Balance (ability)	Equilibrio (biologia)	ok
+Humanoid robots	Body:	Corpo:			ok
+Humanoid robots	Robotic hand	Mano robotica	Robotic arm		ok
+Humanoid robots	Expressive face	Volto espressivo	Android (robot)	Androide	ok
+Humanoid robots	Whole-body control	Controllo di tutto il corpo	Robot control		ok
+Humanoid robots	Powered exoskeleton	Esoscheletro	Exoskeleton (human)	Esoscheletro (tecnologia)	ok
+Humanoid robots	Artificial skin	Pelle artificiale	Artificial skin	Pelle artificiale	ok
+Humanoid robots	Famous robots:	Robot celebri:			ok
+Humanoid robots	WABOT-1	WABOT-1	Humanoid robot		ok
+Humanoid robots	ASIMO	ASIMO	ASIMO	ASIMO	ok
+Humanoid robots	Atlas	Atlas	Atlas (robot)	Atlas (robot)	ok
+Humanoid robots	iCub	iCub	ICub	ICub	ok
+Humanoid robots	NAO	NAO	Nao (robot)	Nao (robot)	ok
+Humanoid robots	Valkyrie	Valkyrie	Valkyrie (robot)		ok
+Humanoid robots	Optimus	Optimus	Optimus (robot)		ok
+Humanoid robots	Relation with people:	Relazione con le persone:			ok
+Humanoid robots	Human–robot interaction	Interazione uomo-robot	Human–robot interaction		ok
+Humanoid robots	Uncanny valley	Zona perturbante	Uncanny valley	Uncanny valley	ok
+Humanoid robots	Social robots	Robot sociali	Social robot	Robot sociale	ok
+Humanoid robots	Affective computing	Affective computing	Affective computing	Affective computing	ok
+Humanoid robots	Companion robot	Robot da compagnia	Companion robot		ok
+Humanoid robots	Learning:	Apprendimento:			ok
+Humanoid robots	Imitation learning	Apprendimento per imitazione	Imitation learning		ok
+Humanoid robots	Reinforcement learning	Apprendimento per rinforzo	Reinforcement learning	Apprendimento per rinforzo	ok
+Humanoid robots	Sim-to-real	Dalla simulazione alla realtà	Robot learning		ok
+Humanoid robots	Motion capture	Cattura del movimento	Motion capture	Motion capture	ok
+Humanoid robots	Developmental robotics	Robotica dello sviluppo	Developmental robotics		ok
+Humanoid robots	History and imagination:	Storia e immaginario:			ok
+Humanoid robots	Automaton	Automa	Automaton	Automa meccanico	ok
+Humanoid robots	Leonardo's robot	Cavaliere meccanico di Leonardo	Leonardo's robot	Automa cavaliere	ok
+Humanoid robots	Karakuri puppet	Karakuri ningyō	Karakuri puppet	Karakuri (marionetta)	ok
+Humanoid robots	Mechanical Turk	Turco meccanico	Mechanical Turk	Il Turco (automa)	ok
+Humanoid robots	R.U.R.	R.U.R.	R.U.R.	R.U.R.	ok
+Humanoid robots	Three Laws of Robotics	Leggi della robotica	Three Laws of Robotics	Tre leggi della robotica	ok
+Mobile robots	On wheels and tracks:	Su ruote e cingoli:			ok
+Mobile robots	Differential drive	Guida differenziale	Differential wheeled robot		ok
+Mobile robots	Omnidirectional wheel	Ruota omnidirezionale	Omni wheel		ok
+Mobile robots	Mecanum wheel	Ruota Mecanum	Mecanum wheel	Ruota Mecanum	ok
+Mobile robots	Ackermann steering	Sterzo di Ackermann	Ackermann steering geometry		ok
+Mobile robots	Tracks	Cingoli	Continuous track	Cingolo	ok
+Mobile robots	Nonholonomic constraints	Vincoli anolonomi	Nonholonomic system		ok
+Mobile robots	On legs:	Su zampe:			ok
+Mobile robots	Quadruped robot	Robot quadrupede	Legged robot		ok
+Mobile robots	Hexapod robot	Robot esapode	Hexapod (robotics)		ok
+Mobile robots	BigDog	BigDog	BigDog	BigDog	ok
+Mobile robots	Central pattern generator	Generatore centrale di ritmo	Central pattern generator		ok
+Mobile robots	Gaits	Andature	Gait		ok
+Mobile robots	Leg mechanism	Meccanismo a zampe	Leg mechanism		ok
+Mobile robots	Jansen's linkage	Meccanismo di Jansen	Jansen's linkage		ok
+Mobile robots	Klann linkage	Meccanismo di Klann	Klann linkage		ok
+Mobile robots	In water and air:	In acqua e in aria:			ok
+Mobile robots	Drone	Drone	Unmanned aerial vehicle	Aeromobile a pilotaggio remoto	ok
+Mobile robots	Autonomous underwater vehicle	Veicolo sottomarino autonomo	Autonomous underwater vehicle	Sottomarino autonomo	ok
+Mobile robots	Remotely operated vehicle	Veicolo filoguidato	Remotely operated underwater vehicle	Sottomarino a comando remoto	ok
+Mobile robots	Underwater glider	Aliante sottomarino	Underwater glider	Glider (AUV)	ok
+Mobile robots	Ornithopter	Ornitottero	Ornithopter	Ornitottero	ok
+Mobile robots	Other forms:	Altre forme:			ok
+Mobile robots	Snake robot	Robot serpente	Snakebot		ok
+Mobile robots	Spherical robot	Robot sferico	Spherical robot		ok
+Mobile robots	Modular robot	Robot modulare	Self-reconfiguring modular robot		ok
+Mobile robots	Robot swarm	Sciame di robot	Swarm robotics	Robotica degli sciami	ok
+Mobile robots	Microrobots	Microrobot	Microbotics		ok
+Mobile robots	Uses:	Impieghi:			ok
+Mobile robots	Domestic robot	Robot domestico	Domestic robot		ok
+Mobile robots	Robotic vacuum cleaner	Robot aspirapolvere	Robotic vacuum cleaner		ok
+Mobile robots	Robotic lawn mower	Robot tagliaerba	Robotic lawn mower		ok
+Mobile robots	Rescue robot	Robot di soccorso	Search and rescue robot		ok
+Mobile robots	Automated guided vehicle	Veicolo a guida automatica	Automated guided vehicle	Automated guided vehicle	ok
+Mobile robots	Agricultural robot	Robot agricolo	Agricultural robot		ok
+Mobile robots	Command:	Comando:			ok
+Mobile robots	Teleoperation	Teleoperazione	Teleoperation	Teleoperazione	ok
+Mobile robots	Subsumption architecture	Architettura di sussunzione	Subsumption architecture		ok
+Mobile robots	Behavior-based robotics	Robotica basata sul comportamento	Behavior-based robotics	Behavior-based robotics	ok
+Mobile robots	Robot Operating System	Robot Operating System	Robot Operating System	Robot Operating System	ok
+Motion planning	Spaces:	Spazi:			ok
+Motion planning	Configuration space	Spazio delle configurazioni	Configuration space (physics)	Spazio delle configurazioni	ok
+Motion planning	Obstacles	Ostacoli	Obstacle avoidance		ok
+Motion planning	Collision detection	Rilevamento delle collisioni	Collision detection		ok
+Motion planning	Piano mover's problem	Problema del trasloco di un pianoforte	Motion planning		ok
+Motion planning	Graph-based:	Su grafo:			ok
+Motion planning	Dijkstra's algorithm	Algoritmo di Dijkstra	Dijkstra's algorithm	Algoritmo di Dijkstra	ok
+Motion planning	A* algorithm	Algoritmo A*	A* search algorithm	Algoritmo A*	ok
+Motion planning	D* algorithm	Algoritmo D*	D*		ok
+Motion planning	Visibility graph	Grafo di visibilità	Visibility graph		ok
+Motion planning	Voronoi diagram	Diagramma di Voronoi	Voronoi diagram	Diagramma di Voronoi	ok
+Motion planning	Sampling-based:	Per campionamento:			ok
+Motion planning	Probabilistic roadmap	Mappa probabilistica	Probabilistic roadmap		ok
+Motion planning	RRT	RRT	Rapidly exploring random tree		ok
+Motion planning	Probabilistic completeness	Completezza probabilistica	Motion planning		ok
+Motion planning	Reactive:	Reattiva:			ok
+Motion planning	Potential fields	Campi di potenziale	Motion planning		ok
+Motion planning	Dynamic window approach	Finestra dinamica	Dynamic window approach		ok
+Motion planning	Bug algorithms	Algoritmi bug	Bug algorithm		ok
+Motion planning	Obstacle avoidance	Evitamento degli ostacoli	Obstacle avoidance		ok
+Motion planning	Trajectories:	Traiettorie:			ok
+Motion planning	Trajectory generation	Generazione di traiettorie	Motion planning		ok
+Motion planning	Trajectory optimization	Ottimizzazione della traiettoria	Trajectory optimization		ok
+Motion planning	Spline curves	Curve spline	Spline (mathematics)	Funzione spline	ok
+Motion planning	Dubins paths	Percorsi di Dubins	Dubins path		ok
+Motion planning	Model predictive control	Controllo predittivo	Model predictive control		ok
+Motion planning	Motion profile	Profilo di velocità	Motion planning		ok
+Motion planning	Coordination:	Coordinamento:			ok
+Motion planning	Multi-robot planning	Pianificazione multi-robot	Multi-agent pathfinding		ok
+Motion planning	Task planning	Pianificazione dei compiti	Automated planning and scheduling	Pianificazione automatica	ok
+Motion planning	Coverage path planning	Copertura del territorio	Motion planning		ok
+Localisation and mapping	Localisation:	Localizzazione:			ok
+Localisation and mapping	Odometry	Odometria	Odometry	Odometria	ok
+Localisation and mapping	Monte Carlo localization	Localizzazione Monte Carlo	Monte Carlo localization		ok
+Localisation and mapping	Beacon localisation	Localizzazione a fari	Trilateration	Trilaterazione	ok
+Localisation and mapping	Satellite navigation	Navigazione satellitare	Satellite navigation	Sistema satellitare globale di navigazione	ok
+Localisation and mapping	Kidnapped robot problem	Problema del robot rapito	Kidnapped robot problem		ok
+Localisation and mapping	SLAM:	SLAM:			ok
+Localisation and mapping	Simultaneous localisation and mapping	Localizzazione e mappatura simultanee	Simultaneous localization and mapping	SLAM (robotica)	ok
+Localisation and mapping	Visual SLAM	SLAM visivo	Visual odometry		ok
+Localisation and mapping	Graph SLAM	SLAM a grafo	GraphSLAM		ok
+Localisation and mapping	Loop closure	Chiusura dell'anello	Simultaneous localization and mapping	SLAM (robotica)	ok
+Localisation and mapping	Data association	Associazione dei dati	Correspondence problem		ok
+Localisation and mapping	Maps:	Mappe:			ok
+Localisation and mapping	Occupancy grid	Griglia di occupazione	Occupancy grid mapping		ok
+Localisation and mapping	Topological map	Mappa topologica	Topological map		ok
+Localisation and mapping	Landmark map	Mappa di punti di riferimento	Robotic mapping		ok
+Localisation and mapping	Semantic map	Mappa semantica	Semantic mapper		ok
+Localisation and mapping	Octree	Octree	Octree	Albero ottale	ok
+Localisation and mapping	Probabilistic estimation:	Stima probabilistica:			ok
+Localisation and mapping	Probabilistic robotics	Robotica probabilistica	Robotic mapping		ok
+Localisation and mapping	Bayes filter	Filtro bayesiano	Recursive Bayesian estimation		ok
+Localisation and mapping	Extended Kalman filter	Filtro di Kalman esteso	Extended Kalman filter		ok
+Localisation and mapping	Particle filter	Filtro particellare	Particle filter		ok
+Localisation and mapping	Markov chain	Catena di Markov	Markov chain	Processo markoviano	ok
+Localisation and mapping	Alignment:	Allineamento:			ok
+Localisation and mapping	Iterative Closest Point	Iterative Closest Point	Iterative closest point		ok
+Localisation and mapping	RANSAC	RANSAC	Random sample consensus	RANSAC	ok
+Localisation and mapping	Feature extraction	Estrazione di punti chiave	Feature (computer vision)	Caratteristica (visione artificiale)	ok
+Localisation and mapping	Bundle adjustment	Bundle adjustment	Bundle adjustment		ok
+Collaborative robots	Collaboration:	Collaborazione:			ok
+Collaborative robots	Cobot	Cobot	Cobot	Cobot	ok
+Collaborative robots	Shared workspace	Spazio condiviso	Human–robot collaboration		ok
+Collaborative robots	Hand guiding	Guida manuale	Cobot	Cobot	ok
+Collaborative robots	Object handover	Passaggio di oggetti	Human–robot interaction		ok
+Collaborative robots	Task allocation	Suddivisione dei compiti	Human–robot collaboration		ok
+Collaborative robots	Safety:	Sicurezza:			ok
+Collaborative robots	Power and force limiting	Limitazione di potenza e forza	Cobot	Cobot	ok
+Collaborative robots	Separation monitoring	Monitoraggio della distanza	Cobot	Cobot	ok
+Collaborative robots	Contact detection	Rilevamento dei contatti	Collision detection		ok
+Collaborative robots	Emergency stop	Arresto di emergenza	Kill switch	Comando di emergenza	ok
+Collaborative robots	ISO 10218 standard	Norma ISO 10218	Robot	Robot	ok
+Collaborative robots	Risk assessment	Valutazione dei rischi	Risk assessment	Valutazione del rischio	ok
+Collaborative robots	Control:	Controllo:			ok
+Collaborative robots	Impedance control	Controllo di impedenza	Impedance control		ok
+Collaborative robots	Force control	Controllo di forza	Force control		ok
+Collaborative robots	Gravity compensation	Compensazione della gravità	Robot control		ok
+Collaborative robots	Compliant actuation	Attuazione cedevole	Compliant mechanism		ok
+Collaborative robots	Programming:	Programmazione:			ok
+Collaborative robots	Programming by demonstration	Programmazione per dimostrazione	Programming by demonstration		ok
+Collaborative robots	Block-based programming	Programmazione a blocchi	Visual programming language	Linguaggio di programmazione visuale	ok
+Collaborative robots	Teach pendant	Pulsantiera di programmazione	Robot software		ok
+Collaborative robots	Augmented reality	Realtà aumentata	Augmented reality	Realtà aumentata	ok
+Collaborative robots	Voice commands	Comandi vocali	Speech recognition	Riconoscimento vocale	ok
+Collaborative robots	Uses:	Impieghi:			ok
+Collaborative robots	Assisted assembly	Assemblaggio assistito	Assembly line	Catena di montaggio	ok
+Collaborative robots	Machine tending	Asservimento macchine	Industrial robot	Robot industriale	ok
+Collaborative robots	Palletising	Pallettizzazione	Palletizer		ok
+Collaborative robots	Robotic surgery	Chirurgia robotica	Robotic surgery	Chirurgia robotica	ok
+Collaborative robots	Work exoskeleton	Esoscheletro da lavoro	Exoskeleton (human)	Esoscheletro (tecnologia)	ok
+Manipulation	Grasping:	Presa:			ok
+Manipulation	Robotic gripper	Pinza robotica	Robot end effector		ok
+Manipulation	Suction cup	Ventosa	Suction cup	Ventosa (strumento)	ok
+Manipulation	Power and precision grips	Presa di forza e di precisione	Grasp		ok
+Manipulation	Form closure	Chiusura di forma	Grasp		ok
+Manipulation	Force closure	Chiusura di forza	Grasp		ok
+Manipulation	Friction cone	Cono di attrito	Friction	Attrito	ok
+Manipulation	Hands:	Mani:			ok
+Manipulation	Anthropomorphic hand	Mano antropomorfa	Robotic arm		ok
+Manipulation	Underactuated hand	Mano sottoattuata	Underactuation		ok
+Manipulation	Soft gripper	Pinza morbida	Soft robotics		ok
+Manipulation	Prosthetic hand	Mano protesica	Prosthesis	Protesi	ok
+Manipulation	Tasks:	Compiti:			ok
+Manipulation	Pick and place	Presa e deposito	Pick-and-place machine		ok
+Manipulation	Bin picking	Prelievo da cassone	Bin picking		ok
+Manipulation	Peg-in-hole assembly	Assemblaggio con incastro	Remote center compliance		ok
+Manipulation	Dual-arm manipulation	Manipolazione a due braccia	Robotic arm		ok
+Manipulation	Deformable object manipulation	Manipolazione di oggetti deformabili	Robotic arm		ok
+Manipulation	In-hand reorientation	Riorientamento nella mano	Fine motor skill		ok
+Manipulation	Control:	Controllo:			ok
+Manipulation	Visual servoing	Asservimento visivo	Visual servoing	Visual servoing	ok
+Manipulation	Hybrid position–force control	Controllo ibrido posizione-forza	Force control		ok
+Manipulation	Haptic feedback	Ritorno aptico	Haptic technology	Interfaccia aptica	ok
+Manipulation	Telemanipulator	Telemanipolatore	Remote manipulator	Manipolatore remoto	ok
+Manipulation	Learning:	Apprendimento:			ok
+Manipulation	Grasp detection	Rilevamento della presa	Grasp		ok
+Manipulation	Reinforcement learning	Apprendimento per rinforzo	Reinforcement learning	Apprendimento per rinforzo	ok
+Manipulation	Vision–language–action models	Modelli visione-linguaggio-azione	Vision–language–action model	Modello visione-linguaggio-azione	ok
+Manipulation	Teleoperated data collection	Teleoperazione per raccolta dati	Teleoperation	Teleoperazione	ok
+PLC	Hardware:	Hardware:			ok
+PLC	Programmable logic controller	Controllore logico programmabile	Programmable logic controller	Controllore logico programmabile	ok
+PLC	Input and output modules	Moduli di ingresso e uscita	Input/output	Input/output	ok
+PLC	Relay	Relè	Relay	Relè	ok
+PLC	Safety relay	Relè di sicurezza	Safety relay		ok
+PLC	Industrial PC	PC industriale	Industrial PC		ok
+PLC	Operation:	Funzionamento:			ok
+PLC	Scan cycle	Ciclo di scansione	Programmable logic controller	Controllore logico programmabile	ok
+PLC	Timers	Temporizzatori	Timer	Temporizzatore	ok
+PLC	Counters	Contatori	Counter (digital)	Contatore	ok
+PLC	Real-time system	Sistema in tempo reale	Real-time computing	Sistema real-time	ok
+PLC	Watchdog	Watchdog	Watchdog timer	Watchdog	ok
+PLC	Languages:	Linguaggi:			ok
+PLC	IEC 61131-3	IEC 61131-3	IEC 61131-3		ok
+PLC	Ladder diagram	Ladder	Ladder logic	Ladder diagram	ok
+PLC	Function block diagram	Blocchi funzionali	Function block diagram		ok
+PLC	Structured text	Testo strutturato	Structured text		ok
+PLC	Instruction list	Lista istruzioni	Instruction list	AWL (linguaggio)	ok
+PLC	Sequential function chart	Diagramma funzionale sequenziale	Sequential function chart	Sequential function chart	ok
+PLC	Communication:	Comunicazione:			ok
+PLC	Fieldbus	Bus di campo	Fieldbus		ok
+PLC	Modbus	Modbus	Modbus	Modbus	ok
+PLC	PROFIBUS	PROFIBUS	Profibus	PROFIBUS	ok
+PLC	PROFINET	PROFINET	Profinet		ok
+PLC	EtherCAT	EtherCAT	EtherCAT		ok
+PLC	OPC UA	OPC UA	OPC Unified Architecture		ok
+PLC	CAN bus	CAN bus	CAN bus	Controller Area Network	ok
+PLC	IO-Link	IO-Link	IO-Link	IO-Link	ok
+PLC	Control systems:	Sistemi di controllo:			ok
+PLC	SCADA	SCADA	SCADA	SCADA	ok
+PLC	Distributed control system	Sistema di controllo distribuito	Distributed control system	Sistema di controllo distribuito	ok
+PLC	Human–machine interface	Interfaccia uomo-macchina	User interface	Interfaccia utente	ok
+PLC	PID controller	Regolatore PID	PID controller	Controllo PID	ok
+PLC	Numerical control	Controllo numerico	Computer numerical control	Controllo numerico computerizzato	ok
+PLC	Cybersecurity:	Sicurezza informatica:			ok
+PLC	Stuxnet	Stuxnet	Stuxnet	Stuxnet	ok
+PLC	Control system security	Sicurezza dei sistemi industriali	Control system security		ok
+PLC	Network segmentation	Segmentazione della rete	Network segmentation		ok
+PLC	Air gap	Isolamento fisico	Air gap (networking)		ok
+Assembly line	Principles:	Principi:			ok
+Assembly line	Division of labour	Divisione del lavoro	Division of labour	Divisione del lavoro	ok
+Assembly line	Interchangeable parts	Parti intercambiabili	Interchangeable parts		ok
+Assembly line	Mass production	Produzione di massa	Mass production	Produzione di massa	ok
+Assembly line	Fordism	Fordismo	Fordism	Fordismo	ok
+Assembly line	Standardization	Standardizzazione	Standardization		ok
+Assembly line	Mechanization	Meccanizzazione	Mechanization	Meccanizzazione	ok
+Assembly line	Timing:	Tempi:			ok
+Assembly line	Scientific management	Organizzazione scientifica del lavoro	Scientific management	Taylorismo	ok
+Assembly line	Time and motion study	Studio dei tempi e metodi	Time and motion study		ok
+Assembly line	Takt time	Tempo takt	Takt time		ok
+Assembly line	Line balancing	Bilanciamento della linea	Assembly line	Catena di montaggio	ok
+Assembly line	Bottleneck	Collo di bottiglia	Bottleneck (production)		ok
+Assembly line	Plant:	Impianto:			ok
+Assembly line	Conveyor belt	Nastro trasportatore	Conveyor belt	Nastro trasportatore	ok
+Assembly line	Workstation	Stazione di lavoro	Workstation	Workstation	ok
+Assembly line	Plant layout	Disposizione dell'impianto	Plant layout study	Layout di impianto industriale	ok
+Assembly line	Welding robot	Robot di saldatura	Robot welding		ok
+Assembly line	Robotic painting	Verniciatura robotizzata	Paint robot		ok
+Assembly line	Transfer line	Linea transfer	Transfer line	Linea di trasferimento	ok
+Assembly line	Variants:	Varianti:			ok
+Assembly line	Mixed-model line	Linea a modello misto	Assembly line	Catena di montaggio	ok
+Assembly line	Cellular manufacturing	Produzione a celle	Cellular manufacturing		ok
+Assembly line	Flexible manufacturing system	Sistema flessibile di produzione	Flexible manufacturing system	Flexible manufacturing system	ok
+Assembly line	Mass customization	Personalizzazione di massa	Mass customization	Mass customization	ok
+Assembly line	Assembly islands	Isole di montaggio	Volvo Kalmar Assembly		ok
+Assembly line	History:	Storia:			ok
+Assembly line	Venetian Arsenal	Arsenale di Venezia	Venetian Arsenal	Arsenale di Venezia	ok
+Assembly line	Portsmouth Block Mills	Carrucole di Portsmouth	Portsmouth Block Mills		ok
+Assembly line	Chicago stockyards	Macelli di Chicago	Union Stock Yards		ok
+Assembly line	Highland Park plant	Stabilimento di Highland Park	Highland Park Ford Plant		ok
+Assembly line	Lingotto	Lingotto	Lingotto	Lingotto (comprensorio)	ok
+Assembly line	Work:	Lavoro:			ok
+Assembly line	Repetitive work	Lavoro ripetitivo	Repetitive strain injury	Disturbo degli arti superiori da lavoro	ok
+Assembly line	Alienation	Alienazione	Marx's theory of alienation		ok
+Assembly line	Shift work	Lavoro a turni	Shift work		ok
+Assembly line	Trade union	Sindacato	Trade union	Sindacato	ok
+Assembly line	Job rotation	Rotazione delle mansioni	Job rotation		ok
+Digital factory	Concept:	Idea:			ok
+Digital factory	Industry 4.0	Industria 4.0	Fourth Industrial Revolution	Quarta rivoluzione industriale	ok
+Digital factory	Cyber-physical system	Sistema ciberfisico	Cyber-physical system	Sistema ciberfisico	ok
+Digital factory	Digital twin	Gemello digitale	Digital twin	Gemello digitale	ok
+Digital factory	Lights-out factory	Fabbrica a luci spente	Lights out (manufacturing)		ok
+Digital factory	Industry 5.0	Industria 5.0	Fifth Industrial Revolution		ok
+Digital factory	Design and production:	Progetto e produzione:			ok
+Digital factory	CAD	CAD	Computer-aided design	Computer-aided design	ok
+Digital factory	CAM	CAM	Computer-aided manufacturing	Computer-aided manufacturing	ok
+Digital factory	Numerical control	Controllo numerico	Computer numerical control	Controllo numerico computerizzato	ok
+Digital factory	Additive manufacturing	Produzione additiva	3D printing	Stampa 3D	ok
+Digital factory	Discrete-event simulation	Simulazione a eventi discreti	Discrete-event simulation		ok
+Digital factory	Virtual commissioning	Messa in servizio virtuale	Digital twin	Gemello digitale	ok
+Digital factory	Generative design	Progettazione generativa	Generative design		ok
+Digital factory	Management software:	Software gestionali:			ok
+Digital factory	MES	MES	Manufacturing execution system	Manufacturing Execution System	ok
+Digital factory	ERP	ERP	Enterprise resource planning	Enterprise resource planning	ok
+Digital factory	Product lifecycle	Ciclo di vita del prodotto	Product lifecycle		ok
+Digital factory	Advanced planning and scheduling	Pianificazione avanzata	Advanced planning and scheduling		ok
+Digital factory	Data and networks:	Dati e reti:			ok
+Digital factory	Industrial internet of things	Internet delle cose industriale	Industrial internet of things		ok
+Digital factory	Edge computing	Edge computing	Edge computing	Edge computing	ok
+Digital factory	Private 5G networks	Reti 5G private	Private network	Indirizzo IP privato	ok
+Digital factory	Big data	Big data	Big data	Big data	ok
+Digital factory	Smart sensors	Sensori intelligenti	Intelligent sensor		ok
+Digital factory	People and machines:	Persone e macchine:			ok
+Digital factory	Augmented reality	Realtà aumentata	Augmented reality	Realtà aumentata	ok
+Digital factory	Digital operator assistant	Assistente digitale dell'operatore	Virtual assistant	Assistente virtuale	ok
+Digital factory	Machine learning	Apprendimento automatico	Machine learning	Apprendimento automatico	ok
+Digital factory	Automated visual inspection	Ispezione visiva automatica	Automated optical inspection		ok
+Digital factory	Technological unemployment	Disoccupazione tecnologica	Technological unemployment	Disoccupazione tecnologica	ok
+Predictive maintenance	Strategies:	Strategie:			ok
+Predictive maintenance	Corrective maintenance	Manutenzione correttiva	Corrective maintenance	Manutenzione incidentale	ok
+Predictive maintenance	Preventive maintenance	Manutenzione preventiva	Preventive maintenance	Manutenzione preventiva	ok
+Predictive maintenance	Condition-based maintenance	Manutenzione secondo condizione	Condition monitoring	Manutenzione secondo condizione	ok
+Predictive maintenance	Reliability-centered maintenance	Manutenzione basata sull'affidabilità	Reliability-centered maintenance	Reliability Centered Maintenance	ok
+Predictive maintenance	Total productive maintenance	Manutenzione produttiva totale	Total productive maintenance	Total Productive Maintenance	ok
+Predictive maintenance	Signals:	Segnali:			ok
+Predictive maintenance	Vibration analysis	Analisi delle vibrazioni	Vibration	Vibrazione	ok
+Predictive maintenance	Thermography	Termografia	Thermography	Termografia	ok
+Predictive maintenance	Oil analysis	Analisi dell'olio	Oil analysis	Analisi dell'olio lubrificante	ok
+Predictive maintenance	Acoustic emission	Emissione acustica	Acoustic emission		ok
+Predictive maintenance	Motor current analysis	Analisi della corrente del motore	Condition monitoring	Manutenzione secondo condizione	ok
+Predictive maintenance	Ultrasonic testing	Controllo a ultrasuoni	Ultrasonic testing	Controllo ultrasonico	ok
+Predictive maintenance	Models:	Modelli:			ok
+Predictive maintenance	Remaining useful life	Vita utile residua	Prognostics		ok
+Predictive maintenance	Bathtub curve	Curva a vasca da bagno	Bathtub curve	Curva a vasca da bagno	ok
+Predictive maintenance	Anomaly detection	Rilevamento delle anomalie	Anomaly detection	Rilevamento delle anomalie	ok
+Predictive maintenance	Prognostics	Prognostica	Prognostics		ok
+Predictive maintenance	Weibull distribution	Distribuzione di Weibull	Weibull distribution	Distribuzione di Weibull	ok
+Predictive maintenance	Time series	Serie temporali	Time series	Serie storica	ok
+Predictive maintenance	Indicators:	Indicatori:			ok
+Predictive maintenance	Mean time between failures	Tempo medio fra i guasti	Mean time between failures	Tempo medio fra i guasti	ok
+Predictive maintenance	Mean time to repair	Tempo medio di riparazione	Mean time to repair	Tempo medio di riparazione	ok
+Predictive maintenance	Availability	Disponibilità	Availability	Disponibilità	ok
+Predictive maintenance	Downtime	Fermo macchina	Downtime		ok
+Predictive maintenance	Overall equipment effectiveness	Efficienza globale dell'impianto	Overall equipment effectiveness	Overall Equipment Effectiveness	ok
+Predictive maintenance	Organisation:	Organizzazione:			ok
+Predictive maintenance	Computerised maintenance management system	Software di manutenzione	Computerized maintenance management system	Computerized Maintenance Management System	ok
+Predictive maintenance	Spare parts	Parti di ricambio	Spare part		ok
+Predictive maintenance	Work order	Ordine di lavoro	Work order		ok
+Predictive maintenance	Asset management	Gestione dei beni	Asset management	Risparmio gestito	ok
+Lean manufacturing	Origins:	Origini:			ok
+Lean manufacturing	Toyota Production System	Sistema di produzione Toyota	Toyota Production System	Toyota Production System	ok
+Lean manufacturing	Jidoka	Jidoka	Autonomation	Autonomazione	ok
+Lean manufacturing	Just in time	Just in time	Just-in-time manufacturing	Just-in-time (produzione)	ok
+Lean manufacturing	The Toyota Way	The Toyota Way	The Toyota Way		ok
+Lean manufacturing	Principles:	Principi:			ok
+Lean manufacturing	Customer value	Valore per il cliente	Value (marketing)		ok
+Lean manufacturing	Value stream	Flusso del valore	Value stream		ok
+Lean manufacturing	Continuous flow	Flusso continuo	Continuous production		ok
+Lean manufacturing	Pull system	Produzione tirata	Push–pull strategy		ok
+Lean manufacturing	Kaizen	Kaizen	Kaizen	Kaizen	ok
+Lean manufacturing	Waste:	Sprechi:			ok
+Lean manufacturing	Muda	Muda	Muda (Japanese term)	Muda (termine giapponese)	ok
+Lean manufacturing	Mura	Mura	Mura (Japanese term)		ok
+Lean manufacturing	Muri	Muri	Muri (Japanese term)		ok
+Lean manufacturing	Overproduction	Sovrapproduzione	Overproduction	Sovrapproduzione	ok
+Lean manufacturing	Tools:	Strumenti:			ok
+Lean manufacturing	Kanban	Kanban	Kanban	Kanban	ok
+Lean manufacturing	5S	5S	5S (methodology)	5S (metodologia)	ok
+Lean manufacturing	Value-stream mapping	Mappatura del flusso del valore	Value-stream mapping	Value-stream mapping	ok
+Lean manufacturing	SMED	SMED	Single-minute exchange of die	SMED	ok
+Lean manufacturing	Poka-yoke	Poka-yoke	Poka-yoke	Poka-yoke	ok
+Lean manufacturing	Andon	Andon	Andon (manufacturing)	Andon (attività manifatturiere)	ok
+Lean manufacturing	Heijunka	Heijunka	Production leveling		ok
+Lean manufacturing	Problem solving:	Soluzione dei problemi:			ok
+Lean manufacturing	Gemba	Gemba	Gemba		ok
+Lean manufacturing	Five whys	Cinque perché	Five whys	Cinque Perché	ok
+Lean manufacturing	A3 report	Rapporto A3	A3 problem solving		ok
+Lean manufacturing	PDCA cycle	Ciclo di Deming	PDCA	Ciclo di Deming	ok
+Lean manufacturing	Extensions:	Estensioni:			ok
+Lean manufacturing	Lean Six Sigma	Lean Six Sigma	Lean Six Sigma	Lean Six Sigma	ok
+Lean manufacturing	Lean startup	Lean startup	Lean startup	Lean Startup	ok
+Lean manufacturing	Lean healthcare	Sanità snella	Lean services		ok
+Lean manufacturing	Theory of constraints	Teoria dei vincoli	Theory of constraints	Teoria dei vincoli	ok
+Lean manufacturing	Agile manufacturing	Produzione agile	Agile manufacturing		ok
+Quality control	Statistics:	Statistica:			ok
+Quality control	Statistical process control	Controllo statistico di processo	Statistical process control	Statistical process control	ok
+Quality control	Control chart	Carta di controllo	Control chart	Carta di controllo	ok
+Quality control	Process capability	Capacità di processo	Process capability	Capacità di un processo	ok
+Quality control	Acceptance sampling	Campionamento di accettazione	Acceptance sampling		ok
+Quality control	Design of experiments	Progettazione degli esperimenti	Design of experiments		ok
+Quality control	Standard deviation	Deviazione standard	Standard deviation	Scarto quadratico medio	ok
+Quality control	Seven basic tools:	Sette strumenti:			ok
+Quality control	Ishikawa diagram	Diagramma di Ishikawa	Ishikawa diagram	Diagramma di Ishikawa	ok
+Quality control	Pareto chart	Diagramma di Pareto	Pareto chart	Diagramma di Pareto	ok
+Quality control	Histogram	Istogramma	Histogram	Istogramma	ok
+Quality control	Check sheet	Foglio di raccolta dati	Check sheet		ok
+Quality control	Scatter plot	Diagramma di dispersione	Scatter plot	Grafico di dispersione	ok
+Quality control	Flowchart	Diagramma di flusso	Flowchart	Diagramma di flusso	ok
+Quality control	Stratification	Stratificazione	Stratified sampling	Campionamento stratificato	ok
+Quality control	Methods:	Metodi:			ok
+Quality control	Six Sigma	Sei Sigma	Six Sigma	Sei Sigma	ok
+Quality control	Total quality management	Gestione della qualità totale	Total quality management	Qualità totale	ok
+Quality control	Taguchi methods	Metodi Taguchi	Taguchi methods		ok
+Quality control	Quality Function Deployment	Quality Function Deployment	Quality function deployment	Quality Function Deployment	ok
+Quality control	Quality circle	Circolo di qualità	Quality circle	Circolo di qualità	ok
+Quality control	PDCA cycle	Ciclo di Deming	PDCA	Ciclo di Deming	ok
+Quality control	Inspection:	Ispezione:			ok
+Quality control	Metrology	Metrologia	Metrology	Metrologia	ok
+Quality control	Coordinate-measuring machine	Macchina di misura a coordinate	Coordinate-measuring machine	Macchina di misura a coordinate	ok
+Quality control	Tolerance	Tolleranza	Engineering tolerance	Tolleranza (ingegneria)	ok
+Quality control	Non-destructive testing	Controlli non distruttivi	Nondestructive testing	Controllo non distruttivo	ok
+Quality control	Gauge	Calibro	Go/no-go gauge		ok
+Quality control	Standards:	Norme:			ok
+Quality control	ISO 9001	ISO 9001	ISO 9000 family	Norme della serie ISO 9000	ok
+Quality control	Certification	Certificazione	Product certification		ok
+Quality control	Quality audit	Audit di qualità	Quality audit		ok
+Quality control	CE marking	Marcatura CE	CE marking	Marcatura CE	ok
+Quality control	Traceability	Tracciabilità	Traceability	Tracciabilità	ok
+Quality control	Product recall	Richiamo di prodotto	Product recall		ok
+Quality control	Standards organization	Ente di normazione	Standards organization		ok
+Ergonomics	Physical ergonomics:	Ergonomia fisica:			ok
+Ergonomics	Anthropometry	Antropometria	Anthropometry	Antropometria	ok
+Ergonomics	Biomechanics	Biomeccanica	Biomechanics	Biomeccanica	ok
+Ergonomics	Posture	Postura	Neutral spine		ok
+Ergonomics	Manual handling	Movimentazione manuale dei carichi	Manual handling of loads	Movimentazione manuale dei carichi	ok
+Ergonomics	Computer workstation	Posto di lavoro al computer	Computer desk		ok
+Ergonomics	Standing work	Lavoro in piedi	Standing desk		ok
+Ergonomics	Cognitive ergonomics:	Ergonomia cognitiva:			ok
+Ergonomics	Cognitive load	Carico cognitivo	Cognitive load	Carico di lavoro mentale	ok
+Ergonomics	Human error	Errore umano	Human error		ok
+Ergonomics	Situation awareness	Consapevolezza della situazione	Situation awareness	Consapevolezza situazionale	ok
+Ergonomics	Fitts's law	Legge di Fitts	Fitts's law	Legge di Fitts	ok
+Ergonomics	Affordance	Affordance	Affordance	Affordance	ok
+Ergonomics	Usability	Usabilità	Usability	Usabilità	ok
+Ergonomics	Organisational ergonomics:	Ergonomia organizzativa:			ok
+Ergonomics	Shift work	Lavoro a turni	Shift work		ok
+Ergonomics	Work break	Pausa di lavoro	Break (work)		ok
+Ergonomics	Sociotechnical system	Sistema sociotecnico	Sociotechnical system		ok
+Ergonomics	Participatory ergonomics	Ergonomia partecipativa	Participatory ergonomics		ok
+Ergonomics	Job enrichment	Arricchimento delle mansioni	Job enrichment		ok
+Ergonomics	Environment:	Ambiente:			ok
+Ergonomics	Lighting	Illuminazione	Lighting	Illuminazione	ok
+Ergonomics	Workplace noise	Rumore sul lavoro	Occupational noise		ok
+Ergonomics	Thermal comfort	Comfort termico	Thermal comfort		ok
+Ergonomics	Vibrations	Vibrazioni	Whole-body vibration		ok
+Ergonomics	Indoor air quality	Qualità dell'aria interna	Indoor air quality	Qualità dell'aria interna	ok
+Ergonomics	Disorders:	Disturbi:			ok
+Ergonomics	Musculoskeletal disorders	Disturbi muscolo-scheletrici	Musculoskeletal disorder		ok
+Ergonomics	Carpal tunnel syndrome	Sindrome del tunnel carpale	Carpal tunnel syndrome	Sindrome del tunnel carpale	ok
+Ergonomics	Low back pain	Lombalgia	Low back pain	Lombalgia	ok
+Ergonomics	Eye strain	Affaticamento visivo	Eye strain	Astenopia	ok
+Ergonomics	Occupational stress	Stress lavorativo	Occupational stress	Stress lavoro correlato	ok
+Ergonomics	Design:	Progettazione:			ok
+Ergonomics	User-centred design	Progettazione centrata sull'utente	User-centered design	Progettazione centrata sull'utente	ok
+Ergonomics	Universal design	Progettazione universale	Universal design	Universal design	ok
+Ergonomics	Human–machine interface	Interfaccia uomo-macchina	User interface	Interfaccia utente	ok
+Ergonomics	RULA method	Metodo RULA	Ergonomics	Ergonomia	ok
+Ergonomics	NIOSH lifting equation	Equazione NIOSH	Ergonomics	Ergonomia	ok
+Inventory management	Types of stock:	Tipi di scorta:			ok
+Inventory management	Raw materials	Materie prime	Raw material	Materie prime	ok
+Inventory management	Work in process	Semilavorati	Work in process	Work in process	ok
+Inventory management	Finished goods	Prodotti finiti	Finished goods		ok
+Inventory management	Safety stock	Scorta di sicurezza	Safety stock	Scorte di sicurezza	ok
+Inventory management	Strategic reserve	Scorta strategica	Stockpile		ok
+Inventory management	How much and when to order:	Quanto e quando ordinare:			ok
+Inventory management	Economic order quantity	Lotto economico	Economic order quantity	Lotto economico	ok
+Inventory management	Reorder point	Punto di riordino	Reorder point	Reorder point	ok
+Inventory management	Lead time	Tempo di approvvigionamento	Lead time	Lead time	ok
+Inventory management	Newsvendor model	Problema del giornalaio	Newsvendor model	Newsvendor problem	ok
+Inventory management	Quantity discounts	Sconti sulla quantità	Discounts and allowances	Sconto (commercio)	ok
+Inventory management	Methods:	Metodi:			ok
+Inventory management	ABC analysis	Analisi ABC	ABC analysis	Analisi ABC	ok
+Inventory management	Material requirements planning	Pianificazione dei fabbisogni	Material requirements planning	Material requirements planning	ok
+Inventory management	Just in time	Just in time	Just-in-time manufacturing	Just-in-time (produzione)	ok
+Inventory management	Kanban	Kanban	Kanban	Kanban	ok
+Inventory management	Vendor-managed inventory	Scorte gestite dal fornitore	Vendor-managed inventory	Inventario gestito dal venditore	ok
+Inventory management	Consignment stock	Conto deposito	Consignment stock	Merce in conto deposito	ok
+Inventory management	Measures:	Misure:			ok
+Inventory management	Inventory turnover	Rotazione delle scorte	Inventory turnover		ok
+Inventory management	Service level	Livello di servizio	Service level		ok
+Inventory management	Stockout	Rottura di stock	Stockout		ok
+Inventory management	Holding cost	Costo di mantenimento	Carrying cost		ok
+Inventory management	Obsolescence	Obsolescenza	Obsolescence	Obsolescenza	ok
+Inventory management	Shrinkage	Ammanco inventariale	Shrinkage (accounting)		ok
+Inventory management	Counting:	Controllo:			ok
+Inventory management	Physical inventory	Inventario fisico	Physical inventory		ok
+Inventory management	Cycle count	Conta ciclica	Cycle count		ok
+Inventory management	Perpetual inventory	Inventario permanente	Perpetual inventory		ok
+Inventory management	Barcode	Codice a barre	Barcode	Codice a barre	ok
+Inventory management	RFID	RFID	Radio-frequency identification	Identificazione a radiofrequenza	ok
+Inventory management	FIFO and LIFO	FIFO e LIFO	FIFO and LIFO accounting		ok
+Industrial safety	Hazards:	Rischi:			ok
+Industrial safety	Mechanical hazard	Rischio meccanico	Occupational hazard		ok
+Industrial safety	Electrical hazard	Rischio elettrico	Electrical injury	Folgorazione	ok
+Industrial safety	Chemical hazard	Rischio chimico	Chemical hazard		ok
+Industrial safety	Fire hazard	Rischio di incendio	Fire safety	Prevenzione e protezione incendi	ok
+Industrial safety	Explosive atmospheres	Atmosfere esplosive	ATEX directives	ATEX	ok
+Industrial safety	Fall from height	Caduta dall'alto	Falling (accident)	Caduta (incidente)	ok
+Industrial safety	Assessment:	Valutazione:			ok
+Industrial safety	Risk assessment	Valutazione dei rischi	Risk assessment	Valutazione del rischio	ok
+Industrial safety	HAZOP	HAZOP	Hazard and operability study	HAZOP	ok
+Industrial safety	Layers of protection	Livelli di protezione	Layers of protection analysis		ok
+Industrial safety	Near miss	Mancato incidente	Near miss		ok
+Industrial safety	Risk matrix	Matrice dei rischi	Risk matrix		ok
+Industrial safety	Protection:	Protezione:			ok
+Industrial safety	Personal protective equipment	Dispositivi di protezione individuale	Personal protective equipment	Dispositivi di protezione individuale	ok
+Industrial safety	Machine guarding	Ripari delle macchine	Machine guarding		ok
+Industrial safety	Interlock	Interblocco	Interlock (engineering)	Interblocco	ok
+Industrial safety	Lockout-tagout	Lockout-tagout	Lockout–tagout	Lockout/tagout	ok
+Industrial safety	Light curtain	Barriera fotoelettrica	Light curtain		ok
+Industrial safety	Hierarchy of controls	Gerarchia dei controlli	Hierarchy of hazard controls	Gerarchia dei controlli del rischio	ok
+Industrial safety	Respirator	Respiratore	Respirator	Maschera respiratoria	ok
+Industrial safety	Functional safety:	Sicurezza funzionale:			ok
+Industrial safety	Safety integrity level	Livello di integrità della sicurezza	Safety integrity level	Safety Integrity Level	ok
+Industrial safety	IEC 61508	IEC 61508	IEC 61508	IEC 61508	ok
+Industrial safety	Safety instrumented system	Sistema strumentato di sicurezza	Safety instrumented system		ok
+Industrial safety	Fail-safe	Fail-safe	Fail-safe		ok
+Industrial safety	Safety valve	Valvola di sicurezza	Safety valve	Valvola di sicurezza	ok
+Industrial safety	Major accidents:	Grandi incidenti:			ok
+Industrial safety	Seveso disaster	Disastro di Seveso	Seveso disaster	Disastro di Seveso	ok
+Industrial safety	Bhopal disaster	Disastro di Bhopal	Bhopal disaster	Disastro di Bhopal	ok
+Industrial safety	Flixborough	Flixborough	Flixborough disaster	Disastro di Flixborough	ok
+Industrial safety	ThyssenKrupp Turin fire	Rogo della Thyssen	ThyssenKrupp	ThyssenKrupp	ok
+Industrial safety	Triangle Shirtwaist	Triangle Shirtwaist	Triangle Shirtwaist Factory fire	Incendio della fabbrica Triangle	ok
+Industrial safety	Rana Plaza collapse	Crollo del Rana Plaza	Rana Plaza collapse	Crollo del Rana Plaza di Savar	ok
+Industrial safety	Rules and protections:	Norme e tutele:			ok
+Industrial safety	Seveso Directive	Direttiva Seveso	Seveso disaster	Disastro di Seveso	ok
+Industrial safety	Occupational medicine	Medicina del lavoro	Occupational medicine	Medicina del lavoro	ok
+Industrial safety	Work accident	Infortunio sul lavoro	Work accident	Infortunio sul lavoro	ok
+Industrial safety	Safety data sheet	Scheda di sicurezza	Safety data sheet	Scheda di sicurezza	ok
+Industrial safety	OSHA	OSHA	Occupational Safety and Health Administration	Occupational Safety and Health Administration	ok
+Failure analysis	Methods:	Metodi:			ok
+Failure analysis	FMEA	FMEA	Failure mode and effects analysis	Analisi dei modi e degli effetti dei guasti	ok
+Failure analysis	Fault tree analysis	Albero dei guasti	Fault tree analysis		ok
+Failure analysis	Event tree analysis	Albero degli eventi	Event tree analysis		ok
+Failure analysis	Root cause analysis	Analisi delle cause profonde	Root-cause analysis		ok
+Failure analysis	Bow-tie diagram	Diagramma a farfalla	Bow-tie diagram		ok
+Failure analysis	Ishikawa diagram	Diagramma di Ishikawa	Ishikawa diagram	Diagramma di Ishikawa	ok
+Failure analysis	Five whys	Cinque perché	Five whys	Cinque Perché	ok
+Failure analysis	Mechanisms:	Meccanismi:			ok
+Failure analysis	Fatigue	Fatica	Fatigue (material)	Fatica (scienza dei materiali)	ok
+Failure analysis	Wear	Usura	Wear	Usura (metallurgia)	ok
+Failure analysis	Corrosion	Corrosione	Corrosion	Corrosione	ok
+Failure analysis	Creep	Scorrimento viscoso	Creep (deformation)	Scorrimento viscoso	ok
+Failure analysis	Brittle fracture	Frattura fragile	Fracture	Frattura (meccanica)	ok
+Failure analysis	Hydrogen embrittlement	Infragilimento da idrogeno	Hydrogen embrittlement	Infragilimento da idrogeno	ok
+Failure analysis	Buckling	Instabilità a carico di punta	Buckling	Instabilità a carico di punta	ok
+Failure analysis	Investigation:	Indagine:			ok
+Failure analysis	Fractography	Frattografia	Fractography		ok
+Failure analysis	Scanning electron microscope	Microscopio elettronico a scansione	Scanning electron microscope	Microscopio elettronico a scansione	ok
+Failure analysis	Metallography	Metallografia	Metallography	Metallografia	ok
+Failure analysis	Dye penetrant	Liquidi penetranti	Dye penetrant inspection	Liquidi penetranti	ok
+Failure analysis	Industrial radiography	Radiografia industriale	Industrial radiography	Radiografia industriale	ok
+Failure analysis	Forensic engineering	Ingegneria forense	Forensic engineering	Ingegneria forense	ok
+Failure analysis	Statistics:	Statistica:			ok
+Failure analysis	Failure rate	Tasso di guasto	Failure rate	Tasso di guasto	ok
+Failure analysis	Mean time between failures	Tempo medio fra i guasti	Mean time between failures	Tempo medio fra i guasti	ok
+Failure analysis	Bathtub curve	Curva a vasca da bagno	Bathtub curve	Curva a vasca da bagno	ok
+Failure analysis	Weibull distribution	Distribuzione di Weibull	Weibull distribution	Distribuzione di Weibull	ok
+Failure analysis	Reliability function	Funzione di affidabilità	Survival function		ok
+Failure analysis	Systemic causes:	Cause sistemiche:			ok
+Failure analysis	Common cause failure	Guasto di causa comune	Common cause and special cause (statistics)		ok
+Failure analysis	Cascading failure	Guasto a cascata	Cascading failure		ok
+Failure analysis	Swiss cheese model	Modello del formaggio svizzero	Swiss cheese model		ok
+Failure analysis	Normal accident	Incidente normale	Normal Accidents		ok
+Failure analysis	Design error	Errore di progettazione	Product defect		ok
+Failure analysis	Famous cases:	Casi celebri:			ok
+Failure analysis	Tacoma Narrows Bridge	Ponte di Tacoma	Tacoma Narrows Bridge (1940)		ok
+Failure analysis	Liberty ships	Navi Liberty	Liberty ship	Liberty (navi trasporto)	ok
+Failure analysis	Challenger disaster	Disastro del Challenger	Space Shuttle Challenger disaster	Disastro dello Space Shuttle Challenger	ok
+Failure analysis	Therac-25	Therac-25	Therac-25	Therac-25	ok
+Failure analysis	Ariane 5 Flight 501	Ariane 5 volo 501	Ariane flight V88		ok
+Redundancy	Types:	Tipi:			ok
+Redundancy	Active redundancy	Ridondanza attiva	Active redundancy		ok
+Redundancy	Standby redundancy	Ridondanza in attesa	Hot spare	Hot-spare	ok
+Redundancy	N+1 redundancy	Ridondanza N+1	N+1 redundancy		ok
+Redundancy	Information redundancy	Ridondanza dell'informazione	Redundancy (information theory)	Ridondanza (teoria dell'informazione)	ok
+Redundancy	Design diversity	Diversità progettuale	N-version programming		ok
+Redundancy	Geographic redundancy	Ridondanza geografica	Redundancy (engineering)	Ridondanza (ingegneria)	ok
+Redundancy	Architectures:	Architetture:			ok
+Redundancy	Voting system	Sistema a voto	Triple modular redundancy	Triple Modular Redundancy	ok
+Redundancy	Lockstep	Lockstep	Lockstep (computing)		ok
+Redundancy	Failover	Passaggio automatico	Failover	Failover	ok
+Redundancy	High-availability cluster	Cluster ad alta disponibilità	High-availability cluster	High Availability	ok
+Redundancy	RAID	RAID	RAID	RAID	ok
+Redundancy	Principles:	Principi:			ok
+Redundancy	Fault tolerance	Tolleranza ai guasti	Fault tolerance	Tolleranza ai guasti	ok
+Redundancy	Single point of failure	Punto singolo di guasto	Single point of failure	Single point of failure	ok
+Redundancy	Graceful degradation	Degrado controllato	Fault tolerance	Tolleranza ai guasti	ok
+Redundancy	Defence in depth	Difesa in profondità	Defence in depth (non-military)		ok
+Redundancy	Fail-safe	Fail-safe	Fail-safe		ok
+Redundancy	Factor of safety	Fattore di sicurezza	Factor of safety	Coefficiente di sicurezza	ok
+Redundancy	Calculation:	Calcolo:			ok
+Redundancy	Reliability block diagram	Diagramma a blocchi di affidabilità	Reliability block diagram		ok
+Redundancy	Series and parallel systems	Sistemi in serie e in parallelo	Reliability block diagram		ok
+Redundancy	Availability	Disponibilità	Availability	Disponibilità	ok
+Redundancy	Common cause failure	Guasto di causa comune	Common cause and special cause (statistics)		ok
+Redundancy	Applications:	Applicazioni:			ok
+Redundancy	Fly-by-wire	Fly-by-wire	Fly-by-wire	Fly-by-wire	ok
+Redundancy	Dual-circuit brakes	Freni a doppio circuito	Hydraulic brake	Freno idraulico	ok
+Redundancy	Uninterruptible power supply	Gruppo di continuità	Uninterruptible power supply	Gruppo di continuità	ok
+Redundancy	Backup generator	Gruppo elettrogeno di riserva	Emergency power system		ok
+Redundancy	Backup	Backup	Backup	Backup	ok
+Redundancy	Byzantine generals problem	Problema dei generali bizantini	Byzantine fault	Problema dei generali bizantini	ok
+Acceptance testing	Types of test:	Tipi di prova:			ok
+Acceptance testing	Acceptance testing	Prova di accettazione	Acceptance testing	Collaudo	ok
+Acceptance testing	Functional testing	Prova funzionale	Functional testing		ok
+Acceptance testing	Load testing	Prova di carico	Load testing		ok
+Acceptance testing	Destructive testing	Prova a rottura	Destructive testing		ok
+Acceptance testing	Endurance testing	Prova di durata	Soak testing		ok
+Acceptance testing	Burn-in	Rodaggio	Burn-in	Burn-in	ok
+Acceptance testing	Materials testing:	Prove sui materiali:			ok
+Acceptance testing	Tensile testing	Prova di trazione	Tensile testing	Prova di trazione	ok
+Acceptance testing	Hardness test	Prova di durezza	Indentation hardness	Durezza di indentazione	ok
+Acceptance testing	Charpy impact test	Prova di resilienza Charpy	Charpy impact test	Pendolo di Charpy	ok
+Acceptance testing	Fatigue testing	Prova di fatica	Fatigue testing		ok
+Acceptance testing	Pressure test	Prova di pressione	Hydrostatic test		ok
+Acceptance testing	Environment:	Ambiente:			ok
+Acceptance testing	Environmental chamber	Camera climatica	Environmental chamber		ok
+Acceptance testing	Vibration testing	Prova di vibrazione	Vibration	Vibrazione	ok
+Acceptance testing	Drop test	Prova di caduta	Drop test		ok
+Acceptance testing	Salt spray test	Nebbia salina	Salt spray test		ok
+Acceptance testing	Electromagnetic compatibility	Compatibilità elettromagnetica	Electromagnetic compatibility	Compatibilità elettromagnetica	ok
+Acceptance testing	IP code	Gradi di protezione IP	IP code	Codice IP	ok
+Acceptance testing	Speeding up time:	Accelerazione dei tempi:			ok
+Acceptance testing	Accelerated life testing	Prova di vita accelerata	Accelerated life testing		ok
+Acceptance testing	HALT	HALT	Highly accelerated life test	Prova di vita accelerata	ok
+Acceptance testing	Arrhenius equation	Legge di Arrhenius	Arrhenius equation	Equazione di Arrhenius	ok
+Acceptance testing	Stress screening	Vagliatura da stress	Environmental stress screening		ok
+Acceptance testing	Electronics and software:	Elettronica e software:			ok
+Acceptance testing	In-circuit test	Collaudo in circuito	In-circuit testing		ok
+Acceptance testing	Boundary scan	Boundary scan	Boundary scan		ok
+Acceptance testing	Hardware in the loop	Hardware in the loop	Hardware-in-the-loop simulation	Hardware-in-the-loop	ok
+Acceptance testing	Software testing	Collaudo del software	Software testing	Collaudo del software	ok
+Acceptance testing	Test equipment	Apparecchiatura di collaudo	Automatic test equipment	Sistema di collaudo automatico	ok
+Acceptance testing	Certification:	Certificazione:			ok
+Acceptance testing	Test bench	Banco di prova	Test bench		ok
+Acceptance testing	Type approval	Omologazione	Type approval	Certificato di conformità	ok
+Acceptance testing	Testing laboratory	Laboratorio di prova	Laboratory	Laboratorio	ok
+Acceptance testing	Verification and validation	Verifica e validazione	Verification and validation		ok
+Acceptance testing	Commissioning	Messa in servizio	Project commissioning	Commissioning	ok
+Acceptance testing	Golden sample	Prodotto campione	Reference design		ok
+Prototyping	Types of prototype:	Tipi di prototipo:			ok
+Prototyping	Proof of concept	Prova di concetto	Proof of concept	Proof of concept	ok
+Prototyping	Scale model	Modello in scala	Scale model	Modello in scala	ok
+Prototyping	Mockup	Mockup	Mockup	Mockup	ok
+Prototyping	Minimum viable product	Prodotto minimo funzionante	Minimum viable product	Prodotto minimo funzionante	ok
+Prototyping	Pilot run	Preserie	Pilot plant	Impianto pilota	ok
+Prototyping	Paper prototype	Prototipo di carta	Paper prototyping		ok
+Prototyping	Additive techniques:	Tecniche additive:			ok
+Prototyping	Fused deposition modelling	Modellazione a deposizione fusa	Fused filament fabrication	Modellazione a deposizione fusa	ok
+Prototyping	Stereolithography	Stereolitografia	Stereolithography	Stereolitografia	ok
+Prototyping	Selective laser sintering	Sinterizzazione laser selettiva	Selective laser sintering	Selective Laser Sintering	ok
+Prototyping	Selective laser melting	Fusione laser selettiva	Selective laser melting	Fusione laser selettiva di metalli	ok
+Prototyping	Rapid prototyping	Prototipazione rapida	Rapid prototyping	Prototipazione rapida	ok
+Prototyping	Other processes:	Altre lavorazioni:			ok
+Prototyping	CNC milling	Fresatura CNC	Milling (machining)	Fresatura	ok
+Prototyping	Laser cutting	Taglio laser	Laser cutting		ok
+Prototyping	Water jet cutting	Taglio a getto d'acqua	Water jet cutter	Taglio ad acqua	ok
+Prototyping	Silicone moulds	Stampi in silicone	Molding (process)	Stampaggio	ok
+Prototyping	Thermoforming	Termoformatura	Thermoforming	Termoformatura	ok
+Prototyping	Clay modelling	Modellazione in argilla	Industrial plasticine		ok
+Prototyping	Electronics:	Elettronica:			ok
+Prototyping	Breadboard	Breadboard	Breadboard	Basetta sperimentale	ok
+Prototyping	Arduino	Arduino	Arduino	Arduino (hardware)	ok
+Prototyping	Raspberry Pi	Raspberry Pi	Raspberry Pi	Raspberry Pi	ok
+Prototyping	Printed circuit board	Circuito stampato	Printed circuit board	Circuito stampato	ok
+Prototyping	Soldering	Saldatura a stagno	Soldering	Brasatura	ok
+Prototyping	Method:	Metodo:			ok
+Prototyping	Design thinking	Design thinking	Design thinking	Design thinking	ok
+Prototyping	Iterative design	Progettazione iterativa	Iterative design		ok
+Prototyping	User testing	Test con gli utenti	Usability testing		ok
+Prototyping	Reverse engineering	Ingegneria inversa	Reverse engineering	Reverse engineering	ok
+Prototyping	Technology readiness level	Livello di maturità tecnologica	Technology readiness level	Technology Readiness Level	ok
+Prototyping	Places:	Luoghi:			ok
+Prototyping	Fab lab	Fab lab	Fab lab	Fab lab	ok
+Prototyping	Hackerspace	Hackerspace	Hackerspace	Hackerspace	ok
+Prototyping	Maker culture	Cultura maker	Maker culture	Artigiano digitale	ok
+Prototyping	Skunk Works	Skunk Works	Skunk Works	Skunk Works	ok
+Prototyping	Open-source hardware	Hardware libero	Open-source hardware	Hardware libero	ok
+Prototyping	Repair café	Repair café	Repair Café		ok
+Patents	Requirements:	Requisiti:			ok
+Patents	Novelty	Novità	Novelty (patent)	Novità (brevetto)	ok
+Patents	Inventive step	Attività inventiva	Inventive step and non-obviousness		ok
+Patents	Industrial applicability	Applicazione industriale	Industrial applicability		ok
+Patents	Prior art	Stato della tecnica	Prior art		ok
+Patents	Patentable subject matter	Materia brevettabile	Patentable subject matter		ok
+Patents	Document:	Documento:			ok
+Patents	Claim	Rivendicazione	Patent claim		ok
+Patents	Description	Descrizione	Sufficiency of disclosure		ok
+Patents	Patent drawings	Disegni brevettuali	Patent drawing		ok
+Patents	Priority right	Priorità	Priority right		ok
+Patents	Patent family	Famiglia di brevetti	Patent family		ok
+Patents	International classification	Classificazione internazionale	International Patent Classification		ok
+Patents	Procedure:	Procedura:			ok
+Patents	Patent application	Domanda di brevetto	Patent application		ok
+Patents	Examination	Esame	Patent examiner		ok
+Patents	Grant	Concessione	Patent prosecution		ok
+Patents	Opposition	Opposizione	Opposition proceeding		ok
+Patents	Patent attorney	Consulente in brevetti	Patent attorney	Mandatario brevettuale	ok
+Patents	Prior art search	Ricerca di anteriorità	Prior art		ok
+Patents	Use:	Uso:			ok
+Patents	Licence	Licenza	License	Licenza (economia)	ok
+Patents	Compulsory licence	Licenza obbligatoria	Compulsory license	Licenza obbligatoria	ok
+Patents	Infringement	Contraffazione	Patent infringement		ok
+Patents	Patent pool	Pool di brevetti	Patent pool	Patent pool	ok
+Patents	Patent troll	Patent troll	Patent troll		ok
+Patents	Public domain	Pubblico dominio	Public domain	Pubblico dominio	ok
+Patents	Other rights:	Altri diritti:			ok
+Patents	Utility model	Modello di utilità	Utility model	Modello di utilità	ok
+Patents	Industrial design right	Disegno industriale	Industrial design right		ok
+Patents	Trademark	Marchio	Trademark	Marchio registrato	ok
+Patents	Trade secret	Segreto industriale	Trade secret	Segreto industriale	ok
+Patents	Geographical indication	Indicazione geografica	Geographical indication	Indicazione geografica	ok
+Patents	Copyright	Diritto d'autore	Copyright	Copyright	ok
+Patents	Institutions and history:	Istituzioni e storia:			ok
+Patents	Venetian Patent Statute	Statuto dei brevetti di Venezia	Venetian Patent Statute		ok
+Patents	Statute of Monopolies	Statuto dei monopoli	Statute of Monopolies		ok
+Patents	Paris Convention	Convenzione di Parigi	Paris Convention for the Protection of Industrial Property	Convenzione di Parigi per la protezione della proprietà industriale	ok
+Patents	WIPO	OMPI	World Intellectual Property Organization	Organizzazione mondiale per la proprietà intellettuale	ok
+Patents	European Patent Office	Ufficio europeo dei brevetti	European Patent Office	Ufficio europeo dei brevetti	ok
+Patents	TRIPS	TRIPS	TRIPS Agreement	Accordo TRIPs	ok
+Patents	Unitary patent	Brevetto unitario	Unitary patent		ok
+History of technology	Prehistory and antiquity:	Preistoria e antichità:			ok
+History of technology	Stone tool	Industria litica	Stone tool	Manufatto litico	ok
+History of technology	Control of fire	Controllo del fuoco	Control of fire by early humans	Domesticazione del fuoco	ok
+History of technology	Wheel	Ruota	Wheel	Ruota	ok
+History of technology	Early metallurgy	Metallurgia antica	Metallurgy	Metallurgia	ok
+History of technology	Watermill	Mulino ad acqua	Watermill	Mulino ad acqua	ok
+History of technology	Antikythera mechanism	Meccanismo di Anticitera	Antikythera mechanism	Macchina di Anticitera	ok
+History of technology	Roman technology	Tecnologia romana	Ancient Roman technology	Tecnologia della civiltà romana	ok
+History of technology	Asia and the Islamic world:	Asia e mondo islamico:			ok
+History of technology	Four Great Inventions	Quattro grandi invenzioni	Four Great Inventions	Quattro grandi invenzioni	ok
+History of technology	Paper	Carta	Paper	Carta	ok
+History of technology	Compass	Bussola	Compass	Bussola	ok
+History of technology	Gunpowder	Polvere da sparo	Gunpowder	Polvere da sparo	ok
+History of technology	Banū Mūsā devices	Congegni dei Banū Mūsā	Book of Ingenious Devices		ok
+History of technology	Qanat	Qanat	Qanat	Qanat	ok
+History of technology	Wootz steel	Acciaio wootz	Wootz steel		ok
+History of technology	Middle Ages and Renaissance:	Medioevo e Rinascimento:			ok
+History of technology	Windmill	Mulino a vento	Windmill	Mulino a vento	ok
+History of technology	Mechanical clock	Orologio meccanico	Clock	Orologio	ok
+History of technology	Movable type printing	Stampa a caratteri mobili	Movable type	Stampa a caratteri mobili	ok
+History of technology	Stirrup	Staffa	Stirrup	Staffa (equitazione)	ok
+History of technology	Glasses	Occhiali	Glasses	Occhiale	ok
+History of technology	Leonardo's machines	Macchine di Leonardo	List of works by Leonardo da Vinci	Dipinti di Leonardo da Vinci	ok
+History of technology	Industrial revolutions:	Rivoluzioni industriali:			ok
+History of technology	First Industrial Revolution	Prima rivoluzione industriale	Industrial Revolution	Rivoluzione industriale	ok
+History of technology	Second Industrial Revolution	Seconda rivoluzione industriale	Second Industrial Revolution	Seconda rivoluzione industriale	ok
+History of technology	Digital Revolution	Rivoluzione digitale	Digital Revolution	Rivoluzione digitale	ok
+History of technology	Steam engine	Macchina a vapore	Steam engine	Motore a vapore	ok
+History of technology	Jacquard loom	Telaio jacquard	Jacquard machine	Telaio Jacquard	ok
+History of technology	Electrification	Elettrificazione	Electrification		ok
+History of technology	Africa, the Americas and Oceania:	Africa Americhe e Oceania:			ok
+History of technology	Iron metallurgy in Africa	Metallurgia del ferro in Africa	Iron metallurgy in Africa		ok
+History of technology	Quipu	Quipu	Quipu	Quipu	ok
+History of technology	Chinampa	Chinampa	Chinampa	Chinampa	ok
+History of technology	Terra preta	Terra preta	Terra preta	Terra preta	ok
+History of technology	Polynesian navigation	Navigazione polinesiana	Polynesian navigation		ok
+History of technology	Boomerang	Boomerang	Boomerang	Boomerang	ok
+History of technology	20th and 21st centuries:	Novecento e Duemila:			ok
+History of technology	Atomic Age	Era atomica	Atomic Age	Era atomica	ok
+History of technology	Space Age	Era spaziale	Space Age	Era spaziale	ok
+History of technology	Information Age	Era dell'informazione	Information Age	Era dell'informazione	ok
+History of technology	Green Revolution	Rivoluzione verde	Green Revolution	Rivoluzione verde	ok
+History of technology	History of the Internet	Storia di Internet	History of the internet	Storia di Internet	ok
+Biomimicry	Surfaces:	Superfici:			ok
+Biomimicry	Lotus effect	Effetto loto	Lotus effect	Effetto loto	ok
+Biomimicry	Gecko adhesion	Adesione del geco	Gecko feet		ok
+Biomimicry	Velcro	Velcro	Velcro	Chiusura a strappo	ok
+Biomimicry	Shark skin	Pelle di squalo	Riblet Tramway Company		ok
+Biomimicry	Structural coloration	Colorazione strutturale	Structural coloration	Colorazione strutturale	ok
+Biomimicry	Moth-eye coating	Occhio di falena	Anti-reflective coating	Trattamento antiriflesso	ok
+Biomimicry	Materials:	Materiali:			ok
+Biomimicry	Spider silk	Seta di ragno	Spider silk	Seta di ragno	ok
+Biomimicry	Nacre	Madreperla	Nacre	Madreperla	ok
+Biomimicry	Bone structure	Struttura dell'osso	Bone	Osso	ok
+Biomimicry	Self-healing materials	Materiali autoriparanti	Self-healing material	Materiale autoriparante	ok
+Biomimicry	Honeycomb	Nido d'ape	Honeycomb structure		ok
+Biomimicry	Wood	Legno	Wood	Legno	ok
+Biomimicry	Shapes and movement:	Forme e movimento:			ok
+Biomimicry	Bird flight	Volo degli uccelli	Bird flight		ok
+Biomimicry	Ornithopter	Ornitottero	Ornithopter	Ornitottero	ok
+Biomimicry	Shinkansen and kingfisher	Shinkansen e martin pescatore	500 Series Shinkansen	Shinkansen Serie 500	ok
+Biomimicry	Humpback whale fins	Pinne della megattera	Tubercle effect		ok
+Biomimicry	Fish swimming	Nuoto dei pesci	Fish locomotion		ok
+Biomimicry	Bioinspired robotics:	Robotica bioispirata:			ok
+Biomimicry	Quadruped robot	Robot quadrupede	Legged robot		ok
+Biomimicry	Insect robot	Robot insetto	Hexapod (robotics)		ok
+Biomimicry	Robot fish	Robot pesce	Robot fish		ok
+Biomimicry	RoboBee	RoboBee	RoboBee		ok
+Biomimicry	Soft robotics	Robotica morbida	Soft robotics		ok
+Biomimicry	Biorobotics	Biorobotica	Biorobotics		ok
+Biomimicry	Algorithms:	Algoritmi:			ok
+Biomimicry	Genetic algorithm	Algoritmo genetico	Genetic algorithm	Algoritmo genetico	ok
+Biomimicry	Swarm intelligence	Intelligenza di sciame	Swarm intelligence	Swarm intelligence	ok
+Biomimicry	Ant colony optimization	Algoritmo delle colonie di formiche	Ant colony optimization algorithms	Algoritmo delle colonie di formiche	ok
+Biomimicry	Artificial neural networks	Reti neurali artificiali	Neural network (machine learning)	Rete neurale artificiale	ok
+Biomimicry	Buildings and systems:	Edifici e sistemi:			ok
+Biomimicry	Eastgate Centre	Eastgate Centre	Eastgate Centre, Harare		ok
+Biomimicry	Biomimetic architecture	Architettura biomimetica	Biomimetic architecture		ok
+Biomimicry	Artificial photosynthesis	Fotosintesi artificiale	Artificial photosynthesis	Fotosintesi artificiale	ok
+Biomimicry	Fog collection	Raccolta dell'acqua dalla nebbia	Fog collection		ok
+Biomimicry	Industrial ecology	Ecologia industriale	Industrial ecology	Ecologia industriale	ok
+Medical and service robots	Medicine and care:	Medicina e cura:			ok
+Medical and service robots	Robot-assisted surgery	Robot chirurgico	Robotic surgery	Chirurgia robotica	ok
+Medical and service robots	Da Vinci Surgical System	Da Vinci	Da Vinci Surgical System	Sistema chirurgico da Vinci	ok
+Medical and service robots	Powered exoskeleton	Esoscheletro	Exoskeleton (human)	Esoscheletro (tecnologia)	ok
+Medical and service robots	Rehabilitation robotics	Robotica riabilitativa	Rehabilitation robotics		ok
+Medical and service robots	Paro (robot)	Paro	Paro (robot)	Paro (robot)	ok
+Medical and service robots	Telepresence robot	Robot di telepresenza	Telerobotics		ok
+Medical and service robots	City and home:	Città e casa:			ok
+Medical and service robots	Delivery robot	Robot per consegne	Delivery robot	Robot per le consegne	ok
+Medical and service robots	Social robot	Robot sociale	Social robot	Robot sociale	ok
+Medical and service robots	AIBO	Aibo	AIBO	Aibo	ok
+Medical and service robots	Pepper	Pepper	Pepper (robot)	Pepper (robot)	ok
+Medical and service robots	Robotic lawn mower	Robot tagliaerba	Robotic lawn mower		ok
+Medical and service robots	Extreme environments:	Ambienti estremi:			ok
+Medical and service robots	Remotely operated underwater vehicle	Robot sottomarino filoguidato	Remotely operated underwater vehicle	Sottomarino a comando remoto	ok
+Medical and service robots	Canadarm	Canadarm	Canadarm	Remote Manipulator System	ok
+Medical and service robots	Rescue robot	Robot di soccorso	Search and rescue robot		ok
+Medical and service robots	Robonaut	Robonaut	Robonaut	Robonauta	ok
+Medical and service robots	Military robot	Robot militare	Military robot	Robot militare	ok
+Medical and service robots	Rules and ethics:	Regole ed etica:			ok
+Medical and service robots	Robot ethics	Etica dei robot	Robot ethics	Roboetica	ok
+Medical and service robots	Robot tax	Tassa sui robot	Robot tax	Robot tax	ok
+Medical and service robots	Lethal autonomous weapon	Arma autonoma	Lethal autonomous weapon		ok
+Medical and service robots	Technological unemployment	Disoccupazione tecnologica	Technological unemployment	Disoccupazione tecnologica	ok
+Robot learning	Methods:	Metodi:			ok
+Robot learning	Reinforcement learning	Apprendimento per rinforzo	Reinforcement learning	Apprendimento per rinforzo	ok
+Robot learning	Imitation learning	Apprendimento per imitazione	Imitation learning		ok
+Robot learning	Policy gradient method	Metodi del gradiente della politica	Policy gradient method		ok
+Robot learning	Q-learning	Q-learning	Q-learning	Q-learning	ok
+Robot learning	Evolutionary robotics	Robotica evolutiva	Evolutionary robotics		ok
+Robot learning	Developmental robotics	Robotica dello sviluppo	Developmental robotics		ok
+Robot learning	Models:	Modelli:			ok
+Robot learning	Vision-language-action model	Modello visione-linguaggio-azione	Vision–language–action model	Modello visione-linguaggio-azione	ok
+Robot learning	Foundation model	Modello fondazionale	Foundation model		ok
+Robot learning	Diffusion model	Modello di diffusione	Diffusion model	Modello di diffusione	ok
+Robot learning	Transformer	Transformer	Transformer (deep learning)	Trasformatore (informatica)	ok
+Robot learning	Simulation and data:	Simulazione e dati:			ok
+Robot learning	Robotics simulator	Simulatore robotico	Robotics simulator		ok
+Robot learning	Gazebo	Gazebo	Gazebo (simulator)		ok
+Robot learning	MuJoCo	MuJoCo	MuJoCo		ok
+Robot learning	Motion capture	Cattura del movimento	Motion capture	Motion capture	ok
+Material handling	Conveyors:	Trasportatori:			ok
+Material handling	Conveyor system	Trasportatore	Conveyor system		ok
+Material handling	Conveyor belt	Nastro trasportatore	Conveyor belt	Nastro trasportatore	ok
+Material handling	Screw conveyor	Trasportatore a coclea	Screw conveyor		ok
+Material handling	Bucket elevator	Elevatore a tazze	Bucket elevator		ok
+Material handling	Roller conveyor	Trasportatore a rulli	Lineshaft roller conveyor		ok
+Material handling	Chain conveyor	Trasportatore a catena	Chain conveyor		ok
+Material handling	Vibrating conveyor	Trasportatore vibrante	Conveyor system		ok
+Material handling	Vehicles:	Veicoli:			ok
+Material handling	Automated guided vehicle	Veicolo a guida automatica	Automated guided vehicle	Automated guided vehicle	ok
+Material handling	Autonomous mobile robot	Robot mobile autonomo	Autonomous robot		ok
+Material handling	Forklift	Carrello elevatore	Forklift	Carrello elevatore	ok
+Material handling	Pallet jack	Transpallet	Pallet jack	Transpallet	ok
+Material handling	Unit loads:	Unità di carico:			ok
+Material handling	Pallet	Pallet	Pallet	Pallet	ok
+Material handling	Crate	Cassa	Crate		ok
+Material handling	Flexible intermediate bulk container	Big bag	Flexible intermediate bulk container	Saccone	ok
+Material handling	Euro container	Cassetta Euro	Euro container		ok
+Material handling	Stretch wrap	Pellicola estensibile	Stretch wrap	Film estensibile	ok
+Material handling	Bulk materials:	Materiali sfusi:			ok
+Material handling	Silo	Silo	Silo	Silo	ok
+Material handling	Hopper	Tramoggia	Hopper (particulate collection container)	Tramoggia	ok
+Material handling	Angle of repose	Angolo di riposo	Angle of repose	Angolo di resistenza al taglio	ok
+Material handling	Granular flow	Flusso granulare	Granular material	Materia granulare	ok
+Technology and society	How technology changes:	Come cambia la tecnica:			ok
+Technology and society	Innovation	Innovazione	Innovation	Innovazione	ok
+Technology and society	Diffusion of innovations	Diffusione delle innovazioni	Diffusion of innovations		ok
+Technology and society	Technology transfer	Trasferimento tecnologico	Technology transfer	Trasferimento tecnologico	ok
+Technology and society	Multiple discovery	Scoperte multiple	Multiple discovery	Scoperta indipendente	ok
+Technology and society	Creative destruction	Distruzione creatrice	Creative destruction	Distruzione creativa	ok
+Technology and society	Moore's law	Legge di Moore	Moore's law	Legge di Moore	ok
+Technology and society	Emerging technologies	Tecnologie emergenti	Emerging technologies	Tecnologie emergenti	ok
+Technology and society	Technology adoption	Ciclo di adozione	Technology adoption life cycle		ok
+Technology and society	Ideas about technology:	Idee sulla tecnica:			ok
+Technology and society	Technological determinism	Determinismo tecnologico	Technological determinism	Determinismo tecnologico	ok
+Technology and society	Social construction of technology	Costruzione sociale della tecnologia	Social construction of technology	Costruzione sociale della tecnologia	ok
+Technology and society	Luddism	Luddismo	Luddites	Luddismo	ok
+Technology and society	Philosophy of technology	Filosofia della tecnologia	Philosophy of technology		ok
+Technology and society	Appropriate technology	Tecnologia appropriata	Appropriate technology	Tecnologia appropriata	ok
+Technology and society	Industrial archaeology	Archeologia industriale	Industrial archaeology	Archeologia industriale	ok
+Technology and society	Technology assessment	Valutazione delle tecnologie	Technology assessment		ok
+Technology and society	From research to use:	Dalla ricerca all'uso:			ok
+Technology and society	Applied science	Scienza applicata	Applied science	Scienza applicata	ok
+Technology and society	Technology life cycle	Ciclo di vita di una tecnologia	Technology life cycle		ok
+Technology and society	Technological convergence	Convergenza tecnologica	Technological convergence	Convergenza (multimedialità)	ok
+Technology and society	Technology readiness level	Livello di maturità tecnologica	Technology readiness level	Technology Readiness Level	ok
+Technology and society	Gartner hype cycle	Ciclo dell'hype	Gartner hype cycle	Hype cycle	ok
+Technology and society	Obsolescence	Obsolescenza	Obsolescence	Obsolescenza	ok
+Technology and society	Effects and risks:	Effetti e rischi:			ok
+Technology and society	Digital divide	Divario digitale	Digital divide	Divario digitale	ok
+Technology and society	Technological singularity	Singolarità tecnologica	Technological singularity	Singolarità tecnologica	ok
+Technology and society	Technophobia	Tecnofobia	Technophobia		ok
+Technology and society	Precautionary principle	Principio di precauzione	Precautionary principle	Principio di precauzione	ok
+Technology and society	Collingridge dilemma	Dilemma di Collingridge	Collingridge dilemma		ok
+Technology and society	Unintended consequences	Conseguenze inattese	Unintended consequences		ok
+The engineering profession	Construction and environment:	Costruzioni e ambiente:			ok
+The engineering profession	Architectural engineering	Ingegneria edile	Architectural engineering	Ingegneria edile	ok
+The engineering profession	Construction engineering	Ingegneria delle costruzioni	Construction engineering		ok
+The engineering profession	Environmental engineering	Ingegneria ambientale	Environmental engineering	Ingegneria ambientale	ok
+The engineering profession	Hydraulic engineering	Ingegneria idraulica	Hydraulic engineering	Ingegneria idraulica	ok
+The engineering profession	Mining engineering	Ingegneria mineraria	Mining engineering	Ingegneria mineraria	ok
+The engineering profession	Transportation engineering	Ingegneria dei trasporti	Transportation engineering	Ingegneria dei trasporti	ok
+The engineering profession	Highway engineering	Ingegneria stradale	Highway engineering		ok
+The engineering profession	Geotechnical engineering	Ingegneria geotecnica	Geotechnical engineering	Geotecnica	ok
+The engineering profession	Industry and matter:	Industria e materia:			ok
+The engineering profession	Industrial engineering	Ingegneria industriale	Industrial engineering	Ingegneria industriale	ok
+The engineering profession	Manufacturing engineering	Ingegneria della produzione	Manufacturing engineering		ok
+The engineering profession	Security engineering	Ingegneria della sicurezza	Security engineering		ok
+The engineering profession	Engineering physics	Ingegneria fisica	Engineering physics	Ingegneria fisica	ok
+The engineering profession	Biological engineering	Ingegneria biologica	Biological engineering		ok
+The engineering profession	Mechanical engineering	Ingegneria meccanica	Mechanical engineering	Ingegneria meccanica	ok
+The engineering profession	Chemical engineering	Ingegneria chimica	Chemical engineering	Ingegneria chimica	ok
+The engineering profession	Aerospace engineering	Ingegneria aerospaziale	Aerospace engineering	Ingegneria aerospaziale	ok
+The engineering profession	Electricity and information:	Elettricità e informazione:			ok
+The engineering profession	Power engineering	Ingegneria elettrica	Power engineering	Ingegneria elettrica	ok
+The engineering profession	Energy engineering	Ingegneria energetica	Energy engineering	Ingegneria energetica	ok
+The engineering profession	Electronic engineering	Ingegneria elettronica	Electronics engineering	Ingegneria elettronica	ok
+The engineering profession	Telecommunications engineering	Ingegneria delle telecomunicazioni	Telecommunications engineering	Ingegneria delle telecomunicazioni	ok
+The engineering profession	Control engineering	Ingegneria dell'automazione	Control engineering	Ingegneria dell'automazione	ok
+The engineering profession	Radio-frequency engineering	Radiotecnica	Radio-frequency engineering	Radiotecnica	ok
+The engineering profession	Computer engineering	Ingegneria informatica	Computer engineering	Ingegneria informatica	ok
+The engineering profession	Software engineering	Ingegneria del software	Software engineering	Ingegneria del software	ok
+The engineering profession	Method:	Metodo:			ok
+The engineering profession	Engineering design process	Processo di progettazione	Engineering design process		ok
+The engineering profession	Technical specification	Specifica tecnica	Specification (technical standard)	Specifica tecnica	ok
+The engineering profession	Technical standard	Norma tecnica	Technical standard	Norma tecnica	ok
+The engineering profession	Factor of safety	Fattore di sicurezza	Factor of safety	Coefficiente di sicurezza	ok
+The engineering profession	Engineering optimization	Ottimizzazione ingegneristica	Engineering optimization		ok
+The engineering profession	Concurrent engineering	Ingegneria concorrente	Concurrent engineering	Concurrent engineering	ok
+The engineering profession	Fermi problem	Problema di Fermi	Fermi problem	Problema di Fermi	ok
+The engineering profession	Management and responsibility:	Gestione e responsabilità:			ok
+The engineering profession	Engineering ethics	Etica dell'ingegneria	Engineering ethics		ok
+The engineering profession	Engineering management	Ingegneria gestionale	Engineering management	Ingegneria gestionale	ok
+The engineering profession	Engineering economics	Economia applicata all'ingegneria	Engineering economics		ok
+The engineering profession	Professional licensure	Abilitazione professionale	Regulation and licensure in engineering		ok
+The engineering profession	Iron Ring	Iron Ring	Iron Ring		ok

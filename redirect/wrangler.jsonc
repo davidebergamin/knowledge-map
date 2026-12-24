@@ -1,0 +1,6 @@
+{
+  // Il vecchio indirizzo del sito. Si pubblica una volta sola: npx wrangler deploy -c redirect/wrangler.jsonc
+  "name": "universal-teacher",
+  "main": "vecchio.js",
+  "compatibility_date": "2026-12-01"
+}

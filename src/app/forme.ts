@@ -1,5 +1,5 @@
 // Le altre visualizzazioni di «Cosa contiene»: fibre, atlante e metropolitana. Dove va ogni cosa: solo conti, niente pagina.
-import disposte from '../../dati/metro.json';
+import disposte from '../../data/metro.json';
 import { misura, tra } from './misure';
 import type { Nodo } from './nodi';
 

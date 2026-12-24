@@ -1,0 +1,1966 @@
+	Computer science	Informatica	Computer science	Informatica	ok
+	Theoretical computer science:	Informatica teorica:			ok
+	Automata	Automi	Automata theory		ok
+	Computational complexity	Complessità computazionale	Computational complexity theory	Teoria della complessità computazionale	ok
+	Information theory	Teoria dell'informazione	Information theory	Teoria dell'informazione	ok
+	Data compression	Compressione dei dati	Data compression	Compressione dei dati	ok
+	P versus NP	P contro NP	P versus NP problem	Classi di complessità P e NP	ok
+	Algorithms and data structures:	Algoritmi e strutture dati:			ok
+	Sorting	Ordinamento	Sorting algorithm	Algoritmo di ordinamento	ok
+	Searching	Ricerca	Search algorithm	Algoritmo di ricerca	ok
+	Trees	Alberi	Tree (abstract data type)	Albero (informatica)	ok
+	Hash tables	Tabelle hash	Hash table	Hash table	ok
+	Graphs	Grafi	Graph (abstract data type)	Grafo (tipo di dato astratto)	ok
+	Dynamic programming	Programmazione dinamica	Dynamic programming	Programmazione dinamica	ok
+	Hardware:	Hardware:			ok
+	Logic gates	Porte logiche	Logic gate	Porta logica	ok
+	Processor	Processore	Processor (computing)	Processore	ok
+	Memory	Memoria	Computer memory	Memoria (informatica)	ok
+	Graphics processing unit	GPU	Graphics processing unit	GPU	ok
+	Quantum computers	Computer quantistici	Quantum computing	Computazione quantistica	ok
+	Storage media	Supporti di memoria	Data storage		ok
+	Peripherals	Periferiche	Peripheral	Periferica	ok
+	Computer components	Componenti del computer	Computer hardware	Hardware	ok
+	History of computers	Storia dei computer	History of computing hardware	Storia del computer	ok
+	Systems:	Sistemi:			ok
+	Operating system	Sistema operativo	Operating system	Sistema operativo	ok
+	File system	File system	File system	File system	ok
+	Application software	Software applicativo	Application software	Applicazione (informatica)	ok
+	Concurrency	Concorrenza	Concurrency (computer science)	Concorrenza (informatica)	ok
+	Virtualization	Virtualizzazione	Virtualization	Virtualizzazione	ok
+	Distributed systems	Sistemi distribuiti	Distributed computing	Calcolo distribuito	ok
+	Cloud computing	Cloud computing	Cloud computing	Cloud computing	ok
+	Programming:	Programmazione:			ok
+	Programming languages	Linguaggi di programmazione	Programming language	Linguaggio di programmazione	ok
+	Compilers	Compilatori	Compiler	Compilatore	ok
+	Object-oriented programming	Programmazione a oggetti	Object-oriented programming	Programmazione orientata agli oggetti	ok
+	Functional programming	Programmazione funzionale	Functional programming	Programmazione funzionale	ok
+	Debugging	Debugging	Debugging	Debugging	ok
+	Version control	Controllo di versione	Version control	Controllo versione	ok
+	Software engineering	Ingegneria del software	Software engineering	Ingegneria del software	ok
+	Software testing	Collaudo del software	Software testing	Collaudo del software	ok
+	Formal verification	Verifica formale	Formal verification	Verifica formale	ok
+	Networks and web:	Reti e web:			ok
+	Internet	Internet	Internet	Internet	ok
+	Network protocols	Protocolli di rete	Communication protocol	Protocollo di comunicazione	ok
+	DNS	DNS	Domain Name System	Domain Name System	ok
+	World Wide Web	World Wide Web	World Wide Web	World Wide Web	ok
+	Wireless networks	Reti wireless	Wireless network		ok
+	Data:	Dati:			ok
+	Binary code	Codice binario	Binary code		ok
+	Databases	Database	Database	Base di dati	ok
+	SQL	SQL	SQL	Structured Query Language	ok
+	Big data	Big data	Big data	Big data	ok
+	Search engines	Motori di ricerca	Search engine		ok
+	File formats	Formati di file	File format	Formato di file	ok
+	Cybersecurity:	Sicurezza informatica:			ok
+	Cryptography	Crittografia	Cryptography	Crittografia	ok
+	Authentication	Autenticazione	Authentication	Autenticazione	ok
+	Malware	Malware	Malware	Malware	ok
+	Network security	Sicurezza delle reti	Network security		ok
+	Software security	Sicurezza del software	Application security		ok
+	Interfaces and graphics:	Interfacce e grafica:			ok
+	Human-computer interaction	Interazione uomo-computer	Human–computer interaction	Interazione uomo-computer	ok
+	Computer graphics	Computer grafica	Computer graphics (computer science)	Computer grafica	ok
+	Virtual reality	Realtà virtuale	Virtual reality	Realtà virtuale	ok
+Automata	Models:	Modelli:			ok
+Automata	Finite-state machine	Automa a stati finiti	Finite-state machine	Automa a stati finiti	ok
+Automata	Pushdown automaton	Automa a pila	Pushdown automaton	Automa a pila	ok
+Automata	Linear bounded automaton	Automa limitato linearmente	Linear bounded automaton	Automa lineare limitato	ok
+Automata	Turing machine	Macchina di Turing	Turing machine	Macchina di Turing	ok
+Automata	Abstract machine	Macchina astratta	Abstract machine	Automa (informatica)	ok
+Automata	Languages:	Linguaggi:			ok
+Automata	Regular languages	Linguaggi regolari	Regular language	Linguaggio regolare	ok
+Automata	Context-free languages	Linguaggi liberi dal contesto	Context-free language	Linguaggio libero dal contesto	ok
+Automata	Context-sensitive languages	Linguaggi sensibili al contesto	Context-sensitive language	Linguaggio dipendente dal contesto	ok
+Automata	Chomsky hierarchy	Gerarchia di Chomsky	Chomsky hierarchy	Gerarchia di Chomsky	ok
+Automata	Formal language	Linguaggio formale	Formal language	Linguaggio formale	ok
+Automata	Tools:	Strumenti:			ok
+Automata	Regular expressions	Espressioni regolari	Regular expression	Espressione regolare	ok
+Automata	Formal grammars	Grammatiche formali	Formal grammar	Grammatica formale	ok
+Automata	State diagrams	Diagrammi di stato	State diagram	Diagramma di stato (informatica)	ok
+Automata	Pumping lemma	Pumping lemma	Pumping lemma	Pumping lemma	ok
+Automata	Kleene's theorem	Teorema di Kleene	Regular language	Linguaggio regolare	ok
+Automata	Chomsky normal form	Forma normale di Chomsky	Chomsky normal form	Forma normale di Chomsky	ok
+Automata	Variants:	Varianti:			ok
+Automata	Deterministic automata	Automi deterministici	Deterministic finite automaton	Automa a stati finiti deterministico	ok
+Automata	Nondeterministic automata	Automi non deterministici	Nondeterministic finite automaton	Automa a stati finiti non deterministico	ok
+Automata	Cellular automata	Automi cellulari	Cellular automaton	Automa cellulare	ok
+Automata	Moore and Mealy machines	Macchine di Moore e di Mealy	Moore machine	Macchina di Moore	ok
+Automata	Tree automata	Automi ad albero	Tree automaton		ok
+Automata	Büchi automata	Automi di Büchi	Büchi automaton	Automa di Büchi	ok
+Computational complexity	Measures:	Misure:			ok
+Computational complexity	Running time	Tempo di esecuzione	Time complexity	Complessità temporale	ok
+Computational complexity	Memory space	Spazio di memoria	Space complexity		ok
+Computational complexity	Big O notation	Notazione O grande	Big O notation	O-grande	ok
+Computational complexity	Worst case	Caso peggiore	Worst-case complexity		ok
+Computational complexity	Average case	Caso medio	Average-case complexity		ok
+Computational complexity	Analysis of algorithms	Analisi degli algoritmi	Analysis of algorithms		ok
+Computational complexity	The Art of Computer Programming	The Art of Computer Programming	The Art of Computer Programming	The Art of Computer Programming	ok
+Computational complexity	Classes:	Classi:			ok
+Computational complexity	Class P	Classe P	P (complexity)	P (complessità)	ok
+Computational complexity	Class NP	Classe NP	NP (complexity)	NP (complessità)	ok
+Computational complexity	PSPACE	PSPACE	PSPACE	PSPACE	ok
+Computational complexity	EXPTIME	EXPTIME	EXPTIME	EXPTIME	ok
+Computational complexity	BPP	BPP	BPP (complexity)	BPP (complessità)	ok
+Computational complexity	Complexity class	Classe di complessità	Complexity class	Classe di complessità	ok
+Computational complexity	L class	Classe L	L (complexity)	L (complessità)	ok
+Computational complexity	BQP class	Classe BQP	BQP	BQP (complessità)	ok
+Computational complexity	Growth orders:	Ordini di crescita:			ok
+Computational complexity	Constant time	Tempo costante	Time complexity	Complessità temporale	ok
+Computational complexity	Logarithmic time	Tempo logaritmico	Time complexity	Complessità temporale	ok
+Computational complexity	Linear time	Tempo lineare	Time complexity	Complessità temporale	ok
+Computational complexity	Quadratic time	Tempo quadratico	Time complexity	Complessità temporale	ok
+Computational complexity	Exponential time	Tempo esponenziale	Time complexity	Complessità temporale	ok
+Computational complexity	Tools:	Strumenti:			ok
+Computational complexity	Polynomial reduction	Riduzione polinomiale	Polynomial-time reduction	Riduzione in tempo polinomiale	ok
+Computational complexity	Completeness	Completezza	Complete (complexity)	Completo (complessità)	ok
+Computational complexity	Polynomial hierarchy	Gerarchia polinomiale	Polynomial hierarchy	Gerarchia polinomiale	ok
+Computational complexity	Interactive proofs	Dimostrazioni interattive	Interactive proof system		ok
+Computational complexity	Time hierarchy theorem	Teorema di gerarchia temporale	Time hierarchy theorem		ok
+Computational complexity	PCP theorem	Teorema PCP	PCP theorem		ok
+Computational complexity	Amortized analysis	Analisi ammortizzata	Amortized analysis		ok
+Computational complexity	Master theorem	Teorema dell'esperto	Master theorem (analysis of algorithms)	Teorema dell'esperto	ok
+Computational complexity	Tackling hard problems:	Affrontare i problemi difficili:			ok
+Computational complexity	Approximation algorithms	Algoritmi di approssimazione	Approximation algorithm	Algoritmo di approssimazione	ok
+Computational complexity	Randomized algorithms	Algoritmi randomizzati	Randomized algorithm	Algoritmo randomizzato	ok
+Computational complexity	Heuristics	Euristiche	Heuristic (computer science)	Algoritmo euristico	ok
+Computational complexity	Deterministic algorithms	Algoritmi deterministici	Deterministic algorithm		ok
+Computational complexity	Parameterized complexity	Complessità parametrizzata	Parameterized complexity		ok
+Computational complexity	Online algorithms	Algoritmi online	Online algorithm	Algoritmo online	ok
+Information theory	Measures:	Misure:			ok
+Information theory	Bit	Bit	Bit	Bit	ok
+Information theory	Entropy	Entropia	Entropy	Entropia	ok
+Information theory	Mutual information	Informazione mutua	Mutual information	Informazione mutua	ok
+Information theory	Kullback–Leibler divergence	Divergenza di Kullback-Leibler	Kullback–Leibler divergence	Divergenza di Kullback-Leibler	ok
+Information theory	Conditional entropy	Entropia condizionata	Conditional entropy	Entropia condizionale	ok
+Information theory	Cross-entropy	Entropia incrociata	Cross-entropy	Entropia incrociata	ok
+Information theory	Rényi entropy	Entropia di Rényi	Rényi entropy		ok
+Information theory	Communication:	Comunicazione:			ok
+Information theory	Channel	Canale	Communication channel	Canale (telecomunicazioni)	ok
+Information theory	Noise	Rumore	Noise (signal processing)		ok
+Information theory	Channel capacity	Capacità di canale	Channel capacity	Capacità di canale	ok
+Information theory	Redundancy	Ridondanza	Redundancy (information theory)	Ridondanza (teoria dell'informazione)	ok
+Information theory	Noisy-channel coding theorem	Teorema della codifica di canale	Noisy-channel coding theorem	Secondo teorema di Shannon	ok
+Information theory	Codes:	Codici:			ok
+Information theory	Source coding	Codifica di sorgente	Shannon's source coding theorem	Primo teorema di Shannon	ok
+Information theory	Error-correcting codes	Codici correttori	Error correction code		ok
+Information theory	Hamming distance	Distanza di Hamming	Hamming distance	Distanza di Hamming	ok
+Information theory	Hamming code	Codice di Hamming	Hamming code	Codice di Hamming	ok
+Information theory	Parity bit	Bit di parità	Parity bit	Bit di parità	ok
+Information theory	Coding theory	Teoria dei codici	Coding theory	Teoria dei codici	ok
+Information theory	Complexity:	Complessità:			ok
+Information theory	Kolmogorov complexity	Complessità di Kolmogorov	Kolmogorov complexity	Complessità di Kolmogorov	ok
+Information theory	Randomness	Casualità	Randomness	Aleatorietà	ok
+Information theory	Minimum description length	Lunghezza minima di descrizione	Minimum description length	Minima lunghezza di descrizione	ok
+Data compression	Lossless:	Senza perdita:			ok
+Data compression	Huffman coding	Codifica di Huffman	Huffman coding	Codifica di Huffman	ok
+Data compression	Arithmetic coding	Codifica aritmetica	Arithmetic coding	Codifica aritmetica	ok
+Data compression	Lempel-Ziv algorithms	Algoritmi Lempel-Ziv	LZ77 and LZ78	LZ77 e LZ78	ok
+Data compression	Run-length encoding	Codifica run-length	Run-length encoding	Run-length encoding	ok
+Data compression	DEFLATE	DEFLATE	Deflate	Deflate	ok
+Data compression	Burrows–Wheeler transform	Trasformata di Burrows-Wheeler	Burrows–Wheeler transform	Trasformata di Burrows-Wheeler	ok
+Data compression	Asymmetric numeral systems	Sistemi numerici asimmetrici	Asymmetric numeral systems		ok
+Data compression	Zstandard	Zstandard	Zstd	Zstd	ok
+Data compression	Lossy:	Con perdita:			ok
+Data compression	Discrete cosine transform	Trasformata discreta del coseno	Discrete cosine transform	Trasformata discreta del coseno	ok
+Data compression	Quantization	Quantizzazione	Quantization (signal processing)	Quantizzazione (elettronica)	ok
+Data compression	Psychoacoustic model	Modello psicoacustico	Psychoacoustics	Psicoacustica	ok
+Data compression	Chroma subsampling	Sottocampionamento del colore	Chroma subsampling	Sottocampionamento della crominanza	ok
+Data compression	Wavelet compression	Compressione wavelet	Wavelet transform		ok
+Data compression	Vector quantization	Quantizzazione vettoriale	Vector quantization		ok
+Data compression	Formats:	Formati:			ok
+Data compression	ZIP	ZIP	ZIP (file format)	ZIP (formato di file)	ok
+Data compression	PNG	PNG	PNG	Portable Network Graphics	ok
+Data compression	JPEG	JPEG	JPEG	JPEG	ok
+Data compression	MP3	MP3	MP3	MP3	ok
+Data compression	H.264	H.264	Advanced Video Coding	H.264	ok
+Data compression	Measures:	Misure:			ok
+Data compression	Compression ratio	Rapporto di compressione	Compression ratio	Rapporto di compressione	ok
+Data compression	Entropy	Entropia	Entropy	Entropia	ok
+Data compression	Artifacts	Artefatti	Compression artifact	Artefatto di compressione	ok
+P versus NP	Classes:	Classi:			ok
+P versus NP	Easy to solve problems	Problemi facili da risolvere	P (complexity)	P (complessità)	ok
+P versus NP	Easy to verify problems	Problemi facili da verificare	NP (complexity)	NP (complessità)	ok
+P versus NP	NP-completeness	NP-completezza	NP-completeness	NP-completo	ok
+P versus NP	NP-hardness	NP-difficoltà	NP-hardness	NP-difficile	ok
+P versus NP	co-NP class	Classe co-NP	Co-NP	Co-NP	ok
+P versus NP	Problems:	Problemi:			ok
+P versus NP	Boolean satisfiability problem	Soddisfacibilità booleana	Boolean satisfiability problem	Soddisfacibilità booleana	ok
+P versus NP	Traveling salesman	Commesso viaggiatore	Travelling salesman problem	Problema del commesso viaggiatore	ok
+P versus NP	Knapsack	Zaino	Knapsack problem	Problema dello zaino	ok
+P versus NP	Graph coloring	Colorazione dei grafi	Graph coloring	Colorazione dei grafi	ok
+P versus NP	Clique	Cricca	Clique problem	Problema della cricca	ok
+P versus NP	Graph isomorphism	Isomorfismo di grafi	Graph isomorphism problem		ok
+P versus NP	Vertex cover	Copertura di vertici	Vertex cover	Copertura dei vertici	ok
+P versus NP	Integer factorization	Fattorizzazione degli interi	Integer factorization		ok
+P versus NP	Results:	Risultati:			ok
+P versus NP	Cook–Levin theorem	Teorema di Cook-Levin	Cook–Levin theorem	Teorema di Cook-Levin	ok
+P versus NP	Karp reductions	Riduzioni di Karp	Karp's 21 NP-complete problems	21 problemi NP-completi di Karp	ok
+P versus NP	Intermediate problems	Problemi intermedi	NP-intermediate	NP-Intermedio	ok
+P versus NP	Consequences:	Conseguenze:			ok
+P versus NP	Cryptography	Crittografia	Cryptography	Crittografia	ok
+P versus NP	Clay prize	Premio Clay	Millennium Prize Problems	Problemi per il millennio	ok
+P versus NP	Automated proofs	Dimostrazioni automatiche	Automated theorem proving	Dimostrazione automatica di teoremi	ok
+Sorting	Simple:	Semplici:			ok
+Sorting	Bubble sort	Bubble sort	Bubble sort	Bubble sort	ok
+Sorting	Insertion sort	Insertion sort	Insertion sort	Insertion sort	ok
+Sorting	Selection sort	Selection sort	Selection sort	Selection sort	ok
+Sorting	Shellsort	Shell sort	Shellsort	Shell sort	ok
+Sorting	Efficient:	Efficienti:			ok
+Sorting	Merge sort	Merge sort	Merge sort	Merge sort	ok
+Sorting	Quicksort	Quicksort	Quicksort	Quicksort	ok
+Sorting	Heapsort	Heapsort	Heapsort	Heapsort	ok
+Sorting	Timsort	Timsort	Timsort	Timsort	ok
+Sorting	Non-comparison:	Senza confronti:			ok
+Sorting	Counting sort	Counting sort	Counting sort	Counting sort	ok
+Sorting	Radix sort	Radix sort	Radix sort	Radix sort	ok
+Sorting	Bucket sort	Bucket sort	Bucket sort	Bucket sort	ok
+Sorting	Properties:	Proprietà:			ok
+Sorting	Stability	Stabilità	Sorting algorithm	Algoritmo di ordinamento	ok
+Sorting	In-place sorting	Ordinamento sul posto	In-place algorithm	Algoritmo in loco	ok
+Sorting	N log n bound	Limite n log n	Comparison sort	Algoritmi di ordinamento comparativi	ok
+Sorting	External sorting	Ordinamento esterno	External sorting		ok
+Sorting	Techniques:	Tecniche:			ok
+Sorting	Divide and conquer	Divide et impera	Divide and conquer	Divide et impera	ok
+Sorting	Pivot	Perno	Quicksort	Quicksort	ok
+Sorting	Merging	Fusione	Merge algorithm		ok
+Sorting	Recursion	Ricorsione	Recursion (computer science)	Algoritmo ricorsivo	ok
+Sorting	Hybrid and parallel:	Ibridi e paralleli:			ok
+Sorting	Introsort	Introsort	Introsort		ok
+Sorting	Bitonic sort	Ordinamento bitonico	Bitonic sorter		ok
+Sorting	Sorting networks	Reti di ordinamento	Sorting network		ok
+Searching	In a list:	In una lista:			ok
+Searching	Linear search	Ricerca sequenziale	Linear search	Ricerca sequenziale	ok
+Searching	Binary search	Ricerca binaria	Binary search	Ricerca dicotomica	ok
+Searching	Interpolation search	Ricerca per interpolazione	Interpolation search	Interpolation search	ok
+Searching	In graphs:	Nei grafi:			ok
+Searching	Breadth-first search	Visita in ampiezza	Breadth-first search	Ricerca in ampiezza	ok
+Searching	Depth-first search	Visita in profondità	Depth-first search	Ricerca in profondità	ok
+Searching	A*	A*	A* search algorithm	Algoritmo A*	ok
+Searching	In text:	Nel testo:			ok
+Searching	Substring search	Ricerca di sottostringhe	String-searching algorithm	Algoritmo di pattern matching su stringhe	ok
+Searching	Knuth–Morris–Pratt algorithm	Algoritmo di Knuth-Morris-Pratt	Knuth–Morris–Pratt algorithm	Algoritmo di Knuth-Morris-Pratt	ok
+Searching	Boyer-Moore algorithm	Algoritmo di Boyer-Moore	Boyer–Moore string-search algorithm	Algoritmo di Boyer-Moore	ok
+Searching	Inverted index	Indice invertito	Inverted index		ok
+Searching	Approximate matching	Ricerca approssimata	Approximate string matching		ok
+Searching	Aho–Corasick algorithm	Algoritmo di Aho-Corasick	Aho–Corasick algorithm		ok
+Searching	Rabin–Karp algorithm	Algoritmo di Rabin-Karp	Rabin–Karp algorithm	Algoritmo di Rabin-Karp	ok
+Searching	Techniques:	Tecniche:			ok
+Searching	Backtracking	Backtracking	Backtracking	Backtracking	ok
+Searching	Local search	Ricerca locale	Local search (optimization)	Ricerca locale	ok
+Searching	Pruning	Potatura	Alpha–beta pruning	Potatura alfa-beta	ok
+Searching	Brute force	Forza bruta	Brute-force search	Metodo forza bruta	ok
+Searching	Branch and bound	Ramifica e limita	Branch and bound	Branch and bound	ok
+Trees	Parts:	Parti:			ok
+Trees	Root	Radice	Tree (abstract data type)	Albero (informatica)	ok
+Trees	Leaf	Foglia	Tree (abstract data type)	Albero (informatica)	ok
+Trees	Parent and child	Padre e figlio	Tree (abstract data type)	Albero (informatica)	ok
+Trees	Depth	Profondità	Tree (abstract data type)	Albero (informatica)	ok
+Trees	Subtree	Sottoalbero	Tree (abstract data type)	Albero (informatica)	ok
+Trees	Search trees:	Alberi di ricerca:			ok
+Trees	Binary search tree	Albero binario di ricerca	Binary search tree	Albero binario di ricerca	ok
+Trees	AVL tree	Albero AVL	AVL tree	Albero AVL	ok
+Trees	Red-black tree	Albero rosso-nero	Red–black tree	RB-Albero	ok
+Trees	B-tree	B-albero	B-tree	B-albero	ok
+Trees	B+ tree	B+ albero	B+ tree		ok
+Trees	Splay tree	Albero splay	Splay tree	Albero splay	ok
+Trees	Treap	Treap	Treap	Treap	ok
+Trees	Other types:	Altri tipi:			ok
+Trees	Heap	Heap	Heap (data structure)	Heap (struttura dati)	ok
+Trees	Trie	Trie	Trie	Trie	ok
+Trees	Suffix tree	Albero dei suffissi	Suffix tree	Albero dei suffissi	ok
+Trees	Merkle tree	Albero di Merkle	Merkle tree	Albero di Merkle	ok
+Trees	Spanning tree	Albero di copertura	Spanning tree	Albero ricoprente	ok
+Trees	Segment tree	Albero di segmenti	Segment tree		ok
+Trees	Fenwick tree	Albero di Fenwick	Fenwick tree		ok
+Trees	Traversals:	Visite:			ok
+Trees	Preorder traversal	Visita anticipata	Tree traversal		ok
+Trees	Inorder traversal	Visita simmetrica	Tree traversal		ok
+Trees	Postorder traversal	Visita posticipata	Tree traversal		ok
+Trees	Level-order traversal	Visita per livelli	Tree traversal		ok
+Trees	Spatial data:	Dati nello spazio:			ok
+Trees	Quadtree	Quadtree	Quadtree	Albero quadramentale	ok
+Trees	k-d tree	Albero k-d	K-d tree	Albero k-d	ok
+Trees	R-tree	R-albero	R-tree	R-tree	ok
+Hash tables	Parts:	Parti:			ok
+Hash tables	Key	Chiave	Associative array	Array associativo	ok
+Hash tables	Value	Valore	Value (computer science)	Valore (informatica)	ok
+Hash tables	Hash function	Funzione hash	Hash function	Funzione di hash	ok
+Hash tables	Bucket	Bucket	Hash table	Hash table	ok
+Hash tables	Collisions:	Collisioni:			ok
+Hash tables	Chaining	Liste concatenate	Hash table	Hash table	ok
+Hash tables	Open addressing	Indirizzamento aperto	Open addressing		ok
+Hash tables	Double hashing	Doppio hashing	Double hashing		ok
+Hash tables	Load factor	Fattore di carico	Hash table	Hash table	ok
+Hash tables	Perfect hash	Hash perfetto	Perfect hash function		ok
+Hash tables	Variants:	Varianti:			ok
+Hash tables	Bloom filter	Filtro di Bloom	Bloom filter		ok
+Hash tables	Consistent hashing	Hashing coerente	Consistent hashing		ok
+Hash tables	Distributed hash table	Tabella hash distribuita	Distributed hash table	Tabella di hash distribuita	ok
+Hash tables	Cuckoo hashing	Cuckoo hashing	Cuckoo hashing		ok
+Hash tables	HyperLogLog	HyperLogLog	HyperLogLog		ok
+Hash tables	Locality-sensitive hashing	Hashing sensibile alla località	Locality-sensitive hashing	Locality-sensitive hashing	ok
+Hash tables	Uses:	Usi:			ok
+Hash tables	Dictionaries	Dizionari	Associative array	Array associativo	ok
+Hash tables	Sets	Insiemi	Set (abstract data type)	Set (informatica)	ok
+Hash tables	Cache	Cache	Cache (computing)	Cache	ok
+Hash tables	Indexes	Indici	Database index	Indice (basi di dati)	ok
+Hash tables	Other structures:	Altre strutture:			ok
+Hash tables	Array	Array	Array (data structure)	Array	ok
+Hash tables	Linked list	Lista concatenata	Linked list	Lista concatenata	ok
+Hash tables	Stack	Pila	Stack (abstract data type)	Pila (informatica)	ok
+Hash tables	Queue	Coda	Queue (abstract data type)	Coda (informatica)	ok
+Hash tables	Data structure	Struttura dati	Data structure	Struttura dati	ok
+Hash tables	Abstract data type	Tipo di dato astratto	Abstract data type	Tipo di dato astratto	ok
+Hash tables	Skip list	Skip list	Skip list	Skip list	ok
+Hash tables	Disjoint sets	Insiemi disgiunti	Disjoint-set data structure	Mfset	ok
+Graphs	Representations:	Rappresentazioni:			ok
+Graphs	Adjacency matrix	Matrice di adiacenza	Adjacency matrix	Matrice delle adiacenze	ok
+Graphs	Adjacency list	Lista di adiacenza	Adjacency list	Lista di adiacenza	ok
+Graphs	Directed graph	Grafo orientato	Directed graph	Digrafo (matematica)	ok
+Graphs	Weighted graph	Grafo pesato	Glossary of graph theory	Glossario di teoria dei grafi	ok
+Graphs	Shortest paths:	Cammini minimi:			ok
+Graphs	Dijkstra's algorithm	Algoritmo di Dijkstra	Dijkstra's algorithm	Algoritmo di Dijkstra	ok
+Graphs	Bellman–Ford algorithm	Algoritmo di Bellman-Ford	Bellman–Ford algorithm	Algoritmo di Bellman-Ford	ok
+Graphs	Floyd–Warshall algorithm	Algoritmo di Floyd-Warshall	Floyd–Warshall algorithm	Algoritmo di Floyd-Warshall	ok
+Graphs	A*	A*	A* search algorithm	Algoritmo A*	ok
+Graphs	Spanning trees:	Alberi di copertura:			ok
+Graphs	Kruskal's algorithm	Algoritmo di Kruskal	Kruskal's algorithm	Algoritmo di Kruskal	ok
+Graphs	Prim's algorithm	Algoritmo di Prim	Prim's algorithm	Algoritmo di Prim	ok
+Graphs	Borůvka's algorithm	Algoritmo di Borůvka	Borůvka's algorithm	Algoritmo di Borůvka	ok
+Graphs	Structure:	Struttura:			ok
+Graphs	Topological sorting	Ordinamento topologico	Topological sorting	Ordinamento topologico	ok
+Graphs	Strongly connected components	Componenti fortemente connesse	Strongly connected component	Componente fortemente connessa	ok
+Graphs	Cycle detection	Rilevamento di cicli	Cycle detection	Rilevamento dei cicli	ok
+Graphs	Connected components	Componenti connesse	Component (graph theory)	Componente connessa (teoria dei grafi)	ok
+Graphs	Bridges and articulation points	Ponti e punti di articolazione	Biconnected component		ok
+Graphs	Flows:	Flussi:			ok
+Graphs	Maximum flow	Flusso massimo	Maximum flow problem	Problema del flusso massimo	ok
+Graphs	Ford–Fulkerson algorithm	Algoritmo di Ford-Fulkerson	Ford–Fulkerson algorithm	Algoritmo di Ford-Fulkerson	ok
+Graphs	Maximum matching	Accoppiamento massimo	Maximum-cardinality matching		ok
+Graphs	Minimum cut	Taglio minimo	Minimum cut		ok
+Graphs	Edmonds–Karp algorithm	Algoritmo di Edmonds-Karp	Edmonds–Karp algorithm		ok
+Graphs	Hungarian algorithm	Algoritmo ungherese	Hungarian algorithm	Algoritmo ungherese	ok
+Dynamic programming	Ideas:	Idee:			ok
+Dynamic programming	Overlapping subproblems	Sottoproblemi sovrapposti	Overlapping subproblems		ok
+Dynamic programming	Optimal substructure	Sottostruttura ottima	Optimal substructure	Sottostruttura ottimale	ok
+Dynamic programming	Bellman equation	Equazione di Bellman	Bellman equation		ok
+Dynamic programming	Techniques:	Tecniche:			ok
+Dynamic programming	Memoization	Memorizzazione	Memoization	Memoizzazione	ok
+Dynamic programming	Tabulation	Tabulazione	Dynamic programming	Programmazione dinamica	ok
+Dynamic programming	Solution reconstruction	Ricostruzione della soluzione	Dynamic programming	Programmazione dinamica	ok
+Dynamic programming	Problems:	Problemi:			ok
+Dynamic programming	Knapsack	Zaino	Knapsack problem	Problema dello zaino	ok
+Dynamic programming	Longest common subsequence	Sottosequenza comune più lunga	Longest common subsequence	Massima sottosequenza comune	ok
+Dynamic programming	Levenshtein distance	Distanza di Levenshtein	Levenshtein distance	Distanza di Levenshtein	ok
+Dynamic programming	Rod cutting	Taglio della barra	Cutting stock problem		ok
+Dynamic programming	Sequence alignment	Allineamento di sequenze	Sequence alignment	Allineamento di sequenze	ok
+Dynamic programming	Matrix chain multiplication	Moltiplicazione di matrici in catena	Matrix chain multiplication		ok
+Dynamic programming	Longest increasing subsequence	Sottosequenza crescente più lunga	Longest increasing subsequence	Massima sottosequenza crescente	ok
+Dynamic programming	Alternatives:	Alternative:			ok
+Dynamic programming	Greedy algorithms	Algoritmi golosi	Greedy algorithm	Algoritmo greedy	ok
+Dynamic programming	Divide and conquer	Divide et impera	Divide and conquer	Divide et impera	ok
+Dynamic programming	Backtracking	Backtracking	Backtracking	Backtracking	ok
+Binary code	Units:	Unità:			ok
+Binary code	Bit	Bit	Bit	Bit	ok
+Binary code	Byte	Byte	Byte	Byte	ok
+Binary code	Kilobytes and multiples	Kilobyte e multipli	Byte	Byte	ok
+Binary code	Word	Parola	Word (computer architecture)	Parola (informatica)	ok
+Binary code	Digital data	Dati digitali	Digital data	Digitale (informatica)	ok
+Binary code	Endianness	Ordine dei byte	Endianness	Ordine dei byte	ok
+Binary code	Numbers:	Numeri:			ok
+Binary code	Binary system	Sistema binario	Binary number	Sistema numerico binario	ok
+Binary code	Hexadecimal	Sistema esadecimale	Hexadecimal	Sistema numerico esadecimale	ok
+Binary code	Two's complement	Complemento a due	Two's complement	Complemento a due	ok
+Binary code	Floating point	Virgola mobile	Floating-point arithmetic	Numero in virgola mobile	ok
+Binary code	Octal	Sistema ottale	Octal	Sistema numerico ottale	ok
+Binary code	Binary-coded decimal	Decimale in codice binario	Binary-coded decimal	Binary-coded decimal	ok
+Binary code	IEEE 754	IEEE 754	IEEE 754	IEEE 754	ok
+Binary code	Text:	Testo:			ok
+Binary code	ASCII	ASCII	ASCII	ASCII	ok
+Binary code	Unicode	Unicode	Unicode	Unicode	ok
+Binary code	UTF-8	UTF-8	UTF-8	UTF-8	ok
+Binary code	Character encoding	Codifica dei caratteri	Character encoding	Codifica di caratteri	ok
+Binary code	Other data:	Altri dati:			ok
+Binary code	Pixel	Pixel	Pixel	Pixel	ok
+Binary code	Sound sampling	Campionamento del suono	Sampling (signal processing)	Campionamento (teoria dei segnali)	ok
+Binary code	Machine instructions	Istruzioni macchina	Machine code	Linguaggio macchina	ok
+Binary code	Barcode	Codice a barre	Barcode	Codice a barre	ok
+Binary code	UPC code	Codice UPC	Universal Product Code	Universal Product Code	ok
+Binary code	QR code	Codice QR	QR code	Codice QR	ok
+Binary code	Operations:	Operazioni:			ok
+Binary code	Binary addition	Somma binaria	Binary number	Sistema numerico binario	ok
+Binary code	Bitwise operations	Operazioni bit a bit	Bitwise operation	Operazione bit a bit	ok
+Binary code	Bit shift	Scorrimento	Bitwise operation	Operazione bit a bit	ok
+Binary code	Overflow	Overflow	Integer overflow		ok
+Logic gates	Gates:	Porte:			ok
+Logic gates	AND	AND	AND gate	Porta AND	ok
+Logic gates	OR	OR	OR gate	Porta OR	ok
+Logic gates	NOT	NOT	Inverter (logic gate)	Invertitore	ok
+Logic gates	NAND	NAND	NAND gate	Porta NAND	ok
+Logic gates	NOR	NOR	NOR gate	Porta NOR	ok
+Logic gates	XOR	XOR	XOR gate		ok
+Logic gates	Combinational circuits:	Circuiti combinatori:			ok
+Logic gates	Adder	Sommatore	Adder (electronics)	Full-adder	ok
+Logic gates	Multiplexer	Multiplexer	Multiplexer	Multiplexer	ok
+Logic gates	Decoder	Decodificatore	Binary decoder	Decoder (elettronica)	ok
+Logic gates	Comparator	Comparatore	Digital comparator		ok
+Logic gates	Sequential circuits:	Circuiti sequenziali:			ok
+Logic gates	Latch	Latch	Flip-flop (electronics)	Flip-flop (elettronica)	ok
+Logic gates	Flip-flop	Flip-flop	Flip-flop (electronics)	Flip-flop (elettronica)	ok
+Logic gates	Register	Registro	Hardware register	Registri hardware	ok
+Logic gates	Counter	Contatore	Counter (digital)	Contatore	ok
+Logic gates	Clock signal	Segnale di clock	Clock signal	Clock	ok
+Logic gates	Building them:	Realizzarle:			ok
+Logic gates	Relay	Relè	Relay	Relè	ok
+Logic gates	Vacuum tube	Valvola termoionica	Vacuum tube	Valvola termoionica	ok
+Logic gates	Transistor	Transistor	Transistor	Transistor	ok
+Logic gates	CMOS	CMOS	CMOS	CMOS	ok
+Logic gates	Integrated circuit	Circuito integrato	Integrated circuit	Circuito integrato	ok
+Logic gates	Design:	Progetto:			ok
+Logic gates	Truth tables	Tavole di verità	Truth table	Tavola di verità	ok
+Logic gates	Karnaugh map	Mappa di Karnaugh	Karnaugh map	Mappa di Karnaugh	ok
+Logic gates	Hardware description languages	Linguaggi di descrizione dell'hardware	Hardware description language	Hardware description language	ok
+Logic gates	FPGA	FPGA	Field-programmable gate array	Field Programmable Gate Array	ok
+Processor	Parts:	Parti:			ok
+Processor	Arithmetic logic unit	Unità aritmetico-logica	Arithmetic logic unit	Unità aritmetica e logica	ok
+Processor	Control unit	Unità di controllo	Control unit	Unità di controllo (informatica)	ok
+Processor	Registers	Registri	Processor register	Registro (informatica)	ok
+Processor	Cache	Cache	Cache (computing)	Cache	ok
+Processor	Floating-point unit	Unità in virgola mobile	Floating-point unit	Unità di calcolo in virgola mobile	ok
+Processor	Coprocessor	Coprocessore	Coprocessor	Coprocessore	ok
+Processor	Neural processing unit	Unità di elaborazione neurale	Neural processing unit	Acceleratore di intelligenza artificiale	ok
+Processor	Cycle:	Ciclo:			ok
+Processor	Instruction fetch	Lettura dell'istruzione	Instruction cycle	Ciclo macchina	ok
+Processor	Decode	Decodifica	Instruction cycle	Ciclo macchina	ok
+Processor	Execution	Esecuzione	Execution (computing)	Esecuzione (informatica)	ok
+Processor	Clock rate	Frequenza di clock	Clock rate		ok
+Processor	Program counter	Contatore di programma	Program counter	Program counter	ok
+Processor	Microcode	Microcodice	Microcode	Microcodice	ok
+Processor	Overclocking	Overclocking	Overclocking	Overclocking	ok
+Processor	Performance:	Prestazioni:			ok
+Processor	Pipeline	Pipeline	Instruction pipelining	Pipeline (CPU)	ok
+Processor	Out-of-order execution	Esecuzione fuori ordine	Out-of-order execution	Esecuzione fuori ordine	ok
+Processor	Branch prediction	Predizione dei salti	Branch predictor	Predizione delle diramazioni	ok
+Processor	Multiple cores	Più core	Multi-core processor	Processore multicore	ok
+Processor	Parallel computing	Calcolo parallelo	Parallel computing	Calcolo parallelo	ok
+Processor	Multithreading	Multithreading	Multithreading (computer architecture)	Multithreading	ok
+Processor	Multiprocessing	Multiprocessing	Multiprocessing		ok
+Processor	Superscalar processor	Processore superscalare	Superscalar processor	Microprocessore superscalare	ok
+Processor	Architectures:	Architetture:			ok
+Processor	Von Neumann architecture	Architettura di von Neumann	Von Neumann architecture	Architettura di von Neumann	ok
+Processor	Harvard architecture	Architettura Harvard	Harvard architecture	Architettura Harvard	ok
+Processor	RISC	RISC	Reduced instruction set computer	Reduced instruction set computer	ok
+Processor	CISC	CISC	Complex instruction set computer	Complex instruction set computer	ok
+Processor	ARM	ARM	ARM architecture family	Architettura ARM	ok
+Processor	X86	x86	X86	Architettura x86	ok
+Processor	Computer architecture	Architettura dei calcolatori	Computer architecture	Architettura dei calcolatori	ok
+Processor	History:	Storia:			ok
+Processor	Analytical engine	Macchina analitica	Analytical engine	Macchina analitica	ok
+Processor	ENIAC	ENIAC	ENIAC	ENIAC	ok
+Processor	Microprocessor	Microprocessore	Microprocessor	Microprocessore	ok
+Processor	Moore's law	Legge di Moore	Moore's law	Legge di Moore	ok
+Processor	Supercomputer	Supercomputer	Supercomputer	Supercomputer	ok
+Processor	Intel 4004	Intel 4004	Intel 4004	Intel 4004	ok
+Processor	System on a chip	System on a chip	System on a chip	System-on-a-chip	ok
+Processor	Instruction sets:	Set di istruzioni:			ok
+Processor	Instruction set architecture	Set di istruzioni	Instruction set architecture	Architettura del set di istruzioni	ok
+Processor	x86-64	x86-64	X86-64	X86-64	ok
+Processor	MIPS	MIPS	MIPS architecture	Architettura MIPS	ok
+Processor	IBM POWER	IBM POWER	IBM POWER architecture		ok
+Processor	VLIW	VLIW	Very long instruction word	Very long instruction word	ok
+Processor	RISC-V	RISC-V	RISC-V	RISC-V	ok
+Processor	SIMD	SIMD	Single instruction, multiple data	SIMD	ok
+Processor	Data width:	Larghezza dei dati:			ok
+Processor	8-bit computing	8 bit	8-bit computing	8 bit	ok
+Processor	16-bit computing	16 bit	16-bit computing	16 bit	ok
+Processor	32-bit computing	32 bit	32-bit computing	32 bit	ok
+Processor	64-bit computing	64 bit	64-bit computing	64 bit	ok
+Memory	Hierarchy:	Gerarchia:			ok
+Memory	Registers	Registri	Processor register	Registro (informatica)	ok
+Memory	Cache	Cache	Cache (computing)	Cache	ok
+Memory	Main memory	Memoria principale	Computer data storage	Memoria (elettronica)	ok
+Memory	Mass storage	Memoria di massa	Mass storage	Memoria di massa	ok
+Memory	Types:	Tipi:			ok
+Memory	Random-access memory	RAM	Random-access memory	RAM	ok
+Memory	Dynamic random-access memory	DRAM	Dynamic random-access memory	DRAM	ok
+Memory	Static random-access memory	SRAM	Static random-access memory	SRAM	ok
+Memory	ROM	ROM	Read-only memory	Read Only Memory	ok
+Memory	Flash memory	Memoria flash	Flash memory	Memoria flash	ok
+Memory	Volatile memory	Memoria volatile	Volatile memory	Memoria volatile	ok
+Memory	Non-volatile memory	Memoria non volatile	Non-volatile memory	Memoria non volatile	ok
+Memory	EEPROM	EEPROM	EEPROM	EEPROM	ok
+Memory	Management:	Gestione:			ok
+Memory	Stack	Stack	Stack-based memory allocation		ok
+Memory	Heap	Heap	Memory management	Gestione della memoria	ok
+Memory	Pointers	Puntatori	Pointer (computer programming)	Puntatore (programmazione)	ok
+Memory	Garbage collection	Garbage collection	Garbage collection (computer science)	Garbage collection	ok
+Memory	Virtual memory	Memoria virtuale	Virtual memory	Memoria virtuale	ok
+Memory	Working set	Working set	Working set		ok
+Memory	Thrashing	Thrashing	Thrashing (computer science)	Thrashing	ok
+Memory	Paging	Paginazione	Memory paging	Paginazione	ok
+Memory	Performance:	Prestazioni:			ok
+Memory	Latency	Latenza	Latency (engineering)	Latenza	ok
+Memory	Bandwidth	Banda	Memory bandwidth		ok
+Memory	Locality of reference	Località dei riferimenti	Locality of reference	Principio di località (informatica)	ok
+Memory	Cache replacement policies	Politiche di sostituzione	Cache replacement policies		ok
+Memory	Cache coherence	Coerenza della cache	Cache coherence	Coerenza della cache	ok
+Memory	DDR SDRAM	DDR SDRAM	DDR SDRAM	DDR SDRAM	ok
+Memory	High Bandwidth Memory	HBM	High Bandwidth Memory	High Bandwidth Memory	ok
+Memory	Problems:	Problemi:			ok
+Memory	Memory leak	Perdita di memoria	Memory leak	Memory leak	ok
+Memory	Buffer overflow	Buffer overflow	Buffer overflow	Buffer overflow	ok
+Memory	Fragmentation	Frammentazione	Fragmentation (computing)	Frammentazione (informatica)	ok
+Memory	Segmentation fault	Errore di segmentazione	Segmentation fault	Errore di segmentazione	ok
+Memory	Dangling pointer	Puntatore pendente	Dangling pointer	Dangling pointer	ok
+Graphics processing unit	Parts:	Parti:			ok
+Graphics processing unit	Graphics cores	Core grafici	Unified shader model	Unified shader model	ok
+Graphics processing unit	Video memory	Memoria video	Video random-access memory		ok
+Graphics processing unit	Shader units	Unità di shading	Unified shader model	Unified shader model	ok
+Graphics processing unit	Tensor units	Unità tensoriali	Tensor Processing Unit	Tensor Processing Unit	ok
+Graphics processing unit	Graphics:	Grafica:			ok
+Graphics processing unit	Graphics pipeline	Pipeline grafica	Graphics pipeline	Pipeline grafica	ok
+Graphics processing unit	Rasterization	Rasterizzazione	Rasterisation	Rasterizzazione	ok
+Graphics processing unit	Shader	Shader	Shader	Shader	ok
+Graphics processing unit	Ray tracing	Ray tracing	Ray tracing (graphics)	Ray tracing	ok
+Graphics processing unit	Computing:	Calcolo:			ok
+Graphics processing unit	Data parallelism	Parallelismo dei dati	Data parallelism		ok
+Graphics processing unit	CUDA	CUDA	CUDA	CUDA	ok
+Graphics processing unit	Matrix multiplication	Moltiplicazione di matrici	Matrix multiplication	Moltiplicazione di matrici	ok
+Graphics processing unit	Neural network training	Addestramento di reti neurali	Deep learning	Apprendimento profondo	ok
+Graphics processing unit	GPGPU	Calcolo generico su GPU	General-purpose computing on graphics processing units	GPGPU	ok
+Graphics processing unit	OpenCL	OpenCL	OpenCL	OpenCL	ok
+Graphics processing unit	Uses:	Usi:			ok
+Graphics processing unit	Video games	Videogiochi	Video game	Videogioco	ok
+Graphics processing unit	Artificial intelligence	Intelligenza artificiale	Artificial intelligence	Intelligenza artificiale	ok
+Graphics processing unit	Simulations	Simulazioni	Computer simulation		ok
+Graphics processing unit	Cryptocurrencies	Criptovalute	Cryptocurrency	Criptovaluta	ok
+Quantum computers	Basics:	Basi:			ok
+Quantum computers	Qubit	Qubit	Qubit	Qubit	ok
+Quantum computers	Superposition	Sovrapposizione	Quantum superposition	Principio di sovrapposizione (meccanica quantistica)	ok
+Quantum computers	Entanglement	Entanglement	Quantum entanglement	Entanglement quantistico	ok
+Quantum computers	Measurement	Misura	Measurement in quantum mechanics		ok
+Quantum computers	Bloch sphere	Sfera di Bloch	Bloch sphere	Sfera di Bloch	ok
+Quantum computers	No-cloning theorem	Teorema di no-cloning	No-cloning theorem	Teorema di no-cloning quantistico	ok
+Quantum computers	Computation:	Calcolo:			ok
+Quantum computers	Quantum gates	Porte quantistiche	Quantum logic gate	Porta quantistica	ok
+Quantum computers	Quantum circuit	Circuito quantistico	Quantum circuit		ok
+Quantum computers	Interference	Interferenza	Wave interference	Interferenza (fisica)	ok
+Quantum computers	Decoherence	Decoerenza	Quantum decoherence	Decoerenza quantistica	ok
+Quantum computers	Algorithms:	Algoritmi:			ok
+Quantum computers	Shor's algorithm	Algoritmo di Shor	Shor's algorithm	Algoritmo di fattorizzazione di Shor	ok
+Quantum computers	Grover's algorithm	Algoritmo di Grover	Grover's algorithm	Algoritmo di ricerca di Grover	ok
+Quantum computers	Deutsch–Jozsa algorithm	Algoritmo di Deutsch-Jozsa	Deutsch–Jozsa algorithm	Algoritmo di Deutsch-Jozsa	ok
+Quantum computers	Quantum simulation	Simulazione quantistica	Quantum simulator		ok
+Quantum computers	Quantum Fourier transform	Trasformata di Fourier quantistica	Quantum Fourier transform	Trasformata di Fourier quantistica	ok
+Quantum computers	Building them:	Realizzarli:			ok
+Quantum computers	Superconducting qubits	Qubit superconduttori	Superconducting quantum computing		ok
+Quantum computers	Trapped ions	Ioni intrappolati	Trapped-ion quantum computer		ok
+Quantum computers	Photons	Fotoni	Linear optical quantum computing		ok
+Quantum computers	Quantum error correction	Correzione d'errore quantistica	Quantum error correction		ok
+Quantum computers	Neutral atoms	Atomi neutri	Neutral atom quantum computer		ok
+Quantum computers	Topological quantum computer	Computer quantistico topologico	Topological quantum computer		ok
+Quantum computers	Quantum annealing	Ricottura quantistica	Quantum annealing	Ricottura quantistica	ok
+Quantum computers	Prospects:	Prospettive:			ok
+Quantum computers	Quantum advantage	Vantaggio quantistico	Quantum supremacy		ok
+Quantum computers	Post-quantum cryptography	Crittografia post-quantistica	Post-quantum cryptography		ok
+Quantum computers	Quantum teleportation	Teletrasporto quantistico	Quantum teleportation	Teletrasporto quantistico	ok
+Quantum computers	Other computing models:	Altri modelli di calcolo:			ok
+Quantum computers	Optical computing	Computer ottico	Optical computing	Computer ottico	ok
+Quantum computers	DNA computing	Calcolo a DNA	DNA computing	Computer a DNA	ok
+Quantum computers	Neuromorphic computing	Calcolo neuromorfico	Neuromorphic computing		ok
+Quantum computers	Reversible computing	Calcolo reversibile	Reversible computing	Computazione reversibile	ok
+Storage media	Paper:	Carta:			ok
+Storage media	Punched card	Scheda perforata	Punched card	Scheda perforata	ok
+Storage media	Punched tape	Nastro perforato	Punched tape	Nastro perforato	ok
+Storage media	Barcode	Codice a barre	Barcode	Codice a barre	ok
+Storage media	Magnetic:	Magnetici:			ok
+Storage media	Magnetic tape	Nastro magnetico	Magnetic tape	Nastro magnetico	ok
+Storage media	Hard disk drive	Disco rigido	Hard disk drive	Disco rigido	ok
+Storage media	Floppy disk	Floppy disk	Floppy disk	Floppy disk	ok
+Storage media	Drum memory	Tamburo magnetico	Drum memory	Memoria a tamburo	ok
+Storage media	Magnetic-core memory	Memoria a nucleo magnetico	Magnetic-core memory	Memoria a nucleo magnetico	ok
+Storage media	Optical:	Ottici:			ok
+Storage media	CD	CD	Compact disc	Compact disc	ok
+Storage media	DVD	DVD	DVD	DVD	ok
+Storage media	Blu-ray	Blu-ray	Blu-ray	Blu-ray Disc	ok
+Storage media	LaserDisc	LaserDisc	LaserDisc	LaserDisc	ok
+Storage media	Solid state:	Allo stato solido:			ok
+Storage media	SSD	SSD	Solid-state drive	Unità di memoria a stato solido	ok
+Storage media	USB stick	Chiave USB	USB flash drive	Chiave USB	ok
+Storage media	Memory card	Scheda di memoria	Memory card	Scheda di memoria	ok
+Storage media	CompactFlash	CompactFlash	CompactFlash	CompactFlash	ok
+Storage media	SD card	Scheda SD	SD card	Secure Digital	ok
+Storage media	MultiMediaCard	MultiMediaCard	MultiMediaCard	MultiMediaCard	ok
+Storage media	Universal Flash Storage	Universal Flash Storage	Universal Flash Storage	Universal Flash Storage	ok
+Storage media	Organizing:	Organizzare:			ok
+Storage media	Partitions	Partizioni	Disk partitioning		ok
+Storage media	RAID	RAID	RAID	RAID	ok
+Storage media	Backup	Backup	Backup	Backup	ok
+Storage media	Network storage	Archiviazione in rete	Network-attached storage	Network Attached Storage	ok
+Storage media	Cloud storage	Archiviazione nel cloud	Cloud storage	Cloud storage	ok
+Storage media	Storage area network	Storage area network	Storage area network	Storage Area Network	ok
+Storage media	Data deduplication	Deduplicazione	Data deduplication		ok
+Storage media	Experimental technologies:	Tecnologie sperimentali:			ok
+Storage media	DNA data storage	Archiviazione su DNA	DNA digital data storage		ok
+Storage media	Holographic data storage	Memoria olografica	Holographic data storage	Memoria olografica	ok
+Storage media	5D optical storage	Memoria ottica 5D	5D optical data storage		ok
+Peripherals	Input:	Ingresso:			ok
+Peripherals	Keyboard	Tastiera	Computer keyboard	Tastiera (informatica)	ok
+Peripherals	Mouse	Mouse	Computer mouse	Mouse	ok
+Peripherals	Touchscreen	Touch screen	Touchscreen	Touch screen	ok
+Peripherals	Scanner	Scanner	Image scanner	Scanner (informatica)	ok
+Peripherals	Microphone	Microfono	Microphone	Microfono	ok
+Peripherals	Webcam	Webcam	Webcam	Webcam	ok
+Peripherals	Pointing device	Dispositivo di puntamento	Pointing device	Dispositivo di puntamento	ok
+Peripherals	Graphics tablet	Tavoletta grafica	Graphics tablet	Tavoletta grafica	ok
+Peripherals	Output:	Uscita:			ok
+Peripherals	Monitor	Monitor	Computer monitor	Monitor (computer)	ok
+Peripherals	Printer	Stampante	Printer (computing)	Stampante	ok
+Peripherals	Speakers	Altoparlanti	Computer speakers		ok
+Peripherals	Projector	Proiettore	Video projector	Videoproiettore	ok
+Peripherals	Plotter	Plotter	Plotter	Plotter	ok
+Peripherals	Electronic paper	Carta elettronica	Electronic paper	Carta elettronica	ok
+Peripherals	Braille display	Display braille	Refreshable braille display	Schermo braille	ok
+Peripherals	Connections:	Collegamenti:			ok
+Peripherals	USB	USB	USB	USB	ok
+Peripherals	Bluetooth	Bluetooth	Bluetooth	Bluetooth	ok
+Peripherals	HDMI	HDMI	HDMI	High-Definition Multimedia Interface	ok
+Peripherals	Device driver	Driver	Device driver	Driver	ok
+Peripherals	Printing:	Stampare:			ok
+Peripherals	Laser printer	Stampante laser	Laser printing	Stampa laser	ok
+Peripherals	Inkjet printer	Stampante a getto d'inchiostro	Inkjet printing	Getto di inchiostro	ok
+Peripherals	3D printer	Stampante 3D	3D printing	Stampa 3D	ok
+Peripherals	Dot matrix printing	Stampante ad aghi	Dot matrix printing		ok
+Peripherals	Thermal printing	Stampa termica	Thermal printing		ok
+Peripherals	Photocopier	Fotocopiatrice	Photocopier	Fotocopiatrice	ok
+Peripherals	Computers:	Computer:			ok
+Peripherals	Personal computer	Personal computer	Personal computer	Personal computer	ok
+Peripherals	Laptop	Computer portatile	Laptop	Computer portatile	ok
+Peripherals	Smartphone	Smartphone	Smartphone	Smartphone	ok
+Peripherals	Tablet	Tablet	Tablet computer	Tablet	ok
+Peripherals	Desktop computer	Computer desktop	Desktop computer	Computer desktop	ok
+Peripherals	Gaming computer	Computer da gioco	Gaming computer	Configurazione da gaming	ok
+Peripherals	Mobile device	Dispositivo mobile	Mobile device	Dispositivo mobile	ok
+Peripherals	Chromebook	Chromebook	Chromebook	Google Chromebook	ok
+Peripherals	Wearable devices:	Dispositivi indossabili:			ok
+Peripherals	Wearable computer	Computer indossabile	Wearable computer		ok
+Peripherals	Smartwatch	Smartwatch	Smartwatch	Smartwatch	ok
+Peripherals	Smartglasses	Occhiali intelligenti	Smartglasses		ok
+Operating system	Parts:	Parti:			ok
+Operating system	Kernel	Kernel	Kernel (operating system)	Kernel	ok
+Operating system	Shell	Shell	Shell (computing)	Shell (informatica)	ok
+Operating system	Device driver	Driver	Device driver	Driver	ok
+Operating system	Graphical user interface	Interfaccia grafica	Graphical user interface	Interfaccia grafica	ok
+Operating system	System software	Software di sistema	System software		ok
+Operating system	X Window System	X Window System	X Window System	X Window System	ok
+Operating system	System time	Ora di sistema	System time		ok
+Operating system	Bootloader	Bootloader	Bootloader	Boot loader	ok
+Operating system	Tasks:	Compiti:			ok
+Operating system	Process management	Gestione dei processi	Process management (computing)		ok
+Operating system	Memory management	Gestione della memoria	Memory management	Gestione della memoria	ok
+Operating system	File management	Gestione dei file	File system	File system	ok
+Operating system	Permissions	Permessi	File-system permissions		ok
+Operating system	Interrupts	Interruzioni	Interrupt	Interrupt	ok
+Operating system	Processes:	Processi:			ok
+Operating system	Scheduling	Scheduling	Scheduling (computing)		ok
+Operating system	Computer multitasking	Multitasking	Computer multitasking	Multitasking	ok
+Operating system	System calls	Chiamate di sistema	System call	Chiamata di sistema	ok
+Operating system	Threads	Thread	Thread (computing)	Thread (informatica)	ok
+Operating system	Time-sharing	Time-sharing	Time-sharing	Time-sharing	ok
+Operating system	Preemption	Prelazione	Preemption (computing)	Pre-rilascio	ok
+Operating system	Context switch	Cambio di contesto	Context switch	Commutazione di contesto	ok
+Operating system	Inter-process communication	Comunicazione tra processi	Inter-process communication	Comunicazione tra processi	ok
+Operating system	Families:	Famiglie:			ok
+Operating system	Unix	Unix	Unix	Unix	ok
+Operating system	Linux	Linux	Linux	Linux	ok
+Operating system	Windows	Windows	Microsoft Windows	Microsoft Windows	ok
+Operating system	MacOS	macOS	MacOS	MacOS	ok
+Operating system	MS-DOS	MS-DOS	MS-DOS	MS-DOS	ok
+Operating system	Classic Mac OS	Mac OS Classic	Classic Mac OS	Mac OS Classic	ok
+Operating system	ChromeOS	ChromeOS	ChromeOS	Chrome OS	ok
+Operating system	Real-time operating system	Sistema operativo in tempo reale	Real-time operating system	Sistema operativo real-time	ok
+Operating system	Unix and free software:	Unix e software libero:			ok
+Operating system	Free software	Software libero	Free software	Software libero	ok
+Operating system	Open source	Open source	Open source	Open source	ok
+Operating system	Unix-like systems	Sistemi Unix-like	Unix-like	Unix-like	ok
+Operating system	POSIX	POSIX	POSIX	POSIX	ok
+Operating system	GNU Project	Progetto GNU	GNU Project	Progetto GNU	ok
+Operating system	Debian	Debian	Debian	Debian	ok
+Operating system	BSD	BSD	Berkeley Software Distribution	Berkeley Software Distribution	ok
+Operating system	Linux distributions	Distribuzioni Linux	Linux distribution	Distribuzione Linux	ok
+Operating system	Mobile devices:	Dispositivi mobili:			ok
+Operating system	Android	Android	Android (operating system)	Android	ok
+Operating system	IOS	iOS	IOS	IOS	ok
+Operating system	Mobile operating system	Sistema operativo mobile	Mobile operating system	Sistema operativo per dispositivi mobili	ok
+Operating system	Symbian	Symbian	Symbian	Symbian OS	ok
+Operating system	HarmonyOS	HarmonyOS	HarmonyOS	HarmonyOS	ok
+Operating system	DOS and Windows:	DOS e Windows:			ok
+Operating system	DOS	DOS	DOS	DOS	ok
+Operating system	Windows 3.1	Windows 3.1	Windows 3.1		ok
+Operating system	Windows 9x	Windows 9x	Windows 9x	Windows 9x	ok
+Operating system	Windows NT	Windows NT	Windows NT	Windows NT	ok
+Operating system	Windows XP	Windows XP	Windows XP	Windows XP	ok
+Operating system	Windows 7	Windows 7	Windows 7	Windows 7	ok
+Operating system	Windows 10	Windows 10	Windows 10	Windows 10	ok
+Operating system	Windows 11	Windows 11	Windows 11	Windows 11	ok
+File system	Basics:	Basi:			ok
+File system	File	File	Computer file	File	ok
+File system	Folder	Cartella	Directory (computing)	Directory	ok
+File system	Path	Percorso	Path (computing)	Percorso	ok
+File system	Metadata	Metadati	Metadata	Metadato	ok
+File system	Permissions	Permessi	File-system permissions		ok
+File system	Structure:	Struttura:			ok
+File system	Blocks	Blocchi	Block (data storage)	Blocchi	ok
+File system	Inode	Inode	Inode	Inode	ok
+File system	Allocation table	Tabella di allocazione	File Allocation Table	File Allocation Table	ok
+File system	Partition	Partizione	Disk partitioning		ok
+File system	Journaling file system	Journaling	Journaling file system	Journaling	ok
+File system	Copy-on-write	Copia su scrittura	Copy-on-write	Copy-on-write	ok
+File system	Examples:	Esempi:			ok
+File system	FAT	FAT	File Allocation Table	File Allocation Table	ok
+File system	NTFS	NTFS	NTFS	NTFS	ok
+File system	Ext4	ext4	Ext4	Ext4	ok
+File system	APFS	APFS	Apple File System	Apple File System	ok
+File system	ZFS	ZFS	ZFS	ZFS (file system)	ok
+File system	HFS+	HFS+	HFS Plus	HFS Plus	ok
+File system	ISO 9660	ISO 9660	ISO 9660	ISO 9660	ok
+File system	UDF	UDF	Universal Disk Format	Universal Disk Format	ok
+File system	Operations:	Operazioni:			ok
+File system	Read and write	Lettura e scrittura	Input/output	Input/output	ok
+File system	Links	Collegamenti	Symbolic link	Collegamento simbolico	ok
+File system	Mounting	Montaggio	Mount (computing)	Montare	ok
+File system	Fragmentation	Frammentazione	File system fragmentation		ok
+File system	Defragmentation	Deframmentazione	Defragmentation	Deframmentazione	ok
+File system	Data recovery	Recupero dei dati	Data recovery	Recupero dati	ok
+Application software	Office:	Ufficio:			ok
+Application software	Word processor	Videoscrittura	Word processor	Videoscrittura	ok
+Application software	Spreadsheet	Foglio elettronico	Spreadsheet	Foglio elettronico	ok
+Application software	Presentations	Presentazioni	Presentation program	Elaboratore di presentazioni	ok
+Application software	Calendar	Calendario	Digital calendar		ok
+Application software	Microsoft Office	Microsoft Office	Microsoft Office	Microsoft Office	ok
+Application software	Microsoft Word	Microsoft Word	Microsoft Word	Microsoft Word	ok
+Application software	Microsoft Excel	Microsoft Excel	Microsoft Excel	Microsoft Excel	ok
+Application software	LibreOffice	LibreOffice	LibreOffice	LibreOffice	ok
+Application software	Creating:	Creare:			ok
+Application software	Photo editing	Fotoritocco	Image editing	Elaborazione di immagini	ok
+Application software	Video editing	Montaggio video	Video editing	Montaggio video	ok
+Application software	Page layout	Impaginazione	Page layout	Impaginazione	ok
+Application software	CAD	CAD	Computer-aided design	Computer-aided design	ok
+Application software	Adobe Creative Suite	Adobe Creative Suite	Adobe Creative Suite	Adobe Creative Suite	ok
+Application software	Adobe Acrobat	Adobe Acrobat	Adobe Acrobat	Adobe Acrobat	ok
+Application software	3D modeling software	Software di modellazione 3D	3D computer graphics software		ok
+Application software	Communicating:	Comunicare:			ok
+Application software	Web browser	Browser	Web browser	Browser	ok
+Application software	Email client	Client di posta	Email client	Client di posta elettronica	ok
+Application software	Messaging	Messaggistica	Instant messaging	Messaggistica istantanea	ok
+Application software	Video calls	Videochiamata	Videotelephony	Videotelefonia	ok
+Application software	Webmail	Webmail	Webmail	Webmail	ok
+Application software	Gmail	Gmail	Gmail	Gmail	ok
+Application software	Microsoft Outlook	Microsoft Outlook	Microsoft Outlook	Microsoft Outlook	ok
+Application software	Business:	Aziende:			ok
+Application software	ERP software	Gestionale	Enterprise resource planning	Enterprise resource planning	ok
+Application software	CRM	CRM	Customer relationship management	Customer relationship management	ok
+Application software	Accounting	Contabilità	Accounting software		ok
+Application software	E-commerce	Commercio elettronico	E-commerce	Commercio elettronico	ok
+Application software	Information system	Sistema informativo	Information system		ok
+Application software	Information technology	Tecnologia dell'informazione	Information technology	Tecnologia dell'informazione	ok
+Application software	Distributing:	Distribuire:			ok
+Application software	App store	App store	App store	App store (informatica)	ok
+Application software	Software licenses	Licenze software	Software license	Licenza (informatica)	ok
+Application software	Updates	Aggiornamenti	Patch (computing)	Patch	ok
+Application software	Free software	Software libero	Free software	Software libero	ok
+Application software	Mobile app	App mobile	Mobile app	Applicazione mobile	ok
+Application software	Plug-in	Plugin	Plug-in (computing)	Plugin (informatica)	ok
+Application software	Free Software Foundation	Free Software Foundation	Free Software Foundation	Free Software Foundation	ok
+Application software	Multimedia:	Multimedia:			ok
+Application software	Media player software	Lettore multimediale	Media player software	Lettore multimediale	ok
+Application software	VLC media player	VLC media player	VLC media player	VLC media player	ok
+Application software	Windows Media Player	Windows Media Player	Windows Media Player	Windows Media Player	ok
+Application software	iTunes	iTunes	ITunes	ITunes	ok
+Application software	GarageBand	GarageBand	GarageBand	GarageBand	ok
+Application software	Adobe Flash	Adobe Flash	Adobe Flash	Adobe Flash	ok
+Application software	Programming interfaces:	Interfacce di programmazione:			ok
+Application software	Interface	Interfaccia	Interface (computing)	Interfaccia (informatica)	ok
+Application software	Windows API	Windows API	Windows API	Windows API	ok
+Application software	Cocoa	Cocoa	Cocoa (API)	Cocoa (software)	ok
+Application software	Carbon	Carbon	Carbon (API)	Carbon (API)	ok
+Application software	Software development kit	Kit di sviluppo software	Software development kit	Software development kit	ok
+Application software	Qt	Qt	Qt (software)	Qt (toolkit)	ok
+Concurrency	Units:	Unità:			ok
+Concurrency	Process	Processo	Process (computing)	Processo (informatica)	ok
+Concurrency	Thread	Thread	Thread (computing)	Thread (informatica)	ok
+Concurrency	Coroutine	Coroutine	Coroutine		ok
+Concurrency	Actor	Attore	Actor model		ok
+Concurrency	Synchronizing:	Sincronizzare:			ok
+Concurrency	Mutual exclusion	Mutex	Mutual exclusion	Mutex	ok
+Concurrency	Semaphore	Semaforo	Semaphore (programming)	Semaforo (informatica)	ok
+Concurrency	Monitor	Monitor	Monitor (synchronization)	Monitor (sincronizzazione)	ok
+Concurrency	Atomic operations	Operazioni atomiche	Linearizability		ok
+Concurrency	Problems:	Problemi:			ok
+Concurrency	Race condition	Corsa critica	Race condition	Race condition	ok
+Concurrency	Deadlock	Stallo	Deadlock (computer science)	Stallo (informatica)	ok
+Concurrency	Starvation	Attesa indefinita	Resource starvation	Starvation	ok
+Concurrency	Dining philosophers	Cinque filosofi a cena	Dining philosophers problem	Problema dei filosofi a cena	ok
+Concurrency	Priority inversion	Inversione di priorità	Priority inversion	Inversione di priorità	ok
+Concurrency	Models:	Modelli:			ok
+Concurrency	Shared memory	Memoria condivisa	Shared memory	Memoria condivisa	ok
+Concurrency	Message passing	Scambio di messaggi	Message passing	Comunicazione a scambio di messaggi	ok
+Concurrency	Asynchronous programming	Programmazione asincrona	Asynchrony (computer programming)		ok
+Concurrency	Event loop	Ciclo degli eventi	Event loop		ok
+Concurrency	Transactional memory	Memoria transazionale	Software transactional memory		ok
+Concurrency	Lock-free algorithms	Algoritmi senza blocchi	Non-blocking algorithm		ok
+Concurrency	Futures and promises	Futures e promesse	Futures and promises	Future (informatica)	ok
+Concurrency	Parallelism:	Parallelismo:			ok
+Concurrency	Amdahl's law	Legge di Amdahl	Amdahl's law	Legge di Amdahl	ok
+Concurrency	Gustafson's law	Legge di Gustafson	Gustafson's law		ok
+Concurrency	OpenMP	OpenMP	OpenMP	OpenMP	ok
+Concurrency	Message Passing Interface	Message Passing Interface	Message Passing Interface	Message Passing Interface	ok
+Virtualization	Virtual machines:	Macchine virtuali:			ok
+Virtualization	Hypervisor	Hypervisor	Hypervisor	Hypervisor	ok
+Virtualization	Guest system	Sistema ospite	Virtual machine	Macchina virtuale	ok
+Virtualization	Snapshot	Istantanea	Snapshot (computer storage)	Snapshot	ok
+Virtualization	Live migration	Migrazione a caldo	Live migration		ok
+Virtualization	VirtualBox	VirtualBox	VirtualBox	VirtualBox	ok
+Virtualization	VMware	VMware	VMware	VMware Inc.	ok
+Virtualization	KVM	KVM	Kernel-based Virtual Machine	Kernel-based Virtual Machine	ok
+Virtualization	Containers:	Container:			ok
+Virtualization	Image	Immagine	System image		ok
+Virtualization	Docker	Docker	Docker (software)	Docker	ok
+Virtualization	Kubernetes	Kubernetes	Kubernetes	Kubernetes	ok
+Virtualization	Isolation	Isolamento	OS-level virtualization	Virtualizzazione a livello di sistema operativo	ok
+Virtualization	Other types:	Altri tipi:			ok
+Virtualization	Emulator	Emulatore	Emulator	Emulatore	ok
+Virtualization	Virtual desktop	Desktop virtuale	Virtual desktop	Desktop virtuale	ok
+Virtualization	Virtual network	Rete virtuale	Network virtualization	Virtualizzazione di rete	ok
+Virtualization	Java virtual machine	Macchina virtuale Java	Java virtual machine	Macchina virtuale Java	ok
+Virtualization	Benefits:	Vantaggi:			ok
+Virtualization	Server consolidation	Consolidamento dei server	Consolidation ratio		ok
+Virtualization	Reproducibility	Riproducibilità	Reproducibility	Riproducibilità	ok
+Virtualization	Scalability	Scalabilità	Scalability	Scalabilità	ok
+Distributed systems	Problems:	Problemi:			ok
+Distributed systems	Partial failures	Guasti parziali	Fault tolerance	Tolleranza ai guasti	ok
+Distributed systems	Latency	Latenza	Latency (engineering)	Latenza	ok
+Distributed systems	Event ordering	Ordine degli eventi	Happened-before		ok
+Distributed systems	Byzantine generals problem	Problema dei generali bizantini	Byzantine fault	Problema dei generali bizantini	ok
+Distributed systems	Consensus:	Consenso:			ok
+Distributed systems	Paxos	Paxos	Paxos (computer science)		ok
+Distributed systems	Raft	Raft	Raft (algorithm)	Raft	ok
+Distributed systems	Leader election	Elezione del leader	Leader election	Algoritmo di elezione	ok
+Distributed systems	Blockchain	Blockchain	Blockchain	Blockchain	ok
+Distributed systems	Data:	Dati:			ok
+Distributed systems	Replication	Replicazione	Replication (computing)		ok
+Distributed systems	Partitioning	Partizionamento	Partition (database)		ok
+Distributed systems	Eventual consistency	Coerenza finale	Eventual consistency		ok
+Distributed systems	CAP theorem	Teorema CAP	CAP theorem	Teorema CAP	ok
+Distributed systems	Conflict-free replicated data types	Strutture replicate senza conflitti	Conflict-free replicated data type		ok
+Distributed systems	Linearizability	Linearizzabilità	Linearizability		ok
+Distributed systems	Gossip protocol	Protocollo gossip	Gossip protocol		ok
+Distributed systems	Architectures:	Architetture:			ok
+Distributed systems	Client-server	Client-server	Client–server model	Sistema client/server	ok
+Distributed systems	Peer-to-peer	Peer-to-peer	Peer-to-peer	Peer-to-peer	ok
+Distributed systems	Microservices	Microservizi	Microservices		ok
+Distributed systems	Message queues	Code di messaggi	Message queue		ok
+Distributed systems	Service-oriented architecture	Architettura orientata ai servizi	Service-oriented architecture	Service-oriented architecture	ok
+Distributed systems	Event-driven architecture	Architettura a eventi	Event-driven architecture		ok
+Distributed systems	Remote procedure call	Chiamata di procedura remota	Remote procedure call	Chiamata di procedura remota	ok
+Distributed systems	Time:	Tempo:			ok
+Distributed systems	Logical clocks	Orologi logici	Logical clock		ok
+Distributed systems	Vector clocks	Orologi vettoriali	Vector clock		ok
+Distributed systems	Synchronization	Sincronizzazione	Clock synchronization		ok
+Distributed systems	Distributed computing:	Calcolo distribuito:			ok
+Distributed systems	Computer cluster	Computer cluster	Computer cluster	Computer cluster	ok
+Distributed systems	Grid computing	Grid computing	Grid computing	Grid computing	ok
+Distributed systems	BOINC	BOINC	Berkeley Open Infrastructure for Network Computing	Berkeley Open Infrastructure for Network Computing	ok
+Distributed systems	Volunteer computing	Calcolo volontario	Volunteer computing	Volunteer computing	ok
+Distributed systems	High-performance computing	Calcolo ad alte prestazioni	High-performance computing	High performance computing	ok
+Distributed systems	Fault tolerance:	Tolleranza ai guasti:			ok
+Distributed systems	Application checkpointing	Checkpointing	Application checkpointing		ok
+Distributed systems	Fault tolerance	Tolleranza ai guasti	Fault tolerance	Tolleranza ai guasti	ok
+Distributed systems	Failover	Failover	Failover	Failover	ok
+Distributed systems	Two-phase commit	Commit a due fasi	Two-phase commit protocol	Protocollo di aggiornamento a due fasi	ok
+Distributed systems	Quorum	Quorum	Quorum (distributed computing)		ok
+Cloud computing	Models:	Modelli:			ok
+Cloud computing	Infrastructure as a service	Infrastruttura come servizio	Infrastructure as a service	Infrastructure as a service	ok
+Cloud computing	Platform as a service	Piattaforma come servizio	Platform as a service	Platform as a service	ok
+Cloud computing	Software as a service	Software come servizio	Software as a service	Software as a service	ok
+Cloud computing	Serverless functions	Funzioni serverless	Serverless computing	Serverless	ok
+Cloud computing	Types:	Tipi:			ok
+Cloud computing	Public cloud	Cloud pubblico	Cloud computing	Cloud computing	ok
+Cloud computing	Private cloud	Cloud privato	Cloud computing	Cloud computing	ok
+Cloud computing	Hybrid cloud	Cloud ibrido	Cloud computing	Cloud computing	ok
+Cloud computing	Edge computing	Edge computing	Edge computing	Edge computing	ok
+Cloud computing	Multicloud	Multicloud	Multicloud		ok
+Cloud computing	Infrastructure:	Infrastruttura:			ok
+Cloud computing	Data center	Centro dati	Data center	Centro elaborazione dati	ok
+Cloud computing	Load balancing	Bilanciamento del carico	Load balancing (computing)	Bilanciamento del carico	ok
+Cloud computing	Object storage	Archiviazione a oggetti	Object storage	Object storage	ok
+Cloud computing	Content delivery network	Rete di distribuzione dei contenuti	Content delivery network	Rete di distribuzione dei contenuti	ok
+Cloud computing	Management:	Gestione:			ok
+Cloud computing	Autoscaling	Scalabilità automatica	Autoscaling		ok
+Cloud computing	Pay-as-you-go	Pagamento a consumo	Utility computing		ok
+Cloud computing	Infrastructure as code	Infrastruttura come codice	Infrastructure as code	Infrastructure as Code	ok
+Cloud computing	Monitoring	Monitoraggio	Website monitoring		ok
+Cloud computing	Multitenancy	Condivisione tra clienti	Multitenancy	Multi-tenant	ok
+Cloud computing	Service-level agreement	Accordo sul livello di servizio	Service-level agreement	Service level agreement	ok
+Cloud computing	Providers:	Fornitori:			ok
+Cloud computing	Amazon Web Services	Amazon Web Services	Amazon Web Services	Amazon Web Services	ok
+Cloud computing	Google Cloud Platform	Google Cloud Platform	Google Cloud Platform	Google Cloud Platform	ok
+Cloud computing	Microsoft Azure	Microsoft Azure	Microsoft Azure	Microsoft Azure	ok
+Cloud computing	Alibaba Cloud	Alibaba Cloud	Alibaba Cloud		ok
+Programming languages	Levels:	Livelli:			ok
+Programming languages	Machine code	Linguaggio macchina	Machine code	Linguaggio macchina	ok
+Programming languages	Assembly	Assembly	Assembly language	Linguaggio assembly	ok
+Programming languages	High-level languages	Linguaggi ad alto livello	High-level programming language	Linguaggio di programmazione ad alto livello	ok
+Programming languages	Low-level programming language	Linguaggi a basso livello	Low-level programming language	Linguaggio di programmazione a basso livello	ok
+Programming languages	Paradigms:	Paradigmi:			ok
+Programming languages	Imperative	Imperativo	Imperative programming	Programmazione imperativa	ok
+Programming languages	Object-oriented	A oggetti	Object-oriented programming	Programmazione orientata agli oggetti	ok
+Programming languages	Functional	Funzionale	Functional programming	Programmazione funzionale	ok
+Programming languages	Logic	Logico	Logic programming	Programmazione logica	ok
+Programming languages	Declarative	Dichiarativo	Declarative programming	Programmazione dichiarativa	ok
+Programming languages	Structured programming	Programmazione strutturata	Structured programming	Programmazione strutturata	ok
+Programming languages	Constraint logic programming	Programmazione logica con vincoli	Constraint logic programming		ok
+Programming languages	Visual programming	Programmazione visuale	Visual programming language	Linguaggio di programmazione visuale	ok
+Programming languages	General-purpose:	Di uso generale:			ok
+Programming languages	C	C	C (programming language)	C (linguaggio di programmazione)	ok
+Programming languages	C++	C++	C++	C++	ok
+Programming languages	Java	Java	Java (programming language)	Java (linguaggio di programmazione)	ok
+Programming languages	Python	Python	Python (programming language)	Python	ok
+Programming languages	Rust	Rust	Rust (programming language)	Rust (linguaggio di programmazione)	ok
+Programming languages	Visual Basic	Visual Basic .NET	Visual Basic (.NET)	Visual Basic .NET	ok
+Programming languages	Go	Go	Go (programming language)	Go (linguaggio di programmazione)	ok
+Programming languages	Scripting:	Di scripting:			ok
+Programming languages	JavaScript	JavaScript	JavaScript	JavaScript	ok
+Programming languages	PHP	PHP	PHP	PHP	ok
+Programming languages	Ruby	Ruby	Ruby (programming language)	Ruby (linguaggio di programmazione)	ok
+Programming languages	Perl	Perl	Perl	Perl	ok
+Programming languages	Lua	Lua	Lua	Lua	ok
+Programming languages	Shell script	Script di shell	Shell script		ok
+Programming languages	TypeScript	TypeScript	TypeScript	TypeScript	ok
+Programming languages	Scripting language	Linguaggio di scripting	Scripting language	Linguaggio di scripting	ok
+Programming languages	Historical:	Storici:			ok
+Programming languages	Lisp	Lisp	Lisp (programming language)	Lisp	ok
+Programming languages	Fortran	Fortran	Fortran	Fortran	ok
+Programming languages	COBOL	COBOL	COBOL	COBOL	ok
+Programming languages	BASIC	BASIC	BASIC	BASIC	ok
+Programming languages	Pascal	Pascal	Pascal (programming language)	Pascal (linguaggio di programmazione)	ok
+Programming languages	Ada	Ada	Ada (programming language)	Ada (linguaggio di programmazione)	ok
+Programming languages	ALGOL	ALGOL	ALGOL	ALGOL	ok
+Programming languages	APL	APL	APL (programming language)	APL	ok
+Programming languages	Elements:	Elementi:			ok
+Programming languages	Variable	Variabile	Variable (high-level programming language)	Variabile (informatica)	ok
+Programming languages	Condition	Condizione	Conditional (computer programming)	Selezione (informatica)	ok
+Programming languages	Loop	Ciclo	Control flow	Struttura di controllo	ok
+Programming languages	Function	Funzione	Function (computer programming)		ok
+Programming languages	Data type	Tipo di dato	Data type	Tipo di dato	ok
+Programming languages	Parameter	Parametro	Parameter (computer programming)	Parametro (programmazione)	ok
+Programming languages	Operator	Operatore	Operator (computer programming)	Operatore (informatica)	ok
+Programming languages	Scope	Ambito di visibilità	Scope (computer programming)	Visibilità (programmazione)	ok
+Programming languages	Type systems:	Sistemi di tipi:			ok
+Programming languages	Static types	Tipi statici	Type system	Sistema dei tipi	ok
+Programming languages	Dynamic types	Tipi dinamici	Type system	Sistema dei tipi	ok
+Programming languages	Type inference	Inferenza dei tipi	Type inference		ok
+Programming languages	Generic types	Tipi generici	Generic programming	Programmazione generica	ok
+Programming languages	Type conversion	Conversione di tipo	Type conversion	Conversione di tipo	ok
+Programming languages	Algebraic data types	Tipi algebrici	Algebraic data type		ok
+Programming languages	Dependent types	Tipi dipendenti	Dependent type		ok
+Programming languages	Subtyping	Sottotipi	Subtyping	Sottotipo (informatica)	ok
+Compilers	Phases:	Fasi:			ok
+Compilers	Lexical analysis	Analisi lessicale	Lexical analysis	Analisi lessicale	ok
+Compilers	Parsing	Analisi sintattica	Parsing	Parsing	ok
+Compilers	Semantic analysis	Analisi semantica	Semantic analysis (compilers)		ok
+Compilers	Code generation	Generazione del codice	Code generation (compiler)		ok
+Compilers	Structures:	Strutture:			ok
+Compilers	Token	Token	Lexical analysis	Analisi lessicale	ok
+Compilers	Parse tree	Albero sintattico	Parse tree	Albero sintattico	ok
+Compilers	Intermediate representation	Rappresentazione intermedia	Intermediate representation	Rappresentazione intermedia	ok
+Compilers	Symbol table	Tabella dei simboli	Symbol table		ok
+Compilers	Control-flow graph	Grafo di flusso di controllo	Control-flow graph		ok
+Compilers	SSA form	Forma SSA	Static single-assignment form		ok
+Compilers	Optimizations:	Ottimizzazioni:			ok
+Compilers	Dead code elimination	Eliminazione del codice morto	Dead-code elimination		ok
+Compilers	Loop unrolling	Srotolamento dei cicli	Loop unrolling	Srotolamento del loop	ok
+Compilers	Register allocation	Allocazione dei registri	Register allocation		ok
+Compilers	Inlining	Inlining	Inline expansion		ok
+Compilers	Constant propagation	Propagazione delle costanti	Constant folding		ok
+Compilers	Automatic vectorization	Vettorizzazione automatica	Automatic vectorization		ok
+Compilers	Tools:	Strumenti:			ok
+Compilers	Interpreter	Interprete	Interpreter (computing)	Interprete (informatica)	ok
+Compilers	Just-in-time compilation	Compilazione al volo	Just-in-time compilation	Compilatore just-in-time	ok
+Compilers	Bytecode	Bytecode	Bytecode	Bytecode	ok
+Compilers	Linker	Linker	Linker (computing)	Linking	ok
+Compilers	LLVM	LLVM	LLVM	LLVM	ok
+Compilers	GCC	GCC	GNU Compiler Collection	GNU Compiler Collection	ok
+Compilers	Parser generator	Generatore di parser	Compiler-compiler	Generatore di parser	ok
+Compilers	Cross-compilation	Compilazione incrociata	Cross compiler	Cross-compilazione	ok
+Compilers	From source to executable:	Dal sorgente all'eseguibile:			ok
+Compilers	Computer program	Programma	Computer program	Programma (informatica)	ok
+Compilers	Source code	Codice sorgente	Source code	Codice sorgente	ok
+Compilers	Object code	Codice oggetto	Object code	Codice oggetto	ok
+Compilers	Executable	File eseguibile	Executable	File eseguibile	ok
+Compilers	Library	Libreria	Library (computing)	Libreria (software)	ok
+Compilers	Macro	Macro	Macro (computer science)	Macro (informatica)	ok
+Compilers	Calling convention	Convenzione di chiamata	Calling convention		ok
+Compilers	Language grammar:	Grammatica del linguaggio:			ok
+Compilers	Syntax	Sintassi	Syntax (programming languages)	Sintassi (informatica)	ok
+Compilers	Metasyntax	Metasintassi	Metasyntax		ok
+Compilers	Backus–Naur form	Forma Backus-Naur	Backus–Naur form	Forma Backus-Naur	ok
+Compilers	Delimiter	Delimitatore	Delimiter		ok
+Object-oriented programming	Basics:	Basi:			ok
+Object-oriented programming	Class	Classe	Class (programming)	Classe (informatica)	ok
+Object-oriented programming	Object	Oggetto	Object (computer science)	Oggetto (informatica)	ok
+Object-oriented programming	Attribute	Attributo	Property (programming)		ok
+Object-oriented programming	Method	Metodo	Method (computer programming)	Metodo (programmazione)	ok
+Object-oriented programming	Constructor	Costruttore	Constructor (object-oriented programming)	Costruttore (informatica)	ok
+Object-oriented programming	Principles:	Principi:			ok
+Object-oriented programming	Encapsulation	Incapsulamento	Encapsulation (computer programming)	Incapsulamento (informatica)	ok
+Object-oriented programming	Inheritance	Ereditarietà	Inheritance (object-oriented programming)	Ereditarietà (informatica)	ok
+Object-oriented programming	Polymorphism	Polimorfismo	Polymorphism (computer science)	Polimorfismo (informatica)	ok
+Object-oriented programming	Abstraction	Astrazione	Abstraction (computer science)	Astrazione (informatica)	ok
+Object-oriented programming	Operator overloading	Sovraccarico degli operatori	Operator overloading		ok
+Object-oriented programming	Dynamic dispatch	Associazione dinamica	Dynamic dispatch		ok
+Object-oriented programming	Design:	Progetto:			ok
+Object-oriented programming	Interfaces	Interfacce	Interface (object-oriented programming)		ok
+Object-oriented programming	Composition	Composizione	Object composition		ok
+Object-oriented programming	SOLID principles	Principi SOLID	SOLID	SOLID	ok
+Object-oriented programming	Design patterns	Design pattern	Software design pattern	Design pattern	ok
+Object-oriented programming	UML	UML	Unified Modeling Language	Unified Modeling Language	ok
+Object-oriented programming	Dependency injection	Iniezione delle dipendenze	Dependency injection	Dependency injection	ok
+Object-oriented programming	Languages:	Linguaggi:			ok
+Object-oriented programming	Simula	Simula	Simula	Simula	ok
+Object-oriented programming	Smalltalk	Smalltalk	Smalltalk	Smalltalk	ok
+Object-oriented programming	C++	C++	C++	C++	ok
+Object-oriented programming	Java	Java	Java (programming language)	Java (linguaggio di programmazione)	ok
+Object-oriented programming	C#	C#	C Sharp (programming language)	C sharp	ok
+Object-oriented programming	Objective-C	Objective-C	Objective-C	Objective-C	ok
+Object-oriented programming	Kotlin	Kotlin	Kotlin	Kotlin (linguaggio di programmazione)	ok
+Object-oriented programming	Swift	Swift	Swift (programming language)	Swift (linguaggio di programmazione)	ok
+Functional programming	Basics:	Basi:			ok
+Functional programming	Pure functions	Funzioni pure	Pure function		ok
+Functional programming	Immutability	Immutabilità	Immutable object		ok
+Functional programming	First-class functions	Funzioni di prima classe	First-class function		ok
+Functional programming	Recursion	Ricorsione	Recursion (computer science)	Algoritmo ricorsivo	ok
+Functional programming	Tools:	Strumenti:			ok
+Functional programming	Higher-order functions	Funzioni di ordine superiore	Higher-order function	Funzione di ordine superiore	ok
+Functional programming	Map filter and reduce	Map filter e reduce	Map (higher-order function)	Map (funzione)	ok
+Functional programming	Closures	Chiusure	Closure (computer programming)	Chiusura (informatica)	ok
+Functional programming	Currying	Currying	Currying	Applicazione parziale	ok
+Functional programming	Composition	Composizione	Function composition (computer science)		ok
+Functional programming	Ideas:	Idee:			ok
+Functional programming	Referential transparency	Trasparenza referenziale	Referential transparency	Trasparenza referenziale	ok
+Functional programming	Lazy evaluation	Valutazione pigra	Lazy evaluation	Valutazione lazy	ok
+Functional programming	Monads	Monadi	Monad (functional programming)	Monade (informatica)	ok
+Functional programming	Pattern matching	Pattern matching	Pattern matching	Pattern matching	ok
+Functional programming	Tail recursion	Ricorsione in coda	Tail call		ok
+Functional programming	Functional reactive programming	Programmazione reattiva funzionale	Functional reactive programming		ok
+Functional programming	Languages:	Linguaggi:			ok
+Functional programming	Lisp	Lisp	Lisp (programming language)	Lisp	ok
+Functional programming	ML	ML	ML (programming language)	ML (linguaggio di programmazione)	ok
+Functional programming	Haskell	Haskell	Haskell	Haskell (linguaggio di programmazione)	ok
+Functional programming	Erlang	Erlang	Erlang (programming language)	Erlang (linguaggio di programmazione)	ok
+Functional programming	Scala	Scala	Scala (programming language)	Scala (linguaggio di programmazione)	ok
+Functional programming	F#	F#	F Sharp (programming language)	F Sharp	ok
+Functional programming	Clojure	Clojure	Clojure	Clojure	ok
+Functional programming	OCaml	OCaml	OCaml	OCaml	ok
+Debugging	Errors:	Errori:			ok
+Debugging	Syntax error	Errore di sintassi	Syntax error	Errore di sintassi	ok
+Debugging	Runtime error	Errore in esecuzione	Runtime (program lifecycle phase)	Run-time	ok
+Debugging	Logic error	Errore logico	Logic error	Errore di semantica	ok
+Debugging	Regression	Regressione	Software regression		ok
+Debugging	Software bug	Bug	Software bug	Bug	ok
+Debugging	Tools:	Strumenti:			ok
+Debugging	Debugger	Debugger	Debugger	Debugger	ok
+Debugging	Breakpoint	Punto di interruzione	Breakpoint	Breakpoint	ok
+Debugging	Logging	Log	Logging (computing)	Log	ok
+Debugging	Stack trace	Traccia dello stack	Stack trace	Stack trace	ok
+Debugging	Profiler	Profilatore	Profiling (computer programming)		ok
+Debugging	Tracing	Tracciamento	Tracing (software)		ok
+Debugging	Core dump	Dump della memoria	Core dump	Dump	ok
+Debugging	Method:	Metodo:			ok
+Debugging	Reproducing the problem	Riprodurre il problema	Debugging	Debugging	ok
+Debugging	Bisection search	Ricerca per bisezione	Bisection (software engineering)		ok
+Debugging	Minimal case	Caso minimo	Minimal reproducible example		ok
+Debugging	Root cause	Causa originaria	Root-cause analysis		ok
+Debugging	Prevention:	Prevenire:			ok
+Debugging	Assertions	Asserzioni	Assertion (software development)	Asserzione (informatica)	ok
+Debugging	Automated tests	Test automatici	Test automation	Automazione del collaudo del software	ok
+Debugging	Static analysis	Analisi statica	Static program analysis		ok
+Debugging	Code review	Revisione del codice	Code review	Revisione del codice	ok
+Debugging	Exception handling	Gestione delle eccezioni	Exception handling	Gestione delle eccezioni	ok
+Debugging	Defensive programming	Programmazione difensiva	Defensive programming		ok
+Version control	Basics:	Basi:			ok
+Version control	Repository	Repository	Repository (version control)		ok
+Version control	Commit	Commit	Commit (version control)		ok
+Version control	History	Cronologia	Version control	Controllo versione	ok
+Version control	Differences	Differenze	Diff	Diff	ok
+Version control	Branches:	Rami:			ok
+Version control	Branch	Ramo	Branching (version control)		ok
+Version control	Merge	Fusione	Merge (version control)		ok
+Version control	Conflict	Conflitto	Edit conflict		ok
+Version control	Rebase	Rebase	Rebasing		ok
+Version control	Working together:	Lavorare insieme:			ok
+Version control	Pull request	Pull request	Distributed version control	Controllo versione distribuito	ok
+Version control	Code review	Revisione del codice	Code review	Revisione del codice	ok
+Version control	Fork	Fork	Fork (software development)	Fork (sviluppo software)	ok
+Version control	Tags	Etichette	Version control	Controllo versione	ok
+Version control	Tools:	Strumenti:			ok
+Version control	Git	Git	Git	Git (software)	ok
+Version control	Subversion	Subversion	Apache Subversion	Subversion	ok
+Version control	CVS	CVS	Concurrent Versions System	Concurrent Versions System	ok
+Version control	Mercurial	Mercurial	Mercurial	Mercurial	ok
+Version control	GitHub	GitHub	GitHub	GitHub	ok
+Version control	GitLab	GitLab	GitLab	GitLab	ok
+Software engineering	Phases:	Fasi:			ok
+Software engineering	Requirements analysis	Analisi dei requisiti	Requirements analysis	Analisi dei requisiti	ok
+Software engineering	Design	Progettazione	Software design	Progettazione (ingegneria del software)	ok
+Software engineering	Implementation	Implementazione	Computer programming	Programmazione (informatica)	ok
+Software engineering	Testing	Collaudo	Software testing	Collaudo del software	ok
+Software engineering	Maintenance	Manutenzione	Software maintenance	Manutenzione (sviluppo software)	ok
+Software engineering	Methods:	Metodi:			ok
+Software engineering	Waterfall model	Modello a cascata	Waterfall model	Modello a cascata	ok
+Software engineering	Agile methods	Metodi agili	Agile software development	Metodologia agile	ok
+Software engineering	Scrum	Scrum	Scrum (project management)	Scrum (informatica)	ok
+Software engineering	Kanban	Kanban	Kanban (development)		ok
+Software engineering	Extreme programming	Programmazione estrema	Extreme programming	Extreme programming	ok
+Software engineering	Lean software development	Sviluppo snello	Lean software development	Lean software development	ok
+Software engineering	Pair programming	Programmazione in coppia	Pair programming	Pair programming	ok
+Software engineering	Quality:	Qualità:			ok
+Software engineering	Unit tests	Test unitari	Unit testing	Unit testing	ok
+Software engineering	Integration tests	Test di integrazione	Integration testing		ok
+Software engineering	Code refactoring	Refactoring	Code refactoring	Refactoring	ok
+Software engineering	Technical debt	Debito tecnico	Technical debt	Debito tecnico	ok
+Software engineering	Documentation	Documentazione	Software documentation	Documentazione del software	ok
+Software engineering	Reusability	Riusabilità	Reusability	Riusabilità	ok
+Software engineering	Software portability	Portabilità	Software portability		ok
+Software engineering	Architecture:	Architettura:			ok
+Software engineering	Modularity	Modularità	Modular programming	Programmazione modulare	ok
+Software engineering	Monolith	Monolite	Monolithic application		ok
+Software engineering	Microservices	Microservizi	Microservices		ok
+Software engineering	Model-view-controller	Modello-vista-controllore	Model–view–controller	Model-view-controller	ok
+Software engineering	API	API	API	Application programming interface	ok
+Software engineering	Multitier architecture	Architettura a livelli	Multitier architecture	Architettura multi-tier	ok
+Software engineering	Domain-driven design	Progettazione guidata dal dominio	Domain-driven design	Domain-driven design	ok
+Software engineering	Delivery:	Consegna:			ok
+Software engineering	Continuous integration	Integrazione continua	Continuous integration	Integrazione continua	ok
+Software engineering	Continuous delivery	Distribuzione continua	Continuous delivery		ok
+Software engineering	DevOps	DevOps	DevOps	DevOps	ok
+Software engineering	Development tools:	Strumenti dello sviluppo:			ok
+Software engineering	Integrated development environment	Ambiente di sviluppo integrato	Integrated development environment	Ambiente di sviluppo integrato	ok
+Software engineering	Emacs	Emacs	Emacs	Emacs	ok
+Software engineering	Vim	Vim	Vim (text editor)	Vim (editor di testo)	ok
+Software engineering	Visual Studio Code	Visual Studio Code	Visual Studio Code	Visual Studio Code	ok
+Software engineering	Package manager	Gestore di pacchetti	Package manager	Sistema di gestione dei pacchetti	ok
+Software engineering	Build automation	Automazione della compilazione	Build automation	Automazione dello sviluppo	ok
+Software engineering	AI-assisted programming	Programmazione assistita dall'IA	AI-assisted software development		ok
+Software engineering	Profession:	Professione:			ok
+Software engineering	Software development	Sviluppo software	Software development	Sviluppo software	ok
+Software engineering	Computer engineering	Ingegneria informatica	Computer engineering	Ingegneria informatica	ok
+Software engineering	Turing Award	Premio Turing	Turing Award	Premio Turing	ok
+Software engineering	Programmer	Programmatore	Programmer	Programmatore	ok
+Software engineering	System administrator	Amministratore di sistema	System administrator	Sistemista	ok
+Software engineering	ACM	ACM	Association for Computing Machinery	Association for Computing Machinery	ok
+Software engineering	Computer ethics	Etica informatica	Computer ethics	Etica del computer	ok
+Internet	Structure:	Struttura:			ok
+Internet	Network of networks	Reti di reti	Internet backbone	Dorsale (informatica)	ok
+Internet	Router	Router	Router (computing)	Router	ok
+Internet	Internet provider	Provider	Internet service provider	Internet service provider	ok
+Internet	Backbones	Dorsali	Internet backbone	Dorsale (informatica)	ok
+Internet	Submarine cables	Cavi sottomarini	Submarine communications cable	Cavo sottomarino	ok
+Internet	Intranet	Intranet	Intranet	Intranet	ok
+Internet	Internet exchange point	Punto di interscambio	Internet exchange point	Internet Exchange Point	ok
+Internet	Addresses:	Indirizzi:			ok
+Internet	IP address	Indirizzo IP	IP address	Indirizzo IP	ok
+Internet	IPv4	IPv4	IPv4	IPv4	ok
+Internet	IPv6	IPv6	IPv6	IPv6	ok
+Internet	Autonomous systems	Sistemi autonomi	Autonomous system (Internet)	Sistema autonomo	ok
+Internet	Services:	Servizi:			ok
+Internet	Email	Posta elettronica	Email	Posta elettronica	ok
+Internet	Messaging	Messaggistica	Instant messaging	Messaggistica istantanea	ok
+Internet	Streaming	Streaming	Streaming media	Streaming	ok
+Internet	File transfer	Trasferimento di file	File transfer	Trasferimento di file	ok
+Internet	Voice over IP	Voce su IP	Voice over IP	VoIP	ok
+Internet	Download	Download	Download	Download	ok
+Internet	History:	Storia:			ok
+Internet	ARPANET	ARPANET	ARPANET	ARPANET	ok
+Internet	Packet switching	Commutazione di pacchetto	Packet switching	Commutazione di pacchetto	ok
+Internet	Dot-com bubble	Bolla delle dot-com	Dot-com bubble	Bolla delle dot-com	ok
+Internet	Internet of things	Internet delle cose	Internet of things	Internet delle cose	ok
+Internet	Governance:	Governo:			ok
+Internet	ICANN	ICANN	ICANN	ICANN	ok
+Internet	IETF	IETF	Internet Engineering Task Force	Internet Engineering Task Force	ok
+Internet	Net neutrality	Neutralità della rete	Net neutrality	Neutralità della rete	ok
+Internet	Digital divide	Divario digitale	Digital divide	Divario digitale	ok
+Internet	Sharing and communities:	Scambio e comunità:			ok
+Internet	BBS	BBS	Bulletin board system	Bulletin board system	ok
+Internet	Usenet	Usenet	Usenet	Usenet	ok
+Internet	IRC	IRC	IRC	Internet Relay Chat	ok
+Internet	Napster	Napster	Napster	Napster	ok
+Internet	BitTorrent	BitTorrent	BitTorrent	BitTorrent	ok
+Internet	Online dating	Siti di incontri	Online dating		ok
+Internet	Forums	Forum	Internet forum	Forum (Internet)	ok
+Internet	Wikis	Wiki	Wiki	Wiki	ok
+Network protocols	Layers:	Livelli:			ok
+Network protocols	ISO/OSI model	Modello ISO/OSI	OSI model	Modello OSI	ok
+Network protocols	Physical layer	Livello fisico	Physical layer	Livello fisico	ok
+Network protocols	Network layer	Livello di rete	Network layer	Livello di rete	ok
+Network protocols	Transport layer	Livello di trasporto	Transport layer	Livello di trasporto	ok
+Network protocols	Application layer	Livello di applicazione	Application layer	Livello di applicazione	ok
+Network protocols	Transport:	Trasporto:			ok
+Network protocols	TCP	TCP	Transmission Control Protocol	Transmission Control Protocol	ok
+Network protocols	UDP	UDP	User Datagram Protocol	User Datagram Protocol	ok
+Network protocols	QUIC	QUIC	QUIC	QUIC	ok
+Network protocols	Ports	Porte	Port (computer networking)	Porta (reti)	ok
+Network protocols	Congestion control	Controllo della congestione	TCP congestion control	Controllo della congestione in TCP	ok
+Network protocols	Sliding window	Finestra scorrevole	Sliding window protocol	Finestra scorrevole	ok
+Network protocols	Network:	Rete:			ok
+Network protocols	IP	IP	Internet Protocol	Internet Protocol	ok
+Network protocols	Routing	Instradamento	Routing	Instradamento	ok
+Network protocols	NAT	NAT	Network address translation	Network address translation	ok
+Network protocols	DHCP	DHCP	Dynamic Host Configuration Protocol	Dynamic Host Configuration Protocol	ok
+Network protocols	BGP	BGP	Border Gateway Protocol	Border Gateway Protocol	ok
+Network protocols	OSPF	OSPF	Open Shortest Path First	Open Shortest Path First	ok
+Network protocols	ICMP	ICMP	Internet Control Message Protocol	Internet Control Message Protocol	ok
+Network protocols	Application:	Applicazione:			ok
+Network protocols	HTTP	HTTP	HTTP	Hypertext Transfer Protocol	ok
+Network protocols	SMTP	SMTP	Simple Mail Transfer Protocol	Simple Mail Transfer Protocol	ok
+Network protocols	FTP	FTP	File Transfer Protocol	File Transfer Protocol	ok
+Network protocols	SSH	SSH	SSH	Secure Shell	ok
+Network protocols	WebSocket	WebSocket	WebSocket	WebSocket	ok
+Network protocols	IMAP	IMAP	Internet Message Access Protocol	Internet Message Access Protocol	ok
+Network protocols	MQTT	MQTT	MQTT	MQTT	ok
+Network protocols	NTP	NTP	Network Time Protocol	Network Time Protocol	ok
+Network protocols	Local network:	Rete locale:			ok
+Network protocols	Ethernet	Ethernet	Ethernet	Ethernet	ok
+Network protocols	Network switch	Switch	Network switch	Switch	ok
+Network protocols	MAC address	Indirizzo MAC	MAC address	Indirizzo MAC	ok
+Network protocols	ARP	ARP	Address Resolution Protocol	Address Resolution Protocol	ok
+Network protocols	VLAN	VLAN	VLAN	VLAN	ok
+Network protocols	Spanning Tree Protocol	Spanning Tree Protocol	Spanning Tree Protocol	Spanning tree (telematica)	ok
+Network protocols	Network structure:	Struttura della rete:			ok
+Network protocols	Computer network	Rete di computer	Computer network	Rete di computer	ok
+Network protocols	Network topology	Topologia di rete	Network topology	Topologia di rete	ok
+Network protocols	Node	Nodo	Node (computer networking)	Nodo (telecomunicazioni)	ok
+Network protocols	Network packet	Pacchetto	Network packet	Pacchetto (reti)	ok
+Network protocols	Subnet	Sottorete	Subnet	Sottorete	ok
+Network protocols	Proxy server	Server proxy	Proxy server	Server Proxy	ok
+Network protocols	Reverse proxy	Reverse proxy	Reverse proxy	Reverse proxy	ok
+Network protocols	Tunneling protocol	Tunneling	Tunneling protocol	Protocollo di tunneling	ok
+DNS	Names:	Nomi:			ok
+DNS	Domain name	Nome di dominio	Domain name	Nome di dominio	ok
+DNS	Top-level domain	Dominio di primo livello	Top-level domain	Dominio di primo livello	ok
+DNS	Subdomain	Sottodominio	Subdomain	Sottodominio (informatica)	ok
+DNS	Registrar	Registrar	Domain name registrar	Registrar	ok
+DNS	Internationalized domain names	Nomi internazionalizzati	Internationalized domain name	Nome di dominio internazionalizzato	ok
+DNS	WHOIS	WHOIS	WHOIS	Whois	ok
+DNS	Servers:	Server:			ok
+DNS	Root server	Server radice	Root name server	Root nameserver	ok
+DNS	Authoritative server	Server autorevole	Name server		ok
+DNS	Resolver	Resolver	Domain Name System	Domain Name System	ok
+DNS	Cache	Cache	Cache (computing)	Cache	ok
+DNS	Records:	Record:			ok
+DNS	A record	Record A	List of DNS record types	Tipi di record DNS	ok
+DNS	CNAME record	Record CNAME	CNAME record		ok
+DNS	MX record	Record MX	MX record	MX record	ok
+DNS	TXT record	Record TXT	TXT record		ok
+DNS	Security:	Sicurezza:			ok
+DNS	DNSSEC	DNSSEC	Domain Name System Security Extensions	DNSSEC	ok
+DNS	Cache poisoning	Avvelenamento della cache	DNS spoofing	DNS spoofing	ok
+DNS	DNS over HTTPS	DNS su HTTPS	DNS over HTTPS	DNS over HTTPS	ok
+DNS	DNS over TLS	DNS su TLS	DNS over TLS		ok
+DNS	DNS hijacking	Dirottamento del DNS	DNS hijacking	DNS cache poisoning	ok
+World Wide Web	Basics:	Basi:			ok
+World Wide Web	Web page	Pagina web	Web page	Pagina web	ok
+World Wide Web	Hypertext	Ipertesto	Hypertext	Ipertesto	ok
+World Wide Web	URL	URL	URL	Uniform Resource Locator	ok
+World Wide Web	Web browser	Browser	Web browser	Browser	ok
+World Wide Web	Web server	Server web	Web server	Server web	ok
+World Wide Web	Website	Sito web	Website	Sito web	ok
+World Wide Web	Home page	Home page	Home page	Home page	ok
+World Wide Web	Languages:	Linguaggi:			ok
+World Wide Web	HTML	HTML	HTML	HTML	ok
+World Wide Web	CSS	CSS	CSS	CSS	ok
+World Wide Web	JavaScript	JavaScript	JavaScript	JavaScript	ok
+World Wide Web	WebAssembly	WebAssembly	WebAssembly	WebAssembly	ok
+World Wide Web	HTML5	HTML5	HTML5	HTML5	ok
+World Wide Web	DOM	DOM	Document Object Model	Document Object Model	ok
+World Wide Web	Protocols:	Protocolli:			ok
+World Wide Web	HTTP	HTTP	HTTP	Hypertext Transfer Protocol	ok
+World Wide Web	HTTPS	HTTPS	HTTPS	HTTPS	ok
+World Wide Web	Cookies	Cookie	HTTP cookie	Cookie	ok
+World Wide Web	REST APIs	API REST	REST	Representational state transfer	ok
+World Wide Web	GraphQL	GraphQL	GraphQL	GraphQL	ok
+World Wide Web	RSS feeds	Feed RSS	RSS	RSS	ok
+World Wide Web	Sites and applications:	Siti e applicazioni:			ok
+World Wide Web	Static site	Sito statico	Static web page		ok
+World Wide Web	Dynamic site	Sito dinamico	Dynamic web page	Pagina web dinamica	ok
+World Wide Web	Web application	Applicazione web	Web application	Applicazione web	ok
+World Wide Web	Frameworks	Framework	Software framework	Framework	ok
+World Wide Web	Accessibility	Accessibilità	Web accessibility	Accessibilità (web)	ok
+World Wide Web	Web development	Sviluppo web	Web development		ok
+World Wide Web	Common Gateway Interface	Common Gateway Interface	Common Gateway Interface	Common Gateway Interface	ok
+World Wide Web	Responsive design	Design reattivo	Responsive web design	Design responsivo	ok
+World Wide Web	History:	Storia:			ok
+World Wide Web	CERN	CERN	CERN	CERN	ok
+World Wide Web	Browser wars	Guerra dei browser	Browser wars	Guerra dei browser	ok
+World Wide Web	Web 2.0	Web 2.0	Web 2.0	Web 2.0	ok
+World Wide Web	Social networks	Social network	Social networking service	Social network	ok
+World Wide Web	Browsers:	Browser:			ok
+World Wide Web	Firefox	Firefox	Firefox	Mozilla Firefox	ok
+World Wide Web	Google Chrome	Google Chrome	Google Chrome	Google Chrome	ok
+World Wide Web	Internet Explorer	Internet Explorer	Internet Explorer	Internet Explorer	ok
+World Wide Web	Safari	Safari	Safari (web browser)	Safari (browser)	ok
+World Wide Web	Netscape Navigator	Netscape Navigator	Netscape Navigator	Netscape Navigator	ok
+World Wide Web	Microsoft Edge	Microsoft Edge	Microsoft Edge		ok
+World Wide Web	Browser engine	Motore di rendering	Browser engine	Motore di rendering	ok
+World Wide Web	Hidden web:	Web nascosto:			ok
+World Wide Web	Deep web	Web sommerso	Deep web	Web sommerso	ok
+World Wide Web	Dark web	Dark web	Dark web	Dark web	ok
+World Wide Web	Tor	Tor	Tor (network)	Tor (software)	ok
+World Wide Web	Internet Archive	Internet Archive	Internet Archive	Internet Archive	ok
+Wireless networks	Technologies:	Tecnologie:			ok
+Wireless networks	Wi-Fi	Wi-Fi	Wi-Fi	Wi-Fi	ok
+Wireless networks	Bluetooth	Bluetooth	Bluetooth	Bluetooth	ok
+Wireless networks	NFC	NFC	Near-field communication	Near Field Communication	ok
+Wireless networks	Zigbee	Zigbee	Zigbee	ZigBee	ok
+Wireless networks	Satellite networks	Reti satellitari	Satellite internet constellation		ok
+Wireless networks	Cellular networks:	Reti cellulari:			ok
+Wireless networks	Cell	Cella	Cellular network	Rete di telecomunicazione cellulare	ok
+Wireless networks	3G	3G	3G	3G	ok
+Wireless networks	4G	4G	4G	4G	ok
+Wireless networks	5G	5G	5G	5G	ok
+Wireless networks	Roaming	Roaming	Roaming	Roaming	ok
+Wireless networks	Radio:	Radio:			ok
+Wireless networks	Frequency band	Banda di frequenza	Radio spectrum		ok
+Wireless networks	Interference	Interferenza	Electromagnetic interference	Interferenza (telecomunicazioni)	ok
+Wireless networks	Modulation	Modulazione	Signal modulation	Modulazione	ok
+Wireless networks	Antennas	Antenne	Antenna (radio)	Antenna	ok
+Wireless networks	Security:	Sicurezza:			ok
+Wireless networks	WPA	WPA	Wi-Fi Protected Access	Wi-Fi Protected Access	ok
+Wireless networks	Open networks	Reti aperte	Wireless security		ok
+Wireless networks	Access point	Punto di accesso	Wireless access point	Access point	ok
+Databases	Models:	Modelli:			ok
+Databases	Relational model	Modello relazionale	Relational model	Modello relazionale	ok
+Databases	Document model	Modello a documenti	Document-oriented database	Base di dati orientata al documento	ok
+Databases	Key-value	Chiave-valore	Key–value database		ok
+Databases	Graph model	Modello a grafo	Graph database	Base di dati a grafo	ok
+Databases	Hierarchical database model	Modello gerarchico	Hierarchical database model	Modello gerarchico	ok
+Databases	Data model	Modello dei dati	Data model	Modello dei dati	ok
+Databases	Relational database	Database relazionale	Relational database		ok
+Databases	Vector database	Database vettoriale	Vector database		ok
+Databases	Design:	Progetto:			ok
+Databases	Entity-relationship model	Modello entità-relazione	Entity–relationship model	Modello E-R	ok
+Databases	Primary key	Chiave primaria	Primary key	Chiave primaria	ok
+Databases	Foreign key	Chiave esterna	Foreign key	Chiave esterna	ok
+Databases	Normalization	Normalizzazione	Database normalization	Normalizzazione (informatica)	ok
+Databases	Schema	Schema	Database schema	Schema di database	ok
+Databases	Transactions:	Transazioni:			ok
+Databases	ACID properties	Proprietà ACID	ACID	ACID	ok
+Databases	Isolation	Isolamento	Isolation (database systems)		ok
+Databases	Locks	Blocchi	Lock (computer science)	Lock	ok
+Databases	Recovery	Ripristino	Data recovery	Recupero dati	ok
+Databases	Multiversion concurrency control	Controllo di concorrenza multiversione	Multiversion concurrency control	Controllo della concorrenza multiversione	ok
+Databases	Performance:	Prestazioni:			ok
+Databases	Indexes	Indici	Database index	Indice (basi di dati)	ok
+Databases	Execution plan	Piano di esecuzione	Query plan		ok
+Databases	Replication	Replicazione	Replication (computing)		ok
+Databases	Partitioning	Partizionamento	Partition (database)		ok
+Databases	Query optimization	Ottimizzazione delle interrogazioni	Query optimization		ok
+Databases	In-memory database	Database in memoria	In-memory database	In-memory database	ok
+Databases	Systems:	Sistemi:			ok
+Databases	PostgreSQL	PostgreSQL	PostgreSQL	PostgreSQL	ok
+Databases	MySQL	MySQL	MySQL	MySQL	ok
+Databases	Oracle	Oracle	Oracle Database	Oracle Database	ok
+Databases	MongoDB	MongoDB	MongoDB	MongoDB	ok
+Databases	SQLite	SQLite	SQLite	SQLite	ok
+Databases	Redis	Redis	Redis	Redis	ok
+Databases	Apache Cassandra	Apache Cassandra	Apache Cassandra	Cassandra (database)	ok
+SQL	Querying:	Interrogare:			ok
+SQL	SELECT	SELECT	Select (SQL)		ok
+SQL	WHERE	WHERE	Select (SQL)		ok
+SQL	ORDER BY	ORDER BY	Order by		ok
+SQL	GROUP BY	GROUP BY	Group by (SQL)	GROUP BY (SQL)	ok
+SQL	HAVING	HAVING	Having (SQL)		ok
+SQL	Combining:	Unire:			ok
+SQL	Inner join	Join interno	Join (SQL)	Join (SQL)	ok
+SQL	Outer join	Join esterno	Join (SQL)	Join (SQL)	ok
+SQL	Union	Unione	Set operations (SQL)		ok
+SQL	Subqueries	Sottointerrogazioni	SQL syntax		ok
+SQL	Modifying:	Modificare:			ok
+SQL	INSERT	INSERT	Insert (SQL)		ok
+SQL	UPDATE	UPDATE	Update (SQL)		ok
+SQL	DELETE	DELETE	Delete (SQL)		ok
+SQL	CREATE TABLE	CREATE TABLE	Data definition language	Data Definition Language	ok
+SQL	Advanced:	Avanzato:			ok
+SQL	Views	Viste	View (SQL)	Vista (basi di dati)	ok
+SQL	Window functions	Funzioni finestra	Window function (SQL)		ok
+SQL	Stored procedure	Stored procedure	Stored procedure	Stored procedure	ok
+SQL	Triggers	Trigger	Database trigger	Trigger (basi di dati)	ok
+SQL	Recursive queries	Espressioni ricorsive	Hierarchical and recursive queries in SQL		ok
+SQL	Theory:	Basi teoriche:			ok
+SQL	Relational algebra	Algebra relazionale	Relational algebra	Algebra relazionale	ok
+SQL	Relational calculus	Calcolo relazionale	Relational calculus	Calcolo relazionale	ok
+SQL	Null values	Valori nulli	Null (SQL)		ok
+SQL	From programs:	Dai programmi:			ok
+SQL	ODBC	ODBC	Open Database Connectivity	Open Database Connectivity	ok
+SQL	JDBC	JDBC	Java Database Connectivity	Java DataBase Connectivity	ok
+SQL	Object–relational mapping	Mappatura oggetti-relazioni	Object–relational mapping	Object-relational mapping	ok
+SQL	SQL injection	Iniezione SQL	SQL injection	SQL injection	ok
+Big data	Features:	Caratteristiche:			ok
+Big data	Volume	Volume	Big data	Big data	ok
+Big data	Velocity	Velocità	Big data	Big data	ok
+Big data	Variety	Varietà	Big data	Big data	ok
+Big data	Veracity	Veridicità	Big data	Big data	ok
+Big data	Processing:	Elaborazione:			ok
+Big data	MapReduce	MapReduce	MapReduce	MapReduce	ok
+Big data	Hadoop	Hadoop	Apache Hadoop	Apache Hadoop	ok
+Big data	Spark	Spark	Apache Spark	Apache Spark	ok
+Big data	Stream processing	Elaborazione a flusso	Stream processing	Stream processing	ok
+Big data	Apache Kafka	Apache Kafka	Apache Kafka	Apache Kafka	ok
+Big data	Extract transform and load	Estrazione trasformazione e carico	Extract, transform, load	Extract, transform, load	ok
+Big data	Batch processing	Elaborazione a lotti	Batch processing	Batch	ok
+Big data	Storage:	Archiviazione:			ok
+Big data	Data warehouse	Data warehouse	Data warehouse	Data warehouse	ok
+Big data	Data lake	Data lake	Data lake	Data lake	ok
+Big data	Columnar storage	Archiviazione a colonne	Data orientation	Sistema di gestione di basi di dati orientato alle colonne	ok
+Big data	Distributed file systems	File system distribuiti	Clustered file system	Clustered file system	ok
+Big data	Data lakehouse	Data lakehouse	Data lake	Data lake	ok
+Big data	Uses:	Usi:			ok
+Big data	Predictive analytics	Analisi predittiva	Predictive analytics	Analisi predittiva	ok
+Big data	Personalization	Personalizzazione	Personalization		ok
+Big data	Sensors	Sensori	Sensor	Sensore	ok
+Big data	Targeted advertising	Pubblicità mirata	Targeted advertising		ok
+Big data	Issues:	Questioni:			ok
+Big data	Privacy	Privacy	Privacy	Privacy	ok
+Big data	Anonymization	Anonimizzazione	Data anonymization		ok
+Big data	Data quality	Qualità dei dati	Data quality	Qualità dei dati	ok
+Big data	Data governance	Governo dei dati	Data governance		ok
+Big data	Analysis tools:	Strumenti di analisi:			ok
+Big data	R	R	R (programming language)	R (software)	ok
+Big data	MATLAB	MATLAB	MATLAB	MATLAB	ok
+Big data	Julia	Julia	Julia (programming language)	Julia (linguaggio di programmazione)	ok
+Big data	NumPy	NumPy	NumPy	NumPy	ok
+Big data	pandas	pandas	Pandas (software)	Pandas	ok
+Big data	Jupyter	Jupyter	Project Jupyter		ok
+Search engines	Phases:	Fasi:			ok
+Search engines	Web crawling	Scansione del web	Web crawler	Crawler	ok
+Search engines	Indexing	Indicizzazione	Search engine indexing	Indicizzazione (motori di ricerca)	ok
+Search engines	Ranking results	Ordinamento dei risultati	Ranking (information retrieval)		ok
+Search engines	Results page	Pagina dei risultati	Search engine results page	Pagina dei risultati del motore di ricerca	ok
+Search engines	Relevance:	Rilevanza:			ok
+Search engines	PageRank	PageRank	PageRank	PageRank	ok
+Search engines	TF-IDF	TF-IDF	Tf–idf	Tf-idf	ok
+Search engines	Precision and recall	Precisione e recupero	Precision and recall	Precisione e recupero	ok
+Search engines	Search intent	Intento di ricerca	User intent		ok
+Search engines	Semantic search	Ricerca semantica	Semantic search	Ricerca semantica	ok
+Search engines	Information retrieval	Recupero dell'informazione	Information retrieval	Information retrieval	ok
+Search engines	Okapi BM25	Okapi BM25	Okapi BM25		ok
+Search engines	Tools:	Strumenti:			ok
+Search engines	Inverted index	Indice invertito	Inverted index		ok
+Search engines	Web crawler	Crawler	Web crawler	Crawler	ok
+Search engines	Robots.txt	Robots.txt	Robots.txt	Protocollo di esclusione robot	ok
+Search engines	Sitemap	Mappa del sito	Site map	Sitemap	ok
+Search engines	Usage:	Uso:			ok
+Search engines	Search engine optimization	Ottimizzazione per i motori di ricerca	Search engine optimization	Ottimizzazione per i motori di ricerca	ok
+Search engines	Search operators	Operatori di ricerca	Web query		ok
+Search engines	Sponsored ads	Annunci sponsorizzati	Search engine marketing	Search engine marketing	ok
+Search engines	Major search engines:	Principali motori:			ok
+Search engines	Google	Google	Google Search	Google	ok
+Search engines	Bing	Bing	Microsoft Bing	Microsoft Bing	ok
+Search engines	Baidu	Baidu	Baidu	Baidu	ok
+Search engines	Yandex	Yandex	Yandex Search		ok
+Search engines	DuckDuckGo	DuckDuckGo	DuckDuckGo	DuckDuckGo	ok
+File formats	Text:	Testo:			ok
+File formats	TXT	TXT	Text file	File di testo	ok
+File formats	PDF	PDF	PDF	Portable Document Format	ok
+File formats	Markdown	Markdown	Markdown	Markdown	ok
+File formats	Text documents	Documenti di testo	Document file format	Formato documentale	ok
+File formats	Plain text	Testo puro	Plain text	Testo puro	ok
+File formats	Formatted text	Testo formattato	Formatted text		ok
+File formats	EPUB	EPUB	EPUB	EPub	ok
+File formats	LaTeX	LaTeX	LaTeX	LaTeX	ok
+File formats	Data:	Dati:			ok
+File formats	CSV	CSV	Comma-separated values	Comma-separated values	ok
+File formats	JSON	JSON	JSON	JavaScript Object Notation	ok
+File formats	XML	XML	XML	XML	ok
+File formats	Spreadsheets	Fogli di calcolo	Spreadsheet	Foglio elettronico	ok
+File formats	YAML	YAML	YAML	YAML	ok
+File formats	Protocol Buffers	Protocol Buffers	Protocol Buffers		ok
+File formats	Images:	Immagini:			ok
+File formats	JPEG	JPEG	JPEG	JPEG	ok
+File formats	PNG	PNG	PNG	Portable Network Graphics	ok
+File formats	GIF	GIF	GIF	Graphics Interchange Format	ok
+File formats	SVG	SVG	SVG	Scalable Vector Graphics	ok
+File formats	WebP	WebP	WebP	WebP	ok
+File formats	TIFF	TIFF	TIFF	Tag Image File Format	ok
+File formats	HEIF	HEIF	High Efficiency Image File Format	High Efficiency Image File Format	ok
+File formats	Audio and video:	Audio e video:			ok
+File formats	MP3	MP3	MP3	MP3	ok
+File formats	WAV	WAV	WAV	Waveform Audio File Format	ok
+File formats	FLAC	FLAC	FLAC	Free Lossless Audio Codec	ok
+File formats	MP4	MP4	MP4 file format	MPEG-4 Part 14	ok
+File formats	MPEG-4	MPEG-4	MPEG-4	MPEG-4	ok
+File formats	Ogg	Ogg	Ogg	Ogg	ok
+File formats	Structure:	Struttura:			ok
+File formats	Extension	Estensione	Filename extension	Estensione (informatica)	ok
+File formats	Header	Intestazione	Header (computing)	Header	ok
+File formats	Open formats	Formati aperti	Open file format	Formato aperto	ok
+File formats	Proprietary formats	Formati proprietari	Proprietary file format	Formato proprietario	ok
+File formats	Compressed archives	Archivi compressi	Archive file	File archivio	ok
+File formats	Binary file	File binario	Binary file	File binario	ok
+File formats	Archives:	Archivi:			ok
+File formats	ZIP	ZIP	ZIP (file format)	ZIP (formato di file)	ok
+File formats	7z	7z	7z	7z	ok
+File formats	RAR	RAR	RAR (file format)	RAR (formato di file)	ok
+File formats	tar	tar	Tar (computing)	Tar (software)	ok
+File formats	gzip	gzip	Gzip	Gzip	ok
+Cryptography	Classical:	Classica:			ok
+Cryptography	Caesar cipher	Cifrario di Cesare	Caesar cipher	Cifrario di Cesare	ok
+Cryptography	Vigenère cipher	Cifrario di Vigenère	Vigenère cipher	Cifrario di Vigenère	ok
+Cryptography	Enigma	Enigma	Enigma machine	Enigma (crittografia)	ok
+Cryptography	One-time pad	Blocco monouso	One-time pad	Cifrario di Vernam	ok
+Cryptography	Cryptogram	Crittogramma	Cryptogram		ok
+Cryptography	Symmetric:	Simmetrica:			ok
+Cryptography	AES	AES	Advanced Encryption Standard	Advanced Encryption Standard	ok
+Cryptography	DES	DES	Data Encryption Standard	Data Encryption Standard	ok
+Cryptography	Block ciphers	Cifrari a blocchi	Block cipher	Cifratura a blocchi	ok
+Cryptography	Stream ciphers	Cifrari a flusso	Stream cipher	Cifrario a flusso	ok
+Cryptography	Modes of operation	Modi di operazione	Block cipher mode of operation	Modalità di funzionamento dei cifrari a blocchi	ok
+Cryptography	ChaCha20	ChaCha20	Salsa20	Salsa20	ok
+Cryptography	Public key:	A chiave pubblica:			ok
+Cryptography	RSA	RSA	RSA cryptosystem	RSA (crittografia)	ok
+Cryptography	Diffie–Hellman key exchange	Scambio di chiavi Diffie-Hellman	Diffie–Hellman key exchange	Scambio di chiavi Diffie-Hellman	ok
+Cryptography	Elliptic curves	Curve ellittiche	Elliptic-curve cryptography	Crittografia ellittica	ok
+Cryptography	Digital signature	Firma digitale	Digital signature	Firma digitale	ok
+Cryptography	Certificates	Certificati	Public key certificate	Certificato digitale	ok
+Cryptography	Public key infrastructure	Infrastruttura a chiave pubblica	Public key infrastructure	Infrastruttura a chiave pubblica	ok
+Cryptography	PGP	PGP	Pretty Good Privacy	Pretty Good Privacy	ok
+Cryptography	End-to-end encryption	Crittografia end-to-end	End-to-end encryption	Crittografia end-to-end	ok
+Cryptography	Hashing:	Hash:			ok
+Cryptography	Cryptographic hash functions	Funzioni hash crittografiche	Cryptographic hash function	Funzione crittografica di hash	ok
+Cryptography	SHA-256	SHA-256	SHA-2	SHA-2	ok
+Cryptography	Authentication codes	Codici di autenticazione	Message authentication code	Message authentication code	ok
+Cryptography	Salt	Sale	Salt (cryptography)	Salt (crittografia)	ok
+Cryptography	MD5	MD5	MD5	MD5	ok
+Cryptography	SHA-3	SHA-3	SHA-3	SHA-3	ok
+Cryptography	Attacks:	Attacchi:			ok
+Cryptography	Cryptanalysis	Crittoanalisi	Cryptanalysis	Crittoanalisi	ok
+Cryptography	Frequency analysis	Analisi delle frequenze	Frequency analysis	Analisi delle frequenze	ok
+Cryptography	Brute force	Forza bruta	Brute-force attack		ok
+Cryptography	Side-channel attacks	Attacchi a canale laterale	Side-channel attack	Canale laterale	ok
+Cryptography	Birthday attack	Attacco del compleanno	Birthday attack	Attacco del compleanno	ok
+Cryptography	Frontiers:	Frontiere:			ok
+Cryptography	Zero-knowledge proof	Dimostrazione a conoscenza zero	Zero-knowledge proof	Dimostrazione a conoscenza zero	ok
+Cryptography	Homomorphic encryption	Crittografia omomorfica	Homomorphic encryption	Crittografia omomorfica	ok
+Cryptography	Quantum cryptography	Crittografia quantistica	Quantum cryptography	Crittografia quantistica	ok
+Cryptography	Post-quantum cryptography	Crittografia post-quantistica	Post-quantum cryptography		ok
+Cryptography	Lattice-based cryptography	Crittografia basata su reticoli	Lattice-based cryptography	Crittografia basata sui reticoli	ok
+Cryptography	Secure multi-party computation	Calcolo multipartitico sicuro	Secure multi-party computation		ok
+Cryptography	Secret sharing	Condivisione di segreti	Secret sharing		ok
+Cryptography	Basics:	Basi:			ok
+Cryptography	Encryption	Cifratura	Encryption	Cifratura	ok
+Cryptography	Key	Chiave	Key (cryptography)	Chiave (crittografia)	ok
+Cryptography	Plaintext	Testo in chiaro	Plaintext		ok
+Cryptography	Ciphertext	Testo cifrato	Ciphertext		ok
+Cryptography	Kerckhoffs's principle	Principio di Kerckhoffs	Kerckhoffs's principle	Principio di Kerckhoffs	ok
+Cryptography	Cryptographic random generator	Generatore crittografico di numeri	Cryptographically secure pseudorandom number generator	Generatore di numeri pseudocasuali crittograficamente sicuro	ok
+Authentication	Factors:	Fattori:			ok
+Authentication	Password	Password	Password	Password	ok
+Authentication	Security token	Token fisico	Security token	Token (sicurezza)	ok
+Authentication	Biometrics	Biometria	Biometrics	Biometria	ok
+Authentication	Two-factor authentication	Autenticazione a due fattori	Two-factor authentication	Autenticazione a due fattori	ok
+Authentication	Methods:	Metodi:			ok
+Authentication	Passkey	Passkey	Passkey	Passkey (crittografia)	ok
+Authentication	One-time codes	Codici temporanei	One-time password	One-time password	ok
+Authentication	Single sign-on	Accesso unico	Single sign-on	Single sign-on	ok
+Authentication	OAuth	OAuth	OAuth	OAuth	ok
+Authentication	Kerberos	Kerberos	Kerberos (protocol)	Kerberos	ok
+Authentication	FIDO2	FIDO2	FIDO Alliance		ok
+Authentication	SAML	SAML	SAML	Security Assertion Markup Language	ok
+Authentication	Authorization:	Autorizzazione:			ok
+Authentication	Roles	Ruoli	Role-based access control	Role-based access control	ok
+Authentication	Permissions	Permessi	File-system permissions		ok
+Authentication	Least privilege	Privilegio minimo	Principle of least privilege	Principio del privilegio minimo	ok
+Authentication	Sessions	Sessioni	Session (computer networking)	Sessione	ok
+Authentication	Access-control lists	Liste di controllo degli accessi	Access-control list	Lista di controllo degli accessi	ok
+Authentication	Defenses:	Difese:			ok
+Authentication	Password manager	Gestore di password	Password manager	Gestore di password	ok
+Authentication	Password hashing	Hash delle password	Cryptographic hash function	Funzione crittografica di hash	ok
+Authentication	Attempt lockout	Blocco dei tentativi	Password policy		ok
+Authentication	Attacks:	Attacchi:			ok
+Authentication	Phishing	Phishing	Phishing	Phishing	ok
+Authentication	Credential stuffing	Credential stuffing	Credential stuffing		ok
+Authentication	Session hijacking	Furto di sessione	Session hijacking	Dirottamento di sessione	ok
+Authentication	Dictionary attack	Attacco a dizionario	Dictionary attack	Attacco a dizionario	ok
+Authentication	Social engineering	Ingegneria sociale	Social engineering (security)	Ingegneria sociale	ok
+Authentication	SIM swap	Scambio di SIM	SIM swap attack	SIM swap	ok
+Malware	Types:	Tipi:			ok
+Malware	Virus	Virus	Computer virus	Virus (informatica)	ok
+Malware	Computer worm	Worm	Computer worm	Worm	ok
+Malware	Trojan	Trojan	Trojan horse (computing)	Trojan (informatica)	ok
+Malware	Ransomware	Ransomware	Ransomware	Ransomware	ok
+Malware	Spyware	Spyware	Spyware	Spyware	ok
+Malware	Rootkit	Rootkit	Rootkit	Rootkit	ok
+Malware	Adware	Adware	Adware	Adware	ok
+Malware	Keyloggers	Keylogger	Keylogger	Keylogger	ok
+Malware	Spreading:	Diffusione:			ok
+Malware	Attachments	Allegati	Email attachment	Allegato di posta elettronica	ok
+Malware	Compromised websites	Siti compromessi	Drive-by download		ok
+Malware	Zero-day vulnerabilities	Vulnerabilità zero-day	Zero-day vulnerability	0-day	ok
+Malware	Infected USB drives	Chiavette infette	USB flash drive security		ok
+Malware	Spamming	Spam	Spamming	Spam	ok
+Malware	Malvertising	Pubblicità malevola	Malvertising	Malvertising	ok
+Malware	Effects:	Effetti:			ok
+Malware	Botnet	Botnet	Botnet	Botnet	ok
+Malware	Data theft	Furto di dati	Data breach	Data breach	ok
+Malware	Extortion	Estorsione	Extortion	Estorsione	ok
+Malware	Sabotage	Sabotaggio	Sabotage	Sabotaggio	ok
+Malware	Defenses:	Difese:			ok
+Malware	Antivirus	Antivirus	Antivirus software	Antivirus	ok
+Malware	Updates	Aggiornamenti	Patch (computing)	Patch	ok
+Malware	Sandbox	Sandbox	Sandbox (computer security)	Sandbox (sicurezza informatica)	ok
+Malware	Backups	Copie di sicurezza	Backup	Backup	ok
+Malware	Cases:	Casi:			ok
+Malware	Creeper	Creeper	Creeper and Reaper	Creeper (worm)	ok
+Malware	Morris worm	Worm di Morris	Morris worm	Morris worm	ok
+Malware	Stuxnet	Stuxnet	Stuxnet	Stuxnet	ok
+Malware	WannaCry	WannaCry	WannaCry	WannaCry	ok
+Malware	ILOVEYOU	ILOVEYOU	ILOVEYOU	ILOVEYOU	ok
+Malware	NotPetya	NotPetya	Petya (malware family)	Petya (malware)	ok
+Malware	Pegasus	Pegasus	Pegasus (spyware)		ok
+Network security	Attacks:	Attacchi:			ok
+Network security	Denial of service	Negazione del servizio	Denial-of-service attack	Denial of service	ok
+Network security	Man in the middle	Uomo nel mezzo	Man-in-the-middle attack	Attacco man in the middle	ok
+Network security	Wiretapping	Intercettazione	Wiretapping	Intercettazione	ok
+Network security	Port scanning	Scansione delle porte	Port scanner	Port scanning	ok
+Network security	SQL injection	Iniezione SQL	SQL injection	SQL injection	ok
+Network security	IP spoofing	Contraffazione dell'IP	IP address spoofing	IP spoofing	ok
+Network security	Defenses:	Difese:			ok
+Network security	Firewall	Firewall	Firewall (computing)	Firewall	ok
+Network security	VPN	VPN	Virtual private network	Rete privata virtuale	ok
+Network security	Intrusion detection	Rilevamento delle intrusioni	Intrusion detection system	Sistema di rilevamento delle intrusioni	ok
+Network security	Segmentation	Segmentazione	Network segmentation		ok
+Network security	TLS	TLS	Transport Layer Security	Transport Layer Security	ok
+Network security	Honeypots	Honeypot	Honeypot (computing)	Honeypot	ok
+Network security	IPsec	IPsec	IPsec	IPsec	ok
+Network security	Practices:	Pratiche:			ok
+Network security	Penetration testing	Test di penetrazione	Penetration test	Penetration test	ok
+Network security	Updates	Aggiornamenti	Patch (computing)	Patch	ok
+Network security	Zero trust	Zero trust	Zero trust architecture		ok
+Network security	Incident response	Risposta agli incidenti	Computer security incident management		ok
+Network security	Digital forensics	Informatica forense	Digital forensics	Scienza digitale forense	ok
+Network security	Security event management	Gestione degli eventi di sicurezza	Security information and event management	Security Information and Event Management	ok
+Network security	Principles:	Principi:			ok
+Network security	Confidentiality	Riservatezza	Confidentiality	Confidenzialità	ok
+Network security	Integrity	Integrità	Data integrity	Integrità dei dati	ok
+Network security	Availability	Disponibilità	Availability	Disponibilità	ok
+Network security	Defense in depth	Difesa in profondità	Defense in depth (computing)		ok
+Network security	Threat model	Modello di minaccia	Threat model	Threat model	ok
+Network security	Information security	Sicurezza informatica	Information security		ok
+Human-computer interaction	Interfaces:	Interfacce:			ok
+Human-computer interaction	Command line	Riga di comando	Command-line interface	Interfaccia a riga di comando	ok
+Human-computer interaction	Graphical user interface	Interfaccia grafica	Graphical user interface	Interfaccia grafica	ok
+Human-computer interaction	Touch interface	Interfaccia tattile	Touch user interface		ok
+Human-computer interaction	Voice interface	Interfaccia vocale	Voice user interface		ok
+Human-computer interaction	Brain–computer interface	Interfaccia cervello-computer	Brain–computer interface	Interfaccia neurale	ok
+Human-computer interaction	Conversational interface	Interfaccia conversazionale	Conversational user interface		ok
+Human-computer interaction	Gesture recognition	Riconoscimento dei gesti	Gesture recognition	Riconoscimento dei gesti	ok
+Human-computer interaction	Elements:	Elementi:			ok
+Human-computer interaction	Windows	Finestre	Window (computing)	Finestra (informatica)	ok
+Human-computer interaction	Icons	Icone	Icon (computing)	Icona (informatica)	ok
+Human-computer interaction	Menus	Menu	Menu (computing)	Menu (informatica)	ok
+Human-computer interaction	Pointer	Puntatore	Cursor (user interface)	Cursore	ok
+Human-computer interaction	Hypertext	Ipertesto	Hypertext	Ipertesto	ok
+Human-computer interaction	Principles:	Principi:			ok
+Human-computer interaction	Usability	Usabilità	Usability	Usabilità	ok
+Human-computer interaction	Feedback	Feedback	Feedback	Retroazione	ok
+Human-computer interaction	Fitts's law	Legge di Fitts	Fitts's law	Legge di Fitts	ok
+Human-computer interaction	Consistency	Coerenza	Cognitive dimensions of notations		ok
+Human-computer interaction	Error prevention	Prevenzione degli errori	Poka-yoke	Poka-yoke	ok
+Human-computer interaction	Dark patterns	Interfacce ingannevoli	Dark pattern	Dark pattern	ok
+Human-computer interaction	Methods:	Metodi:			ok
+Human-computer interaction	User testing	Test con utenti	Usability testing		ok
+Human-computer interaction	Prototypes	Prototipi	Software prototyping	Modello evolutivo	ok
+Human-computer interaction	User-centered design	Progettazione centrata sull'utente	User-centered design	Progettazione centrata sull'utente	ok
+Human-computer interaction	Heuristic evaluation	Valutazione euristica	Heuristic evaluation		ok
+Human-computer interaction	Accessibility:	Accessibilità:			ok
+Human-computer interaction	Screen readers	Lettori di schermo	Screen reader	Screen reader	ok
+Human-computer interaction	Contrast	Contrasto	Contrast (vision)	Contrasto	ok
+Human-computer interaction	Keyboard navigation	Navigazione da tastiera	Keyboard shortcut	Scorciatoie da tastiera	ok
+Human-computer interaction	WCAG	WCAG	Web Content Accessibility Guidelines	Web Content Accessibility Guidelines	ok
+Human-computer interaction	Assistive technology	Tecnologie assistive	Assistive technology	Tecnologie assistive	ok
+Computer graphics	Images:	Immagini:			ok
+Computer graphics	Raster graphics	Grafica raster	Raster graphics	Grafica raster	ok
+Computer graphics	Vector graphics	Grafica vettoriale	Vector graphics	Grafica vettoriale	ok
+Computer graphics	Pixel	Pixel	Pixel	Pixel	ok
+Computer graphics	Resolution	Risoluzione	Image resolution	Risoluzione (grafica)	ok
+Computer graphics	Antialiasing	Antialiasing	Spatial anti-aliasing		ok
+Computer graphics	Color management	Gestione del colore	Color management	Gestione digitale del colore	ok
+Computer graphics	3D models:	Modelli 3D:			ok
+Computer graphics	Mesh	Mesh	Polygon mesh	Mesh poligonale	ok
+Computer graphics	Bezier curves	Curve di Bézier	Bézier curve	Curva di Bézier	ok
+Computer graphics	Non-uniform rational B-spline	NURBS	Non-uniform rational B-spline	NURBS	ok
+Computer graphics	Texture	Texture	Texture mapping	Texture mapping	ok
+Computer graphics	Skeleton	Scheletro	Skeletal animation	Skeletal animation	ok
+Computer graphics	Voxels	Voxel	Voxel	Voxel	ok
+Computer graphics	Subdivision surfaces	Superfici di suddivisione	Subdivision surface		ok
+Computer graphics	Gaussian splatting	Splatting gaussiano	Gaussian splatting		ok
+Computer graphics	Rendering:	Rendering:			ok
+Computer graphics	Rasterization	Rasterizzazione	Rasterisation	Rasterizzazione	ok
+Computer graphics	Ray tracing	Ray tracing	Ray tracing (graphics)	Ray tracing	ok
+Computer graphics	Global illumination	Illuminazione globale	Global illumination	Illuminazione globale	ok
+Computer graphics	Phong model	Modello di Phong	Phong reflection model	Modello di riflessione di Phong	ok
+Computer graphics	Shader	Shader	Shader	Shader	ok
+Computer graphics	Path tracing	Path tracing	Path tracing		ok
+Computer graphics	Physically based rendering	Rendering basato sulla fisica	Physically based rendering		ok
+Computer graphics	Z-buffer	Z-buffer	Z-buffering	Z-buffer	ok
+Computer graphics	Motion:	Movimento:			ok
+Computer graphics	Animation	Animazione	Animation	Animazione	ok
+Computer graphics	Interpolation	Interpolazione	Inbetweening	Intercalazione (animazione)	ok
+Computer graphics	Physics simulation	Simulazione fisica	Physics engine	Motore fisico	ok
+Computer graphics	Motion capture	Cattura del movimento	Motion capture	Motion capture	ok
+Computer graphics	Mathematics:	Matematica:			ok
+Computer graphics	Transformations	Trasformazioni	Transformation matrix	Matrice di trasformazione	ok
+Computer graphics	Perspective projection	Proiezione prospettica	3D projection		ok
+Computer graphics	Homogeneous coordinates	Coordinate omogenee	Homogeneous coordinates	Coordinate omogenee	ok
+Computer graphics	Quaternions	Quaternioni	Quaternion	Quaternione	ok
+Computer graphics	Graphics APIs:	API grafiche:			ok
+Computer graphics	Direct3D	Direct3D	Direct3D	Direct3D	ok
+Computer graphics	OpenGL	OpenGL	OpenGL	OpenGL	ok
+Computer graphics	Vulkan	Vulkan	Vulkan	Vulkan (API)	ok
+Computer graphics	Metal	Metal	Metal (API)	Metal (API)	ok
+Computer graphics	WebGL	WebGL	WebGL	WebGL	ok
+Computer graphics	WebGPU	WebGPU	WebGPU		ok
+Computer graphics	Computational geometry:	Geometria computazionale:			ok
+Computer graphics	Convex hull	Inviluppo convesso	Convex hull	Inviluppo convesso	ok
+Computer graphics	Delaunay triangulation	Triangolazione di Delaunay	Delaunay triangulation	Triangolazione di Delaunay	ok
+Computer graphics	Voronoi diagram	Diagramma di Voronoi	Voronoi diagram	Diagramma di Voronoi	ok
+Computer graphics	Collision detection	Rilevamento delle collisioni	Collision detection		ok
+Virtual reality	Types:	Tipi:			ok
+Virtual reality	Virtual reality	Realtà virtuale	Virtual reality	Realtà virtuale	ok
+Virtual reality	Augmented reality	Realtà aumentata	Augmented reality	Realtà aumentata	ok
+Virtual reality	Mixed reality	Realtà mista	Mixed reality	Realtà mista	ok
+Virtual reality	360-degree video	Video a 360 gradi	360-degree video	Video immersivo	ok
+Virtual reality	Devices:	Dispositivi:			ok
+Virtual reality	Headset	Visore	Head-mounted display	Head-mounted display	ok
+Virtual reality	Controllers	Controller	Game controller	Controller (videogiochi)	ok
+Virtual reality	Head tracking	Tracciamento della testa	3D tracking		ok
+Virtual reality	Haptic gloves	Guanti aptici	Wired glove		ok
+Virtual reality	Oculus Rift	Oculus Rift	Oculus Rift	Oculus Rift	ok
+Virtual reality	Apple Vision Pro	Apple Vision Pro	Apple Vision Pro	Apple Vision Pro	ok
+Virtual reality	Eye tracking	Tracciamento oculare	Eye tracking	Oculometria	ok
+Virtual reality	Experience:	Esperienza:			ok
+Virtual reality	Immersion	Immersione	Immersion (virtual reality)		ok
+Virtual reality	Presence	Presenza	Immersion (virtual reality)		ok
+Virtual reality	Stereoscopy	Stereoscopia	Stereoscopy	Stereoscopia	ok
+Virtual reality	Motion sickness	Malessere da movimento	Virtual reality sickness		ok
+Virtual reality	Field of view	Campo visivo	Field of view		ok
+Virtual reality	Avatars	Avatar	Avatar (computing)	Avatar (realtà virtuale)	ok
+Virtual reality	Metaverse	Metaverso	Metaverse	Metaverso	ok
+Virtual reality	Uses:	Usi:			ok
+Virtual reality	Video games	Videogiochi	Video game	Videogioco	ok
+Virtual reality	Training	Addestramento	Training	Addestramento	ok
+Virtual reality	Surgery	Chirurgia	Surgery	Chirurgia	ok
+Virtual reality	Architecture	Architettura	Architecture	Architettura	ok
+Virtual reality	Exposure therapy	Terapia dell'esposizione	Virtual reality therapy		ok
+Computer components	Motherboard:	Scheda madre:			ok
+Computer components	Motherboard	Scheda madre	Motherboard	Scheda madre	ok
+Computer components	BIOS	BIOS	BIOS	BIOS	ok
+Computer components	UEFI	UEFI	UEFI	UEFI	ok
+Computer components	Real-time clock	Orologio in tempo reale	Real-time clock	Real-time clock	ok
+Computer components	Chipset	Chipset	Chipset	Chipset	ok
+Computer components	CPU socket	Zoccolo del processore	CPU socket	Socket (elettronica)	ok
+Computer components	ATX	Formato ATX	ATX	ATX (standard)	ok
+Computer components	Trusted Platform Module	Trusted Platform Module	Trusted Platform Module	Trusted Platform Module	ok
+Computer components	Buses and slots:	Bus e slot:			ok
+Computer components	Bus	Bus	Bus (computing)	Bus (informatica)	ok
+Computer components	ISA	ISA	Industry Standard Architecture	Industry Standard Architecture	ok
+Computer components	PCI	PCI	Peripheral Component Interconnect	Peripheral Component Interconnect	ok
+Computer components	PCI Express	PCI Express	PCI Express	PCI Express	ok
+Computer components	Front-side bus	Front-side bus	Front-side bus	Front-side bus	ok
+Computer components	PC Card	PC Card	PC Card	PC Card	ok
+Computer components	ExpressCard	ExpressCard	ExpressCard	ExpressCard	ok
+Computer components	AGP	AGP	Accelerated Graphics Port	Accelerated Graphics Port	ok
+Computer components	Drive interfaces:	Collegare i dischi:			ok
+Computer components	SATA	Serial ATA	SATA	Serial ATA	ok
+Computer components	Parallel ATA	Parallel ATA	Parallel ATA	Advanced Technology Attachment	ok
+Computer components	SCSI	SCSI	SCSI	Small Computer System Interface	ok
+Computer components	NVMe	NVMe	NVM Express	NVM Express	ok
+Computer components	M.2	M.2	M.2	M.2	ok
+Computer components	Expansion cards:	Schede di espansione:			ok
+Computer components	Expansion card	Scheda di espansione	Expansion card		ok
+Computer components	Graphics card	Scheda video	Graphics card	Scheda video	ok
+Computer components	Sound card	Scheda audio	Sound card	Scheda audio	ok
+Computer components	Network interface controller	Scheda di rete	Network interface controller	Scheda di rete	ok
+Computer components	Ports:	Porte:			ok
+Computer components	Computer port	Porta	Computer port (hardware)	Porta (informatica)	ok
+Computer components	USB-C	USB-C	USB-C	USB-C	ok
+Computer components	Thunderbolt	Thunderbolt	Thunderbolt (interface)	Thunderbolt (interfaccia)	ok
+Computer components	FireWire	FireWire	FireWire	IEEE 1394	ok
+Computer components	Plug and play	Plug and play	Plug and play	Plug and play	ok
+Computer components	Serial port	Porta seriale	Serial port		ok
+Computer components	Parallel port	Porta parallela	Parallel port	Porta parallela	ok
+Computer components	PS/2 port	Porta PS/2	PS/2 port	Porta PS/2	ok
+Computer components	Video connectors:	Connettori video:			ok
+Computer components	VGA	VGA	VGA connector	Connettore VGA	ok
+Computer components	DVI	DVI	Digital Visual Interface	Digital Visual Interface	ok
+Computer components	DisplayPort	DisplayPort	DisplayPort	DisplayPort	ok
+Computer components	D-subminiature	D-subminiature	D-subminiature	D-subminiature	ok
+Computer components	HDMI	HDMI	HDMI	High-Definition Multimedia Interface	ok
+Computer components	Power and cooling:	Alimentazione e raffreddamento:			ok
+Computer components	Cooling	Raffreddamento	Computer cooling		ok
+Computer components	Power supply unit	Alimentatore	Power supply unit (computer)	Alimentatore per Personal Computer	ok
+Computer components	Heat sink	Dissipatore	Heat sink	Dissipatore (elettronica)	ok
+Computer components	Fan	Ventola	Computer fan		ok
+Computer components	Case	Case	Computer case	Case (hardware)	ok
+Computer components	Uninterruptible power supply	Gruppo di continuità	Uninterruptible power supply	Gruppo di continuità	ok
+History of computers	Forerunners:	Precursori:			ok
+History of computers	Difference engine	Macchina differenziale	Difference engine	Macchina differenziale	ok
+History of computers	Analog computer	Computer analogico	Analog computer	Computer analogico	ok
+History of computers	Antikythera mechanism	Macchina di Anticitera	Antikythera mechanism	Macchina di Anticitera	ok
+History of computers	Pascaline	Pascalina	Pascaline	Pascalina	ok
+History of computers	Jacquard machine	Telaio Jacquard	Jacquard machine	Telaio Jacquard	ok
+History of computers	Analytical Engine	Macchina analitica	Analytical engine	Macchina analitica	ok
+History of computers	Tabulating machine	Macchina tabulatrice	Tabulating machine	Macchina tabulatrice	ok
+History of computers	Early computers:	Primi elaboratori:			ok
+History of computers	Z3	Z3	Z3 (computer)	Z3 (computer)	ok
+History of computers	Atanasoff–Berry computer	Atanasoff-Berry Computer	Atanasoff–Berry computer	Atanasoff-Berry Computer	ok
+History of computers	Colossus computer	Colossus	Colossus computer	Colossus	ok
+History of computers	Harvard Mark I	Harvard Mark I	Harvard Mark I	Harvard Mark I	ok
+History of computers	ENIAC	ENIAC	ENIAC	ENIAC	ok
+History of computers	Manchester computers	Computer di Manchester	Manchester computers		ok
+History of computers	EDSAC	EDSAC	EDSAC	EDSAC	ok
+History of computers	EDVAC	EDVAC	EDVAC	EDVAC	ok
+History of computers	Mainframes and minicomputers:	Mainframe e minicomputer:			ok
+History of computers	Mainframe computer	Mainframe	Mainframe computer	Mainframe	ok
+History of computers	Whirlwind I	Whirlwind	Whirlwind I	Whirlwind (computer)	ok
+History of computers	Atlas	Atlas	Atlas (computer)		ok
+History of computers	UNIVAC I	UNIVAC I	UNIVAC I	UNIVAC I	ok
+History of computers	IBM System/360	IBM System/360	IBM System/360	IBM System/360	ok
+History of computers	Olivetti Elea	Olivetti Elea	Olivetti Elea	Olivetti Elea	ok
+History of computers	Minicomputer	Minicomputer	Minicomputer	Minicomputer	ok
+History of computers	PDP-11	PDP-11	PDP-11	PDP-11	ok
+History of computers	Supercomputers:	Supercomputer:			ok
+History of computers	IBM 7030 Stretch	IBM 7030 Stretch	IBM 7030 Stretch	IBM 7030 Stretch	ok
+History of computers	CDC 6600	CDC 6600	CDC 6600	CDC 6600	ok
+History of computers	Cray-1	Cray-1	Cray-1	Cray-1	ok
+History of computers	TOP500	TOP500	TOP500	TOP500	ok
+History of computers	Fugaku	Fugaku	Fugaku (supercomputer)		ok
+History of computers	Leonardo	Leonardo	Leonardo (supercomputer)	Leonardo (supercomputer)	ok
+History of computers	Exascale computing	Calcolo exascale	Exascale computing		ok
+History of computers	Personal computers:	Personal computer:			ok
+History of computers	Microcomputer	Microcomputer	Microcomputer	Microcomputer	ok
+History of computers	Altair 8800	Altair 8800	Altair 8800	Altair 8800	ok
+History of computers	Apple II	Apple II	Apple II	Apple II	ok
+History of computers	TRS-80	TRS-80	TRS-80		ok
+History of computers	IBM Personal Computer	PC IBM	IBM Personal Computer	PC IBM	ok
+History of computers	IBM PC compatible	IBM compatibile	IBM PC compatible	IBM compatibile	ok
+History of computers	Mac	Macintosh	Mac (computer)	Macintosh	ok
+History of computers	PC-98	PC-9801	PC-98	NEC PC-9801	ok
+History of computers	Home computers:	Home computer:			ok
+History of computers	Home computer	Home computer	Home computer	Home computer	ok
+History of computers	Commodore 64	Commodore 64	Commodore 64	Commodore 64	ok
+History of computers	ZX Spectrum	ZX Spectrum	ZX Spectrum	ZX Spectrum	ok
+History of computers	MSX	MSX	MSX	MSX	ok
+History of computers	Amiga	Amiga	Amiga	Amiga	ok
+History of computers	BBC Micro	BBC Micro	BBC Micro	BBC Micro	ok
+History of computers	Technical breakthroughs:	Svolte tecniche:			ok
+History of computers	Stored-program computer	Computer a programma memorizzato	Stored-program computer	Computer a programma memorizzato	ok
+History of computers	Transistor	Transistor	Transistor	Transistor	ok
+History of computers	Integrated circuit	Circuito integrato	Integrated circuit	Circuito integrato	ok
+History of computers	Microprocessor	Microprocessore	Microprocessor	Microprocessore	ok
+History of computers	Programma 101	Programma 101	Programma 101	Olivetti Programma 101	ok
+History of computers	Xerox Alto	Xerox Alto	Xerox Alto	Xerox Alto	ok
+History of computers	Moore's law	Legge di Moore	Moore's law	Legge di Moore	ok
+Software testing	Levels:	Livelli:			ok
+Software testing	Unit tests	Test unitari	Unit testing	Unit testing	ok
+Software testing	Integration tests	Test di integrazione	Integration testing		ok
+Software testing	System tests	Test di sistema	System testing		ok
+Software testing	Acceptance tests	Test di accettazione	Acceptance testing	Collaudo	ok
+Software testing	Techniques:	Tecniche:			ok
+Software testing	Black-box testing	Test a scatola nera	Black-box testing		ok
+Software testing	White-box testing	Test a scatola bianca	White-box testing	Test strutturale	ok
+Software testing	Regression testing	Test di regressione	Regression testing		ok
+Software testing	Property-based testing	Test basati su proprietà	Software testing	Collaudo del software	ok
+Software testing	Mutation testing	Test di mutazione	Mutation testing		ok
+Software testing	Fuzzing	Fuzzing	Fuzzing	Fuzzing	ok
+Software testing	Tools:	Strumenti:			ok
+Software testing	Code coverage	Copertura del codice	Code coverage		ok
+Software testing	Mock objects	Oggetti simulati	Mock object	Mock object	ok
+Software testing	Test case	Caso di test	Test case (software)	Caso di test	ok
+Software testing	xUnit	xUnit	XUnit	XUnit	ok
+Software testing	Selenium	Selenium	Selenium (software)		ok
+Software testing	Methods:	Metodi:			ok
+Software testing	Test-driven development	Sviluppo guidato dai test	Test-driven development	Test driven development	ok
+Software testing	Behavior-driven development	Sviluppo guidato dal comportamento	Behavior-driven development	Behavior-driven development	ok
+Software testing	Test automation	Automazione dei test	Test automation	Automazione del collaudo del software	ok
+Software testing	A/B testing	Test A/B	A/B testing	Test A/B	ok
+Software testing	Quality in operation:	Qualità in esercizio:			ok
+Software testing	Performance testing	Test di prestazioni	Software performance testing		ok
+Software testing	Load testing	Test di carico	Load testing		ok
+Software testing	Beta release	Versione beta	Software release life cycle	Ciclo di vita del software	ok
+Software testing	Chaos engineering	Ingegneria del caos	Chaos engineering		ok
+Formal verification	Specification:	Specificare:			ok
+Formal verification	Formal specification	Specifica formale	Formal specification		ok
+Formal verification	Z notation	Notazione Z	Z notation	Notazione Z	ok
+Formal verification	TLA+	TLA+	TLA+		ok
+Formal verification	Linear temporal logic	Logica temporale lineare	Linear temporal logic	Logica temporale lineare	ok
+Formal verification	Design by contract	Progettazione per contratto	Design by contract	Design by contract	ok
+Formal verification	Reasoning about programs:	Ragionare sui programmi:			ok
+Formal verification	Correctness	Correttezza	Correctness (computer science)		ok
+Formal verification	Hoare logic	Logica di Hoare	Hoare logic	Logica di Hoare	ok
+Formal verification	Loop invariant	Invariante di ciclo	Loop invariant		ok
+Formal verification	Separation logic	Logica di separazione	Separation logic		ok
+Formal verification	Preconditions and postconditions	Precondizioni e postcondizioni	Postcondition	Postcondizione	ok
+Formal verification	Automated verification:	Verifica automatica:			ok
+Formal verification	Model checking	Model checking	Model checking	Model checking	ok
+Formal verification	Abstract interpretation	Interpretazione astratta	Abstract interpretation	Interpretazione astratta	ok
+Formal verification	Symbolic execution	Esecuzione simbolica	Symbolic execution		ok
+Formal verification	SAT solvers	Risolutori SAT	SAT solver		ok
+Formal verification	SMT solvers	Risolutori SMT	Satisfiability modulo theories		ok
+Formal verification	Provers:	Dimostratori:			ok
+Formal verification	Proof assistant	Dimostratore interattivo	Proof assistant		ok
+Formal verification	Rocq	Rocq	Rocq		ok
+Formal verification	Isabelle	Isabelle	Isabelle (proof assistant)		ok
+Formal verification	Lean	Lean	Lean (proof assistant)	Lean (assistente di prova)	ok
+Formal verification	Curry–Howard correspondence	Corrispondenza di Curry-Howard	Curry–Howard correspondence		ok
+Formal verification	Semantics:	Semantica:			ok
+Formal verification	Operational semantics	Semantica operazionale	Operational semantics	Semantica operazionale	ok
+Formal verification	Denotational semantics	Semantica denotazionale	Denotational semantics	Semantica denotazionale	ok
+Formal verification	Axiomatic semantics	Semantica assiomatica	Axiomatic semantics		ok
+Formal verification	Process calculi	Algebre di processo	Process calculus		ok
+Software security	Vulnerabilities:	Vulnerabilità:			ok
+Software security	Vulnerability	Vulnerabilità	Vulnerability (computer security)	Vulnerabilità (informatica)	ok
+Software security	Code injection	Iniezione di codice	Code injection		ok
+Software security	Cross-site scripting	Cross-site scripting	Cross-site scripting	Cross-site scripting	ok
+Software security	Cross-site request forgery	Cross-site request forgery	Cross-site request forgery	Cross-site request forgery	ok
+Software security	Buffer overflow	Buffer overflow	Buffer overflow	Buffer overflow	ok
+Software security	Use after free	Uso dopo il rilascio	Dangling pointer	Dangling pointer	ok
+Software security	Meltdown	Meltdown	Meltdown (security vulnerability)	Meltdown (vulnerabilità di sicurezza)	ok
+Software security	Spectre	Spectre	Spectre (security vulnerability)	Spectre (vulnerabilità di sicurezza)	ok
+Software security	Exploitation:	Sfruttamento:			ok
+Software security	Exploit	Exploit	Exploit (computer security)	Exploit	ok
+Software security	Privilege escalation	Scalata dei privilegi	Privilege escalation	Privilege escalation	ok
+Software security	Remote code execution	Esecuzione di codice da remoto	Arbitrary code execution	Arbitrary code execution	ok
+Software security	Backdoor	Backdoor	Backdoor (computing)	Backdoor	ok
+Software security	Supply chain attack	Attacco alla catena di fornitura	Supply chain attack		ok
+Software security	Defences:	Difese:			ok
+Software security	Memory safety	Sicurezza della memoria	Memory safety		ok
+Software security	Address space layout randomization	Casualizzazione degli indirizzi	Address space layout randomization	Address Space Layout Randomization	ok
+Software security	Data validation	Validazione dei dati	Data validation		ok
+Software security	Code signing	Firma del codice	Code signing		ok
+Software security	Patch	Patch	Patch (computing)	Patch	ok
+Software security	Secure Boot	Avvio sicuro	UEFI	UEFI	ok
+Software security	Code protection:	Protezione del codice:			ok
+Software security	Copy protection	Protezione dalla copia	Copy protection		ok
+Software security	Obfuscation	Offuscamento del codice	Obfuscation (software)	Offuscamento del codice	ok
+Software security	Security through obscurity	Sicurezza tramite segretezza	Security through obscurity	Sicurezza tramite segretezza	ok
+Software security	Reverse engineering	Ingegneria inversa	Reverse engineering	Reverse engineering	ok
+Software security	Disassembler	Disassemblatore	Disassembler	Disassembler	ok
+Software security	Finding and reporting:	Scoprire e segnalare:			ok
+Software security	CVE	CVE	Common Vulnerabilities and Exposures	Common Vulnerabilities and Exposures	ok
+Software security	CVSS	CVSS	Common Vulnerability Scoring System	Common Vulnerability Scoring System	ok
+Software security	Coordinated disclosure	Divulgazione coordinata	Vulnerability disclosure		ok
+Software security	Bug bounty program	Programma bug bounty	Bug bounty program	Programma bug bounty	ok
+Software security	OWASP	OWASP	OWASP	Open Worldwide Application Security Project	ok

@@ -36,7 +36,7 @@ header:not(:has(#dove)) .logo { margin-right: auto; }
 .briciole a:hover { color: var(--inchiostro); text-decoration: underline; text-underline-offset: 3px; }
 #dove .briciole a { position: relative; min-width: 34px; padding-right: 24px; overflow: hidden; text-overflow: ellipsis; }
 #dove .briciole a::after { content: '›'; position: absolute; right: 8px; }
-#dove h1 { flex: 0 .05 auto; min-width: 60px; overflow: hidden; text-overflow: ellipsis; font-size: 21px; font-weight: 700; letter-spacing: -.01em; }
+#dove h1 { flex: none; max-width: calc(100% - 150px); overflow: hidden; text-overflow: ellipsis; font-size: 21px; font-weight: 700; letter-spacing: -.01em; }
 #dove h1.muto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 #dove p { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 16px; color: var(--grigio); }
 .altro { flex: none; font-size: 16px; font-weight: 600; color: var(--grigio); text-decoration: underline; text-decoration-color: #c3c8d6; text-decoration-thickness: 2px; text-underline-offset: 4px; }
@@ -148,7 +148,7 @@ a.v:hover, a.rm:hover { text-decoration: underline; text-underline-offset: 2px; 
 .persa { min-height: calc(100svh - 68px); display: grid; place-content: center; gap: 14px; padding: 24px; text-align: center; }
 .persa h1 { font-size: 34px; line-height: 1.1; }
 
-@media (max-width: 1599px) { .viste svg { display: none; } [data-tipo=disciplina] .cerca { width: 226px; } }
+@media (max-width: 1599px) { .viste svg { display: none; } [data-tipo=disciplina] .cerca { width: 206px; } }
 @media (min-width: 1200px) and (max-width: 1399px) { #dove .briciole a:not(:last-child) { display: none; } }
 @media (max-width: 1199px) {
   header { flex-wrap: wrap; gap: 8px 12px; height: auto; padding: 10px 24px 8px; }

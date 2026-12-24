@@ -1,6 +1,6 @@
 # La mappa della conoscenza umana
 
-(Il repository e il Worker si chiamano `knowledge-map`; la cartella sul Mac è ancora `universal-teacher`. Il vecchio indirizzo `universal-teacher.davidebergamin.workers.dev` rimanda al nuovo con il Worker in `rimando/`.)
+(Il repository e il Worker si chiamano `knowledge-map`; la cartella sul Mac è ancora `universal-teacher`. Il vecchio indirizzo `universal-teacher.davidebergamin.workers.dev` rimanda al nuovo con il Worker in `redirect/`.)
 
 ## Goal
 
@@ -22,7 +22,7 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 - **Due disegni, non di più, sullo stesso piano libero**: mai righe, colonne o fasce. La mappa a raggiera, e «Dalle basi all'avanzato»: la materia al centro, intorno le basi, poi l'intermedio, fuori l'avanzato (mai le scuole), con ogni argomento aperto per intero e un filo da quello che gli serve. Il nome di una vista dice che cosa si vede.
 - **Sul telefono c'è la stessa mappa**, non un elenco: un lato solo, si scorre con un dito e ci si avvicina con due (al computer con la rotella, e si trascina). Toccare un nome lo apre subito, sempre: mai due tocchi per entrare. Quello che si apre si vede intero, non già ingrandito.
 - **Aree con nomi di materie** («Biologia», non «Vita»). Vale anche per i rami: niente nomi vaghi come «Temi» o «Oggi».
-- **Italiano e inglese, gli stessi indirizzi**: l'inglese sta sotto `/en/`. I contenuti si scrivono in italiano; nomi inglesi e voci di Wikipedia stanno in `dati/voci/`.
+- **Italiano e inglese, gli stessi indirizzi**: l'inglese sta sotto `/en/`. I contenuti si scrivono in inglese (Davide, 24 dicembre 2026: nel repository cartelle, file e contenuti sono in inglese); nomi italiani e voci di Wikipedia stanno in `data/names/`. Gli indirizzi del sito vengono dai nomi italiani: cambiarne uno chiede un rimando in `public/_redirects`.
 - **Ogni punto ha la sua voce di Wikipedia**: i concetti la aprono con un clic, gli argomenti hanno il link accanto al titolo. Se manca nella lingua della pagina si apre l'altra.
 - **Design minimalista e moderno**: fondo bianco, un solo carattere (Gabarito), il colore dice a quale ramo appartiene una cosa. Niente decorazioni.
 - **Precisione**: nomi italiani in uso, ogni voce nel posto giusto. Nel dubbio si verifica su una fonte, non si inventa.
@@ -32,22 +32,22 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 
 | Percorso | Cosa contiene |
 |---|---|
-| `mappa/NN-area.md` | I contenuti: un file per area, l'ordine dei file è l'ordine sulla mappa |
-| `mappa/dettagli/<disciplina>.md` | Il terzo livello: cosa c'è dentro ogni argomento. Ci sono tutte le 93 discipline |
-| `mappa/percorsi/<disciplina>.md` | I prerequisiti di ogni argomento, divisi in Base, Intermedio e Avanzato. Ci sono per 33 discipline: dove l'ordine non è obbligato (storia, arti, mestieri) il percorso non si fa |
-| `dati/voci/<disciplina>.tsv` | Per ogni nome: nome inglese e voci di Wikipedia, da `strumenti/voci.mjs`; «ok» in fondo vuol dire rivista |
-| `dati/essenziali.json` | 32.497 voci: le essenziali di Wikipedia (livello 5, senza biografie, città e paesi), con cui si misura cosa manca |
-| `dati/scarti.tsv` | Le voci essenziali che non hanno un nome sulla mappa, ognuna con il motivo |
+| `map/NN-area.md` | I contenuti: un file per area, l'ordine dei file è l'ordine sulla mappa |
+| `map/topics/<subject>.md` | Il terzo livello: cosa c'è dentro ogni argomento. Ci sono tutte le 93 discipline |
+| `map/paths/<subject>.md` | I prerequisiti di ogni argomento, divisi in Basic, Intermediate e Advanced. Ci sono per 33 discipline: dove l'ordine non è obbligato (storia, arti, mestieri) il percorso non si fa |
+| `data/names/<subject>.tsv` | Per ogni nome inglese: nome italiano e voci di Wikipedia, da `tools/names.mjs`; «ok» in fondo vuol dire rivista |
+| `data/vital-articles.json` | 32.495 voci: le essenziali di Wikipedia (livello 5, senza biografie, città e paesi), con cui si misura cosa manca |
+| `data/excluded.tsv` | Le voci essenziali che non hanno un nome sulla mappa, ognuna con il motivo |
 | `src/lib/mappa.ts` | Legge i file e li controlla: un errore ferma il build con file e riga |
 | `src/lib/lingua.ts` | Le due lingue: testi del sito, indirizzi, link a Wikipedia |
-| `dati/icone.json` | Icone (Phosphor) di aree, materie e pulsanti |
+| `data/icons.json` | Icone (Phosphor) di aree, materie e pulsanti |
 | `src/lib/dati.ts` | I dati che il browser scarica: `/albero.json` e `/<disciplina>/albero.json` |
 | `src/lib/percorso.ts` | Legge i percorsi e li controlla |
 | `src/app/main.ts` | Indirizzi, testata, tastiera. Dopo la prima pagina non se ne caricano altre: si scaricano solo i dati |
 | `src/app/passaggio.ts` | L'animazione da un disegno all'altro |
 | `src/app/anteprima.ts` | L'anteprima di una voce, dall'API pubblica di Wikipedia (`page/summary`) |
 | `src/app/conti.ts`, `calcola.ts`, `fuori.ts` | I conti dei disegni in un worker, preparati prima che servano: così le animazioni non si fermano. Se il worker non parte si fanno nella pagina |
-| `strumenti/pose.mjs` | Lo chiama il build: trova dove va ogni nome per 15 formati di schermo e lo scrive in `pose-*.json` e `strada-*.json`, così una materia si apre in 0,3 secondi invece di 3. Tiene il già fatto in `node_modules/.cache/pose`: cambiare `posa.ts`, `cammino.ts`, `calcola.ts`, `misure.ts`, `nodi.ts` o i testi di `lingua.ts` rifà tutto (circa mezz'ora), cambiare una materia rifà solo quella |
+| `tools/layouts.mjs` | Lo chiama il build: trova dove va ogni nome per 15 formati di schermo e lo scrive in `pose-*.json` e `strada-*.json`, così una materia si apre in 0,3 secondi invece di 3. Tiene il già fatto in `node_modules/.cache/pose`: cambiare `posa.ts`, `cammino.ts`, `calcola.ts`, `misure.ts`, `nodi.ts` o i testi di `lingua.ts` rifà tutto (circa mezz'ora), cambiare una materia rifà solo quella |
 | `src/app/misure.ts` | Quanto sono larghi i nomi. Usato anche dal worker: niente che dipenda dalla pagina |
 | `src/app/mondo.ts` | La carta su cui stanno tutti i disegni: zoom, trascinamento, volo su un argomento, scorrimento di quelli lunghi |
 | `src/app/posa.ts` | Dove sta ogni nome nella mappa a raggiera: solo conti, niente pagina. Nessun nome ne tocca un altro |
@@ -59,7 +59,7 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 | `src/app/cammino.ts` | Dove sta ogni argomento in «Dalle basi all'avanzato», e che strada fa ogni filo: solo conti. I fili dritti dove c'è posto, gli altri passano negli spazi liberi |
 | `src/app/strada.ts` | Disegna «Dalle basi all'avanzato»; passando su un argomento si accende quello che gli serve |
 | `README.md`, `docs/` | La presentazione su GitHub, in inglese, con le immagini. I numeri vanno aggiornati quando cambia la mappa |
-| `LICENSE`, `LICENSE-CONTENT`, `dati/icone.LICENSE` | Codice MIT; contenuti (`mappa/`, `dati/`) CC BY-SA 4.0; icone Phosphor MIT |
+| `LICENSE`, `LICENSE-CONTENT`, `data/icons.LICENSE` | Codice MIT; contenuti (`map/`, `data/`) CC BY-SA 4.0; icone Phosphor MIT |
 | `public/_redirects` | I vecchi indirizzi: persone, linea del tempo, argomenti divisi o spostati. Se un argomento cambia nome, il rimando va qui |
 | `src/components/Disciplina.astro`, `src/components/Elenco.astro` | Le pagine: gli stessi contenuti in parole, per i motori di ricerca e per chi non ha JavaScript |
 | `src/components/Cerca.astro` | La ricerca (tasto `/`), sull'indice `indice.json` |
@@ -69,45 +69,45 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 ```md
 # Area
 
-## Disciplina
-Ramo: argomento, argomento, argomento
+## Subject
+Branch: topic, topic, topic
 ```
 
 Dettagli, stessa forma un gradino sotto:
 
 ```md
-# Disciplina
+# Subject
 
-## Argomento
-Ramo: concetto, concetto
+## Topic
+Branch: concept, concept
 ```
 
 - Un argomento ha 3-7 rami di 3-8 concetti.
 - Una disciplina ha 5-9 rami, un ramo 3-9 argomenti. Oltre i 55 argomenti per disciplina i nomi diventano troppo piccoli: meglio dividere la disciplina.
-- Niente virgole nei nomi; nomi brevi. Lo stesso argomento può stare in discipline diverse, non due volte nella stessa.
+- Nomi brevi. Un nome con una virgola va tra virgolette doppie. Lo stesso argomento può stare in discipline diverse, non due volte nella stessa.
 - Dove c'è un ordine naturale (tempo, dal semplice al complesso) gli argomenti lo seguono.
 - Le discipline sono 93: aggiungerne altre rimpicciolisce la vista generale. Prima si valuta se è un ramo di una che c'è già.
 
-Percorsi, in `mappa/percorsi/<disciplina>.md`:
+Percorsi, in `map/paths/<subject>.md`:
 
 ```md
-# Disciplina
+# Subject
 
-## Intermedio
-Argomento: prerequisito, prerequisito, Altra disciplina/Argomento
+## Intermediate
+Topic: requirement, requirement, Other subject/Topic
 ```
 
 - Un prerequisito è una cosa **senza cui non si può cominciare** l'argomento, non una cosa utile o simile. Dove l'ordine non è obbligato non si inventa.
 - Si scrivono solo quelli diretti: il build si ferma se uno è già compreso in un altro, se c'è un giro a vuoto, se manca un argomento o se un prerequisito sta in un livello successivo.
-- I livelli sono sempre tre, con questi nomi: Base (si capisce partendo da zero o quasi), Intermedio (servono le basi), Avanzato (serve l'intermedio).
+- I livelli sono sempre tre, con questi nomi: Basic («Base», si capisce partendo da zero o quasi), Intermediate («Intermedio», servono le basi), Advanced («Avanzato», serve l'intermedio).
 
 ### Aggiungere il dettaglio di una disciplina
 
-1. Scrivere `mappa/dettagli/<disciplina>.md` con tutti i suoi argomenti.
-2. `node strumenti/controlla.mjs mappa/dettagli/<disciplina>.md` trova argomenti mancanti, doppioni e rami fuori misura.
-3. `node strumenti/copertura.mjs <parola inglese della sezione>`: ogni voce che manca o entra nella mappa o va in `dati/scarti.tsv` con un motivo (i motivi sono in testa allo script).
-4. `node strumenti/voci.mjs` per nomi inglesi e voci di Wikipedia. Vanno rivisti tutti, non solo i «?»: un titolo uguale può essere un'altra cosa («Campo»). Le correzioni si applicano con `node strumenti/voci.mjs correzioni.tsv`, che controlla che le voci esistano.
-5. Un'icona in `dati/icone.json` se la disciplina è nuova.
+1. Scrivere `map/topics/<subject>.md` con tutti i suoi argomenti.
+2. `node tools/check.mjs map/topics/<subject>.md` trova argomenti mancanti, doppioni e rami fuori misura.
+3. `node tools/coverage.mjs <parola inglese della sezione>`: ogni voce che manca o entra nella mappa o va in `data/excluded.tsv` con un motivo (i motivi sono in testa allo script).
+4. `node tools/names.mjs` per nomi italiani e voci di Wikipedia. Vanno rivisti tutti, non solo i «?»: un titolo uguale può essere un'altra cosa («Campo»). Le correzioni si applicano con `node tools/names.mjs corrections.tsv`, che controlla che le voci esistano.
+5. Un'icona in `data/icons.json` se la disciplina è nuova.
 6. `npm run build` e misura delle sovrapposizioni.
 
 ## Sviluppo e pubblicazione

@@ -19,9 +19,9 @@ A map of what humans know: 12 areas, 93 subjects, 3,919 topics and 80,915 concep
 
 ## How complete it is
 
-The map is checked against 32,497 of Wikipedia's [level 5 vital articles](https://en.wikipedia.org/wiki/Wikipedia:Vital_articles/Level/5), leaving out biographies, cities and countries. 96.3% are on the map. Each of the others is listed in [`dati/scarti.tsv`](dati/scarti.tsv) with the reason it was left out.
+The map is checked against 32,495 of Wikipedia's [level 5 vital articles](https://en.wikipedia.org/wiki/Wikipedia:Vital_articles/Level/5), leaving out biographies, cities and countries. 96.3% are on the map. Each of the others is listed in [`data/excluded.tsv`](data/excluded.tsv) with the reason it was left out.
 
-To check it yourself: `node strumenti/copertura.mjs`
+To check it yourself: `node tools/coverage.mjs`
 
 ## Run it
 
@@ -36,27 +36,29 @@ The site is static, built with [Astro](https://astro.build), with no UI framewor
 
 ## Correct or add something
 
-The map is made of plain text files, written in Italian:
+The map is made of plain text files, written in English:
 
 | Path | What it holds |
 |---|---|
-| `mappa/*.md` | Areas, subjects and topics |
-| `mappa/dettagli/` | The concepts inside each topic |
-| `mappa/percorsi/` | What each topic requires |
-| `dati/voci/` | English names and Wikipedia articles |
+| [`map/`](map) | Areas, subjects and topics |
+| [`map/topics/`](map/topics) | The concepts inside each topic |
+| [`map/paths/`](map/paths) | What each topic requires |
+| [`data/names/`](data/names) | Italian names and Wikipedia articles |
 
 ```md
-## Matematica
-Algebra: Equazioni, Polinomi, Algebra lineare
+## Mathematics
+Algebra: Equations, Polynomials, Linear algebra
 ```
+
+A name that contains a comma goes in double quotes. After adding names, `node tools/names.mjs` finds their Italian names and Wikipedia articles.
 
 `npm run build` checks the files and stops at the first mistake, with file and line. If you find a wrong name, a missing topic or a wrong link, [open an issue](https://github.com/davidebergamin/knowledge-map/issues), in English or Italian.
 
 ## Licence
 
 - **Code:** [MIT](LICENSE).
-- **Map contents** (`mappa/` and `dati/`, except the icons): [CC BY-SA 4.0](LICENSE-CONTENT). You can reuse and change them if you credit "Knowledge map" with a link to this repository and share your version under the same licence. The list of essential articles and the article titles come from [Wikipedia](https://www.wikipedia.org), also under CC BY-SA 4.0.
-- **Icons:** [Phosphor](https://phosphoricons.com), [MIT](dati/icone.LICENSE).
+- **Map contents** (`map/` and `data/`, except the icons): [CC BY-SA 4.0](LICENSE-CONTENT). You can reuse and change them if you credit "Knowledge map" with a link to this repository and share your version under the same licence. The list of essential articles and the article titles come from [Wikipedia](https://www.wikipedia.org), also under CC BY-SA 4.0.
+- **Icons:** [Phosphor](https://phosphoricons.com), [MIT](data/icons.LICENSE).
 - **Typeface:** [Gabarito](https://github.com/naipefoundry/gabarito), SIL Open Font License 1.1.
 
 Previews are loaded from Wikipedia when you ask for them and are not part of this repository. Their texts and images keep their own licences.

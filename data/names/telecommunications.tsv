@@ -1,0 +1,1106 @@
+	Telecommunications	Telecomunicazioni	Telecommunications	Telecomunicazione	ok
+	Basics:	Basi:			ok
+	Signal and channel	Segnale e canale	Communication channel	Canale (telecomunicazioni)	ok
+	Signal modulation	Modulazione	Signal modulation	Modulazione	ok
+	Bandwidth	Larghezza di banda	Bandwidth (signal processing)	Larghezza di banda	ok
+	Error-correcting codes	Codici correttori	Error correction code		ok
+	Media:	Mezzi:			ok
+	Optical fiber	Fibra ottica	Optical fiber	Fibra ottica	ok
+	Radio wave	Onde radio	Radio wave	Onde radio	ok
+	Antennas	Antenne	Antenna (radio)	Antenna	ok
+	Communications satellites	Satelliti per telecomunicazioni	Communications satellite	Telecomunicazioni satellitari	ok
+	Networks:	Reti:			ok
+	Telephony	Telefonia	Telephony	Telefonia	ok
+	Cellular networks	Reti cellulari	Cellular network	Rete di telecomunicazione cellulare	ok
+	5G	5G	5G	5G	ok
+	Bluetooth	Bluetooth	Bluetooth	Bluetooth	ok
+	Wi-Fi	Wi-Fi	Wi-Fi	Wi-Fi	ok
+	6G	6G	6G	6G	ok
+	Internet of things	Internet delle cose	Internet of things	Internet delle cose	ok
+	Backbone networks	Dorsali di rete	Backbone network	Rete di trasporto	ok
+	Broadcasting:	Media:			ok
+	Radio	Radio	Radio	Radio (elettronica)	ok
+	Television	Televisione	Television	Televisione	ok
+	Streaming media	Streaming	Streaming media	Streaming	ok
+	Audio and video compression	Compressione audio e video	Data compression	Compressione dei dati	ok
+	Telegraphy	Telegrafia	Telegraphy		ok
+	Positioning:	Localizzazione:			ok
+	Radar	Radar	Radar	Radar	ok
+	Satellite navigation	Navigazione satellitare	Satellite navigation	Sistema satellitare globale di navigazione	ok
+	Direction finding	Radiogoniometria	Direction finding		ok
+	Rules:	Regole:			ok
+	Radio spectrum	Spettro radio	Radio spectrum		ok
+	Communication standards	Standard di comunicazione	Communication protocol	Protocollo di comunicazione	ok
+	Net neutrality	Neutralità della rete	Net neutrality	Neutralità della rete	ok
+Signal and channel	Communication model:	Modello della comunicazione:			ok
+Signal and channel	Source	Sorgente	Communication channel	Canale (telecomunicazioni)	ok
+Signal and channel	Transmitter	Trasmettitore	Transmitter	Trasmettitore	ok
+Signal and channel	Channel	Canale di comunicazione	Communication channel	Canale (telecomunicazioni)	ok
+Signal and channel	Receiver	Ricevitore	Receiver (information theory)	Ricevitore (teoria dell'informazione)	ok
+Signal and channel	Shannon–Weaver model	Modello di Shannon-Weaver	Shannon–Weaver model	Modello di Shannon-Weaver	ok
+Signal and channel	Noise	Rumore	Noise (signal processing)		ok
+Signal and channel	Signals:	Segnali:			ok
+Signal and channel	Analog signal	Segnale analogico	Analog signal	Analogico	ok
+Signal and channel	Digital signal	Segnale digitale	Digital signal	Segnale digitale	ok
+Signal and channel	Baseband	Banda base	Baseband	Banda base	ok
+Signal and channel	Sampling	Campionamento	Sampling (signal processing)	Campionamento (teoria dei segnali)	ok
+Signal and channel	Pulse-code modulation	Modulazione a impulsi codificati	Pulse-code modulation	Modulazione a impulsi codificati	ok
+Signal and channel	Line code	Codice di linea	Line code	Codifica di linea	ok
+Signal and channel	Impairments:	Disturbi:			ok
+Signal and channel	Attenuation	Attenuazione	Attenuation	Attenuazione	ok
+Signal and channel	Distortion	Distorsione	Distortion	Distorsione (fisica)	ok
+Signal and channel	Crosstalk	Diafonia	Crosstalk	Diafonia	ok
+Signal and channel	Echo	Eco	Echo suppression and cancellation		ok
+Signal and channel	Intersymbol interference	Interferenza intersimbolica	Intersymbol interference	Interferenza intersimbolica	ok
+Signal and channel	Multipath	Cammini multipli	Multipath propagation		ok
+Signal and channel	Fading	Affievolimento	Fading		ok
+Signal and channel	Latency	Latenza	Latency (engineering)	Latenza	ok
+Signal and channel	Channel models:	Modelli di canale:			ok
+Signal and channel	Gaussian channel	Canale gaussiano	Additive white Gaussian noise	AWGN	ok
+Signal and channel	Binary symmetric channel	Canale binario simmetrico	Binary symmetric channel		ok
+Signal and channel	Rayleigh channel	Canale di Rayleigh	Rayleigh fading		ok
+Signal and channel	Erasure channel	Canale a cancellazione	Binary erasure channel		ok
+Signal and channel	Equalization	Equalizzazione	Equalization (communications)		ok
+Signal and channel	Transmission:	Trasmissione:			ok
+Signal and channel	Simplex and duplex	Simplex e duplex	Duplex (telecommunications)	Duplex	ok
+Signal and channel	Serial transmission	Trasmissione seriale	Serial communication	Trasmissione seriale	ok
+Signal and channel	Parallel transmission	Trasmissione parallela	Parallel communication	Trasmissione parallela	ok
+Signal and channel	Synchronization	Sincronizzazione	Synchronization		ok
+Signal and channel	Modem	Modem	Modem	Modem	ok
+Signal and channel	Repeater	Ripetitore	Repeater	Ripetitore	ok
+Signal and channel	Data communication	Trasmissione digitale	Data communication	Trasmissione digitale	ok
+Signal and channel	Measures:	Misure:			ok
+Signal and channel	Signal-to-noise ratio	Rapporto segnale/rumore	Signal-to-noise ratio	Rapporto segnale/rumore	ok
+Signal and channel	Bit error rate	Tasso di errore sul bit	Bit error rate	Bit Error Ratio	ok
+Signal and channel	Bit rate	Bit rate	Bit rate	Velocità di trasmissione	ok
+Signal and channel	Baud	Baud	Baud	Baud	ok
+Signal and channel	Link budget	Bilancio di collegamento	Link budget	Bilancio di collegamento	ok
+Signal and channel	Decibel	Decibel	Decibel	Decibel	ok
+Signal modulation	Analog:	Analogica:			ok
+Signal modulation	Amplitude modulation	Modulazione di ampiezza	Amplitude modulation	Modulazione di ampiezza	ok
+Signal modulation	Frequency modulation	Modulazione di frequenza	Frequency modulation	Modulazione di frequenza	ok
+Signal modulation	Phase modulation	Modulazione di fase	Phase modulation	Modulazione di fase	ok
+Signal modulation	Single-sideband modulation	Banda laterale unica	Single-sideband modulation	Modulazione a banda laterale singola	ok
+Signal modulation	Carrier	Portante	Carrier wave	Onda portante	ok
+Signal modulation	Modulation index	Indice di modulazione	Amplitude modulation	Modulazione di ampiezza	ok
+Signal modulation	Digital:	Digitale:			ok
+Signal modulation	ASK	ASK	Amplitude-shift keying	Amplitude-shift keying	ok
+Signal modulation	FSK	FSK	Frequency-shift keying	Frequency-shift keying	ok
+Signal modulation	PSK	PSK	Phase-shift keying	Phase-shift keying	ok
+Signal modulation	QAM	QAM	Quadrature amplitude modulation	Modulazione di ampiezza in quadratura	ok
+Signal modulation	GMSK	GMSK	Minimum-shift keying	Minimum-shift keying	ok
+Signal modulation	Constellation diagram	Diagramma di costellazione	Constellation diagram		ok
+Signal modulation	APSK	APSK	Amplitude and phase-shift keying		ok
+Signal modulation	Pulse:	A impulsi:			ok
+Signal modulation	PAM	PAM	Pulse-amplitude modulation	Modulazione a impulsi di ampiezza	ok
+Signal modulation	PWM	PWM	Pulse-width modulation	Modulazione di larghezza d'impulso	ok
+Signal modulation	PPM	PPM	Pulse-position modulation	Pulse-position modulation	ok
+Signal modulation	PCM	PCM	Pulse-code modulation	Modulazione a impulsi codificati	ok
+Signal modulation	Delta modulation	Modulazione delta	Delta modulation		ok
+Signal modulation	Spread spectrum:	Ad ampio spettro:			ok
+Signal modulation	Spread spectrum	Dispersione di spettro	Spread spectrum	Spread spectrum	ok
+Signal modulation	Frequency hopping	Salto di frequenza	Frequency-hopping spread spectrum	Frequency-hopping spread spectrum	ok
+Signal modulation	Direct sequence	Sequenza diretta	Direct-sequence spread spectrum	Direct Sequence Spread Spectrum	ok
+Signal modulation	Chirp	Chirp	Chirp	Chirp	ok
+Signal modulation	LoRa	LoRa	LoRa	LoRa	ok
+Signal modulation	Multiplexing:	Multiplazione:			ok
+Signal modulation	Frequency division	Divisione di frequenza	Frequency-division multiplexing	Frequency Division Multiplexing	ok
+Signal modulation	Time division	Divisione di tempo	Time-division multiplexing	Time-division multiplexing	ok
+Signal modulation	Code division	Divisione di codice	Code-division multiple access	Code division multiple access	ok
+Signal modulation	OFDM	OFDM	Orthogonal frequency-division multiplexing	OFDM	ok
+Signal modulation	Wavelength division	Divisione di lunghezza d'onda	Wavelength-division multiplexing	Wavelength Division Multiplexing	ok
+Signal modulation	Spatial division	Divisione spaziale	Spatial multiplexing	Space Division Multiplexing	ok
+Signal modulation	OTFS	OTFS	Orthogonal Time Frequency Space		ok
+Signal modulation	Circuits:	Circuiti:			ok
+Signal modulation	Demodulator	Demodulatore	Demodulation	Demodulazione	ok
+Signal modulation	Frequency mixer	Mixer di frequenza	Frequency mixer	Mixer (elettronica)	ok
+Signal modulation	Local oscillator	Oscillatore locale	Local oscillator	Oscillatore locale	ok
+Signal modulation	Phase-locked loop	Anello ad aggancio di fase	Phase-locked loop	Phase-locked loop	ok
+Signal modulation	Superheterodyne receiver	Supereterodina	Superheterodyne receiver	Supereterodina	ok
+Signal modulation	Software-defined radio	Radio definita dal software	Software-defined radio	Software defined radio	ok
+Bandwidth	Concepts:	Concetti:			ok
+Bandwidth	Passband	Banda passante	Passband		ok
+Bandwidth	Cutoff frequency	Frequenza di taglio	Cutoff frequency	Frequenza di taglio	ok
+Bandwidth	Signal spectrum	Spettro del segnale	Spectral density	Spettro di potenza	ok
+Bandwidth	Narrowband	Banda stretta	Narrowband		ok
+Bandwidth	Broadband	Banda larga	Broadband	Banda larga	ok
+Bandwidth	Ultra-wideband	Banda ultralarga	Ultra-wideband	Banda ultralarga	ok
+Bandwidth	Theoretical limits:	Limiti teorici:			ok
+Bandwidth	Channel capacity	Capacità di canale	Channel capacity	Capacità di canale	ok
+Bandwidth	Shannon–Hartley theorem	Teorema di Shannon-Hartley	Shannon–Hartley theorem		ok
+Bandwidth	Nyquist criterion	Criterio di Nyquist	Nyquist ISI criterion		ok
+Bandwidth	Spectral efficiency	Efficienza spettrale	Spectral efficiency	Efficienza spettrale	ok
+Bandwidth	Shannon limit	Limite di Shannon	Noisy-channel coding theorem	Secondo teorema di Shannon	ok
+Bandwidth	Network performance:	Prestazioni della rete:			ok
+Bandwidth	Throughput	Throughput	Network throughput	Throughput	ok
+Bandwidth	Latency	Latenza	Latency (engineering)	Latenza	ok
+Bandwidth	Congestion	Congestione	Network congestion	Controllo della congestione	ok
+Bandwidth	Quality of service	Qualità del servizio	Quality of service	Qualità del servizio	ok
+Bandwidth	Bandwidth throttling	Limitazione della banda	Bandwidth throttling		ok
+Bandwidth	Bandwidth-delay product	Prodotto banda-ritardo	Bandwidth-delay product		ok
+Bandwidth	Internet access:	Accesso a Internet:			ok
+Bandwidth	Dial-up	Connessione commutata	Dial-up Internet access	Dial-up	ok
+Bandwidth	ISDN	ISDN	ISDN	Integrated Services Digital Network	ok
+Bandwidth	ADSL	ADSL	ADSL	ADSL	ok
+Bandwidth	VDSL	VDSL	VDSL	VDSL	ok
+Bandwidth	Fiber to the home	Fibra fino a casa	Fiber to the x	FTTx	ok
+Bandwidth	Cable Internet	Internet via cavo	Cable Internet access		ok
+Bandwidth	Satellite Internet	Internet satellitare	Satellite internet access	Connessione a banda larga satellitare	ok
+Bandwidth	Internet backbone	Dorsale Internet	Internet backbone	Dorsale (informatica)	ok
+Error-correcting codes	Concepts:	Concetti:			ok
+Error-correcting codes	Redundancy	Ridondanza	Redundancy (information theory)	Ridondanza (teoria dell'informazione)	ok
+Error-correcting codes	Hamming distance	Distanza di Hamming	Hamming distance	Distanza di Hamming	ok
+Error-correcting codes	Error detection	Rilevazione degli errori	Error detection and correction	Rilevazione e correzione d'errore	ok
+Error-correcting codes	Forward error correction	Correzione in avanti	Error correction code		ok
+Error-correcting codes	Channel coding theorem	Teorema della codifica di canale	Noisy-channel coding theorem	Secondo teorema di Shannon	ok
+Error-correcting codes	Code rate	Tasso del codice	Code rate		ok
+Error-correcting codes	Detection:	Rilevazione:			ok
+Error-correcting codes	Parity bit	Bit di parità	Parity bit	Bit di parità	ok
+Error-correcting codes	Checksum	Somma di controllo	Checksum	Checksum	ok
+Error-correcting codes	CRC	CRC	Cyclic redundancy check	Cyclic redundancy check	ok
+Error-correcting codes	Automatic repeat request	Ritrasmissione automatica	Automatic repeat request	Automatic repeat request	ok
+Error-correcting codes	Check digit	Cifra di controllo	Check digit	Numero di controllo	ok
+Error-correcting codes	Repetition code	Codice a ripetizione	Repetition code		ok
+Error-correcting codes	Block codes:	Codici a blocco:			ok
+Error-correcting codes	Hamming code	Codice di Hamming	Hamming code	Codice di Hamming	ok
+Error-correcting codes	Cyclic codes	Codici ciclici	Cyclic code		ok
+Error-correcting codes	BCH codes	Codici BCH	BCH code		ok
+Error-correcting codes	Reed–Solomon codes	Codici di Reed-Solomon	Reed–Solomon error correction	Codice Reed-Solomon	ok
+Error-correcting codes	Golay code	Codice di Golay	Binary Golay code		ok
+Error-correcting codes	Reed–Muller codes	Codici di Reed-Muller	Reed–Muller code		ok
+Error-correcting codes	Modern codes:	Codici moderni:			ok
+Error-correcting codes	Convolutional codes	Codici convoluzionali	Convolutional code	Codice convoluzionale	ok
+Error-correcting codes	Turbo codes	Codici turbo	Turbo code	Turbo codici	ok
+Error-correcting codes	LDPC codes	Codici LDPC	Low-density parity-check code		ok
+Error-correcting codes	Polar codes	Codici polari	Polar code (coding theory)		ok
+Error-correcting codes	Fountain codes	Codici a fontana	Fountain code		ok
+Error-correcting codes	Raptor codes	Codici Raptor	Raptor code		ok
+Error-correcting codes	Network coding	Codifica di rete	Linear network coding		ok
+Error-correcting codes	Decoding:	Decodifica:			ok
+Error-correcting codes	Viterbi algorithm	Algoritmo di Viterbi	Viterbi algorithm	Algoritmo di Viterbi	ok
+Error-correcting codes	Syndrome decoding	Decodifica a sindrome	Decoding methods		ok
+Error-correcting codes	Maximum likelihood	Massima verosimiglianza	Decoding methods		ok
+Error-correcting codes	Belief propagation	Propagazione delle credenze	Belief propagation	Belief propagation	ok
+Error-correcting codes	Interleaving	Interleaving	Error correction code		ok
+Error-correcting codes	Uses:	Usi:			ok
+Error-correcting codes	QR code	Codice QR	QR code	Codice QR	ok
+Error-correcting codes	Compact disc	Compact disc	Compact disc	Compact disc	ok
+Error-correcting codes	Space probes	Sonde spaziali	Space probe	Sonda spaziale	ok
+Error-correcting codes	ECC memory	Memoria ECC	ECC memory	Error-correcting code	ok
+Error-correcting codes	RAID	RAID	RAID	RAID	ok
+Optical fiber	Principle:	Principio:			ok
+Optical fiber	Total internal reflection	Riflessione interna totale	Total internal reflection	Riflessione interna totale	ok
+Optical fiber	Refractive index	Indice di rifrazione	Refractive index	Indice di rifrazione	ok
+Optical fiber	Core and cladding	Nucleo e mantello	Cladding (fiber optics)		ok
+Optical fiber	Numerical aperture	Apertura numerica	Numerical aperture	Apertura numerica	ok
+Optical fiber	Transverse mode	Modo di propagazione	Transverse mode		ok
+Optical fiber	Types:	Tipi:			ok
+Optical fiber	Single-mode fiber	Fibra monomodale	Single-mode optical fiber	Fibra ottica monomodale	ok
+Optical fiber	Multi-mode fiber	Fibra multimodale	Multi-mode optical fiber	Fibra ottica multimodale	ok
+Optical fiber	Graded-index fiber	Fibra a gradiente d'indice	Graded-index fiber		ok
+Optical fiber	Plastic optical fiber	Fibra plastica	Plastic optical fiber	Fibra ottica polimerica	ok
+Optical fiber	Photonic-crystal fiber	Fibra a cristallo fotonico	Photonic-crystal fiber		ok
+Optical fiber	Hollow-core fibre	Fibra a nucleo cavo	Photonic-crystal fiber		ok
+Optical fiber	Components:	Componenti:			ok
+Optical fiber	Laser diode	Diodo laser	Laser diode	Diodo laser	ok
+Optical fiber	Photodiode	Fotodiodo	Photodiode	Fotodiodo	ok
+Optical fiber	Optical amplifier	Amplificatore ottico	Optical amplifier	Amplificatore ottico	ok
+Optical fiber	Erbium-doped amplifier	Amplificatore all'erbio	Optical amplifier	Amplificatore ottico	ok
+Optical fiber	Fiber connector	Connettore ottico	Optical fiber connector		ok
+Optical fiber	Fusion splicing	Giunzione a fusione	Fusion splicing		ok
+Optical fiber	Optical transceiver	Ricetrasmettitore ottico	Small Form-factor Pluggable		ok
+Optical fiber	Limits:	Limiti:			ok
+Optical fiber	Attenuation	Attenuazione	Attenuation	Attenuazione	ok
+Optical fiber	Chromatic dispersion	Dispersione cromatica	Dispersion (optics)	Dispersione ottica	ok
+Optical fiber	Modal dispersion	Dispersione modale	Modal dispersion		ok
+Optical fiber	Rayleigh scattering	Diffusione di Rayleigh	Rayleigh scattering	Scattering di Rayleigh	ok
+Optical fiber	Kerr effect	Effetto Kerr	Kerr effect	Effetto Kerr	ok
+Optical fiber	Polarization mode dispersion	Dispersione dei modi di polarizzazione	Polarization mode dispersion	Dispersione dei modi di polarizzazione	ok
+Optical fiber	Networks:	Reti:			ok
+Optical fiber	Submarine cables	Cavi sottomarini	Submarine communications cable	Cavo sottomarino	ok
+Optical fiber	WDM	WDM	Wavelength-division multiplexing	Wavelength Division Multiplexing	ok
+Optical fiber	Passive optical network	Rete ottica passiva	Passive optical network	Rete ottica passiva	ok
+Optical fiber	Fiber to the home	Fibra fino a casa	Fiber to the x	FTTx	ok
+Optical fiber	SDH	SDH	Synchronous optical networking	SONET	ok
+Optical fiber	Dark fiber	Fibra spenta	Dark fibre	Fibra ottica spenta	ok
+Optical fiber	GPON	GPON	GPON		ok
+Optical fiber	Other uses:	Altri usi:			ok
+Optical fiber	Endoscope	Endoscopio	Endoscopy	Endoscopia	ok
+Optical fiber	Fiber-optic sensors	Sensori in fibra ottica	Fiber-optic sensor	Sensore a fibra ottica	ok
+Optical fiber	Fiber laser	Laser in fibra	Fiber laser		ok
+Optical fiber	Optical reflectometry	Riflettometria ottica	Optical time-domain reflectometer	OTDR	ok
+Optical fiber	Fiber-optic lighting	Illuminazione a fibre ottiche	Optical fiber	Fibra ottica	ok
+Radio wave	Quantities:	Grandezze:			ok
+Radio wave	Frequency	Frequenza	Frequency	Frequenza	ok
+Radio wave	Wavelength	Lunghezza d'onda	Wavelength	Lunghezza d'onda	ok
+Radio wave	Polarization	Polarizzazione	Polarization (waves)	Polarizzazione della radiazione elettromagnetica	ok
+Radio wave	Field strength	Intensità di campo	Field strength		ok
+Radio wave	Speed of light	Velocità della luce	Speed of light	Velocità della luce	ok
+Radio wave	Bands:	Bande:			ok
+Radio wave	Longwave	Onde lunghe	Longwave	Onde lunghe	ok
+Radio wave	Medium wave	Onde medie	Medium wave	Onde medie	ok
+Radio wave	Shortwave radio	Onde corte	Shortwave radio	Onde corte	ok
+Radio wave	VHF	VHF	Very high frequency	Very high frequency	ok
+Radio wave	UHF	UHF	Ultra high frequency	Ultra high frequency	ok
+Radio wave	Microwaves	Microonde	Microwave	Microonde	ok
+Radio wave	Millimeter waves	Onde millimetriche	Extremely high frequency	Extremely high frequency	ok
+Radio wave	VLF	VLF	Very low frequency	Very low frequency	ok
+Radio wave	Propagation:	Propagazione:			ok
+Radio wave	Ground wave	Onda di terra	Ground wave		ok
+Radio wave	Skywave	Onda ionosferica	Skywave	Skywave	ok
+Radio wave	Line of sight	Linea di vista	Line-of-sight propagation	Linea di vista	ok
+Radio wave	Diffraction	Diffrazione	Diffraction	Diffrazione	ok
+Radio wave	Fresnel zone	Zona di Fresnel	Fresnel zone	Zona di Fresnel	ok
+Radio wave	Multipath	Cammini multipli	Multipath propagation		ok
+Radio wave	Tropospheric scatter	Diffusione troposferica	Tropospheric scatter	Diffusione troposferica	ok
+Radio wave	Rain fade	Attenuazione da pioggia	Rain fade		ok
+Radio wave	Atmosphere:	Atmosfera:			ok
+Radio wave	Ionosphere	Ionosfera	Ionosphere	Ionosfera	ok
+Radio wave	Kennelly–Heaviside layer	Strato di Kennelly-Heaviside	Kennelly–Heaviside layer		ok
+Radio wave	Tropospheric duct	Condotto troposferico	Tropospheric propagation		ok
+Radio wave	Solar flares	Brillamenti solari	Solar flare	Brillamento	ok
+Radio wave	Atmospheric noise	Rumore atmosferico	Atmospheric noise		ok
+Radio wave	Generation:	Generazione:			ok
+Radio wave	Hertzian oscillator	Oscillatore di Hertz	Spark-gap transmitter	Trasmettitore a spinterometro	ok
+Radio wave	Spark-gap transmitter	Trasmettitore a scintilla	Spark-gap transmitter	Trasmettitore a spinterometro	ok
+Radio wave	Alexanderson alternator	Alternatore di Alexanderson	Alexanderson alternator		ok
+Radio wave	Klystron	Klystron	Klystron	Klystron	ok
+Radio wave	Magnetron	Magnetron	Cavity magnetron	Magnetron	ok
+Radio wave	Traveling-wave tube	Tubo a onda progressiva	Traveling-wave tube	Travelling wave tube	ok
+Radio wave	Crystal oscillator	Oscillatore al quarzo	Crystal oscillator	Oscillatore al cristallo	ok
+Radio wave	Applications:	Impieghi:			ok
+Radio wave	Radio broadcasting	Radiodiffusione	Radio broadcasting	Radio (mass media)	ok
+Radio wave	Amateur radio	Radioamatori	Amateur radio	Radiantismo	ok
+Radio wave	Microwave link	Ponte radio	Microwave transmission	Ponte radio	ok
+Radio wave	Radio control	Radiocomando	Radio control	Radiocomando	ok
+Radio wave	RFID	RFID	Radio-frequency identification	Identificazione a radiofrequenza	ok
+Radio wave	Microwave oven	Forno a microonde	Microwave oven	Forno a microonde	ok
+Radio wave	Radio beacon	Radiofaro	Radio beacon	Radiofaro	ok
+Radio wave	Wireless communication	Comunicazione senza fili	Wireless communication	Wireless	ok
+Antennas	Wire antennas:	Tipi a filo:			ok
+Antennas	Dipole	Dipolo	Dipole antenna	Antenna a dipolo	ok
+Antennas	Monopole	Monopolo	Monopole antenna	Antenna a monopolo	ok
+Antennas	Loop antenna	Antenna a telaio	Loop antenna		ok
+Antennas	Yagi–Uda antenna	Antenna Yagi-Uda	Yagi–Uda antenna	Antenna Yagi	ok
+Antennas	Helical antenna	Antenna a elica	Helical antenna	Antenna elicoidale	ok
+Antennas	Log-periodic antenna	Antenna log-periodica	Log-periodic antenna	Antenna logperiodica	ok
+Antennas	Whip antenna	Antenna a stilo	Whip antenna	Antenna a stilo	ok
+Antennas	Aperture antennas:	Tipi ad apertura:			ok
+Antennas	Parabolic antenna	Antenna parabolica	Parabolic antenna	Antenna parabolica	ok
+Antennas	Horn antenna	Antenna a tromba	Horn antenna	Antenna a tromba	ok
+Antennas	Slot antenna	Antenna a fessura	Slot antenna		ok
+Antennas	Microstrip antenna	Antenna a microstriscia	Microstrip antenna	Antenna a microstriscia	ok
+Antennas	Cassegrain antenna	Antenna Cassegrain	Cassegrain antenna		ok
+Antennas	Fractal antenna	Antenna frattale	Fractal antenna		ok
+Antennas	Arrays:	Schiere:			ok
+Antennas	Antenna array	Schiera di antenne	Antenna array	Schiera di antenne	ok
+Antennas	Phased array	Phased array	Phased array		ok
+Antennas	Beamforming	Beamforming	Beamforming		ok
+Antennas	MIMO	MIMO	MIMO	Multiple-input and multiple-output	ok
+Antennas	Massive MIMO	Massive MIMO	Multi-user MIMO	MU-MIMO	ok
+Antennas	Parameters:	Parametri:			ok
+Antennas	Antenna gain	Guadagno d'antenna	Gain (antenna)		ok
+Antennas	Directivity	Direttività	Directivity	Direttività	ok
+Antennas	Radiation pattern	Diagramma di radiazione	Radiation pattern	Diagramma di radiazione	ok
+Antennas	Antenna impedance	Impedenza d'antenna	Antenna (radio)	Antenna	ok
+Antennas	Effective aperture	Area efficace	Aperture (antenna)		ok
+Antennas	Isotropic radiator	Radiatore isotropo	Isotropic radiator	Antenna isotropa	ok
+Antennas	EIRP	EIRP	Effective radiated power	Potenza irradiata efficace	ok
+Antennas	Theory:	Teoria:			ok
+Antennas	Friis equation	Equazione di Friis	Friis transmission equation	Equazione di trasmissione di Friis	ok
+Antennas	Reciprocity	Reciprocità	Reciprocity (electromagnetism)	Principio di reciprocità (elettromagnetismo)	ok
+Antennas	Near and far field	Campo vicino e campo lontano	Near and far field	Campo vicino e campo lontano	ok
+Antennas	Hertzian dipole	Dipolo hertziano	Dipole antenna	Antenna a dipolo	ok
+Antennas	Polarization	Polarizzazione	Polarization (waves)	Polarizzazione della radiazione elettromagnetica	ok
+Antennas	Feeding:	Collegamento:			ok
+Antennas	Transmission line	Linea di trasmissione	Transmission line	Linea di trasmissione	ok
+Antennas	Coaxial cable	Cavo coassiale	Coaxial cable	Cavo coassiale	ok
+Antennas	Waveguide	Guida d'onda	Waveguide (radio frequency)	Guida d'onda	ok
+Antennas	Standing wave ratio	Rapporto d'onda stazionaria	Standing wave ratio	Rapporto di onda stazionaria	ok
+Antennas	Impedance matching	Adattamento d'impedenza	Impedance matching	Adattamento di impedenza	ok
+Antennas	Smith chart	Carta di Smith	Smith chart	Carta di Smith	ok
+Antennas	Balun	Balun	Balun	Balun	ok
+Antennas	Antenna tuner	Accordatore d'antenna	Antenna tuner	Accordatore d'antenna	ok
+Communications satellites	Orbits:	Orbite:			ok
+Communications satellites	Geostationary orbit	Orbita geostazionaria	Geostationary orbit	Orbita geostazionaria	ok
+Communications satellites	Low Earth orbit	Orbita terrestre bassa	Low Earth orbit	Orbita terrestre bassa	ok
+Communications satellites	Medium Earth orbit	Orbita terrestre media	Medium Earth orbit	Orbita terrestre media	ok
+Communications satellites	Molniya orbit	Orbita Molnija	Molniya orbit	Orbita Molnija	ok
+Communications satellites	Satellite constellation	Costellazione satellitare	Satellite constellation	Costellazione satellitare	ok
+Communications satellites	Orbital position	Posizione orbitale	Geostationary orbit	Orbita geostazionaria	ok
+Communications satellites	Components:	Componenti:			ok
+Communications satellites	Transponder	Transponder	Transponder (satellite communications)		ok
+Communications satellites	Solar panels	Pannelli solari	Solar panels on spacecraft		ok
+Communications satellites	Parabolic antenna	Antenna parabolica	Parabolic antenna	Antenna parabolica	ok
+Communications satellites	Attitude control	Controllo d'assetto	Spacecraft attitude determination and control	Controllo di assetto	ok
+Communications satellites	Traveling-wave tube	Tubo a onda progressiva	Traveling-wave tube	Travelling wave tube	ok
+Communications satellites	Inter-satellite link	Collegamento intersatellitare	Inter-satellite service		ok
+Communications satellites	High-throughput satellite	Satellite ad alta capacità	High-throughput satellite		ok
+Communications satellites	Laser communication in space	Comunicazione laser nello spazio	Laser communication in space		ok
+Communications satellites	Ground stations:	Stazioni di terra:			ok
+Communications satellites	Ground station	Stazione di terra	Ground station		ok
+Communications satellites	Teleport	Teleporto	Ground station		ok
+Communications satellites	VSAT	VSAT	Very-small-aperture terminal	Very small aperture terminal	ok
+Communications satellites	Uplink and downlink	Uplink e downlink	Telecommunications link	Link di comunicazione	ok
+Communications satellites	Satellite phone	Telefono satellitare	Satellite phone	Telefonia satellitare	ok
+Communications satellites	Fucino Space Centre	Centro spaziale del Fucino	Fucino Space Centre	Centro spaziale del Fucino	ok
+Communications satellites	Bands:	Bande:			ok
+Communications satellites	L band	Banda L	L band	Banda L	ok
+Communications satellites	C band	Banda C	C band (IEEE)	Banda C	ok
+Communications satellites	X band	Banda X	X band	Banda X	ok
+Communications satellites	Ku band	Banda Ku	Ku band	Banda Ku	ok
+Communications satellites	Ka band	Banda Ka	Ka band	Banda Ka	ok
+Communications satellites	S band	Banda S	S band	Banda S	ok
+Communications satellites	V band	Banda V	V band		ok
+Communications satellites	Historic satellites:	Satelliti storici:			ok
+Communications satellites	Sputnik 1	Sputnik 1	Sputnik 1	Sputnik 1	ok
+Communications satellites	Echo 1	Echo 1	Project Echo	Project Echo	ok
+Communications satellites	Telstar	Telstar	Telstar		ok
+Communications satellites	Syncom	Syncom	Syncom	Syncom	ok
+Communications satellites	Intelsat I	Intelsat I	Intelsat I		ok
+Communications satellites	Molniya	Molnija	Molniya (satellite)	Molnija (satellite)	ok
+Communications satellites	SIRIO	Sirio	Communications satellite	Telecomunicazioni satellitari	ok
+Communications satellites	Systems:	Sistemi:			ok
+Communications satellites	Intelsat	Intelsat	Intelsat	Intelsat	ok
+Communications satellites	Inmarsat	Inmarsat	Inmarsat	Inmarsat	ok
+Communications satellites	Eutelsat	Eutelsat	Eutelsat	Eutelsat Communications	ok
+Communications satellites	Iridium	Iridium	Iridium satellite constellation		ok
+Communications satellites	Starlink	Starlink	Starlink	Starlink	ok
+Communications satellites	Satellite television	Televisione satellitare	Satellite television	Televisione satellitare	ok
+Communications satellites	OneWeb	OneWeb	Eutelsat OneWeb		ok
+Communications satellites	Amazon Leo	Amazon Leo	Amazon Leo	Amazon Leo	ok
+Communications satellites	Standards:	Standard:			ok
+Communications satellites	DVB-S2	DVB-S2	DVB-S2	DVB-S2	ok
+Communications satellites	Non-terrestrial networks	Reti non terrestri	Satellite internet access	Connessione a banda larga satellitare	ok
+Communications satellites	GMDSS	GMDSS	Global Maritime Distress and Safety System	Sistema mondiale di soccorso e sicurezza in mare	ok
+Telephony	Handset:	Apparecchio:			ok
+Telephony	Telephone	Telefono	Telephone	Telefono	ok
+Telephony	Carbon microphone	Microfono a carbone	Carbon microphone		ok
+Telephony	Handset	Cornetta	Handset		ok
+Telephony	Rotary dial	Disco combinatore	Rotary dial		ok
+Telephony	Touch-tone keypad	Tastiera a toni	DTMF signaling	Dual-tone multi-frequency	ok
+Telephony	Cordless telephone	Telefono cordless	Cordless telephone	Telefono cordless	ok
+Telephony	Telephone booth	Cabina telefonica	Telephone booth	Cabina telefonica	ok
+Telephony	Network:	Rete:			ok
+Telephony	Public switched telephone network	Rete telefonica generale	Public switched telephone network	Rete telefonica generale	ok
+Telephony	Twisted pair	Doppino	Twisted pair	Doppino ritorto	ok
+Telephony	Telephone exchange	Centrale telefonica	Telephone exchange	Centrale telefonica	ok
+Telephony	Private branch exchange	Centralino	Business telephone system	Private branch exchange	ok
+Telephony	Local loop	Ultimo miglio	Local loop		ok
+Telephony	Transatlantic cable	Cavo transatlantico	Transatlantic communications cable	Transatlantic Communications Cable	ok
+Telephony	Landline	Telefonia fissa	Landline	Telefonia fissa	ok
+Telephony	Switching:	Commutazione:			ok
+Telephony	Circuit switching	Commutazione di circuito	Circuit switching	Commutazione di circuito	ok
+Telephony	Packet switching	Commutazione di pacchetto	Packet switching	Commutazione di pacchetto	ok
+Telephony	Strowger switch	Commutatore Strowger	Strowger switch		ok
+Telephony	Crossbar switch	Commutatore crossbar	Crossbar switch	Sistema pentaconta	ok
+Telephony	Electronic switching	Commutazione elettronica	Electronic switching system		ok
+Telephony	Switchboard operator	Operatrice telefonica	Switchboard operator		ok
+Telephony	Signalling System No. 7	Sistema di segnalazione 7	Signalling System No. 7	Signaling System 7	ok
+Telephony	Teletraffic theory:	Teoria del traffico:			ok
+Telephony	Erlang	Erlang	Erlang (unit)	Erlang (unità di misura)	ok
+Telephony	Erlang B formula	Formula B di Erlang	Erlang (unit)	Erlang (unità di misura)	ok
+Telephony	Queueing theory	Teoria delle code	Queueing theory	Teoria delle code	ok
+Telephony	Blocking probability	Probabilità di blocco	Erlang (unit)	Erlang (unità di misura)	ok
+Telephony	Busy hour	Ora di punta	Busy-hour call attempts		ok
+Telephony	Services:	Servizi:			ok
+Telephony	Telephone number	Numero telefonico	Telephone number		ok
+Telephony	Country code	Prefisso internazionale	List of telephone country codes	Prefissi telefonici internazionali	ok
+Telephony	Answering machine	Segreteria telefonica	Answering machine	Segreteria telefonica	ok
+Telephony	Fax	Fax	Fax	Fax	ok
+Telephony	Emergency number	Numero di emergenza	Emergency telephone number	Numero telefonico di emergenza	ok
+Telephony	Toll-free number	Numero verde	Toll-free telephone number	Numero verde	ok
+Telephony	Videotelephony	Videotelefonia	Videotelephony	Videotelefonia	ok
+Telephony	Voice over Internet:	Voce su Internet:			ok
+Telephony	VoIP	VoIP	Voice over IP	VoIP	ok
+Telephony	SIP	SIP	Session Initiation Protocol	Session Initiation Protocol	ok
+Telephony	Speech codec	Codec vocale	Speech coding		ok
+Telephony	RTP	RTP	Real-time Transport Protocol	Real-time Transport Protocol	ok
+Telephony	H.323	H.323	H.323	H.323	ok
+Cellular networks	Architecture:	Architettura:			ok
+Cellular networks	Cell	Cella	Cellular network	Rete di telecomunicazione cellulare	ok
+Cellular networks	Base station	Stazione radio base	Base transceiver station	Stazione radio base	ok
+Cellular networks	Frequency reuse	Riuso delle frequenze	Cellular network	Rete di telecomunicazione cellulare	ok
+Cellular networks	Core network	Rete centrale	Backbone network	Rete di trasporto	ok
+Cellular networks	Femtocell	Femtocella	Femtocell	Femtocella	ok
+Cellular networks	Sectorization	Settorizzazione	Sector antenna	Antenna a settore	ok
+Cellular networks	Home location register	Registro HLR	Network switching subsystem	Network Switching Subsystem	ok
+Cellular networks	Backhaul	Trasporto verso le stazioni	Backhaul (telecommunications)	Backhaul	ok
+Cellular networks	Mobility:	Mobilità:			ok
+Cellular networks	Handover	Handover	Handover	Handover	ok
+Cellular networks	Roaming	Roaming	Roaming	Roaming	ok
+Cellular networks	Location update	Aggiornamento di posizione	Mobility management		ok
+Cellular networks	Mobile phone tracking	Localizzazione del cellulare	Mobile phone tracking		ok
+Cellular networks	Paging	Cercapersone	Pager	Cercapersone	ok
+Cellular networks	Generations:	Generazioni:			ok
+Cellular networks	1G	1G	1G	1G	ok
+Cellular networks	2G	2G	2G	2G	ok
+Cellular networks	3G	3G	3G	3G	ok
+Cellular networks	4G	4G	4G	4G	ok
+Cellular networks	5G	5G	5G	5G	ok
+Cellular networks	6G	6G	6G	6G	ok
+Cellular networks	Standards:	Standard:			ok
+Cellular networks	TACS	TACS	Total Access Communication System	TACS	ok
+Cellular networks	GSM	GSM	GSM	Global System for Mobile Communications	ok
+Cellular networks	GPRS	GPRS	GPRS	General Packet Radio Service	ok
+Cellular networks	EDGE	EDGE	EDGE (telecommunication)	EDGE (telefonia)	ok
+Cellular networks	UMTS	UMTS	UMTS	Universal Mobile Telecommunications System	ok
+Cellular networks	CDMA2000	CDMA2000	CDMA2000		ok
+Cellular networks	LTE	LTE	LTE (telecommunication)	LTE (telefonia)	ok
+Cellular networks	WiMAX	WiMAX	WiMAX	WiMAX	ok
+Cellular networks	Multiple access:	Accesso multiplo:			ok
+Cellular networks	FDMA	FDMA	Frequency-division multiple access	Frequency-division multiple access	ok
+Cellular networks	TDMA	TDMA	Time-division multiple access	Time division multiple access	ok
+Cellular networks	CDMA	CDMA	Code-division multiple access	Code division multiple access	ok
+Cellular networks	OFDMA	OFDMA	Orthogonal frequency-division multiple access	Orthogonal frequency-division multiple access	ok
+Cellular networks	Power control	Controllo di potenza	Power control		ok
+Cellular networks	Handset and services:	Terminale e servizi:			ok
+Cellular networks	Mobile phone	Telefono cellulare	Mobile phone	Telefono cellulare	ok
+Cellular networks	Smartphone	Smartphone	Smartphone	Smartphone	ok
+Cellular networks	SIM card	Carta SIM	SIM card	Carta SIM	ok
+Cellular networks	eSIM	eSIM	ESIM	ESIM	ok
+Cellular networks	IMEI	IMEI	International Mobile Equipment Identity	International Mobile Equipment Identity	ok
+Cellular networks	SMS	SMS	SMS	SMS	ok
+Cellular networks	Mobile number portability	Portabilità del numero	Mobile number portability	Portabilità del numero mobile	ok
+Cellular networks	Security:	Sicurezza:			ok
+Cellular networks	IMSI catcher	Intercettatore di IMSI	IMSI-catcher		ok
+Cellular networks	A5/1 cipher	Cifrario A5/1	A5/1	A5/1	ok
+Cellular networks	SIM swap	Scambio di SIM	SIM swap attack	SIM swap	ok
+Cellular networks	SS7 attacks	Attacchi a SS7	Signalling System No. 7	Signaling System 7	ok
+5G	Radio:	Radio:			ok
+5G	5G NR	5G NR	5G NR		ok
+5G	Millimeter waves	Onde millimetriche	Extremely high frequency	Extremely high frequency	ok
+5G	C-band	Banda C	C band (IEEE)	Banda C	ok
+5G	Massive MIMO	Massive MIMO	Multi-user MIMO	MU-MIMO	ok
+5G	Beamforming	Beamforming	Beamforming		ok
+5G	OFDM	OFDM	Orthogonal frequency-division multiplexing	OFDM	ok
+5G	Small cells	Piccole celle	Small cell		ok
+5G	Polar codes	Codici polari	Polar code (coding theory)		ok
+5G	Network:	Rete:			ok
+5G	5G core	Core 5G	5G network slicing		ok
+5G	Network slicing	Network slicing	5G network slicing		ok
+5G	Edge computing	Edge computing	Edge computing	Edge computing	ok
+5G	Network function virtualization	Virtualizzazione delle funzioni	Network function virtualization	Network functions virtualization	ok
+5G	Software-defined networking	Reti definite dal software	Software-defined networking	Software-defined networking	ok
+5G	Open RAN	Open RAN	Open RAN		ok
+5G	Carrier aggregation	Aggregazione di portanti	Carrier aggregation		ok
+5G	5G standalone	5G standalone	5G NR		ok
+5G	Service categories:	Categorie di servizio:			ok
+5G	Enhanced mobile broadband	Banda larga mobile avanzata	5G	5G	ok
+5G	Ultra-reliable low latency	Bassa latenza ultra affidabile	5G	5G	ok
+5G	Massive machine-type communication	Comunicazioni massive tra macchine	Machine to machine	Machine to Machine	ok
+5G	Fixed wireless access	Accesso fisso senza fili	Fixed wireless		ok
+5G	RedCap	RedCap	5G	5G	ok
+5G	Applications:	Impieghi:			ok
+5G	Internet of things	Internet delle cose	Internet of things	Internet delle cose	ok
+5G	Vehicle-to-everything	Comunicazione veicolo-ambiente	Vehicle-to-everything	V2X	ok
+5G	Private 5G networks	Reti private 5G	5G	5G	ok
+5G	Industrial automation	Automazione industriale	Automation	Automazione	ok
+5G	Remote surgery	Chirurgia a distanza	Remote surgery		ok
+5G	Smart city	Città intelligente	Smart city	Città intelligente	ok
+5G	Rules and debates:	Regole e dibattiti:			ok
+5G	3GPP	3GPP	3GPP	3GPP	ok
+5G	IMT-2020	IMT-2020	IMT-2020		ok
+5G	Spectrum auction	Asta delle frequenze	Spectrum auction		ok
+5G	Electromagnetic radiation and health	Elettromagnetismo e salute	Wireless device radiation and health		ok
+5G	5G conspiracy theories	Teorie del complotto sul 5G	5G misinformation		ok
+5G	Towards 6G	Verso il 6G	6G	6G	ok
+Bluetooth	Radio:	Radio:			ok
+Bluetooth	ISM band	Banda ISM	ISM radio band	Banda ISM	ok
+Bluetooth	2.4 GHz	2.4 GHz	2.4 GHz radio use		ok
+Bluetooth	Frequency hopping	Salto di frequenza	Frequency-hopping spread spectrum	Frequency-hopping spread spectrum	ok
+Bluetooth	GFSK modulation	Modulazione GFSK	Frequency-shift keying	Frequency-shift keying	ok
+Bluetooth	Power classes	Classi di potenza	Bluetooth	Bluetooth	ok
+Bluetooth	Network:	Rete:			ok
+Bluetooth	Piconet	Piconet	Piconet		ok
+Bluetooth	Scatternet	Scatternet	Scatternet	Scatternet	ok
+Bluetooth	Bluetooth mesh	Bluetooth mesh	Bluetooth mesh networking		ok
+Bluetooth	Pairing	Associazione	Bluetooth	Bluetooth	ok
+Bluetooth	Personal area network	Rete personale	Personal area network	Personal Area Network	ok
+Bluetooth	Versions:	Versioni:			ok
+Bluetooth	Bluetooth Classic	Bluetooth Classic	Bluetooth	Bluetooth	ok
+Bluetooth	Bluetooth Low Energy	Bluetooth Low Energy	Bluetooth Low Energy	Bluetooth Low Energy	ok
+Bluetooth	LE Audio	LE Audio	Bluetooth Low Energy	Bluetooth Low Energy	ok
+Bluetooth	Auracast	Auracast	Bluetooth Low Energy	Bluetooth Low Energy	ok
+Bluetooth	Protocols and profiles:	Protocolli e profili:			ok
+Bluetooth	Bluetooth profiles	Profili Bluetooth	List of Bluetooth profiles		ok
+Bluetooth	Bluetooth stack	Pila di protocolli Bluetooth	Bluetooth stack		ok
+Bluetooth	L2CAP	L2CAP	List of Bluetooth protocols		ok
+Bluetooth	SBC codec	Codec SBC	SBC (codec)		ok
+Bluetooth	aptX	aptX	AptX	AptX	ok
+Bluetooth	LDAC	LDAC	LDAC (codec)		ok
+Bluetooth	LC3	LC3	LC3 (codec)		ok
+Bluetooth	Uses:	Usi:			ok
+Bluetooth	Wireless headphones	Cuffie senza fili	Headphones	Auricolari	ok
+Bluetooth	Hands-free	Vivavoce	Handsfree		ok
+Bluetooth	Bluetooth beacons	Beacon Bluetooth	Bluetooth Low Energy beacon		ok
+Bluetooth	Wireless peripherals	Periferiche senza fili	Peripheral	Periferica	ok
+Bluetooth	Item tracker	Localizzatore di oggetti	Key finder		ok
+Bluetooth	Contact tracing	Tracciamento dei contatti	Digital contact tracing		ok
+Bluetooth	Security:	Sicurezza:			ok
+Bluetooth	Bluejacking	Bluejacking	Bluejacking	Bluejacking	ok
+Bluetooth	Bluesnarfing	Bluesnarfing	Bluesnarfing	Bluesnarfing	ok
+Bluetooth	BlueBorne	BlueBorne	BlueBorne (security vulnerability)		ok
+Bluetooth	KNOB	KNOB	Bluetooth	Bluetooth	ok
+Wi-Fi	Standards:	Standard:			ok
+Wi-Fi	IEEE 802.11	IEEE 802.11	IEEE 802.11	IEEE 802.11	ok
+Wi-Fi	Wi-Fi 4	Wi-Fi 4	IEEE 802.11n	IEEE 802.11n	ok
+Wi-Fi	Wi-Fi 5	Wi-Fi 5	IEEE 802.11ac		ok
+Wi-Fi	Wi-Fi 6	Wi-Fi 6	Wi-Fi 6		ok
+Wi-Fi	Wi-Fi 7	Wi-Fi 7	Wi-Fi 7		ok
+Wi-Fi	Wi-Fi Alliance	Wi-Fi Alliance	Wi-Fi Alliance	Wi-Fi Alliance	ok
+Wi-Fi	Wi-Fi 8	Wi-Fi 8	Wi-Fi 8		ok
+Wi-Fi	WiGig	WiGig	WiGig		ok
+Wi-Fi	Radio:	Radio:			ok
+Wi-Fi	2.4 GHz	2.4 GHz	2.4 GHz radio use		ok
+Wi-Fi	5 GHz	5 GHz	List of WLAN channels	Lista dei canali Wi-Fi	ok
+Wi-Fi	6 GHz	6 GHz	Wi-Fi 6		ok
+Wi-Fi	Wi-Fi channels	Canali Wi-Fi	List of WLAN channels	Lista dei canali Wi-Fi	ok
+Wi-Fi	OFDM	OFDM	Orthogonal frequency-division multiplexing	OFDM	ok
+Wi-Fi	MIMO	MIMO	MIMO	Multiple-input and multiple-output	ok
+Wi-Fi	Network:	Rete:			ok
+Wi-Fi	Access point	Punto di accesso	Wireless access point	Access point	ok
+Wi-Fi	Wireless router	Router senza fili	Wireless router		ok
+Wi-Fi	SSID	SSID	Service set (802.11 network)	SSID	ok
+Wi-Fi	Mesh network	Rete mesh	Wireless mesh network	Wireless mesh network	ok
+Wi-Fi	Ad hoc networks	Reti ad hoc	Wireless ad hoc network		ok
+Wi-Fi	Range extender	Estensore di rete	Wireless repeater	Ripetitore wireless	ok
+Wi-Fi	Hotspot	Hotspot	Wi-Fi hotspot	Hotspot (telematica)	ok
+Wi-Fi	Medium access:	Accesso al mezzo:			ok
+Wi-Fi	CSMA/CA	CSMA/CA	Carrier-sense multiple access with collision avoidance	CSMA/CA	ok
+Wi-Fi	ALOHA	ALOHA	ALOHAnet	ALOHAnet	ok
+Wi-Fi	RTS/CTS	RTS/CTS	IEEE 802.11 RTS/CTS	RTS/CTS	ok
+Wi-Fi	Hidden node	Nodo nascosto	Hidden node problem	Problema del terminale nascosto	ok
+Wi-Fi	MAC address	Indirizzo MAC	MAC address	Indirizzo MAC	ok
+Wi-Fi	OFDMA	OFDMA	Orthogonal frequency-division multiple access	Orthogonal frequency-division multiple access	ok
+Wi-Fi	Security:	Sicurezza:			ok
+Wi-Fi	WEP	WEP	Wired Equivalent Privacy	Wired Equivalent Privacy	ok
+Wi-Fi	WPA2	WPA2	Wi-Fi Protected Access	Wi-Fi Protected Access	ok
+Wi-Fi	WPA3	WPA3	Wi-Fi Protected Access	Wi-Fi Protected Access	ok
+Wi-Fi	802.1X	802.1X	IEEE 802.1X	IEEE 802.1x	ok
+Wi-Fi	KRACK attack	Attacco KRACK	KRACK		ok
+Wi-Fi	Wardriving	Wardriving	Wardriving	Wardriving	ok
+Radio	Receivers:	Ricevitori:			ok
+Radio	Crystal radio	Radio a galena	Crystal radio	Radio a galena	ok
+Radio	Superheterodyne receiver	Supereterodina	Superheterodyne receiver	Supereterodina	ok
+Radio	Transistor radio	Radio a transistor	Transistor radio		ok
+Radio	Car radio	Autoradio	Vehicle audio		ok
+Radio	Coherer	Coesore	Coherer	Coesore	ok
+Radio	Wind-up radio	Radio a manovella	Human power		ok
+Radio	Broadcasting:	Diffusione:			ok
+Radio	AM broadcasting	Radio AM	AM broadcasting		ok
+Radio	FM broadcasting	Radio FM	FM broadcasting		ok
+Radio	DAB	DAB	Digital Audio Broadcasting	Digital Audio Broadcasting	ok
+Radio	Satellite radio	Radio satellitare	Satellite radio	Radio satellitare	ok
+Radio	Internet radio	Web radio	Internet radio	Web radio	ok
+Radio	Radio Data System	Radio Data System	Radio Data System	Radio Data System	ok
+Radio	Stereophonic sound	Stereofonia	Stereophonic sound	Stereofonia	ok
+Radio	Broadcasting	Broadcasting	Broadcasting	Broadcasting	ok
+Radio	Communications:	Comunicazioni:			ok
+Radio	Wireless telegraphy	Radiotelegrafia	Wireless telegraphy		ok
+Radio	Morse code	Codice Morse	Morse code	Codice Morse	ok
+Radio	Amateur radio	Radioamatori	Amateur radio	Radiantismo	ok
+Radio	Walkie-talkie	Walkie-talkie	Walkie-talkie	Walkie-talkie	ok
+Radio	Citizens band radio	Banda cittadina	Citizens band radio	Banda cittadina	ok
+Radio	Marine radio	Radio marittima	Marine VHF radio		ok
+Radio	TETRA radio	Radio TETRA	TETRA	TETRA	ok
+Radio	SOS	SOS	SOS	SOS	ok
+Radio	Stations:	Stazioni:			ok
+Radio	Radio station	Emittente radiofonica	Radio station		ok
+Radio	KDKA	KDKA	KDKA (AM)		ok
+Radio	Vatican Radio	Radio Vaticana	Vatican Radio	Radio Vaticana	ok
+Radio	Radio Londra	Radio Londra	BBC World Service	BBC World Service	ok
+Radio	Pirate radio	Radio pirata	Pirate radio	Radio pirata	ok
+Radio	Community radio	Radio comunitaria	Community radio	Radio comunitaria	ok
+Radio	Poldhu station	Stazione di Poldhu	Poldhu	Poldhu	ok
+Radio	Programming:	Programmi:			ok
+Radio	Radio news	Giornale radio	News broadcasting	Telegiornale	ok
+Radio	Radio drama	Radiodramma	Radio drama	Radiodramma	ok
+Radio	The War of the Worlds	La guerra dei mondi	The War of the Worlds (1938 radio drama)	The War of the Worlds (programma radiofonico)	ok
+Radio	Podcast	Podcast	Podcast	Podcasting	ok
+Radio	Radio program	Programma radiofonico	Radio program	Programma radiofonico	ok
+Radio	Production:	Produzione:			ok
+Radio	Microphone	Microfono	Microphone	Microfono	ok
+Radio	Mixing console	Banco di missaggio	Mixing console	Mixer (consolle)	ok
+Radio	Radio studio	Studio radiofonico	Recording studio	Studio di registrazione	ok
+Radio	Disc jockey	Disc jockey	Disc jockey	Disc jockey	ok
+Radio	Ratings	Indici d'ascolto	Audience measurement	Audience	ok
+Television	Early television:	Televisione delle origini:			ok
+Television	Nipkow disk	Disco di Nipkow	Nipkow disk	Disco di Nipkow	ok
+Television	Mechanical television	Televisione meccanica	Mechanical television		ok
+Television	Iconoscope	Iconoscopio	Iconoscope	Iconoscopio	ok
+Television	Image dissector	Dissettore d'immagine	Image dissector		ok
+Television	Pantelegraph	Pantelegrafo	Pantelegraph	Pantelegrafo	ok
+Television	Analog signal:	Segnale analogico:			ok
+Television	Interlaced video	Scansione interlacciata	Interlaced video	Scansione interlacciata	ok
+Television	Frame and field	Quadro e semiquadro	Field (video)		ok
+Television	PAL	PAL	PAL	PAL (televisione)	ok
+Television	NTSC	NTSC	NTSC	NTSC	ok
+Television	SECAM	SECAM	SECAM	SÉCAM	ok
+Television	Luminance and chrominance	Luminanza e crominanza	Y′UV	YUV	ok
+Television	Color television	Televisione a colori	Color television	Televisione a colori	ok
+Television	Analog television	Televisione analogica	Analog television	Televisione analogica	ok
+Television	Digital television:	Televisione digitale:			ok
+Television	DVB-T	DVB-T	DVB-T	DVB-T	ok
+Television	ATSC	ATSC	ATSC standards	ATSC	ok
+Television	ISDB	ISDB	ISDB	ISDB	ok
+Television	High definition	Alta definizione	High-definition television	HDTV	ok
+Television	Ultra high definition	Ultra alta definizione	Ultra-high-definition television	8K	ok
+Television	HDR	HDR	High-dynamic-range television	High-dynamic-range video	ok
+Television	Set-top box	Decoder	Set-top box	Set-top box	ok
+Television	Digital Terrestrial Multimedia Broadcast	DTMB	Digital Terrestrial Multimedia Broadcast		ok
+Television	Distribution:	Diffusione:			ok
+Television	Digital terrestrial television	Digitale terrestre	Digital terrestrial television	Televisione digitale terrestre	ok
+Television	Satellite television	Televisione satellitare	Satellite television	Televisione satellitare	ok
+Television	Cable television	Televisione via cavo	Cable television	Televisione via cavo	ok
+Television	IPTV	IPTV	Internet Protocol television	IPTV	ok
+Television	Pay television	Televisione a pagamento	Pay television	Pay TV	ok
+Television	HbbTV	HbbTV	Hybrid Broadcast Broadband TV	Hybrid Broadcast Broadband TV	ok
+Television	DMB	DMB	Digital multimedia broadcasting	Digital Multimedia Broadcasting	ok
+Television	Screens:	Schermi:			ok
+Television	Cathode-ray tube	Tubo a raggi catodici	Cathode ray tube	Tubo a raggi catodici	ok
+Television	Plasma display	Schermo al plasma	Plasma display	Schermo al plasma	ok
+Television	LCD	LCD	Liquid-crystal display	Display a cristalli liquidi	ok
+Television	OLED	OLED	OLED	OLED	ok
+Television	Aspect ratio	Rapporto d'aspetto	Aspect ratio (image)	Rapporto d'aspetto	ok
+Television	Smart TV	Smart TV	Smart TV	Smart TV	ok
+Television	Refresh rate	Frequenza di aggiornamento	Refresh rate	Frequenza d'aggiornamento	ok
+Television	Television set	Televisore	Television set	Televisore	ok
+Television	Production and services:	Produzione e servizi:			ok
+Television	Video camera	Telecamera	Professional video camera	Telecamera	ok
+Television	Teletext	Teletext	Teletext	Teletext	ok
+Television	Remote control	Telecomando	Remote control	Telecomando	ok
+Television	Broadcast programming	Palinsesto	Broadcast programming	Palinsesto	ok
+Television	Live television	Diretta televisiva	Live television	Diretta televisiva	ok
+Television	Eurovision	Eurovisione	Eurovision (network)	Eurovisione	ok
+Television	Television studio	Studio televisivo	Television studio	Studio televisivo	ok
+Streaming media	Protocols:	Protocolli:			ok
+Streaming media	HTTP Live Streaming	HTTP Live Streaming	HTTP Live Streaming	HTTP Live Streaming	ok
+Streaming media	MPEG-DASH	MPEG-DASH	Dynamic Adaptive Streaming over HTTP	Dynamic Adaptive Streaming over HTTP	ok
+Streaming media	RTMP	RTMP	Real-Time Messaging Protocol	Real Time Messaging Protocol	ok
+Streaming media	RTSP	RTSP	Real-Time Streaming Protocol	Real Time Streaming Protocol	ok
+Streaming media	WebRTC	WebRTC	WebRTC	WebRTC	ok
+Streaming media	IP multicast	Multicast IP	IP multicast	IP multicast	ok
+Streaming media	Media over QUIC	Media over QUIC	QUIC	QUIC	ok
+Streaming media	SRT	SRT	Secure Reliable Transport		ok
+Streaming media	Techniques:	Tecnica:			ok
+Streaming media	Adaptive bitrate streaming	Bitrate adattivo	Adaptive bitrate streaming		ok
+Streaming media	Buffer	Buffer	Data buffer	Buffer	ok
+Streaming media	Transcoding	Transcodifica	Transcoding		ok
+Streaming media	Content delivery network	Rete di distribuzione dei contenuti	Content delivery network	Rete di distribuzione dei contenuti	ok
+Streaming media	Peer-to-peer	Peer-to-peer	Peer-to-peer	Peer-to-peer	ok
+Streaming media	Latency	Latenza	Latency (engineering)	Latenza	ok
+Streaming media	Media container	Contenitore multimediale	Container format	Formato contenitore	ok
+Streaming media	Forms:	Forme:			ok
+Streaming media	Video on demand	Video on demand	Video on demand	Video on demand	ok
+Streaming media	Live streaming	Trasmissione in diretta	Live streaming	Live streaming	ok
+Streaming media	Music streaming	Musica in streaming	Music streaming service		ok
+Streaming media	Videoconferencing	Videoconferenza	Videotelephony	Videotelefonia	ok
+Streaming media	Cloud gaming	Cloud gaming	Cloud gaming	Cloud gaming	ok
+Streaming media	Podcast	Podcast	Podcast	Podcasting	ok
+Streaming media	Services:	Servizi:			ok
+Streaming media	YouTube	YouTube	YouTube	YouTube	ok
+Streaming media	Netflix	Netflix	Netflix	Netflix	ok
+Streaming media	Spotify	Spotify	Spotify	Spotify	ok
+Streaming media	Twitch	Twitch	Twitch (service)	Twitch	ok
+Streaming media	Bilibili	Bilibili	Bilibili	Bilibili	ok
+Streaming media	RaiPlay	RaiPlay	RaiPlay	RaiPlay	ok
+Streaming media	Disney+	Disney+	Disney+	Disney+	ok
+Streaming media	Market and rights:	Mercato e diritti:			ok
+Streaming media	Digital rights management	Gestione dei diritti digitali	Digital rights management	Gestione dei diritti digitali	ok
+Streaming media	Over-the-top service	Servizio OTT	Over-the-top media service	Over-the-top	ok
+Streaming media	Subscription	Abbonamento	Subscription business model	Abbonamento	ok
+Streaming media	Geo-blocking	Blocco geografico	Geo-blocking	Geoblocking	ok
+Streaming media	Cord-cutting	Abbandono della TV via cavo	Cord-cutting		ok
+Streaming media	Recommender systems	Sistemi di raccomandazione	Recommender system	Sistema di raccomandazione	ok
+Audio and video compression	Principles:	Principi:			ok
+Audio and video compression	Lossy compression	Compressione con perdita	Lossy compression	Compressione dati lossy	ok
+Audio and video compression	Lossless compression	Compressione senza perdita	Lossless compression	Compressione dati senza perdita	ok
+Audio and video compression	Quantization	Quantizzazione	Quantization (signal processing)	Quantizzazione (elettronica)	ok
+Audio and video compression	Discrete cosine transform	Trasformata coseno discreta	Discrete cosine transform	Trasformata discreta del coseno	ok
+Audio and video compression	Entropy coding	Codifica entropica	Entropy coding	Codificazione entropica	ok
+Audio and video compression	Rate–distortion	Tasso-distorsione	Rate–distortion theory		ok
+Audio and video compression	Bit rate	Bit rate	Bit rate	Velocità di trasmissione	ok
+Audio and video compression	Perception:	Percezione:			ok
+Audio and video compression	Psychoacoustics	Psicoacustica	Psychoacoustics	Psicoacustica	ok
+Audio and video compression	Auditory masking	Mascheramento uditivo	Auditory masking		ok
+Audio and video compression	Chroma subsampling	Sottocampionamento della crominanza	Chroma subsampling	Sottocampionamento della crominanza	ok
+Audio and video compression	YCbCr	Spazio YCbCr	YCbCr	YCbCr	ok
+Audio and video compression	Video:	Video:			ok
+Audio and video compression	Motion compensation	Compensazione del movimento	Motion compensation		ok
+Audio and video compression	Motion estimation	Stima del movimento	Motion estimation		ok
+Audio and video compression	I P and B frames	Fotogrammi I P e B	Video compression picture types	Tipi di fotogramma nella compressione video	ok
+Audio and video compression	Group of pictures	Gruppo di immagini	Group of pictures		ok
+Audio and video compression	Macroblock	Macroblocco	Macroblock	Macroblocco	ok
+Audio and video compression	Deblocking filter	Filtro di deblocking	Deblocking filter		ok
+Audio and video compression	Video codecs:	Codec video:			ok
+Audio and video compression	MPEG-2	MPEG-2	MPEG-2	MPEG-2	ok
+Audio and video compression	H.264	H.264	Advanced Video Coding	H.264	ok
+Audio and video compression	HEVC	HEVC	High Efficiency Video Coding	High Efficiency Video Coding	ok
+Audio and video compression	VVC	VVC	Versatile Video Coding		ok
+Audio and video compression	VP9	VP9	VP9	VP9	ok
+Audio and video compression	AV1	AV1	AV1	AOMedia Video 1	ok
+Audio and video compression	ProRes	ProRes	Apple ProRes	ProRes	ok
+Audio and video compression	AV2	AV2	AV2		ok
+Audio and video compression	Audio codecs:	Codec audio:			ok
+Audio and video compression	MP3	MP3	MP3	MP3	ok
+Audio and video compression	AAC	AAC	Advanced Audio Coding	Advanced Audio Coding	ok
+Audio and video compression	Opus	Opus	Opus (audio format)	Opus (codec audio)	ok
+Audio and video compression	FLAC	FLAC	FLAC	Free Lossless Audio Codec	ok
+Audio and video compression	Vorbis	Vorbis	Vorbis	Vorbis	ok
+Audio and video compression	Dolby Digital	Dolby Digital	Dolby Digital	Dolby Digital	ok
+Audio and video compression	Linear predictive coding	Codifica predittiva lineare	Linear predictive coding	Linear predictive coding	ok
+Audio and video compression	Neural codecs	Codec neurali	Audio codec	Codec audio	ok
+Audio and video compression	Quality:	Qualità:			ok
+Audio and video compression	Compression artifacts	Artefatti di compressione	Compression artifact	Artefatto di compressione	ok
+Audio and video compression	PSNR	PSNR	Peak signal-to-noise ratio	Peak signal-to-noise ratio	ok
+Audio and video compression	SSIM	SSIM	Structural similarity		ok
+Audio and video compression	VMAF	VMAF	Video Multimethod Assessment Fusion		ok
+Audio and video compression	Generation loss	Perdita di generazione	Generation loss		ok
+Radar	Principle:	Principio:			ok
+Radar	Radio echo	Eco radio	Radar	Radar	ok
+Radar	Radar equation	Equazione del radar	Radar	Radar	ok
+Radar	Radar cross section	Sezione radar equivalente	Radar cross section	Sezione radar equivalente	ok
+Radar	Doppler effect	Effetto Doppler	Doppler effect	Effetto Doppler	ok
+Radar	Time of flight	Tempo di volo	Time of flight	Tempo di volo	ok
+Radar	Range resolution	Risoluzione in distanza	Pulse-Doppler radar		ok
+Radar	Types:	Tipi:			ok
+Radar	Pulse radar	Radar a impulsi	Radar	Radar	ok
+Radar	Continuous-wave radar	Radar a onda continua	Continuous-wave radar	Radar a onda continua	ok
+Radar	Doppler radar	Radar Doppler	Doppler radar	Radar Doppler	ok
+Radar	Synthetic-aperture radar	Radar ad apertura sintetica	Synthetic-aperture radar	Radar ad apertura sintetica	ok
+Radar	Passive radar	Radar passivo	Passive radar		ok
+Radar	Secondary surveillance radar	Radar secondario	Secondary surveillance radar	Radar secondario di sorveglianza	ok
+Radar	AESA radar	Radar AESA	Active electronically scanned array	Active electronically scanned array	ok
+Radar	Bistatic radar	Radar bistatico	Bistatic radar		ok
+Radar	Components:	Componenti:			ok
+Radar	Magnetron	Magnetron	Cavity magnetron	Magnetron	ok
+Radar	Klystron	Klystron	Klystron	Klystron	ok
+Radar	Duplexer	Duplexer	Duplexer	Duplexer	ok
+Radar	Antenna	Antenna	Antenna (radio)	Antenna	ok
+Radar	PPI display	Schermo PPI	Plan position indicator		ok
+Radar	Transponder	Transponder	Transponder	Transponder	ok
+Radar	Radome	Radome	Radome	Radome	ok
+Radar	Processing:	Elaborazione:			ok
+Radar	Pulse compression	Compressione dell'impulso	Pulse compression	Compressione dell'impulso	ok
+Radar	Matched filter	Filtro adattato	Matched filter	Filtro adattato	ok
+Radar	Moving target indication	Indicatore di bersagli mobili	Moving target indication		ok
+Radar	Constant false alarm rate	Tasso di falsi allarmi costante	Constant false alarm rate		ok
+Radar	Radar tracking	Inseguimento radar	Track algorithm		ok
+Radar	Clutter	Disturbo di fondo	Clutter (radar)	Clutter	ok
+Radar	Applications:	Impieghi:			ok
+Radar	Air traffic control	Controllo del traffico aereo	Air traffic control	Controllo del traffico aereo	ok
+Radar	Weather radar	Radar meteorologico	Weather radar	Radar meteorologico	ok
+Radar	Speed camera	Autovelox	Radar speed gun		ok
+Radar	Ground-penetrating radar	Georadar	Ground-penetrating radar	Georadar	ok
+Radar	Automotive radar	Radar automobilistico	Radar	Radar	ok
+Radar	Marine navigation	Navigazione marittima	Marine radar		ok
+Radar	Radar astronomy	Astronomia radar	Radar astronomy	Astronomia radar	ok
+Radar	Radar altimeter	Altimetro radar	Radar altimeter	Radioaltimetro	ok
+Radar	Electronic warfare:	Guerra elettronica:			ok
+Radar	Chain Home	Chain Home	Chain Home	Chain home	ok
+Radar	Jamming	Jamming	Radar jamming and deception	Disturbatore radar	ok
+Radar	Stealth technology	Tecnologia stealth	Stealth technology	Tecnologia stealth	ok
+Radar	Chaff	Chaff	Chaff (countermeasure)	Chaff	ok
+Radar	Airborne early warning	Allarme aereo precoce	Airborne early warning and control	Airborne Early Warning and Control	ok
+Satellite navigation	Systems:	Sistemi:			ok
+Satellite navigation	GPS	GPS	Global Positioning System	GPS	ok
+Satellite navigation	GLONASS	GLONASS	GLONASS	GLONASS	ok
+Satellite navigation	Galileo	Galileo	Galileo (satellite navigation system)	Sistema di posizionamento Galileo	ok
+Satellite navigation	BeiDou	BeiDou	BeiDou	Sistema di posizionamento BeiDou	ok
+Satellite navigation	NavIC	NavIC	NavIC	Sistema di posizionamento satellitare regionale indiano	ok
+Satellite navigation	QZSS	QZSS	Quasi-Zenith Satellite System	Sistema satellitare Quasi-Zenith	ok
+Satellite navigation	Transit	Transit	Transit (satellite navigation system)	Transit (satellite)	ok
+Satellite navigation	Principle:	Principio:			ok
+Satellite navigation	Trilateration	Trilaterazione	Trilateration	Trilaterazione	ok
+Satellite navigation	Pseudorange	Pseudodistanza	Pseudorange		ok
+Satellite navigation	Atomic clock	Orologio atomico	Atomic clock	Orologio atomico	ok
+Satellite navigation	Ephemerides	Effemeridi	Ephemeris	Effemeridi	ok
+Satellite navigation	GPS signals	Segnali GPS	GPS signals		ok
+Satellite navigation	Pseudorandom code	Codice pseudocasuale	Pseudorandom binary sequence	Sequenza binaria pseudo-casuale	ok
+Satellite navigation	Errors:	Errori:			ok
+Satellite navigation	Ionospheric delay	Ritardo ionosferico	Error analysis for the Global Positioning System		ok
+Satellite navigation	Gravitational time dilation	Dilatazione gravitazionale del tempo	Gravitational time dilation	Dilatazione temporale gravitazionale	ok
+Satellite navigation	Multipath	Cammini multipli	Multipath propagation		ok
+Satellite navigation	Dilution of precision	Diluizione della precisione	Dilution of precision	Diluizione della precisione	ok
+Satellite navigation	Relativistic corrections	Correzioni relativistiche	Error analysis for the Global Positioning System		ok
+Satellite navigation	Selective availability	Disponibilità selettiva	Error analysis for the Global Positioning System		ok
+Satellite navigation	Augmentation:	Miglioramenti:			ok
+Satellite navigation	Differential GPS	GPS differenziale	Differential GNSS	GPS differenziale	ok
+Satellite navigation	RTK	RTK	Real-time kinematic positioning	Cinematica in tempo reale	ok
+Satellite navigation	EGNOS	EGNOS	European Geostationary Navigation Overlay Service	EGNOS	ok
+Satellite navigation	WAAS	WAAS	Wide Area Augmentation System	Wide Area Augmentation System	ok
+Satellite navigation	Assisted GPS	A-GPS	Assisted GNSS	GPS assistito	ok
+Satellite navigation	Inertial navigation	Navigazione inerziale	Inertial navigation system	Sistema di navigazione inerziale	ok
+Satellite navigation	Precise point positioning	PPP	Precise Point Positioning		ok
+Satellite navigation	Coordinates:	Coordinate:			ok
+Satellite navigation	WGS 84	WGS 84	World Geodetic System		ok
+Satellite navigation	Latitude and longitude	Latitudine e longitudine	Geographic coordinate system	Coordinate geografiche	ok
+Satellite navigation	Geoid	Geoide	Geoid	Geoide	ok
+Satellite navigation	Altitude	Altitudine	Altitude	Altitudine	ok
+Satellite navigation	Waypoint	Waypoint	Waypoint	Waypoint	ok
+Satellite navigation	Uses:	Usi:			ok
+Satellite navigation	Satnav device	Navigatore satellitare	Satellite navigation device		ok
+Satellite navigation	Precision agriculture	Agricoltura di precisione	Precision agriculture	Agricoltura di precisione	ok
+Satellite navigation	Satellite geodesy	Geodesia satellitare	Satellite geodesy	Geodesia satellitare	ok
+Satellite navigation	Time synchronization	Sincronizzazione temporale	Clock synchronization		ok
+Satellite navigation	Geocaching	Geocaching	Geocaching	Geocaching	ok
+Satellite navigation	Vehicle tracking	Tracciamento dei veicoli	Vehicle tracking system		ok
+Satellite navigation	Threats:	Minacce:			ok
+Satellite navigation	Spoofing	Spoofing	Spoofing attack	Spoofing	ok
+Satellite navigation	Jamming	Jamming	Radio jamming	Jamming	ok
+Satellite navigation	Space weather	Meteorologia spaziale	Space weather	Tempo meteorologico spaziale	ok
+Satellite navigation	Navigation warfare	Guerra di navigazione	Electronic warfare	Guerra elettronica	ok
+Direction finding	Methods:	Metodi:			ok
+Direction finding	Direction finder	Radiogoniometro	Direction finding		ok
+Direction finding	Triangulation	Triangolazione	Triangulation	Triangolazione	ok
+Direction finding	Time difference of arrival	Differenza dei tempi di arrivo	Time of arrival		ok
+Direction finding	Frequency difference of arrival	Differenza di frequenza di arrivo	FDOA		ok
+Direction finding	Angle of arrival	Angolo di arrivo	Angle of arrival		ok
+Direction finding	Multilateration	Multilaterazione	Pseudo-range multilateration	Multilaterazione	ok
+Direction finding	MUSIC algorithm	Algoritmo MUSIC	MUSIC (algorithm)	MUSIC	ok
+Direction finding	Antennas:	Antenne:			ok
+Direction finding	Loop antenna	Antenna a telaio	Loop antenna		ok
+Direction finding	Adcock antenna	Antenna Adcock	Adcock antenna		ok
+Direction finding	Bellini–Tosi goniometer	Goniometro di Bellini-Tosi	Bellini–Tosi direction finder		ok
+Direction finding	Wullenweber array	Schiera Wullenweber	Circularly disposed antenna array	Wullenweber	ok
+Direction finding	Interferometry	Interferometria	Interferometry	Interferometria	ok
+Direction finding	Radio aids:	Radioassistenze:			ok
+Direction finding	Non-directional beacon	Radiofaro non direzionale	Non-directional beacon	Non-directional beacon	ok
+Direction finding	VOR	VOR	VHF omnidirectional range	VHF omnidirectional range	ok
+Direction finding	DME	DME	Distance measuring equipment	Distance measuring equipment	ok
+Direction finding	ILS	ILS	Instrument landing system	Sistema di atterraggio strumentale	ok
+Direction finding	TACAN	TACAN	Tactical air navigation system	Tactical Air Navigation	ok
+Direction finding	Automatic direction finder	Automatic direction finder	Direction finding		ok
+Direction finding	Hyperbolic navigation:	Navigazione iperbolica:			ok
+Direction finding	LORAN	LORAN	LORAN	LORAN	ok
+Direction finding	Decca Navigator	Decca Navigator	Decca Navigator System	Decca (radionavigazione)	ok
+Direction finding	Omega	Omega	Omega (navigation system)	OMEGA Navigation System	ok
+Direction finding	Gee	Gee	Gee (navigation)	GEE (radionavigazione)	ok
+Direction finding	Consol	Sistema Consol	Sonne (navigation)		ok
+Direction finding	Applications:	Impieghi:			ok
+Direction finding	Huff-Duff	Huff-Duff	High-frequency direction finding	Rivelatore di direzione ad alta frequenza	ok
+Direction finding	Search and rescue	Ricerca e soccorso	Search and rescue	Ricerca e soccorso	ok
+Direction finding	Celestial radio sources	Radiosorgenti celesti	Astronomical radio source	Radiosorgente	ok
+Direction finding	Signals intelligence	Spionaggio elettronico	Signals intelligence	SIGINT	ok
+Direction finding	Radio fox hunting	Caccia alla volpe radio	Transmitter hunting		ok
+Direction finding	Wildlife radio tracking	Radiotracciamento della fauna	Wildlife radio telemetry		ok
+Radio spectrum	Division:	Suddivisione:			ok
+Radio spectrum	Frequency bands	Bande di frequenza	Spectral band		ok
+Radio spectrum	ISM band	Banda ISM	ISM radio band	Banda ISM	ok
+Radio spectrum	Airband	Banda aeronautica	Airband		ok
+Radio spectrum	Marine VHF band	Banda VHF marina	Marine VHF radio		ok
+Radio spectrum	Digital dividend	Dividendo digitale	Digital dividend after digital television transition	Dividendo digitale	ok
+Radio spectrum	Amateur bands	Bande radioamatoriali	Amateur radio frequency allocations	Bande radioamatoriali	ok
+Radio spectrum	White spaces	Spazi bianchi	White spaces (radio)		ok
+Radio spectrum	Management:	Gestione:			ok
+Radio spectrum	Spectrum management	Gestione dello spettro	Spectrum management		ok
+Radio spectrum	Frequency allocation	Assegnazione delle frequenze	Frequency allocation		ok
+Radio spectrum	Spectrum auction	Asta delle frequenze	Spectrum auction		ok
+Radio spectrum	Radio licence	Licenza radio	Broadcast license		ok
+Radio spectrum	Unlicensed spectrum	Spettro senza licenza	ISM radio band	Banda ISM	ok
+Radio spectrum	Shared access	Accesso condiviso	Radio spectrum		ok
+Radio spectrum	Spectrum monitoring	Monitoraggio dello spettro	Spectrum management		ok
+Radio spectrum	Technology neutrality	Neutralità tecnologica	Spectrum management		ok
+Radio spectrum	Bodies:	Enti:			ok
+Radio spectrum	ITU	ITU	International Telecommunication Union	Unione internazionale delle telecomunicazioni	ok
+Radio spectrum	ITU-R	ITU-R	ITU-R	ITU-R	ok
+Radio spectrum	World Radiocommunication Conference	Conferenza mondiale radio	World Radiocommunication Conference		ok
+Radio spectrum	FCC	FCC	Federal Communications Commission	Commissione federale per le comunicazioni	ok
+Radio spectrum	CEPT	CEPT	European Conference of Postal and Telecommunications Administrations	Conferenza Europea delle amministrazioni delle Poste e delle Telecomunicazioni	ok
+Radio spectrum	AGCOM	AGCOM	AGCOM	Autorità per le garanzie nelle comunicazioni	ok
+Radio spectrum	Interference:	Interferenze:			ok
+Radio spectrum	Electromagnetic interference	Interferenza elettromagnetica	Electromagnetic interference	Interferenza (telecomunicazioni)	ok
+Radio spectrum	Electromagnetic compatibility	Compatibilità elettromagnetica	Electromagnetic compatibility	Compatibilità elettromagnetica	ok
+Radio spectrum	Radio jamming	Radiodisturbo	Radio jamming	Jamming	ok
+Radio spectrum	Radio quiet zone	Zona di silenzio radio	Radio quiet zone		ok
+Radio spectrum	Spurious emissions	Emissioni spurie	Spurious emission		ok
+Radio spectrum	Guard band	Banda di guardia	Guard band		ok
+Radio spectrum	Usage techniques:	Tecniche di uso:			ok
+Radio spectrum	Cognitive radio	Radio cognitiva	Cognitive radio		ok
+Radio spectrum	Frequency reuse	Riuso delle frequenze	Cellular network	Rete di telecomunicazione cellulare	ok
+Radio spectrum	Dynamic access	Accesso dinamico	Dynamic spectrum management	Dynamic Spectrum Management	ok
+Radio spectrum	Spectrum analyzer	Analizzatore di spettro	Spectrum analyzer	Analizzatore di spettro	ok
+Radio spectrum	Spread spectrum	Dispersione di spettro	Spread spectrum	Spread spectrum	ok
+Communication standards	Standards bodies:	Enti di normazione:			ok
+Communication standards	ITU-T	ITU-T	ITU-T	ITU-T	ok
+Communication standards	ETSI	ETSI	European Telecommunications Standards Institute	Istituto europeo per le norme di telecomunicazione	ok
+Communication standards	IEEE	IEEE	Institute of Electrical and Electronics Engineers	Institute of Electrical and Electronics Engineers	ok
+Communication standards	IETF	IETF	Internet Engineering Task Force	Internet Engineering Task Force	ok
+Communication standards	3GPP	3GPP	3GPP	3GPP	ok
+Communication standards	ISO	ISO	International Organization for Standardization	Organizzazione internazionale per la normazione	ok
+Communication standards	W3C	W3C	World Wide Web Consortium	World Wide Web Consortium	ok
+Communication standards	Models and documents:	Modelli e documenti:			ok
+Communication standards	OSI model	Modello OSI	OSI model	Modello OSI	ok
+Communication standards	TCP/IP suite	Suite TCP/IP	Internet protocol suite	Suite di protocolli Internet	ok
+Communication standards	RFC	RFC	Request for Comments	Request for Comments	ok
+Communication standards	Open standard	Standard aperto	Open standard	Standard aperto	ok
+Communication standards	De facto standard	Standard de facto	De facto standard	Standard industriale	ok
+Communication standards	Standard-essential patent	Brevetto essenziale	Essential patent		ok
+Communication standards	FRAND licensing	Licenze FRAND	Reasonable and non-discriminatory licensing		ok
+Communication standards	Standard families:	Famiglie di standard:			ok
+Communication standards	IEEE 802	IEEE 802	IEEE 802	IEEE 802	ok
+Communication standards	Ethernet	Ethernet	Ethernet	Ethernet	ok
+Communication standards	GSM	GSM	GSM	Global System for Mobile Communications	ok
+Communication standards	DVB	DVB	DVB	Digital Video Broadcasting	ok
+Communication standards	MPEG	MPEG	Moving Picture Experts Group	MPEG	ok
+Communication standards	USB	USB	USB	USB	ok
+Communication standards	NFC	NFC	Near-field communication	Near Field Communication	ok
+Communication standards	Encodings:	Codifiche:			ok
+Communication standards	Morse code	Codice Morse	Morse code	Codice Morse	ok
+Communication standards	Baudot code	Codice Baudot	Baudot code	Codice Baudot	ok
+Communication standards	ASCII	ASCII	ASCII	ASCII	ok
+Communication standards	Unicode	Unicode	Unicode	Unicode	ok
+Communication standards	ASN.1	ASN.1	ASN.1	ASN.1	ok
+Communication standards	Q code	Codice Q	Q code	Codice Q	ok
+Communication standards	NATO phonetic alphabet	Alfabeto fonetico NATO	NATO phonetic alphabet	Alfabeto fonetico NATO	ok
+Communication standards	Messaging:	Messaggistica:			ok
+Communication standards	Telegraph	Telegrafo	Telegraphy		ok
+Communication standards	Telex	Telex	Telex	Telex	ok
+Communication standards	X.25	X.25	X.25	X.25	ok
+Communication standards	SMTP	SMTP	Simple Mail Transfer Protocol	Simple Mail Transfer Protocol	ok
+Communication standards	XMPP	XMPP	XMPP	Extensible Messaging and Presence Protocol	ok
+Communication standards	Matrix	Matrix	Matrix (protocol)	Matrix (protocollo)	ok
+Communication standards	Rich Communication Services	Rich Communication Services	Rich Communication Services	Rich Communication Services	ok
+Communication standards	Interoperability:	Interoperabilità:			ok
+Communication standards	Interoperability	Compatibilità tra sistemi	Interoperability	Interoperabilità	ok
+Communication standards	Certification	Certificazione	Product certification		ok
+Communication standards	Format war	Guerra dei formati	Format war		ok
+Communication standards	Backward compatibility	Retrocompatibilità	Backward compatibility	Retrocompatibilità	ok
+Communication standards	Conformance testing	Prove di conformità	Conformance testing		ok
+Net neutrality	Principles:	Principi:			ok
+Net neutrality	End-to-end principle	Principio end-to-end	End-to-end principle	End-to-end	ok
+Net neutrality	Common carrier	Trasportatore comune	Common carrier		ok
+Net neutrality	Open Internet	Internet aperta	Net neutrality	Neutralità della rete	ok
+Net neutrality	Best effort	Best effort	Best-effort delivery	Best effort	ok
+Net neutrality	Non-discrimination	Non discriminazione	Net neutrality	Neutralità della rete	ok
+Net neutrality	Universal service	Servizio universale	Universal service	Servizio universale	ok
+Net neutrality	Disputed practices:	Pratiche contestate:			ok
+Net neutrality	Bandwidth throttling	Limitazione della banda	Bandwidth throttling		ok
+Net neutrality	Zero-rating	Zero-rating	Zero-rating	Zero-rating	ok
+Net neutrality	Paid prioritization	Priorità a pagamento	Net neutrality	Neutralità della rete	ok
+Net neutrality	Content blocking	Blocco dei contenuti	Internet censorship	Censura di Internet	ok
+Net neutrality	Deep packet inspection	Ispezione dei pacchetti	Deep packet inspection	Deep packet inspection	ok
+Net neutrality	Data cap	Tetto ai dati	Data cap		ok
+Net neutrality	Traffic management	Gestione del traffico	Network traffic control		ok
+Net neutrality	Laws:	Leggi:			ok
+Net neutrality	EU Regulation 2015/2120	Regolamento europeo 2015/2120	Net Neutrality Regulation 2015		ok
+Net neutrality	2015 FCC order	Ordinanza FCC del 2015	Net neutrality in the United States		ok
+Net neutrality	Marco Civil da Internet	Marco Civil da Internet	Brazilian Civil Rights Framework for the Internet		ok
+Net neutrality	Net neutrality in India	Neutralità della rete in India	Net neutrality in India		ok
+Net neutrality	2010 Chilean law	Legge cilena del 2010	Net neutrality law		ok
+Net neutrality	European communications code	Codice delle comunicazioni	Electronic Communications Code Directive 2018		ok
+Net neutrality	Cases:	Casi:			ok
+Net neutrality	Comcast and BitTorrent	Comcast e BitTorrent	Comcast Corp. v. FCC		ok
+Net neutrality	Free Basics	Free Basics	Internet.org	Internet.org	ok
+Net neutrality	Netflix and Comcast	Netflix e Comcast	Net neutrality in the United States		ok
+Net neutrality	Madison River case	Caso Madison River	Net neutrality	Neutralità della rete	ok
+Net neutrality	Actors:	Attori:			ok
+Net neutrality	Telecommunications operators	Operatori di telecomunicazioni	Telecommunications company	Operatore telefonico	ok
+Net neutrality	Internet service providers	Fornitori di accesso	Internet service provider	Internet service provider	ok
+Net neutrality	Content providers	Fornitori di contenuti	Over-the-top media service	Over-the-top	ok
+Net neutrality	BEREC	BEREC	Body of European Regulators for Electronic Communications	Organismo dei regolatori europei delle comunicazioni elettroniche	ok
+Net neutrality	Electronic Frontier Foundation	Electronic Frontier Foundation	Electronic Frontier Foundation	Electronic Frontier Foundation	ok
+Net neutrality	Peering	Interconnessione tra reti	Peering	Peering	ok
+6G	Radio:	Radio:			ok
+6G	Terahertz band	Banda terahertz	Terahertz radiation	Radiazione Terahertz	ok
+6G	Reconfigurable intelligent surfaces	Superfici intelligenti riconfigurabili	6G	6G	ok
+6G	FR3 bands	Bande FR3	6G	6G	ok
+6G	Cell-free MIMO	MIMO senza celle	MIMO	Multiple-input and multiple-output	ok
+6G	Visible light communication	Comunicazione a luce visibile	Visible light communication		ok
+6G	New capabilities:	Funzioni nuove:			ok
+6G	Integrated sensing and communication	Comunicazione e rilevamento integrati	6G	6G	ok
+6G	AI-native air interface	Interfaccia radio con IA	6G	6G	ok
+6G	Semantic communication	Comunicazione semantica	6G	6G	ok
+6G	Network digital twin	Gemello digitale della rete	Digital twin	Gemello digitale	ok
+6G	Coverage:	Copertura:			ok
+6G	Non-terrestrial networks	Reti non terrestri	Satellite internet access	Connessione a banda larga satellitare	ok
+6G	High-altitude platforms	Stazioni in alta quota	High-altitude platform station		ok
+6G	Direct-to-cell	Collegamento diretto al telefono	Satellite phone	Telefonia satellitare	ok
+6G	Towards the standard:	Verso lo standard:			ok
+6G	IMT-2030	IMT-2030	6G	6G	ok
+6G	5G-Advanced	5G-Advanced	5G	5G	ok
+6G	3GPP	3GPP	3GPP	3GPP	ok
+Internet of things	Long-range networks:	Reti a lungo raggio:			ok
+Internet of things	LPWAN	LPWAN	Low-power wide-area network		ok
+Internet of things	LoRa	LoRa	LoRa	LoRa	ok
+Internet of things	Sigfox	Sigfox	Sigfox		ok
+Internet of things	NB-IoT	NB-IoT	Narrowband IoT	Narrowband IoT	ok
+Internet of things	LTE-M	LTE-M	LTE-M		ok
+Internet of things	Short-range networks:	Reti a corto raggio:			ok
+Internet of things	Zigbee	Zigbee	Zigbee	ZigBee	ok
+Internet of things	Z-Wave	Z-Wave	Z-Wave	Z-Wave	ok
+Internet of things	Thread	Thread	Thread (network protocol)	Thread (protocollo di rete)	ok
+Internet of things	IEEE 802.15.4	IEEE 802.15.4	IEEE 802.15.4	IEEE 802.15.4	ok
+Internet of things	NFC	NFC	Near-field communication	Near Field Communication	ok
+Internet of things	RFID	RFID	Radio-frequency identification	Identificazione a radiofrequenza	ok
+Internet of things	Ultra-wideband	Banda ultralarga	Ultra-wideband	Banda ultralarga	ok
+Internet of things	Protocols:	Protocolli:			ok
+Internet of things	MQTT	MQTT	MQTT	MQTT	ok
+Internet of things	CoAP	CoAP	Constrained Application Protocol		ok
+Internet of things	6LoWPAN	6LoWPAN	6LoWPAN	6LoWPAN	ok
+Internet of things	Matter	Matter	Matter (standard)	Matter (standard)	ok
+Internet of things	Components:	Componenti:			ok
+Internet of things	Sensor networks	Reti di sensori	Wireless sensor network	Wireless sensor network	ok
+Internet of things	Machine-to-machine communication	Comunicazione tra macchine	Machine to machine	Machine to Machine	ok
+Internet of things	Gateway	Gateway	Gateway (telecommunications)	Gateway (informatica)	ok
+Internet of things	Energy harvesting	Raccolta di energia	Energy harvesting	Energy harvesting	ok
+Internet of things	Uses:	Usi:			ok
+Internet of things	Home automation	Domotica	Home automation	Domotica	ok
+Internet of things	Smart city	Città intelligente	Smart city	Città intelligente	ok
+Internet of things	Smart meter	Contatore intelligente	Smart meter	Contatore intelligente	ok
+Internet of things	Telemetry	Telemetria	Telemetry	Telemetria	ok
+Backbone networks	Transport:	Trasporto:			ok
+Backbone networks	PDH	PDH	Plesiochronous digital hierarchy	Plesiochronous Digital Hierarchy	ok
+Backbone networks	SDH	SDH	Synchronous optical networking	SONET	ok
+Backbone networks	OTN	OTN	Optical transport network	Optical Transport Network	ok
+Backbone networks	ATM	ATM	Asynchronous Transfer Mode	Asynchronous Transfer Mode	ok
+Backbone networks	Frame Relay	Frame Relay	Frame Relay	Frame Relay	ok
+Backbone networks	MPLS	MPLS	Multiprotocol Label Switching	Multiprotocol Label Switching	ok
+Backbone networks	Carrier Ethernet	Carrier Ethernet	Carrier Ethernet		ok
+Backbone networks	Routing:	Instradamento:			ok
+Backbone networks	BGP	BGP	Border Gateway Protocol	Border Gateway Protocol	ok
+Backbone networks	IS-IS	IS-IS	IS-IS	IS-IS	ok
+Backbone networks	Autonomous system	Sistema autonomo	Autonomous system (Internet)	Sistema autonomo	ok
+Backbone networks	Segment routing	Segment routing	Segment routing		ok
+Backbone networks	Anycast	Anycast	Anycast	Anycast	ok
+Backbone networks	Interconnection:	Interconnessione:			ok
+Backbone networks	Internet exchange point	Punto di interscambio	Internet exchange point	Internet Exchange Point	ok
+Backbone networks	Peering	Peering	Peering	Peering	ok
+Backbone networks	IP transit	Transito IP	Internet transit		ok
+Backbone networks	Tier 1 networks	Reti Tier 1	Tier 1 network	Rete di primo livello	ok
+Backbone networks	Milan Internet Exchange	MIX di Milano	Internet exchange point	Internet Exchange Point	ok
+Backbone networks	Management:	Gestione:			ok
+Backbone networks	Software-defined networking	Reti definite dal software	Software-defined networking	Software-defined networking	ok
+Backbone networks	SNMP	SNMP	Simple Network Management Protocol	Simple Network Management Protocol	ok
+Backbone networks	Network operations center	Centro operativo di rete	Network operations center		ok
+Backbone networks	Network topology	Topologia di rete	Network topology	Topologia di rete	ok
+Backbone networks	Quantum communications:	Comunicazioni quantistiche:			ok
+Backbone networks	Quantum key distribution	Distribuzione quantistica di chiavi	Quantum key distribution	Distribuzione quantistica delle chiavi	ok
+Backbone networks	Quantum internet	Internet quantistica	Quantum network	Rete quantistica	ok
+Backbone networks	Micius satellite	Satellite Micius	Quantum Experiments at Space Scale		ok
+Telegraphy	Optical signals:	Segnali ottici:			ok
+Telegraphy	Flag semaphore	Alfabeto semaforico	Flag semaphore	Alfabeto semaforico	ok
+Telegraphy	Optical telegraph	Telegrafo ottico	Optical telegraph	Telegrafo di Chappe	ok
+Telegraphy	Heliograph	Eliografo	Heliograph	Eliografo	ok
+Telegraphy	Smoke signals	Segnali di fumo	Smoke signal	Segnali di fumo	ok
+Telegraphy	Maritime signal flags	Bandiere di segnalazione marittima	International maritime signal flags	Codice internazionale nautico	ok
+Telegraphy	Signal lamp	Lampada di segnalazione	Signal lamp		ok
+Telegraphy	Electric telegraph:	Telegrafo elettrico:			ok
+Telegraphy	Electrical telegraph	Telegrafo elettrico	Electrical telegraph		ok
+Telegraphy	Cooke and Wheatstone telegraph	Telegrafo di Cooke e Wheatstone	Cooke and Wheatstone telegraph		ok
+Telegraphy	Morse telegraph	Telegrafo Morse	Electrical telegraph		ok
+Telegraphy	Telegraph key	Tasto telegrafico	Telegraph key	Tasto telegrafico	ok
+Telegraphy	Teleprinter	Telescrivente	Teleprinter	Telescrivente	ok
+Telegraphy	Hughes telegraph	Telegrafo Hughes	Printing telegraph		ok
+Telegraphy	Codes:	Codici:			ok
+Telegraphy	Morse code	Codice Morse	Morse code	Codice Morse	ok
+Telegraphy	Baudot code	Codice Baudot	Baudot code	Codice Baudot	ok
+Telegraphy	Chinese telegraph code	Codice telegrafico cinese	Chinese telegraph code		ok
+Telegraphy	Network and services:	Rete e servizi:			ok
+Telegraphy	Transatlantic telegraph cable	Cavo telegrafico transatlantico	Transatlantic telegraph cable		ok
+Telegraphy	Telegram	Telegramma	Telegraphy		ok
+Telegraphy	Telex	Telex	Telex	Telex	ok
+Telegraphy	Western Union	Western Union	Western Union	Western Union	ok
+Telegraphy	All Red Line	Linea All Red	All Red Line		ok
+Telegraphy	Wireless telegraphy	Telegrafia senza fili	Wireless telegraphy		ok

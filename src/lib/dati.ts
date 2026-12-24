@@ -1,5 +1,5 @@
 // I dati che il browser scarica per disegnare: uno per l'inizio e uno per disciplina, in ogni lingua. Devono pesare poco.
-import icone from '../../dati/icone.json';
+import icone from '../../data/icons.json';
 import type { Lingua } from './lingua';
 import { nome, via } from './lingua';
 import { AREE, slug, type Disciplina, type Voce } from './mappa';
@@ -32,7 +32,7 @@ export function datiDisciplina(d: Disciplina, lingua: Lingua): DatoDisciplina {
   const percorso = PERCORSI.get(d.id);
   const n = (v: { nome: string; en: string }) => nome(v, lingua);
   return {
-    n: n(d), id: d.id, a: n(area), aid: slug(area.nome), k: area.colore, ic: icona(d.nome), w: dove(d, lingua),
+    n: n(d), id: d.id, a: n(area), aid: slug(area.nome), k: area.colore, ic: icona(d.en), w: dove(d, lingua),
     tappe: percorso?.tappe,
     r: d.rami.map((r) => [n(r), r.id, r.voci.map((a) => {
       const passo = percorso?.nodi.find((x) => !x.altra && x.luogo.argomento === a);
@@ -57,5 +57,5 @@ function conti(discipline: Disciplina[]): Conti {
   const concetti = new Set(V.flatMap((a) => a.rami.flatMap((r) => r.voci.map(quale))).filter((v) => !argomenti.has(v)));
   return [argomenti.size, concetti.size];
 }
-export const datiInizio = (lingua: Lingua): DatoInizio => ({ c: conti(AREE.flatMap((a) => a.discipline)), a: AREE.map((a) => [nome(a, lingua), slug(a.nome), a.colore, icona(a.nome),
-  a.discipline.map((d) => [nome(d, lingua), d.id, icona(d.nome), d.rami.map((r) => [nome(r, lingua), r.id, r.voci.map((x) => [nome(x, lingua), x.id])])]), conti(a.discipline)]) });
+export const datiInizio = (lingua: Lingua): DatoInizio => ({ c: conti(AREE.flatMap((a) => a.discipline)), a: AREE.map((a) => [nome(a, lingua), slug(a.nome), a.colore, icona(a.en),
+  a.discipline.map((d) => [nome(d, lingua), d.id, icona(d.en), d.rami.map((r) => [nome(r, lingua), r.id, r.voci.map((x) => [nome(x, lingua), x.id])])]), conti(a.discipline)]) });

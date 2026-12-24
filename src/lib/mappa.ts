@@ -1,10 +1,11 @@
-// Legge la mappa dai file di testo in `mappa/` e controlla che sia scritta bene.
-// `mappa/*.md`: un file per area, `# Area`, `## Disciplina`, `Ramo: argomento, argomento`.
-// `dati/voci/<disciplina>.tsv`: nomi inglesi e voci di Wikipedia, da `strumenti/voci.mjs`.
-// `mappa/dettagli/<disciplina>.md`: `# Disciplina`, `## Argomento`, `Ramo: concetto, concetto`.
+// Legge la mappa dai file di testo in `map/`, scritti in inglese, e controlla che siano scritti bene. Gli errori sono in inglese: li legge chi contribuisce.
+// `map/*.md`: un file per area, `# Area`, `## Subject`, `Branch: topic, topic`.
+// `map/topics/<subject>.md`: `# Subject`, `## Topic`, `Branch: concept, concept`.
+// `data/names/<subject>.tsv`: nomi italiani e voci di Wikipedia, da `tools/names.mjs`. Gli indirizzi del sito vengono dai nomi italiani.
+import { split } from './names.mjs';
 import { slug } from './slug';
 
-/** `en` è il nome inglese, `wit` e `wen` i titoli su Wikipedia in italiano e in inglese (vuoti se non ci sono). */
+/** `nome` è il nome italiano, `en` quello inglese, `wit` e `wen` i titoli su Wikipedia in italiano e in inglese (vuoti se non ci sono). */
 export interface Voce { nome: string; id: string; en: string; wit: string; wen: string }
 export interface Ramo<V = Voce> { nome: string; en: string; id: string; voci: V[] }
 export interface Argomento extends Voce { rami: Ramo[] }
@@ -14,22 +15,22 @@ export interface Luogo { area: Area; disciplina: Disciplina; ramo: Ramo<Argoment
 
 export { slug };
 
-const aree = import.meta.glob<string>('../../mappa/*.md', { query: '?raw', import: 'default', eager: true });
-const dettagli = import.meta.glob<string>('../../mappa/dettagli/*.md', { query: '?raw', import: 'default', eager: true });
+const aree = import.meta.glob<string>('../../map/*.md', { query: '?raw', import: 'default', eager: true });
+const dettagli = import.meta.glob<string>('../../map/topics/*.md', { query: '?raw', import: 'default', eager: true });
 const errori: string[] = [];
 
-const tabelle = import.meta.glob<string>('../../dati/voci/*.tsv', { query: '?raw', import: 'default', eager: true });
-const voci = new Map(Object.entries(tabelle).map(([f, t]) => [f.split('/').at(-1)!.slice(0, -4), new Map(t.split('\n').filter(Boolean).map((r) => {
-  const [sezione, nome, en, wit, wen] = r.split('\t');
-  return [`${sezione}\t${nome}`, { en, wit, wen }];
-}))]));
-let senzaInglese = 0;
-const estero = (disciplina: string, sezione: string, nome: string) => {
-  const v = voci.get(disciplina)?.get(`${sezione}\t${nome}`) ?? { en: '', wit: '', wen: '' };
-  if (!v.en) senzaInglese++;
-  return v;
+const tabelle = import.meta.glob<string>('../../data/names/*.tsv', { query: '?raw', import: 'default', eager: true });
+const righe = new Map(Object.entries(tabelle).map(([f, t]) => [f.split('/').at(-1)!.slice(0, -4), t.split('\n').filter(Boolean).map((r) => r.split('\t'))]));
+const areeIt = new Map(righe.get('areas')!.map(([en, it]) => [en, it]));
+righe.delete('areas');
+const voci = new Map([...righe].map(([f, t]) => [f, new Map(t.map(([sezione, en, nome, wen, wit]) => [`${sezione}\t${en}`, { nome, wit, wen }]))]));
+let senzaItaliano = 0;
+/** Il nome italiano e le voci di Wikipedia di un nome inglese. */
+const voce = (disciplina: string, sezione: string, en: string) => {
+  const v = voci.get(disciplina)?.get(`${sezione}\t${en}`) ?? { nome: '', wit: '', wen: '' };
+  if (!v.nome) senzaItaliano++;
+  return { ...v, nome: v.nome || en, en };
 };
-const AREE_EN = ['Mathematics and computing', 'Physics, chemistry and Earth science', 'Biology', 'Medicine and health', 'Engineering and technology', 'Psychology and social sciences', 'Economics and law', 'History and archaeology', 'Philosophy and religion', 'Languages and literature', 'Art, music and entertainment', 'Crafts and everyday life'];
 
 // Un colore per area, abbastanza scuro da reggere il testo bianco.
 const COLORI = ['#2463d6', '#0b8290', '#378a2c', '#d5385c', '#566783', '#8649cc', '#a86d00', '#ad4a2c', '#4f4bc6', '#bd3192', '#c94a10', '#0a855a'];
@@ -42,7 +43,7 @@ function leggi(percorso: string, testo: string, dettaglio = false) {
   let titolo = '';
   let id = new Set<string>();
   testo.split('\n').forEach((riga, n) => {
-    const dove = `${percorso.split('mappa/')[1]}:${n + 1}`;
+    const dove = `${percorso.split('map/')[1]}:${n + 1}`;
     riga = riga.trim();
     if (!riga) return;
     if (riga.startsWith('## ')) {
@@ -53,21 +54,22 @@ function leggi(percorso: string, testo: string, dettaglio = false) {
     } else {
       const taglio = riga.indexOf(':');
       const blocco = blocchi.at(-1);
-      if (taglio < 1 || !blocco) return void errori.push(`${dove}: riga non capita «${riga}»`);
+      if (taglio < 1 || !blocco) return void errori.push(`${dove}: cannot read “${riga}”`);
       const nome = riga.slice(0, taglio);
-      const nomi = riga.slice(taglio + 1).split(',').map((v) => v.trim());
+      const nomi = split(riga.slice(taglio + 1));
       const casa = [slug(dettaglio ? titolo : blocco.nome), dettaglio ? blocco.nome : ''] as const;
-      const voci = nomi.map((v) => ({ nome: v, id: slug(v), ...estero(...casa, v) }));
-            for (const v of voci) {
-        if (!v.id) errori.push(`${dove}: nome vuoto`);
-        if (id.has(v.id)) errori.push(`${dove}: «${v.nome}» compare due volte in «${blocco.nome}»`);
+      const voci = nomi.map((n) => { const v = voce(...casa, n); return { ...v, id: slug(v.nome) }; });
+      for (const v of voci) {
+        if (!v.id) errori.push(`${dove}: empty name`);
+        if (id.has(v.id)) errori.push(`${dove}: “${v.en}” (${v.nome}) appears twice in “${blocco.nome}”`);
         id.add(v.id);
       }
-      blocco.rami.push({ nome, en: estero(...casa, `${nome}:`).en, id: `ramo-${slug(nome)}`, voci });
+      const it = voce(...casa, `${nome}:`).nome.replace(/:$/, '');
+      blocco.rami.push({ nome: it, en: nome, id: `ramo-${slug(it)}`, voci });
     }
   });
-  if (!titolo) errori.push(`${percorso}: manca il titolo`);
-  for (const b of blocchi) if (b.rami.length < 3) errori.push(`${b.dove}: «${b.nome}» ha meno di 3 rami`);
+  if (!titolo) errori.push(`${percorso}: the title is missing`);
+  for (const b of blocchi) if (b.rami.length < 3) errori.push(`${b.dove}: “${b.nome}” has fewer than 3 branches`);
   return { titolo, blocchi };
 }
 
@@ -75,41 +77,39 @@ const percorsi = Object.keys(aree).sort();
 export const AREE: Area[] = percorsi.map((percorso, i) => {
   const { titolo, blocchi } = leggi(percorso, aree[percorso]);
   return {
-    nome: titolo,
-    en: AREE_EN[i],
+    nome: areeIt.get(titolo) ?? titolo,
+    en: titolo,
     colore: COLORI[i],
-    discipline: blocchi.map((b) => ({
-      nome: b.nome,
-      id: slug(b.nome),
-      ...estero(slug(b.nome), '', b.nome),
-      rami: b.rami.map((r) => ({ ...r, voci: r.voci.map((v) => ({ ...v, rami: [] })) })),
-    })),
+    discipline: blocchi.map((b) => {
+      const v = voce(slug(b.nome), '', b.nome);
+      return { ...v, id: slug(v.nome), rami: b.rami.map((r) => ({ ...r, voci: r.voci.map((v) => ({ ...v, rami: [] })) })) };
+    }),
   };
 });
 export const DISCIPLINE = AREE.flatMap((area) => area.discipline.map((disciplina) => ({ area, disciplina })));
 
 const pagine = new Set(['persone', 'en']);
 for (const { disciplina: d } of DISCIPLINE) {
-  if (pagine.has(d.id)) errori.push(`La disciplina «${d.nome}» esiste già`);
+  if (pagine.has(d.id)) errori.push(`The subject “${d.en}” is already on the map`);
   pagine.add(d.id);
 }
 
 for (const [percorso, testo] of Object.entries(dettagli)) {
   const { titolo, blocchi } = leggi(percorso, testo, true);
-  const disciplina = DISCIPLINE.find((d) => d.disciplina.nome === titolo)?.disciplina;
-  if (!disciplina) { errori.push(`${percorso}: la disciplina «${titolo}» non è sulla mappa`); continue; }
-  const argomenti = new Map(disciplina.rami.flatMap((r) => r.voci).map((a) => [a.nome, a]));
+  const disciplina = DISCIPLINE.find((d) => d.disciplina.en === titolo)?.disciplina;
+  if (!disciplina) { errori.push(`${percorso}: the subject “${titolo}” is not on the map`); continue; }
+  const argomenti = new Map(disciplina.rami.flatMap((r) => r.voci).map((a) => [a.en, a]));
   for (const b of blocchi) {
     const argomento = argomenti.get(b.nome);
-    if (!argomento) errori.push(`${b.dove}: «${b.nome}» non è tra gli argomenti di ${titolo}`);
-    else if (argomento.rami.length) errori.push(`${b.dove}: «${b.nome}» compare due volte`);
+    if (!argomento) errori.push(`${b.dove}: “${b.nome}” is not a topic of ${titolo}`);
+    else if (argomento.rami.length) errori.push(`${b.dove}: “${b.nome}” appears twice`);
     else Object.assign(argomento, { rami: b.rami });
   }
 }
 
 export const LUOGHI: Luogo[] = DISCIPLINE.flatMap(({ area, disciplina }) => disciplina.rami.flatMap((ramo) => ramo.voci.map((argomento) => ({ area, disciplina, ramo, argomento }))));
 
-if (senzaInglese) console.warn(`Nomi senza inglese: ${senzaInglese}. Si completano con node strumenti/voci.mjs`);
-if (errori.length) throw new Error(`La mappa ha ${errori.length} errori:\n${errori.join('\n')}`);
+if (senzaItaliano) console.warn(`Names without Italian: ${senzaItaliano}. Add them with node tools/names.mjs`);
+if (errori.length) throw new Error(`The map has ${errori.length} errors:\n${errori.join('\n')}`);
 
 export const VOCI = LUOGHI.length + LUOGHI.reduce((n, l) => n + l.argomento.rami.reduce((m, r) => m + r.voci.length, 0), 0);

@@ -1,0 +1,1399 @@
+	Electronics and electrical engineering	Elettronica ed elettrotecnica	Electrical engineering	Elettrotecnica	ok
+	Circuits:	Circuiti:			ok
+	Ohm's law	Legge di Ohm	Ohm's law	Legge di Ohm	ok
+	Resistors	Resistori	Resistor	Resistore	ok
+	Capacitors	Condensatori	Capacitor	Condensatore (elettrotecnica)	ok
+	Inductors	Induttori	Inductor	Induttore	ok
+	Amplifiers	Amplificatori	Amplifier	Amplificatore (elettronica)	ok
+	Switches and connectors	Interruttori e connettori	Switch	Interruttore	ok
+	Circuit design	Progettazione dei circuiti	Circuit design		ok
+	Oscillators	Oscillatori	Electronic oscillator	Oscillatore	ok
+	Electron tubes	Tubi elettronici	Vacuum tube	Valvola termoionica	ok
+	Semiconductors:	Semiconduttori:			ok
+	Diodes	Diodi	Diode	Diodo	ok
+	Transistor	Transistor	Transistor	Transistor	ok
+	Integrated circuits	Circuiti integrati	Integrated circuit	Circuito integrato	ok
+	Photolithography	Fotolitografia	Photolithography	Litografia (elettronica)	ok
+	Light-emitting diode	LED	Light-emitting diode	LED	ok
+	Optoelectronics	Optoelettronica	Optoelectronics	Optoelettronica	ok
+	Digital systems:	Sistemi digitali:			ok
+	Microcontrollers	Microcontrollori	Microcontroller	Microcontrollore	ok
+	FPGA	FPGA	Field-programmable gate array	Field Programmable Gate Array	ok
+	Embedded systems	Sistemi embedded	Embedded system	Sistema embedded	ok
+	Analog-to-digital conversion	Conversione analogico-digitale	Analog-to-digital converter	Convertitore analogico-digitale	ok
+	Digital logic	Logica digitale	Digital electronics	Elettronica digitale	ok
+	Semiconductor memory	Memorie a semiconduttore	Semiconductor memory		ok
+	Consumer electronics	Elettronica di consumo	Consumer electronics	Elettronica di consumo	ok
+	Power:	Potenza:			ok
+	Alternating current	Corrente alternata	Alternating current	Corrente alternata	ok
+	Transformers	Trasformatori	Transformer	Trasformatore	ok
+	Electric motors	Motori elettrici	Electric motor	Motore elettrico	ok
+	Electrical grid	Rete elettrica	Electrical grid	Rete elettrica	ok
+	Power inverter	Inverter	Power inverter	Inverter	ok
+	Electrical installations	Impianti elettrici	Electrical wiring	Impianto elettrico	ok
+	Electrical protection	Protezioni elettriche	Power system protection	Protezione degli impianti elettrici	ok
+	Power electronics	Elettronica di potenza	Power electronics	Elettronica di potenza	ok
+	Signals:	Segnali:			ok
+	Signal processing	Elaborazione dei segnali	Signal processing		ok
+	Fourier transform	Trasformata di Fourier	Fourier transform	Trasformata di Fourier	ok
+	Filters	Filtri	Filter (signal processing)		ok
+	Noise	Rumore	Noise (electronics)	Rumore (elettronica)	ok
+	Transmission lines	Linee di trasmissione	Transmission line	Linea di trasmissione	ok
+	Electromagnetic compatibility	Compatibilità elettromagnetica	Electromagnetic compatibility	Compatibilità elettromagnetica	ok
+	Measurement:	Misura:			ok
+	Sensors	Sensori	Sensor	Sensore	ok
+	Oscilloscope	Oscilloscopio	Oscilloscope	Oscilloscopio	ok
+	Metrology	Metrologia	Metrology	Metrologia	ok
+	Instrumentation	Strumentazione	Instrumentation	Strumentazione di controllo	ok
+Ohm's law	Quantities:	Grandezze:			ok
+Ohm's law	Voltage	Tensione elettrica	Voltage	Tensione elettrica	ok
+Ohm's law	Electric current	Corrente elettrica	Electric current	Corrente elettrica	ok
+Ohm's law	Electrical resistance	Resistenza elettrica	Electrical resistance and conductance		ok
+Ohm's law	Conductance	Conduttanza	Electrical resistance and conductance		ok
+Ohm's law	Electric power	Potenza elettrica	Electric power	Potenza elettrica	ok
+Ohm's law	In materials:	Nei materiali:			ok
+Ohm's law	Electrical resistivity	Resistività elettrica	Electrical resistivity and conductivity		ok
+Ohm's law	Electrical conductivity	Conducibilità elettrica	Electrical resistivity and conductivity		ok
+Ohm's law	Temperature coefficient	Coefficiente di temperatura	Temperature coefficient		ok
+Ohm's law	Drude model	Modello di Drude	Drude model	Modello di Drude	ok
+Ohm's law	Non-ohmic conductors	Conduttori non ohmici	Ohm's law	Legge di Ohm	ok
+Ohm's law	Pouillet's law	Legge di Pouillet	Electrical resistivity and conductivity		ok
+Ohm's law	Negative resistance	Resistenza negativa	Negative resistance	Resistenza negativa	ok
+Ohm's law	Circuit laws:	Leggi dei circuiti:			ok
+Ohm's law	Kirchhoff's laws	Leggi di Kirchhoff	Kirchhoff's circuit laws	Leggi di Kirchhoff	ok
+Ohm's law	Joule heating	Effetto Joule	Joule heating	Effetto Joule	ok
+Ohm's law	Thévenin's theorem	Teorema di Thévenin	Thévenin's theorem	Teorema di Thévenin	ok
+Ohm's law	Norton's theorem	Teorema di Norton	Norton's theorem	Teorema di Norton	ok
+Ohm's law	Superposition theorem	Principio di sovrapposizione	Superposition theorem		ok
+Ohm's law	Millman's theorem	Teorema di Millman	Millman's theorem	Teorema di Millman	ok
+Ohm's law	Tellegen's theorem	Teorema di Tellegen	Tellegen's theorem	Teorema di Tellegen	ok
+Ohm's law	Star-delta transform	Trasformazione stella-triangolo	Y-Δ transform	Trasformazioni stella-triangolo	ok
+Ohm's law	Circuit elements:	Elementi del circuito:			ok
+Ohm's law	Voltage source	Generatore di tensione	Voltage source	Generatore di tensione	ok
+Ohm's law	Current source	Generatore di corrente	Current source	Generatore di corrente	ok
+Ohm's law	Series connection	Collegamento in serie	Series and parallel circuits	Circuiti in serie e in parallelo	ok
+Ohm's law	Parallel connection	Collegamento in parallelo	Series and parallel circuits	Circuiti in serie e in parallelo	ok
+Ohm's law	Short circuit	Cortocircuito	Short circuit	Cortocircuito	ok
+Ohm's law	Open circuit	Circuito aperto	Open-circuit voltage		ok
+Ohm's law	Internal resistance	Resistenza interna	Internal resistance	Resistenza interna	ok
+Ohm's law	Nodes and loops	Nodi e maglie	Mesh analysis	Metodo delle maglie	ok
+Ohm's law	In alternating current:	In regime alternato:			ok
+Ohm's law	Impedance	Impedenza	Electrical impedance	Impedenza	ok
+Ohm's law	Reactance	Reattanza	Electrical reactance	Reattanza	ok
+Ohm's law	Admittance	Ammettenza	Admittance	Ammettenza	ok
+Ohm's law	Phasors	Fasori	Phasor	Fasore	ok
+Resistors	Types:	Tipi:			ok
+Resistors	Wirewound resistor	Resistore a filo	Resistor	Resistore	ok
+Resistors	Metal film resistor	Resistore a strato metallico	Resistor	Resistore	ok
+Resistors	Carbon composition resistor	Resistore a impasto di carbone	Resistor	Resistore	ok
+Resistors	Resistor network	Rete di resistori	Resistor	Resistore	ok
+Resistors	Surface-mount resistor	Resistore a montaggio superficiale	Surface-mount technology	Tecnologia a montaggio superficiale	ok
+Resistors	Variable resistors:	Variabili:			ok
+Resistors	Potentiometer	Potenziometro	Potentiometer	Potenziometro	ok
+Resistors	Rheostat	Reostato	Potentiometer	Potenziometro	ok
+Resistors	Trimmer	Trimmer	Trimmer (electronics)	Trimmer (elettronica)	ok
+Resistors	Digital potentiometer	Potenziometro digitale	Digital potentiometer		ok
+Resistors	Sensitive resistors:	Sensibili:			ok
+Resistors	Thermistor	Termistore	Thermistor	Termistore	ok
+Resistors	Photoresistor	Fotoresistenza	Photoresistor	Fotoresistenza	ok
+Resistors	Varistor	Varistore	Varistor	Varistore	ok
+Resistors	Strain gauge	Estensimetro	Strain gauge	Estensimetro	ok
+Resistors	Magnetoresistor	Magnetoresistore	Magnetoresistance	Magnetoresistenza	ok
+Resistors	Memristor	Memristore	Memristor	Memristore	ok
+Resistors	Ratings:	Caratteristiche:			ok
+Resistors	Color code	Codice dei colori	Electronic color code		ok
+Resistors	Tolerance	Tolleranza	Engineering tolerance	Tolleranza (ingegneria)	ok
+Resistors	E series	Serie E	E series of preferred numbers	Valori standard dei resistori	ok
+Resistors	Power dissipation	Potenza dissipata	Dissipation	Dissipazione	ok
+Resistors	Thermal noise	Rumore termico	Johnson–Nyquist noise	Rumore termico	ok
+Resistors	Applications:	Impieghi:			ok
+Resistors	Voltage divider	Partitore di tensione	Voltage divider	Partitore di tensione	ok
+Resistors	Current divider	Partitore di corrente	Current divider	Partitore di corrente	ok
+Resistors	Pull-up resistor	Resistore di pull-up	Pull-up resistor	Resistenza pull-up	ok
+Resistors	Shunt resistor	Resistore di shunt	Shunt (electrical)	Deviatore di corrente	ok
+Resistors	Wheatstone bridge	Ponte di Wheatstone	Wheatstone bridge	Ponte di Wheatstone	ok
+Resistors	Earthing resistance	Resistenza di terra	Ground (electricity)		ok
+Capacitors	Principle:	Principio:			ok
+Capacitors	Capacitance	Capacità elettrica	Capacitance	Capacità elettrica	ok
+Capacitors	Dielectric	Dielettrico	Dielectric	Dielettrico	ok
+Capacitors	Dielectric constant	Costante dielettrica	Relative permittivity		ok
+Capacitors	Dielectric polarization	Polarizzazione dielettrica	Dielectric	Dielettrico	ok
+Capacitors	Charging and discharging	Carica e scarica	RC circuit	Circuito RC	ok
+Capacitors	Dielectric strength	Rigidità dielettrica	Dielectric strength	Rigidità dielettrica	ok
+Capacitors	Types:	Tipi:			ok
+Capacitors	Leyden jar	Bottiglia di Leida	Leyden jar	Bottiglia di Leida	ok
+Capacitors	Ceramic capacitor	Condensatore ceramico	Ceramic capacitor		ok
+Capacitors	Electrolytic capacitor	Condensatore elettrolitico	Electrolytic capacitor		ok
+Capacitors	Tantalum capacitor	Condensatore al tantalio	Tantalum capacitor		ok
+Capacitors	Film capacitor	Condensatore a film plastico	Film capacitor		ok
+Capacitors	Variable capacitor	Condensatore variabile	Variable capacitor		ok
+Capacitors	Supercapacitor	Supercondensatore	Supercapacitor	Supercondensatore	ok
+Capacitors	Mica capacitor	Condensatore a mica	Silver mica capacitor		ok
+Capacitors	Real defects:	Difetti reali:			ok
+Capacitors	Leakage current	Corrente di dispersione	Leakage (electronics)		ok
+Capacitors	Equivalent series resistance	Resistenza serie equivalente	Equivalent series resistance		ok
+Capacitors	Parasitic capacitance	Capacità parassita	Parasitic capacitance	Capacità parassita	ok
+Capacitors	Dielectric absorption	Assorbimento dielettrico	Dielectric absorption		ok
+Capacitors	Dielectric breakdown	Scarica disruttiva	Electrical breakdown	Rottura dielettrica	ok
+Capacitors	Capacitor plague	Piaga dei condensatori	Capacitor plague	Piaga dei condensatori	ok
+Capacitors	Applications:	Impieghi:			ok
+Capacitors	RC circuit	Circuito RC	RC circuit	Circuito RC	ok
+Capacitors	Decoupling capacitor	Condensatore di disaccoppiamento	Decoupling capacitor	Condensatore di disaccoppiamento	ok
+Capacitors	Smoothing capacitor	Condensatore di livellamento	Reservoir capacitor		ok
+Capacitors	Power factor correction	Rifasamento	Power factor	Fattore di potenza	ok
+Capacitors	Voltage multiplier	Moltiplicatore di tensione	Voltage multiplier		ok
+Capacitors	Charge pump	Pompa di carica	Charge pump	Pompa di carica	ok
+Capacitors	Capacitive touchscreen	Schermo capacitivo	Capacitive sensing	Schermo capacitivo	ok
+Inductors	Principle:	Principio:			ok
+Inductors	Inductance	Induttanza	Inductance	Induttanza	ok
+Inductors	Self-inductance	Autoinduzione	Inductance	Induttanza	ok
+Inductors	Mutual inductance	Mutua induttanza	Inductance	Induttanza	ok
+Inductors	Lenz's law	Legge di Lenz	Lenz's law	Legge di Lenz	ok
+Inductors	Counter-electromotive force	Forza controelettromotrice	Counter-electromotive force		ok
+Inductors	Magnetic energy	Energia magnetica	Magnetic energy	Energia magnetica	ok
+Inductors	Construction:	Costruzione:			ok
+Inductors	Solenoid	Solenoide	Solenoid	Solenoide	ok
+Inductors	Magnetic core	Nucleo magnetico	Magnetic core	Nucleo magnetico	ok
+Inductors	Ferrite	Ferrite	Ferrite (magnet)		ok
+Inductors	Toroidal inductor	Induttore toroidale	Toroidal inductors and transformers	Toroide (magnetismo)	ok
+Inductors	Litz wire	Filo Litz	Litz wire	Filo litz	ok
+Inductors	Magnet wire	Filo smaltato	Magnet wire		ok
+Inductors	Helmholtz coil	Bobina di Helmholtz	Helmholtz coil		ok
+Inductors	Real defects:	Difetti reali:			ok
+Inductors	Magnetic hysteresis	Isteresi magnetica	Magnetic hysteresis		ok
+Inductors	Eddy currents	Correnti parassite	Eddy current	Corrente parassita	ok
+Inductors	Magnetic saturation	Saturazione magnetica	Saturation (magnetic)	Saturazione (magnetismo)	ok
+Inductors	Skin effect	Effetto pelle	Skin effect	Effetto pelle	ok
+Inductors	Proximity effect	Effetto di prossimità	Proximity effect (electromagnetism)	Effetto di prossimità (elettromagnetismo)	ok
+Inductors	Q factor	Fattore di merito	Q factor	Fattore di merito	ok
+Inductors	Circuits:	Circuiti:			ok
+Inductors	RL circuit	Circuito RL	RL circuit	Circuito RL	ok
+Inductors	LC circuit	Circuito LC	LC circuit	Circuito LC	ok
+Inductors	RLC circuit	Circuito RLC	RLC circuit	Circuito RLC	ok
+Inductors	Electrical resonance	Risonanza elettrica	Electrical resonance	Risonanza elettrica	ok
+Inductors	Tesla coil	Bobina di Tesla	Tesla coil	Bobina di Tesla	ok
+Inductors	Devices:	Dispositivi:			ok
+Inductors	Choke	Bobina di arresto	Choke (electronics)		ok
+Inductors	Relay	Relè	Relay	Relè	ok
+Inductors	Induction coil	Rocchetto di Ruhmkorff	Induction coil	Rocchetto di Ruhmkorff	ok
+Inductors	Ignition coil	Bobina di accensione	Ignition coil	Bobina d'accensione	ok
+Inductors	Inductive charging	Ricarica induttiva	Inductive charging		ok
+Inductors	Gyrator	Giratore	Gyrator	Giratore	ok
+Amplifiers	Devices:	Dispositivi:			ok
+Amplifiers	Triode	Triodo	Triode		ok
+Amplifiers	Pentode	Pentodo	Pentode		ok
+Amplifiers	Transistor amplifier	Amplificatore a transistor	Amplifier	Amplificatore (elettronica)	ok
+Amplifiers	Operational amplifier	Amplificatore operazionale	Operational amplifier	Amplificatore operazionale	ok
+Amplifiers	Magnetic amplifier	Amplificatore magnetico	Magnetic amplifier		ok
+Amplifiers	Maser	Maser	Maser	Maser	ok
+Amplifiers	Configurations:	Configurazioni:			ok
+Amplifiers	Common emitter	Emettitore comune	Common emitter	Transistor a emettitore comune	ok
+Amplifiers	Common collector	Collettore comune	Common collector	Transistor a collettore comune	ok
+Amplifiers	Common base	Base comune	Common base	Transistor a base comune	ok
+Amplifiers	Differential amplifier	Amplificatore differenziale	Differential amplifier	Amplificatore differenziale	ok
+Amplifiers	Darlington transistor	Coppia Darlington	Darlington transistor	Transistor Darlington	ok
+Amplifiers	Current mirror	Specchio di corrente	Current mirror	Specchio di corrente	ok
+Amplifiers	Cascode	Cascode	Cascode	Cascode	ok
+Amplifiers	Push–pull output	Push-pull	Push–pull output		ok
+Amplifiers	Classes:	Classi:			ok
+Amplifiers	Class A	Classe A	Power amplifier classes		ok
+Amplifiers	Class B	Classe B	Power amplifier classes		ok
+Amplifiers	Class AB	Classe AB	Power amplifier classes		ok
+Amplifiers	Class C	Classe C	Power amplifier classes		ok
+Amplifiers	Class D	Classe D	Class-D amplifier		ok
+Amplifiers	Performance:	Prestazioni:			ok
+Amplifiers	Gain	Guadagno	Gain (electronics)	Guadagno (elettronica)	ok
+Amplifiers	Passband	Banda passante	Passband		ok
+Amplifiers	Distortion	Distorsione	Distortion	Distorsione (fisica)	ok
+Amplifiers	Harmonic distortion	Distorsione armonica	Total harmonic distortion	Distorsione armonica totale	ok
+Amplifiers	Slew rate	Slew rate	Slew rate	Velocità di risposta	ok
+Amplifiers	Gain-bandwidth product	Prodotto guadagno-banda	Gain–bandwidth product	Prodotto guadagno-larghezza di banda	ok
+Amplifiers	Common-mode rejection	Reiezione di modo comune	Common-mode rejection ratio	Rapporto di reiezione di modo comune	ok
+Amplifiers	Feedback:	Retroazione:			ok
+Amplifiers	Negative feedback	Retroazione negativa	Negative-feedback amplifier		ok
+Amplifiers	Positive feedback	Retroazione positiva	Positive feedback	Retroazione positiva	ok
+Amplifiers	Electronic oscillator	Oscillatore elettronico	Electronic oscillator	Oscillatore	ok
+Amplifiers	Bode plot	Diagramma di Bode	Bode plot	Diagramma di Bode	ok
+Amplifiers	Nyquist stability criterion	Criterio di Nyquist	Nyquist stability criterion	Criterio di Nyquist	ok
+Amplifiers	Virtual ground	Massa virtuale	Virtual ground	Massa virtuale	ok
+Amplifiers	Schmitt trigger	Trigger di Schmitt	Schmitt trigger	Trigger di Schmitt	ok
+Amplifiers	Applications:	Impieghi:			ok
+Amplifiers	Audio power amplifier	Amplificatore audio	Audio power amplifier		ok
+Amplifiers	Preamplifier	Preamplificatore	Preamplifier	Preamplificatore	ok
+Amplifiers	Low-noise amplifier	Amplificatore a basso rumore	Low-noise amplifier	Amplificatore a basso rumore	ok
+Amplifiers	Instrumentation amplifier	Amplificatore da strumentazione	Instrumentation amplifier	Amplificatore da strumentazione	ok
+Amplifiers	RF amplifier	Amplificatore a radiofrequenza	RF power amplifier		ok
+Diodes	Principle:	Principio:			ok
+Diodes	P–n junction	Giunzione p-n	P–n junction	Giunzione p-n	ok
+Diodes	Doping	Drogaggio	Doping (semiconductor)	Drogaggio	ok
+Diodes	Depletion region	Zona di svuotamento	Depletion region	Regione di carica spaziale	ok
+Diodes	Forward and reverse bias	Polarizzazione diretta e inversa	P–n junction	Giunzione p-n	ok
+Diodes	Shockley diode equation	Equazione di Shockley	Shockley diode equation	Equazione del diodo ideale di Shockley	ok
+Diodes	Threshold voltage	Tensione di soglia	Diode	Diodo	ok
+Diodes	Avalanche breakdown	Effetto valanga	Avalanche breakdown	Effetto valanga (elettronica)	ok
+Diodes	Ohmic contact	Contatto ohmico	Ohmic contact		ok
+Diodes	Early detectors:	Primi rivelatori:			ok
+Diodes	Thermionic diode	Diodo termoionico	Vacuum tube	Valvola termoionica	ok
+Diodes	Crystal detector	Rivelatore a cristallo	Crystal detector		ok
+Diodes	Thermionic emission	Effetto termoionico	Thermionic emission	Effetto termoionico	ok
+Diodes	Mercury-arc valve	Raddrizzatore a vapori di mercurio	Mercury-arc valve	Raddrizzatore al mercurio	ok
+Diodes	Selenium rectifier	Raddrizzatore al selenio	Selenium rectifier		ok
+Diodes	Coherer	Coesore	Coherer	Coesore	ok
+Diodes	Types:	Tipi:			ok
+Diodes	Zener diode	Diodo Zener	Zener diode	Diodo Zener	ok
+Diodes	Schottky diode	Diodo Schottky	Schottky diode	Diodo Schottky	ok
+Diodes	Tunnel diode	Diodo tunnel	Tunnel diode		ok
+Diodes	Varicap	Varicap	Varicap	Diodo varicap	ok
+Diodes	Photodiode	Fotodiodo	Photodiode	Fotodiodo	ok
+Diodes	PIN diode	Diodo PIN	PIN diode	Diodo PIN	ok
+Diodes	Gunn diode	Diodo Gunn	Gunn diode	Diodo Gunn	ok
+Diodes	Laser diode	Diodo laser	Laser diode	Diodo laser	ok
+Diodes	Circuits:	Circuiti:			ok
+Diodes	Rectifier	Raddrizzatore	Rectifier	Raddrizzatore	ok
+Diodes	Diode bridge	Ponte di Graetz	Diode bridge	Ponte di diodi	ok
+Diodes	Clipper	Circuito limitatore	Clipper (electronics)		ok
+Diodes	Envelope detector	Rivelatore d'inviluppo	Envelope detector	Rivelatore d'inviluppo	ok
+Diodes	Flyback diode	Diodo di ricircolo	Flyback diode	Diodo volano	ok
+Diodes	Voltage regulator	Stabilizzatore di tensione	Voltage regulator	Regolatore di tensione	ok
+Diodes	Clamper	Circuito fissatore	Clamper (electronics)		ok
+Transistor	Bipolar:	Bipolari:			ok
+Transistor	Point-contact transistor	Transistor a contatti puntiformi	Point-contact transistor		ok
+Transistor	Bipolar junction transistor	Transistor a giunzione bipolare	Bipolar junction transistor	Transistor a giunzione bipolare	ok
+Transistor	Emitter base and collector	Emettitore base e collettore	Bipolar junction transistor	Transistor a giunzione bipolare	ok
+Transistor	Current gain	Guadagno di corrente	Bipolar junction transistor	Transistor a giunzione bipolare	ok
+Transistor	Phototransistor	Fototransistor	Photodiode	Fotodiodo	ok
+Transistor	Heterojunction transistor	Transistor a eterogiunzione	Heterojunction bipolar transistor		ok
+Transistor	Field-effect:	A effetto di campo:			ok
+Transistor	JFET	JFET	JFET	JFET	ok
+Transistor	MOSFET	MOSFET	MOSFET	MOSFET	ok
+Transistor	CMOS	CMOS	CMOS	CMOS	ok
+Transistor	FinFET	FinFET	Fin field-effect transistor		ok
+Transistor	Gate-all-around transistor	Transistor gate-all-around	Multigate device	Dispositivo multiporta	ok
+Transistor	HEMT	HEMT	High-electron-mobility transistor	HEMT	ok
+Transistor	Thin-film transistor	Transistor a film sottile	Thin-film transistor	Thin Film Transistor	ok
+Transistor	Floating-gate transistor	Transistor a gate flottante	Floating-gate MOSFET	Floating Gate MOSFET	ok
+Transistor	Power:	Di potenza:			ok
+Transistor	IGBT	IGBT	Insulated-gate bipolar transistor	Transistor bipolare a gate isolato	ok
+Transistor	Power MOSFET	MOSFET di potenza	Power MOSFET	MOSFET di potenza	ok
+Transistor	Thyristor	Tiristore	Thyristor	Tiristore	ok
+Transistor	TRIAC	TRIAC	TRIAC	Triac	ok
+Transistor	Gallium nitride transistor	Transistor al nitruro di gallio	Gallium nitride	Nitruro di gallio	ok
+Transistor	Silicon carbide transistor	Transistor al carburo di silicio	Silicon carbide	Carburo di silicio	ok
+Transistor	Operation:	Funzionamento:			ok
+Transistor	Active region	Zona attiva	Bipolar junction transistor	Transistor a giunzione bipolare	ok
+Transistor	Saturation	Saturazione	Bipolar junction transistor	Transistor a giunzione bipolare	ok
+Transistor	Cutoff	Interdizione	Cut-off (electronics)		ok
+Transistor	Threshold voltage	Tensione di soglia	Threshold voltage	Tensione di soglia	ok
+Transistor	Gate oxide	Ossido di gate	Gate oxide		ok
+Transistor	Biasing	Polarizzazione	Biasing		ok
+Transistor	Short-channel effects	Effetti di canale corto	Short-channel effect		ok
+Transistor	Uses:	Usi:			ok
+Transistor	Electronic switch	Interruttore elettronico	Electronic switch		ok
+Transistor	Amplification	Amplificazione	Amplifier	Amplificatore (elettronica)	ok
+Transistor	Logic gates	Porte logiche	Logic gate	Porta logica	ok
+Transistor	Transistor radio	Radio a transistor	Transistor radio		ok
+Transistor	Flash memory	Memoria flash	Flash memory	Memoria flash	ok
+Integrated circuits	Types:	Tipi:			ok
+Integrated circuits	Digital circuits	Circuiti digitali	Digital electronics	Elettronica digitale	ok
+Integrated circuits	Analog circuits	Circuiti analogici	Analogue electronics	Elettronica analogica	ok
+Integrated circuits	Mixed-signal circuits	Circuiti a segnale misto	Mixed-signal integrated circuit		ok
+Integrated circuits	Microprocessor	Microprocessore	Microprocessor	Microprocessore	ok
+Integrated circuits	Semiconductor memory	Memorie a semiconduttore	Semiconductor memory		ok
+Integrated circuits	ASIC	ASIC	Application-specific integrated circuit	Application specific integrated circuit	ok
+Integrated circuits	System on a chip	System-on-a-chip	System on a chip	System-on-a-chip	ok
+Integrated circuits	Microwave integrated circuit	Circuito integrato a microonde	Monolithic microwave integrated circuit		ok
+Integrated circuits	Logic families:	Famiglie logiche:			ok
+Integrated circuits	RTL	RTL	Resistor–transistor logic	Resistor-transistor logic	ok
+Integrated circuits	TTL	TTL	Transistor–transistor logic	Transistor-transistor logic	ok
+Integrated circuits	ECL	ECL	Emitter-coupled logic	Emitter-coupled logic	ok
+Integrated circuits	NMOS	NMOS	NMOS logic	Logica NMOS	ok
+Integrated circuits	CMOS	CMOS	CMOS	CMOS	ok
+Integrated circuits	Manufacturing:	Produzione:			ok
+Integrated circuits	Wafer	Wafer	Wafer (electronics)	Wafer (elettronica)	ok
+Integrated circuits	Czochralski process	Processo Czochralski	Czochralski method	Processo Czochralski	ok
+Integrated circuits	Planar process	Processo planare	Planar process	Processo planare	ok
+Integrated circuits	Photolithography	Fotolitografia	Photolithography	Litografia (elettronica)	ok
+Integrated circuits	Ion implantation	Impiantazione ionica	Ion implantation	Impiantazione ionica	ok
+Integrated circuits	Chemical vapor deposition	Deposizione chimica da vapore	Chemical vapor deposition	Deposizione chimica da vapore	ok
+Integrated circuits	Cleanroom	Camera bianca	Cleanroom	Camera bianca	ok
+Integrated circuits	Semiconductor foundry	Fonderia di semiconduttori	Foundry model		ok
+Integrated circuits	Design:	Progettazione:			ok
+Integrated circuits	VLSI	VLSI	Very-large-scale integration	Very large scale integration	ok
+Integrated circuits	Design automation	Automazione della progettazione	Electronic design automation	Automazione della progettazione elettronica	ok
+Integrated circuits	Hardware description languages	Linguaggi di descrizione hardware	Hardware description language	Hardware description language	ok
+Integrated circuits	SPICE	SPICE	SPICE	SPICE	ok
+Integrated circuits	Layout	Layout	Integrated circuit layout		ok
+Integrated circuits	IP cores	Proprietà intellettuale dei core	Semiconductor intellectual property core		ok
+Integrated circuits	Network on a chip	Network on a chip	Network on a chip		ok
+Integrated circuits	Packaging:	Montaggio:			ok
+Integrated circuits	Package	Package	Semiconductor package	Package (elettronica)	ok
+Integrated circuits	Dual in-line package	Dual in-line package	Dual in-line package	Dual in-line package	ok
+Integrated circuits	Ball grid array	Ball grid array	Ball grid array	Ball grid array	ok
+Integrated circuits	Flip chip	Flip chip	Flip chip		ok
+Integrated circuits	Chiplet	Chiplet	Chiplet		ok
+Integrated circuits	Printed circuit board	Circuito stampato	Printed circuit board	Circuito stampato	ok
+Integrated circuits	Surface mounting	Montaggio superficiale	Surface-mount technology	Tecnologia a montaggio superficiale	ok
+Integrated circuits	Scaling:	Miniaturizzazione:			ok
+Integrated circuits	Moore's law	Legge di Moore	Moore's law	Legge di Moore	ok
+Integrated circuits	Dennard scaling	Scala di Dennard	Dennard scaling		ok
+Integrated circuits	Technology node	Nodo tecnologico	Semiconductor device fabrication	Fabbricazione dei dispositivi a semiconduttore	ok
+Integrated circuits	Transistor density	Densità di transistor	Transistor count		ok
+Integrated circuits	Three-dimensional integrated circuit	Circuito integrato tridimensionale	Three-dimensional integrated circuit		ok
+Photolithography	Light sources:	Sorgenti di luce:			ok
+Photolithography	Mercury lamp	Lampada a mercurio	Mercury-vapor lamp		ok
+Photolithography	Excimer laser	Laser a eccimeri	Excimer laser	Laser a eccimeri	ok
+Photolithography	Deep ultraviolet	Ultravioletto profondo	Ultraviolet	Radiazione ultravioletta	ok
+Photolithography	Extreme ultraviolet lithography	Litografia ultravioletta estrema	EUV lithography	Litografia ultravioletta estrema	ok
+Photolithography	Steps:	Fasi:			ok
+Photolithography	Wafer cleaning	Pulizia del wafer	RCA clean		ok
+Photolithography	Spin coating	Rivestimento per rotazione	Spin coating	Rivestimento per rotazione	ok
+Photolithography	Alignment	Allineamento	Stepper		ok
+Photolithography	Exposure	Esposizione	Photolithography	Litografia (elettronica)	ok
+Photolithography	Development	Sviluppo	Photolithography	Litografia (elettronica)	ok
+Photolithography	Etching	Incisione	Etching (microfabrication)		ok
+Photolithography	Resist stripping	Rimozione del resist	Plasma ashing		ok
+Photolithography	Materials and tools:	Materiali e strumenti:			ok
+Photolithography	Photoresist	Fotoresist	Photoresist	Fotoresist	ok
+Photolithography	Photomask	Fotomaschera	Photomask		ok
+Photolithography	Anti-reflective coating	Pellicola antiriflesso	Anti-reflective coating	Trattamento antiriflesso	ok
+Photolithography	Stepper	Stepper	Stepper		ok
+Photolithography	Bragg mirrors	Specchi di Bragg	Distributed Bragg reflector	Reticolo di Bragg	ok
+Photolithography	Resolution:	Risoluzione:			ok
+Photolithography	Diffraction limit	Limite di diffrazione	Diffraction-limited system	Diffraction limited	ok
+Photolithography	Numerical aperture	Apertura numerica	Numerical aperture	Apertura numerica	ok
+Photolithography	Immersion lithography	Litografia a immersione	Immersion lithography		ok
+Photolithography	Multiple patterning	Esposizione multipla	Multiple patterning		ok
+Photolithography	Optical proximity correction	Correzione ottica di prossimità	Optical proximity correction		ok
+Photolithography	Phase-shift mask	Maschera a sfasamento	Phase-shift mask		ok
+Photolithography	Other lithographies:	Altre litografie:			ok
+Photolithography	Electron-beam lithography	Litografia a fascio di elettroni	Electron-beam lithography		ok
+Photolithography	X-ray lithography	Litografia a raggi X	X-ray lithography		ok
+Photolithography	Nanoimprint lithography	Litografia a nanoimpressione	Nanoimprint lithography		ok
+Photolithography	Maskless lithography	Litografia senza maschera	Maskless lithography		ok
+Photolithography	Directed self-assembly	Autoassemblaggio diretto	Photolithography	Litografia (elettronica)	ok
+Light-emitting diode	Principle:	Principio:			ok
+Light-emitting diode	Electroluminescence	Elettroluminescenza	Electroluminescence	Elettroluminescenza	ok
+Light-emitting diode	Electron-hole recombination	Ricombinazione elettrone-lacuna	Carrier generation and recombination		ok
+Light-emitting diode	Band gap	Banda proibita	Band gap	Banda proibita	ok
+Light-emitting diode	Heterojunction	Eterogiunzione	Heterojunction	Eterogiunzione	ok
+Light-emitting diode	Quantum well	Buca quantica	Quantum well	Pozzo quantico	ok
+Light-emitting diode	Materials:	Materiali:			ok
+Light-emitting diode	Gallium arsenide	Arseniuro di gallio	Gallium arsenide	Arseniuro di gallio	ok
+Light-emitting diode	Gallium phosphide	Fosfuro di gallio	Gallium phosphide		ok
+Light-emitting diode	Gallium nitride	Nitruro di gallio	Gallium nitride	Nitruro di gallio	ok
+Light-emitting diode	Indium gallium nitride	Nitruro di indio e gallio	Indium gallium nitride		ok
+Light-emitting diode	Silicon carbide	Carburo di silicio	Silicon carbide	Carburo di silicio	ok
+Light-emitting diode	Phosphors	Fosfori	Phosphor	Fosforo (optoelettronica)	ok
+Light-emitting diode	Types:	Tipi:			ok
+Light-emitting diode	Infrared LED	LED infrarosso	Light-emitting diode	LED	ok
+Light-emitting diode	Red LED	LED rosso	Light-emitting diode	LED	ok
+Light-emitting diode	Blue LED	LED blu	Light-emitting diode	LED	ok
+Light-emitting diode	White LED	LED bianco	Light-emitting diode	LED	ok
+Light-emitting diode	Ultraviolet LED	LED ultravioletto	Light-emitting diode	LED	ok
+Light-emitting diode	OLED	OLED	OLED	OLED	ok
+Light-emitting diode	MicroLED	MicroLED	MicroLED		ok
+Light-emitting diode	Quantum dot LED	LED a punti quantici	Quantum dot display	QLED	ok
+Light-emitting diode	Properties:	Caratteristiche:			ok
+Light-emitting diode	Luminous efficacy	Efficienza luminosa	Luminous efficacy	Efficienza luminosa	ok
+Light-emitting diode	Color temperature	Temperatura di colore	Color temperature	Temperatura di colore	ok
+Light-emitting diode	Color rendering index	Indice di resa cromatica	Color rendering index	Indice di resa cromatica	ok
+Light-emitting diode	Efficiency droop	Calo di efficienza	Light-emitting diode	LED	ok
+Light-emitting diode	Thermal management	Dissipazione del calore	Thermal management of high-power LEDs		ok
+Light-emitting diode	LED driver	Alimentatore per LED	LED circuit		ok
+Light-emitting diode	Uses:	Usi:			ok
+Light-emitting diode	LED lamp	Lampada a LED	LED lamp	Lampada a LED	ok
+Light-emitting diode	LED display	Schermo a LED	LED display		ok
+Light-emitting diode	Backlight	Retroilluminazione	Backlight		ok
+Light-emitting diode	Seven-segment display	Display a sette segmenti	Seven-segment display	Display a sette segmenti	ok
+Light-emitting diode	Optocoupler	Accoppiatore ottico	Opto-isolator	Optoisolatore	ok
+Light-emitting diode	Remote control	Telecomando	Remote control	Telecomando	ok
+Light-emitting diode	Grow light	Lampada da coltivazione	Grow light		ok
+Microcontrollers	Architecture:	Struttura:			ok
+Microcontrollers	CPU	CPU	Central processing unit	CPU	ok
+Microcontrollers	Flash memory	Memoria flash	Flash memory	Memoria flash	ok
+Microcontrollers	RAM	RAM	Random-access memory	RAM	ok
+Microcontrollers	EEPROM	EEPROM	EEPROM	EEPROM	ok
+Microcontrollers	Harvard architecture	Architettura Harvard	Harvard architecture	Architettura Harvard	ok
+Microcontrollers	Registers	Registri	Processor register	Registro (informatica)	ok
+Microcontrollers	Crystal oscillator	Oscillatore al quarzo	Crystal oscillator	Oscillatore al cristallo	ok
+Microcontrollers	Peripherals:	Periferiche:			ok
+Microcontrollers	GPIO	GPIO	General-purpose input/output	General Purpose Input/Output	ok
+Microcontrollers	Timer	Timer	Timer	Temporizzatore	ok
+Microcontrollers	Pulse-width modulation	Modulazione di larghezza d'impulso	Pulse-width modulation	Modulazione di larghezza d'impulso	ok
+Microcontrollers	Analog-to-digital converter	Convertitore analogico-digitale	Analog-to-digital converter	Convertitore analogico-digitale	ok
+Microcontrollers	Watchdog	Watchdog	Watchdog timer	Watchdog	ok
+Microcontrollers	DMA	DMA	Direct memory access	Direct Memory Access	ok
+Microcontrollers	Communication:	Comunicazione:			ok
+Microcontrollers	UART	UART	Universal asynchronous receiver-transmitter	UART	ok
+Microcontrollers	I²C	I²C	I2C	I²C	ok
+Microcontrollers	SPI	SPI	Serial Peripheral Interface	Serial Peripheral Interface	ok
+Microcontrollers	CAN bus	CAN bus	CAN bus	Controller Area Network	ok
+Microcontrollers	USB	USB	USB	USB	ok
+Microcontrollers	1-Wire	1-Wire	1-Wire		ok
+Microcontrollers	Families:	Famiglie:			ok
+Microcontrollers	Intel 8051	Intel 8051	Intel MCS-51	Intel 8051	ok
+Microcontrollers	PIC	PIC	PIC microcontrollers	PIC (microcontrollore)	ok
+Microcontrollers	AVR	AVR	AVR microcontrollers	Atmel AVR	ok
+Microcontrollers	ARM Cortex-M	ARM Cortex-M	ARM Cortex-M		ok
+Microcontrollers	ESP32	ESP32	ESP32		ok
+Microcontrollers	MSP430	MSP430	TI MSP430		ok
+Microcontrollers	RISC-V	RISC-V	RISC-V	RISC-V	ok
+Microcontrollers	Programming:	Programmazione:			ok
+Microcontrollers	Firmware	Firmware	Firmware	Firmware	ok
+Microcontrollers	C language	Linguaggio C	C (programming language)	C (linguaggio di programmazione)	ok
+Microcontrollers	Assembly	Assembly	Assembly language	Linguaggio assembly	ok
+Microcontrollers	Interrupt	Interrupt	Interrupt	Interrupt	ok
+Microcontrollers	Bootloader	Bootloader	Bootloader	Boot loader	ok
+Microcontrollers	In-circuit programming	Programmazione in-circuit	In-system programming	In-System Programming	ok
+Microcontrollers	JTAG	JTAG	JTAG	JTAG	ok
+Microcontrollers	Boards:	Schede:			ok
+Microcontrollers	Arduino	Arduino	Arduino	Arduino (hardware)	ok
+Microcontrollers	Raspberry Pi Pico	Raspberry Pi Pico	Raspberry Pi	Raspberry Pi	ok
+Microcontrollers	Micro Bit	Micro Bit	Micro Bit	Micro Bit	ok
+Microcontrollers	Shield	Shield	Arduino	Arduino (hardware)	ok
+Microcontrollers	Breadboard	Breadboard	Breadboard	Basetta sperimentale	ok
+FPGA	Architecture:	Struttura:			ok
+FPGA	Logic block	Blocco logico	Logic block		ok
+FPGA	Lookup table	Tabella di ricerca	Lookup table	Lookup table	ok
+FPGA	Flip-flop	Flip-flop	Flip-flop (electronics)	Flip-flop (elettronica)	ok
+FPGA	Programmable interconnect	Interconnessioni programmabili	Field-programmable gate array	Field Programmable Gate Array	ok
+FPGA	DSP block	Blocco DSP	Field-programmable gate array	Field Programmable Gate Array	ok
+FPGA	Block RAM	Memoria a blocchi	Field-programmable gate array	Field Programmable Gate Array	ok
+FPGA	Gate array	Matrice di porte	Gate array	Gate array	ok
+FPGA	Design flow:	Progetto:			ok
+FPGA	VHDL	VHDL	VHDL	VHDL	ok
+FPGA	Verilog	Verilog	Verilog	Verilog	ok
+FPGA	SystemVerilog	SystemVerilog	SystemVerilog	SystemVerilog	ok
+FPGA	Logic synthesis	Sintesi logica	Logic synthesis		ok
+FPGA	Place and route	Piazzamento e instradamento	Place and route		ok
+FPGA	High-level synthesis	Sintesi ad alto livello	High-level synthesis		ok
+FPGA	Functional verification	Verifica funzionale	Functional verification		ok
+FPGA	Bitstream	Bitstream	Bitstream		ok
+FPGA	Logic:	Logica:			ok
+FPGA	Combinational logic	Logica combinatoria	Combinational logic	Circuito combinatorio	ok
+FPGA	Sequential logic	Logica sequenziale	Sequential logic	Circuito sequenziale	ok
+FPGA	Finite-state machine	Macchina a stati finiti	Finite-state machine	Automa a stati finiti	ok
+FPGA	Clock signal	Segnale di clock	Clock signal	Clock	ok
+FPGA	Pipeline	Pipeline	Instruction pipelining	Pipeline (CPU)	ok
+FPGA	Metastability	Metastabilità	Metastability (electronics)		ok
+FPGA	Static timing analysis	Analisi temporale statica	Static timing analysis		ok
+FPGA	Related devices:	Dispositivi affini:			ok
+FPGA	PLA	PLA	Programmable logic array	Programmable Logic Array	ok
+FPGA	PAL	PAL	Programmable Array Logic		ok
+FPGA	CPLD	CPLD	Complex programmable logic device	Complex Programmable Logic Device	ok
+FPGA	ASIC	ASIC	Application-specific integrated circuit	Application specific integrated circuit	ok
+FPGA	Soft processor	Processore soft	Soft microprocessor		ok
+FPGA	Uses:	Usi:			ok
+FPGA	Circuit prototyping	Prototipazione di circuiti	FPGA prototyping		ok
+FPGA	Reconfigurable computing	Calcolo riconfigurabile	Reconfigurable computing		ok
+FPGA	Hardware acceleration	Accelerazione hardware	Hardware acceleration	Acceleratore (informatica)	ok
+FPGA	Software-defined radio	Radio definita dal software	Software-defined radio	Software defined radio	ok
+FPGA	High-frequency trading	Trading ad alta frequenza	High-frequency trading	High-frequency trading	ok
+Embedded systems	Components:	Componenti:			ok
+Embedded systems	Microcontroller	Microcontrollore	Microcontroller	Microcontrollore	ok
+Embedded systems	System on a chip	System-on-a-chip	System on a chip	System-on-a-chip	ok
+Embedded systems	Sensors	Sensori	Sensor	Sensore	ok
+Embedded systems	Actuators	Attuatori	Actuator	Attuatore	ok
+Embedded systems	Non-volatile memory	Memoria non volatile	Non-volatile memory	Memoria non volatile	ok
+Embedded systems	Battery power	Alimentazione a batteria	Electric battery	Pila (elettrotecnica)	ok
+Embedded systems	Software:	Software:			ok
+Embedded systems	Firmware	Firmware	Firmware	Firmware	ok
+Embedded systems	Real-time operating system	Sistema operativo in tempo reale	Real-time operating system	Sistema operativo real-time	ok
+Embedded systems	Driver	Driver	Device driver	Driver	ok
+Embedded systems	FreeRTOS	FreeRTOS	FreeRTOS	FreeRTOS	ok
+Embedded systems	Embedded Linux	Linux embedded	Linux on embedded systems	Embedded Linux	ok
+Embedded systems	Over-the-air update	Aggiornamento via radio	Over-the-air update	Over-the-air	ok
+Embedded systems	Constraints:	Vincoli:			ok
+Embedded systems	Real time	Tempo reale	Real-time computing	Sistema real-time	ok
+Embedded systems	Low power	Basso consumo	Low-power electronics		ok
+Embedded systems	Reliability	Affidabilità	Reliability engineering	Ingegneria dell'affidabilità	ok
+Embedded systems	Functional safety	Sicurezza funzionale	Functional safety	Sicurezza funzionale	ok
+Embedded systems	Fault tolerance	Tolleranza ai guasti	Fault tolerance	Tolleranza ai guasti	ok
+Embedded systems	Computer security	Sicurezza informatica	Computer security	Sicurezza informatica	ok
+Embedded systems	Applications:	Applicazioni:			ok
+Embedded systems	Electronic control unit	Centralina elettronica	Electronic control unit	Unità di controllo elettronico (elettromeccanica)	ok
+Embedded systems	Home appliances	Elettrodomestici	Home appliance	Elettrodomestico	ok
+Embedded systems	Medical devices	Dispositivi medici	Medical device	Dispositivo medico	ok
+Embedded systems	Avionics	Avionica	Avionics	Avionica	ok
+Embedded systems	Internet of things	Internet delle cose	Internet of things	Internet delle cose	ok
+Embedded systems	Wearable devices	Dispositivi indossabili	Wearable technology	Dispositivo indossabile	ok
+Embedded systems	Home automation	Domotica	Home automation	Domotica	ok
+Embedded systems	Development:	Sviluppo:			ok
+Embedded systems	Cross compilation	Compilazione incrociata	Cross compiler	Cross-compilazione	ok
+Embedded systems	In-circuit emulator	Emulatore in-circuit	In-circuit emulation		ok
+Embedded systems	Hardware-in-the-loop simulation	Hardware-in-the-loop	Hardware-in-the-loop simulation	Hardware-in-the-loop	ok
+Embedded systems	Hardware-software co-design	Progettazione congiunta	Electronic system-level design and verification		ok
+Embedded systems	MISRA C	MISRA C	MISRA C	MISRA C	ok
+Embedded systems	Single-board computer	Computer a scheda singola	Single-board computer	Single-board computer	ok
+Analog-to-digital conversion	Principle:	Principio:			ok
+Analog-to-digital conversion	Sampling	Campionamento	Sampling (signal processing)	Campionamento (teoria dei segnali)	ok
+Analog-to-digital conversion	Quantization	Quantizzazione	Quantization (signal processing)	Quantizzazione (elettronica)	ok
+Analog-to-digital conversion	Encoding	Codifica	Pulse-code modulation	Modulazione a impulsi codificati	ok
+Analog-to-digital conversion	Sampling theorem	Teorema del campionamento	Nyquist–Shannon sampling theorem	Teorema del campionamento di Nyquist-Shannon	ok
+Analog-to-digital conversion	Nyquist frequency	Frequenza di Nyquist	Nyquist frequency		ok
+Analog-to-digital conversion	Sample and hold	Sample and hold	Sample and hold	Sample and hold	ok
+Analog-to-digital conversion	A/D converters:	Convertitori A/D:			ok
+Analog-to-digital conversion	Flash converter	Convertitore flash	Flash ADC	Flash ADC	ok
+Analog-to-digital conversion	Successive approximation	Approssimazioni successive	Successive-approximation ADC	ADC ad approssimazioni successive	ok
+Analog-to-digital conversion	Dual-slope converter	Convertitore a doppia rampa	Integrating ADC		ok
+Analog-to-digital conversion	Sigma-delta converter	Convertitore sigma-delta	Delta-sigma modulation	Modulazione Sigma-Delta	ok
+Analog-to-digital conversion	Pipelined converter	Convertitore a pipeline	Analog-to-digital converter	Convertitore analogico-digitale	ok
+Analog-to-digital conversion	D/A converters:	Convertitori D/A:			ok
+Analog-to-digital conversion	Digital-to-analog converter	Convertitore digitale-analogico	Digital-to-analog converter	Convertitore digitale-analogico	ok
+Analog-to-digital conversion	R-2R ladder	Rete R-2R	Resistor ladder		ok
+Analog-to-digital conversion	Weighted resistors	Resistori pesati	Digital-to-analog converter	Convertitore digitale-analogico	ok
+Analog-to-digital conversion	Reconstruction filter	Filtro di ricostruzione	Reconstruction filter		ok
+Analog-to-digital conversion	Zero-order hold	Mantenimento di ordine zero	Zero-order hold		ok
+Analog-to-digital conversion	Errors:	Errori:			ok
+Analog-to-digital conversion	Aliasing	Aliasing	Aliasing	Aliasing	ok
+Analog-to-digital conversion	Quantization noise	Rumore di quantizzazione	Quantization (signal processing)	Quantizzazione (elettronica)	ok
+Analog-to-digital conversion	Jitter	Jitter	Jitter	Jitter	ok
+Analog-to-digital conversion	Integral nonlinearity	Non linearità integrale	Integral linearity		ok
+Analog-to-digital conversion	Differential nonlinearity	Non linearità differenziale	Differential nonlinearity		ok
+Analog-to-digital conversion	Dither	Dithering	Dither	Dithering	ok
+Analog-to-digital conversion	Performance:	Prestazioni:			ok
+Analog-to-digital conversion	Resolution	Risoluzione	Analog-to-digital converter	Convertitore analogico-digitale	ok
+Analog-to-digital conversion	Sampling rate	Frequenza di campionamento	Sampling (signal processing)	Campionamento (teoria dei segnali)	ok
+Analog-to-digital conversion	Effective number of bits	Numero effettivo di bit	Effective number of bits	ENOB	ok
+Analog-to-digital conversion	Dynamic range	Gamma dinamica	Dynamic range	Intervallo dinamico	ok
+Analog-to-digital conversion	Oversampling	Sovracampionamento	Oversampling		ok
+Analog-to-digital conversion	Anti-aliasing filter	Filtro anti-aliasing	Anti-aliasing filter	Antialiasing	ok
+Alternating current	Quantities:	Grandezze:			ok
+Alternating current	Frequency	Frequenza	Frequency	Frequenza	ok
+Alternating current	Root mean square	Valore efficace	Root mean square		ok
+Alternating current	Phase	Fase	Phase (waves)	Fase (fisica)	ok
+Alternating current	Phase difference	Sfasamento	Phase (waves)	Fase (fisica)	ok
+Alternating current	Sine wave	Onda sinusoidale	Sine wave	Onda sinusoidale	ok
+Alternating current	Utility frequency	Frequenza di rete	Utility frequency		ok
+Alternating current	Power:	Potenza:			ok
+Alternating current	Active power	Potenza attiva	AC power		ok
+Alternating current	Reactive power	Potenza reattiva	AC power		ok
+Alternating current	Apparent power	Potenza apparente	AC power		ok
+Alternating current	Power factor	Fattore di potenza	Power factor	Fattore di potenza	ok
+Alternating current	Power factor correction	Rifasamento	Power factor	Fattore di potenza	ok
+Alternating current	Mains harmonics	Armoniche di rete	Harmonics (electrical power)		ok
+Alternating current	Three-phase systems:	Sistemi trifase:			ok
+Alternating current	Three-phase current	Corrente trifase	Three-phase electric power	Sistema trifase	ok
+Alternating current	Star connection	Collegamento a stella	Y-Δ transform	Trasformazioni stella-triangolo	ok
+Alternating current	Delta connection	Collegamento a triangolo	Y-Δ transform	Trasformazioni stella-triangolo	ok
+Alternating current	Neutral	Neutro	Ground and neutral		ok
+Alternating current	Symmetrical components	Componenti simmetriche	Symmetrical components	Trasformata di Fortescue	ok
+Alternating current	Park transformation	Trasformata di Park	Direct-quadrature-zero transformation	Trasformata di Park	ok
+Alternating current	Generation:	Produzione:			ok
+Alternating current	Alternator	Alternatore	Alternator	Alternatore	ok
+Alternating current	Turbo generator	Turbogeneratore	Turbo generator		ok
+Alternating current	Synchronous machine	Macchina sincrona	Synchronous motor	Motore sincrono	ok
+Alternating current	Exciter	Eccitatrice	Excitation (magnetic)		ok
+Alternating current	Rotating magnetic field	Campo magnetico rotante	Rotating magnetic field	Campo magnetico rotante	ok
+Alternating current	Electric generator	Generatore elettrico	Electric generator	Generatore elettrico	ok
+Alternating current	Induction generator	Generatore a induzione	Induction generator		ok
+Alternating current	Household wiring:	Impianti domestici:			ok
+Alternating current	Earthing	Messa a terra	Ground (electricity)		ok
+Alternating current	Residual-current device	Interruttore differenziale	Residual-current device	Interruttore differenziale	ok
+Alternating current	Circuit breaker	Interruttore magnetotermico	Circuit breaker	Interruttore automatico	ok
+Alternating current	Fuse	Fusibile	Fuse (electrical)	Fusibile elettrico	ok
+Alternating current	Plugs and sockets	Spine e prese	AC power plugs and sockets	Spina elettrica	ok
+Alternating current	Distribution board	Quadro elettrico	Distribution board	Quadro elettrico	ok
+Alternating current	Electric shock	Folgorazione	Electrical injury	Folgorazione	ok
+Alternating current	Mains electricity	Tensione di rete	Mains electricity		ok
+Alternating current	History:	Storia:			ok
+Alternating current	War of the currents	Guerra delle correnti	War of the currents	Guerra delle correnti	ok
+Alternating current	Dynamo	Dinamo	Dynamo	Dinamo	ok
+Alternating current	Pixii's machine	Macchina di Pixii	Magneto		ok
+Alternating current	Frankfurt exhibition of 1891	Esposizione di Francoforte del 1891	International Electrotechnical Exhibition		ok
+Alternating current	Adams power plant	Centrale Adams	Adams Power Plant Transformer House		ok
+Transformers	Principle:	Principio:			ok
+Transformers	Electromagnetic induction	Induzione elettromagnetica	Electromagnetic induction	Induzione elettromagnetica	ok
+Transformers	Turns ratio	Rapporto di trasformazione	Transformer	Trasformatore	ok
+Transformers	Ideal transformer	Trasformatore ideale	Transformer	Trasformatore	ok
+Transformers	Magnetic flux	Flusso magnetico	Magnetic flux	Flusso magnetico	ok
+Transformers	Equivalent circuit	Circuito equivalente	Equivalent circuit		ok
+Transformers	Construction:	Costruzione:			ok
+Transformers	Windings	Avvolgimenti	Electromagnetic coil	Bobina	ok
+Transformers	Laminated core	Nucleo laminato	Magnetic core	Nucleo magnetico	ok
+Transformers	Silicon steel	Acciaio al silicio	Electrical steel		ok
+Transformers	Transformer oil	Olio per trasformatori	Transformer oil		ok
+Transformers	Buchholz relay	Relè Buchholz	Buchholz relay	Relè di Buchholz	ok
+Transformers	Tap changer	Commutatore sotto carico	Tap changer		ok
+Transformers	Types:	Tipi:			ok
+Transformers	Autotransformer	Autotrasformatore	Autotransformer	Autotrasformatore	ok
+Transformers	Variac	Variac	Autotransformer	Autotrasformatore	ok
+Transformers	Three-phase transformer	Trasformatore trifase	Three-phase electric power	Sistema trifase	ok
+Transformers	Isolation transformer	Trasformatore d'isolamento	Isolation transformer		ok
+Transformers	Current transformer	Trasformatore di corrente	Current transformer		ok
+Transformers	Voltage transformer	Trasformatore di tensione	Voltage transformer		ok
+Transformers	Pulse transformer	Trasformatore a impulsi	Transformer types		ok
+Transformers	Distribution transformer	Trasformatore di distribuzione	Distribution transformer		ok
+Transformers	Losses:	Perdite:			ok
+Transformers	Copper losses	Perdite nel rame	Copper loss		ok
+Transformers	Core losses	Perdite nel ferro	Magnetic core	Nucleo magnetico	ok
+Transformers	Eddy currents	Correnti parassite	Eddy current	Corrente parassita	ok
+Transformers	Magnetic hysteresis	Isteresi magnetica	Magnetic hysteresis		ok
+Transformers	Leakage flux	Flusso disperso	Leakage inductance		ok
+Transformers	Mains hum	Ronzio di rete	Mains hum	Ronzio di rete	ok
+Transformers	Applications:	Impieghi:			ok
+Transformers	Electrical substation	Cabina elettrica	Substation	Sottostazione elettrica	ok
+Transformers	Impedance matching	Adattamento d'impedenza	Impedance matching	Adattamento di impedenza	ok
+Transformers	Power supply	Alimentatore	Power supply	Alimentatore elettrico	ok
+Transformers	Switched-mode power supply	Alimentatore a commutazione	Switched-mode power supply		ok
+Transformers	Vector group	Gruppo di collegamento	Vector group		ok
+Electric motors	Direct current:	In corrente continua:			ok
+Electric motors	DC motor	Motore in corrente continua	DC motor		ok
+Electric motors	Commutator	Collettore a spazzole	Commutator (electric)		ok
+Electric motors	Brushes	Spazzole	Brush (electric)	Spazzole (elettrotecnica)	ok
+Electric motors	Brushless motor	Motore brushless	Brushless DC electric motor		ok
+Electric motors	Universal motor	Motore universale	Universal motor	Motore universale	ok
+Electric motors	Alternating current:	In corrente alternata:			ok
+Electric motors	Induction motor	Motore asincrono	Induction motor	Motore asincrono	ok
+Electric motors	Squirrel-cage rotor	Rotore a gabbia di scoiattolo	Squirrel-cage rotor		ok
+Electric motors	Synchronous motor	Motore sincrono	Synchronous motor	Motore sincrono	ok
+Electric motors	Permanent magnet synchronous motor	Motore sincrono a magneti permanenti	Permanent magnet synchronous generator		ok
+Electric motors	Reluctance motor	Motore a riluttanza	Reluctance motor	Motore elettrico a riluttanza magnetica	ok
+Electric motors	Slip	Scorrimento	Induction motor	Motore asincrono	ok
+Electric motors	Special types:	Speciali:			ok
+Electric motors	Stepper motor	Motore passo-passo	Stepper motor	Motore passo-passo	ok
+Electric motors	Servomotor	Servomotore	Servomotor	Servomotore	ok
+Electric motors	Linear motor	Motore lineare	Linear motor	Motore lineare	ok
+Electric motors	Piezoelectric motor	Motore piezoelettrico	Piezoelectric motor		ok
+Electric motors	Axial flux motor	Motore a flusso assiale	Axial flux motor		ok
+Electric motors	Parts:	Parti:			ok
+Electric motors	Stator	Statore	Electric motor	Motore elettrico	ok
+Electric motors	Rotor	Rotore	Rotor (electric)	Rotore (elettrotecnica)	ok
+Electric motors	Air gap	Traferro	Air gap (magnetic)		ok
+Electric motors	Armature winding	Avvolgimento di armatura	Armature (electrical)		ok
+Electric motors	Neodymium magnets	Magneti al neodimio	Neodymium magnet	Magnete al neodimio	ok
+Electric motors	Control:	Controllo:			ok
+Electric motors	Variable-frequency drive	Variatore di frequenza	Variable-frequency drive		ok
+Electric motors	Field-oriented control	Controllo a orientamento di campo	Field-oriented control		ok
+Electric motors	Star-delta starting	Avviamento stella-triangolo	Motor controller		ok
+Electric motors	Soft starter	Avviatore graduale	Motor soft starter		ok
+Electric motors	Encoder	Encoder	Rotary encoder	Trasduttore di posizione angolare	ok
+Electric motors	Regenerative braking	Frenata rigenerativa	Regenerative braking	Freno rigenerativo	ok
+Electric motors	Principles and early models:	Principi e modelli storici:			ok
+Electric motors	Lorentz force	Forza di Lorentz	Lorentz force	Forza di Lorentz	ok
+Electric motors	Torque	Coppia motrice	Torque	Momento meccanico	ok
+Electric motors	Barlow's wheel	Ruota di Barlow	Barlow's wheel		ok
+Electric motors	Pacinotti ring	Anello di Pacinotti	Antonio Pacinotti	Antonio Pacinotti	ok
+Electric motors	Gramme machine	Dinamo di Gramme	Gramme machine		ok
+Electric motors	Homopolar motor	Motore omopolare	Homopolar motor		ok
+Electrical grid	Levels:	Livelli:			ok
+Electrical grid	Transmission	Trasmissione	Electric power transmission	Trasmissione di energia elettrica	ok
+Electrical grid	Distribution	Distribuzione	Electric power distribution	Distribuzione di energia elettrica	ok
+Electrical grid	Electrical substation	Cabina elettrica	Substation	Sottostazione elettrica	ok
+Electrical grid	High voltage	Alta tensione	High voltage	Alta tensione	ok
+Electrical grid	Low voltage	Bassa tensione	Low voltage	Bassa tensione	ok
+Electrical grid	Synchronous grid	Rete sincrona	Wide area synchronous grid		ok
+Electrical grid	Electric power system	Sistema elettrico di potenza	Electric power system		ok
+Electrical grid	Continental Europe Synchronous Area	Rete sincrona dell'Europa continentale	Continental Europe Synchronous Area		ok
+Electrical grid	Lines:	Linee:			ok
+Electrical grid	Overhead power line	Elettrodotto	Overhead power line	Elettrodotto	ok
+Electrical grid	Transmission tower	Traliccio	Transmission tower	Traliccio (elettrotecnica)	ok
+Electrical grid	Submarine cable	Cavo sottomarino	Submarine power cable		ok
+Electrical grid	High-voltage direct current	Corrente continua ad alta tensione	High-voltage direct current	Corrente continua ad alta tensione	ok
+Electrical grid	Insulator	Isolatore	Insulator (electricity)	Isolante elettrico	ok
+Electrical grid	Corona discharge	Effetto corona	Corona discharge	Effetto corona	ok
+Electrical grid	Underground cable	Cavo interrato	Underground power line	Cavi elettrici interrati	ok
+Electrical grid	Overhead line	Linea aerea	Overhead cable		ok
+Electrical grid	Balancing:	Equilibrio:			ok
+Electrical grid	Frequency control	Regolazione della frequenza	Automatic generation control		ok
+Electrical grid	Dispatching	Dispacciamento	Economic dispatch		ok
+Electrical grid	Base load	Carico di base	Base load	Carico di base	ok
+Electrical grid	Peak demand	Carico di punta	Peak demand	Picco di domanda	ok
+Electrical grid	Operating reserve	Riserva operativa	Operating reserve		ok
+Electrical grid	Grid inertia	Inerzia della rete	Inertial response		ok
+Electrical grid	Power flow	Flusso di potenza	Power-flow study	Load flow	ok
+Electrical grid	Interconnector	Interconnessione elettrica	Interconnector		ok
+Electrical grid	Protection:	Protezione:			ok
+Electrical grid	Circuit breaker	Interruttore di potenza	Circuit breaker	Interruttore automatico	ok
+Electrical grid	Protective relay	Relè di protezione	Protective relay		ok
+Electrical grid	Disconnector	Sezionatore	Disconnector	Sezionatore	ok
+Electrical grid	Surge arrester	Scaricatore di sovratensione	Surge arrester		ok
+Electrical grid	Sulfur hexafluoride	Esafluoruro di zolfo	Sulfur hexafluoride	Esafluoruro di zolfo	ok
+Electrical grid	Lightning rod	Parafulmine	Lightning rod	Parafulmine	ok
+Electrical grid	Arc-fault interrupter	Interruttore per arco elettrico	Arc-fault circuit interrupter	Arc Fault Detection Devices	ok
+Electrical grid	Failures:	Guasti:			ok
+Electrical grid	Blackout	Blackout	Power outage	Black out	ok
+Electrical grid	Cascading failure	Guasto a catena	Cascading failure		ok
+Electrical grid	Load shedding	Distacco del carico	Rolling blackout	Interrompibilità	ok
+Electrical grid	Black start	Avviamento da zero	Black start		ok
+Electrical grid	Voltage sag	Calo di tensione	Voltage sag		ok
+Electrical grid	Voltage collapse	Collasso di tensione	Electrical grid	Rete elettrica	ok
+Electrical grid	Power quality	Qualità dell'energia elettrica	Electric power quality	Qualità dell'energia	ok
+Power inverter	Components:	Componenti:			ok
+Power inverter	IGBT	IGBT	Insulated-gate bipolar transistor	Transistor bipolare a gate isolato	ok
+Power inverter	Power MOSFET	MOSFET di potenza	Power MOSFET	MOSFET di potenza	ok
+Power inverter	Thyristor	Tiristore	Thyristor	Tiristore	ok
+Power inverter	Silicon carbide	Carburo di silicio	Silicon carbide	Carburo di silicio	ok
+Power inverter	H-bridge	Ponte H	H-bridge	H-bridge	ok
+Power inverter	DC link	Collegamento in continua	Power inverter	Inverter	ok
+Power inverter	Heat sink	Dissipatore	Heat sink	Dissipatore (elettronica)	ok
+Power inverter	Techniques:	Tecniche:			ok
+Power inverter	Pulse-width modulation	Modulazione di larghezza d'impulso	Pulse-width modulation	Modulazione di larghezza d'impulso	ok
+Power inverter	Space vector modulation	Modulazione vettoriale	Space vector modulation		ok
+Power inverter	Square wave	Onda quadra	Square wave (waveform)	Onda quadra	ok
+Power inverter	Multilevel inverter	Inverter multilivello	Power inverter	Inverter	ok
+Power inverter	Soft switching	Commutazione dolce	Power electronics	Elettronica di potenza	ok
+Power inverter	Dead time	Tempo morto	Dead time	Tempo morto	ok
+Power inverter	Related converters:	Convertitori affini:			ok
+Power inverter	Rectifier	Raddrizzatore	Rectifier	Raddrizzatore	ok
+Power inverter	Buck converter	Convertitore buck	Buck converter	Convertitore buck	ok
+Power inverter	Boost converter	Convertitore boost	Boost converter	Convertitore ad accumulo elevatore	ok
+Power inverter	Flyback converter	Convertitore flyback	Flyback converter	Convertitore Flyback	ok
+Power inverter	Cycloconverter	Cicloconvertitore	Cycloconverter	Cicloconvertitore	ok
+Power inverter	Chopper	Chopper	Chopper (electronics)	Frazionatore elettronico	ok
+Power inverter	Rotary converter	Convertitore rotante	Rotary converter	Convertitore rotante	ok
+Power inverter	Applications:	Impieghi:			ok
+Power inverter	Solar inverter	Inverter solare	Solar inverter		ok
+Power inverter	Microinverter	Microinverter	Solar micro-inverter		ok
+Power inverter	Uninterruptible power supply	Gruppo di continuità	Uninterruptible power supply	Gruppo di continuità	ok
+Power inverter	Variable-frequency drive	Variatore di frequenza	Variable-frequency drive		ok
+Power inverter	Electric vehicle drive	Azionamento per veicoli elettrici	Electric vehicle	Veicolo elettrico	ok
+Power inverter	Induction cooking	Cottura a induzione	Induction cooking	Fornello a induzione	ok
+Power inverter	On the grid:	In rete:			ok
+Power inverter	Grid-tie inverter	Inverter grid-tie	Grid-tie inverter	Grid-tie inverter	ok
+Power inverter	Maximum power point tracking	Inseguimento della massima potenza	Maximum power point tracking		ok
+Power inverter	Islanding	Effetto isola	Islanding		ok
+Power inverter	Phase-locked loop	Anello ad aggancio di fase	Phase-locked loop	Phase-locked loop	ok
+Power inverter	Harmonic distortion	Distorsione armonica	Total harmonic distortion	Distorsione armonica totale	ok
+Signal processing	Signals:	Segnali:			ok
+Signal processing	Analog signal	Segnale analogico	Analog signal	Analogico	ok
+Signal processing	Digital signal	Segnale digitale	Digital signal	Segnale digitale	ok
+Signal processing	Periodic signal	Segnale periodico	Periodic function	Funzione periodica	ok
+Signal processing	Dirac delta	Impulso di Dirac	Dirac delta function	Delta di Dirac	ok
+Signal processing	Heaviside step	Gradino di Heaviside	Heaviside step function	Funzione gradino di Heaviside	ok
+Signal processing	Random signal	Segnale aleatorio	Stochastic process	Processo stocastico	ok
+Signal processing	Systems:	Sistemi:			ok
+Signal processing	Linear time-invariant system	Sistema lineare tempo-invariante	Linear time-invariant system	Sistema dinamico lineare stazionario	ok
+Signal processing	Impulse response	Risposta all'impulso	Impulse response	Risposta impulsiva	ok
+Signal processing	Convolution	Convoluzione	Convolution	Convoluzione	ok
+Signal processing	Transfer function	Funzione di trasferimento	Transfer function	Funzione di trasferimento	ok
+Signal processing	Frequency response	Risposta in frequenza	Frequency response	Risposta in frequenza	ok
+Signal processing	Causality	Causalità	Causal system	Sistema causale	ok
+Signal processing	BIBO stability	Stabilità BIBO	BIBO stability	Stabilità esterna	ok
+Signal processing	Transforms:	Trasformate:			ok
+Signal processing	Fourier transform	Trasformata di Fourier	Fourier transform	Trasformata di Fourier	ok
+Signal processing	Laplace transform	Trasformata di Laplace	Laplace transform	Trasformata di Laplace	ok
+Signal processing	Z-transform	Trasformata zeta	Z-transform	Trasformata zeta	ok
+Signal processing	Wavelets	Wavelet	Wavelet	Wavelet	ok
+Signal processing	Hilbert transform	Trasformata di Hilbert	Hilbert transform	Trasformata di Hilbert	ok
+Signal processing	Discrete cosine transform	Trasformata coseno discreta	Discrete cosine transform	Trasformata discreta del coseno	ok
+Signal processing	Statistical methods:	Metodi statistici:			ok
+Signal processing	Autocorrelation	Autocorrelazione	Autocorrelation	Autocorrelazione	ok
+Signal processing	Cross-correlation	Correlazione incrociata	Cross-correlation	Correlazione incrociata	ok
+Signal processing	Power spectral density	Densità spettrale di potenza	Spectral density	Spettro di potenza	ok
+Signal processing	Kalman filter	Filtro di Kalman	Kalman filter	Filtro di Kalman	ok
+Signal processing	Wiener filter	Filtro di Wiener	Wiener filter	Filtro di Wiener	ok
+Signal processing	Spectral estimation	Stima spettrale	Spectral density estimation		ok
+Signal processing	Signal detection	Rilevamento del segnale	Detection theory	Teoria della detezione del segnale	ok
+Signal processing	Fields:	Campi:			ok
+Signal processing	Audio processing	Elaborazione audio	Audio signal processing	Audio signal processing	ok
+Signal processing	Image processing	Elaborazione delle immagini	Digital image processing	Elaborazione digitale delle immagini	ok
+Signal processing	Speech recognition	Riconoscimento vocale	Speech recognition	Riconoscimento vocale	ok
+Signal processing	Beamforming	Beamforming	Beamforming		ok
+Signal processing	Biomedical signal processing	Elaborazione di segnali biomedici	Biosignal		ok
+Signal processing	Compressed sensing	Compressed sensing	Compressed sensing	Compressed sensing	ok
+Signal processing	Digital signal processor	Processore di segnale digitale	Digital signal processor	DSP	ok
+Fourier transform	Foundations:	Fondamenti:			ok
+Fourier transform	Fourier series	Serie di Fourier	Fourier series	Serie di Fourier	ok
+Fourier transform	Frequency domain	Dominio della frequenza	Frequency domain	Dominio della frequenza	ok
+Fourier transform	Phase and amplitude spectrum	Spettro di fase e ampiezza	Spectral density	Spettro di potenza	ok
+Fourier transform	Harmonics	Armoniche	Harmonic	Armonica (fisica)	ok
+Fourier transform	Euler's formula	Formula di Eulero	Euler's formula	Formula di Eulero	ok
+Fourier transform	Inverse transform	Trasformata inversa	Fourier inversion theorem	Teorema di inversione di Fourier	ok
+Fourier transform	Properties:	Proprietà:			ok
+Fourier transform	Linearity	Linearità	Linearity		ok
+Fourier transform	Convolution theorem	Teorema di convoluzione	Convolution theorem	Teorema di convoluzione	ok
+Fourier transform	Parseval's theorem	Teorema di Parseval	Parseval's theorem	Teorema di Parseval	ok
+Fourier transform	Plancherel theorem	Teorema di Plancherel	Plancherel theorem	Teorema di Plancherel	ok
+Fourier transform	Shift and modulation	Traslazione e modulazione	Fourier transform	Trasformata di Fourier	ok
+Fourier transform	Uncertainty principle	Principio di indeterminazione	Fourier transform	Trasformata di Fourier	ok
+Fourier transform	Discrete form:	Versione discreta:			ok
+Fourier transform	Discrete Fourier transform	Trasformata discreta di Fourier	Discrete Fourier transform	Trasformata discreta di Fourier	ok
+Fourier transform	Fast Fourier transform	Trasformata di Fourier veloce	Fast Fourier transform	Trasformata di Fourier veloce	ok
+Fourier transform	Cooley–Tukey algorithm	Algoritmo di Cooley-Tukey	Cooley–Tukey FFT algorithm		ok
+Fourier transform	Goertzel algorithm	Algoritmo di Goertzel	Goertzel algorithm	Algoritmo di Goertzel	ok
+Fourier transform	Discrete-time Fourier transform	Trasformata a tempo discreto	Discrete-time Fourier transform	Trasformata di Fourier a tempo discreto	ok
+Fourier transform	Zero padding	Zero padding	Discrete-time Fourier transform	Trasformata di Fourier a tempo discreto	ok
+Fourier transform	Time-frequency analysis:	Analisi tempo-frequenza:			ok
+Fourier transform	Short-time Fourier transform	Trasformata a breve termine	Short-time Fourier transform	Trasformata di Fourier a breve termine	ok
+Fourier transform	Spectrogram	Spettrogramma	Spectrogram	Spettrogramma	ok
+Fourier transform	Windowing	Finestratura	Window function	Funzione finestra	ok
+Fourier transform	Spectral leakage	Dispersione spettrale	Spectral leakage		ok
+Fourier transform	Gabor transform	Trasformata di Gabor	Gabor transform		ok
+Fourier transform	Wigner–Ville distribution	Distribuzione di Wigner-Ville	Wigner distribution function		ok
+Fourier transform	Uses:	Usi:			ok
+Fourier transform	Spectrum analyzer	Analizzatore di spettro	Spectrum analyzer	Analizzatore di spettro	ok
+Fourier transform	Magnetic resonance imaging	Risonanza magnetica	Magnetic resonance imaging	Imaging a risonanza magnetica	ok
+Fourier transform	FTIR spectroscopy	Spettroscopia FTIR	Fourier-transform infrared spectroscopy		ok
+Fourier transform	X-ray crystallography	Cristallografia a raggi X	X-ray crystallography	Cristallografia a raggi X	ok
+Fourier transform	Fourier optics	Ottica di Fourier	Fourier optics		ok
+Fourier transform	OFDM	Modulazione OFDM	Orthogonal frequency-division multiplexing	OFDM	ok
+Filters	By band:	Per banda:			ok
+Filters	Low-pass filter	Filtro passa basso	Low-pass filter	Filtro passa basso	ok
+Filters	High-pass filter	Filtro passa alto	High-pass filter	Filtro passa alto	ok
+Filters	Band-pass filter	Filtro passa banda	Band-pass filter	Filtro passa banda	ok
+Filters	Band-stop filter	Filtro elimina banda	Band-stop filter	Filtro elimina banda	ok
+Filters	All-pass filter	Filtro passa tutto	All-pass filter	Filtro passa tutto	ok
+Filters	Comb filter	Filtro a pettine	Comb filter	Filtro comb	ok
+Filters	Analog:	Analogici:			ok
+Filters	Passive filter	Filtro passivo	Passivity (engineering)		ok
+Filters	Active filter	Filtro attivo	Active filter	Filtro attivo	ok
+Filters	RC filter	Filtro RC	RC circuit	Circuito RC	ok
+Filters	LC filter	Filtro LC	LC circuit	Circuito LC	ok
+Filters	Sallen–Key filter	Cella di Sallen-Key	Sallen–Key topology	Filtro Sallen-Key	ok
+Filters	Switched-capacitor filter	Filtro a capacità commutate	Switched capacitor		ok
+Filters	Digital:	Digitali:			ok
+Filters	FIR filter	Filtro FIR	Finite impulse response	Finite impulse response	ok
+Filters	IIR filter	Filtro IIR	Infinite impulse response	Infinite impulse response	ok
+Filters	Moving average	Media mobile	Moving average	Media mobile	ok
+Filters	Adaptive filter	Filtro adattativo	Adaptive filter		ok
+Filters	Median filter	Filtro mediano	Median filter	Filtro mediano	ok
+Filters	Kalman filter	Filtro di Kalman	Kalman filter	Filtro di Kalman	ok
+Filters	Matched filter	Filtro adattato	Matched filter	Filtro adattato	ok
+Filters	Approximations:	Approssimazioni:			ok
+Filters	Butterworth filter	Filtro di Butterworth	Butterworth filter	Filtro Butterworth	ok
+Filters	Chebyshev filter	Filtro di Čebyšëv	Chebyshev filter	Filtro di Čebyšëv	ok
+Filters	Elliptic filter	Filtro ellittico	Elliptic filter	Filtro ellittico	ok
+Filters	Bessel filter	Filtro di Bessel	Bessel filter	Filtro Bessel	ok
+Filters	Gaussian filter	Filtro gaussiano	Gaussian filter	Filtro gaussiano	ok
+Filters	Characteristics:	Caratteristiche:			ok
+Filters	Cutoff frequency	Frequenza di taglio	Cutoff frequency	Frequenza di taglio	ok
+Filters	Filter order	Ordine del filtro	Roll-off		ok
+Filters	Poles and zeros	Poli e zeri	Pole–zero plot		ok
+Filters	Group delay	Ritardo di gruppo	Group delay and phase delay		ok
+Filters	Ripple	Ondulazione	Ripple (electrical)	Ondulazione residua	ok
+Filters	Attenuation	Attenuazione	Attenuation	Attenuazione	ok
+Filters	Technologies:	Tecnologie:			ok
+Filters	Crystal filter	Filtro a quarzo	Crystal filter		ok
+Filters	Ceramic filter	Filtro ceramico	Ceramic resonator		ok
+Filters	Surface acoustic wave filter	Filtro a onde acustiche	Surface acoustic wave	Onda acustica di superficie	ok
+Filters	Cavity filter	Filtro a cavità	Microwave cavity		ok
+Filters	Audio crossover	Crossover audio	Audio crossover	Crossover (elettronica)	ok
+Filters	EMI filter	Filtro EMI	Line filter		ok
+Filters	Mechanical filter	Filtro meccanico	Mechanical filter		ok
+Noise	Physical types:	Tipi fisici:			ok
+Noise	Thermal noise	Rumore termico	Johnson–Nyquist noise	Rumore termico	ok
+Noise	Shot noise	Rumore granulare	Shot noise	Rumore shot	ok
+Noise	Flicker noise	Rumore flicker	Flicker noise		ok
+Noise	Burst noise	Rumore burst	Burst noise	Rumore burst	ok
+Noise	Quantization noise	Rumore di quantizzazione	Quantization (signal processing)	Quantizzazione (elettronica)	ok
+Noise	Phase noise	Rumore di fase	Phase noise	Rumore di fase	ok
+Noise	Colors:	Colori:			ok
+Noise	White noise	Rumore bianco	White noise	Rumore bianco	ok
+Noise	Pink noise	Rumore rosa	Pink noise	Rumore rosa	ok
+Noise	Brownian noise	Rumore browniano	Brownian noise	Rumore marrone	ok
+Noise	Blue noise	Rumore blu	Colors of noise		ok
+Noise	Measures:	Misure:			ok
+Noise	Signal-to-noise ratio	Rapporto segnale/rumore	Signal-to-noise ratio	Rapporto segnale/rumore	ok
+Noise	Noise figure	Cifra di rumore	Noise figure	Cifra di rumore	ok
+Noise	Noise temperature	Temperatura di rumore	Noise temperature		ok
+Noise	Noise floor	Rumore di fondo	Noise floor		ok
+Noise	Decibel	Decibel	Decibel	Decibel	ok
+Noise	Friis noise formula	Formula di Friis per il rumore	Friis formulas for noise	Formula di Friis	ok
+Noise	Interference:	Disturbi:			ok
+Noise	Electromagnetic interference	Interferenza elettromagnetica	Electromagnetic interference	Interferenza (telecomunicazioni)	ok
+Noise	Crosstalk	Diafonia	Crosstalk	Diafonia	ok
+Noise	Mains hum	Ronzio di rete	Mains hum	Ronzio di rete	ok
+Noise	Ground loop	Anello di massa	Ground loop (electricity)		ok
+Noise	Electromagnetic compatibility	Compatibilità elettromagnetica	Electromagnetic compatibility	Compatibilità elettromagnetica	ok
+Noise	Electrostatic discharge	Scarica elettrostatica	Electrostatic discharge		ok
+Noise	Remedies:	Rimedi:			ok
+Noise	Electromagnetic shielding	Schermatura elettromagnetica	Electromagnetic shielding	Schermatura elettromagnetica	ok
+Noise	Faraday cage	Gabbia di Faraday	Faraday cage	Gabbia di Faraday	ok
+Noise	Differential signaling	Segnale differenziale	Differential signalling		ok
+Noise	Twisted pair	Doppino intrecciato	Twisted pair	Doppino ritorto	ok
+Noise	Lock-in amplifier	Amplificatore lock-in	Lock-in amplifier	Lock-in amplifier	ok
+Noise	Noise reduction	Riduzione del rumore	Noise reduction	Riduzione del rumore	ok
+Noise	Signal averaging	Media dei segnali	Signal averaging		ok
+Sensors	Mechanical quantities:	Grandezze meccaniche:			ok
+Sensors	Accelerometer	Accelerometro	Accelerometer	Accelerometro	ok
+Sensors	Gyroscope	Giroscopio	Gyroscope	Giroscopio	ok
+Sensors	Pressure sensor	Sensore di pressione	Pressure sensor		ok
+Sensors	Load cell	Cella di carico	Load cell	Cella di carico	ok
+Sensors	Strain gauge	Estensimetro	Strain gauge	Estensimetro	ok
+Sensors	LVDT	LVDT	Linear variable differential transformer	Trasduttore di spostamento induttivo	ok
+Sensors	Encoder	Encoder	Rotary encoder	Trasduttore di posizione angolare	ok
+Sensors	Flow meter	Flussometro	Flow measurement		ok
+Sensors	Temperature and humidity:	Temperatura e umidità:			ok
+Sensors	Thermocouple	Termocoppia	Thermocouple	Termocoppia	ok
+Sensors	Resistance thermometer	Termoresistenza	Resistance thermometer	Termoresistenza	ok
+Sensors	Thermistor	Termistore	Thermistor	Termistore	ok
+Sensors	Pyrometer	Pirometro	Pyrometer	Pirometro	ok
+Sensors	Hygrometer	Igrometro	Hygrometer	Igrometro	ok
+Sensors	Light and images:	Luce e immagini:			ok
+Sensors	Photodiode	Fotodiodo	Photodiode	Fotodiodo	ok
+Sensors	Photoresistor	Fotoresistenza	Photoresistor	Fotoresistenza	ok
+Sensors	Photomultiplier	Fotomoltiplicatore	Photomultiplier tube	Fotomoltiplicatore	ok
+Sensors	CCD	CCD	Charge-coupled device	Dispositivo ad accoppiamento di carica	ok
+Sensors	CMOS sensor	Sensore CMOS	Active-pixel sensor	Sensore a pixel attivi	ok
+Sensors	Passive infrared sensor	Sensore a infrarossi passivo	Passive infrared sensor	Sensore a infrarossi passivo	ok
+Sensors	Lidar	Lidar	Lidar	Lidar	ok
+Sensors	Proximity and magnetism:	Prossimità e magnetismo:			ok
+Sensors	Proximity sensor	Sensore di prossimità	Proximity sensor	Sensore di prossimità	ok
+Sensors	Hall effect sensor	Sensore a effetto Hall	Hall-effect sensor		ok
+Sensors	Magnetometer	Magnetometro	Magnetometer	Magnetometro	ok
+Sensors	Ultrasonic sensor	Sensore a ultrasuoni	Ultrasonic transducer		ok
+Sensors	Capacitive sensor	Sensore capacitivo	Capacitive sensing	Schermo capacitivo	ok
+Sensors	Reed switch	Interruttore reed	Reed switch	Reed (dispositivo)	ok
+Sensors	Chemistry and biology:	Chimica e biologia:			ok
+Sensors	Gas detector	Sensore di gas	Gas detector		ok
+Sensors	Oxygen sensor	Sonda lambda	Oxygen sensor	Sonda lambda	ok
+Sensors	Biosensor	Biosensore	Biosensor	Biosensore	ok
+Sensors	Glass electrode	Elettrodo a vetro	Glass electrode	Elettrodo a vetro	ok
+Sensors	Electronic nose	Naso elettronico	Electronic nose	Naso elettronico	ok
+Sensors	Glucose meter	Glucometro	Glucose meter	Glucometro	ok
+Sensors	Electrochemical gas sensor	Sensore elettrochimico	Electrochemical gas sensor		ok
+Sensors	Principles and technologies:	Principi e tecnologie:			ok
+Sensors	Transducer	Trasduttore	Transducer	Trasduttore	ok
+Sensors	Piezoelectricity	Piezoelettricità	Piezoelectricity	Piezoelettricità	ok
+Sensors	Seebeck effect	Effetto Seebeck	Thermoelectric effect		ok
+Sensors	MEMS	MEMS	MEMS	MEMS	ok
+Sensors	Wireless sensor network	Rete di sensori wireless	Wireless sensor network	Wireless sensor network	ok
+Sensors	Sensor fusion	Fusione dei dati	Sensor fusion		ok
+Sensors	Microphone	Microfono	Microphone	Microfono	ok
+Oscilloscope	Types:	Tipi:			ok
+Oscilloscope	Oscillograph	Oscillografo	History of the oscilloscope		ok
+Oscilloscope	Analog oscilloscope	Oscilloscopio analogico	Oscilloscope types		ok
+Oscilloscope	Digital storage oscilloscope	Oscilloscopio a memoria digitale	Digital storage oscilloscope		ok
+Oscilloscope	Mixed-signal oscilloscope	Oscilloscopio a segnali misti	Oscilloscope types		ok
+Oscilloscope	Sampling oscilloscope	Oscilloscopio a campionamento	Oscilloscope types		ok
+Oscilloscope	USB oscilloscope	Oscilloscopio USB	Oscilloscope types		ok
+Oscilloscope	Parts:	Parti:			ok
+Oscilloscope	Cathode-ray tube	Tubo a raggi catodici	Cathode ray tube	Tubo a raggi catodici	ok
+Oscilloscope	Electron gun	Cannone elettronico	Electron gun	Cannone elettronico	ok
+Oscilloscope	Deflection plates	Placche di deflessione	Electrostatic deflection		ok
+Oscilloscope	Time base	Base dei tempi	Time base generator		ok
+Oscilloscope	Attenuator	Attenuatore	Attenuator (electronics)		ok
+Oscilloscope	Phosphor screen	Schermo a fosfori	Phosphor	Fosforo (optoelettronica)	ok
+Oscilloscope	Controls:	Comandi:			ok
+Oscilloscope	Trigger	Trigger	Oscilloscope	Oscilloscopio	ok
+Oscilloscope	AC and DC coupling	Accoppiamento AC e DC	Capacitive coupling		ok
+Oscilloscope	Time scale	Scala dei tempi	Oscilloscope	Oscilloscopio	ok
+Oscilloscope	Voltage scale	Scala delle tensioni	Oscilloscope	Oscilloscopio	ok
+Oscilloscope	Cursors	Cursori	Oscilloscope	Oscilloscopio	ok
+Oscilloscope	Probes:	Sonde:			ok
+Oscilloscope	Passive probe	Sonda passiva	Test probe		ok
+Oscilloscope	Active probe	Sonda attiva	Test probe		ok
+Oscilloscope	Differential probe	Sonda differenziale	Test probe		ok
+Oscilloscope	Current clamp	Pinza amperometrica	Current clamp	Pinza amperometrica	ok
+Oscilloscope	Probe compensation	Compensazione della sonda	Test probe		ok
+Oscilloscope	Readings:	Letture:			ok
+Oscilloscope	Waveform	Forma d'onda	Waveform	Forma d'onda	ok
+Oscilloscope	Lissajous figures	Figure di Lissajous	Lissajous curve	Figura di Lissajous	ok
+Oscilloscope	Eye diagram	Diagramma a occhio	Eye pattern	Diagramma ad occhio	ok
+Oscilloscope	Rise time	Tempo di salita	Rise time	Tempo di salita	ok
+Oscilloscope	Period and frequency	Periodo e frequenza	Frequency	Frequenza	ok
+Oscilloscope	Peak-to-peak amplitude	Ampiezza picco-picco	Amplitude	Ampiezza	ok
+Oscilloscope	Logic analyzer	Analizzatore logico	Logic analyzer	Analizzatore logico	ok
+Metrology	Electrical units:	Unità elettriche:			ok
+Metrology	Ampere	Ampere	Ampere	Ampere	ok
+Metrology	Volt	Volt	Volt	Volt	ok
+Metrology	Ohm	Ohm	Ohm	Ohm	ok
+Metrology	Watt	Watt	Watt	Watt	ok
+Metrology	Farad	Farad	Farad	Farad	ok
+Metrology	Henry	Henry	Henry (unit)	Henry (unità di misura)	ok
+Metrology	Coulomb	Coulomb	Coulomb	Coulomb	ok
+Metrology	Siemens	Siemens	Siemens (unit)	Siemens (unità di misura)	ok
+Metrology	Standards:	Campioni:			ok
+Metrology	Weston cell	Pila Weston	Weston cell	Pila Weston	ok
+Metrology	Josephson effect	Effetto Josephson	Josephson effect	Giunzione Josephson	ok
+Metrology	Quantum Hall effect	Effetto Hall quantistico	Quantum Hall effect	Effetto Hall quantistico	ok
+Metrology	Kibble balance	Bilancia di Kibble	Kibble balance	Bilancia di Watt	ok
+Metrology	Atomic clock	Orologio atomico	Atomic clock	Orologio atomico	ok
+Metrology	Ampere balance	Bilancia di Ampère	Ampere balance		ok
+Metrology	Uncertainty:	Incertezza:			ok
+Metrology	Measurement uncertainty	Incertezza di misura	Measurement uncertainty	Incertezza di misura	ok
+Metrology	Accuracy and precision	Accuratezza e precisione	Accuracy and precision		ok
+Metrology	Systematic error	Errore sistematico	Observational error	Errore di misurazione	ok
+Metrology	Random error	Errore casuale	Observational error	Errore di misurazione	ok
+Metrology	Repeatability	Ripetibilità	Repeatability	Ripetibilità	ok
+Metrology	Significant figures	Cifre significative	Significant figures	Cifra significativa	ok
+Metrology	Propagation of uncertainty	Propagazione degli errori	Propagation of uncertainty	Propagazione degli errori	ok
+Metrology	Traceability:	Riferibilità:			ok
+Metrology	Calibration	Taratura	Calibration	Taratura	ok
+Metrology	Traceability chain	Catena di riferibilità	Traceability	Tracciabilità	ok
+Metrology	Reference material	Materiale di riferimento	Certified reference materials		ok
+Metrology	Interlaboratory comparison	Confronto interlaboratorio			ok
+Metrology	ISO 17025	ISO 17025	ISO/IEC 17025	ISO/IEC 17025	ok
+Metrology	Institutions:	Istituzioni:			ok
+Metrology	BIPM	BIPM	International Bureau of Weights and Measures	Bureau international des poids et mesures	ok
+Metrology	Metre Convention	Convenzione del Metro	Metre Convention	Convention du Mètre	ok
+Metrology	International System	Sistema internazionale	International System of Units	Sistema internazionale di unità di misura	ok
+Metrology	IEC	IEC	International Electrotechnical Commission	Commissione elettrotecnica internazionale	ok
+Metrology	NIST	NIST	National Institute of Standards and Technology	National Institute of Standards and Technology	ok
+Metrology	INRIM	INRIM	Metrology	Metrologia	ok
+Instrumentation	Basic instruments:	Strumenti di base:			ok
+Instrumentation	Multimeter	Multimetro	Multimeter	Multimetro	ok
+Instrumentation	Voltmeter	Voltmetro	Voltmeter	Voltmetro	ok
+Instrumentation	Ammeter	Amperometro	Ammeter	Amperometro	ok
+Instrumentation	Ohmmeter	Ohmmetro	Ohmmeter	Ohmmetro	ok
+Instrumentation	Wattmeter	Wattmetro	Wattmeter	Wattmetro	ok
+Instrumentation	Galvanometer	Galvanometro	Galvanometer	Galvanometro	ok
+Instrumentation	Electricity meter	Contatore elettrico	Electricity meter	Contatore elettrico	ok
+Instrumentation	Laboratory instruments:	Strumenti da laboratorio:			ok
+Instrumentation	Function generator	Generatore di funzioni	Function generator	Generatore di forme d'onda	ok
+Instrumentation	Bench power supply	Alimentatore da banco	Power supply	Alimentatore elettrico	ok
+Instrumentation	Spectrum analyzer	Analizzatore di spettro	Spectrum analyzer	Analizzatore di spettro	ok
+Instrumentation	Network analyzer	Analizzatore di reti	Network analyzer (electrical)	Analizzatore di reti	ok
+Instrumentation	LCR meter	Misuratore LCR	LCR meter		ok
+Instrumentation	Frequency counter	Frequenzimetro	Frequency counter		ok
+Instrumentation	Logic analyzer	Analizzatore logico	Logic analyzer	Analizzatore logico	ok
+Instrumentation	Time-domain reflectometer	Riflettometro	Time-domain reflectometer		ok
+Instrumentation	Methods:	Metodi:			ok
+Instrumentation	Wheatstone bridge	Ponte di Wheatstone	Wheatstone bridge	Ponte di Wheatstone	ok
+Instrumentation	Four-terminal sensing	Misura a quattro fili	Four-terminal sensing	Misura a quattro terminali	ok
+Instrumentation	Null method	Metodo di zero	Bridge circuit		ok
+Instrumentation	Voltammetry	Voltamperometria	Voltammetry	Voltammetria	ok
+Instrumentation	Signal conditioning	Condizionamento del segnale	Signal conditioning	Condizionamento del segnale	ok
+Instrumentation	Lock-in amplifier	Amplificatore lock-in	Lock-in amplifier	Lock-in amplifier	ok
+Instrumentation	Data acquisition:	Acquisizione dati:			ok
+Instrumentation	Data acquisition board	Scheda di acquisizione	Data acquisition	Acquisizione dati	ok
+Instrumentation	Data logger	Data logger	Data logger	Registratore di dati	ok
+Instrumentation	LabVIEW	LabVIEW	LabVIEW	LabVIEW	ok
+Instrumentation	GPIB	GPIB	GPIB	IEEE 488	ok
+Instrumentation	Virtual instrument	Strumento virtuale	Virtual instrumentation		ok
+Instrumentation	Telemetry	Telemetria	Telemetry	Telemetria	ok
+Instrumentation	Industrial instrumentation:	Strumentazione industriale:			ok
+Instrumentation	4–20 mA current loop	Anello di corrente 4-20 mA	Current loop		ok
+Instrumentation	Transmitter	Trasmettitore	Transducer	Trasduttore	ok
+Instrumentation	PID controller	Regolatore PID	PID controller	Controllo PID	ok
+Instrumentation	SCADA	SCADA	SCADA	SCADA	ok
+Instrumentation	P&ID diagram	Schema P&ID	Piping and instrumentation diagram	Piping and Instrumentation Diagram	ok
+Instrumentation	Fieldbus	Fieldbus	Fieldbus		ok
+Switches and connectors	Switches:	Interruttori:			ok
+Switches and connectors	Switch	Interruttore	Switch	Interruttore	ok
+Switches and connectors	Push-button	Pulsante	Push-button	Pulsante	ok
+Switches and connectors	Rotary switch	Commutatore rotativo	Rotary switch		ok
+Switches and connectors	DIP switch	DIP switch	DIP switch	DIP switch	ok
+Switches and connectors	Snap-action switch	Microinterruttore	Miniature snap-action switch	Interruttore miniaturizzato a scatto	ok
+Switches and connectors	Reed switch	Interruttore reed	Reed switch	Reed (dispositivo)	ok
+Switches and connectors	Membrane switch	Interruttore a membrana	Membrane switch		ok
+Switches and connectors	Relay	Relè	Relay	Relè	ok
+Switches and connectors	Connectors:	Connettori:			ok
+Switches and connectors	Electrical connector	Connettore elettrico	Electrical connector	Connettore elettrico	ok
+Switches and connectors	Screw terminal	Morsetto a vite	Screw terminal		ok
+Switches and connectors	Banana connector	Connettore a banana	Banana connector		ok
+Switches and connectors	Crocodile clip	Pinza a coccodrillo	Crocodile clip	Connettore a coccodrillo	ok
+Switches and connectors	BNC connector	Connettore BNC	BNC connector	Connettore BNC	ok
+Switches and connectors	Phone connector	Connettore jack	Phone connector (audio)	Connettore jack	ok
+Switches and connectors	RCA connector	Connettore RCA	RCA connector	Connettore RCA	ok
+Switches and connectors	D-subminiature	Connettore D-sub	D-subminiature	D-subminiature	ok
+Switches and connectors	Cables:	Cavi:			ok
+Switches and connectors	Electrical cable	Cavo elettrico	Electrical cable	Cavo elettrico	ok
+Switches and connectors	Coaxial cable	Cavo coassiale	Coaxial cable	Cavo coassiale	ok
+Switches and connectors	Ribbon cable	Cavo piatto	Ribbon cable	Cavo a nastro	ok
+Switches and connectors	Cable harness	Cablaggio	Cable harness	Cablaggio	ok
+Switches and connectors	American wire gauge	Sezione AWG	American wire gauge	American wire gauge	ok
+Switches and connectors	Heat-shrink tubing	Guaina termorestringente	Heat-shrink tubing	Film termoretraibile	ok
+Switches and connectors	Contacts:	Contatti:			ok
+Switches and connectors	Contact resistance	Resistenza di contatto	Contact resistance		ok
+Switches and connectors	Contact bounce	Rimbalzo dei contatti	Switch	Interruttore	ok
+Switches and connectors	Electric arc	Arco elettrico	Electric arc	Ionizzazione dei gas	ok
+Circuit design	Components:	Componenti:			ok
+Circuit design	Electronic circuit	Circuito elettronico	Electronic circuit	Circuito elettronico	ok
+Circuit design	Electronic component	Componente elettronico	Electronic component	Componente elettronico	ok
+Circuit design	Semiconductor device	Dispositivo a semiconduttore	Semiconductor device	Dispositivo a semiconduttore	ok
+Circuit design	Passive component	Componente passivo	Passivity (engineering)		ok
+Circuit design	Equivalent circuit	Circuito equivalente	Equivalent circuit		ok
+Circuit design	Datasheet	Scheda tecnica	Datasheet	Datasheet	ok
+Circuit design	Schematics and simulation:	Schema e simulazione:			ok
+Circuit design	Circuit diagram	Schema elettrico	Circuit diagram	Schema elettrico	ok
+Circuit design	Electronic symbol	Simboli elettronici	Electronic symbol		ok
+Circuit design	Netlist	Netlist	Netlist	Netlist	ok
+Circuit design	SPICE	SPICE	SPICE	SPICE	ok
+Circuit design	Electronic design automation	Progettazione elettronica automatica	Electronic design automation	Automazione della progettazione elettronica	ok
+Circuit design	KiCad	KiCad	KiCad	KiCad	ok
+Circuit design	Printed circuit board:	Circuito stampato:			ok
+Circuit design	Printed circuit board	Circuito stampato	Printed circuit board	Circuito stampato	ok
+Circuit design	FR-4	FR-4	FR-4	FR4 (materiale)	ok
+Circuit design	Via	Via	Via (electronics)	Via (elettronica)	ok
+Circuit design	Ground plane	Piano di massa	Ground plane		ok
+Circuit design	Gerber format	File Gerber	Gerber format	File Gerber	ok
+Circuit design	Solder mask	Solder mask	Solder mask		ok
+Circuit design	Breadboard	Breadboard	Breadboard	Basetta sperimentale	ok
+Circuit design	Flexible electronics	Elettronica flessibile	Flexible electronics		ok
+Circuit design	Assembly:	Assemblaggio:			ok
+Circuit design	Surface-mount technology	Montaggio superficiale	Surface-mount technology	Tecnologia a montaggio superficiale	ok
+Circuit design	Through-hole technology	Montaggio a foro passante	Through-hole technology	Tecnologia a fori passanti	ok
+Circuit design	Reflow soldering	Saldatura a rifusione	Reflow soldering	Saldatura per rifusione	ok
+Circuit design	Wave soldering	Saldatura a onda	Wave soldering		ok
+Circuit design	Restriction of Hazardous Substances Directive	Direttiva RoHS	RoHS	Normativa comunitaria RoHS	ok
+Circuit design	Whiskers	Baffi metallici	Whisker (metallurgy)	Whisker	ok
+Oscillators	Sinusoidal:	Sinusoidali:			ok
+Oscillators	Colpitts oscillator	Oscillatore Colpitts	Colpitts oscillator		ok
+Oscillators	Hartley oscillator	Oscillatore Hartley	Hartley oscillator		ok
+Oscillators	Clapp oscillator	Oscillatore Clapp	Clapp oscillator		ok
+Oscillators	Wien bridge oscillator	Oscillatore a ponte di Wien	Wien bridge oscillator	Oscillatore a ponte di Wien	ok
+Oscillators	Crystal oscillator	Oscillatore a quarzo	Crystal oscillator	Oscillatore al cristallo	ok
+Oscillators	Voltage-controlled oscillator	Oscillatore controllato in tensione	Voltage-controlled oscillator	Oscillatore controllato in tensione	ok
+Oscillators	Variable-frequency oscillator	Oscillatore a frequenza variabile	Variable-frequency oscillator		ok
+Oscillators	Relaxation:	A rilassamento:			ok
+Oscillators	Relaxation oscillator	Oscillatore a rilassamento	Relaxation oscillator		ok
+Oscillators	Multivibrator	Multivibratore	Multivibrator	Multivibratore	ok
+Oscillators	555 timer IC	Timer 555	555 timer IC	NE555	ok
+Oscillators	Ring oscillator	Oscillatore ad anello	Ring oscillator		ok
+Oscillators	Chua's circuit	Circuito di Chua	Chua's circuit		ok
+Oscillators	Timing:	Sincronismo:			ok
+Oscillators	Clock generator	Generatore di clock	Clock generator		ok
+Oscillators	Phase-locked loop	Anello ad aggancio di fase	Phase-locked loop	Phase-locked loop	ok
+Oscillators	Frequency synthesizer	Sintetizzatore di frequenza	Frequency synthesizer		ok
+Oscillators	Direct digital synthesis	Sintesi digitale diretta	Direct digital synthesis	Direct Digital Synthesis	ok
+Oscillators	Frequency divider	Divisore di frequenza	Frequency divider	Divisore di frequenza	ok
+Oscillators	Characteristics:	Caratteristiche:			ok
+Oscillators	Barkhausen stability criterion	Criterio di Barkhausen	Barkhausen stability criterion	Criterio di stabilità di Barkhausen	ok
+Oscillators	Phase noise	Rumore di fase	Phase noise	Rumore di fase	ok
+Oscillators	Q factor	Fattore di merito	Q factor	Fattore di merito	ok
+Oscillators	Frequency drift	Deriva di frequenza	Frequency drift		ok
+Electron tubes	Valves:	Valvole:			ok
+Electron tubes	Thermionic emission	Effetto termoionico	Thermionic emission	Effetto termoionico	ok
+Electron tubes	Triode	Triodo	Triode		ok
+Electron tubes	Tetrode	Tetrodo	Tetrode		ok
+Electron tubes	Pentode	Pentodo	Pentode		ok
+Electron tubes	Nuvistor	Nuvistor	Nuvistor	Nuvistor	ok
+Electron tubes	Microwave tubes:	Per microonde:			ok
+Electron tubes	Cavity magnetron	Magnetron	Cavity magnetron	Magnetron	ok
+Electron tubes	Klystron	Klystron	Klystron	Klystron	ok
+Electron tubes	Traveling-wave tube	Tubo a onda viaggiante	Traveling-wave tube	Travelling wave tube	ok
+Electron tubes	Gyrotron	Girotrone	Gyrotron	Girotrone	ok
+Electron tubes	Light and images:	Luce e immagini:			ok
+Electron tubes	Phototube	Fototubo	Phototube	Fototubo	ok
+Electron tubes	Photomultiplier tube	Fotomoltiplicatore	Photomultiplier tube	Fotomoltiplicatore	ok
+Electron tubes	Cathode-ray tube	Tubo a raggi catodici	Cathode ray tube	Tubo a raggi catodici	ok
+Electron tubes	Image intensifier	Intensificatore d'immagine	Image intensifier		ok
+Electron tubes	Video camera tube	Tubo da ripresa	Video camera tube	Tubo da ripresa	ok
+Electron tubes	Nixie tube	Nixie	Nixie tube	Nixie	ok
+Electron tubes	Gas-filled and X-ray tubes:	A gas e raggi X:			ok
+Electron tubes	Thyratron	Thyratron	Thyratron	Thyratron	ok
+Electron tubes	Ignitron	Ignitron	Ignitron	Ignitron	ok
+Electron tubes	X-ray tube	Tubo a raggi X	X-ray tube	Tubo radiogeno	ok
+Electron tubes	Geiger–Müller tube	Tubo Geiger	Geiger–Müller tube		ok
+Electron tubes	Neon lamp	Lampada al neon	Neon lamp	Lampada al neon	ok
+Optoelectronics	Detectors:	Rivelatori:			ok
+Optoelectronics	Photodiode	Fotodiodo	Photodiode	Fotodiodo	ok
+Optoelectronics	Avalanche photodiode	Fotodiodo a valanga	Avalanche photodiode	Fotodiodo a valanga	ok
+Optoelectronics	Single-photon avalanche diode	Rivelatore SPAD	Single-photon avalanche diode	Diodo fotorivelatore a singolo fotone	ok
+Optoelectronics	Charge-coupled device	Sensore CCD	Charge-coupled device	Dispositivo ad accoppiamento di carica	ok
+Optoelectronics	Active-pixel sensor	Sensore CMOS	Active-pixel sensor	Sensore a pixel attivi	ok
+Optoelectronics	Microbolometer	Microbolometro	Microbolometer		ok
+Optoelectronics	Solar cell	Cella solare	Solar cell	Cella solare	ok
+Optoelectronics	Emitters:	Emettitori:			ok
+Optoelectronics	Laser diode	Diodo laser	Laser diode	Diodo laser	ok
+Optoelectronics	Vertical-cavity surface-emitting laser	VCSEL	Vertical-cavity surface-emitting laser	VCSEL	ok
+Optoelectronics	Quantum-cascade laser	Laser a cascata quantica	Quantum-cascade laser	Laser a cascata quantica	ok
+Optoelectronics	Light-emitting diode	LED	Light-emitting diode	LED	ok
+Optoelectronics	OLED	OLED	OLED	OLED	ok
+Optoelectronics	Displays:	Schermi:			ok
+Optoelectronics	Liquid-crystal display	Schermo a cristalli liquidi	Liquid-crystal display	Display a cristalli liquidi	ok
+Optoelectronics	Plasma display	Schermo al plasma	Plasma display	Schermo al plasma	ok
+Optoelectronics	MicroLED	Schermo a microLED	MicroLED		ok
+Optoelectronics	Quantum dot display	Schermo a punti quantici	Quantum dot display	QLED	ok
+Optoelectronics	Electronic paper	Carta elettronica	Electronic paper	Carta elettronica	ok
+Optoelectronics	Integrated photonics:	Fotonica integrata:			ok
+Optoelectronics	Opto-isolator	Accoppiatore ottico	Opto-isolator	Optoisolatore	ok
+Optoelectronics	Silicon photonics	Fotonica del silicio	Silicon photonics	Fotonica del silicio	ok
+Optoelectronics	Photonic integrated circuit	Circuito fotonico integrato	Photonic integrated circuit		ok
+Optoelectronics	Electro-optic modulator	Modulatore elettro-ottico	Electro-optic modulator	Modulatore elettro-ottico	ok
+Digital logic	Gates:	Porte:			ok
+Digital logic	NAND gate	Porta NAND	NAND gate	Porta NAND	ok
+Digital logic	NOR gate	Porta NOR	NOR gate	Porta NOR	ok
+Digital logic	XOR gate	Porta XOR	XOR gate		ok
+Digital logic	XNOR gate	Porta XNOR	XNOR gate		ok
+Digital logic	Digital buffer	Buffer digitale	Digital buffer		ok
+Digital logic	Three-state logic	Logica a tre stati	Three-state logic	Three state	ok
+Digital logic	Open collector	Collettore aperto	Open collector	Open collector	ok
+Digital logic	Arithmetic circuits:	Circuiti aritmetici:			ok
+Digital logic	Adder	Sommatore	Adder (electronics)	Full-adder	ok
+Digital logic	Subtractor	Sottrattore	Subtractor		ok
+Digital logic	Binary multiplier	Moltiplicatore binario	Binary multiplier		ok
+Digital logic	Digital comparator	Comparatore digitale	Digital comparator		ok
+Digital logic	Arithmetic logic unit	Unità aritmetico-logica	Arithmetic logic unit	Unità aritmetica e logica	ok
+Digital logic	Barrel shifter	Barrel shifter	Barrel shifter	Barrel shifter	ok
+Digital logic	Combinational circuits:	Circuiti combinatori:			ok
+Digital logic	Multiplexer	Multiplexer	Multiplexer	Multiplexer	ok
+Digital logic	Binary decoder	Decodificatore	Binary decoder	Decoder (elettronica)	ok
+Digital logic	Karnaugh map	Mappa di Karnaugh	Karnaugh map	Mappa di Karnaugh	ok
+Digital logic	Boolean algebra	Algebra di Boole	Boolean algebra	Algebra di Boole	ok
+Digital logic	7400-series integrated circuits	Serie 7400	7400-series integrated circuits	Serie 7400	ok
+Digital logic	Timing:	Tempo e sincronismo:			ok
+Digital logic	Synchronous circuit	Circuito sincrono	Synchronous circuit		ok
+Digital logic	Asynchronous circuit	Circuito asincrono	Asynchronous circuit		ok
+Digital logic	Flip-flop	Flip-flop	Flip-flop (electronics)	Flip-flop (elettronica)	ok
+Digital logic	Shift register	Registro a scorrimento	Shift register	Registro a scorrimento	ok
+Digital logic	Counter	Contatore	Counter (digital)	Contatore	ok
+Digital logic	Clock skew	Clock skew	Clock skew		ok
+Digital logic	Race condition	Corsa critica	Race condition	Race condition	ok
+Semiconductor memory	Volatile:	Volatili:			ok
+Semiconductor memory	Dynamic random-access memory	DRAM	Dynamic random-access memory	DRAM	ok
+Semiconductor memory	Static random-access memory	SRAM	Static random-access memory	SRAM	ok
+Semiconductor memory	Synchronous dynamic random-access memory	SDRAM	Synchronous dynamic random-access memory	SDRAM	ok
+Semiconductor memory	DDR SDRAM	DDR SDRAM	DDR SDRAM	DDR SDRAM	ok
+Semiconductor memory	High Bandwidth Memory	HBM	High Bandwidth Memory	High Bandwidth Memory	ok
+Semiconductor memory	GDDR SDRAM	GDDR	GDDR SDRAM	GDDR	ok
+Semiconductor memory	Non-volatile:	Non volatili:			ok
+Semiconductor memory	Read-only memory	ROM	Read-only memory	Read Only Memory	ok
+Semiconductor memory	Programmable ROM	PROM	Programmable ROM	Programmable Read Only Memory	ok
+Semiconductor memory	EPROM	EPROM	EPROM	EPROM	ok
+Semiconductor memory	EEPROM	EEPROM	EEPROM	EEPROM	ok
+Semiconductor memory	Flash memory	Memoria flash	Flash memory	Memoria flash	ok
+Semiconductor memory	Multi-level cell	Cella multilivello	Multi-level cell		ok
+Semiconductor memory	New technologies:	Nuove tecnologie:			ok
+Semiconductor memory	Magnetoresistive RAM	MRAM	Magnetoresistive RAM	Magnetoresistive Random Access Memory	ok
+Semiconductor memory	Ferroelectric RAM	FeRAM	Ferroelectric RAM	FeRAM	ok
+Semiconductor memory	Resistive random-access memory	ReRAM	Resistive random-access memory	RRAM	ok
+Semiconductor memory	Phase-change memory	Memoria a cambiamento di fase	Phase-change memory	Memoria a cambiamento di fase	ok
+Semiconductor memory	Memristor	Memristore	Memristor	Memristore	ok
+Semiconductor memory	Reliability:	Affidabilità:			ok
+Semiconductor memory	Memory refresh	Refresh della memoria	Memory refresh	Memory refresh	ok
+Semiconductor memory	ECC memory	Memoria ECC	ECC memory	Error-correcting code	ok
+Semiconductor memory	Wear leveling	Livellamento dell'usura	Wear leveling		ok
+Semiconductor memory	Row hammer	Row hammer	Row hammer	Row Hammer	ok
+Consumer electronics	Audio:	Audio:			ok
+Consumer electronics	Record player	Giradischi	Phonograph	Fonografo	ok
+Consumer electronics	Cassette deck	Registratore a cassette	Cassette deck	Riproduttore di cassette	ok
+Consumer electronics	Walkman	Walkman	Walkman	Walkman	ok
+Consumer electronics	CD player	Lettore CD	CD player	Riproduttore di CD audio	ok
+Consumer electronics	Portable media player	Lettore multimediale portatile	Portable media player		ok
+Consumer electronics	Headphones	Cuffie	Headphones	Auricolari	ok
+Consumer electronics	Smart speaker	Altoparlante intelligente	Smart speaker	Altoparlante intelligente	ok
+Consumer electronics	Video:	Video:			ok
+Consumer electronics	Television set	Televisore	Television set	Televisore	ok
+Consumer electronics	Videocassette recorder	Videoregistratore	Videocassette recorder	Videoregistratore	ok
+Consumer electronics	DVD player	Lettore DVD	DVD player	Lettore DVD	ok
+Consumer electronics	Set-top box	Decoder	Set-top box	Set-top box	ok
+Consumer electronics	Video projector	Videoproiettore	Video projector	Videoproiettore	ok
+Consumer electronics	Camcorder	Videocamera	Camcorder	Camcorder	ok
+Consumer electronics	Personal devices:	Personali:			ok
+Consumer electronics	Smartphone	Smartphone	Smartphone	Smartphone	ok
+Consumer electronics	Tablet computer	Tablet	Tablet computer	Tablet	ok
+Consumer electronics	Smartwatch	Smartwatch	Smartwatch	Smartwatch	ok
+Consumer electronics	Calculator	Calcolatrice	Calculator	Calcolatrice	ok
+Consumer electronics	Video game console	Console	Video game console	Console (videogiochi)	ok
+Consumer electronics	E-reader	Lettore di libri elettronici	E-reader	Lettore di ebook	ok
+Consumer electronics	Virtual reality headset	Visore di realtà virtuale	Virtual reality headset		ok
+Consumer electronics	Power and control:	Alimentazione e comando:			ok
+Consumer electronics	AC adapter	Alimentatore esterno	AC adapter		ok
+Consumer electronics	Battery charger	Caricabatterie	Battery charger	Caricabatterie	ok
+Consumer electronics	USB-C	USB-C	USB-C	USB-C	ok
+Consumer electronics	Remote control	Telecomando	Remote control	Telecomando	ok
+Consumer electronics	Standby power	Consumo in standby	Standby power		ok
+Electrical installations	Distribution:	Distribuzione:			ok
+Electrical installations	Power cable	Cavo di potenza	Power cable	Linea elettrica	ok
+Electrical installations	Distribution board	Quadro di distribuzione	Distribution board	Quadro elettrico	ok
+Electrical installations	Electrical conduit	Tubo protettivo	Electrical conduit	Cavidotto	ok
+Electrical installations	Cable tray	Passerella portacavi	Cable tray		ok
+Electrical installations	Busbar	Barra di distribuzione	Busbar	Blindosbarra	ok
+Electrical installations	Earthing system	Sistemi di messa a terra	Earthing system	Messa a terra	ok
+Electrical installations	Sockets and plugs:	Prese e spine:			ok
+Electrical installations	AC power plugs and sockets	Prese e spine nel mondo	AC power plugs and sockets	Spina elettrica	ok
+Electrical installations	Schuko	Schuko	Schuko	Schuko	ok
+Electrical installations	IEC 60309	Presa industriale	IEC 60309		ok
+Electrical installations	Extension cord	Prolunga	Extension cord	Prolunga	ok
+Electrical installations	Power strip	Ciabatta elettrica	Power strip	Presa multipla	ok
+Electrical installations	Load calculation:	Calcolo dei carichi:			ok
+Electrical installations	Demand factor	Fattore di domanda	Demand factor		ok
+Electrical installations	Load factor	Fattore di carico	Load factor (electrical)	Fattore di carico (elettrotecnica)	ok
+Electrical installations	Diversity factor	Fattore di contemporaneità	Demand factor		ok
+Electrical installations	Ampacity	Portata dei cavi	Ampacity		ok
+Electrical installations	Voltage drop	Caduta di tensione	Voltage drop	Caduta di tensione	ok
+Electrical installations	Backfeeding	Controalimentazione	Backfeeding		ok
+Electrical installations	Standards and trade:	Norme e mestiere:			ok
+Electrical installations	IP code	Grado di protezione IP	IP code	Codice IP	ok
+Electrical installations	Electrical equipment in hazardous areas	Apparecchi antideflagranti	Electrical equipment in hazardous areas		ok
+Electrical installations	National Electrical Code	National Electrical Code	National Electrical Code		ok
+Electrical installations	BS 7671	BS 7671	BS 7671		ok
+Electrical installations	Electrician	Elettricista	Electrician	Elettricista	ok
+Electrical protection	Interruption:	Interruzione:			ok
+Electrical protection	Circuit breaker	Interruttore automatico	Circuit breaker	Interruttore automatico	ok
+Electrical protection	Fuse	Fusibile	Fuse (electrical)	Fusibile elettrico	ok
+Electrical protection	Residual-current device	Interruttore differenziale	Residual-current device	Interruttore differenziale	ok
+Electrical protection	Earth-leakage circuit breaker	Interruttore di dispersione a terra	Earth-leakage circuit breaker		ok
+Electrical protection	Recloser	Interruttore di richiusura	Recloser		ok
+Electrical protection	Disconnector	Sezionatore	Disconnector	Sezionatore	ok
+Electrical protection	Contactor	Contattore	Contactor	Teleruttore	ok
+Electrical protection	Relays:	Relè:			ok
+Electrical protection	Protective relay	Relè di protezione	Protective relay		ok
+Electrical protection	Numerical relay	Relè numerico	Numerical relay		ok
+Electrical protection	Buchholz relay	Relè Buchholz	Buchholz relay	Relè di Buchholz	ok
+Electrical protection	ANSI device numbers	Codici ANSI dei dispositivi	ANSI device numbers		ok
+Electrical protection	Overvoltage:	Sovratensioni:			ok
+Electrical protection	Surge protector	Limitatore di sovratensione	Surge protector	Scaricatore (elettrotecnica)	ok
+Electrical protection	Surge arrester	Scaricatore	Surge arrester		ok
+Electrical protection	Lightning rod	Parafulmine	Lightning rod	Parafulmine	ok
+Electrical protection	Varistor	Varistore	Varistor	Varistore	ok
+Electrical protection	Spark gap	Spinterometro	Spark gap	Spinterometro	ok
+Electrical protection	Faults:	Guasti:			ok
+Electrical protection	Short circuit	Cortocircuito	Short circuit	Cortocircuito	ok
+Electrical protection	Electrical fault	Guasto elettrico	Electrical fault		ok
+Electrical protection	Overcurrent	Sovracorrente	Overcurrent	Sovracorrente	ok
+Electrical protection	Prospective short-circuit current	Corrente di cortocircuito presunta	Prospective short-circuit current		ok
+Electrical protection	Arc flash	Arc flash	Arc flash		ok
+Power electronics	Devices:	Dispositivi:			ok
+Power electronics	Silicon controlled rectifier	Raddrizzatore controllato al silicio	Silicon controlled rectifier		ok
+Power electronics	Gate turn-off thyristor	Tiristore GTO	Gate turn-off thyristor	Gate turn-off	ok
+Power electronics	Integrated gate-commutated thyristor	Tiristore IGCT	Integrated gate-commutated thyristor		ok
+Power electronics	Insulated-gate bipolar transistor	IGBT	Insulated-gate bipolar transistor	Transistor bipolare a gate isolato	ok
+Power electronics	Power MOSFET	MOSFET di potenza	Power MOSFET	MOSFET di potenza	ok
+Power electronics	Silicon carbide	Carburo di silicio	Silicon carbide	Carburo di silicio	ok
+Power electronics	Gallium nitride	Nitruro di gallio	Gallium nitride	Nitruro di gallio	ok
+Power electronics	Converters:	Convertitori:			ok
+Power electronics	DC-to-DC converter	Convertitore DC-DC	DC-to-DC converter	Convertitore DC-DC	ok
+Power electronics	Buck converter	Convertitore buck	Buck converter	Convertitore buck	ok
+Power electronics	Boost converter	Convertitore boost	Boost converter	Convertitore ad accumulo elevatore	ok
+Power electronics	Buck–boost converter	Convertitore buck-boost	Buck–boost converter	Convertitore buck-boost	ok
+Power electronics	Flyback converter	Convertitore flyback	Flyback converter	Convertitore Flyback	ok
+Power electronics	Ćuk converter	Convertitore Ćuk	Ćuk converter		ok
+Power electronics	Single-ended primary-inductor converter	Convertitore SEPIC	Single-ended primary-inductor converter	Convertitore SEPIC	ok
+Power electronics	Forward converter	Convertitore forward	Forward converter		ok
+Power electronics	Driving:	Pilotaggio:			ok
+Power electronics	Gate driver	Gate driver	Gate driver		ok
+Power electronics	Pulse-width modulation	Modulazione di larghezza d'impulso	Pulse-width modulation	Modulazione di larghezza d'impulso	ok
+Power electronics	Snubber	Snubber	Snubber	Soppressore	ok
+Power electronics	Synchronous rectification	Raddrizzamento sincrono	Active rectification		ok
+Power electronics	Heat sink	Dissipatore di calore	Heat sink	Dissipatore (elettronica)	ok
+Power electronics	Uses:	Impieghi:			ok
+Power electronics	Switched-mode power supply	Alimentatore a commutazione	Switched-mode power supply		ok
+Power electronics	Linear regulator	Regolatore lineare	Linear regulator	Regolatore lineare	ok
+Power electronics	HVDC converter station	Stazione di conversione HVDC	HVDC converter station		ok
+Power electronics	Flexible AC transmission system	Sistemi FACTS	Flexible AC transmission system		ok
+Power electronics	Static VAR compensator	Compensatore statico	Static VAR compensator		ok
+Power electronics	Motor drive	Azionamento elettrico	Motor drive		ok
+Transmission lines	Media:	Mezzi:			ok
+Transmission lines	Transmission medium	Mezzo trasmissivo	Transmission medium	Mezzo trasmissivo	ok
+Transmission lines	Waveguide	Guida d'onda	Waveguide		ok
+Transmission lines	Coaxial cable	Cavo coassiale	Coaxial cable	Cavo coassiale	ok
+Transmission lines	Twisted pair	Doppino intrecciato	Twisted pair	Doppino ritorto	ok
+Transmission lines	Microstrip	Microstriscia	Microstrip	Linea a microstriscia	ok
+Transmission lines	Stripline	Stripline	Stripline	Linea a striscia	ok
+Transmission lines	Coplanar waveguide	Guida d'onda coplanare	Coplanar waveguide		ok
+Transmission lines	Propagation:	Propagazione:			ok
+Transmission lines	Characteristic impedance	Impedenza caratteristica	Characteristic impedance	Impedenza caratteristica	ok
+Transmission lines	Signal reflection	Riflessione del segnale	Signal reflection		ok
+Transmission lines	Standing wave ratio	Rapporto d'onda stazionaria	Standing wave ratio	Rapporto di onda stazionaria	ok
+Transmission lines	Telegrapher's equations	Equazioni dei telegrafisti	Telegrapher's equations	Equazioni dei telegrafisti	ok
+Transmission lines	Smith chart	Carta di Smith	Smith chart	Carta di Smith	ok
+Transmission lines	Scattering parameters	Parametri S	Scattering parameters	Parametri s	ok
+Transmission lines	Components:	Componenti:			ok
+Transmission lines	Impedance matching	Adattamento d'impedenza	Impedance matching	Adattamento di impedenza	ok
+Transmission lines	Stub	Stub	Stub (electronics)	Stub (elettronica)	ok
+Transmission lines	Balun	Balun	Balun	Balun	ok
+Transmission lines	Circulator	Circolatore	Circulator	Circolatore (elettronica)	ok
+Transmission lines	Directional coupler	Accoppiatore direzionale	Power dividers and directional couplers	Divisori di potenza e accoppiatori direzionali	ok
+Transmission lines	Microwave cavity	Cavità a microonde	Microwave cavity		ok
+Electromagnetic compatibility	Disturbances:	Disturbi:			ok
+Electromagnetic compatibility	Electromagnetic interference	Interferenza elettromagnetica	Electromagnetic interference	Interferenza (telecomunicazioni)	ok
+Electromagnetic compatibility	Conducted electromagnetic interference	Disturbi condotti	Conducted electromagnetic interference		ok
+Electromagnetic compatibility	Crosstalk	Diafonia	Crosstalk	Diafonia	ok
+Electromagnetic compatibility	Electrostatic discharge	Scarica elettrostatica	Electrostatic discharge		ok
+Electromagnetic compatibility	Electromagnetic pulse	Impulso elettromagnetico	Electromagnetic pulse	Impulso elettromagnetico	ok
+Electromagnetic compatibility	Ground loop	Anello di massa	Ground loop (electricity)		ok
+Electromagnetic compatibility	Remedies:	Rimedi:			ok
+Electromagnetic compatibility	Electromagnetic shielding	Schermatura elettromagnetica	Electromagnetic shielding	Schermatura elettromagnetica	ok
+Electromagnetic compatibility	Faraday cage	Gabbia di Faraday	Faraday cage	Gabbia di Faraday	ok
+Electromagnetic compatibility	Ferrite bead	Perlina di ferrite	Ferrite bead		ok
+Electromagnetic compatibility	Decoupling capacitor	Condensatore di disaccoppiamento	Decoupling capacitor	Condensatore di disaccoppiamento	ok
+Electromagnetic compatibility	Common-mode choke	Induttore di modo comune	Choke (electronics)		ok
+Electromagnetic compatibility	Tests and standards:	Prove e norme:			ok
+Electromagnetic compatibility	Anechoic chamber	Camera anecoica	Anechoic chamber	Camera anecoica	ok
+Electromagnetic compatibility	GTEM cell	Cella GTEM	Transverse electromagnetic cell		ok
+Electromagnetic compatibility	CISPR	CISPR	CISPR	Comité international spécial des perturbations radioélectriques	ok
+Electromagnetic compatibility	CE marking	Marcatura CE	CE marking	Marcatura CE	ok

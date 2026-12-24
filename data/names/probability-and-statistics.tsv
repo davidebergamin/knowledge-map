@@ -1,0 +1,1266 @@
+	Probability and statistics	Probabilità e statistica	Probability theory	Teoria della probabilità	ok
+	Probability:	Probabilità:			ok
+	Events and sample space	Eventi e spazio campionario	Sample space	Spazio campionario	ok
+	Interpretations of probability	Interpretazioni della probabilità	Probability interpretations		ok
+	Conditional probability	Probabilità condizionata	Conditional probability	Probabilità condizionata	ok
+	Bayes' theorem	Teorema di Bayes	Bayes' theorem	Teorema di Bayes	ok
+	Random variables	Variabili casuali	Random variable	Variabile casuale	ok
+	Expected value	Valore atteso	Expected value	Valore atteso	ok
+	Distributions	Distribuzioni	Probability distribution	Distribuzione di probabilità	ok
+	Limit theorems:	Teoremi limite:			ok
+	Law of large numbers	Legge dei grandi numeri	Law of large numbers	Legge dei grandi numeri	ok
+	Central limit theorem	Teorema del limite centrale	Central limit theorem	Teoremi del limite centrale	ok
+	Extreme values	Valori estremi	Extreme value theory	Teoria dei valori estremi	ok
+	Descriptive statistics:	Statistica descrittiva:			ok
+	Mean and median	Media e mediana	Average		ok
+	Variance	Varianza	Variance	Varianza	ok
+	Correlation	Correlazione	Correlation	Correlazione (statistica)	ok
+	Statistical charts	Grafici statistici	Statistical graphics	Rappresentazioni grafiche in statistica	ok
+	Percentiles	Percentili	Percentile	Centile	ok
+	Frequency tables	Tabelle di frequenza	Frequency (statistics)	Frequenza (statistica)	ok
+	Inference:	Inferenza:			ok
+	Sampling	Campionamento	Sampling (statistics)	Campionamento casuale	ok
+	Estimation	Stima	Estimation	Stima	ok
+	Hypothesis testing	Test di ipotesi	Statistical hypothesis test	Test di verifica d'ipotesi	ok
+	Confidence intervals	Intervalli di confidenza	Confidence interval	Intervallo di confidenza	ok
+	Bayesian statistics	Statistica bayesiana	Bayesian statistics	Statistica bayesiana	ok
+	Nonparametric statistics	Statistica non parametrica	Nonparametric statistics	Statistica non parametrica	ok
+	Statistical decisions	Decisioni statistiche	Decision theory	Teoria della decisione	ok
+	Robust statistics	Statistica robusta	Robust statistics		ok
+	Models:	Modelli:			ok
+	Linear regression	Regressione lineare	Linear regression	Regressione lineare	ok
+	Time series	Serie storiche	Time series	Serie storica	ok
+	Multivariate analysis	Analisi multivariata	Multivariate statistics	Statistica multivariata	ok
+	Analysis of variance	Analisi della varianza	Analysis of variance	Analisi della varianza	ok
+	Causal inference	Inferenza causale	Causal inference		ok
+	Generalized linear models	Modelli lineari generalizzati	Generalized linear model	Modello lineare generalizzato	ok
+	Latent variable models	Modelli a variabili latenti	Latent variable model	Modello con variabili latenti	ok
+	Survival analysis	Analisi di sopravvivenza	Survival analysis	Analisi di sopravvivenza	ok
+	Spatial statistics	Statistica spaziale	Spatial analysis		ok
+	Stochastic processes:	Processi stocastici:			ok
+	Markov chains	Catene di Markov	Markov chain	Processo markoviano	ok
+	Brownian motion	Moto browniano	Brownian motion	Moto browniano	ok
+	Queueing theory	Teoria delle code	Queueing theory	Teoria delle code	ok
+	Monte Carlo method	Metodo Monte Carlo	Monte Carlo method	Metodo Monte Carlo	ok
+	Poisson process	Processo di Poisson	Poisson point process	Processo di Poisson	ok
+	Martingales	Martingale	Martingale (probability theory)	Martingala (matematica)	ok
+	Stochastic equations	Equazioni stocastiche	Stochastic differential equation	Equazione differenziale stocastica	ok
+	Data in practice:	Dati in pratica:			ok
+	Design of experiments	Disegno degli esperimenti	Design of experiments		ok
+	Surveys	Sondaggi	Survey methodology	Sondaggio (statistica)	ok
+	Data cleaning	Pulizia dei dati	Data cleansing	Data cleaning	ok
+	Data visualization	Visualizzazione dei dati	Data and information visualization		ok
+	Data mining	Data mining	Data mining	Data mining	ok
+	Data analysis	Analisi dei dati	Data analysis	Analisi dei dati	ok
+	Official statistics	Statistica ufficiale	Official statistics		ok
+	History of statistics	Storia della statistica	History of statistics	Storia della statistica	ok
+Events and sample space	Basics:	Basi:			ok
+Events and sample space	Random experiment	Esperimento aleatorio	Experiment (probability theory)		ok
+Events and sample space	Outcome	Esito	Outcome (probability)		ok
+Events and sample space	Certain event	Evento certo	Sample space	Spazio campionario	ok
+Events and sample space	Impossible event	Evento impossibile	Event (probability theory)	Evento (teoria della probabilità)	ok
+Events and sample space	Probability space	Spazio di probabilità	Probability space	Misura di probabilità	ok
+Events and sample space	Sigma-algebra	Sigma-algebra	Σ-algebra	Sigma-algebra	ok
+Events and sample space	Probability measure	Misura di probabilità	Probability measure		ok
+Events and sample space	Operations:	Operazioni:			ok
+Events and sample space	Union of events	Unione di eventi	Event (probability theory)	Evento (teoria della probabilità)	ok
+Events and sample space	Intersection of events	Intersezione di eventi	Joint probability distribution	Distribuzione congiunta	ok
+Events and sample space	Complementary event	Evento complementare	Complementary event		ok
+Events and sample space	Mutually exclusive events	Eventi incompatibili	Mutual exclusivity		ok
+Events and sample space	Definitions of probability:	Definizioni di probabilità:			ok
+Events and sample space	Classical definition	Definizione classica	Classical definition of probability		ok
+Events and sample space	Frequentist definition	Definizione frequentista	Frequentist probability		ok
+Events and sample space	Subjective definition	Definizione soggettiva	Bayesian probability	Probabilità bayesiana	ok
+Events and sample space	Probability axioms	Assiomi di Kolmogorov	Probability axioms	Assiomi di Kolmogorov	ok
+Events and sample space	Calculation:	Calcolo:			ok
+Events and sample space	Favourable cases	Casi favorevoli	Classical definition of probability		ok
+Events and sample space	Addition rule	Regola della somma	Inclusion–exclusion principle	Principio di inclusione-esclusione	ok
+Events and sample space	Multiplication rule	Regola del prodotto	Chain rule (probability)		ok
+Events and sample space	Combinatorics	Combinatoria	Combinatorics	Combinatoria	ok
+Events and sample space	Inclusion–exclusion principle	Principio di inclusione-esclusione	Inclusion–exclusion principle	Principio di inclusione-esclusione	ok
+Events and sample space	Boole's inequality	Disuguaglianza di Boole	Boole's inequality	Disuguaglianza di Boole	ok
+Events and sample space	Borel–Cantelli lemma	Lemma di Borel-Cantelli	Borel–Cantelli lemma	Lemma di Borel-Cantelli	ok
+Events and sample space	Examples:	Esempi:			ok
+Events and sample space	Coin toss	Lancio di una moneta	Coin flipping	Testa o croce	ok
+Events and sample space	Dice rolling	Lancio dei dadi	Dice	Dado (gioco)	ok
+Events and sample space	Drawing from an urn	Estrazione da un'urna	Urn problem		ok
+Events and sample space	Birthday problem	Problema del compleanno	Birthday problem	Paradosso del compleanno	ok
+Events and sample space	Coupon collector's problem	Problema del collezionista	Coupon collector's problem	Problema del collezionista	ok
+Conditional probability	Basics:	Basi:			ok
+Conditional probability	Probability of A given B	Probabilità di A dato B	Conditional probability	Probabilità condizionata	ok
+Conditional probability	Joint probability	Probabilità congiunta	Joint probability distribution	Distribuzione congiunta	ok
+Conditional probability	Marginal probability	Probabilità marginale	Marginal distribution	Distribuzione marginale	ok
+Conditional probability	Chain rule	Regola della catena	Chain rule (probability)		ok
+Conditional probability	Independence:	Indipendenza:			ok
+Conditional probability	Independent events	Eventi indipendenti	Independence (probability theory)	Indipendenza stocastica	ok
+Conditional probability	Conditional independence	Indipendenza condizionata	Conditional independence	Indipendenza condizionata	ok
+Conditional probability	Dependent events	Eventi dipendenti	Independence (probability theory)	Indipendenza stocastica	ok
+Conditional probability	Tools:	Strumenti:			ok
+Conditional probability	Tree diagram	Diagramma ad albero	Tree diagram (probability theory)		ok
+Conditional probability	Law of total probability	Teorema della probabilità totale	Law of total probability	Teorema della probabilità assoluta	ok
+Conditional probability	Contingency table	Tavola di contingenza	Contingency table	Tabella di contingenza	ok
+Conditional probability	Pitfalls:	Trappole:			ok
+Conditional probability	Monty Hall problem	Problema di Monty Hall	Monty Hall problem	Problema di Monty Hall	ok
+Conditional probability	Gambler's fallacy	Fallacia del giocatore	Gambler's fallacy	Fallacia dello scommettitore	ok
+Conditional probability	Prosecutor's fallacy	Fallacia del procuratore	Prosecutor's fallacy		ok
+Conditional probability	Conjunction fallacy	Fallacia della congiunzione	Conjunction fallacy	Fallacia della congiunzione	ok
+Conditional probability	Berkson's paradox	Paradosso di Berkson	Berkson's paradox	Paradosso di Berkson	ok
+Conditional probability	Boy or girl paradox	Paradosso dei due bambini	Boy or girl paradox	Paradosso dei due bambini	ok
+Conditional probability	Three prisoners problem	Problema dei tre prigionieri	Three prisoners problem		ok
+Conditional probability	Bertrand's box paradox	Problema delle tre carte	Bertrand's box paradox	Paradosso delle tre carte	ok
+Bayes' theorem	Parts:	Parti:			ok
+Bayes' theorem	Prior probability	Probabilità a priori	Prior probability	Distribuzione di probabilità a priori	ok
+Bayes' theorem	Likelihood	Verosimiglianza	Likelihood function	Funzione di verosimiglianza	ok
+Bayes' theorem	Posterior probability	Probabilità a posteriori	Posterior probability	Probabilità a posteriori	ok
+Bayes' theorem	Evidence	Evidenza	Marginal likelihood		ok
+Bayes' theorem	Reasoning:	Ragionare:			ok
+Bayes' theorem	Updating beliefs	Aggiornare le credenze	Bayesian inference	Inferenza bayesiana	ok
+Bayes' theorem	Base rate fallacy	Fallacia del tasso di base	Base rate fallacy	Fallacia del tasso di base	ok
+Bayes' theorem	Bayes factor	Fattore di Bayes	Bayes factor	Fattore di Bayes	ok
+Bayes' theorem	Odds	Quote	Odds	Odds	ok
+Bayes' theorem	Medical tests:	Test medici:			ok
+Bayes' theorem	Sensitivity	Sensibilità	Sensitivity and specificity	Specificità	ok
+Bayes' theorem	Sensitivity and specificity	Specificità	Sensitivity and specificity	Specificità	ok
+Bayes' theorem	False positives	Falsi positivi	False positives and false negatives	Falso positivo e falso negativo	ok
+Bayes' theorem	Predictive value	Valore predittivo	Positive and negative predictive values		ok
+Bayes' theorem	Diagnostic likelihood ratio	Rapporto di verosimiglianza	Likelihood ratios in diagnostic testing	Rapporto di verosimiglianza nei test diagnostici	ok
+Bayes' theorem	Confusion matrix	Matrice di confusione	Confusion matrix	Matrice di confusione	ok
+Bayes' theorem	Prevalence	Prevalenza	Prevalence	Prevalenza (epidemiologia)	ok
+Bayes' theorem	Uses:	Usi:			ok
+Bayes' theorem	Spam filters	Filtri antispam	Naive Bayes spam filtering	Filtro bayesiano	ok
+Bayes' theorem	Bayes classifier	Classificatore bayesiano	Bayes classifier	Classificatore bayesiano	ok
+Bayes' theorem	Bayesian networks	Reti bayesiane	Bayesian network	Rete bayesiana	ok
+Bayes' theorem	Diagnosis	Diagnosi	Diagnosis	Diagnosi	ok
+Random variables	Types:	Tipi:			ok
+Random variables	Discrete variables	Variabili discrete	Random variable	Variabile casuale	ok
+Random variables	Continuous variables	Variabili continue	Random variable	Variabile casuale	ok
+Random variables	Mixed variables	Variabili miste	Probability distribution	Distribuzione di probabilità	ok
+Random variables	Random vectors	Vettori aleatori	Multivariate random variable	Variabile casuale multivariata	ok
+Random variables	Describing them:	Descriverle:			ok
+Random variables	Probability mass function	Funzione di probabilità	Probability mass function	Funzione di probabilità	ok
+Random variables	Density function	Funzione di densità	Probability density function	Funzione di densità di probabilità	ok
+Random variables	Cumulative distribution function	Funzione di ripartizione	Cumulative distribution function	Funzione di ripartizione	ok
+Random variables	Characteristic function	Funzione caratteristica	Characteristic function (probability theory)	Funzione caratteristica (teoria della probabilità)	ok
+Random variables	Moment generating function	Funzione generatrice dei momenti	Moment generating function	Funzione generatrice dei momenti	ok
+Random variables	Probability-generating function	Funzione generatrice di probabilità	Probability generating function		ok
+Random variables	Cumulants	Cumulanti	Cumulant	Cumulanti	ok
+Random variables	Summarizing them:	Riassumerle:			ok
+Random variables	Expected value	Valore atteso	Expected value	Valore atteso	ok
+Random variables	Variance	Varianza	Variance	Varianza	ok
+Random variables	Moments	Momenti	Moment (mathematics)	Momento (probabilità)	ok
+Random variables	Quantiles	Quantili	Quantile	Quantile	ok
+Random variables	Together:	Insieme:			ok
+Random variables	Joint probability distribution	Distribuzione congiunta	Joint probability distribution	Distribuzione congiunta	ok
+Random variables	Covariance	Covarianza	Covariance	Covarianza (probabilità)	ok
+Random variables	Independence	Indipendenza	Independence (probability theory)	Indipendenza stocastica	ok
+Random variables	Sum of random variables	Somma di variabili casuali	Convolution of probability distributions		ok
+Random variables	Dependence and distance:	Dipendenza e distanza:			ok
+Random variables	Copulas	Copule	Copula (statistics)	Copula (statistica)	ok
+Random variables	Kullback–Leibler divergence	Divergenza di Kullback-Leibler	Kullback–Leibler divergence	Divergenza di Kullback-Leibler	ok
+Random variables	Wasserstein distance	Distanza di Wasserstein	Wasserstein metric		ok
+Random variables	Total variation distance	Distanza di variazione totale	Total variation distance of probability measures		ok
+Random variables	Convolution	Convoluzione	Convolution of probability distributions		ok
+Distributions	Discrete:	Discrete:			ok
+Distributions	Discrete uniform distribution	Distribuzione uniforme discreta	Discrete uniform distribution	Distribuzione discreta uniforme	ok
+Distributions	Bernoulli distribution	Distribuzione di Bernoulli	Bernoulli distribution	Distribuzione di Bernoulli	ok
+Distributions	Binomial distribution	Distribuzione binomiale	Binomial distribution	Distribuzione binomiale	ok
+Distributions	Geometric distribution	Distribuzione geometrica	Geometric distribution	Distribuzione geometrica	ok
+Distributions	Poisson distribution	Distribuzione di Poisson	Poisson distribution	Distribuzione di Poisson	ok
+Distributions	Hypergeometric distribution	Distribuzione ipergeometrica	Hypergeometric distribution	Distribuzione ipergeometrica	ok
+Distributions	Negative binomial distribution	Distribuzione binomiale negativa	Negative binomial distribution	Distribuzione di Pascal	ok
+Distributions	Multinomial distribution	Distribuzione multinomiale	Multinomial distribution	Distribuzione multinomiale	ok
+Distributions	Continuous:	Continue:			ok
+Distributions	Normal distribution	Distribuzione normale	Normal distribution	Distribuzione normale	ok
+Distributions	Uniform distribution	Distribuzione uniforme	Continuous uniform distribution	Distribuzione continua uniforme	ok
+Distributions	Exponential distribution	Distribuzione esponenziale	Exponential distribution	Distribuzione esponenziale	ok
+Distributions	Gamma distribution	Distribuzione gamma	Gamma distribution	Distribuzione Gamma	ok
+Distributions	Beta distribution	Distribuzione beta	Beta distribution	Distribuzione Beta	ok
+Distributions	Log-normal distribution	Distribuzione log-normale	Log-normal distribution	Distribuzione lognormale	ok
+Distributions	Triangular distribution	Distribuzione triangolare	Triangular distribution	Distribuzione triangolare	ok
+Distributions	Laplace distribution	Distribuzione di Laplace	Laplace distribution	Distribuzione di Laplace	ok
+Distributions	For tests:	Per i test:			ok
+Distributions	Student's t-distribution	Distribuzione t di Student	Student's t-distribution	Distribuzione t di Student	ok
+Distributions	Chi-squared distribution	Distribuzione chi quadrato	Chi-squared distribution	Distribuzione chi quadrato	ok
+Distributions	F-distribution	Distribuzione F	F-distribution	Distribuzione di Fisher-Snedecor	ok
+Distributions	Heavy tails:	Code pesanti:			ok
+Distributions	Pareto distribution	Distribuzione di Pareto	Pareto distribution	Distribuzione paretiana	ok
+Distributions	Power law	Legge di potenza	Power law	Legge di potenza	ok
+Distributions	Cauchy distribution	Distribuzione di Cauchy	Cauchy distribution	Distribuzione di Cauchy	ok
+Distributions	Zipf's law	Legge di Zipf	Zipf's law	Legge di Zipf	ok
+Distributions	Shape:	Forma:			ok
+Distributions	Skewness	Asimmetria	Skewness	Simmetria (statistica)	ok
+Distributions	Kurtosis	Curtosi	Kurtosis	Curtosi	ok
+Distributions	Maximum entropy	Massima entropia	Maximum entropy probability distribution		ok
+Distributions	Many dimensions and angles:	Più dimensioni e angoli:			ok
+Distributions	Dirichlet distribution	Distribuzione di Dirichlet	Dirichlet distribution	Distribuzione di Dirichlet	ok
+Distributions	Wishart distribution	Distribuzione di Wishart	Wishart distribution	Distribuzione di Wishart	ok
+Distributions	Von Mises distribution	Distribuzione di von Mises	Von Mises distribution		ok
+Distributions	Rayleigh distribution	Distribuzione di Rayleigh	Rayleigh distribution	Distribuzione di Rayleigh	ok
+Distributions	Maxwell–Boltzmann distribution	Distribuzione di Maxwell-Boltzmann	Maxwell–Boltzmann distribution	Distribuzione di Maxwell-Boltzmann	ok
+Distributions	Directional statistics	Statistica direzionale	Directional statistics		ok
+Law of large numbers	Statements:	Enunciati:			ok
+Law of large numbers	Weak law	Legge debole	Law of large numbers	Legge dei grandi numeri	ok
+Law of large numbers	Strong law	Legge forte	Law of large numbers	Legge dei grandi numeri	ok
+Law of large numbers	Convergence in probability	Convergenza in probabilità	Convergence of random variables	Convergenza di variabili casuali	ok
+Law of large numbers	Almost sure convergence	Convergenza quasi certa	Convergence of random variables	Convergenza di variabili casuali	ok
+Law of large numbers	Glivenko–Cantelli theorem	Teorema di Glivenko-Cantelli	Glivenko–Cantelli theorem	Teorema di Glivenko-Cantelli	ok
+Law of large numbers	Ergodic theory	Teoria ergodica	Ergodic theory	Teoria ergodica	ok
+Law of large numbers	Proof:	Dimostrazione:			ok
+Law of large numbers	Chebyshev's inequality	Disuguaglianza di Čebyšëv	Chebyshev's inequality	Disuguaglianza di Čebyšëv	ok
+Law of large numbers	Markov's inequality	Disuguaglianza di Markov	Markov's inequality	Disuguaglianza di Markov	ok
+Law of large numbers	Sample mean	Media campionaria	Sample mean	Media campionaria	ok
+Law of large numbers	Kolmogorov's inequality	Disuguaglianza di Kolmogorov	Kolmogorov's inequality		ok
+Law of large numbers	Kolmogorov's zero–one law	Legge zero-uno di Kolmogorov	Kolmogorov's zero–one law		ok
+Law of large numbers	Law of the iterated logarithm	Legge del logaritmo iterato	Law of the iterated logarithm		ok
+Law of large numbers	Misconceptions:	Fraintendimenti:			ok
+Law of large numbers	Gambler's fallacy	Fallacia del giocatore	Gambler's fallacy	Fallacia dello scommettitore	ok
+Law of large numbers	Regression to the mean	Regressione verso la media	Regression toward the mean		ok
+Law of large numbers	Small samples	Piccoli campioni	Insensitivity to sample size		ok
+Law of large numbers	Uses:	Usi:			ok
+Law of large numbers	Insurance	Assicurazioni	Insurance	Assicurazione	ok
+Law of large numbers	Casino	Casinò	Casino	Casinò	ok
+Law of large numbers	Monte Carlo method	Metodo Monte Carlo	Monte Carlo method	Metodo Monte Carlo	ok
+Central limit theorem	Statement:	Enunciato:			ok
+Central limit theorem	Sum of independent variables	Somma di variabili indipendenti	Convolution of probability distributions		ok
+Central limit theorem	Bell curve	Curva a campana	Normal distribution	Distribuzione normale	ok
+Central limit theorem	Standardization	Standardizzazione	Standard score	Standardizzazione (statistica)	ok
+Central limit theorem	Convergence in distribution	Convergenza in distribuzione	Convergence of random variables	Convergenza di variabili casuali	ok
+Central limit theorem	Versions:	Versioni:			ok
+Central limit theorem	De Moivre-Laplace theorem	Teorema di de Moivre-Laplace	De Moivre–Laplace theorem		ok
+Central limit theorem	Lindeberg condition	Condizione di Lindeberg	Lindeberg's condition		ok
+Central limit theorem	Berry-Esseen theorem	Teorema di Berry-Esseen	Berry–Esseen theorem		ok
+Central limit theorem	Lyapunov condition	Condizione di Ljapunov	Central limit theorem	Teoremi del limite centrale	ok
+Central limit theorem	Martingale central limit theorem	Limite centrale per martingale	Martingale central limit theorem		ok
+Central limit theorem	Slutsky's theorem	Teorema di Slutsky	Slutsky's theorem	Teorema di Slutsky	ok
+Central limit theorem	Delta method	Metodo delta	Delta method	Metodo delta	ok
+Central limit theorem	Limits:	Limiti:			ok
+Central limit theorem	Infinite variance	Varianza infinita	Heavy-tailed distribution		ok
+Central limit theorem	Stable distributions	Distribuzioni stabili	Stable distribution		ok
+Central limit theorem	Dependence	Dipendenza	Independence (probability theory)	Indipendenza stocastica	ok
+Central limit theorem	Consequences:	Conseguenze:			ok
+Central limit theorem	Standard error	Errore standard	Standard error	Errore standard	ok
+Central limit theorem	Confidence intervals	Intervalli di confidenza	Confidence interval	Intervallo di confidenza	ok
+Central limit theorem	Galton board	Macchina di Galton	Galton board	Macchina di Galton	ok
+Expected value	Basics:	Basi:			ok
+Expected value	Weighted arithmetic mean	Media ponderata	Weighted arithmetic mean	Media ponderata	ok
+Expected value	Linearity	Linearità	Expected value	Valore atteso	ok
+Expected value	Conditional expectation	Valore atteso condizionato	Conditional expectation	Valore atteso condizionato	ok
+Expected value	Fair game	Gioco equo	Martingale (probability theory)	Martingala (matematica)	ok
+Expected value	Paradoxes:	Paradossi:			ok
+Expected value	St. Petersburg paradox	Paradosso di San Pietroburgo	St. Petersburg paradox	Paradosso di San Pietroburgo	ok
+Expected value	Two envelopes problem	Paradosso delle due buste	Two envelopes problem	Paradosso delle due buste	ok
+Expected value	Gambler's ruin	Rovina del giocatore	Gambler's ruin		ok
+Expected value	Decisions:	Decisioni:			ok
+Expected value	Expected utility	Utilità attesa	Expected utility hypothesis	Teoria dell'utilità attesa	ok
+Expected value	Risk aversion	Avversione al rischio	Risk aversion	Avversione al rischio	ok
+Expected value	Kelly criterion	Criterio di Kelly	Kelly criterion	Criterio di Kelly	ok
+Expected value	Prospect theory	Teoria del prospetto	Prospect theory	Teoria del prospetto	ok
+Expected value	Tools:	Strumenti:			ok
+Expected value	Law of total expectation	Legge delle aspettative iterate	Law of total expectation	Legge delle aspettative iterate	ok
+Expected value	Jensen's inequality	Disuguaglianza di Jensen	Jensen's inequality	Disuguaglianza di Jensen	ok
+Expected value	Martingales	Martingale	Martingale (probability theory)	Martingala (matematica)	ok
+Mean and median	Averages:	Medie:			ok
+Mean and median	Arithmetic mean	Media aritmetica	Arithmetic mean	Media aritmetica	ok
+Mean and median	Geometric mean	Media geometrica	Geometric mean		ok
+Mean and median	Harmonic mean	Media armonica	Harmonic mean	Media armonica	ok
+Mean and median	Weighted arithmetic mean	Media ponderata	Weighted arithmetic mean	Media ponderata	ok
+Mean and median	Moving average	Media mobile	Moving average	Media mobile	ok
+Mean and median	Root mean square	Media quadratica	Root mean square		ok
+Mean and median	Fréchet mean	Media di Fréchet	Fréchet mean		ok
+Mean and median	Logarithmic mean	Media logaritmica	Logarithmic mean		ok
+Mean and median	Position:	Posizione:			ok
+Mean and median	Median	Mediana	Median	Mediana (statistica)	ok
+Mean and median	Mode	Moda	Mode (statistics)	Moda (statistica)	ok
+Mean and median	Central value	Valore centrale	Central tendency	Indice di posizione	ok
+Mean and median	Trimmed mean	Media troncata	Truncated mean	Trimmed mean	ok
+Mean and median	Comparisons:	Confronti:			ok
+Mean and median	Outliers	Valori anomali	Outlier	Outlier	ok
+Mean and median	Robustness	Robustezza	Robust statistics		ok
+Mean and median	Skewness	Asimmetria	Skewness	Simmetria (statistica)	ok
+Mean and median	Inequality of means	Disuguaglianza tra le medie	AM–GM inequality	Disuguaglianza tra media aritmetica e media geometrica	ok
+Mean and median	Pitfalls:	Trappole:			ok
+Mean and median	Simpson's paradox	Paradosso di Simpson	Simpson's paradox	Paradosso di Simpson	ok
+Mean and median	Average of averages	Media delle medie	Simpson's paradox	Paradosso di Simpson	ok
+Mean and median	Average man	Uomo medio	Adolphe Quetelet	Adolphe Quetelet	ok
+Variance	Measures:	Misure:			ok
+Variance	Standard deviation	Scarto quadratico medio	Standard deviation	Scarto quadratico medio	ok
+Variance	Sample variance	Varianza campionaria	Variance	Varianza	ok
+Variance	Coefficient of variation	Coefficiente di variazione	Coefficient of variation	Coefficiente di variazione	ok
+Variance	Average absolute deviation	Scarto medio assoluto	Average absolute deviation	Scarto medio assoluto	ok
+Variance	Intervals:	Intervalli:			ok
+Variance	Range	Campo di variazione	Range (statistics)	Campo di variazione	ok
+Variance	Interquartile range	Scarto interquartile	Interquartile range	Scarto interquartile	ok
+Variance	68-95-99.7 rule	Regola 68-95-99.7	68–95–99.7 rule	Regola 68-95-99,7	ok
+Variance	Calculation:	Calcolo:			ok
+Variance	Deviations from the mean	Scarti dalla media	Deviation (statistics)		ok
+Variance	Bessel's correction	Correzione di Bessel	Bessel's correction	Correzione di Bessel	ok
+Variance	Degrees of freedom	Gradi di libertà	Degrees of freedom (statistics)	Grado di libertà (statistica)	ok
+Variance	Z-score	Punteggio z	Standard score	Standardizzazione (statistica)	ok
+Variance	Pooled variance	Varianza aggregata	Pooled variance		ok
+Variance	Inequality:	Disuguaglianza:			ok
+Variance	Gini coefficient	Coefficiente di Gini	Gini coefficient	Coefficiente di Gini	ok
+Variance	Lorenz curve	Curva di Lorenz	Lorenz curve	Curva di Lorenz	ok
+Variance	Entropy index	Indice di entropia	Theil index		ok
+Variance	Theil index	Indice di Theil	Theil index		ok
+Variance	Atkinson index	Indice di Atkinson	Atkinson index	Indice Atkinson	ok
+Variance	Herfindahl index	Indice di Herfindahl	Herfindahl–Hirschman index	Indice di concentrazione	ok
+Correlation	Measures:	Misure:			ok
+Correlation	Pearson coefficient	Coefficiente di Pearson	Pearson correlation coefficient	Indice di correlazione di Pearson	ok
+Correlation	Spearman coefficient	Coefficiente di Spearman	Spearman's rank correlation coefficient	Coefficiente di correlazione per ranghi di Spearman	ok
+Correlation	Kendall's tau	Tau di Kendall	Kendall rank correlation coefficient		ok
+Correlation	Covariance	Covarianza	Covariance	Covarianza (probabilità)	ok
+Correlation	Distance correlation	Correlazione delle distanze	Distance correlation		ok
+Correlation	Cramér's V	V di Cramér	Cramér's V	V di Cramer	ok
+Correlation	Intraclass correlation	Correlazione intraclasse	Intraclass correlation		ok
+Correlation	Cohen's kappa	Kappa di Cohen	Cohen's kappa	Kappa di Cohen	ok
+Correlation	Forms:	Forme:			ok
+Correlation	Positive correlation	Correlazione positiva	Correlation	Correlazione (statistica)	ok
+Correlation	Negative correlation	Correlazione negativa	Negative relationship		ok
+Correlation	Zero correlation	Correlazione nulla	Uncorrelatedness		ok
+Correlation	Nonlinear relationships	Relazioni non lineari	Nonlinear regression	Regressione nonlineare	ok
+Correlation	Pitfalls:	Trappole:			ok
+Correlation	Correlation and causation	Correlazione e causalità	Correlation does not imply causation		ok
+Correlation	Confounding variable	Variabile confondente	Confounding	Confondente	ok
+Correlation	Spurious correlations	Correlazioni spurie	Spurious relationship	Correlazione spuria	ok
+Correlation	Anscombe's quartet	Quartetto di Anscombe	Anscombe's quartet	Quartetto di Anscombe	ok
+Correlation	Modifiable areal unit problem	Unità areale modificabile	Modifiable areal unit problem		ok
+Correlation	Modifiable temporal unit problem	Unità temporale modificabile	Modifiable temporal unit problem		ok
+Correlation	Simpson's paradox	Paradosso di Simpson	Simpson's paradox	Paradosso di Simpson	ok
+Correlation	Ecological fallacy	Fallacia ecologica	Ecological fallacy		ok
+Correlation	Tools:	Strumenti:			ok
+Correlation	Scatter plot	Diagramma di dispersione	Scatter plot	Grafico di dispersione	ok
+Correlation	Correlation matrix	Matrice di correlazione	Correlation	Correlazione (statistica)	ok
+Correlation	Partial correlation	Correlazione parziale	Partial correlation		ok
+Correlation	Autocorrelation	Autocorrelazione	Autocorrelation	Autocorrelazione	ok
+Correlation	Correlogram	Correlogramma	Correlogram	Correlogramma	ok
+Statistical charts	Compare:	Confrontare:			ok
+Statistical charts	Bar chart	Grafico a barre	Bar chart	Ortogramma	ok
+Statistical charts	Pie chart	Grafico a torta	Pie chart	Diagramma a torta	ok
+Statistical charts	Dot plot	Grafico a punti	Dot plot (statistics)		ok
+Statistical charts	Stacked bars	Barre in pila	Bar chart	Ortogramma	ok
+Statistical charts	Radar chart	Grafico radar	Radar chart	Diagramma di Kiviat	ok
+Statistical charts	Pictogram	Pittogramma	Pictogram		ok
+Statistical charts	Mosaic plot	Grafico a mosaico	Mosaic plot	Grafico a mosaico	ok
+Statistical charts	Population pyramid	Piramide delle età	Population pyramid	Piramide delle età	ok
+Statistical charts	Distributions:	Distribuzioni:			ok
+Statistical charts	Histogram	Istogramma	Histogram	Istogramma	ok
+Statistical charts	Box plot	Diagramma a scatola	Box plot	Diagramma a scatola e baffi	ok
+Statistical charts	Density curve	Curva di densità	Probability density function	Funzione di densità di probabilità	ok
+Statistical charts	Stem-and-leaf plot	Ramo-foglia	Stem-and-leaf display		ok
+Statistical charts	Violin plot	Grafico a violino	Violin plot	Diagramma a violino	ok
+Statistical charts	Relationships:	Relazioni:			ok
+Statistical charts	Scatter plot	Diagramma di dispersione	Scatter plot	Grafico di dispersione	ok
+Statistical charts	Heat map	Mappa di calore	Heat map	Mappa di calore	ok
+Statistical charts	Bubble chart	Grafico a bolle	Bubble chart	Diagramma a bolle	ok
+Statistical charts	Sankey diagram	Diagramma di Sankey	Sankey diagram	Diagramma di Sankey	ok
+Statistical charts	Parallel coordinates	Coordinate parallele	Parallel coordinates	Coordinate parallele	ok
+Statistical charts	Treemap	Treemap	Treemapping	Treemap	ok
+Statistical charts	Ternary plot	Diagramma ternario	Ternary plot	Diagramma ternario	ok
+Statistical charts	Time:	Tempo:			ok
+Statistical charts	Line chart	Grafico a linee	Line chart		ok
+Statistical charts	Area chart	Grafico ad area	Area chart	Areogramma	ok
+Statistical charts	Logarithmic scale	Scala logaritmica	Logarithmic scale	Scala logaritmica	ok
+Statistical charts	Candlestick chart	Grafico a candele	Candlestick chart	Candlestick	ok
+Statistical charts	Pitfalls:	Inganni:			ok
+Statistical charts	Truncated axis	Asse troncato	Misleading graph	Grafico fuorviante	ok
+Statistical charts	Dual axis	Doppio asse	Line chart		ok
+Statistical charts	Unscaled proportions	Scale non proporzionali	Misleading graph	Grafico fuorviante	ok
+Percentiles	Quantiles:	Quantili:			ok
+Percentiles	Quartiles	Quartili	Quartile	Quartile	ok
+Percentiles	Deciles	Decili	Decile		ok
+Percentiles	Percentiles	Percentili	Percentile	Centile	ok
+Percentiles	Median	Mediana	Median	Mediana (statistica)	ok
+Percentiles	Computation:	Calcolo:			ok
+Percentiles	Percentile rank	Rango percentile	Percentile rank		ok
+Percentiles	Cumulative distribution function	Funzione di ripartizione	Cumulative distribution function	Funzione di ripartizione	ok
+Percentiles	Interpolation	Interpolazione	Interpolation	Interpolazione (matematica)	ok
+Percentiles	Comparisons:	Confronti:			ok
+Percentiles	Interquartile range	Scarto interquartile	Interquartile range	Scarto interquartile	ok
+Percentiles	Q-Q plot	Diagramma quantile-quantile	Q–Q plot	Q-Q plot	ok
+Percentiles	Standard scores	Punteggi standard	Standard score	Standardizzazione (statistica)	ok
+Percentiles	Uses:	Usi:			ok
+Percentiles	Growth charts	Curve di crescita	Growth chart		ok
+Percentiles	Admission tests	Test d'ingresso	Standardized test	Test standardizzato	ok
+Percentiles	Income distribution	Distribuzione dei redditi	Income distribution	Distribuzione del reddito	ok
+Percentiles	Response times	Tempi di risposta	Response time (technology)		ok
+Frequency tables	Frequencies:	Frequenze:			ok
+Frequency tables	Absolute frequency	Frequenza assoluta	Frequency (statistics)	Frequenza (statistica)	ok
+Frequency tables	Relative frequency	Frequenza relativa	Frequency (statistics)	Frequenza (statistica)	ok
+Frequency tables	Percentage frequency	Frequenza percentuale	Percentage	Percentuale	ok
+Frequency tables	Cumulative frequency	Frequenza cumulata	Cumulative frequency analysis	Frequenza cumulata	ok
+Frequency tables	Organizing:	Organizzare:			ok
+Frequency tables	Class intervals	Classi di valori	Grouped data		ok
+Frequency tables	Class width	Ampiezza della classe	Histogram	Istogramma	ok
+Frequency tables	Mode	Modalità	Mode (statistics)	Moda (statistica)	ok
+Frequency tables	Grouped data	Dati raggruppati	Grouped data		ok
+Frequency tables	Two variables:	Due variabili:			ok
+Frequency tables	Contingency table	Tabella a doppia entrata	Contingency table	Tabella di contingenza	ok
+Frequency tables	Marginal distributions	Distribuzioni marginali	Marginal distribution	Distribuzione marginale	ok
+Frequency tables	Conditional distributions	Distribuzioni condizionate	Conditional probability distribution	Distribuzione condizionata	ok
+Frequency tables	Data types:	Tipi di dati:			ok
+Frequency tables	Qualitative data	Dati qualitativi	Qualitative property		ok
+Frequency tables	Quantitative data	Dati quantitativi	Quantitative research	Ricerca quantitativa	ok
+Frequency tables	Nominal scale	Scala nominale	Level of measurement		ok
+Frequency tables	Ordinal scale	Scala ordinale	Ordinal data		ok
+Frequency tables	Interval scale	Scala a intervalli	Level of measurement		ok
+Frequency tables	Panel data	Dati di panel	Panel data	Dati panel	ok
+Frequency tables	Compositional data	Dati composizionali	Compositional data	Dati composizionali	ok
+Sampling	Basics:	Basi:			ok
+Sampling	Statistical population	Popolazione statistica	Statistical population	Popolazione statistica	ok
+Sampling	Sample	Campione	Sample (statistics)	Campionamento statistico	ok
+Sampling	Statistical unit	Unità statistica	Statistical unit		ok
+Sampling	Parameter and statistic	Parametro e statistica	Statistical parameter		ok
+Sampling	Statistical inference	Inferenza statistica	Statistical inference	Inferenza statistica	ok
+Sampling	Random methods:	Metodi casuali:			ok
+Sampling	Simple random sampling	Campionamento casuale semplice	Simple random sample		ok
+Sampling	Stratified sampling	Campionamento stratificato	Stratified sampling	Campionamento stratificato	ok
+Sampling	Cluster sampling	Campionamento a grappoli	Cluster sampling	Campionamento a grappoli	ok
+Sampling	Systematic sampling	Campionamento sistematico	Systematic sampling	Campionamento sistematico	ok
+Sampling	Multistage sampling	Campionamento a più stadi	Multistage sampling	Campionamento multistadio	ok
+Sampling	Importance sampling	Campionamento per importanza	Importance sampling		ok
+Sampling	Reservoir sampling	Reservoir sampling	Reservoir sampling		ok
+Sampling	Mark and recapture	Marcatura e ricattura	Mark and recapture		ok
+Sampling	Non-random methods:	Metodi non casuali:			ok
+Sampling	Quota sampling	Campionamento per quote	Quota sampling	Campionamento per quote	ok
+Sampling	Convenience sampling	Campionamento di convenienza	Convenience sampling		ok
+Sampling	Snowball sampling	Campionamento a valanga	Snowball sampling		ok
+Sampling	Errors:	Errori:			ok
+Sampling	Sampling error	Errore di campionamento	Sampling error		ok
+Sampling	Selection bias	Bias di selezione	Selection bias	Effetto di selezione	ok
+Sampling	Survivorship bias	Bias di sopravvivenza	Survivorship bias	Survivorship bias	ok
+Sampling	Sample size	Numerosità del campione	Sample size determination	Piano di campionamento	ok
+Sampling	Response bias	Bias di risposta	Response bias		ok
+Sampling	Non-sampling error	Errore non campionario	Non-sampling error		ok
+Sampling	Self-selection bias	Bias di autoselezione	Self-selection bias		ok
+Sampling	Resampling:	Ricampionare:			ok
+Sampling	Bootstrap	Bootstrap	Bootstrapping (statistics)	Bootstrap (statistica)	ok
+Sampling	Jackknife	Jackknife	Jackknife resampling	Metodo jackknife	ok
+Sampling	Permutations	Permutazioni	Permutation test		ok
+Estimation	Estimators:	Stimatori:			ok
+Estimation	Point estimation	Stima puntuale	Point estimation	Stima puntuale	ok
+Estimation	Unbiased estimator	Stimatore corretto	Bias of an estimator		ok
+Estimation	Consistent estimator	Stimatore consistente	Consistent estimator	Consistenza (statistica)	ok
+Estimation	Efficient estimator	Stimatore efficiente	Efficiency (statistics)	Efficienza (statistica)	ok
+Estimation	Estimator	Stimatore	Estimator	Stimatore	ok
+Estimation	Methods:	Metodi:			ok
+Estimation	Maximum likelihood	Massima verosimiglianza	Maximum likelihood estimation	Metodo della massima verosimiglianza	ok
+Estimation	Method of moments	Metodo dei momenti	Method of moments (statistics)	Metodo dei momenti (statistica)	ok
+Estimation	Least squares	Minimi quadrati	Least squares	Metodo dei minimi quadrati	ok
+Estimation	Bayesian estimation	Stima bayesiana	Bayes estimator	Stimatore di Bayes	ok
+Estimation	Maximum a posteriori estimation	Massimo a posteriori	Maximum a posteriori estimation	Stima del massimo a posteriori	ok
+Estimation	Expectation–maximization algorithm	Algoritmo EM	Expectation–maximization algorithm	Algoritmo EM	ok
+Estimation	Theory:	Teoria:			ok
+Estimation	Fisher information	Informazione di Fisher	Fisher information	Informazione di Fisher	ok
+Estimation	Cramér-Rao bound	Limite di Cramér-Rao	Cramér–Rao bound	Disuguaglianza di Cramér-Rao	ok
+Estimation	Sufficient statistic	Statistica sufficiente	Sufficient statistic	Sufficienza (statistica)	ok
+Estimation	Frequentist inference	Inferenza frequentista	Frequentist inference	Statistica frequentista	ok
+Estimation	Mathematical statistics	Statistica matematica	Mathematical statistics		ok
+Estimation	Rao–Blackwell theorem	Teorema di Rao-Blackwell	Rao–Blackwell theorem	Teorema di Rao-Blackwell	ok
+Estimation	Complete statistic	Statistica completa	Completeness (statistics)	Completezza (statistica)	ok
+Estimation	Basu's theorem	Teorema di Basu	Basu's theorem		ok
+Estimation	Error:	Errore:			ok
+Estimation	Bias	Distorsione	Bias of an estimator		ok
+Estimation	Mean squared error	Errore quadratico medio	Mean squared error	Errore quadratico medio	ok
+Estimation	Standard error	Errore standard	Standard error	Errore standard	ok
+Estimation	Bias-variance tradeoff	Compromesso tra distorsione e varianza	Bias–variance tradeoff	Compromesso bias-varianza	ok
+Hypothesis testing	Structure:	Struttura:			ok
+Hypothesis testing	Null hypothesis	Ipotesi nulla	Null hypothesis	Ipotesi nulla	ok
+Hypothesis testing	Alternative hypothesis	Ipotesi alternativa	Alternative hypothesis		ok
+Hypothesis testing	Significance level	Livello di significatività	Significance level	Livello di significatività	ok
+Hypothesis testing	P-value	Valore p	P-value	Valore p	ok
+Hypothesis testing	Critical region	Regione critica	Statistical hypothesis test	Test di verifica d'ipotesi	ok
+Hypothesis testing	Errors:	Errori:			ok
+Hypothesis testing	Type I error	Errore del primo tipo	Type I and type II errors		ok
+Hypothesis testing	Type II error	Errore del secondo tipo	Type I and type II errors		ok
+Hypothesis testing	Statistical power	Potenza statistica	Power (statistics)		ok
+Hypothesis testing	Type III error	Errore del terzo tipo	Type III error		ok
+Hypothesis testing	Family-wise error rate	Errore per famiglia di test	Family-wise error rate		ok
+Hypothesis testing	Tests:	Test:			ok
+Hypothesis testing	Student's t-test	Test t	Student's t-test	Test t	ok
+Hypothesis testing	Chi-squared test	Test chi quadrato	Chi-squared test	Test chi quadrato	ok
+Hypothesis testing	F-test	Test F	F-test	Test F	ok
+Hypothesis testing	Z-test	Test z	Z-test	Test Z	ok
+Hypothesis testing	Mann-Whitney test	Test di Mann-Whitney	Mann–Whitney U test	Test di Wilcoxon-Mann-Whitney	ok
+Hypothesis testing	Kolmogorov–Smirnov test	Test di Kolmogorov-Smirnov	Kolmogorov–Smirnov test	Test di Kolmogorov-Smirnov	ok
+Hypothesis testing	Welch's t-test	Test di Welch	Welch's t-test		ok
+Hypothesis testing	Binomial test	Test binomiale	Binomial test	Test binomiale	ok
+Hypothesis testing	Abuses:	Abusi:			ok
+Hypothesis testing	P-hacking	P-hacking	Data dredging		ok
+Hypothesis testing	Multiple comparisons	Confronti multipli	Multiple comparisons problem		ok
+Hypothesis testing	Significance and relevance	Significatività e rilevanza	Effect size	Dimensione dell'effetto	ok
+Hypothesis testing	Replication crisis	Crisi della replicazione	Replication crisis	Crisi della replicazione	ok
+Hypothesis testing	False discovery rate	Tasso di false scoperte	False discovery rate		ok
+Hypothesis testing	Publication bias	Bias di pubblicazione	Publication bias	Bias di pubblicazione	ok
+Confidence intervals	Basics:	Basi:			ok
+Confidence intervals	Confidence level	Livello di confidenza	Confidence interval	Intervallo di confidenza	ok
+Confidence intervals	Margin of error	Margine di errore	Margin of error		ok
+Confidence intervals	Interval bounds	Estremi dell'intervallo	Confidence interval	Intervallo di confidenza	ok
+Confidence intervals	Critical value	Valore critico	Critical value (statistics)		ok
+Confidence intervals	Target:	Per cosa:			ok
+Confidence intervals	Interval for the mean	Intervallo per la media	Confidence interval	Intervallo di confidenza	ok
+Confidence intervals	Interval for a proportion	Intervallo per una proporzione	Binomial proportion confidence interval		ok
+Confidence intervals	Interval for a difference	Intervallo per una differenza	Student's t-test	Test t	ok
+Confidence intervals	Wilson interval	Intervallo di Wilson	Binomial proportion confidence interval		ok
+Confidence intervals	Confidence bands	Bande di confidenza	Confidence and prediction bands		ok
+Confidence intervals	Width:	Ampiezza:			ok
+Confidence intervals	Sample size	Numerosità del campione	Sample size determination	Piano di campionamento	ok
+Confidence intervals	Standard error	Errore standard	Standard error	Errore standard	ok
+Confidence intervals	Variability	Variabilità	Statistical dispersion	Variabilità	ok
+Confidence intervals	Alternatives:	Alternative:			ok
+Confidence intervals	Credible intervals	Intervalli di credibilità	Credible interval	Intervallo di credibilità	ok
+Confidence intervals	Prediction intervals	Intervalli di previsione	Prediction interval	Intervallo di previsione	ok
+Confidence intervals	Bootstrap intervals	Intervalli bootstrap	Bootstrapping (statistics)	Bootstrap (statistica)	ok
+Confidence intervals	Tolerance intervals	Intervalli di tolleranza	Tolerance interval		ok
+Confidence intervals	Fiducial inference	Inferenza fiduciale	Fiducial inference		ok
+Confidence intervals	Confidence region	Regione di confidenza	Confidence region		ok
+Bayesian statistics	Basics:	Basi:			ok
+Bayesian statistics	Prior distribution	Distribuzione a priori	Prior probability	Distribuzione di probabilità a priori	ok
+Bayesian statistics	Posterior distribution	Distribuzione a posteriori	Posterior probability	Probabilità a posteriori	ok
+Bayesian statistics	Likelihood	Verosimiglianza	Likelihood function	Funzione di verosimiglianza	ok
+Bayesian statistics	Bayesian updating	Aggiornamento	Bayesian inference	Inferenza bayesiana	ok
+Bayesian statistics	Choosing priors:	Scelta dell'a priori:			ok
+Bayesian statistics	Conjugate priors	A priori coniugate	Conjugate prior	Distribuzione a priori coniugata	ok
+Bayesian statistics	Uninformative priors	A priori non informative	Prior probability	Distribuzione di probabilità a priori	ok
+Bayesian statistics	Subjective priors	A priori soggettive	Bayesian probability	Probabilità bayesiana	ok
+Bayesian statistics	Jeffreys prior	A priori di Jeffreys	Jeffreys prior		ok
+Bayesian statistics	Expert elicitation	Elicitazione degli esperti	Expert elicitation		ok
+Bayesian statistics	Computation:	Calcolo:			ok
+Bayesian statistics	Markov chain Monte Carlo	Catene di Markov Monte Carlo	Markov chain Monte Carlo	Catena di Markov Monte Carlo	ok
+Bayesian statistics	Gibbs sampling	Campionamento di Gibbs	Gibbs sampling	Campionamento di Gibbs	ok
+Bayesian statistics	Metropolis–Hastings algorithm	Algoritmo di Metropolis-Hastings	Metropolis–Hastings algorithm	Algoritmo di Metropolis-Hastings	ok
+Bayesian statistics	Variational inference	Inferenza variazionale	Variational Bayesian methods	Inferenza bayesiana variazionale	ok
+Bayesian statistics	Hamiltonian Monte Carlo	Monte Carlo hamiltoniano	Hamiltonian Monte Carlo	Monte Carlo hamiltoniano	ok
+Bayesian statistics	Approximate Bayesian computation	Calcolo bayesiano approssimato	Approximate Bayesian computation		ok
+Bayesian statistics	Laplace's approximation	Approssimazione di Laplace	Laplace's approximation		ok
+Bayesian statistics	Stan	Stan	Stan (software)		ok
+Bayesian statistics	Models:	Modelli:			ok
+Bayesian statistics	Hierarchical models	Modelli gerarchici	Bayesian hierarchical modeling		ok
+Bayesian statistics	Bayesian networks	Reti bayesiane	Bayesian network	Rete bayesiana	ok
+Bayesian statistics	Bayes factor	Fattore di Bayes	Bayes factor	Fattore di Bayes	ok
+Bayesian statistics	Bayesian nonparametrics	Bayes non parametrico	Nonparametric statistics	Statistica non parametrica	ok
+Bayesian statistics	Posterior predictive distribution	Distribuzione predittiva a posteriori	Posterior predictive distribution		ok
+Linear regression	Basics:	Basi:			ok
+Linear regression	Dependent variable	Variabile dipendente	Dependent and independent variables	Variabili dipendenti e indipendenti	ok
+Linear regression	Independent variable	Variabile indipendente	Dependent and independent variables	Variabili dipendenti e indipendenti	ok
+Linear regression	Regression line	Retta di regressione	Simple linear regression		ok
+Linear regression	Intercept	Intercetta	Y-intercept	Intercetta	ok
+Linear regression	Slope	Pendenza	Slope	Coefficiente angolare	ok
+Linear regression	Dummy variables	Variabili fittizie	Dummy variable (statistics)	Variabile di comodo	ok
+Linear regression	Standardized coefficients	Coefficienti standardizzati	Standardized coefficient		ok
+Linear regression	Estimation:	Stima:			ok
+Linear regression	Least squares	Minimi quadrati	Least squares	Metodo dei minimi quadrati	ok
+Linear regression	Residuals	Residui	Errors and residuals		ok
+Linear regression	Coefficient of determination	Coefficiente di determinazione	Coefficient of determination	Coefficiente di determinazione	ok
+Linear regression	Gauss–Markov theorem	Teorema di Gauss-Markov	Gauss–Markov theorem	Teorema di Gauss-Markov	ok
+Linear regression	Non-linear least squares	Minimi quadrati non lineari	Non-linear least squares		ok
+Linear regression	Extensions:	Estensioni:			ok
+Linear regression	Multiple regression	Regressione multipla	Multiple regression	Regressione multipla	ok
+Linear regression	Polynomial regression	Regressione polinomiale	Polynomial regression		ok
+Linear regression	Logistic regression	Regressione logistica	Logistic regression	Modello logit	ok
+Linear regression	Generalized linear models	Modelli lineari generalizzati	Generalized linear model	Modello lineare generalizzato	ok
+Linear regression	Kriging	Kriging	Kriging	Kriging	ok
+Linear regression	Issues:	Problemi:			ok
+Linear regression	Multicollinearity	Multicollinearità	Multicollinearity		ok
+Linear regression	Heteroscedasticity	Eteroschedasticità	Homoscedasticity and heteroscedasticity	Eteroschedasticità	ok
+Linear regression	Influential points	Valori influenti	Influential observation		ok
+Linear regression	Endogeneity	Endogeneità	Endogeneity (econometrics)		ok
+Linear regression	Omitted variables	Variabili omesse	Omitted-variable bias		ok
+Linear regression	Errors-in-variables	Errori nelle variabili	Errors-in-variables model		ok
+Linear regression	Regularization:	Regolarizzare:			ok
+Linear regression	Ridge regression	Regressione ridge	Ridge regression		ok
+Linear regression	Lasso	Lasso	Lasso (statistics)	LASSO	ok
+Linear regression	Variable selection	Selezione delle variabili	Feature selection	Selezione delle caratteristiche	ok
+Linear regression	Elastic net	Elastic net	Elastic net regularization		ok
+Linear regression	Stepwise regression	Regressione a passi	Stepwise regression		ok
+Linear regression	Bayesian linear regression	Regressione bayesiana	Bayesian linear regression		ok
+Time series	Components:	Componenti:			ok
+Time series	Trend	Tendenza	Linear trend estimation		ok
+Time series	Seasonality	Stagionalità	Seasonality		ok
+Time series	Cycle	Ciclo	Business cycle	Ciclo economico	ok
+Time series	White noise	Rumore bianco	White noise	Rumore bianco	ok
+Time series	Properties:	Proprietà:			ok
+Time series	Stationarity	Stazionarietà	Stationary process	Processo stazionario	ok
+Time series	Autocorrelation	Autocorrelazione	Autocorrelation	Autocorrelazione	ok
+Time series	Unit root	Radice unitaria	Unit root		ok
+Time series	Cointegration	Cointegrazione	Cointegration		ok
+Time series	Long memory	Memoria lunga	Long-range dependence		ok
+Time series	Hurst exponent	Esponente di Hurst	Hurst exponent		ok
+Time series	Dickey–Fuller test	Test di Dickey-Fuller	Dickey–Fuller test	Test di Dickey-Fuller	ok
+Time series	Models:	Modelli:			ok
+Time series	Autoregressive models	Modelli autoregressivi	Autoregressive model	Modello autoregressivo	ok
+Time series	Moving-average models	Modelli a media mobile	Moving-average model	Modello a media mobile	ok
+Time series	ARIMA	ARIMA	Autoregressive integrated moving average	Modello autoregressivo integrato a media mobile	ok
+Time series	GARCH	GARCH	Autoregressive conditional heteroskedasticity	Modello autoregressivo a eteroschedasticità condizionata	ok
+Time series	VAR models	Modelli VAR	Vector autoregression	Modello autoregressivo vettoriale	ok
+Time series	Forecasting:	Previsione:			ok
+Time series	Exponential smoothing	Lisciamento esponenziale	Exponential smoothing		ok
+Time series	Moving average	Media mobile	Moving average	Media mobile	ok
+Time series	Forecast error	Errore di previsione	Forecast error		ok
+Time series	Random walk	Passeggiata casuale	Random walk	Passeggiata aleatoria	ok
+Time series	Frequencies:	Frequenze:			ok
+Time series	Spectral analysis	Analisi spettrale	Spectral density estimation		ok
+Time series	Periodogram	Periodogramma	Periodogram		ok
+Time series	Spectral density	Densità spettrale	Spectral density	Spettro di potenza	ok
+Time series	Wavelets	Ondine	Wavelet	Wavelet	ok
+Multivariate analysis	Reducing:	Ridurre:			ok
+Multivariate analysis	Principal component analysis	Analisi delle componenti principali	Principal component analysis	Analisi delle componenti principali	ok
+Multivariate analysis	Factor analysis	Analisi fattoriale	Factor analysis	Analisi fattoriale	ok
+Multivariate analysis	Multidimensional scaling	Scaling multidimensionale	Multidimensional scaling	Scaling multidimensionale	ok
+Multivariate analysis	Correspondence analysis	Analisi delle corrispondenze	Correspondence analysis	Analisi delle corrispondenze	ok
+Multivariate analysis	t-SNE	t-SNE	T-distributed stochastic neighbor embedding	T-distributed stochastic neighbor embedding	ok
+Multivariate analysis	Biplot	Biplot	Biplot		ok
+Multivariate analysis	Grouping:	Raggruppare:			ok
+Multivariate analysis	Cluster analysis	Analisi dei gruppi	Cluster analysis	Clustering	ok
+Multivariate analysis	Hierarchical clustering	Raggruppamento gerarchico	Hierarchical clustering	Clustering gerarchico	ok
+Multivariate analysis	K-means clustering	K-means	K-means clustering	K-means	ok
+Multivariate analysis	DBSCAN	DBSCAN	DBSCAN	DBSCAN	ok
+Multivariate analysis	Dendrogram	Dendrogramma	Dendrogram	Dendrogramma	ok
+Multivariate analysis	Silhouette coefficient	Coefficiente di silhouette	Silhouette (clustering)		ok
+Multivariate analysis	Separating:	Separare:			ok
+Multivariate analysis	Discriminant function analysis	Analisi discriminante	Discriminant function analysis	Analisi discriminante	ok
+Multivariate analysis	Mahalanobis distance	Distanza di Mahalanobis	Mahalanobis distance	Distanza di Mahalanobis	ok
+Multivariate analysis	Logistic regression	Regressione logistica	Logistic regression	Modello logit	ok
+Multivariate analysis	Basics:	Basi:			ok
+Multivariate analysis	Multivariate normal distribution	Distribuzione normale multivariata	Multivariate normal distribution	Distribuzione normale multivariata	ok
+Multivariate analysis	Covariance matrix	Matrice di covarianza	Covariance matrix	Matrice delle covarianze	ok
+Multivariate analysis	Canonical correlation	Correlazione canonica	Canonical correlation	Analisi della correlazione canonica	ok
+Multivariate analysis	Sample mean and covariance	Media e covarianza campionarie	Sample mean and covariance		ok
+Multivariate analysis	Tests:	Test:			ok
+Multivariate analysis	Hotelling's T-squared	T quadrato di Hotelling	Hotelling's T-squared distribution	Distribuzione T-quadrato di Hotelling	ok
+Multivariate analysis	MANOVA	MANOVA	Multivariate analysis of variance		ok
+Multivariate analysis	Wilks' lambda	Lambda di Wilks	Wilks's lambda distribution	Distribuzione Lambda di Wilks	ok
+Analysis of variance	Basics:	Basi:			ok
+Analysis of variance	Between-group variance	Varianza tra i gruppi	Analysis of variance	Analisi della varianza	ok
+Analysis of variance	Within-group variance	Varianza entro i gruppi	Analysis of variance	Analisi della varianza	ok
+Analysis of variance	F statistic	Statistica F	F-test	Test F	ok
+Analysis of variance	Variance decomposition	Scomposizione della varianza	Partition of sums of squares	Scomposizione della devianza	ok
+Analysis of variance	Designs:	Disegni:			ok
+Analysis of variance	One factor	Un fattore	One-way analysis of variance		ok
+Analysis of variance	Two factors	Due fattori	Two-way analysis of variance		ok
+Analysis of variance	Repeated measures	Misure ripetute	Repeated measures design		ok
+Analysis of variance	Randomized blocks	Blocchi casualizzati	Randomized block design		ok
+Analysis of variance	Nested design	Disegno annidato	Restricted randomization		ok
+Analysis of variance	ANCOVA	ANCOVA	Analysis of covariance		ok
+Analysis of variance	Effects:	Effetti:			ok
+Analysis of variance	Main effect	Effetto principale	Main effect		ok
+Analysis of variance	Interaction	Interazione	Interaction (statistics)	Interazione	ok
+Analysis of variance	Fixed effects	Effetti fissi	Fixed effects model		ok
+Analysis of variance	Random effects	Effetti casuali	Random effects model		ok
+Analysis of variance	Comparisons:	Confronti:			ok
+Analysis of variance	Tukey's test	Test di Tukey	Tukey's range test		ok
+Analysis of variance	Bonferroni correction	Correzione di Bonferroni	Bonferroni correction	Correzione di Bonferroni	ok
+Analysis of variance	Contrasts	Contrasti	Contrast (statistics)		ok
+Analysis of variance	Dunnett's test	Test di Dunnett	Dunnett's test		ok
+Analysis of variance	Scheffé's test	Test di Scheffé	Scheffé's method		ok
+Analysis of variance	Assumptions:	Condizioni:			ok
+Analysis of variance	Homoscedasticity	Omoschedasticità	Homoscedasticity and heteroscedasticity	Eteroschedasticità	ok
+Analysis of variance	Normality of residuals	Normalità dei residui	Normality test		ok
+Analysis of variance	Kruskal–Wallis test	Test di Kruskal-Wallis	Kruskal–Wallis test	Test di Kruskal-Wallis	ok
+Analysis of variance	Levene's test	Test di Levene	Levene's test		ok
+Analysis of variance	Bartlett's test	Test di Bartlett	Bartlett's test		ok
+Analysis of variance	Sphericity	Sfericità	Mauchly's sphericity test		ok
+Causal inference	Ideas:	Idee:			ok
+Causal inference	Causal effect	Effetto causale	Causality	Causa (filosofia)	ok
+Causal inference	Counterfactuals	Controfattuali	Counterfactual conditional		ok
+Causal inference	Potential outcomes	Esiti potenziali	Rubin causal model		ok
+Causal inference	Confounding	Confondimento	Confounding	Confondente	ok
+Causal inference	Average treatment effect	Effetto medio del trattamento	Average treatment effect		ok
+Causal inference	Graphs:	Grafi:			ok
+Causal inference	Causal graphs	Grafi causali	Causal graph		ok
+Causal inference	Backdoor criterion	Criterio della porta sul retro	Confounding	Confondente	ok
+Causal inference	Mediators	Mediatori	Mediation (statistics)	Mediazione (statistica)	ok
+Causal inference	Colliders	Variabili collisori	Collider (statistics)	Collider (statistica)	ok
+Causal inference	D-separation	D-separazione	Bayesian network	Rete bayesiana	ok
+Causal inference	Methods:	Metodi:			ok
+Causal inference	Randomized controlled trial	Studio controllato randomizzato	Randomized controlled trial	Studio controllato randomizzato	ok
+Causal inference	Instrumental variables	Variabili strumentali	Instrumental variables	Variabili strumentali	ok
+Causal inference	Difference in differences	Differenza nelle differenze	Difference in differences		ok
+Causal inference	Regression discontinuity	Regressione discontinua	Regression discontinuity design	Disegni con regressione discontinua	ok
+Causal inference	Propensity score	Punteggio di propensione	Propensity score matching		ok
+Causal inference	Synthetic control	Controllo sintetico	Synthetic control method		ok
+Causal inference	Mendelian randomization	Randomizzazione mendeliana	Mendelian randomization	Randomizzazione mendeliana	ok
+Causal inference	Matching	Matching	Matching (statistics)		ok
+Causal inference	Evidence:	Prove:			ok
+Causal inference	Natural experiments	Esperimenti naturali	Natural experiment	Esperimento naturale	ok
+Causal inference	Bradford Hill criteria	Criteri di Bradford Hill	Bradford Hill criteria		ok
+Causal inference	Granger causality	Causalità di Granger	Granger causality	Causalità di Granger	ok
+Causal inference	Meta-analysis	Meta-analisi	Meta-analysis	Meta-analisi	ok
+Markov chains	Basics:	Basi:			ok
+Markov chains	States	Stati	State space (computer science)	Spazio di stato	ok
+Markov chains	Transition probability	Probabilità di transizione	Markov chain	Processo markoviano	ok
+Markov chains	Transition matrix	Matrice di transizione	Stochastic matrix	Matrice stocastica	ok
+Markov chains	Memorylessness	Assenza di memoria	Memorylessness	Mancanza di memoria	ok
+Markov chains	Behavior:	Comportamento:			ok
+Markov chains	Stationary distribution	Distribuzione stazionaria	Markov chain	Processo markoviano	ok
+Markov chains	Irreducibility	Irriducibilità	Markov chain	Processo markoviano	ok
+Markov chains	Periodicity	Periodicità	Markov chain	Processo markoviano	ok
+Markov chains	Absorbing states	Stati assorbenti	Absorbing Markov chain		ok
+Markov chains	Ergodicity	Ergodicità	Ergodicity	Ergodicità	ok
+Markov chains	Detailed balance	Bilancio dettagliato	Detailed balance		ok
+Markov chains	Mixing time	Tempo di mescolamento	Markov chain mixing time		ok
+Markov chains	Perron–Frobenius theorem	Teorema di Perron-Frobenius	Perron–Frobenius theorem	Teorema di Perron-Frobenius	ok
+Markov chains	Variants:	Varianti:			ok
+Markov chains	Continuous time	Tempo continuo	Continuous-time Markov chain		ok
+Markov chains	Hidden Markov models	Modelli di Markov nascosti	Hidden Markov model	Modello di Markov nascosto	ok
+Markov chains	Markov decision processes	Processi decisionali di Markov	Markov decision process	Processo decisionale di Markov	ok
+Markov chains	Markov random fields	Campi di Markov	Markov random field	Campo casuale di Markov	ok
+Markov chains	Uses:	Usi:			ok
+Markov chains	PageRank	PageRank	PageRank	PageRank	ok
+Markov chains	Text generation	Generazione di testo	Natural language generation		ok
+Markov chains	Population genetics	Genetica delle popolazioni	Population genetics	Genetica delle popolazioni	ok
+Markov chains	Markov chain Monte Carlo	Catene di Markov Monte Carlo	Markov chain Monte Carlo	Catena di Markov Monte Carlo	ok
+Brownian motion	Phenomenon:	Fenomeno:			ok
+Brownian motion	Suspended particles	Particelle in sospensione	Suspension (chemistry)	Sospensione (chimica)	ok
+Brownian motion	Molecular collisions	Urti molecolari	Kinetic theory of gases	Teoria cinetica dei gas	ok
+Brownian motion	Diffusion	Diffusione	Diffusion	Diffusione di materia	ok
+Brownian motion	Mathematics:	Matematica:			ok
+Brownian motion	Wiener process	Processo di Wiener	Wiener process	Processo di Wiener	ok
+Brownian motion	Random walk	Passeggiata aleatoria	Random walk	Passeggiata aleatoria	ok
+Brownian motion	Non-differentiable paths	Traiettorie non derivabili	Wiener process	Processo di Wiener	ok
+Brownian motion	Self-similarity	Autosimilarità	Self-similarity	Auto similarità	ok
+Brownian motion	Stochastic calculus:	Calcolo stocastico:			ok
+Brownian motion	Itō integral	Integrale di Itō	Itô calculus		ok
+Brownian motion	Itô's lemma	Lemma di Itō	Itô's lemma	Lemma di Itō	ok
+Brownian motion	Stochastic differential equations	Equazioni differenziali stocastiche	Stochastic differential equation	Equazione differenziale stocastica	ok
+Brownian motion	Langevin equation	Equazione di Langevin	Langevin equation	Equazione di Langevin	ok
+Brownian motion	Uses:	Usi:			ok
+Brownian motion	Black-Scholes model	Modello di Black-Scholes	Black–Scholes model	Modello di Black-Scholes-Merton	ok
+Brownian motion	Stock prices	Prezzi delle azioni	Share price		ok
+Brownian motion	Avogadro constant	Costante di Avogadro	Avogadro constant	Costante di Avogadro	ok
+Queueing theory	Elements:	Elementi:			ok
+Queueing theory	Arrivals	Arrivi	Queueing theory	Teoria delle code	ok
+Queueing theory	Service	Servizio	Queueing theory	Teoria delle code	ok
+Queueing theory	Number of servers	Numero di sportelli	Queueing theory	Teoria delle code	ok
+Queueing theory	Capacity	Capacità	Queueing theory	Teoria delle code	ok
+Queueing theory	Queue discipline	Disciplina della coda	Scheduling (computing)		ok
+Queueing theory	Models:	Modelli:			ok
+Queueing theory	Poisson process	Processo di Poisson	Poisson point process	Processo di Poisson	ok
+Queueing theory	M/M/1 queue	Coda M/M/1	M/M/1 queue	Coda M/M/1	ok
+Queueing theory	M/M/c queue	Coda M/M/c	M/M/c queue	Coda M/M/c	ok
+Queueing theory	Kendall's notation	Notazione di Kendall	Kendall's notation		ok
+Queueing theory	M/G/1 queue	Coda M/G/1	M/G/1 queue		ok
+Queueing theory	Jackson networks	Reti di Jackson	Jackson network		ok
+Queueing theory	G/G/1 queue	Coda G/G/1	G/G/1 queue		ok
+Queueing theory	Measures:	Misure:			ok
+Queueing theory	Little's law	Legge di Little	Little's law	Legge di Little	ok
+Queueing theory	Waiting time	Tempo di attesa	Queueing theory	Teoria delle code	ok
+Queueing theory	Utilization	Tasso di utilizzo	Queueing theory	Teoria delle code	ok
+Queueing theory	Queue length	Lunghezza della coda	Queueing theory	Teoria delle code	ok
+Queueing theory	Erlang formula	Formula di Erlang	Erlang (unit)	Erlang (unità di misura)	ok
+Queueing theory	Pollaczek–Khinchine formula	Formula di Pollaczek-Khinchine	Pollaczek–Khinchine formula		ok
+Queueing theory	Kingman's formula	Formula di Kingman	Kingman's formula		ok
+Queueing theory	Uses:	Usi:			ok
+Queueing theory	Telephone exchanges	Centralini telefonici	Telephone exchange	Centrale telefonica	ok
+Queueing theory	Road traffic	Traffico stradale	Traffic flow		ok
+Queueing theory	Emergency department	Pronto soccorso	Emergency department	Pronto soccorso	ok
+Queueing theory	Server	Server	Server (computing)	Server	ok
+Monte Carlo method	Basics:	Basi:			ok
+Monte Carlo method	Random numbers	Numeri casuali	Random number generation	Generatore di numeri casuali	ok
+Monte Carlo method	Pseudorandom numbers	Numeri pseudocasuali	Pseudorandom number generator		ok
+Monte Carlo method	Seed	Seme	Random seed		ok
+Monte Carlo method	Replication	Ripetizione	Replication (statistics)	Replicazione (statistica)	ok
+Monte Carlo method	Techniques:	Tecniche:			ok
+Monte Carlo method	Monte Carlo integration	Integrazione Monte Carlo	Monte Carlo integration		ok
+Monte Carlo method	Importance sampling	Campionamento per importanza	Importance sampling		ok
+Monte Carlo method	Variance reduction	Riduzione della varianza	Variance reduction		ok
+Monte Carlo method	Rejection sampling	Accettazione e rifiuto	Rejection sampling	Rejection sampling	ok
+Monte Carlo method	Quasi-Monte Carlo	Quasi-Monte Carlo	Quasi-Monte Carlo method		ok
+Monte Carlo method	Inverse transform sampling	Metodo dell'inversione	Inverse transform sampling	Metodo dell'inversione	ok
+Monte Carlo method	Box–Muller transform	Trasformazione di Box-Muller	Box–Muller transform	Trasformazione di Box-Muller	ok
+Monte Carlo method	Particle filter	Filtro particellare	Particle filter		ok
+Monte Carlo method	Chains:	Catene:			ok
+Monte Carlo method	Metropolis–Hastings algorithm	Algoritmo di Metropolis-Hastings	Metropolis–Hastings algorithm	Algoritmo di Metropolis-Hastings	ok
+Monte Carlo method	Gibbs sampling	Campionamento di Gibbs	Gibbs sampling	Campionamento di Gibbs	ok
+Monte Carlo method	Simulated annealing	Ricottura simulata	Simulated annealing	Ricottura simulata	ok
+Monte Carlo method	Examples:	Esempi:			ok
+Monte Carlo method	Buffon's needle	Ago di Buffon	Buffon's needle problem	Ago di Buffon	ok
+Monte Carlo method	Estimating pi	Stima di pi greco	Monte Carlo method	Metodo Monte Carlo	ok
+Monte Carlo method	Neutron diffusion	Diffusione dei neutroni	Neutron transport		ok
+Monte Carlo method	Risk assessment	Valutazione del rischio	Risk assessment	Valutazione del rischio	ok
+Monte Carlo method	Generators:	Generatori:			ok
+Monte Carlo method	Mersenne Twister	Mersenne Twister	Mersenne Twister	Mersenne Twister	ok
+Monte Carlo method	Linear congruential generator	Generatore lineare congruenziale	Linear congruential generator	Generatore lineare congruenziale	ok
+Monte Carlo method	Hardware generator	Generatore hardware	Hardware random number generator	Generatore hardware di numeri casuali	ok
+Monte Carlo method	Random number tables	Tavole di numeri casuali	Random number table		ok
+Design of experiments	Principles:	Principi:			ok
+Design of experiments	Randomization	Randomizzazione	Randomization	Aleatorizzazione	ok
+Design of experiments	Replication	Replicazione	Replication (statistics)	Replicazione (statistica)	ok
+Design of experiments	Control	Controllo	Scientific control		ok
+Design of experiments	Blocking	Blocchi	Blocking (statistics)	Blocchi	ok
+Design of experiments	Comparisons:	Confronti:			ok
+Design of experiments	Control group	Gruppo di controllo	Treatment and control groups		ok
+Design of experiments	Placebo	Placebo	Placebo	Placebo	ok
+Design of experiments	Double blind	Doppio cieco	Blinded experiment	Esperimento in cieco	ok
+Design of experiments	A/B testing	Test A/B	A/B testing	Test A/B	ok
+Design of experiments	Designs:	Disegni:			ok
+Design of experiments	Factorial design	Disegno fattoriale	Factorial experiment		ok
+Design of experiments	Latin square	Quadrato latino	Latin square	Quadrato latino	ok
+Design of experiments	Crossover design	Disegno incrociato	Crossover study		ok
+Design of experiments	Response surface	Superficie di risposta	Response surface methodology		ok
+Design of experiments	Incomplete block design	Disegno a blocchi incompleti	Block design	Disegno a blocchi	ok
+Design of experiments	Optimal design	Disegno ottimale	Optimal experimental design		ok
+Design of experiments	Taguchi methods	Metodi Taguchi	Taguchi methods		ok
+Design of experiments	Latin hypercube	Ipercubo latino	Latin hypercube sampling		ok
+Design of experiments	Planning:	Pianificare:			ok
+Design of experiments	Sample size	Numerosità del campione	Sample size determination	Piano di campionamento	ok
+Design of experiments	Statistical power	Potenza statistica	Power (statistics)		ok
+Design of experiments	Preregistration	Preregistrazione	Preregistration (science)		ok
+Surveys	Questions:	Domande:			ok
+Surveys	Open-ended questions	Domande aperte	Open-ended question		ok
+Surveys	Closed-ended questions	Domande chiuse	Closed-ended question		ok
+Surveys	Likert scale	Scala Likert	Likert scale	Scala Likert	ok
+Surveys	Question order	Ordine delle domande	Question order bias		ok
+Surveys	Collection:	Raccolta:			ok
+Surveys	Face-to-face interview	Intervista faccia a faccia	Research interview		ok
+Surveys	Telephone interview	Intervista telefonica	Telephone interview		ok
+Surveys	Online questionnaire	Questionario online	Computer-assisted web interviewing	Software per sondaggi online	ok
+Surveys	Panel	Panel	Panel data	Dati panel	ok
+Surveys	Census	Censimento	Census	Censimento	ok
+Surveys	CATI	CATI	Computer-assisted telephone interviewing	CATI	ok
+Surveys	Randomized response	Risposta randomizzata	Randomized response		ok
+Surveys	Errors:	Errori:			ok
+Surveys	Margin of error	Margine di errore	Margin of error		ok
+Surveys	Nonresponse	Mancate risposte	Participation bias		ok
+Surveys	Social desirability bias	Desiderabilità sociale	Social-desirability bias	Desiderabilità sociale	ok
+Surveys	Leading questions	Domande tendenziose	Leading question		ok
+Surveys	Uses:	Usi:			ok
+Surveys	Election polls	Sondaggi elettorali	Opinion poll	Sondaggio d'opinione	ok
+Surveys	Exit poll	Exit poll	Exit poll	Exit poll	ok
+Surveys	Market research	Ricerche di mercato	Market research		ok
+Surveys	Customer satisfaction	Soddisfazione dei clienti	Customer satisfaction	Soddisfazione del cliente	ok
+Surveys	Correcting:	Correggere:			ok
+Surveys	Weighting	Ponderazione	Sampling (statistics)	Campionamento casuale	ok
+Surveys	Quota sampling	Campionamento per quote	Quota sampling	Campionamento per quote	ok
+Surveys	Post-stratification	Post-stratificazione	Stratified sampling	Campionamento stratificato	ok
+Data cleaning	Problems:	Problemi:			ok
+Data cleaning	Missing data	Dati mancanti	Missing data	Problema dei dati mancanti	ok
+Data cleaning	Duplicates	Duplicati	Data deduplication		ok
+Data cleaning	Outliers	Valori anomali	Outlier	Outlier	ok
+Data cleaning	Typos	Errori di battitura	Typographical error	Refuso	ok
+Data cleaning	Remedies:	Rimedi:			ok
+Data cleaning	Imputation	Imputazione	Imputation (statistics)		ok
+Data cleaning	Normalization	Normalizzazione	Normalization (statistics)	Normalizzazione (statistica)	ok
+Data cleaning	Deduplication	Deduplicazione	Data deduplication		ok
+Data cleaning	Format conversion	Conversione di formato	Data conversion	Transcodifica	ok
+Data cleaning	Multiple imputation	Imputazione multipla	Imputation (statistics)		ok
+Data cleaning	Record linkage	Collegamento di record	Record linkage		ok
+Data cleaning	Checks:	Controlli:			ok
+Data cleaning	Validation	Validazione	Data validation		ok
+Data cleaning	Consistency	Coerenza	Data consistency		ok
+Data cleaning	Completeness	Completezza	Data quality	Qualità dei dati	ok
+Data cleaning	Accuracy	Accuratezza	Accuracy	Accuratezza	ok
+Data cleaning	Organizing:	Organizzare:			ok
+Data cleaning	Tidy data	Dati ordinati	Tidy data		ok
+Data cleaning	Metadata	Metadati	Metadata	Metadato	ok
+Data cleaning	Traceability	Tracciabilità	Traceability	Tracciabilità	ok
+Data cleaning	Table joins	Unione di tabelle	Join (SQL)	Join (SQL)	ok
+Data visualization	Encoding:	Codifica:			ok
+Data visualization	Position	Posizione	Position (geometry)	Posizione	ok
+Data visualization	Length	Lunghezza	Length	Lunghezza	ok
+Data visualization	Color	Colore	Color	Colore	ok
+Data visualization	Size	Dimensione	Size		ok
+Data visualization	Shape	Forma	Shape		ok
+Data visualization	Types:	Tipi:			ok
+Data visualization	Charts	Grafici	Chart		ok
+Data visualization	Thematic maps	Mappe tematiche	Thematic map	Carta tematica	ok
+Data visualization	Flowcharts	Diagrammi di flusso	Flowchart	Diagramma di flusso	ok
+Data visualization	Networks	Reti	Graph drawing	Raffigurazione di un grafo	ok
+Data visualization	Infographic	Infografica	Infographic	Infografica	ok
+Data visualization	Dashboards	Cruscotti	Dashboard (computing)		ok
+Data visualization	Choropleth map	Mappa coropletica	Choropleth map	Mappa coropletica	ok
+Data visualization	Cartogram	Cartogramma	Cartogram		ok
+Data visualization	Principles:	Principi:			ok
+Data visualization	Data-ink ratio	Rapporto tra dati e inchiostro	Edward Tufte	Edward Tufte	ok
+Data visualization	Small multiples	Piccoli multipli	Small multiple		ok
+Data visualization	Grammar of graphics	Grammatica della grafica	Wilkinson's Grammar of Graphics		ok
+Data visualization	Visual hierarchy	Gerarchia visiva	Visual hierarchy		ok
+Data visualization	Perception:	Percezione:			ok
+Data visualization	Gestalt laws	Leggi della Gestalt	Gestalt psychology	Psicologia della Gestalt	ok
+Data visualization	Preattentive attributes	Attributi preattentivi	Pre-attentive processing		ok
+Data visualization	Color blindness	Daltonismo	Color blindness	Discromatopsia	ok
+Data visualization	Historical examples:	Esempi storici:			ok
+Data visualization	London cholera map	Mappa del colera di Londra	1854 Broad Street cholera outbreak	Epidemia di colera a Broad Street del 1854	ok
+Data visualization	Minard's Russian campaign	Campagna di Russia di Minard	Charles Joseph Minard		ok
+Data visualization	Nightingale's diagram	Diagramma di Nightingale	Florence Nightingale	Florence Nightingale	ok
+Data visualization	Playfair's Commercial Atlas	Atlante commerciale di Playfair	William Playfair	William Playfair	ok
+Data visualization	Isotype	Isotype	Isotype (picture language)	Isotype	ok
+Data visualization	Trendalyzer	Trendalyzer	Trendalyzer	Trendalyzer	ok
+Data mining	Tasks:	Compiti:			ok
+Data mining	Classification	Classificazione	Statistical classification	Classificazione statistica	ok
+Data mining	Clustering	Raggruppamento	Cluster analysis	Clustering	ok
+Data mining	Association rule learning	Regole di associazione	Association rule learning	Regole di associazione	ok
+Data mining	Anomaly detection	Rilevamento di anomalie	Anomaly detection	Rilevamento delle anomalie	ok
+Data mining	Process:	Processo:			ok
+Data mining	Data selection	Selezione dei dati	Feature selection	Selezione delle caratteristiche	ok
+Data mining	Preparation	Preparazione	Data preparation		ok
+Data mining	Modeling	Modellazione	Data modeling	Modellazione dei dati	ok
+Data mining	Evaluation	Valutazione	Cross-validation (statistics)	Convalida incrociata	ok
+Data mining	CRISP-DM	CRISP-DM	Cross-industry standard process for data mining		ok
+Data mining	Algorithms:	Algoritmi:			ok
+Data mining	Apriori algorithm	Algoritmo Apriori	Apriori algorithm	Algoritmo apriori	ok
+Data mining	K-means clustering	K-means	K-means clustering	K-means	ok
+Data mining	Nearest neighbors	Vicini più prossimi	K-nearest neighbors algorithm	Algoritmo k-NN	ok
+Data mining	Decision trees	Alberi di decisione	Decision tree learning		ok
+Data mining	Support vector machines	Macchine a vettori di supporto	Support vector machine	Macchine a vettori di supporto	ok
+Data mining	Random forests	Foreste casuali	Random forest	Foresta casuale	ok
+Data mining	Gradient boosting	Gradient boosting	Gradient boosting	Gradient boosting	ok
+Data mining	Uses:	Usi:			ok
+Data mining	Market basket analysis	Analisi del carrello	Affinity analysis	Market basket analysis	ok
+Data mining	Fraud detection	Rilevamento delle frodi	Data analysis for fraud detection		ok
+Data mining	Recommender systems	Sistemi di raccomandazione	Recommender system	Sistema di raccomandazione	ok
+Data mining	Text analytics	Analisi testuale	Text mining	Text mining	ok
+Data mining	Risks:	Rischi:			ok
+Data mining	Overfitting	Sovradattamento	Overfitting	Overfitting	ok
+Data mining	Privacy	Privacy	Privacy	Privacy	ok
+Data mining	Spurious patterns	Schemi casuali	Data dredging		ok
+Interpretations of probability	Interpretations:	Interpretazioni:			ok
+Interpretations of probability	Classical interpretation	Interpretazione classica	Classical definition of probability		ok
+Interpretations of probability	Frequentism	Frequentismo	Frequentist probability		ok
+Interpretations of probability	Bayesianism	Bayesianesimo	Bayesian probability	Probabilità bayesiana	ok
+Interpretations of probability	Logical interpretation	Interpretazione logica	Inductive probability		ok
+Interpretations of probability	Propensity	Propensione	Propensity probability		ok
+Interpretations of probability	Subjective probability:	Probabilità soggettiva:			ok
+Interpretations of probability	Dutch book	Scommessa olandese	Dutch book arguments		ok
+Interpretations of probability	Exchangeability	Scambiabilità	Exchangeable random variables		ok
+Interpretations of probability	De Finetti's theorem	Teorema di de Finetti	De Finetti's theorem		ok
+Interpretations of probability	Credence	Grado di fiducia	Credence (statistics)		ok
+Interpretations of probability	Cox's theorem	Teorema di Cox	Cox's theorem	Teorema di Cox	ok
+Interpretations of probability	Principles:	Principi:			ok
+Interpretations of probability	Principle of indifference	Principio di indifferenza	Principle of indifference		ok
+Interpretations of probability	Maximum entropy	Massima entropia	Principle of maximum entropy		ok
+Interpretations of probability	Cromwell's rule	Regola di Cromwell	Cromwell's rule		ok
+Interpretations of probability	Likelihood principle	Principio di verosimiglianza	Likelihood principle		ok
+Interpretations of probability	Bertrand paradox	Paradosso di Bertrand	Bertrand paradox (probability)	Paradosso di Bertrand	ok
+Interpretations of probability	Beyond classical probability:	Oltre la probabilità classica:			ok
+Interpretations of probability	Dempster–Shafer theory	Teoria di Dempster-Shafer	Dempster–Shafer theory	Teoria di Dempster-Shafer	ok
+Interpretations of probability	Imprecise probabilities	Probabilità imprecise	Imprecise probability		ok
+Interpretations of probability	Quantum probability	Probabilità quantistica	Quantum probability		ok
+Interpretations of probability	Free probability	Probabilità libera	Free probability		ok
+Interpretations of probability	Quasiprobability	Quasiprobabilità	Quasiprobability distribution		ok
+Interpretations of probability	Chance and certainty:	Caso e certezza:			ok
+Interpretations of probability	Randomness	Casualità	Randomness	Aleatorietà	ok
+Interpretations of probability	Determinism	Determinismo	Determinism	Determinismo	ok
+Interpretations of probability	Uncertainty	Incertezza	Uncertainty	Incertezza	ok
+Interpretations of probability	Almost surely	Quasi certamente	Almost surely	Quasi certamente	ok
+Interpretations of probability	Infinite monkey theorem	Teorema della scimmia instancabile	Infinite monkey theorem	Teorema della scimmia instancabile	ok
+Extreme values	Distributions:	Distribuzioni:			ok
+Extreme values	Gumbel distribution	Distribuzione di Gumbel	Gumbel distribution	Distribuzione di Gumbel	ok
+Extreme values	Fréchet distribution	Distribuzione di Fréchet	Fréchet distribution	Distribuzione di Fréchet	ok
+Extreme values	Weibull distribution	Distribuzione di Weibull	Weibull distribution	Distribuzione di Weibull	ok
+Extreme values	Generalized Pareto distribution	Distribuzione generalizzata di Pareto	Generalized Pareto distribution		ok
+Extreme values	Generalized extreme value distribution	Distribuzione GEV	Generalized extreme value distribution	Distribuzione generalizzata dei valori estremi	ok
+Extreme values	Theory:	Teoria:			ok
+Extreme values	Fisher–Tippett–Gnedenko theorem	Teorema di Fisher-Tippett-Gnedenko	Fisher–Tippett–Gnedenko theorem		ok
+Extreme values	Pickands–Balkema–De Haan theorem	Teorema di Pickands-Balkema-de Haan	Pickands–Balkema–De Haan theorem		ok
+Extreme values	Order statistics	Statistiche d'ordine	Order statistic	Statistica d'ordine	ok
+Extreme values	Heavy tails	Code pesanti	Heavy-tailed distribution		ok
+Extreme values	Large deviations:	Grandi deviazioni:			ok
+Extreme values	Cramér's theorem	Teorema di Cramér	Cramér's theorem (large deviations)		ok
+Extreme values	Rate function	Funzione di tasso	Rate function		ok
+Extreme values	Sanov's theorem	Teorema di Sanov	Sanov's theorem		ok
+Extreme values	Chernoff bound	Disuguaglianza di Chernoff	Chernoff bound		ok
+Extreme values	Hoeffding's inequality	Disuguaglianza di Hoeffding	Hoeffding's inequality	Disuguaglianza di Hoeffding	ok
+Extreme values	Uses:	Usi:			ok
+Extreme values	Return period	Tempo di ritorno	Return period	Tempo di ritorno	ok
+Extreme values	Hundred-year flood	Piena centennale	100-year flood		ok
+Extreme values	Rogue waves	Onde anomale	Rogue wave	Onda anomala	ok
+Extreme values	Tail events	Eventi di coda	Tail risk	Rischio di coda	ok
+Extreme values	German tank problem	Problema dei carri armati tedeschi	German tank problem		ok
+Nonparametric statistics	Rank tests:	Test di rango:			ok
+Nonparametric statistics	Wilcoxon signed-rank test	Test di Wilcoxon	Wilcoxon signed-rank test	Test dei ranghi con segno di Wilcoxon	ok
+Nonparametric statistics	Mann–Whitney test	Test di Mann-Whitney	Mann–Whitney U test	Test di Wilcoxon-Mann-Whitney	ok
+Nonparametric statistics	Kruskal–Wallis test	Test di Kruskal-Wallis	Kruskal–Wallis test	Test di Kruskal-Wallis	ok
+Nonparametric statistics	Friedman test	Test di Friedman	Friedman test		ok
+Nonparametric statistics	Sign test	Test dei segni	Sign test	Test dei segni	ok
+Nonparametric statistics	Kendall's W	Coefficiente di concordanza di Kendall	Kendall's W		ok
+Nonparametric statistics	Goodness-of-fit tests:	Test di adattamento:			ok
+Nonparametric statistics	Kolmogorov–Smirnov test	Test di Kolmogorov-Smirnov	Kolmogorov–Smirnov test	Test di Kolmogorov-Smirnov	ok
+Nonparametric statistics	Shapiro–Wilk test	Test di Shapiro-Wilk	Shapiro–Wilk test	Test di Shapiro-Wilk	ok
+Nonparametric statistics	Anderson–Darling test	Test di Anderson-Darling	Anderson–Darling test	Test di Anderson-Darling	ok
+Nonparametric statistics	Fisher's exact test	Test esatto di Fisher	Fisher's exact test	Test esatto di Fisher	ok
+Nonparametric statistics	McNemar's test	Test di McNemar	McNemar's test	Test di McNemar	ok
+Nonparametric statistics	Runs test	Test delle successioni	Wald–Wolfowitz runs test	Test dei run	ok
+Nonparametric statistics	Estimating a curve:	Stimare una curva:			ok
+Nonparametric statistics	Kernel density estimation	Stima kernel di densità	Kernel density estimation	Stima kernel di densità	ok
+Nonparametric statistics	Kernel regression	Regressione kernel	Kernel regression		ok
+Nonparametric statistics	Local regression	Regressione locale	Local regression		ok
+Nonparametric statistics	Smoothing splines	Spline di lisciamento	Smoothing spline		ok
+Nonparametric statistics	Empirical distribution function	Funzione di ripartizione empirica	Empirical distribution function	Funzione di ripartizione empirica	ok
+Nonparametric statistics	Resampling:	Ricampionamento:			ok
+Nonparametric statistics	Bootstrap	Bootstrap	Bootstrapping (statistics)	Bootstrap (statistica)	ok
+Nonparametric statistics	Jackknife	Jackknife	Jackknife resampling	Metodo jackknife	ok
+Nonparametric statistics	Permutation tests	Test di permutazione	Permutation test		ok
+Nonparametric statistics	Cross-validation	Convalida incrociata	Cross-validation (statistics)	Convalida incrociata	ok
+Nonparametric statistics	Conformal prediction	Predizione conforme	Conformal prediction		ok
+Statistical decisions	Basics:	Basi:			ok
+Statistical decisions	Loss function	Funzione di perdita	Loss function	Funzione obiettivo	ok
+Statistical decisions	Risk function	Funzione di rischio	Risk function		ok
+Statistical decisions	Decision rule	Regola di decisione	Decision rule		ok
+Statistical decisions	Squared loss	Perdita quadratica	Mean squared error	Errore quadratico medio	ok
+Statistical decisions	Regret	Rimpianto	Regret (decision theory)		ok
+Statistical decisions	Estimators:	Stimatori:			ok
+Statistical decisions	Bayes estimator	Stimatore di Bayes	Bayes estimator	Stimatore di Bayes	ok
+Statistical decisions	Minimax estimator	Stimatore minimax	Minimax estimator		ok
+Statistical decisions	Admissible decision rule	Regola ammissibile	Admissible decision rule		ok
+Statistical decisions	James–Stein estimator	Stimatore di James-Stein	James–Stein estimator		ok
+Statistical decisions	Shrinkage	Shrinkage	Shrinkage (statistics)		ok
+Statistical decisions	Empirical Bayes	Bayes empirico	Empirical Bayes method		ok
+Statistical decisions	Sequential analysis:	Analisi sequenziale:			ok
+Statistical decisions	Wald's sequential test	Test sequenziale di Wald	Sequential probability ratio test		ok
+Statistical decisions	Optimal stopping	Arresto ottimale	Optimal stopping		ok
+Statistical decisions	Secretary problem	Problema della segretaria	Secretary problem		ok
+Statistical decisions	Multi-armed bandits	Banditi multibraccio	Multi-armed bandit		ok
+Statistical decisions	Change detection	Individuazione del cambiamento	Change detection		ok
+Statistical decisions	Choosing a model:	Scegliere un modello:			ok
+Statistical decisions	Akaike information criterion	Criterio di Akaike	Akaike information criterion	Criterio informativo di Akaike	ok
+Statistical decisions	Bayesian information criterion	Criterio bayesiano di Schwarz	Bayesian information criterion	Criterio di informazione Bayesiano	ok
+Statistical decisions	Neyman–Pearson lemma	Lemma di Neyman-Pearson	Neyman–Pearson lemma	Lemma fondamentale di Neyman-Pearson	ok
+Statistical decisions	Likelihood-ratio test	Test del rapporto di verosimiglianza	Likelihood-ratio test	Rapporto di verosimiglianza	ok
+Statistical decisions	ROC curve	Curva ROC	Receiver operating characteristic	Receiver operating characteristic	ok
+Generalized linear models	Structure:	Struttura:			ok
+Generalized linear models	Link function	Funzione di collegamento	Generalized linear model	Modello lineare generalizzato	ok
+Generalized linear models	Exponential family	Famiglia esponenziale	Exponential family		ok
+Generalized linear models	Linear predictor	Predittore lineare	Linear predictor function		ok
+Generalized linear models	Deviance	Devianza	Deviance (statistics)	Devianza (statistica matematica)	ok
+Generalized linear models	Overdispersion	Sovradispersione	Overdispersion		ok
+Generalized linear models	Models:	Modelli:			ok
+Generalized linear models	Logistic regression	Regressione logistica	Logistic regression	Modello logit	ok
+Generalized linear models	Probit model	Modello probit	Probit model	Modello probit	ok
+Generalized linear models	Poisson regression	Regressione di Poisson	Poisson regression	Regressione di Poisson	ok
+Generalized linear models	Negative binomial regression	Regressione binomiale negativa	Negative binomial distribution	Distribuzione di Pascal	ok
+Generalized linear models	Multinomial logit	Logit multinomiale	Multinomial logistic regression	Regressione logistica multinomiale	ok
+Generalized linear models	Ordinal logit	Logit ordinale	Ordered logit		ok
+Generalized linear models	Zero-inflated models	Modelli con eccesso di zeri	Zero-inflated model		ok
+Generalized linear models	Extensions:	Estensioni:			ok
+Generalized linear models	Mixed models	Modelli a effetti misti	Mixed model		ok
+Generalized linear models	Generalized additive models	Modelli additivi generalizzati	Generalized additive model		ok
+Generalized linear models	Generalized estimating equations	Equazioni di stima generalizzate	Generalized estimating equation		ok
+Generalized linear models	Multilevel models	Modelli multilivello	Multilevel model		ok
+Generalized linear models	Log-linear models	Modelli log-lineari	Log-linear model	Modello log-lineare	ok
+Generalized linear models	Interpretation:	Lettura:			ok
+Generalized linear models	Odds ratio	Odds ratio	Odds ratio	Odds ratio	ok
+Generalized linear models	Logit	Logit	Logit	Logit	ok
+Generalized linear models	Hosmer–Lemeshow test	Test di Hosmer-Lemeshow	Hosmer–Lemeshow test		ok
+Generalized linear models	Pseudo-R-squared	Pseudo R quadrato	Pseudo-R-squared		ok
+Generalized linear models	Wald test	Test di Wald	Wald test	Wald test	ok
+Latent variable models	Structural equations:	Equazioni strutturali:			ok
+Latent variable models	Structural equation models	Modelli a equazioni strutturali	Structural equation modeling		ok
+Latent variable models	Path analysis	Analisi dei percorsi	Path analysis (statistics)	Path analysis	ok
+Latent variable models	Confirmatory factor analysis	Analisi fattoriale confermativa	Confirmatory factor analysis		ok
+Latent variable models	Exploratory factor analysis	Analisi fattoriale esplorativa	Exploratory factor analysis		ok
+Latent variable models	Partial least squares	Minimi quadrati parziali	Partial least squares regression		ok
+Latent variable models	Measuring abilities:	Misurare abilità:			ok
+Latent variable models	Item response theory	Teoria della risposta all'item	Item response theory		ok
+Latent variable models	Rasch model	Modello di Rasch	Rasch model		ok
+Latent variable models	Cronbach's alpha	Alfa di Cronbach	Cronbach's alpha	Alpha di Cronbach	ok
+Latent variable models	Classical test theory	Teoria classica dei test	Classical test theory		ok
+Latent variable models	Elo system	Sistema Elo	Elo rating system	Elo (scacchi)	ok
+Latent variable models	Hidden groups:	Gruppi nascosti:			ok
+Latent variable models	Mixture models	Modelli mistura	Mixture model	Modello di mistura	ok
+Latent variable models	Latent class analysis	Analisi delle classi latenti	Latent class model	Modello con classi latenti	ok
+Latent variable models	Hidden Markov models	Modelli di Markov nascosti	Hidden Markov model	Modello di Markov nascosto	ok
+Latent variable models	Latent Dirichlet allocation	Allocazione latente di Dirichlet	Latent Dirichlet allocation		ok
+Latent variable models	Dirichlet process	Processo di Dirichlet	Dirichlet process		ok
+Latent variable models	Hidden signals:	Segnali nascosti:			ok
+Latent variable models	Independent component analysis	Analisi delle componenti indipendenti	Independent component analysis	Analisi delle componenti indipendenti	ok
+Latent variable models	State-space models	Modelli nello spazio degli stati	State-space representation	Rappresentazione in spazio di stato	ok
+Latent variable models	Non-negative matrix factorization	Fattorizzazione non negativa	Non-negative matrix factorization		ok
+Survival analysis	Functions:	Funzioni:			ok
+Survival analysis	Survival function	Funzione di sopravvivenza	Survival function		ok
+Survival analysis	Hazard rate	Tasso di rischio istantaneo	Failure rate	Tasso di guasto	ok
+Survival analysis	Median survival	Sopravvivenza mediana	Survival rate		ok
+Survival analysis	Life tables	Tavole di mortalità	Life table	Tavola di mortalità	ok
+Survival analysis	Bathtub curve	Curva a vasca da bagno	Bathtub curve	Curva a vasca da bagno	ok
+Survival analysis	Incomplete data:	Dati incompleti:			ok
+Survival analysis	Censoring	Censura	Censoring (statistics)	Censura (statistica)	ok
+Survival analysis	Truncation	Troncamento	Truncation (statistics)		ok
+Survival analysis	Competing risks	Rischi competitivi	Survival analysis	Analisi di sopravvivenza	ok
+Survival analysis	Immortal time bias	Bias del tempo immortale	Survivorship bias	Survivorship bias	ok
+Survival analysis	Methods:	Metodi:			ok
+Survival analysis	Kaplan–Meier estimator	Stimatore di Kaplan-Meier	Kaplan–Meier estimator	Stimatore di Kaplan-Meier	ok
+Survival analysis	Nelson–Aalen estimator	Stimatore di Nelson-Aalen	Nelson–Aalen estimator		ok
+Survival analysis	Log-rank test	Test dei ranghi logaritmici	Logrank test	Test dei ranghi logaritmici	ok
+Survival analysis	Cox model	Modello di Cox	Proportional hazards model		ok
+Survival analysis	Accelerated failure time	Tempo di vita accelerato	Accelerated failure time model		ok
+Survival analysis	Uses:	Usi:			ok
+Survival analysis	Clinical trials	Studi clinici	Clinical trial	Studio clinico	ok
+Survival analysis	Component reliability	Affidabilità dei componenti	Reliability engineering	Ingegneria dell'affidabilità	ok
+Survival analysis	Customer churn	Abbandono dei clienti	Churn rate		ok
+Survival analysis	Unemployment duration	Durata della disoccupazione	Survival analysis	Analisi di sopravvivenza	ok
+Spatial statistics	Dependence:	Dipendenza:			ok
+Spatial statistics	Spatial autocorrelation	Autocorrelazione spaziale	Spatial analysis		ok
+Spatial statistics	Moran's I	Indice I di Moran	Moran's I	Indice di Moran	ok
+Spatial statistics	Geary's C	Indice C di Geary	Geary's C		ok
+Spatial statistics	First law of geography	Prima legge della geografia	Tobler's first law of geography		ok
+Spatial statistics	Spatial heterogeneity	Eterogeneità spaziale	Spatial heterogeneity		ok
+Spatial statistics	Geostatistics:	Geostatistica:			ok
+Spatial statistics	Variogram	Variogramma	Variogram	Semivariogramma	ok
+Spatial statistics	Kriging	Kriging	Kriging	Kriging	ok
+Spatial statistics	Geostatistics	Geostatistica	Geostatistics	Geostatistica	ok
+Spatial statistics	Spatial interpolation	Interpolazione spaziale	Multivariate interpolation		ok
+Spatial statistics	Gaussian processes	Processi gaussiani	Gaussian process	Processo gaussiano	ok
+Spatial statistics	Points and regions:	Punti e regioni:			ok
+Spatial statistics	Point processes	Processi di punto	Point process		ok
+Spatial statistics	Ripley's K function	Funzione K di Ripley	Spatial descriptive statistics		ok
+Spatial statistics	Random fields	Campi aleatori	Random field		ok
+Spatial statistics	Ising model	Modello di Ising	Ising model	Modello di Ising	ok
+Spatial statistics	Voronoi polygons	Poligoni di Voronoi	Voronoi diagram	Diagramma di Voronoi	ok
+Spatial statistics	Random geometry:	Geometria aleatoria:			ok
+Spatial statistics	Percolation	Percolazione	Percolation theory	Teoria della percolazione	ok
+Spatial statistics	Buffon's needle	Ago di Buffon	Buffon's needle problem	Ago di Buffon	ok
+Spatial statistics	Stochastic geometry	Geometria stocastica	Stochastic geometry		ok
+Spatial statistics	Integral geometry	Geometria integrale	Integral geometry	Geometria integrale	ok
+Poisson process	Basics:	Basi:			ok
+Poisson process	Exponential waiting times	Tempi di attesa esponenziali	Exponential distribution	Distribuzione esponenziale	ok
+Poisson process	Independent increments	Incrementi indipendenti	Independent increments		ok
+Poisson process	Counting process	Processo di conteggio	Counting process		ok
+Poisson process	Law of small numbers	Legge dei piccoli numeri	Poisson distribution	Distribuzione di Poisson	ok
+Poisson process	Variants:	Varianti:			ok
+Poisson process	Inhomogeneous process	Processo non omogeneo	Poisson point process	Processo di Poisson	ok
+Poisson process	Compound process	Processo composto	Compound Poisson process	Processo di Poisson composto	ok
+Poisson process	Cox process	Processo di Cox	Cox process		ok
+Poisson process	Hawkes process	Processo di Hawkes	Hawkes process		ok
+Poisson process	Renewal theory	Teoria del rinnovo	Renewal theory		ok
+Poisson process	Lévy process	Processo di Lévy	Lévy process	Processo di Lévy	ok
+Poisson process	Populations:	Popolazioni:			ok
+Poisson process	Birth–death process	Processo di nascita e morte	Birth–death process	Processo di nascita e morte	ok
+Poisson process	Galton–Watson process	Processo di Galton-Watson	Galton–Watson process		ok
+Poisson process	Yule process	Processo di Yule	Preferential attachment		ok
+Poisson process	Examples:	Esempi:			ok
+Poisson process	Radioactive decay	Decadimento radioattivo	Radioactive decay	Decadimento radioattivo	ok
+Poisson process	Shot noise	Rumore granulare	Shot noise	Rumore shot	ok
+Poisson process	Deaths by horse kick	Morti per calcio di cavallo	Ladislaus Bortkiewicz	Vladislav Iosifovič Bortkevič	ok
+Poisson process	Bus paradox	Paradosso dell'autobus	Renewal theory		ok
+Martingales	Basics:	Basi:			ok
+Martingales	Filtration	Filtrazione	Filtration (probability theory)	Filtrazione (matematica)	ok
+Martingales	Stopping time	Tempo di arresto	Stopping time	Tempo di arresto	ok
+Martingales	Submartingales and supermartingales	Submartingale e supermartingale	Martingale (probability theory)	Martingala (matematica)	ok
+Martingales	Adapted process	Processo adattato	Adapted process		ok
+Martingales	Theorems:	Teoremi:			ok
+Martingales	Optional stopping theorem	Teorema di arresto opzionale	Optional stopping theorem	Teorema di arresto opzionale di Doob	ok
+Martingales	Martingale convergence	Convergenza delle martingale	Doob's martingale convergence theorems		ok
+Martingales	Doob's martingale inequality	Disuguaglianza di Doob	Doob's martingale inequality		ok
+Martingales	Azuma's inequality	Disuguaglianza di Azuma	Azuma's inequality		ok
+Martingales	Doob–Meyer decomposition	Decomposizione di Doob-Meyer	Doob–Meyer decomposition theorem		ok
+Martingales	Examples:	Esempi:			ok
+Martingales	Gambler's ruin	Rovina del giocatore	Gambler's ruin		ok
+Martingales	Pólya urn	Urna di Pólya	Pólya urn model	Urna di Pólya	ok
+Martingales	Martingale betting system	Raddoppio della posta	Martingale (betting system)	Martingala (gioco d'azzardo)	ok
+Martingales	Prices in an efficient market	Prezzi in un mercato efficiente	Efficient-market hypothesis		ok
+Data analysis	Approaches:	Approcci:			ok
+Data analysis	Data science	Scienza dei dati	Data science	Scienza dei dati	ok
+Data analysis	Exploratory data analysis	Analisi esplorativa	Exploratory data analysis		ok
+Data analysis	Predictive analytics	Analisi predittiva	Predictive analytics	Analisi predittiva	ok
+Data analysis	Descriptive statistics	Statistica descrittiva	Descriptive statistics	Statistica descrittiva	ok
+Data analysis	Functional data analysis	Dati funzionali	Functional data analysis		ok
+Data analysis	Topological data analysis	Analisi topologica dei dati	Topological data analysis		ok
+Data analysis	Software:	Software:			ok
+Data analysis	R	R	R (programming language)	R (software)	ok
+Data analysis	Python	Python	Python (programming language)	Python	ok
+Data analysis	SPSS	SPSS	SPSS	SPSS	ok
+Data analysis	SAS	SAS	SAS (software)	SAS (software)	ok
+Data analysis	Stata	Stata	Stata		ok
+Data analysis	Julia	Julia	Julia (programming language)	Julia (linguaggio di programmazione)	ok
+Data analysis	Spreadsheets	Fogli di calcolo	Spreadsheet	Foglio elettronico	ok
+Data analysis	Jupyter notebooks	Quaderni Jupyter	Project Jupyter		ok
+Data analysis	Transforming:	Trasformare:			ok
+Data analysis	Log transformation	Trasformazione logaritmica	Data transformation (statistics)		ok
+Data analysis	Box–Cox transform	Trasformazione di Box-Cox	Power transform		ok
+Data analysis	Normalization	Normalizzazione	Normalization (statistics)	Normalizzazione (statistica)	ok
+Data analysis	Feature engineering	Costruzione delle variabili	Feature engineering	Ingegnerizzazione delle caratteristiche	ok
+Data analysis	Discretization	Discretizzazione	Discretization of continuous features	Discretizzazione	ok
+Data analysis	Reading the results:	Leggere i risultati:			ok
+Data analysis	Effect size	Dimensione dell'effetto	Effect size	Dimensione dell'effetto	ok
+Data analysis	Statistical significance	Significatività statistica	Statistical significance	Significatività	ok
+Data analysis	Benford's law	Legge di Benford	Benford's law	Legge di Benford	ok
+Data analysis	Lord's paradox	Paradosso di Lord	Lord's paradox		ok
+Data analysis	Data dredging	Data dredging	Data dredging		ok
+Official statistics	Sources:	Fonti:			ok
+Official statistics	Census	Censimento	Census	Censimento	ok
+Official statistics	Civil registry	Anagrafe	Civil registration	Registro dello stato civile	ok
+Official statistics	Sample surveys	Indagini campionarie	Survey sampling		ok
+Official statistics	Microdata	Microdati	Microdata (statistics)		ok
+Official statistics	Institutes:	Istituti:			ok
+Official statistics	Istat	Istat	Italian National Institute of Statistics	Istituto nazionale di statistica	ok
+Official statistics	Eurostat	Eurostat	Eurostat	Eurostat	ok
+Official statistics	United Nations Statistical Commission	Commissione statistica dell'ONU	United Nations Statistical Commission	Commissione statistica delle Nazioni Unite	ok
+Official statistics	National statistical institutes	Istituti nazionali di statistica	List of national and international statistical services		ok
+Official statistics	Index numbers:	Numeri indice:			ok
+Official statistics	Index	Indicatore statistico	Index (statistics)	Indicatore statistico	ok
+Official statistics	Consumer price index	Indice dei prezzi al consumo	Consumer price index	Indice dei prezzi al consumo	ok
+Official statistics	Laspeyres index	Indice di Laspeyres	Price index	Indice dei prezzi	ok
+Official statistics	Paasche index	Indice di Paasche	Price index	Indice dei prezzi	ok
+Official statistics	Human Development Index	Indice di sviluppo umano	Human Development Index	Indice di sviluppo umano	ok
+Official statistics	Social indicators	Indicatori sociali	Social statistics		ok
+Official statistics	Rules:	Regole:			ok
+Official statistics	Statistical confidentiality	Segreto statistico	Statistical disclosure control		ok
+Official statistics	Differential privacy	Privacy differenziale	Differential privacy		ok
+Official statistics	Seasonal adjustment	Destagionalizzazione	Seasonal adjustment		ok
+Official statistics	NACE classification	Classificazione NACE	Statistical Classification of Economic Activities in the European Community	Nomenclatura delle attività economiche	ok
+Official statistics	Misuse of statistics	Uso distorto della statistica	Misuse of statistics	Uso sbagliato della statistica	ok
+History of statistics	Origins of probability:	Origini della probabilità:			ok
+History of statistics	Problem of points	Problema dei punti	Problem of points		ok
+History of statistics	De Méré's problem	Problema del cavaliere de Méré	Antoine Gombaud		ok
+History of statistics	Liber de ludo aleae	Liber de ludo aleae	Gerolamo Cardano		ok
+History of statistics	Ars Conjectandi	Ars conjectandi	Ars Conjectandi		ok
+History of statistics	Doctrine of Chances	Dottrina delle probabilità	The Doctrine of Chances		ok
+History of statistics	Counting populations:	Contare le popolazioni:			ok
+History of statistics	Political arithmetic	Aritmetica politica	Statistics	Statistica	ok
+History of statistics	London bills of mortality	Bollettini di mortalità di Londra	Bills of mortality		ok
+History of statistics	Ancient censuses	Censimenti dell'antichità	Census	Censimento	ok
+History of statistics	Statistics of states	Statistica degli Stati	History of statistics	Storia della statistica	ok
+History of statistics	Modern statistics:	Statistica moderna:			ok
+History of statistics	Theory of errors	Teoria degli errori	Observational error	Errore di misurazione	ok
+History of statistics	Biometry	Biometria	Biostatistics	Biostatistica	ok
+History of statistics	Lady tasting tea	Una signora assaggia il tè	Lady tasting tea		ok
+History of statistics	Kolmogorov's axiomatization	Assiomatizzazione di Kolmogorov	Probability axioms	Assiomi di Kolmogorov	ok
+History of statistics	Arabic cryptology:	Crittologia araba:			ok
+History of statistics	Frequency analysis	Analisi delle frequenze	Frequency analysis	Analisi delle frequenze	ok
+History of statistics	Inference from ciphertexts	Inferenza dai testi cifrati	Al-Kindi	Al-Kindi	ok
+History of statistics	Al-Khalil's combinatorics	Combinatoria di al-Khalil	Al-Khalil ibn Ahmad al-Farahidi	Al-Khalil ibn Ahmad	ok
+Robust statistics	Detecting outliers:	Individuare gli anomali:			ok
+Robust statistics	Outliers	Valori anomali	Outlier	Outlier	ok
+Robust statistics	Grubbs' test	Test di Grubbs	Grubbs's test		ok
+Robust statistics	Dixon's Q test	Test Q di Dixon	Dixon's Q test	Test Q	ok
+Robust statistics	Chauvenet's criterion	Criterio di Chauvenet	Chauvenet's criterion	Criterio di Chauvenet	ok
+Robust statistics	Cook's distance	Distanza di Cook	Cook's distance	Distanza di Cook	ok
+Robust statistics	Leverage	Leva	Leverage (statistics)	Leverage (statistica)	ok
+Robust statistics	Estimators:	Stimatori:			ok
+Robust statistics	M-estimators	Stimatori M	M-estimator		ok
+Robust statistics	Trimmed mean	Media troncata	Truncated mean	Trimmed mean	ok
+Robust statistics	Winsorized mean	Media winsorizzata	Winsorized mean		ok
+Robust statistics	Median absolute deviation	Deviazione mediana assoluta	Median absolute deviation	Deviazione mediana assoluta	ok
+Robust statistics	Hodges–Lehmann estimator	Stimatore di Hodges-Lehmann	Hodges–Lehmann estimator		ok
+Robust statistics	Geometric median	Mediana geometrica	Geometric median		ok
+Robust statistics	Robust regression:	Regressione robusta:			ok
+Robust statistics	Huber loss	Funzione di perdita di Huber	Huber loss	Funzione di Huber	ok
+Robust statistics	Least absolute deviations	Minime deviazioni assolute	Least absolute deviations		ok
+Robust statistics	Quantile regression	Regressione quantilica	Quantile regression	Regressione dei quantili	ok
+Robust statistics	Theil–Sen estimator	Stimatore di Theil-Sen	Theil–Sen estimator		ok
+Robust statistics	RANSAC	RANSAC	Random sample consensus	RANSAC	ok
+Robust statistics	Robust standard errors	Errori standard robusti	Heteroskedasticity-consistent standard errors		ok
+Stochastic equations	Integrals:	Integrali:			ok
+Stochastic equations	Itô isometry	Isometria di Itō	Itô isometry		ok
+Stochastic equations	Stratonovich integral	Integrale di Stratonovich	Stratonovich integral		ok
+Stochastic equations	Malliavin calculus	Calcolo di Malliavin	Malliavin calculus		ok
+Stochastic equations	Semimartingale	Semimartingale	Semimartingale	Semimartingala	ok
+Stochastic equations	Quadratic variation	Variazione quadratica	Quadratic variation		ok
+Stochastic equations	Processes:	Processi:			ok
+Stochastic equations	Diffusion process	Processo di diffusione	Diffusion process		ok
+Stochastic equations	Ornstein–Uhlenbeck process	Processo di Ornstein-Uhlenbeck	Ornstein–Uhlenbeck process		ok
+Stochastic equations	Geometric Brownian motion	Moto browniano geometrico	Geometric Brownian motion	Moto browniano geometrico	ok
+Stochastic equations	Fractional Brownian motion	Moto browniano frazionario	Fractional Brownian motion		ok
+Stochastic equations	Brownian bridge	Ponte browniano	Brownian bridge		ok
+Stochastic equations	Bessel process	Processo di Bessel	Bessel process		ok
+Stochastic equations	Theorems:	Teoremi:			ok
+Stochastic equations	Feynman–Kac formula	Formula di Feynman-Kac	Feynman–Kac formula	Formula di Feynman-Kac	ok
+Stochastic equations	Girsanov's theorem	Teorema di Girsanov	Girsanov theorem		ok
+Stochastic equations	Fokker–Planck equation	Equazione di Fokker-Planck	Fokker–Planck equation	Equazione di Fokker-Planck	ok
+Stochastic equations	Kolmogorov equations	Equazioni di Kolmogorov	Kolmogorov equations		ok
+Stochastic equations	Donsker's theorem	Teorema di Donsker	Donsker's theorem		ok
+Stochastic equations	Developments:	Sviluppi:			ok
+Stochastic equations	Euler–Maruyama method	Metodo di Eulero-Maruyama	Euler–Maruyama method		ok
+Stochastic equations	Rough paths	Rough path	Rough path		ok
+Stochastic equations	KPZ equation	Equazione KPZ	Kardar–Parisi–Zhang equation	Equazione di Kardar-Parisi-Zhang	ok
+Stochastic equations	Schramm–Loewner evolution	Evoluzione di Schramm-Loewner	Schramm–Loewner evolution	Evoluzione di Schramm-Loewner	ok
+Stochastic equations	Stochastic partial differential equations	Equazioni alle derivate stocastiche	Stochastic partial differential equation		ok

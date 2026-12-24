@@ -1,6 +1,6 @@
 import { defineConfig } from 'astro/config';
 import { fileURLToPath } from 'node:url';
-import { pose } from './strumenti/pose.mjs';
+import { pose } from './tools/layouts.mjs';
 
 export default defineConfig({
   trailingSlash: 'always', devToolbar: { enabled: false },

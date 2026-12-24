@@ -1,0 +1,1166 @@
+	Chemical engineering and biotechnology	Ingegneria chimica e biotecnologie	Chemical engineering	Ingegneria chimica	ok
+	Processes:	Processi:			ok
+	Mass balances	Bilanci di massa	Mass balance		ok
+	Chemical reactors	Reattori chimici	Chemical reactor	Reattore chimico	ok
+	Transport phenomena	Fenomeni di trasporto	Transport phenomena	Fenomeni di trasporto	ok
+	Process control	Controllo dei processi	Industrial process control	Controllo dei processi industriali	ok
+	Mixing and milling	Miscelazione e macinazione	Mixing (process engineering)	Miscelazione	ok
+	Separation:	Separazione:			ok
+	Distillation	Distillazione	Distillation	Distillazione	ok
+	Filtration	Filtrazione	Filtration	Filtrazione	ok
+	Extraction	Estrazione	Liquid–liquid extraction	Estrazione liquido-liquido	ok
+	Crystallization	Cristallizzazione	Crystallization	Cristallizzazione	ok
+	Absorption and adsorption	Assorbimento e adsorbimento	Sorption		ok
+	Industry:	Industria:			ok
+	Petrochemicals	Petrolchimica	Petrochemical		ok
+	Fertilisers	Fertilizzanti	Fertilizer	Fertilizzante	ok
+	Dyes	Coloranti	Dye	Colorante	ok
+	Detergents	Detergenti	Detergent	Detergente	ok
+	Explosives	Esplosivi	Explosive	Esplosivo	ok
+	Basic inorganic chemicals	Chimica inorganica di base	Commodity chemical		ok
+	Industrial gases	Gas industriali	Industrial gas		ok
+	Adhesives and paints	Adesivi e vernici	Adhesive		ok
+	Biotechnology:	Biotecnologie:			ok
+	Bioreactors	Bioreattori	Bioreactor	Bioreattore	ok
+	Pharmaceutical biotechnology	Biotecnologie farmaceutiche	Biopharmaceutical	Farmaco biologico	ok
+	Agricultural biotechnology	Biotecnologie agrarie	Agricultural biotechnology		ok
+	Biofuels	Biocarburanti	Biofuel	Biocombustibile	ok
+	Genetic engineering	Ingegneria genetica	Genetic engineering	Ingegneria genetica	ok
+	Protein engineering	Ingegneria delle proteine	Protein engineering		ok
+	Industrial biotechnology	Biotecnologie industriali	Biotechnology	Biotecnologia	ok
+	Microfluidics and biochips	Microfluidica e biochip	Microfluidics		ok
+	Biomedical engineering:	Ingegneria biomedica:			ok
+	Prosthesis	Protesi	Prosthesis	Protesi	ok
+	Pacemaker	Pacemaker	Pacemaker	Pacemaker	ok
+	Tissue engineering	Ingegneria dei tessuti	Tissue engineering	Ingegneria tissutale	ok
+	Medical devices	Dispositivi medici	Medical device	Dispositivo medico	ok
+	Bionics	Bionica	Bionics	Bionica	ok
+	Environment:	Ambiente:			ok
+	Waste treatment	Trattamento dei rifiuti	Waste treatment		ok
+	Water treatment	Trattamento delle acque	Water treatment		ok
+	Recycling	Riciclaggio	Recycling	Riciclaggio dei rifiuti	ok
+	Soil remediation	Bonifica dei suoli	Environmental remediation		ok
+	Flue gas treatment	Trattamento dei fumi	Flue gas		ok
+	Environmental biotechnology	Biotecnologie ambientali	Environmental biotechnology		ok
+Mass balances	Conservation:	Conservazione:			ok
+Mass balances	Conservation of mass	Conservazione della massa	Conservation of mass	Legge della conservazione della massa (fisica)	ok
+Mass balances	Mass balance	Bilancio di materia	Mass balance		ok
+Mass balances	Energy balance	Bilancio di energia	Conservation of energy	Legge di conservazione dell'energia	ok
+Mass balances	Control volume	Volume di controllo	Control volume		ok
+Mass balances	Steady state	Stato stazionario	Steady state (chemistry)	Approssimazione dello stato stazionario	ok
+Mass balances	Quantities:	Grandezze:			ok
+Mass balances	Mass flow rate	Portata massica	Mass flow rate	Portata massica	ok
+Mass balances	Volumetric flow rate	Portata volumetrica	Volumetric flow rate	Portata volumetrica	ok
+Mass balances	Mole fraction	Frazione molare	Mole fraction	Frazione molare	ok
+Mass balances	Concentration	Concentrazione	Concentration	Concentrazione (chimica)	ok
+Mass balances	Enthalpy	Entalpia	Enthalpy	Entalpia	ok
+Mass balances	Latent heat	Calore latente	Latent heat	Calore latente	ok
+Mass balances	Types of process:	Tipi di processo:			ok
+Mass balances	Unit operations	Operazioni unitarie	Unit operation	Operazione unitaria	ok
+Mass balances	Continuous process	Processo continuo	Continuous production		ok
+Mass balances	Batch process	Processo discontinuo	Batch production	Processo batch	ok
+Mass balances	Industrial process	Processo industriale	Industrial processes	Processo di produzione industriale	ok
+Mass balances	Process engineering	Ingegneria di processo	Process engineering	Ingegneria di processo	ok
+Mass balances	Chemical plant	Impianto chimico	Chemical plant	Impianto chimico	ok
+Mass balances	Chemical process	Processo chimico	Chemical process	Processo chimico	ok
+Mass balances	Performance:	Rendimento:			ok
+Mass balances	Conversion	Conversione	Conversion (chemistry)	Conversione (chimica)	ok
+Mass balances	Yield	Resa	Yield (chemistry)	Resa (chimica)	ok
+Mass balances	Limiting reagent	Reagente limitante	Limiting reagent	Reagente limitante	ok
+Mass balances	Atom economy	Economia atomica	Atom economy	Economia atomica	ok
+Mass balances	Diagrams and calculation:	Schemi e calcolo:			ok
+Mass balances	Process flow diagram	Schema di processo	Process flow diagram	Schema di processo	ok
+Mass balances	Piping and instrumentation diagram	Schema di tubazioni e strumenti	Piping and instrumentation diagram	Piping and Instrumentation Diagram	ok
+Mass balances	Process simulation	Simulazione di processo	Process simulation	Simulazione di processo	ok
+Mass balances	Pinch analysis	Analisi pinch	Pinch analysis		ok
+Mass balances	Pilot plant	Impianto pilota	Pilot plant	Impianto pilota	ok
+Mass balances	Process design	Progettazione di processo	Process design		ok
+Chemical reactors	Types:	Tipi:			ok
+Chemical reactors	Batch reactor	Reattore discontinuo	Batch reactor	Reattore chimico batch	ok
+Chemical reactors	Semibatch reactor	Reattore semicontinuo	Semibatch reactor		ok
+Chemical reactors	Continuous stirred-tank reactor	Reattore a mescolamento continuo	Continuous stirred-tank reactor	Reattore chimico CSTR	ok
+Chemical reactors	Plug flow reactor	Reattore con flusso a pistone	Plug flow reactor model	Reattore chimico PFR	ok
+Chemical reactors	Packed bed reactor	Reattore a letto fisso	Packed bed	Colonna a riempimento	ok
+Chemical reactors	Fluidised bed reactor	Reattore a letto fluido	Fluidized bed reactor		ok
+Chemical reactors	Microreactor	Microreattore	Microreactor		ok
+Chemical reactors	Laminar flow reactor	Reattore a flusso laminare	Laminar flow reactor		ok
+Chemical reactors	Kinetics:	Cinetica:			ok
+Chemical reactors	Reaction rate	Velocità di reazione	Reaction rate	Velocità di reazione	ok
+Chemical reactors	Reaction order	Ordine di reazione	Rate equation	Equazione cinetica	ok
+Chemical reactors	Arrhenius equation	Equazione di Arrhenius	Arrhenius equation	Equazione di Arrhenius	ok
+Chemical reactors	Activation energy	Energia di attivazione	Activation energy	Energia di attivazione	ok
+Chemical reactors	Catalysts:	Catalizzatori:			ok
+Chemical reactors	Heterogeneous catalysis	Catalisi eterogenea	Heterogeneous catalysis	Catalisi eterogenea	ok
+Chemical reactors	Zeolites	Zeoliti	Zeolite	Zeolite	ok
+Chemical reactors	Specific surface area	Area superficiale specifica	Specific surface area		ok
+Chemical reactors	Catalyst poisoning	Avvelenamento del catalizzatore	Catalyst poisoning		ok
+Chemical reactors	Catalytic converter	Marmitta catalitica	Catalytic converter	Convertitore catalitico	ok
+Chemical reactors	Design:	Progetto:			ok
+Chemical reactors	Residence time	Tempo di residenza	Residence time		ok
+Chemical reactors	Mixing	Mescolamento	Mixing (process engineering)	Miscelazione	ok
+Chemical reactors	Damköhler number	Numero di Damköhler	Damköhler numbers	Numero di Damköhler	ok
+Chemical reactors	Thiele modulus	Modulo di Thiele	Thiele modulus	Modulo di Thiele	ok
+Chemical reactors	Heat exchanger	Scambiatore di calore	Heat exchanger	Scambiatore di calore	ok
+Chemical reactors	Reaction engineering	Ingegneria delle reazioni	Chemical reaction engineering		ok
+Chemical reactors	Safety:	Sicurezza:			ok
+Chemical reactors	Thermal runaway	Reazione fuori controllo	Thermal runaway	Runaway (chimica)	ok
+Chemical reactors	Safety valve	Valvola di sicurezza	Safety valve	Valvola di sicurezza	ok
+Chemical reactors	Rupture disc	Disco di rottura	Rupture disc	Disco di rottura	ok
+Chemical reactors	Pressure vessel	Recipiente in pressione	Pressure vessel	Recipiente in pressione	ok
+Transport phenomena	Momentum:	Quantità di moto:			ok
+Transport phenomena	Viscosity	Viscosità	Viscosity	Viscosità	ok
+Transport phenomena	Laminar flow	Flusso laminare	Laminar flow	Regime laminare	ok
+Transport phenomena	Turbulence	Turbolenza	Turbulence	Regime turbolento	ok
+Transport phenomena	Boundary layer	Strato limite	Boundary layer	Strato limite di quantità di moto	ok
+Transport phenomena	Navier–Stokes equations	Equazioni di Navier-Stokes	Navier–Stokes equations	Equazioni di Navier-Stokes	ok
+Transport phenomena	Hagen–Poiseuille equation	Legge di Hagen-Poiseuille	Hagen–Poiseuille equation	Legge di Poiseuille	ok
+Transport phenomena	Pressure drop	Perdita di carico	Pressure drop	Perdita di carico	ok
+Transport phenomena	Heat:	Calore:			ok
+Transport phenomena	Thermal conduction	Conduzione termica	Thermal conduction	Conduzione termica	ok
+Transport phenomena	Convection	Convezione	Convection (heat transfer)		ok
+Transport phenomena	Thermal radiation	Irraggiamento	Thermal radiation	Irraggiamento	ok
+Transport phenomena	Fourier's law	Legge di Fourier	Thermal conduction	Conduzione termica	ok
+Transport phenomena	Heat transfer coefficient	Coefficiente di scambio termico	Heat transfer coefficient	Coefficiente di scambio termico	ok
+Transport phenomena	Mass:	Materia:			ok
+Transport phenomena	Molecular diffusion	Diffusione molecolare	Molecular diffusion		ok
+Transport phenomena	Fick's laws of diffusion	Leggi di Fick	Fick's laws of diffusion	Leggi di Fick	ok
+Transport phenomena	Mass transfer	Trasferimento di massa	Mass transfer	Scambio di materia	ok
+Transport phenomena	Diffusion coefficient	Coefficiente di diffusione	Mass diffusivity	Diffusività di materia	ok
+Transport phenomena	Porous media:	Mezzi porosi:			ok
+Transport phenomena	Porous medium	Mezzo poroso	Porous medium	Materiale poroso	ok
+Transport phenomena	Darcy's law	Legge di Darcy	Darcy's law	Legge di Darcy	ok
+Transport phenomena	Ergun equation	Equazione di Ergun	Ergun equation	Equazione di Ergun	ok
+Transport phenomena	Fluidisation	Fluidizzazione	Fluidization	Fluidizzazione	ok
+Transport phenomena	Dimensionless numbers:	Numeri adimensionali:			ok
+Transport phenomena	Reynolds number	Numero di Reynolds	Reynolds number	Numero di Reynolds	ok
+Transport phenomena	Prandtl number	Numero di Prandtl	Prandtl number	Numero di Prandtl	ok
+Transport phenomena	Schmidt number	Numero di Schmidt	Schmidt number	Numero di Schmidt	ok
+Transport phenomena	Nusselt number	Numero di Nusselt	Nusselt number	Numero di Nusselt	ok
+Transport phenomena	Sherwood number	Numero di Sherwood	Sherwood number	Numero di Sherwood	ok
+Transport phenomena	Péclet number	Numero di Péclet	Péclet number	Numero di Péclet	ok
+Process control	Control:	Regolazione:			ok
+Process control	Feedback	Retroazione	Feedback	Retroazione	ok
+Process control	Feedforward control	Controllo in avanti	Feed forward (control)		ok
+Process control	Setpoint	Valore di riferimento	Setpoint (control system)		ok
+Process control	PID control	Controllo PID	PID controller	Controllo PID	ok
+Process control	On-off control	Controllo on-off	Bang–bang control		ok
+Process control	Model predictive control	Controllo predittivo	Model predictive control		ok
+Process control	Dynamics:	Dinamica:			ok
+Process control	Transfer function	Funzione di trasferimento	Transfer function	Funzione di trasferimento	ok
+Process control	Bode plot	Diagramma di Bode	Bode plot	Diagramma di Bode	ok
+Process control	Ziegler–Nichols method	Metodo di Ziegler-Nichols	Ziegler–Nichols method		ok
+Process control	System identification	Identificazione dei sistemi	System identification	Identificazione di sistemi dinamici	ok
+Process control	Sensors:	Sensori:			ok
+Process control	Thermocouple	Termocoppia	Thermocouple	Termocoppia	ok
+Process control	Flow meter	Flussimetro	Flow measurement		ok
+Process control	Pressure sensor	Sensore di pressione	Pressure sensor		ok
+Process control	Level sensor	Sensore di livello	Level sensor		ok
+Process control	pH meter	pH-metro	PH meter	Piaccametro	ok
+Process control	Actuators:	Attuatori:			ok
+Process control	Control valve	Valvola di regolazione	Control valve	Valvola di controllo	ok
+Process control	Metering pump	Pompa dosatrice	Metering pump		ok
+Process control	Pneumatic actuator	Attuatore pneumatico	Pneumatic actuator		ok
+Process control	Variable-frequency drive	Inverter per motori	Variable-frequency drive		ok
+Process control	Systems:	Sistemi:			ok
+Process control	Distributed control system	Sistema di controllo distribuito	Distributed control system	Sistema di controllo distribuito	ok
+Process control	SCADA	SCADA	SCADA	SCADA	ok
+Process control	PLC	PLC	Programmable logic controller	Controllore logico programmabile	ok
+Process control	Control room	Sala controllo	Control room	Torre di controllo	ok
+Process control	Process safety:	Sicurezza di processo:			ok
+Process control	HAZOP	Analisi HAZOP	Hazard and operability study	HAZOP	ok
+Process control	Safety instrumented system	Sistema strumentato di sicurezza	Safety instrumented system		ok
+Process control	Alarm management	Gestione degli allarmi	Alarm management		ok
+Process control	Flixborough disaster	Disastro di Flixborough	Flixborough disaster	Disastro di Flixborough	ok
+Process control	Seveso disaster	Disastro di Seveso	Seveso disaster	Disastro di Seveso	ok
+Process control	Bhopal disaster	Disastro di Bhopal	Bhopal disaster	Disastro di Bhopal	ok
+Distillation	Principles:	Principi:			ok
+Distillation	Boiling point	Punto di ebollizione	Boiling point	Punto di ebollizione	ok
+Distillation	Vapour pressure	Tensione di vapore	Vapor pressure	Pressione di vapore	ok
+Distillation	Relative volatility	Volatilità relativa	Relative volatility		ok
+Distillation	Vapour–liquid equilibrium	Equilibrio liquido-vapore	Vapor–liquid equilibrium	Equilibrio liquido-vapore	ok
+Distillation	Raoult's law	Legge di Raoult	Raoult's law	Legge di Raoult	ok
+Distillation	Azeotrope	Azeotropo	Azeotrope	Azeotropo	ok
+Distillation	Types:	Tipi:			ok
+Distillation	Fractional distillation	Distillazione frazionata	Fractional distillation	Distillazione frazionata	ok
+Distillation	Vacuum distillation	Distillazione sotto vuoto	Vacuum distillation	Distillazione sottovuoto	ok
+Distillation	Steam distillation	Distillazione in corrente di vapore	Steam distillation	Distillazione in corrente di vapore	ok
+Distillation	Azeotropic distillation	Distillazione azeotropica	Azeotropic distillation	Distillazione azeotropica	ok
+Distillation	Extractive distillation	Distillazione estrattiva	Extractive distillation	Distillazione estrattiva	ok
+Distillation	Reactive distillation	Distillazione reattiva	Reactive distillation		ok
+Distillation	Molecular distillation	Distillazione molecolare	Molecular distillation	Distillazione molecolare	ok
+Distillation	Continuous distillation	Distillazione continua	Continuous distillation		ok
+Distillation	Equipment:	Apparecchi:			ok
+Distillation	Alembic	Alambicco	Alembic	Alambicco	ok
+Distillation	Distillation column	Colonna di distillazione	Fractionating column		ok
+Distillation	Structured packing	Riempimento strutturato	Structured packing		ok
+Distillation	Reboiler	Ribollitore	Reboiler		ok
+Distillation	Condenser	Condensatore	Condenser (heat transfer)	Condensatore (termotecnica)	ok
+Distillation	Rotary evaporator	Evaporatore rotante	Rotary evaporator	Evaporatore rotante	ok
+Distillation	Dean-Stark apparatus	Apparecchio di Dean-Stark	Dean–Stark apparatus		ok
+Distillation	Random column packing	Riempimento alla rinfusa	Random column packing		ok
+Distillation	Calculation:	Calcolo:			ok
+Distillation	Theoretical plate	Piatto teorico	Theoretical plate		ok
+Distillation	McCabe–Thiele method	Metodo di McCabe-Thiele	McCabe–Thiele method	Metodo di McCabe-Thiele	ok
+Distillation	Reflux	Riflusso	Reflux	Corrente di ricircolo	ok
+Distillation	Fenske equation	Equazione di Fenske	Fenske equation	Equazione di Fenske	ok
+Distillation	Uses:	Usi:			ok
+Distillation	Oil refining	Raffinazione del petrolio	Oil refinery	Raffineria di petrolio	ok
+Distillation	Spirits	Distillati alcolici	Liquor	Distillato	ok
+Distillation	Essential oils	Oli essenziali	Essential oil	Olio essenziale	ok
+Distillation	Air separation	Separazione dell'aria	Air separation	Frazionamento dell'aria	ok
+Distillation	Distilled water	Acqua distillata	Distilled water	Acqua distillata	ok
+Filtration	Principles:	Principi:			ok
+Filtration	Sieve	Setaccio	Sieve	Setaccio	ok
+Filtration	Filter cake	Torta di filtrazione	Filter cake		ok
+Filtration	Depth filtration	Filtrazione di profondità	Depth filter		ok
+Filtration	Porosity	Porosità	Porosity	Porosità	ok
+Filtration	Darcy's law	Legge di Darcy	Darcy's law	Legge di Darcy	ok
+Filtration	Diatomaceous earth	Farina fossile	Diatomaceous earth	Farina fossile	ok
+Filtration	Suction filtration	Filtrazione sotto vuoto	Suction filtration		ok
+Filtration	Filters:	Filtri:			ok
+Filtration	Filter press	Filtropressa	Filter press	Filtropressa	ok
+Filtration	Rotary vacuum-drum filter	Filtro rotativo sotto vuoto	Rotary vacuum-drum filter	Filtro a tamburo	ok
+Filtration	Sand filter	Filtro a sabbia	Sand filter	Filtrazione a sabbia	ok
+Filtration	Baghouse filter	Filtro a maniche	Baghouse	Filtro a maniche	ok
+Filtration	HEPA filter	Filtro HEPA	HEPA	Filtro HEPA	ok
+Filtration	Filter paper	Carta da filtro	Filter paper		ok
+Filtration	Büchner funnel	Imbuto Büchner	Büchner funnel	Filtro Büchner	ok
+Filtration	Membranes:	Membrane:			ok
+Filtration	Microfiltration	Microfiltrazione	Microfiltration	Microfiltrazione	ok
+Filtration	Ultrafiltration	Ultrafiltrazione	Ultrafiltration	Ultrafiltrazione	ok
+Filtration	Nanofiltration	Nanofiltrazione	Nanofiltration	Nanofiltrazione	ok
+Filtration	Reverse osmosis	Osmosi inversa	Reverse osmosis	Osmosi inversa	ok
+Filtration	Dialysis	Dialisi	Dialysis (chemistry)	Dialisi (fisica)	ok
+Filtration	Electrodialysis	Elettrodialisi	Electrodialysis	Elettrodialisi	ok
+Filtration	Cross-flow filtration	Filtrazione tangenziale	Cross-flow filtration	Filtrazione tangenziale	ok
+Filtration	Mechanical separations:	Separazioni meccaniche:			ok
+Filtration	Sedimentation	Sedimentazione	Sedimentation	Sedimentazione	ok
+Filtration	Decantation	Decantazione	Decantation		ok
+Filtration	Centrifugation	Centrifugazione	Centrifugation		ok
+Filtration	Froth flotation	Flottazione	Froth flotation	Flottazione	ok
+Filtration	Cyclone separator	Separatore a ciclone	Cyclonic separation	Ciclone (ingegneria)	ok
+Filtration	Electrostatic precipitator	Precipitatore elettrostatico	Electrostatic precipitator	Filtro elettrostatico	ok
+Filtration	Ultracentrifuge	Ultracentrifuga	Ultracentrifuge	Ultracentrifuga	ok
+Extraction	Principles:	Principi:			ok
+Extraction	Solubility	Solubilità	Solubility	Solubilità	ok
+Extraction	Solvent	Solvente	Solvent	Solvente	ok
+Extraction	Partition coefficient	Coefficiente di ripartizione	Partition coefficient	Coefficiente di ripartizione (chimica)	ok
+Extraction	Countercurrent exchange	Scambio in controcorrente	Countercurrent exchange	Scambio in controcorrente	ok
+Extraction	Supercritical fluid	Fluido supercritico	Supercritical fluid	Stato supercritico	ok
+Extraction	Methods:	Metodi:			ok
+Extraction	Liquid–liquid extraction	Estrazione liquido-liquido	Liquid–liquid extraction	Estrazione liquido-liquido	ok
+Extraction	Leaching	Lisciviazione	Leaching (chemistry)	Lisciviazione	ok
+Extraction	Supercritical fluid extraction	Estrazione supercritica	Supercritical fluid extraction		ok
+Extraction	Solid-phase extraction	Estrazione in fase solida	Solid-phase extraction	Estrazione in fase solida	ok
+Extraction	Infusion	Infusione	Infusion	Infusione	ok
+Extraction	Equipment:	Apparecchi:			ok
+Extraction	Separatory funnel	Imbuto separatore	Separatory funnel	Imbuto separatore	ok
+Extraction	Soxhlet extractor	Estrattore Soxhlet	Soxhlet extractor	Estrattore Soxhlet	ok
+Extraction	Mixer-settler	Mescolatore-decantatore	Mixer-settler		ok
+Extraction	Centrifugal extractor	Estrattore centrifugo	Centrifugal extractor		ok
+Extraction	Funnel	Imbuto	Funnel	Imbuto	ok
+Extraction	Related separations:	Separazioni affini:			ok
+Extraction	Absorption	Assorbimento	Absorption (chemistry)	Absorbimento	ok
+Extraction	Adsorption	Adsorbimento	Adsorption	Adsorbimento	ok
+Extraction	Stripping	Strippaggio	Stripping (chemistry)	Strippaggio	ok
+Extraction	Ion exchange	Scambio ionico	Ion exchange	Scambio ionico	ok
+Extraction	Chromatography	Cromatografia	Chromatography	Cromatografia	ok
+Extraction	Scrubber	Scrubber	Scrubber	Scrubber	ok
+Extraction	Uses:	Usi:			ok
+Extraction	Decaffeination	Decaffeinizzazione	Decaffeination	Caffè decaffeinato	ok
+Extraction	Vegetable oils	Oli vegetali	Vegetable oil	Olio vegetale	ok
+Extraction	Hydrometallurgy	Idrometallurgia	Hydrometallurgy	Idrometallurgia	ok
+Extraction	Gold cyanidation	Cianurazione dell'oro	Gold cyanidation	Cianurazione dell'oro	ok
+Extraction	PUREX process	Processo PUREX	PUREX	PUREX	ok
+Extraction	Perfumes	Profumi	Perfume	Profumo	ok
+Crystallization	Principles:	Principi:			ok
+Crystallization	Supersaturation	Sovrasaturazione	Supersaturation	Supersaturazione	ok
+Crystallization	Nucleation	Nucleazione	Nucleation	Nucleazione	ok
+Crystallization	Crystal growth	Crescita dei cristalli	Crystal growth		ok
+Crystallization	Seed crystal	Germe cristallino	Seed crystal		ok
+Crystallization	Ostwald ripening	Maturazione di Ostwald	Ostwald ripening	Maturazione di Ostwald	ok
+Crystallization	Crystals:	Cristalli:			ok
+Crystallization	Crystal habit	Abito cristallino	Crystal habit	Abito cristallino	ok
+Crystallization	Polymorphism	Polimorfismo	Crystal polymorphism	Polimorfismo (chimica)	ok
+Crystallization	Water of crystallisation	Acqua di cristallizzazione	Water of crystallization		ok
+Crystallization	Single crystal	Monocristallo	Single crystal	Monocristallo	ok
+Crystallization	X-ray crystallography	Cristallografia a raggi X	X-ray crystallography	Cristallografia a raggi X	ok
+Crystallization	Techniques:	Tecniche:			ok
+Crystallization	Evaporation	Evaporazione	Evaporation	Evaporazione	ok
+Crystallization	Recrystallisation	Ricristallizzazione	Recrystallization (chemistry)		ok
+Crystallization	Fractional crystallisation	Cristallizzazione frazionata	Fractional crystallization (chemistry)		ok
+Crystallization	Precipitation	Precipitazione	Precipitation (chemistry)	Precipitazione (chimica)	ok
+Crystallization	Zone melting	Fusione a zona	Zone melting		ok
+Crystallization	Czochralski method	Processo Czochralski	Czochralski method	Processo Czochralski	ok
+Crystallization	Equipment:	Apparecchi:			ok
+Crystallization	Crystalliser	Cristallizzatore	Crystallization	Cristallizzazione	ok
+Crystallization	Multiple-effect evaporator	Evaporatore a multiplo effetto	Multiple-effect evaporator		ok
+Crystallization	Centrifuge	Centrifuga	Centrifuge	Centrifuga (tecnologie chimiche)	ok
+Crystallization	Drying	Essiccazione	Drying	Essiccamento	ok
+Crystallization	Spray drying	Essiccazione a spruzzo	Spray drying	Atomizzatore	ok
+Crystallization	Freeze drying	Liofilizzazione	Freeze drying	Liofilizzazione	ok
+Crystallization	Vacuum drying	Essiccazione sotto vuoto	Vacuum drying		ok
+Crystallization	Products:	Prodotti:			ok
+Crystallization	Sea salt	Sale marino	Sea salt		ok
+Crystallization	Salt pans	Saline	Salt evaporation pond	Salina	ok
+Crystallization	Sugar	Zucchero	Sugar	Zuccheri	ok
+Crystallization	Monocrystalline silicon	Silicio monocristallino	Monocrystalline silicon	Silicio monocristallino	ok
+Crystallization	Synthetic diamond	Diamante sintetico	Synthetic diamond	Diamante sintetico	ok
+Petrochemicals	Feedstocks:	Materie prime:			ok
+Petrochemicals	Crude oil	Petrolio greggio	Petroleum	Petrolio	ok
+Petrochemicals	Naphtha	Nafta	Naphtha	Nafta	ok
+Petrochemicals	Natural gas	Gas naturale	Natural gas	Gas naturale	ok
+Petrochemicals	Ethane	Etano	Ethane	Etano	ok
+Petrochemicals	Syngas	Gas di sintesi	Syngas	Gas di sintesi	ok
+Petrochemicals	Processes:	Processi:			ok
+Petrochemicals	Cracking	Cracking	Cracking (chemistry)	Cracking (chimica)	ok
+Petrochemicals	Fluid catalytic cracking	Cracking catalitico a letto fluido	Fluid catalytic cracking	Cracking catalitico	ok
+Petrochemicals	Steam cracking	Steam cracking	Steam cracking	Steam cracking	ok
+Petrochemicals	Catalytic reforming	Reforming catalitico	Catalytic reforming	Reforming catalitico	ok
+Petrochemicals	Steam reforming	Reforming con vapore	Steam reforming	Reazione di reforming con vapore	ok
+Petrochemicals	Alkylation	Alchilazione	Alkylation	Alchilazione	ok
+Petrochemicals	Hydrodesulfurisation	Idrodesolforazione	Hydrodesulfurization	Desolforazione	ok
+Petrochemicals	Fischer–Tropsch process	Processo Fischer-Tropsch	Fischer–Tropsch process	Processo Fischer-Tropsch	ok
+Petrochemicals	Olefins:	Olefine:			ok
+Petrochemicals	Ethylene	Etilene	Ethylene	Etilene	ok
+Petrochemicals	Propylene	Propilene	Propylene	Propilene	ok
+Petrochemicals	Butadiene	Butadiene	Butadiene	Butadiene	ok
+Petrochemicals	Ethylene oxide	Ossido di etilene	Ethylene oxide	Ossido di etilene	ok
+Petrochemicals	Vinyl chloride	Cloruro di vinile	Vinyl chloride	Cloruro di vinile	ok
+Petrochemicals	Acrylonitrile	Acrilonitrile	Acrylonitrile	Acrilonitrile	ok
+Petrochemicals	Aromatics:	Aromatici:			ok
+Petrochemicals	Benzene	Benzene	Benzene	Benzene	ok
+Petrochemicals	Toluene	Toluene	Toluene	Toluene	ok
+Petrochemicals	Xylenes	Xileni	Xylene	Xilene	ok
+Petrochemicals	Styrene	Stirene	Styrene	Stirene	ok
+Petrochemicals	Cumene	Cumene	Cumene	Cumene	ok
+Petrochemicals	Phenol	Fenolo	Phenol	Fenolo	ok
+Petrochemicals	Polymers:	Polimeri:			ok
+Petrochemicals	Polyethylene	Polietilene	Polyethylene	Polietilene	ok
+Petrochemicals	Polypropylene	Polipropilene	Polypropylene	Polipropilene	ok
+Petrochemicals	PVC	PVC	Polyvinyl chloride	Polivinilcloruro	ok
+Petrochemicals	Polystyrene	Polistirene	Polystyrene	Polistirene	ok
+Petrochemicals	PET	PET	Polyethylene terephthalate	Polietilene tereftalato	ok
+Petrochemicals	Nylon	Nylon	Nylon	Nylon	ok
+Petrochemicals	Polyurethanes	Poliuretani	Polyurethane	Poliuretano	ok
+Petrochemicals	Synthetic rubber	Gomma sintetica	Synthetic rubber		ok
+Fertilisers	Nitrogen fertilisers:	Azotati:			ok
+Fertilisers	Ammonia	Ammoniaca	Ammonia	Ammoniaca	ok
+Fertilisers	Urea	Urea	Urea	Urea	ok
+Fertilisers	Ammonium nitrate	Nitrato d'ammonio	Ammonium nitrate	Nitrato d'ammonio	ok
+Fertilisers	Ammonium sulfate	Solfato d'ammonio	Ammonium sulfate	Solfato d'ammonio	ok
+Fertilisers	Sodium nitrate	Nitrato di sodio	Sodium nitrate	Nitrato di sodio	ok
+Fertilisers	Calcium cyanamide	Calciocianammide	Calcium cyanamide	Calciocianammide	ok
+Fertilisers	Phosphate fertilisers:	Fosfatici:			ok
+Fertilisers	Phosphorite	Fosforite	Phosphorite	Fosforite	ok
+Fertilisers	Phosphoric acid	Acido fosforico	Phosphoric acid	Acido fosforico	ok
+Fertilisers	Superphosphate	Perfosfato	Monocalcium phosphate	Diidrogenofosfato di calcio	ok
+Fertilisers	Diammonium phosphate	Fosfato biammonico	Diammonium phosphate	Fosfato di diammonio	ok
+Fertilisers	Potassium fertilisers:	Potassici:			ok
+Fertilisers	Potash	Potassa	Potash		ok
+Fertilisers	Sylvite	Silvite	Sylvite	Sylvite	ok
+Fertilisers	Potassium chloride	Cloruro di potassio	Potassium chloride	Cloruro di potassio	ok
+Fertilisers	Potassium sulfate	Solfato di potassio	Potassium sulfate	Solfato di potassio	ok
+Fertilisers	Processes:	Processi:			ok
+Fertilisers	Haber–Bosch process	Processo Haber-Bosch	Haber–Bosch process	Processo Haber-Bosch	ok
+Fertilisers	Ostwald process	Processo Ostwald	Ostwald process	Processo Ostwald	ok
+Fertilisers	Contact process	Processo a contatto	Contact process		ok
+Fertilisers	Birkeland–Eyde process	Processo Birkeland-Eyde	Birkeland–Eyde process	Processo Birkeland-Eyde	ok
+Fertilisers	Frank–Caro process	Processo Frank-Caro	Frank–Caro process		ok
+Fertilisers	Formulation:	Formulazione:			ok
+Fertilisers	NPK rating	Titolo NPK	Labeling of fertilizer		ok
+Fertilisers	Granulation	Granulazione	Granulation	Granulazione (processo)	ok
+Fertilisers	Controlled-release fertiliser	Rilascio controllato	Controlled-release fertiliser		ok
+Fertilisers	Biofertilisers	Biofertilizzanti	Biofertilizer		ok
+Fertilisers	Effects:	Effetti:			ok
+Fertilisers	Green Revolution	Rivoluzione verde	Green Revolution	Rivoluzione verde	ok
+Fertilisers	Eutrophication	Eutrofizzazione	Eutrophication	Eutrofizzazione	ok
+Fertilisers	Nitrous oxide	Protossido d'azoto	Nitrous oxide	Ossido di diazoto	ok
+Fertilisers	Peak phosphorus	Picco del fosforo	Peak phosphorus	Picco del fosforo	ok
+Dyes	Natural dyes:	Naturali:			ok
+Dyes	Indigo	Indaco	Indigo dye	Indaco	ok
+Dyes	Tyrian purple	Porpora di Tiro	Tyrian purple	Porpora	ok
+Dyes	Madder	Robbia	Rubia tinctorum	Rubia tinctorum	ok
+Dyes	Cochineal	Cocciniglia	Cochineal	Dactylopius coccus	ok
+Dyes	Woad	Guado	Isatis tinctoria	Isatis tinctoria	ok
+Dyes	Saffron	Zafferano	Saffron	Zafferano (spezia)	ok
+Dyes	Henna	Henné	Henna		ok
+Dyes	Logwood	Campeggio	Haematoxylum campechianum	Haematoxylum campechianum	ok
+Dyes	Synthetic dyes:	Sintetici:			ok
+Dyes	Aniline	Anilina	Aniline	Anilina	ok
+Dyes	Mauveine	Mauveina	Mauveine	Porpora di anilina	ok
+Dyes	Fuchsine	Fucsina	Fuchsine	Fucsina	ok
+Dyes	Alizarin	Alizarina	Alizarin	Alizarina	ok
+Dyes	Azo dyes	Coloranti azoici	Azo dye	Coloranti azoici	ok
+Dyes	Methylene blue	Blu di metilene	Methylene blue	Blu di metilene	ok
+Dyes	Phthalocyanines	Ftalocianine	Phthalocyanine	Ftalocianina	ok
+Dyes	Pigments:	Pigmenti:			ok
+Dyes	Ochre	Ocra	Ochre		ok
+Dyes	White lead	Biacca	White lead	Biacca	ok
+Dyes	Cinnabar	Cinabro	Cinnabar	Cinabro	ok
+Dyes	Ultramarine	Oltremare	Ultramarine	Blu oltremare	ok
+Dyes	Prussian blue	Blu di Prussia	Prussian blue	Blu di Prussia	ok
+Dyes	Carbon black	Nerofumo	Carbon black	Nero di carbone	ok
+Dyes	Titanium dioxide	Biossido di titanio	Titanium dioxide	Biossido di titanio	ok
+Dyes	Chrome yellow	Giallo cromo	Chrome yellow	Giallo cromo	ok
+Dyes	Colour chemistry:	Chimica del colore:			ok
+Dyes	Chromophore	Cromoforo	Chromophore	Cromoforo	ok
+Dyes	Auxochrome	Auxocromo	Auxochrome	Auxocromo	ok
+Dyes	Conjugated system	Sistema coniugato	Conjugated system		ok
+Dyes	Fluorescence	Fluorescenza	Fluorescence	Fluorescenza	ok
+Dyes	Dyeing:	Tintura:			ok
+Dyes	Mordant	Mordente	Mordant	Mordente (chimica)	ok
+Dyes	Vat dyes	Coloranti al tino	Vat dye		ok
+Dyes	Reactive dyes	Coloranti reattivi	Reactive dye	Colorante reattivo	ok
+Dyes	Disperse dyes	Coloranti dispersi	Disperse dye		ok
+Dyes	Colour fastness	Solidità del colore	Colour fastness		ok
+Dyes	Batik	Batik	Batik	Batik	ok
+Dyes	Uses:	Usi:			ok
+Dyes	Food colouring	Coloranti alimentari	Food coloring	Colorante alimentare	ok
+Dyes	Staining	Colorazione istologica	Staining	Colorazione (microscopia)	ok
+Dyes	Ink	Inchiostro	Ink	Inchiostro	ok
+Dyes	Paint	Vernice	Paint	Vernice	ok
+Dyes	Dye-sensitised solar cell	Cella di Grätzel	Dye-sensitized solar cell	Cella di Grätzel	ok
+Detergents	Surfactants:	Tensioattivi:			ok
+Detergents	Anionic surfactants	Tensioattivi anionici	Surfactant	Tensioattivo	ok
+Detergents	Cationic surfactants	Tensioattivi cationici	Surfactant	Tensioattivo	ok
+Detergents	Nonionic surfactants	Tensioattivi non ionici	Nonionic surfactant		ok
+Detergents	Micelle	Micella	Micelle	Micella	ok
+Detergents	Critical micelle concentration	Concentrazione micellare critica	Critical micelle concentration	Concentrazione micellare critica	ok
+Detergents	Surface tension	Tensione superficiale	Surface tension	Tensione superficiale	ok
+Detergents	Emulsion	Emulsione	Emulsion	Emulsione	ok
+Detergents	Soap:	Sapone:			ok
+Detergents	Saponification	Saponificazione	Saponification	Saponificazione	ok
+Detergents	Fatty acids	Acidi grassi	Fatty acid	Acidi grassi	ok
+Detergents	Caustic soda	Soda caustica	Sodium hydroxide	Idrossido di sodio	ok
+Detergents	Glycerol	Glicerolo	Glycerol	Glicerolo	ok
+Detergents	Aleppo soap	Sapone di Aleppo	Aleppo soap	Sapone di Aleppo	ok
+Detergents	Marseille soap	Sapone di Marsiglia	Marseille soap	Sapone di Marsiglia	ok
+Detergents	Ingredients:	Ingredienti:			ok
+Detergents	Sodium carbonate	Carbonato di sodio	Sodium carbonate	Carbonato di sodio	ok
+Detergents	Sodium triphosphate	Tripolifosfato di sodio	Sodium triphosphate	Trifosfato pentasodico	ok
+Detergents	Sodium percarbonate	Percarbonato di sodio	Sodium percarbonate	Percarbonato di sodio	ok
+Detergents	Zeolites	Zeoliti	Zeolite	Zeolite	ok
+Detergents	Detergent enzymes	Enzimi detergenti	Detergent enzymes		ok
+Detergents	Optical brighteners	Sbiancanti ottici	Optical brightener	Azzurrante ottico	ok
+Detergents	Products:	Prodotti:			ok
+Detergents	Laundry detergent	Detersivo per bucato	Laundry detergent		ok
+Detergents	Dishwashing liquid	Detersivo per piatti	Dishwashing liquid		ok
+Detergents	Shampoo	Shampoo	Shampoo	Shampoo	ok
+Detergents	Bleach	Candeggina	Bleach	Decolorante	ok
+Detergents	Fabric softener	Ammorbidente	Fabric softener	Ammorbidente	ok
+Detergents	Processes:	Processi:			ok
+Detergents	Leblanc process	Processo Leblanc	Leblanc process	Processo Leblanc	ok
+Detergents	Solvay process	Processo Solvay	Solvay process	Processo Solvay	ok
+Detergents	Chloralkali process	Processo cloro-soda	Chloralkali process	Processo cloro-soda	ok
+Detergents	Sulfonation	Solfonazione	Aromatic sulfonation		ok
+Detergents	Ethoxylation	Etossilazione	Ethoxylation	Etossilazione	ok
+Detergents	Water and environment:	Acqua e ambiente:			ok
+Detergents	Hard water	Durezza dell'acqua	Hard water		ok
+Detergents	Biodegradation	Biodegradazione	Biodegradation	Biodegradazione	ok
+Detergents	Eutrophication	Eutrofizzazione	Eutrophication	Eutrofizzazione	ok
+Detergents	Foam	Schiuma	Foam	Schiuma	ok
+Explosives	History:	Storia:			ok
+Explosives	Gunpowder	Polvere da sparo	Gunpowder	Polvere da sparo	ok
+Explosives	Nitrocellulose	Nitrocellulosa	Nitrocellulose	Nitrocellulosa	ok
+Explosives	Nitroglycerin	Nitroglicerina	Nitroglycerin	Nitroglicerina	ok
+Explosives	Dynamite	Dinamite	Dynamite	Dinamite	ok
+Explosives	Gelignite	Gelignite	Gelignite	Gelignite	ok
+Explosives	Ballistite	Balistite	Ballistite	Balistite	ok
+Explosives	Cordite	Cordite	Cordite	Cordite	ok
+Explosives	Primary explosives:	Esplosivi primari:			ok
+Explosives	Mercury fulminate	Fulminato di mercurio	Mercury(II) fulminate	Fulminato di mercurio	ok
+Explosives	Lead azide	Azoturo di piombo	Lead(II) azide	Azoturo di piombo	ok
+Explosives	Lead styphnate	Stifnato di piombo	Lead styphnate	Stifnato di piombo	ok
+Explosives	Secondary explosives:	Esplosivi secondari:			ok
+Explosives	TNT	Tritolo	TNT	Trinitrotoluene	ok
+Explosives	Picric acid	Acido picrico	Picric acid	Acido picrico	ok
+Explosives	RDX	RDX	RDX	Ciclotrimetilentrinitroammina	ok
+Explosives	HMX	HMX	HMX	Ciclotetrametilentetranitroammina	ok
+Explosives	PETN	Pentrite	Pentaerythritol tetranitrate	Tetranitrato di pentaeritrite	ok
+Explosives	Plastic explosive	Esplosivo al plastico	Plastic explosive	Esplosivo al plastico	ok
+Explosives	Physics of explosions:	Fisica dell'esplosione:			ok
+Explosives	Deflagration	Deflagrazione	Deflagration	Deflagrazione	ok
+Explosives	Detonation	Detonazione	Detonation	Detonazione	ok
+Explosives	Shock wave	Onda d'urto	Shock wave	Onda d'urto	ok
+Explosives	Detonation velocity	Velocità di detonazione	Detonation velocity		ok
+Explosives	TNT equivalent	Equivalente in TNT	TNT equivalent	Equivalente in TNT	ok
+Explosives	Civil uses:	Usi civili:			ok
+Explosives	ANFO	ANFO	ANFO	ANFO	ok
+Explosives	Drilling and blasting	Scavo con esplosivi	Drilling and blasting		ok
+Explosives	Building implosion	Demolizione controllata	Building implosion		ok
+Explosives	Fireworks	Fuochi d'artificio	Fireworks	Fuochi d'artificio	ok
+Explosives	Airbag	Airbag	Airbag	Airbag	ok
+Explosives	Detonator	Detonatore	Detonator	Detonatore	ok
+Explosives	Safety:	Sicurezza:			ok
+Explosives	Demining	Sminamento	Demining	Sminamento	ok
+Explosives	Bomb disposal	Disinnesco	Bomb disposal		ok
+Explosives	Explosive detection	Rilevamento degli esplosivi	Explosive detection		ok
+Explosives	Halifax Explosion	Esplosione di Halifax	Halifax Explosion	Esplosione di Halifax	ok
+Explosives	Oppau explosion	Esplosione di Oppau	Oppau explosion		ok
+Explosives	Beirut explosion	Esplosione di Beirut	2020 Beirut explosion	Esplosione di Beirut	ok
+Bioreactors	Types:	Tipi:			ok
+Bioreactors	Fermenter	Fermentatore	Bioreactor	Bioreattore	ok
+Bioreactors	Bubble column reactor	Colonna a bolle	Bubble column reactor	Colonna a bolle	ok
+Bioreactors	Photobioreactor	Fotobioreattore	Photobioreactor	Fotobioreattore	ok
+Bioreactors	Membrane bioreactor	Bioreattore a membrana	Membrane bioreactor		ok
+Bioreactors	Single-use bioreactor	Bioreattore monouso	Single-use bioreactor		ok
+Bioreactors	Anaerobic digester	Digestore anaerobico	Anaerobic digestion	Digestione anaerobica	ok
+Bioreactors	Airlift bioreactor	Bioreattore air-lift	Bioreactor		ok
+Bioreactors	Culture:	Coltura:			ok
+Bioreactors	Industrial fermentation	Fermentazione industriale	Industrial fermentation		ok
+Bioreactors	Fed-batch culture	Coltura fed-batch	Fed-batch culture		ok
+Bioreactors	Chemostat	Chemostato	Chemostat	Chemostato	ok
+Bioreactors	Cell culture	Coltura cellulare	Cell culture	Coltura cellulare	ok
+Bioreactors	Growth medium	Terreno di coltura	Growth medium	Terreno di coltura	ok
+Bioreactors	Bioprocess	Bioprocesso	Bioprocess		ok
+Bioreactors	Kinetics:	Cinetica:			ok
+Bioreactors	Bacterial growth	Crescita batterica	Bacterial growth	Crescita batterica	ok
+Bioreactors	Monod equation	Equazione di Monod	Monod equation		ok
+Bioreactors	Michaelis–Menten kinetics	Cinetica di Michaelis-Menten	Michaelis–Menten kinetics	Cinetica di Michaelis-Menten	ok
+Bioreactors	Mass transfer	Trasferimento di massa	Mass transfer	Scambio di materia	ok
+Bioreactors	Operation:	Gestione:			ok
+Bioreactors	Sterilisation	Sterilizzazione	Sterilization (microbiology)	Sterilizzazione (igiene)	ok
+Bioreactors	Aeration	Aerazione	Aeration		ok
+Bioreactors	Impeller	Girante	Impeller	Girante	ok
+Bioreactors	Foam	Schiuma	Foam	Schiuma	ok
+Bioreactors	Biofilm	Biofilm	Biofilm	Biofilm	ok
+Bioreactors	Biochemical engineering	Ingegneria biochimica	Biochemical engineering	Ingegneria biochimica	ok
+Bioreactors	Purification:	Purificazione:			ok
+Bioreactors	Product recovery	Recupero del prodotto	Downstream processing		ok
+Bioreactors	Cell lysis	Lisi cellulare	Lysis	Lisi	ok
+Bioreactors	Centrifugation	Centrifugazione	Centrifugation		ok
+Bioreactors	Ultrafiltration	Ultrafiltrazione	Ultrafiltration	Ultrafiltrazione	ok
+Bioreactors	Affinity chromatography	Cromatografia di affinità	Affinity chromatography	Cromatografia di affinità	ok
+Bioreactors	Downstream processing	Lavorazioni a valle	Downstream processing		ok
+Bioreactors	Products:	Prodotti:			ok
+Bioreactors	Penicillin	Penicillina	Penicillin	Penicillina	ok
+Bioreactors	Citric acid	Acido citrico	Citric acid	Acido citrico	ok
+Bioreactors	Ethanol	Etanolo	Ethanol	Etanolo	ok
+Bioreactors	Industrial enzymes	Enzimi industriali	Industrial enzymes		ok
+Bioreactors	Monosodium glutamate	Glutammato monosodico	Monosodium glutamate	Glutammato monosodico	ok
+Bioreactors	Cultured meat	Carne coltivata	Cultured meat	Carne coltivata	ok
+Bioreactors	Baker's yeast	Lievito di birra	Baker's yeast		ok
+Pharmaceutical biotechnology	Biologics:	Farmaci biologici:			ok
+Pharmaceutical biotechnology	Recombinant insulin	Insulina ricombinante	Insulin (medication)	Terapia insulinica	ok
+Pharmaceutical biotechnology	Monoclonal antibodies	Anticorpi monoclonali	Monoclonal antibody	Anticorpo monoclonale	ok
+Pharmaceutical biotechnology	Erythropoietin	Eritropoietina	Erythropoietin	Eritropoietina	ok
+Pharmaceutical biotechnology	Growth hormone	Ormone della crescita	Growth hormone	Somatotropina	ok
+Pharmaceutical biotechnology	Interferons	Interferoni	Interferon	Interferoni	ok
+Pharmaceutical biotechnology	Factor VIII	Fattore VIII	Factor VIII	Fattore VIII	ok
+Pharmaceutical biotechnology	Biosimilars	Biosimilari	Biosimilar	Farmaco biosimilare	ok
+Pharmaceutical biotechnology	Techniques:	Tecniche:			ok
+Pharmaceutical biotechnology	Recombinant DNA	DNA ricombinante	Recombinant DNA	DNA ricombinante	ok
+Pharmaceutical biotechnology	Hybridoma	Ibridoma	Hybridoma technology	Ibridoma	ok
+Pharmaceutical biotechnology	Polymerase chain reaction	Reazione a catena della polimerasi	Polymerase chain reaction	Reazione a catena della polimerasi	ok
+Pharmaceutical biotechnology	CRISPR	CRISPR	CRISPR	CRISPR	ok
+Pharmaceutical biotechnology	Phage display	Phage display	Phage display	Phage display	ok
+Pharmaceutical biotechnology	Directed evolution	Evoluzione diretta	Directed evolution		ok
+Pharmaceutical biotechnology	CHO cells	Cellule CHO	Chinese hamster ovary cell		ok
+Pharmaceutical biotechnology	Vaccines:	Vaccini:			ok
+Pharmaceutical biotechnology	mRNA vaccines	Vaccini a mRNA	MRNA vaccine	Vaccino a RNA	ok
+Pharmaceutical biotechnology	Subunit vaccines	Vaccini a subunità	Subunit vaccine		ok
+Pharmaceutical biotechnology	Viral vector vaccines	Vaccini a vettore virale	Viral vector vaccine		ok
+Pharmaceutical biotechnology	Adjuvants	Adiuvanti	Immunologic adjuvant	Adiuvante (immunologia)	ok
+Pharmaceutical biotechnology	Lipid nanoparticles	Nanoparticelle lipidiche	Lipid-based nanoparticle		ok
+Pharmaceutical biotechnology	Advanced therapies:	Terapie avanzate:			ok
+Pharmaceutical biotechnology	Gene therapy	Terapia genica	Gene therapy	Terapia genica	ok
+Pharmaceutical biotechnology	Cell therapy	Terapia cellulare	Cell therapy		ok
+Pharmaceutical biotechnology	CAR T cells	Cellule CAR-T	CAR T cell	CAR-T	ok
+Pharmaceutical biotechnology	Antisense therapy	Terapia antisenso	Antisense therapy		ok
+Pharmaceutical biotechnology	RNA interference	Interferenza dell'RNA	RNA interference	RNA interference	ok
+Pharmaceutical biotechnology	Development:	Sviluppo:			ok
+Pharmaceutical biotechnology	High-throughput screening	Screening ad alta efficienza	High-throughput screening		ok
+Pharmaceutical biotechnology	Clinical trial	Studio clinico	Clinical trial	Studio clinico	ok
+Pharmaceutical biotechnology	Good manufacturing practice	Buone pratiche di fabbricazione	Good manufacturing practice	Norme di buona fabbricazione	ok
+Pharmaceutical biotechnology	Orphan drug	Farmaco orfano	Orphan drug	Farmaci orfani	ok
+Pharmaceutical biotechnology	Pharmacogenomics	Farmacogenomica	Pharmacogenomics	Farmacogenomica	ok
+Agricultural biotechnology	Techniques:	Tecniche:			ok
+Agricultural biotechnology	Plant tissue culture	Coltura di tessuti vegetali	Plant tissue culture	Coltura artificiale dei tessuti	ok
+Agricultural biotechnology	Micropropagation	Micropropagazione	Micropropagation	Micropropagazione	ok
+Agricultural biotechnology	Mutation breeding	Mutagenesi per l'agricoltura	Mutation breeding		ok
+Agricultural biotechnology	Marker-assisted selection	Selezione assistita da marcatori	Marker-assisted selection	Selezione assistita da marcatori	ok
+Agricultural biotechnology	Agrobacterium tumefaciens	Agrobacterium tumefaciens	Agrobacterium tumefaciens	Agrobacterium tumefaciens	ok
+Agricultural biotechnology	Gene gun	Cannone genico	Gene gun	Biolistica	ok
+Agricultural biotechnology	Genome editing	Editing genomico	Genome editing	Editing genomico	ok
+Agricultural biotechnology	Protoplast fusion	Fusione di protoplasti	Somatic fusion		ok
+Agricultural biotechnology	Modified crops:	Colture modificate:			ok
+Agricultural biotechnology	Genetically modified crops	Piante geneticamente modificate	Genetically modified crops	Piante transgeniche	ok
+Agricultural biotechnology	Genetically modified maize	Mais geneticamente modificato	Genetically modified maize		ok
+Agricultural biotechnology	Genetically modified soybean	Soia geneticamente modificata	Genetically modified soybean		ok
+Agricultural biotechnology	Bt cotton	Cotone Bt	Bt cotton		ok
+Agricultural biotechnology	Golden rice	Golden rice	Golden rice	Golden Rice	ok
+Agricultural biotechnology	Flavr Savr tomato	Pomodoro Flavr Savr	Flavr Savr		ok
+Agricultural biotechnology	Traits:	Caratteri:			ok
+Agricultural biotechnology	Disease resistance	Resistenza alle malattie	Plant disease resistance		ok
+Agricultural biotechnology	Drought tolerance	Tolleranza alla siccità	Drought tolerance		ok
+Agricultural biotechnology	Glyphosate resistance	Resistenza al glifosato	Glyphosate	Glifosato	ok
+Agricultural biotechnology	Biofortification	Biofortificazione	Biofortification		ok
+Agricultural biotechnology	Heterosis	Eterosi	Heterosis	Eterosi	ok
+Agricultural biotechnology	Useful microbes:	Microrganismi utili:			ok
+Agricultural biotechnology	Rhizobia	Rizobi	Rhizobia		ok
+Agricultural biotechnology	Mycorrhiza	Micorriza	Mycorrhiza	Micorriza	ok
+Agricultural biotechnology	Biofertilisers	Biofertilizzanti	Biofertilizer		ok
+Agricultural biotechnology	Biopesticides	Biopesticidi	Biopesticide		ok
+Agricultural biotechnology	Bacillus thuringiensis	Bacillus thuringiensis	Bacillus thuringiensis	Bacillus thuringiensis	ok
+Agricultural biotechnology	Animals:	Animali:			ok
+Agricultural biotechnology	Artificial insemination	Inseminazione artificiale	Artificial insemination	Inseminazione artificiale	ok
+Agricultural biotechnology	Embryo transfer	Trasferimento di embrioni	Embryo transfer		ok
+Agricultural biotechnology	Cloning	Clonazione	Cloning	Clonazione	ok
+Agricultural biotechnology	Dolly the sheep	Pecora Dolly	Dolly (sheep)	Dolly (pecora)	ok
+Agricultural biotechnology	AquAdvantage salmon	Salmone AquAdvantage	AquAdvantage salmon	Salmone AquAdvantage	ok
+Agricultural biotechnology	Rules and resources:	Regole e risorse:			ok
+Agricultural biotechnology	Precautionary principle	Principio di precauzione	Precautionary principle	Principio di precauzione	ok
+Agricultural biotechnology	Cartagena Protocol	Protocollo di Cartagena	Cartagena Protocol on Biosafety	Protocollo di Cartagena	ok
+Agricultural biotechnology	Biological patent	Brevetto biologico	Biological patent	Brevetto dell'essere vivente	ok
+Agricultural biotechnology	Genetically modified food	Alimenti geneticamente modificati	Genetically modified food		ok
+Agricultural biotechnology	Seed bank	Banca dei semi	Seed bank	Banca dei semi	ok
+Biofuels	Products:	Prodotti:			ok
+Biofuels	Bioethanol	Bioetanolo	Ethanol fuel	Bioetanolo	ok
+Biofuels	Biodiesel	Biodiesel	Biodiesel	Biodiesel	ok
+Biofuels	Biogas	Biogas	Biogas	Biogas	ok
+Biofuels	Biomethane	Biometano	Renewable natural gas	Biometano	ok
+Biofuels	Biobutanol	Biobutanolo	Butanol fuel		ok
+Biofuels	Sustainable aviation fuel	Carburante sostenibile per aerei	Sustainable aviation fuel		ok
+Biofuels	Biohydrogen	Bioidrogeno	Biohydrogen		ok
+Biofuels	Feedstocks:	Materie prime:			ok
+Biofuels	Sugarcane	Canna da zucchero	Sugarcane		ok
+Biofuels	Maize	Mais	Maize	Zea mays	ok
+Biofuels	Rapeseed	Colza	Rapeseed	Brassica napus	ok
+Biofuels	Palm oil	Olio di palma	Palm oil	Olio di palma	ok
+Biofuels	Jatropha curcas	Jatropha curcas	Jatropha curcas	Jatropha curcas	ok
+Biofuels	Lignocellulosic biomass	Biomassa lignocellulosica	Lignocellulosic biomass	Lignocellulosa	ok
+Biofuels	Algae	Alghe	Algae fuel		ok
+Biofuels	Processes:	Processi:			ok
+Biofuels	Ethanol fermentation	Fermentazione alcolica	Ethanol fermentation	Fermentazione alcolica	ok
+Biofuels	Enzymatic hydrolysis	Idrolisi enzimatica	Enzymatic hydrolysis		ok
+Biofuels	Transesterification	Transesterificazione	Transesterification	Transesterificazione	ok
+Biofuels	Anaerobic digestion	Digestione anaerobica	Anaerobic digestion	Digestione anaerobica	ok
+Biofuels	Pyrolysis	Pirolisi	Pyrolysis	Pirolisi	ok
+Biofuels	Gasification	Gassificazione	Gasification	Gassificazione	ok
+Biofuels	Biorefinery	Bioraffineria	Biorefinery		ok
+Biofuels	Use:	Uso:			ok
+Biofuels	Ethanol blends	Miscele di etanolo	Common ethanol fuel mixtures	Miscela di etanolo	ok
+Biofuels	Flexible-fuel vehicle	Veicolo a carburante flessibile	Flexible-fuel vehicle	Motore Flex	ok
+Biofuels	Ethanol in Brazil	Etanolo in Brasile	Ethanol fuel in Brazil		ok
+Biofuels	Diesel engine	Motore Diesel	Diesel engine	Motore Diesel	ok
+Biofuels	Balance and impact:	Bilancio e impatto:			ok
+Biofuels	Second-generation biofuels	Biocarburanti di seconda generazione	Second-generation biofuels	Biocarburanti avanzati	ok
+Biofuels	Food vs. fuel	Cibo contro carburante	Food vs. fuel		ok
+Biofuels	Indirect land use change	Cambio indiretto d'uso del suolo	Indirect land use change impacts of biofuels		ok
+Biofuels	Energy return on investment	Ritorno energetico	Energy return on investment	Ritorno energetico sull'investimento energetico	ok
+Biofuels	Life-cycle assessment	Analisi del ciclo di vita	Life-cycle assessment	Analisi del ciclo di vita	ok
+Prosthesis	Limbs:	Arti:			ok
+Prosthesis	Artificial limb	Arto artificiale	Prosthesis	Protesi	ok
+Prosthesis	Myoelectric prosthesis	Protesi mioelettrica	Prosthesis	Protesi	ok
+Prosthesis	Running blades	Lame da corsa	Flex-Foot Cheetah		ok
+Prosthesis	Jaipur foot	Piede di Jaipur	Jaipur foot		ok
+Prosthesis	Osseointegration	Osteointegrazione	Osseointegration	Osteointegrazione	ok
+Prosthesis	Joints:	Articolazioni:			ok
+Prosthesis	Hip replacement	Protesi d'anca	Hip replacement		ok
+Prosthesis	Knee replacement	Protesi di ginocchio	Knee replacement		ok
+Prosthesis	Shoulder replacement	Protesi di spalla	Shoulder replacement		ok
+Prosthesis	Arthroplasty	Artroplastica	Arthroplasty	Artroprotesi	ok
+Prosthesis	Teeth and face:	Denti e volto:			ok
+Prosthesis	Dental implant	Impianto dentale	Dental implant	Impianto dentale	ok
+Prosthesis	Dentures	Dentiera	Dentures		ok
+Prosthesis	Dental crown	Corona dentale	Crown (dental restoration)	Capsula (odontoiatria)	ok
+Prosthesis	Ocular prosthesis	Protesi oculare	Ocular prosthesis		ok
+Prosthesis	Facial prosthesis	Protesi facciale	Craniofacial prosthesis		ok
+Prosthesis	Senses and heart:	Sensi e cuore:			ok
+Prosthesis	Cochlear implant	Impianto cocleare	Cochlear implant	Impianto cocleare	ok
+Prosthesis	Visual prosthesis	Protesi visiva	Visual prosthesis	Occhio bionico	ok
+Prosthesis	Intraocular lens	Lente intraoculare	Intraocular lens	Lente intraoculare	ok
+Prosthesis	Artificial heart valve	Valvola cardiaca artificiale	Artificial heart valve	Protesi valvolare cardiaca	ok
+Prosthesis	Artificial heart	Cuore artificiale	Artificial heart	Cuore artificiale	ok
+Prosthesis	Control:	Controllo:			ok
+Prosthesis	Electromyography	Elettromiografia	Electromyography	Elettromiografia ed elettroneurografia	ok
+Prosthesis	Targeted muscle reinnervation	Reinnervazione muscolare mirata	Targeted reinnervation		ok
+Prosthesis	Neuroprosthetics	Neuroprotesi	Neuroprosthetics	Neuroprotesi	ok
+Prosthesis	Brain–computer interface	Interfaccia cervello-computer	Brain–computer interface	Interfaccia neurale	ok
+Prosthesis	Powered exoskeleton	Esoscheletro	Exoskeleton (human)	Esoscheletro (tecnologia)	ok
+Prosthesis	Materials:	Materiali:			ok
+Prosthesis	Titanium	Titanio	Titanium	Titanio	ok
+Prosthesis	Carbon fibre	Fibra di carbonio	Carbon fibers	Fibra di carbonio	ok
+Prosthesis	Ultra-high-molecular-weight polyethylene	Polietilene ad altissimo peso	Ultra-high-molecular-weight polyethylene	Polietilene ad altissimo peso molecolare	ok
+Prosthesis	Hydroxyapatite	Idrossiapatite	Hydroxyapatite	Idrossilapatite	ok
+Prosthesis	Biocompatibility	Biocompatibilità	Biocompatibility	Biocompatibilità	ok
+Pacemaker	Heart conduction:	Conduzione del cuore:			ok
+Pacemaker	Sinoatrial node	Nodo senoatriale	Sinoatrial node	Nodo senoatriale	ok
+Pacemaker	Atrioventricular node	Nodo atrioventricolare	Atrioventricular node	Nodo atrioventricolare	ok
+Pacemaker	Bundle of His	Fascio di His	Bundle of His	Fascio di His	ok
+Pacemaker	Purkinje fibres	Fibre di Purkinje	Purkinje fibers	Fibre del Purkinje	ok
+Pacemaker	Electrocardiogram	Elettrocardiogramma	Electrocardiography		ok
+Pacemaker	Arrhythmias:	Aritmie:			ok
+Pacemaker	Bradycardia	Bradicardia	Bradycardia	Bradicardia	ok
+Pacemaker	Atrioventricular block	Blocco atrioventricolare	Atrioventricular block	Blocco atrioventricolare	ok
+Pacemaker	Sick sinus syndrome	Malattia del nodo del seno	Sick sinus syndrome	Sindrome del nodo del seno	ok
+Pacemaker	Atrial fibrillation	Fibrillazione atriale	Atrial fibrillation	Fibrillazione atriale	ok
+Pacemaker	Ventricular fibrillation	Fibrillazione ventricolare	Ventricular fibrillation	Fibrillazione ventricolare	ok
+Pacemaker	Components:	Componenti:			ok
+Pacemaker	Pulse generator	Generatore di impulsi	Pulse generator		ok
+Pacemaker	Electrode	Elettrodo	Electrode	Elettrodo	ok
+Pacemaker	Lithium battery	Batteria al litio	Lithium battery		ok
+Pacemaker	Telemetry	Telemetria	Telemetry	Telemetria	ok
+Pacemaker	Cardiac pacing:	Stimolazione cardiaca:			ok
+Pacemaker	Transcutaneous pacing	Stimolazione transcutanea	Transcutaneous pacing		ok
+Pacemaker	Transvenous pacing	Stimolazione transvenosa	Transvenous pacing		ok
+Pacemaker	Cardiac resynchronisation therapy	Resincronizzazione cardiaca	Cardiac resynchronization therapy		ok
+Pacemaker	Implantable defibrillator	Defibrillatore impiantabile	Implantable cardioverter-defibrillator	Defibrillatore cardiaco impiantabile	ok
+Pacemaker	Other stimulators:	Altri stimolatori:			ok
+Pacemaker	Deep brain stimulation	Stimolazione cerebrale profonda	Deep brain stimulation	Stimolazione cerebrale profonda	ok
+Pacemaker	Vagus nerve stimulation	Stimolazione del nervo vago	Vagus nerve stimulation	Stimolazione del nervo vago	ok
+Pacemaker	Spinal cord stimulator	Stimolatore del midollo spinale	Spinal cord stimulator		ok
+Pacemaker	Defibrillator	Defibrillatore	Defibrillation	Defibrillazione	ok
+Tissue engineering	Cells:	Cellule:			ok
+Tissue engineering	Stem cells	Cellule staminali	Stem cell	Cellula staminale	ok
+Tissue engineering	Induced pluripotent stem cells	Staminali pluripotenti indotte	Induced pluripotent stem cell	Cellula staminale pluripotente indotta	ok
+Tissue engineering	Mesenchymal stem cells	Staminali mesenchimali	Mesenchymal stem cell	Cellula staminale mesenchimale	ok
+Tissue engineering	Chondrocytes	Condrociti	Chondrocyte	Condrocita	ok
+Tissue engineering	Fibroblasts	Fibroblasti	Fibroblast	Fibroblasto	ok
+Tissue engineering	Keratinocytes	Cheratinociti	Keratinocyte	Cheratinocita	ok
+Tissue engineering	Scaffolds:	Impalcature:			ok
+Tissue engineering	Extracellular matrix	Matrice extracellulare	Extracellular matrix	Matrice extracellulare	ok
+Tissue engineering	Collagen	Collagene	Collagen	Collagene	ok
+Tissue engineering	Hydrogel	Idrogel	Hydrogel	Idrogel	ok
+Tissue engineering	Polylactic acid	Acido polilattico	Polylactic acid	Acido polilattico	ok
+Tissue engineering	Electrospinning	Elettrofilatura	Electrospinning	Elettrofilatura	ok
+Tissue engineering	Decellularisation	Decellularizzazione	Decellularization		ok
+Tissue engineering	Techniques:	Tecniche:			ok
+Tissue engineering	3D bioprinting	Biostampa 3D	3D bioprinting	Biostampa tridimensionale	ok
+Tissue engineering	Cell culture	Coltura cellulare	Cell culture	Coltura cellulare	ok
+Tissue engineering	Bioreactor	Bioreattore	Bioreactor	Bioreattore	ok
+Tissue engineering	Growth factors	Fattori di crescita	Growth factor	Fattore di crescita	ok
+Tissue engineering	Organoids	Organoidi	Organoid	Organoide	ok
+Tissue engineering	Organ-on-a-chip	Organo su chip	Organ-on-a-chip	Organ-on-chip	ok
+Tissue engineering	Organ printing	Stampa di organi	Organ printing		ok
+Tissue engineering	Tissues:	Tessuti:			ok
+Tissue engineering	Artificial skin	Pelle artificiale	Artificial skin	Pelle artificiale	ok
+Tissue engineering	Cartilage	Cartilagine	Cartilage	Tessuto cartilagineo	ok
+Tissue engineering	Bone grafting	Innesto osseo	Bone grafting		ok
+Tissue engineering	Artificial cornea	Cornea artificiale	Keratoprosthesis		ok
+Tissue engineering	Angiogenesis	Angiogenesi	Angiogenesis	Angiogenesi	ok
+Tissue engineering	Artificial organ	Organo artificiale	Artificial organ	Organo artificiale	ok
+Tissue engineering	Transplants:	Trapianti:			ok
+Tissue engineering	Regenerative medicine	Medicina rigenerativa	Regenerative medicine	Medicina rigenerativa	ok
+Tissue engineering	Organ transplantation	Trapianto di organi	Transplantation (medicine)	Trapianto	ok
+Tissue engineering	Transplant rejection	Rigetto	Transplant rejection	Rigetto di trapianto	ok
+Tissue engineering	Xenotransplantation	Xenotrapianto	Xenotransplantation		ok
+Tissue engineering	Autotransplantation	Autotrapianto	Autotransplantation		ok
+Medical devices	Imaging:	Immagini:			ok
+Medical devices	Radiography	Radiografia	Radiography	Radiografia	ok
+Medical devices	CT scan	Tomografia computerizzata	CT scan	Tomografia computerizzata	ok
+Medical devices	Magnetic resonance imaging	Risonanza magnetica	Magnetic resonance imaging	Imaging a risonanza magnetica	ok
+Medical devices	Ultrasound imaging	Ecografia	Medical ultrasound	Ecografia	ok
+Medical devices	Positron emission tomography	Tomografia a emissione di positroni	Positron emission tomography	Tomografia a emissione di positroni	ok
+Medical devices	Endoscope	Endoscopio	Endoscope	Endoscopio	ok
+Medical devices	Measurement:	Misura:			ok
+Medical devices	Stethoscope	Stetoscopio	Stethoscope	Stetofonendoscopio	ok
+Medical devices	Sphygmomanometer	Sfigmomanometro	Sphygmomanometer	Sfigmomanometro	ok
+Medical devices	Electrocardiograph	Elettrocardiografo	Electrocardiography		ok
+Medical devices	Electroencephalography	Elettroencefalografia	Electroencephalography	Elettroencefalografia	ok
+Medical devices	Pulse oximeter	Pulsossimetro	Pulse oximetry	Pulsossimetria	ok
+Medical devices	Glucose meter	Glucometro	Glucose meter	Glucometro	ok
+Medical devices	Medical thermometer	Termometro clinico	Medical thermometer		ok
+Medical devices	Therapy:	Terapia:			ok
+Medical devices	Syringe	Siringa	Syringe	Siringa (medicina)	ok
+Medical devices	Catheter	Catetere	Catheter	Catetere	ok
+Medical devices	Stent	Stent	Stent	Stent	ok
+Medical devices	Haemodialysis	Emodialisi	Hemodialysis	Emodialisi	ok
+Medical devices	Ventilator	Ventilatore polmonare	Ventilator	Ventilatore meccanico	ok
+Medical devices	Heart–lung machine	Macchina cuore-polmone	Cardiopulmonary bypass	Circolazione extracorporea	ok
+Medical devices	Insulin pump	Pompa per insulina	Insulin pump	Microinfusore	ok
+Medical devices	Surgery:	Chirurgia:			ok
+Medical devices	Scalpel	Bisturi	Scalpel	Bisturi	ok
+Medical devices	Electrosurgery	Elettrochirurgia	Electrosurgery	Elettrochirurgia	ok
+Medical devices	Laparoscopy	Laparoscopia	Laparoscopy		ok
+Medical devices	Robotic surgery	Chirurgia robotica	Robotic surgery	Chirurgia robotica	ok
+Medical devices	Suture	Sutura	Surgical suture	Sutura (chirurgia)	ok
+Medical devices	Assistive devices:	Ausili:			ok
+Medical devices	Hearing aid	Apparecchio acustico	Hearing aid	Apparecchio acustico	ok
+Medical devices	Wheelchair	Sedia a rotelle	Wheelchair	Sedia a rotelle	ok
+Medical devices	Glasses	Occhiali	Glasses	Occhiale	ok
+Medical devices	Contact lenses	Lenti a contatto	Contact lens	Lente a contatto	ok
+Medical devices	Crutch	Stampella	Crutch	Stampella	ok
+Medical devices	Standards:	Norme:			ok
+Medical devices	CE marking	Marcatura CE	CE marking	Marcatura CE	ok
+Medical devices	ISO 13485	ISO 13485	ISO 13485	ISO 13485	ok
+Medical devices	Food and Drug Administration	Food and Drug Administration	Food and Drug Administration	Food and Drug Administration	ok
+Medical devices	Biocompatibility	Biocompatibilità	Biocompatibility	Biocompatibilità	ok
+Medical devices	Sterilisation	Sterilizzazione	Sterilization (microbiology)	Sterilizzazione (igiene)	ok
+Waste treatment	Types of waste:	Tipi di rifiuti:			ok
+Waste treatment	Municipal solid waste	Rifiuti solidi urbani	Municipal solid waste		ok
+Waste treatment	Biodegradable waste	Rifiuti organici	Biodegradable waste		ok
+Waste treatment	Industrial waste	Rifiuti industriali	Industrial waste		ok
+Waste treatment	Hazardous waste	Rifiuti pericolosi	Hazardous waste		ok
+Waste treatment	Medical waste	Rifiuti sanitari	Biomedical waste		ok
+Waste treatment	Electronic waste	Rifiuti elettronici	Electronic waste	Rifiuti di apparecchiature elettriche ed elettroniche	ok
+Waste treatment	Construction waste	Rifiuti da costruzione	Construction waste		ok
+Waste treatment	Collection:	Raccolta:			ok
+Waste treatment	Waste sorting	Raccolta differenziata	Waste sorting	Raccolta differenziata	ok
+Waste treatment	Kerbside collection	Raccolta porta a porta	Kerbside collection	Raccolta differenziata porta a porta	ok
+Waste treatment	Refuse lorry	Autocompattatore	Garbage truck	Autocompattatore	ok
+Waste treatment	Household recycling centre	Isola ecologica	Civic amenity site		ok
+Waste treatment	Treatments:	Trattamenti:			ok
+Waste treatment	Incineration	Incenerimento	Incineration		ok
+Waste treatment	Waste-to-energy	Termovalorizzazione	Waste-to-energy		ok
+Waste treatment	Mechanical biological treatment	Trattamento meccanico-biologico	Mechanical biological treatment	Trattamento meccanico-biologico	ok
+Waste treatment	Composting	Compostaggio	Compost	Compost	ok
+Waste treatment	Anaerobic digestion	Digestione anaerobica	Anaerobic digestion	Digestione anaerobica	ok
+Waste treatment	Plasma gasification	Gassificazione al plasma	Plasma gasification	Gassificatore al plasma	ok
+Waste treatment	Supercritical water oxidation	Ossidazione con acqua supercritica	Supercritical water oxidation		ok
+Waste treatment	Landfill:	Discarica:			ok
+Waste treatment	Sanitary landfill	Discarica controllata	Landfill	Discarica	ok
+Waste treatment	Leachate	Percolato	Leachate	Percolato	ok
+Waste treatment	Landfill gas	Gas di discarica	Landfill gas		ok
+Waste treatment	Geomembrane	Geomembrana	Geomembrane	Geomembrana	ok
+Waste treatment	Residues and emissions:	Residui ed emissioni:			ok
+Waste treatment	Dioxins	Diossine	Dioxins and dioxin-like compounds	Diossine	ok
+Waste treatment	Fly ash	Ceneri volanti	Fly ash	Cenere volante	ok
+Waste treatment	Bottom ash	Ceneri pesanti	Bottom ash		ok
+Waste treatment	Flue gas	Fumi di combustione	Flue gas		ok
+Waste treatment	Policies:	Politiche:			ok
+Waste treatment	Waste hierarchy	Gerarchia dei rifiuti	Waste hierarchy	Piramide dei rifiuti	ok
+Waste treatment	Zero waste	Rifiuti zero	Zero waste	Rifiuti Zero	ok
+Waste treatment	Extended producer responsibility	Responsabilità estesa del produttore	Extended producer responsibility		ok
+Waste treatment	Polluter pays principle	Principio chi inquina paga	Polluter pays principle		ok
+Waste treatment	Basel Convention	Convenzione di Basilea	Basel Convention	Convenzione di Basilea	ok
+Water treatment	Drinking water:	Potabilizzazione:			ok
+Water treatment	Flocculation	Flocculazione	Flocculation	Flocculazione	ok
+Water treatment	Slow sand filter	Filtro lento a sabbia	Slow sand filter		ok
+Water treatment	Activated carbon	Carbone attivo	Activated carbon	Carbone attivo	ok
+Water treatment	Chlorination	Clorazione	Water chlorination		ok
+Water treatment	UV disinfection	Disinfezione con ultravioletti	Ultraviolet germicidal irradiation	Radiazione ultravioletta germicida	ok
+Water treatment	Fluoridation	Fluorazione	Water fluoridation	Fluorizzazione dell'acqua	ok
+Water treatment	Wastewater:	Acque reflue:			ok
+Water treatment	Activated sludge	Fanghi attivi	Activated sludge		ok
+Water treatment	Trickling filter	Filtro percolatore	Trickling filter	Letto percolatore	ok
+Water treatment	Denitrification	Denitrificazione	Denitrification	Denitrificazione	ok
+Water treatment	Septic tank	Fossa settica	Septic tank	Fossa biologica	ok
+Water treatment	Imhoff tank	Fossa Imhoff	Imhoff tank	Vasca Imhoff	ok
+Water treatment	Constructed wetland	Fitodepurazione	Constructed wetland	Fitodepurazione	ok
+Water treatment	Sewage sludge	Fanghi di depurazione	Sewage sludge	Fango da depurazione	ok
+Water treatment	Desalination:	Dissalazione:			ok
+Water treatment	Reverse osmosis	Osmosi inversa	Reverse osmosis	Osmosi inversa	ok
+Water treatment	Multi-stage flash distillation	Evaporazione flash multistadio	Multi-stage flash distillation		ok
+Water treatment	Electrodialysis	Elettrodialisi	Electrodialysis	Elettrodialisi	ok
+Water treatment	Solar still	Distillatore solare	Solar still	Dissalatore a energia solare	ok
+Water treatment	Brine	Salamoia	Brine	Salamoia	ok
+Water treatment	Industrial water:	Acque industriali:			ok
+Water treatment	Water softening	Addolcimento	Water softening	Addolcimento	ok
+Water treatment	Ion exchange	Scambio ionico	Ion exchange	Scambio ionico	ok
+Water treatment	Purified water	Acqua purificata	Purified water		ok
+Water treatment	Cooling tower	Torre di raffreddamento	Cooling tower	Torre di raffreddamento	ok
+Water treatment	Water quality:	Qualità dell'acqua:			ok
+Water treatment	Biochemical oxygen demand	Domanda biochimica di ossigeno	Biochemical oxygen demand	Domanda biochimica di ossigeno	ok
+Water treatment	Chemical oxygen demand	Domanda chimica di ossigeno	Chemical oxygen demand	Domanda chimica di ossigeno	ok
+Water treatment	Turbidity	Torbidità	Turbidity	Turbidimetria	ok
+Water treatment	Coliforms	Coliformi	Coliform bacteria	Coliformi	ok
+Water treatment	Heavy metals	Metalli pesanti	Heavy metals	Metallo pesante	ok
+Water treatment	PFAS	PFAS	PFAS	PFAS	ok
+Recycling	Materials:	Materiali:			ok
+Recycling	Paper recycling	Riciclaggio della carta	Paper recycling	Riciclaggio della carta	ok
+Recycling	Glass recycling	Riciclaggio del vetro	Glass recycling	Riciclaggio del vetro	ok
+Recycling	Plastic recycling	Riciclaggio della plastica	Plastic recycling	Riciclo della plastica	ok
+Recycling	Aluminium recycling	Riciclaggio dell'alluminio	Aluminium recycling	Riciclaggio dell'alluminio	ok
+Recycling	Scrap	Rottame	Scrap		ok
+Recycling	Timber recycling	Riciclaggio del legno	Timber recycling		ok
+Recycling	Textile recycling	Riciclaggio dei tessuti	Textile recycling		ok
+Recycling	End-of-life products:	Prodotti a fine vita:			ok
+Recycling	Battery recycling	Riciclaggio delle batterie	Battery recycling		ok
+Recycling	Vehicle recycling	Riciclaggio dei veicoli	Vehicle recycling		ok
+Recycling	Tyre recycling	Riciclaggio degli pneumatici	Tire recycling		ok
+Recycling	Ship breaking	Demolizione navale	Ship breaking		ok
+Recycling	Electronic waste	Rifiuti elettronici	Electronic waste	Rifiuti di apparecchiature elettriche ed elettroniche	ok
+Recycling	Processes:	Processi:			ok
+Recycling	Optical sorting	Selezione ottica	Optical sorting		ok
+Recycling	Magnetic separation	Separazione magnetica	Magnetic separation		ok
+Recycling	Eddy current separator	Separatore a correnti parassite	Eddy current separator		ok
+Recycling	Shredding	Triturazione	Industrial shredder	Trituratore	ok
+Recycling	Deinking	Disinchiostrazione	Deinking		ok
+Recycling	Principles:	Principi:			ok
+Recycling	Circular economy	Economia circolare	Circular economy	Economia circolare	ok
+Recycling	Waste minimisation	Riduzione dei rifiuti	Waste minimisation		ok
+Recycling	Reuse	Riuso	Reuse	Riutilizzo	ok
+Recycling	Upcycling	Upcycling	Upcycling	Upcycling	ok
+Recycling	Downcycling	Downcycling	Downcycling		ok
+Recycling	Cradle to cradle	Dalla culla alla culla	Cradle-to-cradle design	Cradle to Cradle	ok
+Recycling	Ecodesign	Ecodesign	Ecological design		ok
+Recycling	Systems:	Sistemi:			ok
+Recycling	Recycling symbol	Simbolo del riciclaggio	Recycling symbol	Simbolo di riciclaggio	ok
+Recycling	Recycling codes	Codici di riciclaggio	Recycling codes	Codici di riciclaggio dei rifiuti	ok
+Recycling	Deposit return	Vuoto a rendere	Container-deposit legislation	Vuoto a rendere	ok
+Recycling	Waste pickers	Raccoglitori informali	Waste picker		ok
+Recycling	Urban mining	Miniera urbana	Urban mining		ok
+Soil remediation	Contaminants:	Contaminanti:			ok
+Soil remediation	Heavy metals	Metalli pesanti	Heavy metals	Metallo pesante	ok
+Soil remediation	Polycyclic aromatic hydrocarbons	Idrocarburi policiclici aromatici	Polycyclic aromatic hydrocarbon	Idrocarburi policiclici aromatici	ok
+Soil remediation	Polychlorinated biphenyls	Policlorobifenili	Polychlorinated biphenyl	Policlorobifenili	ok
+Soil remediation	Trichloroethylene	Tricloroetilene	Trichloroethylene	Tricloroetilene	ok
+Soil remediation	Dioxins	Diossine	Dioxins and dioxin-like compounds	Diossine	ok
+Soil remediation	Asbestos	Amianto	Asbestos	Amianto	ok
+Soil remediation	Pesticides	Pesticidi	Pesticide	Pesticida	ok
+Soil remediation	Investigation:	Indagini:			ok
+Soil remediation	Site assessment	Caratterizzazione del sito	Phase I environmental site assessment		ok
+Soil remediation	Piezometer	Piezometro	Piezometer	Piezometro	ok
+Soil remediation	Groundwater	Acque sotterranee	Groundwater		ok
+Soil remediation	Soil test	Analisi del suolo	Soil test		ok
+Soil remediation	Risk assessment	Valutazione del rischio	Risk assessment	Valutazione del rischio	ok
+Soil remediation	Biological techniques:	Tecniche biologiche:			ok
+Soil remediation	Bioremediation	Biorisanamento	Bioremediation	Biorimediazione	ok
+Soil remediation	Phytoremediation	Fitorisanamento	Phytoremediation	Fitorisanamento	ok
+Soil remediation	Mycoremediation	Micorisanamento	Mycoremediation		ok
+Soil remediation	Bioventing	Bioventing	Groundwater remediation		ok
+Soil remediation	Physico-chemical techniques:	Tecniche fisico-chimiche:			ok
+Soil remediation	Soil vapour extraction	Estrazione dei vapori dal suolo	Soil vapor extraction	Estrazione di vapore dal suolo	ok
+Soil remediation	Air sparging	Air sparging	Air sparging	Air sparging	ok
+Soil remediation	In situ chemical oxidation	Ossidazione chimica in situ	In situ chemical oxidation		ok
+Soil remediation	Thermal desorption	Desorbimento termico	Thermal desorption	Desorbimento termico (depurazione dei suoli)	ok
+Soil remediation	Permeable reactive barrier	Barriera permeabile reattiva	Permeable reactive barrier	Barriera reattiva permeabile	ok
+Soil remediation	Groundwater remediation	Trattamento della falda	Groundwater remediation		ok
+Soil remediation	Cases:	Casi:			ok
+Soil remediation	Love Canal	Love Canal	Love Canal	Love Canal	ok
+Soil remediation	Seveso disaster	Disastro di Seveso	Seveso disaster	Disastro di Seveso	ok
+Soil remediation	Chernobyl disaster	Disastro di Černobyl'	Chernobyl disaster	Disastro di Černobyl'	ok
+Soil remediation	Porto Marghera	Porto Marghera	Marghera	Marghera	ok
+Soil remediation	Triangle of death	Terra dei fuochi	Triangle of death (Italy)	Triangolo della morte (Campania)	ok
+Soil remediation	Recovery:	Recupero:			ok
+Soil remediation	Superfund	Superfund	Superfund		ok
+Soil remediation	Brownfield	Area dismessa	Brownfield land		ok
+Soil remediation	Mine reclamation	Recupero delle miniere	Mine reclamation		ok
+Soil remediation	Environmental remediation	Bonifica ambientale	Environmental remediation		ok
+Mixing and milling	Mixing:	Miscelazione:			ok
+Mixing and milling	Static mixer	Miscelatore statico	Static mixer	Miscelatore statico	ok
+Mixing and milling	Impeller	Girante	Impeller	Girante	ok
+Mixing and milling	Homogenizer	Omogeneizzatore	Homogenizer		ok
+Mixing and milling	Magnetic stirrer	Agitatore magnetico	Magnetic stirrer	Agitatore magnetico	ok
+Mixing and milling	Power number	Numero di potenza	Power number		ok
+Mixing and milling	Size reduction:	Riduzione di dimensione:			ok
+Mixing and milling	Comminution	Comminuzione	Comminution		ok
+Mixing and milling	Crusher	Frantoio	Crusher		ok
+Mixing and milling	Ball mill	Mulino a palle	Ball mill	Mulino a biglie	ok
+Mixing and milling	Hammermill	Mulino a martelli	Hammermill		ok
+Mixing and milling	Micronization	Micronizzazione	Micronization	Micronizzazione	ok
+Mixing and milling	Powders:	Polveri:			ok
+Mixing and milling	Particle-size distribution	Granulometria	Particle-size distribution	Particle-size distribution	ok
+Mixing and milling	Sieve analysis	Analisi per setacciatura	Sieve analysis	Setacciatura	ok
+Mixing and milling	Pelletizing	Pellettizzazione	Pelletizing	Pellettatrice	ok
+Mixing and milling	Dust explosion	Esplosione di polveri	Dust explosion	Esplosione di polveri	ok
+Absorption and adsorption	Absorption:	Assorbimento:			ok
+Absorption and adsorption	Absorption	Assorbimento	Absorption (chemistry)	Absorbimento	ok
+Absorption and adsorption	Henry's law	Legge di Henry	Henry's law	Legge di Henry	ok
+Absorption and adsorption	Packed column	Colonna a riempimento	Packed bed	Colonna a riempimento	ok
+Absorption and adsorption	Spray tower	Torre a spruzzo	Spray tower		ok
+Absorption and adsorption	Amine gas treating	Lavaggio con ammine	Amine gas treating		ok
+Absorption and adsorption	Adsorption:	Adsorbimento:			ok
+Absorption and adsorption	Adsorption	Adsorbimento	Adsorption	Adsorbimento	ok
+Absorption and adsorption	Activated carbon	Carbone attivo	Activated carbon	Carbone attivo	ok
+Absorption and adsorption	Zeolite	Zeoliti	Zeolite	Zeolite	ok
+Absorption and adsorption	Silica gel	Gel di silice	Silica gel	Gel di silice	ok
+Absorption and adsorption	Metal–organic framework	Strutture metallo-organiche	Metal–organic framework	Reticolo metallorganico	ok
+Absorption and adsorption	Langmuir adsorption model	Isoterma di Langmuir	Langmuir adsorption model		ok
+Absorption and adsorption	BET theory	Teoria BET	BET theory		ok
+Absorption and adsorption	Pressure swing adsorption	Adsorbimento a pressione oscillante	Pressure swing adsorption		ok
+Absorption and adsorption	Ion exchange:	Scambio ionico:			ok
+Absorption and adsorption	Ion exchange	Scambio ionico	Ion exchange	Scambio ionico	ok
+Absorption and adsorption	Ion-exchange resin	Resina a scambio ionico	Ion-exchange resin	Resina a scambio ionico	ok
+Absorption and adsorption	Water softening	Addolcimento dell'acqua	Water softening	Addolcimento	ok
+Absorption and adsorption	Electrodeionization	Elettrodeionizzazione	Electrodeionization	Elettrodeionizzazione	ok
+Basic inorganic chemicals	Acids:	Acidi:			ok
+Basic inorganic chemicals	Sulfuric acid	Acido solforico	Sulfuric acid	Acido solforico	ok
+Basic inorganic chemicals	Nitric acid	Acido nitrico	Nitric acid	Acido nitrico	ok
+Basic inorganic chemicals	Hydrochloric acid	Acido cloridrico	Hydrochloric acid	Acido cloridrico	ok
+Basic inorganic chemicals	Hydrofluoric acid	Acido fluoridrico	Hydrofluoric acid	Acido fluoridrico	ok
+Basic inorganic chemicals	Contact process	Processo a contatto	Contact process		ok
+Basic inorganic chemicals	Lead chamber process	Processo delle camere di piombo	Lead chamber process	Processo delle camere di piombo	ok
+Basic inorganic chemicals	Ostwald process	Processo Ostwald	Ostwald process	Processo Ostwald	ok
+Basic inorganic chemicals	Alkalis and chlorine:	Alcali e cloro:			ok
+Basic inorganic chemicals	Sodium hydroxide	Soda caustica	Sodium hydroxide	Idrossido di sodio	ok
+Basic inorganic chemicals	Sodium carbonate	Carbonato di sodio	Sodium carbonate	Carbonato di sodio	ok
+Basic inorganic chemicals	Chlorine	Cloro	Chlorine	Cloro	ok
+Basic inorganic chemicals	Chloralkali process	Processo cloro-soda	Chloralkali process	Processo cloro-soda	ok
+Basic inorganic chemicals	Solvay process	Processo Solvay	Solvay process	Processo Solvay	ok
+Basic inorganic chemicals	Leblanc process	Processo Leblanc	Leblanc process	Processo Leblanc	ok
+Basic inorganic chemicals	Sodium hypochlorite	Ipoclorito di sodio	Sodium hypochlorite	Ipoclorito di sodio	ok
+Basic inorganic chemicals	Other products:	Altri prodotti:			ok
+Basic inorganic chemicals	Hydrogen peroxide	Perossido di idrogeno	Hydrogen peroxide	Perossido di idrogeno	ok
+Basic inorganic chemicals	Anthraquinone process	Processo all'antrachinone	Anthraquinone process		ok
+Basic inorganic chemicals	Sodium silicate	Silicato di sodio	Sodium silicate		ok
+Basic inorganic chemicals	Calcium carbide	Carburo di calcio	Calcium carbide	Carburo di calcio	ok
+Basic inorganic chemicals	Titanium dioxide	Biossido di titanio	Titanium dioxide	Biossido di titanio	ok
+Basic inorganic chemicals	Carbon black	Nerofumo	Carbon black	Nero di carbone	ok
+Industrial gases	Gases:	Gas:			ok
+Industrial gases	Oxygen	Ossigeno	Oxygen	Ossigeno	ok
+Industrial gases	Nitrogen	Azoto	Nitrogen	Azoto	ok
+Industrial gases	Argon	Argon	Argon	Argon	ok
+Industrial gases	Helium	Elio	Helium	Elio	ok
+Industrial gases	Carbon dioxide	Anidride carbonica	Carbon dioxide	Anidride carbonica	ok
+Industrial gases	Acetylene	Acetilene	Acetylene	Acetilene	ok
+Industrial gases	Air separation:	Separazione dell'aria:			ok
+Industrial gases	Air separation	Separazione dell'aria	Air separation	Frazionamento dell'aria	ok
+Industrial gases	Hampson–Linde cycle	Ciclo Linde	Hampson–Linde cycle	Processo Linde	ok
+Industrial gases	Gas separation	Separazione a membrana	Gas separation		ok
+Industrial gases	Vacuum swing adsorption	Adsorbimento a vuoto oscillante	Vacuum swing adsorption		ok
+Industrial gases	Oxygen concentrator	Concentratore di ossigeno	Oxygen concentrator	Concentratore di ossigeno	ok
+Industrial gases	Storage:	Conservazione:			ok
+Industrial gases	Gas cylinder	Bombola	Gas cylinder	Bombola	ok
+Industrial gases	Cryogenic storage dewar	Vaso Dewar	Cryogenic storage dewar	Vaso di Dewar	ok
+Industrial gases	Gas holder	Gasometro	Gas holder	Gasometro	ok
+Industrial gases	Pressure regulator	Riduttore di pressione	Pressure regulator	Regolatore di pressione	ok
+Adhesives and paints	Adhesives:	Adesivi:			ok
+Adhesives and paints	Epoxy	Resina epossidica	Epoxy	Resina epossidica	ok
+Adhesives and paints	Cyanoacrylate	Cianoacrilato	Cyanoacrylate	Cianoacrilati	ok
+Adhesives and paints	Polyvinyl acetate	Acetato di polivinile	Polyvinyl acetate	Polivinilacetato	ok
+Adhesives and paints	Animal glue	Colla animale	Animal glue	Colla animale	ok
+Adhesives and paints	Hot-melt adhesive	Adesivo termofusibile	Hot-melt adhesive	Colla a caldo	ok
+Adhesives and paints	Pressure-sensitive adhesive	Adesivo sensibile alla pressione	Pressure-sensitive adhesive		ok
+Adhesives and paints	Sealant	Sigillante	Sealant		ok
+Adhesives and paints	Paints:	Vernici:			ok
+Adhesives and paints	Paint	Pittura	Paint	Vernice	ok
+Adhesives and paints	Acrylic paint	Pittura acrilica	Acrylic paint	Acrilico (vernice)	ok
+Adhesives and paints	Alkyd	Resina alchidica	Alkyd	Alchide	ok
+Adhesives and paints	Lacquer	Lacca	Lacquer		ok
+Adhesives and paints	Primer	Primer	Primer (paint)		ok
+Adhesives and paints	Powder coating	Verniciatura a polvere	Powder coating	Verniciatura a polvere	ok
+Adhesives and paints	Anti-fouling paint	Vernice antivegetativa	Anti-fouling paint		ok
+Adhesives and paints	Ingredients:	Ingredienti:			ok
+Adhesives and paints	Binder	Legante	Binder (material)	Legante (materiale)	ok
+Adhesives and paints	Pigment	Pigmento	Pigment	Pigmento	ok
+Adhesives and paints	Solvent	Solvente	Solvent	Solvente	ok
+Adhesives and paints	Paint thinner	Diluente	Paint thinner	Diluente nitro	ok
+Adhesives and paints	Shellac	Gommalacca	Shellac	Gommalacca	ok
+Adhesives and paints	Linseed oil	Olio di lino	Linseed oil	Olio di lino	ok
+Adhesives and paints	Volatile organic compound	Composti organici volatili	Volatile organic compound	Composti organici volatili	ok
+Genetic engineering	Tools:	Strumenti:			ok
+Genetic engineering	Molecular cloning	Clonaggio molecolare	Molecular cloning	Clonaggio	ok
+Genetic engineering	Restriction enzyme	Enzimi di restrizione	Restriction enzyme	Deossiribonucleasi II (sito-specifica)	ok
+Genetic engineering	DNA ligase	DNA ligasi	DNA ligase	DNA ligasi	ok
+Genetic engineering	Plasmid	Plasmide	Plasmid	Plasmide	ok
+Genetic engineering	Expression vector	Vettore di espressione	Expression vector		ok
+Genetic engineering	Viral vector	Vettore virale	Viral vector	Vettore virale	ok
+Genetic engineering	Electroporation	Elettroporazione	Electroporation	Elettroporazione	ok
+Genetic engineering	Transfection	Trasfezione	Transfection	Trasfezione	ok
+Genetic engineering	Genome editing:	Modifica del genoma:			ok
+Genetic engineering	Cas9	Cas9	Cas9	Cas9	ok
+Genetic engineering	TALEN	TALEN	Transcription activator-like effector nuclease		ok
+Genetic engineering	Zinc-finger nuclease	Nucleasi a dita di zinco	Zinc-finger nuclease		ok
+Genetic engineering	Prime editing	Prime editing	Prime editing	Prime editing	ok
+Genetic engineering	Gene knockout	Knockout genico	Gene knockout		ok
+Genetic engineering	Gene knock-in	Knock-in genico	Gene knock-in		ok
+Genetic engineering	Gene drive	Gene drive	Gene drive		ok
+Genetic engineering	Modified organisms:	Organismi modificati:			ok
+Genetic engineering	Pharming	Pharming	Pharming (genetics)		ok
+Genetic engineering	Genetically modified bacteria	Batteri geneticamente modificati	Genetically modified bacteria		ok
+Genetic engineering	Genetically modified animal	Animali geneticamente modificati	Genetically modified animal	Animali transgenici	ok
+Genetic engineering	Knockout mouse	Topo knockout	Knockout mouse	Topo knockout	ok
+Genetic engineering	GloFish	GloFish	GloFish	GloFish	ok
+Genetic engineering	Safety:	Sicurezza:			ok
+Genetic engineering	Asilomar Conference on Recombinant DNA	Conferenza di Asilomar	Asilomar Conference on Recombinant DNA		ok
+Genetic engineering	Biosafety	Biosicurezza	Biosafety		ok
+Genetic engineering	Biosafety level	Livello di biosicurezza	Biosafety level	Livello di biosicurezza	ok
+Protein engineering	Methods:	Metodi:			ok
+Protein engineering	Directed evolution	Evoluzione diretta	Directed evolution		ok
+Protein engineering	Protein design	Progettazione di proteine	Protein design	Progettazione di proteine	ok
+Protein engineering	Site-directed mutagenesis	Mutagenesi sito-specifica	Site-directed mutagenesis	Mutagenesi sito specifica	ok
+Protein engineering	Phage display	Phage display	Phage display	Phage display	ok
+Protein engineering	DNA shuffling	DNA shuffling	DNA shuffling		ok
+Protein engineering	Computation:	Calcolo:			ok
+Protein engineering	Protein structure prediction	Previsione della struttura	Protein structure prediction	Predizione di struttura proteica	ok
+Protein engineering	AlphaFold	AlphaFold	AlphaFold	AlphaFold	ok
+Protein engineering	Rosetta@home	Rosetta@home	Rosetta@home	Rosetta@home	ok
+Protein engineering	Foldit	Foldit	Foldit	Foldit	ok
+Protein engineering	Products:	Prodotti:			ok
+Protein engineering	Fusion protein	Proteina di fusione	Fusion protein	Proteina di fusione	ok
+Protein engineering	Green fluorescent protein	Proteina fluorescente verde	Green fluorescent protein	Green fluorescent protein	ok
+Protein engineering	Bispecific antibody	Anticorpo bispecifico	Bispecific monoclonal antibody	Anticorpo monoclonale bispecifico	ok
+Protein engineering	Nanobody	Nanocorpo	Single-domain antibody	Anticorpo a dominio singolo	ok
+Protein engineering	Artificial enzyme	Enzima artificiale	Artificial enzyme		ok
+Industrial biotechnology	Fields:	Settori:			ok
+Industrial biotechnology	Biotechnology	Biotecnologia	Biotechnology	Biotecnologia	ok
+Industrial biotechnology	Blue biotechnology	Biotecnologia blu	Biotechnology	Biotecnologia	ok
+Industrial biotechnology	Synthetic biology	Biologia sintetica	Synthetic biology	Biologia di sintesi	ok
+Industrial biotechnology	Bioeconomy	Bioeconomia	Bioeconomy		ok
+Industrial biotechnology	Enzymes and processes:	Enzimi e processi:			ok
+Industrial biotechnology	Biocatalysis	Biocatalisi	Biocatalysis	Biocatalisi	ok
+Industrial biotechnology	Immobilized enzyme	Enzima immobilizzato	Immobilized enzyme		ok
+Industrial biotechnology	Industrial enzymes	Enzimi industriali	Industrial enzymes		ok
+Industrial biotechnology	Precision fermentation	Fermentazione di precisione	Precision fermentation		ok
+Industrial biotechnology	Metabolic engineering	Ingegneria metabolica	Metabolic engineering		ok
+Industrial biotechnology	Biomining	Biomining	Biomining		ok
+Industrial biotechnology	Biorefinery	Bioraffineria	Biorefinery		ok
+Industrial biotechnology	Products:	Prodotti:			ok
+Industrial biotechnology	Lactic acid	Acido lattico	Lactic acid	Acido lattico	ok
+Industrial biotechnology	Polylactic acid	Acido polilattico	Polylactic acid	Acido polilattico	ok
+Industrial biotechnology	Polyhydroxyalkanoates	Poliidrossialcanoati	Polyhydroxyalkanoates	Poliidrossialcanoati	ok
+Industrial biotechnology	Xanthan gum	Gomma xantano	Xanthan gum	Gomma di xantano	ok
+Industrial biotechnology	Single-cell protein	Proteine unicellulari	Single-cell protein	Proteine da cellula singola	ok
+Industrial biotechnology	High-fructose corn syrup	Sciroppo di glucosio-fruttosio	High-fructose corn syrup		ok
+Microfluidics and biochips	Devices:	Dispositivi:			ok
+Microfluidics and biochips	Biochip	Biochip	Biochip		ok
+Microfluidics and biochips	Lab-on-a-chip	Lab-on-a-chip	Lab-on-a-chip	Lab-on-a-chip	ok
+Microfluidics and biochips	DNA microarray	Microarray di DNA	DNA microarray	Microarray di DNA	ok
+Microfluidics and biochips	Organ-on-a-chip	Organo su chip	Organ-on-a-chip	Organ-on-chip	ok
+Microfluidics and biochips	Lateral flow test	Test a flusso laterale	Lateral flow test	Test a flusso laterale	ok
+Microfluidics and biochips	Paper-based microfluidics	Microfluidica su carta	Paper-based microfluidics	Microfluidica su carta	ok
+Microfluidics and biochips	Physics:	Fisica:			ok
+Microfluidics and biochips	Capillary action	Capillarità	Capillary action	Capillarità	ok
+Microfluidics and biochips	Electro-osmosis	Elettroosmosi	Electro-osmosis	Elettrosmosi	ok
+Microfluidics and biochips	Laminar flow	Flusso laminare	Laminar flow	Regime laminare	ok
+Microfluidics and biochips	Droplet-based microfluidics	Microfluidica a gocce	Droplet-based microfluidics		ok
+Microfluidics and biochips	Digital microfluidics	Microfluidica digitale	Digital microfluidics		ok
+Microfluidics and biochips	Techniques:	Tecniche:			ok
+Microfluidics and biochips	Soft lithography	Litografia soffice	Soft lithography		ok
+Microfluidics and biochips	Polydimethylsiloxane	Polidimetilsilossano	Polydimethylsiloxane	Polidimetilsilossano	ok
+Microfluidics and biochips	Digital PCR	PCR digitale	Digital polymerase chain reaction		ok
+Microfluidics and biochips	Capillary electrophoresis	Elettroforesi capillare	Capillary electrophoresis	Elettroforesi capillare	ok
+Microfluidics and biochips	Flow cytometry	Citometria a flusso	Flow cytometry	Citometria a flusso	ok
+Bionics	Enhancement:	Potenziamento:			ok
+Bionics	Cyborg	Cyborg	Cyborg	Cyborg	ok
+Bionics	Human enhancement	Potenziamento umano	Human enhancement	Potenziamento umano	ok
+Bionics	Powered exoskeleton	Esoscheletro	Exoskeleton (human)	Esoscheletro (tecnologia)	ok
+Bionics	Microchip implant	Microchip sottocutaneo	Microchip implant (human)	Utilizzo dei microchip negli esseri umani	ok
+Bionics	Neural interfaces:	Interfacce neurali:			ok
+Bionics	Brain–computer interface	Interfaccia cervello-computer	Brain–computer interface	Interfaccia neurale	ok
+Bionics	Microelectrode array	Matrice di microelettrodi	Microelectrode array		ok
+Bionics	Electrocorticography	Elettrocorticografia	Electrocorticography		ok
+Bionics	Retinal implant	Impianto retinico	Retinal implant		ok
+Bionics	Cochlear implant	Impianto cocleare	Cochlear implant	Impianto cocleare	ok
+Bionics	Functional electrical stimulation	Stimolazione elettrica funzionale	Functional electrical stimulation	Stimolazione elettrica funzionale	ok
+Bionics	Artificial organs:	Organi artificiali:			ok
+Bionics	Artificial heart	Cuore artificiale	Artificial heart	Cuore artificiale	ok
+Bionics	Ventricular assist device	Dispositivo di assistenza ventricolare	Ventricular assist device	Dispositivo di assistenza ventricolare	ok
+Bionics	Artificial kidney	Rene artificiale	Artificial kidney	Rene artificiale	ok
+Bionics	Artificial pancreas	Pancreas artificiale	Automated insulin delivery system	Pancreas artificiale	ok
+Bionics	Extracorporeal membrane oxygenation	Ossigenazione extracorporea	Extracorporeal membrane oxygenation	ECMO	ok
+Flue gas treatment	Dust:	Polveri:			ok
+Flue gas treatment	Electrostatic precipitator	Precipitatore elettrostatico	Electrostatic precipitator	Filtro elettrostatico	ok
+Flue gas treatment	Baghouse	Filtro a maniche	Baghouse	Filtro a maniche	ok
+Flue gas treatment	Cyclonic separation	Separatore a ciclone	Cyclonic separation	Ciclone (ingegneria)	ok
+Flue gas treatment	Venturi scrubber	Scrubber Venturi	Venturi scrubber		ok
+Flue gas treatment	Diesel particulate filter	Filtro antiparticolato	Diesel particulate filter	Filtro antiparticolato	ok
+Flue gas treatment	Sulphur and nitrogen:	Zolfo e azoto:			ok
+Flue gas treatment	Flue-gas desulfurization	Desolforazione dei fumi	Flue-gas desulfurization		ok
+Flue gas treatment	Selective catalytic reduction	Riduzione catalitica selettiva	Selective catalytic reduction	Riduzione selettiva catalitica	ok
+Flue gas treatment	Selective non-catalytic reduction	Riduzione selettiva non catalitica	Selective non-catalytic reduction		ok
+Flue gas treatment	Low NOx burner	Bruciatore a basso NOx	LO-NOx burner		ok
+Flue gas treatment	Solvents and odours:	Solventi e odori:			ok
+Flue gas treatment	Thermal oxidizer	Ossidatore termico	Thermal oxidizer		ok
+Flue gas treatment	Catalytic oxidation	Ossidazione catalitica	Catalytic oxidation		ok
+Flue gas treatment	Biofilter	Biofiltro	Biofilter	Biofiltrazione	ok
+Flue gas treatment	Scrubber	Scrubber	Scrubber	Scrubber	ok
+Environmental biotechnology	Microbes:	Microbi:			ok
+Environmental biotechnology	Bioremediation	Biorisanamento	Bioremediation	Biorimediazione	ok
+Environmental biotechnology	Biodegradation	Biodegradazione	Biodegradation	Biodegradazione	ok
+Environmental biotechnology	Bioaugmentation	Bioaugmentation	Bioaugmentation		ok
+Environmental biotechnology	Biosorption	Biosorbimento	Biosorption		ok
+Environmental biotechnology	Microbial fuel cell	Cella a combustibile microbica	Microbial fuel cell	Pila a combustibile microbiologica	ok
+Environmental biotechnology	Ideonella sakaiensis	Ideonella sakaiensis	Pseudideonella sakaiensis	Ideonella sakaiensis	ok
+Environmental biotechnology	Plants:	Piante:			ok
+Environmental biotechnology	Phytoremediation	Fitorisanamento	Phytoremediation	Fitorisanamento	ok
+Environmental biotechnology	Hyperaccumulator	Piante iperaccumulatrici	Hyperaccumulator		ok
+Environmental biotechnology	Constructed wetland	Zona umida costruita	Constructed wetland	Fitodepurazione	ok
+Environmental biotechnology	Rhizofiltration	Rizofiltrazione	Rhizofiltration		ok
+Environmental biotechnology	Monitoring:	Controllo:			ok
+Environmental biotechnology	Biosensor	Biosensore	Biosensor	Biosensore	ok
+Environmental biotechnology	Bioindicator	Bioindicatore	Bioindicator	Indicatore biologico	ok
+Environmental biotechnology	Bioreporter	Biosensore a cellule intere	Bioreporter		ok
