@@ -1,311 +1,200 @@
-// Il grafo di tutto il sapere, piatto o in 3D: ci si muove, si passa da uno all'altro senza cambiare disegno, e quello che si apre va al centro con i suoi legami accesi.
-import { tinta, type Grafo } from './grafo-dati';
-import { largoPunto, tavola, type Sguardo } from './grafo-gl';
-import { fiore, largo } from './fiori';
+// Disegna il grafo, piatto o in 3D. Passando da una cosa all'altra i nomi che restano scivolano al posto nuovo: si capisce sempre da dove si viene.
+import type { Punto, Scena } from './grafo-dati';
+import { posti, type Posti } from './grafo-posti';
 import { misura } from './misure';
 import { crea, piccolo, tra } from './mondo';
+import { dividi } from './posa';
 
 export interface VistaGrafo {
-  /** `X`: quello che sta al centro; senza, tutto. */
-  vai(X: number | undefined, tre: boolean, subito?: boolean): void;
+  vai(quale: (tel: boolean) => Scena, tre: boolean, subito?: boolean): void;
   ingrandisci(k: number): void; scorri(dx: number, dy: number): void; ferma(): void;
-  /** Quale punto è un elemento della pagina. */
-  punto(e: HTMLElement): number | undefined;
-  prova(): Sguardo & { scritti: number; X?: number };
+  /** Il nome che è un elemento della pagina in questo momento. */
+  punto(e: HTMLElement): Punto | undefined;
+  prova(): { nomi: number; scritti: number; toccati: number; S: number; centro: [number, number] };
 }
-const DURA = 1100, quieto = matchMedia('(prefers-reduced-motion: reduce)');
+const DURA = 850, quieto = matchMedia('(prefers-reduced-motion: reduce)');
 const dolce = (t: number) => (t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2);
-const rgb = new Map<string, [number, number, number]>();
-const numeri = (h: string) => rgb.get(h) ?? rgb.set(h, [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255) as [number, number, number]).get(h)!;
-/** Una scritta è più scura del suo punto: si legge meglio sul bianco. */
-const scuro = (h: string) => `rgb(${numeri(h).map((v, i) => Math.round((v * 0.8 + [0.05, 0.06, 0.09][i] * 0.2) * 255)).join()})`;
+const canali = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
+const mischia = (h: string, con: string, q: number) => { const a = canali(h), b = canali(con); return `rgb(${a.map((v, i) => Math.round(v * q + b[i] * (1 - q))).join()})`; };
+const tinte = new Map<string, { scuro: string; velo: string }>();
+const tinta = (h: string) => tinte.get(h) ?? tinte.set(h, { scuro: mischia(h, '#0d0f16', 0.8), velo: mischia(h, '#ffffff', 0.14) }).get(h)!;
+const GRIGIO = '#9aa1b4', mezze = new Map<string, string>();
+/** Un filo tra due aree ha il colore di mezzo. */
+const meta = (a: string, b: string) => mezze.get(a + b) ?? mezze.set(a + b, mischia(a, b, 0.5)).get(a + b)!;
+interface Visto { x: number; y: number; q: number; a: number }
 
-export function disegnaGrafo(scena: HTMLElement, G: Grafo): VistaGrafo | undefined {
+export function disegnaGrafo(scena: HTMLElement): VistaGrafo {
   scena.querySelectorAll('.mondo:not(.va)').forEach((e) => e.remove());
-  const f = crea('div', 'mondo grafo', '', scena), sotto = crea('canvas', '', '', f), sopra = crea('canvas', '', '', f), penna = sopra.getContext('2d')!;
+  const f = crea('div', 'mondo grafo', '', scena), tela = crea('canvas', '', '', f), penna = tela.getContext('2d')!;
   crea('i', 'radice', '', f); // Il centro, per i passaggi da un disegno all'altro.
-  const raggi = Float32Array.from({ length: G.N }, (_, i) => (i < G.M ? 30 : i < G.T ? 17 : i < G.C ? 7.5 : 2.3));
-  const T = tavola(sotto, G, raggi);
-  if (!T) { f.remove(); return undefined; }
+  let W = 1, H = 1, dpr = 1, tel = false, quale: ((tel: boolean) => Scena) | undefined, G: Scena = { chiave: '', forma: 'rete', punti: [], fili: [] }, P: Posti | undefined, tre = false;
+  let mezzo: { w: number; h: number; righe?: string[] }[] = [], vicini: Set<number>[] = [];
+  // Lo sguardo: quanto si ingrandisce, dove si guarda, e nel 3D da che parte.
+  let S = 1, S0 = 1, cx = 0, cy = 0, giro = 0.4, alza = 0.12;
+  let volo: { t0: number; da: [number, number, number]; a: [number, number, number] } | undefined;
+  // I nomi di prima, dov'erano sullo schermo.
+  let prima = new Map<string, Visto>(), vanno: { p: Punto; v: Visto }[] = [], nato = 0, nascita: Visto | undefined;
+  let visti: Visto[] = [], coperti = new Uint8Array(0);
+  let passa: number | undefined, sulFilo: number | undefined, segno: HTMLAnchorElement | undefined, spento = 0;
 
-  const s: Sguardo = { W: 1, H: 1, dpr: 1, c: [0, 0, 0], S: 0.1, m: 0, giro: 0.5, alza: 0.28, occhio: 1000, spento: 0, tinta: 1, forte: 0.1 };
-  let X: number | undefined, tre = false, tel = false, sMin = 0.01, S0 = 0.1, colori: string[] = [];
-  let acceso: Set<number> | undefined, passa: number | undefined, segno: HTMLAnchorElement | undefined;
-  let volo: { t0: number; da: { c: Sguardo['c']; S: number; m: number }; a: { c: Sguardo['c']; S: number; m: number } } | undefined, prima = 0, tinto = 0;
-  const x = new Float32Array(G.N), y = new Float32Array(G.N), w = new Float32Array(G.N);
-  const S_MAX = 22;
-  // Aprendo un argomento i suoi concetti gli vengono tutti intorno, anche quelli che stanno con altri; chiudendolo tornano al loro posto.
-  const casa2 = G.p2.slice(), casa3 = G.p3.slice(), petali = (i: number) => [...G.dentro(i)].filter((k) => k !== i);
-  let fuoriCasa = new Set<number>(), muove: { t0: number; chi: number[]; da: number[][]; a: number[][] } | undefined;
-  const casa = (i: number) => [casa2[i * 2], casa2[i * 2 + 1], casa3[i * 3], casa3[i * 3 + 1], casa3[i * 3 + 2]];
-  const dove = (i: number) => [G.p2[i * 2], G.p2[i * 2 + 1], G.p3[i * 3], G.p3[i * 3 + 1], G.p3[i * 3 + 2]];
-  const poni = (i: number, v: number[]) => { G.p2[i * 2] = v[0]; G.p2[i * 2 + 1] = v[1]; for (let e = 0; e < 3; e++) G.p3[i * 3 + e] = v[2 + e]; };
-  function raduna(subito: boolean) {
-    const mete = new Map<number, number[]>();
-    for (const i of fuoriCasa) mete.set(i, casa(i));
-    fuoriCasa = new Set();
-    if (X !== undefined && X >= G.T) {
-      const t = X - G.T, ramo = (i: number) => (i < G.C + G.D.s.length ? G.D.s[i - G.C].find((q) => q >> 4 === t)! & 15 : G.ramo[i]);
-      const I = petali(X).sort((a, b) => ramo(a) - ramo(b) || a - b), f2 = fiore(I.length, 2), f3 = fiore(I.length, 3), o = dove(X);
-      I.forEach((i, k) => { mete.set(i, [o[0] + f2[k][0], o[1] + f2[k][1], o[2] + f3[k][0], o[3] + f3[k][1], o[4] + f3[k][2]]); fuoriCasa.add(i); });
-    }
-    const chi = [...mete.keys()], a = [...mete.values()];
-    if (!chi.length) return;
-    if (subito || quieto.matches) { chi.forEach((i, k) => poni(i, a[k])); muove = undefined; T!.sposta(); } else muove = { t0: performance.now(), chi, da: chi.map(dove), a };
-  }
-
-  // ——— Dove cade ogni punto sullo schermo: gli stessi conti della scheda grafica ———
-  function proietta() {
-    const { m, S, c, occhio } = s, a = s.giro * m, b = s.alza * m, ca = Math.cos(a), sa = Math.sin(a), cb = Math.cos(b), sb = Math.sin(b), { p2, p3 } = G;
-    for (let i = 0; i < G.N; i++) {
-      const X2 = p2[i * 2], Y2 = p2[i * 2 + 1], px = X2 + (p3[i * 3] - X2) * m - c[0], py = Y2 + (p3[i * 3 + 1] - Y2) * m - c[1], pz = p3[i * 3 + 2] * m - c[2];
-      const qx = px * ca + pz * sa, qz = pz * ca - px * sa, ry = py * cb - qz * sb, rz = py * sb + qz * cb, v = 1 + (m * rz * S) / occhio;
-      w[i] = v;
-      if (v > 0.12) { x[i] = s.W / 2 + (qx * S) / v; y[i] = s.H / 2 + (ry * S) / v; } else x[i] = -1e6;
-    }
-  }
-  /** Da uno spostamento sullo schermo a uno nello spazio. */
-  function spazio(dx: number, dy: number): [number, number, number] {
-    const a = s.giro * s.m, b = s.alza * s.m, X1 = dx / s.S, Y1 = dy / s.S, ry = Y1 * Math.cos(b), rz = -Y1 * Math.sin(b);
-    return [X1 * Math.cos(a) - rz * Math.sin(a), ry, X1 * Math.sin(a) + rz * Math.cos(a)];
-  }
-
-  // ——— Quello che si guarda ———
-  /** Un gruppo di punti visto intero: il suo centro e quanto ingrandire. Chi sta lontanissimo dagli altri non conta. */
-  function inquadra(chi: number | undefined, a3: boolean): { c: Sguardo['c']; S: number; m: number } {
-    const P = a3 ? G.p3 : G.p2, d = a3 ? 3 : 2, m = a3 ? 1 : 0, bordo = tel ? 26 : 46;
-    let I: number[] = chi === undefined ? Array.from({ length: G.C }, (_, i) => i) : [...G.dentro(chi)];
-    if (chi !== undefined && chi >= G.T) { // Un argomento con il suo fiore, e ai lati il posto per i nomi.
-      const r = largo(petali(chi).length, d) + 3, W = s.W / 2 - (tel ? 62 : 150), H = s.H / 2 - (tel ? 40 : 30);
-      return { c: a3 ? [P[chi * 3], P[chi * 3 + 1], P[chi * 3 + 2]] : [P[chi * 2], P[chi * 2 + 1], 0], m, S: Math.min(S_MAX / 2, Math.min(W, H) / r) };
-    }
-    if (chi !== undefined) I = I.filter((i) => i < G.C);
-    const c: Sguardo['c'] = [0, 0, 0];
-    for (let e = 0; e < d; e++) { const v = I.map((i) => P[i * d + e]).sort((p, q) => p - q), t = chi === undefined ? 0 : Math.floor(v.length * 0.03); c[e] = (v[t] + v[v.length - 1 - t]) / 2; }
-    const lontani = (g: (i: number) => number) => { const v = I.map(g).sort((p, q) => p - q); return v[Math.min(v.length - 1, Math.floor(v.length * (chi === undefined ? (a3 ? 0.985 : 1) : 0.96)))] || 40; };
-    const minimo = 60;
-    if (a3) { const r = Math.max(minimo, lontani((i) => Math.hypot(P[i * 3] - c[0], P[i * 3 + 1] - c[1], P[i * 3 + 2] - c[2]))); return { c, m, S: Math.min(S_MAX / 2, (Math.min(s.W, s.H) / 2 - bordo / 2) / r) }; }
-    const rx = Math.max(minimo, lontani((i) => Math.abs(P[i * 2] - c[0]))), ry = Math.max(minimo, lontani((i) => Math.abs(P[i * 2 + 1] - c[1])));
-    return { c, m, S: Math.min(S_MAX / 2, (s.W / 2 - bordo) / rx, (s.H / 2 - bordo) / ry) };
-  }
-  function vola(a: { c: Sguardo['c']; S: number; m: number }, subito = false) {
-    if (subito || quieto.matches) { volo = undefined; Object.assign(s, a, { c: [...a.c] }); } else volo = { t0: performance.now(), da: { c: [...s.c], S: s.S, m: s.m }, a };
-    sveglia();
-  }
-  /** Accende il punto sotto il cursore con i suoi vicini, o quello che sta al centro. */
-  function accendi() {
-    const A = new Uint8Array(G.N), vicini = (i: number, v: number, dove: Set<number>) => { A[i] = v; dove.add(i); for (let j = G.da[i]; j < G.da[i + 1]; j++) { A[G.chi[j]] = v; dove.add(G.chi[j]); } };
-    acceso = undefined;
-    if (X !== undefined) { acceso = G.dentro(X); for (const i of acceso) A[i] = passa === undefined ? 255 : 110; if (X >= G.T) vicini(X, passa === undefined ? 255 : 110, acceso); }
-    if (passa !== undefined) { const p = new Set<number>(); vicini(passa, 255, p); if (!acceso) acceso = p; else for (const i of p) acceso.add(i); }
-    T!.accendi(A);
-    sveglia();
-  }
-  function colora() {
-    const k = new Float32Array(G.N * 3), visti = new Map<number, string>();
-    colori = Array.from({ length: G.N }, (_, i) => {
-      // I concetti di un argomento che non sta al centro hanno il suo colore: si calcola una volta.
-      const su = i >= G.C && G.su[i] !== X ? G.su[i] : -1, h = (su >= 0 && visti.get(su)) || tinta(G, i, X);
-      if (su >= 0) visti.set(su, h);
-      k.set(numeri(h), i * 3);
-      return h;
+  function misuraNomi() {
+    mezzo = G.punti.map((p) => {
+      if (p.tipo === 'centro') { const righe = dividi(p.n, 3), r = Math.max(tel ? 34 : 50, Math.max(...righe.map((x) => misura(x, p.corpo, 700))) * 0.62, righe.length * p.corpo * 0.95); return { w: r, h: r, righe }; }
+      const L = misura(p.n, p.corpo, p.tipo === 'nome' ? 600 : 700) + (p.nota ? misura(p.nota, p.corpo * 0.82, 500) + p.corpo * 0.38 : 0);
+      return p.tipo === 'pillola' ? { w: L / 2 + p.corpo * 0.55, h: p.corpo * 0.86 } : { w: L / 2 + 1, h: p.corpo * 0.64 };
     });
-    T!.colora(k); s.tinta = 0; tinto = performance.now();
+    vicini = G.punti.map(() => new Set<number>());
+    for (const { a, b } of G.fili) { vicini[a].add(b); vicini[b].add(a); }
+    P = posti(G, mezzo, W - (tel ? 8 : 40), H - (tel ? 10 : 24));
+    S0 = tre ? 0.94 : Math.min((W - (tel ? 8 : 40)) / P.W, (H - (tel ? 10 : 24)) / P.H);
   }
-
-  // ——— I nomi ———
-  const CELLA = 5, mostra = new Map<number, { a: number; x: number; y: number; corpo: number; peso: number; lato: number }>();
-  let posti = new Uint8Array(1), colonne = 1, righe = 1, scritti: { i: number; r: [number, number, number, number] }[] = [];
-  function libero(a: number, b: number, c: number, d: number) {
-    const i0 = Math.max(0, Math.floor(a / CELLA)), i1 = Math.min(colonne - 1, Math.floor(c / CELLA)), j0 = Math.max(0, Math.floor(b / CELLA)), j1 = Math.min(righe - 1, Math.floor(d / CELLA));
-    if (i0 > i1 || j0 > j1) return false;
-    for (let j = j0; j <= j1; j++) for (let i = i0; i <= i1; i++) if (posti[j * colonne + i]) return false;
-    for (let j = j0; j <= j1; j++) posti.fill(1, j * colonne + i0, j * colonne + i1 + 1);
-    return true;
+  /** Lo sguardo che fa vedere tutto; per un'area, le sue materie. */
+  function intero(): [number, number, number] {
+    if (!G.acceso || tre) return [S0, 0, 0];
+    const I = [...G.acceso], a = (e: number, s: number) => I.map((i) => P!.p2[i * 2 + e] + s * (e ? mezzo[i].h : mezzo[i].w));
+    const x0 = Math.min(...a(0, -1)), x1 = Math.max(...a(0, 1)), y0 = Math.min(...a(1, -1)), y1 = Math.max(...a(1, 1));
+    return [Math.min(S0 * 1.7, (W * 0.86) / (x1 - x0), (H * 0.84) / (y1 - y0)), (x0 + x1) / 2, (y0 + y1) / 2];
   }
-  /** Prima i nomi che contano di più; tra pari, quelli che si leggono già. Nessuno ne copre un altro. */
-  function scrivi(passo: number) {
-    colonne = Math.ceil(s.W / CELLA); righe = Math.ceil(s.H / CELLA);
-    if (posti.length !== colonne * righe) posti = new Uint8Array(colonne * righe); else posti.fill(0);
-    scritti = [];
-    const nuovi = new Set<number>(), massimo = tel ? 130 : 320, solo = X !== undefined ? acceso : undefined, piccoli = tel ? 0.86 : 1;
-    const prova = (i: number) => {
-      if (nuovi.size >= massimo || nuovi.has(i) || i === passa || x[i] < -40 || x[i] > s.W + 40 || y[i] < -20 || y[i] > s.H + 20) return;
-      const grande = s.S / w[i], n = G.nome(i);
-      if (!n || (s.m > 0.5 && w[i] > (i < G.M ? 1.7 : 1.4))) return;
-      const mio = X !== undefined && (i === X || (X >= G.T && solo!.has(i)));
-      let corpo: number, peso = 700, lato = 0;
-      if (i < G.M) corpo = tra(19 + grande * 14, 19, 30) * piccoli;
-      else if (i < G.T) corpo = tra(12.5 + grande * 9, 12.5, 24) * piccoli;
-      else if (i < G.C) { const l = largo(G.D.t[i - G.T][4].reduce((p, q) => p + q, 0), 2) * grande; if (l < 8 && !mio) return; corpo = tra(9.5 + l * 0.055, 11, 19); peso = 600; }
-      else { const l = 5.4 * grande; if (l < 9 && !mio) return; corpo = tra(l * 0.42, 11, 14); peso = 500; lato = 1; }
-      if (i === X) corpo = Math.max(corpo, tel ? 19 : 24);
-      const L = misura(n, corpo, peso), A = corpo * 0.62, g = 3;
-      if (!lato) {
-        // Un nome non esce dal bordo finché il suo punto si vede.
-        const a0 = x[i] < 0 || x[i] > s.W ? x[i] - L / 2 : tra(x[i] - L / 2, 5, Math.max(5, s.W - L - 5));
-        // Un'area o una materia si sposta un po' in su o in giù, piuttosto che sparire.
-        const prove = i < G.T ? [0, 1, -1, 2, -2, 3, -3] : [0], era = mostra.get(i)?.lato ?? 0, giu = [era, ...prove].find((q) => { const b = y[i] + q * A * 1.1; return libero(a0 - g, b - A - 1, a0 + L + g, b + A + 1); });
-        if (giu === undefined) return;
-        lato = giu; const b = y[i] + giu * A * 1.1; scritti.push({ i, r: [a0, b - A, a0 + L, b + A] });
-      }
-      else {
-        const r = Math.max(1, largoPunto(raggi[i], grande)) + 4, era = mostra.get(i)?.lato;
-        const lati = era ? [era, 1, 2, 3, 4] : [1, 2, 3, 4], qui = (q: number) => (q === 1 ? [x[i] + r, y[i]] : q === 2 ? [x[i] - r - L, y[i]] : q === 3 ? [x[i] - L / 2, y[i] - r - A * 0.7] : [x[i] - L / 2, y[i] + r + A * 0.7]);
-        lato = lati.find((q) => { const [a, b] = qui(q); return a > 1 && a + L < s.W - 1 && libero(a - 1, b - A * 0.8, a + L + 2, b + A * 0.8); }) ?? 0;
-        if (!lato) return;
-        const [a, b] = qui(lato); scritti.push({ i, r: [a, b - A, a + L, b + A] });
-      }
-      nuovi.add(i);
-      const v = mostra.get(i), r = scritti.at(-1)!.r;
-      if (v) Object.assign(v, { x: r[0], y: (r[1] + r[3]) / 2, corpo, peso, lato }); else mostra.set(i, { a: 0, x: r[0], y: (r[1] + r[3]) / 2, corpo, peso, lato });
-    };
-    const giro = (I: Iterable<number>) => { const altri: number[] = []; for (const i of I) if (mostra.has(i)) prova(i); else altri.push(i); if (s.m > 0.5) altri.sort((a, b) => w[a] - w[b]); altri.forEach(prova); };
-    const da = (a: number, b: number) => { const I: number[] = []; for (let i = a; i < b; i++) if (x[i] > -40 && x[i] < s.W + 40 && y[i] > -20 && y[i] < s.H + 20 && (!solo || solo.has(i))) I.push(i); return I; };
-    if (segno && passa !== undefined) { const r = segno.getBoundingClientRect(), q = scena.getBoundingClientRect(); libero(r.left - q.left, r.top - q.top, r.right - q.left, r.bottom - q.top); }
-    if (X !== undefined) prova(X);
-    if (X === undefined) { giro(da(0, G.M)); giro(da(G.M, G.T)); } else if (X < G.T) giro(da(G.M, G.T));
-    if (passa !== undefined && X === undefined) giro([...acceso!].filter((i) => i >= G.T && i < G.C));
-    giro(da(G.T, G.C));
-    if (5.4 * s.S * (s.m ? 1.6 : 1) >= 9 || (X !== undefined && X >= G.T)) giro(da(G.C, G.N));
-
-    const { dpr } = s; let cambia = false;
-    penna.setTransform(dpr, 0, 0, dpr, 0, 0); penna.clearRect(0, 0, s.W, s.H);
-    penna.textBaseline = 'middle'; penna.lineJoin = 'round'; penna.strokeStyle = '#fff';
-    for (const [i, v] of [...mostra].reverse()) {
-      const vuole = nuovi.has(i) ? 1 : 0;
-      if (v.a !== vuole) { v.a = quieto.matches ? vuole : tra(v.a + (vuole ? passo : -passo * 1.6), 0, 1); cambia = true; }
-      if (!v.a && !vuole) { mostra.delete(i); continue; }
-      const debole = acceso && !acceso.has(i) ? 0.16 : 1, nebbia = 1 - s.m * tra((w[i] - 0.95) / 0.9, 0, 0.75);
-      penna.globalAlpha = v.a * debole * nebbia; penna.font = `${v.peso} ${v.corpo}px 'Gabarito Variable', system-ui, sans-serif`;
-      penna.lineWidth = v.corpo * 0.3; penna.fillStyle = scuro(colori[i]);
-      const n = G.nome(i); penna.strokeText(n, v.x, v.y); penna.fillText(n, v.x, v.y);
-    }
-    penna.globalAlpha = 1;
-    return cambia;
+  /** Un nome non esce dal bordo finché il suo punto si vede. */
+  const dentro = (x: number, m: number) => (x < 0 || x > W || m * 2 > W - 8 ? x : tra(x, m + 4, W - m - 4));
+  const scrivono = (s: number) => (s < 1 ? s : Math.sqrt(s));
+  function proietta(i: number): Visto {
+    if (!tre) return { x: W / 2 + (P!.p2[i * 2] - cx) * S, y: H / 2 + (P!.p2[i * 2 + 1] - cy) * S, q: scrivono(S), a: 1 };
+    const x = P!.p3[i * 3], y = P!.p3[i * 3 + 1], z = P!.p3[i * 3 + 2], ca = Math.cos(giro), sa = Math.sin(giro), cb = Math.cos(alza), sb = Math.sin(alza);
+    const qx = x * ca + z * sa, qz = z * ca - x * sa, qy = y * cb - qz * sb, qw = y * sb + qz * cb, v = 1 + (qw * S) / (P!.raggio * 3.6);
+    // Chi sta dietro è più piccolo e più chiaro: è così che si vede la profondità.
+    return v < 0.15 ? { x: -9e4, y: 0, q: 0.1, a: 0 } : { x: dentro(W / 2 + ((qx - cx) * S) / v, mezzo[i].w * tra(scrivono(S) / v, 0.5, 2.4)), y: H / 2 + ((qy - cy) * S) / v, q: tra((scrivono(S) / v) * (G.punti[i].tipo === 'centro' ? 1 : 0.86), 0.5, 2.4), a: tra(1.55 - 0.62 * v, 0.3, 1) };
   }
 
   // ——— Ogni quadro ———
-  let quadro = 0, sporco = true, fuori = true, ultimo = 0, vivo = true;
-  const sveglia = () => { sporco = true; quadro ||= requestAnimationFrame(gira); };
+  let quadro = 0, vivo = true, scorso = 0, ultimo = 0, fuori = true, attesa = 0;
+  const sveglia = () => { quadro ||= requestAnimationFrame(gira); };
   function gira(ora: number) {
     quadro = 0;
-    if (!vivo) return;
-    const dt = Math.min(50, ora - (prima || ora)); prima = ora;
+    if (!vivo || !P) return;
+    const dt = Math.min(50, ora - (scorso || ora)); scorso = ora;
     let ancora = false;
-    if (volo) {
-      const t = tra((ora - volo.t0) / DURA, 0, 1), e = dolce(t), { da, a } = volo;
-      s.S = Math.exp(Math.log(da.S) + (Math.log(a.S) - Math.log(da.S)) * e); s.m = da.m + (a.m - da.m) * e;
-      // Avvicinandosi il centro si sposta prima, allontanandosi dopo: quello che si apre resta sempre in vista.
-      const q = Math.abs(a.S - da.S) < 1e-6 ? e : (1 / da.S - 1 / s.S) / (1 / da.S - 1 / a.S);
-      for (let i = 0; i < 3; i++) s.c[i] = da.c[i] + (a.c[i] - da.c[i]) * q;
-      if (t < 1) ancora = true; else volo = undefined;
-      sporco = true;
-    }
-    if (muove) {
-      const t = tra((ora - muove.t0) / DURA, 0, 1), e = dolce(t), { chi, da, a } = muove;
-      chi.forEach((i, k) => poni(i, da[k].map((v, j) => v + (a[k][j] - v) * e)));
-      T!.sposta(); sporco = true;
-      if (t < 1) ancora = true; else muove = undefined;
-    }
-    if (s.tinta < 1) { s.tinta = quieto.matches ? 1 : tra((ora - tinto) / 500, 0, 1); ancora ||= s.tinta < 1; sporco = true; }
-    const vuole = passa !== undefined ? 0.85 : X !== undefined ? 0.93 : 0;
-    if (Math.abs(s.spento - vuole) > 0.004) { s.spento += (vuole - s.spento) * (quieto.matches ? 1 : 1 - Math.exp(-dt / 90)); ancora = sporco = true; } else s.spento = vuole;
-    // In 3D gira piano da solo finché non lo si tocca: è così che si vede la profondità.
-    if (tre && !quieto.matches && !dita.size && passa === undefined && ora - ultimo > 2600 && !document.hidden) { s.giro += dt * 0.00006; ancora = sporco = true; }
-    if (sporco) {
-      sporco = false;
-      const lieve = 0.034 - 0.012 * s.m; s.forte = tra(lieve + 0.07 * Math.log2(Math.max(1, s.S / S0)), lieve, 0.36);
-      T!.dipingi(s); proietta();
-      if (scrivi(dt / 160 || 0.1)) ancora = true;
-      if (segno) metti();
-    }
-    if (ancora) sveglia(); else if (tre && !quieto.matches && !fuori) { /* si riprende quando il puntatore sta fermo */ clearTimeout(attesa); attesa = window.setTimeout(sveglia, 2700); }
-    if (!quadro) prima = 0;
+    if (volo) { const t = tra((ora - volo.t0) / DURA, 0, 1), e = dolce(t); [S, cx, cy] = volo.da.map((v, i) => v + (volo!.a[i] - v) * e); if (t < 1) ancora = true; else volo = undefined; }
+    const e = quieto.matches ? 1 : dolce(tra((ora - nato) / DURA, 0, 1)); if (e < 1) ancora = true;
+    const vuole = passa !== undefined || sulFilo !== undefined || G.acceso ? 1 : 0;
+    if (Math.abs(spento - vuole) > 0.01) { spento += (vuole - spento) * (quieto.matches ? 1 : 1 - Math.exp(-dt / 80)); ancora = true; } else spento = vuole;
+    const solo = tre && !quieto.matches && !dita.size && passa === undefined && sulFilo === undefined && !document.hidden;
+    if (solo && ora - ultimo > 2400) { giro += dt * 0.00007; ancora = true; }
+    dipingi(e);
+    if (segno) metti();
+    if (ancora) sveglia(); else { scorso = 0; if (solo && !fuori) { clearTimeout(attesa); attesa = window.setTimeout(sveglia, 2500); } }
   }
-  let attesa = 0;
-
-  // ——— Scegliere un nome ———
-  /** Il nome sotto il cursore o, se non ce n'è, il punto più vicino. */
-  function vicino(px: number, py: number, giro: number) {
-    for (const { i, r } of scritti) if (px > r[0] - 3 && px < r[2] + 3 && py > r[1] - 1 && py < r[3] + 1) return i;
-    let meglio: number | undefined, d = giro;
-    for (let i = 0; i < G.N; i++) {
-      if (w[i] < 0.15 || (i >= G.C && !G.nome(i))) continue;
-      const a = x[i] - px, b = y[i] - py;
-      if (a > giro + 60 || a < -giro - 60 || b > giro + 60 || b < -giro - 60) continue;
-      // Da lontano si prendono più volentieri gli argomenti dei concetti, che sono troppo fitti.
-      const v = Math.hypot(a, b) - largoPunto(raggi[i], s.S / w[i]) + (i >= G.C ? tra(9 - 4 * s.S, 0, 9) : 0) + (X !== undefined && !acceso?.has(i) ? 16 : 0) + s.m * tra((w[i] - 1) * 14, 0, 12);
-      if (v < d) { d = v; meglio = i; }
+  const acceso = (i: number) => (passa !== undefined ? i === passa || vicini[passa].has(i) || (!!G.punti[passa].su && G.punti[passa].su! > 0 && vicini[G.punti[passa].su!].has(i) && i < 2) : sulFilo !== undefined ? i === G.fili[sulFilo].a || i === G.fili[sulFilo].b : !G.acceso || G.acceso.has(i) || [...vicini[i]].some((j) => G.acceso!.has(j)));
+  /** Un'idea accesa porta con sé anche chi la contiene: si vede tutta la strada fino al centro. */
+  const filoAcceso = (k: number) => { const { a, b } = G.fili[k]; return passa !== undefined ? a === passa || b === passa || G.punti[passa].su === b || G.punti[passa].su === a && a > 0 && b === 1 : sulFilo !== undefined ? k === sulFilo : !G.acceso || G.acceso.has(a) || G.acceso.has(b); };
+  function curva(a: Visto, b: Visto) {
+    // Un filo appena curvo si segue meglio quando ne incrocia altri.
+    const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2, k = G.forma === 'rete' && !tre ? 0.1 : 0; return [mx - (b.y - a.y) * k, my + (b.x - a.x) * k];
+  }
+  function dipingi(e: number) {
+    const da = (p: Punto) => prima.get(p.k) ?? nascita;
+    visti = G.punti.map((p, i) => { const v = proietta(i), o = da(p); if (e >= 1 || !o) return { ...v, a: v.a * (prima.has(p.k) ? 1 : e) }; return { x: o.x + (v.x - o.x) * e, y: o.y + (v.y - o.y) * e, q: o.q + (v.q - o.q) * e, a: prima.has(p.k) ? o.a + (v.a - o.a) * e : v.a * e }; });
+    penna.setTransform(dpr, 0, 0, dpr, 0, 0); penna.clearRect(0, 0, W, H); penna.lineCap = 'round'; penna.lineJoin = 'round'; penna.textBaseline = 'middle';
+    const fitti = G.forma === 'ponti' ? 0.1 : G.forma === 'coppia' ? 0.38 : 0.44;
+    const filo = (k: number, acc: boolean) => {
+      const { a, b, l, colore: c } = G.fili[k], A = visti[a], B = visti[b]; if (A.a <= 0 || B.a <= 0) return;
+      const [x, y] = curva(A, B);
+      penna.globalAlpha = (acc && spento ? fitti + (0.85 - fitti) * spento * (G.acceso && passa === undefined && sulFilo === undefined ? 0.4 : 1) : fitti * (1 - spento * 0.85)) * e * Math.min(A.a, B.a);
+      penna.lineWidth = Math.max(0.6, l * Math.min(A.q, B.q, 1.6)); penna.strokeStyle = c || meta(G.punti[a].colore, G.punti[b].colore);
+      penna.beginPath(); penna.moveTo(A.x, A.y); penna.quadraticCurveTo(x, y, B.x, B.y); penna.stroke();
+    };
+    G.fili.forEach((_, k) => { if (!filoAcceso(k)) filo(k, false); }); G.fili.forEach((_, k) => { if (filoAcceso(k)) filo(k, true); });
+    if (e < 1) for (const { p, v } of vanno) scrivi(p, undefined, { ...v, a: v.a * Math.max(0, 1 - e * 2.2) });
+    // Nel 3D i nomi si coprono: si scrive prima chi sta davanti, degli altri resta un punto.
+    coperti = new Uint8Array(G.punti.length);
+    let ordine = G.punti.map((_, i) => i);
+    if (tre) {
+      const scritti: number[][] = [], conta = (i: number) => (i === passa ? 1e12 : 0) + (acceso(i) && spento ? 1e10 : 0) + (G.punti[i].tipo === 'nome' ? 0 : 1e6) + visti[i].q * 1e4 + Math.min(G.punti[i].peso, 9e3);
+      ordine.sort((a, b) => conta(b) - conta(a));
+      for (const i of ordine) { const v = visti[i], { w, h } = mezzo[i], r = [v.x - w * v.q, v.y - h * v.q, v.x + w * v.q, v.y + h * v.q]; if (scritti.some((q) => r[0] < q[2] && q[0] < r[2] && r[1] < q[3] && q[1] < r[3])) coperti[i] = 1; else scritti.push(r); }
+      ordine = ordine.reverse();
     }
-    return meglio;
+    for (const i of ordine) { const v = visti[i], acc = acceso(i); scrivi(G.punti[i], i, { ...v, a: v.a * (acc ? 1 : 1 - spento * 0.84) }); }
+    penna.globalAlpha = 1;
+  }
+  function scrivi(p: Punto, i: number | undefined, { x, y, q, a }: Visto) {
+    if (a < 0.02 || x < -300 || x > W + 300 || y < -60 || y > H + 60) return;
+    const { scuro, velo } = tinta(p.colore), c = p.corpo * q;
+    penna.globalAlpha = a;
+    if (i !== undefined && coperti[i]) { penna.fillStyle = p.colore; penna.globalAlpha = a * 0.8; penna.beginPath(); penna.arc(x, y, Math.max(1.8, c * 0.2), 0, 7); penna.fill(); return; }
+    if (p.tipo === 'centro') {
+      const m = i === undefined ? undefined : mezzo[i], righe = m?.righe ?? dividi(p.n, 3), r = (m?.w ?? 40) * q;
+      penna.fillStyle = p.colore; penna.beginPath(); penna.arc(x, y, r, 0, 7); penna.fill();
+      penna.fillStyle = '#fff'; penna.textAlign = 'center'; penna.font = `700 ${c}px 'Gabarito Variable', system-ui, sans-serif`;
+      righe.forEach((t, j) => penna.fillText(t, x, y + (j - (righe.length - 1) / 2) * c * 1.06)); penna.textAlign = 'left';
+      return;
+    }
+    const peso = p.tipo === 'nome' ? 600 : 700, L = misura(p.n, c, peso), n = p.nota ? misura(p.nota, c * 0.82, 500) + c * 0.38 : 0, x0 = x - (L + n) / 2;
+    if (p.tipo === 'pillola') { penna.fillStyle = '#fff'; penna.beginPath(); penna.roundRect(x0 - c * 0.55 - 1.5, y - c * 0.86 - 1.5, L + n + c * 1.1 + 3, c * 1.72 + 3, c); penna.fill(); penna.fillStyle = velo; penna.beginPath(); penna.roundRect(x0 - c * 0.55, y - c * 0.86, L + n + c * 1.1, c * 1.72, c * 0.86); penna.fill(); }
+    penna.font = `${peso} ${c}px 'Gabarito Variable', system-ui, sans-serif`; penna.fillStyle = scuro;
+    if (p.tipo === 'nome') { penna.strokeStyle = '#fff'; penna.lineWidth = c * 0.36; penna.strokeText(p.n, x0, y); }
+    penna.fillText(p.n, x0, y);
+    if (p.nota) { if (p.tipo === 'nome') { penna.font = `500 ${c * 0.82}px 'Gabarito Variable', system-ui, sans-serif`; penna.strokeText(p.nota, x0 + L + c * 0.38, y); } penna.font = `500 ${c * 0.82}px 'Gabarito Variable', system-ui, sans-serif`; penna.globalAlpha = a * 0.72; penna.fillText(p.nota, x0 + L + c * 0.38, y); }
+  }
+
+  // ——— Scegliere un nome o un filo ———
+  function sotto(px: number, py: number, giro: number): { i?: number; k?: number } {
+    let i: number | undefined, d = giro;
+    visti.forEach((v, j) => { if (v.a <= 0) return; const q = coperti[j] ? 0.15 : v.q, a = Math.max(0, Math.abs(px - v.x) - mezzo[j].w * q), b = Math.max(0, Math.abs(py - v.y) - mezzo[j].h * q), t = Math.hypot(a, b) + (coperti[j] ? 5 : 0); if (t < d) { d = t; i = j; } });
+    if (d <= 3) return { i };
+    let k: number | undefined, m = 7;
+    G.fili.forEach((x, j) => {
+      if (!x.dice) return;
+      const A = visti[x.a], B = visti[x.b], [cX, cY] = curva(A, B);
+      for (let t = 0.04; t < 1; t += 0.04) { const u = 1 - t, v = Math.hypot(u * u * A.x + 2 * u * t * cX + t * t * B.x - px, u * u * A.y + 2 * u * t * cY + t * t * B.y - py) - x.l / 2; if (v < m) { m = v; k = j; } }
+    });
+    return k === undefined ? { i } : { k };
   }
   function metti() {
-    const i = passa!, r = largoPunto(raggi[i], s.S / w[i]), L = segno!.offsetWidth, A = segno!.offsetHeight, lato = i >= G.C;
-    segno!.style.translate = `${Math.round(tra(lato ? x[i] + r + 5 : x[i] - L / 2, 4, s.W - L - 4))}px ${Math.round(tra(y[i] - A / 2, 4, s.H - A - 4))}px`;
+    const L = segno!.offsetWidth, A = segno!.offsetHeight; let x: number, y: number;
+    if (passa !== undefined) ({ x, y } = visti[passa]); else { const { a, b } = G.fili[sulFilo!], p = visti[a], q = visti[b], [u, v] = curva(p, q); x = (p.x + 2 * u + q.x) / 4; y = (p.y + 2 * v + q.y) / 4;
+      // La frase non copre i due nomi di cui parla: se il filo è corto sta sotto, o sopra se sotto non c'è posto.
+      if (Math.abs(p.x - q.x) < L + mezzo[a].w + mezzo[b].w + 16 && Math.abs(p.y - q.y) < A + mezzo[a].h + mezzo[b].h + 16) { const sotto = Math.max(p.y + mezzo[a].h, q.y + mezzo[b].h) + A / 2 + 10; y = sotto + A / 2 < H - 4 ? sotto : Math.min(p.y - mezzo[a].h, q.y - mezzo[b].h) - A / 2 - 10; } }
+    segno!.style.translate = `${Math.round(tra(x - L / 2, 4, Math.max(4, W - L - 4)))}px ${Math.round(tra(y - A / 2, 4, H - A - 4))}px`;
   }
-  function segnala(i?: number) {
-    if (i === passa) return;
-    segno?.remove(); segno = undefined; passa = i;
-    if (i !== undefined) {
-      const h = G.href(i);
-      segno = crea('a', 'punto', G.nome(i), f, `--k:${colori[i]};font-size:${i < G.M ? 24 : i < G.T ? 19 : i < G.C ? 17 : 15}px`);
-      segno.draggable = false;
-      if (h) { segno.href = h.href; if (h.lingua) Object.assign(segno, { target: '_blank', rel: 'noopener', hreflang: h.lingua }); }
-      metti();
+  function segnala({ i, k }: { i?: number; k?: number } = {}) {
+    if (i === passa && k === sulFilo) return;
+    segno?.remove(); segno = undefined; passa = i; sulFilo = k;
+    const p = i === undefined ? undefined : G.punti[i], filo = k === undefined ? undefined : G.fili[k];
+    if (p || filo) {
+      segno = crea('a', filo ? 'punto dice' : `punto ${p!.tipo}`, filo?.dice ?? p!.n, f, `--k:${p?.colore ?? (filo!.colore || GRIGIO)};font-size:${p ? Math.max(tel ? 13 : 15, p.corpo * visti[i!].q * 1.06) : tel ? 14 : 16}px`);
+      const h = p ? p.href : filo!.href; if (h) segno.href = h;
+      if (p?.tipo === 'centro') segno.style.visibility = 'hidden';
+      segno.draggable = false; metti();
     }
-    scena.classList.toggle('su-un-nome', i !== undefined);
-    accendi();
-    scena.dispatchEvent(new CustomEvent('sopra', { detail: segno }));
+    scena.classList.toggle('su-un-nome', !!segno?.getAttribute('href'));
+    sveglia(); scena.dispatchEvent(new CustomEvent('sopra', { detail: segno }));
   }
 
   // ——— Mouse e dita ———
   const dita = new Map<number, [number, number]>();
   let mosso = 0, guarda = 0;
   const qui = (e: MouseEvent): [number, number] => { const b = scena.getBoundingClientRect(); return [e.clientX - b.left, e.clientY - b.top]; };
-  const sposta = (dx: number, dy: number) => { const v = spazio(dx, dy), l = 6000; for (let i = 0; i < 3; i++) s.c[i] = tra(s.c[i] - v[i], -l, l); };
-  /** Ingrandisce tenendo fermo il punto sotto il cursore. */
-  function zoom(k: number, px = s.W / 2, py = s.H / 2) {
-    volo = undefined;
-    const S = tra(s.S * k, sMin, S_MAX), a = spazio(px - s.W / 2, py - s.H / 2);
-    s.S = S;
-    const b = spazio(px - s.W / 2, py - s.H / 2);
-    for (let i = 0; i < 3; i++) s.c[i] += a[i] - b[i];
-    ultimo = performance.now(); sveglia();
-  }
-  const giu = (e: PointerEvent) => {
-    if (e.button > 0 && e.button !== 2) return;
-    volo = undefined; ultimo = performance.now();
-    dita.set(e.pointerId, qui(e)); mosso = dita.size > 1 ? 99 : 0;
-    try { scena.setPointerCapture(e.pointerId); } catch { /* il dito è già andato via */ }
-  };
+  const sposta = (dx: number, dy: number) => { const lx = (P?.W ?? W) * 0.6, ly = (P?.H ?? H) * 0.6; cx = tra(cx - dx / S, -lx, lx); cy = tra(cy - dy / S, -ly, ly); };
+  function zoom(k: number, px = W / 2, py = H / 2) { volo = undefined; const s = tra(S * k, S0 * 0.7, Math.max(6, S0 * 6)), q = 1 / S - 1 / s; cx += (px - W / 2) * q; cy += (py - H / 2) * q; S = s; ultimo = performance.now(); sveglia(); }
+  const giu = (e: PointerEvent) => { if (e.button > 0 && e.button !== 2) return; volo = undefined; ultimo = performance.now(); dita.set(e.pointerId, qui(e)); mosso = dita.size > 1 ? 99 : 0; try { scena.setPointerCapture(e.pointerId); } catch { /* il dito è già andato via */ } };
   const muovi = (e: PointerEvent) => {
     const p = qui(e), da = dita.get(e.pointerId);
     fuori = false; ultimo = performance.now();
-    if (!da) {
-      if (e.pointerType === 'mouse' && !volo) { cancelAnimationFrame(guarda); guarda = requestAnimationFrame(() => segnala(vicino(...p, 34))); }
-      return;
-    }
-    const dx = p[0] - da[0], dy = p[1] - da[1];
-    mosso += Math.hypot(dx, dy);
+    if (!da) { if (e.pointerType === 'mouse') { cancelAnimationFrame(guarda); guarda = requestAnimationFrame(() => { if (performance.now() - nato > DURA * 0.8) segnala(sotto(...p, 34)); }); } return; }
+    const dx = p[0] - da[0], dy = p[1] - da[1]; mosso += Math.hypot(dx, dy);
     if (mosso < 5) return;
-    if (passa !== undefined) segnala();
-    if (dita.size === 1) {
-      if (tre && !(e.shiftKey || e.buttons === 2)) { s.giro += dx * 0.005; s.alza = tra(s.alza + dy * 0.005, -1.45, 1.45); } else sposta(dx, dy);
-    } else if (dita.size === 2) {
-      const altro = [...dita].find(([k]) => k !== e.pointerId)![1], prima = Math.hypot(da[0] - altro[0], da[1] - altro[1]), ora = Math.hypot(p[0] - altro[0], p[1] - altro[1]);
-      sposta(dx / 2, dy / 2);
-      if (prima > 1) zoom(ora / prima, (p[0] + altro[0]) / 2, (p[1] + altro[1]) / 2);
-    }
-    dita.set(e.pointerId, p);
-    sveglia();
+    segnala();
+    if (dita.size === 1) { if (tre && !(e.shiftKey || e.buttons === 2)) { giro += dx * 0.005; alza = tra(alza - dy * 0.005, -1.45, 1.45); } else sposta(dx, dy); }
+    else if (dita.size === 2) { const o = [...dita].find(([k]) => k !== e.pointerId)![1], a = Math.hypot(da[0] - o[0], da[1] - o[1]), b = Math.hypot(p[0] - o[0], p[1] - o[1]); sposta(dx / 2, dy / 2); if (a > 1) zoom(b / a, (p[0] + o[0]) / 2, (p[1] + o[1]) / 2); }
+    dita.set(e.pointerId, p); sveglia();
   };
   const su = (e: PointerEvent) => {
     if (!dita.delete(e.pointerId) || e.type === 'pointercancel' || mosso >= 5 || e.button) return;
-    const p = qui(e), dito = e.pointerType !== 'mouse', i = vicino(...p, dito ? 30 : 34);
-    segnala(i);
-    if (!segno) return;
-    if (dito && !segno.dispatchEvent(new CustomEvent('toccato', { bubbles: true, cancelable: true }))) return;
+    const dito = e.pointerType !== 'mouse', c = sotto(...qui(e), dito ? 26 : 34), gia = dito && c.k !== undefined && c.k === sulFilo;
+    segnala(c);
+    // Con il dito un filo prima dice che cosa lega; toccandolo ancora si apre.
+    if (!segno || (dito && c.k !== undefined && !gia)) return;
     segno.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, view: window, metaKey: e.metaKey, ctrlKey: e.ctrlKey, shiftKey: e.shiftKey }));
   };
   const rotella = (e: WheelEvent) => { e.preventDefault(); segnala(); zoom(Math.exp(-e.deltaY * (e.ctrlKey ? 0.011 : e.deltaMode ? 0.06 : 0.0022)), ...qui(e)); };
@@ -317,38 +206,37 @@ export function disegnaGrafo(scena: HTMLElement, G: Grafo): VistaGrafo | undefin
   for (const [n, g] of eventi) scena.addEventListener(n, g, { passive: false });
 
   function misuraScena() {
-    const W = scena.clientWidth, H = scena.clientHeight;
-    if (!W || !H || (W === s.W && H === s.H)) return;
-    const primo = s.W === 1;
-    Object.assign(s, { W, H, dpr: Math.min(2, devicePixelRatio || 1), occhio: Math.min(W, H) * 1.5 }); tel = piccolo(W, H);
-    for (const t of [sotto, sopra]) { t.width = Math.round(W * s.dpr); t.height = Math.round(H * s.dpr); }
-    S0 = inquadra(undefined, false).S; sMin = Math.min(S0, inquadra(undefined, true).S) * 0.6;
-    if (!primo) vola(inquadra(X, tre), true);
+    const w = scena.clientWidth, h = scena.clientHeight;
+    if (!w || !h || (w === W && h === H)) return false;
+    W = w; H = h; dpr = Math.min(2, devicePixelRatio || 1); tel = piccolo(W, H); tela.width = Math.round(W * dpr); tela.height = Math.round(H * dpr);
+    return true;
   }
-  misuraScena();
-  const occhi = new ResizeObserver(() => { misuraScena(); if (quadro) { cancelAnimationFrame(quadro); quadro = 0; } gira(performance.now()); });
-  let aperto = false;
-  G.nomi.then(() => vivo && sveglia(), () => {});
-  sotto.addEventListener('webglcontextlost', () => { if (vivo) location.reload(); });
+  const occhi = new ResizeObserver(() => { if (!misuraScena() || !quale) return; G = quale(tel); misuraNomi(); if (volo) volo.a = intero(); else [S, cx, cy] = intero(); cancelAnimationFrame(quadro); gira(performance.now()); });
+  misuraScena(); occhi.observe(scena);
 
   return {
-    vai(n, a3, subito) {
-      const cambia = n !== X || !aperto;
-      segnala(); X = n; tre = a3; ultimo = performance.now() - (aperto ? 0 : 1600);
-      if (cambia) { raduna(subito || !aperto); colora(); if (!aperto) s.tinta = 1; accendi(); }
-      vola(inquadra(X, tre), subito || !aperto);
-      if (!aperto) { aperto = true; s.spento = X === undefined ? 0 : 0.93; gira(performance.now()); occhi.observe(scena); }
+    vai(q, a3, subito) {
+      segnala(); misuraScena();
+      const vecchi = G.punti, erano = visti, primo = !P, eraTre = tre, eraG = G.chiave;
+      prima = new Map(); if (!primo && !subito) vecchi.forEach((p, i) => { if (erano[i]) prima.set(p.k, erano[i]); });
+      quale = q; tre = a3; G = q(tel); misuraNomi();
+      const ora = new Set(G.punti.map((p) => p.k));
+      vanno = vecchi.flatMap((p, i) => (erano[i] && !ora.has(p.k) ? [{ p, v: erano[i] }] : []));
+      nascita = G.forma === 'stella' ? prima.get(G.punti[0].k) ?? { x: W / 2, y: H / 2, q: 0.6, a: 0 } : undefined;
+      nato = subito || primo ? -1e9 : performance.now(); ultimo = performance.now() - (primo ? 1400 : 0);
+      const a = intero();
+      // Tra tutto e un'area il disegno è lo stesso: si vola. Altrimenti si muovono i nomi.
+      if (!subito && !primo && eraTre === tre && G.forma === 'rete' && /^(tutto|area) /.test(eraG) && !quieto.matches) { nato = -1e9; volo = { t0: performance.now(), da: [S, cx, cy], a }; } else { volo = undefined; [S, cx, cy] = a; }
+      spento = G.acceso ? 1 : 0; cancelAnimationFrame(quadro); gira(performance.now());
     },
     ingrandisci: (k) => zoom(k),
-    scorri(dx, dy) { volo = undefined; if (Math.abs(dx) + Math.abs(dy) > 9) vola(inquadra(X, tre)); else { sposta(-dx * s.W, -dy * s.H); sveglia(); } },
-    ferma() {
-      vivo = false; for (const i of [...fuoriCasa, ...(muove?.chi ?? [])]) poni(i, casa(i));
-      cancelAnimationFrame(quadro); cancelAnimationFrame(guarda); clearTimeout(attesa); occhi.disconnect();
-      for (const [n, g] of eventi) scena.removeEventListener(n, g);
-      scena.classList.remove('su-un-nome');
-      setTimeout(() => T.basta(), 1500);
+    scorri(dx, dy) { if (Math.abs(dx) + Math.abs(dy) > 9) volo = { t0: performance.now(), da: [S, cx, cy], a: intero() }; else sposta(-dx * W, -dy * H); sveglia(); },
+    ferma() { vivo = false; cancelAnimationFrame(quadro); cancelAnimationFrame(guarda); clearTimeout(attesa); occhi.disconnect(); for (const [n, g] of eventi) scena.removeEventListener(n, g); scena.classList.remove('su-un-nome'); },
+    punto: (e) => (e === segno && passa !== undefined ? G.punti[passa] : undefined),
+    prova() {
+      let toccati = 0;
+      if (!tre) visti.forEach((a, i) => { for (let j = i + 1; j < visti.length; j++) { const b = visti[j]; if (Math.abs(a.x - b.x) < (mezzo[i].w + mezzo[j].w) * a.q - 1 && Math.abs(a.y - b.y) < (mezzo[i].h + mezzo[j].h) * a.q - 1) toccati++; } });
+      return { nomi: G.punti.length, scritti: G.punti.length - coperti.reduce((s, v) => s + v, 0), toccati, S, centro: [cx, cy] };
     },
-    punto: (e) => (e === segno ? passa : undefined),
-    prova: () => ({ ...s, scritti: scritti.length, X }),
   };
 }

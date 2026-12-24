@@ -56,6 +56,10 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 | `src/app/forme.ts`, `tela.ts` | Fibre, Atlante e Metropolitana: i conti e il disegno |
 | `src/app/strati.ts` | Le tele dei disegni dipinti: mentre ci si muove si sposta l'immagine pronta, quella nitida arriva appena ci si ferma |
 | `src/app/pittori.ts`, `pennello.ts` | Come si dipinge ogni disegno, e il worker che lo fa fuori dalla pagina |
+| `src/lib/grafo.ts` | Il grafo: come si toccano le materie. Un'idea in comune è una voce di Wikipedia che sta in argomenti diversi. Sceglie i fili da disegnare (i tre più forti di ogni materia) e le idee che li spiegano |
+| `src/app/grafo-dati.ts` | Cosa mostra il grafo per ogni indirizzo: tutto, un'area, le idee comuni, una materia, un argomento, due materie (`#/materia+materia`), un'idea |
+| `src/app/grafo-posti.ts` | Dove sta ogni nome del grafo, in 2D e in 3D: solo conti, fatti nel browser. In 2D nessun nome ne tocca un altro |
+| `src/app/grafo.ts` | Disegna il grafo e segue mouse e dita |
 | `src/app/nodi.ts` | Dai dati ai nodi: colori dei rami, conteggi |
 | `src/app/cammino.ts` | Dove sta ogni argomento in «Dalle basi all'avanzato», e che strada fa ogni filo: solo conti. I fili dritti dove c'è posto, gli altri passano negli spazi liberi |
 | `src/app/strada.ts` | Disegna «Dalle basi all'avanzato»; passando su un argomento si accende quello che gli serve |

@@ -124,7 +124,13 @@ a.v:hover, a.rm:hover { text-decoration: underline; text-underline-offset: 2px; 
 .grafo { position: absolute; inset: 0; }
 .grafo canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .grafo .radice { position: absolute; left: 50%; top: 50%; width: 0; height: 0; }
+#domande { flex: none; display: flex; align-items: center; justify-content: center; gap: 6px 18px; min-height: 44px; padding: 0 24px 6px; font-size: 16px; color: var(--grigio); }
+#domande a { padding: 7px 2px; font-weight: 600; text-decoration: none; border-bottom: 2.5px solid transparent; }
+#domande a:hover, #domande a[aria-current] { color: var(--inchiostro); }
+#domande a[aria-current] { border-color: currentColor; }
+#domande select { appearance: none; max-width: 100%; height: 38px; padding: 0 34px 0 16px; border: 0; border-radius: 99px; background: var(--velo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%235a6072' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 1.5 6 6l4.5-4.5'/%3E%3C/svg%3E") no-repeat right 13px center; color: var(--inchiostro); font: inherit; font-weight: 600; cursor: pointer; }
 .punto { position: absolute; left: 0; top: 0; padding: .16em .5em .2em; border-radius: 99px; background: color-mix(in oklab, var(--k) 16%, #fff); box-shadow: 0 0 0 2px #fff; color: color-mix(in oklab, var(--k) 70%, #0d0f16); font-weight: 700; line-height: 1.15; white-space: nowrap; text-decoration: none; pointer-events: none; }
+.punto.dice { max-width: min(460px, 92%); padding: .5em .9em .55em; border-radius: 16px; font-weight: 600; line-height: 1.3; white-space: normal; text-wrap: balance; text-align: center; }
 .carta { position: fixed; z-index: 30; width: 304px; overflow: hidden; border-radius: 18px; background: var(--carta); box-shadow: 0 14px 48px #171a2430, 0 0 0 1px #171a240d; pointer-events: none; animation: carta .24s cubic-bezier(.22,.8,.28,1); }
 .carta.esce { opacity: 0; transition: opacity .16s; }
 .carta img { display: block; width: 100%; height: 168px; padding: 12px; object-fit: contain; background: #fff; border-bottom: 1px solid var(--riga); }
@@ -203,6 +209,9 @@ a.v:hover, a.rm:hover { text-decoration: underline; text-underline-offset: 2px; 
   #risultati a { padding: 10px 12px; }
   #numeri { justify-content: flex-start; gap: clamp(7px, 3vw, 12px); height: 22px; padding: 0 14px; font-size: clamp(12px, 3.6vw, 14px); line-height: 20px; }
   #numeri b { font-size: inherit; }
+  #domande { flex-wrap: wrap; justify-content: flex-start; gap: 0 16px; min-height: 0; padding: 2px 14px 4px; font-size: 14px; line-height: 1.25; }
+  #domande a { padding: 9px 0 7px; font-size: 15px; }
+  #domande select { height: 40px; }
   .viste { width: 100%; margin: 2px 0 4px; }
   .viste a { flex: 1 1 auto; justify-content: center; padding: 0 6px; font-size: 16px; }
 }
