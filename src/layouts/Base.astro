@@ -2,7 +2,7 @@
 import '@fontsource-variable/gabarito/index.css';
 import '../styles/globale.css';
 import Cerca from '../components/Cerca.astro';
-import { TESTI, via, type Lingua } from '../lib/lingua';
+import { NOME, TESTI, via, type Lingua } from '../lib/lingua';
 import icone from '../../dati/icone.json';
 
 interface Props {
@@ -42,7 +42,7 @@ const schede = mappa && [
   </head>
   <body class:list={{ conmappa: mappa }} data-vista={viste?.attiva} data-tipo={mappa?.tipo}>
     <header>
-      <a class="logo" href={via(lingua, '/')} aria-label={t.inizio}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno['tree-structure']} /><span>{t.mappa}</span></a>
+      <a class="logo" href={via(lingua, '/')} aria-label={t.inizio}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno['tree-structure']} /><span>{NOME}</span></a>
       {mappa && <div id="dove"><slot name="dove" /></div>}
       {schede && <nav class="viste" aria-label={t.viste} hidden={!viste?.strada}>{schede.map((s) => <a href={s.href} data-v={s.v} aria-current={s.v === viste?.attiva ? 'page' : undefined}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno[s.icona]} />{s.nome}</a>)}</nav>}
       <Cerca lingua={lingua} />

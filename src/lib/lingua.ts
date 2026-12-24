@@ -21,11 +21,14 @@ export const TAPPE: Record<string, string> = {
   Base: 'Basic', Intermedio: 'Intermediate', Avanzato: 'Advanced',
 };
 
+/** Il nome del sito, uguale nelle due lingue. */
+export const NOME = 'Knowledge map';
+
 const it = {
   mappa: 'La conoscenza umana',
   inizio: 'Tutte le materie',
   titolo: (n: string) => `${n}, la mappa`,
-  titoloHome: 'La mappa della conoscenza umana',
+  titoloHome: `${NOME}, la mappa della conoscenza umana`,
   descrizioneHome: (d: number, v: string) => `Tutto quello che sappiamo in una sola mappa: ${d} discipline e ${v} voci.`,
   descrizioneDisciplina: (n: string, r: string) => `Com'è fatta la disciplina «${n}»: ${r}.`,
   descrizioneArgomento: (a: string, d: string, r: string) => `Cosa c'è dentro «${a}» (${d}): ${r}.`,
@@ -48,7 +51,7 @@ const en: typeof it = {
   mappa: 'Human knowledge',
   inizio: 'All subjects',
   titolo: (n) => `${n}, the map`,
-  titoloHome: 'The map of human knowledge',
+  titoloHome: `${NOME}, everything humans know`,
   descrizioneHome: (d, v) => `Everything we know on a single map: ${d} disciplines and ${v} entries.`,
   descrizioneDisciplina: (n, r) => `How ${n} is organised: ${r}.`,
   descrizioneArgomento: (a, d, r) => `What is inside ${a} (${d}): ${r}.`,
