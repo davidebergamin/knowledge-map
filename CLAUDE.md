@@ -60,6 +60,7 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 | `src/app/strada.ts` | Disegna «Dalle basi all'avanzato»; passando su un argomento si accende quello che gli serve |
 | `README.md`, `docs/` | La presentazione su GitHub, in inglese, con le immagini. I numeri vanno aggiornati quando cambia la mappa |
 | `LICENSE`, `LICENSE-CONTENT`, `data/icons.LICENSE` | Codice MIT; contenuti (`map/`, `data/`) CC BY-SA 4.0; icone Phosphor MIT |
+| `public/cover-it.png`, `cover-en.png` | La copertina quando si condivide un link: la mappa generale fotografata a 1200×630 (doppia densità) senza i pulsanti della testata. Va rifatta quando cambiano le aree o i numeri |
 | `public/_redirects` | I vecchi indirizzi: persone, linea del tempo, argomenti divisi o spostati. Se un argomento cambia nome, il rimando va qui |
 | `src/components/Disciplina.astro`, `src/components/Elenco.astro` | Le pagine: gli stessi contenuti in parole, per i motori di ricerca e per chi non ha JavaScript |
 | `src/components/Cerca.astro` | La ricerca (tasto `/`), sull'indice `indice.json` |
