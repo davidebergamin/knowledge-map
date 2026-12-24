@@ -1,4 +1,4 @@
-// Risponde solo agli indirizzi che non hanno un file: quelli inglesi di una volta vanno ai nuovi, gli altri alla pagina «non trovata».
+// Risponde solo agli indirizzi che non hanno un file: quelli inglesi di una volta vanno ai nuovi, le viste tolte alla loro materia, gli altri alla pagina «non trovata».
 let vecchi;
 export default {
   async fetch(richiesta, { ASSETS }) {
@@ -12,6 +12,9 @@ export default {
         if (p !== u.pathname) return Response.redirect(u.origin + p + u.search, 301);
       }
     }
+    // La linea del tempo e le persone di ogni materia non ci sono più. Sta qui e non in _redirects perché in Filosofia «Tempo» è un argomento.
+    const tolta = u.pathname.match(/^((?:\/en)?\/[^/]+\/)(?:tempo|persone)\/?$/);
+    if (tolta) return Response.redirect(u.origin + tolta[1], 301);
     return ASSETS.fetch(richiesta);
   },
 };
