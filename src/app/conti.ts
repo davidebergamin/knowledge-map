@@ -6,7 +6,7 @@ export type { Conto } from './calcola';
 
 const fatti = new WeakMap<Nodo, Map<string, Conto>>();
 const di = (R: Nodo) => fatti.get(R) ?? fatti.set(R, new Map()).get(R)!;
-const quale = (X: Nodo, { W, H, livelli }: Misure) => `${livelli ? 'strada' : chiave(X)} ${W}x${H}`;
+const quale = (X: Nodo, { W, H, livelli, forma }: Misure) => `${forma ?? (livelli ? 'strada' : chiave(X))} ${W}x${H}`;
 /** Il conto già pronto, o fatto adesso. `R`: la radice; `X`: quello che sta al centro. */
 export function conto(R: Nodo, X: Nodo, m: Misure): Conto {
   const D = di(R), k = quale(X, m), c = D.get(k) ?? calcola(X, m);

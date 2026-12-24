@@ -45,6 +45,7 @@ const schede = mappa && [
       <a class="logo" href={via(lingua, '/')} aria-label={t.inizio}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno['tree-structure']} /><span>{NOME}</span></a>
       {mappa && <div id="dove"><slot name="dove" /></div>}
       {schede && <nav class="viste" aria-label={t.viste} hidden={!viste?.strada}>{schede.map((s) => <a href={s.href} data-v={s.v} aria-current={s.v === viste?.attiva ? 'page' : undefined}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno[s.icona]} />{s.nome}</a>)}</nav>}
+      {mappa && <label class="forma" hidden={viste?.attiva === 'strada'}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno['circles-three-plus']} /><select aria-label={t.forma} title={t.forma}>{Object.entries(t.forme).map(([v, n]) => <option value={v}>{n}</option>)}</select></label>}
       <Cerca lingua={lingua} />
       {!sola && <a class="lingua" href={lingua === 'it' ? inInglese : inItaliano} hreflang={lingua === 'it' ? 'en' : 'it'} aria-label={t.altraLingua}>{lingua === 'it' ? 'EN' : 'IT'}</a>}
     </header>
