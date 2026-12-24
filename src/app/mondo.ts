@@ -12,7 +12,11 @@ export interface Disegno {
   posti: Map<Nodo, Posto>;
   /** Quanto si può ingrandire un disegno piccolo per riempire lo schermo. */
   massimo?: number;
-  /** Solo per i disegni su una tela: si ridipingono a ogni movimento, e sanno loro che nome c'è in un punto. */
+  /** I nomi dipinti, con dove stanno: `e` ne fa un elemento quando serve. `v`: è un concetto. */
+  nomi?: { q: Riquadro; v: boolean; link: boolean; e(): HTMLElement }[];
+  /** Il corpo dei rami minori, se sono dipinti. */
+  rm?: number;
+  /** Solo per i disegni su una tela: seguono ogni movimento, e sanno loro che nome c'è in un punto. */
   dipingi?(k: number, x: number, y: number): void;
   sotto?(x: number, y: number, k: number, minuto: boolean): HTMLElement | undefined;
   accendi?(e?: HTMLElement): void;
@@ -29,6 +33,9 @@ export const crea = <K extends keyof HTMLElementTagNameMap>(tag: K, classe = '',
 };
 export { misura, piccolo, tra };
 
+/** Quanto è piccolo un disegno `w` per `h` quando si vede tutto intero. */
+export const intero = (w: number, h: number, W: number, H: number, tel: boolean, massimo = 1) => { const m = tel ? 12 : 0; return Math.min(massimo, (W - m) / w, (H - m) / h); };
+
 /** Il corpo dei nomi più piccoli, prima di ingrandire o rimpicciolire. */
 const CORPO = 13;
 
@@ -38,7 +45,7 @@ interface Elastico { e: HTMLElement; x: number; y: number; w: number; h: number;
 const grande = (q: Elastico, k: number) => Math.min(q.massimo, Math.max(q.minimo, q.meta / k, Math.min(q.corpo, q.tetto / k)) / q.corpo);
 /** Quanto si può allargare ogni nome, visto tutto intero, senza toccarne un altro: al più si scosta di poco. Copre solo i suoi concetti, che da lì sono puntini. */
 function allarga(f: HTMLElement, D: Disegno, k: number): Elastico[] {
-  const n = (v: string) => parseFloat(v) || 0, rm = n(f.querySelector<HTMLElement>('.rm')?.style.fontSize ?? '') || CORPO, aria = 2.5 / k;
+  const n = (v: string) => parseFloat(v) || 0, rm = n(f.querySelector<HTMLElement>('.rm')?.style.fontSize ?? '') || D.rm || CORPO, aria = 2.5 / k;
   const V = [...f.querySelectorAll<HTMLElement>('.radice, .nodo, .livello')].map((e): Elastico => {
     const s = e.style, w = n(s.width), h = n(s.height), corpo = n(s.fontSize), tipo = ['radice', 'livello', 'l1', 'l2'].findIndex((c) => e.classList.contains(c)), angolo = tipo === 1;
     const [meta, tetto, minimo] = [[0, (Math.min(D.w, D.h) * k * 0.45 * corpo) / w, 0], [14, 24, 0], [11.5, 25, rm * 1.15], [8, 20, rm * 1.15]][tipo];
@@ -60,7 +67,8 @@ function allarga(f: HTMLElement, D: Disegno, k: number): Elastico[] {
   const capi = V.filter((v) => v.tipo < 3), altri = V.filter((v) => v.tipo === 3);
   if (rm * k >= 4) {
     // Qui si leggono anche i rami minori: niente li può coprire.
-    const minori = [...f.querySelectorAll<HTMLElement>('.rm')].map((e): Elastico => ({ ...V[0], e, x: n(e.style.left), y: n(e.style.top), w: e.offsetWidth, h: e.offsetHeight, massimo: 1 }));
+    const minori = [...f.querySelectorAll<HTMLElement>('.rm')].map((e): Elastico => { const w = e.offsetWidth, h = e.offsetHeight; return { ...V[0], e, x: n(e.style.left) + w / 2, y: n(e.style.top) + h / 2, w, h, massimo: 1 }; });
+    for (const { v, q: [x, y, w, h] } of D.nomi ?? []) if (!v) minori.push({ ...V[0], x: x + w / 2, y: y + h / 2, w, h, massimo: 1 });
     cresci(capi.filter((a) => a.tipo), [...V, ...minori]);
     return V;
   }
@@ -259,13 +267,16 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   // ——— Il nome sotto al cursore ———
   const NOMI = 'a.nodo, a.rm, a.v, .passo .rm', CELLA = 90;
   /** Dove sta ogni nome, a caselle: da lontano i nomi sono più piccoli del cursore, e si prende il più vicino. */
-  let caselle: Map<string, [HTMLElement, number, number, number, number][]> | undefined, sotto: HTMLElement | undefined;
+  let caselle: Map<string, [() => HTMLElement, number, number, number, number][]> | undefined, sotto: HTMLElement | undefined;
   function indice() {
     const m: NonNullable<typeof caselle> = new Map();
+    const metti = (q: [() => HTMLElement, number, number, number, number]) => { for (let i = Math.floor(q[1] / CELLA); i <= q[3] / CELLA; i++) for (let j = Math.floor(q[2] / CELLA); j <= q[4] / CELLA; j++) { const c = `${i},${j}`; (m.get(c) ?? m.set(c, []).get(c)!).push(q); } };
     for (const e of f.querySelectorAll<HTMLElement>(NOMI)) {
-      const w = e.offsetWidth / 2, h = e.offsetHeight / 2, a = e.offsetLeft - w, b = e.offsetTop - h, q: [HTMLElement, number, number, number, number] = [e, a, b, a + 2 * w, b + 2 * h];
-      for (let i = Math.floor(a / CELLA); i <= q[3] / CELLA; i++) for (let j = Math.floor(b / CELLA); j <= q[4] / CELLA; j++) { const c = `${i},${j}`; (m.get(c) ?? m.set(c, []).get(c)!).push(q); }
+      if (e.classList.contains('eco')) continue;
+      const w = e.offsetWidth, h = e.offsetHeight, m = e.classList.contains('nodo') ? 0.5 : 0, a = e.offsetLeft - w * m, b = e.offsetTop - h * m;
+      metti([() => e, a, b, a + w, b + h]);
     }
+    for (const { q: [a, b, w, h], link, e } of D.nomi ?? []) if (link) metti([e, a, b, a + w, b + h]);
     return m;
   }
   function nomeSotto(e: MouseEvent): HTMLElement | undefined {
@@ -274,10 +285,10 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
     if (proprio) return proprio;
     caselle ??= indice();
     const box = scena.getBoundingClientRect(), cx = (e.clientX - box.left - x) / k, cy = (e.clientY - box.top - y) / k, giro_ = Math.min(CELLA * 2, (CORPO * k < 8 ? 14 : 7) / k);
-    let meglio: HTMLElement | undefined, d = giro_;
+    let meglio: (() => HTMLElement) | undefined, d = giro_;
     for (let i = Math.floor((cx - giro_) / CELLA); i <= (cx + giro_) / CELLA; i++) for (let j = Math.floor((cy - giro_) / CELLA); j <= (cy + giro_) / CELLA; j++)
       for (const [n, a, b, c, g] of caselle.get(`${i},${j}`) ?? []) { const v = Math.hypot(Math.max(a - cx, 0, cx - c), Math.max(b - cy, 0, cy - g)); if (v < d) { d = v; meglio = n; } }
-    return meglio;
+    return meglio?.();
   }
   function segnala(e?: HTMLElement) {
     if (e === sotto) return;
@@ -315,6 +326,10 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
       const r = n.getBoundingClientRect(), d = Math.hypot(Math.max(r.left - px, 0, px - r.right), Math.max(r.top - py, 0, py - r.bottom));
       if (d < vicino) { vicino = d; meglio = n; }
     }
+    const tx = (px - box.left - x) / k, ty = (py - box.top - y) / k;
+    let dipinto: (() => HTMLElement) | undefined;
+    for (const { q: [a, b, w, h], v, link, e: fa } of D.nomi ?? []) if (link && (leggibile || !v)) { const d = Math.hypot(Math.max(a - tx, 0, tx - a - w), Math.max(b - ty, 0, ty - b - h)) * k; if (d < vicino) { vicino = d; dipinto = fa; } }
+    if (dipinto) meglio = dipinto();
     if (meglio) return apri(meglio);
     // Tra i concetti ancora illeggibili: si apre l'argomento a cui appartengono, se non arriva un secondo tocco.
     const cx = (px - box.left - x) / k, cy = (py - box.top - y) / k;
@@ -339,10 +354,7 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   addEventListener('pointermove', sposta); addEventListener('pointerup', su); addEventListener('pointercancel', su);
 
   /** Quanto è piccolo il disegno quando si vede intero. */
-  function misure() {
-    const m = tel ? 12 : 0;
-    kMin = Math.min(D.massimo ?? 1, (W - m) / D.w, (H - m) / D.h); k0 = kMin;
-  }
+  const misure = () => { k0 = kMin = intero(D.w, D.h, W, H, tel, D.massimo); };
   function rifai() {
     W = scena.clientWidth; H = scena.clientHeight; tel = piccolo(W, H);
     f.replaceChildren(); caselle = undefined; segnala();
@@ -350,7 +362,7 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
     f.style.width = `${D.w}px`; f.style.height = `${D.h}px`;
     vie = f.querySelector('.vie'); kFili = 1e-9;
     misure();
-    elastici = tel && !D.dipingi ? allarga(f, D, k0) : [];
+    elastici = tel && !D.sotto ? allarga(f, D, k0) : [];
     const S = [...D.posti.values()].flatMap((p) => p.s ?? []).sort((a, b) => a - b);
     leggo = S.length ? 14 / (CORPO * S[S.length >> 1]) : D.massimo ? 1 : 1.5;
     kMax = S.length ? Math.max(leggo * 1.5, 17 / (CORPO * S[0])) : 3;

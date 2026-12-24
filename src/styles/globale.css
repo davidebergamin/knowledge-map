@@ -62,6 +62,7 @@ header:not(:has(#dove)) .logo { margin-right: auto; }
 #risultati [aria-selected=true] a, #risultati a:hover { background: var(--velo); }
 #risultati .vuoto { padding: 10px 12px; color: var(--grigio); }
 .lingua { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--velo); color: var(--grigio); font-size: 15px; font-weight: 600; text-decoration: none; }
+.github { font-size: 17px; }
 .lingua:hover { color: var(--inchiostro); }
 
 /* ——— Quante cose ci sono ——— */
@@ -95,7 +96,8 @@ main { position: relative; flex: 1; min-height: 0; }
 .raggiera .fili g { fill: none; stroke-linecap: round; }
 .raggiera .fini { stroke-width: 1.1; opacity: .42; }
 .raggiera .medi { stroke-width: 2.4; opacity: .55; }
-.raggiera :is(.radice, .nodo, .rm, .v) { position: absolute; translate: -50% -50%; white-space: pre; text-decoration: none; }
+.raggiera :is(.radice, .nodo, .rm, .v) { position: absolute; white-space: pre; text-decoration: none; }
+.raggiera :is(.radice, .nodo) { translate: -50% -50%; }
 .nodo { display: flex; align-items: center; justify-content: center; gap: .45em; border-radius: 99em; font-weight: 700; line-height: 1.1; text-align: center; }
 .l1 { background: var(--k); color: #fff; }
 .l2 { background: color-mix(in oklab, var(--k) 13%, #fff); color: color-mix(in oklab, var(--k) 62%, #0d0f16); }
@@ -106,13 +108,15 @@ a.nodo:hover { box-shadow: 0 0 0 .16em color-mix(in oklab, var(--k) 45%, #fff); 
 .rm { font-weight: 700; line-height: 1.12; color: color-mix(in oklab, var(--k) 82%, #0d0f16); }
 .rm.sx { text-align: right; }
 .v { font-size: 13px; line-height: 17px; font-weight: 500; color: #23273a; }
+/* Un nome dipinto sulla tela: l'elemento si vede solo quando si accende. */
+.raggiera .eco:not(.sotto, .segnato) { color: transparent; }
 a.v:hover, a.rm:hover { text-decoration: underline; text-underline-offset: 2px; }
 /* Il nome sotto al cursore si vede anche da lontano, quando è più piccolo del cursore. */
 .sotto:is(.v, .rm) { z-index: 1; border-radius: 3px; background: color-mix(in oklab, var(--k) 20%, #fff); box-shadow: 0 0 0 calc(var(--z) * 3) color-mix(in oklab, var(--k) 20%, #fff); }
 .raggiera .segnato { border-radius: 5px; background: color-mix(in oklab, var(--k) 22%, #fff); box-shadow: 0 0 0 4px color-mix(in oklab, var(--k) 22%, #fff); }
 
 /* ——— Fibre, atlante e metropolitana: dipinte su una tela, con sopra gli stessi nomi trasparenti ——— */
-.tela canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; pointer-events: none; }
+.mondo canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; pointer-events: none; }
 /* Qui il nome lo accende la tela: nessuno degli altri disegni deve colorare questi riquadri. */
 .tela > a, .tela > .radice { position: absolute; overflow: hidden; pointer-events: none; color: transparent !important; background: none !important; border: 0 !important; box-shadow: none !important; }
 
@@ -160,6 +164,8 @@ a.v:hover, a.rm:hover { text-decoration: underline; text-underline-offset: 2px; 
   header { gap: 0 4px; padding: 6px 8px; }
   .logo { justify-content: center; min-width: 44px; height: 44px; }
   .logo span { display: none; }
+  /* Dentro a una materia la riga serve al percorso: il collegamento al progetto sta nella pagina iniziale. */
+  header:has(.briciole) .github, [data-tipo=disciplina] .github { display: none; }
   .conmappa .lingua { order: 0; width: 44px; height: 44px; background: none; }
   .conmappa .viste { order: 3; }
   #dove, [data-tipo=inizio] #dove:has(.briciole) { order: 0; flex: 1 1 0; display: flex; flex-direction: column; align-items: flex-start; gap: 0; line-height: 1.15; }

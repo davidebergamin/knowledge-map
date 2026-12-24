@@ -23,7 +23,7 @@ export function strada(scena: HTMLElement, livelli: string[], R: Nodo, V: Nodo[]
     let fiori = '', html = '';
     for (const q of P.fermate) {
       const E = traccia({ scritte: q.fiore.scritte.map((s) => muovi(s, q.X, q.Y)), fili: q.fiore.fili.map((l) => trasla(l, q.X, q.Y)), x0, y0 }, c, R), i = q.x.i!;
-      fiori += `<g class="passo" data-i="${i}"><g class="fini">${E.fini}</g><g class="medi">${E.medi}</g></g>`;
+      fiori += `<g class="passo" data-i="${i}"><g class="fini">${E.fini()}</g><g class="medi">${E.medi()}</g></g>`;
       html += `<div class="passo" data-i="${i}">${G.prima[i].length || (q.x.a!.pr ?? []).length ? E.html : E.html.replace('class="nodo', 'class="inizio nodo')}</div>`;
       posti.set(q.x, { q: [q.box[0] - x0, q.box[1] - y0, q.box[2], q.box[3]], s: 1 });
     }

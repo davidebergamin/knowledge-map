@@ -3,6 +3,7 @@ import '@fontsource-variable/gabarito/index.css';
 import '../styles/globale.css';
 import Cerca from '../components/Cerca.astro';
 import { NOME, TESTI, via, type Lingua } from '../lib/lingua';
+import carattere from '@fontsource-variable/gabarito/files/gabarito-latin-wght-normal.woff2?url';
 import icone from '../../dati/icone.json';
 
 interface Props {
@@ -20,6 +21,7 @@ const qui = Astro.url.pathname;
 const inItaliano = lingua === 'it' ? qui : qui.replace(/^\/en/, ''), inInglese = lingua === 'it' ? `/en${qui}` : qui;
 const SITO = 'https://knowledge-map.davidebergamin.workers.dev';
 const disegno = icone.disegni as Record<string, string>;
+const github = lingua === 'it' ? 'Il progetto su GitHub' : 'The project on GitHub';
 // I pulsanti delle viste ci sono sempre, nascosti dove la vista è una: da qui si passa a una materia senza cambiare pagina.
 const schede = mappa && [
   { v: 'albero', nome: t.contieneVista, icona: 'tree-structure', href: via(lingua, viste ? `/${viste.id}/` : '/') },
@@ -36,6 +38,7 @@ const schede = mappa && [
     <meta name="description" content={descrizione} />
     {!sola && <><link rel="alternate" hreflang="it" href={SITO + inItaliano} /><link rel="alternate" hreflang="en" href={SITO + inInglese} /></>}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href={carattere} as="font" type="font/woff2" crossorigin="anonymous" />
     {mappa?.dati && <link rel="preload" href={mappa.dati} as="fetch" crossorigin="anonymous" />}
     <style is:inline>@view-transition { navigation: auto; }</style>
     {mappa && <script is:inline>document.documentElement.classList.add('js');</script>}
@@ -48,6 +51,7 @@ const schede = mappa && [
       {mappa && <label class="forma" hidden={viste?.attiva === 'strada'}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno['circles-three-plus']} /><select aria-label={t.forma} title={t.forma}>{Object.entries(t.forme).map(([v, n]) => <option value={v}>{n}</option>)}</select></label>}
       <Cerca lingua={lingua} />
       {!sola && <a class="lingua" href={lingua === 'it' ? inInglese : inItaliano} hreflang={lingua === 'it' ? 'en' : 'it'} aria-label={t.altraLingua}>{lingua === 'it' ? 'EN' : 'IT'}</a>}
+      <a class="lingua github" href="https://github.com/davidebergamin/knowledge-map" target="_blank" rel="noopener" aria-label={github} title={github}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno['github-logo']} /></a>
     </header>
     {mappa ? (
       <>

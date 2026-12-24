@@ -1,12 +1,14 @@
 // Dove va ogni argomento in «Dalle basi all'avanzato»: la materia al centro, intorno le basi, poi l'intermedio, fuori l'avanzato.
 // Ogni argomento è aperto per intero e cresce da quello che gli serve. Solo conti, niente pagina.
 import type { Nodo } from './nodi';
-import { intorno, officina, passa, sposta, tocca, trova, type Corpi, type Fiore, type R4 } from './posa';
+import { intorno, officina, passa, sposta, tocca, trova, type Corpi, type Fiore, type Memoria, type R4 } from './posa';
 
 export interface Fermata { x: Nodo; X: number; Y: number; fiore: Fiore; box: R4; /** I suoi riquadri, già al loro posto. */ rett: R4[]; /** Da che parte escono i rami di chi viene dopo. */ esce: number }
 /** `p`: tratto, curva, tratto. `giro`: i punti di una strada che passa tra gli altri argomenti. */
 export interface Legame { da?: Nodo; a: Nodo; p?: number[][]; giro?: number[][] }
 export interface Zona { s: number; confine: number[]; titolo: R4 }
+/** Un cammino già trovato: per ogni fermata argomento, posto, verso; poi i fili e le zone. Gli argomenti sono numeri. */
+export interface Traccia { f: number[][]; l: { da?: number; a: number; p?: number[][]; giro?: number[][] }[]; z: Zona[]; soli: number[] }
 export interface Cammino { fermate: Fermata[]; legami: Legame[]; zone: Zona[]; soli: Nodo[]; raggio: number; righe: string[]; forma: number; x0: number; y0: number; w: number; h: number }
 
 const GIRO = Math.PI * 2, VERSI = 14, SPICCHI = 90;
@@ -72,8 +74,8 @@ function labirinto(muri: R4[], lato: number) {
   };
 }
 
-export function cammino(R: Nodo, V: Nodo[], prima: Nodo[][], dopo: Nodo[][], livelli: number, c: Corpi, schermo: number, nomi: number[]): Cammino {
-  const f = Math.sqrt(schermo), { fiore, nome, raggio, righe } = officina(R, c, schermo), aria = c.v * 2.6, fatti = new Map<string, Fiore>();
+export function cammino(R: Nodo, V: Nodo[], prima: Nodo[][], dopo: Nodo[][], livelli: number, c: Corpi, schermo: number, nomi: number[], memoria?: Memoria, gia?: Traccia, segna?: (t: Traccia) => void): Cammino {
+  const f = Math.sqrt(schermo), { fiore, nome, raggio, righe } = officina(R, c, schermo, 9, memoria), aria = c.v * 2.6, fatti = new Map<string, Fiore>();
   const largo = (v: number) => ((Math.round((v / GIRO) * VERSI) % VERSI) + VERSI) % VERSI;
   const apri = (x: Nodo, v: number, esce: boolean): Fiore => {
     const k = `${x.i} ${v} ${esce}`, a = (v / VERSI) * GIRO;
@@ -81,6 +83,14 @@ export function cammino(R: Nodo, V: Nodo[], prima: Nodo[][], dopo: Nodo[][], liv
     if (!q) { try { q = fiore(nome(x, 2), a, 0, esce ? a + Math.PI : undefined); } catch { q = fiore(nome(x, 2), a); } fatti.set(k, q); }
     return q;
   };
+  const chiudi = (fermate: Fermata[], legami: Legame[], zone: Zona[], soli: Nodo[]): Cammino => {
+    const [x0, y0, w, h] = intorno(contorno(zone[zone.length - 1].confine, f).map(([x, y]): R4 => [x, y, 0, 0])), o = c.v;
+    return { fermate, legami, zone, soli, raggio, righe, forma: f, x0: x0 - o, y0: y0 - o, w: w + 2 * o, h: h + 2 * o };
+  };
+  if (gia) return chiudi(
+    gia.f.map(([i, X, Y, v]) => { const x = V[i], fiore = apri(x, v, dopo[i].length > 0); return { x, X, Y, fiore, box: sposta(fiore.box, X, Y), rett: [], esce: (v / VERSI) * GIRO + Math.PI }; }),
+    gia.l.map((l) => ({ ...l, a: V[l.a], da: l.da === undefined ? undefined : V[l.da] })), gia.z, gia.soli.map((i) => V[i]),
+  );
   const catena = new Map<Nodo, number>(), lunga = (x: Nodo): number => catena.get(x) ?? (catena.set(x, 0), catena.set(x, 1 + Math.max(0, ...dopo[x.i!].map(lunga))), catena.get(x)!);
   const messi = new Map<Nodo, Fermata>(), legami: Legame[] = [], tratti: { da?: Nodo; p: number[][]; box: R4 }[] = [], zone: Zona[] = [], soli: Nodo[] = [], riserve = new Map<Nodo, number[][]>();
   const cuore: R4 = [-raggio, -raggio, raggio * 2, raggio * 2];
@@ -185,6 +195,6 @@ export function cammino(R: Nodo, V: Nodo[], prima: Nodo[][], dopo: Nodo[][], liv
     const giro = [[vie.m.X, vie.m.Y], ...vie.v!.punti, [a.X, a.Y]];
     legami.push({ da: vie.g, a: x, giro }); cerca.segna(giro); soli.splice(soli.indexOf(x), 1);
   }
-  const [x0, y0, w, h] = intorno(contorno(dentro, f).map(([x, y]): R4 => [x, y, 0, 0])), o = c.v;
-  return { fermate: [...messi.values()], legami, zone, soli, raggio, righe, forma: f, x0: x0 - o, y0: y0 - o, w: w + 2 * o, h: h + 2 * o };
+  segna?.({ f: [...messi.values()].map((m) => [m.x.i!, m.X, m.Y, (((Math.round(((m.esce - Math.PI) / GIRO) * VERSI)) % VERSI) + VERSI) % VERSI]), l: legami.map((l) => ({ ...l, a: l.a.i!, da: l.da?.i })), z: zone, soli: soli.map((x) => x.i!) });
+  return chiudi([...messi.values()], legami, zone, soli);
 }

@@ -5,7 +5,7 @@ import { dividi } from './posa';
 import { corpoCentro } from './raggiera';
 
 const quieto = matchMedia('(prefers-reduced-motion: reduce)');
-const ESCE = 'cubic-bezier(.45,.05,.35,1)', ENTRA = 'cubic-bezier(.22,.8,.28,1)', DURA = 820;
+const ESCE = 'cubic-bezier(.45,.05,.35,1)', ENTRA = 'cubic-bezier(.22,.8,.28,1)', DURA = 640;
 type Punto = [number, number];
 const attendi = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const quadro = () => new Promise((r) => requestAnimationFrame(r));
@@ -43,8 +43,8 @@ export async function passaggio(scena: HTMLElement, da: string, a: string, diseg
     const testo = toccato.textContent!.replace(/\s+/g, ' ').trim(), righe = dividi(testo, 3);
     ponte = crea('div', 'radice ponte', righe.join('\n'), scena, `--k:${toccato.style.getPropertyValue('--k')};width:${largo}px;height:${largo}px;font-size:${corpoCentro(righe, largo)}px`);
     qui = mezzo;
-    ponte.animate([{ ...porta(Math.max(0.12, T.h / largo), [largo / 2, largo / 2], T.c), opacity: 0 }, { opacity: 1, offset: 0.35 }, { ...porta(1, [largo / 2, largo / 2], mezzo), opacity: 1 }], { duration: 560, easing: ESCE, fill: 'forwards' });
-    vecchia.animate([{ ...FERMO, opacity: 1 }, { ...porta(1.9, T.c, mezzo), opacity: 0 }], { duration: 560, easing: ESCE, fill: 'forwards' });
+    ponte.animate([{ ...porta(Math.max(0.12, T.h / largo), [largo / 2, largo / 2], T.c), opacity: 0 }, { opacity: 1, offset: 0.35 }, { ...porta(1, [largo / 2, largo / 2], mezzo), opacity: 1 }], { duration: 440, easing: ESCE, fill: 'forwards' });
+    vecchia.animate([{ ...FERMO, opacity: 1 }, { ...porta(1.9, T.c, mezzo), opacity: 0 }], { duration: 440, easing: ESCE, fill: 'forwards' });
   } else {
     // Il centro resta: è da lì che si riparte.
     if (DA !== '' && R0.w > 20) {
@@ -55,12 +55,12 @@ export async function passaggio(scena: HTMLElement, da: string, a: string, diseg
       largo = R0.w; scena.append(ponte);
       ponte.style.translate = porta(1, [largo / 2, largo / 2], qui).translate;
     }
-    vecchia.animate([{ ...FERMO, opacity: 1 }, { ...porta(0.72, R0.c, R0.c), opacity: 0 }], { duration: 480, easing: ESCE, fill: 'forwards' });
+    vecchia.animate([{ ...FERMO, opacity: 1 }, { ...porta(0.72, R0.c, R0.c), opacity: 0 }], { duration: 380, easing: ESCE, fill: 'forwards' });
   }
   await quadro(); await quadro();
   // Se i conti durano, il centro respira: si capisce che sta arrivando.
   const lento = setTimeout(() => ponte?.classList.add('respira'), 620);
-  await Promise.all([pronti, attendi(toccato ? 250 : 190)]).finally(() => clearTimeout(lento));
+  await Promise.all([pronti, attendi(toccato ? 170 : 120)]).finally(() => clearTimeout(lento));
   if (io !== turno) return;
 
   // 2. Si disegna, e il disegno nuovo si apre intorno al centro.

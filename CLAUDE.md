@@ -47,10 +47,14 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 | `src/app/passaggio.ts` | L'animazione da un disegno all'altro |
 | `src/app/anteprima.ts` | L'anteprima di una voce, dall'API pubblica di Wikipedia (`page/summary`) |
 | `src/app/conti.ts`, `calcola.ts`, `fuori.ts` | I conti dei disegni in un worker, preparati prima che servano: così le animazioni non si fermano. Se il worker non parte si fanno nella pagina |
+| `strumenti/pose.mjs` | Lo chiama il build: trova dove va ogni nome per 15 formati di schermo e lo scrive in `pose-*.json` e `strada-*.json`, così una materia si apre in 0,3 secondi invece di 3. Tiene il già fatto in `node_modules/.cache/pose`: cambiare `posa.ts`, `cammino.ts`, `calcola.ts`, `misure.ts`, `nodi.ts` o i testi di `lingua.ts` rifà tutto (circa mezz'ora), cambiare una materia rifà solo quella |
 | `src/app/misure.ts` | Quanto sono larghi i nomi. Usato anche dal worker: niente che dipenda dalla pagina |
 | `src/app/mondo.ts` | La carta su cui stanno tutti i disegni: zoom, trascinamento, volo su un argomento, scorrimento di quelli lunghi |
 | `src/app/posa.ts` | Dove sta ogni nome nella mappa a raggiera: solo conti, niente pagina. Nessun nome ne tocca un altro |
-| `src/app/raggiera.ts` | Disegna la mappa a raggiera e la anima quando cambia il centro |
+| `src/app/raggiera.ts` | Disegna la mappa a raggiera. Centro, rami e argomenti sono elementi della pagina; concetti e fili sono dipinti, e un nome dipinto diventa un elemento quando ci si passa sopra |
+| `src/app/forme.ts`, `tela.ts` | Fibre, Atlante e Metropolitana: i conti e il disegno |
+| `src/app/strati.ts` | Le tele dei disegni dipinti: mentre ci si muove si sposta l'immagine pronta, quella nitida arriva appena ci si ferma |
+| `src/app/pittori.ts`, `pennello.ts` | Come si dipinge ogni disegno, e il worker che lo fa fuori dalla pagina |
 | `src/app/nodi.ts` | Dai dati ai nodi: colori dei rami, conteggi |
 | `src/app/cammino.ts` | Dove sta ogni argomento in «Dalle basi all'avanzato», e che strada fa ogni filo: solo conti. I fili dritti dove c'è posto, gli altri passano negli spazi liberi |
 | `src/app/strada.ts` | Disegna «Dalle basi all'avanzato»; passando su un argomento si accende quello che gli serve |

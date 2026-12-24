@@ -1,15 +1,17 @@
 // Mette insieme le viste: legge l'indirizzo, disegna, e tiene in pari testata e indirizzo.
 // Dopo la prima pagina non se ne caricano altre: si scaricano solo i dati, così il passaggio da una materia all'altra è un movimento solo.
 import type { DatoDisciplina, DatoInizio } from '../lib/dati';
+import { impronta } from '../lib/impronta';
 import { TAPPE, TESTI, numero } from '../lib/lingua';
 import { anteprima } from './anteprima';
-import { crea, type Vista } from './mondo';
-import { anticipa } from './conti';
+import { crea, piccolo, type Vista } from './mondo';
+import type { Trovati } from './calcola';
+import { anticipa, ricorda } from './conti';
 import { LINGUA, antenati, chiave, daDisciplina, daInizio, legami, quanti, via, wiki, type Legami, type Nodo } from './nodi';
 import { comincia, passaggio } from './passaggio';
-import { raggiera } from './raggiera';
+import { prepara as preparaMappa, raggiera } from './raggiera';
 import { strada } from './strada';
-import { tela } from './tela';
+import { prepara as preparaTela, tela } from './tela';
 import { FORME, type Forma } from './forme';
 
 const t = TESTI[LINGUA];
@@ -90,7 +92,7 @@ function paginaInizio(M: DatoInizio): Pagina {
   let detto = R, A: Vista | undefined, forma: Forma | undefined;
   return {
     R, A: () => A, quale: () => `${formaDi() ?? ''} ${chi().id}`, voce: esterna,
-    prepara(u, fretta) { const X = chi(u), altra = formaDi(u); if (altra) return anticipa(R, X, { ...spazio('inizio', false), forma: altra }, fretta); return anticipa(R, X, { ...spazio('inizio', false), fino: X.d ? 9 : 3 }, fretta); },
+    prepara(u, fretta) { const X = chi(u), altra = formaDi(u); if (altra) return preparaTela(R, X, { ...spazio('inizio', false), forma: altra }, fretta); return preparaMappa(R, X, { ...spazio('inizio', false), fino: X.d ? 9 : 3 }, fretta); },
     mostra(subito) {
       detto = chi();
       if (A && forma !== formaDi()) { A.ferma(); A = undefined; }
@@ -108,9 +110,11 @@ function paginaInizio(M: DatoInizio): Pagina {
 }
 
 const livelli = (D: DatoDisciplina) => D.tappe!.map((s) => (LINGUA === 'en' ? TAPPE[s] : s));
-function paginaDisciplina(D: DatoDisciplina): Pagina {
+function paginaDisciplina(D: DatoDisciplina, di: number): Pagina {
   const { R, argomenti: V } = daDisciplina(D);
   const base = via(`/${D.id}/`), G: Legami | undefined = D.tappe && legami(V);
+  /** Le posizioni del cammino pesano di più: si scaricano solo se serve. */
+  let cammini: Promise<void> | undefined;
   let vista: Nome | undefined, forma: Forma | undefined, A: Vista | undefined, scelto: number | undefined, detto: Nodo = R;
   const tappa = (n: Nodo) => { const s = D.tappe![n.a!.s!]; return LINGUA === 'en' ? TAPPE[s] : s; };
   const area: [string, string] = [D.a, via(`/#${D.aid}`)];
@@ -143,7 +147,11 @@ function paginaDisciplina(D: DatoDisciplina): Pagina {
   }
   return {
     R, V, A: () => A,
-    prepara(u, fretta) { const { v, n } = leggi(u), m = spazio('disciplina', !!D.tappe); const altra = formaDi(u); return v === 'strada' ? anticipa(R, R, { ...m, livelli: livelli(D) }, fretta) : altra ? anticipa(R, n, { ...m, forma: altra }, fretta) : anticipa(R, n, { ...m, fino: 9 }, fretta); },
+    async prepara(u, fretta) {
+      const { v, n } = leggi(u), m = spazio('disciplina', !!D.tappe), altra = formaDi(u);
+      if (v === 'strada') { await (cammini ??= trovate(D.id, 'strada').then((T) => { if (T?.di === di) ricorda(R, T.T); })); return anticipa(R, R, { ...m, livelli: livelli(D) }, fretta); }
+      return altra ? preparaTela(R, n, { ...m, forma: altra }, fretta, D.tappe && livelli(D)) : preparaMappa(R, n, { ...m, fino: 9 }, fretta);
+    },
     quale() { const { v, n } = leggi(); return v === 'strada' ? v : `${formaDi() ?? v} ${chiave(n)}`; },
     mostra(subito) {
       const { v, n, segna } = leggi(), altra = v === 'albero' ? formaDi() : undefined, cambia = v !== vista || altra !== forma;
@@ -175,11 +183,22 @@ function paginaDisciplina(D: DatoDisciplina): Pagina {
 
 // ——— Da una pagina all'altra ———
 const pagine = new Map<string, Promise<Pagina>>();
+const scarica = (d: string, n: string) => fetch(via(d ? `/${d}/${n}.json` : `/${n}.json`)).then((r) => (r.ok ? r.text() : Promise.reject(new Error(String(r.status)))));
+/** Le posizioni trovate quando si è pubblicato. In prova non ci sono: il disegno si calcola qui. `di`: di quali dati sono. */
+async function trovate(d: string, n: string): Promise<{ di: number; T: Trovati } | undefined> {
+  if (import.meta.env.DEV) return undefined;
+  try { const { di, ...T } = JSON.parse(await scarica(d, `${n}-${piccolo(innerWidth, innerHeight) ? 't' : 'c'}`)); return { di, T }; } catch { return undefined; }
+}
 /** I dati si scaricano una volta sola; tornando su una materia il suo disegno è già pronto. */
 function carica(d: string) {
   let p = pagine.get(d);
   if (!p) {
-    p = fetch(via(d ? `/${d}/albero.json` : '/albero.json')).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status))))).then((D) => (d ? paginaDisciplina(D) : paginaInizio(D)));
+    const pose = trovate(d, 'pose');
+    p = scarica(d, 'albero').then(async (testo) => {
+      const D = JSON.parse(testo), di = impronta(testo), x = d ? paginaDisciplina(D, di) : paginaInizio(D), T = await pose;
+      if (T?.di === di) ricorda(x.R, T.T);
+      return x;
+    });
     p.catch(() => pagine.delete(d));
     pagine.set(d, p);
   }
@@ -223,6 +242,7 @@ function vai(h: string) {
 async function parti() {
   const { d } = pezzi();
   [pagina] = await Promise.all([carica(d), document.fonts.load("600 16px 'Gabarito Variable'").catch(() => {})]);
+  await pagina.prepara(new URL(location.href), 2);
   document.querySelector('.testo')?.remove();
   pagina.mostra(true);
   materia = d; disegnato = pagina.quale(); indirizzo = location.href;

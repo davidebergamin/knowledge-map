@@ -16,19 +16,51 @@ const lente = icone.disegni["magnifying-glass"];
 </search>
 
 <script>
-  type Voce = { nome: string; dove: string; href: string; piano: string; peso: number };
+  import { slug } from '../lib/slug';
+  type Riga = [dove: string, inizio: string, peso: number, ...nomi: string[]];
+  /** Tutti i nomi in un testo solo, uno per riga: cercare lì è decine di volte più veloce che guardarli uno per uno. */
+  interface Indice { righe: Riga[]; /** Il primo nome di ogni gruppo. */ primo: number[]; testo: string; /** Dove comincia ogni nome nel testo. */ inizi: Int32Array }
   const campo = document.querySelector<HTMLInputElement>('#cerca')!;
   const lista = document.querySelector<HTMLElement>('#risultati')!;
   const piano = (s: string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const inglese = document.documentElement.lang === 'en';
-  let voci: Promise<Voce[]> | undefined;
+  let voci: Promise<Indice> | undefined;
   let scelta = 0;
 
   const carica = () => (voci ??= fetch(campo.dataset.indice!)
     .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
-    .then((dati: [string, string, number, ...string[]][]) => dati.flatMap(([dove, inizio, peso, ...nomi]) =>
-      Array.from({ length: nomi.length / 2 }, (_, i) => ({ nome: nomi[2 * i], dove, href: inizio + nomi[2 * i + 1], peso, piano: piano(nomi[2 * i]) }))))
+    .then((righe: Riga[]): Indice => {
+      const nomi: string[] = [], primo: number[] = [];
+      for (const r of righe) { primo.push(nomi.length); for (let i = 3; i < r.length; i += 2) nomi.push(r[i] as string); }
+      const testo = `\n${piano(nomi.join('\n'))}\n`, inizi = new Int32Array(nomi.length + 1);
+      for (let i = 0, p = 0; i <= nomi.length; i++) { inizi[i] = p + 1; p = testo.indexOf('\n', p + 1); }
+      return { righe, primo, testo, inizi };
+    })
     .catch((e) => { voci = undefined; throw e; }));
+
+  /** Le nove voci migliori: prima il nome uguale, poi chi comincia così, poi chi ha una parola che comincia così, poi il resto. */
+  function trova({ righe, primo, testo, inizi }: Indice, q: string) {
+    const M: { voto: number; lungo: number; nome: string; dove: string; href: string }[] = [];
+    for (let p = testo.indexOf(q), i = 0, g = 0; p >= 0; ) {
+      while (inizi[i + 1] <= p) i++;
+      while (primo[g + 1] <= i) g++;
+      const a = inizi[i], b = inizi[i + 1] - 1, r = righe[g];
+      let voto = 30;
+      if (p === a) voto = b - a === q.length ? 0 : 10;
+      else for (let c = p; c >= 0 && c < b; c = testo.indexOf(q, c + 1)) if (testo[c - 1] === ' ') { voto = 20; break; }
+      voto += r[2];
+      const ultimo = M[8];
+      if (!ultimo || voto <= ultimo.voto) {
+        const n = 3 + 2 * (i - primo[g]), nome = r[n] as string, coda = r[n + 1] as string;
+        if (!ultimo || voto < ultimo.voto || nome.length < ultimo.lungo) {
+          let j = M.length; while (j && (M[j - 1].voto > voto || (M[j - 1].voto === voto && M[j - 1].lungo > nome.length))) j--;
+          M.splice(j, 0, { voto, lungo: nome.length, nome, dove: r[0], href: r[1] + (coda || slug(nome)) }); M.length = Math.min(9, M.length);
+        }
+      }
+      p = testo.indexOf(q, b);
+    }
+    return M;
+  }
 
   function chiudi() { lista.hidden = true; campo.setAttribute('aria-expanded', 'false'); campo.removeAttribute('aria-activedescendant'); }
   function segna(n: number) {
@@ -46,13 +78,12 @@ const lente = icone.disegni["magnifying-glass"];
   async function cerca() {
     const q = piano(campo.value.trim());
     if (!q) return chiudi();
-    let tutte: Voce[];
+    let tutte: Indice;
     try { tutte = await carica(); } catch { return messaggio(inglese ? 'The search did not load. Try typing again.' : 'La ricerca non si è caricata. Riprova a scrivere.'); }
     if (piano(campo.value.trim()) !== q) return;
-    const voto = (v: Voce) => (v.piano === q ? 0 : v.piano.startsWith(q) ? 10 : v.piano.includes(` ${q}`) ? 20 : v.piano.includes(q) ? 30 : 99) + v.peso;
-    const trovate = tutte.map((v) => [voto(v), v] as const).filter(([n]) => n < 90).sort((a, b) => a[0] - b[0] || a[1].nome.length - b[1].nome.length).slice(0, 9);
+    const trovate = trova(tutte, q);
     if (!trovate.length) return messaggio(inglese ? `“${campo.value.trim()}” is not on the map yet.` : `«${campo.value.trim()}» non è ancora sulla mappa.`);
-    lista.replaceChildren(...trovate.map(([, v], i) => {
+    lista.replaceChildren(...trovate.map((v, i) => {
       const li = Object.assign(document.createElement('li'), { id: `risultato-${i}`, role: 'option' });
       const a = Object.assign(document.createElement('a'), { href: v.href, tabIndex: -1, textContent: v.nome });
       li.append(a, Object.assign(document.createElement('small'), { textContent: v.dove }));
@@ -64,6 +95,7 @@ const lente = icone.disegni["magnifying-glass"];
     segna(0);
   }
 
+  campo.addEventListener('pointerenter', () => { carica().catch(() => {}); }, { once: true });
   campo.addEventListener('focus', () => { carica().catch(() => {}); if (campo.value) cerca(); });
   campo.addEventListener('input', cerca);
   campo.addEventListener('keydown', (e) => {
