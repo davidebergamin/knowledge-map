@@ -1,0 +1,62 @@
+# Knowledge map
+
+A map of what humans know: 12 areas, 93 subjects, 3,919 topics and 80,915 concepts, all in one drawing you can zoom into. In English and Italian.
+
+**[Open the map](https://knowledge-map.davidebergamin.workers.dev/en/)** · [Apri la mappa in italiano](https://knowledge-map.davidebergamin.workers.dev/)
+
+[![The whole map: human knowledge in the centre, 12 coloured areas around it](docs/map.webp)](https://knowledge-map.davidebergamin.workers.dev/en/)
+
+## What you can do
+
+- **See what a subject contains.** Click a name and it moves to the centre, with everything inside it spread around.
+- **See what to learn first.** 33 subjects also have a "From basics to advanced" view, where each topic is linked to the ones you need before it. Subjects without a required order, such as history or literature, don't have one.
+- **Read about anything.** Rest on a name for a short preview from Wikipedia. Click a concept to open its article.
+- **Change the drawing.** The same map comes in four forms: radial, fibres, atlas and metro.
+
+| Atlas | Metro | Fibres |
+|---|---|---|
+| [![Atlas view of the whole map](docs/atlas.webp)](https://knowledge-map.davidebergamin.workers.dev/en/?vista=atlante) | [![Metro view of mathematics](docs/metro.webp)](https://knowledge-map.davidebergamin.workers.dev/en/matematica/?vista=metro) | [![Fibres view of mathematics](docs/fibres.webp)](https://knowledge-map.davidebergamin.workers.dev/en/matematica/?vista=fibre) |
+
+## How complete it is
+
+The map is checked against 32,497 of Wikipedia's [level 5 vital articles](https://en.wikipedia.org/wiki/Wikipedia:Vital_articles/Level/5), leaving out biographies, cities and countries. 96.3% are on the map. Each of the others is listed in [`dati/scarti.tsv`](dati/scarti.tsv) with the reason it was left out.
+
+To check it yourself: `node strumenti/copertura.mjs`
+
+## Run it
+
+You need Node 24.
+
+```bash
+npm install
+npm run dev
+```
+
+The site is static, built with [Astro](https://astro.build), with no UI framework.
+
+## Correct or add something
+
+The map is made of plain text files, written in Italian:
+
+| Path | What it holds |
+|---|---|
+| `mappa/*.md` | Areas, subjects and topics |
+| `mappa/dettagli/` | The concepts inside each topic |
+| `mappa/percorsi/` | What each topic requires |
+| `dati/voci/` | English names and Wikipedia articles |
+
+```md
+## Matematica
+Algebra: Equazioni, Polinomi, Algebra lineare
+```
+
+`npm run build` checks the files and stops at the first mistake, with file and line. If you find a wrong name, a missing topic or a wrong link, [open an issue](https://github.com/davidebergamin/knowledge-map/issues), in English or Italian.
+
+## Licence
+
+- **Code:** [MIT](LICENSE).
+- **Map contents** (`mappa/` and `dati/`, except the icons): [CC BY-SA 4.0](LICENSE-CONTENT). You can reuse and change them if you credit "Knowledge map" with a link to this repository and share your version under the same licence. The list of essential articles and the article titles come from [Wikipedia](https://www.wikipedia.org), also under CC BY-SA 4.0.
+- **Icons:** [Phosphor](https://phosphoricons.com), [MIT](dati/icone.LICENSE).
+- **Typeface:** [Gabarito](https://github.com/naipefoundry/gabarito), SIL Open Font License 1.1.
+
+Previews are loaded from Wikipedia when you ask for them and are not part of this repository. Their texts and images keep their own licences.

@@ -54,6 +54,8 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 | `src/app/nodi.ts` | Dai dati ai nodi: colori dei rami, conteggi |
 | `src/app/cammino.ts` | Dove sta ogni argomento in «Dalle basi all'avanzato», e che strada fa ogni filo: solo conti. I fili dritti dove c'è posto, gli altri passano negli spazi liberi |
 | `src/app/strada.ts` | Disegna «Dalle basi all'avanzato»; passando su un argomento si accende quello che gli serve |
+| `README.md`, `docs/` | La presentazione su GitHub, in inglese, con le immagini. I numeri vanno aggiornati quando cambia la mappa |
+| `LICENSE`, `LICENSE-CONTENT`, `dati/icone.LICENSE` | Codice MIT; contenuti (`mappa/`, `dati/`) CC BY-SA 4.0; icone Phosphor MIT |
 | `public/_redirects` | I vecchi indirizzi: persone, linea del tempo, argomenti divisi o spostati. Se un argomento cambia nome, il rimando va qui |
 | `src/components/Disciplina.astro`, `src/components/Elenco.astro` | Le pagine: gli stessi contenuti in parole, per i motori di ricerca e per chi non ha JavaScript |
 | `src/components/Cerca.astro` | La ricerca (tasto `/`), sull'indice `indice.json` |
