@@ -20,9 +20,10 @@ const qui = Astro.url.pathname;
 const inItaliano = lingua === 'it' ? qui : qui.replace(/^\/en/, ''), inInglese = lingua === 'it' ? `/en${qui}` : qui;
 const SITO = 'https://universal-teacher.davidebergamin.workers.dev';
 const disegno = icone.disegni as Record<string, string>;
-const schede = viste?.strada && [
-  { v: 'albero', nome: t.contieneVista, icona: 'tree-structure', href: via(lingua, `/${viste.id}/`) },
-  { v: 'strada', nome: t.stradaVista, icona: 'path', href: via(lingua, `/${viste.id}/percorso/`) },
+// I pulsanti delle viste ci sono sempre, nascosti dove la vista è una: da qui si passa a una materia senza cambiare pagina.
+const schede = mappa && [
+  { v: 'albero', nome: t.contieneVista, icona: 'tree-structure', href: via(lingua, viste ? `/${viste.id}/` : '/') },
+  { v: 'strada', nome: t.stradaVista, icona: 'path', href: via(lingua, viste?.strada ? `/${viste.id}/percorso/` : '/') },
 ];
 ---
 
@@ -43,7 +44,7 @@ const schede = viste?.strada && [
     <header>
       <a class="logo" href={via(lingua, '/')} aria-label={t.inizio}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno['tree-structure']} /><span>{t.mappa}</span></a>
       {mappa && <div id="dove"><slot name="dove" /></div>}
-      {schede && <nav class="viste" aria-label={t.viste}>{schede.map((s) => <a href={s.href} data-v={s.v} aria-current={s.v === viste!.attiva ? 'page' : undefined}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno[s.icona]} />{s.nome}</a>)}</nav>}
+      {schede && <nav class="viste" aria-label={t.viste} hidden={!viste?.strada}>{schede.map((s) => <a href={s.href} data-v={s.v} aria-current={s.v === viste?.attiva ? 'page' : undefined}><svg viewBox="0 0 256 256" aria-hidden="true" set:html={disegno[s.icona]} />{s.nome}</a>)}</nav>}
       <Cerca lingua={lingua} />
       {!sola && <a class="lingua" href={lingua === 'it' ? inInglese : inItaliano} hreflang={lingua === 'it' ? 'en' : 'it'} aria-label={t.altraLingua}>{lingua === 'it' ? 'EN' : 'IT'}</a>}
     </header>
@@ -51,7 +52,7 @@ const schede = viste?.strada && [
       <>
         <ul id="numeri" aria-label={t.numeri} />
         <main>
-          <div id="scena" data-tipo={mappa.tipo} data-dati={mappa.dati} />
+          <div id="scena" data-tipo={mappa.tipo} />
           <div class="testo"><slot /></div>
         </main>
         <script>import '../app/main';</script>

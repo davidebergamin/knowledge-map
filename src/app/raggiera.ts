@@ -1,7 +1,8 @@
 // «Cosa contiene»: una mappa concettuale. Quello che si apre diventa il centro, e tutto quello che contiene gli sta intorno.
-import { misura, mondo, tra, type Disegno, type Vista } from './mondo';
-import { antenati, tingi, type Nodo } from './nodi';
-import { corpi, posa, type Corpi, type Filo, type Posa } from './posa';
+import { conto, type Conto } from './conti';
+import { misura, mondo, type Disegno, type Vista } from './mondo';
+import { chiave, tingi, type Nodo } from './nodi';
+import type { Corpi, Filo, Posa } from './posa';
 
 export const pulito = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 export const n1 = (v: number) => v.toFixed(1);
@@ -15,8 +16,7 @@ function vena({ p }: Filo, a: number, b: number) {
   }
   return `M${su.join('L')}L${giu.join('L')}Z`;
 }
-const corpoCentro = (righe: string[], w: number) => Math.min((w * 0.81) / Math.max(...righe.map((r) => misura(r, 1, 700))), (w * 0.52) / righe.length);
-export const chiave = (n: Nodo) => `${n.d}-${n.id}`;
+export const corpoCentro = (righe: string[], w: number) => Math.min((w * 0.81) / Math.max(...righe.map((r) => misura(r, 1, 700))), (w * 0.52) / righe.length);
 
 /** I nomi e i fili di un disegno, già scritti. `X` è quello che sta al centro. */
 export function traccia(P: Pick<Posa, 'scritte' | 'fili' | 'x0' | 'y0'>, c: Corpi, X: Nodo) {
@@ -46,14 +46,11 @@ export function traccia(P: Pick<Posa, 'scritte' | 'fili' | 'x0' | 'y0'>, c: Corp
 
 export function raggiera(scena: HTMLElement, R: Nodo, op: { centro?: Nodo; fino?: number; quando(n?: Nodo): void }): Vista {
   let centro = op.centro ?? R, F!: Vista, segnato: Nodo | undefined;
-  const fatte = new Map<string, Posa>(); // tornando indietro il disegno è già pronto
   const apri = () => {
     const X = centro, fino = X.d ? 9 : op.fino ?? 9;
     tingi(X);
     F = mondo(scena, 'raggiera', ({ f, W, H }): Disegno => {
-      const forma = tra(W / H, 0.5, 2.3);
-      const chi = `${chiave(X)} ${W}x${H}`, c = corpi(X, W, H, fino), P = fatte.get(chi) ?? posa(X, c, forma, fino);
-      fatte.set(chi, P);
+      const { P, c } = conto(R, X, { W, H, fino }) as Conto<Posa>;
       const { x0, y0, w, h } = P, posti: Disegno['posti'] = new Map(), { fini, medi, vene, html } = traccia(P, c, X);
       f.innerHTML = `<svg class="fili" width="${n1(w)}" height="${n1(h)}" viewBox="${n1(x0)} ${n1(y0)} ${n1(w)} ${n1(h)}" aria-hidden="true"><g class="fini">${fini}</g><g class="medi">${medi}</g>${vene}</svg>${html}`;
       for (const [x, [a, b, e, g]] of P.gruppi) posti.set(x, { q: [a - x0, b - y0, e, g], s: x.d === 2 ? 1 : undefined });
@@ -62,32 +59,14 @@ export function raggiera(scena: HTMLElement, R: Nodo, op: { centro?: Nodo; fino?
     }, (n) => op.quando(n ?? X));
   };
   apri();
-  /** Dove si vede ora un nodo, rispetto alla scena. */
-  const vede = (n: Nodo): [number, number] | undefined => {
-    const e = scena.querySelector(`.mondo:not(.va) [data-n="${CSS.escape(chiave(n))}"]`), s = scena.getBoundingClientRect(), r = e?.getBoundingClientRect();
-    return r && [r.left + r.width / 2 - s.left, r.top + r.height / 2 - s.top];
-  };
   return {
     vai(n, subito, segna) {
       const nuovo = n ?? R;
       segnato = segna;
       if (nuovo === centro) { scena.querySelectorAll('.segnato').forEach((e) => e.classList.remove('segnato')); if (segna) scena.querySelector(`[data-n="${CSS.escape(chiave(segna))}"]`)?.classList.add('segnato'); return F.vai(undefined, subito); }
-      const prima = centro, dentro = antenati(nuovo).includes(prima), vecchia = scena.querySelector<HTMLElement>('.mondo:not(.va)')!, da = vede(nuovo), cuore = vede(prima);
-      scena.querySelectorAll('.va').forEach((e) => e.remove());
       F.ferma();
       centro = nuovo;
       apri();
-      if (subito || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-      // Entrando, il nodo toccato cresce e va al centro; tornando indietro, il centro rientra nel suo posto.
-      const mondoNuovo = scena.querySelector<HTMLElement>('.mondo:not(.va)')!, C = vede(nuovo)!, op_ = { duration: 460, easing: 'cubic-bezier(.3,.7,.2,1)' }, porta = (s: number, a: number[], b: number[]) => ({ translate: `${b[0] - s * a[0]}px ${b[1] - s * a[1]}px`, scale: String(s) });
-      vecchia.classList.add('va'); scena.prepend(vecchia);
-      const fermo = porta(1, [0, 0], [0, 0]);
-      if (dentro && da) { vecchia.animate([{ ...fermo, opacity: 1 }, { ...porta(2.4, da, C), opacity: 0 }], op_).finished.finally(() => vecchia.remove()); mondoNuovo.animate([{ ...porta(0.25, C, da), opacity: 0 }, { ...fermo, opacity: 1 }], op_); }
-      else {
-        const casa = vede(prima) ?? C;
-        vecchia.animate([{ ...fermo, opacity: 1 }, { ...porta(0.25, cuore ?? C, casa), opacity: 0 }], op_).finished.finally(() => vecchia.remove());
-        mondoNuovo.animate([{ ...porta(2, casa, cuore ?? C), opacity: 0 }, { ...fermo, opacity: 1 }], op_);
-      }
     },
     ingrandisci: (k) => F.ingrandisci(k), scorri: (x, y) => F.scorri(x, y), ferma: () => F.ferma(), prova: () => F.prova(),
   };

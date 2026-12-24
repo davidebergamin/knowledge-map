@@ -1,14 +1,18 @@
-// Mette insieme le viste di una pagina: legge l'indirizzo, disegna, e tiene in pari testata e indirizzo.
+// Mette insieme le viste: legge l'indirizzo, disegna, e tiene in pari testata e indirizzo.
+// Dopo la prima pagina non se ne caricano altre: si scaricano solo i dati, così il passaggio da una materia all'altra è un movimento solo.
 import type { DatoDisciplina, DatoInizio } from '../lib/dati';
 import { TAPPE, TESTI, numero } from '../lib/lingua';
-import { crea, piccolo, type Vista } from './mondo';
-import { LINGUA, antenati, daDisciplina, daInizio, quanti, via, wiki, type Nodo } from './nodi';
+import { anteprima } from './anteprima';
+import { crea, type Vista } from './mondo';
+import { anticipa } from './conti';
+import { LINGUA, antenati, chiave, daDisciplina, daInizio, legami, quanti, via, wiki, type Legami, type Nodo } from './nodi';
+import { comincia, passaggio } from './passaggio';
 import { raggiera } from './raggiera';
-import { legami, strada, type Legami } from './strada';
+import { strada } from './strada';
 
 const t = TESTI[LINGUA];
 const $ = <E extends HTMLElement>(s: string) => document.querySelector<E>(s)!;
-const scena = $('#scena'), dove = $('#dove'), viste = document.querySelector<HTMLElement>('.viste');
+const scena = $('#scena'), dove = $('#dove'), viste = $('.viste');
 type Nome = 'albero' | 'strada';
 
 /** In testata: i rami da cui si passa, dove siamo, e cosa si può aprire da qui. */
@@ -28,52 +32,87 @@ function scriviNumeri(x: Nodo) {
     return e;
   }));
 }
-/** Un clic semplice su un collegamento interno: gli altri (nuova scheda, eccetera) restano al browser. */
+/** Un clic semplice su un collegamento interno, nella stessa lingua: gli altri (nuova scheda, eccetera) restano al browser. */
 const nostro = (e: MouseEvent) => {
   if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return undefined;
   const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href]');
-  return a && !a.target && a.origin === location.origin ? a : undefined;
+  return a && !a.target && a.origin === location.origin && !a.classList.contains('lingua') ? a : undefined;
 };
 const altraLingua = () => { const a = document.querySelector<HTMLAnchorElement>('.lingua'); if (a) a.href = (LINGUA === 'it' ? `/en${location.pathname}` : location.pathname.replace(/^\/en/, '')) + location.hash; };
+/** L'indirizzo a pezzi, senza la lingua: disciplina, argomento, e quello dopo il cancelletto. */
+const pezzi = (u: URL | Location = location) => { const [, d = '', uno = ''] = u.pathname.slice(LINGUA === 'en' ? 3 : 0).split('/'); return { d, uno, h: decodeURIComponent(u.hash.slice(1)) }; };
 
-function paginaInizio(M: DatoInizio) {
-  const R = daInizio(M, t.mappa);
-  const parla = (n: Nodo) => (n.d ? scriviDove([[t.mappa, via('/')], ...(n.d > 1 ? [[antenati(n)[1].n, antenati(n)[1].href!]] : []) as [string, string][]], n.d > 1 ? antenati(n)[2].n : n.n) : scriviDove([], t.mappa, { muto: true }));
-  const quale = () => R.f.find((a) => a.id === decodeURIComponent(location.hash.slice(1))) ?? R;
-  let detto = quale();
-  const A = raggiera(scena, R, { centro: detto, fino: 3, quando: parla });
-  const vai = (subito = false) => { detto = quale(); A.vai(detto.d ? detto : undefined, subito); parla(detto); scriviNumeri(detto); altraLingua(); };
-  document.addEventListener('click', (e) => {
-    const a = nostro(e);
-    if (!a || a.pathname !== via('/') || a.closest('.cerca')) return;
-    e.preventDefault();
-    const h = a.hash || '';
-    if (h !== location.hash) history.pushState(null, '', via('/') + h);
-    vai();
-  });
-  addEventListener('popstate', () => vai()); addEventListener('hashchange', () => vai());
-  vai(true);
-  return { su: () => { if (detto.d) { history.pushState(null, '', detto.d > 1 ? antenati(detto)[1].href! : via('/')); vai(); } }, A: () => A, R };
+interface Pagina {
+  R: Nodo; V?: Nodo[];
+  /** Quale disegno chiede l'indirizzo di adesso: se non cambia, ci si sposta e basta. */
+  quale(): string;
+  mostra(subito: boolean): void;
+  /** Fa i conti del disegno di un indirizzo prima che serva. */
+  prepara(u: URL, fretta: number): Promise<void>;
+  /** Dove si andrà probabilmente da qui. */
+  prossimi(): string[];
+  /** Dove porta Esc. */
+  indietro(): string | undefined;
+  A(): Vista | undefined;
+  chiudi(): void;
+  /** La pagina di Wikipedia di un nome del disegno. */
+  voce(e: HTMLElement): { href: string; lingua: string } | undefined;
+}
+const esterna = (e: HTMLElement) => (e instanceof HTMLAnchorElement && e.target ? { href: e.href, lingua: e.hreflang } : undefined);
+/** La testata cambia con la pagina: colore, e i pulsanti delle viste quando ce ne sono due. */
+function vesti(tipo: 'inizio' | 'disciplina', colore?: string, conViste = false) {
+  document.body.dataset.tipo = scena.dataset.tipo = tipo;
+  if (colore) document.documentElement.style.setProperty('--k', colore); else document.documentElement.style.removeProperty('--k');
+  viste.hidden = !conViste;
 }
 
-function paginaDisciplina(D: DatoDisciplina) {
+/** Quanto sarà grande la scena con quella testata: sul telefono i pulsanti delle viste le tolgono una riga. */
+function spazio(tipo: string, conViste: boolean) {
+  const b = document.body.dataset, prima = [b.tipo, viste.hidden] as const;
+  b.tipo = tipo; viste.hidden = !conViste;
+  const m = { W: scena.clientWidth, H: scena.clientHeight };
+  b.tipo = prima[0]; viste.hidden = prima[1];
+  return m;
+}
+
+function paginaInizio(M: DatoInizio): Pagina {
+  const R = daInizio(M, t.mappa);
+  const parla = (n: Nodo) => (n.d ? scriviDove([[t.mappa, via('/')], ...(n.d > 1 ? [[antenati(n)[1].n, antenati(n)[1].href!]] : []) as [string, string][]], n.d > 1 ? antenati(n)[2].n : n.n) : scriviDove([], t.mappa, { muto: true }));
+  const chi = (u?: URL) => R.f.find((a) => a.id === pezzi(u).h) ?? R;
+  let detto = R, A: Vista | undefined;
+  return {
+    R, A: () => A, quale: () => chi().id, voce: esterna,
+    prepara(u, fretta) { const X = chi(u); return anticipa(R, X, { ...spazio('inizio', false), fino: X.d ? 9 : 3 }, fretta); },
+    mostra(subito) {
+      detto = chi();
+      if (A) A.vai(detto.d ? detto : undefined, subito);
+      else { vesti('inizio'); delete document.body.dataset.vista; A = raggiera(scena, R, { centro: detto, fino: 3, quando: parla }); }
+      document.title = t.titoloHome;
+      parla(detto); scriviNumeri(detto); altraLingua();
+    },
+    indietro: () => (detto.d ? via('/') : undefined),
+    prossimi: () => (detto.d ? detto.f.map((x) => x.href!) : []),
+    chiudi() { A?.ferma(); A = undefined; },
+  };
+}
+
+const livelli = (D: DatoDisciplina) => D.tappe!.map((s) => (LINGUA === 'en' ? TAPPE[s] : s));
+function paginaDisciplina(D: DatoDisciplina): Pagina {
   const { R, argomenti: V } = daDisciplina(D);
   const base = via(`/${D.id}/`), G: Legami | undefined = D.tappe && legami(V);
   let vista: Nome | undefined, A: Vista | undefined, scelto: number | undefined, detto: Nodo = R;
   const tappa = (n: Nodo) => { const s = D.tappe![n.a!.s!]; return LINGUA === 'en' ? TAPPE[s] : s; };
   const area: [string, string] = [D.a, via(`/#${D.aid}`)];
 
-  function leggi(): { v: Nome; n: Nodo; segna?: Nodo } {
-    const [, , uno] = location.pathname.slice(LINGUA === 'en' ? 3 : 0).split('/'), h = decodeURIComponent(location.hash.slice(1));
-    if (uno === 'percorso') return { v: 'strada', n: V.find((x) => x.id === h) ?? R };
+  function leggi(u?: URL): { v: Nome; n: Nodo; segna?: Nodo } {
+    const { uno, h } = pezzi(u);
+    if (uno === 'percorso') return { v: D.tappe ? 'strada' : 'albero', n: V.find((x) => x.id === h) ?? R };
     if (uno) {
       const n = V.find((x) => x.id === uno) ?? R, segna = h ? n.f.find((r) => r.id === h) ?? n.f.flatMap((r) => r.f).find((c) => c.id === h) : undefined;
       return { v: 'albero', n, segna };
     }
     return { v: 'albero', n: R.f.find((r) => r.id === h) ?? V.find((x) => x.id === h) ?? R };
   }
-  /** Dove porta Esc: un passo indietro, senza uscire dalla vista. */
-  const indietro = () => (vista !== 'albero' ? (scelto === undefined ? base : qui()) : detto.d > 1 ? antenati(detto)[detto.d > 2 ? 2 : 1].href! : detto.d ? base : area[1]);
   const qui = () => (vista === 'albero' ? base : `${base}percorso/`);
   function parla(n: Nodo) {
     const p = antenati(n), arg = p[2], q = arg ?? p[1] ?? R, w = wiki(q === R ? D.w : arg?.a!.w), azioni: [string, string, string?][] = [];
@@ -84,73 +123,125 @@ function paginaDisciplina(D: DatoDisciplina) {
     document.title = vista === 'strada' ? t.titoloPercorso(D.n) : t.titolo(n.d ? n.n : D.n);
     // Passando da una vista all'altra si resta sullo stesso argomento.
     const x = n.d === 2 ? n : n.d > 2 ? antenati(n)[2] : undefined;
-    viste?.querySelectorAll<HTMLAnchorElement>('a').forEach((a) => {
+    viste.querySelectorAll<HTMLAnchorElement>('a').forEach((a) => {
       const v = a.dataset.v as Nome;
       if (v === vista) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
       a.href = v === 'albero' ? (x ? x.href! : base) : `${base}percorso/${x ? `#${x.id}` : ''}`;
     });
     altraLingua();
   }
-  function tutto(subito = false) {
-    const { v, n, segna } = leggi();
-    detto = n;
-    const cambia = v !== vista;
-    if (cambia) A?.ferma();
-    vista = v;
-    document.body.dataset.vista = v;
-    scelto = v !== 'albero' && n.d === 2 ? n.i : undefined;
-    if (cambia) {
-      // Muovendosi sulla mappa la testata dice su che ramo si è.
-      const op = { scelto: () => scelto, quando: (m: Nodo = R) => parla(m) };
-      A = v === 'albero' ? raggiera(scena, R, { centro: n, quando: op.quando }) : strada(scena, D, R, V, G!, op);
-      if (!subito && n.d) A.vai(n, true, segna);
-    }
-    if (!cambia || (subito && n.d)) A!.vai(n.d ? n : undefined, subito, segna);
-    parla(n); intesta(n); scriviNumeri(n);
+  return {
+    R, V, A: () => A,
+    prepara(u, fretta) { const { v, n } = leggi(u), m = spazio('disciplina', !!D.tappe); return v === 'strada' ? anticipa(R, R, { ...m, livelli: livelli(D) }, fretta) : anticipa(R, n, { ...m, fino: 9 }, fretta); },
+    quale() { const { v, n } = leggi(); return v === 'strada' ? v : `${v} ${chiave(n)}`; },
+    mostra(subito) {
+      const { v, n, segna } = leggi(), cambia = v !== vista;
+      detto = n;
+      if (cambia) A?.ferma();
+      vista = v;
+      scelto = v !== 'albero' && n.d === 2 ? n.i : undefined;
+      if (cambia) {
+        vesti('disciplina', D.k, !!D.tappe);
+        document.body.dataset.vista = v;
+        // Muovendosi sulla mappa la testata dice su che ramo si è.
+        const quando = (m: Nodo = R) => parla(m);
+        A = v === 'albero' ? raggiera(scena, R, { centro: n, quando }) : strada(scena, livelli(D), R, V, G!, { scelto: () => scelto, quando });
+      }
+      if (!cambia || n.d) A!.vai(n.d ? n : undefined, subito || cambia, segna);
+      parla(n); intesta(n); scriviNumeri(n);
+    },
+    /** Un passo indietro, senza uscire dalla vista. */
+    indietro: () => (vista !== 'albero' ? (scelto === undefined ? base : qui()) : detto.d > 1 ? antenati(detto)[detto.d > 2 ? 2 : 1].href! : detto.d ? base : area[1]),
+    prossimi: () => (detto.d || !D.tappe ? [] : [vista === 'albero' ? `${base}percorso/` : base]),
+    chiudi() { A?.ferma(); A = undefined; vista = undefined; },
+    voce(e) {
+      if (vista === 'strada' && e.classList.contains('nodo')) return undefined; // lì passando si accende la strada
+      const id = e instanceof HTMLAnchorElement && !e.target ? V.find((x) => x.href === e.getAttribute('href')) : undefined;
+      return id ? wiki(id.a!.w) : esterna(e);
+    },
+  };
+}
+
+// ——— Da una pagina all'altra ———
+const pagine = new Map<string, Promise<Pagina>>();
+/** I dati si scaricano una volta sola; tornando su una materia il suo disegno è già pronto. */
+function carica(d: string) {
+  let p = pagine.get(d);
+  if (!p) {
+    p = fetch(via(d ? `/${d}/albero.json` : '/albero.json')).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status))))).then((D) => (d ? paginaDisciplina(D) : paginaInizio(D)));
+    p.catch(() => pagine.delete(d));
+    pagine.set(d, p);
   }
-  function vaiA(h: string) {
-    if (h !== location.pathname + location.hash) history.pushState(null, '', h);
-    const { v } = leggi(), cambia = v !== vista;
-    // Sul telefono disegnare l'altra vista può durare un momento: il pulsante risponde subito, poi si disegna.
-    if (cambia && piccolo(scena.clientWidth, scena.clientHeight)) {
-      viste?.querySelectorAll('a').forEach((a) => (a.dataset.v === v ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
-      scena.classList.add('attesa');
-      requestAnimationFrame(() => setTimeout(() => { tutto(); scena.classList.remove('attesa'); }));
-      return;
-    }
-    if (cambia && 'startViewTransition' in document && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(() => tutto());
-    else tutto();
+  return p;
+}
+let pagina: Pagina, materia = '', disegnato = '', indirizzo = '';
+const carta = anteprima(scena, (e) => pagina?.voce(e));
+
+/** Quando ci si ferma, i disegni probabili si preparano in sottofondo. Sul telefono no: costano batteria e dati. */
+async function sottofondo() {
+  const qui = indirizzo, fermo = () => qui !== location.href;
+  await new Promise((r) => setTimeout(r, 1200));
+  if (matchMedia('(pointer: coarse)').matches || fermo()) return;
+  for (const h of pagina.prossimi()) {
+    const u = new URL(h, qui);
+    await carica(pezzi(u).d).then((p) => p.prepara(u, 0)).catch(() => {});
+    if (fermo()) return;
   }
-  const mio = (p: string) => p === base || (p.startsWith(base));
-  document.addEventListener('click', (e) => {
-    const b = (e.target as HTMLElement).closest('a') ? null : (e.target as HTMLElement).closest<HTMLElement>('.passo');
-    if (b) return vaiA(V[Number(b.dataset.i)].href!);
-    const a = nostro(e);
-    if (a && mio(a.pathname)) { e.preventDefault(); return vaiA(a.pathname + a.hash); }
-  });
-  addEventListener('popstate', () => tutto()); addEventListener('hashchange', () => tutto());
-  tutto(true);
-  return { su: () => { const h = indietro(); if (mio(new URL(h, location.href).pathname)) vaiA(h); else location.href = h; }, A: () => A, R, V };
+}
+async function segui() {
+  carta.via();
+  const { d } = pezzi(), a = location.href;
+  if (d === materia && pagina.quale() === disegnato) { pagina.mostra(false); indirizzo = a; return; }
+  let nuova: Pagina | undefined;
+  try {
+    await passaggio(scena, indirizzo, a, () => {
+      if (nuova !== pagina) pagina.chiudi();
+      pagina = nuova!; materia = d;
+      pagina.mostra(true);
+      disegnato = pagina.quale(); indirizzo = a;
+      sottofondo();
+    }, carica(d).then((x) => { nuova = x; return x.prepara(new URL(a), 2); }));
+  } catch (e) { console.error(e); location.reload(); }
+}
+function vai(h: string) {
+  const u = new URL(h, location.href);
+  if (u.href !== location.href) history.pushState(null, '', u.href);
+  segui();
 }
 
 async function parti() {
-  const { tipo, dati } = scena.dataset;
-  const [D] = await Promise.all([
-    fetch(dati!).then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status))))),
-    document.fonts.load("600 16px 'Gabarito Variable'").catch(() => {}),
-  ]);
+  const { d } = pezzi();
+  [pagina] = await Promise.all([carica(d), document.fonts.load("600 16px 'Gabarito Variable'").catch(() => {})]);
   document.querySelector('.testo')?.remove();
-  let P: { su(): void; A(): Vista | undefined; R: Nodo };
-  if (tipo === 'inizio') P = paginaInizio(D);
-  else P = paginaDisciplina(D);
+  pagina.mostra(true);
+  materia = d; disegnato = pagina.quale(); indirizzo = location.href;
+  comincia(scena);
+  sottofondo();
+  document.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest('a') ? null : (e.target as HTMLElement).closest<HTMLElement>('.passo');
+    if (b) return vai(pagina.V![Number(b.dataset.i)].href!);
+    const a = nostro(e);
+    if (a) { e.preventDefault(); vai(a.href); }
+  });
+  addEventListener('popstate', segui);
+  // Fermandosi su un nome si prepara già il suo disegno.
+  let attesa = 0;
+  const forse = (a?: HTMLAnchorElement | null) => {
+    clearTimeout(attesa);
+    if (!a?.href || a.target || a.origin !== location.origin || a.classList.contains('lingua')) return;
+    attesa = window.setTimeout(() => { const u = new URL(a.href); carica(pezzi(u).d).then((p) => p.prepara(u, 1)).catch(() => {}); }, 120);
+  };
+  scena.addEventListener('sopra', (e) => forse((e as CustomEvent<HTMLAnchorElement | undefined>).detail));
+  document.querySelector('header')!.addEventListener('pointerover', (e) => forse((e.target as HTMLElement).closest('a')));
+  const su = () => { const h = pagina.indietro(); if (h) vai(h); };
   addEventListener('keydown', (e) => {
     if (e.target instanceof HTMLInputElement || e.metaKey || e.ctrlKey || e.altKey) return;
-    if (e.key === 'Escape') P.su();
+    if (e.key === 'Escape') su();
     const v = ({ ArrowUp: [0, -0.15], ArrowDown: [0, 0.15], ArrowLeft: [-0.15, 0], ArrowRight: [0.15, 0], PageUp: [0, -0.85], PageDown: [0, 0.85], Home: [0, -999], End: [0, 999] } as Record<string, [number, number]>)[e.key];
-    if (v) { e.preventDefault(); P.A()?.scorri(...v); }
-    if (e.key === '+' || e.key === '-') P.A()?.ingrandisci(e.key === '+' ? 1.6 : 1 / 1.6);
+    if (v) { e.preventDefault(); pagina.A()?.scorri(...v); }
+    if (e.key === '+' || e.key === '-') pagina.A()?.ingrandisci(e.key === '+' ? 1.6 : 1 / 1.6);
   });
-  (window as unknown as { prova: unknown }).prova = P;
+  (window as unknown as { prova: unknown }).prova = { su, A: () => pagina.A(), get R() { return pagina.R; }, get V() { return pagina.V; } };
   document.documentElement.classList.add('pronta');
 }
 // Se i dati non arrivano resta l'elenco dei nomi, che è già nella pagina.

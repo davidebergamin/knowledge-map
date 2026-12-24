@@ -11,6 +11,9 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 ## Regole
 
 - **Tutti i nomi stanno dentro il disegno**, in ogni vista (Davide, 23 dicembre 2026): da lontano si leggono materie, argomenti e rami; i concetti sono piccoli ma ci sono, e si leggono avvicinandosi. Mai schede, riquadri o liste con i puntini: un nome o è un ramo del disegno o non c'è.
+- **Ogni voce si può sempre scegliere**, anche da lontano (Davide, 24 dicembre 2026): si prende il nome più vicino al cursore e lo si evidenzia.
+- **Fermandosi su una voce esce l'anteprima** (Davide, 24 dicembre 2026): foto e poche righe da Wikipedia, chieste al momento. È l'unico riquadro ammesso; sparisce appena ci si muove. Con il dito esce toccando il nome, e da lì si apre la pagina.
+- **Si passa da una sezione all'altra con un movimento solo**, semplice, naturale e rilassante (Davide, 24 dicembre 2026): quello che si tocca cresce, va al centro e il suo mondo gli si apre intorno; tornando indietro rientra al suo posto. Mai una pagina che si ricarica di colpo.
 - **Quello che si apre sta al centro**, in un cerchio, e tutto quello che contiene gli sta sparso intorno, fino all'ultimo concetto. Mai in due colonne.
 - **Più colori in ogni disegno**: ogni ramo di quello che sta al centro ha il suo, in tutte e due le viste. Mai una materia tutta di un colore.
 - **In alto si legge quante cose ci sono**: aree, materie, argomenti e concetti di quello che sta al centro, contati una volta sola.
@@ -20,7 +23,7 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 - **Sul telefono c'è la stessa mappa**, non un elenco: un lato solo, si scorre con un dito e ci si avvicina con due (al computer con la rotella, e si trascina). Toccare un nome lo apre subito, sempre: mai due tocchi per entrare. Quello che si apre si vede intero, non già ingrandito.
 - **Aree con nomi di materie** («Biologia», non «Vita»). Vale anche per i rami: niente nomi vaghi come «Temi» o «Oggi».
 - **Italiano e inglese, gli stessi indirizzi**: l'inglese sta sotto `/en/`. I contenuti si scrivono in italiano; nomi inglesi e voci di Wikipedia stanno in `dati/voci/`.
-- **Ogni punto ha la sua voce di Wikipedia**: i concetti la aprono direttamente, gli argomenti hanno il link accanto al titolo. Se manca nella lingua della pagina si apre l'altra.
+- **Ogni punto ha la sua voce di Wikipedia**: i concetti la aprono con un clic, gli argomenti hanno il link accanto al titolo. Se manca nella lingua della pagina si apre l'altra.
 - **Design minimalista e moderno**: fondo bianco, un solo carattere (Gabarito), il colore dice a quale ramo appartiene una cosa. Niente decorazioni.
 - **Precisione**: nomi italiani in uso, ogni voce nel posto giusto. Nel dubbio si verifica su una fonte, non si inventa.
 - **Tutto il sapere**, non solo quello accademico: anche arti, mestieri e vita pratica. E non solo quello europeo.
@@ -40,7 +43,11 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 | `dati/icone.json` | Icone (Phosphor) di aree, materie e pulsanti |
 | `src/lib/dati.ts` | I dati che il browser scarica: `/albero.json` e `/<disciplina>/albero.json` |
 | `src/lib/percorso.ts` | Legge i percorsi e li controlla |
-| `src/app/main.ts` | Indirizzi, testata, passaggio da una vista all'altra, tastiera |
+| `src/app/main.ts` | Indirizzi, testata, tastiera. Dopo la prima pagina non se ne caricano altre: si scaricano solo i dati |
+| `src/app/passaggio.ts` | L'animazione da un disegno all'altro |
+| `src/app/anteprima.ts` | L'anteprima di una voce, dall'API pubblica di Wikipedia (`page/summary`) |
+| `src/app/conti.ts`, `calcola.ts`, `fuori.ts` | I conti dei disegni in un worker, preparati prima che servano: così le animazioni non si fermano. Se il worker non parte si fanno nella pagina |
+| `src/app/misure.ts` | Quanto sono larghi i nomi. Usato anche dal worker: niente che dipenda dalla pagina |
 | `src/app/mondo.ts` | La carta su cui stanno tutti i disegni: zoom, trascinamento, volo su un argomento, scorrimento di quelli lunghi |
 | `src/app/posa.ts` | Dove sta ogni nome nella mappa a raggiera: solo conti, niente pagina. Nessun nome ne tocca un altro |
 | `src/app/raggiera.ts` | Disegna la mappa a raggiera e la anima quando cambia il centro |

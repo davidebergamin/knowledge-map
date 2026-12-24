@@ -1,6 +1,6 @@
 // Dove va ogni nome di una mappa concettuale: il nodo aperto al centro, i rami tutto intorno, e ogni ramo che si dirama fino ai concetti.
 // Regola: un nome non copre mai un altro nome e un filo non passa mai sopra a un nome.
-import { misura, piccolo } from './mondo';
+import { misura, piccolo } from './misure';
 import type { Nodo } from './nodi';
 
 /** `tel`: si disegna per lo schermo di un telefono. */
@@ -62,18 +62,34 @@ export const intorno = (R: R4[]): R4 => {
 /** Il tratto da `x0,y0` a `x1,y1` passa sopra al riquadro, allargato di `m`? */
 export function passa(x0: number, y0: number, x1: number, y1: number, r: R4, m: number) {
   let a = 0, b = 1;
-  for (const [o, d, i, f] of [[x0, x1 - x0, r[0] - m, r[0] + r[2] + m], [y0, y1 - y0, r[1] - m, r[1] + r[3] + m]]) {
-    if (Math.abs(d) < 1e-9) { if (o < i || o > f) return false; continue; }
-    const p = (i - o) / d, q = (f - o) / d;
-    a = Math.max(a, Math.min(p, q)); b = Math.min(b, Math.max(p, q));
+  // Si chiama milioni di volte: niente liste, un asse per volta.
+  const dx = x1 - x0, i = r[0] - m, f = r[0] + r[2] + m;
+  if (Math.abs(dx) < 1e-9) { if (x0 < i || x0 > f) return false; } else {
+    const p = (i - x0) / dx, q = (f - x0) / dx;
+    a = Math.max(0, Math.min(p, q)); b = Math.min(1, Math.max(p, q));
     if (a > b) return false;
   }
-  return true;
+  const dy = y1 - y0, j = r[1] - m, g = r[1] + r[3] + m;
+  if (Math.abs(dy) < 1e-9) return y0 >= j && y0 <= g;
+  const p = (j - y0) / dy, q = (g - y0) / dy;
+  return Math.max(a, Math.min(p, q)) <= Math.min(b, Math.max(p, q));
+}
+/** I riquadri di un pezzo, a gruppi dentro ai gruppi: se non si tocca il gruppo, non si guarda quello che c'è dentro. */
+export interface Fetta { b: R4; da: number; a: number; f?: Fetta[] }
+const affetta = (q: Fetta, i: number, x: number, y: number): Fetta => ({ b: sposta(q.b, x, y), da: q.da + i, a: q.a + i, f: q.f?.map((z) => affetta(z, i, x, y)) });
+/** C'è un riquadro che va bene a `prova`? Si guardano in ordine, saltando i gruppi per cui `gruppo` dice di no. */
+export function trova(q: Fetta, rett: R4[], gruppo: (b: R4) => boolean, prova: (r: R4, i: number) => boolean): boolean {
+  if (!gruppo(q.b)) return false;
+  if (q.f) { for (const z of q.f) if (trova(z, rett, gruppo, prova)) return true; return false; }
+  for (let i = q.da; i < q.a; i++) if (prova(rett[i], i)) return true;
+  return false;
 }
 
 /** Un nome con tutto quello che ha intorno. L'origine è il centro del nome. */
-export interface Fiore { scritte: Scritta[]; fili: Filo[]; rett: R4[]; box: R4; gruppi: [Nodo, R4][] }
+export interface Fiore { scritte: Scritta[]; fili: Filo[]; rett: R4[]; box: R4; fetta: Fetta; gruppi: [Nodo, R4][] }
 const GIRO = Math.PI * 2, VERSI = 36;
+/** I gruppi si guardano con un pelo di margine, perché gli arrotondamenti non facciano saltare un riquadro. */
+const POCO = 0.01;
 const SPOSTA = [0, 0.1, 0.22, 0.36, 0.5, 0.7, 0.9, 1.2, 1.5, 1.9, 2.3, 2.7, 3.1].flatMap((d) => (d ? [d, -d] : [0]));
 
 /** I nomi più importanti sono grandi quanto serve per leggerli quando si vede tutto insieme: si stima da quanto occupano i concetti. */
@@ -100,29 +116,34 @@ export function officina(R: Nodo, c: Corpi, forma: number, fino = 9) {
   /** `entra`: da che parte arriva il ramo; `esce`: da che parte se ne va. Lì resta un varco. */
   function fiore(titolo: Scritta, entra: number | undefined, spinta = 0, esce?: number): Fiore {
     const F = figli(titolo.x), n = F.length, io: R4 = [-titolo.w / 2, -titolo.h / 2, titolo.w, titolo.h], sotto = n ? altezza(titolo.x) : 0;
-    if (!n) return { scritte: [titolo], fili: [], rett: [io], box: io, gruppi: [] };
+    if (!n) return { scritte: [titolo], fili: [], rett: [io], box: io, fetta: { b: io, da: 0, a: 1 }, gruppi: [] };
     const ultimi = sotto < 3, varco = entra === undefined ? 0 : ultimi ? 0.7 : 0.5, giro = GIRO - varco, aria = c.v * (ultimi ? 0.95 : 1.5), filo = ultimi ? c.v * 0.35 : c.v * 0.75;
     // Sul telefono il giro è più allungato dello schermo, perché i nomi lo riallargano.
     const f = entra === undefined ? forma * (c.tel && forma < 1 ? (ultimi ? 0.4 : 0.7) : 1) : c.tel ? 1 : 1.4;
     // I figli grandi sono già pronti in un certo numero di versi: si sceglie uno di quelli.
     const dritto = (t: number) => (ultimi ? t : (Math.round((t / GIRO) * VERSI) / VERSI) * GIRO);
     // Chi contiene di più ha più posto intorno.
-    const figlio = (i: number, t: number): { rett: R4[]; box: R4 } => {
-      if (ultimi) { const v = apri(F[i])[Math.cos(t) >= 0 ? 0 : 1]; return { rett: v.rett, box: (v.box ??= intorno(v.rett)) }; }
+    const figlio = (i: number, t: number): { rett: R4[]; box: R4; fetta: Fetta } => {
+      if (ultimi) { const v = apri(F[i])[Math.cos(t) >= 0 ? 0 : 1]; const box = (v.box ??= intorno(v.rett)); return { rett: v.rett, box, fetta: { b: box, da: 0, a: v.rett.length } }; }
       return figlioGrande(F[i], t);
     };
     const S = F.map((_, i) => Math.sqrt(figlio(i, 0).box[2] * figlio(i, 0).box[3])), media = S.reduce((a, b) => a + b, 0) / n, P = S.map((s) => s + media * 0.6), tot = P.reduce((a, b) => a + b, 0);
     const grandi = F.map((_, i) => i).sort((a, b) => S[b] - S[a]), pari = [...F.keys()].filter((i) => !(i % 2)).concat([...F.keys()].filter((i) => i % 2));
     // Quanto conta che il centro stia in mezzo: sul telefono conta di più riempire lo schermo.
     const largo = c.tel ? 1 : 1.6;
-    type Messo = { i: number; t: number; x: number; y: number; rett: R4[]; box: R4 };
+    type Messo = { i: number; t: number; x: number; y: number; rett: R4[]; box: R4; fetta: Fetta };
     let meglio: { voto: number; messi: Messo[] } | undefined;
+    const voto = (messi: Messo[]) => {
+      const [x0, y0, w, h] = intorno([io, ...messi.map((m) => m.box)]);
+      return entra === undefined ? Math.max(Math.max(w, largo * Math.max(-x0, x0 + w)) / forma, Math.max(h, largo * Math.max(-y0, y0 + h))) : Math.sqrt(w * h) + Math.max(w / f, h) * 0.5;
+    };
     const prove = entra !== undefined ? (ultimi ? 3 : 2) : ultimi ? 12 : 6, corridoi = [entra, esce].filter((a) => a !== undefined).map((a) => [Math.cos(a) * 1e5, Math.sin(a) * 1e5]);
     // Con `riserva` nessuno si mette sulla strada di chi deve ancora arrivare: così c'è sempre posto per tutti.
     for (const riserva of c.tel && !ultimi ? [true] : [false, true]) for (let p = 0; p < prove; p++) for (const ordine of [grandi, pari]) {
       if (meglio && riserva && ultimi) break;
       let a = entra === undefined ? -Math.PI / 2 - ((P[0] / tot) * giro) / 2 + ((p / prove) * GIRO) / n : entra + varco / 2 + ((p - (prove - 1) / 2) / prove) * 0.3;
       const T = P.map((q) => { const l = (q / tot) * giro, t = a + l / 2; a += l; return dritto(entra === undefined ? Math.atan2(Math.sin(t), Math.cos(t) * f ** 0.8) : t); }), messi: Messo[] = [];
+      let perso = false;
       for (const i of ordine) {
         let scelto: (Messo & { v: number }) | undefined;
         for (const d of SPOSTA) {
@@ -131,38 +152,46 @@ export function officina(R: Nodo, c: Corpi, forma: number, fino = 9) {
           const inizio = spinta || (ultimi ? Math.min(titolo.w / 2 / Math.max(0.01, Math.abs(dx)), titolo.h / 2 / Math.max(0.01, Math.abs(dy))) + c.v * 1.2 : 0);
           // Quanto bisogna spostarsi lungo la direzione perché `q` non tocchi più `w`: si salta lì invece di avanzare a tentoni.
           const salto = (q: R4, w: R4, m: number) => Math.min(dx > 1e-6 ? (w[0] + w[2] + m - q[0]) / dx : dx < -1e-6 ? (w[0] - m - q[0] - q[2]) / dx : Infinity, dy > 1e-6 ? (w[1] + w[3] + m - q[1]) / dy : dy < -1e-6 ? (w[1] - m - q[1] - q[3]) / dy : Infinity) + 0.5;
+          let x = 0, y = 0, box = g.box, ok = true, avanti = 0;
+          const sul = (X: number, Y: number, m: number) => passa(0, 0, X, Y, box, m) && trova(g.fetta, g.rett, (b) => passa(-x, -y, X - x, Y - y, b, m + POCO), (q) => passa(-x, -y, X - x, Y - y, q, m));
+          const urta = (w: R4, m: number) => {
+            if (!tocca(box, w, m)) return false;
+            // Lo stesso riquadro, visto da `g`.
+            const a = w[0] + w[2] + m - x, b = w[0] - m - x, c = w[1] + w[3] + m - y, e = w[1] - m - y;
+            return trova(g.fetta, g.rett, (q) => q[0] < a + POCO && b < q[0] + q[2] + POCO && q[1] < c + POCO && e < q[1] + q[3] + POCO, (q) => q[0] + x < w[0] + w[2] + m && w[0] < q[0] + x + q[2] + m && q[1] + y < w[1] + w[3] + m && w[1] < q[1] + y + q[3] + m && ((ok = false), (avanti = Math.max(avanti, salto(sposta(q, x, y), w, m))), true));
+          };
+          const attesi = riserva ? F.map((_, j) => j).filter((j) => j !== i && !messi.some((m) => m.i === j)).map((j) => [Math.cos(T[j]) * 1e5, Math.sin(T[j]) * 1e5]) : [];
           for (let r = inizio, volte = 0; volte < 900; volte++) {
-            const x = dx * r, y = dy * r;
+            x = dx * r; y = dy * r;
             if (scelto && Math.hypot(x / Math.sqrt(f), y * Math.sqrt(f)) + Math.abs(d) * media * 0.3 >= scelto.v) break;
-            const box = sposta(g.box, x, y), sul = (X: number, Y: number, m: number) => { if (passa(0, 0, X, Y, box, m)) for (const q of g.rett) if (passa(-x, -y, X - x, Y - y, q, m)) return true; return false; };
-            let ok = true, avanti = 0;
-            const urta = (w: R4, m: number) => { if (tocca(box, w, m)) for (const q of g.rett) if (q[0] + x < w[0] + w[2] + m && w[0] < q[0] + x + q[2] + m && q[1] + y < w[1] + w[3] + m && w[1] < q[1] + y + q[3] + m) { ok = false; avanti = Math.max(avanti, salto(sposta(q, x, y), w, m)); return true; } return false; };
+            box = sposta(g.box, x, y); ok = true; avanti = 0;
             urta(io, ultimi ? c.v * 1.2 : c.v * 2.5);
-            for (const m of messi) { if (!ok) break; if (tocca(box, m.box, aria)) for (const w of m.rett) if (urta(w, aria)) break; }
+            for (const m of messi) { if (!ok) break; if (tocca(box, m.box, aria)) trova(m.fetta, m.rett, (b) => tocca(box, b, aria + POCO), (w) => urta(w, aria)); }
             // Il filo di ognuno non passa sopra ai nomi: né ai suoi né a quelli degli altri.
-            if (ok && !ultimi && g.rett.some((q, w) => w && passa(-x, -y, 0, 0, q, filo * 0.8))) { ok = false; break; }
-            for (const m of messi) { if (!ok) break; if (passa(0, 0, x, y, m.box, filo) && m.rett.some((q) => passa(0, 0, x, y, q, filo))) { ok = false; volte = 900; } }
+            if (ok && !ultimi && trova(g.fetta, g.rett, (b) => passa(-x, -y, 0, 0, b, filo * 0.8 + POCO), (q, w) => w > 0 && passa(-x, -y, 0, 0, q, filo * 0.8))) { ok = false; break; }
+            for (const m of messi) { if (!ok) break; if (passa(0, 0, x, y, m.box, filo) && trova(m.fetta, m.rett, (b) => passa(0, 0, x, y, b, filo + POCO), (q) => passa(0, 0, x, y, q, filo))) { ok = false; volte = 900; } }
             if (volte >= 900) break;
             for (const [a, b] of corridoi) if (ok) ok = !sul(a, b, filo * 1.6);
             for (const m of messi) { if (!ok) break; ok = !sul(m.x, m.y, filo); }
-            if (riserva) for (let j = 0; ok && j < n; j++) if (j !== i && !messi.some((m) => m.i === j)) ok = !sul(Math.cos(T[j]) * 1e5, Math.sin(T[j]) * 1e5, filo);
+            for (const [a, b] of attesi) if (ok) ok = !sul(a, b, filo);
             if (!ok) { r += Math.max(avanti, passo * 0.5, r * 0.02); continue; }
             r += passo;
-            scelto = { i, t, x, y, box, rett: g.rett.map((q) => sposta(q, x, y)), v: Math.hypot(x / Math.sqrt(f), y * Math.sqrt(f)) + Math.abs(d) * media * 0.3 };
+            scelto = { i, t, x, y, box, fetta: affetta(g.fetta, 0, x, y), rett: g.rett.map((q) => sposta(q, x, y)), v: Math.hypot(x / Math.sqrt(f), y * Math.sqrt(f)) + Math.abs(d) * media * 0.3 };
             break;
           }
         }
         if (!scelto) break;
         messi.push(scelto);
+        // Aggiungendo nomi il voto può solo peggiorare: se non può più vincere si smette subito.
+        if (meglio && voto(messi) >= meglio.voto) { perso = true; break; }
       }
-      if (messi.length < n) continue;
-      const [x0, y0, w, h] = intorno([io, ...messi.map((m) => m.box)]);
-      const voto = entra === undefined ? Math.max(Math.max(w, largo * Math.max(-x0, x0 + w)) / forma, Math.max(h, largo * Math.max(-y0, y0 + h))) : Math.sqrt(w * h) + Math.max(w / f, h) * 0.5;
-      if (!meglio || voto < meglio.voto) meglio = { voto, messi };
+      if (perso || messi.length < n) continue;
+      const v = voto(messi);
+      if (!meglio || v < meglio.voto) meglio = { voto: v, messi };
     }
     if (!meglio) throw new Error(`Senza posto: ${titolo.x.n}`);
-    const E: Fiore = { scritte: [titolo], fili: [], rett: [io], box: io, gruppi: [] };
-    for (const { i, t, x, y, rett } of meglio.messi.sort((a, b) => a.i - b.i)) {
+    const E: Fiore = { scritte: [titolo], fili: [], rett: [io], box: io, fetta: { b: io, da: 0, a: 1 }, gruppi: [] }, fette = [E.fetta];
+    for (const { i, t, x, y, rett, fetta } of meglio.messi.sort((a, b) => a.i - b.i)) {
       if (ultimi) {
         const l = Math.cos(t) >= 0 ? 0 : 1, v = apri(F[i])[l], s = l ? -1 : 1, g = Math.min(Math.abs(x) * 0.5, 10 + Math.hypot(x, y) * 0.22);
         // Il filo esce dal centro nella sua direzione e arriva piatto sul nome.
@@ -174,9 +203,11 @@ export function officina(R: Nodo, c: Corpi, forma: number, fino = 9) {
         E.scritte.push(...g.scritte.map((q) => muovi(q, x, y)));
         E.gruppi.push([F[i], sposta(g.box, x, y)], ...g.gruppi.map(([z, b]): [Nodo, R4] => [z, sposta(b, x, y)]));
       }
+      fette.push(affetta(fetta, E.rett.length, 0, 0));
       E.rett.push(...rett);
     }
     E.box = intorno(E.rett);
+    E.fetta = { b: E.box, da: 0, a: E.rett.length, f: fette };
     return E;
   }
   /** Un figlio che ha a sua volta dei rami, girato verso il centro: arriva da `t`, quindi il ramo entra dall'altra parte. */

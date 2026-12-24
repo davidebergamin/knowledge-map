@@ -1,5 +1,6 @@
 // La carta su cui stanno tutti i disegni: è grande quanto serve perché ci siano dentro tutti i nomi, e ci si avvicina come su una mappa.
 // Da lontano si vede com'è fatto l'insieme; da vicino ogni nome si legge, lì dov'è.
+import { misura, piccolo, tra } from './misure';
 import type { Nodo } from './nodi';
 
 export type Riquadro = [x: number, y: number, w: number, h: number];
@@ -14,13 +15,6 @@ export interface Disegno {
 }
 export interface Vista { vai(n: Nodo | undefined, subito?: boolean, segna?: Nodo): void; ingrandisci(k: number): void; scorri(dx: number, dy: number): void; ferma(): void; prova(): { k: number; k0: number; disegno: Disegno } }
 
-const penna = document.createElement('canvas').getContext('2d')!, larghe = new Map<string, number>();
-export const misura = (s: string, corpo: number, peso = 600) => {
-  const c = peso + s;
-  let w = larghe.get(c);
-  if (w === undefined) { penna.font = `${peso} 20px 'Gabarito Variable', system-ui, sans-serif`; larghe.set(c, (w = penna.measureText(s).width / 20)); }
-  return w * corpo;
-};
 export const crea = <K extends keyof HTMLElementTagNameMap>(tag: K, classe = '', testo = '', su?: Element, stile = '') => {
   const e = document.createElement(tag);
   if (classe) e.className = classe;
@@ -29,9 +23,7 @@ export const crea = <K extends keyof HTMLElementTagNameMap>(tag: K, classe = '',
   su?.append(e);
   return e;
 };
-/** Lo schermo di un telefono, dritto o girato. */
-export const piccolo = (W: number, H: number) => W < 700 || H < 430;
-export const tra = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
+export { misura, piccolo, tra };
 
 /** Il corpo dei nomi più piccoli, prima di ingrandire o rimpicciolire. */
 const CORPO = 13;
@@ -102,7 +94,7 @@ function allarga(f: HTMLElement, D: Disegno, k: number): Elastico[] {
 let aperto = 0;
 const quieto = matchMedia('(prefers-reduced-motion: reduce)');
 export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) => Disegno, quando: (n: Nodo | undefined) => void): Vista {
-  scena.querySelectorAll('.mondo').forEach((e) => e.remove());
+  scena.querySelectorAll('.mondo:not(.va)').forEach((e) => e.remove());
   const f = crea('div', `mondo ${classe}`, '', scena);
   let W = 0, H = 0, tel = false, D!: Disegno, k = 1, x = 0, y = 0, k0 = 1, kMin = 1, kMax = 8, leggo = 4;
   let fuoco: Nodo | undefined, giro = 0, attesa = 0, elastici: Elastico[] = [], kFili = 1e-9, vie: SVGElement | null = null;
@@ -119,7 +111,6 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
     // I fili cambiano spessore a scatti, come i nomi: ridisegnarli a ogni fotogramma sarebbe lento.
     if (Math.max(k / kFili, kFili / k) > 1.15) sfila();
     if (elastici.length) stira(1.15);
-    f.classList.toggle('vicino', k >= leggo * 0.55);
   }
   /** Lo spessore si scrive solo sul gruppo dei fili: sulla carta intera il browser ricalcolerebbe migliaia di nomi. */
   const sfila = () => { kFili = k; vie?.style.setProperty('--f', String(Math.min(1, (k0 / k) ** 0.75))); };
@@ -132,7 +123,7 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
       if (q.dx || q.dy) { const t = q.massimo > 1 ? tra((v - 1) / (q.massimo - 1), 0, 1) : 0; q.e.style.translate = `calc(-50% + ${(q.dx * t).toFixed(1)}px) calc(-50% + ${(q.dy * t).toFixed(1)}px)`; }
     }
   }
-  const muove = () => { f.classList.add('moto'); clearTimeout(attesa); attesa = window.setTimeout(posa, 170); };
+  const muove = () => { segnala(); f.classList.add('moto'); clearTimeout(attesa); attesa = window.setTimeout(posa, 170); };
   /** Il movimento è finito: il disegno torna nitido e si dice su che ramo siamo. */
   function posa() {
     f.classList.remove('moto');
@@ -253,10 +244,53 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   const clic = (e: MouseEvent) => {
     if (!e.detail) return;
     if (mosso >= soglia || fermato) { e.preventDefault(); e.stopPropagation(); } else if (dito) tocco(e);
+    else {
+      const n = nomeSotto(e);
+      if (!n || n.contains(e.target as Element)) return;
+      e.preventDefault(); e.stopPropagation();
+      n.dispatchEvent(new MouseEvent('click', { bubbles: true, cancelable: true, metaKey: e.metaKey, ctrlKey: e.ctrlKey, shiftKey: e.shiftKey }));
+    }
   };
+  // ——— Il nome sotto al cursore ———
+  const NOMI = 'a.nodo, a.rm, a.v, .passo .rm', CELLA = 90;
+  /** Dove sta ogni nome, a caselle: da lontano i nomi sono più piccoli del cursore, e si prende il più vicino. */
+  let caselle: Map<string, [HTMLElement, number, number, number, number][]> | undefined, sotto: HTMLElement | undefined;
+  function indice() {
+    const m: NonNullable<typeof caselle> = new Map();
+    for (const e of f.querySelectorAll<HTMLElement>(NOMI)) {
+      const w = e.offsetWidth / 2, h = e.offsetHeight / 2, a = e.offsetLeft - w, b = e.offsetTop - h, q: [HTMLElement, number, number, number, number] = [e, a, b, a + 2 * w, b + 2 * h];
+      for (let i = Math.floor(a / CELLA); i <= q[3] / CELLA; i++) for (let j = Math.floor(b / CELLA); j <= q[4] / CELLA; j++) { const c = `${i},${j}`; (m.get(c) ?? m.set(c, []).get(c)!).push(q); }
+    }
+    return m;
+  }
+  function nomeSotto(e: MouseEvent): HTMLElement | undefined {
+    const proprio = (e.target as HTMLElement).closest<HTMLElement>(`${NOMI}, .radice`);
+    if (proprio) return proprio;
+    caselle ??= indice();
+    const box = scena.getBoundingClientRect(), cx = (e.clientX - box.left - x) / k, cy = (e.clientY - box.top - y) / k, giro_ = Math.min(CELLA * 2, (CORPO * k < 8 ? 14 : 7) / k);
+    let meglio: HTMLElement | undefined, d = giro_;
+    for (let i = Math.floor((cx - giro_) / CELLA); i <= (cx + giro_) / CELLA; i++) for (let j = Math.floor((cy - giro_) / CELLA); j <= (cy + giro_) / CELLA; j++)
+      for (const [n, a, b, c, g] of caselle.get(`${i},${j}`) ?? []) { const v = Math.hypot(Math.max(a - cx, 0, cx - c), Math.max(b - cy, 0, cy - g)); if (v < d) { d = v; meglio = n; } }
+    return meglio;
+  }
+  function segnala(e?: HTMLElement) {
+    if (e === sotto) return;
+    sotto?.classList.remove('sotto');
+    sotto = e;
+    if (e) { e.style.setProperty('--z', `${(1 / k).toFixed(3)}px`); e.classList.add('sotto'); }
+    scena.classList.toggle('su-un-nome', !!e);
+    scena.dispatchEvent(new CustomEvent('sopra', { detail: e }));
+  }
+  let guarda = 0;
+  const passa = (e: PointerEvent) => {
+    if (e.pointerType !== 'mouse' || e.buttons || f.classList.contains('moto')) return;
+    cancelAnimationFrame(guarda);
+    guarda = requestAnimationFrame(() => { const n = nomeSotto(e); segnala(n?.classList.contains('radice') ? undefined : n); });
+  };
+  const lascia = () => { cancelAnimationFrame(guarda); segnala(); };
   /** Un dito è largo 44 pixel: apre il nome più vicino, anche se non lo prende in pieno. Due tocchi dove non c'è un nome avvicinano. */
   let sospeso = 0, dove = [0, 0];
-  const apri = (e?: HTMLElement | null) => { if (e) { e.click(); aperto = performance.now(); } };
+  const apri = (e?: HTMLElement | null) => { if (e && e.dispatchEvent(new CustomEvent('toccato', { bubbles: true, cancelable: true }))) { e.click(); aperto = performance.now(); } };
   function tocco(e: MouseEvent) {
     e.preventDefault(); e.stopPropagation();
     // Il secondo tocco di chi ne fa due su un nome non deve aprire qualcosa anche nel disegno nuovo.
@@ -294,6 +328,7 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   const niente = (e: Event) => e.preventDefault();
   scena.addEventListener('wheel', rotella, { passive: false }); scena.addEventListener('pointerdown', giu); scena.addEventListener('click', clic, true);
   scena.addEventListener('focusin', segui); scena.addEventListener('scroll', fermo); scena.addEventListener('dragstart', niente);
+  scena.addEventListener('pointermove', passa); scena.addEventListener('pointerleave', lascia);
   addEventListener('pointermove', sposta); addEventListener('pointerup', su); addEventListener('pointercancel', su);
 
   /** Quanto è piccolo il disegno quando si vede intero. */
@@ -303,7 +338,7 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
   }
   function rifai() {
     W = scena.clientWidth; H = scena.clientHeight; tel = piccolo(W, H);
-    f.replaceChildren();
+    f.replaceChildren(); caselle = undefined; segnala();
     D = disegna({ f, W, H, tel });
     f.style.width = `${D.w}px`; f.style.height = `${D.h}px`;
     vie = f.querySelector('.vie'); kFili = 1e-9;
@@ -331,6 +366,7 @@ export function mondo(scena: HTMLElement, classe: string, disegna: (p: Pezzi) =>
       cancelAnimationFrame(giro); cancelAnimationFrame(quadro); clearTimeout(attesa); clearTimeout(sospeso); occhio.disconnect();
       scena.removeEventListener('wheel', rotella); scena.removeEventListener('pointerdown', giu); scena.removeEventListener('click', clic, true);
       scena.removeEventListener('focusin', segui); scena.removeEventListener('scroll', fermo); scena.removeEventListener('dragstart', niente);
+      scena.removeEventListener('pointermove', passa); scena.removeEventListener('pointerleave', lascia); lascia();
       removeEventListener('pointermove', sposta); removeEventListener('pointerup', su); removeEventListener('pointercancel', su);
     },
     prova: () => ({ k, k0, disegno: D }),

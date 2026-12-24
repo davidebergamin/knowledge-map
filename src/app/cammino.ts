@@ -1,7 +1,7 @@
 // Dove va ogni argomento in «Dalle basi all'avanzato»: la materia al centro, intorno le basi, poi l'intermedio, fuori l'avanzato.
 // Ogni argomento è aperto per intero e cresce da quello che gli serve. Solo conti, niente pagina.
 import type { Nodo } from './nodi';
-import { intorno, officina, passa, sposta, tocca, type Corpi, type Fiore, type R4 } from './posa';
+import { intorno, officina, passa, sposta, tocca, trova, type Corpi, type Fiore, type R4 } from './posa';
 
 export interface Fermata { x: Nodo; X: number; Y: number; fiore: Fiore; box: R4; /** I suoi riquadri, già al loro posto. */ rett: R4[]; /** Da che parte escono i rami di chi viene dopo. */ esce: number }
 /** `p`: tratto, curva, tratto. `giro`: i punti di una strada che passa tra gli altri argomenti. */
@@ -104,13 +104,13 @@ export function cammino(R: Nodo, V: Nodo[], prima: Nodo[][], dopo: Nodo[][], liv
       let meglio: Scelta | undefined;
       const libero = (F: Fiore, X: number, Y: number) => {
         const box = sposta(F.box, X, Y);
+        if (tocca(box, cuore, aria) || tocca(box, titolo, aria * 0.6)) return false;
+        const uno = (va: (q: R4) => boolean, gruppo = va) => trova(F.fetta, F.rett, (b) => gruppo(sposta(b, X, Y)), (q) => va(sposta(q, X, Y)));
+        for (const m of messi.values()) if (tocca(box, m.box, aria)) for (const z of m.rett) if (tocca(box, z, aria) && uno((q) => tocca(q, z, aria), (b) => tocca(b, z, aria + 0.01))) return false;
         // Tutto dentro la zona: oltre il livello di prima.
         for (const [a, b] of lungo(box, passoOrlo * 2)) if (quota(a, b, f) < dentro[spicchio(a, b, f)] + aria * 0.5) return false;
-        if (tocca(box, cuore, aria) || tocca(box, titolo, aria * 0.6)) return false;
-        const vicini = [...messi.values()].filter((m) => tocca(box, m.box, aria)), R_ = F.rett.map((q) => sposta(q, X, Y));
-        for (const m of vicini) for (const z of m.rett) if (tocca(box, z, aria) && R_.some((q) => tocca(q, z, aria))) return false;
-        for (const l of tratti) if (tocca(box, l.box, aria)) for (let i = 1; i < l.p.length; i++) if (passa(l.p[i - 1][0], l.p[i - 1][1], l.p[i][0], l.p[i][1], box, aria * 0.4) && R_.some((q) => passa(l.p[i - 1][0], l.p[i - 1][1], l.p[i][0], l.p[i][1], q, aria * 0.4))) return false;
-        for (const [[a, b], [d, e]] of riserve.values()) if (R_.some((q) => passa(a, b, d, e, q, aria * 0.4))) return false;
+        for (const l of tratti) if (tocca(box, l.box, aria)) for (let i = 1; i < l.p.length; i++) if (passa(l.p[i - 1][0], l.p[i - 1][1], l.p[i][0], l.p[i][1], box, aria * 0.4) && uno((q) => passa(l.p[i - 1][0], l.p[i - 1][1], l.p[i][0], l.p[i][1], q, aria * 0.4), (q) => passa(l.p[i - 1][0], l.p[i - 1][1], l.p[i][0], l.p[i][1], q, aria * 0.4 + 0.01))) return false;
+        for (const [[a, b], [d, e]] of riserve.values()) if (uno((q) => passa(a, b, d, e, q, aria * 0.4), (q) => passa(a, b, d, e, q, aria * 0.4 + 0.01))) return false;
         return true;
       };
       /** La strada da chi viene prima: esce dal suo varco, gira nello spazio libero, entra dal varco del nuovo. */

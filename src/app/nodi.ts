@@ -16,7 +16,7 @@ export interface Nodo {
   /** Quante foglie ha sotto di sé. */
   q: number;
 }
-export const LINGUA = document.documentElement.lang === 'en' ? 'en' : 'it';
+export const LINGUA = typeof document !== 'undefined' && document.documentElement.lang === 'en' ? 'en' : 'it';
 export const via = (h: string) => (LINGUA === 'en' ? `/en${h}` : h);
 /** I colori dei rami, in modo che due vicini non si somiglino. */
 const COLORI = ['#2463d6', '#d5385c', '#2f8a2b', '#b06a00', '#8649cc', '#0b8290', '#c94a10', '#bd3192', '#4b5f86', '#0a855a', '#4f4bc6', '#ad4a2c'];
@@ -33,6 +33,7 @@ export const nodo = (su: Nodo | undefined, n: string, id: string, altro: Partial
   return x;
 };
 export const conta = (x: Nodo): number => (x.q = x.f.length ? x.f.reduce((s, f) => s + conta(f), 0) : 1);
+export const chiave = (n: Nodo) => `${n.d}-${n.id}`;
 export const antenati = (x?: Nodo) => { const p: Nodo[] = []; for (let n = x; n; n = n.su) p.unshift(n); return p; };
 
 export function wiki(w: Dove) {
@@ -63,6 +64,17 @@ export function daDisciplina(D: DatoDisciplina) {
   }
   conta(R);
   return { R, argomenti };
+}
+
+/** Tutto quello che sta sotto un nodo, sempre nello stesso ordine. */
+export const elenco = (x: Nodo, E: Nodo[] = []) => { E.push(x); for (const f of x.f) elenco(f, E); return E; };
+
+export interface Legami { prima: Nodo[][]; dopo: Nodo[][]; tutti(i: number): Set<Nodo> }
+/** Che cosa serve a ogni argomento, e a che cosa serve. */
+export function legami(V: Nodo[]): Legami {
+  const prima = V.map((x) => (x.a!.pr ?? []).filter((p): p is number => typeof p === 'number').map((p) => V[p]));
+  const dopo = V.map((x) => V.filter((y) => prima[y.i!].includes(x)));
+  return { prima, dopo, tutti(i) { const s = new Set<Nodo>(), g = (j: number) => prima[j].forEach((p) => { if (!s.has(p)) { s.add(p); g(p.i!); } }); g(i); return s; } };
 }
 
 /** Quante cose ci sono sotto un nodo, ognuna contata una volta sola. */

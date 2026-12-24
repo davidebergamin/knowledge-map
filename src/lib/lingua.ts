@@ -42,6 +42,7 @@ const it = {
   contieneVista: 'Cosa contiene',
   stradaVista: 'Dalle basi all’avanzato',
   wikipedia: 'Wikipedia',
+  leggi: 'Leggi su Wikipedia',
 };
 const en: typeof it = {
   mappa: 'Human knowledge',
@@ -63,5 +64,6 @@ const en: typeof it = {
   contieneVista: 'What it covers',
   stradaVista: 'From basics to advanced',
   wikipedia: 'Wikipedia',
+  leggi: 'Read on Wikipedia',
 };
 export const TESTI: Record<Lingua, typeof it> = { it, en };

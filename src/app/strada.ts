@@ -1,32 +1,17 @@
 // «Dalle basi all'avanzato»: tutta la materia su un piano solo. Al centro la materia, intorno le basi, poi l'intermedio, fuori l'avanzato.
 // Ogni argomento è aperto per intero, come nella mappa, e parte da quello che gli serve.
-import type { DatoDisciplina } from '../lib/dati';
-import { TAPPE } from '../lib/lingua';
-import { cammino, contorno, type Cammino, type Legame } from './cammino';
-import { misura, mondo, tra, type Disegno, type Vista } from './mondo';
-import { LINGUA, tingi, type Nodo } from './nodi';
-import { corpi, muovi, trasla, type Corpi } from './posa';
+import { contorno, type Cammino, type Legame } from './cammino';
+import { conto, type Conto } from './conti';
+import { mondo, type Disegno, type Vista } from './mondo';
+import { tingi, type Legami, type Nodo } from './nodi';
+import { muovi, trasla } from './posa';
 import { n1, pulito, traccia } from './raggiera';
 
-export interface Legami { prima: Nodo[][]; dopo: Nodo[][]; tutti(i: number): Set<Nodo> }
-export function legami(V: Nodo[]): Legami {
-  const prima = V.map((x) => (x.a!.pr ?? []).filter((p): p is number => typeof p === 'number').map((p) => V[p]));
-  const dopo = V.map((x) => V.filter((y) => prima[y.i!].includes(x)));
-  return { prima, dopo, tutti(i) { const s = new Set<Nodo>(), g = (j: number) => prima[j].forEach((p) => { if (!s.has(p)) { s.add(p); g(p.i!); } }); g(i); return s; } };
-}
-
-export function strada(scena: HTMLElement, D: DatoDisciplina, R: Nodo, V: Nodo[], G: Legami, op: { scelto(): number | undefined; quando(n?: Nodo): void }): Vista {
-  const livelli = D.tappe!.map((s) => (LINGUA === 'en' ? TAPPE[s] : s)), fatti = new Map<string, [Cammino, Corpi]>();
+export function strada(scena: HTMLElement, livelli: string[], R: Nodo, V: Nodo[], G: Legami, op: { scelto(): number | undefined; quando(n?: Nodo): void }): Vista {
   let accendi: (i?: number) => void = () => {};
   tingi(R);
   const F = mondo(scena, 'raggiera strada', ({ f, W, H }): Disegno => {
-    const forma = tra(W / H, 0.5, 2.3), chi = `${W}x${H}`;
-    if (!fatti.has(chi)) {
-      const c = corpi(R, W, H);
-      c.d2 *= 1.6; // qui conta leggere subito gli argomenti
-      fatti.set(chi, [cammino(R, V, G.prima, G.dopo, livelli.length, c, forma, livelli.map((s) => misura(s, 1, 700))), c]);
-    }
-    const [P, c] = fatti.get(chi)!, { x0, y0 } = P, posti: Disegno['posti'] = new Map(), forte = c.d2 * 0.17;
+    const { P, c } = conto(R, R, { W, H, livelli }) as Conto<Cammino>, { x0, y0 } = P, posti: Disegno['posti'] = new Map(), forte = c.d2 * 0.17;
     const zone = [...P.zone].reverse().map((z) => `<path fill="${['#fff', '#f1f3f8', '#e4e8f1'][z.s]}" stroke="#d3d9e6" stroke-width="${n1(c.v * 0.25)}" d="M${contorno(z.confine, P.forma).map((p) => p.map(n1).join(' ')).join('L')}Z"/>`).join('');
     const pt = (p: number[]) => `${n1(p[0])} ${n1(p[1])}`;
     /** Il disegno di un filo: le svolte sono sempre tonde. */
