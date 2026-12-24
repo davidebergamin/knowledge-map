@@ -113,7 +113,8 @@ a.v:hover, a.rm:hover { text-decoration: underline; text-underline-offset: 2px; 
 
 /* ——— Fibre, atlante e metropolitana: dipinte su una tela, con sopra gli stessi nomi trasparenti ——— */
 .tela canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; pointer-events: none; }
-.tela > a, .tela > .radice { position: absolute; overflow: hidden; pointer-events: none; color: transparent; background: none; box-shadow: none; }
+/* Qui il nome lo accende la tela: nessuno degli altri disegni deve colorare questi riquadri. */
+.tela > a, .tela > .radice { position: absolute; overflow: hidden; pointer-events: none; color: transparent !important; background: none !important; border: 0 !important; box-shadow: none !important; }
 
 /* ——— L'anteprima di una voce ——— */
 .carta { position: fixed; z-index: 30; width: 304px; overflow: hidden; border-radius: 18px; background: var(--carta); box-shadow: 0 14px 48px #171a2430, 0 0 0 1px #171a240d; pointer-events: none; animation: carta .24s cubic-bezier(.22,.8,.28,1); }

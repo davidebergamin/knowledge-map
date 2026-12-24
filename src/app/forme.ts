@@ -30,15 +30,18 @@ const toccano = (a: R4, b: R4) => a[0] < b[0] + b[2] && b[0] < a[0] + a[2] && a[
 // ——— L'albero in piano ———
 /** Un gruppo di foglie, dalla `a` alla `b` esclusa. `su`: il gruppo che lo contiene. */
 export interface Gruppo { x: Nodo; i: number; a: number; b: number; su: number }
-/** Sotto la radice ci sono sempre quattro livelli: rami, argomenti, rami minori e concetti; oppure aree, materie, rami e argomenti. */
-export interface Piano { X: Nodo; rami: Gruppo[]; arg: Gruppo[]; sub: Gruppo[]; foglie: Nodo[]; /** Per ogni foglia: ramo, argomento, ramo minore. */ di: [number, number, number][] }
+/** I livelli del disegno sono quattro: rami, argomenti, rami minori e concetti. Se quello che sta al centro ne ha meno (`livelli`), i rami minori non hanno nome;
+ *  con due soli, quelli che contano come argomenti sono già i concetti. */
+export interface Piano { X: Nodo; livelli: number; rami: Gruppo[]; arg: Gruppo[]; sub: Gruppo[]; foglie: Nodo[]; /** Per ogni foglia: ramo, argomento, ramo minore. */ di: [number, number, number][] }
 export function piano(X: Nodo): Piano {
-  const p: Piano = { X, rami: [], arg: [], sub: [], foglie: [], di: [] };
+  let livelli = 0;
+  for (let n = X; n.f.length; n = n.f[0]) livelli++;
+  const p: Piano = { X, livelli, rami: [], arg: [], sub: [], foglie: [], di: [] };
   for (const r of X.f) {
     const R: Gruppo = { x: r, i: p.rami.length, a: p.foglie.length, b: 0, su: 0 }; p.rami.push(R);
     for (const a of r.f) {
       const A: Gruppo = { x: a, i: p.arg.length, a: p.foglie.length, b: 0, su: R.i }; p.arg.push(A);
-      for (const s of a.f) {
+      for (const s of livelli > 3 ? a.f : [{ ...a, n: '', f: livelli > 2 ? a.f : [a] }]) {
         const S: Gruppo = { x: s, i: p.sub.length, a: p.foglie.length, b: 0, su: A.i }; p.sub.push(S);
         for (const f of s.f) { p.foglie.push(f); p.di.push([R.i, A.i, S.i]); }
         S.b = p.foglie.length;
@@ -59,31 +62,32 @@ export interface Fibre {
   sub: { q: P2; ang: number }[]; rami: { q: P2; corpo: number; righe: string[] }[];
 }
 function fibre(p: Piano, forma: number): Fibre {
-  const { foglie, di, arg, rami, sub } = p, passo = 19, SX = tra(Math.sqrt(forma), 0.8, 1.28);
+  const { foglie, di, arg, rami, sub, livelli } = p, passo = 19, SX = tra(Math.sqrt(forma), 0.8, 1.28);
   const pos: number[] = []; let u = 0;
   // Un po' di vuoto tra un gruppo e l'altro, in unità di filo.
   di.forEach((d, i) => { const q = di[i - 1]; if (q) u += 1 + (q[2] !== d[2] ? 0.7 : 0) + (q[1] !== d[1] ? 3 : 0) + (q[0] !== d[0] ? 16 : 0); pos.push(u); });
   u += 17;
-  const giro = TAU / u, R0 = Math.max(3300, ((u * passo) / TAU) * 0.82), Q = R0 / 5450, r0 = 430 * Q, th = pos.map((v) => v * giro - Math.PI / 2 - 0.55);
+  const giro = TAU / u, R0 = Math.max(livelli > 3 ? 3300 : 1000, ((u * passo) / TAU) * 0.82), Q = R0 / 5450, r0 = 430 * Q, th = pos.map((v) => v * giro - Math.PI / 2 - 0.55);
   const med = (o: Gruppo) => (th[o.a] + th[o.b - 1]) / 2, pt = (r: number, t: number): P2 => [Math.cos(t) * r * SX, Math.sin(t) * r], gira = (t: number) => Math.atan2(Math.sin(t), Math.cos(t) * SX);
   const maxA = Math.max(...arg.map((a) => a.b - a.a)), punta = arg.map((a) => R0 * (0.8 + 0.42 * Math.sqrt((a.b - a.a) / maxA)));
   // I fili partono già divisi per ramo, stretti in un fascio.
-  const stretti = (o: Gruppo, r: number, t: number, i: number) => med(o) + ((i - (o.a + o.b - 1) / 2) * t) / r;
+  const fitto = tra(1500 / foglie.length, 1, 24), stretti = (o: Gruppo, r: number, t: number, i: number) => med(o) + ((i - (o.a + o.b - 1) / 2) * Math.min(t * fitto, r * giro)) / r;
   const fili: number[][] = [], punte: P2[] = [];
   foglie.forEach((_, i) => {
     const R = rami[di[i][0]], A = arg[di[i][1]], S = sub[di[i][2]], P = punta[A.i];
-    const c: P2[] = [[r0, stretti(R, r0, Math.min(1.5 * Q, ((th[R.b - 1] - th[R.a]) * r0 * 0.9) / (R.b - R.a)), i)], [R0 * 0.25, stretti(R, R0 * 0.25, 2 * Q, i)], [R0 * 0.5, stretti(A, R0 * 0.5, 2.6 * Q, i)], [P * 0.8, stretti(S, P * 0.8, 5, i)], [P, th[i]]];
+    const c: P2[] = [[r0, stretti(R, r0, 1.5 * Q, i)], [R0 * 0.25, stretti(R, R0 * 0.25, 2 * Q, i)], [R0 * 0.5, stretti(A, R0 * 0.5, 2.6 * Q, i)], [P * 0.8, stretti(S, P * 0.8, 5, i)], [P, th[i]]];
     const d: number[] = [...pt(...c[0])];
     for (let j = 1; j < c.length; j++) { const [a, s] = c[j - 1], [b, t] = c[j], m = (b - a) * 0.5; d.push(...pt(a + m, s), ...pt(b - m, t), ...pt(b, t)); }
     fili.push(d); punte.push(pt(P, th[i]));
   });
   // Il nome di un argomento può essere alto quanto lo spazio che ha fino ai vicini.
   const mezzi = arg.map(med), n = arg.length;
+  const tetto = livelli > 3 ? 195 * Q : livelli > 2 ? 62 : 46;
   const nomi = arg.map((a, i) => {
-    const t = mezzi[i], P = punta[i], L = Math.max(...foglie.slice(a.a, a.b).map((f) => larga(f.n))) * 14, ang = gira(t);
+    const t = mezzi[i], P = punta[i], L = livelli < 3 ? 0 : Math.max(...foglie.slice(a.a, a.b).map((f) => larga(f.n))) * 14, ang = gira(t);
     const vicino = n < 2 ? 9 : Math.min(t - (i ? mezzi[i - 1] : mezzi[n - 1] - TAU), (i < n - 1 ? mezzi[i + 1] : mezzi[0] + TAU) - t);
-    const spazio = vicino * P * Math.min(SX, 1), una = Math.min(195 * Q, spazio / 1.12), dueR = righe(a.x.n, 2), due = Math.min(195 * Q, spazio / 2.25);
-    const doppia = dueR.length > 1 && larga(a.x.n) > 9 && due > una * 0.8, q = pt(P, t), via = L + 110;
+    const spazio = vicino * P * Math.min(SX, 1), una = Math.min(tetto, spazio / 1.12), dueR = righe(a.x.n, 2), due = Math.min(tetto, spazio / 2.25);
+    const doppia = dueR.length > 1 && larga(a.x.n) > 9 && due > una * 0.8, q = pt(P, t), via = L + (livelli > 3 ? 110 : 34);
     return { punta: P, ang, q: [q[0] + Math.cos(ang) * via, q[1] + Math.sin(ang) * via] as P2, corpo: doppia ? due : una, righe: doppia ? dueR : [a.x.n], lungo: L };
   });
   const capi = nomi.map((a): P2 => { const w = largo(a.righe) * a.corpo; return [a.q[0] + Math.cos(a.ang) * w, a.q[1] + Math.sin(a.ang) * w]; });
@@ -304,7 +308,7 @@ function rete(p: Piano, forma: number): Percorso {
 /** Una rete disposta a mano, se ci sono dentro proprio tutti gli argomenti. */
 function aMano(p: Piano): Percorso | undefined {
   const D = (disposte as unknown as Record<string, { linee: Record<string, { targa: Cella; p: [number, number, string?][] }> }>)[p.arg[0]?.x.href?.split('/').at(-3) ?? ''];
-  if (!D) return undefined;
+  if (!D || p.livelli < 4) return undefined;
   const posto = new Set<number>(), linee = p.rami.map((r) => {
     const l = D.linee[r.x.id];
     return l && { p: l.p.map(([x, y]): Cella => [x, y]), targa: [l.targa[0] * CX, l.targa[1] * CY] as P2, ferme: l.p.map(([, , id]) => { const a = id ? p.arg.find((z) => z.x.id === id)?.i : undefined; if (a !== undefined) posto.add(a); return a; }) };
@@ -325,11 +329,11 @@ function metro(p: Piano, forma: number): Metro {
     const lato = ha(0, -1) || (ha(-1, -1) && !ha(1, -1)) ? 'left' : ha(1, -1) ? 'right' : 'center', giu = ha(0, 1) ? 'mezzo' : ha(1, 1) ? 'sx' : ha(-1, 1) ? 'dx' : '', spazio = giu ? 740 : 1130;
     const posto = lato === 'center' ? CX * 0.82 : CX * 0.47, nome = [1, 2, 3].map((n) => { const r = righe(a.x.n, n); return { r, c: Math.min(132, posto / largo(r), 290 / r.length) }; }).reduce((m, o) => (o.c > m.c * 1.12 ? o : m));
     // Le vie locali: un ramo minore è una piccola linea, con una fermata per concetto.
-    const col = figli(sub, a.i).map((s) => { const f = foglie.slice(s.a, s.b); return { s: s.i, w: Math.max(larga(s.x.n) * 17, ...f.map((z) => larga(z.n) * 13 + 24)) + 26, h: f.length * 17 + 34 }; });
+    const col = (p.livelli < 3 ? [] : figli(sub, a.i)).map((s) => { const f = foglie.slice(s.a, s.b); return { s: s.i, w: Math.max(larga(s.x.n) * 17, ...f.map((z) => larga(z.n) * 13 + 24)) + 26, h: f.length * 17 + 34 }; });
     const meta = Math.ceil(col.length / 2), file = [col.slice(0, meta), col.slice(meta)].filter((f) => f.length), somma = (f: typeof col) => f.reduce((s, o) => s + o.w, 0), alta = file.reduce((s, f) => s + Math.max(...f.map((o) => o.h)) + 26, 0), loc: Blocco[] = [];
     let y = q[1] + 120;
     for (const f of file) {
-      const h = Math.ceil(f.length / 2), sx = f.slice(0, h), z = Math.min(1, 470 / alta, giu === 'mezzo' ? 500 / Math.max(somma(sx), somma(f.slice(h))) : spazio / somma(f));
+      const h = Math.ceil(f.length / 2), sx = f.slice(0, h), z = Math.min(p.livelli > 3 ? 1 : 2.4, 470 / alta, giu === 'mezzo' ? 500 / Math.max(somma(sx), somma(f.slice(h))) : spazio / somma(f));
       let x = giu === 'mezzo' ? q[0] - 60 - somma(sx) * z : giu === 'sx' ? q[0] + 90 - somma(f) * z : giu === 'dx' ? q[0] - 90 : q[0] - (somma(f) * z) / 2;
       f.forEach((o, i) => { if (giu === 'mezzo' && i === h) x = q[0] + 75; loc.push({ ...o, x, y, z }); x += o.w * z; });
       y += Math.max(...f.map((o) => o.h)) * z + 26;

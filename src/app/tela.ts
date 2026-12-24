@@ -1,9 +1,8 @@
 // Disegna fibre, atlante e metropolitana su una tela. Zoom, dita e passaggi sono quelli della carta (mondo.ts): qui si dipinge e si dice che nome c'è in un punto.
-import { TESTI } from '../lib/lingua';
 import { conto } from './conti';
 import { CX, CY, larga, largo, piano, scatola, type Atlante, type Fibre, type Figura, type Forma, type Gruppo, type Metro, type P2, type R4 } from './forme';
 import { crea, mondo, tra, type Disegno, type Vista } from './mondo';
-import { LINGUA, chiave, tingi, type Nodo } from './nodi';
+import { chiave, tingi, type Nodo } from './nodi';
 import { corpoCentro } from './raggiera';
 import { dividi } from './posa';
 
@@ -45,7 +44,7 @@ const lungo = (a: number): Come => (Math.cos(a) < 0 ? { al: 'right', ang: a + Ma
 const acceso = (v: Vivo | undefined, r: number, a?: number) => !v || (v.r === r && (v.a === undefined || a === undefined || v.a === a));
 
 function fibre(F: Fibre, p: ReturnType<typeof piano>): Pittore {
-  const { foglie, di, arg, sub, rami } = p, { R0, r0, sx } = F, K = (r: number) => rami[r].x.t!, est = Math.max(...F.arg.map((a) => a.punta)) + 1150 * (R0 / 5450);
+  const { foglie, di, arg, sub, rami, livelli } = p, { R0, r0, sx } = F, K = (r: number) => rami[r].x.t!, est = Math.max(...F.arg.map((a) => a.punta)) + Math.max(500, 1150 * (R0 / 5450)), spesso = tra(90 / foglie.length, 0.42, 2.2);
   const vie = F.fili.map((c) => { const q = new Path2D(); q.moveTo(c[0], c[1]); for (let i = 2; i < c.length; i += 6) q.bezierCurveTo(c[i], c[i + 1], c[i + 2], c[i + 3], c[i + 4], c[i + 5]); return q; });
   const tinta = di.map(([r, , s]) => mix(K(r), s % 4 === 2 ? SCURO : '#ffffff', [0.05, 0.38, 0.22, 0.2][s % 4])), fasci = new Map<string, Path2D>();
   tinta.forEach((c, i) => (fasci.get(c) ?? fasci.set(c, new Path2D()).get(c)!).addPath(vie[i]));
@@ -54,7 +53,7 @@ function fibre(F: Fibre, p: ReturnType<typeof piano>): Pittore {
   return {
     corpo: 14, centro: { q: [0, 0], w: 2 * r0 * Math.min(sx, 1) },
     dipingi({ g, k, vicino, vivo }) {
-      const w = Math.max(1.7, 0.42 / k), px = 14 * k;
+      const w = Math.max(1.7, spesso / k), px = 14 * k;
       g.lineCap = 'round'; g.lineWidth = w; g.globalAlpha = vivo ? 0.13 : 0.9;
       for (const [c, q] of fasci) { g.strokeStyle = c; g.stroke(q); }
       if (vivo) {
@@ -67,9 +66,9 @@ function fibre(F: Fibre, p: ReturnType<typeof piano>): Pittore {
         const lui = vivo?.f === i;
         g.globalAlpha = acceso(vivo, r, a) ? 1 : 0.18; g.fillStyle = K(r);
         const s = Math.max(4, 1.1 / k); g.fillRect(x - s, y - s, 2 * s, 2 * s);
-        if (px > 4) scrivi(g, [foglie[i].n], ...verso([x, y], F.ang[i], 13), 14, lui ? K(r) : '#2b3040', { ...lungo(F.ang[i]), peso: lui ? 800 : 500 });
+        if (px > 4 && livelli > 2) scrivi(g, [foglie[i].n], ...verso([x, y], F.ang[i], 13), 14, lui ? K(r) : '#2b3040', { ...lungo(F.ang[i]), peso: lui ? 800 : 500 });
       }
-      if (px > 5) for (const s of sub) { const { q, ang } = F.sub[s.i], r = arg[s.su].su; if (!vicino(...q, 300)) continue; g.globalAlpha = acceso(vivo, r, s.su) ? 1 : 0.18; scrivi(g, [s.x.n], ...q, 17, mix(K(r), SCURO, 0.35), { ang: lungo(ang).ang, peso: 700, orlo: 0.35 }); }
+      if (px > 5 && livelli > 3) for (const s of sub) { const { q, ang } = F.sub[s.i], r = arg[s.su].su; if (!vicino(...q, 300)) continue; g.globalAlpha = acceso(vivo, r, s.su) ? 1 : 0.18; scrivi(g, [s.x.n], ...q, 17, mix(K(r), SCURO, 0.35), { ang: lungo(ang).ang, peso: 700, orlo: 0.35 }); }
       for (const a of arg) { const N = F.arg[a.i], c = tra(12.5 / k, Math.min(30, N.corpo), N.corpo); if (!vicino(...N.q, 1600)) continue; g.globalAlpha = acceso(vivo, a.su, a.i) ? 1 : 0.2; scrivi(g, N.righe, ...N.q, c, mix(K(a.su), SCURO, 0.15), { ...lungo(N.ang), peso: 700 }); }
       for (const r of rami) { const N = F.rami[r.i]; g.globalAlpha = acceso(vivo, r.i) ? 1 : 0.25; scrivi(g, N.righe, ...N.q, tra(17 / k, 60, N.corpo), mix(K(r.i), SCURO, 0.3), { peso: 800, orlo: 0.34 }); }
       g.globalAlpha = 1; g.fillStyle = '#fff'; g.beginPath(); g.ellipse(0, 0, r0 * sx, r0, 0, 0, TAU); g.fill();
@@ -85,7 +84,7 @@ function fibre(F: Fibre, p: ReturnType<typeof piano>): Pittore {
       const [ra, a] = di[m], N = F.arg[a];
       if (r < R0 * 0.42) return { r: ra };
       const oltre = Math.hypot(x, y) - Math.hypot(...F.punte[m]);
-      return !minuto || oltre > N.lungo + 60 ? { r: ra, a } : { r: ra, a, f: m };
+      return !minuto || livelli < 3 || oltre > N.lungo + 60 ? { r: ra, a } : { r: ra, a, f: m };
     },
     zona(o, ramo) {
       const P = F.punte.slice(o.a, o.b), capi = (ramo ? arg.filter((a) => a.su === o.i) : [o]).map((a): P2 => { const N = F.arg[a.i]; return verso(N.q, N.ang, largo(N.righe) * (ramo ? N.corpo * 0.5 : 30)); });
@@ -97,7 +96,7 @@ function fibre(F: Fibre, p: ReturnType<typeof piano>): Pittore {
 }
 
 function atlante(F: Atlante, p: ReturnType<typeof piano>): Pittore {
-  const { foglie, di, arg, rami } = p, K = (r: number) => rami[r].x.t!, S = F.S, costa = poligono(F.costa), mare = poligono(F.largo);
+  const { foglie, di, arg, rami, livelli } = p, K = (r: number) => rami[r].x.t!, S = F.S, fine = livelli > 3 ? 1 : 0.35, /** Da che zoom i nomi grandi lasciano il posto ai concetti: mai quando il disegno si vede intero. */ soglia = livelli > 3 ? 3.6 : 8.5, solo = livelli < 3, costa = poligono(F.costa), mare = poligono(F.largo);
   const tR = F.rami.map((t) => poligono(t.c)), tA = F.arg.map((t) => poligono(t.c)), tS = F.sub.map((t) => poligono(t.c)), tF = F.foglie.map((t) => poligono(t.c));
   const chiaro = arg.map((a) => mix(K(a.su), '#ffffff', [0.74, 0.82, 0.68, 0.78, 0.71][(a.i - arg.findIndex((z) => z.su === a.su)) % 5]));
   const prova = document.createElement('canvas').getContext('2d')!, in_ = (b: R4, x: number, y: number) => x >= b[0] && x <= b[0] + b[2] && y >= b[1] && y <= b[1] + b[3];
@@ -107,17 +106,17 @@ function atlante(F: Atlante, p: ReturnType<typeof piano>): Pittore {
     dipingi({ g, k, vede, vicino, vivo }) {
       g.lineJoin = 'round';
       for (const [w, c] of [[300, '#f2f7fb'], [200, '#e6f0f7'], [110, '#d8e7f2'], [40, '#c5dbea']] as [number, string][]) { g.strokeStyle = c; g.lineWidth = w * S; g.stroke(w > 50 ? mare : costa); }
-      const da = tra((12 * k - 3.6) / 2, 0, 1);
+      const da = solo ? 0 : tra((12 * k - soglia) / 2, 0, 1);
       for (const a of arg) if (vede(F.arg[a.i].box)) { g.fillStyle = vivo && acceso(vivo, a.su, a.i) ? mix(K(a.su), '#ffffff', 0.5) : chiaro[a.i]; g.fill(tA[a.i]); }
       if (vivo?.f !== undefined) { g.fillStyle = mix(K(vivo.r), '#ffffff', 0.2); g.fill(tF[vivo.f]); }
       g.strokeStyle = '#fff';
-      if (k > 0.32) { g.globalAlpha = tra((k - 0.32) * 3, 0, 0.75); g.lineWidth = 1; tF.forEach((t, i) => { if (vede(F.foglie[i].box)) g.stroke(t); }); g.globalAlpha = 1; }
-      g.lineWidth = 2.6; tS.forEach((t, i) => { if (vede(F.sub[i].box)) g.stroke(t); });
-      g.lineWidth = 9; tA.forEach((t, i) => { if (vede(F.arg[i].box)) g.stroke(t); });
-      g.lineWidth = 26; tR.forEach((t, i) => { if (vede(F.rami[i].box)) g.stroke(t); });
-      g.lineWidth = Math.max(4, 1.6 / k); tR.forEach((t, i) => { if (vede(F.rami[i].box)) { g.strokeStyle = K(i); g.stroke(t); } });
+      if (k > 0.32 && !solo) { g.globalAlpha = tra((k - 0.32) * 3, 0, 0.75); g.lineWidth = 1; tF.forEach((t, i) => { if (vede(F.foglie[i].box)) g.stroke(t); }); g.globalAlpha = 1; }
+      g.lineWidth = 2.6 * fine; tS.forEach((t, i) => { if (vede(F.sub[i].box)) g.stroke(t); });
+      g.lineWidth = 9 * fine; tA.forEach((t, i) => { if (vede(F.arg[i].box)) g.stroke(t); });
+      g.lineWidth = 26 * fine; tR.forEach((t, i) => { if (vede(F.rami[i].box)) g.stroke(t); });
+      g.lineWidth = Math.max(4 * fine, 1.6 / k); tR.forEach((t, i) => { if (vede(F.rami[i].box)) { g.strokeStyle = K(i); g.stroke(t); } });
       F.rami.forEach((r, i) => scrivi(g, r.righe, r.mare[0], r.mare[1], corpoMare(i, k), K(i), { peso: 800, al: r.mare[2], ang: r.mare[3] }));
-      for (let i = 0; i < foglie.length; i++) {
+      if (!solo) for (let i = 0; i < foglie.length; i++) {
         const q = F.foglie[i].po, r = di[i][0];
         if (!vicino(q.x, q.y, 120)) continue;
         if (da < 1) { const s = Math.max(4.5, 0.8 / k); g.globalAlpha = (1 - da) * 0.55; g.fillStyle = K(r); g.beginPath(); g.arc(q.x, q.y, s, 0, TAU); g.fill(); }
@@ -130,12 +129,12 @@ function atlante(F: Atlante, p: ReturnType<typeof piano>): Pittore {
     },
     sotto(x, y, k, minuto) {
       for (const r of rami) { const { mare: [a, b, al, ang], righe } = F.rami[r.i], c = corpoMare(r.i, k), lu = largo(righe) * c, al_ = righe.length * c * 1.1, w = ang ? al_ : lu, sx = al === 'left' ? a : al === 'right' ? a - w : a - w / 2; if (x > sx && x < sx + w && Math.abs(y - b) < (ang ? lu : al_) / 2) return { r: r.i }; }
-      if (12 * k > 4.6) for (const a of arg) { const [ex, ey] = F.arg[a.i].eti; if (Math.abs(x - ex) < larga(a.x.n) * 8 + 9 && Math.abs(y - ey) < 14) return { r: a.su, a: a.i }; }
+      if (12 * k > soglia + 1 && !solo) for (const a of arg) { const [ex, ey] = F.arg[a.i].eti; if (Math.abs(x - ex) < larga(a.x.n) * 8 + 9 && Math.abs(y - ey) < 14) return { r: a.su, a: a.i }; }
       const a = arg.find((o) => in_(F.arg[o.i].box, x, y) && prova.isPointInPath(tA[o.i], x, y));
       if (!a) return undefined;
       // Da lontano il nome grande apre il suo argomento, i puntini intorno sono i concetti.
       const q = F.arg[a.i].po, c = Math.min(q.corpo, Math.max(30, 14.5 / k));
-      if (!minuto || (12 * k < 4.6 && Math.abs(x - q.x) < (largo(q.righe) * c) / 2 && Math.abs(y - q.y) < q.righe.length * c * 0.55)) return { r: a.su, a: a.i };
+      if (!minuto || solo || (12 * k < soglia + 1 && Math.abs(x - q.x) < (largo(q.righe) * c) / 2 && Math.abs(y - q.y) < q.righe.length * c * 0.55)) return { r: a.su, a: a.i };
       for (let i = a.a; i < a.b; i++) if (in_(F.foglie[i].box, x, y) && prova.isPointInPath(tF[i], x, y)) return { r: a.su, a: a.i, f: i };
       return { r: a.su, a: a.i };
     },
@@ -145,7 +144,7 @@ function atlante(F: Atlante, p: ReturnType<typeof piano>): Pittore {
 }
 
 function metro(F: Metro, p: ReturnType<typeof piano>, livelli?: string[]): Pittore {
-  const { foglie, di, arg, sub, rami } = p, K = (r: number) => rami[r].x.t!, titolo = dividi(p.X.n, 3);
+  const { foglie, di, arg, sub, rami, livelli: gradi } = p, K = (r: number) => rami[r].x.t!, titolo = dividi(p.X.n, 3);
   const vie = F.linee.map(({ p: P, curve }) => { const q = new Path2D(); q.moveTo(...P[0]); for (let i = 1; i < P.length; i++) if (curve[i]) q.arcTo(...P[i], ...P[i + 1], 210); else q.lineTo(...P[i]); return q; });
   const zone = F.zone.map(({ box: [x, y], s }) => { const a = x * CX, b = y * CY, t = 620; return { s, a, b, q: poligono([-a + t, -b, a - t, -b, a, -b + t, a, b - t, a - t, b, -a + t, b, -a, b - t, -a, -b + t]) }; });
   /** Dove sta ogni concetto lungo la sua via locale. */
@@ -167,7 +166,7 @@ function metro(F: Metro, p: ReturnType<typeof piano>, livelli?: string[]): Pitto
         g.globalAlpha = acceso(vivo, a.su, a.i) ? 1 : 0.25;
         for (const o of A.loc) {
           const s = sub[o.s], z = o.z;
-          if (px * z <= 4) { g.fillStyle = mix(col, '#ffffff', 0.45); for (let i = s.a; i < s.b; i++) { if (vivo?.f === i) g.fillStyle = col; g.fillRect(o.x + 4, o.y + (34 + (i - s.a) * 17) * z - 3, Math.min(o.w - 40, larga(foglie[i].n) * 13) * z, vivo?.f === i ? 11 : 7); if (vivo?.f === i) g.fillStyle = mix(col, '#ffffff', 0.45); } continue; }
+          if (px * z <= (gradi > 3 ? 4 : 2.6)) { g.fillStyle = mix(col, '#ffffff', 0.45); for (let i = s.a; i < s.b; i++) { if (vivo?.f === i) g.fillStyle = col; g.fillRect(o.x + 4, o.y + (34 + (i - s.a) * 17) * z - 3, Math.min(o.w - 40, larga(foglie[i].n) * 13) * z, vivo?.f === i ? 11 : 7); if (vivo?.f === i) g.fillStyle = mix(col, '#ffffff', 0.45); } continue; }
           g.strokeStyle = col; g.lineWidth = 3 * z; g.beginPath(); g.moveTo(o.x + 8 * z, o.y + 16 * z); g.lineTo(o.x + 8 * z, o.y + (34 + (s.b - s.a - 1) * 17) * z); g.stroke();
           scrivi(g, [s.x.n], o.x, o.y, 16 * z, mix(col, SCURO, 0.3), { al: 'left', peso: 700, orlo: 0.4 });
           for (let i = s.a; i < s.b; i++) { const y = o.y + (34 + (i - s.a) * 17) * z, lui = vivo?.f === i; g.fillStyle = lui ? col : '#fff'; g.strokeStyle = col; g.lineWidth = 2 * z; g.beginPath(); g.arc(o.x + 8 * z, y, 4 * z, 0, TAU); g.fill(); g.stroke(); scrivi(g, [foglie[i].n], o.x + 18 * z, y, 13 * z, lui ? col : '#2b3040', { al: 'left', peso: lui ? 800 : 500, orlo: 0.35 }); }
@@ -198,17 +197,23 @@ function metro(F: Metro, p: ReturnType<typeof piano>, livelli?: string[]): Pitto
   };
 }
 
-export const nomeForma = (f: Forma) => TESTI[LINGUA].forme[f];
-
-export function tela(scena: HTMLElement, R: Nodo, forma: Forma, op: { livelli?: string[]; quando(n?: Nodo): void }): Vista {
-  tingi(R);
-  const p = piano(R), dove = new Map<Nodo, Vivo>();
+/** Un disegno su tela. Come nella raggiera, quello che si apre diventa il centro di un disegno suo, e si vede intero. */
+export function tela(scena: HTMLElement, R: Nodo, forma: Forma, op: { centro?: Nodo; livelli?: string[]; quando(n?: Nodo): void }): Vista {
+  let centro = op.centro ?? R, F = apri(scena, R, centro, forma, op);
+  return {
+    vai(n, subito, segna) { const X = n ?? R; if (X !== centro) { F.ferma(); F = apri(scena, R, (centro = X), forma, op); } F.vai(undefined, subito, segna); },
+    ingrandisci: (k) => F.ingrandisci(k), scorri: (x, y) => F.scorri(x, y), ferma: () => F.ferma(), prova: () => F.prova(),
+  };
+}
+function apri(scena: HTMLElement, R: Nodo, X: Nodo, forma: Forma, op: { livelli?: string[]; quando(n?: Nodo): void }): Vista {
+  tingi(X);
+  const p = piano(X), dove = new Map<Nodo, Vivo>();
   for (const r of p.rami) dove.set(r.x, { r: r.i });
   for (const a of p.arg) dove.set(a.x, { r: a.su, a: a.i });
-  p.foglie.forEach((x, f) => dove.set(x, { r: p.di[f][0], a: p.di[f][1], f }));
+  if (p.livelli > 2) p.foglie.forEach((x, f) => dove.set(x, { r: p.di[f][0], a: p.di[f][1], f }));
   let segnato: Vivo | undefined, passa: Vivo | undefined, ridipingi = () => {};
   const F = mondo(scena, 'tela', ({ f, W, H }): Disegno => {
-    const G = conto(R, R, { W, H, forma }).P as Figura, [x0, y0, w, h] = G.box;
+    const G = conto(R, X, { W, H, forma }).P as Figura, [x0, y0, w, h] = G.box;
     const T: Pittore = G.forma === 'fibre' ? fibre(G, p) : G.forma === 'atlante' ? atlante(G, p) : metro(G, p, op.livelli);
     const cv = crea('canvas', '', '', f), g = cv.getContext('2d')!, dpr = Math.min(2, devicePixelRatio || 1);
     cv.width = W * dpr; cv.height = H * dpr; cv.style.width = `${W}px`; cv.style.height = `${H}px`;
@@ -223,8 +228,8 @@ export function tela(scena: HTMLElement, R: Nodo, forma: Forma, op: { livelli?: 
       eco.set(chi, e);
       return e;
     };
-    const { q, w: cw } = T.centro, righe = dividi(R.n, 3), cuore = crea('h2', 'radice', righe.join('\n'), f, `left:${q[0] - cw / 2 - x0}px;top:${q[1] - cw / 2 - y0}px;width:${cw}px;height:${cw}px;font-size:${corpoCentro(righe, cw)}px`);
-    cuore.dataset.n = chiave(R);
+    const { q, w: cw } = T.centro, righe = dividi(X.n, 3), cuore = crea('h2', 'radice', righe.join('\n'), f, `left:${q[0] - cw / 2 - x0}px;top:${q[1] - cw / 2 - y0}px;width:${cw}px;height:${cw}px;font-size:${corpoCentro(righe, cw)}px`);
+    cuore.dataset.n = chiave(X);
     const posti: Disegno['posti'] = new Map();
     const metti = (o: Gruppo, chi: string, ramo: boolean) => { const z = T.zona(o, ramo); nome(o.x, chi, z); posti.set(o.x, { q: [z[0] - x0, z[1] - y0, z[2], z[3]], s: ramo ? undefined : T.corpo / 13 }); };
     p.rami.forEach((r) => metti(r, `r${r.i}`, true)); p.arg.forEach((a) => metti(a, `a${a.i}`, false));
@@ -245,11 +250,11 @@ export function tela(scena: HTMLElement, R: Nodo, forma: Forma, op: { livelli?: 
       sotto: (cx, cy, k, minuto) => trova(T.sotto(cx + x0, cy + y0, k, minuto)),
       accendi(e) { const v = e?.dataset.chi, i = Number(v?.slice(1)), x = !v ? undefined : v[0] === 'r' ? p.rami[i].x : v[0] === 'a' ? p.arg[i].x : p.foglie[i]; const nuovo = x && dove.get(x); if (nuovo !== passa) { passa = nuovo; ridipingi(); } },
     };
-  }, op.quando);
+  }, (n) => op.quando(n ?? X));
   // La tela non aspetta il carattere come fa la pagina: quando arriva si ridipinge.
   Promise.all([500, 600, 700, 800].map((n) => document.fonts.load(`${n} 16px 'Gabarito Variable'`, 'aő'))).then(() => ridipingi(), () => {});
   return {
     ...F,
-    vai(n, subito, segna) { passa = undefined; const v = segna && dove.get(segna); segnato = v?.f !== undefined ? v : undefined; F.vai(n, subito); ridipingi(); },
+    vai(n, subito, segna) { passa = undefined; const v = segna && dove.get(segna); segnato = v || undefined; F.vai(n, subito); ridipingi(); },
   };
 }

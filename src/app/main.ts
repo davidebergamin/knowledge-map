@@ -89,15 +89,14 @@ function paginaInizio(M: DatoInizio): Pagina {
   const chi = (u?: URL) => R.f.find((a) => a.id === pezzi(u).h) ?? R;
   let detto = R, A: Vista | undefined, forma: Forma | undefined;
   return {
-    R, A: () => A, quale: () => formaDi() ?? chi().id, voce: esterna,
-    prepara(u, fretta) { const X = chi(u), altra = formaDi(u); if (altra) return anticipa(R, R, { ...spazio('inizio', false), forma: altra }, fretta); return anticipa(R, X, { ...spazio('inizio', false), fino: X.d ? 9 : 3 }, fretta); },
+    R, A: () => A, quale: () => `${formaDi() ?? ''} ${chi().id}`, voce: esterna,
+    prepara(u, fretta) { const X = chi(u), altra = formaDi(u); if (altra) return anticipa(R, X, { ...spazio('inizio', false), forma: altra }, fretta); return anticipa(R, X, { ...spazio('inizio', false), fino: X.d ? 9 : 3 }, fretta); },
     mostra(subito) {
       detto = chi();
       if (A && forma !== formaDi()) { A.ferma(); A = undefined; }
       if (!A) {
         forma = formaDi(); vesti('inizio'); delete document.body.dataset.vista; scelta.hidden = false;
-        A = forma ? tela(scena, R, forma, { quando: (n) => parla(n ?? detto) }) : raggiera(scena, R, { centro: detto, fino: 3, quando: parla });
-        if (forma && detto.d) A.vai(detto, true);
+        A = forma ? tela(scena, R, forma, { centro: detto, quando: (n) => parla(n ?? detto) }) : raggiera(scena, R, { centro: detto, fino: 3, quando: parla });
       } else A.vai(detto.d ? detto : undefined, subito);
       document.title = t.titoloHome;
       parla(detto); scriviNumeri(detto); altraLingua();
@@ -144,8 +143,8 @@ function paginaDisciplina(D: DatoDisciplina): Pagina {
   }
   return {
     R, V, A: () => A,
-    prepara(u, fretta) { const { v, n } = leggi(u), m = spazio('disciplina', !!D.tappe); const altra = formaDi(u); return v === 'strada' ? anticipa(R, R, { ...m, livelli: livelli(D) }, fretta) : altra ? anticipa(R, R, { ...m, forma: altra }, fretta) : anticipa(R, n, { ...m, fino: 9 }, fretta); },
-    quale() { const { v, n } = leggi(); return v === 'strada' ? v : formaDi() ?? `${v} ${chiave(n)}`; },
+    prepara(u, fretta) { const { v, n } = leggi(u), m = spazio('disciplina', !!D.tappe); const altra = formaDi(u); return v === 'strada' ? anticipa(R, R, { ...m, livelli: livelli(D) }, fretta) : altra ? anticipa(R, n, { ...m, forma: altra }, fretta) : anticipa(R, n, { ...m, fino: 9 }, fretta); },
+    quale() { const { v, n } = leggi(); return v === 'strada' ? v : `${formaDi() ?? v} ${chiave(n)}`; },
     mostra(subito) {
       const { v, n, segna } = leggi(), altra = v === 'albero' ? formaDi() : undefined, cambia = v !== vista || altra !== forma;
       detto = n;
@@ -157,7 +156,7 @@ function paginaDisciplina(D: DatoDisciplina): Pagina {
         document.body.dataset.vista = v; scelta.hidden = v !== 'albero';
         // Muovendosi sulla mappa la testata dice su che ramo si è.
         const quando = (m: Nodo = R) => parla(m);
-        A = altra ? tela(scena, R, altra, { livelli: D.tappe && livelli(D), quando: (m) => parla(m ?? detto) }) : v === 'albero' ? raggiera(scena, R, { centro: n, quando }) : strada(scena, livelli(D), R, V, G!, { scelto: () => scelto, quando });
+        A = altra ? tela(scena, R, altra, { centro: n, livelli: D.tappe && livelli(D), quando: (m) => parla(m ?? detto) }) : v === 'albero' ? raggiera(scena, R, { centro: n, quando }) : strada(scena, livelli(D), R, V, G!, { scelto: () => scelto, quando });
       }
       if (!cambia || n.d) A!.vai(n.d ? n : undefined, subito || cambia, segna);
       parla(n); intesta(n); scriviNumeri(n);

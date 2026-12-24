@@ -57,7 +57,8 @@ export function strada(scena: HTMLElement, livelli: string[], R: Nodo, V: Nodo[]
   for (const [n, q] of eventi) scena.addEventListener(n, q, { passive: true });
   return {
     ...F,
-    vai(n, subito, segna) { clearTimeout(attesa); ora = undefined; F.vai(n, subito, segna); accendi(op.scelto()); },
+    // Si vede sempre tutta: l'argomento scelto è acceso, con quello che gli serve.
+    vai(_, subito) { clearTimeout(attesa); ora = undefined; F.vai(undefined, subito); accendi(op.scelto()); },
     ferma() { F.ferma(); clearTimeout(attesa); for (const [n, q] of eventi) scena.removeEventListener(n, q); },
   };
 }
