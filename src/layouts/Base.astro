@@ -18,7 +18,7 @@ const { titolo, descrizione, lingua = 'it', sola, colore, mappa, viste } = Astro
 const t = TESTI[lingua];
 const qui = Astro.url.pathname;
 const inItaliano = lingua === 'it' ? qui : qui.replace(/^\/en/, ''), inInglese = lingua === 'it' ? `/en${qui}` : qui;
-const SITO = 'https://universal-teacher.davidebergamin.workers.dev';
+const SITO = 'https://knowledge-map.davidebergamin.workers.dev';
 const disegno = icone.disegni as Record<string, string>;
 // I pulsanti delle viste ci sono sempre, nascosti dove la vista è una: da qui si passa a una materia senza cambiare pagina.
 const schede = mappa && [

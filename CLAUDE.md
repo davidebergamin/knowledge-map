@@ -1,6 +1,6 @@
 # La mappa della conoscenza umana
 
-(Il repository e il Worker si chiamano ancora `universal-teacher`.)
+(Il repository e il Worker si chiamano `knowledge-map`; la cartella sul Mac è ancora `universal-teacher`. Il vecchio indirizzo `universal-teacher.davidebergamin.workers.dev` rimanda al nuovo con il Worker in `rimando/`.)
 
 ## Goal
 
