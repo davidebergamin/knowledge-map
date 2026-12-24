@@ -12,19 +12,34 @@ import { comincia, passaggio } from './passaggio';
 import { prepara as preparaMappa, raggiera } from './raggiera';
 import { strada } from './strada';
 import { prepara as preparaTela, tela } from './tela';
+import { slug } from '../lib/slug';
 import { FORME, type Forma } from './forme';
+import { grafo, type Grafo } from './grafo-dati';
+import { disegnaGrafo, type VistaGrafo } from './grafo';
 
 const t = TESTI[LINGUA];
 const $ = <E extends HTMLElement>(s: string) => document.querySelector<E>(s)!;
 const scena = $('#scena'), dove = $('#dove'), viste = $('.viste'), scelta = $('.forma'), menu = $<HTMLSelectElement>('.forma select');
 type Nome = 'albero' | 'strada';
 
-const INGLESI: Record<Forma, string> = { fibre: 'fibres', atlante: 'atlas', metro: 'metro' };
-const domanda = (f: Forma | undefined, lingua = LINGUA) => (!f ? '' : lingua === 'it' ? `?vista=${f}` : `?view=${INGLESI[f]}`);
+/** Le visualizzazioni oltre alla raggiera, e come si chiamano nell'indirizzo. Il grafo è di tutto il sapere: è lo stesso da qualunque materia ci si arrivi. */
+type Modo = Forma | 'grafo' | 'grafo3d';
+const MODI: Modo[] = [...FORME, 'grafo', 'grafo3d'];
+const INGLESI: Record<Modo, string> = { fibre: 'fibres', atlante: 'atlas', metro: 'metro', grafo: 'graph', grafo3d: 'graph-3d' };
+const domanda = (f: Modo | undefined, lingua = LINGUA) => (!f ? '' : lingua === 'it' ? `?vista=${f === 'grafo3d' ? 'grafo-3d' : f}` : `?view=${INGLESI[f]}`);
 /** La visualizzazione sta nell'indirizzo, dopo il punto interrogativo; senza niente è la raggiera. */
-const formaDi = (u: URL | Location = location): Forma | undefined => { const q = new URLSearchParams(u.search), v = q.get('view') ?? q.get('vista'); return FORME.find((f) => f === v || INGLESI[f] === v); };
+const modoDi = (u: URL | Location = location): Modo | undefined => { const q = new URLSearchParams(u.search), v = (q.get('view') ?? q.get('vista'))?.replace('grafo-3d', 'grafo3d'); return MODI.find((f) => f === v || INGLESI[f] === v); };
+const eGrafo = (m?: Modo): m is 'grafo' | 'grafo3d' => m === 'grafo' || m === 'grafo3d';
+const formaDi = (u?: URL): Forma | undefined => { const m = modoDi(u); return eGrafo(m) ? undefined : m; };
 /** Lo stesso indirizzo in un'altra visualizzazione. */
-const in_ = (h: string, f = formaDi()) => { const u = new URL(h, location.href); u.search = domanda(f); return u; };
+const in_ = (h: string, f: Modo | null = modoDi() ?? null) => {
+  let u = new URL(h, location.href);
+  // Nel grafo l'indirizzo è uno solo: quello che sta al centro viene dopo il cancelletto, «#/materia/argomento».
+  const era = eGrafo(modoDi(u)) || u.hash.startsWith('#/');
+  if (f && eGrafo(f) && !era) { const { d, uno, h: x } = pezzi(u), a = uno === PERCORSO[LINGUA] ? x : uno; u = new URL(via(d ? `/#/${d}${a ? `/${a}` : ''}` : `/${u.hash}`), location.href); }
+  if (!(f && eGrafo(f)) && u.hash.startsWith('#/')) u = new URL(via(`${u.hash.slice(1)}/`), location.href);
+  u.search = domanda(f ?? undefined); return u;
+};
 
 /** In testata: i rami da cui si passa, dove siamo, e cosa si può aprire da qui. */
 function scriviDove(passi: [string, string][], titolo: string, { nota = '', azioni = [], muto = false }: { nota?: string; azioni?: [string, string, string?][]; muto?: boolean } = {}) {
@@ -36,8 +51,8 @@ function scriviDove(passi: [string, string][], titolo: string, { nota = '', azio
   dove.replaceChildren(nuovo);
 }
 /** In alto: quante cose contiene quello che sta al centro. */
-function scriviNumeri(x: Nodo) {
-  $('#numeri').replaceChildren(...quanti(x).filter(([, n]) => n).map(([cosa, n]) => {
+function scriviNumeri(cose: ReturnType<typeof quanti>) {
+  $('#numeri').replaceChildren(...cose.filter(([, n]) => n).map(([cosa, n]) => {
     const e = document.createElement('li');
     crea('b', '', numero(n, LINGUA), e); e.append(` ${t.conta[cosa][n === 1 ? 0 : 1]}`);
     return e;
@@ -50,7 +65,7 @@ const nostro = (e: MouseEvent) => {
   return a && !a.target && a.origin === location.origin && !a.classList.contains('lingua') ? a : undefined;
 };
 /** `h`: questa pagina nell'altra lingua. */
-const altraLingua = (h: string) => { const a = document.querySelector<HTMLAnchorElement>('.lingua'); const l = altra(LINGUA), [p, c] = in_lingua(l, h).split('#'); if (a) a.href = p + domanda(formaDi(), l) + (c ? `#${c}` : ''); };
+const altraLingua = (h: string) => { const a = document.querySelector<HTMLAnchorElement>('.lingua'); const l = altra(LINGUA), [p, c] = in_lingua(l, h).split('#'); if (a) a.href = p + domanda(modoDi(), l) + (c ? `#${c}` : ''); };
 /** L'indirizzo a pezzi, senza la lingua: disciplina, argomento, e quello dopo il cancelletto. */
 const pezzi = (u: URL | Location = location) => { const [, d = '', uno = ''] = u.pathname.slice(LINGUA === 'en' ? 3 : 0).split('/'); return { d, uno, h: decodeURIComponent(u.hash.slice(1)) }; };
 
@@ -58,7 +73,7 @@ const pezzi = (u: URL | Location = location) => { const [, d = '', uno = ''] = u
 const suo = (x: Nodo, id: string) => !!id && (x.id === id || x.o === id);
 
 interface Pagina {
-  R: Nodo; V?: Nodo[];
+  R?: Nodo; V?: Nodo[];
   /** Quale disegno chiede l'indirizzo di adesso: se non cambia, ci si sposta e basta. */
   quale(): string;
   mostra(subito: boolean): void;
@@ -68,7 +83,7 @@ interface Pagina {
   prossimi(): string[];
   /** Dove porta Esc. */
   indietro(): string | undefined;
-  A(): Vista | undefined;
+  A(): Vista | VistaGrafo | undefined;
   chiudi(): void;
   /** La pagina di Wikipedia di un nome del disegno. */
   voce(e: HTMLElement): { href: string; lingua: string } | undefined;
@@ -79,7 +94,7 @@ function vesti(tipo: 'inizio' | 'disciplina', colore?: string, conViste = false)
   document.body.dataset.tipo = scena.dataset.tipo = tipo;
   if (colore) document.documentElement.style.setProperty('--k', colore); else document.documentElement.style.removeProperty('--k');
   viste.hidden = !conViste;
-  menu.value = formaDi() ?? 'raggiera';
+  menu.value = modoDi() ?? 'raggiera';
 }
 
 /** Quanto sarà grande la scena con quella testata: sul telefono i pulsanti delle viste le tolgono una riga. */
@@ -107,11 +122,47 @@ function paginaInizio(M: DatoInizio): Pagina {
         A = forma ? tela(scena, R, forma, { centro: detto, quando: (n) => parla(n ?? detto) }) : raggiera(scena, R, { centro: detto, fino: 3, quando: parla });
       } else A.vai(detto.d ? detto : undefined, subito);
       document.title = t.titoloHome;
-      parla(detto); scriviNumeri(detto); altraLingua(`/${detto.o ? `#${detto.o}` : ''}`);
+      parla(detto); scriviNumeri(quanti(detto)); altraLingua(`/${detto.o ? `#${detto.o}` : ''}`);
     },
     indietro: () => (detto.d ? via('/') : undefined),
     prossimi: () => (detto.d ? detto.f.map((x) => x.href!) : []),
     chiudi() { A?.ferma(); A = undefined; },
+  };
+}
+
+function paginaGrafo(G: Grafo): Pagina {
+  let A: VistaGrafo | undefined;
+  const chi = (u?: URL) => { const { h } = pezzi(u), [, m = '', a = ''] = h.split('/'); if (h[0] === '/') return G.trova(m, a); const i = G.D.a.findIndex(([n, o]) => !!h && (slug(n) === h || o === h)); return i < 0 ? undefined : i; };
+  const passi = (i: number): number[] => (i < G.M ? [] : i < G.T ? [G.area(i)] : [G.area(i), G.materia(i)]);
+  function conta(X?: number): ReturnType<typeof quanti> {
+    const S = X === undefined ? undefined : G.dentro(X), tra = (a: number, b: number) => (S ? [...S].filter((i) => i >= a && i < b).length : b - a);
+    let legami = S ? 0 : G.fili.length / 2;
+    if (S) for (let k = 0; k < G.fili.length; k += 2) if (S.has(G.fili[k]) || S.has(G.fili[k + 1])) legami++;
+    // Sul telefono la riga è corta: restano le cose che dicono di più.
+    const corta = piccolo(innerWidth, innerHeight);
+    return [...(!corta && (X === undefined || X < G.M) ? [['materie', tra(G.M, G.T)]] : []) as [], ...(X === undefined || X < G.T ? [['argomenti', new Set([...(S ?? Array(G.C).keys())].filter((i) => i >= G.T && i < G.C).map((i) => G.voce(i)?.href ?? i)).size]] : []) as [], ['concetti', tra(G.C, G.N)], ...(corta && X !== undefined && X < G.T ? [] : [['legami', legami]]) as []];
+  }
+  const doveSta = (i: number, o: boolean) => { const p = (k: number) => (k < G.M ? G.D.a[k][+o] : k < G.T ? G.D.m[k - G.M][+o] : G.D.t[k - G.T][+o]) as string, n = (k: number) => (o ? p(k) : slug(p(k))); return i < G.M ? `/#${n(i)}` : i < G.T ? `/#/${n(i)}` : `/#/${n(G.materia(i))}/${n(i)}`; };
+  return {
+    A: () => A, quale: () => 'grafo', prossimi: () => [], prepara: async () => {},
+    mostra(subito) {
+      const X = chi(), nuovo = !A;
+      if (!A) {
+        vesti('inizio'); delete document.body.dataset.vista; scelta.hidden = false;
+        A = disegnaGrafo(scena, G);
+        // Senza scheda grafica si resta alla raggiera.
+        if (!A) { const u = in_(location.href, null); location.replace(u); return; }
+      }
+      menu.value = modoDi()!;
+      A.vai(X, modoDi() === 'grafo3d', subito && nuovo);
+      const w = X === undefined ? undefined : G.voce(X);
+      if (X === undefined) scriviDove([], t.mappa, { muto: true }); else scriviDove([[t.mappa, via('/')], ...passi(X).map((i) => [G.nome(i), G.href(i)!.href] as [string, string])].slice(-2) as [string, string][], G.nome(X), { azioni: w ? [[t.wikipedia, w.href, w.lingua]] : [] });
+      document.title = X === undefined ? t.titoloHome : t.titolo(G.nome(X));
+      scriviNumeri(conta(X)); altraLingua(X === undefined ? '/' : doveSta(X, true));
+    },
+    indietro() { const X = chi(); return X === undefined ? undefined : passi(X).length ? G.href(passi(X).at(-1)!)!.href : via('/'); },
+    chiudi() { A?.ferma(); A = undefined; },
+    voce(e) { const i = A?.punto(e); return i === undefined ? undefined : G.voce(i); },
   };
 }
 
@@ -173,7 +224,7 @@ function paginaDisciplina(D: DatoDisciplina, di: number): Pagina {
         A = altra ? tela(scena, R, altra, { centro: n, livelli: D.tappe && livelli(D), quando: (m) => parla(m ?? detto) }) : v === 'albero' ? raggiera(scena, R, { centro: n, quando }) : strada(scena, livelli(D), R, V, G!, { scelto: () => scelto, quando });
       }
       if (!cambia || n.d) A!.vai(n.d ? n : undefined, subito || cambia, segna);
-      parla(n); intesta(n); scriviNumeri(n);
+      parla(n); intesta(n); scriviNumeri(quanti(n));
     },
     /** Un passo indietro, senza uscire dalla vista. */
     indietro: () => (vista !== 'albero' ? (scelto === undefined ? base : qui()) : detto.d > 1 ? antenati(detto)[detto.d > 2 ? 2 : 1].href! : detto.d ? base : area[1]),
@@ -188,6 +239,9 @@ function paginaDisciplina(D: DatoDisciplina, di: number): Pagina {
 }
 
 // ——— Da una pagina all'altra ———
+const GRAFO = '*';
+/** Quali dati chiede un indirizzo: una materia, l'inizio, o il grafo. */
+const fonte = (u: URL | Location = location) => (eGrafo(modoDi(u)) ? GRAFO : pezzi(u).d);
 const pagine = new Map<string, Promise<Pagina>>();
 const scarica = (d: string, n: string) => fetch(via(d ? `/${d}/${n}.json` : `/${n}.json`)).then((r) => (r.ok ? r.text() : Promise.reject(new Error(String(r.status)))));
 /** Le posizioni trovate quando si è pubblicato. In prova non ci sono: il disegno si calcola qui. `di`: di quali dati sono. */
@@ -198,11 +252,12 @@ async function trovate(d: string, n: string): Promise<{ di: number; T: Trovati }
 /** I dati si scaricano una volta sola; tornando su una materia il suo disegno è già pronto. */
 function carica(d: string) {
   let p = pagine.get(d);
+  if (!p && d === GRAFO) { p = grafo().then(paginaGrafo); p.catch(() => pagine.delete(d)); pagine.set(d, p); }
   if (!p) {
     const pose = trovate(d, 'pose');
     p = scarica(d, 'albero').then(async (testo) => {
       const D = JSON.parse(testo), di = impronta(testo), x = d ? paginaDisciplina(D, di) : paginaInizio(D), T = await pose;
-      if (T?.di === di) ricorda(x.R, T.T);
+      if (T?.di === di) ricorda(x.R!, T.T);
       return x;
     });
     p.catch(() => pagine.delete(d));
@@ -220,13 +275,13 @@ async function sottofondo() {
   if (matchMedia('(pointer: coarse)').matches || fermo()) return;
   for (const h of pagina.prossimi()) {
     const u = in_(h);
-    await carica(pezzi(u).d).then((p) => p.prepara(u, 0)).catch(() => {});
+    await carica(fonte(u)).then((p) => p.prepara(u, 0)).catch(() => {});
     if (fermo()) return;
   }
 }
 async function segui() {
   carta.via();
-  const { d } = pezzi(), a = location.href;
+  const d = fonte(), a = location.href;
   if (d === materia && pagina.quale() === disegnato) { pagina.mostra(false); indirizzo = a; return; }
   let nuova: Pagina | undefined;
   try {
@@ -246,7 +301,7 @@ function vai(h: string) {
 }
 
 async function parti() {
-  const { d } = pezzi();
+  const d = fonte();
   [pagina] = await Promise.all([carica(d), document.fonts.load("600 16px 'Gabarito Variable'").catch(() => {})]);
   await pagina.prepara(new URL(location.href), 2);
   document.querySelector('.testo')?.remove();
@@ -260,14 +315,14 @@ async function parti() {
     const a = nostro(e);
     if (a) { e.preventDefault(); vai(a.href); }
   });
-  menu.addEventListener('change', () => { history.pushState(null, '', in_(location.href, menu.value as Forma)); if (menu.value === 'raggiera') history.replaceState(null, '', location.pathname + location.hash); segui(); });
+  menu.addEventListener('change', () => { history.pushState(null, '', in_(location.href, menu.value === 'raggiera' ? null : menu.value as Modo)); segui(); });
   addEventListener('popstate', segui);
   // Fermandosi su un nome si prepara già il suo disegno.
   let attesa = 0;
   const forse = (a?: HTMLAnchorElement | null) => {
     clearTimeout(attesa);
     if (!a?.href || a.target || a.origin !== location.origin || a.classList.contains('lingua')) return;
-    attesa = window.setTimeout(() => { const u = in_(a.href); carica(pezzi(u).d).then((p) => p.prepara(u, 1)).catch(() => {}); }, 120);
+    attesa = window.setTimeout(() => { const u = in_(a.href); carica(fonte(u)).then((p) => p.prepara(u, 1)).catch(() => {}); }, 120);
   };
   scena.addEventListener('sopra', (e) => forse((e as CustomEvent<HTMLAnchorElement | undefined>).detail));
   document.querySelector('header')!.addEventListener('pointerover', (e) => forse((e.target as HTMLElement).closest('a')));

@@ -12,6 +12,7 @@ A map of what humans know: 12 areas, 93 subjects, 3,919 topics and 80,915 concep
 - **See what to learn first.** 33 subjects also have a "From basics to advanced" view, where each topic is linked to the ones you need before it. Subjects without a required order, such as history or literature, don't have one.
 - **Read about anything.** Rest on a name for a short preview from Wikipedia. Click a concept to open its article.
 - **Change the drawing.** The same map comes in four forms: radial, fibres, atlas and metro.
+- **See how everything connects.** The [graph](https://knowledge-map.davidebergamin.workers.dev/en/?view=graph), also in [3D](https://knowledge-map.davidebergamin.workers.dev/en/?view=graph-3d), shows all subjects at once. A concept that belongs to several topics is a single point, linked to each of them.
 
 | Atlas | Metro | Fibres |
 |---|---|---|

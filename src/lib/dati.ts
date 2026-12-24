@@ -24,7 +24,7 @@ export interface DatoInizio { c: Conti; a: [string, string, string, string, [str
 
 export const icona = (n: string) => (icone.disegni as Record<string, string>)[(icone.di as Record<string, string>)[n] ?? n] ?? '';
 
-const dove = (v: Voce, lingua: Lingua): Dove => (lingua === 'it' ? v.wit || (v.wen && `:${v.wen}`) : v.wen || (v.wit && `:${v.wit}`));
+export const dove = (v: Voce, lingua: Lingua): Dove => (lingua === 'it' ? v.wit || (v.wen && `:${v.wen}`) : v.wen || (v.wit && `:${v.wit}`));
 
 export function datiDisciplina(d: Disciplina, lingua: Lingua): DatoDisciplina {
   const area = AREE.find((a) => a.discipline.includes(d))!;

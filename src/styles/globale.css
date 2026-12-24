@@ -121,6 +121,10 @@ a.v:hover, a.rm:hover { text-decoration: underline; text-underline-offset: 2px; 
 .tela > a, .tela > .radice { position: absolute; overflow: hidden; pointer-events: none; color: transparent !important; background: none !important; border: 0 !important; box-shadow: none !important; }
 
 /* ——— L'anteprima di una voce ——— */
+.grafo { position: absolute; inset: 0; }
+.grafo canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.grafo .radice { position: absolute; left: 50%; top: 50%; width: 0; height: 0; }
+.punto { position: absolute; left: 0; top: 0; padding: .16em .5em .2em; border-radius: 99px; background: color-mix(in oklab, var(--k) 16%, #fff); box-shadow: 0 0 0 2px #fff; color: color-mix(in oklab, var(--k) 70%, #0d0f16); font-weight: 700; line-height: 1.15; white-space: nowrap; text-decoration: none; pointer-events: none; }
 .carta { position: fixed; z-index: 30; width: 304px; overflow: hidden; border-radius: 18px; background: var(--carta); box-shadow: 0 14px 48px #171a2430, 0 0 0 1px #171a240d; pointer-events: none; animation: carta .24s cubic-bezier(.22,.8,.28,1); }
 .carta.esce { opacity: 0; transition: opacity .16s; }
 .carta img { display: block; width: 100%; height: 168px; padding: 12px; object-fit: contain; background: #fff; border-bottom: 1px solid var(--riga); }
