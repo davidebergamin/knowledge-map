@@ -15,7 +15,7 @@ A map of what humans know: 12 areas, 93 subjects, 3,919 topics and 80,915 concep
 
 | Atlas | Metro | Fibres |
 |---|---|---|
-| [![Atlas view of the whole map](docs/atlas.webp)](https://knowledge-map.davidebergamin.workers.dev/en/?vista=atlante) | [![Metro view of mathematics](docs/metro.webp)](https://knowledge-map.davidebergamin.workers.dev/en/matematica/?vista=metro) | [![Fibres view of mathematics](docs/fibres.webp)](https://knowledge-map.davidebergamin.workers.dev/en/matematica/?vista=fibre) |
+| [![Atlas view of the whole map](docs/atlas.webp)](https://knowledge-map.davidebergamin.workers.dev/en/?view=atlas) | [![Metro view of mathematics](docs/metro.webp)](https://knowledge-map.davidebergamin.workers.dev/en/mathematics/?view=metro) | [![Fibres view of mathematics](docs/fibres.webp)](https://knowledge-map.davidebergamin.workers.dev/en/mathematics/?view=fibres) |
 
 ## How complete it is
 

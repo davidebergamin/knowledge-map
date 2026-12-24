@@ -2,29 +2,31 @@
 // Una disciplina in una delle sue due viste, intera o ferma su un argomento. Il disegno lo fa il browser: qui c'è lo stesso contenuto in parole.
 import Base from '../layouts/Base.astro';
 import Dove from './Dove.astro';
-import { TESTI, nome, via, wiki, type Lingua } from '../lib/lingua';
-import { slug, type Area, type Argomento, type Disciplina } from '../lib/mappa';
+import { PERCORSO, TESTI, altra, id, idRamo, nome, via, wiki, type Lingua } from '../lib/lingua';
+import type { Area, Argomento, Disciplina } from '../lib/mappa';
 import { PERCORSI } from '../lib/percorso';
 
 interface Props { area: Area; disciplina: Disciplina; argomento?: Argomento; vista: 'albero' | 'strada'; lingua: Lingua }
 const { area, disciplina: d, argomento: a, vista, lingua } = Astro.props;
 const t = TESTI[lingua];
 const n = (v: { nome: string; en: string }) => nome(v, lingua);
-const base = via(lingua, `/${d.id}/`);
+const i = (v: { nome: string; en: string }) => id(v, lingua), l2 = altra(lingua);
+const base = via(lingua, `/${i(d)}/`), strada = PERCORSI.has(d.id);
+const inAltra = `/${id(d, l2)}/${vista === 'strada' ? `${PERCORSO[l2]}/` : a ? `${id(a, l2)}/` : ''}`;
 const titolo = vista === 'strada' ? t.titoloPercorso(n(d)) : t.titolo(n(a ?? d));
 const descrizione = vista === 'strada' ? t.descrizionePercorso(n(d))
   : a ? t.descrizioneArgomento(n(a), n(d), a.rami.map(n).join(', ')) : t.descrizioneDisciplina(n(d), d.rami.map(n).join(', '));
 const ramo = a && d.rami.find((r) => r.voci.some((v) => v.id === a.id));
-const passi: [string, string][] = a ? [[n(d), base], [n(ramo!), `${base}#${ramo!.id}`]] : [[n(area), via(lingua, `/#${slug(area.nome)}`)]];
+const passi: [string, string][] = a ? [[n(d), base], [n(ramo!), `${base}#${idRamo(ramo!, lingua)}`]] : [[n(area), via(lingua, `/#${i(area)}`)]];
 const percorso = vista === 'strada' ? PERCORSI.get(d.id) : undefined;
 ---
 
-<Base lingua={lingua} titolo={titolo} descrizione={descrizione} colore={area.colore} mappa={{ tipo: 'disciplina', dati: via(lingua, `/${d.id}/albero.json`) }} viste={{ id: d.id, attiva: vista, strada: PERCORSI.has(d.id) }}>
+<Base lingua={lingua} titolo={titolo} descrizione={descrizione} colore={area.colore} mappa={{ tipo: 'disciplina', dati: `${base}albero.json` }} viste={{ albero: base, strada: strada ? `${base}${PERCORSO[lingua]}/` : undefined, attiva: vista }} inAltra={inAltra}>
   {a ? (
     <>
-      {a.rami.map((r) => <section id={r.id}><h2>{n(r)}</h2><ul>{r.voci.map((v) => { const w = wiki(v, lingua); return <li id={v.id}>{w ? <a href={w.href} hreflang={w.lingua}>{n(v)}</a> : n(v)}</li>; })}</ul></section>)}
+      {a.rami.map((r) => <section id={idRamo(r, lingua)}><h2>{n(r)}</h2><ul>{r.voci.map((v) => { const w = wiki(v, lingua); return <li id={i(v)}>{w ? <a href={w.href} hreflang={w.lingua}>{n(v)}</a> : n(v)}</li>; })}</ul></section>)}
     </>
-  ) : percorso ? percorso.tappe.map((tappa, i) => <section><h2>{tappa}</h2><ul>{percorso.nodi.filter((x) => x.tappa === i && !x.altra).map((x) => <li><a href={via(lingua, `/${d.id}/${x.luogo.argomento.id}/`)}>{n(x.luogo.argomento)}</a></li>)}</ul></section>)
-    : d.rami.map((r) => <section id={r.id}><h2>{n(r)}</h2><ul>{r.voci.map((v) => <li><a href={via(lingua, `/${d.id}/${v.id}/`)}>{n(v)}</a></li>)}</ul></section>)}
+  ) : percorso ? percorso.tappe.map((tappa, q) => <section><h2>{tappa}</h2><ul>{percorso.nodi.filter((x) => x.tappa === q && !x.altra).map((x) => <li><a href={`${base}${i(x.luogo.argomento)}/`}>{n(x.luogo.argomento)}</a></li>)}</ul></section>)
+    : d.rami.map((r) => <section id={idRamo(r, lingua)}><h2>{n(r)}</h2><ul>{r.voci.map((v) => <li><a href={`${base}${i(v)}/`}>{n(v)}</a></li>)}</ul></section>)}
   <Dove slot="dove" lingua={lingua} passi={passi} titolo={n(a ?? d)} />
 </Base>

@@ -307,13 +307,16 @@ function rete(p: Piano, forma: number): Percorso {
 }
 /** Una rete disposta a mano, se ci sono dentro proprio tutti gli argomenti. */
 function aMano(p: Piano): Percorso | undefined {
-  const D = (disposte as unknown as Record<string, { linee: Record<string, { targa: Cella; p: [number, number, string?][] }> }>)[p.arg[0]?.x.href?.split('/').at(-3) ?? ''];
-  if (!D || p.livelli < 4) return undefined;
-  const posto = new Set<number>(), linee = p.rami.map((r) => {
-    const l = D.linee[r.x.id];
-    return l && { p: l.p.map(([x, y]): Cella => [x, y]), targa: [l.targa[0] * CX, l.targa[1] * CY] as P2, ferme: l.p.map(([, , id]) => { const a = id ? p.arg.find((z) => z.x.id === id)?.i : undefined; if (a !== undefined) posto.add(a); return a; }) };
-  });
-  return linee.every(Boolean) && posto.size === p.arg.length ? { linee } : undefined;
+  if (p.livelli < 4) return undefined;
+  const suo = (x: Nodo, id?: string) => !!id && (x.id === id || x.o === id);
+  for (const D of Object.values(disposte as unknown as Record<string, { linee: Record<string, { targa: Cella; p: [number, number, string?][] }> }>)) {
+    const posto = new Set<number>(), linee = p.rami.map((r) => {
+      const l = Object.entries(D.linee).find(([id]) => suo(r.x, id))?.[1];
+      return l && { p: l.p.map(([x, y]): Cella => [x, y]), targa: [l.targa[0] * CX, l.targa[1] * CY] as P2, ferme: l.p.map(([, , id]) => { const a = p.arg.find((z) => suo(z.x, id))?.i; if (a !== undefined) posto.add(a); return a; }) };
+    });
+    if (linee.every(Boolean) && posto.size === p.arg.length) return { linee } as Percorso;
+  }
+  return undefined;
 }
 function metro(p: Piano, forma: number): Metro {
   const { arg, sub, foglie, rami } = p, mano = forma > 1.1 ? aMano(p) : undefined, V = mano ?? rete(p, forma);

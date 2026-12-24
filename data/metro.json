@@ -1,13 +1,13 @@
 {
-  "matematica": { "linee": {
-    "ramo-aritmetica-e-numeri": {"targa":[-4,0],"p":[[-6,0,"teoria-dei-numeri"],[-2,0,"numeri-primi"],[-1,0,"numeri-naturali"],[0,0,"operazioni"],[1,0,"frazioni-e-percentuali"],[2,0,"numeri-razionali"],[3,0,"potenze-e-logaritmi"],[4,0,"numeri-reali"],[5,0,"numeri-complessi"]]},
-    "ramo-algebra": {"targa":[5.5,-3.5],"p":[[6,-4,"gruppi"],[5,-3,"anelli-e-campi"],[4,-2,"polinomi"],[3,-1,"equazioni"],[3,0],[3,1],[4,2,"vettori"],[5,2,"matrici"],[6,2,"algebra-lineare"]]},
-    "ramo-geometria": {"targa":[-2.5,1],"p":[[-2,1,"simmetrie"],[-1,1,"solidi"],[0,1,"figure-piane"],[1,1,"geometria-euclidea"],[2,2,"trigonometria"],[3,2,"geometria-analitica"],[4,3,"geometrie-non-euclidee"],[5,3,"geometria-algebrica"],[6,3,"geometria-differenziale"]]},
-    "ramo-analisi": {"targa":[2.5,-1.5],"p":[[3,-1],[2,-2,"funzioni"],[1,-2,"limiti"],[0,-2,"derivate"],[-1,-2,"integrali"],[-2,-2,"equazioni-differenziali"],[-3,-3,"serie"]]},
-    "ramo-analisi-avanzata": {"targa":[-3.62,-3],"p":[[-3,-3],[-2,-3,"analisi-complessa"],[-1,-3,"analisi-di-fourier"],[0,-3,"analisi-funzionale"],[1,-3,"teoria-della-misura"],[2,-3,"calcolo-delle-variazioni"]]},
-    "ramo-topologia": {"targa":[-0.8,-4],"p":[[2,-2],[3,-3,"spazi-topologici"],[3,-4,"superfici"],[2,-4,"varieta"],[1,-4,"omotopia"],[0,-4,"teoria-dei-nodi"]]},
-    "ramo-matematica-discreta": {"targa":[-5,2],"p":[[-6,-2,"teoria-degli-ordini"],[-6,-1,"aritmetica-modulare"],[-6,0],[-6,1,"relazioni-di-ricorrenza"],[-6,2,"teoria-dei-grafi"],[-4,2,"combinatoria"],[-2,0]]},
-    "ramo-matematica-applicata": {"targa":[-1.02,4],"p":[[6,2],[6,3],[6,4],[5,4,"analisi-numerica"],[4,4,"ottimizzazione"],[3,4,"ricerca-operativa"],[2,4,"teoria-dei-giochi"],[1,4,"sistemi-dinamici"],[0,4,"fisica-matematica"]]},
-    "ramo-storia-e-cultura": {"targa":[-0.5,-0.5],"p":[[2,-1,"didattica-della-matematica"],[1,-1,"matematica-ricreativa"],[0,-1,"storia-della-matematica"],[-1,0]]}
+  "mathematics": { "linee": {
+    "branch-arithmetic-and-numbers": {"targa":[-4,0],"p":[[-6,0,"number-theory"],[-2,0,"prime-numbers"],[-1,0,"natural-numbers"],[0,0,"operations"],[1,0,"fractions-and-percentages"],[2,0,"rational-numbers"],[3,0,"powers-and-logarithms"],[4,0,"real-numbers"],[5,0,"complex-numbers"]]},
+    "branch-algebra": {"targa":[5.5,-3.5],"p":[[6,-4,"groups"],[5,-3,"rings-and-fields"],[4,-2,"polynomials"],[3,-1,"equations"],[3,0],[3,1],[4,2,"vectors"],[5,2,"matrices"],[6,2,"linear-algebra"]]},
+    "branch-geometry": {"targa":[-2.5,1],"p":[[-2,1,"symmetries"],[-1,1,"solids"],[0,1,"plane-figures"],[1,1,"euclidean-geometry"],[2,2,"trigonometry"],[3,2,"analytic-geometry"],[4,3,"non-euclidean-geometries"],[5,3,"algebraic-geometry"],[6,3,"differential-geometry"]]},
+    "branch-calculus-and-analysis": {"targa":[2.5,-1.5],"p":[[3,-1],[2,-2,"functions"],[1,-2,"limits"],[0,-2,"derivatives"],[-1,-2,"integrals"],[-2,-2,"differential-equations"],[-3,-3,"series"]]},
+    "branch-advanced-analysis": {"targa":[-3.62,-3],"p":[[-3,-3],[-2,-3,"complex-analysis"],[-1,-3,"fourier-analysis"],[0,-3,"functional-analysis"],[1,-3,"measure-theory"],[2,-3,"calculus-of-variations"]]},
+    "branch-topology": {"targa":[-0.8,-4],"p":[[2,-2],[3,-3,"topological-spaces"],[3,-4,"surfaces"],[2,-4,"manifolds"],[1,-4,"homotopy"],[0,-4,"knot-theory"]]},
+    "branch-discrete-mathematics": {"targa":[-5,2],"p":[[-6,-2,"order-theory"],[-6,-1,"modular-arithmetic"],[-6,0],[-6,1,"recurrence-relations"],[-6,2,"graph-theory"],[-4,2,"combinatorics"],[-2,0]]},
+    "branch-applied-mathematics": {"targa":[-1.02,4],"p":[[6,2],[6,3],[6,4],[5,4,"numerical-analysis"],[4,4,"optimization"],[3,4,"operations-research"],[2,4,"game-theory"],[1,4,"dynamical-systems"],[0,4,"mathematical-physics"]]},
+    "branch-history-and-culture": {"targa":[-0.5,-0.5],"p":[[2,-1,"mathematics-education"],[1,-1,"recreational-mathematics"],[0,-1,"history-of-mathematics"],[-1,0]]}
   } }
 }

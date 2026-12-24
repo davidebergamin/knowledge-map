@@ -1,13 +1,20 @@
-// Le due lingue del sito: l'italiano sta alla radice, l'inglese sotto /en/ con gli stessi indirizzi.
+// Le due lingue del sito: l'italiano sta alla radice, l'inglese sotto /en/. Gli indirizzi si ricavano dai nomi, ognuno nella sua lingua.
+import { slug } from './slug';
 export type Lingua = 'it' | 'en';
 export const LINGUE: Lingua[] = ['it', 'en'];
 
 /** Le stesse pagine in tutte le lingue, per getStaticPaths. */
-export const inOgniLingua = <P extends object>(pagine: { params?: Record<string, string>; props?: P }[]) =>
-  LINGUE.flatMap((lingua) => pagine.map((p) => ({ params: { ...p.params, lingua: lingua === 'it' ? undefined : lingua }, props: { ...p.props, lingua } as P & { lingua: Lingua } })));
+export const inOgniLingua = <P extends object>(pagine: (lingua: Lingua) => { params?: Record<string, string>; props?: P }[]) =>
+  LINGUE.flatMap((lingua) => pagine(lingua).map((p) => ({ params: { ...p.params, lingua: lingua === 'it' ? undefined : lingua }, props: { ...p.props, lingua } as P & { lingua: Lingua } })));
 
 export const via = (lingua: Lingua, href: string) => (lingua === 'it' ? href : `/${lingua}${href}`);
 export const nome = (v: { nome: string; en: string }, lingua: Lingua) => (lingua === 'en' && v.en) || v.nome;
+/** La fine dell'indirizzo di una voce, e quella di un ramo, che sta dopo il cancelletto. */
+export const id = (v: { nome: string; en: string }, lingua: Lingua) => slug(nome(v, lingua));
+export const idRamo = (v: { nome: string; en: string }, lingua: Lingua) => `${lingua === 'it' ? 'ramo' : 'branch'}-${id(v, lingua)}`;
+/** L'indirizzo di «Dalle basi all'avanzato», dentro a una materia. */
+export const PERCORSO = { it: 'percorso', en: 'path' };
+export const altra = (lingua: Lingua): Lingua => (lingua === 'it' ? 'en' : 'it');
 export const numero = (n: number, lingua: Lingua) => n.toLocaleString(lingua === 'it' ? 'it-IT' : 'en-GB', { useGrouping: 'always' } as Intl.NumberFormatOptions);
 
 /** La voce di Wikipedia nella lingua della pagina o, se non c'è, nell'altra. */

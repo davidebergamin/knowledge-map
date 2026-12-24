@@ -1,10 +1,15 @@
 ---
+// Un argomento, o «Dalle basi all'avanzato»: stanno insieme perché l'indirizzo di quella vista cambia con la lingua.
 import Pagina from '../../../components/Disciplina.astro';
-import { inOgniLingua } from '../../../lib/lingua';
-import { LUOGHI } from '../../../lib/mappa';
+import { PERCORSO, id, inOgniLingua } from '../../../lib/lingua';
+import { DISCIPLINE, LUOGHI, type Argomento } from '../../../lib/mappa';
+import { PERCORSI } from '../../../lib/percorso';
 
-export const getStaticPaths = () => inOgniLingua(LUOGHI.filter((l) => l.argomento.rami.length)
-  .map(({ area, disciplina, argomento }) => ({ params: { disciplina: disciplina.id, argomento: argomento.id }, props: { area, disciplina, argomento } })));
+export const getStaticPaths = () => inOgniLingua((l) => [
+  ...DISCIPLINE.filter((d) => PERCORSI.has(d.disciplina.id)).map((d) => ({ params: { disciplina: id(d.disciplina, l), argomento: PERCORSO[l] }, props: { ...d, argomento: undefined as Argomento | undefined, vista: 'strada' as 'albero' | 'strada' } })),
+  ...LUOGHI.filter((x) => x.argomento.rami.length)
+    .map(({ area, disciplina, argomento }) => ({ params: { disciplina: id(disciplina, l), argomento: id(argomento, l) }, props: { area, disciplina, argomento, vista: 'albero' as const } })),
+]);
 ---
 
-<Pagina {...Astro.props} vista="albero" />
+<Pagina {...Astro.props} />

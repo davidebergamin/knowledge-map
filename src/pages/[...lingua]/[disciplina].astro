@@ -1,9 +1,9 @@
 ---
 import Pagina from '../../components/Disciplina.astro';
-import { inOgniLingua } from '../../lib/lingua';
+import { id, inOgniLingua } from '../../lib/lingua';
 import { DISCIPLINE } from '../../lib/mappa';
 
-export const getStaticPaths = () => inOgniLingua(DISCIPLINE.map((d) => ({ params: { disciplina: d.disciplina.id }, props: d })));
+export const getStaticPaths = () => inOgniLingua((l) => DISCIPLINE.map((d) => ({ params: { disciplina: id(d.disciplina, l) }, props: d })));
 ---
 
 <Pagina {...Astro.props} vista="albero" />

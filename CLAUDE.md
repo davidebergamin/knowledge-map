@@ -22,7 +22,7 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 - **Due disegni, non di più, sullo stesso piano libero**: mai righe, colonne o fasce. La mappa a raggiera, e «Dalle basi all'avanzato»: la materia al centro, intorno le basi, poi l'intermedio, fuori l'avanzato (mai le scuole), con ogni argomento aperto per intero e un filo da quello che gli serve. Il nome di una vista dice che cosa si vede.
 - **Sul telefono c'è la stessa mappa**, non un elenco: un lato solo, si scorre con un dito e ci si avvicina con due (al computer con la rotella, e si trascina). Toccare un nome lo apre subito, sempre: mai due tocchi per entrare. Quello che si apre si vede intero, non già ingrandito.
 - **Aree con nomi di materie** («Biologia», non «Vita»). Vale anche per i rami: niente nomi vaghi come «Temi» o «Oggi».
-- **Italiano e inglese, gli stessi indirizzi**: l'inglese sta sotto `/en/`. I contenuti si scrivono in inglese (Davide, 24 dicembre 2026: nel repository cartelle, file e contenuti sono in inglese); nomi italiani e voci di Wikipedia stanno in `data/names/`. Gli indirizzi del sito vengono dai nomi italiani: cambiarne uno chiede un rimando in `public/_redirects`.
+- **Italiano e inglese**: l'inglese sta sotto `/en/`, con gli indirizzi in inglese (Davide, 24 dicembre 2026). I contenuti si scrivono in inglese (Davide, 24 dicembre 2026: nel repository cartelle, file e contenuti sono in inglese); nomi italiani e voci di Wikipedia stanno in `data/names/`. Gli indirizzi del sito vengono dai nomi, ognuno nella sua lingua: cambiare un nome chiede un rimando in `public/_redirects`, in tutte e due.
 - **Ogni punto ha la sua voce di Wikipedia**: i concetti la aprono con un clic, gli argomenti hanno il link accanto al titolo. Se manca nella lingua della pagina si apre l'altra.
 - **Design minimalista e moderno**: fondo bianco, un solo carattere (Gabarito), il colore dice a quale ramo appartiene una cosa. Niente decorazioni.
 - **Precisione**: nomi italiani in uso, ogni voce nel posto giusto. Nel dubbio si verifica su una fonte, non si inventa.
@@ -43,11 +43,12 @@ Il sito è **solo la mappa**. Mostra com'è fatta una materia («Cosa contiene»
 | `data/icons.json` | Icone (Phosphor) di aree, materie e pulsanti |
 | `src/lib/dati.ts` | I dati che il browser scarica: `/albero.json` e `/<disciplina>/albero.json` |
 | `src/lib/percorso.ts` | Legge i percorsi e li controlla |
+| `src/worker.js`, `src/pages/old-addresses.json.ts` | Rimandano gli indirizzi inglesi di prima del 24 dicembre 2026, che erano in italiano. Il Worker risponde solo dove non c'è un file |
 | `src/app/main.ts` | Indirizzi, testata, tastiera. Dopo la prima pagina non se ne caricano altre: si scaricano solo i dati |
 | `src/app/passaggio.ts` | L'animazione da un disegno all'altro |
 | `src/app/anteprima.ts` | L'anteprima di una voce, dall'API pubblica di Wikipedia (`page/summary`) |
 | `src/app/conti.ts`, `calcola.ts`, `fuori.ts` | I conti dei disegni in un worker, preparati prima che servano: così le animazioni non si fermano. Se il worker non parte si fanno nella pagina |
-| `tools/layouts.mjs` | Lo chiama il build: trova dove va ogni nome per 15 formati di schermo e lo scrive in `pose-*.json` e `strada-*.json`, così una materia si apre in 0,3 secondi invece di 3. Tiene il già fatto in `node_modules/.cache/pose`: cambiare `posa.ts`, `cammino.ts`, `calcola.ts`, `misure.ts`, `nodi.ts` o i testi di `lingua.ts` rifà tutto (circa mezz'ora), cambiare una materia rifà solo quella |
+| `tools/layouts.mjs` | Lo chiama il build: trova dove va ogni nome per 15 formati di schermo e lo scrive in `pose-*.json` e `strada-*.json`, così una materia si apre in 0,3 secondi invece di 3. Tiene il già fatto in `node_modules/.cache/pose`: cambiare `posa.ts`, `cammino.ts`, `calcola.ts`, `misure.ts`, `nodi.ts` o i testi di `lingua.ts` rifà tutto (circa mezz'ora), cambiare i nomi di una materia rifà solo quella |
 | `src/app/misure.ts` | Quanto sono larghi i nomi. Usato anche dal worker: niente che dipenda dalla pagina |
 | `src/app/mondo.ts` | La carta su cui stanno tutti i disegni: zoom, trascinamento, volo su un argomento, scorrimento di quelli lunghi |
 | `src/app/posa.ts` | Dove sta ogni nome nella mappa a raggiera: solo conti, niente pagina. Nessun nome ne tocca un altro |
@@ -115,5 +116,5 @@ Topic: requirement, requirement, Other subject/Topic
 
 - Locale: `portless teacher npx astro dev` → http://teacher.localhost
 - Prova: `npm run build` e, per i tipi, `npx -y -p typescript@5.9 tsc --noEmit -p .` (il semplice `npx tsc` scarica un pacchetto finto). Dopo modifiche a disegno o contenuti, controllare a 1440, 1280 e 390 px che i nomi non si sovrappongano.
-- Pubblicazione: ogni versione nuova va online senza chiedere (deciso da Davide il 23 dicembre 2026): commit, push, `npm run deploy` (Cloudflare Workers, solo file), controllo dal vivo.
+- Pubblicazione: ogni versione nuova va online senza chiedere (deciso da Davide il 23 dicembre 2026): commit, push, `npm run deploy` (Cloudflare Workers: file, più `src/worker.js` per i rimandi), controllo dal vivo.
 - La versione precedente (mappa in pixel art con lezioni e progressi) è in git, fino al commit `8d7f124`; persone e linea del tempo fino a `d189b03`.

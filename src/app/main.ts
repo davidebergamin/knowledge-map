@@ -2,7 +2,7 @@
 // Dopo la prima pagina non se ne caricano altre: si scaricano solo i dati, così il passaggio da una materia all'altra è un movimento solo.
 import type { DatoDisciplina, DatoInizio } from '../lib/dati';
 import { impronta } from '../lib/impronta';
-import { TAPPE, TESTI, numero } from '../lib/lingua';
+import { PERCORSO, TAPPE, TESTI, altra, numero, via as in_lingua } from '../lib/lingua';
 import { anteprima } from './anteprima';
 import { crea, piccolo, type Vista } from './mondo';
 import type { Trovati } from './calcola';
@@ -19,10 +19,12 @@ const $ = <E extends HTMLElement>(s: string) => document.querySelector<E>(s)!;
 const scena = $('#scena'), dove = $('#dove'), viste = $('.viste'), scelta = $('.forma'), menu = $<HTMLSelectElement>('.forma select');
 type Nome = 'albero' | 'strada';
 
+const INGLESI: Record<Forma, string> = { fibre: 'fibres', atlante: 'atlas', metro: 'metro' };
+const domanda = (f: Forma | undefined, lingua = LINGUA) => (!f ? '' : lingua === 'it' ? `?vista=${f}` : `?view=${INGLESI[f]}`);
 /** La visualizzazione sta nell'indirizzo, dopo il punto interrogativo; senza niente è la raggiera. */
-const formaDi = (u: URL | Location = location): Forma | undefined => FORME.find((f) => f === new URLSearchParams(u.search).get('vista'));
+const formaDi = (u: URL | Location = location): Forma | undefined => { const q = new URLSearchParams(u.search), v = q.get('view') ?? q.get('vista'); return FORME.find((f) => f === v || INGLESI[f] === v); };
 /** Lo stesso indirizzo in un'altra visualizzazione. */
-const in_ = (h: string, f = formaDi()) => { const u = new URL(h, location.href); u.search = f ? `?vista=${f}` : ''; return u; };
+const in_ = (h: string, f = formaDi()) => { const u = new URL(h, location.href); u.search = domanda(f); return u; };
 
 /** In testata: i rami da cui si passa, dove siamo, e cosa si può aprire da qui. */
 function scriviDove(passi: [string, string][], titolo: string, { nota = '', azioni = [], muto = false }: { nota?: string; azioni?: [string, string, string?][]; muto?: boolean } = {}) {
@@ -47,9 +49,13 @@ const nostro = (e: MouseEvent) => {
   const a = (e.target as HTMLElement).closest<HTMLAnchorElement>('a[href]');
   return a && !a.target && a.origin === location.origin && !a.classList.contains('lingua') ? a : undefined;
 };
-const altraLingua = () => { const a = document.querySelector<HTMLAnchorElement>('.lingua'); if (a) a.href = (LINGUA === 'it' ? `/en${location.pathname}` : location.pathname.replace(/^\/en/, '')) + location.search + location.hash; };
+/** `h`: questa pagina nell'altra lingua. */
+const altraLingua = (h: string) => { const a = document.querySelector<HTMLAnchorElement>('.lingua'); const l = altra(LINGUA), [p, c] = in_lingua(l, h).split('#'); if (a) a.href = p + domanda(formaDi(), l) + (c ? `#${c}` : ''); };
 /** L'indirizzo a pezzi, senza la lingua: disciplina, argomento, e quello dopo il cancelletto. */
 const pezzi = (u: URL | Location = location) => { const [, d = '', uno = ''] = u.pathname.slice(LINGUA === 'en' ? 3 : 0).split('/'); return { d, uno, h: decodeURIComponent(u.hash.slice(1)) }; };
+
+/** Vale anche l'indirizzo dell'altra lingua: quelli inglesi di una volta erano in italiano. */
+const suo = (x: Nodo, id: string) => !!id && (x.id === id || x.o === id);
 
 interface Pagina {
   R: Nodo; V?: Nodo[];
@@ -88,7 +94,7 @@ function spazio(tipo: string, conViste: boolean) {
 function paginaInizio(M: DatoInizio): Pagina {
   const R = daInizio(M, t.mappa);
   const parla = (n: Nodo) => (n.d ? scriviDove([[t.mappa, via('/')], ...(n.d > 1 ? [[antenati(n)[1].n, antenati(n)[1].href!]] : []) as [string, string][]], n.d > 1 ? antenati(n)[2].n : n.n) : scriviDove([], t.mappa, { muto: true }));
-  const chi = (u?: URL) => R.f.find((a) => a.id === pezzi(u).h) ?? R;
+  const chi = (u?: URL) => R.f.find((a) => suo(a, pezzi(u).h)) ?? R;
   let detto = R, A: Vista | undefined, forma: Forma | undefined;
   return {
     R, A: () => A, quale: () => `${formaDi() ?? ''} ${chi().id}`, voce: esterna,
@@ -101,7 +107,7 @@ function paginaInizio(M: DatoInizio): Pagina {
         A = forma ? tela(scena, R, forma, { centro: detto, quando: (n) => parla(n ?? detto) }) : raggiera(scena, R, { centro: detto, fino: 3, quando: parla });
       } else A.vai(detto.d ? detto : undefined, subito);
       document.title = t.titoloHome;
-      parla(detto); scriviNumeri(detto); altraLingua();
+      parla(detto); scriviNumeri(detto); altraLingua(`/${detto.o ? `#${detto.o}` : ''}`);
     },
     indietro: () => (detto.d ? via('/') : undefined),
     prossimi: () => (detto.d ? detto.f.map((x) => x.href!) : []),
@@ -112,7 +118,7 @@ function paginaInizio(M: DatoInizio): Pagina {
 const livelli = (D: DatoDisciplina) => D.tappe!.map((s) => (LINGUA === 'en' ? TAPPE[s] : s));
 function paginaDisciplina(D: DatoDisciplina, di: number): Pagina {
   const { R, argomenti: V } = daDisciplina(D);
-  const base = via(`/${D.id}/`), G: Legami | undefined = D.tappe && legami(V);
+  const base = via(`/${D.id}/`), inStrada = `${base}${PERCORSO[LINGUA]}/`, G: Legami | undefined = D.tappe && legami(V);
   /** Le posizioni del cammino pesano di più: si scaricano solo se serve. */
   let cammini: Promise<void> | undefined;
   let vista: Nome | undefined, forma: Forma | undefined, A: Vista | undefined, scelto: number | undefined, detto: Nodo = R;
@@ -121,14 +127,14 @@ function paginaDisciplina(D: DatoDisciplina, di: number): Pagina {
 
   function leggi(u?: URL): { v: Nome; n: Nodo; segna?: Nodo } {
     const { uno, h } = pezzi(u);
-    if (uno === 'percorso') return { v: D.tappe ? 'strada' : 'albero', n: V.find((x) => x.id === h) ?? R };
+    if (uno === PERCORSO[LINGUA]) return { v: D.tappe ? 'strada' : 'albero', n: V.find((x) => suo(x, h)) ?? R };
     if (uno) {
       const n = V.find((x) => x.id === uno) ?? R, segna = h ? n.f.find((r) => r.id === h) ?? n.f.flatMap((r) => r.f).find((c) => c.id === h) : undefined;
       return { v: 'albero', n, segna };
     }
-    return { v: 'albero', n: R.f.find((r) => r.id === h) ?? V.find((x) => x.id === h) ?? R };
+    return { v: 'albero', n: R.f.find((r) => suo(r, h)) ?? V.find((x) => suo(x, h)) ?? R };
   }
-  const qui = () => (vista === 'albero' ? base : `${base}percorso/`);
+  const qui = () => (vista === 'albero' ? base : inStrada);
   function parla(n: Nodo) {
     const p = antenati(n), arg = p[2], q = arg ?? p[1] ?? R, w = wiki(q === R ? D.w : arg?.a!.w), azioni: [string, string, string?][] = [];
     if (w && vista === 'albero') azioni.push([t.wikipedia, w.href, w.lingua]);
@@ -141,9 +147,9 @@ function paginaDisciplina(D: DatoDisciplina, di: number): Pagina {
     viste.querySelectorAll<HTMLAnchorElement>('a').forEach((a) => {
       const v = a.dataset.v as Nome;
       if (v === vista) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
-      a.href = v === 'albero' ? (x ? x.href! : base) : `${base}percorso/${x ? `#${x.id}` : ''}`;
+      a.href = v === 'albero' ? (x ? x.href! : base) : `${inStrada}${x ? `#${x.id}` : ''}`;
     });
-    altraLingua();
+    altraLingua(`/${D.o}/${vista === 'strada' ? `${PERCORSO[altra(LINGUA)]}/${x ? `#${x.o}` : ''}` : x ? `${x.o}/` : n.d ? `#${n.o}` : ''}`);
   }
   return {
     R, V, A: () => A,
@@ -171,7 +177,7 @@ function paginaDisciplina(D: DatoDisciplina, di: number): Pagina {
     },
     /** Un passo indietro, senza uscire dalla vista. */
     indietro: () => (vista !== 'albero' ? (scelto === undefined ? base : qui()) : detto.d > 1 ? antenati(detto)[detto.d > 2 ? 2 : 1].href! : detto.d ? base : area[1]),
-    prossimi: () => (detto.d || !D.tappe ? [] : [vista === 'albero' ? `${base}percorso/` : base]),
+    prossimi: () => (detto.d || !D.tappe ? [] : [vista === 'albero' ? inStrada : base]),
     chiudi() { A?.ferma(); A = undefined; vista = undefined; },
     voce(e) {
       if (vista === 'strada' && e.classList.contains('nodo')) return undefined; // lì passando si accende la strada

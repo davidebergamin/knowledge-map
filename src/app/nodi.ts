@@ -5,6 +5,8 @@ import { slug } from '../lib/slug';
 
 export interface Nodo {
   n: string; id: string; d: number; k: string;
+  /** L'indirizzo nell'altra lingua. */
+  o?: string;
   /** Il colore nel disegno di adesso: ogni ramo di quello che sta al centro ha il suo. */
   t?: string;
   su?: Nodo; f: Nodo[];
@@ -49,12 +51,12 @@ export function voce(v: DatoVoce, disciplina: string): { n: string; href?: strin
 }
 
 export function daDisciplina(D: DatoDisciplina) {
-  const R = nodo(undefined, D.n, '', { k: D.k, ic: D.ic });
+  const R = nodo(undefined, D.n, '', { k: D.k, ic: D.ic, o: D.o });
   const argomenti: Nodo[] = [];
-  for (const [n, id, voci] of D.r) {
-    const ramo = nodo(R, n, id, { k: colore(R.f.length), href: via(`/${D.id}/#${id}`) });
+  for (const [n, id, voci, o] of D.r) {
+    const ramo = nodo(R, n, id, { o, k: colore(R.f.length), href: via(`/${D.id}/#${id}`) });
     for (const a of voci) {
-      const x = nodo(ramo, a.n, a.id, { a, i: argomenti.length, href: via(`/${D.id}/${a.id}/`) });
+      const x = nodo(ramo, a.n, a.id, { o: a.o, a, i: argomenti.length, href: via(`/${D.id}/${a.id}/`) });
       argomenti.push(x);
       for (const [s, concetti] of a.c) {
         const y = nodo(x, s, `ramo-${slug(s)}`, { href: x.href });
@@ -88,8 +90,8 @@ export function quanti(x: Nodo): [keyof typeof TESTI.it.conta, number][] {
 
 export function daInizio(M: DatoInizio, titolo: string) {
   const R = nodo(undefined, titolo, '', { k: '', c: M.c });
-  for (const [n, id, k, ic, discipline, c] of M.a) {
-    const A = nodo(R, n, id, { k, ic, c, href: via(`/#${id}`) });
+  for (const [n, id, k, ic, discipline, c, o] of M.a) {
+    const A = nodo(R, n, id, { o, k, ic, c, href: via(`/#${id}`) });
     for (const [d, did, dic, rami] of discipline) {
       const D = nodo(A, d, did, { ic: dic, href: via(`/${did}/`) });
       for (const [r, rid, voci] of rami) {

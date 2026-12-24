@@ -24,6 +24,11 @@ if (!isMainThread) {
   parentPort.on('message', ({ i, ...x }) => parentPort.postMessage({ i, r: trova(x) }));
 }
 
+/** What a drawing depends on: names, their order and what each topic requires. A new address must not search again. */
+const essence = (D) => JSON.stringify(D.r
+  ? [D.n, !!D.ic, D.tappe, D.r.map(([n, , topics]) => [n, topics.map((a) => [a.n, a.s, a.pr?.map((p) => (Array.isArray(p) ? p.slice(0, 2) : p)), a.c.map(([b, l]) => [b, l.map((v) => (Array.isArray(v) ? v[0] : v))])])])]
+  : D.a.map(([n, , , ic, subjects]) => [n, !!ic, subjects.map(([d, , dic, branches]) => [d, !!dic, branches.map(([b, , l]) => [b, l.map((v) => v[0])])])]));
+
 /** `dist`: the folder of the site just built. */
 export async function pose(dist) {
   const { build } = await import('esbuild');
@@ -49,11 +54,11 @@ export async function pose(dist) {
   for (const lingua of ['', 'en']) for (const d of ['', ...readdirSync(join(dist, lingua))]) {
     const dove = join(dist, lingua, d), albero = join(dove, 'albero.json');
     if (d === 'en' || !existsSync(albero)) continue;
-    const dati = readFileSync(albero, 'utf8'), percorso = !!JSON.parse(dati).tappe;
+    const dati = readFileSync(albero, 'utf8'), D = JSON.parse(dati), percorso = !!D.tappe, nocciolo = essence(D);
     for (const strada of percorso ? [false, true] : [false]) for (const tel of [true, false]) {
       const suoi = SCHERMI.filter((s) => piccolo(...s) === tel).map((schermo) => {
         const l = { dati, inglese: !!lingua, schermo, strada, nome: `${strada ? 's' : 'm'} ${schermo.join('x')}` };
-        l.file = join(riserva, `${impronta(codice + dati + l.inglese + l.nome)}.json`);
+        l.file = join(riserva, `${impronta(codice + nocciolo + l.inglese + l.nome)}.json`);
         if (existsSync(l.file)) l.r = readFileSync(l.file, 'utf8'); else lavori.push(l);
         return l;
       });

@@ -1,8 +1,12 @@
 {
   "name": "knowledge-map",
+  "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
+  // Gli indirizzi senza un file passano dal Worker, anche quando li apre un browser: lì ci sono i rimandi.
+  "compatibility_flags": ["assets_navigation_has_no_effect"],
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
     "not_found_handling": "404-page"
   }
 }

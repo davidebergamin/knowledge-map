@@ -1,7 +1,7 @@
 // Legge la mappa dai file di testo in `map/`, scritti in inglese, e controlla che siano scritti bene. Gli errori sono in inglese: li legge chi contribuisce.
 // `map/*.md`: un file per area, `# Area`, `## Subject`, `Branch: topic, topic`.
 // `map/topics/<subject>.md`: `# Subject`, `## Topic`, `Branch: concept, concept`.
-// `data/names/<subject>.tsv`: nomi italiani e voci di Wikipedia, da `tools/names.mjs`. Gli indirizzi del sito vengono dai nomi italiani.
+// `data/names/<subject>.tsv`: nomi italiani e voci di Wikipedia, da `tools/names.mjs`. Gli indirizzi del sito vengono dai nomi, ognuno nella sua lingua.
 import { split } from './names.mjs';
 import { slug } from './slug';
 
@@ -109,6 +109,12 @@ for (const [percorso, testo] of Object.entries(dettagli)) {
 
 export const LUOGHI: Luogo[] = DISCIPLINE.flatMap(({ area, disciplina }) => disciplina.rami.flatMap((ramo) => ramo.voci.map((argomento) => ({ area, disciplina, ramo, argomento }))));
 
+// Gli indirizzi vengono dai nomi: in ogni lingua devono essere diversi, e «path» è già la vista dei livelli.
+for (const lingua of ['nome', 'en'] as const) {
+  const unici = (dove: string, v: Voce[]) => v.forEach((x, i) => { if (['percorso', 'path'].includes(slug(x[lingua])) || v.findIndex((y) => slug(y[lingua]) === slug(x[lingua])) !== i) errori.push(`${dove}: the address of “${x.en}” (${x.nome}) is already taken`); });
+  unici('map', DISCIPLINE.map((d) => d.disciplina));
+  for (const { disciplina: d } of DISCIPLINE) unici(d.en, d.rami.flatMap((r) => r.voci));
+}
 if (senzaItaliano) console.warn(`Names without Italian: ${senzaItaliano}. Add them with node tools/names.mjs`);
 if (errori.length) throw new Error(`The map has ${errori.length} errors:\n${errori.join('\n')}`);
 

@@ -14,7 +14,7 @@ const porta = (s: number, a: Punto, b: Punto) => ({ translate: `${b[0] - s * a[0
 const FERMO = { translate: '0px 0px', scale: '1' };
 
 /** L'indirizzo di quello che sta al centro, senza la vista: serve a ritrovarlo nell'altro disegno. */
-export const canone = (h: string) => { const u = new URL(h, location.href); return u.pathname.replace(/\/percorso\/$/, '/') + (u.pathname.endsWith('/percorso/') ? '' : decodeURIComponent(u.hash)); };
+export const canone = (h: string) => { const u = new URL(h, location.href); return u.pathname.replace(/\/(percorso|path)\/$/, '/') + (/\/(percorso|path)\/$/.test(u.pathname) ? '' : decodeURIComponent(u.hash)); };
 
 let turno = 0;
 /** Porta la scena dal disegno di `da` a quello di `a`. `disegna` fa il disegno nuovo. */

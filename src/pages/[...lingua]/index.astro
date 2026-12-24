@@ -1,15 +1,15 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Dove from '../../components/Dove.astro';
-import { TESTI, inOgniLingua, nome, numero, via } from '../../lib/lingua';
-import { AREE, DISCIPLINE, VOCI, slug } from '../../lib/mappa';
+import { TESTI, id, inOgniLingua, nome, numero, via } from '../../lib/lingua';
+import { AREE, DISCIPLINE, VOCI } from '../../lib/mappa';
 
-export const getStaticPaths = () => inOgniLingua([{}]);
+export const getStaticPaths = () => inOgniLingua(() => [{}]);
 const { lingua } = Astro.props;
 const t = TESTI[lingua];
 ---
 
 <Base lingua={lingua} titolo={t.titoloHome} descrizione={t.descrizioneHome(DISCIPLINE.length, numero(VOCI, lingua))} mappa={{ tipo: 'inizio', dati: via(lingua, '/albero.json') }}>
-  {AREE.map((a) => <section id={slug(a.nome)}><h2>{nome(a, lingua)}</h2><ul>{a.discipline.map((d) => <li><a href={via(lingua, `/${d.id}/`)}>{nome(d, lingua)}</a></li>)}</ul></section>)}
+  {AREE.map((a) => <section id={id(a, lingua)}><h2>{nome(a, lingua)}</h2><ul>{a.discipline.map((d) => <li><a href={via(lingua, `/${id(d, lingua)}/`)}>{nome(d, lingua)}</a></li>)}</ul></section>)}
   <Dove slot="dove" lingua={lingua} titolo={t.mappa} muto />
 </Base>
